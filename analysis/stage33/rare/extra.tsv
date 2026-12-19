@@ -1,0 +1,15 @@
+id	url	status	bytes	sha256
+f38v_context	https://collections.library.yale.edu/iiif/2/1006149/1320,2675,590,216/full/0/default.jpg	OK	31020	a6cee1d57a6cc20b7e7e27ede4d2419ace9097264be67963502044eed8c2ec6f
+f55r_context	https://collections.library.yale.edu/iiif/2/1006182/565,703,711,195/full/0/default.jpg	OK	37975	f52dbf99a732b1fb7495f4153867e7b454f8d628ee68343196520cdf7ffb0fdb
+f86v4_context	https://collections.library.yale.edu/iiif/2/1006229/3013,1987,404,445/full/0/default.jpg	OK	45000	74b0e8924c7f3bf42e7e0cc742297ea0f9b44e53d8e68aa587719346c756c3d4
+f90v1_context	https://collections.library.yale.edu/iiif/2/1006237/1994,617,558,303/full/0/default.jpg	OK	43321	66c1a3c7e370d168c88549bbc1dd4356ad3c8b29b3e4eaa5f17ceae06d61df21
+f103r_context	https://collections.library.yale.edu/iiif/2/1006254/867,115,607,249/full/0/default.jpg	OK	36174	9c769efe8b06567be45f46df102295512ed093eaed0ad675b88d456461f1e494
+f1r_margin	https://collections.library.yale.edu/iiif/2/1006076/388,931,548,704/full/0/default.jpg	OK	86874	6e5150589c33d1e0ea773cd3357bbb7cb2cf4d71a99ae5d671443e4e38e914a3
+f68r2_ring	https://collections.library.yale.edu/iiif/2/1006196/3120,2200,710,722/full/0/default.jpg	OK	143279	d994ede1b3d8e5fabe87f92033167ffa6f6aa605ef077e068fd53a1e56f1568e
+f72r2_ring	https://collections.library.yale.edu/iiif/2/1006203/4780,1064,724,756/full/0/default.jpg	OK	104759	eeb087a1379423f25f60f0fa712aa1e681d62c356370ec452402acba46ec66a8
+f69v_context	https://collections.library.yale.edu/iiif/2/1006199/1370,800,875,265/full/0/default.jpg	OK	52909	5b420a7716e8d830f6d1fa6a0ae0937b8ac0caabf355127e04c972ffdf6621f1
+f69v_outer	https://collections.library.yale.edu/iiif/2/1006199/1950,742,695,560/full/0/default.jpg	OK	84777	686effd312bdf7f4acd5f6cc4ae5788e4b6ca742171605fb420a411b7c7939d5
+f49v_r	https://collections.library.yale.edu/iiif/2/1006171/833,587,119,172/full/0/default.jpg	OK	8513	f670231a852442c4de92cf38ee4a51213a6e215fe17159e29513deba666fb583
+f56r_context	https://collections.library.yale.edu/iiif/2/1006184/744,1718,544,145/full/0/default.jpg	OK	23802	c0a73657419ffe2d04624ad770989042524073757deb9b8fa5da17e89a5b74cb
+f76r_loop	https://collections.library.yale.edu/iiif/2/1006210/312,2500,632,210/full/0/default.jpg	OK	33956	273623b46150cd75a04ddc71474db888f1b0f35f38d0a7aadb7146f21ede6b29
+f114v_context	https://collections.library.yale.edu/iiif/2/1006273/1924,1242,615,218/full/0/default.jpg	OK	32873	0d5d09c1d26cd2aa35c3de3823287c653d5fabae6255fc3c4c03bc95d29cad9e

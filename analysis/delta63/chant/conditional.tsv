@@ -1,0 +1,9 @@
+scope	event	n	at3	at4	at6	best
+page	all_predecessors	23	1	0	0	3
+page	block_order	24	1	0	0	3
+page	paragraph_end	4	1	0	0	3
+page	random19999	19999	806	0	0	3
+quire	all_predecessors	525	19	7	0	4
+quire	block_order	526	19	7	0	4
+quire	paragraph_end	147	7	2	0	4
+quire	random19999	19999	626	242	0	4

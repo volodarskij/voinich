@@ -1,0 +1,10 @@
+book	removed	perm	n	pairs	score	null	p
+ZL	hinge	sheet	21	69	0.627778	0.500315	0.10291
+ZL	hinge+grid+box	sheet	21	69	0.663492	0.500322	0.050205
+ZL	background	sheet	21	69	0.679365	0.499536	0.033803
+join	hinge	sheet	21	69	0.609524	0.501877	0.141314
+join	hinge+grid+box	sheet	21	69	0.665079	0.501263	0.048005
+join	background	sheet	21	69	0.679365	0.50093	0.034303
+IT	hinge	sheet	21	69	0.63254	0.500822	0.094209
+IT	hinge+grid+box	sheet	21	69	0.674603	0.500711	0.038404
+IT	background	sheet	21	69	0.626984	0.500056	0.105711

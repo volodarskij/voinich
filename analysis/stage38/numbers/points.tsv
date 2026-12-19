@@ -1,0 +1,1294 @@
+book	sample	kind	id	page	sheet	actual	lengths	first	last	with_n
+ZL	exact	da	I001	f10r	B2	1	2 2 2 1 2 2	2	2	3
+ZL	exact	da	I003	f13v	B4	3	2 1 2 1	2	1	3
+ZL	exact	da	I005	f2r	A2	3	2 0 0 1 0 1 2 0 2	2	2	3
+ZL	exact	da	I006	f22v	C3	1	2 2 2 2 2 2 2	2	2	3
+ZL	exact	da	I007	f17r	C1	3	3	3	3	4
+ZL	exact	da	I009	f9v	B1	5	2 2 2 2 3 2 2 2	2	2	3
+ZL	exact	da	I010	f1v	A1	1	2	2	2	3
+ZL	exact	da	I011	f28r	D4	1	2 2 2 2	2	2	3
+ZL	exact	da	I014	f8r	A1	0	1 1 1 2 2 2	1	2	2
+ZL	exact	da	I016	f53v	G4	3	2 2 3 1 2	2	2	3
+ZL	exact	da	I017	f18v	C2	1	2	2	2	3
+ZL	exact	da	I018	f6r	A3	4	2 2 2	2	2	3
+ZL	exact	da	I020	f35r	E3	1	2 2 2 1 2 2 2 2 2	2	2	3
+ZL	exact	da	I024	f39v	E2	2	2 1 3	2	3	3
+ZL	exact	da	I028	f56v	G1	1	2 2 2 1 2 2 2	2	2	3
+ZL	exact	da	I029	f16v	B1	5	0 2 2 2	0	2	1
+ZL	exact	da	I031	f20r	C4	2	2 2 2 2	2	2	3
+ZL	exact	da	I032	f50r	G2	1	3 2	3	2	4
+ZL	exact	da	I034	f21r	C4	0	2 2 2 2	2	2	3
+ZL	exact	da	I036	f10v	B2	2	2 2 1 2 2 2 1 2 2 2 1	2	1	3
+ZL	exact	da	I039	f19v	C3	3	2 3 2 2 2 2 2 2 2	2	2	3
+ZL	exact	da	I040	f42v	F2	1	1 0 1 2 2 2	1	2	2
+ZL	exact	da	I041	f44r	F4	1	2 2	2	2	3
+ZL	exact	da	I044	f3v	A3	2	2 1	2	1	3
+ZL	exact	da	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	da	I048	f52r	G4	1	2 2 2	2	2	3
+ZL	exact	da	I050	f8v	A1	4	2 2 1 1 2 1 2	2	2	3
+ZL	exact	da	I051	f32r	D1	5	1 2 1 2 2 2 2 1 2 2 0	1	0	2
+ZL	exact	da	I054	f32v	D1	3	2 2 1 2 1 2 2 2 1 1 2 2 2 2 2 2	2	2	3
+ZL	exact	da	I056	f42r	F2	0	1 2 1 2 1 2 2 2	1	2	2
+ZL	exact	da	I057	f13r	B4	1	2 2 2	2	2	3
+ZL	exact	da	I059	f39r	E2	1	2 2 2 2	2	2	3
+ZL	exact	da	I060	f24r	C1	2	2 2 2	2	2	3
+ZL	exact	da	I061	f25r	D1	0	2 2 2 0 2 2	2	2	3
+ZL	exact	da	I064	f47v	F2	3	2 2 1 2 2 2	2	2	3
+ZL	exact	da	I065	f54r	G3	2	2 2	2	2	3
+ZL	exact	da	I066	f3r	A3	0	2 2	2	2	3
+ZL	exact	da	I067	f37v	E4	3	2 2 2 1 2 2 3 2 2 2 1 2 2 2 2 2 2 2	2	2	3
+ZL	exact	da	I068	f55r	G2	3	2 2 1 2 2	2	2	3
+ZL	exact	da	I070	f14v	B3	3	2 2 2 2 2 2 2	2	2	3
+ZL	exact	da	I071	f11v	B3	1	0 2 1	0	1	1
+ZL	exact	da	I072	f31v	D2	3	2 2	2	2	3
+ZL	exact	da	I074	f2v	A2	1	2 2 3 2 2 2	2	2	3
+ZL	exact	da	I075	f33r	E1	3	2 2	2	2	3
+ZL	exact	da	I077	f52v	G4	0	2 2 2	2	2	3
+ZL	exact	da	I078	f40r	E1	1	2 1	2	1	3
+ZL	exact	da	I079	f27r	D3	2	1 2 2 1 3 0 1	1	1	2
+ZL	exact	da	I080	f33v	E1	2	2 1 1 2 2	2	2	3
+ZL	exact	da	I082	f41v	F1	1	2 2 2	2	2	3
+ZL	exact	da	I083	f45v	F4	3	2 1	2	1	3
+ZL	exact	da	I084	f48v	F1	4	1	1	1	2
+ZL	exact	da	I086	f55v	G2	1	2 2 2 2	2	2	3
+ZL	exact	da	I088	f40v	E1	1	2 2 2	2	2	3
+ZL	exact	da	I089	f50v	G2	1	2 2	2	2	3
+ZL	exact	da	I091	f44v	F4	2	2 2	2	2	3
+ZL	exact	da	I093	f34r	E2	3	2 2 2	2	2	3
+ZL	exact	da	I094	f51v	G3	3	2 2 2 2 2 2	2	2	3
+ZL	exact	da	I096	f26r	D2	2	2 2 2	2	2	3
+ZL	exact	da	I099	f38v	E3	1	2 2 2 2 2 3 1 1 2 1 2 1	2	1	3
+ZL	exact	da	I102	f46r	F3	6	2 2 2 2 2 2 2	2	2	3
+ZL	exact	da	I103	f4v	A4	1	2 2 2 2	2	2	3
+ZL	exact	da	I105	f23v	C2	3	2 2 2 2 2 1	2	1	3
+ZL	exact	da	I107	f47r	F2	0	2 1 2 1 2 1 2	2	2	3
+ZL	exact	da	I108	f14r	B3	1	2 2 1 2 2 1	2	1	3
+ZL	exact	da	I109	f5r	A4	1	2 2	2	2	3
+ZL	exact	end	I001	f10r	B2	1	2 2 2 2 2 2 2 2 1 2 3 2 1 2	2	2	3
+ZL	exact	end	I003	f13v	B4	3	2 2 1 2 1 2	2	2	3
+ZL	exact	end	I005	f2r	A2	3	2 2 2 2 2 2 0 2 0 2 1 0 1 2 0 1 2 2 2 1 0 0 2 0 0 2 2	2	2	3
+ZL	exact	end	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2	2	2	3
+ZL	exact	end	I007	f17r	C1	3	2 2 3	2	3	3
+ZL	exact	end	I008	f24v	C1	5	2 2 2 2 1 2 2	2	2	3
+ZL	exact	end	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 2 2 2 2 2	2	2	3
+ZL	exact	end	I010	f1v	A1	1	2 2 2	2	2	3
+ZL	exact	end	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	end	I014	f8r	A1	0	1 2 2 2 0 1 1 2 2 0 2 2 2 2 2 2 0 2 2 2 2 1 2 2	1	2	2
+ZL	exact	end	I016	f53v	G4	3	2 2 2 3 1 2 2 2 2 2 2 2	2	2	3
+ZL	exact	end	I017	f18v	C2	1	2 2	2	2	3
+ZL	exact	end	I018	f6r	A3	4	2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	end	I020	f35r	E3	1	2 2 2 2 2 2 2 1 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+ZL	exact	end	I024	f39v	E2	2	1 3 2 2 2 1 2 2 2 2 2 2 1 2 2 2 2 1 2 1 1 2 2 1 2 3 2 2	1	2	2
+ZL	exact	end	I028	f56v	G1	1	2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+ZL	exact	end	I029	f16v	B1	5	0 2 2 2 2 1 2 2 2	0	2	1
+ZL	exact	end	I031	f20r	C4	2	2 2 2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+ZL	exact	end	I032	f50r	G2	1	2 3 2 2 2 1 1 2 1 2 2 2 1 1 2 1 2	2	2	3
+ZL	exact	end	I034	f21r	C4	0	2 0 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	end	I036	f10v	B2	2	2 2 2 1 1 2 2 2 2 1 2 2 2 2 1 0	2	0	3
+ZL	exact	end	I039	f19v	C3	3	2 2 3 2 2 2 2 2 2 0 2 2 2 2 2	2	2	3
+ZL	exact	end	I040	f42v	F2	1	2 1 0 1 2 0 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	end	I041	f44r	F4	1	2 2 2	2	2	3
+ZL	exact	end	I044	f3v	A3	2	2 2 2 2 2 1	2	1	3
+ZL	exact	end	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+ZL	exact	end	I048	f52r	G4	1	2 2 2 2	2	2	3
+ZL	exact	end	I050	f8v	A1	4	2 2 2 2 2 2 2 0 2 2 2 0 2 1 1 2 1 2 1 2 2 1 2 0 1 2 1 2	2	2	3
+ZL	exact	end	I051	f32r	D1	5	2 1 1 2 1 2 2 2 2 2 1 2 2 0	2	0	3
+ZL	exact	end	I054	f32v	D1	3	2 2 2 2 1 2 1 2 2 2 2 2 1 0 2 1 0 2 2 2 2 0 2 2 2 2	2	2	3
+ZL	exact	end	I056	f42r	F2	0	2 2 2 1 2 1 2 2 0 0 1 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 0 2 2 2	2	2	3
+ZL	exact	end	I057	f13r	B4	1	2 2 2 2 2	2	2	3
+ZL	exact	end	I059	f39r	E2	1	1 1 2 1 2 2 2 2 2 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	1	2	2
+ZL	exact	end	I060	f24r	C1	2	2 2 2 2 2 2 1 2	2	2	3
+ZL	exact	end	I061	f25r	D1	0	2 2 1 1 2 1 0 0 2 1 2 1 1 2 2 1 2 2	2	2	3
+ZL	exact	end	I064	f47v	F2	3	2 2 2 2 1 2 2 2 2	2	2	3
+ZL	exact	end	I065	f54r	G3	2	2 2 1 2 2 2 2 2	2	2	3
+ZL	exact	end	I066	f3r	A3	0	2 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	end	I067	f37v	E4	3	1 2 2 2 1 2 2 2 3 2 2 2 1 2 2 1 2 2 2 2 2 2 2 2 2	1	2	2
+ZL	exact	end	I068	f55r	G2	3	2 2 2 2 2 2 2 2 2 2 1 2 2 1 2 2 2 1 2 1	2	1	3
+ZL	exact	end	I070	f14v	B3	3	1 2 1 2 2 2 2 2 2 2	1	2	2
+ZL	exact	end	I071	f11v	B3	1	0 2 1	0	1	1
+ZL	exact	end	I072	f31v	D2	3	2 2 2 2 2 2 2 2 1 2 2	2	2	3
+ZL	exact	end	I074	f2v	A2	1	2 1 2 1 2 2 3 2 2 0 2 2	2	2	3
+ZL	exact	end	I075	f33r	E1	3	2 2 2 2 3 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+ZL	exact	end	I077	f52v	G4	0	3 2 2 2 2 2 2 2 2 3	3	3	4
+ZL	exact	end	I078	f40r	E1	1	2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 2	2	2	3
+ZL	exact	end	I079	f27r	D3	2	2 1 1 2 2 2 1 3 0 1	2	1	3
+ZL	exact	end	I080	f33v	E1	2	2 1 2 1 1 2 2 2 1 2 2 2 2 1 2	2	2	3
+ZL	exact	end	I082	f41v	F1	1	2 2 2 1 2 2 2	2	2	3
+ZL	exact	end	I083	f45v	F4	3	2 2 1 2	2	2	3
+ZL	exact	end	I084	f48v	F1	4	2 1 2 2 1 1 1 1	2	1	3
+ZL	exact	end	I086	f55v	G2	1	1 2 2 1 2 1 2 2 1 0 2 2 2 1 2 2 2 1 2 2 2 2 2 2 1 2 2 2	1	2	2
+ZL	exact	end	I088	f40v	E1	1	1 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 3 2 2 2 1	1	1	2
+ZL	exact	end	I089	f50v	G2	1	1 2 1 1 1 2 2 2 2 2 2 2 2 2 2 1 1 2 2 2	1	2	2
+ZL	exact	end	I091	f44v	F4	2	1 2 2 2 1 2 1 2 1 2 2 2 2 2 2 2	1	2	2
+ZL	exact	end	I093	f34r	E2	3	1 2 2 2 2 2 2 2 2 2 3	1	3	2
+ZL	exact	end	I094	f51v	G3	3	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 1	2	1	3
+ZL	exact	end	I096	f26r	D2	2	1 2 2 2 2 2 2 2 2	1	2	2
+ZL	exact	end	I099	f38v	E3	1	2 2 2 2 2 2 3 2 2 3 1 1 2 1 2 1 2 2	2	2	3
+ZL	exact	end	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+ZL	exact	end	I103	f4v	A4	1	2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+ZL	exact	end	I105	f23v	C2	3	2 2 2 2 2 2 2 1 2	2	2	3
+ZL	exact	end	I107	f47r	F2	0	2 2 2 2 1 2 1 2 1 2 2 2 2 1 2	2	2	3
+ZL	exact	end	I108	f14r	B3	1	2 2 1 2 2 2 1 2 2	2	2	3
+ZL	exact	end	I109	f5r	A4	1	2 2 2 0 2 1 0 2 2 2	2	2	3
+ZL	exact	any	I001	f10r	B2	1	1 2 2 2 2 2 2 2 2 1 1 2 3 2 1 2 2	1	2	2
+ZL	exact	any	I003	f13v	B4	3	1 2 2 2 1 1 2 1 2	1	2	2
+ZL	exact	any	I005	f2r	A2	3	1 2 2 2 2 2 2 2 2 1 2 1 2 2 1 2 2 2 2 1 2 2 2	1	2	2
+ZL	exact	any	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+ZL	exact	any	I007	f17r	C1	3	1 2 1 1 2 3	1	3	2
+ZL	exact	any	I008	f24v	C1	5	2 2 1 2 2 2 1 1 2 2 2	2	2	3
+ZL	exact	any	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 2 1 2 2 2 2 2	2	2	3
+ZL	exact	any	I010	f1v	A1	1	2 1 1 2 1 2	2	2	3
+ZL	exact	any	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	any	I014	f8r	A1	0	1 2 2 2 1 1 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1 1 2 2 1 1	1	1	2
+ZL	exact	any	I016	f53v	G4	3	2 2 2 3 2 1 2 1 2 2 2 2 2 2	2	2	3
+ZL	exact	any	I017	f18v	C2	1	2 2 2 1	2	1	3
+ZL	exact	any	I018	f6r	A3	4	2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	any	I020	f35r	E3	1	2 2 2 2 2 2 1 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+ZL	exact	any	I024	f39v	E2	2	1 1 1 3 2 2 2 1 2 2 2 2 2 2 2 1 2 2 2 2 2 1 2 1 1 2 2 1 2 3 2 2	1	2	2
+ZL	exact	any	I028	f56v	G1	1	2 2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+ZL	exact	any	I029	f16v	B1	5	2 1 1 2 2 2 2 1 2 2 2	2	2	3
+ZL	exact	any	I031	f20r	C4	2	2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2	2	2	3
+ZL	exact	any	I032	f50r	G2	1	1 1 2 3 2 2 2 1 1 2 1 2 2 2 2 2 1 1 1 2 1 2 1	1	1	2
+ZL	exact	any	I034	f21r	C4	0	2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	any	I036	f10v	B2	2	2 2 2 1 1 2 2 2 2 2 2 1 2 2 2 2 2 2 1	2	1	3
+ZL	exact	any	I039	f19v	C3	3	2 2 3 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	any	I040	f42v	F2	1	2 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	any	I041	f44r	F4	1	1 2 1 2 2 1	1	1	2
+ZL	exact	any	I044	f3v	A3	2	2 2 2 1 2 2 2 1 2 1	2	1	3
+ZL	exact	any	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2	2	2	3
+ZL	exact	any	I048	f52r	G4	1	1 2 1 2 2 1 2	1	2	2
+ZL	exact	any	I050	f8v	A1	4	2 2 2 2 2 2 2 2 2 2 2 1 1 2 1 2 1 2 2 1 2 1 2 1 2	2	2	3
+ZL	exact	any	I051	f32r	D1	5	2 2 1 1 2 1 2 2 1 2 2 2 1 2 2 2 2	2	2	3
+ZL	exact	any	I054	f32v	D1	3	2 2 2 2 2 1 2 1 2 2 2 2 2 1 2 1 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	any	I056	f42r	F2	0	2 2 2 1 2 1 2 2 1 2 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+ZL	exact	any	I057	f13r	B4	1	2 2 2 2 2 2	2	2	3
+ZL	exact	any	I059	f39r	E2	1	1 1 2 1 1 2 2 2 2 2 3 2 2 1 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	1	2	2
+ZL	exact	any	I060	f24r	C1	2	2 2 2 2 2 2 2 2 1 1 2	2	2	3
+ZL	exact	any	I061	f25r	D1	0	2 2 1 1 1 2 1 2 1 2 1 1 2 2 1 2 2 1 2	2	2	3
+ZL	exact	any	I064	f47v	F2	3	2 2 2 2 2 1 2 1 2 2 2 2	2	2	3
+ZL	exact	any	I065	f54r	G3	2	2 2 2 1 2 2 2 2 2 1	2	1	3
+ZL	exact	any	I066	f3r	A3	0	1 2 2 2 2 1 2 2 1 2 2 2	1	2	2
+ZL	exact	any	I067	f37v	E4	3	1 2 2 2 1 2 2 2 2 3 2 2 2 2 2 2 3 1 2 3 2 1 2 2 3 2 2 2 2 2 2 2 2 2	1	2	2
+ZL	exact	any	I068	f55r	G2	3	2 1 1 2 1 2 2 2 2 2 2 2 2 2 1 2 1 2 2 1 3 2 2 2 1 2 1	2	1	3
+ZL	exact	any	I070	f14v	B3	3	2 1 2 1 2 2 2 2 2 2 2 1	2	1	3
+ZL	exact	any	I071	f11v	B3	1	2 1	2	1	3
+ZL	exact	any	I072	f31v	D2	3	1 2 2 1 1 2 2 2 2 2 2 1 2 2	1	2	2
+ZL	exact	any	I074	f2v	A2	1	2 2 1 1 2 1 2 2 3 2 2 2 2 1	2	1	3
+ZL	exact	any	I075	f33r	E1	3	1 2 2 2 2 3 2 2 2 1 2 2 2 2 2 2 2 2 2 1	1	1	2
+ZL	exact	any	I077	f52v	G4	0	3 2 2 2 2 2 2 2 2 2 2 3 2	3	2	4
+ZL	exact	any	I078	f40r	E1	1	2 2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 1 2	2	2	3
+ZL	exact	any	I079	f27r	D3	2	2 1 1 2 2 1 2 1 3 1	2	1	3
+ZL	exact	any	I080	f33v	E1	2	2 1 2 1 1 2 2 2 1 2 2 2 1 2 1 2	2	2	3
+ZL	exact	any	I082	f41v	F1	1	2 2 2 1 2 2 2	2	2	3
+ZL	exact	any	I083	f45v	F4	3	2 2 1 1 1 2 2 2	2	2	3
+ZL	exact	any	I084	f48v	F1	4	2 1 1 2 1 2 1 1 1 1	2	1	3
+ZL	exact	any	I086	f55v	G2	1	1 2 2 1 2 1 2 2 1 2 2 2 1 2 1 2 2 2 1 2 2 2 2 2 2 1 2 2 2	1	2	2
+ZL	exact	any	I088	f40v	E1	1	1 2 2 1 1 2 2 2 2 2 2 2 2 2 2 1 2 2 2 1 2 3 2 1 2 2 1 1 1	1	1	2
+ZL	exact	any	I089	f50v	G2	1	1 2 1 1 1 2 2 1 2 2 2 1 2 2 2 2 1 1 2 1 1 2 2 2	1	2	2
+ZL	exact	any	I091	f44v	F4	2	1 2 2 2 1 2 1 1 2 1 2 2 2 2 2 2 2 1	1	1	2
+ZL	exact	any	I093	f34r	E2	3	1 2 2 2 2 2 1 1 2 2 2 2 2 3 1	1	1	2
+ZL	exact	any	I094	f51v	G3	3	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 1	2	1	3
+ZL	exact	any	I096	f26r	D2	2	2 1 2 2 2 2 2 2 2 2	2	2	3
+ZL	exact	any	I099	f38v	E3	1	2 2 2 2 2 2 1 2 2 3 2 2 3 1 1 2 1 2 1 2 2	2	2	3
+ZL	exact	any	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 2 1 2 1 2 2 2 1	2	1	3
+ZL	exact	any	I103	f4v	A4	1	2 2 2 2 2 2 2 2 2 1 3 2 2 2 2 2	2	2	3
+ZL	exact	any	I105	f23v	C2	3	1 3 2 2 2 1 2 2 2 2 2 1 2 2 2 2 2	1	2	2
+ZL	exact	any	I107	f47r	F2	0	2 2 1 2 2 1 2 1 2 1 2 2 2 2 1 2 2	2	2	3
+ZL	exact	any	I108	f14r	B3	1	2 2 2 1 3 2 2 2 1 1 2 2 2	2	2	3
+ZL	exact	any	I109	f5r	A4	1	2 2 2 2 1 2 2 2	2	2	3
+ZL	fresh	da	I001	f10r	B2	1	2 2 2 1 2 2	2	2	3
+ZL	fresh	da	I002	f30v	D3	20	2 2 2 2 2 1 2 2	2	2	3
+ZL	fresh	da	I003	f13v	B4	3	2 1 2 1	2	1	3
+ZL	fresh	da	I004	f19r	C3	7	2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	da	I005	f2r	A2	3	2 0 0 1 0 1 2 0 2	2	2	3
+ZL	fresh	da	I006	f22v	C3	1	2 2 2 2 2 2 2	2	2	3
+ZL	fresh	da	I007	f17r	C1	3	3	3	3	4
+ZL	fresh	da	I009	f9v	B1	5	2 2 2 2 3 2 2 2	2	2	3
+ZL	fresh	da	I010	f1v	A1	1	2	2	2	3
+ZL	fresh	da	I011	f28r	D4	1	2 2 2 2	2	2	3
+ZL	fresh	da	I012	f23r	C2	6	2 2 1 2 1 2 1 1 2 2	2	2	3
+ZL	fresh	da	I013	f46v	F3	8	2 2 2 2 2	2	2	3
+ZL	fresh	da	I014	f8r	A1	0	1 1 1 2 2 2	1	2	2
+ZL	fresh	da	I016	f53v	G4	3	2 2 3 1 2	2	2	3
+ZL	fresh	da	I017	f18v	C2	1	2	2	2	3
+ZL	fresh	da	I019	f53r	G4	12	1	1	1	2
+ZL	fresh	da	I020	f35r	E3	1	2 2 2 1 2 2 2 2 2	2	2	3
+ZL	fresh	da	I024	f39v	E2	2	2 1 3	2	3	3
+ZL	fresh	da	I025	f54v	G3	23	2 2	2	2	3
+ZL	fresh	da	I026	f5v	A4	5	2 1 2 2 2 2 2	2	2	3
+ZL	fresh	da	I028	f56v	G1	1	2 2 2 1 2 2 2	2	2	3
+ZL	fresh	da	I029	f16v	B1	5	0 2 2 2	0	2	1
+ZL	fresh	da	I030	f37r	E4	7	2 2 2 2 2 2 2 1 2	2	2	3
+ZL	fresh	da	I032	f50r	G2	1	3 2	3	2	4
+ZL	fresh	da	I034	f21r	C4	0	2 2 2 2	2	2	3
+ZL	fresh	da	I036	f10v	B2	2	2 2 1 2 2 2 1 2 2 2 1	2	1	3
+ZL	fresh	da	I038	f43v	F3	12	2	2	2	3
+ZL	fresh	da	I039	f19v	C3	3	2 3 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	da	I040	f42v	F2	1	1 0 1 2 2 2	1	2	2
+ZL	fresh	da	I041	f44r	F4	1	2 2	2	2	3
+ZL	fresh	da	I042	f9r	B1	9	2 2	2	2	3
+ZL	fresh	da	I044	f3v	A3	2	2 1	2	1	3
+ZL	fresh	da	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	da	I048	f52r	G4	1	2 2 2	2	2	3
+ZL	fresh	da	I049	f29r	D4	6	2 2	2	2	3
+ZL	fresh	da	I050	f8v	A1	4	2 2 1 1 2 1 2	2	2	3
+ZL	fresh	da	I051	f32r	D1	5	1 2 1 2 2 2 2 1 2 2 0	1	0	2
+ZL	fresh	da	I052	f43r	F3	7	2 1 2 2	2	2	3
+ZL	fresh	da	I053	f29v	D4	6	2 2 1 2	2	2	3
+ZL	fresh	da	I055	f16r	B1	5	2 2 2	2	2	3
+ZL	fresh	da	I056	f42r	F2	0	1 2 1 2 1 2 2 2	1	2	2
+ZL	fresh	da	I057	f13r	B4	1	2 2 2	2	2	3
+ZL	fresh	da	I059	f39r	E2	1	2 2 2 2	2	2	3
+ZL	fresh	da	I060	f24r	C1	2	2 2 2	2	2	3
+ZL	fresh	da	I061	f25r	D1	0	2 2 2 0 2 2	2	2	3
+ZL	fresh	da	I064	f47v	F2	3	2 2 1 2 2 2	2	2	3
+ZL	fresh	da	I065	f54r	G3	2	2 2	2	2	3
+ZL	fresh	da	I066	f3r	A3	0	2 2	2	2	3
+ZL	fresh	da	I067	f37v	E4	3	2 2 2 1 2 2 3 2 2 2 1 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	da	I068	f55r	G2	3	2 2 1 2 2	2	2	3
+ZL	fresh	da	I070	f14v	B3	9	2 2 2 2 2 2 2	2	2	3
+ZL	fresh	da	I071	f11v	B3	1	0 2 1	0	1	1
+ZL	fresh	da	I072	f31v	D2	3	2 2	2	2	3
+ZL	fresh	da	I074	f2v	A2	1	2 2 3 2 2 2	2	2	3
+ZL	fresh	da	I075	f33r	E1	3	2 2	2	2	3
+ZL	fresh	da	I077	f52v	G4	0	2 2 2	2	2	3
+ZL	fresh	da	I078	f40r	E1	1	2 1	2	1	3
+ZL	fresh	da	I079	f27r	D3	2	1 2 2 1 3 0 1	1	1	2
+ZL	fresh	da	I081	f20v	C4	10	2 2 2 2	2	2	3
+ZL	fresh	da	I082	f41v	F1	1	2 2 2	2	2	3
+ZL	fresh	da	I084	f48v	F1	4	1	1	1	2
+ZL	fresh	da	I086	f55v	G2	1	2 2 2 2	2	2	3
+ZL	fresh	da	I087	f7r	A2	0	2 1 1 2	2	2	3
+ZL	fresh	da	I088	f40v	E1	1	2 2 2	2	2	3
+ZL	fresh	da	I090	f36r	E4	4	2 2 1 0 2	2	2	3
+ZL	fresh	da	I091	f44v	F4	2	2 2	2	2	3
+ZL	fresh	da	I092	f51r	G3	5	2 2 2 2	2	2	3
+ZL	fresh	da	I093	f34r	E2	3	2 2 2	2	2	3
+ZL	fresh	da	I095	f49r	G1	17	2 2 2 2 2	2	2	3
+ZL	fresh	da	I099	f38v	E3	1	2 2 2 2 2 3 1 1 2 1 2 1	2	1	3
+ZL	fresh	da	I102	f46r	F3	6	2 2 2 2 2 2 2	2	2	3
+ZL	fresh	da	I103	f4v	A4	1	2 2 2 2	2	2	3
+ZL	fresh	da	I104	f30r	D3	8	2 2	2	2	3
+ZL	fresh	da	I105	f23v	C2	3	2 2 2 2 2 1	2	1	3
+ZL	fresh	da	I107	f47r	F2	0	2 1 2 1 2 1 2	2	2	3
+ZL	fresh	da	I108	f14r	B3	1	2 2 1 2 2 1	2	1	3
+ZL	fresh	da	I109	f5r	A4	1	2 2	2	2	3
+ZL	fresh	end	I001	f10r	B2	1	2 2 2 2 2 2 2 2 1 2 3 2 1 2	2	2	3
+ZL	fresh	end	I002	f30v	D3	20	2 2 2 2 2 2 2 1 2 2 2	2	2	3
+ZL	fresh	end	I003	f13v	B4	3	2 2 1 2 1 2	2	2	3
+ZL	fresh	end	I004	f19r	C3	7	2 2 2 2 2 2 2 0 2 2 2	2	2	3
+ZL	fresh	end	I005	f2r	A2	3	2 2 2 2 2 2 0 2 0 2 1 0 1 2 0 1 2 2 2 1 0 0 2 0 0 2 2	2	2	3
+ZL	fresh	end	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2	2	2	3
+ZL	fresh	end	I007	f17r	C1	3	2 2 3	2	3	3
+ZL	fresh	end	I008	f24v	C1	5	2 2 2 2 1 2 2	2	2	3
+ZL	fresh	end	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 2 2 2 2 2	2	2	3
+ZL	fresh	end	I010	f1v	A1	1	2 2 2	2	2	3
+ZL	fresh	end	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	end	I012	f23r	C2	6	2 2 2 1 2 1 2 2 1 1 2 2 2 2 2 2 2 1 1	2	1	3
+ZL	fresh	end	I013	f46v	F3	8	2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	end	I014	f8r	A1	0	1 2 2 2 0 1 1 2 2 0 2 2 2 2 2 2 0 2 2 2 2 1 2 2	1	2	2
+ZL	fresh	end	I016	f53v	G4	3	2 2 2 3 1 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	end	I017	f18v	C2	1	2 2	2	2	3
+ZL	fresh	end	I019	f53r	G4	12	1 0 2 1	1	1	2
+ZL	fresh	end	I020	f35r	E3	1	2 2 2 2 2 2 2 1 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+ZL	fresh	end	I024	f39v	E2	2	1 3 2 2 2 1 2 2 2 2 2 2 1 2 2 2 2 1 2 1 1 2 2 1 2 3 2 2	1	2	2
+ZL	fresh	end	I025	f54v	G3	23	1 1 2 2 2 2 2 2 2 2 2 2 2 2 2	1	2	2
+ZL	fresh	end	I026	f5v	A4	5	2 2 2 1 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	end	I028	f56v	G1	1	2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+ZL	fresh	end	I029	f16v	B1	5	0 2 2 2 2 1 2 2 2	0	2	1
+ZL	fresh	end	I030	f37r	E4	7	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2	2	2	3
+ZL	fresh	end	I032	f50r	G2	1	2 3 2 2 2 1 1 2 1 2 2 2 1 1 2 1 2	2	2	3
+ZL	fresh	end	I034	f21r	C4	0	2 0 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	end	I036	f10v	B2	2	2 2 2 1 1 2 2 2 2 1 2 2 2 2 1 0	2	0	3
+ZL	fresh	end	I038	f43v	F3	12	2 2 1 1 2 2 2 2 2 1 1 2 2	2	2	3
+ZL	fresh	end	I039	f19v	C3	3	2 2 3 2 2 2 2 2 2 0 2 2 2 2 2	2	2	3
+ZL	fresh	end	I040	f42v	F2	1	2 1 0 1 2 0 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	end	I041	f44r	F4	1	2 2 2	2	2	3
+ZL	fresh	end	I042	f9r	B1	9	2 2 2 2 2 2 1 2 2 2 1 2 2 2	2	2	3
+ZL	fresh	end	I044	f3v	A3	2	2 2 2 2 2 1	2	1	3
+ZL	fresh	end	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+ZL	fresh	end	I048	f52r	G4	1	2 2 2 2	2	2	3
+ZL	fresh	end	I049	f29r	D4	6	2 2 2 2 3 2 2 2	2	2	3
+ZL	fresh	end	I050	f8v	A1	4	2 2 2 2 2 2 2 0 2 2 2 0 2 1 1 2 1 2 1 2 2 1 2 0 1 2 1 2	2	2	3
+ZL	fresh	end	I051	f32r	D1	5	2 1 1 2 1 2 2 2 2 2 1 2 2 0	2	0	3
+ZL	fresh	end	I052	f43r	F3	7	2 2 2 2 2 1 1 1 2 2 2 1 2	2	2	3
+ZL	fresh	end	I053	f29v	D4	6	2 2 2 2 2 2 1 0 2 2 2 2 1 2 2 2 2	2	2	3
+ZL	fresh	end	I055	f16r	B1	5	2 2 2 2 2 2 2 1 2 2 2	2	2	3
+ZL	fresh	end	I056	f42r	F2	0	2 2 2 1 2 1 2 2 0 0 1 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 0 2 2 2	2	2	3
+ZL	fresh	end	I057	f13r	B4	1	2 2 2 2 2	2	2	3
+ZL	fresh	end	I059	f39r	E2	1	1 1 2 1 2 2 2 2 2 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	1	2	2
+ZL	fresh	end	I060	f24r	C1	2	2 2 2 2 2 2 1 2	2	2	3
+ZL	fresh	end	I061	f25r	D1	0	2 2 1 1 2 1 0 0 2 1 2 1 1 2 2 1 2 2	2	2	3
+ZL	fresh	end	I064	f47v	F2	3	2 2 2 2 1 2 2 2 2	2	2	3
+ZL	fresh	end	I065	f54r	G3	2	2 2 1 2 2 2 2 2	2	2	3
+ZL	fresh	end	I066	f3r	A3	0	2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	end	I067	f37v	E4	3	1 2 2 2 1 2 2 2 3 2 2 2 1 2 2 1 2 2 2 2 2 2 2 2 2	1	2	2
+ZL	fresh	end	I068	f55r	G2	3	2 2 2 2 2 2 2 2 2 2 1 2 2 1 2 2 2 1 2 1	2	1	3
+ZL	fresh	end	I070	f14v	B3	9	1 2 1 2 2 2 2 2 2 2	1	2	2
+ZL	fresh	end	I071	f11v	B3	1	0 2 1	0	1	1
+ZL	fresh	end	I072	f31v	D2	3	2 2 2 2 2 2 2 2 1 2 2	2	2	3
+ZL	fresh	end	I074	f2v	A2	1	2 1 2 1 2 2 3 2 2 0 2 2	2	2	3
+ZL	fresh	end	I075	f33r	E1	3	2 2 2 2 3 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+ZL	fresh	end	I077	f52v	G4	0	3 2 2 2 2 2 2 2 2 3	3	3	4
+ZL	fresh	end	I078	f40r	E1	1	2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 2	2	2	3
+ZL	fresh	end	I079	f27r	D3	2	2 1 1 2 2 2 1 3 0 1	2	1	3
+ZL	fresh	end	I081	f20v	C4	10	2 2 2 2 2 1 2 2 2	2	2	3
+ZL	fresh	end	I082	f41v	F1	1	2 2 2 1 2 2 2	2	2	3
+ZL	fresh	end	I084	f48v	F1	4	2 1 2 2 1 1 1 1	2	1	3
+ZL	fresh	end	I086	f55v	G2	1	1 2 2 1 2 1 2 2 1 0 2 2 2 1 2 2 2 1 2 2 2 2 2 2 1 2 2 2	1	2	2
+ZL	fresh	end	I087	f7r	A2	0	2 2 2 2 2 2 1 1 1 2	2	2	3
+ZL	fresh	end	I088	f40v	E1	1	1 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 3 2 2 2 1	1	1	2
+ZL	fresh	end	I090	f36r	E4	4	1 2 2 2 2 1 2 2 3 1 0 0 2 2	1	2	2
+ZL	fresh	end	I091	f44v	F4	2	1 2 2 2 1 2 1 2 1 2 2 2 2 2 2 2	1	2	2
+ZL	fresh	end	I092	f51r	G3	5	2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	end	I093	f34r	E2	3	1 2 2 2 2 2 2 2 2 2 3	1	3	2
+ZL	fresh	end	I095	f49r	G1	17	2 2 2 1 0 2 2 2 2 2 2 0	2	0	3
+ZL	fresh	end	I099	f38v	E3	1	2 2 2 2 2 2 3 2 2 3 1 1 2 1 2 1 2 2	2	2	3
+ZL	fresh	end	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+ZL	fresh	end	I103	f4v	A4	1	2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+ZL	fresh	end	I104	f30r	D3	8	2 1 1 0 2 1 2 1 2 2 0 2 2 2 1 2	2	2	3
+ZL	fresh	end	I105	f23v	C2	3	2 2 2 2 2 2 2 1 2	2	2	3
+ZL	fresh	end	I107	f47r	F2	0	2 2 2 2 1 2 1 2 1 2 2 2 2 1 2	2	2	3
+ZL	fresh	end	I108	f14r	B3	1	2 2 1 2 2 2 1 2 2	2	2	3
+ZL	fresh	end	I109	f5r	A4	1	2 2 2 0 2 1 0 2 2 2	2	2	3
+ZL	fresh	any	I001	f10r	B2	1	1 2 2 2 2 2 2 2 2 1 1 2 3 2 1 2 2	1	2	2
+ZL	fresh	any	I002	f30v	D3	20	2 2 2 2 2 2 2 2 1 1 2 2 2	2	2	3
+ZL	fresh	any	I003	f13v	B4	3	1 2 2 2 1 1 2 1 2	1	2	2
+ZL	fresh	any	I004	f19r	C3	7	2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	any	I005	f2r	A2	3	1 2 2 2 2 2 2 2 2 1 2 1 2 2 1 2 2 2 2 1 2 2 2	1	2	2
+ZL	fresh	any	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+ZL	fresh	any	I007	f17r	C1	3	1 2 1 1 2 3	1	3	2
+ZL	fresh	any	I008	f24v	C1	5	2 2 1 2 2 2 1 1 2 2 2	2	2	3
+ZL	fresh	any	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 2 1 2 2 2 2 2	2	2	3
+ZL	fresh	any	I010	f1v	A1	1	2 1 1 2 1 2	2	2	3
+ZL	fresh	any	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	any	I012	f23r	C2	6	2 2 2 1 2 1 2 2 2 2 1 1 2 2 2 1 2 2 2 2 2 2 1 1	2	1	3
+ZL	fresh	any	I013	f46v	F3	8	2 1 2 2 1 2 2 2 2 2 2 1 2 2 1 1 2 1 1	2	1	3
+ZL	fresh	any	I014	f8r	A1	0	1 2 2 2 1 1 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1 1 2 2 1 1	1	1	2
+ZL	fresh	any	I016	f53v	G4	3	2 2 2 3 2 1 2 1 2 2 2 2 2 2	2	2	3
+ZL	fresh	any	I017	f18v	C2	1	2 2 2 1	2	1	3
+ZL	fresh	any	I019	f53r	G4	12	1 2 1 1	1	1	2
+ZL	fresh	any	I020	f35r	E3	1	2 2 2 2 2 2 1 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+ZL	fresh	any	I024	f39v	E2	2	1 1 1 3 2 2 2 1 2 2 2 2 2 2 2 1 2 2 2 2 2 1 2 1 1 2 2 1 2 3 2 2	1	2	2
+ZL	fresh	any	I025	f54v	G3	23	2 1 1 2 2 1 1 2 2 1 2 2 2 2 1 2 2 2 2 2 2	2	2	3
+ZL	fresh	any	I026	f5v	A4	5	2 3 2 2 1 2 2 2 2 2 2 2 2 1	2	1	3
+ZL	fresh	any	I028	f56v	G1	1	2 2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+ZL	fresh	any	I029	f16v	B1	5	2 1 1 2 2 2 2 1 2 2 2	2	2	3
+ZL	fresh	any	I030	f37r	E4	7	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2	2	2	3
+ZL	fresh	any	I032	f50r	G2	1	1 1 2 3 2 2 2 1 1 2 1 2 2 2 2 2 1 1 1 2 1 2 1	1	1	2
+ZL	fresh	any	I034	f21r	C4	0	2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	any	I036	f10v	B2	2	2 2 2 1 1 2 2 2 2 2 2 1 2 2 2 2 2 2 1	2	1	3
+ZL	fresh	any	I038	f43v	F3	12	1 2 2 1 1 2 2 2 1 2 2 1 1 2 2	1	2	2
+ZL	fresh	any	I039	f19v	C3	3	2 2 3 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	any	I040	f42v	F2	1	2 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	any	I041	f44r	F4	1	1 2 1 2 2 1	1	1	2
+ZL	fresh	any	I042	f9r	B1	9	2 2 2 2 2 2 2 2 2 1 2 2 2 2 1 2 2 2	2	2	3
+ZL	fresh	any	I044	f3v	A3	2	2 2 2 1 2 2 2 1 2 1	2	1	3
+ZL	fresh	any	I045	f27v	D3	5	1	1	1	2
+ZL	fresh	any	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2	2	2	3
+ZL	fresh	any	I048	f52r	G4	1	1 2 1 2 2 1 2	1	2	2
+ZL	fresh	any	I049	f29r	D4	6	2 2 2 2 3 2 2 2	2	2	3
+ZL	fresh	any	I050	f8v	A1	4	2 2 2 2 2 2 2 2 2 2 2 1 1 2 1 2 1 2 2 1 2 1 2 1 2	2	2	3
+ZL	fresh	any	I051	f32r	D1	5	2 2 1 1 2 1 2 2 1 2 2 2 1 2 2 2 2	2	2	3
+ZL	fresh	any	I052	f43r	F3	7	2 2 2 2 2 2 1 3 1 1 2 2 2 1 2	2	2	3
+ZL	fresh	any	I053	f29v	D4	6	2 2 2 2 2 2 2 1 2 2 2 2 1 2 2 2 2 2	2	2	3
+ZL	fresh	any	I055	f16r	B1	5	2 2 2 1 1 2 2 2 2 2 1 2 2 2	2	2	3
+ZL	fresh	any	I056	f42r	F2	0	2 2 2 1 2 1 2 2 1 2 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+ZL	fresh	any	I057	f13r	B4	1	2 2 2 2 2 2	2	2	3
+ZL	fresh	any	I059	f39r	E2	1	1 1 2 1 1 2 2 2 2 2 3 2 2 1 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	1	2	2
+ZL	fresh	any	I060	f24r	C1	2	2 2 2 2 2 2 2 2 1 1 2	2	2	3
+ZL	fresh	any	I061	f25r	D1	0	2 2 1 1 1 2 1 2 1 2 1 1 2 2 1 2 2 1 2	2	2	3
+ZL	fresh	any	I064	f47v	F2	3	2 2 2 2 2 1 2 1 2 2 2 2	2	2	3
+ZL	fresh	any	I065	f54r	G3	2	2 2 2 1 2 2 2 2 2 1	2	1	3
+ZL	fresh	any	I066	f3r	A3	0	1 2 2 2 2 1 2 2 1 2 2 2	1	2	2
+ZL	fresh	any	I067	f37v	E4	3	1 2 2 2 1 2 2 2 2 3 2 2 2 2 2 2 3 1 2 3 2 1 2 2 3 2 2 2 2 2 2 2 2 2	1	2	2
+ZL	fresh	any	I068	f55r	G2	3	2 1 1 2 1 2 2 2 2 2 2 2 2 2 1 2 1 2 2 1 3 2 2 2 1 2 1	2	1	3
+ZL	fresh	any	I070	f14v	B3	9	2 1 2 1 2 2 2 2 2 2 2 1	2	1	3
+ZL	fresh	any	I071	f11v	B3	1	2 1	2	1	3
+ZL	fresh	any	I072	f31v	D2	3	1 2 2 1 1 2 2 2 2 2 2 1 2 2	1	2	2
+ZL	fresh	any	I074	f2v	A2	1	2 2 1 1 2 1 2 2 3 2 2 2 2 1	2	1	3
+ZL	fresh	any	I075	f33r	E1	3	1 2 2 2 2 3 2 2 2 1 2 2 2 2 2 2 2 2 2 1	1	1	2
+ZL	fresh	any	I077	f52v	G4	0	3 2 2 2 2 2 2 2 2 2 2 3 2	3	2	4
+ZL	fresh	any	I078	f40r	E1	1	2 2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 1 2	2	2	3
+ZL	fresh	any	I079	f27r	D3	2	2 1 1 2 2 1 2 1 3 1	2	1	3
+ZL	fresh	any	I081	f20v	C4	10	2 2 2 2 2 2 3 1 2 2 1 2 2 2 2	2	2	3
+ZL	fresh	any	I082	f41v	F1	1	2 2 2 1 2 2 2	2	2	3
+ZL	fresh	any	I084	f48v	F1	4	2 1 1 2 1 2 1 1 1 1	2	1	3
+ZL	fresh	any	I086	f55v	G2	1	1 2 2 1 2 1 2 2 1 2 2 2 1 2 1 2 2 2 1 2 2 2 2 2 2 1 2 2 2	1	2	2
+ZL	fresh	any	I087	f7r	A2	0	2 2 2 2 2 2 2 1 1 2 1 2	2	2	3
+ZL	fresh	any	I088	f40v	E1	1	1 2 2 1 1 2 2 2 2 2 2 2 2 2 2 1 2 2 2 1 2 3 2 1 2 2 1 1 1	1	1	2
+ZL	fresh	any	I090	f36r	E4	4	1 2 2 1 2 2 2 1 2 2 2 2 3 1 2 2	1	2	2
+ZL	fresh	any	I091	f44v	F4	2	1 2 2 2 1 2 1 1 2 1 2 2 2 2 2 2 2 1	1	1	2
+ZL	fresh	any	I092	f51r	G3	5	2 2 2 2 2 2 2 2 2 1 2 2 2 3 2 3	2	3	3
+ZL	fresh	any	I093	f34r	E2	3	1 2 2 2 2 2 1 1 2 2 2 2 2 3 1	1	1	2
+ZL	fresh	any	I095	f49r	G1	17	2 2 2 1 2 2 2 2 2 2 2 2 2	2	2	3
+ZL	fresh	any	I099	f38v	E3	1	2 2 2 2 2 2 1 2 2 3 2 2 3 1 1 2 1 2 1 2 2	2	2	3
+ZL	fresh	any	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 2 1 2 1 2 2 2 1	2	1	3
+ZL	fresh	any	I103	f4v	A4	1	2 2 2 2 2 2 2 2 2 1 3 2 2 2 2 2	2	2	3
+ZL	fresh	any	I104	f30r	D3	8	2 2 1 1 1 2 1 2 1 2 2 2 2 2 1 2	2	2	3
+ZL	fresh	any	I105	f23v	C2	3	1 3 2 2 2 1 2 2 2 2 2 1 2 2 2 2 2	1	2	2
+ZL	fresh	any	I107	f47r	F2	0	2 2 1 2 2 1 2 1 2 1 2 2 2 2 1 2 2	2	2	3
+ZL	fresh	any	I108	f14r	B3	1	2 2 2 1 3 2 2 2 1 1 2 2 2	2	2	3
+ZL	fresh	any	I109	f5r	A4	1	2 2 2 2 1 2 2 2	2	2	3
+join	exact	da	I001	f10r	B2	1	2 2 2 1 2 2	2	2	3
+join	exact	da	I003	f13v	B4	3	2 1 2	2	2	3
+join	exact	da	I005	f2r	A2	3	2 0 1 2 0 2	2	2	3
+join	exact	da	I006	f22v	C3	1	2 2 2 2 2 2	2	2	3
+join	exact	da	I007	f17r	C1	3	3	3	3	4
+join	exact	da	I009	f9v	B1	5	2 2 2 2 3 2 2 2	2	2	3
+join	exact	da	I010	f1v	A1	1	2	2	2	3
+join	exact	da	I011	f28r	D4	1	2 2 2 2	2	2	3
+join	exact	da	I014	f8r	A1	0	1 1 1 2 2 2	1	2	2
+join	exact	da	I016	f53v	G4	3	2 2 2	2	2	3
+join	exact	da	I017	f18v	C2	1	2	2	2	3
+join	exact	da	I018	f6r	A3	4	2 2 2	2	2	3
+join	exact	da	I020	f35r	E3	1	2 2 2 2 2 2 2 2	2	2	3
+join	exact	da	I024	f39v	E2	2	2 1	2	1	3
+join	exact	da	I028	f56v	G1	1	2 2 2 1 2 2 2	2	2	3
+join	exact	da	I029	f16v	B1	5	0 2 2 2	0	2	1
+join	exact	da	I031	f20r	C4	2	2 2 2 2	2	2	3
+join	exact	da	I032	f50r	G2	1	3 2	3	2	4
+join	exact	da	I034	f21r	C4	0	2 2 2 2	2	2	3
+join	exact	da	I036	f10v	B2	2	2 1 2 2 2 1 2 2 2 1	2	1	3
+join	exact	da	I039	f19v	C3	3	3 2 2 2 2 2 2 2	3	2	4
+join	exact	da	I040	f42v	F2	1	1 0 1 2 2 2	1	2	2
+join	exact	da	I041	f44r	F4	1	2 2	2	2	3
+join	exact	da	I044	f3v	A3	2	2 1	2	1	3
+join	exact	da	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2	2	2	3
+join	exact	da	I048	f52r	G4	1	2 2	2	2	3
+join	exact	da	I050	f8v	A1	4	2 2 1 1 2 1 2	2	2	3
+join	exact	da	I051	f32r	D1	5	1 2 1 2 2 2 1 2 2 0	1	0	2
+join	exact	da	I054	f32v	D1	3	2 2 1 2 1 2 2 2 1 1 2 2 2 2 2	2	2	3
+join	exact	da	I056	f42r	F2	0	2 1 2 1 2 2 2	2	2	3
+join	exact	da	I057	f13r	B4	1	2 2 2	2	2	3
+join	exact	da	I059	f39r	E2	1	2 2 2	2	2	3
+join	exact	da	I060	f24r	C1	2	2 2 2	2	2	3
+join	exact	da	I061	f25r	D1	0	2 2 0 2 2	2	2	3
+join	exact	da	I064	f47v	F2	3	2 2 1 2 2 2	2	2	3
+join	exact	da	I065	f54r	G3	2	2 2	2	2	3
+join	exact	da	I066	f3r	A3	0	2 2	2	2	3
+join	exact	da	I067	f37v	E4	3	2 2 2 1 2 2 3 2 2 2 1 2 2 2 2 2 2	2	2	3
+join	exact	da	I068	f55r	G2	3	2 1 2 2	2	2	3
+join	exact	da	I070	f14v	B3	3	2 2 2 2 2 2	2	2	3
+join	exact	da	I071	f11v	B3	1	2 1	2	1	3
+join	exact	da	I072	f31v	D2	3	2 2	2	2	3
+join	exact	da	I074	f2v	A2	1	2 2 3 2 2	2	2	3
+join	exact	da	I075	f33r	E1	3	2 2	2	2	3
+join	exact	da	I077	f52v	G4	0	2 2 2	2	2	3
+join	exact	da	I078	f40r	E1	1	2 1	2	1	3
+join	exact	da	I079	f27r	D3	2	1 2 2 1 3 0 1	1	1	2
+join	exact	da	I080	f33v	E1	2	2 1 1 2 2	2	2	3
+join	exact	da	I082	f41v	F1	1	2 2 2	2	2	3
+join	exact	da	I083	f45v	F4	3	2 1	2	1	3
+join	exact	da	I084	f48v	F1	4	1	1	1	2
+join	exact	da	I086	f55v	G2	1	2 2 2 2	2	2	3
+join	exact	da	I088	f40v	E1	1	2 2 2	2	2	3
+join	exact	da	I089	f50v	G2	1	2 2	2	2	3
+join	exact	da	I091	f44v	F4	2	2 2	2	2	3
+join	exact	da	I093	f34r	E2	3	2 2 2	2	2	3
+join	exact	da	I094	f51v	G3	3	2 2 2 2	2	2	3
+join	exact	da	I096	f26r	D2	2	2 2 2	2	2	3
+join	exact	da	I099	f38v	E3	1	2 2 2 2 2 2 3 1 1 2 1 2 1	2	1	3
+join	exact	da	I102	f46r	F3	6	2 2 2 2 2 2	2	2	3
+join	exact	da	I103	f4v	A4	1	2 2 2	2	2	3
+join	exact	da	I105	f23v	C2	3	2 2 2 2 2 1	2	1	3
+join	exact	da	I107	f47r	F2	0	2 1 2 1 2 1 2	2	2	3
+join	exact	da	I108	f14r	B3	1	2 1 2 2 1	2	1	3
+join	exact	da	I109	f5r	A4	1	2 2	2	2	3
+join	exact	end	I001	f10r	B2	1	2 2 2 2 2 2 2 2 1 2 3 2 1 2	2	2	3
+join	exact	end	I003	f13v	B4	3	2 2 1 2 1 2	2	2	3
+join	exact	end	I005	f2r	A2	3	2 2 2 2 2 2 0 2 0 2 0 1 2 0 1 2 2 2 1 0 0 2 0 0 2 2	2	2	3
+join	exact	end	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 1 2	2	2	3
+join	exact	end	I007	f17r	C1	3	2 2 3	2	3	3
+join	exact	end	I008	f24v	C1	5	2 2 2 2 1 2 2	2	2	3
+join	exact	end	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 2 2 2 2 2	2	2	3
+join	exact	end	I010	f1v	A1	1	2 2 2	2	2	3
+join	exact	end	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+join	exact	end	I014	f8r	A1	0	1 2 2 0 1 1 2 2 0 2 2 2 2 2 2 0 2 2 2 2 1 2 2	1	2	2
+join	exact	end	I016	f53v	G4	3	2 2 2 3 1 2 2 2 2 2 2 2	2	2	3
+join	exact	end	I017	f18v	C2	1	2 2	2	2	3
+join	exact	end	I018	f6r	A3	4	2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	exact	end	I020	f35r	E3	1	2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+join	exact	end	I024	f39v	E2	2	1 3 2 2 2 1 2 2 2 2 2 1 2 2 2 2 1 2 1 1 2 2 1 2 2 2	1	2	2
+join	exact	end	I028	f56v	G1	1	2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+join	exact	end	I029	f16v	B1	5	0 2 2 2 2 1 2 2 2	0	2	1
+join	exact	end	I031	f20r	C4	2	2 2 2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+join	exact	end	I032	f50r	G2	1	2 3 2 2 2 1 1 2 1 2 2 2 1 1 2 1 2	2	2	3
+join	exact	end	I034	f21r	C4	0	2 0 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	exact	end	I036	f10v	B2	2	2 2 1 1 2 2 2 2 1 2 2 2 2 1 0	2	0	3
+join	exact	end	I039	f19v	C3	3	2 2 3 2 2 2 2 2 2 0 2 2 2 2 2	2	2	3
+join	exact	end	I040	f42v	F2	1	2 1 0 1 2 0 2 2 2 2 2 2 2 2 2	2	2	3
+join	exact	end	I041	f44r	F4	1	2 2 2	2	2	3
+join	exact	end	I044	f3v	A3	2	2 2 2 2 2 1	2	1	3
+join	exact	end	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+join	exact	end	I048	f52r	G4	1	2 2 2 2	2	2	3
+join	exact	end	I050	f8v	A1	4	2 2 2 2 2 2 2 0 2 2 2 0 2 1 1 2 1 2 1 2 2 1 2 0 1 2 1 2	2	2	3
+join	exact	end	I051	f32r	D1	5	2 1 1 2 1 2 2 2 2 2 1 2 2 0	2	0	3
+join	exact	end	I054	f32v	D1	3	2 2 2 2 1 2 1 2 2 2 2 2 1 0 2 1 0 2 2 2 2 0 2 2 2 2	2	2	3
+join	exact	end	I056	f42r	F2	0	2 2 2 1 2 1 2 2 0 0 1 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 0 2 2 2	2	2	3
+join	exact	end	I057	f13r	B4	1	2 2 2 2 2	2	2	3
+join	exact	end	I059	f39r	E2	1	1 1 2 1 2 2 2 2 2 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	1	2	2
+join	exact	end	I060	f24r	C1	2	2 2 2 2 2 2 1 2	2	2	3
+join	exact	end	I061	f25r	D1	0	2 1 1 2 1 0 0 2 1 2 1 1 2 2 1 2 2	2	2	3
+join	exact	end	I064	f47v	F2	3	2 2 2 2 1 2 2 2 2	2	2	3
+join	exact	end	I065	f54r	G3	2	2 2 1 2 2 2 2 2	2	2	3
+join	exact	end	I066	f3r	A3	0	2 2 2 2 2 2 2 2 2	2	2	3
+join	exact	end	I067	f37v	E4	3	1 2 2 2 1 2 2 2 3 2 2 2 1 2 2 1 2 2 2 2 2 2 2 2	1	2	2
+join	exact	end	I068	f55r	G2	3	2 2 2 2 2 2 2 2 2 2 1 2 2 1 2 2 2 1 2 1	2	1	3
+join	exact	end	I070	f14v	B3	3	1 2 1 2 2 2 2 2 2	1	2	2
+join	exact	end	I071	f11v	B3	1	2 1	2	1	3
+join	exact	end	I072	f31v	D2	3	2 2 2 2 2 2 2 2 1 2 2	2	2	3
+join	exact	end	I074	f2v	A2	1	1 2 1 2 2 3 2 2 0 2 2	1	2	2
+join	exact	end	I075	f33r	E1	3	2 2 2 2 3 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+join	exact	end	I077	f52v	G4	0	3 2 2 2 2 2 2 2 2 3	3	3	4
+join	exact	end	I078	f40r	E1	1	2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 2	2	2	3
+join	exact	end	I079	f27r	D3	2	2 1 1 2 2 2 1 3 0 1	2	1	3
+join	exact	end	I080	f33v	E1	2	2 1 2 1 1 2 2 2 1 2 2 2 2 1 2	2	2	3
+join	exact	end	I082	f41v	F1	1	2 2 2 1 2 2 2	2	2	3
+join	exact	end	I083	f45v	F4	3	2 2 1	2	1	3
+join	exact	end	I084	f48v	F1	4	2 1 2 2 1 1 1 1	2	1	3
+join	exact	end	I086	f55v	G2	1	1 2 2 1 1 2 2 1 0 2 2 2 1 2 2 2 1 2 2 2 2 2 2 1 2 2 2	1	2	2
+join	exact	end	I088	f40v	E1	1	1 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 3 2 2 2 1	1	1	2
+join	exact	end	I089	f50v	G2	1	1 2 1 1 1 2 2 2 2 2 2 2 2 2 2 1 1 2 2 2	1	2	2
+join	exact	end	I091	f44v	F4	2	1 2 2 2 1 2 1 2 1 2 2 2 2 2	1	2	2
+join	exact	end	I093	f34r	E2	3	1 2 2 2 2 2 2 2 2 2 3	1	3	2
+join	exact	end	I094	f51v	G3	3	2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 1	2	1	3
+join	exact	end	I096	f26r	D2	2	1 2 2 2 2 2 2 2 2	1	2	2
+join	exact	end	I099	f38v	E3	1	2 2 2 2 2 3 2 2 3 1 1 2 1 2 1 2 2	2	2	3
+join	exact	end	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+join	exact	end	I103	f4v	A4	1	2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+join	exact	end	I105	f23v	C2	3	2 2 2 2 2 2 2 1 2	2	2	3
+join	exact	end	I107	f47r	F2	0	2 2 2 1 2 1 2 1 2 2 2 2 1 2	2	2	3
+join	exact	end	I108	f14r	B3	1	2 2 1 2 2 2 1 2 2	2	2	3
+join	exact	end	I109	f5r	A4	1	2 2 2 2 1 0 2 2 2	2	2	3
+join	exact	any	I001	f10r	B2	1	1 2 2 2 2 2 2 2 2 1 1 2 3 2 1 2 2	1	2	2
+join	exact	any	I003	f13v	B4	3	1 2 2 2 1 1 2 1 2	1	2	2
+join	exact	any	I005	f2r	A2	3	1 2 2 2 2 2 2 2 2 1 2 1 2 2 1 2 2 2 2 1 2 2 2	1	2	2
+join	exact	any	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+join	exact	any	I007	f17r	C1	3	1 2 1 1 2 3	1	3	2
+join	exact	any	I008	f24v	C1	5	2 2 1 2 2 2 1 1 2 2 2	2	2	3
+join	exact	any	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 2 1 2 2 2 2 2	2	2	3
+join	exact	any	I010	f1v	A1	1	2 1 1 2 1 2	2	2	3
+join	exact	any	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+join	exact	any	I014	f8r	A1	0	1 2 2 1 1 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1 1 2 2 1 1	1	1	2
+join	exact	any	I016	f53v	G4	3	2 2 2 3 2 1 2 1 2 2 2 2 2 2	2	2	3
+join	exact	any	I017	f18v	C2	1	2 2 2 1	2	1	3
+join	exact	any	I018	f6r	A3	4	2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	exact	any	I020	f35r	E3	1	2 2 2 2 2 2 1 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+join	exact	any	I024	f39v	E2	2	1 1 1 3 2 2 2 1 2 2 2 2 2 2 1 2 2 2 2 2 1 2 1 1 2 2 1 2 3 2 2	1	2	2
+join	exact	any	I028	f56v	G1	1	2 2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+join	exact	any	I029	f16v	B1	5	2 1 1 2 2 2 2 1 2 2 2	2	2	3
+join	exact	any	I031	f20r	C4	2	2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2	2	2	3
+join	exact	any	I032	f50r	G2	1	1 1 2 3 2 2 2 1 1 2 1 2 2 2 2 2 1 1 1 2 1 2 1	1	1	2
+join	exact	any	I034	f21r	C4	0	2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	exact	any	I036	f10v	B2	2	2 2 2 1 1 2 2 2 2 2 2 1 2 2 2 2 2 2 1	2	1	3
+join	exact	any	I039	f19v	C3	3	2 2 3 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	exact	any	I040	f42v	F2	1	2 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	exact	any	I041	f44r	F4	1	1 2 1 2 2 1	1	1	2
+join	exact	any	I044	f3v	A3	2	2 2 2 1 2 2 2 1 2 1	2	1	3
+join	exact	any	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2	2	2	3
+join	exact	any	I048	f52r	G4	1	1 2 1 2 2 1 2	1	2	2
+join	exact	any	I050	f8v	A1	4	2 2 2 2 2 2 2 2 2 2 2 1 1 2 1 2 1 2 2 1 2 1 2 1 2	2	2	3
+join	exact	any	I051	f32r	D1	5	2 2 1 1 2 1 2 2 1 2 2 2 1 2 2 2 2	2	2	3
+join	exact	any	I054	f32v	D1	3	2 2 2 2 2 1 2 1 2 2 2 2 2 1 2 1 2 2 2 2 2 2 2 2	2	2	3
+join	exact	any	I056	f42r	F2	0	2 2 2 1 2 1 2 2 1 2 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+join	exact	any	I057	f13r	B4	1	2 2 2 2 2 2	2	2	3
+join	exact	any	I059	f39r	E2	1	1 1 2 1 1 2 2 2 2 2 3 2 2 1 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	1	2	2
+join	exact	any	I060	f24r	C1	2	2 2 2 2 2 2 2 2 1 1 2	2	2	3
+join	exact	any	I061	f25r	D1	0	2 2 1 1 1 2 1 2 1 2 1 1 2 2 1 2 2 1 2	2	2	3
+join	exact	any	I064	f47v	F2	3	2 2 2 2 2 1 2 1 2 2 2 2	2	2	3
+join	exact	any	I065	f54r	G3	2	2 2 2 1 2 2 2 2 2 1	2	1	3
+join	exact	any	I066	f3r	A3	0	1 2 2 2 2 1 2 2 1 2 2 2	1	2	2
+join	exact	any	I067	f37v	E4	3	1 2 2 2 1 2 2 2 2 3 2 2 2 2 2 2 3 1 2 3 2 1 2 2 3 2 2 2 2 2 2 2 2 2	1	2	2
+join	exact	any	I068	f55r	G2	3	2 1 1 2 1 2 2 2 2 2 2 2 2 2 1 2 1 2 2 1 3 2 2 2 1 2 1	2	1	3
+join	exact	any	I070	f14v	B3	3	2 1 2 1 2 2 2 2 2 2 1	2	1	3
+join	exact	any	I071	f11v	B3	1	2 1	2	1	3
+join	exact	any	I072	f31v	D2	3	1 2 2 1 1 2 2 2 2 2 2 1 2 2	1	2	2
+join	exact	any	I074	f2v	A2	1	2 2 1 1 2 1 2 2 3 2 2 2 2 1	2	1	3
+join	exact	any	I075	f33r	E1	3	1 2 2 2 2 3 2 2 2 1 2 2 2 2 2 2 2 2 2 1	1	1	2
+join	exact	any	I077	f52v	G4	0	3 2 2 2 2 2 2 2 2 2 2 3 2	3	2	4
+join	exact	any	I078	f40r	E1	1	2 2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 1 2	2	2	3
+join	exact	any	I079	f27r	D3	2	2 1 1 2 2 1 2 1 3 1	2	1	3
+join	exact	any	I080	f33v	E1	2	2 1 2 1 1 2 2 2 1 2 2 2 1 2 1 2	2	2	3
+join	exact	any	I082	f41v	F1	1	2 2 2 1 2 2 2	2	2	3
+join	exact	any	I083	f45v	F4	3	2 2 1 1 1 2 2	2	2	3
+join	exact	any	I084	f48v	F1	4	2 1 1 2 1 2 1 1 1 1	2	1	3
+join	exact	any	I086	f55v	G2	1	1 2 2 1 1 2 2 1 2 2 2 1 2 1 2 2 2 1 2 2 2 2 2 2 1 2 2 2	1	2	2
+join	exact	any	I088	f40v	E1	1	1 2 2 1 1 2 2 2 2 2 2 2 2 2 2 1 2 2 2 1 2 3 2 1 2 2 1 1 1	1	1	2
+join	exact	any	I089	f50v	G2	1	1 2 1 1 1 2 2 1 2 2 2 1 2 2 2 2 1 1 2 1 1 2 2 2	1	2	2
+join	exact	any	I091	f44v	F4	2	1 2 2 2 1 2 1 1 2 1 2 2 2 2 2 2 1	1	1	2
+join	exact	any	I093	f34r	E2	3	1 2 2 2 2 2 1 1 2 2 2 2 2 3 1	1	1	2
+join	exact	any	I094	f51v	G3	3	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 1	2	1	3
+join	exact	any	I096	f26r	D2	2	2 1 2 2 2 2 2 2 2 2	2	2	3
+join	exact	any	I099	f38v	E3	1	2 2 2 2 2 2 1 2 2 3 2 2 3 1 1 2 1 2 1 2 2	2	2	3
+join	exact	any	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 1 2 1 2 2 2 1	2	1	3
+join	exact	any	I103	f4v	A4	1	2 2 2 2 2 2 2 2 2 1 3 2 2 2 2 2	2	2	3
+join	exact	any	I105	f23v	C2	3	1 3 2 2 2 1 2 2 2 2 2 1 2 2 2 2 2	1	2	2
+join	exact	any	I107	f47r	F2	0	2 2 1 2 1 2 1 2 1 2 2 2 2 1 2 2	2	2	3
+join	exact	any	I108	f14r	B3	1	2 2 2 1 3 2 2 2 1 1 2 2 2	2	2	3
+join	exact	any	I109	f5r	A4	1	2 2 2 2 1 2 2 2	2	2	3
+join	fresh	da	I001	f10r	B2	1	2 2 2 1 2 2	2	2	3
+join	fresh	da	I002	f30v	D3	20	2 2 2 2 2 1 2 2	2	2	3
+join	fresh	da	I003	f13v	B4	3	2 1 2	2	2	3
+join	fresh	da	I004	f19r	C3	7	2 2 2 2 2 2 2 2	2	2	3
+join	fresh	da	I005	f2r	A2	3	2 0 1 2 0 2	2	2	3
+join	fresh	da	I006	f22v	C3	1	2 2 2 2 2 2	2	2	3
+join	fresh	da	I007	f17r	C1	3	3	3	3	4
+join	fresh	da	I009	f9v	B1	5	2 2 2 2 3 2 2 2	2	2	3
+join	fresh	da	I010	f1v	A1	1	2	2	2	3
+join	fresh	da	I011	f28r	D4	1	2 2 2 2	2	2	3
+join	fresh	da	I012	f23r	C2	6	2 2 2 2 1 1 2 2	2	2	3
+join	fresh	da	I013	f46v	F3	8	2 2 2 2 2	2	2	3
+join	fresh	da	I014	f8r	A1	0	1 1 1 2 2 2	1	2	2
+join	fresh	da	I016	f53v	G4	3	2 2 2	2	2	3
+join	fresh	da	I017	f18v	C2	1	2	2	2	3
+join	fresh	da	I019	f53r	G4	12	1	1	1	2
+join	fresh	da	I020	f35r	E3	1	2 2 2 2 2 2 2 2	2	2	3
+join	fresh	da	I024	f39v	E2	2	2 1	2	1	3
+join	fresh	da	I025	f54v	G3	23	2 2	2	2	3
+join	fresh	da	I026	f5v	A4	5	2 1 2 2 2 2	2	2	3
+join	fresh	da	I028	f56v	G1	1	2 2 2 1 2 2 2	2	2	3
+join	fresh	da	I029	f16v	B1	5	0 2 2 2	0	2	1
+join	fresh	da	I030	f37r	E4	7	2 2 2 2 2 2 2 1 2	2	2	3
+join	fresh	da	I032	f50r	G2	1	3 2	3	2	4
+join	fresh	da	I034	f21r	C4	0	2 2 2 2	2	2	3
+join	fresh	da	I036	f10v	B2	2	2 1 2 2 2 1 2 2 2 1	2	1	3
+join	fresh	da	I038	f43v	F3	12	2	2	2	3
+join	fresh	da	I039	f19v	C3	3	3 2 2 2 2 2 2 2	3	2	4
+join	fresh	da	I040	f42v	F2	1	1 0 1 2 2 2	1	2	2
+join	fresh	da	I041	f44r	F4	1	2 2	2	2	3
+join	fresh	da	I042	f9r	B1	9	2 2	2	2	3
+join	fresh	da	I044	f3v	A3	2	2 1	2	1	3
+join	fresh	da	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	da	I048	f52r	G4	1	2 2	2	2	3
+join	fresh	da	I049	f29r	D4	6	2 2	2	2	3
+join	fresh	da	I050	f8v	A1	4	2 2 1 1 2 1 2	2	2	3
+join	fresh	da	I051	f32r	D1	5	1 2 1 2 2 2 1 2 2 0	1	0	2
+join	fresh	da	I052	f43r	F3	7	2 1 2 2	2	2	3
+join	fresh	da	I053	f29v	D4	6	2 2 1 2	2	2	3
+join	fresh	da	I055	f16r	B1	5	2 2 2	2	2	3
+join	fresh	da	I056	f42r	F2	0	2 1 2 1 2 2 2	2	2	3
+join	fresh	da	I057	f13r	B4	1	2 2 2	2	2	3
+join	fresh	da	I059	f39r	E2	1	2 2 2	2	2	3
+join	fresh	da	I060	f24r	C1	2	2 2 2	2	2	3
+join	fresh	da	I061	f25r	D1	0	2 2 0 2 2	2	2	3
+join	fresh	da	I064	f47v	F2	3	2 2 1 2 2 2	2	2	3
+join	fresh	da	I065	f54r	G3	2	2 2	2	2	3
+join	fresh	da	I066	f3r	A3	0	2 2	2	2	3
+join	fresh	da	I067	f37v	E4	3	2 2 2 1 2 2 3 2 2 2 1 2 2 2 2 2 2	2	2	3
+join	fresh	da	I068	f55r	G2	3	2 1 2 2	2	2	3
+join	fresh	da	I070	f14v	B3	9	2 2 2 2 2 2	2	2	3
+join	fresh	da	I071	f11v	B3	1	2 1	2	1	3
+join	fresh	da	I072	f31v	D2	3	2 2	2	2	3
+join	fresh	da	I074	f2v	A2	1	2 2 3 2 2	2	2	3
+join	fresh	da	I075	f33r	E1	3	2 2	2	2	3
+join	fresh	da	I077	f52v	G4	0	2 2 2	2	2	3
+join	fresh	da	I078	f40r	E1	1	2 1	2	1	3
+join	fresh	da	I079	f27r	D3	2	1 2 2 1 3 0 1	1	1	2
+join	fresh	da	I081	f20v	C4	10	2 2 2 2	2	2	3
+join	fresh	da	I082	f41v	F1	1	2 2 2	2	2	3
+join	fresh	da	I084	f48v	F1	4	1	1	1	2
+join	fresh	da	I086	f55v	G2	1	2 2 2 2	2	2	3
+join	fresh	da	I087	f7r	A2	0	2 1 1 2	2	2	3
+join	fresh	da	I088	f40v	E1	1	2 2 2	2	2	3
+join	fresh	da	I090	f36r	E4	4	2 2 1 0 2	2	2	3
+join	fresh	da	I091	f44v	F4	2	2 2	2	2	3
+join	fresh	da	I092	f51r	G3	5	2 2	2	2	3
+join	fresh	da	I093	f34r	E2	3	2 2 2	2	2	3
+join	fresh	da	I095	f49r	G1	17	2 2 2 2 2	2	2	3
+join	fresh	da	I099	f38v	E3	1	2 2 2 2 2 2 3 1 1 2 1 2 1	2	1	3
+join	fresh	da	I102	f46r	F3	6	2 2 2 2 2 2	2	2	3
+join	fresh	da	I103	f4v	A4	1	2 2 2	2	2	3
+join	fresh	da	I104	f30r	D3	8	2 2	2	2	3
+join	fresh	da	I105	f23v	C2	3	2 2 2 2 2 1	2	1	3
+join	fresh	da	I107	f47r	F2	0	2 1 2 1 2 1 2	2	2	3
+join	fresh	da	I108	f14r	B3	1	2 1 2 2 1	2	1	3
+join	fresh	da	I109	f5r	A4	1	2 2	2	2	3
+join	fresh	end	I001	f10r	B2	1	2 2 2 2 2 2 2 2 1 2 3 2 1 2	2	2	3
+join	fresh	end	I002	f30v	D3	20	2 2 2 2 2 2 2 1 2 2 2	2	2	3
+join	fresh	end	I003	f13v	B4	3	2 2 1 2 1 2	2	2	3
+join	fresh	end	I004	f19r	C3	7	2 2 2 2 2 2 2 0 2 2 2	2	2	3
+join	fresh	end	I005	f2r	A2	3	2 2 2 2 2 2 0 2 0 2 0 1 2 0 1 2 2 2 1 0 0 2 0 0 2 2	2	2	3
+join	fresh	end	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 1 2	2	2	3
+join	fresh	end	I007	f17r	C1	3	2 2 3	2	3	3
+join	fresh	end	I008	f24v	C1	5	2 2 2 2 1 2 2	2	2	3
+join	fresh	end	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 2 2 2 2 2	2	2	3
+join	fresh	end	I010	f1v	A1	1	2 2 2	2	2	3
+join	fresh	end	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	end	I012	f23r	C2	6	2 2 2 1 2 2 2 1 1 2 2 2 2 2 2 2 1 1	2	1	3
+join	fresh	end	I013	f46v	F3	8	2 2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	end	I014	f8r	A1	0	1 2 2 0 1 1 2 2 0 2 2 2 2 2 2 0 2 2 2 2 1 2 2	1	2	2
+join	fresh	end	I016	f53v	G4	3	2 2 2 3 1 2 2 2 2 2 2 2	2	2	3
+join	fresh	end	I017	f18v	C2	1	2 2	2	2	3
+join	fresh	end	I019	f53r	G4	12	1 0 2 1	1	1	2
+join	fresh	end	I020	f35r	E3	1	2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+join	fresh	end	I024	f39v	E2	2	1 3 2 2 2 1 2 2 2 2 2 1 2 2 2 2 1 2 1 1 2 2 1 2 2 2	1	2	2
+join	fresh	end	I025	f54v	G3	23	1 1 2 2 2 2 2 2 2 2 2 2 2 2 2	1	2	2
+join	fresh	end	I026	f5v	A4	5	2 2 2 1 2 2 2 2 2 2 2	2	2	3
+join	fresh	end	I028	f56v	G1	1	2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+join	fresh	end	I029	f16v	B1	5	0 2 2 2 2 1 2 2 2	0	2	1
+join	fresh	end	I030	f37r	E4	7	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2	2	2	3
+join	fresh	end	I032	f50r	G2	1	2 3 2 2 2 1 1 2 1 2 2 2 1 1 2 1 2	2	2	3
+join	fresh	end	I034	f21r	C4	0	2 0 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	end	I036	f10v	B2	2	2 2 1 1 2 2 2 2 1 2 2 2 2 1 0	2	0	3
+join	fresh	end	I038	f43v	F3	12	2 2 1 1 2 2 2 2 2 1 1 2 2	2	2	3
+join	fresh	end	I039	f19v	C3	3	2 2 3 2 2 2 2 2 2 0 2 2 2 2 2	2	2	3
+join	fresh	end	I040	f42v	F2	1	2 1 0 1 2 0 2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	end	I041	f44r	F4	1	2 2 2	2	2	3
+join	fresh	end	I042	f9r	B1	9	2 2 2 2 2 2 1 2 2 2 1 2 2	2	2	3
+join	fresh	end	I044	f3v	A3	2	2 2 2 2 2 1	2	1	3
+join	fresh	end	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+join	fresh	end	I048	f52r	G4	1	2 2 2 2	2	2	3
+join	fresh	end	I049	f29r	D4	6	2 2 2 2 3 2 2 2	2	2	3
+join	fresh	end	I050	f8v	A1	4	2 2 2 2 2 2 2 0 2 2 2 0 2 1 1 2 1 2 1 2 2 1 2 0 1 2 1 2	2	2	3
+join	fresh	end	I051	f32r	D1	5	2 1 1 2 1 2 2 2 2 2 1 2 2 0	2	0	3
+join	fresh	end	I052	f43r	F3	7	2 2 2 2 2 1 1 1 2 2 2 1 2	2	2	3
+join	fresh	end	I053	f29v	D4	6	2 2 2 2 2 2 1 0 2 2 2 2 1 2 2 2 2	2	2	3
+join	fresh	end	I055	f16r	B1	5	2 2 2 2 2 2 2 1 2 2 2	2	2	3
+join	fresh	end	I056	f42r	F2	0	2 2 2 1 2 1 2 2 0 0 1 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 0 2 2 2	2	2	3
+join	fresh	end	I057	f13r	B4	1	2 2 2 2 2	2	2	3
+join	fresh	end	I059	f39r	E2	1	1 1 2 1 2 2 2 2 2 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	1	2	2
+join	fresh	end	I060	f24r	C1	2	2 2 2 2 2 2 1 2	2	2	3
+join	fresh	end	I061	f25r	D1	0	2 1 1 2 1 0 0 2 1 2 1 1 2 2 1 2 2	2	2	3
+join	fresh	end	I064	f47v	F2	3	2 2 2 2 1 2 2 2 2	2	2	3
+join	fresh	end	I065	f54r	G3	2	2 2 1 2 2 2 2 2	2	2	3
+join	fresh	end	I066	f3r	A3	0	2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	end	I067	f37v	E4	3	1 2 2 2 1 2 2 2 3 2 2 2 1 2 2 1 2 2 2 2 2 2 2 2	1	2	2
+join	fresh	end	I068	f55r	G2	3	2 2 2 2 2 2 2 2 2 2 1 2 2 1 2 2 2 1 2 1	2	1	3
+join	fresh	end	I070	f14v	B3	9	1 2 1 2 2 2 2 2 2	1	2	2
+join	fresh	end	I071	f11v	B3	1	2 1	2	1	3
+join	fresh	end	I072	f31v	D2	3	2 2 2 2 2 2 2 2 1 2 2	2	2	3
+join	fresh	end	I074	f2v	A2	1	1 2 1 2 2 3 2 2 0 2 2	1	2	2
+join	fresh	end	I075	f33r	E1	3	2 2 2 2 3 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+join	fresh	end	I077	f52v	G4	0	3 2 2 2 2 2 2 2 2 3	3	3	4
+join	fresh	end	I078	f40r	E1	1	2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 2	2	2	3
+join	fresh	end	I079	f27r	D3	2	2 1 1 2 2 2 1 3 0 1	2	1	3
+join	fresh	end	I081	f20v	C4	10	2 2 2 2 2 1 2 2 2	2	2	3
+join	fresh	end	I082	f41v	F1	1	2 2 2 1 2 2 2	2	2	3
+join	fresh	end	I084	f48v	F1	4	2 1 2 2 1 1 1 1	2	1	3
+join	fresh	end	I086	f55v	G2	1	1 2 2 1 1 2 2 1 0 2 2 2 1 2 2 2 1 2 2 2 2 2 2 1 2 2 2	1	2	2
+join	fresh	end	I087	f7r	A2	0	2 2 2 2 2 2 1 1 1 2	2	2	3
+join	fresh	end	I088	f40v	E1	1	1 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 3 2 2 2 1	1	1	2
+join	fresh	end	I090	f36r	E4	4	1 2 2 2 2 1 2 2 3 1 0 0 2 2	1	2	2
+join	fresh	end	I091	f44v	F4	2	1 2 2 2 1 2 1 2 1 2 2 2 2 2	1	2	2
+join	fresh	end	I092	f51r	G3	5	2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	end	I093	f34r	E2	3	1 2 2 2 2 2 2 2 2 2 3	1	3	2
+join	fresh	end	I095	f49r	G1	17	2 2 2 1 0 2 2 2 2 2 2 0	2	0	3
+join	fresh	end	I099	f38v	E3	1	2 2 2 2 2 3 2 2 3 1 1 2 1 2 1 2 2	2	2	3
+join	fresh	end	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+join	fresh	end	I103	f4v	A4	1	2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+join	fresh	end	I104	f30r	D3	8	2 1 1 0 2 1 2 1 2 2 0 2 2 2 1 2	2	2	3
+join	fresh	end	I105	f23v	C2	3	2 2 2 2 2 2 2 1 2	2	2	3
+join	fresh	end	I107	f47r	F2	0	2 2 2 1 2 1 2 1 2 2 2 2 1 2	2	2	3
+join	fresh	end	I108	f14r	B3	1	2 2 1 2 2 2 1 2 2	2	2	3
+join	fresh	end	I109	f5r	A4	1	2 2 2 2 1 0 2 2 2	2	2	3
+join	fresh	any	I001	f10r	B2	1	1 2 2 2 2 2 2 2 2 1 1 2 3 2 1 2 2	1	2	2
+join	fresh	any	I002	f30v	D3	20	2 2 2 2 2 2 2 2 1 1 2 2 2	2	2	3
+join	fresh	any	I003	f13v	B4	3	1 2 2 2 1 1 2 1 2	1	2	2
+join	fresh	any	I004	f19r	C3	7	2 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	any	I005	f2r	A2	3	1 2 2 2 2 2 2 2 2 1 2 1 2 2 1 2 2 2 2 1 2 2 2	1	2	2
+join	fresh	any	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+join	fresh	any	I007	f17r	C1	3	1 2 1 1 2 3	1	3	2
+join	fresh	any	I008	f24v	C1	5	2 2 1 2 2 2 1 1 2 2 2	2	2	3
+join	fresh	any	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 2 1 2 2 2 2 2	2	2	3
+join	fresh	any	I010	f1v	A1	1	2 1 1 2 1 2	2	2	3
+join	fresh	any	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	any	I012	f23r	C2	6	2 2 2 1 2 1 2 2 2 2 1 1 2 2 2 1 2 2 2 2 2 2 1 1	2	1	3
+join	fresh	any	I013	f46v	F3	8	2 1 2 2 1 2 2 2 2 2 2 1 2 2 1 1 2 1 1	2	1	3
+join	fresh	any	I014	f8r	A1	0	1 2 2 1 1 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1 1 2 2 1 1	1	1	2
+join	fresh	any	I016	f53v	G4	3	2 2 2 3 2 1 2 1 2 2 2 2 2 2	2	2	3
+join	fresh	any	I017	f18v	C2	1	2 2 2 1	2	1	3
+join	fresh	any	I019	f53r	G4	12	1 2 1 1	1	1	2
+join	fresh	any	I020	f35r	E3	1	2 2 2 2 2 2 1 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+join	fresh	any	I024	f39v	E2	2	1 1 1 3 2 2 2 1 2 2 2 2 2 2 1 2 2 2 2 2 1 2 1 1 2 2 1 2 3 2 2	1	2	2
+join	fresh	any	I025	f54v	G3	23	2 1 1 2 2 1 1 2 2 1 2 2 2 2 1 2 2 2 2 2 2	2	2	3
+join	fresh	any	I026	f5v	A4	5	2 3 2 2 1 2 2 2 2 2 2 2 2 1	2	1	3
+join	fresh	any	I028	f56v	G1	1	2 2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+join	fresh	any	I029	f16v	B1	5	2 1 1 2 2 2 2 1 2 2 2	2	2	3
+join	fresh	any	I030	f37r	E4	7	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2	2	2	3
+join	fresh	any	I032	f50r	G2	1	1 1 2 3 2 2 2 1 1 2 1 2 2 2 2 2 1 1 1 2 1 2 1	1	1	2
+join	fresh	any	I034	f21r	C4	0	2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	any	I036	f10v	B2	2	2 2 2 1 1 2 2 2 2 2 2 1 2 2 2 2 2 2 1	2	1	3
+join	fresh	any	I038	f43v	F3	12	1 2 2 1 1 2 2 2 1 2 2 1 1 2 2	1	2	2
+join	fresh	any	I039	f19v	C3	3	2 2 3 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	any	I040	f42v	F2	1	2 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	any	I041	f44r	F4	1	1 2 1 2 2 1	1	1	2
+join	fresh	any	I042	f9r	B1	9	2 2 2 2 2 2 2 2 2 1 2 2 2 2 1 2 2 2	2	2	3
+join	fresh	any	I044	f3v	A3	2	2 2 2 1 2 2 2 1 2 1	2	1	3
+join	fresh	any	I045	f27v	D3	5	1	1	1	2
+join	fresh	any	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2	2	2	3
+join	fresh	any	I048	f52r	G4	1	1 2 1 2 2 1 2	1	2	2
+join	fresh	any	I049	f29r	D4	6	2 2 2 2 3 2 2 2	2	2	3
+join	fresh	any	I050	f8v	A1	4	2 2 2 2 2 2 2 2 2 2 2 1 1 2 1 2 1 2 2 1 2 1 2 1 2	2	2	3
+join	fresh	any	I051	f32r	D1	5	2 2 1 1 2 1 2 2 1 2 2 2 1 2 2 2 2	2	2	3
+join	fresh	any	I052	f43r	F3	7	2 2 2 2 2 2 1 3 1 1 2 2 2 1 2	2	2	3
+join	fresh	any	I053	f29v	D4	6	2 2 2 2 2 2 2 1 2 2 2 2 1 2 2 2 2 2	2	2	3
+join	fresh	any	I055	f16r	B1	5	2 2 2 1 1 2 2 2 2 2 1 2 2 2	2	2	3
+join	fresh	any	I056	f42r	F2	0	2 2 2 1 2 1 2 2 1 2 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+join	fresh	any	I057	f13r	B4	1	2 2 2 2 2 2	2	2	3
+join	fresh	any	I059	f39r	E2	1	1 1 2 1 1 2 2 2 2 2 3 2 2 1 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	1	2	2
+join	fresh	any	I060	f24r	C1	2	2 2 2 2 2 2 2 2 1 1 2	2	2	3
+join	fresh	any	I061	f25r	D1	0	2 2 1 1 1 2 1 2 1 2 1 1 2 2 1 2 2 1 2	2	2	3
+join	fresh	any	I064	f47v	F2	3	2 2 2 2 2 1 2 1 2 2 2 2	2	2	3
+join	fresh	any	I065	f54r	G3	2	2 2 2 1 2 2 2 2 2 1	2	1	3
+join	fresh	any	I066	f3r	A3	0	1 2 2 2 2 1 2 2 1 2 2 2	1	2	2
+join	fresh	any	I067	f37v	E4	3	1 2 2 2 1 2 2 2 2 3 2 2 2 2 2 2 3 1 2 3 2 1 2 2 3 2 2 2 2 2 2 2 2 2	1	2	2
+join	fresh	any	I068	f55r	G2	3	2 1 1 2 1 2 2 2 2 2 2 2 2 2 1 2 1 2 2 1 3 2 2 2 1 2 1	2	1	3
+join	fresh	any	I070	f14v	B3	9	2 1 2 1 2 2 2 2 2 2 1	2	1	3
+join	fresh	any	I071	f11v	B3	1	2 1	2	1	3
+join	fresh	any	I072	f31v	D2	3	1 2 2 1 1 2 2 2 2 2 2 1 2 2	1	2	2
+join	fresh	any	I074	f2v	A2	1	2 2 1 1 2 1 2 2 3 2 2 2 2 1	2	1	3
+join	fresh	any	I075	f33r	E1	3	1 2 2 2 2 3 2 2 2 1 2 2 2 2 2 2 2 2 2 1	1	1	2
+join	fresh	any	I077	f52v	G4	0	3 2 2 2 2 2 2 2 2 2 2 3 2	3	2	4
+join	fresh	any	I078	f40r	E1	1	2 2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 1 2	2	2	3
+join	fresh	any	I079	f27r	D3	2	2 1 1 2 2 1 2 1 3 1	2	1	3
+join	fresh	any	I081	f20v	C4	10	2 2 2 2 2 2 3 1 2 2 1 2 2 2 2	2	2	3
+join	fresh	any	I082	f41v	F1	1	2 2 2 1 2 2 2	2	2	3
+join	fresh	any	I084	f48v	F1	4	2 1 1 2 1 2 1 1 1 1	2	1	3
+join	fresh	any	I086	f55v	G2	1	1 2 2 1 1 2 2 1 2 2 2 1 2 1 2 2 2 1 2 2 2 2 2 2 1 2 2 2	1	2	2
+join	fresh	any	I087	f7r	A2	0	2 2 2 2 2 2 2 1 1 2 1 2	2	2	3
+join	fresh	any	I088	f40v	E1	1	1 2 2 1 1 2 2 2 2 2 2 2 2 2 2 1 2 2 2 1 2 3 2 1 2 2 1 1 1	1	1	2
+join	fresh	any	I090	f36r	E4	4	1 2 2 1 2 2 2 1 2 2 2 2 3 1 2 2	1	2	2
+join	fresh	any	I091	f44v	F4	2	1 2 2 2 1 2 1 1 2 1 2 2 2 2 2 2 1	1	1	2
+join	fresh	any	I092	f51r	G3	5	2 2 2 2 2 2 2 2 2 1 2 2 2 3 2 3	2	3	3
+join	fresh	any	I093	f34r	E2	3	1 2 2 2 2 2 1 1 2 2 2 2 2 3 1	1	1	2
+join	fresh	any	I095	f49r	G1	17	2 2 2 1 2 2 2 2 2 2 2 2 2	2	2	3
+join	fresh	any	I099	f38v	E3	1	2 2 2 2 2 2 1 2 2 3 2 2 3 1 1 2 1 2 1 2 2	2	2	3
+join	fresh	any	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 1 2 1 2 2 2 1	2	1	3
+join	fresh	any	I103	f4v	A4	1	2 2 2 2 2 2 2 2 2 1 3 2 2 2 2 2	2	2	3
+join	fresh	any	I104	f30r	D3	8	2 2 1 1 1 2 1 2 1 2 2 2 2 2 1 2	2	2	3
+join	fresh	any	I105	f23v	C2	3	1 3 2 2 2 1 2 2 2 2 2 1 2 2 2 2 2	1	2	2
+join	fresh	any	I107	f47r	F2	0	2 2 1 2 1 2 1 2 1 2 2 2 2 1 2 2	2	2	3
+join	fresh	any	I108	f14r	B3	1	2 2 2 1 3 2 2 2 1 1 2 2 2	2	2	3
+join	fresh	any	I109	f5r	A4	1	2 2 2 2 1 2 2 2	2	2	3
+IT	exact	da	I001	f10r	B2	1	2 2 2 1 2 2	2	2	3
+IT	exact	da	I003	f13v	B4	3	2 1 2 2 1	2	1	3
+IT	exact	da	I005	f2r	A2	3	2 0 0 0 1 2 0 2	2	2	3
+IT	exact	da	I006	f22v	C3	1	2 2 2 2 2 2 2	2	2	3
+IT	exact	da	I007	f17r	C1	3	3	3	3	4
+IT	exact	da	I009	f9v	B1	5	2 2 2 2 3 1 2 2 2	2	2	3
+IT	exact	da	I010	f1v	A1	1	2	2	2	3
+IT	exact	da	I011	f28r	D4	1	2 2 2 2	2	2	3
+IT	exact	da	I014	f8r	A1	0	1 1 2 2 2 2 2	1	2	2
+IT	exact	da	I016	f53v	G4	3	2 2 2 2 2 2	2	2	3
+IT	exact	da	I017	f18v	C2	1	2	2	2	3
+IT	exact	da	I018	f6r	A3	4	2 2 2	2	2	3
+IT	exact	da	I020	f35r	E3	1	2 2 2 2 2 2 2 2	2	2	3
+IT	exact	da	I024	f39v	E2	2	2 1	2	1	3
+IT	exact	da	I028	f56v	G1	1	2 2 2 1 2 2 2	2	2	3
+IT	exact	da	I029	f16v	B1	5	0 2 2 2	0	2	1
+IT	exact	da	I031	f20r	C4	2	2 2 2 2	2	2	3
+IT	exact	da	I032	f50r	G2	1	3 2	3	2	4
+IT	exact	da	I034	f21r	C4	0	2 2 2 2	2	2	3
+IT	exact	da	I036	f10v	B2	2	2 2 1 2 2 2 1 2 2 2 1	2	1	3
+IT	exact	da	I039	f19v	C3	3	2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	da	I040	f42v	F2	1	1 0 1 2 2 2	1	2	2
+IT	exact	da	I041	f44r	F4	1	2 2	2	2	3
+IT	exact	da	I044	f3v	A3	2	2 1	2	1	3
+IT	exact	da	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	da	I048	f52r	G4	1	2 2	2	2	3
+IT	exact	da	I050	f8v	A1	4	2 2 1 1 2 1 2	2	2	3
+IT	exact	da	I051	f32r	D1	5	1 2 1 2 2 2 2 1 2 2 0	1	0	2
+IT	exact	da	I054	f32v	D1	3	2 2 1 2 1 2 2 2 1 1 2 2 2 2 2 2	2	2	3
+IT	exact	da	I056	f42r	F2	0	1 2 1 2 1 2 2 2	1	2	2
+IT	exact	da	I057	f13r	B4	1	2 2 2	2	2	3
+IT	exact	da	I059	f39r	E2	1	2 2 2 2	2	2	3
+IT	exact	da	I060	f24r	C1	2	2 2 2	2	2	3
+IT	exact	da	I061	f25r	D1	0	2 2 2 2 2	2	2	3
+IT	exact	da	I064	f47v	F2	3	2 2 1 2 2 2	2	2	3
+IT	exact	da	I065	f54r	G3	2	2 2	2	2	3
+IT	exact	da	I066	f3r	A3	0	2 2	2	2	3
+IT	exact	da	I067	f37v	E4	3	2 2 2 1 2 2 3 2 2 2 1 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	da	I068	f55r	G2	3	2 2 1 2 2	2	2	3
+IT	exact	da	I070	f14v	B3	3	2 2 2 2 2 2 2	2	2	3
+IT	exact	da	I071	f11v	B3	1	0 2 1	0	1	1
+IT	exact	da	I072	f31v	D2	3	2 2	2	2	3
+IT	exact	da	I074	f2v	A2	1	1 2 2 3 2 2 2	1	2	2
+IT	exact	da	I075	f33r	E1	3	2 2	2	2	3
+IT	exact	da	I077	f52v	G4	0	2 2 2	2	2	3
+IT	exact	da	I078	f40r	E1	1	2 1	2	1	3
+IT	exact	da	I079	f27r	D3	2	1 2 2 1 3 0 1	1	1	2
+IT	exact	da	I080	f33v	E1	2	2 1 1 2 2	2	2	3
+IT	exact	da	I082	f41v	F1	1	2 2 2	2	2	3
+IT	exact	da	I083	f45v	F4	3	2 1	2	1	3
+IT	exact	da	I084	f48v	F1	4	1	1	1	2
+IT	exact	da	I086	f55v	G2	1	2 2 2 2 2 2 2	2	2	3
+IT	exact	da	I088	f40v	E1	1	2 2 2	2	2	3
+IT	exact	da	I089	f50v	G2	1	2 2	2	2	3
+IT	exact	da	I091	f44v	F4	2	2 2	2	2	3
+IT	exact	da	I093	f34r	E2	3	2 2 2	2	2	3
+IT	exact	da	I094	f51v	G3	3	2 2 2 2 2 2	2	2	3
+IT	exact	da	I096	f26r	D2	2	2 2 2	2	2	3
+IT	exact	da	I099	f38v	E3	1	2 2 2 2 2 2 3 1 1 2 1 2	2	2	3
+IT	exact	da	I102	f46r	F3	6	2 2 2 2 2 2	2	2	3
+IT	exact	da	I103	f4v	A4	1	2 2 2 2	2	2	3
+IT	exact	da	I105	f23v	C2	3	2 2 2 2 1	2	1	3
+IT	exact	da	I107	f47r	F2	0	2 1 2 1 2 1 2 2	2	2	3
+IT	exact	da	I108	f14r	B3	1	2 1 2 2 1	2	1	3
+IT	exact	da	I109	f5r	A4	1	2 2	2	2	3
+IT	exact	end	I001	f10r	B2	1	2 2 2 2 2 2 2 2 1 2 3 2 1 2 2	2	2	3
+IT	exact	end	I003	f13v	B4	3	2 2 2 1 2 2 1 2	2	2	3
+IT	exact	end	I005	f2r	A2	3	2 2 2 2 2 2 0 2 0 2 0 1 2 0 1 2 2 2 2 1 0 0 2 0 0 2 2	2	2	3
+IT	exact	end	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2	2	2	3
+IT	exact	end	I007	f17r	C1	3	2 2 3	2	3	3
+IT	exact	end	I008	f24v	C1	5	2 2 2 2 1 2 2	2	2	3
+IT	exact	end	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 1 2 2 2 2 2	2	2	3
+IT	exact	end	I010	f1v	A1	1	2 2 2	2	2	3
+IT	exact	end	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	end	I014	f8r	A1	0	1 2 2 2 0 1 2 2 2 0 2 2 2 2 2 2 0 2 2 2 2 1 2 2	1	2	2
+IT	exact	end	I016	f53v	G4	3	2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	end	I017	f18v	C2	1	2 2	2	2	3
+IT	exact	end	I018	f6r	A3	4	2 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	end	I020	f35r	E3	1	2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	exact	end	I024	f39v	E2	2	1 3 2 2 2 1 2 2 2 2 2 2 1 2 2 2 2 1 2 1 1 2 2 1 2 2 2	1	2	2
+IT	exact	end	I028	f56v	G1	1	2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+IT	exact	end	I029	f16v	B1	5	2 0 2 2 2 2 1 2 2 2	2	2	3
+IT	exact	end	I031	f20r	C4	2	2 2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+IT	exact	end	I032	f50r	G2	1	2 3 2 2 2 1 1 2 1 2 2 2 1 1 2 1 2	2	2	3
+IT	exact	end	I034	f21r	C4	0	2 0 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	end	I036	f10v	B2	2	2 2 2 1 1 2 2 2 2 1 2 2 2 2 1 0	2	0	3
+IT	exact	end	I039	f19v	C3	3	2 2 2 2 2 2 2 2 2 0 2 2 2 2 2	2	2	3
+IT	exact	end	I040	f42v	F2	1	2 1 0 1 2 0 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	end	I041	f44r	F4	1	2 2 2	2	2	3
+IT	exact	end	I044	f3v	A3	2	2 2 2 2 2 1	2	1	3
+IT	exact	end	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+IT	exact	end	I048	f52r	G4	1	2 2 2 2	2	2	3
+IT	exact	end	I050	f8v	A1	4	2 2 2 2 2 2 2 0 2 2 2 0 2 1 1 2 1 2 1 2 2 1 2 1 2 1 2	2	2	3
+IT	exact	end	I051	f32r	D1	5	1 1 2 1 2 2 2 2 2 1 2 2 0	1	0	2
+IT	exact	end	I054	f32v	D1	3	2 2 2 2 1 2 1 2 2 2 2 2 1 0 2 1 0 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	end	I056	f42r	F2	0	2 2 2 1 2 1 2 2 0 0 1 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 0 2 2 2	2	2	3
+IT	exact	end	I057	f13r	B4	1	2 2 2 2 2	2	2	3
+IT	exact	end	I059	f39r	E2	1	1 1 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	1	2	2
+IT	exact	end	I060	f24r	C1	2	2 2 1 2 2 2 1 2	2	2	3
+IT	exact	end	I061	f25r	D1	0	2 2 1 1 2 1 0 2 1 2 1 1 2 2 1 2 2	2	2	3
+IT	exact	end	I064	f47v	F2	3	2 2 2 2 1 2 2 2 2	2	2	3
+IT	exact	end	I065	f54r	G3	2	2 2 2 2 2 2 2 2	2	2	3
+IT	exact	end	I066	f3r	A3	0	2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	end	I067	f37v	E4	3	1 2 2 2 1 2 2 2 3 2 2 2 1 2 2 1 2 2 2 2 2 2 2 2 2	1	2	2
+IT	exact	end	I068	f55r	G2	3	2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 1 2 2 2 1 2 1	2	1	3
+IT	exact	end	I070	f14v	B3	3	1 2 1 2 2 2 2 2 2 2	1	2	2
+IT	exact	end	I071	f11v	B3	1	0 2 1 0	0	0	1
+IT	exact	end	I072	f31v	D2	3	2 2 2 2 2 2 2 2 1 2 2	2	2	3
+IT	exact	end	I074	f2v	A2	1	2 1 2 1 2 2 3 2 2 0 2 2	2	2	3
+IT	exact	end	I075	f33r	E1	3	2 2 2 3 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	exact	end	I077	f52v	G4	0	2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	end	I078	f40r	E1	1	2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 2	2	2	3
+IT	exact	end	I079	f27r	D3	2	2 1 1 2 2 2 1 3 0 1	2	1	3
+IT	exact	end	I080	f33v	E1	2	2 1 2 1 1 2 2 2 1 2 2 2 2 1 2	2	2	3
+IT	exact	end	I082	f41v	F1	1	2 2 2 2 1 2 2 2	2	2	3
+IT	exact	end	I083	f45v	F4	3	2 2 1 2	2	2	3
+IT	exact	end	I084	f48v	F1	4	2 1 2 2 1 1 1 1	2	1	3
+IT	exact	end	I086	f55v	G2	1	2 2 2 0 2 2 2 2 2 1 0 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2 1 2 2 2	2	2	3
+IT	exact	end	I088	f40v	E1	1	1 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 3 2 2 2 1	1	1	2
+IT	exact	end	I089	f50v	G2	1	1 2 1 1 1 2 2 2 2 2 2 2 2 2 2 1 1 2 2 2	1	2	2
+IT	exact	end	I091	f44v	F4	2	1 2 2 2 1 2 1 2 1 2 2 2 2 2 2 2	1	2	2
+IT	exact	end	I093	f34r	E2	3	1 2 2 2 2 2 2 2 2 2 3	1	3	2
+IT	exact	end	I094	f51v	G3	3	2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 1	2	1	3
+IT	exact	end	I096	f26r	D2	2	1 2 2 2 2 2 2 2 2	1	2	2
+IT	exact	end	I099	f38v	E3	1	2 2 2 2 2 2 3 2 2 3 1 1 2 1 2 2 2	2	2	3
+IT	exact	end	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	exact	end	I103	f4v	A4	1	2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+IT	exact	end	I105	f23v	C2	3	2 2 2 2 2 2 2 1 2	2	2	3
+IT	exact	end	I107	f47r	F2	0	2 2 2 2 1 2 1 2 1 2 2 2 2 1 2 2	2	2	3
+IT	exact	end	I108	f14r	B3	1	2 2 1 2 2 2 1 2 2	2	2	3
+IT	exact	end	I109	f5r	A4	1	2 2 2 0 2 1 0 2 2 2	2	2	3
+IT	exact	any	I001	f10r	B2	1	1 2 2 2 2 2 2 2 2 2 1 1 2 3 2 1 2 2 2	1	2	2
+IT	exact	any	I003	f13v	B4	3	1 2 2 2 2 1 1 2 1 2 1 2	1	2	2
+IT	exact	any	I005	f2r	A2	3	1 2 2 2 2 1 2 2 2 2 1 2 1 2 2 1 2 2 2 2 2 1 2 2 2	1	2	2
+IT	exact	any	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+IT	exact	any	I007	f17r	C1	3	1 2 1 1 2 3	1	3	2
+IT	exact	any	I008	f24v	C1	5	2 2 2 2 2 1 1 2 2 2 2	2	2	3
+IT	exact	any	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 1 2 1 2 2 2 2 2	2	2	3
+IT	exact	any	I010	f1v	A1	1	2 1 1 2 2	2	2	3
+IT	exact	any	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	any	I014	f8r	A1	0	1 2 2 2 1 2 2 2 1 2 2 2 2 2 3 2 1 2 2 2 2 2 1 1 2 2 1 1	1	1	2
+IT	exact	any	I016	f53v	G4	3	2 2 2 2 2 2 2 1 2 2 2 2 2 2	2	2	3
+IT	exact	any	I017	f18v	C2	1	2 2 2 1	2	1	3
+IT	exact	any	I018	f6r	A3	4	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	any	I020	f35r	E3	1	2 2 2 2 2 2 1 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	exact	any	I024	f39v	E2	2	1 1 1 3 2 2 2 1 2 2 2 2 2 2 2 1 2 2 2 2 2 1 2 1 1 2 2 1 2 3 2 2	1	2	2
+IT	exact	any	I028	f56v	G1	1	2 2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+IT	exact	any	I029	f16v	B1	5	2 1 1 2 2 2 2 1 2 2 2	2	2	3
+IT	exact	any	I031	f20r	C4	2	2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2	2	2	3
+IT	exact	any	I032	f50r	G2	1	1 1 2 3 2 2 2 1 1 2 1 2 2 2 2 2 1 1 1 2 1 2 1	1	1	2
+IT	exact	any	I034	f21r	C4	0	2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	any	I036	f10v	B2	2	2 2 2 1 1 2 2 2 2 2 2 1 2 2 2 2 2 2 1	2	1	3
+IT	exact	any	I039	f19v	C3	3	2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+IT	exact	any	I040	f42v	F2	1	2 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	any	I041	f44r	F4	1	2 1 2 2 1	2	1	3
+IT	exact	any	I044	f3v	A3	2	2 2 2 1 2 2 2 1 2 1	2	1	3
+IT	exact	any	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2	2	2	3
+IT	exact	any	I048	f52r	G4	1	1 2 1 2 2 1 1 2	1	2	2
+IT	exact	any	I050	f8v	A1	4	2 2 2 2 2 2 2 2 2 2 2 1 1 2 1 2 1 2 2 1 2 1 2 1 2	2	2	3
+IT	exact	any	I051	f32r	D1	5	2 2 1 1 2 1 2 2 1 2 2 2 1 2 2 2 2	2	2	3
+IT	exact	any	I054	f32v	D1	3	2 2 2 2 2 1 2 1 2 2 2 2 2 1 2 1 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	any	I056	f42r	F2	0	2 2 2 2 1 1 2 1 2 2 1 2 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+IT	exact	any	I057	f13r	B4	1	2 2 2 2 2 2 2	2	2	3
+IT	exact	any	I059	f39r	E2	1	1 1 2 1 1 2 2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2	1	2	2
+IT	exact	any	I060	f24r	C1	2	2 2 1 2 2 2 2 2 1 1 2 1	2	1	3
+IT	exact	any	I061	f25r	D1	0	2 2 1 1 1 2 1 1 2 1 2 1 1 2 2 1 2 2 1 2	2	2	3
+IT	exact	any	I064	f47v	F2	3	2 2 2 2 2 1 2 1 2 2 2 2	2	2	3
+IT	exact	any	I065	f54r	G3	2	2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	exact	any	I066	f3r	A3	0	1 2 2 2 2 1 2 2 1 2 2 2	1	2	2
+IT	exact	any	I067	f37v	E4	3	1 2 2 2 1 2 2 2 2 3 2 2 2 2 2 2 3 1 2 3 2 1 2 2 3 2 2 2 2 2 2 2 2 2	1	2	2
+IT	exact	any	I068	f55r	G2	3	2 1 2 1 2 1 2 2 2 2 2 2 2 2 2 2 1 2 1 1 2 2 1 3 2 2 2 1 2 1	2	1	3
+IT	exact	any	I070	f14v	B3	3	2 1 2 1 2 2 2 2 2 2 2 1	2	1	3
+IT	exact	any	I071	f11v	B3	1	2 1	2	1	3
+IT	exact	any	I072	f31v	D2	3	1 2 2 1 1 2 2 2 2 2 2 1 2 2	1	2	2
+IT	exact	any	I074	f2v	A2	1	2 2 1 1 2 1 2 2 3 2 2 2 2 1	2	1	3
+IT	exact	any	I075	f33r	E1	3	2 2 2 2 3 2 2 2 1 2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	exact	any	I077	f52v	G4	0	2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	any	I078	f40r	E1	1	2 2 2 2 2 2 2 2 1 1 2 2 2 1 2 2 2 2 1 2	2	2	3
+IT	exact	any	I079	f27r	D3	2	2 1 1 2 2 1 2 1 3 1	2	1	3
+IT	exact	any	I080	f33v	E1	2	2 1 2 1 1 2 2 2 1 2 2 2 1 2 1 2	2	2	3
+IT	exact	any	I082	f41v	F1	1	2 2 2 2 1 2 2 2	2	2	3
+IT	exact	any	I083	f45v	F4	3	2 2 1 1 1 2 2 2 2	2	2	3
+IT	exact	any	I084	f48v	F1	4	2 1 1 2 1 2 1 1 1 1	2	1	3
+IT	exact	any	I086	f55v	G2	1	2 2 2 2 2 2 2 2 1 2 2 2 1 2 2 1 2 2 2 1 2 2 2 2 2 2 1 2 2 2	2	2	3
+IT	exact	any	I088	f40v	E1	1	1 2 2 1 1 2 2 2 2 2 2 2 2 2 2 1 2 2 2 1 2 3 2 1 1 2 2 1 1 1	1	1	2
+IT	exact	any	I089	f50v	G2	1	1 2 1 1 1 2 2 1 2 2 2 1 2 2 2 2 1 1 2 1 1 2 2 2	1	2	2
+IT	exact	any	I091	f44v	F4	2	1 2 2 2 1 2 1 1 2 1 2 2 2 2 2 2 2 1	1	1	2
+IT	exact	any	I093	f34r	E2	3	1 2 2 2 2 2 1 1 1 2 2 2 2 2 3 1	1	1	2
+IT	exact	any	I094	f51v	G3	3	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 1	2	1	3
+IT	exact	any	I096	f26r	D2	2	2 1 2 2 2 2 2 2 2 2	2	2	3
+IT	exact	any	I099	f38v	E3	1	2 2 2 2 2 2 1 2 2 3 2 2 3 1 1 2 1 2 1 2 2	2	2	3
+IT	exact	any	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 2 2 1 2 1 2 2 2 1	2	1	3
+IT	exact	any	I103	f4v	A4	1	2 2 2 2 2 2 2 2 2 1 3 2 2 2 2 2	2	2	3
+IT	exact	any	I105	f23v	C2	3	1 3 2 2 2 1 2 2 2 2 2 1 2 2 2 2 2	1	2	2
+IT	exact	any	I107	f47r	F2	0	1 2 2 1 2 2 1 2 1 2 1 2 2 2 2 1 2 2	1	2	2
+IT	exact	any	I108	f14r	B3	1	2 2 2 1 3 2 2 2 1 1 2 2 2	2	2	3
+IT	exact	any	I109	f5r	A4	1	2 2 2 2 1 2 2 2	2	2	3
+IT	fresh	da	I001	f10r	B2	1	2 2 2 1 2 2	2	2	3
+IT	fresh	da	I002	f30v	D3	20	2 2 2 2 2 1 2 2	2	2	3
+IT	fresh	da	I003	f13v	B4	3	2 1 2 2 1	2	1	3
+IT	fresh	da	I004	f19r	C3	7	2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	da	I005	f2r	A2	3	2 0 0 0 1 2 0 2	2	2	3
+IT	fresh	da	I006	f22v	C3	1	2 2 2 2 2 2 2	2	2	3
+IT	fresh	da	I007	f17r	C1	3	3	3	3	4
+IT	fresh	da	I009	f9v	B1	5	2 2 2 2 3 1 2 2 2	2	2	3
+IT	fresh	da	I010	f1v	A1	1	2	2	2	3
+IT	fresh	da	I011	f28r	D4	1	2 2 2 2	2	2	3
+IT	fresh	da	I012	f23r	C2	6	2 2 2 2 1 1 2 2	2	2	3
+IT	fresh	da	I013	f46v	F3	8	2 2 2 2 2	2	2	3
+IT	fresh	da	I014	f8r	A1	0	1 1 2 2 2 2 2	1	2	2
+IT	fresh	da	I016	f53v	G4	3	2 2 2 2 2 2	2	2	3
+IT	fresh	da	I017	f18v	C2	1	2	2	2	3
+IT	fresh	da	I019	f53r	G4	12	1	1	1	2
+IT	fresh	da	I020	f35r	E3	1	2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	da	I024	f39v	E2	2	2 1	2	1	3
+IT	fresh	da	I025	f54v	G3	23	2 2	2	2	3
+IT	fresh	da	I026	f5v	A4	5	2 1 2 2 2 2	2	2	3
+IT	fresh	da	I028	f56v	G1	1	2 2 2 1 2 2 2	2	2	3
+IT	fresh	da	I029	f16v	B1	5	0 2 2 2	0	2	1
+IT	fresh	da	I030	f37r	E4	7	2 2 2 2 2 2 2 2 1	2	1	3
+IT	fresh	da	I032	f50r	G2	1	3 2	3	2	4
+IT	fresh	da	I034	f21r	C4	0	2 2 2 2	2	2	3
+IT	fresh	da	I036	f10v	B2	2	2 2 1 2 2 2 1 2 2 2 1	2	1	3
+IT	fresh	da	I038	f43v	F3	12	2	2	2	3
+IT	fresh	da	I039	f19v	C3	3	2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	da	I040	f42v	F2	1	1 0 1 2 2 2	1	2	2
+IT	fresh	da	I041	f44r	F4	1	2 2	2	2	3
+IT	fresh	da	I042	f9r	B1	9	2 2	2	2	3
+IT	fresh	da	I044	f3v	A3	2	2 1	2	1	3
+IT	fresh	da	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	da	I048	f52r	G4	1	2 2	2	2	3
+IT	fresh	da	I049	f29r	D4	6	2 2	2	2	3
+IT	fresh	da	I050	f8v	A1	4	2 2 1 1 2 1 2	2	2	3
+IT	fresh	da	I051	f32r	D1	5	1 2 1 2 2 2 2 1 2 2 0	1	0	2
+IT	fresh	da	I052	f43r	F3	7	2 1 2 2	2	2	3
+IT	fresh	da	I053	f29v	D4	6	2 2 1 2	2	2	3
+IT	fresh	da	I055	f16r	B1	5	2 2 2	2	2	3
+IT	fresh	da	I056	f42r	F2	0	1 2 1 2 1 2 2 2	1	2	2
+IT	fresh	da	I057	f13r	B4	1	2 2 2	2	2	3
+IT	fresh	da	I059	f39r	E2	1	2 2 2 2	2	2	3
+IT	fresh	da	I060	f24r	C1	2	2 2 2	2	2	3
+IT	fresh	da	I061	f25r	D1	0	2 2 2 2 2	2	2	3
+IT	fresh	da	I064	f47v	F2	3	2 2 1 2 2 2	2	2	3
+IT	fresh	da	I065	f54r	G3	2	2 2	2	2	3
+IT	fresh	da	I066	f3r	A3	0	2 2	2	2	3
+IT	fresh	da	I067	f37v	E4	3	2 2 2 1 2 2 3 2 2 2 1 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	da	I068	f55r	G2	3	2 2 1 2 2	2	2	3
+IT	fresh	da	I070	f14v	B3	9	2 2 2 2 2 2 2	2	2	3
+IT	fresh	da	I071	f11v	B3	1	0 2 1	0	1	1
+IT	fresh	da	I072	f31v	D2	3	2 2	2	2	3
+IT	fresh	da	I074	f2v	A2	1	1 2 2 3 2 2 2	1	2	2
+IT	fresh	da	I075	f33r	E1	3	2 2	2	2	3
+IT	fresh	da	I077	f52v	G4	0	2 2 2	2	2	3
+IT	fresh	da	I078	f40r	E1	1	2 1	2	1	3
+IT	fresh	da	I079	f27r	D3	2	1 2 2 1 3 0 1	1	1	2
+IT	fresh	da	I081	f20v	C4	10	2 2 2 2	2	2	3
+IT	fresh	da	I082	f41v	F1	1	2 2 2	2	2	3
+IT	fresh	da	I084	f48v	F1	4	1	1	1	2
+IT	fresh	da	I086	f55v	G2	1	2 2 2 2 2 2 2	2	2	3
+IT	fresh	da	I087	f7r	A2	0	2 1 1 2	2	2	3
+IT	fresh	da	I088	f40v	E1	1	2 2 2	2	2	3
+IT	fresh	da	I090	f36r	E4	4	2 2 1 0 2	2	2	3
+IT	fresh	da	I091	f44v	F4	2	2 2	2	2	3
+IT	fresh	da	I092	f51r	G3	5	2 2 2	2	2	3
+IT	fresh	da	I093	f34r	E2	3	2 2 2	2	2	3
+IT	fresh	da	I095	f49r	G1	17	2 2 2 2 2 2 2	2	2	3
+IT	fresh	da	I099	f38v	E3	1	2 2 2 2 2 2 3 1 1 2 1 2	2	2	3
+IT	fresh	da	I102	f46r	F3	6	2 2 2 2 2 2	2	2	3
+IT	fresh	da	I103	f4v	A4	1	2 2 2 2	2	2	3
+IT	fresh	da	I104	f30r	D3	8	2 2	2	2	3
+IT	fresh	da	I105	f23v	C2	3	2 2 2 2 1	2	1	3
+IT	fresh	da	I107	f47r	F2	0	2 1 2 1 2 1 2 2	2	2	3
+IT	fresh	da	I108	f14r	B3	1	2 1 2 2 1	2	1	3
+IT	fresh	da	I109	f5r	A4	1	2 2	2	2	3
+IT	fresh	end	I001	f10r	B2	1	2 2 2 2 2 2 2 2 1 2 3 2 1 2 2	2	2	3
+IT	fresh	end	I002	f30v	D3	20	1 2 2 2 2 2 2 2 1 2 2 2	1	2	2
+IT	fresh	end	I003	f13v	B4	3	2 2 2 1 2 2 1 2	2	2	3
+IT	fresh	end	I004	f19r	C3	7	2 2 2 2 2 2 2 0 2 2 2	2	2	3
+IT	fresh	end	I005	f2r	A2	3	2 2 2 2 2 2 0 2 0 2 0 1 2 0 1 2 2 2 2 1 0 0 2 0 0 2 2	2	2	3
+IT	fresh	end	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2	2	2	3
+IT	fresh	end	I007	f17r	C1	3	2 2 3	2	3	3
+IT	fresh	end	I008	f24v	C1	5	2 2 2 2 1 2 2	2	2	3
+IT	fresh	end	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 1 2 2 2 2 2	2	2	3
+IT	fresh	end	I010	f1v	A1	1	2 2 2	2	2	3
+IT	fresh	end	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	end	I012	f23r	C2	6	2 2 2 1 2 2 2 1 1 2 2 2 2 2 2 2 1	2	1	3
+IT	fresh	end	I013	f46v	F3	8	2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	end	I014	f8r	A1	0	1 2 2 2 0 1 2 2 2 0 2 2 2 2 2 2 0 2 2 2 2 1 2 2	1	2	2
+IT	fresh	end	I016	f53v	G4	3	2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	end	I017	f18v	C2	1	2 2	2	2	3
+IT	fresh	end	I019	f53r	G4	12	1 0 2 1	1	1	2
+IT	fresh	end	I020	f35r	E3	1	2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	fresh	end	I024	f39v	E2	2	1 3 2 2 2 1 2 2 2 2 2 2 1 2 2 2 2 1 2 1 1 2 2 1 2 2 2	1	2	2
+IT	fresh	end	I025	f54v	G3	23	2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	end	I026	f5v	A4	5	2 2 2 1 2 2 2 2 2 2	2	2	3
+IT	fresh	end	I028	f56v	G1	1	2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+IT	fresh	end	I029	f16v	B1	5	2 0 2 2 2 2 1 2 2 2	2	2	3
+IT	fresh	end	I030	f37r	E4	7	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	fresh	end	I032	f50r	G2	1	2 3 2 2 2 1 1 2 1 2 2 2 1 1 2 1 2	2	2	3
+IT	fresh	end	I034	f21r	C4	0	2 0 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	end	I036	f10v	B2	2	2 2 2 1 1 2 2 2 2 1 2 2 2 2 1 0	2	0	3
+IT	fresh	end	I038	f43v	F3	12	2 2 2 1 2 2 2 2 2 1 1 2 2	2	2	3
+IT	fresh	end	I039	f19v	C3	3	2 2 2 2 2 2 2 2 2 0 2 2 2 2 2	2	2	3
+IT	fresh	end	I040	f42v	F2	1	2 1 0 1 2 0 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	end	I041	f44r	F4	1	2 2 2	2	2	3
+IT	fresh	end	I042	f9r	B1	9	2 2 2 2 2 2 1 2 2 2 1 2 2 2	2	2	3
+IT	fresh	end	I044	f3v	A3	2	2 2 2 2 2 1	2	1	3
+IT	fresh	end	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+IT	fresh	end	I048	f52r	G4	1	2 2 2 2	2	2	3
+IT	fresh	end	I049	f29r	D4	6	2 2 2 2 3 2 2 2	2	2	3
+IT	fresh	end	I050	f8v	A1	4	2 2 2 2 2 2 2 0 2 2 2 0 2 1 1 2 1 2 1 2 2 1 2 1 2 1 2	2	2	3
+IT	fresh	end	I051	f32r	D1	5	1 1 2 1 2 2 2 2 2 1 2 2 0	1	0	2
+IT	fresh	end	I052	f43r	F3	7	2 2 2 2 2 1 1 2 1 2 2 2 1 2	2	2	3
+IT	fresh	end	I053	f29v	D4	6	2 2 2 2 2 2 1 0 2 2 2 2 1 2 2 2 2	2	2	3
+IT	fresh	end	I055	f16r	B1	5	2 2 2 2 2 2 2 1 2 2 2	2	2	3
+IT	fresh	end	I056	f42r	F2	0	2 2 2 1 2 1 2 2 0 0 1 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 0 2 2 2	2	2	3
+IT	fresh	end	I057	f13r	B4	1	2 2 2 2 2	2	2	3
+IT	fresh	end	I059	f39r	E2	1	1 1 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	1	2	2
+IT	fresh	end	I060	f24r	C1	2	2 2 1 2 2 2 1 2	2	2	3
+IT	fresh	end	I061	f25r	D1	0	2 2 1 1 2 1 0 2 1 2 1 1 2 2 1 2 2	2	2	3
+IT	fresh	end	I064	f47v	F2	3	2 2 2 2 1 2 2 2 2	2	2	3
+IT	fresh	end	I065	f54r	G3	2	2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	end	I066	f3r	A3	0	2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	end	I067	f37v	E4	3	1 2 2 2 1 2 2 2 3 2 2 2 1 2 2 1 2 2 2 2 2 2 2 2 2	1	2	2
+IT	fresh	end	I068	f55r	G2	3	2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 1 2 2 2 1 2 1	2	1	3
+IT	fresh	end	I070	f14v	B3	9	1 2 1 2 2 2 2 2 2 2	1	2	2
+IT	fresh	end	I071	f11v	B3	1	0 2 1 0	0	0	1
+IT	fresh	end	I072	f31v	D2	3	2 2 2 2 2 2 2 2 1 2 2	2	2	3
+IT	fresh	end	I074	f2v	A2	1	2 1 2 1 2 2 3 2 2 0 2 2	2	2	3
+IT	fresh	end	I075	f33r	E1	3	2 2 2 3 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	fresh	end	I077	f52v	G4	0	2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	end	I078	f40r	E1	1	2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 2	2	2	3
+IT	fresh	end	I079	f27r	D3	2	2 1 1 2 2 2 1 3 0 1	2	1	3
+IT	fresh	end	I081	f20v	C4	10	2 2 2 2 2 2 2 1 2 2 2	2	2	3
+IT	fresh	end	I082	f41v	F1	1	2 2 2 2 1 2 2 2	2	2	3
+IT	fresh	end	I084	f48v	F1	4	2 1 2 2 1 1 1 1	2	1	3
+IT	fresh	end	I086	f55v	G2	1	2 2 2 0 2 2 2 2 2 1 0 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2 1 2 2 2	2	2	3
+IT	fresh	end	I087	f7r	A2	0	2 2 2 2 2 2 1 1 1 2	2	2	3
+IT	fresh	end	I088	f40v	E1	1	1 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 3 2 2 2 1	1	1	2
+IT	fresh	end	I090	f36r	E4	4	0 1 2 2 2 2 2 1 2 2 3 1 0 0 2 2	0	2	1
+IT	fresh	end	I091	f44v	F4	2	1 2 2 2 1 2 1 2 1 2 2 2 2 2 2 2	1	2	2
+IT	fresh	end	I092	f51r	G3	5	2 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	end	I093	f34r	E2	3	1 2 2 2 2 2 2 2 2 2 3	1	3	2
+IT	fresh	end	I095	f49r	G1	17	2 2 2 1 0 2 2 2 2 2 2 2 0	2	0	3
+IT	fresh	end	I099	f38v	E3	1	2 2 2 2 2 2 3 2 2 3 1 1 2 1 2 2 2	2	2	3
+IT	fresh	end	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	fresh	end	I103	f4v	A4	1	2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+IT	fresh	end	I104	f30r	D3	8	2 2 1 0 2 1 2 1 2 2 0 2 2 2 1 2	2	2	3
+IT	fresh	end	I105	f23v	C2	3	2 2 2 2 2 2 2 1 2	2	2	3
+IT	fresh	end	I107	f47r	F2	0	2 2 2 2 1 2 1 2 1 2 2 2 2 1 2 2	2	2	3
+IT	fresh	end	I108	f14r	B3	1	2 2 1 2 2 2 1 2 2	2	2	3
+IT	fresh	end	I109	f5r	A4	1	2 2 2 0 2 1 0 2 2 2	2	2	3
+IT	fresh	any	I001	f10r	B2	1	1 2 2 2 2 2 2 2 2 2 1 1 2 3 2 1 2 2 2	1	2	2
+IT	fresh	any	I002	f30v	D3	20	1 2 2 2 2 2 2 1 2 2 1 1 2 2 2	1	2	2
+IT	fresh	any	I003	f13v	B4	3	1 2 2 2 2 1 1 2 1 2 1 2	1	2	2
+IT	fresh	any	I004	f19r	C3	7	2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	any	I005	f2r	A2	3	1 2 2 2 2 1 2 2 2 2 1 2 1 2 2 1 2 2 2 2 2 1 2 2 2	1	2	2
+IT	fresh	any	I006	f22v	C3	1	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+IT	fresh	any	I007	f17r	C1	3	1 2 1 1 2 3	1	3	2
+IT	fresh	any	I008	f24v	C1	5	2 2 2 2 2 1 1 2 2 2 2	2	2	3
+IT	fresh	any	I009	f9v	B1	5	2 2 2 2 2 2 2 2 2 2 3 1 2 1 2 2 2 2 2	2	2	3
+IT	fresh	any	I010	f1v	A1	1	2 1 1 2 2	2	2	3
+IT	fresh	any	I011	f28r	D4	1	2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	any	I012	f23r	C2	6	2 2 2 1 2 1 2 2 2 2 1 1 1 2 2 2 1 2 2 2 2 2 2 2 1 1	2	1	3
+IT	fresh	any	I013	f46v	F3	8	2 2 2 1 2 2 2 2 2 2 1 2 2 1 1 1 2 1 1	2	1	3
+IT	fresh	any	I014	f8r	A1	0	1 2 2 2 1 2 2 2 1 2 2 2 2 2 3 2 1 2 2 2 2 2 1 1 2 2 1 1	1	1	2
+IT	fresh	any	I016	f53v	G4	3	2 2 2 2 2 2 2 1 2 2 2 2 2 2	2	2	3
+IT	fresh	any	I017	f18v	C2	1	2 2 2 1	2	1	3
+IT	fresh	any	I019	f53r	G4	12	1 2 1	1	1	2
+IT	fresh	any	I020	f35r	E3	1	2 2 2 2 2 2 1 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	fresh	any	I024	f39v	E2	2	1 1 1 3 2 2 2 1 2 2 2 2 2 2 2 1 2 2 2 2 2 1 2 1 1 2 2 1 2 3 2 2	1	2	2
+IT	fresh	any	I025	f54v	G3	23	2 2 2 1 2 1 1 1 2 2 2 1 2 2 2 2 1 2 2 2 2 2 2	2	2	3
+IT	fresh	any	I026	f5v	A4	5	2 3 2 2 1 2 2 2 2 2 2 2 2 1	2	1	3
+IT	fresh	any	I028	f56v	G1	1	2 2 2 2 1 2 2 1 1 2 2 2 2 2	2	2	3
+IT	fresh	any	I029	f16v	B1	5	2 1 1 2 2 2 2 1 2 2 2	2	2	3
+IT	fresh	any	I030	f37r	E4	7	2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 4	2	4	3
+IT	fresh	any	I032	f50r	G2	1	1 1 2 3 2 2 2 1 1 2 1 2 2 2 2 2 1 1 1 2 1 2 1	1	1	2
+IT	fresh	any	I034	f21r	C4	0	2 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	any	I036	f10v	B2	2	2 2 2 1 1 2 2 2 2 2 2 1 2 2 2 2 2 2 1	2	1	3
+IT	fresh	any	I038	f43v	F3	12	1 2 2 2 1 2 2 2 1 2 2 1 1 2 2	1	2	2
+IT	fresh	any	I039	f19v	C3	3	2 2 2 2 2 2 2 2 2 2 2 2 1 2 2	2	2	3
+IT	fresh	any	I040	f42v	F2	1	2 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	any	I041	f44r	F4	1	2 1 2 2 1	2	1	3
+IT	fresh	any	I042	f9r	B1	9	2 2 2 2 2 2 2 2 2 1 2 2 2 2 1 2 2 2	2	2	3
+IT	fresh	any	I044	f3v	A3	2	2 2 2 1 2 2 2 1 2 1	2	1	3
+IT	fresh	any	I045	f27v	D3	5	1	1	1	2
+IT	fresh	any	I046	f25v	D1	0	2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2	2	2	3
+IT	fresh	any	I048	f52r	G4	1	1 2 1 2 2 1 1 2	1	2	2
+IT	fresh	any	I049	f29r	D4	6	2 2 2 2 3 2 2 2	2	2	3
+IT	fresh	any	I050	f8v	A1	4	2 2 2 2 2 2 2 2 2 2 2 1 1 2 1 2 1 2 2 1 2 1 2 1 2	2	2	3
+IT	fresh	any	I051	f32r	D1	5	2 2 1 1 2 1 2 2 1 2 2 2 1 2 2 2 2	2	2	3
+IT	fresh	any	I052	f43r	F3	7	2 2 2 2 2 2 1 3 1 2 1 2 2 2 1 2	2	2	3
+IT	fresh	any	I053	f29v	D4	6	2 2 2 2 2 2 2 1 2 2 2 2 1 2 2 2 2 2	2	2	3
+IT	fresh	any	I055	f16r	B1	5	2 2 2 1 1 2 2 2 2 2 1 2 2 2	2	2	3
+IT	fresh	any	I056	f42r	F2	0	2 2 2 2 1 1 2 1 2 2 1 2 2 2 1 2 1 1 2 2 2 2 2 2 2 2 1 2 2 2 2 2	2	2	3
+IT	fresh	any	I057	f13r	B4	1	2 2 2 2 2 2 2	2	2	3
+IT	fresh	any	I059	f39r	E2	1	1 1 2 1 1 2 2 2 2 2 2 2 2 1 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2	1	2	2
+IT	fresh	any	I060	f24r	C1	2	2 2 1 2 2 2 2 2 1 1 2 1	2	1	3
+IT	fresh	any	I061	f25r	D1	0	2 2 1 1 1 2 1 1 2 1 2 1 1 2 2 1 2 2 1 2	2	2	3
+IT	fresh	any	I064	f47v	F2	3	2 2 2 2 2 1 2 1 2 2 2 2	2	2	3
+IT	fresh	any	I065	f54r	G3	2	2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	fresh	any	I066	f3r	A3	0	1 2 2 2 2 1 2 2 1 2 2 2	1	2	2
+IT	fresh	any	I067	f37v	E4	3	1 2 2 2 1 2 2 2 2 3 2 2 2 2 2 2 3 1 2 3 2 1 2 2 3 2 2 2 2 2 2 2 2 2	1	2	2
+IT	fresh	any	I068	f55r	G2	3	2 1 2 1 2 1 2 2 2 2 2 2 2 2 2 2 1 2 1 1 2 2 1 3 2 2 2 1 2 1	2	1	3
+IT	fresh	any	I070	f14v	B3	9	2 1 2 1 2 2 2 2 2 2 2 1	2	1	3
+IT	fresh	any	I071	f11v	B3	1	2 1	2	1	3
+IT	fresh	any	I072	f31v	D2	3	1 2 2 1 1 2 2 2 2 2 2 1 2 2	1	2	2
+IT	fresh	any	I074	f2v	A2	1	2 2 1 1 2 1 2 2 3 2 2 2 2 1	2	1	3
+IT	fresh	any	I075	f33r	E1	3	2 2 2 2 3 2 2 2 1 2 2 2 2 2 2 2 2 2 1	2	1	3
+IT	fresh	any	I077	f52v	G4	0	2 2 2 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	any	I078	f40r	E1	1	2 2 2 2 2 2 2 2 1 1 2 2 2 1 2 2 2 2 1 2	2	2	3
+IT	fresh	any	I079	f27r	D3	2	2 1 1 2 2 1 2 1 3 1	2	1	3
+IT	fresh	any	I081	f20v	C4	10	2 2 2 2 2 2 3 2 2 2 1 2 2 2 2	2	2	3
+IT	fresh	any	I082	f41v	F1	1	2 2 2 2 1 2 2 2	2	2	3
+IT	fresh	any	I084	f48v	F1	4	2 1 1 2 1 2 1 1 1 1	2	1	3
+IT	fresh	any	I086	f55v	G2	1	2 2 2 2 2 2 2 2 1 2 2 2 1 2 2 1 2 2 2 1 2 2 2 2 2 2 1 2 2 2	2	2	3
+IT	fresh	any	I087	f7r	A2	0	2 2 2 2 2 2 2 1 1 2 1 2	2	2	3
+IT	fresh	any	I088	f40v	E1	1	1 2 2 1 1 2 2 2 2 2 2 2 2 2 2 1 2 2 2 1 2 3 2 1 1 2 2 1 1 1	1	1	2
+IT	fresh	any	I090	f36r	E4	4	1 2 2 1 2 2 2 2 1 2 2 2 2 3 1 2 2	1	2	2
+IT	fresh	any	I091	f44v	F4	2	1 2 2 2 1 2 1 1 2 1 2 2 2 2 2 2 2 1	1	1	2
+IT	fresh	any	I092	f51r	G3	5	2 2 2 2 2 2 2 2 2 1 2 2 2 2 3 2 3	2	3	3
+IT	fresh	any	I093	f34r	E2	3	1 2 2 2 2 2 1 1 1 2 2 2 2 2 3 1	1	1	2
+IT	fresh	any	I095	f49r	G1	17	2 2 2 1 2 2 2 2 2 2 2 2 2 2	2	2	3
+IT	fresh	any	I099	f38v	E3	1	2 2 2 2 2 2 1 2 2 3 2 2 3 1 1 2 1 2 1 2 2	2	2	3
+IT	fresh	any	I102	f46r	F3	6	2 2 2 2 2 2 2 2 2 2 2 2 1 2 1 2 2 2 1	2	1	3
+IT	fresh	any	I103	f4v	A4	1	2 2 2 2 2 2 2 2 2 1 3 2 2 2 2 2	2	2	3
+IT	fresh	any	I104	f30r	D3	8	2 2 2 1 1 2 1 2 1 2 2 2 2 2 2 1 2	2	2	3
+IT	fresh	any	I105	f23v	C2	3	1 3 2 2 2 1 2 2 2 2 2 1 2 2 2 2 2	1	2	2
+IT	fresh	any	I107	f47r	F2	0	1 2 2 1 2 2 1 2 1 2 1 2 2 2 2 1 2 2	1	2	2
+IT	fresh	any	I108	f14r	B3	1	2 2 2 1 3 2 2 2 1 1 2 2 2	2	2	3
+IT	fresh	any	I109	f5r	A4	1	2 2 2 2 1 2 2 2	2	2	3

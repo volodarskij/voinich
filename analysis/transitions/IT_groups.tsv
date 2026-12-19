@@ -1,0 +1,324 @@
+book	fold	k	groups
+IT	A	19	o e a y d i k l r t n q s h c p f m g
+IT	A	18	oq e a y d i k l r t n s h c p f m g
+IT	A	17	oq e a y d ic k l r t n s h p f m g
+IT	A	16	oq e a y d ic k l r t n s hg p f m
+IT	A	15	oq e a y d ic k l r t n s hg pf m
+IT	A	14	oq e a yic d k l r t n s hg pf m
+IT	A	13	oq e a yic d kpf l r t n s hg m
+IT	A	12	oq e a yic d kpft l r n s hg m
+IT	A	11	oq e a yic d kpft l r n s hgm
+IT	A	10	oq e a yic d kpfthgm l r n s
+IT	A	9	oq ea yic d kpfthgm l r n s
+IT	A	8	oq ea yic d kpfthgmn l r s
+IT	A	7	oq ead yic kpfthgmn l r s
+IT	A	6	oq ead yic kpfthgmn l rs
+IT	A	5	oqead yic kpfthgmn l rs
+IT	A	4	oqeadyic kpfthgmn l rs
+IT	A	3	oqeadyic kpfthgmnrs l
+IT	A	2	oqeadyicl kpfthgmnrs
+IT	A	1	oqeadyiclkpfthgmnrs
+IT	B	19	o e a y d i k l r t n q s h c p f m g
+IT	B	18	oq e a y d i k l r t n s h c p f m g
+IT	B	17	oq e a y d ic k l r t n s h p f m g
+IT	B	16	oq e a y d icg k l r t n s h p f m
+IT	B	15	oq e a y d icg k l r t n s h pf m
+IT	B	14	oq e a y d icg kpf l r t n s h m
+IT	B	13	oq e a y d icgh kpf l r t n s m
+IT	B	12	oq e a y d icgh kpft l r n s m
+IT	B	11	oq e a y d icghm kpft l r n s
+IT	B	10	oq ea y d icghm kpft l r n s
+IT	B	9	oq ea y d icghmkpft l r n s
+IT	B	8	oq ea y d icghmkpftn l r s
+IT	B	7	oqea y d icghmkpftn l r s
+IT	B	6	oqea y d icghmkpftn l rs
+IT	B	5	oqea yd icghmkpftn l rs
+IT	B	4	oqeal yd icghmkpftn rs
+IT	B	3	oqeal yd icghmkpftnrs
+IT	B	2	oqealyd icghmkpftnrs
+IT	B	1	oqealydicghmkpftnrs
+IT	C	19	o e a y d i k l r t n q s h c p f m g
+IT	C	18	oq e a y d i k l r t n s h c p f m g
+IT	C	17	oq e a y d ic k l r t n s h p f m g
+IT	C	16	oq e a y d icg k l r t n s h p f m
+IT	C	15	oq e a y d icg k l r t n s h pf m
+IT	C	14	oq e a y d icg kpf l r t n s h m
+IT	C	13	oq e a y d icgh kpf l r t n s m
+IT	C	12	oq e a y d icgh kpft l r n s m
+IT	C	11	oq e a y d icghm kpft l r n s
+IT	C	10	oq e a y d icghmkpft l r n s
+IT	C	9	oq ea y d icghmkpft l r n s
+IT	C	8	oq ea y d icghmkpftn l r s
+IT	C	7	oq ead y icghmkpftn l r s
+IT	C	6	oq ead y icghmkpftn l rs
+IT	C	5	oqead y icghmkpftn l rs
+IT	C	4	oqeady icghmkpftn l rs
+IT	C	3	oqeady icghmkpftnrs l
+IT	C	2	oqeadyl icghmkpftnrs
+IT	C	1	oqeadylicghmkpftnrs
+IT	D	19	o e a y d i k l r t n q s h c p f m g
+IT	D	18	oq e a y d i k l r t n s h c p f m g
+IT	D	17	oq e a y d ic k l r t n s h p f m g
+IT	D	16	oq e a y d icf k l r t n s h p m g
+IT	D	15	oq e a y d icf k l r t n s hg p m
+IT	D	14	oq e a y d icf kp l r t n s hg m
+IT	D	13	oq e a y d icfkp l r t n s hg m
+IT	D	12	oq e a y d icfkpt l r n s hg m
+IT	D	11	oq ehg a y d icfkpt l r n s m
+IT	D	10	oq ehg a y d icfkptm l r n s
+IT	D	9	oq ehg ad y icfkptm l r n s
+IT	D	8	oq ehg ad y icfkptmn l r s
+IT	D	7	oq ehgl ad y icfkptmn r s
+IT	D	6	oq ehgl ad y icfkptmn rs
+IT	D	5	oqad ehgl y icfkptmn rs
+IT	D	4	oqady ehgl icfkptmn rs
+IT	D	3	oqady ehgl icfkptmnrs
+IT	D	2	oqadyehgl icfkptmnrs
+IT	D	1	oqadyehglicfkptmnrs
+IT	E	19	o e a y d i k l r t n q s h c p f m g
+IT	E	18	oq e a y d i k l r t n s h c p f m g
+IT	E	17	oq e a y d ic k l r t n s h p f m g
+IT	E	16	oq e a y d ic k l r t n s hg p f m
+IT	E	15	oq e a y d ic k l r t n s hg pf m
+IT	E	14	oq e aic y d k l r t n s hg pf m
+IT	E	13	oq e aic y d kpf l r t n s hg m
+IT	E	12	oq e aic y d kpft l r n s hg m
+IT	E	11	oq e aic y d kpft l r n s hgm
+IT	E	10	oq e aic y d kpft l r nhgm s
+IT	E	9	oq eaic y d kpft l r nhgm s
+IT	E	8	oq eaic y d kpftr l nhgm s
+IT	E	7	oq eaicd y kpftr l nhgm s
+IT	E	6	oq eaicd y kpftrs l nhgm
+IT	E	5	oqeaicd y kpftrs l nhgm
+IT	E	4	oqeaicdy kpftrs l nhgm
+IT	E	3	oqeaicdy kpftrsnhgm l
+IT	E	2	oqeaicdy kpftrsnhgml
+IT	E	1	oqeaicdykpftrsnhgml
+IT	F	19	o e a y d i k l r t n q s h c p f m g
+IT	F	18	oq e a y d i k l r t n s h c p f m g
+IT	F	17	oq e a y d ic k l r t n s h p f m g
+IT	F	16	oq e a y d ic k l r t n s hg p f m
+IT	F	15	oq e a y d ic k l r t n s hg pf m
+IT	F	14	oq e aic y d k l r t n s hg pf m
+IT	F	13	oq e aic y d kpf l r t n s hg m
+IT	F	12	oq e aic y d kpft l r n s hg m
+IT	F	11	oq e aic y d kpft l r n s hgm
+IT	F	10	oq eaic y d kpft l r n s hgm
+IT	F	9	oq eaic y d kpfthgm l r n s
+IT	F	8	oq eaicd y kpfthgm l r n s
+IT	F	7	oq eaicd y kpfthgmn l r s
+IT	F	6	oq eaicd y kpfthgmn l rs
+IT	F	5	oqeaicd y kpfthgmn l rs
+IT	F	4	oqeaicdl y kpfthgmn rs
+IT	F	3	oqeaicdl y kpfthgmnrs
+IT	F	2	oqeaicdly kpfthgmnrs
+IT	F	1	oqeaicdlykpfthgmnrs
+IT	G	19	o e a y d i k l r t n q s h c p f m g
+IT	G	18	oq e a y d i k l r t n s h c p f m g
+IT	G	17	oq e a y d ic k l r t n s h p f m g
+IT	G	16	oq e a y d icf k l r t n s h p m g
+IT	G	15	oq e a y d icf k l r t n s hg p m
+IT	G	14	oq e a y d icf kp l r t n s hg m
+IT	G	13	oq e a y d icft kp l r n s hg m
+IT	G	12	oq e a y d icftkp l r n s hg m
+IT	G	11	oq e a y d icftkp l r n s hgm
+IT	G	10	oq e a y d icftkphgm l r n s
+IT	G	9	oq ea y d icftkphgm l r n s
+IT	G	8	oq ea y d icftkphgmn l r s
+IT	G	7	oq ead y icftkphgmn l r s
+IT	G	6	oq ead y icftkphgmn l rs
+IT	G	5	oqead y icftkphgmn l rs
+IT	G	4	oqeady icftkphgmn l rs
+IT	G	3	oqeady icftkphgmnrs l
+IT	G	2	oqeadyl icftkphgmnrs
+IT	G	1	oqeadylicftkphgmnrs
+IT	H	19	o e a y d i k l r t n q s h c p f m g
+IT	H	18	oq e a y d i k l r t n s h c p f m g
+IT	H	17	oq e a y d ic k l r t n s h p f m g
+IT	H	16	oq e a y d ic k l r t n s hg p f m
+IT	H	15	oq e a y d ic k l r t n s hg pf m
+IT	H	14	oq e a y d ic kpf l r t n s hg m
+IT	H	13	oq e a yic d kpf l r t n s hg m
+IT	H	12	oq e a yic d kpft l r n s hg m
+IT	H	11	oq e a yic d kpft l r n s hgm
+IT	H	10	oq ea yic d kpft l r n s hgm
+IT	H	9	oq ea yic d kpfthgm l r n s
+IT	H	8	oq ea yic d kpfthgmn l r s
+IT	H	7	oq ead yic kpfthgmn l r s
+IT	H	6	oq ead yic kpfthgmn l rs
+IT	H	5	oqead yic kpfthgmn l rs
+IT	H	4	oqeadyic kpfthgmn l rs
+IT	H	3	oqeadyic kpfthgmnrs l
+IT	H	2	oqeadyic kpfthgmnrsl
+IT	H	1	oqeadyickpfthgmnrsl
+IT	I	19	o e a y d i k l r t n q s h c p f m g
+IT	I	18	oq e a y d i k l r t n s h c p f m g
+IT	I	17	oq e a y d ic k l r t n s h p f m g
+IT	I	16	oq e a y d ic k l r t n s hg p f m
+IT	I	15	oq e a y d ic k l r t n s hg pf m
+IT	I	14	oq e a yic d k l r t n s hg pf m
+IT	I	13	oq e a yic d kpf l r t n s hg m
+IT	I	12	oq e a yic d kpft l r n s hg m
+IT	I	11	oq ehg a yic d kpft l r n s m
+IT	I	10	oq ehg a yic d kpftm l r n s
+IT	I	9	oq ehga yic d kpftm l r n s
+IT	I	8	oq ehga yic d kpftmn l r s
+IT	I	7	oq ehgad yic kpftmn l r s
+IT	I	6	oq ehgad yic kpftmn l rs
+IT	I	5	oqehgad yic kpftmn l rs
+IT	I	4	oqehgadyic kpftmn l rs
+IT	I	3	oqehgadyic kpftmnrs l
+IT	I	2	oqehgadyicl kpftmnrs
+IT	I	1	oqehgadyiclkpftmnrs
+IT	J	19	o e a y d i k l r t n q s h c p f m g
+IT	J	18	oq e a y d i k l r t n s h c p f m g
+IT	J	17	oq e a y d ic k l r t n s h p f m g
+IT	J	16	oq e a y d ic k l r t n s h pg f m
+IT	J	15	oq e a y d icf k l r t n s h pg m
+IT	J	14	oq e a y d icf kpg l r t n s h m
+IT	J	13	oq e a y d icft kpg l r n s h m
+IT	J	12	oq e a y d icft kpgm l r n s h
+IT	J	11	oq eh a y d icft kpgm l r n s
+IT	J	10	oq eh a y d icftkpgm l r n s
+IT	J	9	oq eha y d icftkpgm l r n s
+IT	J	8	oq eha y d icftkpgmn l r s
+IT	J	7	oq ehad y icftkpgmn l r s
+IT	J	6	oq ehad y icftkpgmn l rs
+IT	J	5	oqehad y icftkpgmn l rs
+IT	J	4	oqehady icftkpgmn l rs
+IT	J	3	oqehady icftkpgmnrs l
+IT	J	2	oqehadyl icftkpgmnrs
+IT	J	1	oqehadylicftkpgmnrs
+IT	M	19	o e a y d i k l r t n q s h c p f m g
+IT	M	18	oq e a y d i k l r t n s h c p f m g
+IT	M	17	oq e a y d ic k l r t n s h p f m g
+IT	M	16	oq e a y d icg k l r t n s h p f m
+IT	M	15	oq e a y d icg k l r t n s h pf m
+IT	M	14	oq e a y d icgk l r t n s h pf m
+IT	M	13	oq e a y d icgk l r tpf n s h m
+IT	M	12	oq eh a y d icgk l r tpf n s m
+IT	M	11	oq eh a y d icgktpf l r n s m
+IT	M	10	oq eha y d icgktpf l r n s m
+IT	M	9	oq eha y d icgktpfm l r n s
+IT	M	8	oq eha y d icgktpfmn l r s
+IT	M	7	oq ehad y icgktpfmn l r s
+IT	M	6	oq ehad y icgktpfmn l rs
+IT	M	5	oq ehadl y icgktpfmn rs
+IT	M	4	oqehadl y icgktpfmn rs
+IT	M	3	oqehadl y icgktpfmnrs
+IT	M	2	oqehadly icgktpfmnrs
+IT	M	1	oqehadlyicgktpfmnrs
+IT	N	19	o e a y d i k l r t n q s h c p f m g
+IT	N	18	oq e a y d i k l r t n s h c p f m g
+IT	N	17	oq e a y d ic k l r t n s h p f m g
+IT	N	16	oq e a y d ic k l r t n s hg p f m
+IT	N	15	oq e a y d ic k l r t n s hg pf m
+IT	N	14	oq e a yic d k l r t n s hg pf m
+IT	N	13	oq e a yic d kpf l r t n s hg m
+IT	N	12	oq e a yic d kpft l r n s hg m
+IT	N	11	oq e a yic d kpft l r n s hgm
+IT	N	10	oq e a yic d kpfthgm l r n s
+IT	N	9	oq ea yic d kpfthgm l r n s
+IT	N	8	oq ea yic d kpfthgmn l r s
+IT	N	7	oq ead yic kpfthgmn l r s
+IT	N	6	oq ead yic kpfthgmn l rs
+IT	N	5	oqead yic kpfthgmn l rs
+IT	N	4	oqeadyic kpfthgmn l rs
+IT	N	3	oqeadyic kpfthgmnrs l
+IT	N	2	oqeadyicl kpfthgmnrs
+IT	N	1	oqeadyiclkpfthgmnrs
+IT	O	19	o e a y d i k l r t n q s h c p f m g
+IT	O	18	oq e a y d i k l r t n s h c p f m g
+IT	O	17	oq e a y d ic k l r t n s h p f m g
+IT	O	16	oq e a y d ic k l r t n s hg p f m
+IT	O	15	oq e a y d ic k l r t n s hg pf m
+IT	O	14	oq e aic y d k l r t n s hg pf m
+IT	O	13	oq e aic y d kpf l r t n s hg m
+IT	O	12	oq e aic y d kpft l r n s hg m
+IT	O	11	oq ehg aic y d kpft l r n s m
+IT	O	10	oq ehg aic y d kpftm l r n s
+IT	O	9	oq ehg aicd y kpftm l r n s
+IT	O	8	oq ehg aicd y kpftmn l r s
+IT	O	7	oq ehgl aicd y kpftmn r s
+IT	O	6	oq ehgl aicd y kpftmn rs
+IT	O	5	oqaicd ehgl y kpftmn rs
+IT	O	4	oqaicdy ehgl kpftmn rs
+IT	O	3	oqaicdy ehgl kpftmnrs
+IT	O	2	oqaicdyehgl kpftmnrs
+IT	O	1	oqaicdyehglkpftmnrs
+IT	Q	19	o e a y d i k l r t n q s h c p f m g
+IT	Q	18	oq e a y d i k l r t n s h c p f m g
+IT	Q	17	oq e a y d ic k l r t n s h p f m g
+IT	Q	16	oq e a y d icg k l r t n s h p f m
+IT	Q	15	oq e a y d icg k l r t n s h pf m
+IT	Q	14	oq e a y d icg kpf l r t n s h m
+IT	Q	13	oq e a y d icgh kpf l r t n s m
+IT	Q	12	oq e a y d icgh kpft l r n s m
+IT	Q	11	oq eicgh a y d kpft l r n s m
+IT	Q	10	oq eicgh a y d kpftm l r n s
+IT	Q	9	oq eicgha y d kpftm l r n s
+IT	Q	8	oq eicgha y d kpftmn l r s
+IT	Q	7	oq eicghad y kpftmn l r s
+IT	Q	6	oq eicghad y kpftmn l rs
+IT	Q	5	oqeicghad y kpftmn l rs
+IT	Q	4	oqeicghady kpftmn l rs
+IT	Q	3	oqeicghady kpftmnrs l
+IT	Q	2	oqeicghadyl kpftmnrs
+IT	Q	1	oqeicghadylkpftmnrs
+IT	S	19	o e a y d i k l r t n q s h c p f m g
+IT	S	18	oq e a y d i k l r t n s h c p f m g
+IT	S	17	oq e a y d ic k l r t n s h p f m g
+IT	S	16	oq e a y d icg k l r t n s h p f m
+IT	S	15	oq e a y d icg k l r t n s h pf m
+IT	S	14	oq e a y d icgh k l r t n s pf m
+IT	S	13	oq e a y d icgh kpf l r t n s m
+IT	S	12	oq e a y d icgh kpft l r n s m
+IT	S	11	oq e a y d icgh kpftm l r n s
+IT	S	10	oq eicgh a y d kpftm l r n s
+IT	S	9	oq eicgha y d kpftm l r n s
+IT	S	8	oq eicgha y d kpftmn l r s
+IT	S	7	oq eicghad y kpftmn l r s
+IT	S	6	oq eicghad y kpftmn l rs
+IT	S	5	oqeicghad y kpftmn l rs
+IT	S	4	oqeicghady kpftmn l rs
+IT	S	3	oqeicghady kpftmnrs l
+IT	S	2	oqeicghadyl kpftmnrs
+IT	S	1	oqeicghadylkpftmnrs
+IT	T	19	o e a y d i k l r t n q s h c p f m g
+IT	T	18	oq e a y d i k l r t n s h c p f m g
+IT	T	17	oq e a y d ic k l r t n s h p f m g
+IT	T	16	oq e a y d ic k l r t n s hg p f m
+IT	T	15	oq e a y d ic k l r t n s hg pf m
+IT	T	14	oq e a y d ic kpf l r t n s hg m
+IT	T	13	oq e a yic d kpf l r t n s hg m
+IT	T	12	oq e a yic d kpft l r n s hg m
+IT	T	11	oq e ahg yic d kpft l r n s m
+IT	T	10	oq e ahg yic d kpftm l r n s
+IT	T	9	oq eahg yic d kpftm l r n s
+IT	T	8	oq eahgd yic kpftm l r n s
+IT	T	7	oq eahgd yic kpftmr l n s
+IT	T	6	oq eahgd yic kpftmrs l n
+IT	T	5	oqeahgd yic kpftmrs l n
+IT	T	4	oqeahgdyic kpftmrs l n
+IT	T	3	oqeahgdyic kpftmrs ln
+IT	T	2	oqeahgdyic kpftmrsln
+IT	T	1	oqeahgdyickpftmrsln
+IT	ALL	19	o e a y d i k l r t n q s h c p f m g
+IT	ALL	18	oq e a y d i k l r t n s h c p f m g
+IT	ALL	17	oq e a y d ic k l r t n s h p f m g
+IT	ALL	16	oq e a y d ic k l r t n s hg p f m
+IT	ALL	15	oq e a y d ic k l r t n s hg pf m
+IT	ALL	14	oq e a yic d k l r t n s hg pf m
+IT	ALL	13	oq e a yic d kpf l r t n s hg m
+IT	ALL	12	oq e a yic d kpft l r n s hg m
+IT	ALL	11	oq e a yic d kpft l r n s hgm
+IT	ALL	10	oq ea yic d kpft l r n s hgm
+IT	ALL	9	oq ea yic d kpfthgm l r n s
+IT	ALL	8	oq ea yic d kpfthgmn l r s
+IT	ALL	7	oq ead yic kpfthgmn l r s
+IT	ALL	6	oq ead yic kpfthgmn l rs
+IT	ALL	5	oqead yic kpfthgmn l rs
+IT	ALL	4	oqeadyic kpfthgmn l rs
+IT	ALL	3	oqeadyic kpfthgmnrs l
+IT	ALL	2	oqeadyicl kpfthgmnrs
+IT	ALL	1	oqeadyiclkpfthgmnrs

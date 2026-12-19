@@ -1,0 +1,242 @@
+id	source	decision	initial	rank	best	page	mirror	kind	x	y	angle	width	address	note	above	repeated	duplicate	batch	confirmed
+1	other	review	M	large.20	0.720402	148	1	D	489.5	2667	261.25	154.76	f38r.5	В одной строке рядом стоят kor и chey. Отражение меняет порядок.		0	0	first	0
+2	other	reject	O	large.19	0.720946	107	1	D	959.5	1724.5	-85.6	154.19				0	0	first	0
+3	other	reject	T	base.47	0.775796	249	0	R	3652	1949.5	-109.44	179.14			base	0	0	first	0
+4	other	review	M	large.11 base.17	0.765287	171	0	D	1457	2287	-7.13	169.62	f49v.40	Первый штрих в chol, второй в chor на .42.	large base	0	0	first	0
+5	other	reject	O	large.2	0.744506	171	1	D	1554.5	2497	257.47	148				0	0	first	0
+6	other	reject	T	base.16	0.747855	235	1	D	3737	757	20.56	174.44				0	0	first	0
+7	other	reject	F	base.14	0.74939	98	1	D	1077	1404.5	137.29	177.46				0	0	first	0
+8	other	reject	T	narrow.13 large.8	0.720726	148	1	D	1539.5	2754.5	265.6	154.19				0	0	first	0
+9	other	reject	T	base.22	0.789689	147	0	D	1059.5	1209.5	-3.37	174.15			base	0	0	first	0
+10	other	reject	T	narrow.7	0.727649	167	1	D	1219.5	2473.5	-90	149				0	0	first	0
+11	other	reject	A	base.55	0.772247	31112	0	R	1299.5	1907	0	184			base	0	0	first	0
+12	other	reject	O	narrow.15	0.720359	114	1	D	517.5	727.5	-87.14	169.1				0	0	first	0
+13	other	reject	T	large.17 base.49	0.754464	31112	0	R	1499.5	2792	6.01	184.52			base	0	0	first	0
+14	other	review	M	large.5 base.30	0.784326	113	0	D	1862	1129.5	14.93	166.62	f20v.6	Над отдельно стоящим s с .7 попало начало cheos.	large base	0	0	first	0
+15	other	reject	T	large.9 base.11	0.730369	156	1	R	624.5	1017	247.38	154				0	0	first	0
+16	other	reject	T	base.52	0.774164	232	0	D	1419.5	1074.5	18.43	168.06			base	0	0	first	0
+17	other	reject	A	base.2	0.833186	131	0	R	914.5	1052	0	184	f29v.6	Буквы одной группы dchor, между ними o.	base	0	0	first	0
+18	other	reject	F	large.10	0.729517	86	1	R	1114.5	3257	146.31	179.14				0	0	first	0
+19	other	reject	T	large.18 base.58	0.753978	120	0	D	469.5	1652	4.09	159.18			base	0	0	first	0
+20	other	reject	T	base.31	0.78364	131	0	D	1162	682	-9.46	149.83			base	0	0	first	0
+21	negative	review	M	narrow.0	0.735535	192	0	D	349.5	2101.5	8.13	148	f66r.41	У начала предполагаемой пары замкнутое o. Следом .42 и далее l.		0	0	first	0
+22	other	reject	T	base.46	0.776154	105	0	D	1627	1264.5	0	154			base	0	0	first	0
+23	other	reject	T	large.16	0.756951	121	0	D	679.5	1129.5	-34.7	168.06				0	0	first	0
+24	other	reject	T	base.19	0.790638	90	0	D	1847	2667	0	169			base	0	0	first	0
+25	other	reject	T	narrow.18	0.718501	148	1	D	525.5	2553.5	218.66	191.45				0	0	first	0
+26	positive	match	P	narrow.0	0.66756	187	0	R	2289.5	749.5	-38.66	191.45	f57v.3	Позиции 16–17. Первый знак неясен. В исходной ориентации над вилкой виден иной штрих.		0	0	first	1
+27	other	reject	T	narrow.11 large.12 base.10	0.763047	119	0	D	1025.5	847.5	-9.09	190.27	f23v.5	Два shor на строках .5 и .6.	large base	0	0	first	0
+28	other	reject	T	large.1 base.4	0.827547	184	0	D	739.5	704.5	-3.81	164.17	f56r.3	Начало chokchol и последняя часть chor в строке ниже.	large base	0	0	first	0
+29	other	reject	O	large.1 base.15	0.747833	170	1	R	757	2867	282.53	181.2				0	0	first	0
+30	other	review	M	base.13	0.749688	184	1	R	1362	1842	243.43	178.44	f56r.16	Фрагменты конца kcharg и aiin на .17.		0	0	first	0
+31	other	reject	T	narrow.9	0.767802	156	0	D	1207.5	807.5	-2.73	173.1				0	0	first	0
+32	other	reject	O	narrow.9	0.725028	235	1	R	1515.5	1497.5	267.14	169.1				0	0	first	0
+33	other	reject	T	base.53	0.772962	103	0	D	1237	1224.5	0	164			base	0	0	first	0
+34	other	reject	A	base.18	0.79083	238	0	R	459.5	882	6.71	174.59			base	0	0	first	0
+35	other	reject	T	large.11	0.727677	178	1	R	969.5	2754.5	259.99	175.31				0	0	first	0
+36	other	reject	T	base.3	0.824117	95	0	D	2362	907	-6.34	179.55			base	0	0	first	0
+37	other	review	M	base.20	0.746647	76	1	R	924.5	2534.5	351.87	148	f1r.22	Начало shokcheey. Над ch отдельная дуга.		0	0	first	0
+38	other	reject	T	large.20	0.752343	132	0	D	822	2274.5	14.93	166.62				0	0	first	0
+39	other	reject	T	narrow.16	0.719301	121	1	D	1035.5	589.5	128.66	165.84				0	0	first	0
+40	other	reject	A	narrow.12	0.763022	126	0	R	1287.5	907.5	-2.49	181.09				0	0	first	0
+41	other	reject	T	base.10	0.750958	262	1	D	982	1872	261.87	159.71				0	0	first	0
+42	other	reject	A	base.11	0.801943	119	0	R	2279.5	509.5	3.01	184.13			base	0	0	first	0
+43	other	reject	T	large.6 base.26	0.784305	132	0	D	1724.5	959.5	3.37	174.15	f30r.5	Фрагменты chory и chseeor с .6.	large base	0	0	first	0
+44	other	reject	T	narrow.17	0.753508	180	0	D	1031.5	2537.5	2.6	177.09				0	0	first	0
+45	other	reject	T	base.24	0.787766	94	0	D	1429.5	1044.5	-3.81	164.17			base	0	0	first	0
+46	other	reject	T	narrow.19 base.33	0.75218	87	0	D	775.5	2037.5	-21.25	166.25			base	0	0	first	0
+47	other	reject	T	narrow.2 large.13	0.800805	136	0	D	707.5	523.5	-8.13	173.85	f32r.2	В okchor это ch. В qokchor строкой ниже взят низ r.	narrow large	0	0	first	0
+48	other	reject	A	base.59	0.770881	112	0	R	844.5	1044.5	-3.01	184.13			base	0	0	first	0
+49	other	reject	T	base.40	0.779449	218	0	D	1887	1179.5	19.98	148			base	0	0	first	0
+50	other	reject	T	base.20	0.790469	170	0	D	1417	339.5	0	154			base	0	0	first	0
+51	other	reject	A	base.34	0.780695	110	0	R	1232	729.5	3.18	179.14			base	0	0	first	0
+52	other	review	M	narrow.12	0.721738	171	1	R	1387.5	2215.5	273.01	165.11	f49v.38	Фрагменты cheor и daiin из .40 слились после поворота.		0	0	first	0
+53	other	reject	T	narrow.15	0.757977	83	0	D	1435.5	519.5	20.22	169.99				0	0	first	0
+54	other	reject	F	large.7	0.733519	153	1	D	1102	3657	203.2	165.16				0	0	first	0
+55	other	reject	A	base.50	0.774282	136	0	R	809.5	562	0	184			base	0	0	first	0
+56	other	reject	A	base.7	0.804946	80	0	R	834.5	2039.5	3.01	184.13			base	0	0	first	0
+57	other	reject	O	narrow.10	0.723581	77	1	R	2373.5	2063.5	258.11	166.67				0	0	first	0
+58	other	reject	O	large.17	0.721831	235	1	D	7319.5	2354.5	263.66	148				0	0	first	0
+59	negative	review	M	base.0	0.762968	192	0	D	1872	1094.5	0	148	f66r.60	Верхняя часть из chees (IT cheer). Низ из lkar (IT ltar) в следующей строке.		0	0	first	0
+60	other	reject	A	base.43	0.777743	248	0	R	994.5	1614.5	3.37	174.15			base	0	0	first	0
+61	other	reject	O	large.16 base.7	0.721836	245	1	D	2247	409.5	262.87	148				0	0	first	0
+62	other	reject	T	large.10 base.29	0.766029	130	0	D	692	1172	-7.13	169.62	f29r.8	Вверху shosheky. Нижняя часть из qor на .9.	large base	0	0	first	0
+63	other	reject	T	large.14	0.725	232	1	R	1477	812	237.99	183.34				0	0	first	0
+64	other	review	M	narrow.5	0.732952	90	1	R	2083.5	2671.5	263.16	189.72	f8r.16	Окончание dar и часть chaiin с .17.		0	0	first	0
+65	other	reject	T	narrow.4 large.15	0.78288	171	0	D	1562	2534.5	-21.8	169.78				0	0	first	0
+66	other	review	M	narrow.11	0.721938	79	1	R	1203.5	761.5	241.19	180.3	f2v.1	На двух строках видны pchor и shol.		0	0	first	0
+67	other	reject	T	base.48	0.77486	86	0	D	1044.5	1222	12.09	160.59			base	0	0	first	0
+68	other	reject	T	base.16	0.795485	113	0	D	2162	1052	0	169			base	0	0	first	0
+69	other	reject	T	large.4 base.13	0.790203	90	0	R	539.5	2417	-42.27	163.33	f8r.14	Части двух высоких составных знаков с .14 и .15.	large base	0	0	first	0
+70	other	reject	T	narrow.16	0.755916	104	0	D	637.5	1415.5	0	165				0	0	first	0
+71	other	review	M	narrow.13 large.19	0.75937	77	0	D	1164.5	3429.5	34.7	168.06	f1v	Дуги под основной частью растения, несколько рядов.		0	0	first	0
+72	other	reject	T	narrow.6 large.12 base.1	0.732418	132	1	R	1329.5	944.5	259.99	175.31			base	0	0	first	0
+73	other	reject	T	base.14	0.796212	92	0	D	719.5	1077	-12.09	160.59			base	0	0	first	0
+74	positive	match	P	narrow.0	0.755102	187	0	R	1219.5	2215.5	147.09	169.99	f57v.3	Позиции 50–51. Первая форма бледная.		0	0	first	1
+75	other	reject	A	base.57	0.77182	181	0	R	914.5	827	6.01	184.52			base	0	0	first	0
+76	other	reject	T	base.5	0.762405	170	1	D	809.5	1777	-90	148			base	0	0	first	0
+77	other	reject	T	base.27	0.786129	79	0	D	707	2279.5	21.8	169.78			base	0	0	first	0
+78	other	reject	A	narrow.6 large.9 base.35	0.772071	136	0	R	759.5	482	0	184	f32r.2	Конец okchor перед началом sheor.	large base	0	0	first	0
+79	other	reject	T	narrow.8	0.768536	37429	0	D	2325.5	2401.5	0	153				0	0	first	0
+80	other	reject	A	base.23	0.788838	244	0	R	894.5	579.5	3.81	164.17			base	0	0	first	0
+81	other	reject	T	narrow.18	0.752524	184	0	D	591.5	709.5	-8.53	169.89				0	0	first	0
+82	other	reject	T	base.3	0.767814	110	1	D	772	1172	261.87	159.71			base	0	0	first	0
+83	other	reject	A	narrow.14	0.759351	119	0	R	2347.5	889.5	0	173				0	0	first	0
+84	other	reject	F	base.18	0.747487	197	1	R	1969.5	1259.5	173.66	148				0	0	first	0
+85	other	reject	T	base.45	0.776886	182	0	D	1737	732	0	159			base	0	0	first	0
+86	other	review	M	narrow.1	0.737497	275	1	D	991.5	1375.5	143.75	163.4	f115v.19	Фрагменты lxor и lkeey со строки ниже.		0	0	first	0
+87	other	reject	A	base.60	0.770709	98	0	R	517	914.5	3.18	179.14			base	0	0	first	0
+88	other	reject	A	large.15	0.723839	76	1	R	1652	2177	261.87	159.71				0	0	first	0
+89	other	reject	T	narrow.8	0.725818	115	1	D	1499.5	545.5	214.99	148				0	0	first	0
+90	other	reject	T	large.3 base.12	0.79744	88	0	D	872	427	-7.13	169.62	f7r.1	От shopchey и r на второй строке.	large base	0	0	first	0
+91	other	reject	T	narrow.5	0.775499	180	0	D	1151.5	645.5	34.51	166.67				0	0	first	0
+92	other	reject	T	large.7	0.782059	137	0	D	1149.5	1699.5	3.81	164.17	f32v.9	Два отрывка из skey и chor на .10.	large	0	0	first	0
+93	other	review	M	narrow.20	0.750296	76	0	D	891.5	1487.5	45	151.23	f1r.11	Элементы составного знака в cphesaiin.		0	0	first	0
+94	other	reject	T	narrow.3	0.783087	37429	0	D	2293.5	2543.5	20.85	178.89				0	0	first	0
+95	other	reject	T	narrow.3	0.73442	167	1	R	1179.5	2621.5	222.27	148.46				0	0	first	0
+96	other	reject	T	base.54	0.772527	142	0	D	954.5	1094.5	16.39	177.6			base	0	0	first	0
+97	other	reject	T	narrow.1 large.2 base.6	0.806011	103	0	D	1249.5	723.5	5.44	173.38	f15v.1	Вверху ch из choiin. Внизу виден конец r на .2 перед aiin.	narrow large base	0	0	first	0
+98	other	reject	T	base.39	0.779699	170	0	D	1104.5	1664.5	-10.01	175.31			base	0	0	first	0
+99	other	reject	T	base.41	0.7783	232	0	D	739.5	1007	-21.25	185.57			base	0	0	first	0
+100	other	reject	A	base.51	0.774233	232	0	R	1822	769.5	3.18	179.14			base	0	0	first	0
+101	other	reject	A	narrow.20	0.716405	156	1	R	1195.5	887.5	255.26	167.59				0	0	first	0
+102	other	reject	T	narrow.10	0.76758	90	0	D	375.5	2843.5	30.07	176.82				0	0	first	0
+103	other	review	M	large.14	0.758155	248	0	R	1222	2074.5	66.04	148	f100r	Мелкие дуги на зелёной части растения.		0	0	first	0
+104	other	reject	T	base.4	0.767572	134	1	R	402	1087	262.87	169.62			base	0	0	first	0
+105	other	reject	T	base.8	0.7519	162	1	R	1712	604.5	245.22	160.59				0	0	first	0
+106	other	reject	T	base.44	0.777223	83	0	D	1237	1142	-8.13	159.71			base	0	0	first	0
+107	positive	match	P	narrow.0	0.796509	192	0	D	341.5	1837.5	12.53	162.76	f66r.37	В столбце за этой парой стоит x.		0	0	first	1
+108	positive	match	P	narrow.0	0.829969	187	0	R	2439.5	2029.5	-121.43	173.38	f57v.3	Позиции 33–34.		0	0	first	1
+109	other	reject	T	large.8	0.771205	232	0	D	694.5	1807	-4.09	159.18	f87r.15	Фрагмент cheol и низ yteeor на .16.	large	0	0	first	0
+110	other	reject	F	large.4	0.738086	231	1	R	247	5607	82.87	169.62				0	0	first	0
+111	other	reject	A	base.56	0.771961	88	0	R	1839.5	2259.5	3.01	184.13			base	0	0	first	0
+112	other	reject	T	base.25	0.787028	110	0	D	637	1359.5	-7.59	164.66			base	0	0	first	0
+113	positive	match	P	narrow.0	0.763345	187	0	R	905.5	1049.5	69.44	157.35	f57v.3	Позиции 67–68.		0	0	first	1
+114	other	reject	A	base.38	0.779885	157	0	R	2364.5	2122	-19.98	148			base	0	0	first	0
+115	other	reject	T	base.21	0.790277	84	0	D	1484.5	1004.5	-3.81	164.17			base	0	0	first	0
+116	other	reject	A	base.9	0.802738	142	0	R	919.5	1137	0	184			base	0	0	first	0
+117	other	reject	T	narrow.19	0.717599	80	1	R	821.5	1027.5	270	165				0	0	first	0
+118	other	review	M	base.9	0.751794	31112	1	D	1494.5	1209.5	264.81	148	f88r.11	Конец ykeor и начало shy. Узнаются сразу две верхние дуги.		0	0	first	0
+119	other	reject	O	narrow.2 large.6	0.735327	234	1	D	3009.5	2402	-90	164				0	0	first	0
+120	other	review	M	base.19	0.74733	170	1	D	777	2827	260.54	149.83	f49r.19	Отдельное r перед cheey, порядок при отражении изменился.		0	0	first	0
+121	other	reject	T	base.37	0.780246	83	0	D	1022	1537	-14.04	171.46			base	0	0	first	0
+122	other	reject	O	large.3	0.741981	249	1	D	1637	2819.5	265.91	159.18				0	0	first	0
+123	other	reject	A	base.36	0.780302	118	0	R	1804.5	677	0	174			base	0	0	first	0
+124	other	reject	O	base.6	0.758907	228	1	D	1687	2214.5	-85.24	149.21			base	0	0	first	0
+125	other	reject	A	base.28	0.786107	80	0	R	1222	2337	0	179			base	0	0	first	0
+126	other	reject	T	narrow.14	0.720626	91	1	D	1685.5	767.5	265.91	148				0	0	first	0
+127	other	reject	T	base.42	0.777902	215	0	D	2342	2542	21.8	148			base	0	0	first	0
+128	other	reject	O	base.12	0.750035	31112	1	R	1999.5	1132	257.91	160.59				0	0	first	0
+129	other	reject	T	large.13	0.725506	252	1	D	1569.5	2467	68.2	169.78				0	0	first	0
+130	other	reject	T	base.1	0.835533	91	0	D	1609.5	559.5	-10.01	175.31	f8v.1	Фрагменты opcheaiin и shor со второй строки.	base	0	0	first	0
+131	other	reject	T	base.17	0.747546	143	1	R	1534.5	1379.5	266.19	164.17				0	0	first	0
+132	other	reject	A	narrow.4	0.733688	132	1	R	1849.5	2327.5	270	165				0	0	first	0
+133	other	reject	A	base.32	0.782324	98	0	R	554.5	527	7.59	164.66			base	0	0	first	0
+134	other	reject	F	large.5	0.73739	220	1	R	1729.5	1262	63.43	148				0	0	first	0
+135	other	reject	A	base.5	0.810703	170	0	R	857	384.5	3.18	179.14			base	0	0	first	0
+136	other	reject	T	narrow.7	0.771841	86	0	D	523.5	1235.5	-8.13	173.85				0	0	first	0
+137	other	review	M	base.2	0.777776	233	1	D	7289.5	1262	262.41	164.66	f89r2.8	Конец cheor и начало sain у сгиба.	base	0	0	first	0
+138	other	reject	T	narrow.17	0.718846	76	1	R	795.5	631.5	237.53	148				0	0	first	0
+139	other	reject	A	base.15	0.795557	163	0	R	1284.5	872	0	184			base	0	0	first	0
+140	other	reject	O	large.18	0.720951	86	1	R	982	999.5	250.56	179.14				0	0	first	0
+141	other	reject	T	base.8	0.803002	238	0	D	482	767	0	169			base	0	0	first	0
+142	other	reject	T	base.89	0.763977	185	0	D	1182	2264.5	-19.44	179.14			base	0	0	more	0
+143	other	reject	A	base.134	0.756683	261	0	R	2104.5	1854.5	3.01	184.13			base	0	0	more	0
+144	other	reject	A	base.98	0.762417	130	0	R	594.5	1137	6.01	184.52			base	0	0	more	0
+145	other	reject	T	base.143	0.754403	113	0	D	1712	1047	-26.57	178.44			base	0	0	more	0
+146	other	reject	A	base.99	0.762303	238	0	R	857	1229.5	-29.36	180.79			base	0	0	more	0
+147	other	reject	A	base.111	0.760933	208	0	R	2257	1419.5	4.09	159.18			base	0	0	more	0
+148	repeat	match	P	narrow.0	0.66756	187	0	R	2289.5	749.5	-38.66	191.45	f57v.3	Позиции 16–17. Первый знак неясен. В исходной ориентации над вилкой виден иной штрих.		26	26	more	0
+149	other	reject	T	base.105	0.761611	114	0	D	864.5	852	-4.09	159.18			base	0	0	more	0
+150	other	reject	T	base.65	0.768867	77	0	D	2239.5	2057	12.09	160.59			base	0	0	more	0
+151	other	reject	T	base.137	0.75549	255	0	D	1449.5	2907	-12.09	160.59			base	0	0	more	0
+152	other	reject	A	base.90	0.763901	78	0	R	1417	684.5	-3.18	179.14			base	0	0	more	0
+153	other	review	M	base.102	0.761814	137	0	R	854.5	767	0	154	f32v.4	Здесь chr с верхней дугой r. После него ещё chor.	base	0	0	more	0
+154	repeat	reject	T	narrow.1	0.806011	103	0	D	1249.5	723.5	5.44	173.38	f15v.1	Вверху ch из choiin. Внизу виден конец r на .2 перед aiin.		97	97	more	0
+155	other	reject	A	base.72	0.767225	132	0	R	1254.5	2324.5	8.13	148			base	0	0	more	0
+156	other	reject	A	base.138	0.75529	248	0	R	419.5	1542	6.01	184.52			base	0	0	more	0
+157	other	reject	T	base.115	0.759645	102	0	D	782	939.5	-33.69	179.14			base	0	0	more	0
+158	other	reject	A	base.86	0.76472	95	0	R	2309.5	952	0	184			base	0	0	more	0
+159	other	reject	T	base.97	0.762721	131	0	D	1139.5	679.5	28.3	162.82			base	0	0	more	0
+160	other	reject	A	base.127	0.757455	170	0	R	972	1934.5	7.13	148			base	0	0	more	0
+161	other	review	M	base.84	0.764961	121	0	D	872	594.5	-33.69	148	f24v.1	На сгибе рядом стоят части chocfhey и ckhor из следующей строки.	base	0	0	more	0
+162	other	reject	A	base.144	0.754341	78	0	R	494.5	1004.5	3.81	164.17			base	0	0	more	0
+163	other	reject	T	base.120	0.758342	232	0	D	694.5	1807	-4.09	159.18			base	0	109	more	0
+164	other	reject	A	base.116	0.758915	126	0	R	522	569.5	3.58	169.16			base	0	0	more	0
+165	other	reject	T	base.118	0.758707	229	0	D	6789.5	919.5	-24.44	149.42			base	0	0	more	0
+166	repeat	review	M	large.14	0.758155	248	0	R	1222	2074.5	66.04	148	f100r	Мелкие дуги на зелёной части растения.		103	103	more	0
+167	repeat	match	P	narrow.0	0.829969	187	0	R	2439.5	2029.5	-121.43	173.38	f57v.3	Позиции 33–34.		108	108	more	0
+168	other	reject	A	base.121	0.758322	94	0	R	1642	747	0	179			base	0	0	more	0
+169	other	reject	A	base.66	0.768767	83	0	R	1399.5	559.5	2.73	194.12			base	0	0	more	0
+170	repeat	match	P	narrow.0	0.755102	187	0	R	1219.5	2215.5	147.09	169.99	f57v.3	Позиции 50–51. Первая форма бледная.		74	74	more	0
+171	other	reject	T	base.129	0.757238	271	0	D	917	2237	-9.46	149.83			base	0	0	more	0
+172	other	reject	A	base.73	0.767192	90	0	R	1952	1527	0	169			base	0	0	more	0
+173	other	reject	T	base.139	0.754977	107	0	D	1177	2412	8.13	159.71			base	0	0	more	0
+174	other	reject	A	base.101	0.762011	126	0	R	1287	909.5	-3.18	179.14			base	0	40	more	0
+175	other	reject	A	base.95	0.76293	82	0	R	669.5	1019.5	8.13	148			base	0	0	more	0
+176	other	review	M	base.122	0.757957	83	0	D	994.5	1537	23.63	176.32	f4v.13	Между двумя строками вблизи s и chy.	base	0	0	more	0
+177	other	reject	T	base.113	0.760554	238	0	D	1647	317	233.13	148			base	0	0	more	0
+178	other	review	M	base.107	0.761359	94	0	D	752	1117	15.95	161.8	f10r.8	Две строки, chor и shor.	base	0	0	more	0
+179	other	reject	T	base.114	0.760186	119	0	D	2249.5	697	23.63	176.32			base	0	0	more	0
+180	other	reject	T	base.93	0.763497	135	0	D	992	1079.5	10.3	148			base	0	0	more	0
+181	other	reject	O	base.131	0.757161	232	0	R	1397	1112	0	159			base	0	0	more	0
+182	repeat	match	P	narrow.0	0.796509	192	0	D	341.5	1837.5	12.53	162.76	f66r.37	В столбце за этой парой стоит x.		107	107	more	0
+183	other	reject	T	base.94	0.763217	81	0	D	1462	1367	6.34	179.55			base	0	0	more	0
+184	other	review	M	base.135	0.7563	77	0	D	1164.5	3429.5	34.7	168.06	f1v	Дуги у растения, то же место, что на карточке 71.	base	0	71	more	0
+185	other	reject	T	base.125	0.757794	104	0	D	477	547	-15.95	161.8			base	0	0	more	0
+186	other	reject	T	base.117	0.758892	150	0	D	1839.5	509.5	-15.26	148			base	0	0	more	0
+187	other	reject	T	base.85	0.764889	171	0	D	1229.5	1182	-3.18	179.14			base	0	0	more	0
+188	other	review	M	base.130	0.757225	248	0	R	1222	2074.5	66.04	148	f100r	Зелёный лист с повторяющимися дугами, ср. 103.	base	0	103	more	0
+189	other	reject	T	base.75	0.766544	114	0	D	859.5	1614.5	-28.3	162.82			base	0	0	more	0
+190	other	reject	T	base.77	0.766473	78	0	D	864.5	2779.5	10.01	175.31			base	0	0	more	0
+191	other	reject	A	base.103	0.761812	109	0	R	1692	899.5	3.18	179.14			base	0	0	more	0
+192	other	reject	T	base.92	0.763734	107	0	D	1017	1164.5	-21.8	169.78			base	0	0	more	0
+193	other	review	M	base.68	0.768338	170	0	D	992	1897	0	159	f49r.9	Стык в повторе shor shor ниже kshey.	base	0	0	more	0
+194	other	reject	T	base.87	0.76453	85	0	D	1704.5	729.5	-3.01	184.13			base	0	0	more	0
+195	other	reject	T	base.110	0.760996	113	0	D	1392	1039.5	-33.69	179.14			base	0	0	more	0
+196	other	reject	T	base.63	0.769895	137	0	D	1149.5	1699.5	3.81	164.17			base	0	92	more	0
+197	other	reject	A	base.133	0.756998	219	0	R	1302	1167	0	179			base	0	0	more	0
+198	repeat	review	M	large.19	0.752447	77	0	D	1164.5	3429.5	34.7	168.06	f1v	Дуги под основной частью растения, несколько рядов.		71	71	more	0
+199	repeat	review	M	base.0	0.762968	192	0	D	1872	1094.5	0	148	f66r.60	Верхняя часть из chees (IT cheer). Низ из lkar (IT ltar) в следующей строке.		59	59	more	0
+200	other	reject	T	base.81	0.7652	136	0	D	864.5	522	-10.62	170.39			base	0	0	more	0
+201	other	reject	T	base.83	0.76504	136	0	D	707	522	-7.13	169.62			base	0	47	more	0
+202	other	reject	A	base.142	0.754488	246	0	R	484.5	3432	6.01	184.52			base	0	0	more	0
+203	other	reject	A	base.78	0.76634	119	0	R	2347	887	0	169			base	0	83	more	0
+204	other	reject	T	base.80	0.765422	120	0	D	914.5	682	26.57	167.26			base	0	0	more	0
+205	other	reject	A	base.112	0.760721	90	0	R	817	1544.5	-2.6	199.11			base	0	0	more	0
+206	other	reject	A	base.74	0.766682	131	0	R	977	977	0	179			base	0	0	more	0
+207	other	reject	O	base.96	0.762896	252	0	D	1027	1224.5	17.1	157.01			base	0	0	more	0
+208	other	reject	A	base.79	0.766285	235	0	R	5847	2352	6.34	179.55			base	0	0	more	0
+209	other	reject	F	base.62	0.769971	229	0	D	277	3427	68.2	148	f85r2	Край фотографии и переплёта, видимых знаков здесь нет.	base	0	0	more	0
+210	other	reject	T	base.145	0.754297	121	0	D	1712	589.5	13.24	176.32			base	0	0	more	0
+211	other	reject	A	base.104	0.761746	162	0	R	367	602	7.13	169.62			base	0	0	more	0
+212	other	reject	A	base.71	0.767273	147	0	R	1012	1249.5	-3.18	179.14			base	0	0	more	0
+213	other	reject	O	base.148	0.75368	132	0	R	1892	2372	-6.34	179.55			base	0	0	more	0
+214	other	review	M	base.109	0.761064	113	0	D	1724.5	1047	-10.62	170.39	f20v.5	Части fshodchy и shos из двух строк.	base	0	0	more	0
+215	other	review	M	base.67	0.768617	181	0	D	1599.5	837	10.62	170.39	f54v.4	Фрагменты chody и qokar из двух строк.	base	0	0	more	0
+216	repeat	match	P	narrow.0	0.763345	187	0	R	905.5	1049.5	69.44	157.35	f57v.3	Позиции 67–68.		113	113	more	0
+217	other	reject	T	base.128	0.75745	199	0	D	5534.5	1304.5	34.7	168.06			base	0	0	more	0
+218	other	reject	T	base.100	0.762129	268	0	D	439.5	2024.5	4.4	154.19			base	0	0	more	0
+219	other	reject	T	base.149	0.753406	93	0	D	1079.5	1379.5	3.81	164.17			base	0	0	more	0
+220	repeat	review	M	narrow.0	0.735535	192	0	D	349.5	2101.5	8.13	148	f66r.41	У начала предполагаемой пары замкнутое o. Следом .42 и далее l.		21	21	more	0
+221	other	reject	T	base.91	0.763769	170	0	D	1092	1664.5	-25.2	182.94			base	0	0	more	0
+222	other	reject	T	base.140	0.754854	76	0	D	854.5	2219.5	3.81	164.17			base	0	0	more	0
+223	other	reject	T	base.82	0.765125	147	0	D	1027	769.5	-7.59	164.66			base	0	0	more	0
+224	other	review	M	base.126	0.757542	225	0	R	829.5	2874.5	8.13	148	f83v.33	В начале строки различается shey с верхним штрихом над ch.	base	0	0	more	0
+225	other	reject	A	base.61	0.770236	244	0	R	449.5	609.5	3.81	164.17			base	0	0	more	0
+226	repeat	review	M	large.20	0.720402	148	1	D	489.5	2667	261.25	154.76	f38r.5	В одной строке рядом стоят kor и chey. Отражение меняет порядок.		1	1	more	0
+227	other	reject	A	base.70	0.767693	108	0	R	557	837	0	169			base	0	0	more	0
+228	other	reject	A	base.146	0.753788	119	0	R	967	897	0	189			base	0	0	more	0
+229	other	reject	A	base.124	0.757883	31112	0	R	854.5	2092	0	184			base	0	0	more	0
+230	other	reject	A	base.88	0.764456	91	0	R	604.5	2852	0	194			base	0	0	more	0
+231	other	reject	A	base.106	0.761548	123	0	R	1294.5	719.5	3.01	184.13			base	0	0	more	0
+232	other	reject	A	base.123	0.757952	104	0	R	654.5	847	0	184			base	0	0	more	0
+233	other	review	M	base.69	0.767813	76	0	D	2349.5	1552	4.76	149.21	f1r.11	Конец es (IT cphodales) и daiin в строке ниже.	base	0	0	more	0
+234	other	reject	T	base.136	0.755529	156	0	D	632	954.5	8.75	154.76			base	0	0	more	0
+235	other	reject	T	base.76	0.766493	121	0	D	679.5	1129.5	-34.7	168.06			base	0	23	more	0
+236	other	reject	T	base.141	0.754771	163	0	D	1227	914.5	-13.24	176.32			base	0	0	more	0
+237	other	reject	T	base.132	0.757119	108	0	D	769.5	1089.5	-34.7	168.06			base	0	0	more	0
+238	other	reject	T	base.119	0.758354	171	0	D	1562	2534.5	-21.8	169.78			base	0	65	more	0
+239	other	reject	A	base.64	0.7696	90	0	R	1882	2627	0	159			base	0	0	more	0
+240	other	review	M	base.147	0.753704	106	0	R	597	1419.5	30.26	158.46	f17r.10	Конец chear, рядом другой штрих снизу из otchol.	base	0	0	more	0
+241	other	reject	T	base.108	0.761308	184	0	D	639.5	627	-12.09	160.59			base	0	0	more	0

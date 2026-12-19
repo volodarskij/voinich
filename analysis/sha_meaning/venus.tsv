@@ -1,0 +1,3 @@
+collection	source	word_start	letter_start	whole_words	next_source	next_prediction	agrees
+Latin	pliny_II	1	19344	1	e	a	False
+Latin	pliny_II	3412	3413	1	n	a	False

@@ -1,0 +1,16 @@
+ZL M prior daiin 13
+ZL M edge daiin 4
+ZL M word qokar 5
+ZL M both qokar 6
+ZL T prior daiin 12
+ZL T edge qokain 8
+ZL T word qokeedy 1
+ZL T both qokeedy 1
+IT M prior daiin 16
+IT M edge daiin 4
+IT M word otaiin 5
+IT M both otaiin 4
+IT T prior daiin 15
+IT T edge qokain 9
+IT T word qokeedy 1
+IT T both qokeedy 1

@@ -1,0 +1,1148 @@
+book	mode	location	correct	prediction
+B001	weak	14.19.3	3	3
+B001	weak	15.6.7	2	2
+B001	weak	15.9.2	3	3
+B001	weak	16.13.7	3	3
+B001	weak	17.16.3	2	2
+B001	weak	18.4.2	3	3
+B001	weak	21.19.7	4	4
+B001	weak	21.8.6	3	3
+B001	weak	22.10.4	3	3
+B005	ornament	1.9.6		4
+B005	ornament	10.12.7		3
+B005	ornament	12.17.8		2
+B005	ornament	12.8.7		3
+B005	ornament	13.5.4		3
+B005	ornament	14.8.7		3
+B005	ornament	15.16.8		3
+B005	ornament	19.18.2		3
+B005	ornament	19.5.8		2
+B005	ornament	2.20.7		4
+B005	ornament	24.12.7		3
+B005	ornament	24.13.7		2
+B005	ornament	24.17.6		3
+B005	ornament	24.6.2		3
+B005	ornament	24.7.8		3
+B005	ornament	3.18.4		3
+B005	ornament	4.5.4		4
+B005	ornament	5.12.8		3
+B005	ornament	5.14.4		3
+B005	ornament	6.12.6		3
+B005	ornament	8.12.4		3
+B007	weak	1.2.6	3	3
+B007	weak	10.1.3	3	3
+B007	weak	13.14.3	3	3
+B007	weak	18.11.7	3	3
+B007	weak	24.18.7	2	2
+B007	weak	9.11.2	3	3
+B009	weak	11.12.5	3	3
+B009	weak	11.2.2	3	3
+B009	weak	18.16.4	3	3
+B009	weak	23.16.6	3	3
+B009	weak	24.5.4	3	3
+B010	direct	1.11.6	3	3
+B010	direct	1.15.4	3	3
+B010	direct	1.16.1	3	3
+B010	direct	1.8.5	2	2
+B010	direct	10.16.2	2	2
+B010	direct	10.2.3	3	3
+B010	direct	10.7.1	3	3
+B010	direct	11.15.2	3	3
+B010	direct	11.8.4	3	3
+B010	direct	12.12.5	2	2
+B010	direct	12.13.6	3	3
+B010	direct	13.14.5	3	3
+B010	direct	13.17.5	2	2
+B010	direct	13.8.2	3	3
+B010	direct	15.1.6	3	3
+B010	direct	15.16.7	2	2
+B010	direct	15.19.4	2	2
+B010	direct	16.2.2	2	2
+B010	direct	18.4.1	2	2
+B010	direct	19.19.7	4	4
+B010	direct	2.6.2	3	3
+B010	direct	20.19.3	2	2
+B010	direct	20.7.7	2	2
+B010	direct	21.17.7	3	3
+B010	direct	22.10.2	3	3
+B010	direct	22.6.5	4	4
+B010	direct	24.8.4	3	3
+B010	direct	3.10.6	2	2
+B010	direct	3.15.4	3	3
+B010	direct	4.8.3	3	3
+B010	direct	5.17.5	3	3
+B010	direct	5.20.3	4	4
+B010	direct	5.5.6	2	2
+B010	direct	6.14.2	3	3
+B010	direct	6.18.4	3	3
+B010	direct	8.11.1	3	3
+B010	direct	8.9.3	3	3
+B010	direct	9.5.5	3	3
+B010	direct	9.7.2	3	3
+B012	weak	10.19.2	3	3
+B012	weak	12.12.8	3	3
+B012	weak	18.8.7	2	2
+B012	weak	21.2.2	3	3
+B012	weak	22.19.2	3	3
+B012	weak	6.11.4	3	3
+B013	ornament	1.11.8		3
+B013	ornament	10.19.2		3
+B013	ornament	12.1.7		3
+B013	ornament	12.15.4		3
+B013	ornament	12.17.6		2
+B013	ornament	12.18.8		2
+B013	ornament	13.15.4		3
+B013	ornament	13.3.2		3
+B013	ornament	14.17.2		3
+B013	ornament	15.18.5		3
+B013	ornament	15.7.4		3
+B013	ornament	16.9.8		2
+B013	ornament	17.1.7		3
+B013	ornament	17.10.2		3
+B013	ornament	17.15.4		2
+B013	ornament	18.17.2		2
+B013	ornament	18.4.2		2
+B013	ornament	19.19.3		1
+B013	ornament	2.14.2		2
+B013	ornament	20.5.5		1
+B013	ornament	22.16.8		3
+B013	ornament	22.6.5		3
+B013	ornament	23.14.4		3
+B013	ornament	24.9.3		3
+B013	ornament	4.16.8		3
+B013	ornament	6.2.3		2
+B013	ornament	6.8.4		3
+B013	ornament	7.13.7		3
+B013	ornament	8.6.8		3
+B013	ornament	9.9.6		3
+B014	perm	1.16.3	2	3
+B014	perm	1.4.3	1	2
+B014	perm	1.6.7	2	3
+B014	perm	1.7.7	1	2
+B014	perm	10.11.7	2	3
+B014	perm	10.19.2	2	3
+B014	perm	12.3.6	2	3
+B014	perm	12.6.2	1	2
+B014	perm	13.5.4	2	3
+B014	perm	16.10.5	1	2
+B014	perm	17.1.7	2	3
+B014	perm	17.11.3	2	3
+B014	perm	17.7.5	2	3
+B014	perm	18.2.3	1	2
+B014	perm	18.3.4	1	2
+B014	perm	2.13.7	2	3
+B014	perm	2.5.7	2	3
+B014	perm	20.15.2	2	3
+B014	perm	20.5.3	1	2
+B014	perm	21.1.7	2	3
+B014	perm	21.14.1	1	2
+B014	perm	21.3.4	2	3
+B014	perm	22.9.4	2	3
+B014	perm	23.10.4	2	3
+B014	perm	23.20.1	2	3
+B014	perm	24.12.5	2	3
+B014	perm	3.3.1	2	3
+B014	perm	5.4.4	1	2
+B014	perm	6.8.2	1	2
+B014	perm	8.7.4	2	3
+B015	weak	14.17.2	3	3
+B015	weak	14.20.7	2	2
+B015	weak	16.1.6	3	3
+B015	weak	2.6.7	2	2
+B015	weak	23.3.5	2	2
+B015	weak	23.5.7	3	3
+B015	weak	3.11.5	3	3
+B015	weak	7.19.6	3	3
+B015	weak	9.3.7	3	3
+B017	ornament	1.7.6		3
+B017	ornament	11.1.5		2
+B017	ornament	11.20.3		3
+B017	ornament	13.2.7		2
+B017	ornament	14.8.5		3
+B017	ornament	15.13.1		3
+B017	ornament	17.17.5		2
+B017	ornament	17.5.1		2
+B017	ornament	20.14.2		3
+B017	ornament	21.12.2		2
+B017	ornament	22.11.3		3
+B017	ornament	22.14.7		3
+B017	ornament	23.4.4		3
+B017	ornament	3.5.3		1
+B017	ornament	6.16.2		3
+B017	ornament	6.2.5		3
+B017	ornament	6.4.2		3
+B017	ornament	7.17.1		3
+B017	ornament	7.18.4		2
+B017	ornament	8.3.5		2
+B017	ornament	8.9.6		2
+B017	ornament	9.8.6		3
+B018	perm	1.6.1	4	3
+B018	perm	11.13.5	4	3
+B018	perm	11.15.6	1	2
+B018	perm	11.5.4	4	3
+B018	perm	12.12.1	1	2
+B018	perm	12.16.1	4	3
+B018	perm	12.5.5	4	3
+B018	perm	14.10.7	1	2
+B018	perm	16.2.1	4	3
+B018	perm	17.11.1	1	2
+B018	perm	17.16.7	4	3
+B018	perm	18.4.2	4	3
+B018	perm	19.11.7	4	3
+B018	perm	21.14.2	4	3
+B018	perm	21.19.2	1	2
+B018	perm	21.4.3	2	4
+B018	perm	23.14.2	4	3
+B018	perm	23.19.3	4	3
+B018	perm	23.4.6	4	3
+B018	perm	23.6.4	1	2
+B018	perm	23.7.3	1	2
+B018	perm	24.15.4	4	3
+B018	perm	3.1.2	1	2
+B018	perm	5.8.7	1	2
+B018	perm	6.9.6	4	3
+B018	perm	7.17.2	1	2
+B018	perm	8.20.2	4	3
+B018	perm	8.3.3	4	3
+B019	perm	1.13.5	4	3
+B019	perm	1.16.4	4	3
+B019	perm	10.18.6	2	2
+B019	perm	11.1.4	2	2
+B019	perm	11.3.8	4	3
+B019	perm	12.9.3	1	1
+B019	perm	13.14.3	4	3
+B019	perm	14.12.6	2	2
+B019	perm	14.14.6	2	2
+B019	perm	14.4.7	4	3
+B019	perm	15.18.8	4	3
+B019	perm	16.13.6	2	2
+B019	perm	17.13.4	4	3
+B019	perm	17.9.2	2	2
+B019	perm	18.1.6	4	3
+B019	perm	18.3.6	2	2
+B019	perm	20.1.3	2	2
+B019	perm	20.3.6	4	3
+B019	perm	21.1.4	4	3
+B019	perm	21.11.2	4	3
+B019	perm	23.13.3	4	3
+B019	perm	24.16.7	4	3
+B019	perm	24.8.6	4	3
+B019	perm	4.10.7	2	2
+B019	perm	6.16.2	4	3
+B019	perm	6.18.8	4	3
+B019	perm	6.2.7	4	3
+B019	perm	6.5.4	2	2
+B019	perm	7.13.8	4	3
+B019	perm	7.17.7	2	2
+B019	perm	8.5.3	3	4
+B019	perm	8.7.5	4	3
+B019	perm	8.8.2	4	3
+B020	perm	1.14.6	4	3
+B020	perm	10.18.2	4	3
+B020	perm	10.3.3	1	2
+B020	perm	10.4.4	1	2
+B020	perm	11.18.6	4	3
+B020	perm	12.20.5	4	3
+B020	perm	14.4.6	4	3
+B020	perm	15.9.7	1	2
+B020	perm	17.16.5	1	2
+B020	perm	18.19.3	1	2
+B020	perm	19.18.3	1	2
+B020	perm	2.6.6	4	3
+B020	perm	20.17.2	1	2
+B020	perm	21.20.2	4	3
+B020	perm	24.4.1	4	3
+B020	perm	3.19.6	1	2
+B020	perm	3.20.1	1	2
+B020	perm	3.8.1	4	3
+B020	perm	4.15.1	4	3
+B020	perm	4.6.5	4	3
+B020	perm	5.1.3	4	3
+B020	perm	5.16.3	4	3
+B020	perm	7.17.3	1	2
+B020	perm	8.13.3	1	2
+B020	perm	9.14.7	4	3
+B022	weak	16.12.6	3	3
+B022	weak	2.10.3	3	3
+B022	weak	2.20.4		3
+B022	weak	23.5.2	3	3
+B022	weak	3.1.5	3	3
+B023	direct	1.18.2	3	3
+B023	direct	1.19.4	3	3
+B023	direct	10.19.8	2	2
+B023	direct	12.11.5	2	2
+B023	direct	12.13.3	2	2
+B023	direct	13.5.5	3	3
+B023	direct	13.8.3	1	1
+B023	direct	14.3.2	3	3
+B023	direct	16.7.7	3	3
+B023	direct	17.16.4	3	3
+B023	direct	17.19.5	2	2
+B023	direct	18.13.8	3	3
+B023	direct	18.17.4	3	3
+B023	direct	18.4.5	3	3
+B023	direct	19.12.7	3	3
+B023	direct	19.13.5	3	3
+B023	direct	2.9.3	3	3
+B023	direct	20.14.5	3	3
+B023	direct	20.20.3	3	3
+B023	direct	23.9.4	3	3
+B023	direct	3.3.6	3	3
+B023	direct	4.10.4	3	3
+B023	direct	4.8.7	3	3
+B023	direct	5.20.3	3	3
+B023	direct	6.3.3	2	2
+B023	direct	6.4.5	3	3
+B023	direct	7.20.6	3	3
+B023	direct	7.3.8	3	3
+B023	direct	9.10.8	3	3
+B023	direct	9.12.7	3	3
+B023	direct	9.17.2	2	2
+B023	direct	9.6.4	3	3
+B024	direct	10.13.7	3	3
+B024	direct	11.5.4	3	3
+B024	direct	11.6.7	3	3
+B024	direct	12.20.8	2	2
+B024	direct	12.5.5	3	3
+B024	direct	13.17.8	3	3
+B024	direct	13.5.4	3	3
+B024	direct	13.9.6	3	3
+B024	direct	14.11.5	2	2
+B024	direct	15.7.2	1	1
+B024	direct	17.18.3	3	3
+B024	direct	19.8.7	1	1
+B024	direct	2.9.4	3	3
+B024	direct	20.16.5	2	2
+B024	direct	20.4.5	3	3
+B024	direct	21.17.6	1	1
+B024	direct	23.9.3	2	2
+B024	direct	3.17.3	3	3
+B024	direct	3.9.5	3	3
+B024	direct	4.1.5	3	3
+B024	direct	4.14.8	2	2
+B024	direct	5.19.6	3	3
+B024	direct	5.2.3	1	1
+B024	direct	6.1.5	2	2
+B024	direct	6.3.6	3	3
+B024	direct	6.9.2	3	3
+B024	direct	7.10.3	3	3
+B024	direct	9.9.6	2	2
+B025	ornament	10.12.6		3
+B025	ornament	11.18.6		2
+B025	ornament	11.5.4		3
+B025	ornament	12.14.5		4
+B025	ornament	12.17.4		3
+B025	ornament	13.15.5		2
+B025	ornament	13.2.1		3
+B025	ornament	14.17.5		3
+B025	ornament	15.9.1		3
+B025	ornament	18.14.4		2
+B025	ornament	20.4.6		2
+B025	ornament	21.4.3		3
+B025	ornament	22.13.4		3
+B025	ornament	22.14.6		2
+B025	ornament	22.4.2		3
+B025	ornament	22.9.2		3
+B025	ornament	23.19.4		3
+B025	ornament	24.17.4		2
+B025	ornament	5.12.1		3
+B025	ornament	5.6.4		3
+B025	ornament	6.10.7		3
+B025	ornament	6.19.4		3
+B025	ornament	6.4.3		3
+B025	ornament	7.3.6		3
+B025	ornament	8.8.3		2
+B025	ornament	9.13.2		3
+B028	direct	1.4.3	3	3
+B028	direct	10.13.3	3	3
+B028	direct	10.9.1	3	3
+B028	direct	11.16.4	3	3
+B028	direct	12.6.4	3	3
+B028	direct	15.18.7	3	3
+B028	direct	16.10.7	3	3
+B028	direct	16.12.2	2	2
+B028	direct	16.7.3	3	3
+B028	direct	16.9.3	3	3
+B028	direct	17.13.1	3	3
+B028	direct	19.13.1	3	3
+B028	direct	19.15.3	3	3
+B028	direct	2.1.4	3	3
+B028	direct	2.15.6	3	3
+B028	direct	20.16.7	2	2
+B028	direct	20.4.5	3	3
+B028	direct	22.11.1	2	2
+B028	direct	22.17.2	3	3
+B028	direct	23.7.3	3	3
+B028	direct	24.18.4	3	3
+B028	direct	5.12.1	2	2
+B028	direct	7.13.7	2	2
+B029	perm	10.7.4	4	3
+B029	perm	11.4.4	4	3
+B029	perm	11.6.5	4	3
+B029	perm	12.14.5	2	1
+B029	perm	12.16.2	4	3
+B029	perm	13.11.6	4	3
+B029	perm	15.16.7	4	3
+B029	perm	15.2.2	4	3
+B029	perm	17.13.5	1	2
+B029	perm	17.20.8	4	3
+B029	perm	18.12.6	4	3
+B029	perm	2.2.8	1	2
+B029	perm	21.7.8	4	3
+B029	perm	22.20.5	1	2
+B029	perm	23.17.3	1	2
+B029	perm	23.18.5	1	2
+B029	perm	23.20.5	4	3
+B029	perm	24.11.7	4	3
+B029	perm	3.20.2	1	2
+B029	perm	3.4.4	4	3
+B029	perm	3.8.6	1	2
+B029	perm	4.2.4	1	2
+B029	perm	4.7.6	4	3
+B029	perm	5.13.6	1	2
+B029	perm	5.7.4	4	3
+B029	perm	5.8.2	4	3
+B029	perm	6.14.6	4	3
+B029	perm	6.5.4	2	1
+B029	perm	7.19.8	4	3
+B029	perm	8.14.3	1	2
+B029	perm	8.2.3	1	2
+B029	perm	9.1.5	4	3
+B029	perm	9.10.4	1	2
+B029	perm	9.8.3	1	2
+B030	ornament	10.4.6		3
+B030	ornament	10.9.4		2
+B030	ornament	11.13.7		2
+B030	ornament	11.20.4		3
+B030	ornament	11.4.2		3
+B030	ornament	11.9.7		3
+B030	ornament	12.13.6		3
+B030	ornament	12.16.3		2
+B030	ornament	12.5.7		3
+B030	ornament	13.6.2		3
+B030	ornament	14.15.6		2
+B030	ornament	15.4.2		3
+B030	ornament	15.8.8		3
+B030	ornament	17.16.8		3
+B030	ornament	2.5.8		3
+B030	ornament	20.5.3		2
+B030	ornament	20.9.2		3
+B030	ornament	22.11.5		3
+B030	ornament	22.13.5		3
+B030	ornament	22.18.7		1
+B030	ornament	23.18.7		2
+B030	ornament	24.18.8		1
+B030	ornament	7.12.7		2
+B030	ornament	8.9.6		3
+B030	ornament	9.13.7		4
+B031	ornament	1.19.3		2
+B031	ornament	1.3.4		2
+B031	ornament	10.1.4		3
+B031	ornament	10.6.8		3
+B031	ornament	10.9.2		3
+B031	ornament	13.2.8		2
+B031	ornament	15.10.7		3
+B031	ornament	15.14.7		2
+B031	ornament	15.4.2		2
+B031	ornament	16.13.4		3
+B031	ornament	16.17.2		2
+B031	ornament	17.13.4		3
+B031	ornament	18.6.8		3
+B031	ornament	19.11.4		3
+B031	ornament	19.13.2		3
+B031	ornament	21.2.5		2
+B031	ornament	22.20.4		3
+B031	ornament	23.9.3		3
+B031	ornament	3.2.3		3
+B031	ornament	4.17.6		3
+B031	ornament	4.6.4		3
+B031	ornament	4.9.8		3
+B031	ornament	5.20.8		3
+B031	ornament	6.15.3		3
+B031	ornament	6.5.3		3
+B031	ornament	7.11.3		2
+B031	ornament	8.12.8		1
+B031	ornament	8.3.7		2
+B031	ornament	9.10.7		3
+B032	ornament	10.10.2		4
+B032	ornament	13.16.3		3
+B032	ornament	13.18.2		3
+B032	ornament	13.4.7		3
+B032	ornament	16.12.8		3
+B032	ornament	16.3.5		2
+B032	ornament	17.19.2		3
+B032	ornament	17.3.5		3
+B032	ornament	2.7.5		3
+B032	ornament	2.8.6		3
+B032	ornament	20.17.7		1
+B032	ornament	20.6.8		3
+B032	ornament	21.14.4		3
+B032	ornament	21.18.5		3
+B032	ornament	22.4.8		2
+B032	ornament	23.20.5		3
+B032	ornament	23.7.6		2
+B032	ornament	23.8.4		4
+B032	ornament	24.15.6		2
+B032	ornament	24.17.3		2
+B032	ornament	24.5.8		2
+B032	ornament	24.6.8		3
+B032	ornament	3.5.5		1
+B032	ornament	4.15.4		3
+B032	ornament	4.6.4		3
+B032	ornament	5.3.5		4
+B032	ornament	7.12.7		3
+B032	ornament	7.16.7		3
+B032	ornament	8.1.8		2
+B032	ornament	8.18.6		3
+B032	ornament	8.20.5		2
+B032	ornament	8.7.3		2
+B033	perm	11.5.3	4	3
+B033	perm	12.2.3	4	3
+B033	perm	13.12.5	4	3
+B033	perm	13.7.2	4	3
+B033	perm	14.19.2	1	2
+B033	perm	15.6.2	4	3
+B033	perm	16.12.4	4	3
+B033	perm	17.11.5	4	3
+B033	perm	19.12.7	4	3
+B033	perm	2.9.7	4	3
+B033	perm	21.15.2	4	3
+B033	perm	23.1.4	1	2
+B033	perm	23.2.1	1	2
+B033	perm	24.8.6	4	3
+B033	perm	3.8.4	4	3
+B033	perm	4.13.1	4	3
+B033	perm	5.10.5	4	3
+B033	perm	6.1.6		3
+B033	perm	6.11.5	1	2
+B033	perm	6.2.3	4	3
+B033	perm	7.10.4	4	3
+B033	perm	7.13.6	4	3
+B033	perm	8.10.2	4	3
+B033	perm	8.17.7	1	2
+B033	perm	8.2.3	4	3
+B037	direct	11.13.7	4	4
+B037	direct	12.14.4	3	3
+B037	direct	12.16.2	2	2
+B037	direct	12.19.3	3	3
+B037	direct	13.12.3	3	3
+B037	direct	15.10.6	2	2
+B037	direct	15.18.5	2	2
+B037	direct	16.3.4	3	3
+B037	direct	16.9.2	3	3
+B037	direct	19.12.4	2	2
+B037	direct	19.4.4	2	2
+B037	direct	19.8.4	3	3
+B037	direct	2.10.3	3	3
+B037	direct	2.6.7	3	3
+B037	direct	20.1.2	3	3
+B037	direct	20.12.6	2	2
+B037	direct	20.13.7	2	2
+B037	direct	20.16.2	3	3
+B037	direct	20.20.3	3	3
+B037	direct	20.7.2	3	3
+B037	direct	21.6.2	2	2
+B037	direct	21.8.8	4	4
+B037	direct	23.4.2	2	2
+B037	direct	24.11.6	3	3
+B037	direct	24.14.7	3	3
+B037	direct	24.19.2	3	3
+B037	direct	3.14.5	2	2
+B037	direct	4.5.2	3	3
+B037	direct	5.20.4	3	3
+B037	direct	6.7.8	3	3
+B037	direct	7.1.8	3	3
+B037	direct	7.5.2	2	2
+B037	direct	8.10.5	3	3
+B037	direct	8.9.6	2	2
+B037	direct	9.17.2	3	3
+B038	direct	1.10.5	3	3
+B038	direct	1.19.6	2	2
+B038	direct	1.6.6	3	3
+B038	direct	10.8.8	3	3
+B038	direct	11.12.4	3	3
+B038	direct	11.17.4	3	3
+B038	direct	12.16.6	2	2
+B038	direct	12.7.8	3	3
+B038	direct	16.9.4	2	2
+B038	direct	18.17.8	2	2
+B038	direct	19.19.7	2	2
+B038	direct	19.4.7	2	2
+B038	direct	2.18.8	3	3
+B038	direct	2.8.8	3	3
+B038	direct	20.14.6	2	2
+B038	direct	20.8.4	2	2
+B038	direct	21.17.6	3	3
+B038	direct	21.18.2	3	3
+B038	direct	21.9.3	3	3
+B038	direct	22.11.2	3	3
+B038	direct	24.10.5	2	2
+B038	direct	24.20.7	3	3
+B038	direct	3.11.5	4	4
+B038	direct	3.15.7	2	2
+B038	direct	5.14.3	3	3
+B038	direct	5.17.7	2	2
+B038	direct	6.10.2	3	3
+B038	direct	6.8.6	3	3
+B038	direct	7.14.3	2	2
+B039	perm	1.4.6	4	3
+B039	perm	10.3.7	4	3
+B039	perm	11.1.8	4	3
+B039	perm	11.18.8	4	3
+B039	perm	12.18.6	2	2
+B039	perm	15.9.6	2	2
+B039	perm	17.1.4	4	3
+B039	perm	17.20.5	1	1
+B039	perm	19.4.2	1	1
+B039	perm	20.16.3	4	3
+B039	perm	21.18.4	4	3
+B039	perm	22.8.8	4	3
+B039	perm	23.11.2	4	3
+B039	perm	24.2.4	4	3
+B039	perm	24.4.5	2	2
+B039	perm	24.5.4	4	3
+B039	perm	3.10.3	4	3
+B039	perm	3.8.3	4	3
+B039	perm	4.18.4	4	3
+B039	perm	4.8.4	2	2
+B039	perm	5.5.4	2	2
+B039	perm	6.13.8	4	3
+B039	perm	6.20.6	3	4
+B039	perm	7.18.5	4	3
+B039	perm	8.9.2	2	2
+B039	perm	9.1.2	4	3
+B039	perm	9.17.8	4	3
+B039	perm	9.6.3	4	3
+B040	weak	16.10.3	3	3
+B040	weak	19.4.4	3	3
+B040	weak	19.8.5	3	3
+B040	weak	24.12.8	2	2
+B040	weak	24.6.8	3	3
+B040	weak	5.13.2	3	3
+B041	weak	15.16.7	2	2
+B041	weak	19.5.3	3	3
+B041	weak	19.8.4	3	3
+B041	weak	2.11.6	3	3
+B041	weak	21.12.6	2	2
+B042	direct	10.4.2	2	2
+B042	direct	11.20.7	3	3
+B042	direct	11.5.5	4	4
+B042	direct	12.12.3	2	2
+B042	direct	12.16.6	2	2
+B042	direct	12.17.1	2	2
+B042	direct	13.10.2	2	2
+B042	direct	14.7.3	3	3
+B042	direct	15.7.1	3	3
+B042	direct	16.1.5	3	3
+B042	direct	16.16.7	3	3
+B042	direct	16.4.3	3	3
+B042	direct	16.9.6	3	3
+B042	direct	17.16.5	3	3
+B042	direct	18.20.2	3	3
+B042	direct	18.6.5	2	2
+B042	direct	19.19.6	3	3
+B042	direct	19.20.7	3	3
+B042	direct	2.11.3	3	3
+B042	direct	2.9.7	3	3
+B042	direct	20.17.5	2	2
+B042	direct	20.5.1	3	3
+B042	direct	21.10.7	3	3
+B042	direct	23.12.5	3	3
+B042	direct	23.19.2	3	3
+B042	direct	23.4.7	3	3
+B042	direct	24.20.2	3	3
+B042	direct	3.17.6	3	3
+B042	direct	4.10.6	3	3
+B042	direct	4.17.4	3	3
+B042	direct	4.5.5	3	3
+B042	direct	4.8.4	3	3
+B042	direct	5.10.6	2	2
+B042	direct	5.17.2	3	3
+B042	direct	9.9.1	3	3
+B043	perm	10.15.4	2	3
+B043	perm	11.7.5	3	2
+B043	perm	12.12.5	2	3
+B043	perm	12.15.5	2	3
+B043	perm	12.17.7	2	3
+B043	perm	12.2.5	3	2
+B043	perm	15.19.2	3	2
+B043	perm	15.9.2	2	3
+B043	perm	16.15.4	2	3
+B043	perm	17.12.7	2	3
+B043	perm	17.20.7	2	3
+B043	perm	21.16.2	2	3
+B043	perm	21.2.7	2	3
+B043	perm	22.11.3	2	3
+B043	perm	22.15.7	2	3
+B043	perm	22.17.2	2	3
+B043	perm	23.13.6	2	3
+B043	perm	24.16.3	3	2
+B043	perm	24.9.1	1	4
+B043	perm	6.14.7	2	3
+B043	perm	7.11.6	2	3
+B043	perm	7.16.1	2	3
+B043	perm	7.9.7	2	3
+B043	perm	8.14.7	2	3
+B043	perm	9.5.7	2	3
+B044	ornament	1.14.6		3
+B044	ornament	10.7.2		3
+B044	ornament	10.9.2		3
+B044	ornament	12.16.4		2
+B044	ornament	14.2.6		3
+B044	ornament	16.12.8		3
+B044	ornament	16.15.2		3
+B044	ornament	17.20.4		4
+B044	ornament	19.9.8		3
+B044	ornament	2.15.6		2
+B044	ornament	2.20.8		3
+B044	ornament	2.3.4		2
+B044	ornament	2.4.3		2
+B044	ornament	20.2.4		3
+B044	ornament	20.8.5		2
+B044	ornament	21.4.2		3
+B044	ornament	22.5.2		2
+B044	ornament	23.19.3		3
+B044	ornament	24.4.4		3
+B044	ornament	4.15.5		2
+B044	ornament	4.18.6		2
+B044	ornament	5.19.4		3
+B044	ornament	6.12.2		3
+B044	ornament	6.14.2		3
+B044	ornament	6.20.3		3
+B044	ornament	9.12.3		3
+B045	direct	1.10.5	3	3
+B045	direct	1.16.6	3	3
+B045	direct	10.17.3	3	3
+B045	direct	10.9.6	3	3
+B045	direct	11.19.6	3	3
+B045	direct	12.10.6	3	3
+B045	direct	12.18.7	3	3
+B045	direct	12.2.3	3	3
+B045	direct	13.13.3	3	3
+B045	direct	13.14.6	3	3
+B045	direct	14.1.6	3	3
+B045	direct	16.16.8	3	3
+B045	direct	16.4.3	2	2
+B045	direct	16.6.7	3	3
+B045	direct	17.18.8	2	2
+B045	direct	17.7.8	3	3
+B045	direct	18.11.7	3	3
+B045	direct	18.20.3	3	3
+B045	direct	18.6.7	3	3
+B045	direct	19.10.4	1	1
+B045	direct	19.14.4	3	3
+B045	direct	19.5.8	3	3
+B045	direct	19.7.8	1	1
+B045	direct	22.18.7	3	3
+B045	direct	22.7.3	3	3
+B045	direct	23.18.5	3	3
+B045	direct	24.8.5	3	3
+B045	direct	3.14.6	2	2
+B045	direct	3.19.4	3	3
+B045	direct	4.1.2	2	2
+B045	direct	5.17.4	3	3
+B045	direct	5.19.8	4	4
+B045	direct	6.2.7	3	3
+B045	direct	7.10.7	3	3
+B045	direct	7.11.6	3	3
+B045	direct	7.8.4	3	3
+B045	direct	8.3.3	2	2
+B045	direct	9.14.3	3	3
+B046	weak	1.7.6	3	3
+B046	weak	10.3.7	3	3
+B046	weak	10.8.2	3	3
+B046	weak	18.15.7	2	2
+B046	weak	21.12.8	4	4
+B046	weak	24.10.2	3	3
+B046	weak	24.2.7	3	3
+B046	weak	8.20.6	3	3
+B048	perm	1.10.4	4	3
+B048	perm	11.20.5	4	3
+B048	perm	11.7.6	4	3
+B048	perm	11.8.6	4	3
+B048	perm	12.6.3	4	3
+B048	perm	13.14.6	4	3
+B048	perm	13.8.2	2	2
+B048	perm	13.9.8	4	3
+B048	perm	14.1.4	4	3
+B048	perm	14.4.2	2	2
+B048	perm	15.19.4	2	2
+B048	perm	16.12.4	2	2
+B048	perm	16.13.3	2	2
+B048	perm	16.17.3	4	3
+B048	perm	17.19.8	4	3
+B048	perm	17.2.5	4	3
+B048	perm	18.5.3	4	3
+B048	perm	20.11.4	4	3
+B048	perm	20.16.4	4	3
+B048	perm	20.18.6	4	3
+B048	perm	20.2.2	2	2
+B048	perm	20.8.8	4	3
+B048	perm	21.12.7	2	2
+B048	perm	23.12.7	4	3
+B048	perm	23.2.4	3	1
+B048	perm	23.8.2	2	2
+B048	perm	23.9.4	4	3
+B048	perm	24.3.2	4	3
+B048	perm	24.8.7	4	3
+B048	perm	3.12.6	4	3
+B048	perm	5.1.8	4	3
+B048	perm	5.14.8	4	3
+B048	perm	5.7.3	4	3
+B048	perm	6.11.7	4	3
+B048	perm	6.13.7	2	2
+B048	perm	7.15.3	2	2
+B048	perm	7.16.4	2	2
+B048	perm	7.2.6	2	2
+B048	perm	7.8.5	4	3
+B048	perm	8.15.7	4	3
+B048	perm	9.2.3	4	3
+B050	direct	1.13.4	2	2
+B050	direct	1.17.4	1	1
+B050	direct	1.18.3	1	1
+B050	direct	1.9.7	3	3
+B050	direct	11.11.7	2	2
+B050	direct	12.5.8	2	2
+B050	direct	13.1.4	3	3
+B050	direct	14.11.7	3	3
+B050	direct	15.6.5	3	3
+B050	direct	16.10.8	3	3
+B050	direct	17.3.5	3	3
+B050	direct	18.14.4	3	3
+B050	direct	19.10.4	3	3
+B050	direct	20.13.7	2	2
+B050	direct	20.2.7	3	3
+B050	direct	21.13.3	3	3
+B050	direct	21.14.8	3	3
+B050	direct	21.20.6	3	3
+B050	direct	22.16.5	3	3
+B050	direct	23.5.5	3	3
+B050	direct	24.15.7	3	3
+B050	direct	6.11.7	3	3
+B050	direct	7.6.2	3	3
+B050	direct	9.2.6	2	2
+B051	direct	1.17.5	3	3
+B051	direct	1.20.3	3	3
+B051	direct	1.5.3	2	2
+B051	direct	10.14.5	3	3
+B051	direct	10.15.5	3	3
+B051	direct	10.3.8		3
+B051	direct	11.16.6	2	2
+B051	direct	11.3.5	3	3
+B051	direct	12.15.2	3	3
+B051	direct	12.2.6	3	3
+B051	direct	13.15.7	3	3
+B051	direct	14.10.5	3	3
+B051	direct	14.14.2	3	3
+B051	direct	16.11.7	3	3
+B051	direct	16.16.5	3	3
+B051	direct	17.15.7	3	3
+B051	direct	17.2.7	3	3
+B051	direct	18.12.3	3	3
+B051	direct	19.7.5	3	3
+B051	direct	20.10.3	3	3
+B051	direct	20.12.8	3	3
+B051	direct	20.8.6	3	3
+B051	direct	22.6.3	3	3
+B051	direct	22.8.8	3	3
+B051	direct	22.9.5	3	3
+B051	direct	23.2.2	2	2
+B051	direct	23.3.7	4	4
+B051	direct	3.10.8	3	3
+B051	direct	4.9.5	3	3
+B051	direct	5.1.8	2	2
+B051	direct	6.19.6	2	2
+B051	direct	6.2.6	3	3
+B051	direct	6.3.5	3	3
+B051	direct	7.15.8	2	2
+B051	direct	7.7.2	3	3
+B051	direct	8.10.5	3	3
+B051	direct	8.17.7	3	3
+B051	direct	9.1.7	4	4
+B051	direct	9.11.4	3	3
+B052	weak	1.1.7	3	3
+B052	weak	11.10.1	3	3
+B052	weak	14.5.3		3
+B052	weak	16.4.1	3	3
+B052	weak	17.2.4	2	2
+B052	weak	19.5.3	3	3
+B052	weak	23.10.4	3	3
+B053	direct	10.6.6	2	2
+B053	direct	10.9.6	3	3
+B053	direct	11.16.3	2	2
+B053	direct	13.14.2	3	3
+B053	direct	13.4.7	3	3
+B053	direct	14.10.8	2	2
+B053	direct	15.2.7	2	2
+B053	direct	17.9.3	3	3
+B053	direct	19.12.3	2	2
+B053	direct	19.13.8	2	2
+B053	direct	2.6.8	3	3
+B053	direct	20.17.4	3	3
+B053	direct	21.5.6	3	3
+B053	direct	22.2.5	3	3
+B053	direct	24.14.5	1	1
+B053	direct	3.2.2	2	2
+B053	direct	3.9.6	2	2
+B053	direct	4.6.3	3	3
+B053	direct	5.4.6	3	3
+B053	direct	6.15.8	3	3
+B053	direct	6.4.6	3	3
+B053	direct	7.15.2	3	3
+B053	direct	8.19.2	3	3
+B053	direct	9.2.6	3	3
+B053	direct	9.7.4	1	1
+B054	perm	1.6.4	3	3
+B054	perm	10.18.6	1	2
+B054	perm	12.17.5	3	3
+B054	perm	12.8.4	4	4
+B054	perm	13.11.5	3	3
+B054	perm	14.12.1	3	3
+B054	perm	15.12.1	1	2
+B054	perm	15.15.2	4	4
+B054	perm	16.11.3	3	3
+B054	perm	16.12.7	3	3
+B054	perm	16.8.4	3	3
+B054	perm	17.20.1	3	3
+B054	perm	17.8.1	3	3
+B054	perm	18.1.5	3	3
+B054	perm	18.16.7	3	3
+B054	perm	19.3.5	3	3
+B054	perm	2.1.5	3	3
+B054	perm	2.9.1	3	3
+B054	perm	20.1.5	1	2
+B054	perm	21.1.7	1	2
+B054	perm	21.13.7	3	3
+B054	perm	21.2.1	1	2
+B054	perm	21.9.2	1	2
+B054	perm	23.13.2	3	3
+B054	perm	23.20.2	1	2
+B054	perm	24.10.7	1	2
+B054	perm	3.10.4	4	4
+B054	perm	3.14.2	1	2
+B054	perm	3.18.1	3	3
+B054	perm	3.20.4	3	3
+B054	perm	3.3.3	3	3
+B054	perm	4.7.5	3	3
+B054	perm	5.14.2	3	3
+B054	perm	6.7.2	3	3
+B054	perm	7.17.7	1	2
+B054	perm	8.12.2	1	2
+B054	perm	9.14.3	3	3
+B054	perm	9.17.5	3	3
+B056	ornament	1.5.3		3
+B056	ornament	11.11.7		3
+B056	ornament	13.8.1		3
+B056	ornament	17.19.4		3
+B056	ornament	17.20.1		2
+B056	ornament	17.4.5		2
+B056	ornament	17.5.7		3
+B056	ornament	18.10.6		2
+B056	ornament	18.3.3		3
+B056	ornament	19.2.5		2
+B056	ornament	19.20.4		3
+B056	ornament	20.3.6		3
+B056	ornament	21.14.5		2
+B056	ornament	21.2.2		2
+B056	ornament	22.13.6		3
+B056	ornament	23.11.7		2
+B056	ornament	4.3.3		3
+B056	ornament	4.5.4		3
+B056	ornament	5.16.1		3
+B056	ornament	5.19.3		2
+B056	ornament	7.18.7		3
+B057	weak	11.1.7	2	2
+B057	weak	15.15.6	2	2
+B057	weak	16.3.3	3	3
+B057	weak	19.11.3	3	3
+B057	weak	2.6.4	3	3
+B057	weak	3.3.3	3	3
+B057	weak	7.18.3	2	2
+B059	direct	10.16.6	2	2
+B059	direct	10.17.3	3	3
+B059	direct	10.2.1	3	3
+B059	direct	11.4.2	3	3
+B059	direct	11.9.7	3	3
+B059	direct	13.3.1	2	2
+B059	direct	14.15.5	2	2
+B059	direct	15.6.4	2	2
+B059	direct	16.10.4	3	3
+B059	direct	16.3.5	2	2
+B059	direct	17.10.5	3	3
+B059	direct	17.14.5	3	3
+B059	direct	17.19.7	3	3
+B059	direct	17.4.1	3	3
+B059	direct	18.11.3	4	4
+B059	direct	18.16.7	3	3
+B059	direct	18.3.3	3	3
+B059	direct	19.4.5	3	3
+B059	direct	20.1.4	2	2
+B059	direct	21.3.2	3	3
+B059	direct	21.6.4	3	3
+B059	direct	22.11.6	3	3
+B059	direct	22.16.1	3	3
+B059	direct	23.12.1	2	2
+B059	direct	23.18.2	3	3
+B059	direct	3.20.5	2	2
+B059	direct	4.17.2	3	3
+B059	direct	4.4.1	2	2
+B059	direct	5.11.2	2	2
+B059	direct	6.19.4	2	2
+B059	direct	6.9.3	3	3
+B059	direct	7.15.4	4	4
+B059	direct	7.18.4	3	3
+B059	direct	7.6.1	3	3
+B059	direct	8.10.2	3	3
+B059	direct	8.15.5	3	3
+B059	direct	9.18.6	3	3
+B060	perm	1.10.5	2	3
+B060	perm	1.6.7	2	3
+B060	perm	10.11.1	2	3
+B060	perm	11.14.2	2	3
+B060	perm	16.16.5	1	2
+B060	perm	16.19.5	2	3
+B060	perm	16.7.1	2	3
+B060	perm	17.20.4	2	3
+B060	perm	18.4.7	2	3
+B060	perm	19.17.1	1	2
+B060	perm	2.12.6	1	2
+B060	perm	2.2.7	2	3
+B060	perm	21.11.6	2	3
+B060	perm	22.12.1	2	3
+B060	perm	22.2.7	2	3
+B060	perm	24.14.5	1	2
+B060	perm	5.12.7	2	3
+B060	perm	6.6.4	2	3
+B060	perm	7.5.2	1	2
+B060	perm	8.10.7	1	2
+B060	perm	8.5.7	1	2
+B061	ornament	1.1.4		3
+B061	ornament	10.11.8		3
+B061	ornament	11.2.2		3
+B061	ornament	12.10.3		2
+B061	ornament	13.1.5		2
+B061	ornament	13.16.2		2
+B061	ornament	13.8.6		3
+B061	ornament	14.16.2		3
+B061	ornament	14.3.5		2
+B061	ornament	14.5.8		1
+B061	ornament	15.15.8		3
+B061	ornament	15.6.5		3
+B061	ornament	16.11.6		3
+B061	ornament	17.19.2		2
+B061	ornament	17.2.7		3
+B061	ornament	19.1.4		3
+B061	ornament	19.15.7		2
+B061	ornament	19.9.6		3
+B061	ornament	20.12.3		3
+B061	ornament	21.2.3		3
+B061	ornament	21.9.4		3
+B061	ornament	22.18.3		2
+B061	ornament	23.12.5		2
+B061	ornament	23.17.3		3
+B061	ornament	3.11.5		3
+B061	ornament	4.11.2		3
+B061	ornament	5.5.5		4
+B061	ornament	6.14.3		3
+B061	ornament	6.5.3		3
+B061	ornament	6.7.6		2
+B061	ornament	8.8.5		2
+B061	ornament	9.17.6		3
+B062	perm	1.17.3	3	3
+B062	perm	11.12.2	3	3
+B062	perm	11.9.5	4	4
+B062	perm	12.19.5	3	3
+B062	perm	12.8.7	2	2
+B062	perm	13.12.2	2	2
+B062	perm	13.15.7	3	3
+B062	perm	14.14.3	3	3
+B062	perm	14.17.8	3	3
+B062	perm	15.20.7	3	3
+B062	perm	16.13.3	3	3
+B062	perm	19.8.5	3	3
+B062	perm	2.16.8	2	2
+B062	perm	20.15.7	3	3
+B062	perm	21.14.4	3	3
+B062	perm	24.11.5	3	3
+B062	perm	24.16.8	3	3
+B062	perm	24.18.5	3	3
+B062	perm	24.9.6	4	4
+B062	perm	3.2.6	3	3
+B062	perm	4.4.8	3	3
+B062	perm	4.6.5	3	3
+B062	perm	5.1.6	2	2
+B062	perm	5.14.8	3	3
+B062	perm	5.3.4	3	3
+B062	perm	6.12.6	2	2
+B062	perm	6.16.5	2	2
+B062	perm	7.3.4	3	3
+B062	perm	8.18.3	3	3
+B062	perm	9.13.4	3	3
+B064	ornament	1.14.5		3
+B064	ornament	1.9.1		3
+B064	ornament	10.14.5		3
+B064	ornament	10.9.3		2
+B064	ornament	12.12.7		3
+B064	ornament	13.11.3		2
+B064	ornament	15.4.5		3
+B064	ornament	16.3.3		3
+B064	ornament	17.16.1		2
+B064	ornament	18.15.1		3
+B064	ornament	19.17.2		3
+B064	ornament	19.6.3		3
+B064	ornament	19.9.7		2
+B064	ornament	2.10.5		3
+B064	ornament	21.14.4		3
+B064	ornament	22.20.1		3
+B064	ornament	23.6.3		3
+B064	ornament	4.13.6		2
+B064	ornament	5.15.5		3
+B064	ornament	6.17.1		3
+B064	ornament	9.15.1		2
+B064	ornament	9.19.1		3
+B065	weak	11.2.4	3	3
+B065	weak	15.8.5	2	2
+B065	weak	16.9.6		3
+B065	weak	17.4.8	3	3
+B065	weak	17.9.2	2	2
+B065	weak	18.6.3	3	3
+B065	weak	20.1.4	2	2
+B065	weak	21.19.4	3	3
+B065	weak	23.11.5	3	3
+B065	weak	23.13.3	3	3
+B065	weak	6.13.4	3	3
+B065	weak	6.7.5	2	2
+B065	weak	8.3.3	3	3
+B066	ornament	1.7.7		3
+B066	ornament	10.2.4		3
+B066	ornament	12.11.4		2
+B066	ornament	12.14.7		2
+B066	ornament	12.17.3		2
+B066	ornament	12.3.3		3
+B066	ornament	13.6.6		4
+B066	ornament	14.1.2		3
+B066	ornament	14.9.8		2
+B066	ornament	15.11.5		3
+B066	ornament	15.17.7		3
+B066	ornament	16.3.4		3
+B066	ornament	17.16.2		3
+B066	ornament	19.15.7		2
+B066	ornament	19.8.2		3
+B066	ornament	20.10.3		3
+B066	ornament	20.16.5		2
+B066	ornament	20.17.5		3
+B066	ornament	20.5.5		3
+B066	ornament	20.8.3		3
+B066	ornament	21.17.2		2
+B066	ornament	21.6.5		3
+B066	ornament	22.18.5		2
+B066	ornament	24.10.7		3
+B066	ornament	3.8.8		2
+B066	ornament	5.4.6		2
+B066	ornament	6.10.3		2
+B066	ornament	6.14.6		2
+B066	ornament	6.4.8		2
+B066	ornament	7.14.2		3
+B066	ornament	8.10.6		3
+B066	ornament	9.4.5		3
+B066	ornament	9.6.6		2

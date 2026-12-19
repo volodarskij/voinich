@@ -1,0 +1,6 @@
+mode	books	read	correct_neighbor	full_key	n	calls	located	exact
+blank	12	0	0	0	0	0	0	0
+direct	12	12	12	12	383	384	383	383
+ornament	12	12	12	0	0	319	0	0
+perm	12	12	12	1	357	358	357	89
+weak	12	12	12	12	83	86	83	83

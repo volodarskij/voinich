@@ -1,0 +1,5 @@
+threshold	ratio	green_leaf	red_stem	red_root	correct_cue	correct_type
+40	0	9	0	4	2	3
+40	1.25	9	0	3	2	3
+40	2	9	0	1	2	3
+60	1.25	9	0	2	1	4

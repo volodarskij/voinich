@@ -1,0 +1,17 @@
+mode	n	kind	reps	excluded	admissible	reject_true	key_found	recovery
+one	225	key	500	2	3.868	7	475	0.96962
+one	225	independent	500	243	1.122			
+one	225	flat	500	0	23.616	7	25	0.2572
+one	225	same-margins	500	89	0.922			
+row	191	key	500	0	5.068	5	415	0.89317
+row	191	independent	500	306	1.29			
+row	191	flat	500	0	23.576	8	16	0.22482
+row	191	same-margins	500	470	0.164			
+more	432	key	500	5	3.39	11	467	0.95879
+more	432	independent	500	497	0.008			
+more	432	flat	500	0	23.42	11	22	0.24616
+more	432	same-margins	500	500	0.0			
+loose	488	key	500	10	2.006	15	495	0.99301
+loose	488	independent	500	500	0.0			
+loose	488	flat	500	0	23.3	21	25	0.24936
+loose	488	same-margins	500	500	0.0			

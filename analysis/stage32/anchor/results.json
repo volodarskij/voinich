@@ -1,0 +1,823 @@
+{
+  "sha256": {
+    "ZL": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "IT": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5"
+  },
+  "f49v": {
+    "ZL": {
+      "runs": [
+        [
+          "f",
+          "o",
+          "r",
+          "y",
+          "e",
+          "@140;"
+        ],
+        [
+          "p",
+          "o",
+          "@192;",
+          "y",
+          "e",
+          "@140;"
+        ],
+        [
+          "p",
+          "o",
+          "@192;",
+          "y",
+          "e",
+          "@140;"
+        ]
+      ],
+      "tail": [
+        "d",
+        "y",
+        "e",
+        "k",
+        "y"
+      ],
+      "initial_of_runs": [
+        "f",
+        "p",
+        "p"
+      ],
+      "raw_triple": {
+        "width": 3,
+        "solutions": 1,
+        "examples": [
+          [
+            [
+              "y",
+              "e",
+              "@140;"
+            ],
+            [
+              4,
+              12,
+              19
+            ]
+          ]
+        ]
+      }
+    },
+    "IT": {
+      "runs": [
+        [
+          "f",
+          "o",
+          "r",
+          "y",
+          "e",
+          "?"
+        ],
+        [
+          "p",
+          "o",
+          "?",
+          "y",
+          "e",
+          "?"
+        ],
+        [
+          "p",
+          "o",
+          "?",
+          "y",
+          "e",
+          "?"
+        ]
+      ],
+      "tail": [
+        "d",
+        "y",
+        "s",
+        "k",
+        "y"
+      ],
+      "initial_of_runs": [
+        "f",
+        "p",
+        "p"
+      ],
+      "raw_triple": {
+        "width": 2,
+        "solutions": 1,
+        "examples": [
+          [
+            [
+              "y",
+              "e"
+            ],
+            [
+              4,
+              12,
+              19
+            ]
+          ]
+        ]
+      }
+    },
+    "GC": {
+      "runs": [
+        [
+          "g",
+          "o",
+          "y",
+          "9",
+          "c",
+          "@166;"
+        ],
+        [
+          "g",
+          "o",
+          "@164;",
+          "9",
+          "c",
+          "@166;"
+        ],
+        [
+          "g",
+          "o",
+          "@164;",
+          "9",
+          "c",
+          "@166;"
+        ]
+      ],
+      "tail": [
+        "8",
+        "9",
+        "c",
+        "h",
+        "9"
+      ],
+      "initial_of_runs": [
+        "g",
+        "g",
+        "g"
+      ],
+      "raw_triple": {
+        "width": 3,
+        "solutions": 1,
+        "examples": [
+          [
+            [
+              "9",
+              "c",
+              "@166;"
+            ],
+            [
+              4,
+              12,
+              19
+            ]
+          ]
+        ]
+      }
+    },
+    "FG": {
+      "runs": [
+        [
+          "F",
+          "O",
+          "2",
+          "G",
+          "?",
+          "?"
+        ],
+        [
+          "P",
+          "O",
+          "?",
+          "G",
+          "?",
+          "?"
+        ],
+        [
+          "P",
+          "O",
+          "R",
+          "G",
+          "?",
+          "?"
+        ]
+      ],
+      "tail": [
+        "8",
+        "G",
+        "?",
+        "D",
+        "G"
+      ],
+      "initial_of_runs": [
+        "F",
+        "P",
+        "P"
+      ],
+      "raw_triple": {
+        "width": 1,
+        "solutions": 11,
+        "examples": [
+          [
+            [
+              "O"
+            ],
+            [
+              2,
+              10,
+              17
+            ]
+          ],
+          [
+            [
+              "G"
+            ],
+            [
+              4,
+              12,
+              19
+            ]
+          ],
+          [
+            [
+              "G"
+            ],
+            [
+              4,
+              12,
+              23
+            ]
+          ],
+          [
+            [
+              "G"
+            ],
+            [
+              4,
+              12,
+              26
+            ]
+          ],
+          [
+            [
+              "G"
+            ],
+            [
+              4,
+              19,
+              23
+            ]
+          ],
+          [
+            [
+              "G"
+            ],
+            [
+              4,
+              19,
+              26
+            ]
+          ],
+          [
+            [
+              "G"
+            ],
+            [
+              4,
+              23,
+              26
+            ]
+          ],
+          [
+            [
+              "G"
+            ],
+            [
+              12,
+              19,
+              23
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "f49v_zl_tests": {
+    "f_p_only": {
+      "width": 3,
+      "solutions": 1,
+      "examples": [
+        [
+          [
+            "y",
+            "e",
+            "@140;"
+          ],
+          [
+            4,
+            12,
+            19
+          ]
+        ]
+      ]
+    },
+    "r_192_only": {
+      "width": 5,
+      "solutions": 1,
+      "examples": [
+        [
+          [
+            "o",
+            "r",
+            "y",
+            "e",
+            "@140;"
+          ],
+          [
+            2,
+            10,
+            17
+          ]
+        ]
+      ]
+    },
+    "both": {
+      "width": 6,
+      "solutions": 1,
+      "examples": [
+        [
+          [
+            "f",
+            "o",
+            "r",
+            "y",
+            "e",
+            "@140;"
+          ],
+          [
+            1,
+            9,
+            16
+          ]
+        ]
+      ]
+    },
+    "all_pairs_after_r_192": {
+      "fp": 6,
+      "fk": 5,
+      "ft": 5,
+      "pk": 5,
+      "pt": 5,
+      "kt": 5
+    },
+    "bound": {
+      "n_pos_triples": 165,
+      "max_expected": "3/135343007800",
+      "upper_p": 2.216590312839198e-11,
+      "counts": {
+        "f": 3,
+        "o": 3,
+        "r": 3,
+        "y": 5,
+        "e": 4,
+        "@140;": 3,
+        "k": 2,
+        "s": 1,
+        "@164;": 1,
+        "d": 1
+      }
+    },
+    "cond": {
+      "positions": [
+        1,
+        7,
+        9,
+        16,
+        25
+      ],
+      "total": 30,
+      "FP": 3,
+      "any_pair": 18
+    }
+  },
+  "f49v_gc_y164": {
+    "width": 6,
+    "solutions": 1,
+    "examples": [
+      [
+        [
+          "g",
+          "o",
+          "y",
+          "9",
+          "c",
+          "@166;"
+        ],
+        [
+          1,
+          9,
+          16
+        ]
+      ]
+    ]
+  },
+  "f57v3": {
+    "ZL": {
+      "cells": 68,
+      "slot_9": [
+        "f",
+        "f",
+        "p",
+        "p"
+      ],
+      "variable_slots_first68": {
+        "3": [
+          "[d:j]",
+          "d",
+          "d",
+          "d"
+        ],
+        "9": [
+          "f",
+          "f",
+          "p",
+          "p"
+        ],
+        "16": [
+          "I",
+          "c",
+          "c",
+          "c"
+        ]
+      },
+      "extra": []
+    },
+    "GC": {
+      "cells": 68,
+      "slot_9": [
+        "f",
+        "w",
+        "g",
+        "g"
+      ],
+      "variable_slots_first68": {
+        "3": [
+          "&",
+          "8",
+          "8",
+          "8"
+        ],
+        "9": [
+          "f",
+          "w",
+          "g",
+          "g"
+        ],
+        "12": [
+          "x",
+          "y",
+          "y",
+          "y"
+        ],
+        "15": [
+          "(",
+          "9",
+          "9",
+          "9"
+        ],
+        "16": [
+          "@200;",
+          "E",
+          "E",
+          "E"
+        ]
+      },
+      "extra": []
+    },
+    "IT": {
+      "cells": 69,
+      "slot_9": [
+        "f",
+        "f",
+        "p",
+        "p"
+      ],
+      "variable_slots_first68": {
+        "8": [
+          "k",
+          "m",
+          "k",
+          "k"
+        ],
+        "9": [
+          "f",
+          "f",
+          "p",
+          "p"
+        ],
+        "17": [
+          "?",
+          "?",
+          "?",
+          "r"
+        ]
+      },
+      "extra": [
+        "n"
+      ]
+    }
+  },
+  "order_check_ZL": [
+    {
+      "projected": "fryor",
+      "single_r": [
+        "fryo",
+        "fyor"
+      ],
+      "matches": []
+    },
+    {
+      "projected": "fryor",
+      "single_r": [
+        "fryo",
+        "fyor"
+      ],
+      "matches": []
+    },
+    {
+      "projected": "fryor",
+      "single_r": [
+        "fryo",
+        "fyor"
+      ],
+      "matches": []
+    },
+    {
+      "projected": "fryor",
+      "single_r": [
+        "fryo",
+        "fyor"
+      ],
+      "matches": []
+    }
+  ],
+  "shared_rare_ZL": [],
+  "f66r": {
+    "ZL": {
+      "23_to_25": [
+        "f",
+        "@169;",
+        "x"
+      ],
+      "36_to_43": [
+        "f",
+        "c",
+        "@172;",
+        "x",
+        "t",
+        "o",
+        "@195;",
+        "l"
+      ]
+    },
+    "IT": {
+      "23_to_25": [
+        "f",
+        "?",
+        "x"
+      ],
+      "36_to_43": [
+        "f",
+        "c",
+        "r",
+        "x",
+        "t",
+        "o",
+        "?",
+        "l"
+      ]
+    },
+    "GC": {
+      "23_to_25": [
+        "w",
+        "@165;",
+        "|"
+      ],
+      "36_to_43": [
+        "w",
+        "E",
+        "@203;",
+        "@199;",
+        "k",
+        "o",
+        "@202;",
+        "e"
+      ]
+    },
+    "FG": {
+      "23_to_25": [
+        "P",
+        "O",
+        "Y"
+      ],
+      "36_to_43": [
+        "F",
+        "C",
+        "?",
+        "Y",
+        "H",
+        "O",
+        "R",
+        "E"
+      ]
+    }
+  },
+  "additional_lists": {
+    "ZL": {
+      "streams": 71,
+      "talls": {
+        "f66r": {
+          "f": 4,
+          "t": 2,
+          "p": 1
+        },
+        "f76r": {
+          "k": 1
+        }
+      },
+      "max": {
+        "literal": {
+          "within": 2,
+          "between": 2
+        },
+        "fp": {
+          "within": 2,
+          "between": 2
+        },
+        "fk": {
+          "within": 2,
+          "between": 2
+        },
+        "ft": {
+          "within": 2,
+          "between": 2
+        },
+        "pk": {
+          "within": 2,
+          "between": 2
+        },
+        "pt": {
+          "within": 2,
+          "between": 2
+        },
+        "kt": {
+          "within": 2,
+          "between": 2
+        }
+      }
+    },
+    "IT": {
+      "streams": 71,
+      "talls": {
+        "f66r": {
+          "f": 4,
+          "t": 2,
+          "p": 1
+        },
+        "f76r": {
+          "k": 1
+        }
+      },
+      "max": {
+        "literal": {
+          "within": 2,
+          "between": 2
+        },
+        "fp": {
+          "within": 2,
+          "between": 2
+        },
+        "fk": {
+          "within": 2,
+          "between": 2
+        },
+        "ft": {
+          "within": 2,
+          "between": 2
+        },
+        "pk": {
+          "within": 2,
+          "between": 2
+        },
+        "pt": {
+          "within": 2,
+          "between": 2
+        },
+        "kt": {
+          "within": 2,
+          "between": 2
+        }
+      }
+    }
+  },
+  "right_text": {
+    "ZL": {
+      "six": {
+        "first": {
+          "observed": 3,
+          "mean": 3.1666666666666665,
+          "ge": 20,
+          "total": 36,
+          "max": 8
+        },
+        "last": {
+          "observed": 5,
+          "mean": 4.833333333333333,
+          "ge": 22,
+          "total": 36,
+          "max": 8
+        },
+        "common_words": {
+          "observed": 3,
+          "mean": 3.0,
+          "ge": 23,
+          "total": 36,
+          "max": 6
+        }
+      },
+      "five": {
+        "first": {
+          "observed": 3,
+          "mean": 3.4,
+          "ge": 17,
+          "total": 25,
+          "max": 8
+        },
+        "last": {
+          "observed": 5,
+          "mean": 4.6,
+          "ge": 15,
+          "total": 25,
+          "max": 6
+        },
+        "common_words": {
+          "observed": 3,
+          "mean": 3.4,
+          "ge": 19,
+          "total": 25,
+          "max": 5
+        }
+      }
+    },
+    "IT": {
+      "six": {
+        "first": {
+          "observed": 3,
+          "mean": 3.1666666666666665,
+          "ge": 20,
+          "total": 36,
+          "max": 8
+        },
+        "last": {
+          "observed": 6,
+          "mean": 4.833333333333333,
+          "ge": 9,
+          "total": 36,
+          "max": 8
+        },
+        "common_words": {
+          "observed": 4,
+          "mean": 2.6666666666666665,
+          "ge": 10,
+          "total": 36,
+          "max": 5
+        }
+      },
+      "five": {
+        "first": {
+          "observed": 3,
+          "mean": 3.4,
+          "ge": 17,
+          "total": 25,
+          "max": 8
+        },
+        "last": {
+          "observed": 6,
+          "mean": 4.8,
+          "ge": 6,
+          "total": 25,
+          "max": 7
+        },
+        "common_words": {
+          "observed": 4,
+          "mean": 3.0,
+          "ge": 9,
+          "total": 25,
+          "max": 5
+        }
+      }
+    }
+  }
+}

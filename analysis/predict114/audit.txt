@@ -1,0 +1,25 @@
+unmatched 0
+8 all 9789 2152
+6 Counter({('same', 'ok'): 7003, ('same', 'err'): 1884, ('unclear', 'ok'): 615, ('unclear', 'err'): 247, ('diff', 'ok'): 19, ('diff', 'rescued'): 12, ('diff', 'err'): 9})
+7 Counter({('same', 'ok'): 7033, ('same', 'err'): 1915, ('unclear', 'ok'): 580, ('unclear', 'err'): 206, ('diff', 'ok'): 24, ('diff', 'err'): 22, ('diff', 'rescued'): 9})
+unanimous 8529 1794
+8 t->k 250 250
+6 Counter({('same', 'err'): 238, ('unclear', 'err'): 12})
+7 Counter({('same', 'err'): 236, ('unclear', 'err'): 14})
+unanimous 230 230
+8 high 4541 124
+6 Counter({('same', 'ok'): 4087, ('unclear', 'ok'): 325, ('same', 'err'): 114, ('unclear', 'err'): 6, ('diff', 'ok'): 5, ('diff', 'rescued'): 4})
+7 Counter({('same', 'ok'): 4085, ('unclear', 'ok'): 329, ('same', 'err'): 113, ('unclear', 'err'): 9, ('diff', 'ok'): 3, ('diff', 'rescued'): 2})
+unanimous 4037 109
+9 all 9789 2139
+6 Counter({('same', 'ok'): 7018, ('same', 'err'): 1869, ('unclear', 'ok'): 613, ('unclear', 'err'): 249, ('diff', 'ok'): 19, ('diff', 'rescued'): 12, ('diff', 'err'): 9})
+7 Counter({('same', 'ok'): 7047, ('same', 'err'): 1901, ('unclear', 'ok'): 579, ('unclear', 'err'): 207, ('diff', 'ok'): 24, ('diff', 'err'): 22, ('diff', 'rescued'): 9})
+unanimous 8529 1780
+9 t->k 220 220
+6 Counter({('same', 'err'): 209, ('unclear', 'err'): 11})
+7 Counter({('same', 'err'): 207, ('unclear', 'err'): 13})
+unanimous 201 201
+[]
+Counter({('k', 'k'): 370, ('t', 't'): 292, ('t', 'k'): 24, ('k', 't'): 19})
+Counter({'t': 203, 'k': 16})
+[['f113r.23.w3', 3, 'chal', 'chol', 'chol', 'a', 'o', 'o', 'o', 'o', 1, '0.82426'], ['f113r.41.w2', 1, 'oin', 'ain', 'ain', 'o', 'a', 'a', 'a', 'a', 1, '0.93443'], ['f113r.42.w3', 1, 'ar', 'or', 'or', 'a', 'o', 'o', 'o', 'o', 1, '0.5525'], ['f113r.45.w2', 1, 'or', 'ar', 'ar', 'o', 'a', 'a', 'a', 'a', 1, '0.58724']]

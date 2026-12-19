@@ -1,0 +1,7 @@
+group	n	examples	left	right	agreement
+1	19	chees ches chear char cheor	or ar chear	aiin ar ol	0.7421052631578949
+2	37	cheody checthy chdy sheky checkhy	qotain qokain qokaiin	qokain qokedy qokaiin	0.7216216216216216
+3	28	otain okain ykaiin otaiin dar	aiiin aiin ain	ol shedy shey	0.5535714285714285
+4	33	otchol choty cheo cthol otol	cho sho chodaiin	daiin chol cthy	0.7545454545454545
+5	15	otedy oteedy opchedy okedy lchedy	qokeedy qoteedy qotedy	qokedy qokeedy qotedy	0.8333333333333335
+6	22	qotal qo qokal kchdy tedy	sheey shey opchedy	chedy shedy ol	0.8

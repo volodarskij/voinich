@@ -1,0 +1,17 @@
+mask	extras	keys	medieval	example_id	qokeedy	qokedy	oteedy	qokar	qotaiin	qokey
+0		2925	195	0	adegerit	ademerit	digerit	adeps	adipis	ademit
+1	okeey	641	19	0	adegerit	ademerit	digerit	adeps	adipis	ademit
+2	otedy	962	70	4	adigeris	adiberis	degeris	adimo	ademit	adibis
+3	okeey,otedy	168	11	56	adiceris	adimeris	doceris	adire	adorit	adimis
+4	qoky	952	32	68	adimes	adipes	domes	adirer	adoris	adips
+5	okeey,qoky	220	11	300	careto	carpto	aneto	careri	caneris	carpo
+6	otedy,qoky	266	17	110	canueris	canteris	alueris	cande	caldi	cantis
+7	okeey,otedy,qoky	49	4	500	crepito	credito	rapito	creti	crater	credo
+8	qoteedy	1079	43	4	adigeris	adiberis	degeris	adimo	ademit	adibis
+9	okeey,qoteedy	207	0	220	carueris	carperis	alueris	cardo	caldi	carpis
+10	otedy,qoteedy	342	8	4	adigeris	adiberis	degeris	adimo	ademit	adibis
+11	okeey,otedy,qoteedy	44	0	1001	fleueris	fleberis	laueris	flens	flant	flebis
+12	qoky,qoteedy	313	1	94	canito	caneto	adito	canuit	cadum	caneo
+13	okeey,qoky,qoteedy	55	0	300	careto	carpto	aneto	careri	caneris	carpo
+14	otedy,qoky,qoteedy	98	1	110	canueris	canteris	alueris	cande	caldi	cantis
+15	okeey,otedy,qoky,qoteedy	0	0							

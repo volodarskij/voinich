@@ -1,0 +1,15 @@
+train Counter({1: 864, 0: 729}) p_d 0.5423462986198243
+ZL
+al N 50 D 28 expected 27.167 groups 4 movable selected 4 one-sided p 0.375 min p 0.0833333
+k N 71 D 13 expected 14.833 groups 5 movable selected 5 one-sided p 0.111111 min p 0.0138889
+al_vs_ol N 50 D 28 expected 28.0 groups 0 movable selected 0 one-sided p 1.0 min p 1.0
+ol N 116 D 38
+k_all N 81 D 17 expected 18.0 groups 6 movable selected 7 one-sided p 0.340278 min p 0.0138889
+model N 1769 d 736 prefixes 412 active 119 baseline 736 context 820 gain bits 0.00439 shuffle mean 0.003359 ge 87 /4999
+IT
+al N 50 D 28 expected 28.167 groups 4 movable selected 4 one-sided p 0.75 min p 0.0833333
+k N 78 D 15 expected 17.167 groups 5 movable selected 6 one-sided p 0.069444 min p 0.0069444
+al_vs_ol N 50 D 28 expected 28.0 groups 0 movable selected 0 one-sided p 1.0 min p 1.0
+ol N 120 D 39
+k_all N 90 D 19 expected 20.667 groups 5 movable selected 7 one-sided p 0.145833 min p 0.0208333
+model N 1813 d 751 prefixes 422 active 125 baseline 751 context 853 gain bits 0.005626 shuffle mean 0.004444 ge 44 /4999

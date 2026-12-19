@@ -1,0 +1,49 @@
+edition	left	right	size1	size2	common	score
+ZL	f115r.10	f115r.13	27	57	chedy cheo chol daiin	0.1481481
+ZL	f115r.10	f115r.19	27	30	chedy chol or qokchey qotchedy	0.1851852
+ZL	f115r.10	f115r.22	27	38	chedy or qotchedy	0.1111111
+ZL	f115r.10	f115r.26	27	28	cheo chey chol	0.1111111
+ZL	f115r.8	f115r.13	21	57	cheo cheol dar	0.1428571
+ZL	f115r.8	f115r.19	21	30	al cheody r	0.1428571
+ZL	f115r.8	f115r.22	21	38	aiin ar dar lor	0.1904762
+ZL	f115r.8	f115r.26	21	28	al ar cheo cheody	0.1904762
+ZL	f115r.4	f115r.13	36	57	chedy cheo chody dar qokar qotar qotchy	0.1944444
+ZL	f115r.4	f115r.19	36	30	chedy chor qotchedy shey	0.1333333
+ZL	f115r.4	f115r.22	36	38	chedy chl chody dar qotchedy	0.1388889
+ZL	f115r.4	f115r.26	36	28	cheo chey shey	0.1071429
+ZL	f115r.1	f115r.13	29	57	chedy cheol qol	0.1034483
+ZL	f115r.1	f115r.19	29	30	chedy cheody chor qoky qol qotchedy	0.2068966
+ZL	f115r.1	f115r.22	29	38	chedy ol qotchedy	0.1034483
+ZL	f115r.1	f115r.26	29	28	cheody qoky	0.0714286
+IT	f115r.10	f115r.13	27	55	chedy chol daiin	0.1111111
+IT	f115r.10	f115r.19	27	30	chedy chol or qokchey qotchedy	0.1851852
+IT	f115r.10	f115r.22	27	39	chedy or qotchedy	0.1111111
+IT	f115r.10	f115r.26	27	28	cheo chey chol	0.1111111
+IT	f115r.8	f115r.13	18	55	cheol dar	0.1111111
+IT	f115r.8	f115r.19	18	30	aiin al cheody	0.1666667
+IT	f115r.8	f115r.22	18	39	aiin ar dar lor	0.2222222
+IT	f115r.8	f115r.26	18	28	al ar cheody qokain	0.2222222
+IT	f115r.4	f115r.13	35	55	chedy chody qokar qotchy	0.1142857
+IT	f115r.4	f115r.19	35	30	chedy chor qotchedy shey	0.1333333
+IT	f115r.4	f115r.22	35	39	chedy chl chody qotchedy	0.1142857
+IT	f115r.4	f115r.26	35	28	chey shey	0.0714286
+IT	f115r.1	f115r.13	27	55	chedy qol	0.0740741
+IT	f115r.1	f115r.19	27	30	chedy cheody chor qoky qol qotchedy	0.2222222
+IT	f115r.1	f115r.22	27	39	chedy qotchedy	0.0740741
+IT	f115r.1	f115r.26	27	28	cheody qoky shedy	0.1111111
+ZL_join	f115r.10	f115r.13	25	53	chedy chol daiin	0.12
+ZL_join	f115r.10	f115r.19	25	28	chedy chol qokchey qotchedy	0.16
+ZL_join	f115r.10	f115r.22	25	36	chedy or qotchedy	0.12
+ZL_join	f115r.10	f115r.26	25	28	cheo chey chol	0.12
+ZL_join	f115r.8	f115r.13	19	53	cheol dar	0.1052632
+ZL_join	f115r.8	f115r.19	19	28	al cheody	0.1052632
+ZL_join	f115r.8	f115r.22	19	36	aiin ar dar lor	0.2105263
+ZL_join	f115r.8	f115r.26	19	28	al ar cheody	0.1578947
+ZL_join	f115r.4	f115r.13	35	53	chedy chody qokar qotar qotchy	0.1428571
+ZL_join	f115r.4	f115r.19	35	28	chedy chor qotchedy	0.1071429
+ZL_join	f115r.4	f115r.22	35	36	chedy chl chody qotchedy	0.1142857
+ZL_join	f115r.4	f115r.26	35	28	chey shey	0.0714286
+ZL_join	f115r.1	f115r.13	26	53		0.0
+ZL_join	f115r.1	f115r.19	26	28	cheody chor qoky qotchedy	0.1538462
+ZL_join	f115r.1	f115r.22	26	36	qotchedy	0.0384615
+ZL_join	f115r.1	f115r.26	26	28	cheody qoky	0.0769231

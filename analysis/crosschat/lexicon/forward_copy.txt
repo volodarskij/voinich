@@ -1,0 +1,10 @@
+ZL base 10732 370 0
+ZL nearcopy 10732 363 3165
+ZL nearedit 10732 368 133
+ZL farcopy 10732 321 4531
+ZL faredit 10732 369 123
+IT base 15259 475 0
+IT nearcopy 15259 483 4323
+IT nearedit 15259 475 192
+IT farcopy 15259 438 6376
+IT faredit 15259 479 115

@@ -1,0 +1,51 @@
+variant	fit	symbol	values
+m0100	IT	C	ep ng p rs
+m0100	IT	K	ri
+m0100	IT	P	? y
+m0100	IT	S	? ma rs y
+m0100	IT	T	au gs
+m0100	IT	a	d de
+m0100	IT	c	? m ma
+m0100	IT	d	oc
+m0100	IT	e	l
+m0100	IT	f	ay io y
+m0100	IT	g	? rs
+m0100	IT	h	ep gs p
+m0100	IT	i	no
+m0100	IT	k	io
+m0100	IT	l	ma ng
+m0100	IT	m	c ec
+m0100	IT	n	ue
+m0100	IT	o	e
+m0100	IT	p	s se
+m0100	IT	q	br
+m0100	IT	r	au ma
+m0100	IT	s	ab
+m0100	IT	t	br
+m0100	IT	y	t
+m0000	ZL	C	ab ep ou p u
+m0000	ZL	F	? au
+m0000	ZL	K	ng r ri
+m0000	ZL	P	? y
+m0000	ZL	S	et t
+m0000	ZL	T	? au gs ng se
+m0000	ZL	a	er et il n no
+m0000	ZL	c	? m ma ou u
+m0000	ZL	d	oc re
+m0000	ZL	e	au eb ep n no p pt s se
+m0000	ZL	f	ll
+m0000	ZL	g	? rs
+m0000	ZL	h	ep gs il l p
+m0000	ZL	i	au ma
+m0000	ZL	k	? ep p pt re s se y
+m0000	ZL	l	io ma
+m0000	ZL	m	d n no ou rs u
+m0000	ZL	n	d de gs
+m0000	ZL	o	e eb
+m0000	ZL	p	? ay n no re s se y
+m0000	ZL	q	c ec s
+m0000	ZL	r	il oc ou rs u
+m0000	ZL	s	ab er ou re u
+m0000	ZL	t	c re
+m0000	ZL	y	io t
+m0000	ZL	z	? ab er il

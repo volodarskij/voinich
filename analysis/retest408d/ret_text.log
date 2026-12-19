@@ -1,0 +1,30 @@
+>>>    0s manuscript
+5386 204 227 5385 ['f89v2.26'] [5386, 5385, 5215, 5058, 39020, 37875]
+>>>    0s editions
+H 5216 identical 5189 mismatch 27 less .8 11 alts 6
+[('f70r1', 4), ('f71v', 3), ('f102r2', 3), ('f68v1', 2), ('f70v1', 2), ('f72r2', 2), ('f112v', 2), ('f70v2', 1), ('f72r1', 1)]
+LSI Counter({'same': 5188, 'address': 123, 'rotation': 14, 'modified': 7, 'renumbered': 6}) sources Counter({'RF': 5385, 'GC': 5367, 'H': 5215, 'F': 4059, 'C': 2537, 'CD': 2196, 'U': 1990, 'V': 1918, 'T': 566, 'G': 446, 'K': 208, 'L': 204, 'D': 42, 'X': 37, 'R': 30, 'N': 28, 'J': 12, 'Z': 7, 'Q': 5, 'P': 2, 'I': 1})
+>>>    1s collate
+LSI Counter({'same': 5188, 'address': 123, 'rotation': 14, 'modified': 7, 'renumbered': 6}) sources Counter({'RF': 5385, 'GC': 5367, 'H': 5215, 'F': 4059, 'C': 2537, 'CD': 2196, 'U': 1990, 'V': 1918, 'T': 566, 'G': 446, 'K': 208, 'L': 204, 'D': 42, 'X': 37, 'R': 30, 'N': 28, 'J': 12, 'Z': 7, 'Q': 5, 'P': 2, 'I': 1})
+all [5214, 1876, 2044, 36278, 37919, 32815, 29597, 29550, 29533, 2792, 12934, 11321] distinct 6042
+parallel [5214, 1876, 2044, 35764, 37918, 32388, 29597, 29550, 29533, 2792, 12934, 11321]
+first and disputed [('f1r.1', 'fachys ykal ar ataiin shol shory · y kor sholdy', '· ykal ar · shol shory · y kor ·'), ('f69v.27', 'okeod', '·'), ('f71v.13', '·', '·'), ('f73v.5', 'otoar ykeody okodeey qopchey opaiin qoteedy dpy · qokeody · · oteody shedy otesalod · · · · opchey dy toly · ytedar · qokeey oty yteedy choldy qokalaiin ykaipy orary', 'otoar ykeody · qopchey opaiin qoteedy · · qokeody · · oteody shedy · · · · · · · toly · ytedar · qokeey oty yteedy choldy qokalaiin ykaipy orary')]
+>>>    1s gallery
+>>>    2s margins
+>>>    2s bridge
+300 independent checks
+tested 864 positive settings 288 nonempty 0
+so nim 1 6 0 66
+so nim 0 42 0 3437
+so nimm 1 6 0 66
+so nimm 0 42 0 6874
+valsch vbren 1 6 0 66
+valsch vbren 0 42 0 3396
+palsch ubren 1 6 0 66
+palsch ubren 0 42 0 3396
+gas mich 1 6 0 66
+gas mich 0 42 0 3396
+geis milch 1 6 0 66
+geis milch 0 42 0 3396
+>>>    3s bridge_omit
+Finished in 3.4 s

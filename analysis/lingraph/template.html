@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Войнич · Граф слов</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172f38;--soft:#4b6168;--paper:#fffefa;--line:#d6ddd9;--teal:#096350;--violet:#654689;--tint:#e0f3ec;--route:#633d83;--serif:Georgia,'Times New Roman',serif}
+body{margin:0;background:#f2f3ee;color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1180px;width:95%;margin:32px auto}
+h1,h2,p,h3{margin:0}h1,h2{font:normal clamp(36px,5vw,59px)/1.1 var(--serif);letter-spacing:-.025em}
+h2{font-size:clamp(24px,2.8vw,31px);margin-bottom:13px}
+header,.pair,.bar,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+header{margin:0 4px 22px}header p{max-width:570px}
+.cap{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--teal);margin-bottom:7px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;min-width:0}
+button,select{cursor:pointer;color:inherit;background:var(--paper);border:1px solid #bdccc9;border-radius:9px;font:inherit;padding:8px 12px;min-height:39px;max-width:100%}
+button[aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+button:hover,select:hover{border-color:#27745e;background:#eaf3f1;color:var(--ink)}
+:focus-visible{outline:3px solid #a7512a;outline-offset:2px}
+label,small,footer,.note{font-size:14px;color:var(--soft)}label{display:grid;gap:4px;min-width:0}select{width:100%;color:var(--ink);font-size:16px}
+.tab{display:flex;gap:6px;flex-wrap:wrap}.row{justify-content:start}
+.grid{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,1fr);gap:16px;margin:14px 0}
+#plot{height:372px;position:relative;background:radial-gradient(ellipse,#f1f7f4,transparent 70%);margin:15px 0}
+#plot svg{height:100%;width:100%;display:block}
+.node{position:absolute;transform:translate(-50%,-50%);padding:5px 7px;font-family:var(--serif);font-weight:bold;font-size:18px;letter-spacing:.015em;line-height:1.25;background:#fffefa;border-radius:12px;min-width:72px}
+.node strong{display:block;font:500 13px system-ui}
+.selected{background:#d9efe8;color:var(--teal);border:2px solid var(--teal)}
+.focus{background:var(--teal);color:white;font-size:20px;border:2px solid var(--teal);display:grid;place-items:center;padding:9px 12px}
+#hint{line-height:1.45}#edgeTitle{font-family:var(--serif);font-size:29px;margin:12px 0;overflow-wrap:anywhere}
+#details p{margin:10px 0}#example{background:#f3f2ea;border-radius:10px;padding:13px;margin-top:14px}
+#example .quote{font:19px/1.7 var(--serif);overflow-wrap:anywhere;margin-top:7px}
+mark{color:#18392d;background:#f4d695;border-radius:4px;padding:1px 3px}
+#path{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;gap:8px}
+.routes{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+#cases{min-width:190px}
+.tip{font:23px/1.4 var(--serif);color:var(--violet)}
+form{margin:0}
+.rule{margin:15px 0;border-top:1px solid var(--line)}
+.alt{font:18px/1.6 var(--serif);margin:7px 0;overflow-wrap:anywhere}
+footer{padding:16px 6px}
+@media(max-width:920px){.grid{grid-template-columns:1fr}header p{max-width:100%}.box{padding:16px}}
+@media(max-width:540px){main{margin-top:18px;width:96%}.box{padding:12px}.tab{gap:4px}.tab button{padding:7px 8px;font-size:14px}.routes{grid-template-columns:1fr}.node{font-size:15px;min-width:50px;padding:6px 4px}.focus{font-size:17px}#plot{height:345px}.grid{gap:10px}#edgeTitle{font-size:25px}#details{font-size:15px}.note,small{font-size:13px}.bar{gap:9px}.bar label{min-width:0;flex:1 0 42%}#example .quote{font-size:17px}}
+</style></head>
+<body><main>
+<header><div><div class="cap">Рукопись Войнича · 154 слова</div><h1>Граф слов</h1></div>
+<p>Какие слова подходят к одним и тем же местам строки? Какие стоят подряд? Сравните связи по прогнозам трансформера с теми, что можно прочитать в самой транскрипции.</p></header>
+<section class="box bar">
+<div class="tab"><button id="sim">Сходство по модели</button><button id="adj">Соседство в T</button></div>
+<label>Центр графа<select id="word"></select></label><label id="edition">Транскрипция<select id="ed"><option>ZL</option><option>IT</option></select></label>
+<button id="home">Пример k ↔ t</button>
+</section>
+<div class="grid">
+<section class="box"><div class="cap" id="kicker"></div><h2 id="title"></h2>
+<p id="caption" class="note"></p>
+<div id="plot"></div><p id="hint" class="note"></p></section>
+<section class="box"><div class="cap">Выбранная связь</div>
+<label id="choices">Все связи центра<select id="edge"></select></label>
+<h2 id="edgeTitle" aria-live="polite"></h2><div id="details"></div><div id="example"></div>
+<div class="row" style="margin-top:14px"><button id="go"></button><button id="more">Другой пример</button></div></section>
+</div>
+<section class="box routes"><div><div class="cap">Совпадения в рукописи</div><h2>Слова в одинаковом окружении</h2>
+<label>Совпадает в ZL и IT<select id="cases"></select></label></div>
+<div><div id="context"></div><button id="jump">Открыть эту пару в графе</button></div></section>
+<footer>Узлы отобраны по учебным строкам вне T. Частота в тетради T зависит от транскрипции и отбора целиком читаемых строк. Текст записан в EVA. Границы даны транскрибаторами. По этим связям нельзя установить перевод.<br>Beinecke Rare Book and Manuscript Library, Yale University · MS 408 · ZL3b René Zandbergen и Gabriel Landini · IT2a Takeshi Takahashi</footer>
+</main>
+<script>
+'use strict';
+const data=@DATA@, $=id=>document.getElementById(id), put=(id,s)=>$(id).innerHTML=s,
+fmt=(x,k=3)=>(+x).toFixed(k).replace('.',','), word=()=>$('word').value, ed=()=>$('ed').value,
+opts=(id,items)=>$(id).replaceChildren(...items.map(([v,t])=>new Option(t,v))),
+frames=data.frames.filter(x=>x.readings==='both').sort((a,b)=>Number(b.word1==='qokaiin')-Number(a.word1==='qokaiin'));
+let layer='sim',edges=[],pos=0,ex=0;
+const isSim=()=>layer==='sim',other=r=>r.source===word()?r.target:r.source,
+name=r=>r.source+(isSim()?' — ':' → ')+r.target,
+choice=()=>edges[pos],plot=$('plot');
+function refresh(pair){
+ const w=word(),s=isSim(),edn=ed();
+ $('sim').setAttribute('aria-pressed',s);$('adj').setAttribute('aria-pressed',!s);$('edition').hidden=s;
+ $('edition').style.display=s?'none':'grid';
+ edges=(s?data.similar:data.adj).filter(r=>(r.source===w||r.target===w)&&(s||r.ed===edn))
+   .sort((r,t)=>s?t.mean-r.mean:t.n-r.n||t.leaves-r.leaves||name(r).localeCompare(name(t)));
+ pos=Math.max(0,edges.findIndex(r=>other(r)===pair));ex=0;
+ opts('edge',edges.map((r,j)=>[j,name(r)+'  ·  '+(s?fmt(r.mean):'× '+r.n)]));
+ $('edge').selectedIndex=edges.length?pos:-1;
+ put('kicker',s?'Сходство · 213 связей':'Стрелки · '+edn+' · '+data.adj.filter(r=>r.ed===edn).length+' связей');
+ put('title',w+' · '+edges.length+' '+([11,12,13,14].includes(edges.length%100)?'связей':edges.length%10===1?'связь':[2,3,4].includes(edges.length%10)?'связи':'связей'));
+ put('caption',s?'Оба слова входят в пятёрку ближайших друг для друга в каждой транскрипции. Число у слова — средняя корреляция с центром по 512 местам.':'Слева стоят предшественники, справа — продолжения. Числа показывают, сколько раз пара встретилась в T. Учитываются и сомнительные разделители.');
+ put('hint',s?'Выберите слово на схеме, чтобы увидеть его связь с центром. Тонкие линии показывают связи между соседями. Расстояние на рисунке условно.':'Показано до четырёх пар каждого направления, в том числе выбранная. Полный список доступен в меню связей. Повтор слова показан справа.');
+ update();
+}
+function draw(){
+ const w=plot.clientWidth,h=plot.clientHeight,s=isSim(),x=w/2,y=h/2;
+ let points=[],center={x,y,label:word(),index:-1},paths=[],lines=[];
+ function node(i,a,b){
+   points.push({index:i,x:a,y:b,label:other(edges[i])});
+ }
+ if(s){
+   if(edges.length===3){
+      center.x=w*.26;center.y=h*.24;
+      node(0,w*.74,h*.24);node(1,w*.26,h*.76);node(2,w*.74,h*.76);
+   }else if(edges.length===2){node(0,x,h*.15);node(1,x,h*.85);center.x=w*.32;points[0].x=points[1].x=w*.67}
+   else if(edges.length===1){center.y=h*.25;node(0,x,h*.75)}
+   else if(edges.length===4){[0,1,2,3].forEach((i)=>node(i,w*(i%2?.79:.21),h*(i<2?.20:.80)))}
+   else edges.forEach((r,i)=>{let t=-Math.PI/2+2*i*Math.PI/edges.length;node(i,x+Math.cos(t)*(x-50),y+Math.sin(t)*(y-38))});
+   for(let i=0;i<points.length;i++)for(let j=0;j<i;j++){
+      let a=points[i],b=points[j];
+      if(data.similar.some(r=>(r.source===a.label&&r.target===b.label)||(r.source===b.label&&r.target===a.label)))paths.push([a,b,false,false]);
+   }
+ }else{
+   for(const left of [true,false]){
+     let all=edges.map((_,i)=>i).filter(i=>(edges[i].target===word()&&edges[i].source!==word())===left),ids=all.slice(0,4);
+     if(all.includes(pos)&&!ids.includes(pos))ids[3]=pos;
+     ids.forEach((i,j)=>node(i,left?Math.max(43,w*.14):Math.min(w-43,w*.86),h*(j+.5)/ids.length));
+   }
+ }
+ for(const p of points)paths.push([p,center,p.index===pos,true]);
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ svg.setAttribute('aria-hidden','true');plot.replaceChildren(svg);
+ for(const p of [...points,center]){
+   const b=document.createElement(p.index<0?'div':'button');
+   b.className='node'+(p.index<0?' focus':p.index===pos?' selected':'');
+   b.style.left=p.x+'px';b.style.top=p.y+'px';b.textContent=p.label;
+   if(p.index>=0){
+      const r=edges[p.index];b.innerHTML+='<strong>'+(s?fmt(r.mean):'× '+r.n)+'</strong>';
+      b.setAttribute('aria-label',name(r));b.onclick=()=>{selectEdge(p.index);const next=plot.querySelector('.selected');if(next)next.focus({preventScroll:true})};
+   }
+   plot.append(b);p.wx=b.offsetWidth/2;p.hy=b.offsetHeight/2;
+ }
+ function end(a,b){
+   const dx=b.x-a.x,dy=b.y-a.y,k=Math.min(a.wx/Math.abs(dx||.0001),a.hy/Math.abs(dy||.0001));
+   return [a.x+k*dx,a.y+k*dy];
+ }
+ for(let [a,b,sel,main] of paths){
+    if(!s&&a.x>x)[a,b]=[b,a];
+    const [x1,y1]=end(a,b),[x2,y2]=end(b,a),c=sel?'#066449':main?(s?'#6da493':'#755495'):'#b9c7c2';
+    lines.push('<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+(sel?3:main?1.8:1.2)+'"/>');
+    if(!s){
+       let ang=Math.atan2(y2-y1,x2-x1)*180/Math.PI;
+       lines.push('<path transform="translate('+x2+','+y2+') rotate('+ang+')" fill="'+c+'" d="M0 0 L-9 -4 L-9 4 Z"/>');
+    }
+ }
+ svg.innerHTML=lines.join('');
+}
+function selectEdge(i){pos=i;$('edge').selectedIndex=i;ex=0;update()}
+function update(){
+ const r=choice(),s=isSim();draw();
+ for(const id of ['choices','go','more','example'])$(id).style.display=r?'':'none';
+ if(!r){put('edgeTitle','Связей по этому правилу нет');put('details',s?'У слова нет взаимных соседей сразу в двух пятёрках.':'В выбранных строках T не найдено соседств с другими узлами словаря.');return}
+ put('edgeTitle',name(r));put('go','В центр · '+other(r));$('go').disabled=other(r)===word();
+ if(s){
+   put('details','<p>Корреляция в ZL <b>'+fmt(r.zl)+'</b>, в IT <b>'+fmt(r.it)+'</b>. Ранг второго слова у первого '+r.zl_ab+' и '+r.it_ab+', первого у второго '+r.zl_ba+' и '+r.it_ba+'.</p><p class="note">Связь воспроизвелась в '+r.seeds+' из 3 отдельных запусков. У модели с одним выходом '+(+r.dense?'есть':'отсутствует')+', у случайной '+(+r.init?'есть':'отсутствует')+'.</p>');
+   const examples=data.evidence.filter(t=>r.source===t.source&&r.target===t.target),t=examples[ex%examples.length],ws=t.line.split(' ');
+   ws[t.position-1]='<mark>'+t.original+'</mark>';
+   put('example','<b>'+t.id+'</b> · Подстановка '+(ex%3+1)+' из 3<div class="quote">'+ws.join(' ')+'</div><div class="rule"></div><p>Вместо выделенного слова проверены <b>'+r.source+'</b> и <b>'+r.target+'</b>. Оценки после центрирования в ZL '+fmt(t.zl_a,2)+' и '+fmt(t.zl_b,2)+' бита, в IT '+fmt(t.it_a,2)+' и '+fmt(t.it_b,2)+'.</p><small>Выбран удачный для обоих вариантов пример вне T. Связь рассчитана по всем 512 подстановкам. Больше — лучше.</small>');
+ }else{
+   const more=data.adj.find(t=>t.ed!==ed()&&t.source===r.source&&t.target===r.target);
+   put('details','<p>Встречается <b>'+r.n+'</b> '+([2,3,4].includes(+r.n)?'раза':'раз')+'. Физических листов — '+r.leaves+', сомнительных границ — '+r.uncertain+'. В другой транскрипции T — '+(more?more.n:0)+'.</p><p class="note">В учебной выборке '+ed()+' за пределами T найдено '+r.train_n+' таких пар. Подсчёт по записям, без модели.</p>');
+   const ids=r.addresses.split(' '),[k,t]=ids[ex%ids.length].split(':'),[line,cuts]=data.texts[ed()][k],ws=line.split(' ');
+   ws[t-1]='<mark>'+ws[t-1];ws[t]+='</mark>';
+   put('example','<b>'+k+'</b> · '+(ex%ids.length+1)+' из '+ids.length+'<div class="quote">'+ws.join(' ')+'</div><small>'+(cuts[t-1]===','?'Сомнительная граница по ZL':'Отмеченный пробел')+'</small>');
+   if(ids.length===1)$('more').style.display='none';
+ }
+}
+function showFrame(){
+ const r=frames[$('cases').selectedIndex];
+ put('context',[1,2].map(i=>'<div class="alt">'+r['locus'+i]+' &nbsp; '+r.left+' <mark>'+r['word'+i]+'</mark> '+r.right+'</div>').join('')+'<p class="note">Одинаковые соседи на разных листах T. Корреляция по модели '+fmt(r.r)+'. В выборке показаны все шесть совпадений с теми же адресами и номерами слов в ZL и IT. Крайние слова примера могут быть вне словаря графа.</p>');
+}
+function start(w,pair){$('word').value=w;layer='sim';refresh(pair)}
+opts('word',data.nodes.map(n=>[n.label,n.label]));opts('cases',frames.map((r,i)=>[i,r.word1+' / '+r.word2]));
+$('cases').onchange=showFrame;$('jump').onclick=()=>{let r=frames[$('cases').selectedIndex];start(r.word1,r.word2);$('plot').scrollIntoView({block:'center'})};
+$('word').onchange=$('ed').onchange=()=>refresh();
+$('sim').onclick=()=>{layer='sim';refresh()};$('adj').onclick=()=>{layer='adj';refresh()};
+$('home').onclick=()=>start('qokedy','qotedy');
+$('edge').onchange=()=>selectEdge($('edge').selectedIndex);
+$('go').onclick=()=>{const old=word();$('word').value=other(choice());refresh(old)};
+$('more').onclick=()=>{ex++;update()};
+start('qokedy','qotedy');showFrame();new ResizeObserver(draw).observe(plot);
+</script></body></html>

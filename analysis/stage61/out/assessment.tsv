@@ -1,0 +1,17 @@
+id	n	k	source	start	hits	links	reverse	correct	available	accept	extra_ok	extra_n	transfer	method	true_source	true_start	located	validated	false_positive
+T01	84	58	english	22142	13	13	0	8	8	1	0	0	0	simple	english	22142	1	1	0
+T02	101	70	italian	81625	3	3	10	0	5	0	0	0	0	iid+noise_18pct			0	0	0
+T03	70	49	spanish	48607	8	8	0	4	4	1	0	0	0	simple	spanish	48607	1	1	0
+T04	92	64	french	87635	13	19	0	5	9	0	0	0	0	collisions	french	87635	1	0	0
+T05	72	50	spanish	57734	4	9	5	0	10	0	0	0	0	shuffled+simple			0	0	0
+T06	74	51	italian	203	8	16	21	2	10	0	0	0	0	shuffled+collisions			0	0	0
+T07	113	79	italian	272	9	22	41	0	17	0	0	0	0	iid+simple			0	0	0
+T08	119	83	italian	181	6	17	47	3	15	0	0	0	0	iid+simple			0	0	0
+T09	106	74	german	24759	8	8	4	8	8	1	0	0	0	noise_18pct	german	24759	1	1	0
+T10	94	65	latin	6892	8	8	0	4	4	1	0	0	0	noise_10pct	latin	6892	1	1	0
+T11	117	81	french	17402	24	24	0	13	13	1	0	0	0	simple	french	17402	1	1	0
+T12	81	56	latin	10502	1	1	0	0	6	0	0	0	0	shuffled+noise_10pct			0	0	0
+T13	73	51	german	23186	17	17	0	6	6	1	0	0	0	simple	german	23186	1	1	0
+T14	72	50	italian	168	5	10	24	0	4	0	0	0	0	iid+alternate_25pct			0	0	0
+T15	94	65	spanish	239803	4	9	13	0	9	0	0	0	0	shuffled+simple			0	0	0
+T16	114	79	italian	62899	6	6	3	6	6	1	0	0	0	alternate_25pct	italian	62899	1	1	0

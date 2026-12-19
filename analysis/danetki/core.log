@@ -1,0 +1,14 @@
+data 165 10.3
+fold 373302 epoch 1 0.69534
+fold 373300 epoch 1 0.68827
+fold 373301 epoch 1 0.65496
+fold 373302 epoch 7 0.49827
+fold 373300 epoch 7 0.50151
+fold 373301 epoch 7 0.48515
+fold 373302 epoch 14 0.46119
+{'fold': 2, 'ntrain': 447183, 'ntest': 366314, 'r_down': np.float64(0.7281296433069244), 'r_up': np.float64(0.6790387646176759)}
+fold 373300 epoch 14 0.46773
+{'fold': 0, 'ntrain': 482400, 'ntest': 331097, 'r_down': np.float64(0.750397086787684), 'r_up': np.float64(0.6568080072211157)}
+fold 373301 epoch 14 0.45724
+{'fold': 1, 'ntrain': 697411, 'ntest': 116086, 'r_down': np.float64(0.6793526658750407), 'r_up': np.float64(0.6445759257293486)}
+[{'test': 'network', 'n': 400, 'observed': 0.0825, 'mean': 0.0001895, 'sd': 0.0258851, 'cutoff': 0.07, 'p': 0.00045, 'yes': 1, 'which': 'all', 'sheets': 43, 'wins': 233, 'ties': 0}, {'test': 'lines', 'n': 396, 'observed': 0.0959596, 'mean': 0.000204, 'sd': 0.0322983, 'cutoff': 0.0858586, 'p': 0.00115, 'yes': 1, 'which': 'all', 'sheets': 43, 'wins': 236, 'ties': 0}, {'test': 'measured_upper', 'n': 400, 'observed': 0.1375, 'mean': 0.0001499, 'sd': 0.0356671, 'cutoff': 0.095, 'p': 1e-05, 'yes': 1, 'which': 'all', 'sheets': 43, 'wins': 255, 'ties': 0}, {'test': 'measured_lower', 'n': 400, 'observed': 0.09, 'mean': 0.0002026, 'sd': 0.0333714, 'cutoff': 0.09, 'p': 0.00305, 'yes': 0, 'which': 'all', 'sheets': 43, 'wins': 236, 'ties': 0}]

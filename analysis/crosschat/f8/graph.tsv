@@ -1,0 +1,167 @@
+short	long	nshort	nlong	both
+aiin	aiiin	102	25	f102v2 f103v f105r f105v f106v f107r f107v f112v f113r f113v f115r f115v f116r f34r f38v f76v f78v f80r f86v5 f86v6 f90v1 f99v
+ain	aiin	37	102	f102v2 f103r f103v f104r f104v f105r f105v f106v f107r f107v f108v f111r f111v f112r f112v f113v f114r f115v f116r f26r f31v f39v f48v f55r f76r f76v f78r f79v f80v f86v6 f88v f89r2 f89v1
+akain	akaiin	0	1	
+alain	alaiin	2	3	
+alkain	alkaiin	5	2	f107v
+alkan	alkain	1	5	
+an	ain	3	37	f107r
+arain	araiin	1	7	f108v
+chaiin	chaiiin	33	1	
+chain	chaiin	16	33	f107r f114r f25r f29v f42r f45r f49v
+chan	chain	10	16	f25r f28v f30r
+charain	charaiin	2	1	
+chcthain	chcthaiin	1	1	
+chdain	chdaiin	8	11	f115v f95r1
+cheain	cheaiin	2	3	
+chean	cheain	2	2	f8r f8v
+chedaiin	chedaiiin	14	1	f114r
+chedain	chedaiin	12	14	f104v f105v f107r f112v f114v
+chedan	chedain	1	12	
+cheedain	cheedaiin	2	2	
+cheekain	cheekaiin	3	1	
+chefain	chefaiin	1	1	f40v
+chekaiin	chekaiiin	5	1	
+chekain	chekaiin	5	5	f95r1
+cheodaiin	cheodaiiin	9	1	
+cheodain	cheodaiin	7	9	f104r
+cheokain	cheokaiin	3	2	
+cheotain	cheotaiin	1	1	
+chetain	chetaiin	5	3	
+chetan	chetain	1	5	
+cheykain	cheykaiin	1	1	
+chkain	chkaiin	12	14	f107r
+chodain	chodaiin	8	37	f104v f113r f115v f1r f2v f93r
+chokain	chokaiin	8	14	f86v6
+chokan	chokain	2	8	
+chorain	choraiin	1	3	
+chotain	chotaiin	3	7	
+chtain	chtaiin	2	3	
+ckhain	ckhaiin	1	3	
+cthain	cthaiin	3	11	f44v
+cthan	cthain	2	3	
+daiin	daiiin	185	14	f101v f104v f113v f114r f27r f28v f2v f37v f38v f50r f77r f89r2 f9v
+dain	daiin	91	185	f101v f102r1 f102v2 f103r f103v f104r f107v f108r f108v f10r f10v f111r f111v f112v f114r f114v f115r f116r f11r f11v f13v f14r f15r f17v f1r f22r f23r f23v f27r f28v f29v f2r f30v f32r f32v f33v f35v f36r f37r f37v f38r f38v f39v f3v f40r f42r f42v f43r f45r f45v f47r f47v f48r f49v f55r f56v f5v f75v f76r f78r f78v f79r f7r f7v f80r f80v f81r f81v f82v f83r f83v f84r f84v f85r1 f87v f88v f89r1 f89v1 f89v2 f8r f8v f93r f95v1 f95v2 f96v f99v
+dalain	dalaiin	1	3	
+dan	dain	11	91	f11v f1r f27r f2r f32r f35v f36r f42v f49v
+daraiin	daraiiin	2	1	
+dchain	dchaiin	1	4	
+dchedain	dchedaiin	1	1	f115r
+dcheodain	dcheodaiin	1	1	
+dykain	dykaiin	1	3	
+kaiin	kaiiin	38	3	f107r f86v6
+kain	kaiin	25	38	f103r f106r f106v f107r f111v f113v f114v f80r f80v f81v f86v5 f86v6 f95r1
+kan	kain	2	25	
+kchain	kchaiin	1	2	
+korain	koraiin	1	1	
+laiin	laiiin	9	2	f105r
+lain	laiin	4	9	f111v f116r
+ldaiin	ldaiiin	2	1	
+ldain	ldaiin	1	2	
+lkaiin	lkaiiin	20	1	f107r
+lkain	lkaiin	15	20	f104r f107r f107v f108v f115v f76r f80r
+lkan	lkain	1	15	f116r
+lkeodain	lkeodaiin	1	1	
+lokain	lokaiin	1	1	
+ltain	ltaiin	2	1	
+oain	oaiin	9	18	f107v f112v
+odaiin	odaiiin	43	3	f86v6
+odain	odaiin	10	43	f104v f107v f114v f57r
+odan	odain	2	10	
+okaiin	okaiiin	82	4	f107r f112r f113v f80r
+okain	okaiin	45	82	f103r f103v f104v f106r f106v f107r f107v f108r f108v f111v f112v f113r f113v f114r f33r f33v f39v f50v f55r f75v f76r f76v f78r f79r f79v f80r f80v f81v f82v f84v f86v5 f95v1 f95v2
+okalain	okalaiin	1	0	
+okan	okain	4	45	f103v f111v
+okchain	okchaiin	1	2	
+okchan	okchain	1	1	
+okedain	okedaiin	2	3	
+okeedain	okeedaiin	2	1	
+olaiin	olaiiin	31	1	
+olain	olaiin	9	31	f111v f76r f84r f86v6
+olan	olain	1	9	
+oldain	oldaiin	2	8	
+olkain	olkaiin	15	23	f107v f113r f78v f80r f82v f94r f95v2
+olsain	olsaiin	1	1	
+oltain	oltaiin	2	1	f80v
+opain	opaiin	1	7	
+oraiin	oraiiin	20	1	
+orain	oraiin	13	20	f107v
+osain	osaiin	3	4	
+otaiin	otaiiin	59	1	
+otain	otaiin	41	59	f103r f104r f106v f107r f107v f108r f108v f112r f113v f114r f114v f58v f76v f78v f79r f79v f80r f82v f86v5 f86v6 f95r2
+otalain	otalaiin	1	1	
+otan	otain	3	41	f103v f116r f5r
+otarain	otaraiin	0	1	
+oteain	oteaiin	1	2	f111v
+otedain	otedaiin	2	2	
+oteedan	oteedain	1	1	
+pchedain	pchedaiin	2	4	
+pcheodain	pcheodaiin	1	1	
+pchodain	pchodaiin	2	4	
+porain	poraiin	1	2	f107v
+qoain	qoaiin	5	20	f112r f114r f17v
+qodaiin	qodaiiin	25	1	
+qodain	qodaiin	5	25	f104r f115r f95v1
+qoeedain	qoeedaiin	1	2	f114r
+qofain	qofaiin	1	1	
+qokaiin	qokaiiin	68	2	f104v f29r
+qokain	qokaiin	45	68	f103r f103v f104r f104v f106r f106v f107r f107v f111r f111v f112r f112v f113v f115r f115v f116r f39v f50r f58v f76r f76v f77r f77v f78r f78v f79r f79v f80r f80v f81v f82r f82v f83r f83v f84r f84v f86v6 f95v1
+qokan	qokain	8	45	f103v f111v f116r f75r f78r f79v f80r
+qokchain	qokchaiin	1	2	
+qokeain	qokeaiin	2	1	
+qokedain	qokedaiin	4	3	
+qokeedain	qokeedaiin	1	1	f114r
+qolain	qolaiin	2	3	f76r
+qolkain	qolkaiin	4	2	
+qopdain	qopdaiin	1	1	
+qorain	qoraiin	4	1	
+qosain	qosaiin	1	2	
+qotaiin	qotaiiin	38	1	f104r
+qotain	qotaiin	29	38	f104r f104v f107r f108v f111v f112v f113v f114v f115r f58v f77r f79r f80r f80v f86v5 f86v6
+qotan	qotain	2	29	
+qotchain	qotchaiin	1	1	
+qotodain	qotodaiin	1	1	
+raiin	raiiin	30	1	f76r
+rain	raiin	12	30	f108r f115r f115v f116r f76r f77v f82r
+raraiin	raraiiin	4	1	
+saiin	saiiin	66	1	f15r
+sain	saiin	30	66	f103v f104r f107v f108r f108v f111r f111v f112r f112v f114r f75r f76r f77r f77v f78r f79r f79v f83r f84v
+san	sain	3	30	
+sarain	saraiin	1	2	
+shaiin	shaiiin	18	1	
+shain	shaiin	7	18	f111v
+shan	shain	4	7	
+sheain	sheaiin	2	8	
+shedaiin	shedaiiin	7	1	
+shedain	shedaiin	8	7	
+sheeodain	sheeodaiin	1	1	
+shekaiin	shekaiiin	2	1	
+shekain	shekaiin	3	2	
+sheokain	sheokaiin	1	2	
+shkain	shkaiin	2	4	
+shodain	shodaiin	4	17	f93v
+shodan	shodain	1	4	f1r
+shokain	shokaiin	1	3	
+skain	skaiin	1	3	
+soain	soaiin	1	3	
+solain	solaiin	1	1	
+solkain	solkaiin	2	3	
+sorain	soraiin	1	5	
+taiin	taiiin	28	1	
+tain	taiin	7	28	f107r f107v f76v
+tan	tain	0	7	
+tchain	tchaiin	1	1	
+tchodain	tchodaiin	1	3	
+tdain	tdaiin	2	1	
+tedain	tedaiin	4	3	
+teeodain	teeodaiin	1	2	
+teeodan	teeodain	1	1	
+todain	todaiin	1	6	
+ychedain	ychedaiin	1	2	f108r
+ycheeodain	ycheeodaiin	1	1	
+ydain	ydaiin	5	16	
+ykain	ykaiin	7	24	f107r f55v f86v5
+ykan	ykain	1	7	f55v
+ykeedain	ykeedaiin	1	1	
+ykeodain	ykeodaiin	1	1	
+ytain	ytaiin	9	23	f107r f86v5 f86v6

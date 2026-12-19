@@ -1,0 +1,5 @@
+tokens, windows 26700 {1: 26700, 2: 19867, 3: 14630, 4: 10551, 5: 7402, 6: 5044, 7: 3306, 8: 2065}
+None False Counter({'k': 29, 'd': 13, 's': 6, 'ok': 6, 'ol': 4, 'r': 3, 'chd': 2, 'ked': 2, 'o': 2, 'yd': 2, 'os': 2, 't': 1, 'or': 1, 'f': 1, 'ch': 1, 'qok': 1, 'chk': 1, 'old': 1, 'ot': 1, 'oq': 1, 'olk': 1, 'otl': 1, 'rd': 1})
+ZL False Counter({'k': 39, 'd': 20, 's': 8, 'ol': 6, 'ok': 6, 'r': 5, 'or': 3, 'chd': 2, 'ked': 2, 'o': 2, 'yd': 2, 'os': 2, 'ot': 2, 't': 1, 'f': 1, 'l': 1, 'ch': 1, 'qok': 1, 'chk': 1, 'old': 1, 'ord': 1, 'oq': 1, 'olk': 1, 'ar': 1, 'otl': 1, 'rd': 1, 'kor': 1})
+ZL True Counter({'k': 37, 'd': 19, 's': 8, 'ol': 6, 'ok': 6, 'r': 4, 'chd': 2, 'ked': 2, 'o': 2, 'or': 2, 'yd': 2, 'os': 2, 'ot': 2, 't': 1, 'f': 1, 'ar': 1, 'kor': 1, 'ch': 1, 'qok': 1, 'chk': 1, 'old': 1, 'oq': 1, 'olk': 1, 'ls': 1, 'otl': 1, 'rd': 1})
+IT False Counter({'k': 35, 'd': 21, 's': 8, 'ol': 6, 'ok': 6, 'r': 5, 'o': 3, 'or': 3, 'chd': 2, 'ked': 2, 't': 2, 'yd': 2, 'os': 2, 'ot': 2, 'f': 1, 'ch': 1, 'qok': 1, 'lor': 1, 'chk': 1, 'old': 1, 'ord': 1, 'l': 1, 'oq': 1, 'olk': 1, 'ls': 1, 'ar': 1, 'otl': 1, 'rd': 1, 'kor': 1})

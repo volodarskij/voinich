@@ -1,0 +1,126 @@
+sample	tip	body	confidence	comment
+V001	220	82	cut	Вынос уходит за правую границу
+V002	109	82	normal	
+V003	102	82	unsure	Восходящий штрих справа отделён от петли просветом
+V004	112	82	normal	
+V005	122	86	normal	
+V006	108	82	normal	
+V007	128	82	normal	
+V008	103	82	normal	
+V009	94	66	normal	
+V010	102	82	normal	
+V011	112	82	normal	
+V012	111	82	normal	
+V013	172	82	unsure	Петля касается знака верхней строки
+V014	98	82	normal	
+V015	108	82	normal	
+V016	111	83	normal	
+V017	107	86	normal	
+V018	110	82	cut	Верх петли частично срезан
+V019	112	82	normal	
+V020	220	81	cut	Продолжение верхнего штриха уходит за правую границу
+V021	104	83	normal	
+V022	82	58	normal	
+V023	113	82	normal	
+V024	98	81	unsure	Верх петли близок к соседней строке
+V025	115	81	unsure	Выцветшие штрихи
+V026	180	82	normal	
+V027	122	93	normal	
+V028	112	83	normal	
+V029	101	82	normal	
+V030	205	83	unsure	Справа касается штриха из строки выше
+V031	203	82	normal	
+V032	100	82	normal	
+V033	108	82	normal	
+V034	109	82	normal	
+V035	206	81	unsure	Правый край петли сливается с верхней строкой
+V036	84	59	normal	
+V037	103	82	unsure	Очень слабый контраст
+V038	105	82	normal	
+V039	165	82	normal	
+V040	115	82	normal	
+V041	104	82	normal	
+V042	104	81	unsure	Низкий контраст
+V043	110	81	normal	
+V044	109	82	normal	
+V045	120	82	normal	
+V046	107	82	normal	
+V047	152	81	normal	
+V048	101	85	unsure	Петля сильно выцвела справа
+V049	140	89	normal	
+V050	91	81	normal	
+V051	176	81	normal	
+V052	127	81	normal	
+V053	108	82	normal	
+V054	119	81	normal	
+V055	127	82	normal	
+V056	220	82	cut	Петля срезана справа
+V057	156	82	normal	
+V058	192	82	unsure	Тонкая линия к правой границе похожа на штрих верхней строки
+V059	104	81	normal	
+V060	113	82	normal	
+V061	112	82	normal	
+V062	64	44	normal	
+V063	196	82	normal	
+V064	121	82	normal	
+V065	108	81	normal	
+V066	102	81	normal	
+V067	128	109	normal	
+V068	108	82	normal	
+V069	105	82	normal	
+V070	118	83	normal	
+V071	220	82	cut	Обе линии выходят за правую границу
+V072	97	82	unsure	Тело следующего знака выцвело
+V073	101	82	normal	
+V074	60	43	normal	
+V075	118	81	normal	
+V076	127	72	normal	
+V077	115	86	normal	
+V078	129	81	normal	
+V079	116	82	normal	
+V080	142	82	normal	
+V081	98	82	normal	
+V082	89	62	normal	
+V083	174	67	normal	
+V084	113	82	normal	
+V085	108	81	normal	
+V086	106	81	normal	
+V087	126	82	normal	
+V088	186	82	normal	
+V089	117	81	unsure	Верх петли сливается со знаком соседней строки
+V090	115	82	normal	
+V091	141	82	unsure	Правый край петли едва различим
+V092	105	82	normal	
+V093	191	79	normal	
+V094	108	82	normal	
+V095	106	82	normal	
+V096	96	63	normal	
+V097	102	83	normal	
+V098	117	82	cut	Верх петли срезан
+V099	103	83	normal	
+V100	114	82	normal	
+V101	101	82	normal	
+V102	110	81	normal	
+V103	133	85	normal	
+V104	114	82	unsure	К верхушке петли примыкает штрих сверху
+V105	105	81	normal	
+V106	150	82	normal	
+V107	105	82	normal	
+V108	116	79	normal	
+V109	109	81	normal	
+V110	106	86	unsure	Сильная пятнистость фона
+V111	107	82	normal	
+V112	105	82	normal	
+V113	104	82	normal	
+V114	102	81	normal	
+V115	121	82	normal	
+V116	116	83	normal	
+V117	192	82	normal	
+V118	103	82	normal	
+V119	112	82	normal	
+V120	123	82	normal	
+V121	113	82	normal	
+V122	111	82	normal	
+V123	113	82	normal	
+V124	104	82	normal	
+V125	112	82	normal	

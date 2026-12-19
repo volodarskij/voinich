@@ -1,0 +1,47 @@
+okeey 1142 True
+okaiin 99837 True
+shedy 2235 True
+qokaiin 3170 True
+ol 10445 True
+daiin 22 True
+chey 284 True
+qokeedy 197 True
+al 1397 True
+qokeey 820 True
+chedy 239 True
+aiin 761 True
+FINAL aiin chedy qokeey al qokeedy chey daiin ol qokaiin shedy okaiin okeey
+otal 3941 True
+otedy 4179 True
+otar 59302 True
+oteey 445 True
+okain 3361 True
+qokedy 3742 True
+chol 3176 True
+shey 2006 True
+cheey 7457 True
+qokain 3639 True
+ar 1621 True
+FINAL ar qokain cheey shey chol qokedy okain oteey otar otedy otal
+okar 178 True
+okal 35 True
+lkaiin 225 True
+sheey 659 True
+oteedy 346 True
+lchedy 136 True
+cheol 212 True
+or 71 True
+otaiin 393 True
+FINAL otaiin or cheol lchedy oteedy sheey lkaiin okal okar
+qokey 1257 True
+dain 2149 True
+raiin 3897 True
+qotaiin 254 True
+chdy 1267 True
+qokar 9556 True
+dar 4699 True
+cheo 2528 True
+qokal 566 True
+okeedy 24 True
+otain 572 True
+FINAL otain okeedy qokal cheo dar qokar chdy qotaiin raiin dain qokey

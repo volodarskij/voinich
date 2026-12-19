@@ -1,0 +1,8 @@
+ZL kt all n 13109 correct 9055 bits 0.846197
+ZL kt distant n 13109 correct 9009 bits 0.848803
+ZL prefix all n 10653 correct 5999 bits 1.48146
+ZL prefix distant n 10653 correct 5963 bits 1.487715
+IT kt all n 13370 correct 9178 bits 0.848576
+IT kt distant n 13370 correct 9145 bits 0.851042
+IT prefix all n 10806 correct 6058 bits 1.488699
+IT prefix distant n 10806 correct 6035 bits 1.494085

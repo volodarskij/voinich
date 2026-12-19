@@ -1,0 +1,133 @@
+outer	left	right	dist	twins	ZL	IT	both	plus
+1	f70v2	f70v1	1	0				
+1	f70v2	f71r	2	0				
+1	f70v2	f71v	3	0				
+1	f70v2	f72r1	4	0				
+1	f70v2	f72r2	5	0				
+1	f70v2	f72r3	6	0				
+1	f70v2	f72v3	7	0				
+1	f70v2	f72v2	8	0				
+1	f70v2	f72v1	9	0				
+1	f70v2	f73r	10	0				
+1	f70v2	f73v	11	0				
+1	f70v1	f71r	1	1				
+1	f70v1	f71v	2	0				
+1	f70v1	f72r1	3	0				
+1	f70v1	f72r2	4	0				
+1	f70v1	f72r3	5	0				
+1	f70v1	f72v3	6	0				
+1	f70v1	f72v2	7	0				
+1	f70v1	f72v1	8	0				
+1	f70v1	f73r	9	0				
+1	f70v1	f73v	10	0				
+1	f71r	f71v	1	0				
+1	f71r	f72r1	2	0				
+1	f71r	f72r2	3	0				
+1	f71r	f72r3	4	0				
+1	f71r	f72v3	5	0				
+1	f71r	f72v2	6	0				
+1	f71r	f72v1	7	0				
+1	f71r	f73r	8	0				
+1	f71r	f73v	9	0				
+1	f71v	f72r1	1	1	okeodaly	okeodaly	okeodaly	okeodaly
+1	f71v	f72r2	2	0				
+1	f71v	f72r3	3	0				
+1	f71v	f72v3	4	0				
+1	f71v	f72v2	5	0				
+1	f71v	f72v1	6	0				
+1	f71v	f73r	7	0				
+1	f71v	f73v	8	0				
+1	f72r1	f72r2	1	0				
+1	f72r1	f72r3	2	0				
+1	f72r1	f72v3	3	0				
+1	f72r1	f72v2	4	0				
+1	f72r1	f72v1	5	0				
+1	f72r1	f73r	6	0				
+1	f72r1	f73v	7	0				
+1	f72r2	f72r3	1	0				
+1	f72r2	f72v3	2	0				
+1	f72r2	f72v2	3	0				
+1	f72r2	f72v1	4	0				
+1	f72r2	f73r	5	0				
+1	f72r2	f73v	6	0				
+1	f72r3	f72v3	1	0				
+1	f72r3	f72v2	2	0				
+1	f72r3	f72v1	3	0				
+1	f72r3	f73r	4	0				
+1	f72r3	f73v	5	0				
+1	f72v3	f72v2	1	0				
+1	f72v3	f72v1	2	0				
+1	f72v3	f73r	3	0				
+1	f72v3	f73v	4	0				
+1	f72v2	f72v1	1	0				
+1	f72v2	f73r	2	0				
+1	f72v2	f73v	3	0				
+1	f72v1	f73r	1	0				
+1	f72v1	f73v	2	0				
+1	f73r	f73v	1	0				
+0	f70v2	f70v1	1	0				
+0	f70v2	f71r	2	0	otaldar			
+0	f70v2	f71v	3	0				
+0	f70v2	f72r1	4	0				
+0	f70v2	f72r2	5	0				
+0	f70v2	f72r3	6	0				
+0	f70v2	f72v3	7	0				
+0	f70v2	f72v2	8	0	sheodaly	sheodaly	sheodaly	sheodaly
+0	f70v2	f72v1	9	0				
+0	f70v2	f73r	10	0				
+0	f70v2	f73v	11	0				
+0	f70v1	f71r	1	1				
+0	f70v1	f71v	2	0				
+0	f70v1	f72r1	3	0				
+0	f70v1	f72r2	4	0	okealar			
+0	f70v1	f72r3	5	0				
+0	f70v1	f72v3	6	0				
+0	f70v1	f72v2	7	0	okeolol			
+0	f70v1	f72v1	8	0				
+0	f70v1	f73r	9	0		oteas		
+0	f70v1	f73v	10	0				
+0	f71r	f71v	1	0				
+0	f71r	f72r1	2	0				
+0	f71r	f72r2	3	0				
+0	f71r	f72r3	4	0				
+0	f71r	f72v3	5	0				
+0	f71r	f72v2	6	0				
+0	f71r	f72v1	7	0				
+0	f71r	f73r	8	0				
+0	f71r	f73v	9	0				
+0	f71v	f72r1	1	1	okeodaly	okeodaly	okeodaly	okeodaly
+0	f71v	f72r2	2	0				
+0	f71v	f72r3	3	0				
+0	f71v	f72v3	4	0				
+0	f71v	f72v2	5	0				
+0	f71v	f72v1	6	0				
+0	f71v	f73r	7	0				
+0	f71v	f73v	8	0				
+0	f72r1	f72r2	1	0	otaraldy	otaraldy	otaraldy	otaraldy
+0	f72r1	f72r3	2	0				
+0	f72r1	f72v3	3	0				
+0	f72r1	f72v2	4	0				
+0	f72r1	f72v1	5	0				
+0	f72r1	f73r	6	0				
+0	f72r1	f73v	7	0				
+0	f72r2	f72r3	1	0				
+0	f72r2	f72v3	2	0	chas			
+0	f72r2	f72v2	3	0	qokeodal	qokeodal yly	qokeodal	qokeodal
+0	f72r2	f72v1	4	0				
+0	f72r2	f73r	5	0				
+0	f72r2	f73v	6	0	orary otolam	orary	orary	orary
+0	f72r3	f72v3	1	0	okeolaiin			
+0	f72r3	f72v2	2	0	oeeodaiin			
+0	f72r3	f72v1	3	0				
+0	f72r3	f73r	4	0				
+0	f72r3	f73v	5	0	alaly ypaiin			
+0	f72v3	f72v2	1	0				
+0	f72v3	f72v1	2	0				
+0	f72v3	f73r	3	0				
+0	f72v3	f73v	4	0				
+0	f72v2	f72v1	1	0				
+0	f72v2	f73r	2	0		oksedy		
+0	f72v2	f73v	3	0				
+0	f72v1	f73r	1	0				
+0	f72v1	f73v	2	0				
+0	f73r	f73v	1	0				

@@ -1,0 +1,9 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+reverse 0 erased - base 2453
+base, +qokeeody, +qokeody, +both, paired with keody: [2453, 30, 306, 5, 2, 1, 1, 0]
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+sole key ('de', 's', 'i', 'di', 'di', 'ti', 's') predictions [('qokeeody', 'desidistis'), ('qokeody', 'desidistis'), ('qokeey', 'desidis'), ('qokeedy', 'desiditis'), ('okedy', 'siditis'), ('ykeeody', 'sidistis'), ('dyky', 'tisis'), ('keody', 'idistis'), ('kedy', 'iditis'), ('okeody', 'sidistis'), ('qoky', 'desis'), ('oky', 'sis'), ('qokedy', 'desiditis'), ('qokey', 'desidis'), ('kody', 'istis'), ('dy', 'tis')]
+reverse 1 erased - base 699
+base, +qokeeody, +qokeody, +both, paired with keody: [699, 2, 699, 2, 1, 1, 1, 1]

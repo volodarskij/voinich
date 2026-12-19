@@ -1,0 +1,14 @@
+pilot cases 23 usable 23 positive 23
+shade 1.0 clear 4 of 14 leave-one 0 0 pairs 9 [((0, 1), 3), ((1, 0), 4), ((1, 1), 2)] p 0.5
+clean by quire [('A', 4, 14)]
+clear by prefix Counter({'yt': 2, 'ot': 2}) all Counter({'yt': 5, 'ot': 5, 'yk': 3, 'ok': 1})
+shade 0.75 clear 2 of 14 leave-one 0 0 pairs 9 [((0, 1), 1), ((1, 0), 1), ((1, 1), 7)] p 1.0
+large 0.75 clear 0 of 14 leave-one 0 0 pairs 9 [((1, 0), 1), ((1, 1), 8)] p 0.5
+inner 1.0 clear 4 of 14 leave-one 0 0 pairs 9 [((0, 0), 1), ((0, 1), 2), ((1, 0), 4), ((1, 1), 2)] p 0.5
+test cases 257 usable 256 positive 256
+shade 1.0 clear 47 of 148 leave-one 0.287 0.352 pairs 108 [((0, 0), 15), ((0, 1), 20), ((1, 0), 17), ((1, 1), 56)] p 0.726562
+clean by quire [('B', 2, 16), ('C', 4, 6), ('D', 8, 12), ('E', 3, 23), ('F', 9, 22), ('G', 6, 21), ('H', 1, 6), ('I', 2, 2), ('M', 4, 8), ('O', 2, 13), ('Q', 5, 13), ('S', 1, 6)]
+clear by prefix Counter({'ot': 16, 'ok': 13, 'yk': 9, 'yt': 9}) all Counter({'ok': 42, 'ot': 41, 'yk': 33, 'yt': 32})
+shade 0.75 clear 26 of 148 leave-one 0.143 0.192 pairs 108 [((0, 0), 2), ((0, 1), 20), ((1, 0), 4), ((1, 1), 82)] p 0.998047
+large 0.75 clear 11 of 148 leave-one 0.063 0.083 pairs 108 [((0, 0), 1), ((0, 1), 8), ((1, 1), 99)] p 1.0
+inner 1.0 clear 64 of 148 leave-one 0.404 0.455 pairs 108 [((0, 0), 24), ((0, 1), 22), ((1, 0), 29), ((1, 1), 33)] p 0.173828

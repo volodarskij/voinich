@@ -1,0 +1,46 @@
+model	method	pages	exact	wrong	abstain	auc	positive_half
+author	none	40	0	0	40		0
+author	parity	40	40	0	0	1.0	40
+author	interval	40	40	0	0	1.0	40
+author	parity_pad	40	0	0	40	1.0	40
+author	interval_pad	40	0	0	40	0.5	0
+raw	none	40	0	0	40		2
+raw	parity	40	40	0	0	1.0	40
+raw	interval	40	0	0	40	0.475	0
+raw	parity_pad	40	0	0	40	0.975	40
+raw	interval_pad	40	0	0	40	0.475	0
+lstm	none	40	0	0	40		0
+lstm	parity	40	40	0	0	1.0	40
+lstm	interval	40	0	0	40	0.5	0
+lstm	parity_pad	40	0	0	40	1.0	40
+lstm	interval_pad	40	0	0	40	0.5	0
+lstm_raw	none	40	0	0	40		2
+lstm_raw	parity	40	40	0	0	1.0	40
+lstm_raw	interval	40	0	0	40	0.475	0
+lstm_raw	parity_pad	40	0	0	40	0.975	40
+lstm_raw	interval_pad	40	0	0	40	0.475	0
+conv	none	40	0	0	40		1
+conv	parity	40	40	0	0	1.0	40
+conv	interval	40	0	0	40	0.4875	0
+conv	parity_pad	40	0	0	40	0.9874999999999999	40
+conv	interval_pad	40	0	0	40	0.4875	0
+counts	none	40	0	0	40		2
+counts	parity	40	40	0	0	1.0	40
+counts	interval	40	0	0	40	0.5	2
+counts	parity_pad	40	0	0	40	0.975	40
+counts	interval_pad	40	0	0	40	0.4875	1
+blind	none	40	0	0	40		2
+blind	parity	40	40	0	0	1.0	40
+blind	interval	40	0	0	40	0.8965624999999999	27
+blind	parity_pad	40	0	0	40	0.999375	40
+blind	interval_pad	40	0	0	40	0.4746875	0
+unlocked	none	40	0	0	40		
+unlocked	parity	40	40	0	0		
+unlocked	interval	40	40	0	0		
+unlocked	parity_pad	40	40	0	0		
+unlocked	interval_pad	40	40	0	0		
+k_only	none	40	0	0	40		3
+k_only	parity	40	0	0	40	0.6875	18
+k_only	interval	40	0	0	40	0.9625	40
+k_only	parity_pad	40	0	0	40	0.575	9
+k_only	interval_pad	40	0	0	40	0.5125	4

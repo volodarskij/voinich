@@ -1,0 +1,10 @@
+sample	locus	part	expected	page	rank1	top1	confidence1	rank2	top2	confidence2
+R01	f89v2.14	aux	H02	f30r	8	f36r	mid	8	f36r	high
+R02	f102r2.21	control	H01	f18v	1	f18v	high	1	f18v	high
+R03	f100r.1	test	H03	f24r	1	f24r	low	3	f30r	low
+R04	f100r.2	test	H03	f24r	3	f96v	high	2	f96v	high
+R05	f89v2.5	test	H02	f30r	2	f24r	mid	2	f24r	mid
+R06	f89v2.3	aux	H02	f30r	5	f44r	low	8	f44r	low
+R07	f102r2.22	control	H04	f23r	1	f23r	high	1	f23r	high
+R08	f102v2.14	control	H09	f36r	1	f36r	mid	1	f36r	mid
+R09	f89v2.6	control	H08	f48v	1	f48v	high	1	f48v	high

@@ -1,0 +1,25 @@
+ed	units	direction	list	best_n	key_size	n_min_conflicts	smallest	key	circular_solution
+ZL	simple	forward	signs	4	16	60	2	a=r c=i d=a e=p f=t h=c i=u k=l l=o n=s o=e p=s r=i s=u t=s y=a	0
+ZL	simple	forward	months	4	13	56	2	a=i c=r d=m e=s h=t i=u k=u l=u o=i q=n r=l t=u y=a	0
+ZL	simple	forward	notes	5	15	92	3	a=i c=g d=r e=m h=s i=o k=b l=e m=l o=a p=y r=n s=t t=u y=s	0
+ZL	simple	back	signs	4	17	70	2	a=e c=t d=r e=u f=o h=r i=c k=s l=l m=i n=s o=i p=a r=s s=u t=p y=a	0
+ZL	simple	back	months	4	15	50	2	a=u c=a d=s e=t h=m i=i k=i l=i n=s o=u q=n r=l s=s t=s y=r	0
+ZL	simple	back	notes	5	16	98	3	a=a c=o d=e e=s f=n h=i i=s k=t l=b n=r o=g p=y r=m s=u t=l y=r	0
+ZL	joined	forward	signs	5	19	51	1	C=e F=o K=a S=r a=i d=m e=a f=g h=r i=s k=p l=b m=n n=c o=e r=l s=l t=s y=i	0
+ZL	joined	forward	months	4	15	41	2	C=l S=p T=u a=s d=r e=r i=m k=s l=a n=a o=i q=l r=u t=u y=t	0
+ZL	joined	forward	notes	5	18	95	3	C=a K=o S=l T=u a=r d=a e=a h=n i=s k=y l=i n=m o=s r=i s=b t=t y=g z=e	0
+ZL	joined	back	signs	5	17	59	1	C=u K=c S=n a=b c=t e=r i=i k=i l=c m=l n=s o=e p=r r=s s=o t=l y=a	0
+ZL	joined	back	months	4	13	40	2	C=s S=s a=r d=t e=u i=s k=n l=a o=i r=u s=m t=l y=m	0
+ZL	joined	back	notes	4	14	91	3	C=r S=l a=a d=o e=i i=g k=y l=m n=s o=b r=n s=r t=e y=i	0
+IT	simple	forward	signs	5	16	62	1	a=i c=m d=n e=e f=e h=i i=a k=s l=l n=r o=g p=u r=b s=a t=o y=r	0
+IT	simple	forward	months	4	17	57	2	a=s c=u d=r e=r h=l i=m k=a l=u m=a n=a o=i p=i q=l r=s s=p t=u y=t	0
+IT	simple	forward	notes	5	17	84	3	a=r c=a d=a e=s f=u h=g i=i k=e l=m m=l n=o o=b p=y r=s s=n t=a y=t	0
+IT	simple	back	signs	4	17	67	1	a=e c=t d=r e=u f=o h=r i=c k=s l=l m=i n=s o=i p=a r=s s=u t=p y=a	0
+IT	simple	back	months	4	13	57	2	a=u c=a d=t e=u h=m i=i k=s l=n o=i r=i s=l t=s y=r	0
+IT	simple	back	notes	5	16	98	3	a=e c=a d=r e=g h=m i=l k=i l=b n=o o=i p=y q=o r=s s=t t=l y=n	0
+IT	joined	forward	signs	5	19	61	2	C=l S=r T=e a=i c=e d=a e=i h=o i=r k=u l=b n=a o=e p=g q=s r=l s=m t=n y=g	0
+IT	joined	forward	months	4	16	43	2	C=s K=t S=a a=n d=s e=r i=i k=a l=u n=u o=i p=u q=l r=s s=p y=m	0
+IT	joined	forward	notes	5	17	87	3	C=e K=r S=m T=r a=n d=l e=a i=u k=o l=g m=a o=s p=y r=b s=g t=t y=i	0
+IT	joined	back	signs	5	18	62	2	C=g S=i T=o a=u c=r d=t e=r f=b h=e i=s k=o l=s m=a n=e o=a r=r s=i y=l	0
+IT	joined	back	months	4	12	54	2	C=t S=a a=u d=s e=m i=i k=s l=i o=r r=l s=n t=a	0
+IT	joined	back	notes	5	18	113	3	C=r S=g T=e a=a c=g d=a e=o f=y i=t k=a l=m m=l n=s o=u r=i s=n t=i y=b	0

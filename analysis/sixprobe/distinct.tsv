@@ -1,0 +1,121 @@
+hits	A	B	D	Y	fifth	available	O	match_starts	eligible_starts
+7	e	ea	n	t	ere	39	bu	deb,emin,flor,hab,inhaer,pat,ten	adhaer,arc,aug,car,cau,contin,deb,doc,dol,emin,flor,fou,hab,haer,iac,impl,inhaer,inhib,inpl,iub,luc,man,misc,mou,nit,noc,pat,pend,plac,poll,prohib,reman,retin,rub,sustin,ten,tum,ual,uid
+7	a	e	n	t	atur	36	ba	adfirm,d,iudic,neg,prob,put,sicc	adfirm,aequ,allig,ar,d,euoc,exasper,excid,excit,existim,exulcer,infest,inuit,iudic,iuu,leu,liber,mut,nec,neg,ostend,pet,port,prob,pugn,purg,put,reuoc,sec,sed,senti,sicc,signific,spect,tempt,ueni
+6	e	ea	n	t	ens	27	bu	emin,flor,hab,inhaer,pat,ten	adhaer,car,contin,dol,emin,flor,hab,haer,iac,inhaer,inpl,iub,luc,misc,mou,nit,noc,obtin,pat,pend,prohib,retin,rub,sustin,ten,ual,uid
+6	a	e	n	t	are	43	bu	const,d,praest,purg,sed,signific	adiuu,allig,am,ambul,ar,const,d,dist,dur,euoc,exasper,excit,existim,exulcer,germin,inuit,iudic,iuu,labor,leu,liber,man,mut,nec,oner,port,praest,prob,pugn,purg,put,refriger,reuoc,sec,sed,sicc,signific,spect,st,sud,tempt,uac,uol
+6	a	e	n	t	antur	34	ba	d,iudic,neg,prob,put,sicc	adiuu,aequ,allig,d,dur,exasper,excid,excit,existim,exulcer,germin,infest,iudic,iuu,leu,liber,mut,nec,neg,oner,ostend,pet,prob,purg,put,reuoc,sec,sed,senti,sicc,signific,spect,tempt,uet
+5	e	ea	n	t	uit	17	re	contin,deb,hab,noc,sol	contin,deb,doc,flor,hab,inpl,misc,noc,obtin,pat,plac,poll,prohib,retin,sol,ten,ual
+5	e	ea	n	t	etur	20	ba	contin,deb,hab,iub,uid	arc,aug,cau,coerc,contin,deb,doc,fou,hab,impl,inpl,iub,misc,mou,noc,prohib,retin,sustin,ten,uid
+5	e	ea	n	t	eret	16	bu	deb,emin,flor,hab,ten	arc,car,deb,emin,flor,hab,iub,luc,man,mou,noc,obtin,plac,poll,sustin,ten
+5	e	ea	n	t	entibus	22	bu	emin,flor,hab,pat,ten	adhaer,arc,car,contin,dol,emin,flor,fou,hab,haer,iac,impl,luc,man,mou,obtin,pat,pend,rub,ten,tum,ual
+5	e	ea	n	t	entes	21	bu	emin,hab,inhaer,pat,ten	adhaer,aug,car,cau,contin,dol,emin,hab,iac,inhaer,iub,luc,noc,pat,pend,retin,rub,ten,tum,ual,uid
+5	e	ea	n	t	ente	19	bu	emin,flor,hab,inhaer,pat	adhaer,contin,emin,flor,hab,haer,iac,inhaer,iub,man,nit,obtin,pat,pend,reman,rub,sustin,tum,uid
+5	a	e	n	tur	ari	26	re	d,imit,lau,seru,tract	aestim,celebr,cur,d,delig,dic,excit,exulcer,glutin,imit,iuu,lau,leu,liber,macer,mor,mut,nec,perfric,purg,sec,seru,sicc,temper,tract,uoc
+5	a	e	n	t	atum	22	ba	d,iudic,neg,prob,sicc	aequ,allig,ar,d,euoc,exasper,excit,exulcer,iudic,leu,liber,mut,neg,occup,praest,prob,purg,refriger,reuoc,sicc,st,tempt
+5	a	e	n	t	abit	17	bu	d,praest,purg,sed,signific	aequ,ar,d,dur,infest,iudic,iuu,leu,mut,praest,purg,reuoc,sec,sed,signific,st,uac
+4	e	ea	n	t	entur	15	ba	contin,hab,iub,uid	arc,aug,cau,coerc,contin,fou,hab,impl,inhib,inpl,iub,misc,mou,ten,uid
+4	e	ea	n	t	entia	14	bu	emin,flor,hab,inhaer	car,contin,dol,emin,flor,hab,iac,impl,inhaer,luc,man,mou,pend,rub
+4	e	ea	n	t	entem	17	bu	emin,flor,hab,inhaer	adhaer,car,dol,emin,flor,hab,haer,iac,inhaer,inhib,luc,nit,pend,plac,retin,rub,tum
+4	e	ea	n	t	ebit	17	re	deb,dol,hab,noc	coerc,deb,doc,dol,hab,impl,inhaer,luc,man,misc,mou,noc,pat,prohib,tum,ual,uid
+4	e	a	n	tur	i	19	re	cern,dic,mor,solu	arbitr,celebr,cern,cur,d,delig,dic,glutin,leu,liber,mor,pon,redd,seru,sicc,sign,solu,tract,uoc
+4	a	e	n	tur	i	19	ba	arbitr,d,sign,uoc	arbitr,celebr,cern,cur,d,delig,dic,glutin,leu,liber,mor,pon,redd,seru,sicc,sign,solu,tract,uoc
+4	a	e	n	tur	atus	16	re	d,imit,seru,tract	arbitr,cur,d,excit,imit,leu,liber,macer,mut,nec,perfric,purg,seru,sicc,tract,uoc
+4	a	e	n	tur	ata	23	re	d,imit,seru,tract	celebr,cur,d,damn,delig,dic,exasper,excit,exulcer,glutin,imit,leu,liber,macer,mor,mut,purg,seru,sicc,sign,temper,tract,uoc
+4	a	e	n	tur	are	23	ba	d,nec,sign,uoc	aestim,cur,d,delig,exasper,excit,exulcer,glutin,iuu,lau,leu,liber,macer,mut,nec,perfric,purg,sec,seru,sicc,sign,temper,uoc
+4	a	e	n	t	etur	30	ba	d,iudic,prob,sicc	adiuu,aequ,ar,d,dur,euoc,exasper,excit,existim,exulcer,germin,infest,iudic,iuu,labor,leu,liber,mut,nec,ostend,prob,pugn,purg,reuoc,sec,senti,sicc,signific,spect,tempt
+4	a	e	n	t	auit	20	ba	iudic,neg,prob,put	am,euoc,exasper,excit,existim,exulcer,inuit,iudic,labor,leu,mut,neg,occup,prob,pugn,put,reuoc,signific,sud,tempt
+4	a	e	n	t	ata	21	ba	d,iudic,prob,sicc	aequ,allig,ar,d,dur,euoc,exasper,excit,existim,exulcer,inuit,iudic,leu,liber,mut,prob,purg,refriger,sicc,spect,tempt
+4	a	e	n	t	ari	30	ru	infest,liber,occup,tempt	adiuu,aequ,allig,am,ar,d,dur,euoc,excit,existim,exulcer,infest,iuu,leu,liber,mut,nec,occup,port,prob,purg,put,refriger,reuoc,sec,sed,sicc,signific,spect,tempt
+4	a	e	n	t	antes	22	bu	d,praest,purg,signific	am,d,dist,dur,existim,germin,labor,leu,man,mut,port,praest,pugn,purg,sec,sicc,signific,spect,st,tempt,uet,uol
+4	a	e	n	t	ante	19	bu	d,praest,purg,signific	adiuu,d,dist,dur,exst,infest,iuu,labor,neg,port,praest,pugn,purg,refriger,sec,sicc,signific,spect,st
+4	a	e	n	t	ans	23	bu	const,praest,sed,signific	adfirm,adiuu,allig,const,dist,dur,excit,germin,infest,inuit,iudic,labor,man,mut,occup,praest,sec,sed,sicc,signific,spect,st,uol
+4	a	e	n	t	andi	16	ba	d,prob,put,sicc	ambul,ar,d,euoc,existim,iuu,leu,praest,prob,purg,put,refriger,sec,sicc,st,uol
+3	e	ea	n	t	eri	15	re	contin,hab,noc	aug,cau,contin,fou,hab,impl,inhib,inpl,misc,mou,noc,retin,sustin,ten,uid
+3	e	ea	n	t	endum	14	re	contin,hab,noc	arc,cau,coerc,contin,fou,hab,impl,inpl,misc,mou,noc,sustin,ten,uid
+3	e	ea	n	t	eatur	15	ba	contin,hab,uid	aug,cau,contin,fou,hab,impl,inhib,inpl,misc,mou,prohib,retin,sustin,ten,uid
+3	e	a	n	tur	at	29	re	cern,dic,solu	aestim,celebr,cern,cur,d,damn,dic,exasper,excit,exulcer,fer,glutin,iuu,leu,liber,mut,nec,obscur,perfric,purg,redd,sec,senti,seru,sicc,solu,temper,tract,uoc
+3	e	a	n	t	antur	34	ru	adiuu,excid,iuu	adiuu,aequ,allig,d,dur,exasper,excid,excit,existim,exulcer,germin,infest,iudic,iuu,leu,liber,mut,nec,neg,oner,ostend,pet,prob,purg,put,reuoc,sec,sed,senti,sicc,signific,spect,tempt,uet
+3	a	e	n	tur	is	16	re	d,seru,tract	celebr,cur,d,fer,glutin,leu,liber,mor,mut,obscur,seru,sicc,sign,solu,tract,uoc
+3	a	e	n	tur	et	19	re	d,lau,seru	aestim,cur,d,exasper,excit,exulcer,iuu,lau,leu,liber,mut,nec,purg,sec,senti,seru,sicc,solu,temper
+3	a	e	n	tur	ent	19	re	d,lau,tract	d,dic,exasper,excit,exulcer,glutin,iuu,lau,leu,liber,mut,nec,perfric,purg,sec,senti,sicc,tract,uoc
+3	a	e	n	tur	atum	21	re	d,imit,seru	celebr,cur,d,damn,delig,dic,exasper,excit,exulcer,glutin,imit,leu,liber,macer,mut,purg,seru,sicc,sign,temper,uoc
+3	a	e	n	tur	ato	16	re	d,seru,tract	cur,d,damn,dic,excit,exulcer,leu,liber,macer,mut,purg,seru,sicc,sign,temper,tract
+3	a	e	n	tur	atae	15	ba	d,nec,uoc	celebr,cur,d,damn,delig,dic,excit,exulcer,leu,macer,nec,seru,sicc,temper,uoc
+3	a	e	n	tur	at	29	re	d,seru,tract	aestim,celebr,cern,cur,d,damn,dic,exasper,excit,exulcer,fer,glutin,iuu,leu,liber,mut,nec,obscur,perfric,purg,redd,sec,senti,seru,sicc,solu,temper,tract,uoc
+3	a	e	n	tur	antes	14	ba	arbitr,d,uoc	aestim,arbitr,celebr,d,damn,imit,leu,mor,mut,purg,sec,sicc,temper,uoc
+3	a	e	n	tur	ant	28	re	d,lau,seru	aestim,celebr,cur,d,damn,delig,dic,exasper,excit,exulcer,fer,glutin,iuu,lau,leu,liber,macer,mut,nec,perfric,purg,redd,sec,senti,seru,sicc,temper,uoc
+3	a	e	n	tur	anda	18	re	d,seru,tract	cur,d,damn,delig,excit,glutin,iuu,leu,liber,mut,perfric,purg,sec,seru,sicc,sign,temper,tract
+3	a	e	n	t	o	16	ueru	dur,existim,put	aequ,ar,cit,dur,existim,infest,iudic,liber,ostend,praest,pugn,put,sicc,signific,ueni,uol
+3	a	e	n	t	es	14	re	d,put,spect	ar,d,faci,labor,leu,man,mut,put,sec,sed,senti,spect,sud,uol
+3	a	e	n	t	entur	19	ueru	ambul,dur,put	allig,ambul,d,dur,euoc,exasper,excit,exulcer,iuu,leu,liber,mut,nec,purg,put,sec,senti,sicc,uet
+3	a	e	n	t	atus	18	bu	d,purg,signific	allig,d,euoc,excit,iudic,leu,liber,mut,nec,port,purg,refriger,sicc,signific,spect,st,tempt,uol
+3	a	e	n	t	ato	14	ba	d,put,sicc	allig,ar,d,dur,excit,exulcer,leu,liber,mut,occup,purg,put,sicc,st
+3	a	e	n	t	atis	14	ba	d,neg,sicc	allig,d,exasper,exulcer,inuit,leu,liber,mut,neg,occup,port,purg,sicc,st
+3	a	e	n	t	antibus	19	re	const,dist,spect	adiuu,am,ambul,const,dist,dur,excit,germin,iuu,labor,man,occup,refriger,reuoc,sec,sicc,spect,st,sud
+3	a	e	n	t	ando	18	bu	d,purg,signific	am,ambul,ar,d,excit,existim,exulcer,iuu,pugn,purg,refriger,reuoc,sec,sicc,signific,spect,st,uol
+3	a	e	n	t	anda	20	bu	d,praest,purg	aequ,ar,d,dur,euoc,excit,existim,iudic,iuu,labor,leu,liber,mut,praest,purg,reuoc,sec,sicc,spect,tempt
+3	a	e	n	t	a	19	ru	infest,liber,tempt	aequ,am,ar,cit,d,dur,germin,infest,inuit,liber,mut,oner,port,pugn,put,sicc,tempt,ueni,uol
+2	e	ea	n	t	enda	16	re	contin,hab	arc,aug,cau,coerc,contin,fou,hab,impl,inhib,inpl,misc,mou,pend,prohib,sustin,ten
+2	e	a	n	tur	is	16	re	mor,solu	celebr,cur,d,fer,glutin,leu,liber,mor,mut,obscur,seru,sicc,sign,solu,tract,uoc
+2	e	a	n	tur	ata	23	re	dic,mor	celebr,cur,d,damn,delig,dic,exasper,excit,exulcer,glutin,imit,leu,liber,macer,mor,mut,purg,seru,sicc,sign,temper,tract,uoc
+2	e	a	n	tur	ari	26	re	dic,mor	aestim,celebr,cur,d,delig,dic,excit,exulcer,glutin,imit,iuu,lau,leu,liber,macer,mor,mut,nec,perfric,purg,sec,seru,sicc,temper,tract,uoc
+2	e	a	n	tur	ant	28	ba	dic,fer	aestim,celebr,cur,d,damn,delig,dic,exasper,excit,exulcer,fer,glutin,iuu,lau,leu,liber,macer,mut,nec,perfric,purg,redd,sec,senti,seru,sicc,temper,uoc
+2	e	a	n	t	um	15	scu	ar,dur	aequ,ar,cit,d,dur,germin,infest,liber,man,port,pugn,sec,sed,sicc,uac
+2	e	a	n	t	o	16	scu	ar,dur	aequ,ar,cit,dur,existim,infest,iudic,liber,ostend,praest,pugn,put,sicc,signific,ueni,uol
+2	e	a	n	t	is	14	scu	ar,dur	aequ,ar,d,dur,germin,infest,labor,leu,liber,mut,oner,sed,sicc,sud
+2	e	a	n	t	etur	30	scu	ar,dur	adiuu,aequ,ar,d,dur,euoc,exasper,excit,existim,exulcer,germin,infest,iudic,iuu,labor,leu,liber,mut,nec,ostend,prob,pugn,purg,reuoc,sec,senti,sicc,signific,spect,tempt
+2	e	a	n	t	atur	36	ru	excid,iuu	adfirm,aequ,allig,ar,d,euoc,exasper,excid,excit,existim,exulcer,infest,inuit,iudic,iuu,leu,liber,mut,nec,neg,ostend,pet,port,prob,pugn,purg,put,reuoc,sec,sed,senti,sicc,signific,spect,tempt,ueni
+2	e	a	n	t	ato	14	scu	ar,dur	allig,ar,d,dur,excit,exulcer,leu,liber,mut,occup,purg,put,sicc,st
+2	e	a	n	t	ata	21	scu	ar,dur	aequ,allig,ar,d,dur,euoc,exasper,excit,existim,exulcer,inuit,iudic,leu,liber,mut,prob,purg,refriger,sicc,spect,tempt
+2	e	a	n	t	ari	30	scu	ar,dur	adiuu,aequ,allig,am,ar,d,dur,euoc,excit,existim,exulcer,infest,iuu,leu,liber,mut,nec,occup,port,prob,purg,put,refriger,reuoc,sec,sed,sicc,signific,spect,tempt
+2	e	a	n	t	are	43	scu	ar,dur	adiuu,allig,am,ambul,ar,const,d,dist,dur,euoc,exasper,excit,existim,exulcer,germin,inuit,iudic,iuu,labor,leu,liber,man,mut,nec,oner,port,praest,prob,pugn,purg,put,refriger,reuoc,sec,sed,sicc,signific,spect,st,sud,tempt,uac,uol
+2	e	a	n	t	antibus	19	ru	adiuu,iuu	adiuu,am,ambul,const,dist,dur,excit,germin,iuu,labor,man,occup,refriger,reuoc,sec,sicc,spect,st,sud
+2	e	a	n	t	ante	19	ru	adiuu,iuu	adiuu,d,dist,dur,exst,infest,iuu,labor,neg,port,praest,pugn,purg,refriger,sec,sicc,signific,spect,st
+2	e	a	n	t	anda	20	scu	ar,dur	aequ,ar,d,dur,euoc,excit,existim,iudic,iuu,labor,leu,liber,mut,praest,purg,reuoc,sec,sicc,spect,tempt
+2	e	a	n	t	abit	17	scu	ar,dur	aequ,ar,d,dur,infest,iudic,iuu,leu,mut,praest,purg,reuoc,sec,sed,signific,st,uac
+2	e	a	n	t	a	19	scu	ar,dur	aequ,am,ar,cit,d,dur,germin,infest,inuit,liber,mut,oner,port,pugn,put,sicc,tempt,ueni,uol
+2	a	e	n	tur	atis	16	re	d,seru	arbitr,celebr,d,delig,exasper,exulcer,glutin,leu,liber,macer,mut,obscur,purg,seru,sicc,temper
+2	a	e	n	tur	andum	15	re	d,seru	aestim,cur,d,delig,excit,exulcer,glutin,leu,liber,mut,perfric,purg,sec,seru,temper
+2	a	e	n	t	um	15	ueri	dur,germin	aequ,ar,cit,d,dur,germin,infest,liber,man,port,pugn,sec,sed,sicc,uac
+2	a	e	n	t	is	14	ueri	dur,germin	aequ,ar,d,dur,germin,infest,labor,leu,liber,mut,oner,sed,sicc,sud
+2	a	e	n	t	i	15	ru	infest,liber	aequ,am,d,dur,excid,infest,labor,leu,liber,man,oner,ostend,pet,sed,sicc
+2	a	e	n	t	andum	17	ueru	ambul,put	adiuu,allig,ambul,d,euoc,excit,exulcer,leu,liber,mut,port,pugn,purg,put,refriger,sec,tempt
+1	e	a	n	tur	et	19	uora	d	aestim,cur,d,exasper,excit,exulcer,iuu,lau,leu,liber,mut,nec,purg,sec,senti,seru,sicc,solu,temper
+1	e	a	n	tur	ent	19	uora	d	d,dic,exasper,excit,exulcer,glutin,iuu,lau,leu,liber,mut,nec,perfric,purg,sec,senti,sicc,tract,uoc
+1	e	a	n	tur	atus	16	uora	d	arbitr,cur,d,excit,imit,leu,liber,macer,mut,nec,perfric,purg,seru,sicc,tract,uoc
+1	e	a	n	tur	atum	21	uora	d	celebr,cur,d,damn,delig,dic,exasper,excit,exulcer,glutin,imit,leu,liber,macer,mut,purg,seru,sicc,sign,temper,uoc
+1	e	a	n	tur	ato	16	uora	d	cur,d,damn,dic,excit,exulcer,leu,liber,macer,mut,purg,seru,sicc,sign,temper,tract
+1	e	a	n	tur	atis	16	uora	d	arbitr,celebr,d,delig,exasper,exulcer,glutin,leu,liber,macer,mut,obscur,purg,seru,sicc,temper
+1	e	a	n	tur	atae	15	uora	d	celebr,cur,d,damn,delig,dic,excit,exulcer,leu,macer,nec,seru,sicc,temper,uoc
+1	e	a	n	tur	are	23	uora	d	aestim,cur,d,delig,exasper,excit,exulcer,glutin,iuu,lau,leu,liber,macer,mut,nec,perfric,purg,sec,seru,sicc,sign,temper,uoc
+1	e	a	n	tur	antes	14	uora	d	aestim,arbitr,celebr,d,damn,imit,leu,mor,mut,purg,sec,sicc,temper,uoc
+1	e	a	n	tur	andum	15	uora	d	aestim,cur,d,delig,excit,exulcer,glutin,leu,liber,mut,perfric,purg,sec,seru,temper
+1	e	a	n	tur	anda	18	uora	d	cur,d,damn,delig,excit,glutin,iuu,leu,liber,mut,perfric,purg,sec,seru,sicc,sign,temper,tract
+1	e	a	n	t	i	15	uora	d	aequ,am,d,dur,excid,infest,labor,leu,liber,man,oner,ostend,pet,sed,sicc
+1	e	a	n	t	es	14	uora	d	ar,d,faci,labor,leu,man,mut,put,sec,sed,senti,spect,sud,uol
+1	e	a	n	t	entur	19	uora	d	allig,ambul,d,dur,euoc,exasper,excit,exulcer,iuu,leu,liber,mut,nec,purg,put,sec,senti,sicc,uet
+1	e	a	n	t	atus	18	uora	d	allig,d,euoc,excit,iudic,leu,liber,mut,nec,port,purg,refriger,sicc,signific,spect,st,tempt,uol
+1	e	a	n	t	atum	22	uora	d	aequ,allig,ar,d,euoc,exasper,excit,exulcer,iudic,leu,liber,mut,neg,occup,praest,prob,purg,refriger,reuoc,sicc,st,tempt
+1	e	a	n	t	atis	14	uora	d	allig,d,exasper,exulcer,inuit,leu,liber,mut,neg,occup,port,purg,sicc,st
+1	e	a	n	t	antes	22	uora	d	am,d,dist,dur,existim,germin,labor,leu,man,mut,port,praest,pugn,purg,sec,sicc,signific,spect,st,tempt,uet,uol
+1	e	a	n	t	ans	23	scu	dur	adfirm,adiuu,allig,const,dist,dur,excit,germin,infest,inuit,iudic,labor,man,mut,occup,praest,sec,sed,sicc,signific,spect,st,uol
+1	e	a	n	t	andum	17	uora	d	adiuu,allig,ambul,d,euoc,excit,exulcer,leu,liber,mut,port,pugn,purg,put,refriger,sec,tempt
+1	e	a	n	t	ando	18	uora	d	am,ambul,ar,d,excit,existim,exulcer,iuu,pugn,purg,refriger,reuoc,sec,sicc,signific,spect,st,uol
+1	e	a	n	t	andi	16	uora	d	ambul,ar,d,euoc,existim,iuu,leu,praest,prob,purg,put,refriger,sec,sicc,st,uol
+0	ea	e	n	t	uit	17			contin,deb,doc,flor,hab,inpl,misc,noc,obtin,pat,plac,poll,prohib,retin,sol,ten,ual
+0	ea	e	n	t	etur	20			arc,aug,cau,coerc,contin,deb,doc,fou,hab,impl,inpl,iub,misc,mou,noc,prohib,retin,sustin,ten,uid
+0	ea	e	n	t	eri	15			aug,cau,contin,fou,hab,impl,inhib,inpl,misc,mou,noc,retin,sustin,ten,uid
+0	ea	e	n	t	eret	16			arc,car,deb,emin,flor,hab,iub,luc,man,mou,noc,obtin,plac,poll,sustin,ten
+0	ea	e	n	t	ere	39			adhaer,arc,aug,car,cau,contin,deb,doc,dol,emin,flor,fou,hab,haer,iac,impl,inhaer,inhib,inpl,iub,luc,man,misc,mou,nit,noc,pat,pend,plac,poll,prohib,reman,retin,rub,sustin,ten,tum,ual,uid
+0	ea	e	n	t	entur	15			arc,aug,cau,coerc,contin,fou,hab,impl,inhib,inpl,iub,misc,mou,ten,uid
+0	ea	e	n	t	entibus	22			adhaer,arc,car,contin,dol,emin,flor,fou,hab,haer,iac,impl,luc,man,mou,obtin,pat,pend,rub,ten,tum,ual
+0	ea	e	n	t	entia	14			car,contin,dol,emin,flor,hab,iac,impl,inhaer,luc,man,mou,pend,rub
+0	ea	e	n	t	entes	21			adhaer,aug,car,cau,contin,dol,emin,hab,iac,inhaer,iub,luc,noc,pat,pend,retin,rub,ten,tum,ual,uid
+0	ea	e	n	t	entem	17			adhaer,car,dol,emin,flor,hab,haer,iac,inhaer,inhib,luc,nit,pend,plac,retin,rub,tum
+0	ea	e	n	t	ente	19			adhaer,contin,emin,flor,hab,haer,iac,inhaer,iub,man,nit,obtin,pat,pend,reman,rub,sustin,tum,uid
+0	ea	e	n	t	ens	27			adhaer,car,contin,dol,emin,flor,hab,haer,iac,inhaer,inpl,iub,luc,misc,mou,nit,noc,obtin,pat,pend,prohib,retin,rub,sustin,ten,ual,uid
+0	ea	e	n	t	endum	14			arc,cau,coerc,contin,fou,hab,impl,inpl,misc,mou,noc,sustin,ten,uid
+0	ea	e	n	t	enda	16			arc,aug,cau,coerc,contin,fou,hab,impl,inhib,inpl,misc,mou,pend,prohib,sustin,ten
+0	ea	e	n	t	ebit	17			coerc,deb,doc,dol,hab,impl,inhaer,luc,man,misc,mou,noc,pat,prohib,tum,ual,uid
+0	ea	e	n	t	eatur	15			aug,cau,contin,fou,hab,impl,inhib,inpl,misc,mou,prohib,retin,sustin,ten,uid
+0	e	a	n	t	auit	20			am,euoc,exasper,excit,existim,exulcer,inuit,iudic,labor,leu,mut,neg,occup,prob,pugn,put,reuoc,signific,sud,tempt

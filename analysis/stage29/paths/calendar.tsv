@@ -1,0 +1,67 @@
+book	kind	left	right	matched	count	tokens
+ZL	Lz	f70v2	f70v1	0	0	
+ZL	Lz	f70v1	f71r	1	0	
+ZL	Lz	f71r	f71v	0	0	
+ZL	Lz	f71v	f72r1	1	2	char otaiin
+ZL	Lz	f72r1	f72r2	0	2	ary otaraldy
+ZL	Lz	f72r2	f72r3	0	1	okalar
+ZL	Lz	f72r3	f72v3	0	2	daiin oteey
+ZL	Lz	f72v3	f72v2	0	1	oeedy
+ZL	Lz	f72v2	f72v1	0	0	
+ZL	Lz	f72v1	f73r	0	0	
+ZL	Lz	f73r	f73v	0	2	okeos otedy
+ZL	Cc	f70v2	f70v1	0	2	daiir okey
+ZL	Cc	f70v1	f71r	1	0	
+ZL	Cc	f71r	f71v	0	0	
+ZL	Cc	f71v	f72r1	1	2	chal okeodaly
+ZL	Cc	f72r1	f72r2	0	0	
+ZL	Cc	f72r2	f72r3	0	1	cheo
+ZL	Cc	f72r3	f72v3	0	6	ches okeeey okeeol okeolaiin okeos otedar
+ZL	Cc	f72v3	f72v2	0	1	okedy
+ZL	Cc	f72v2	f72v1	0	1	otshedy
+ZL	Cc	f72v1	f73r	0	2	alshey chdar
+ZL	Cc	f73r	f73v	0	1	opaiin
+ZL	both	f70v2	f70v1	0	1	daiir
+ZL	both	f70v1	f71r	1	0	
+ZL	both	f71r	f71v	0	0	
+ZL	both	f71v	f72r1	1	2	chal okeodaly
+ZL	both	f72r1	f72r2	0	3	ary otam otaraldy
+ZL	both	f72r2	f72r3	0	1	cheo
+ZL	both	f72r3	f72v3	0	5	ches okeeey okeeol okeolaiin otedar
+ZL	both	f72v3	f72v2	0	1	oeedy
+ZL	both	f72v2	f72v1	0	1	otshedy
+ZL	both	f72v1	f73r	0	2	alshey chdar
+ZL	both	f73r	f73v	0	1	opaiin
+IT	Lz	f70v2	f70v1	0	0	
+IT	Lz	f70v1	f71r	1	1	otol
+IT	Lz	f71r	f71v	0	0	
+IT	Lz	f71v	f72r1	1	2	char otaiin
+IT	Lz	f72r1	f72r2	0	2	ary otaraldy
+IT	Lz	f72r2	f72r3	0	1	okalar
+IT	Lz	f72r3	f72v3	0	2	aiin oteey
+IT	Lz	f72v3	f72v2	0	0	
+IT	Lz	f72v2	f72v1	0	0	
+IT	Lz	f72v1	f73r	0	1	okedy
+IT	Lz	f73r	f73v	0	1	okeos
+IT	Cc	f70v2	f70v1	0	1	oteeody
+IT	Cc	f70v1	f71r	1	0	
+IT	Cc	f71r	f71v	0	1	okol
+IT	Cc	f71v	f72r1	1	3	chal okeodaly otam
+IT	Cc	f72r1	f72r2	0	0	
+IT	Cc	f72r2	f72r3	0	0	
+IT	Cc	f72r3	f72v3	0	3	okeeey okeeol okeos
+IT	Cc	f72v3	f72v2	0	0	
+IT	Cc	f72v2	f72v1	0	1	otshedy
+IT	Cc	f72v1	f73r	0	2	alshey opar
+IT	Cc	f73r	f73v	0	1	opaiin
+IT	both	f70v2	f70v1	0	1	oteeody
+IT	both	f70v1	f71r	1	0	
+IT	both	f71r	f71v	0	0	
+IT	both	f71v	f72r1	1	2	chal okeodaly
+IT	both	f72r1	f72r2	0	2	ary otaraldy
+IT	both	f72r2	f72r3	0	0	
+IT	both	f72r3	f72v3	0	2	okeeey okeeol
+IT	both	f72v3	f72v2	0	0	
+IT	both	f72v2	f72v1	0	1	otshedy
+IT	both	f72v1	f73r	0	2	alshey opar
+IT	both	f73r	f73v	0	2	okedal opaiin

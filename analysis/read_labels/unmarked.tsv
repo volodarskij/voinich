@@ -1,0 +1,11 @@
+subset	rule	threshold	n	possible	proposed	correct	misplaced	false_alarm	missed	precision	recall
+P0_exact	text_unique_ratio_above	0	7624	89	935	57	8	870	24	0.060962566845	0.6404494382
+P0_exact	text_unique_ratio_above	1	7624	89	321	25	5	291	59	0.077881619938	0.2808988764
+P0_exact	text_unique_ratio_above	2	7624	89	251	25	3	223	61	0.099601593625	0.2808988764
+P0_exact	text_unique_ratio_above	3	7624	89	102	15	0	87	74	0.14705882353	0.16853932584
+P0_exact	text_unique_ratio_above	4	7624	89	34	10	0	24	79	0.29411764706	0.11235955056
+P0_local	text_unique_ratio_above	0	13896	121	1157	68	11	1078	42	0.058772687986	0.56198347107
+P0_local	text_unique_ratio_above	1	13896	121	262	18	5	239	98	0.068702290076	0.14876033058
+P0_local	text_unique_ratio_above	2	13896	121	196	18	1	177	102	0.091836734694	0.14876033058
+P0_local	text_unique_ratio_above	3	13896	121	104	13	0	91	108	0.125	0.10743801653
+P0_local	text_unique_ratio_above	4	13896	121	36	7	0	29	114	0.19444444444	0.057851239669

@@ -1,0 +1,25 @@
+transcription	rule	positions	alignments	consistent	min_extra_values
+ZL	position	2/26 11/15/24	56	0	3
+ZL	weekday	2/26 11/15/24	56	0	3
+ZL	quarter	2/26 11/15/24	56	0	1
+ZL	cycle4	2/26 11/15/24	56	0	1
+IT	position	2/26 11/15/24	56	0	3
+IT	weekday	2/26 11/15/24	56	0	3
+IT	quarter	2/26 11/15/24	56	0	1
+IT	cycle4	2/26 11/15/24	56	0	1
+GC	position	2/26 11/15	56	0	2
+GC	weekday	2/26 11/15	56	0	2
+GC	quarter	2/26 11/15	56	16	0
+GC	cycle4	2/26 11/15	56	56	0
+ZL_IT_GC	position	2/26 11/15	56	0	2
+ZL_IT_GC	weekday	2/26 11/15	56	0	2
+ZL_IT_GC	quarter	2/26 11/15	56	16	0
+ZL_IT_GC	cycle4	2/26 11/15	56	56	0
+repeat_11_15	position	11/15	56	0	1
+repeat_11_15	weekday	11/15	56	0	1
+repeat_11_15	quarter	11/15	56	24	0
+repeat_11_15	cycle4	11/15	56	56	0
+repeat_11_15_24	position	11/15/24	56	0	2
+repeat_11_15_24	weekday	11/15/24	56	0	2
+repeat_11_15_24	quarter	11/15/24	56	0	1
+repeat_11_15_24	cycle4	11/15/24	56	0	1

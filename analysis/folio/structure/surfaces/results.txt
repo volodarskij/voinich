@@ -1,0 +1,16 @@
+ZL all 36 11 {'outer': 1.0219, 'inner': 0.8509, 'cross': 1.0119, 'leaf': 0.8139}
+inner closer 20 p 0.3784
+ZL far 27 10 {'outer': 1.0634, 'inner': 0.7884, 'cross': 0.9002, 'leaf': 0.7776}
+inner closer 16 p 0.18812
+ZL prior 31 10 {'outer': 0.9425, 'inner': 0.8671, 'cross': 1.0051, 'leaf': 0.7881}
+inner closer 17 p 0.68072
+ZL prior_far 22 9 {'outer': 0.9609, 'inner': 0.7969, 'cross': 0.8652, 'leaf': 0.733}
+inner closer 13 p 0.35344
+IT all 36 11 {'outer': 0.9945, 'inner': 0.8306, 'cross': 1.0085, 'leaf': 0.7629}
+inner closer 24 p 0.35166
+IT far 27 10 {'outer': 1.0318, 'inner': 0.759, 'cross': 0.9199, 'leaf': 0.7354}
+inner closer 20 p 0.14612
+IT prior 31 10 {'outer': 0.9698, 'inner': 0.848, 'cross': 1.0124, 'leaf': 0.7407}
+inner closer 21 p 0.50516
+IT prior_far 22 9 {'outer': 1.0054, 'inner': 0.7672, 'cross': 0.9053, 'leaf': 0.6978}
+inner closer 17 p 0.21626

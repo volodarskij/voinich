@@ -1,0 +1,18 @@
+ZL words top 25.0 expected 9 cos 0.2456 null 0.2209 p 5e-05 same parchment Counter({np.float64(1.0): 14, np.float64(-1.0): 9})
+ZL rare top 19.0 expected 9 cos 0.0536 null 0.0395 p 5e-05 same parchment Counter({np.float64(1.0): 14, np.float64(-1.0): 8, np.float64(0.0): 1})
+ZL no_dy top 24.0 expected 9 cos 0.2453 null 0.2178 p 5e-05 same parchment Counter({np.float64(1.0): 16, np.float64(-1.0): 7})
+ZL distinct_triples top 17.0 expected 9 cos 0.7081 null 0.6701 p 5e-05 same parchment Counter({np.float64(1.0): 14, np.float64(-1.0): 9})
+ZL heads n 14 win 10.0 p 0.17255
+ZL blue n 18 win 8.0 p 0.7022
+ZL red n 11 win 2.0 p 0.97385
+ZL sides n 7 win 4.0 p 0.46975
+ZL root n 12 win 9.0 p 0.14835
+IT words top 25.0 expected 9 cos 0.2313 null 0.2103 p 5e-05 same parchment Counter({np.float64(1.0): 13, np.float64(-1.0): 10})
+IT rare top 16.5 expected 9 cos 0.0556 null 0.0406 p 5e-05 same parchment Counter({np.float64(1.0): 13, np.float64(-1.0): 9, np.float64(0.0): 1})
+IT no_dy top 24.0 expected 9 cos 0.2292 null 0.2066 p 5e-05 same parchment Counter({np.float64(1.0): 15, np.float64(-1.0): 8})
+IT distinct_triples top 21.0 expected 9 cos 0.7135 null 0.6728 p 5e-05 same parchment Counter({np.float64(1.0): 17, np.float64(-1.0): 6})
+IT heads n 14 win 10.0 p 0.1778
+IT blue n 18 win 5.0 p 0.9432
+IT red n 11 win 4.0 p 0.79985
+IT sides n 7 win 3.0 p 0.74895
+IT root n 12 win 7.0 p 0.43525

@@ -1,0 +1,5 @@
+case	checks_met	book	offset0	dir	rule	a	b
+Z00000	10	test0	36	-1	plain	0	0
+Z00001	6	test0	35	-1	plain	0	0
+IT	6	test11	5	-1	linepos	10	21
+Z11111	14	test3	0	1	plain	0	0

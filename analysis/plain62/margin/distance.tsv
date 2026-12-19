@@ -1,0 +1,13 @@
+hand	tiers	class	n	median	le4
+1	all	within	186	-5.0	181
+1	all	dot	99	17	7
+1	all	doubt	21	4	12
+1	T1+TA	within	182	-5.0	178
+1	T1+TA	dot	95	17	7
+1	T1+TA	doubt	19	4	10
+all	all	within	509	-7	492
+all	all	dot	278	14.0	33
+all	all	doubt	63	3	40
+all	T1+TA	within	407	-6	394
+all	T1+TA	dot	250	15.0	25
+all	T1+TA	doubt	50	4.0	29

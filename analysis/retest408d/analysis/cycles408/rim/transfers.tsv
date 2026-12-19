@@ -1,0 +1,301 @@
+edition	variant	sector	symbol	sign	side	same_sector	same_planet	class	full	bounded	loci
+ZL	dolchsody	1	T	Pisces	12	0	0	Cc	0	0	
+ZL	dolchsody	1	T	Pisces	12	0	0	Lz	0	0	
+ZL	dolchsody	1	T	Aries	11	0	0	Cc	0	0	
+ZL	dolchsody	1	T	Aries	11	0	0	Lz	0	0	
+ZL	dolchsody	1	T	Taurus	10	0	0	Cc	0	0	
+ZL	dolchsody	1	T	Taurus	10	0	0	Lz	0	0	
+ZL	dolchsody	1	T	Gemini	9	0	0	Cc	0	0	
+ZL	dolchsody	1	T	Gemini	9	0	0	Lz	0	0	
+ZL	dolchsody	1	T	Cancer	8	0	0	Cc	0	0	
+ZL	dolchsody	1	T	Cancer	8	0	0	Lz	0	0	
+ZL	dolchsody	1	T	Leo	7	0	0	Cc	0	0	
+ZL	dolchsody	1	T	Leo	7	0	0	Lz	0	0	
+ZL	dolchsody	1	T	Virgo	6	0	0	Cc	0	0	
+ZL	dolchsody	1	T	Virgo	6	0	0	Lz	0	0	
+ZL	dolchsody	1	T	Libra	5	0	0	Cc	0	0	
+ZL	dolchsody	1	T	Libra	5	0	0	Lz	0	0	
+ZL	dolchsody	1	T	Scorpio	4	0	0	Cc	0	0	
+ZL	dolchsody	1	T	Scorpio	4	0	0	Lz	0	0	
+ZL	dolchsody	1	T	Sagittarius	3	0	0	Cc	0	0	
+ZL	dolchsody	1	T	Sagittarius	3	0	0	Lz	0	0	
+ZL	okal	3	J	Pisces	12	0	1	Cc	0	0	
+ZL	okal	3	J	Pisces	12	0	1	Lz	2	0	f70v2.8 f70v2.30
+ZL	okal	3	J	Aries	11	0	0	Cc	1	0	f71r.12
+ZL	okal	3	J	Aries	11	0	0	Lz	1	0	f70v1.5
+ZL	okal	3	J	Taurus	10	0	0	Cc	4	1	f71v.12 f71v.18 f72r1.1 f72r1.12
+ZL	okal	3	J	Taurus	10	0	0	Lz	1	0	f72r1.5
+ZL	okal	3	J	Gemini	9	0	0	Cc	2	1	f72r2.6 f72r2.22
+ZL	okal	3	J	Gemini	9	0	0	Lz	6	2	f72r2.8 f72r2.9 f72r2.10 f72r2.11 f72r2.18 f72r2.27
+ZL	okal	3	J	Cancer	8	0	0	Cc	0	0	
+ZL	okal	3	J	Cancer	8	0	0	Lz	1	0	f72r3.22
+ZL	okal	3	J	Leo	7	0	0	Cc	0	0	
+ZL	okal	3	J	Leo	7	0	0	Lz	3	0	f72v3.9 f72v3.17 f72v3.18
+ZL	okal	3	J	Virgo	6	0	0	Cc	1	0	f72v2.20
+ZL	okal	3	J	Virgo	6	0	0	Lz	0	0	
+ZL	okal	3	J	Libra	5	0	0	Cc	1	0	f72v1.22
+ZL	okal	3	J	Libra	5	0	0	Lz	2	1	f72v1.16 f72v1.30
+ZL	okal	3	J	Scorpio	4	0	0	Cc	0	0	
+ZL	okal	3	J	Scorpio	4	0	0	Lz	0	0	
+ZL	okal	3	J	Sagittarius	3	1	0	Cc	1	0	f73v.5
+ZL	okal	3	J	Sagittarius	3	1	0	Lz	1	1	f73v.27
+ZL	okain.am	5	V	Pisces	12	0	0	Cc	0	0	
+ZL	okain.am	5	V	Pisces	12	0	0	Lz	0	0	
+ZL	okain.am	5	V	Aries	11	0	0	Cc	0	0	
+ZL	okain.am	5	V	Aries	11	0	0	Lz	0	0	
+ZL	okain.am	5	V	Taurus	10	0	1	Cc	0	0	
+ZL	okain.am	5	V	Taurus	10	0	1	Lz	0	0	
+ZL	okain.am	5	V	Gemini	9	0	0	Cc	0	0	
+ZL	okain.am	5	V	Gemini	9	0	0	Lz	0	0	
+ZL	okain.am	5	V	Cancer	8	0	0	Cc	0	0	
+ZL	okain.am	5	V	Cancer	8	0	0	Lz	0	0	
+ZL	okain.am	5	V	Leo	7	0	0	Cc	0	0	
+ZL	okain.am	5	V	Leo	7	0	0	Lz	0	0	
+ZL	okain.am	5	V	Virgo	6	0	0	Cc	0	0	
+ZL	okain.am	5	V	Virgo	6	0	0	Lz	0	0	
+ZL	okain.am	5	V	Libra	5	1	0	Cc	0	0	
+ZL	okain.am	5	V	Libra	5	1	0	Lz	0	0	
+ZL	okain.am	5	V	Scorpio	4	0	0	Cc	0	0	
+ZL	okain.am	5	V	Scorpio	4	0	0	Lz	0	0	
+ZL	okain.am	5	V	Sagittarius	3	0	0	Cc	0	0	
+ZL	okain.am	5	V	Sagittarius	3	0	0	Lz	0	0	
+ZL	okain.ag	5	V	Pisces	12	0	0	Cc	0	0	
+ZL	okain.ag	5	V	Pisces	12	0	0	Lz	0	0	
+ZL	okain.ag	5	V	Aries	11	0	0	Cc	0	0	
+ZL	okain.ag	5	V	Aries	11	0	0	Lz	0	0	
+ZL	okain.ag	5	V	Taurus	10	0	1	Cc	0	0	
+ZL	okain.ag	5	V	Taurus	10	0	1	Lz	0	0	
+ZL	okain.ag	5	V	Gemini	9	0	0	Cc	0	0	
+ZL	okain.ag	5	V	Gemini	9	0	0	Lz	0	0	
+ZL	okain.ag	5	V	Cancer	8	0	0	Cc	0	0	
+ZL	okain.ag	5	V	Cancer	8	0	0	Lz	0	0	
+ZL	okain.ag	5	V	Leo	7	0	0	Cc	0	0	
+ZL	okain.ag	5	V	Leo	7	0	0	Lz	0	0	
+ZL	okain.ag	5	V	Virgo	6	0	0	Cc	0	0	
+ZL	okain.ag	5	V	Virgo	6	0	0	Lz	0	0	
+ZL	okain.ag	5	V	Libra	5	1	0	Cc	0	0	
+ZL	okain.ag	5	V	Libra	5	1	0	Lz	0	0	
+ZL	okain.ag	5	V	Scorpio	4	0	0	Cc	0	0	
+ZL	okain.ag	5	V	Scorpio	4	0	0	Lz	0	0	
+ZL	okain.ag	5	V	Sagittarius	3	0	0	Cc	0	0	
+ZL	okain.ag	5	V	Sagittarius	3	0	0	Lz	0	0	
+ZL	opcholdy	6	m	Pisces	12	0	0	Cc	0	0	
+ZL	opcholdy	6	m	Pisces	12	0	0	Lz	0	0	
+ZL	opcholdy	6	m	Aries	11	0	0	Cc	0	0	
+ZL	opcholdy	6	m	Aries	11	0	0	Lz	0	0	
+ZL	opcholdy	6	m	Taurus	10	0	0	Cc	0	0	
+ZL	opcholdy	6	m	Taurus	10	0	0	Lz	0	0	
+ZL	opcholdy	6	m	Gemini	9	0	1	Cc	0	0	
+ZL	opcholdy	6	m	Gemini	9	0	1	Lz	0	0	
+ZL	opcholdy	6	m	Cancer	8	0	0	Cc	0	0	
+ZL	opcholdy	6	m	Cancer	8	0	0	Lz	0	0	
+ZL	opcholdy	6	m	Leo	7	0	0	Cc	0	0	
+ZL	opcholdy	6	m	Leo	7	0	0	Lz	0	0	
+ZL	opcholdy	6	m	Virgo	6	1	0	Cc	0	0	
+ZL	opcholdy	6	m	Virgo	6	1	0	Lz	0	0	
+ZL	opcholdy	6	m	Libra	5	0	0	Cc	0	0	
+ZL	opcholdy	6	m	Libra	5	0	0	Lz	0	0	
+ZL	opcholdy	6	m	Scorpio	4	0	0	Cc	0	0	
+ZL	opcholdy	6	m	Scorpio	4	0	0	Lz	0	0	
+ZL	opcholdy	6	m	Sagittarius	3	0	0	Cc	0	0	
+ZL	opcholdy	6	m	Sagittarius	3	0	0	Lz	0	0	
+ZL	ofar.oeoldan	7	S	Pisces	12	0	0	Cc	0	0	
+ZL	ofar.oeoldan	7	S	Pisces	12	0	0	Lz	0	0	
+ZL	ofar.oeoldan	7	S	Aries	11	0	0	Cc	0	0	
+ZL	ofar.oeoldan	7	S	Aries	11	0	0	Lz	0	0	
+ZL	ofar.oeoldan	7	S	Taurus	10	0	0	Cc	0	0	
+ZL	ofar.oeoldan	7	S	Taurus	10	0	0	Lz	0	0	
+ZL	ofar.oeoldan	7	S	Gemini	9	0	0	Cc	0	0	
+ZL	ofar.oeoldan	7	S	Gemini	9	0	0	Lz	0	0	
+ZL	ofar.oeoldan	7	S	Cancer	8	0	0	Cc	0	0	
+ZL	ofar.oeoldan	7	S	Cancer	8	0	0	Lz	0	0	
+ZL	ofar.oeoldan	7	S	Leo	7	1	0	Cc	0	0	
+ZL	ofar.oeoldan	7	S	Leo	7	1	0	Lz	0	0	
+ZL	ofar.oeoldan	7	S	Virgo	6	0	0	Cc	0	0	
+ZL	ofar.oeoldan	7	S	Virgo	6	0	0	Lz	0	0	
+ZL	ofar.oeoldan	7	S	Libra	5	0	0	Cc	0	0	
+ZL	ofar.oeoldan	7	S	Libra	5	0	0	Lz	0	0	
+ZL	ofar.oeoldan	7	S	Scorpio	4	0	0	Cc	0	0	
+ZL	ofar.oeoldan	7	S	Scorpio	4	0	0	Lz	0	0	
+ZL	ofar.oeoldan	7	S	Sagittarius	3	0	0	Cc	0	0	
+ZL	ofar.oeoldan	7	S	Sagittarius	3	0	0	Lz	0	0	
+ZL	ytoaiin	8	L	Pisces	12	0	0	Cc	0	0	
+ZL	ytoaiin	8	L	Pisces	12	0	0	Lz	0	0	
+ZL	ytoaiin	8	L	Aries	11	0	0	Cc	0	0	
+ZL	ytoaiin	8	L	Aries	11	0	0	Lz	0	0	
+ZL	ytoaiin	8	L	Taurus	10	0	0	Cc	0	0	
+ZL	ytoaiin	8	L	Taurus	10	0	0	Lz	0	0	
+ZL	ytoaiin	8	L	Gemini	9	0	0	Cc	0	0	
+ZL	ytoaiin	8	L	Gemini	9	0	0	Lz	0	0	
+ZL	ytoaiin	8	L	Cancer	8	1	0	Cc	0	0	
+ZL	ytoaiin	8	L	Cancer	8	1	0	Lz	0	0	
+ZL	ytoaiin	8	L	Leo	7	0	0	Cc	0	0	
+ZL	ytoaiin	8	L	Leo	7	0	0	Lz	0	0	
+ZL	ytoaiin	8	L	Virgo	6	0	0	Cc	0	0	
+ZL	ytoaiin	8	L	Virgo	6	0	0	Lz	0	0	
+ZL	ytoaiin	8	L	Libra	5	0	0	Cc	0	0	
+ZL	ytoaiin	8	L	Libra	5	0	0	Lz	0	0	
+ZL	ytoaiin	8	L	Scorpio	4	0	0	Cc	0	0	
+ZL	ytoaiin	8	L	Scorpio	4	0	0	Lz	0	0	
+ZL	ytoaiin	8	L	Sagittarius	3	0	0	Cc	0	0	
+ZL	ytoaiin	8	L	Sagittarius	3	0	0	Lz	0	0	
+ZL	yfain	11	M	Pisces	12	0	0	Cc	0	0	
+ZL	yfain	11	M	Pisces	12	0	0	Lz	0	0	
+ZL	yfain	11	M	Aries	11	1	0	Cc	0	0	
+ZL	yfain	11	M	Aries	11	1	0	Lz	0	0	
+ZL	yfain	11	M	Taurus	10	0	0	Cc	0	0	
+ZL	yfain	11	M	Taurus	10	0	0	Lz	0	0	
+ZL	yfain	11	M	Gemini	9	0	0	Cc	0	0	
+ZL	yfain	11	M	Gemini	9	0	0	Lz	0	0	
+ZL	yfain	11	M	Cancer	8	0	0	Cc	0	0	
+ZL	yfain	11	M	Cancer	8	0	0	Lz	0	0	
+ZL	yfain	11	M	Leo	7	0	0	Cc	0	0	
+ZL	yfain	11	M	Leo	7	0	0	Lz	0	0	
+ZL	yfain	11	M	Virgo	6	0	0	Cc	0	0	
+ZL	yfain	11	M	Virgo	6	0	0	Lz	0	0	
+ZL	yfain	11	M	Libra	5	0	0	Cc	0	0	
+ZL	yfain	11	M	Libra	5	0	0	Lz	0	0	
+ZL	yfain	11	M	Scorpio	4	0	1	Cc	0	0	
+ZL	yfain	11	M	Scorpio	4	0	1	Lz	0	0	
+ZL	yfain	11	M	Sagittarius	3	0	0	Cc	0	0	
+ZL	yfain	11	M	Sagittarius	3	0	0	Lz	0	0	
+IT	dylchsody	1	T	Pisces	12	0	0	Cc	0	0	
+IT	dylchsody	1	T	Pisces	12	0	0	Lz	0	0	
+IT	dylchsody	1	T	Aries	11	0	0	Cc	0	0	
+IT	dylchsody	1	T	Aries	11	0	0	Lz	0	0	
+IT	dylchsody	1	T	Taurus	10	0	0	Cc	0	0	
+IT	dylchsody	1	T	Taurus	10	0	0	Lz	0	0	
+IT	dylchsody	1	T	Gemini	9	0	0	Cc	0	0	
+IT	dylchsody	1	T	Gemini	9	0	0	Lz	0	0	
+IT	dylchsody	1	T	Cancer	8	0	0	Cc	0	0	
+IT	dylchsody	1	T	Cancer	8	0	0	Lz	0	0	
+IT	dylchsody	1	T	Leo	7	0	0	Cc	0	0	
+IT	dylchsody	1	T	Leo	7	0	0	Lz	0	0	
+IT	dylchsody	1	T	Virgo	6	0	0	Cc	0	0	
+IT	dylchsody	1	T	Virgo	6	0	0	Lz	0	0	
+IT	dylchsody	1	T	Libra	5	0	0	Cc	0	0	
+IT	dylchsody	1	T	Libra	5	0	0	Lz	0	0	
+IT	dylchsody	1	T	Scorpio	4	0	0	Cc	0	0	
+IT	dylchsody	1	T	Scorpio	4	0	0	Lz	0	0	
+IT	dylchsody	1	T	Sagittarius	3	0	0	Cc	0	0	
+IT	dylchsody	1	T	Sagittarius	3	0	0	Lz	0	0	
+IT	okal	3	J	Pisces	12	0	1	Cc	0	0	
+IT	okal	3	J	Pisces	12	0	1	Lz	2	0	f70v2.8 f70v2.30
+IT	okal	3	J	Aries	11	0	0	Cc	1	0	f71r.12
+IT	okal	3	J	Aries	11	0	0	Lz	1	0	f70v1.5
+IT	okal	3	J	Taurus	10	0	0	Cc	4	1	f71v.12 f71v.18 f72r1.1 f72r1.12
+IT	okal	3	J	Taurus	10	0	0	Lz	1	0	f72r1.5
+IT	okal	3	J	Gemini	9	0	0	Cc	2	1	f72r2.6 f72r2.22
+IT	okal	3	J	Gemini	9	0	0	Lz	6	2	f72r2.8 f72r2.9 f72r2.10 f72r2.11 f72r2.18 f72r2.27
+IT	okal	3	J	Cancer	8	0	0	Cc	0	0	
+IT	okal	3	J	Cancer	8	0	0	Lz	1	0	f72r3.22
+IT	okal	3	J	Leo	7	0	0	Cc	0	0	
+IT	okal	3	J	Leo	7	0	0	Lz	2	0	f72v3.17 f72v3.18
+IT	okal	3	J	Virgo	6	0	0	Cc	1	1	f72v2.20
+IT	okal	3	J	Virgo	6	0	0	Lz	0	0	
+IT	okal	3	J	Libra	5	0	0	Cc	2	0	f72v1.1 f72v1.22
+IT	okal	3	J	Libra	5	0	0	Lz	1	0	f72v1.30
+IT	okal	3	J	Scorpio	4	0	0	Cc	0	0	
+IT	okal	3	J	Scorpio	4	0	0	Lz	0	0	
+IT	okal	3	J	Sagittarius	3	1	0	Cc	1	0	f73v.5
+IT	okal	3	J	Sagittarius	3	1	0	Lz	1	1	f73v.27
+IT	okain.am	5	V	Pisces	12	0	0	Cc	0	0	
+IT	okain.am	5	V	Pisces	12	0	0	Lz	0	0	
+IT	okain.am	5	V	Aries	11	0	0	Cc	0	0	
+IT	okain.am	5	V	Aries	11	0	0	Lz	0	0	
+IT	okain.am	5	V	Taurus	10	0	1	Cc	0	0	
+IT	okain.am	5	V	Taurus	10	0	1	Lz	0	0	
+IT	okain.am	5	V	Gemini	9	0	0	Cc	0	0	
+IT	okain.am	5	V	Gemini	9	0	0	Lz	0	0	
+IT	okain.am	5	V	Cancer	8	0	0	Cc	0	0	
+IT	okain.am	5	V	Cancer	8	0	0	Lz	0	0	
+IT	okain.am	5	V	Leo	7	0	0	Cc	0	0	
+IT	okain.am	5	V	Leo	7	0	0	Lz	0	0	
+IT	okain.am	5	V	Virgo	6	0	0	Cc	0	0	
+IT	okain.am	5	V	Virgo	6	0	0	Lz	0	0	
+IT	okain.am	5	V	Libra	5	1	0	Cc	0	0	
+IT	okain.am	5	V	Libra	5	1	0	Lz	0	0	
+IT	okain.am	5	V	Scorpio	4	0	0	Cc	0	0	
+IT	okain.am	5	V	Scorpio	4	0	0	Lz	0	0	
+IT	okain.am	5	V	Sagittarius	3	0	0	Cc	0	0	
+IT	okain.am	5	V	Sagittarius	3	0	0	Lz	0	0	
+IT	opcholdy	6	m	Pisces	12	0	0	Cc	0	0	
+IT	opcholdy	6	m	Pisces	12	0	0	Lz	0	0	
+IT	opcholdy	6	m	Aries	11	0	0	Cc	0	0	
+IT	opcholdy	6	m	Aries	11	0	0	Lz	0	0	
+IT	opcholdy	6	m	Taurus	10	0	0	Cc	0	0	
+IT	opcholdy	6	m	Taurus	10	0	0	Lz	0	0	
+IT	opcholdy	6	m	Gemini	9	0	1	Cc	0	0	
+IT	opcholdy	6	m	Gemini	9	0	1	Lz	0	0	
+IT	opcholdy	6	m	Cancer	8	0	0	Cc	0	0	
+IT	opcholdy	6	m	Cancer	8	0	0	Lz	0	0	
+IT	opcholdy	6	m	Leo	7	0	0	Cc	0	0	
+IT	opcholdy	6	m	Leo	7	0	0	Lz	0	0	
+IT	opcholdy	6	m	Virgo	6	1	0	Cc	0	0	
+IT	opcholdy	6	m	Virgo	6	1	0	Lz	0	0	
+IT	opcholdy	6	m	Libra	5	0	0	Cc	0	0	
+IT	opcholdy	6	m	Libra	5	0	0	Lz	0	0	
+IT	opcholdy	6	m	Scorpio	4	0	0	Cc	0	0	
+IT	opcholdy	6	m	Scorpio	4	0	0	Lz	0	0	
+IT	opcholdy	6	m	Sagittarius	3	0	0	Cc	0	0	
+IT	opcholdy	6	m	Sagittarius	3	0	0	Lz	0	0	
+IT	dfar.oeoldan	7	S	Pisces	12	0	0	Cc	0	0	
+IT	dfar.oeoldan	7	S	Pisces	12	0	0	Lz	0	0	
+IT	dfar.oeoldan	7	S	Aries	11	0	0	Cc	0	0	
+IT	dfar.oeoldan	7	S	Aries	11	0	0	Lz	0	0	
+IT	dfar.oeoldan	7	S	Taurus	10	0	0	Cc	0	0	
+IT	dfar.oeoldan	7	S	Taurus	10	0	0	Lz	0	0	
+IT	dfar.oeoldan	7	S	Gemini	9	0	0	Cc	0	0	
+IT	dfar.oeoldan	7	S	Gemini	9	0	0	Lz	0	0	
+IT	dfar.oeoldan	7	S	Cancer	8	0	0	Cc	0	0	
+IT	dfar.oeoldan	7	S	Cancer	8	0	0	Lz	0	0	
+IT	dfar.oeoldan	7	S	Leo	7	1	0	Cc	0	0	
+IT	dfar.oeoldan	7	S	Leo	7	1	0	Lz	0	0	
+IT	dfar.oeoldan	7	S	Virgo	6	0	0	Cc	0	0	
+IT	dfar.oeoldan	7	S	Virgo	6	0	0	Lz	0	0	
+IT	dfar.oeoldan	7	S	Libra	5	0	0	Cc	0	0	
+IT	dfar.oeoldan	7	S	Libra	5	0	0	Lz	0	0	
+IT	dfar.oeoldan	7	S	Scorpio	4	0	0	Cc	0	0	
+IT	dfar.oeoldan	7	S	Scorpio	4	0	0	Lz	0	0	
+IT	dfar.oeoldan	7	S	Sagittarius	3	0	0	Cc	0	0	
+IT	dfar.oeoldan	7	S	Sagittarius	3	0	0	Lz	0	0	
+IT	ytoaiin	8	L	Pisces	12	0	0	Cc	0	0	
+IT	ytoaiin	8	L	Pisces	12	0	0	Lz	0	0	
+IT	ytoaiin	8	L	Aries	11	0	0	Cc	0	0	
+IT	ytoaiin	8	L	Aries	11	0	0	Lz	0	0	
+IT	ytoaiin	8	L	Taurus	10	0	0	Cc	0	0	
+IT	ytoaiin	8	L	Taurus	10	0	0	Lz	0	0	
+IT	ytoaiin	8	L	Gemini	9	0	0	Cc	0	0	
+IT	ytoaiin	8	L	Gemini	9	0	0	Lz	0	0	
+IT	ytoaiin	8	L	Cancer	8	1	0	Cc	0	0	
+IT	ytoaiin	8	L	Cancer	8	1	0	Lz	0	0	
+IT	ytoaiin	8	L	Leo	7	0	0	Cc	0	0	
+IT	ytoaiin	8	L	Leo	7	0	0	Lz	0	0	
+IT	ytoaiin	8	L	Virgo	6	0	0	Cc	0	0	
+IT	ytoaiin	8	L	Virgo	6	0	0	Lz	0	0	
+IT	ytoaiin	8	L	Libra	5	0	0	Cc	0	0	
+IT	ytoaiin	8	L	Libra	5	0	0	Lz	0	0	
+IT	ytoaiin	8	L	Scorpio	4	0	0	Cc	0	0	
+IT	ytoaiin	8	L	Scorpio	4	0	0	Lz	0	0	
+IT	ytoaiin	8	L	Sagittarius	3	0	0	Cc	0	0	
+IT	ytoaiin	8	L	Sagittarius	3	0	0	Lz	0	0	
+IT	yfain	11	M	Pisces	12	0	0	Cc	0	0	
+IT	yfain	11	M	Pisces	12	0	0	Lz	0	0	
+IT	yfain	11	M	Aries	11	1	0	Cc	0	0	
+IT	yfain	11	M	Aries	11	1	0	Lz	0	0	
+IT	yfain	11	M	Taurus	10	0	0	Cc	0	0	
+IT	yfain	11	M	Taurus	10	0	0	Lz	0	0	
+IT	yfain	11	M	Gemini	9	0	0	Cc	0	0	
+IT	yfain	11	M	Gemini	9	0	0	Lz	0	0	
+IT	yfain	11	M	Cancer	8	0	0	Cc	0	0	
+IT	yfain	11	M	Cancer	8	0	0	Lz	0	0	
+IT	yfain	11	M	Leo	7	0	0	Cc	0	0	
+IT	yfain	11	M	Leo	7	0	0	Lz	0	0	
+IT	yfain	11	M	Virgo	6	0	0	Cc	0	0	
+IT	yfain	11	M	Virgo	6	0	0	Lz	0	0	
+IT	yfain	11	M	Libra	5	0	0	Cc	0	0	
+IT	yfain	11	M	Libra	5	0	0	Lz	0	0	
+IT	yfain	11	M	Scorpio	4	0	1	Cc	0	0	
+IT	yfain	11	M	Scorpio	4	0	1	Lz	0	0	
+IT	yfain	11	M	Sagittarius	3	0	0	Cc	0	0	
+IT	yfain	11	M	Sagittarius	3	0	0	Lz	0	0	

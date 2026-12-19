@@ -1,0 +1,28 @@
+ZL lefty reverse Counter({('1', False): 342, ('0', False): 252, ('0', True): 106, ('1', True): 58})
+('page',) 529 42 67.49 5e-05
+('page', 'head') 19 3 2.26 0.61115
+('page', 'head', 'pf') 18 3 2.21 0.61085
+ZL cs gap Counter({('ch', False): 779, ('ch', True): 170, ('sh', False): 82, ('sh', True): 74})
+('page',) 662 71 40.9 5e-05
+('page', 'head') 159 26 15.84 0.00015
+('page', 'head', 'pf') 159 26 15.84 0.00015
+('q', 'head', 'reverse', 'size') 251 24 18.01 0.03195
+('page', 'head', 'reverse', 'size') 34 7 5.0 0.3448
+ZL first reverse Counter({('0', False): 653, ('1', False): 264, ('0', True): 183, ('1', True): 5})
+('page',) 768 4 36.65 5e-05
+('page', 'head') 0 0 0 1.0
+('page', 'head', 'pf') 0 0 0 1.0
+IT lefty reverse Counter({('1', False): 366, ('0', False): 290, ('0', True): 116, ('1', True): 67})
+('page',) 600 51 73.61 5e-05
+('page', 'head') 31 5 3.84 0.4219
+('page', 'head', 'pf') 25 4 2.64 0.35495
+IT cs gap Counter({('ch', False): 810, ('ch', True): 176, ('sh', False): 80, ('sh', True): 71})
+('page',) 668 68 38.21 5e-05
+('page', 'head') 163 23 14.76 0.00265
+('page', 'head', 'pf') 160 22 14.28 0.0047
+('q', 'head', 'reverse', 'size') 271 21 15.55 0.04505
+('page', 'head', 'reverse', 'size') 43 11 8.0 0.16415
+IT first reverse Counter({('0', False): 673, ('1', False): 270, ('0', True): 189, ('1', True): 5})
+('page',) 791 4 38.17 5e-05
+('page', 'head') 2 0 0.5 1.0
+('page', 'head', 'pf') 2 0 0.5 1.0

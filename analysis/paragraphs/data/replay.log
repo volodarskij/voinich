@@ -1,0 +1,149 @@
+Verified hashes, state probabilities and coverage
+bash train.sh
+iid 0 chain 4 119 10426.4 3.0
+chain 0 chain 4 119 10466.07 3.0
+ZL 0 chain 4 119 511.32 3.0
+IT 0 chain 4 119 948.26 3.1
+ZL 0 chain 4 531 522.81 5.0
+chain 0 chain 4 531 14484.08 5.0
+iid 0 chain 4 531 13800.42 5.1
+IT 0 chain 4 531 929.06 5.1
+ZL 0 chain 4 853 534.52 7.1
+chain 0 chain 4 853 14484.16 7.1
+IT 0 chain 4 853 948.23 7.2
+iid 0 chain 4 853 13800.34 7.3
+ZL 0 iid 4 119 463.88 9.0
+chain 0 iid 4 119 10276.99 9.1
+IT 0 iid 4 119 869.68 9.1
+iid 0 iid 4 119 10430.94 9.3
+ZL 0 iid 4 531 466.5 10.9
+chain 0 iid 4 531 14099.91 11.2
+IT 0 iid 4 531 838.8 11.2
+iid 0 iid 4 531 13805.12 11.4
+ZL 0 iid 4 853 446.3 12.9
+IT 0 iid 4 853 869.66 13.2
+chain 0 iid 4 853 14099.51 13.2
+iid 0 iid 4 853 13805.01 13.3
+ZL 0 chain 2 119 288.27 13.9
+IT 0 chain 2 119 556.0 14.1
+ZL 0 chain 6 119 610.75 16.2
+IT 0 chain 6 119 1109.13 16.4
+IT 1 chain 4 119 842.01 3.0
+ZL 1 chain 4 119 1198.08 3.0
+IT 1 chain 4 531 842.17 4.9
+ZL 1 chain 4 531 1236.78 4.8
+plain 0 chain 4 119 6.83 3.4
+ZL 2 chain 4 119 1173.64 4.1
+IT 1 chain 4 853 837.31 7.3
+ZL 1 chain 4 853 1237.86 7.2
+plain 0 chain 4 531 4.13 5.4
+ZL 2 chain 4 531 1206.5 6.7
+ZL 1 iid 4 119 1078.95 9.3
+IT 1 iid 4 119 682.03 9.4
+plain 0 chain 4 853 6.45 7.5
+ZL 1 iid 4 531 1087.14 11.4
+IT 1 iid 4 531 681.08 11.5
+ZL 2 chain 4 853 1192.52 9.4
+plain 0 iid 4 119 8.41 9.5
+ZL 1 iid 4 853 1065.81 13.6
+IT 1 iid 4 853 681.25 13.7
+plain 0 iid 4 531 5.82 11.6
+ZL 2 iid 4 119 1036.15 11.5
+ZL 1 chain 2 119 867.84 15.2
+IT 1 chain 2 119 439.74 15.3
+plain 0 iid 4 853 9.39 13.4
+ZL 2 iid 4 531 1032.42 13.5
+ZL 2 iid 4 853 1050.08 15.7
+ZL 1 chain 6 119 1396.43 19.1
+IT 1 chain 6 119 986.47 19.3
+ZL 2 chain 2 119 820.75 17.4
+ZL 2 chain 6 119 1372.88 20.6
+IT 2 chain 4 119 1324.71 3.9
+ZL 3 chain 4 119 732.53 3.8
+IT 2 chain 4 531 1324.16 6.0
+IT 3 chain 4 119 820.41 3.8
+ZL 3 chain 4 531 776.38 6.1
+IT 3 chain 4 531 803.7 6.1
+IT 2 chain 4 853 1324.6 8.4
+IT 2 iid 4 119 1152.14 10.6
+ZL 3 chain 4 853 776.31 8.8
+IT 3 chain 4 853 801.36 8.8
+IT 2 iid 4 531 1132.65 13.0
+ZL 3 iid 4 119 646.34 11.2
+IT 3 iid 4 119 672.77 11.2
+IT 2 iid 4 853 1154.14 15.4
+ZL 3 iid 4 531 649.64 13.5
+IT 3 iid 4 531 673.0 13.6
+IT 2 chain 2 119 928.13 17.6
+ZL 3 iid 4 853 645.73 15.8
+IT 3 iid 4 853 672.81 15.8
+ZL 3 chain 2 119 468.09 17.3
+IT 3 chain 2 119 466.34 17.4
+IT 2 chain 6 119 1450.4 21.3
+ZL 3 chain 6 119 905.06 20.7
+IT 3 chain 6 119 982.9 20.7
+test_model.py
+passed ZL 0 f103r 5 paragraphs
+passed ZL 1 f1r 4 paragraphs
+passed ZL 2 f28v 3 paragraphs
+passed ZL 3 f16r 3 paragraphs
+passed IT 0 f103r 5 paragraphs
+passed IT 1 f1r 4 paragraphs
+passed IT 2 f26v 4 paragraphs
+passed IT 3 f16r 3 paragraphs
+alignment/match.py
+{'matched': 3884, 'optional_edges': 0, 'second_matched': 3883, 'second_optional_edges': 0, 'second_confirmed': 3883, 'different_ids': 0}
+664 pairs on 200 pages, 3655 lines
+660 pairs on 199 pages, 3609 lines
+sim/check.py
+chain_train.jsonl 100 pages, 138510 symbols including EOS
+iid_train.jsonl 100 pages, 138084 symbols including EOS
+plain_train.jsonl 100 pages, 140019 symbols including EOS
+chain_test.jsonl 50 pages, 69175 symbols including EOS
+iid_test.jsonl 50 pages, 69202 symbols including EOS
+plain_test.jsonl 50 pages, 70017 symbols including EOS
+OK, 2700 paragraphs, 108000 words, 625007 symbols including EOS
+controls/adjacency.py
+controls/verify.py
+Exact enumeration checks: 357
+Reaggregated tests: 24
+infer.py
+ZL 0 853 285
+ZL 1 853 117
+ZL 2 531 141
+ZL 3 531 158
+IT 0 119 285
+IT 1 531 117
+IT 2 119 145
+IT 3 119 163
+chain 0 853 300
+iid 0 531 300
+plain 0 119 300
+assess.py
+bash combine.sh
+ZL 0 119 106.5
+IT 0 119 242.9
+ZL 1 119 236.9
+IT 1 119 148.1
+ZL 0 531 104.5
+IT 0 531 252.4
+ZL 1 531 232.9
+IT 1 531 148.0
+ZL 0 853 104.6
+IT 0 853 255.5
+ZL 1 853 227.0
+IT 1 853 155.1
+ZL 2 119 269.0
+IT 2 119 257.2
+ZL 3 119 169.4
+IT 3 119 191.4
+ZL 2 531 265.3
+IT 2 531 255.2
+ZL 3 531 166.6
+IT 3 531 206.2
+ZL 2 853 271.3
+IT 2 853 256.6
+ZL 3 853 172.4
+IT 3 853 205.6
+viewer.py
+All inference tables, control results, weights and viewer match

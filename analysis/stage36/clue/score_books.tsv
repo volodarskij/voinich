@@ -1,0 +1,98 @@
+book	mode	method	valid	copy	accepted_except_copy	exact	ties	right	complete	chars	words	different
+X001	damage	edit	1	0	1	0	0	26	3	7409	1729	39
+X002	twins	paired	1	0	1	15	0	28	6	7217	1741	40
+X003	real	plain	0	0	0	5	1	11	1	7162	1366	37
+X004	final	plain	0	0	0	10	4	20	1	8188	1939	39
+X005	rubric	plain	1	0	1	14	0	29	6	6943	1633	37
+X006	copy	copy	1	1	0	40	1	40	10	6855	1628	38
+X007	copy	copy	1	1	0	40	3	38	9	7920	1871	39
+X008	twins	paired	0	0	0	14	0	31	6	7266	1769	36
+X009	rubric	plain	1	0	1	16	1	32	6	7548	1810	37
+X010	rubric	plain	1	0	1	16	3	36	8	7654	1835	37
+X011	final	plain	0	0	0	10	3	26	4	7754	1858	40
+X012	damage	edit	1	0	1	0	0	32	7	7523	1765	39
+X013	final	plain	0	0	0	14	4	23	4	7270	1684	38
+X014	noise	plain	0	0	0	3	0			7399	1744	40
+X015	noise	plain	0	0	0	1	0			7421	1718	38
+X016	noise	plain	0	0	0	2	0			7619	1786	39
+X017	damage	edit	0	0	0	0	0	23	4	6921	1605	37
+X018	noise	plain	0	0	0	0	0			7400	1760	32
+X019	rubric	plain	1	0	1	14	0	34	7	7372	1754	36
+X020	noise	plain	0	0	0	0	0			7186	1667	38
+X021	damage	edit	1	0	1	0	0	28	5	7452	1742	40
+X022	final	plain	0	0	0	19	4	26	4	7674	1816	40
+X023	rubric	plain	0	0	0	12	0	27	4	7461	1782	40
+X024	copy	copy	1	1	0	40	0	38	9	7376	1761	40
+X025	twins	paired	0	0	0	9	0	29	6	7762	1807	39
+X026	copy	copy	1	1	0	40	1	40	10	7255	1726	39
+X027	rubric	plain	1	0	1	19	0	29	5	7406	1743	40
+X028	twins	paired	1	0	1	9	1	30	6	8061	1909	40
+X029	rubric	plain	0	0	0	13	1	34	8	7388	1708	38
+X030	final	plain	0	0	0	14	8	19	3	7512	1779	34
+X031	rubric	plain	1	0	1	16	2	34	7	7768	1826	37
+X032	copy	copy	1	1	0	40	1	38	9	7657	1822	37
+X033	final	plain	0	0	0	12	5	15	1	7863	1835	40
+X034	noise	plain	0	0	0	1	0			6961	1660	39
+X035	copy	copy	1	1	0	40	4	34	7	7581	1832	38
+X036	noise	plain	0	0	0	3	0			7407	1745	40
+X037	noise	plain	0	0	0	3	0			7201	1663	39
+X038	damage	edit	1	0	1	0	0	37	9	7616	1809	39
+X039	damage	edit	0	0	0	0	0	33	7	7010	1634	40
+X040	twins	paired	1	0	1	9	1	26	5	7134	1695	40
+X041	copy	copy	1	1	0	40	1	38	9	7304	1751	39
+X042	noise	plain	0	0	0	1	1			7707	1845	40
+X043	rubric	plain	1	0	1	7	1	33	7	7939	1844	38
+X044	damage	edit	1	0	1	0	0	30	6	7846	1851	39
+X045	damage	edit	0	0	0	0	0	34	7	7752	1834	40
+X046	damage	edit	0	0	0	0	0	31	6	7224	1725	38
+X047	copy	copy	1	1	0	40	2	37	9	7407	1791	38
+X048	final	plain	0	0	0	10	4	20	3	7632	1790	37
+X049	final	plain	0	0	0	15	4	30	7	7189	1714	40
+X050	copy	copy	1	1	0	40	0	40	10	7465	1773	39
+X051	copy	copy	1	1	0	40	0	40	10	7378	1762	40
+X052	final	plain	0	0	0	14	2	16	1	7239	1718	39
+X053	twins	paired	0	0	0	11	1	28	4	7782	1860	38
+X054	rubric	plain	1	0	1	11	0	32	7	7294	1708	37
+X055	final	plain	0	0	0	19	4	20	3	7261	1722	39
+X056	noise	plain	0	0	0	0	0			7731	1823	37
+X057	copy	copy	1	1	0	40	1	37	9	8063	1895	39
+X058	rubric	plain	1	0	1	17	0	31	6	7589	1818	38
+X059	damage	edit	1	0	1	0	0	31	6	7522	1778	39
+X060	noise	plain	0	0	0	1	0			7054	1664	39
+X061	twins	paired	0	0	0	12	0	33	7	7337	1742	40
+X062	final	plain	0	0	0	11	6	12	1	7056	1669	40
+X063	noise	plain	0	0	0	3	0			7187	1700	40
+X064	rubric	plain	0	0	0	10	0	30	5	6936	1620	38
+X065	final	plain	0	0	0	12	6	21	2	7607	1793	38
+X066	final	plain	0	0	0	14	3	25	4	7150	1693	38
+X067	copy	copy	1	1	0	40	2	38	9	8161	1928	40
+X068	damage	edit	1	0	1	0	0	25	4	7763	1822	39
+X069	damage	edit	1	0	1	0	0	30	6	7278	1686	38
+X070	twins	paired	1	0	1	12	0	25	4	7559	1797	40
+X071	twins	paired	1	0	1	11	0	28	5	7743	1826	39
+X072	twins	paired	1	0	1	13	0	30	5	7564	1791	40
+X073	copy	copy	1	1	0	40	2	38	9	7356	1723	36
+X074	copy	copy	1	1	0	40	0	40	10	7259	1754	39
+X075	twins	paired	1	0	1	11	1	27	5	7322	1714	38
+X076	twins	paired	0	0	0	12	1	24	5	7584	1799	38
+X077	damage	edit	0	0	0	0	0	31	6	7871	1848	40
+X078	rubric	plain	1	0	1	13	0	32	6	7611	1765	35
+X079	noise	plain	0	0	0	0	1			7611	1791	38
+X080	twins	paired	0	0	0	8	0	27	4	8038	1888	39
+X081	final	plain	0	0	0	17	5	31	6	7467	1791	39
+X082	rubric	plain	1	0	1	12	0	34	7	7643	1801	40
+X083	final	plain	0	0	0	14	5	22	4	7588	1802	40
+X084	damage	edit	1	0	1	0	0	25	4	7567	1797	40
+X085	rubric	plain	1	0	1	15	0	36	8	7842	1842	39
+X086	copy	copy	1	1	0	40	1	40	10	7095	1736	38
+X087	rubric	plain	0	0	0	14	2	33	7	8087	1899	39
+X088	final	plain	0	0	0	14	2	27	4	6708	1653	38
+X089	noise	plain	0	0	0	1	0			7291	1747	40
+X090	noise	plain	0	0	0	1	0			7638	1828	36
+X091	twins	paired	1	0	1	12	1	34	7	7027	1643	39
+X092	damage	edit	1	0	1	0	0	25	4	7914	1884	39
+X093	noise	plain	0	0	0	0	0			6966	1610	39
+X094	twins	paired	1	0	1	14	0	34	7	7309	1755	38
+X095	copy	copy	1	1	0	40	1	40	10	7405	1799	40
+X096	twins	paired	0	0	0	10	0	25	3	7554	1794	36
+X097	damage	edit	0	0	0	0	0	27	5	7768	1838	36

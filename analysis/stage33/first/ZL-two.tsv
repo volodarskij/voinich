@@ -1,0 +1,127 @@
+edition	test	page	locus	word	w	order	score	freq	fscore
+ZL	two	f1r	f1r.3	8	daraiin	n s y o ch l t e	0.544444	o y n l s e ch t	0.655556
+ZL	two	f1r	f1r.22	10	dar	e y n o l ch t s	0.633333	o y n l s e ch t	0.655556
+ZL	two	f1v	f1v.9	11	dar	p o l ch y t s e n	0.433333	o ch y l t n s e p	0.655556
+ZL	two	f3v	f3v.2	7	dar	ch e y o n l s	0.577778	o ch y l e s n	0.555556
+ZL	two	f5v	f5v.3	8	darchor	ch o y t n l s p	0.655556	o ch t n y l s p	0.677778
+ZL	two	f8r	f8r.16	8	dar	ch n e l s o y t	0.611111	o ch l y n t e s	0.611111
+ZL	two	f8v	f8v.5	7	dar	n ch o t y p s l e	0.566667	n o ch y t s l p e	0.655556
+ZL	two	f9v	f9v.9	5	dary	y t o l ch n e s	0.477778	y o n t l e ch s	0.588889
+ZL	two	f10r	f10r.8	8	dar	y ch o n s t p e l	0.588889	y o n t ch p e l s	0.611111
+ZL	two	f13r	f13r.3	11	dar	y t ch o l n e p s	0.522222	o y ch l t n p s e	0.588889
+ZL	two	f14v	f14v.7	11	dardy	y o l ch n t s	0.577778	y o l n ch t s	0.6
+ZL	two	f15v	f15v.2	8	dar	o e n y t ch s l p	0.744444	o n ch y t l s p e	0.7
+ZL	two	f17v	f17v.5	5	dar	y o t n s ch l e p	0.566667	o l e ch n y t s p	0.722222
+ZL	two	f18r	f18r.6	7	dar	l o y n ch t	0.533333	o l y ch n t	0.533333
+ZL	two	f18r	f18r.8	6	dary	y o l ch n t	0.533333	o l y ch n t	0.533333
+ZL	two	f18r	f18r.13	6	dar	y ch n o l t	0.533333	o l y ch n t	0.533333
+ZL	two	f18v	f18v.4	6	dar	o y t l ch s	0.555556	y o t l ch s	0.533333
+ZL	two	f18v	f18v.7	7	dar	y t o l ch s	0.511111	y o t l ch s	0.533333
+ZL	two	f19r	f19r.7	7	dar	o l y ch n t	0.533333	y o ch n t l	0.555556
+ZL	two	f19v	f19v.2	6	darom	o y t l n ch s e p	0.588889	o y ch n t l s p e	0.633333
+ZL	two	f20r	f20r.3	8	daral	l t e y o s n ch	0.411111	o ch y e n t l s	0.655556
+ZL	two	f20r	f20r.12	8	dar	ch e y t o n l s	0.566667	o ch y e n t l s	0.655556
+ZL	two	f22r	f22r.3	8	dar	n s ch o y l t p	0.655556	o y ch n l s t p	0.722222
+ZL	two	f23r	f23r.10	9	dar	y n l o f ch t s	0.633333	l o y n ch t f s	0.633333
+ZL	two	f24v	f24v.7	3	dar	o l s n ch y e t f	0.633333	o ch l n s t y f e	0.611111
+ZL	two	f28r	f28r.7	8	dar	o t n y e l ch	0.555556	o y ch t l n e	0.511111
+ZL	two	f28v	f28v.9	6	dar	y o ch e n t l	0.555556	o y n ch e t l	0.622222
+ZL	two	f29v	f29v.2	9	dary	y o t e s n ch l	0.522222	y o ch t n s e l	0.544444
+ZL	two	f31r	f31r.10	7	dar	e y o n ch l s t p f	0.8	e y o ch n l p f s t	0.822222
+ZL	two	f31r	f31r.12	6	dar	y e l s n o ch t p f	0.622222	e y o ch n l p f s t	0.822222
+ZL	two	f32r	f32r.9	2	dary	y o n ch l s e t p f	0.755556	o ch y n l t e s p f	0.755556
+ZL	two	f34r	f34r.1	8	dar	y t e ch o n s l f	0.522222	y ch o e n t l s f	0.633333
+ZL	two	f34r	f34r.9	10	dardy	y o t ch e f l s n	0.522222	y ch o e n t l s f	0.633333
+ZL	two	f34r	f34r.14	13	daram	y ch e o l t n s f	0.588889	y ch o e n t l s f	0.633333
+ZL	two	f36r	f36r.4	9	dar	s y ch t o n l f	0.477778	o y n t s ch l f	0.611111
+ZL	two	f37r	f37r.8	8	dar	o t ch l n y e	0.488889	o n l y t ch e	0.555556
+ZL	two	f39r	f39r.11	11	dar	n l s ch o f e y	0.5	y n o e l ch s f	0.655556
+ZL	two	f39r	f39r.16	4	dar	y e o l ch n s f	0.588889	y n o e l ch s f	0.655556
+ZL	two	f39v	f39v.8	10	dar	n y o e l ch f t	0.7	o y l n ch e f t	0.655556
+ZL	two	f40r	f40r.9	9	daram	o y l n s ch e	0.533333	o y n l e s ch	0.6
+ZL	two	f41v	f41v.2	9	dar	e o y l s t n ch	0.588889	o e y l t s n ch	0.588889
+ZL	two	f42r	f42r.4	4	dar	n ch y o l s e t p	0.722222	ch o n y l e s t p	0.766667
+ZL	two	f43r	f43r.1	11	dar	n l s y o t ch e p	0.544444	y e o ch n t l s p	0.677778
+ZL	two	f43v	f43v.3	12	dary	y ch e o t l n s f p	0.644444	o y e ch t n p l s f	0.688889
+ZL	two	f43v	f43v.15	8	dary	y t o s ch e p l n f	0.466667	o y e ch t n p l s f	0.688889
+ZL	two	f44r	f44r.6	9	dar	o y t ch l s n e	0.5	o y ch t l n e s	0.566667
+ZL	two	f45r	f45r.2	9	dar	o y e l ch n p f	0.633333	l o y ch e n p f	0.544444
+ZL	two	f45r	f45r.6	8	dary	y n o l ch e p f	0.611111	l o y ch e n p f	0.544444
+ZL	two	f45r	f45r.7	5	dar	n o l y ch e p f	0.633333	l o y ch e n p f	0.544444
+ZL	two	f46r	f46r.9	13	dardam	o l e s ch y n t	0.588889	y e ch l o n t s	0.566667
+ZL	two	f47v	f47v.10	9	dar	n ch y o e t l s	0.655556	y ch o l s n t e	0.544444
+ZL	two	f49v	f49v.20	4	dar	n ch o y l s t e	0.655556	o ch y n e l t s	0.7
+ZL	two	f50r	f50r.7	10	dariin	n t p o l ch y e f s	0.533333	o n ch l y e f s t p	0.888889
+ZL	two	f50r	f50r.10	4	darin	n ch y l e f o s t p	0.777778	o n ch l y e f s t p	0.888889
+ZL	two	f51v	f51v.5	8	dar	y ch o l n s e t f	0.633333	o y e n ch l s t f	0.766667
+ZL	two	f52r	f52r.1	9	dar	y t o l ch n	0.444444	y o t l ch n	0.466667
+ZL	two	f55r	f55r.10	10	darchd	ch o l t n s y e	0.522222	o l n y ch e s t	0.655556
+ZL	two	f55v	f55v.7	11	dary	y o n t l e ch	0.533333	y o n t l e ch	0.533333
+ZL	two	f66v	f66v.12	9	dar	o t y l s ch e p f	0.544444	y o ch l t e p s f	0.633333
+ZL	two	f68r1	f68r1.3	8	daram	ch o n y l e	0.555556	o ch e y l n	0.555556
+ZL	two	f68r1	f68r1.6	1	dary	y ch o l e n	0.444444	o ch e y l n	0.555556
+ZL	two	f68v3	f68v3.17	3	darol	o l y e p t s ch	0.588889	e o y t ch l s p	0.677778
+ZL	two	f68v3	f68v3.19	3	dar	o t s e y ch l p	0.566667	e o y t ch l s p	0.677778
+ZL	two	f75r	f75r.26	7	dar	y o l e ch t n s	0.566667	y o e l ch t s n	0.566667
+ZL	two	f75r	f75r.33	10	darom	o n l t e y ch s	0.633333	y o e l ch t s n	0.566667
+ZL	two	f75r	f75r.36	7	dardardy	y o e ch l t s n	0.588889	y o e l ch t s n	0.566667
+ZL	two	f75r	f75r.44	11	dar	y o t e n ch s l	0.566667	y o e l ch t s n	0.566667
+ZL	two	f75r	f75r.49	2	dara	y ch t s n o l e	0.411111	y o e l ch t s n	0.566667
+ZL	two	f75v	f75v.12	13	dar	o l y t e n ch s	0.544444	o y l e t ch n s	0.566667
+ZL	two	f76r	f76r.6	13	dar	ch e n o l y s t p	0.722222	y o e l ch n t s p	0.677778
+ZL	two	f76r	f76r.9	14	dar	l y s o t e ch n p	0.477778	y o e l ch n t s p	0.677778
+ZL	two	f76r	f76r.33	16	dar	s n o l y ch p e t	0.588889	y o e l ch n t s p	0.677778
+ZL	two	f77r	f77r.25	8	daror	o l ch e y t s n	0.566667	e y o l ch t n s	0.588889
+ZL	two	f77r	f77r.47	7	dary	y l o s e ch t n	0.5	e y o l ch t n s	0.588889
+ZL	two	f77v	f77v.21	7	darory	o y l e ch n t s	0.611111	y o l e ch n t s	0.588889
+ZL	two	f77v	f77v.22	8	dar	o l e y ch n t s	0.611111	y o l e ch n t s	0.588889
+ZL	two	f77v	f77v.35	8	dary	y n ch e o t l s	0.588889	y o l e ch n t s	0.588889
+ZL	two	f77v	f77v.39	9	dar	o e y n l ch t s	0.7	y o l e ch n t s	0.588889
+ZL	two	f79r	f79r.44	4	dar	ch e o y t l s n	0.566667	o y e l ch t n s	0.611111
+ZL	two	f79v	f79v.6	9	dar	y t o n s l ch e p	0.522222	o e y l t n ch s p	0.7
+ZL	two	f79v	f79v.42	8	daral	l o e y ch t n s p	0.633333	o e y l t n ch s p	0.7
+ZL	two	f80r	f80r.11	10	darshey	e y l ch o t n s	0.544444	o l y e n t ch s	0.588889
+ZL	two	f80r	f80r.29	9	dar	y e n o l t ch s	0.588889	o l y e n t ch s	0.588889
+ZL	two	f80v	f80v.42	10	dar	l o y t f ch e n s p	0.555556	o y l e ch t n p s f	0.666667
+ZL	two	f83r	f83r.3	10	dar	e n ch y o t l p s	0.7	y e o l ch t s n p	0.611111
+ZL	two	f83v	f83v.2	10	dar	e y o t l n ch s p	0.633333	o l e y ch n s t p	0.7
+ZL	two	f84r	f84r.15	11	dar	o l y e p ch s t n f	0.622222	o y e l ch t n p s f	0.688889
+ZL	two	f84r	f84r.22	13	dar	o l ch e y n t f s p	0.755556	o y e l ch t n p s f	0.688889
+ZL	two	f84v	f84v.1	4	dar	o s l y t e n ch	0.455556	o y e l ch s t n	0.611111
+ZL	two	f84v	f84v.49	1	darchy	ch y o e s l t n	0.566667	o y e l ch s t n	0.611111
+ZL	two	f86v6	f86v6.8	11	dar	o t e s n ch y l p	0.633333	o y l n t ch e p s	0.633333
+ZL	two	f86v3	f86v3.19	9	dar	n y l o t p ch e s	0.566667	o e y t n l ch s p	0.7
+ZL	two	f87r	f87r.5	8	dar	ch o e y s n l t	0.655556	o e y l ch s t n	0.633333
+ZL	two	f87v	f87v.15	6	daraiing	n s o l e p ch y t	0.655556	o e l y s t n ch p	0.655556
+ZL	two	f88v	f88v.10	4	daraly	l y f o n e ch s t	0.611111	o y e ch l n s t f	0.722222
+ZL	two	f89r1	f89r1.15	8	darolg	o l n y ch s e	0.555556	l n o y e ch s	0.555556
+ZL	two	f89v2	f89v2.8	16	dar	o n ch y e t s l	0.7	o e n ch y t l s	0.744444
+ZL	two	f89v2	f89v2.16	13	dar	y t e o s n ch l	0.477778	o e n ch y t l s	0.744444
+ZL	two	f89v1	f89v1.11	10	dar	o n ch e y l t s	0.766667	o l y ch n e t s	0.588889
+ZL	two	f90r1	f90r1.2	6	darala	l y o ch f s e	0.511111	o y l ch s e f	0.577778
+ZL	two	f93v	f93v.2	8	dar	o l y ch n e s	0.533333	o e y n ch l s	0.666667
+ZL	two	f93v	f93v.4	10	dar	ch o n y e s l	0.622222	o e y n ch l s	0.666667
+ZL	two	f93v	f93v.6	8	dar	o n e y s ch l	0.666667	o e y n ch l s	0.666667
+ZL	two	f93v	f93v.9	10	dar	s ch e o l n y	0.444444	o e y n ch l s	0.666667
+ZL	two	f94v	f94v.10	10	dar	e y o ch n p t l	0.633333	o y e t n ch p l	0.611111
+ZL	two	f95r2	f95r2.1	7	daraiin	n l o ch e y p t	0.677778	o y n l ch e t p	0.655556
+ZL	two	f101r	f101r.3	25	dar	o e y n ch s l	0.644444	o e ch l y n s	0.622222
+ZL	two	f101v	f101v.20	26	dar	y ch o l e n	0.444444	o y ch e l n	0.511111
+ZL	two	f101v	f101v.23	24	dar	e o ch y l n	0.555556	o y ch e l n	0.511111
+ZL	two	f102v1	f102v1.9	10	dar	o e y ch p n t l	0.655556	o e y ch t l n p	0.633333
+ZL	two	f104r	f104r.3	13	daram	o n ch y p t e l f s	0.777778	o e ch l y t n p f s	0.755556
+ZL	two	f104r	f104r.41	10	dar	l e y ch o t n p s f	0.577778	o e ch l y t n p f s	0.755556
+ZL	two	f105v	f105v.33	13	dar	o l n ch y e p s t f	0.777778	o l y e n ch t p s f	0.688889
+ZL	two	f106r	f106r.23	9	dar	o t n ch e s y l f p	0.733333	o e ch y l t n s p f	0.777778
+ZL	two	f106v	f106v.7	12	dar	l o n t e y ch s p f	0.688889	o y e ch l n t s p f	0.755556
+ZL	two	f111r	f111r.6	13	dary	y n o l e t ch p f s	0.711111	e y l o ch t n p s f	0.644444
+ZL	two	f111r	f111r.11	12	daram	e ch t y o n l p f s	0.666667	e y l o ch t n p s f	0.644444
+ZL	two	f114r	f114r.6	11	dary	y o ch e n l s p t	0.744444	o e ch y l n t p s	0.744444
+ZL	two	f114r	f114r.9	11	dar	o l ch n e s y p t	0.744444	o e ch y l n t p s	0.744444
+ZL	two	f114r	f114r.19	11	dar	o t y l ch e n s p	0.544444	o e ch y l n t p s	0.744444
+ZL	two	f114v	f114v.12	10	dar	o n ch t f e s y l p	0.733333	o e y ch t n l p s f	0.733333
+ZL	two	f114v	f114v.20	10	dary	y n l o t e ch p s f	0.644444	o e y ch t n l p s f	0.733333
+ZL	two	f115r	f115r.4	11	dardyr	y o t ch e n p l f s	0.622222	o e ch y l t n p s f	0.755556
+ZL	two	f115r	f115r.8	14	darom	o ch e y t l n f p s	0.755556	o e ch y l t n p s f	0.755556
+ZL	two	f115r	f115r.36	7	dar	o n l ch e y p t s f	0.8	o e ch y l t n p s f	0.755556
+ZL	two	f115v	f115v.45	5	dary	y ch o l n e t s p	0.655556	e o ch y l t p n s	0.677778

@@ -1,0 +1,7 @@
+fragment	pharma	row	column	herbal	visual	locus	zl3b	it2a	mapping	source	attribution	overlap
+8	f88r	2	3	f15v	similar	f88r.15	okol	okol	position	https://www.voynich.nu/q15/index.html#f88r	Petersen	new
+40	f89r2	3	1	f87r	similar	f89r2.17	sodar	sodar	position	https://www.voynich.nu/extra/herb_oldid.html	Petersen	new
+113	f99v	3	5	f55r	similar	f99v.31	doldam	doldam	numbered	https://www.voynich.nu/extra/herb_oldid.html	Petersen	other_side_previously_unlabelled
+217	f102v2	1	4	f53r	similar	f102v2.6	okeo[s:r]	okeos	numbered	https://www.voynich.nu/extra/herb_oldid.html	Petersen	other_fragment_no_label_same_target
+110	f99v	3	2	f90v1	similar	f99v.27|f99v.28	otal|chor.olekor	otal|chor.olekor	multiple	https://www.voynich.nu/extra/herb_oldid.html	Petersen	previous_fragment
+94	f99r	5	1	f17v	similar	f99r.46	tolsasy	tolsasy	numbered	https://www.voynich.nu/q03/index.html#f17v	Zandbergen	previous_fragment

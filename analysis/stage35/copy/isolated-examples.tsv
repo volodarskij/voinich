@@ -1,0 +1,67 @@
+book	strict	name	bifolio	prefix	n	last	previous	current
+ZL	False	f14v.8	B3	d	4	1	oy,kshy.cho,ty.dydy,odyd.otchy.o.kchy.dshy.dardy	chokshor.daiin<->okshody.daiin<->dol.dair.dam
+ZL	False	f27r.3	D3	d	2	1	dy.{co}ain.shol.dain.dar.shokyd<->dchol.cthey,ds	chol.shy.keol.chol.chy.shol.chy<->daiin.chey.dam
+ZL	False	f32r.8	D1	d	2	1	otol.dol.ol,dair	qo,ar.daiin.dam
+ZL	False	f34r.12	E2	d	2	1	qokeey.sh.kaldaiin<->cheky.cthdaly<->otchedy.chty.s,aiin	char.aiin.okor,ar.tol<->qokar.chckhy.chdal.ked.qokar.ar.daiin.dam
+ZL	False	f39v.3	E2	ok	2	1	sor.shy.kar.chol.qoty.kchdy.olky.dar.chdy.ykar.olkedaiin.ody.dy	daiin.chor.okain.okaii,fchody.saiin.or,aiin.qokaiin.ytodaiin.okam
+ZL	False	f41v.3	F1	d	2	1	<%>pcheody.qofcheepy.ofchdy.cfhekchdy<->ypchedy.chepchefy.shdchdy.qotal.dar	dshedy.tchey.s,aiin.shekey.okedy.okaly<->daiin.okedy.ykeeody.choy.keoy.dam
+ZL	False	f48v.3	F1		3	1	chey.tedy.otchody.ykeedy.otar,yotedy.cthdy<->okain.chety.choolkeey	alchey.kor.y.keody.olkeeey.chody.chedy.daly<->okeeor.aiin.otar,air,am
+ZL	False	f79r.9	M5	qok	3	1	qokol.cheedy.qokal.shed.ykchedy.chcthy.yoky.qokal.cholo	saiin.shedy.psheedy.qokar.sheol.qolchey.qoty.qokal.qokam
+ZL	False	f79r.16	M5	qok	2	1	qokl.shey.qokal.chedy.okol.dyty.r.aiin.ol.sheol.lchey	shain.shckhy.qoly.kshedy.otal.sheey.qokain.shey.qokam
+ZL	False	f80r.13	M5	qok	6	1	dykshy.ol,otchedy.qokain.qotain.chckhey.qokain.okal.qotain.okedy.qo,l,r	tchedy.qotair.cheol.qokal.qokal.cheety.qokaiin.qokar.qokain.chedy.qokam
+ZL	False	f84r.37	M1	d	2	1	<%>shey.dar.shey.dain.aiin.shedy.orol,ykar.okedy.qoky.chedy.okedar.chey.alol	qoteedy.qokol.otedy.shedy.qokeedy.dal,ol,dam
+ZL	False	f86v6.16	N1	ok	3	0	shol.shotaiin.shckhor.olaiin.chdy.qokain.odaiiin.cheor.ol,kaiin.chey	taiin.okaiin.qokaiin.ykeey.otain.chey.okam.qokar.qokain.okaiin
+ZL	False	f95r2.7	Q2	ot	2	1	y,olkor.ol.shol.qotar.chdy.chdy.qokar.okar.qokar.odaly	dshedy.otal.qokal.dol.or.eeedy.okeedy.okedyted.otam
+ZL	False	f103v.6	T1	qok	2	1	<%>pcheor.olkeey.cheky.qokshdy.qokaiin.okechdy.qopchdy.qotedy.qokaiin.oly	dain.shey.qokeedy.cheol.qoeeor.lshor.qoky.shedy.qokaiin.chedy.qokam
+ZL	False	f105r.36	T3	ot	3	0	<%>ypchedy.okaiir.opcheedy.qokair.dar.kal.otar.ol.qokal.kor.orolpchey.ofory	dyteey.otedaiin.otar.ol.chedy.ted.qotar.oteodar.otam.ytedy.otaiin
+ZL	False	f114v.24	T3		2	1	<%>pshedy.qopcheos.okaiin.qotchedy.qotchdar.cheeos.olteody.otoydy	olkaiin.cheotaiin.qoteody.qokod.sheoeed.qodeedy.yteedy.aiin.am
+ZL	True	f14v.8	B3	d	2	1	oy,kshy.cho,ty.dydy,odyd.otchy.o.kchy.dshy.dardy	chokshor.daiin<->okshody.daiin<->dol.dair.dam
+ZL	True	f32r.8	D1	d	2	1	otol.dol.ol,dair	qo,ar.daiin.dam
+ZL	True	f34r.12	E2	d	2	1	qokeey.sh.kaldaiin<->cheky.cthdaly<->otchedy.chty.s,aiin	char.aiin.okor,ar.tol<->qokar.chckhy.chdal.ked.qokar.ar.daiin.dam
+ZL	True	f79r.9	M5	qok	3	1	qokol.cheedy.qokal.shed.ykchedy.chcthy.yoky.qokal.cholo	saiin.shedy.psheedy.qokar.sheol.qolchey.qoty.qokal.qokam
+ZL	True	f79r.16	M5	qok	2	1	qokl.shey.qokal.chedy.okol.dyty.r.aiin.ol.sheol.lchey	shain.shckhy.qoly.kshedy.otal.sheey.qokain.shey.qokam
+ZL	True	f80r.13	M5	qok	6	1	dykshy.ol,otchedy.qokain.qotain.chckhey.qokain.okal.qotain.okedy.qo,l,r	tchedy.qotair.cheol.qokal.qokal.cheety.qokaiin.qokar.qokain.chedy.qokam
+ZL	True	f86v6.16	N1	ok	3	0	shol.shotaiin.shckhor.olaiin.chdy.qokain.odaiiin.cheor.ol,kaiin.chey	taiin.okaiin.qokaiin.ykeey.otain.chey.okam.qokar.qokain.okaiin
+ZL	True	f95r2.7	Q2	ot	2	1	y,olkor.ol.shol.qotar.chdy.chdy.qokar.okar.qokar.odaly	dshedy.otal.qokal.dol.or.eeedy.okeedy.okedyted.otam
+ZL	True	f103v.6	T1	qok	2	1	<%>pcheor.olkeey.cheky.qokshdy.qokaiin.okechdy.qopchdy.qotedy.qokaiin.oly	dain.shey.qokeedy.cheol.qoeeor.lshor.qoky.shedy.qokaiin.chedy.qokam
+ZL	True	f105r.36	T3	ot	3	0	<%>ypchedy.okaiir.opcheedy.qokair.dar.kal.otar.ol.qokal.kor.orolpchey.ofory	dyteey.otedaiin.otar.ol.chedy.ted.qotar.oteodar.otam.ytedy.otaiin
+ZL	True	f114v.24	T3		2	1	<%>pshedy.qopcheos.okaiin.qotchedy.qotchdar.cheeos.olteody.otoydy	olkaiin.cheotaiin.qoteody.qokod.sheoeed.qodeedy.yteedy.aiin.am
+IT	False	f4v.3	A4		2	1	ol.chey.chy.cthy.shkchor.sheo.cheory<->choldy	sho.sho.chaiin.shaiin.daiin.qodaiin<->o.ar.am
+IT	False	f14v.8	B3	d	4	1	oykshy.choty.dydy.odyd.otchy.okchy.dshy.dardy	chokshor.daiin<->okshody.daiin<->dol.dair.dam
+IT	False	f27r.3	D3	d	2	1	dy.coain.shol.dain.dar.shokyd<->dchol.cthey.ds	chol.shy.keol.chol.shy.shol.chy<->daiin.chey.dam
+IT	False	f32r.8	D1	d	2	1	otol.dol.ol.dair	qoar.daiin.dam
+IT	False	f34r.12	E2	d	2	1	qokeey.sh.kaldaiin<->cheky.cthdaly<->otchedy.chty.saiin	char.aiin.okor.ar.tol<->qokar.chckhy.chdal.ked.qokar.ar.daiin.dam
+IT	False	f41v.3	F1	d	2	1	<%>pcheody.qofcheepy.ofchdy.cfhekchdy<->ypchedy.chepchefy.shdchdy.qotal.dar	dshedy.tchey.s.aiin.shekey.okedy.okaly<->daiin.okedy.ykeeody.choy.keoy.dam
+IT	False	f48v.3	F1		3	1	chey.tedy.otchody.ytchdy.otar.yotedy.cthdy<->okain.chety.choolkeey	alchey.kor.y.keody.olkchey.chody.chedy.daly<->okeeor.aiin.otar.air.am
+IT	False	f50r.2	G2	ok	2	1	<%>psheor.olkais.olfchedy.qopeeedar.opchey.dair.olaiin.chefchdy	sor.orsheckhy.ockhody.shos.alol.dy.kar.oky.daiiin.okar.ar.okam
+IT	False	f55v.3	G2		4	1	oeeed.yteey.okeedy.qoaiin<->okeody.ykeesan	qokeeey.os.aiin.qool.al.chedy<->ear.aiin.ol.kar.am
+IT	False	f75r.23	M1	qok	2	1	odar.shey.qokain.chedy<->or.shey.kar.chedy.sar	pchey.kshey.qokeey.qokal<->sshey.qol.chedy.qokam
+IT	False	f79r.9	M5	qok	3	1	qokol.cheedy.qokal.shed.ykchedy.chcthy.yoky.qokal.cholo	saiin.shedy.psheedy.qokar.sheol.qolchey.qoty.qokal.qokam
+IT	False	f79r.16	M5	qok	2	1	qokl.shey.qokal.chedy.okol.dyty.saiin.ol.sheol.lchey	shain.shckhy.qoly.kshedy.otal.sheey.qokain.shey.qokam
+IT	False	f80r.13	M5	qok	6	1	dykshy.olotchedy.qokain.qotain.chckhy.qokain.okal.qotain.okedy.qolr	tchedy.qotair.cheol.qokal.qokal.cheety.qokain.qokar.qokain.chedy.qokam
+IT	False	f86v6.16	N1	ok	3	0	shol.shotaiin.shckhor.olaiin.chdy.qokain.odaiiin.cheor.olkain.chey	taiin.okaiin.qokaiin.yteey.otain.chey.okam.qokar.qokain.okaiin
+IT	False	f94r.4	Q2		2	1	todal.cholky.qokal.shdy.qoky.otody.qokol.chey.qokair.opary	shor.olkeedy.olkchdy.cheedy.kalchdy.ched.aiin.or.chol.kar.am
+IT	False	f103v.6	T1	qok	2	1	<%>pcheor.olkeey.cheky.qokshdy.qokaiin.okechdy.qopchdy.qotedy.qokain.oly	doin.shey.qokeedy.cheol.qoeeor.lshor.qoky.shedy.qokaiin.chedy.qokam
+IT	False	f105v.12	T3		4	1	roees.aiiin.ol.okaiin.os.aiin.chckhoda.qoteedy.ckhddl.aiis.opar.kaiishdy	ysheedy.aiin.okeol.ykedor.ar.ar.alkair.otos.otaiin.otal.tair.am
+IT	False	f106v.16	T4	qot	2	1	<%>kcheo.okar.shedy.qofchdy.otshedy.qokchdy.qotshdy.qokchdy.kair.alo.dy	sarar.okeor.aiin.chotal.shody.qotchdy.qotar.shedy.chodal.chedy.qotam
+IT	False	f111r.11	T6		2	1	ykeedaiin.shekain.shedy.qokear.ochey.reeey.qokeey.olaiiin.chedy.lkeeody.oraiin.oty	dshey.lkeedy.lkeedy.cheedy.oteedain.sheedy.ar.aikhy.shkaiin.chey.daiin.dar.am
+IT	False	f111v.16	T6		3	1	rain.sheo.l.otain.qokaiin.al.kain.chedy.otal.lchedy.qokain.chtal.otain.l.ls	qokain.sheol.qokain.chckhey.lchedy.okar.al.qotal.shedy.otain.far.aiin.am
+IT	False	f114v.24	T3		2	1	<%>pshedy.qopcheos.okaiin.qotchedy.qotchdar.cheeos.olteody.otoydy	olkaiin.cheotaiin.qoteody.qokod.sheoeed.qodeedy.yteedy.aiin.am
+IT	True	f4v.3	A4		2	1	ol.chey.chy.cthy.shkchor.sheo.cheory<->choldy	sho.sho.chaiin.shaiin.daiin.qodaiin<->o.ar.am
+IT	True	f14v.8	B3	d	2	1	oykshy.choty.dydy.odyd.otchy.okchy.dshy.dardy	chokshor.daiin<->okshody.daiin<->dol.dair.dam
+IT	True	f32r.8	D1	d	2	1	otol.dol.ol.dair	qoar.daiin.dam
+IT	True	f34r.12	E2	d	2	1	qokeey.sh.kaldaiin<->cheky.cthdaly<->otchedy.chty.saiin	char.aiin.okor.ar.tol<->qokar.chckhy.chdal.ked.qokar.ar.daiin.dam
+IT	True	f48v.3	F1		3	1	chey.tedy.otchody.ytchdy.otar.yotedy.cthdy<->okain.chety.choolkeey	alchey.kor.y.keody.olkchey.chody.chedy.daly<->okeeor.aiin.otar.air.am
+IT	True	f50r.2	G2	ok	2	1	<%>psheor.olkais.olfchedy.qopeeedar.opchey.dair.olaiin.chefchdy	sor.orsheckhy.ockhody.shos.alol.dy.kar.oky.daiiin.okar.ar.okam
+IT	True	f55v.3	G2		2	1	oeeed.yteey.okeedy.qoaiin<->okeody.ykeesan	qokeeey.os.aiin.qool.al.chedy<->ear.aiin.ol.kar.am
+IT	True	f79r.9	M5	qok	3	1	qokol.cheedy.qokal.shed.ykchedy.chcthy.yoky.qokal.cholo	saiin.shedy.psheedy.qokar.sheol.qolchey.qoty.qokal.qokam
+IT	True	f79r.16	M5	qok	2	1	qokl.shey.qokal.chedy.okol.dyty.saiin.ol.sheol.lchey	shain.shckhy.qoly.kshedy.otal.sheey.qokain.shey.qokam
+IT	True	f80r.13	M5	qok	6	1	dykshy.olotchedy.qokain.qotain.chckhy.qokain.okal.qotain.okedy.qolr	tchedy.qotair.cheol.qokal.qokal.cheety.qokain.qokar.qokain.chedy.qokam
+IT	True	f86v6.16	N1	ok	3	0	shol.shotaiin.shckhor.olaiin.chdy.qokain.odaiiin.cheor.olkain.chey	taiin.okaiin.qokaiin.yteey.otain.chey.okam.qokar.qokain.okaiin
+IT	True	f94r.4	Q2		2	1	todal.cholky.qokal.shdy.qoky.otody.qokol.chey.qokair.opary	shor.olkeedy.olkchdy.cheedy.kalchdy.ched.aiin.or.chol.kar.am
+IT	True	f103v.6	T1	qok	2	1	<%>pcheor.olkeey.cheky.qokshdy.qokaiin.okechdy.qopchdy.qotedy.qokain.oly	doin.shey.qokeedy.cheol.qoeeor.lshor.qoky.shedy.qokaiin.chedy.qokam
+IT	True	f105v.12	T3		4	1	roees.aiiin.ol.okaiin.os.aiin.chckhoda.qoteedy.ckhddl.aiis.opar.kaiishdy	ysheedy.aiin.okeol.ykedor.ar.ar.alkair.otos.otaiin.otal.tair.am
+IT	True	f106v.16	T4	qot	2	1	<%>kcheo.okar.shedy.qofchdy.otshedy.qokchdy.qotshdy.qokchdy.kair.alo.dy	sarar.okeor.aiin.chotal.shody.qotchdy.qotar.shedy.chodal.chedy.qotam
+IT	True	f111r.11	T6		2	1	ykeedaiin.shekain.shedy.qokear.ochey.reeey.qokeey.olaiiin.chedy.lkeeody.oraiin.oty	dshey.lkeedy.lkeedy.cheedy.oteedain.sheedy.ar.aikhy.shkaiin.chey.daiin.dar.am
+IT	True	f111v.16	T6		3	1	rain.sheo.l.otain.qokaiin.al.kain.chedy.otal.lchedy.qokain.chtal.otain.l.ls	qokain.sheol.qokain.chckhey.lchedy.okar.al.qotal.shedy.otain.far.aiin.am
+IT	True	f114v.24	T3		2	1	<%>pshedy.qopcheos.okaiin.qotchedy.qotchdar.cheeos.olteody.otoydy	olkaiin.cheotaiin.qoteody.qokod.sheoeed.qodeedy.yteedy.aiin.am

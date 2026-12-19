@@ -1,0 +1,834 @@
+line	start	roots	true	guess	hit	ambiguous
+f113r.1	6	t.e.e.y t.y	o.t.e.e.y o.t.y	o.t.e.e.y o.t.y	1	0
+f113r.1	7	t.y l.k.ch	o.t.y l.k.ch.y	o.t.y l.k.ch.y	1	0
+f113r.1	8	l.k.ch ch.o.d.a	l.k.ch.y ch.o.d.a.i.n	l.k.ch.y ch.o.d.a.r	0	1
+f113r.1	9	ch.o.d.a a.l.a	ch.o.d.a.i.n a.l.a.r	ch.o.d.a.r a.l.a.i.n	0	0
+f113r.2	2	k.e.e.d.y t.e.e.o.d.y	o.k.e.e.d.y o.t.e.e.o.d.y	o.k.e.e.d.y o.t.e.e.o.d.y	1	0
+f113r.2	3	t.e.e.o.d.y q.o.k.e.d	o.t.e.e.o.d.y q.o.k.e.d.y	o.t.e.e.o.d.y q.o.k.e.d.y	1	0
+f113r.2	4	q.o.k.e.d t.ch.e.ch.y	q.o.k.e.d.y o.t.ch.e.ch.y	-	0	0
+f113r.2	5	t.ch.e.ch.y k.e.o.r.l	o.t.ch.e.ch.y o.k.e.o.r.l	-	0	0
+f113r.2	6	k.e.o.r.l a.l	o.k.e.o.r.l a.l	-	0	0
+f113r.2	7	a.l k.e.e.o	a.l k.e.e.o.s	a.l k.e.e.o.l	0	0
+f113r.2	8	k.e.e.o e.d	k.e.e.o.s ch.e.d	k.e.e.o.l ch.e.d	0	0
+f113r.2	9	e.d a.l	ch.e.d a.l	ch.e.d a.l	1	1
+f113r.2	10	a.l a.r	a.l a.r	a.l a.r	1	1
+f113r.2	11	a.r ch.ckh.h	a.r ch.ckh.h.y	-	0	0
+f113r.3	2	a.l ch.s	o.a.l ch.s	a.l ch.s	0	0
+f113r.5	5	ch.e.k.a t.a.r	ch.e.k.a.l o.t.a.r	ch.e.k.a.i.n o.t.a.r	0	1
+f113r.5	6	t.a.r sh.o	o.t.a.r sh.o.s	o.t.a.r sh.o.r	0	1
+f113r.5	7	sh.o a.i	sh.o.s a.i.i.n	sh.o.r a.i.i.n	0	1
+f113r.5	8	a.i ch.ckh	a.i.i.n ch.ckh.y	a.i.i.n ch.ckh.y	1	1
+f113r.5	9	ch.ckh d.o	ch.ckh.y ch.d.o	ch.ckh.y d.o.l	0	0
+f113r.5	10	d.o k.o.l	ch.d.o o.k.o.l	d.o.l o.k.o.l	0	0
+f113r.5	11	k.o.l ch.e.d	o.k.o.l ch.e.d.y	o.k.o.l ch.e.d.y	1	1
+f113r.6	5	a.i t.a.i.n	a.i.i.n o.t.a.i.n	a.i.i.n o.t.a.i.n	1	1
+f113r.6	10	a.l.ch sh.e.e	a.l.ch.l sh.e.e.y	a.l.ch.d sh.e.e.y	0	0
+f113r.6	11	sh.e.e k.ch.o	sh.e.e.y k.ch.o.l	sh.e.e.y o.k.ch.o	0	0
+f113r.6	12	k.ch.o k.e.e.o	k.ch.o.l o.k.e.e.o	o.k.ch.o l.k.e.e.o	0	0
+f113r.6	13	k.e.e.o l	o.k.e.e.o l	o.k.e.e.o l	1	1
+f113r.6	14	l k.a	l k.a.i.i.n	l k.a.i.i.n	1	1
+f113r.7	4	s.o.k.a k.e.e.y	s.o.k.a.l o.k.e.e.y	-	0	0
+f113r.7	5	k.e.e.y ch.a	o.k.e.e.y ch.a.r	o.k.e.e.y ch.a.l	0	1
+f113r.7	6	ch.a a.i.i.n	ch.a.r l.a.i.i.n	ch.a.r o.a.i.i.n	0	1
+f113r.11	5	l sh.e	l sh.e.o	l sh.e.y	0	1
+f113r.11	6	sh.e o.a.i.i.n	sh.e.o q.o.a.i.i.n	sh.e.y q.o.a.i.i.n	0	1
+f113r.11	7	o.a.i.i.n sh.o	q.o.a.i.i.n sh.o.o	q.o.a.i.i.n sh.o.l	0	0
+f113r.11	8	sh.o k.e.e.e.o	sh.o.o k.e.e.e.o.l	sh.o.l o.k.e.e.e.o	0	0
+f113r.11	9	k.e.e.e.o k.e.o.d	k.e.e.e.o.l k.e.o.d.y	o.k.e.e.e.o k.e.o.d.y	0	0
+f113r.11	10	k.e.o.d ch.o	k.e.o.d.y ch.o.r	k.e.o.d.y ch.o.l	0	1
+f113r.11	11	ch.o ch.o	ch.o.r ch.o.r	ch.o.l ch.o.l	0	1
+f113r.11	12	ch.o k.a	ch.o.r k.a.l	ch.o.l k.a.l	0	1
+f113r.13	2	ch.e.o.d q.o.t.e.d	ch.e.o.d.y q.o.t.e.d.y	ch.e.o.d.y q.o.t.e.d.y	1	1
+f113r.13	3	q.o.t.e.d k.e.ch.e.s	q.o.t.e.d.y l.k.e.ch.e.s	-	0	0
+f113r.13	4	k.e.ch.e.s l	l.k.e.ch.e.s l	-	0	0
+f113r.13	5	l k.e.e.o	l k.e.e.o.l	l o.k.e.e.o	0	1
+f113r.13	6	k.e.e.o l.k.ch.e.o	k.e.e.o.l l.k.ch.e.o.l	-	0	0
+f113r.13	7	l.k.ch.e.o l.k.ch.e.d	l.k.ch.e.o.l l.k.ch.e.d.y	-	0	0
+f113r.13	8	l.k.ch.e.d k.o.t.ch	l.k.ch.e.d.y k.o.t.ch.y	-	0	0
+f113r.14	6	q.o.k.sh.e.o q.o.k.ch.e.o.d	q.o.k.sh.e.o.y q.o.k.ch.e.o.d.y	-	0	0
+f113r.14	7	q.o.k.ch.e.o.d ch.e.o	q.o.k.ch.e.o.d.y l.ch.e.o	-	0	0
+f113r.14	8	ch.e.o l	l.ch.e.o l	ch.e.o.l l	0	1
+f113r.14	9	l k.ch.e.d	l k.ch.e.d.y	l k.ch.e.d.y	1	0
+f113r.14	10	k.ch.e.d ch.o.k.ch	k.ch.e.d.y ch.o.k.ch.y	k.ch.e.d.y ch.o.k.ch.y	1	0
+f113r.14	11	ch.o.k.ch k.ch.d.a.r	ch.o.k.ch.y o.k.ch.d.a.r	ch.o.k.ch.y o.k.ch.d.a.r	1	0
+f113r.15	2	ch.s s	ch.s s	ch.s.y s	0	1
+f113r.15	3	s a.i	s a.i.i.n	s a.i.i.n	1	1
+f113r.16	2	l.k.e.e.d.y q.o.k.e.e.d	o.l.k.e.e.d.y q.o.k.e.e.d.y	o.l.k.e.e.d.y q.o.k.e.e.d.y	1	0
+f113r.16	3	q.o.k.e.e.d sh.d	q.o.k.e.e.d.y sh.d.y	q.o.k.e.e.d.y sh.d.y	1	1
+f113r.16	4	sh.d q.o.f.ch.e.d	sh.d.y q.o.f.ch.e.d.y	sh.d.y q.o.f.ch.e.d.y	1	1
+f113r.16	5	q.o.f.ch.e.d ch.cfh.o	q.o.f.ch.e.d.y ch.cfh.o.r	-	0	0
+f113r.16	6	ch.cfh.o ch.e.d	ch.cfh.o.r ch.e.d.y	-	0	0
+f113r.16	7	ch.e.d o.k.e.e.o.l	ch.e.d.y q.o.k.e.e.o.l	ch.e.d.y q.o.k.e.e.o.l	1	1
+f113r.16	8	o.k.e.e.o.l p.o	q.o.k.e.e.o.l p.o.r	q.o.k.e.e.o.l p.o.r	1	1
+f113r.16	9	p.o a.i	p.o.r a.i.i.n	p.o.r a.i.i.n	1	1
+f113r.17	2	sh.a sh.o	sh.a.r sh.o.l	sh.a.l sh.o.l	0	1
+f113r.17	3	sh.o q.o.k.e.e	sh.o.l q.o.k.e.e.y	sh.o.l q.o.k.e.e.y	1	1
+f113r.17	4	q.o.k.e.e o.k	q.o.k.e.e.y q.o.k	q.o.k.e.e.y q.o.k	1	1
+f113r.17	5	o.k ch.o	q.o.k ch.o.l	q.o.k ch.o.l	1	1
+f113r.17	6	ch.o ch.e.d.a	ch.o.l ch.e.d.a.i.i.n	ch.o.l ch.e.d.a.l	0	1
+f113r.17	7	ch.e.d.a q.o.k	ch.e.d.a.i.i.n q.o.k.y	ch.e.d.a.l q.o.k.y	0	1
+f113r.17	8	q.o.k ch.o.k.a	q.o.k.y ch.o.k.a.i.n	q.o.k.y ch.o.k.a.i.i.n	0	1
+f113r.17	9	ch.o.k.a ch.o.t.a	ch.o.k.a.i.n ch.o.t.a.r	ch.o.k.a.i.i.n ch.o.t.a.i.n	0	1
+f113r.17	10	ch.o.t.a ch.o.k.a	ch.o.t.a.r ch.o.k.a.r	ch.o.t.a.i.n ch.o.k.a.i.i.n	0	1
+f113r.17	11	ch.o.k.a ch.a	ch.o.k.a.r ch.a.r	ch.o.k.a.i.i.n ch.a.r	0	1
+f113r.18	2	ch.e.o.a ch.a	ch.e.o.a.i.i.n ch.a.l	ch.e.o.a.r ch.a.r	0	0
+f113r.18	3	ch.a l.k.a.i.i.n	ch.a.l o.l.k.a.i.i.n	ch.a.r o.l.k.a.i.i.n	0	1
+f113r.19	2	e.e.o r.l.a	ch.e.e.o r.l.a.i.i.n	-	0	0
+f113r.19	3	r.l.a ch.ckh.e	r.l.a.i.i.n ch.ckh.e.y	-	0	0
+f113r.21	5	sh.o.k.ch sh.a.i	sh.o.k.ch.y sh.a.i.i.i.n	-	0	0
+f113r.22	2	sh.e.e.o.d.a ch.k.a	sh.e.e.o.d.a.i.i.n ch.k.a.i.i.n	sh.e.e.o.d.a.r ch.k.a.i.n	0	0
+f113r.22	3	ch.k.a t.ch.o.d	ch.k.a.i.i.n o.t.ch.o.d	ch.k.a.i.n o.t.ch.o.d	0	1
+f113r.22	4	t.ch.o.d k.ch.e.d.y	o.t.ch.o.d o.k.ch.e.d.y	o.t.ch.o.d o.k.ch.e.d.y	1	0
+f113r.23	2	o.k.a.i.i.n ch.a	q.o.k.a.i.i.n ch.a.l	q.o.k.a.i.i.n ch.a.l	1	1
+f113r.23	3	ch.a k.i	ch.a.l k.i.i.n	-	0	0
+f113r.23	4	k.i ch.ckh.e	k.i.i.n ch.ckh.e.y	-	0	0
+f113r.23	5	ch.ckh.e l.k.ch.e	ch.ckh.e.y l.k.ch.e.y	ch.ckh.e.y l.k.ch.e.y	1	0
+f113r.23	6	l.k.ch.e o.k.a.l	l.k.ch.e.y q.o.k.a.l	l.k.ch.e.y q.o.k.a.l	1	0
+f113r.23	7	o.k.a.l ch.o.cth	q.o.k.a.l ch.o.cth.y	q.o.k.a.l ch.o.cth.y	1	0
+f113r.23	8	ch.o.cth l.k.ch.o	ch.o.cth.y l.k.ch.o.r	-	0	0
+f113r.23	9	l.k.ch.o l.k.ch.e.d	l.k.ch.o.r l.k.ch.e.d.y	-	0	0
+f113r.26	2	ch.e.sh l.k.ch.e.d	ch.e.sh.y l.k.ch.e.d.y	-	0	0
+f113r.26	3	l.k.ch.e.d ch.o.d	l.k.ch.e.d.y l.ch.o.d	l.k.ch.e.d.y ch.o.d.y	0	0
+f113r.26	4	ch.o.d ch.a	l.ch.o.d ch.a.l	ch.o.d.y ch.a.r	0	0
+f113r.26	5	ch.a ch.a	ch.a.l ch.a.r	ch.a.r ch.a.l	0	1
+f113r.26	6	ch.a l.k.e.e.o.d	ch.a.r l.k.e.e.o.d.y	ch.a.l l.k.e.e.o.d.y	0	1
+f113r.26	7	l.k.e.e.o.d t.e.e.o	l.k.e.e.o.d.y o.t.e.e.o	l.k.e.e.o.d.y o.t.e.e.o	1	1
+f113r.26	8	t.e.e.o o.a.i.i.n	o.t.e.e.o l.o.a.i.i.n	o.t.e.e.o q.o.a.i.i.n	0	0
+f113r.28	2	a.l ch.a	a.l ch.a.l	a.l ch.a.r	0	1
+f113r.28	3	ch.a o.s	ch.a.l o.s	ch.a.r ch.o.s	0	1
+f113r.28	4	o.s a.k.ch	o.s a.k.ch.y	-	0	0
+f113r.28	5	a.k.ch d.a	a.k.ch.y d.a.i.i.n	-	0	0
+f113r.28	6	d.a e.e.e.o	d.a.i.i.n ch.e.e.e.o	-	0	0
+f113r.28	7	e.e.e.o r.a	ch.e.e.e.o r.a.i.n	-	0	0
+f113r.28	8	r.a t.a.i.n	r.a.i.n o.t.a.i.n	r.a.i.i.n o.t.a.i.n	0	1
+f113r.28	9	t.a.i.n ch.o	o.t.a.i.n ch.o.l	o.t.a.i.n ch.o.l	1	1
+f113r.28	10	ch.o ch.o.l.k.a.i.i.n	ch.o.l l.ch.o.l.k.a.i.i.n	-	0	0
+f113r.28	11	ch.o.l.k.a.i.i.n ch.e.o.k.e.d	l.ch.o.l.k.a.i.i.n ch.e.o.k.e.d.y	-	0	0
+f113r.29	2	sh.e.e.o.a l.k.e.e.o.l	sh.e.e.o.a.i.i.n o.l.k.e.e.o.l	-	0	0
+f113r.29	7	k.a.i.i.n ch.a	o.k.a.i.i.n ch.a.l	o.k.a.i.i.n ch.a.l	1	1
+f113r.29	8	ch.a t.a	ch.a.l t.a.i.i.n	ch.a.l t.a.i.i.n	1	1
+f113r.30	9	sh.k.ch.e.d o.k.ch.d	sh.k.ch.e.d.y q.o.k.ch.d	sh.k.ch.e.d.y q.o.k.ch.d	1	0
+f113r.31	2	k.a.i.i.n ch.e.a	o.k.a.i.i.n ch.e.a.r	o.k.a.i.i.n ch.e.a.l	0	1
+f113r.31	3	ch.e.a ckh.a	ch.e.a.r ckh.a.r	ch.e.a.l ckh.a.l	0	0
+f113r.31	4	ckh.a sh.a	ckh.a.r sh.a.l	ckh.a.l sh.a.l	0	0
+f113r.31	5	sh.a sh.ckh	sh.a.l sh.ckh.y	sh.a.l sh.ckh.y	1	1
+f113r.31	6	sh.ckh k.a.i.n	sh.ckh.y o.k.a.i.n	sh.ckh.y o.k.a.i.n	1	1
+f113r.31	7	k.a.i.n o	o.k.a.i.n o	o.k.a.i.n o	1	1
+f113r.31	8	o k.h.a	o k.h.a.r	-	0	0
+f113r.31	9	k.h.a ch.o	k.h.a.r ch.o.r	-	0	0
+f113r.31	10	ch.o c.k	ch.o.r c.k.y	-	0	0
+f113r.31	11	c.k ch.o.k.a	c.k.y ch.o.k.a.i.n	-	0	0
+f113r.33	2	ch.e.a k.a.i.n	ch.e.a.r o.k.a.i.n	ch.e.a.r o.k.a.i.n	1	1
+f113r.33	3	k.a.i.n ch.e.a	o.k.a.i.n ch.e.a.r	o.k.a.i.n ch.e.a.l	0	1
+f113r.34	8	q.o.t.e.e.d r.ch.e.d	q.o.t.e.e.d.y r.ch.e.d.y	-	0	0
+f113r.38	2	sh.e.o q.o.t.e.e	sh.e.o.r q.o.t.e.e.y	sh.e.o.l q.o.t.e.e.y	0	1
+f113r.38	3	q.o.t.e.e d.a	q.o.t.e.e.y d.a.i.i.n	q.o.t.e.e.y d.a.i.i.n	1	1
+f113r.38	4	d.a k.ch.e.d.y	d.a.i.i.n o.k.ch.e.d.y	d.a.i.i.n o.k.ch.e.d.y	1	1
+f113r.38	5	k.ch.e.d.y sh.e.o	o.k.ch.e.d.y sh.e.o.s	o.k.ch.e.d.y sh.e.o.r	0	1
+f113r.39	3	k.ch.e q.o.f.sh.e.e.e	k.ch.e.y q.o.f.sh.e.e.e.y	-	0	0
+f113r.39	4	q.o.f.sh.e.e.e l.k.e.o.d	q.o.f.sh.e.e.e.y l.k.e.o.d.y	-	0	0
+f113r.39	5	l.k.e.o.d k.ch.e.o.d.a	l.k.e.o.d.y k.ch.e.o.d.a.i.i.n	l.k.e.o.d.y k.ch.e.o.d.a.r	0	0
+f113r.39	6	k.ch.e.o.d.a p.o	k.ch.e.o.d.a.i.i.n p.o.r	k.ch.e.o.d.a.r p.o.l	0	0
+f113r.39	7	p.o sh.e	p.o.r sh.e.d	p.o.l sh.e.y	0	1
+f113r.39	8	sh.e q.o.p.o.e.e	sh.e.d q.o.p.o.e.e.y	-	0	0
+f113r.39	9	q.o.p.o.e.e p.o.k.e.e	q.o.p.o.e.e.y p.o.k.e.e.y	-	0	0
+f113r.39	10	p.o.k.e.e r.a.i	p.o.k.e.e.y r.a.i.r	-	0	0
+f113r.40	2	ch.e.e ch.e.o.k.e.o	ch.e.e.y ch.e.o.k.e.o.l	-	0	0
+f113r.40	3	ch.e.o.k.e.o ch.ch.e.e	ch.e.o.k.e.o.l ch.ch.e.e.y	-	0	0
+f113r.40	4	ch.ch.e.e cth.e	ch.ch.e.e.y cth.e.s	-	0	0
+f113r.40	5	cth.e a.i	cth.e.s a.i.i.n	cth.e.o a.i.i.n	0	0
+f113r.40	6	a.i cth.e.e	a.i.i.n cth.e.e.y	-	0	0
+f113r.40	7	cth.e.e cth.a.r.a	cth.e.e.y cth.a.r.a.d	-	0	0
+f113r.40	8	cth.a.r.a e.e	cth.a.r.a.d sh.e.e	-	0	0
+f113r.40	9	e.e q.o	sh.e.e q.o	sh.e.e q.o	1	1
+f113r.40	10	q.o t.ch.e	q.o t.ch.e.y	q.o t.ch.e.o	0	1
+f113r.41	2	i.n k.a.i.i.n	o.i.n o.k.a.i.i.n	o.i.n o.k.a.i.i.n	1	1
+f113r.41	3	k.a.i.i.n ch.e.e	o.k.a.i.i.n ch.e.e.y	o.k.a.i.i.n ch.e.e.y	1	1
+f113r.41	4	ch.e.e t.a	ch.e.e.y t.a.i.i.n	ch.e.e.y t.a.r	0	1
+f113r.41	5	t.a l.k.e.e.ch.e	t.a.i.i.n l.k.e.e.ch.e.y	-	0	0
+f113r.41	6	l.k.e.e.ch.e k.a.i.n	l.k.e.e.ch.e.y o.k.a.i.n	-	0	0
+f113r.41	7	k.a.i.n sh.e.e	o.k.a.i.n sh.e.e.y	o.k.a.i.n sh.e.e.y	1	1
+f113r.41	8	sh.e.e o.e.e.s	sh.e.e.y q.o.e.e.s	-	0	0
+f113r.42	2	sh.o.l.k.e.e.ch a.r	sh.o.l.k.e.e.ch.y a.r	-	0	0
+f113r.42	3	a.r a.l.k.a	a.r a.l.k.a.r	a.r a.l.k.a.i.i.n	0	1
+f113r.42	4	a.l.k.a t.ch.e.d.y	a.l.k.a.r o.t.ch.e.d.y	a.l.k.a.i.i.n o.t.ch.e.d.y	0	1
+f113r.42	5	t.ch.e.d.y ch.e.o	o.t.ch.e.d.y ch.e.o.l	o.t.ch.e.d.y ch.e.o.l	1	1
+f113r.42	6	ch.e.o t.ch.e.o	ch.e.o.l t.ch.e.o.r	ch.e.o.l t.ch.e.o.l	0	0
+f113r.42	7	t.ch.e.o q.o.k.ch.e.d	t.ch.e.o.r q.o.k.ch.e.d.y	t.ch.e.o.l q.o.k.ch.e.d.y	0	0
+f113r.42	8	q.o.k.ch.e.d p.ch.o	q.o.k.ch.e.d.y p.ch.o.r	q.o.k.ch.e.d.y p.ch.o.r	1	1
+f113r.45	2	o.r ch.e	o.r ch.e.y	o.r ch.e.y	1	1
+f113r.45	7	sh.e.d o.t.o.r	sh.e.d.y q.o.t.o.r	sh.e.d.y q.o.t.o.r	1	0
+f113r.46	2	e.o.k.e.e.a.s k.a.i.i.n	ch.e.o.k.e.e.a.s l.k.a.i.i.n	-	0	0
+f113r.46	3	k.a.i.i.n ch.k.a	l.k.a.i.i.n ch.k.a.l	o.k.a.i.i.n ch.k.a.l	0	1
+f113r.46	4	ch.k.a k.a	ch.k.a.l k.a.r	ch.k.a.l k.a.i.i.n	0	1
+f113r.46	5	k.a ch.e.e.o.d	k.a.r ch.e.e.o.d.y	k.a.i.i.n ch.e.e.o.d.y	0	1
+f113r.46	6	ch.e.e.o.d q.o.k.e.e.o.d	ch.e.e.o.d.y q.o.k.e.e.o.d.y	ch.e.e.o.d.y q.o.k.e.e.o.d.y	1	0
+f113r.46	7	q.o.k.e.e.o.d q.o.k.e.e	q.o.k.e.e.o.d.y q.o.k.e.e.y	q.o.k.e.e.o.d.y q.o.k.e.e.y	1	0
+f113r.46	8	q.o.k.e.e o.s	q.o.k.e.e.y ch.o.s	q.o.k.e.e.y q.o.s	0	1
+f113r.48	2	a.r.o.r.sh o.k.a.i.i.n	a.r.o.r.sh.y q.o.k.a.i.i.n	-	0	0
+f113r.48	7	o.k.e.o.l k.a	q.o.k.e.o.l k.a.i.i.n	q.o.k.e.o.l k.a.i.i.n	1	1
+f113r.48	8	k.a ch.e.ckh	k.a.i.i.n ch.e.ckh.y	k.a.i.i.n ch.e.ckh.y	1	1
+f113r.49	2	ch.e.e.e e.o	ch.e.e.e.y ch.e.o	ch.e.e.e.y ch.e.o	1	0
+f113r.49	3	e.o k.ch.e.e	ch.e.o k.ch.e.e.y	-	0	0
+f113r.49	4	k.ch.e.e q.o.k.e.e	k.ch.e.e.y q.o.k.e.e.y	-	0	0
+f113r.49	5	q.o.k.e.e l.k.e.e.e	q.o.k.e.e.y l.k.e.e.e.y	q.o.k.e.e.y l.k.e.e.e.y	1	0
+f113r.49	6	l.k.e.e.e k.e.e.e.y	l.k.e.e.e.y o.k.e.e.e.y	l.k.e.e.e.y o.k.e.e.e.y	1	0
+f113r.49	7	k.e.e.e.y l.k.ch.e	o.k.e.e.e.y l.k.ch.e.y	o.k.e.e.e.y l.k.ch.e.y	1	0
+f113r.49	8	l.k.ch.e ch.o	l.k.ch.e.y l.ch.o	l.k.ch.e.y ch.o.l	0	1
+f113r.49	9	ch.o r	l.ch.o r	ch.o.l r	0	1
+f113r.49	10	r a.i	r a.i.i.n	r a.i.i.n	1	1
+f113r.49	11	a.i t.a.i.n	a.i.i.n o.t.a.i.n	a.i.i.n o.t.a.i.n	1	1
+f113r.50	2	k.e.e.y e.e.o.s	o.k.e.e.y ch.e.e.o.s	o.k.e.e.y ch.e.e.o.s	1	0
+f113r.50	3	e.e.o.s k.a.i.i.n	ch.e.e.o.s l.k.a.i.i.n	ch.e.e.o.s o.k.a.i.i.n	0	1
+f113r.50	4	k.a.i.i.n ch.e	l.k.a.i.i.n ch.e.y	o.k.a.i.i.n ch.e.y	0	1
+f113r.50	5	ch.e t.a.i.n	ch.e.y o.t.a.i.n	ch.e.y o.t.a.i.n	1	1
+f113r.50	6	t.a.i.n ch.e.e.o.d	o.t.a.i.n ch.e.e.o.d.y	o.t.a.i.n ch.e.e.o.d.y	1	1
+f113r.50	7	ch.e.e.o.d q.o.k.e.e.o.d	ch.e.e.o.d.y q.o.k.e.e.o.d.y	ch.e.e.o.d.y q.o.k.e.e.o.d.y	1	0
+f113r.50	8	q.o.k.e.e.o.d k.a.i.i.n	q.o.k.e.e.o.d.y o.k.a.i.i.n	q.o.k.e.e.o.d.y o.k.a.i.i.n	1	1
+f113r.51	2	o.k.a.i.i.n l.k.a.l	q.o.k.a.i.i.n o.l.k.a.l	q.o.k.a.i.i.n o.l.k.a.l	1	0
+f113r.51	3	l.k.a.l a.i.r.o.d	o.l.k.a.l a.i.r.o.d.y	o.l.k.a.l a.i.r.o.d.y	1	0
+f113r.51	4	a.i.r.o.d k.a.i.i.n	a.i.r.o.d.y o.k.a.i.i.n	a.i.r.o.d.y o.k.a.i.i.n	1	1
+f113r.51	5	k.a.i.i.n k.a.l.a.l	o.k.a.i.i.n o.k.a.l.a.l	o.k.a.i.i.n o.k.a.l.a.l	1	1
+f113r.9	2	a.i t.e.e.y	a.i.i.n o.t.e.e.y	a.i.i.n o.t.e.e.y	1	1
+f113r.9	3	t.e.e.y o.k.a.i.i.n	o.t.e.e.y q.o.k.a.i.i.n	o.t.e.e.y q.o.k.a.i.i.n	1	0
+f113r.9	4	o.k.a.i.i.n ch.o	q.o.k.a.i.i.n ch.o	q.o.k.a.i.i.n ch.o.l	0	1
+f113r.9	5	ch.o k.a.i.i.n	ch.o o.k.a.i.i.n	ch.o.l o.k.a.i.i.n	0	1
+f113r.9	6	k.a.i.i.n ch.e.o.d.a	o.k.a.i.i.n ch.e.o.d.a.i.i.n	l.k.a.i.i.n ch.e.o.d.a.r	0	1
+f113r.9	7	ch.e.o.d.a a.k	ch.e.o.d.a.i.i.n a.k.y	ch.e.o.d.a.r a.k.y	0	1
+f113r.9	8	a.k l.e	a.k.y l.e	-	0	0
+f113r.9	9	l.e ch.o.d	l.e ch.o.d.y	-	0	0
+f113r.10	2	q.o.k.e.o.d ch.e.o.a	q.o.k.e.o.d.y ch.e.o.a.r	q.o.k.e.o.d.y ch.e.o.a.r	1	0
+f113r.10	10	t.a.m t.ch.e.d.y	o.t.a.m o.t.ch.e.d.y	o.t.a.m o.t.ch.e.d.y	1	1
+f113r.12	2	sh.o.a q.o.e.e	sh.o.a.i.n q.o.e.e.y	-	0	0
+f113r.12	7	ch.o.d.a t.a.m	ch.o.d.a.i.i.n o.t.a.m	ch.o.d.a.i.i.n o.t.a.m	1	1
+f113r.12	8	t.a.m o.s	o.t.a.m ch.o.s	o.t.a.m ch.o.s	1	1
+f113r.20	2	o.k.e.e.o.a.r sh.o.t.e.o	q.o.k.e.e.o.a.r sh.o.t.e.o.l	-	0	0
+f113r.20	3	sh.o.t.e.o l.k.l.ch.e.o	sh.o.t.e.o.l l.k.l.ch.e.o.l	-	0	0
+f113r.20	4	l.k.l.ch.e.o o.k.a.r	l.k.l.ch.e.o.l q.o.k.a.r	-	0	0
+f113r.20	5	o.k.a.r ch.d.a	q.o.k.a.r ch.d.a.i.n	q.o.k.a.r ch.d.a.l	0	0
+f113r.20	6	ch.d.a cph.o.i.t.h	ch.d.a.i.n cph.o.i.t.h.y	-	0	0
+f113r.20	7	cph.o.i.t.h ch.o	cph.o.i.t.h.y ch.o.r	-	0	0
+f113r.24	2	ch.o ch.o.p.ch.e	ch.o.r ch.o.p.ch.e.y	-	0	0
+f113r.24	3	ch.o.p.ch.e a.r.a	ch.o.p.ch.e.y a.r.a.i.i.n	-	0	0
+f113r.24	4	a.r.a o.r	a.r.a.i.i.n o.r	a.r.a.i.i.n o.r	1	1
+f113r.24	5	o.r r.a	o.r r.a.l	o.r r.a.r	0	1
+f113r.25	3	q.o.p.ch.o.d ch.f.ch.o	q.o.p.ch.o.d.y ch.f.ch.o.l	-	0	0
+f113r.25	4	ch.f.ch.o k.ch.d.a	ch.f.ch.o.l k.ch.d.a.i.i.n	-	0	0
+f113r.25	5	k.ch.d.a ch.p.ch.sh.d	k.ch.d.a.i.i.n ch.p.ch.sh.d.y	-	0	0
+f113r.25	6	ch.p.ch.sh.d r.a.i	ch.p.ch.sh.d.y r.a.i.r	-	0	0
+f113r.25	7	r.a.i sh.e.d	r.a.i.r sh.e.d.y	r.a.i.r sh.e.d.y	1	0
+f113r.25	8	sh.e.d q.o.k.ch.e	sh.e.d.y q.o.k.ch.e.y	sh.e.d.y q.o.k.ch.e.y	1	0
+f113r.27	6	y r.a	y r.a.i.i.n	y r.a.i.i.n	1	1
+f113r.27	7	r.a sh.e.o	r.a.i.i.n sh.e.o.l	r.a.i.i.n sh.e.o.l	1	1
+f113r.35	4	sh.e.e k.e.e.o.s	sh.e.e.o l.k.e.e.o.s	sh.e.e.y y.k.e.e.o.s	0	0
+f113r.35	5	k.e.e.o.s a.i	l.k.e.e.o.s a.i.i.n	y.k.e.e.o.s a.i.i.n	0	0
+f113r.35	10	t.a.r k.a.r	o.t.a.r o.k.a.r	o.t.a.r o.k.a.r	1	1
+f113r.35	11	k.a.r ckh.y	o.k.a.r o.ckh.y	o.k.a.r ckh.y	0	0
+f113r.35	12	ckh.y r.ch.d	o.ckh.y r.ch.d.y	-	0	0
+f113r.43	4	a.r a.l	a.r a.l	a.r a.l	1	1
+f113r.43	5	a.l s	a.l s	a.l s	1	1
+f113r.43	6	s a.i	s a.i.i.n	s a.i.i.n	1	1
+f113r.43	7	a.i ch.e.e.e	a.i.i.n ch.e.e.e.y	a.i.i.n ch.e.e.e.y	1	1
+f113r.43	12	l.k.a a.m	l.k.a.r a.m	l.k.a.r a.m	1	1
+f113r.47	2	sh.e.o k.e.e.ch.e	sh.e.o.l k.e.e.ch.e.y	-	0	0
+f113r.47	7	l k.ch.e	l k.ch.e.s	l k.ch.e.o	0	0
+f113r.4	7	q.o.k.e.d q.o.t.a.l	q.o.k.e.d.y q.o.t.a.l.y	q.o.k.e.d.y q.o.t.a.l.y	1	0
+f113r.32	2	sh.k.a ch.cth.a	sh.k.a.i.i.n ch.cth.a.l	-	0	0
+f113r.32	3	ch.cth.a k.sh.e.d.y	ch.cth.a.l o.k.sh.e.d.y	-	0	0
+f113r.32	4	k.sh.e.d.y t.a.l	o.k.sh.e.d.y o.t.a.l	-	0	0
+f113r.32	5	t.a.l k.a.i.i.n	o.t.a.l o.k.a.i.i.n	o.t.a.l o.k.a.i.i.n	1	1
+f113r.32	6	k.a.i.i.n cph.o.a	o.k.a.i.i.n cph.o.a.l	-	0	0
+f113r.32	7	cph.o.a t.a.i.n	cph.o.a.l o.t.a.i.n	-	0	0
+f113r.32	8	t.a.i.n k.a.i.i.n	o.t.a.i.n o.k.a.i.i.n	o.t.a.i.n o.k.a.i.i.n	1	1
+f113r.32	9	k.a.i.i.n ch.e.d	o.k.a.i.i.n ch.e.d.y	o.k.a.i.i.n ch.e.d.y	1	1
+f113v.2	9	t.e.o.l a.r	o.t.e.o.l a.r	o.t.e.o.l a.r	1	1
+f113v.2	10	a.r a.l	a.r a.l	a.r a.l	1	1
+f113v.2	11	a.l a.r	a.l a.r	a.l a.r	1	1
+f113v.3	2	a.i ch.o.t.a	a.i.i.n ch.o.t.a.r	a.i.i.n ch.o.t.a.i.n	0	1
+f113v.7	2	t.e.o.d l.k.e.e.o.d	t.e.o.d.y l.k.e.e.o.d.y	t.e.o.d.y l.k.e.e.o.d.y	1	0
+f113v.7	9	t.a.r a.r	o.t.a.r a.r	o.t.a.r a.r	1	1
+f113v.7	10	a.r a.l	a.r a.l	a.r a.l	1	1
+f113v.8	2	o.k.e.e.o.r ch.o.l.t.a	q.o.k.e.e.o.r ch.o.l.t.a.r	-	0	0
+f113v.8	3	ch.o.l.t.a l.k.a.m	ch.o.l.t.a.r o.l.k.a.m	-	0	0
+f113v.8	4	l.k.a.m o.k.a.m	o.l.k.a.m ch.o.k.a.m	a.l.k.a.m q.o.k.a.m	0	0
+f113v.8	5	o.k.a.m d.a.l	ch.o.k.a.m o.d.a.l	q.o.k.a.m o.d.a.l	0	0
+f113v.8	6	d.a.l sh.e.ckh	o.d.a.l sh.e.ckh.y	o.d.a.l sh.e.ckh.y	1	1
+f113v.8	7	sh.e.ckh q.o.k.ch.e.d	sh.e.ckh.y q.o.k.ch.e.d.y	sh.e.ckh.y q.o.k.ch.e.d.y	1	0
+f113v.8	8	q.o.k.ch.e.d t.o.r	q.o.k.ch.e.d.y o.t.o.r	q.o.k.ch.e.d.y o.t.o.r	1	0
+f113v.8	9	t.o.r t.a.r	o.t.o.r o.t.a.r	o.t.o.r o.t.a.r	1	0
+f113v.9	2	a.r k.a.i.i.n	a.r o.k.a.i.i.n	a.r o.k.a.i.i.n	1	1
+f113v.9	3	k.a.i.i.n ch.o.k.a	o.k.a.i.i.n ch.o.k.a.i.i.n	o.k.a.i.i.n ch.o.k.a.i.i.n	1	1
+f113v.9	4	ch.o.k.a ch.e.ckh.o	ch.o.k.a.i.i.n ch.e.ckh.o.l	ch.o.k.a.i.i.n ch.e.ckh.o.l	1	1
+f113v.9	5	ch.e.ckh.o ch.o.l.k.a	ch.e.ckh.o.l ch.o.l.k.a.i.i.n	ch.e.ckh.o.l ch.o.l.k.a.i.i.n	1	1
+f113v.11	2	t.e.e.o ch.e.e	o.t.e.e.o ch.e.e.y	o.t.e.e.o ch.e.e.y	1	1
+f113v.11	3	ch.e.e l.k.e.e.y	ch.e.e.y o.l.k.e.e.y	ch.e.e.y o.l.k.e.e.y	1	0
+f113v.11	8	o.t.a.r k.a.r	q.o.t.a.r o.k.a.r	q.o.t.a.r o.k.a.r	1	1
+f113v.11	9	k.a.r k.o	o.k.a.r o.k.o	o.k.a.r k.o	0	0
+f113v.11	10	k.o l.k.e.d.a	o.k.o l.k.e.d.a.l	k.o l.k.e.d.a.l	0	0
+f113v.14	2	a.l sh.e.e	a.l sh.e.e.y	a.l sh.e.e.y	1	1
+f113v.14	3	sh.e.e o.t.a.i.i.n	sh.e.e.y q.o.t.a.i.i.n	sh.e.e.y q.o.t.a.i.i.n	1	1
+f113v.14	4	o.t.a.i.i.n ch.o	q.o.t.a.i.i.n ch.o.r	q.o.t.a.i.i.n ch.o.l	0	1
+f113v.14	5	ch.o cth.o	ch.o.r cth.o.l	-	0	0
+f113v.14	10	k.a.l o	o.k.a.l o	o.k.a.l o	1	0
+f113v.14	11	o k.a	o k.a.i.i.n	o k.a.i.i.n	1	1
+f113v.15	7	t.ch.d p.ch.e.o	t.ch.d.y p.ch.e.o.l	t.ch.d.y p.ch.e.o.r	0	0
+f113v.16	2	ch.l l	ch.l l	ch.l l	1	0
+f113v.16	3	l k.e.e	l k.e.e.y	l k.e.e.y	1	1
+f113v.16	8	ch.e.o k.a.l.ch.e.d.y	ch.e.o.r o.k.a.l.ch.e.d.y	-	0	0
+f113v.16	9	k.a.l.ch.e.d.y o.k.a.r	o.k.a.l.ch.e.d.y q.o.k.a.r	-	0	0
+f113v.16	10	o.k.a.r l.k.a.m	q.o.k.a.r o.l.k.a.m	q.o.k.a.r a.l.k.a.m	0	1
+f113v.19	2	q.o.k.e.e.o.d o.k.a.r	q.o.k.e.e.o.d.y q.o.k.a.r	q.o.k.e.e.o.d.y q.o.k.a.r	1	1
+f113v.19	3	o.k.a.r k.a.i.i.n	q.o.k.a.r o.k.a.i.i.n	q.o.k.a.r o.k.a.i.i.n	1	1
+f113v.19	4	k.a.i.i.n o.k.a.i.i.n	o.k.a.i.i.n q.o.k.a.i.i.n	o.k.a.i.i.n q.o.k.a.i.i.n	1	1
+f113v.19	9	e.d l.ch.a	ch.e.d l.ch.a.l	ch.e.d l.ch.a.l	1	1
+f113v.20	2	ch.ckh.h ch.o.d	ch.ckh.h.y ch.o.d.y	-	0	0
+f113v.20	3	ch.o.d t.ch.a.r	ch.o.d.y o.t.ch.a.r	-	0	0
+f113v.20	4	t.ch.a.r a.r	o.t.ch.a.r a.r	-	0	0
+f113v.20	5	a.r t.a.r.y	a.r o.t.a.r.y	a.r o.t.a.r.y	1	1
+f113v.20	6	t.a.r.y o.l	o.t.a.r.y o.l	o.t.a.r.y o.l	1	1
+f113v.21	3	o.t.a.i.n ch.t.o	q.o.t.a.i.n ch.t.o.l	-	0	0
+f113v.21	8	ch.p k.ch.e.o	ch.p k.ch.e.o.s	-	0	0
+f113v.21	9	k.ch.e.o k.a.r	k.ch.e.o.s o.k.a.r	k.ch.e.o.r o.k.a.r	0	0
+f113v.21	10	k.a.r a.i.t.h.a	o.k.a.r a.i.t.h.a.r	-	0	0
+f113v.22	3	ch.e.e.k r.a	ch.e.e.k.y r.a.i.i.n	ch.e.e.k.y r.a.i.i.n	1	1
+f113v.22	4	r.a l.a.l	r.a.i.i.n o.l.a.l	r.a.i.i.n o.l.a.l	1	1
+f113v.22	9	k.a.i.i.n t.a.r	o.k.a.i.i.n o.t.a.r	o.k.a.i.i.n o.t.a.r	1	1
+f113v.23	2	a.l k.a	a.l k.a.r	a.l k.a.i.i.n	0	1
+f113v.23	3	k.a k.a.i.n	k.a.r o.k.a.i.n	k.a.i.i.n o.k.a.i.n	0	1
+f113v.23	4	k.a.i.n o.k.a.i.i.n	o.k.a.i.n q.o.k.a.i.i.n	o.k.a.i.n q.o.k.a.i.i.n	1	1
+f113v.23	5	o.k.a.i.i.n ch.a.k.a.i	q.o.k.a.i.i.n ch.a.k.a.i.r	-	0	0
+f113v.23	6	ch.a.k.a.i k.a.r	ch.a.k.a.i.r o.k.a.r	-	0	0
+f113v.23	7	k.a.r a.l	o.k.a.r a.l	o.k.a.r a.l	1	1
+f113v.23	8	a.l ch.e.o.d	a.l ch.e.o.d.y	a.l ch.e.o.d.y	1	1
+f113v.23	9	ch.e.o.d o.k.o.r	ch.e.o.d.y q.o.k.o.r	ch.e.o.d.y q.o.k.o.r	1	1
+f113v.23	10	o.k.o.r t.a.l	q.o.k.o.r o.t.a.l	q.o.k.o.r o.t.a.l	1	0
+f113v.23	11	t.a.l l.k	o.t.a.l l.k.l	o.t.a.l l.k.y	0	1
+f113v.24	2	l.ch.e.e l.o.a	l.ch.e.e.y l.o.a.r	-	0	0
+f113v.25	4	t.e.y p.ch.e.o	o.t.e.y p.ch.e.o.l	o.t.e.y p.ch.e.o.r	0	0
+f113v.25	5	p.ch.e.o q.o.p.ch.e	p.ch.e.o.l q.o.p.ch.e.y	p.ch.e.o.r q.o.p.ch.e.y	0	0
+f113v.25	6	q.o.p.ch.e cth.o	q.o.p.ch.e.y cth.o.l	-	0	0
+f113v.25	7	cth.o p.a.i.i.n	cth.o.l o.p.a.i.i.n	-	0	0
+f113v.25	8	p.a.i.i.n o.l	o.p.a.i.i.n o.l	o.p.a.i.i.n o.l	1	1
+f113v.25	9	o.l k.e.e.o	o.l k.e.e.o.r	o.l k.e.e.o.l	0	1
+f113v.29	6	a r	a r	a r	1	0
+f113v.29	7	r cth.e	r cth.e.y	r cth.e.y	1	1
+f113v.29	8	cth.e k.a.i.i.n	cth.e.y o.k.a.i.i.n	cth.e.y o.k.a.i.i.n	1	1
+f113v.29	9	k.a.i.i.n a.l	o.k.a.i.i.n a.l	o.k.a.i.i.n a.l	1	1
+f113v.29	10	a.l l.o	a.l l.o.r	a.l l.o.r	1	1
+f113v.35	4	r ch.e.d	r ch.e.d.y	r ch.e.d.y	1	1
+f113v.36	2	l.k.a.i.i.n k.a.r	o.l.k.a.i.i.n o.k.a.r	o.l.k.a.i.i.n o.k.a.r	1	1
+f113v.36	7	t.ch.e.y p	o.t.ch.e.y p	-	0	0
+f113v.36	8	p ch.e.d	p ch.e.d.y	-	0	0
+f113v.36	9	ch.e.d t.sh	ch.e.d.y t.sh.o	-	0	0
+f113v.39	4	a.l.o.i t.e.e.e.y	a.l.o.i.i.i.n o.t.e.e.e.y	-	0	0
+f113v.39	5	t.e.e.e.y t.a.i.n	o.t.e.e.e.y o.t.a.i.n	o.t.e.e.e.y o.t.a.i.n	1	1
+f113v.39	6	t.a.i.n ch.e.k.e	o.t.a.i.n ch.e.k.e.y	-	0	0
+f113v.40	2	ch.e.o a.l.k.a	ch.e.o.r a.l.k.a.i.n	ch.e.o.r a.l.k.a.i.i.n	0	1
+f113v.40	3	a.l.k.a t.e.e.y	a.l.k.a.i.n o.t.e.e.y	a.l.k.a.i.i.n o.t.e.e.y	0	1
+f113v.40	4	t.e.e.y a.r	o.t.e.e.y a.r	o.t.e.e.y a.r	1	1
+f113v.40	5	a.r a.i	a.r a.i.i.n	a.r a.i.i.n	1	1
+f113v.40	6	a.i t.a.i.i.n	a.i.i.n o.t.a.i.i.n	a.i.i.n o.t.a.i.i.n	1	1
+f113v.40	7	t.a.i.i.n k.e.e.y	o.t.a.i.i.n o.k.e.e.y	o.t.a.i.i.n o.k.e.e.y	1	0
+f113v.40	8	k.e.e.y l.k.e.e.e.d	o.k.e.e.y l.k.e.e.e.d.y	o.k.e.e.y l.k.e.e.e.d.y	1	1
+f113v.40	9	l.k.e.e.e.d q.o	l.k.e.e.e.d.y q.o	l.k.e.e.e.d.y q.o	1	1
+f113v.42	2	k.e.e d.y	k.e.e.o d.y	k.e.e.y d.y	0	1
+f113v.42	3	d.y o.e.e.e.s	d.y q.o.e.e.e.s	d.y q.o.e.e.e.s	1	1
+f113v.42	4	o.e.e.e.s a.i	q.o.e.e.e.s a.i.i.n	q.o.e.e.e.s a.i.i.n	1	1
+f113v.42	5	a.i o.r	a.i.i.n o.r	a.i.i.n o.r	1	1
+f113v.42	6	o.r a.i	o.r a.i.i.n	o.r a.i.i.n	1	1
+f113v.42	7	a.i t.e.o.l	a.i.i.n o.t.e.o.l	a.i.i.n o.t.e.o.l	1	1
+f113v.46	2	k.a.i.i.n ch.e.e	l.k.a.i.i.n ch.e.e.y	l.k.a.i.i.n ch.e.e.y	1	1
+f113v.46	3	ch.e.e a.i.n	ch.e.e.y l.a.i.n	ch.e.e.y o.a.i.n	0	1
+f113v.46	4	a.i.n a.l	l.a.i.n a.l	o.a.i.n a.l	0	1
+f113v.10	2	t.e.o.l t.e.d.y.a.r	o.t.e.o.l o.t.e.d.y.a.r	-	0	0
+f113v.10	3	t.e.d.y.a.r a.r.a	o.t.e.d.y.a.r a.r.a.l	-	0	0
+f113v.10	8	a.i k.ch.e	a.i.i.n k.ch.e.y	a.i.l k.ch.e.o	0	1
+f113v.10	9	k.ch.e d.a	k.ch.e.y d.a.l	k.ch.e.o d.a.i.i.n	0	1
+f113v.10	10	d.a t.o.r	d.a.l o.t.o.r	d.a.i.i.n o.t.o.r	0	1
+f113v.13	4	k.o.l sh.e.d	o.k.o.l sh.e.d.y	o.k.o.l sh.e.d.y	1	0
+f113v.13	5	sh.e.d q.o.k.ch.e.d	sh.e.d.y q.o.k.ch.e.d.y	sh.e.d.y q.o.k.ch.e.d.y	1	0
+f113v.13	6	q.o.k.ch.e.d t.ch.d.y	q.o.k.ch.e.d.y o.t.ch.d.y	q.o.k.ch.e.d.y o.t.ch.d.y	1	1
+f113v.18	8	l.k.e.sh.d f.ch.o.cth.o	l.k.e.sh.d.y f.ch.o.cth.o.r	-	0	0
+f113v.26	6	a.r t.ch.e.y	a.r o.t.ch.e.y	a.r o.t.ch.e.y	1	1
+f113v.26	7	t.ch.e.y t.a.i.i.n	o.t.ch.e.y o.t.a.i.i.n	o.t.ch.e.y o.t.a.i.i.n	1	0
+f113v.28	2	t.e.e.y l	o.t.e.e.y l	o.t.e.e.y l	1	0
+f113v.30	6	l t.a.i.n	l o.t.a.i.n	l o.t.a.i.n	1	1
+f113v.30	7	t.a.i.n a.r	o.t.a.i.n a.r	o.t.a.i.n a.r	1	1
+f113v.30	8	a.r o.l	a.r o.l	a.r o.l	1	1
+f113v.30	9	o.l k.a.i.i.i.n	o.l o.k.a.i.i.i.n	o.l o.k.a.i.i.i.n	1	1
+f113v.31	2	ch.e.o t.e.e.o.a	ch.e.o.l t.e.e.o.a.r	-	0	0
+f113v.31	3	t.e.e.o.a e.k	t.e.e.o.a.r sh.e.k	-	0	0
+f113v.31	4	e.k l.ch.e.d	sh.e.k l.ch.e.d.y	sh.e.k l.ch.e.d.y	1	1
+f113v.31	5	l.ch.e.d k.a.i.i.n	l.ch.e.d.y o.k.a.i.i.n	l.ch.e.d.y o.k.a.i.i.n	1	1
+f113v.31	6	k.a.i.i.n ch.ckh.a	o.k.a.i.i.n ch.ckh.a.i.i.n	o.k.a.i.i.n ch.ckh.a.l	0	1
+f113v.31	7	ch.ckh.a t.a.i.i.n	ch.ckh.a.i.i.n o.t.a.i.i.n	ch.ckh.a.l o.t.a.i.i.n	0	1
+f113v.31	8	t.a.i.i.n t.a.i.i.n	o.t.a.i.i.n o.t.a.i.i.n	o.t.a.i.i.n o.t.a.i.i.n	1	0
+f113v.32	2	l k.e.e	l k.e.e.y	l k.e.e.y	1	1
+f113v.32	3	k.e.e o.k.a.i.n	k.e.e.y q.o.k.a.i.n	k.e.e.y q.o.k.a.i.n	1	1
+f113v.32	4	o.k.a.i.n ch.a	q.o.k.a.i.n ch.a.r	q.o.k.a.i.n ch.a.r	1	1
+f113v.32	5	ch.a a.r	ch.a.r a.r	ch.a.r a.r	1	1
+f113v.32	6	a.r l.a.r	a.r o.l.a.r	a.r o.l.a.r	1	1
+f113v.32	7	l.a.r a.i	o.l.a.r a.i.i.i.n	o.l.a.r a.i.i.n	0	1
+f113v.33	2	t.e.o q.o.k.e.e.d	o.t.e.o q.o.k.e.e.d.y	t.e.o.l q.o.k.e.e.d.y	0	1
+f113v.33	3	q.o.k.e.e.d o.k.a.i.i.n	q.o.k.e.e.d.y q.o.k.a.i.i.n	q.o.k.e.e.d.y q.o.k.a.i.i.n	1	0
+f113v.33	4	o.k.a.i.i.n k.a.l	q.o.k.a.i.i.n o.k.a.l	q.o.k.a.i.i.n o.k.a.l	1	0
+f113v.33	5	k.a.l o.f.ch.e.o.l	o.k.a.l q.o.f.ch.e.o.l	-	0	0
+f113v.33	6	o.f.ch.e.o.l o.k.a.i.i.n	q.o.f.ch.e.o.l q.o.k.a.i.i.n	-	0	0
+f113v.33	7	o.k.a.i.i.n p.a.l.o.r	q.o.k.a.i.i.n o.p.a.l.o.r	-	0	0
+f113v.33	8	p.a.l.o.r k.ch	o.p.a.l.o.r l.k.ch	-	0	0
+f113v.34	4	ch.e.k o.k.a.i.n	ch.e.k.y q.o.k.a.i.n	ch.e.k.y q.o.k.a.i.n	1	1
+f113v.34	5	o.k.a.i.n t.e.ch.e.e.d.y	q.o.k.a.i.n o.t.e.ch.e.e.d.y	-	0	0
+f113v.34	6	t.e.ch.e.e.d.y o.k.a.i.i.n	o.t.e.ch.e.e.d.y q.o.k.a.i.i.n	-	0	0
+f113v.37	2	a.i l.a.i.i.n	a.i.i.n o.l.a.i.i.n	a.i.i.n o.l.a.i.i.n	1	1
+f113v.38	2	t.a.r a.i.r.o	o.t.a.r a.i.r.o.l	o.t.a.r a.i.r.o.d	0	0
+f113v.38	3	a.i.r.o k.e.e.d.y	a.i.r.o.l o.k.e.e.d.y	a.i.r.o.d o.k.e.e.d.y	0	0
+f113v.38	4	k.e.e.d.y ch.o.k.o	o.k.e.e.d.y ch.o.k.o.r	o.k.e.e.d.y ch.o.k.o.r	1	0
+f113v.38	5	ch.o.k.o sh.e.e.d	ch.o.k.o.r sh.e.e.d.y	ch.o.k.o.r sh.e.e.d.y	1	0
+f113v.38	6	sh.e.e.d t.e.e.y	sh.e.e.d.y o.t.e.e.y	sh.e.e.d.y o.t.e.e.y	1	0
+f113v.38	7	t.e.e.y t.e.e.a	o.t.e.e.y t.e.e.a.r	-	0	0
+f113v.41	2	a.i k.a.i.n	a.i.i.n o.k.a.i.n	a.i.i.n o.k.a.i.n	1	1
+f113v.41	3	k.a.i.n a	o.k.a.i.n a	o.k.a.i.n a	1	1
+f113v.41	4	a r	a r	a r	1	0
+f113v.41	5	r a.i	r a.i.i.n	r a.i.i.n	1	1
+f113v.43	2	l k.e.e	l k.e.e.y	l k.e.e.y	1	1
+f113v.43	3	k.e.e k.e.e.e.s	k.e.e.y l.k.e.e.e.s	k.e.e.y o.k.e.e.e.s	0	0
+f113v.43	4	k.e.e.e.s o.r	l.k.e.e.e.s o.r	o.k.e.e.e.s o.r	0	0
+f113v.43	5	o.r a.i	o.r a.i.i.n	o.r a.i.i.n	1	1
+f113v.43	6	a.i t.a.i.i.n	a.i.i.n o.t.a.i.i.n	a.i.i.n o.t.a.i.i.n	1	1
+f113v.43	7	t.a.i.i.n ch.k.a	o.t.a.i.i.n ch.k.a.i.n	o.t.a.i.i.n ch.k.a.i.n	1	1
+f113v.43	8	ch.k.a l.a.r	ch.k.a.i.n o.l.a.r	ch.k.a.i.n o.l.a.r	1	1
+f113v.43	9	l.a.r l.ch.e.d.y	o.l.a.r o.l.ch.e.d.y	o.l.a.r o.l.ch.e.d.y	1	0
+f113v.43	10	l.ch.e.d.y o.k	o.l.ch.e.d.y q.o.k	o.l.ch.e.d.y q.o.k	1	1
+f113v.44	3	t.a.i.n k.a.r	o.t.a.i.n o.k.a.r	o.t.a.i.n o.k.a.r	1	1
+f113v.44	4	k.a.r t.a.i.i.n	o.k.a.r o.t.a.i.i.n	o.k.a.r o.t.a.i.i.n	1	1
+f113v.45	3	sh.e.a k.e.e.e.o.d.y	sh.e.a.r o.k.e.e.e.o.d.y	-	0	0
+f113v.47	2	k.sh.e.e.o k.a.i.i.n	k.sh.e.e.o.l l.k.a.i.i.n	-	0	0
+f113v.47	3	k.a.i.i.n t.a.i	l.k.a.i.i.n t.a.i.r	o.k.a.i.i.n t.a.i.r	0	1
+f113v.47	4	t.a.i sh.e	t.a.i.r sh.e.y	t.a.i.r sh.e.y	1	1
+f113v.47	5	sh.e o.t.a.i.n	sh.e.y q.o.t.a.i.n	sh.e.y q.o.t.a.i.n	1	1
+f113v.47	6	o.t.a.i.n a.r	q.o.t.a.i.n a.r	q.o.t.a.i.n a.r	1	1
+f113v.47	7	a.r a.k.a	a.r a.k.a.l	-	0	0
+f113v.48	5	l.sh.e.e.d o.k.a.i.i.n	l.sh.e.e.d.y q.o.k.a.i.i.n	l.sh.e.e.d.y q.o.k.a.i.i.n	1	0
+f113v.48	6	o.k.a.i.i.n ch.e.d	q.o.k.a.i.i.n ch.e.d.y	q.o.k.a.i.i.n ch.e.d.y	1	1
+f113v.48	7	ch.e.d k.a	ch.e.d.y k.a.i.n	ch.e.d.y k.a.i.i.n	0	1
+f113v.48	8	k.a q.o.k.e.e.e.d	k.a.i.n q.o.k.e.e.e.d.y	-	0	0
+f113v.48	9	q.o.k.e.e.e.d k.a.i.i.n	q.o.k.e.e.e.d.y l.k.a.i.i.n	-	0	0
+f113v.48	10	k.a.i.i.n k.a.l	l.k.a.i.i.n o.k.a.l	o.k.a.i.i.n o.k.a.l	0	1
+f113v.49	2	t.e.e t.e.e.d.y	t.e.e.o o.t.e.e.d.y	t.e.e.y o.t.e.e.d.y	0	0
+f113v.49	3	t.e.e.d.y q.o.k.e.e	o.t.e.e.d.y q.o.k.e.e.y	o.t.e.e.d.y q.o.k.e.e.y	1	0
+f113v.49	4	q.o.k.e.e t.a.i.i.n	q.o.k.e.e.y o.t.a.i.i.n	q.o.k.e.e.y o.t.a.i.i.n	1	0
+f113v.49	5	t.a.i.i.n l.a.i.i.n	o.t.a.i.i.n o.l.a.i.i.n	o.t.a.i.i.n o.l.a.i.i.n	1	0
+f113v.49	6	l.a.i.i.n ch.e.o.k.a	o.l.a.i.i.n ch.e.o.k.a.i.n	o.l.a.i.i.n ch.e.o.k.a.i.i.n	0	1
+f113v.49	7	ch.e.o.k.a l.k.e.e	ch.e.o.k.a.i.n l.k.e.e.y	ch.e.o.k.a.i.i.n l.k.e.e.y	0	1
+f113v.49	8	l.k.e.e l.t.a	l.k.e.e.y l.t.a.l	l.k.e.e.y l.t.a.l	1	1
+f113v.1	2	t.ch.e.y o.t.a.r	o.t.ch.e.y q.o.t.a.r	o.t.ch.e.y q.o.t.a.r	1	0
+f113v.1	8	ch.e k.e.e.o	ch.e.y k.e.e.o.y	ch.e.y o.k.e.e.o	0	0
+f113v.1	9	k.e.e.o r.o	k.e.e.o.y r.o.l	o.k.e.e.o r.o	0	0
+f113v.1	10	r.o l.k.a	r.o.l l.k.a.r	r.o l.k.a.r	0	1
+f113v.1	11	l.k.a s.o.m	l.k.a.r ch.s.o.m	-	0	0
+f113v.4	8	t.e.o.d.y t.a.i.i.n	o.t.e.o.d.y o.t.a.i.i.n	o.t.e.o.d.y o.t.a.i.i.n	1	0
+f113v.4	9	t.a.i.i.n t.l	o.t.a.i.i.n o.t.l	-	0	0
+f113v.5	12	o.t t.e.e.s	o.t o.t.e.e.s	-	0	0
+f114r.5	2	ch.e.d o.k.a.i.i.n	ch.e.d.y q.o.k.a.i.i.n	ch.e.d.y q.o.k.a.i.i.n	1	1
+f114r.5	3	o.k.a.i.i.n ch.d	q.o.k.a.i.i.n ch.d.y	q.o.k.a.i.i.n ch.d.y	1	1
+f114r.5	8	ch.d.o k.ch.e.d	ch.d.o.l k.ch.e.d.y	ch.d.o.r k.ch.e.d.y	0	0
+f114r.5	9	k.ch.e.d ch.o	k.ch.e.d.y ch.o	k.ch.e.d.y ch.o.l	0	1
+f114r.5	10	ch.o k.a	ch.o k.a.i.i.n	ch.o.l k.a.i.i.n	0	1
+f114r.6	2	k.ch.e.d.y d.o.i	o.k.ch.e.d.y d.o.i.i.i.n	-	0	0
+f114r.6	3	d.o.i ch.e.d	d.o.i.i.i.n ch.e.d.y	-	0	0
+f114r.6	4	ch.e.d d.a	ch.e.d.y d.a.i.i.n	ch.e.d.y d.a.i.i.n	1	1
+f114r.6	5	d.a y.k.e.e.d	d.a.i.i.n y.k.e.e.d.y	d.a.i.i.n y.k.e.e.d.y	1	1
+f114r.6	6	y.k.e.e.d k.e.e.e.d.y	y.k.e.e.d.y o.k.e.e.e.d.y	y.k.e.e.d.y o.k.e.e.e.d.y	1	0
+f114r.6	7	k.e.e.e.d.y ch.e.d.o	o.k.e.e.e.d.y ch.e.d.o.l	o.k.e.e.e.d.y ch.e.d.o.r	0	0
+f114r.6	8	ch.e.d.o ch.d.a	ch.e.d.o.l ch.d.a.i.i.n	ch.e.d.o.r ch.d.a.r	0	0
+f114r.6	9	ch.d.a y.k.a	ch.d.a.i.i.n y.k.a.r	ch.d.a.r y.k.a.i.i.n	0	1
+f114r.7	2	d.ch.e.d d.k.ch	d.ch.e.d.y d.k.ch.s	-	0	0
+f114r.7	3	d.k.ch a.i	d.k.ch.s a.i.i.n	-	0	0
+f114r.7	4	a.i ch.d.e.d	a.i.i.n ch.d.e.d.y	-	0	0
+f114r.8	2	a.m k.ch.e.d.a.m	d.a.m o.k.ch.e.d.a.m	d.a.m o.k.ch.e.d.a.m	1	1
+f114r.8	3	k.ch.e.d.a.m o.k.e.e.d.a.i.i.n	o.k.ch.e.d.a.m q.o.k.e.e.d.a.i.i.n	-	0	0
+f114r.8	4	o.k.e.e.d.a.i.i.n t.a.i.r.a.r	q.o.k.e.e.d.a.i.i.n o.t.a.i.r.a.r	-	0	0
+f114r.8	5	t.a.i.r.a.r k.ch.e.d.y	o.t.a.i.r.a.r o.k.ch.e.d.y	-	0	0
+f114r.8	6	k.ch.e.d.y t.a.i.i.n	o.k.ch.e.d.y o.t.a.i.i.n	o.k.ch.e.d.y o.t.a.i.i.n	1	0
+f114r.8	7	t.a.i.i.n p.ch.e.o.l	o.t.a.i.i.n o.p.ch.e.o.l	o.t.a.i.i.n o.p.ch.e.o.l	1	0
+f114r.8	8	p.ch.e.o.l f.ch.e.d.a.i.i.r	o.p.ch.e.o.l o.f.ch.e.d.a.i.i.r	-	0	0
+f114r.9	2	o.d.a.i.i.n d.a	q.o.d.a.i.i.n d.a.i.i.n	q.o.d.a.i.i.n d.a.i.i.n	1	1
+f114r.9	3	d.a ch.e	d.a.i.i.n ch.e.y	d.a.i.i.n ch.e.y	1	1
+f114r.9	4	ch.e k.a	ch.e.y k.a.l	ch.e.y k.a.l	1	1
+f114r.9	5	k.a d.o.d	k.a.l d.o.d.y	k.a.l d.o.d.y	1	1
+f114r.9	6	d.o.d d.a.i.r.o.d	d.o.d.y ch.d.a.i.r.o.d	d.o.d.y d.a.i.r.o.d.y	0	0
+f114r.9	7	d.a.i.r.o.d k.ch.d.y	ch.d.a.i.r.o.d o.k.ch.d.y	d.a.i.r.o.d.y o.k.ch.d.y	0	0
+f114r.9	8	k.ch.d.y ch.o.d	o.k.ch.d.y ch.o.d.y	o.k.ch.d.y ch.o.d.y	1	0
+f114r.9	9	ch.o.d d.a	ch.o.d.y d.a.i.i.n	ch.o.d.y d.a.i.i.n	1	1
+f114r.9	10	d.a d.a	d.a.i.i.n d.a.r	d.a.i.i.n d.a.i.i.n	0	1
+f114r.11	3	o.e.d.a.i.i.n d.o.l.o	q.o.e.d.a.i.i.n d.o.l.o.r	-	0	0
+f114r.11	4	d.o.l.o sh.e.d	d.o.l.o.r sh.e.d.y	-	0	0
+f114r.12	2	o.l a.i	o.l a.i.r	o.l a.i.i.n	0	1
+f114r.12	3	a.i k.a.i.i.n	a.i.r o.k.a.i.i.n	a.i.i.n o.k.a.i.i.n	0	1
+f114r.12	4	k.a.i.i.n t.e.d.y	o.k.a.i.i.n o.t.e.d.y	o.k.a.i.i.n o.t.e.d.y	1	1
+f114r.12	5	t.e.d.y y.k.e.e.e	o.t.e.d.y y.k.e.e.e.y	o.t.e.d.y y.k.e.e.e.y	1	0
+f114r.12	6	y.k.e.e.e t.e.o	y.k.e.e.e.y t.e.o.s	y.k.e.e.e.y t.e.o.l	0	0
+f114r.12	7	t.e.o l.a.i	t.e.o.s l.a.i.r	-	0	0
+f114r.12	8	l.a.i sh.e.o	l.a.i.r sh.e.o.d	-	0	0
+f114r.12	9	sh.e.o ch.o.d	sh.e.o.d ch.o.d.y	sh.e.o.l ch.o.d.y	0	1
+f114r.12	10	ch.o.d t.ch.e.d.a.i.r	ch.o.d.y o.t.ch.e.d.a.i.r	-	0	0
+f114r.14	2	i.i.n ch.cth.d	o.i.i.n ch.cth.d.y	-	0	0
+f114r.14	3	ch.cth.d o.d.a.i.r	ch.cth.d.y q.o.d.a.i.r	-	0	0
+f114r.14	4	o.d.a.i.r o.l	q.o.d.a.i.r o.l	q.o.d.a.i.r o.l	1	1
+f114r.14	5	o.l d.a.l.d	o.l d.a.l.d.y	o.l d.a.l.d.y	1	1
+f114r.14	6	d.a.l.d o.p.d.a.i.n	d.a.l.d.y q.o.p.d.a.i.n	-	0	0
+f114r.14	7	o.p.d.a.i.n p.d.a.i.i.n	q.o.p.d.a.i.n o.p.d.a.i.i.n	-	0	0
+f114r.14	8	p.d.a.i.i.n p.d.a.i.r.o.d.y	o.p.d.a.i.i.n o.p.d.a.i.r.o.d.y	-	0	0
+f114r.14	9	p.d.a.i.r.o.d.y p.d.a.i.l.d.o	o.p.d.a.i.r.o.d.y o.p.d.a.i.l.d.o	-	0	0
+f114r.15	2	t.a.i.r t.a.r	o.t.a.i.r o.t.a.r	o.t.a.i.r o.t.a.r	1	0
+f114r.15	3	t.a.r k.o.d	o.t.a.r o.k.o.d	o.t.a.r k.o.d.y	0	0
+f114r.15	4	k.o.d ch.o.d.a	o.k.o.d ch.o.d.a.r	k.o.d.y ch.o.d.a.i.i.n	0	0
+f114r.15	5	ch.o.d.a y	ch.o.d.a.r y	ch.o.d.a.i.i.n y	0	1
+f114r.15	6	y d.a	y d.a.l	y d.a.i.i.n	0	1
+f114r.15	7	d.a e.e.d.y	d.a.l o.e.e.d.y	d.a.i.i.n o.e.e.d.y	0	1
+f114r.15	8	e.e.d.y q.o.k.o.l.k.ch.d	o.e.e.d.y q.o.k.o.l.k.ch.d.y	-	0	0
+f114r.15	9	q.o.k.o.l.k.ch.d d.a.l.o	q.o.k.o.l.k.ch.d.y d.a.l.o.l	-	0	0
+f114r.15	10	d.a.l.o y	d.a.l.o.l y	-	0	0
+f114r.15	11	y o.k.a.i.i.n	y q.o.k.a.i.i.n	y q.o.k.a.i.i.n	1	0
+f114r.15	12	o.k.a.i.i.n e.d	q.o.k.a.i.i.n ch.e.d	q.o.k.a.i.i.n ch.e.d	1	0
+f114r.16	2	sh.e.e.d l	sh.e.e.d.o l	sh.e.e.d.y l	0	0
+f114r.16	3	l k.o	l k.o.l	l k.o	0	1
+f114r.16	4	k.o d.a.i	k.o.l d.a.i.r	k.o d.a.i.r	0	1
+f114r.16	5	d.a.i d.a.i	d.a.i.r d.a.i.r	d.a.i.r d.a.i.r	1	1
+f114r.16	6	d.a.i ch.d.a.i	d.a.i.r ch.d.a.i.r	-	0	0
+f114r.16	7	ch.d.a.i ch.e.o.t	ch.d.a.i.r ch.e.o.t.y	-	0	0
+f114r.16	8	ch.e.o.t t.a.l	ch.e.o.t.y o.t.a.l	ch.e.o.t.y o.t.a.l	1	0
+f114r.16	9	t.a.l e.o	o.t.a.l ch.e.o	o.t.a.l ch.e.o	1	0
+f114r.16	10	e.o d.a.i	ch.e.o d.a.i.r	ch.e.o d.a.i.r	1	1
+f114r.16	11	d.a.i ch.e.k.a	d.a.i.r ch.e.k.a.r	d.a.i.r ch.e.k.a.i.n	0	1
+f114r.16	12	ch.e.k.a t.o.l	ch.e.k.a.r o.t.o.l	ch.e.k.a.i.n o.t.o.l	0	1
+f114r.17	2	ch.e.e.d q.o.k.e	ch.e.e.d.y q.o.k.e.y	ch.e.e.d.y q.o.k.e.y	1	0
+f114r.17	3	q.o.k.e o.k.e.e.o.d.a.i.i.n	q.o.k.e.y q.o.k.e.e.o.d.a.i.i.n	q.o.k.e.y q.o.k.e.e.o.d.a.i.i.n	1	0
+f114r.17	4	o.k.e.e.o.d.a.i.i.n d.a	q.o.k.e.e.o.d.a.i.i.n d.a.i.i.n	q.o.k.e.e.o.d.a.i.i.n d.a.i.i.n	1	1
+f114r.17	5	d.a e.t.e.d	d.a.i.i.n o.e.t.e.d	-	0	0
+f114r.17	6	e.t.e.d a.k.a	o.e.t.e.d a.k.a.i.i.n	-	0	0
+f114r.17	7	a.k.a t.ch.e.d.y	a.k.a.i.i.n o.t.ch.e.d.y	-	0	0
+f114r.17	8	t.ch.e.d.y q.o.k.ch.e.d	o.t.ch.e.d.y q.o.k.ch.e.d.y	o.t.ch.e.d.y q.o.k.ch.e.d.y	1	0
+f114r.18	2	k.a.r y	o.k.a.r y	o.k.a.r y	1	1
+f114r.18	3	y ch.e.o.d.e.e.e	y ch.e.o.d.e.e.e.y	-	0	0
+f114r.18	4	ch.e.o.d.e.e.e q.o.e.e.o.d	ch.e.o.d.e.e.e.y q.o.e.e.o.d.y	-	0	0
+f114r.18	5	q.o.e.e.o.d o.d.a.i.i.n	q.o.e.e.o.d.y q.o.d.a.i.i.n	q.o.e.e.o.d.y q.o.d.a.i.i.n	1	0
+f114r.20	8	o.t.e.d a.i	q.o.t.e.d a.i.i.n	-	0	0
+f114r.20	9	a.i t.a.r	a.i.i.n o.t.a.r	a.i.i.n o.t.a.r	1	1
+f114r.20	10	t.a.r t.e.d.y	o.t.a.r o.t.e.d.y	o.t.a.r o.t.e.d.y	1	0
+f114r.20	11	t.e.d.y d.o	o.t.e.d.y d.o	o.t.e.d.y d.o.l	0	0
+f114r.25	2	ch.e q.o.k.e.e.d	ch.e.y q.o.k.e.e.d.y	ch.e.y q.o.k.e.e.d.y	1	1
+f114r.25	7	ch.e.e k.a.i	ch.e.e.y k.a.i.s	ch.e.e.y k.a.i.r	0	0
+f114r.25	8	k.a.i a.i	k.a.i.s a.i.y	k.a.i.r a.i.i.n	0	0
+f114r.25	9	a.i k.o.l	a.i.y o.k.o.l	a.i.i.n o.k.o.l	0	1
+f114r.25	10	k.o.l a.i.i	o.k.o.l a.i.i.r	o.k.o.l a.i.i.r	1	1
+f114r.25	11	a.i.i t.a.i.r	a.i.i.r o.t.a.i.r	a.i.i.r o.t.a.i.r	1	1
+f114r.25	12	t.a.i.r o.r	o.t.a.i.r o.r	o.t.a.i.r o.r	1	1
+f114r.26	2	l.k.a.i.i.r o.k.a.i.i.n	o.l.k.a.i.i.r q.o.k.a.i.i.n	-	0	0
+f114r.26	3	o.k.a.i.i.n ch.o.d.a	q.o.k.a.i.i.n ch.o.d.a.i.i.n	q.o.k.a.i.i.n ch.o.d.a.i.i.n	1	1
+f114r.26	4	ch.o.d.a k.a.r	ch.o.d.a.i.i.n o.k.a.r	ch.o.d.a.i.i.n o.k.a.r	1	1
+f114r.26	5	k.a.r l.k.a.i.i.n	o.k.a.r o.l.k.a.i.i.n	o.k.a.r o.l.k.a.i.i.n	1	1
+f114r.26	6	l.k.a.i.i.n k.a.i.i.n	o.l.k.a.i.i.n o.k.a.i.i.n	o.l.k.a.i.i.n o.k.a.i.i.n	1	1
+f114r.26	7	k.a.i.i.n ch.e.o.d	o.k.a.i.i.n ch.e.o.d.y	o.k.a.i.i.n ch.e.o.d.y	1	1
+f114r.26	8	ch.e.o.d a.i.r.o	ch.e.o.d.y a.i.r.o.y	ch.e.o.d.y a.i.r.o.d	0	0
+f114r.28	3	ch.o.t.a o.k.e.e.d.a.i.r	ch.o.t.a.r q.o.k.e.e.d.a.i.r	-	0	0
+f114r.28	4	o.k.e.e.d.a.i.r l.k.a.i.i.n	q.o.k.e.e.d.a.i.r o.l.k.a.i.i.n	-	0	0
+f114r.28	5	l.k.a.i.i.n p.d.a.i.i.n	o.l.k.a.i.i.n o.p.d.a.i.i.n	-	0	0
+f114r.28	6	p.d.a.i.i.n t.o.l.d.a.i.r	o.p.d.a.i.i.n o.t.o.l.d.a.i.r	-	0	0
+f114r.35	2	a.i o.y	a.i.r o.y	a.i.i.n o.y	0	1
+f114r.35	3	o.y sh.e	o.y sh.e.o	o.y sh.e.y	0	1
+f114r.35	4	sh.e q.o.k.o.h.e	sh.e.o q.o.k.o.h.e.y	-	0	0
+f114r.35	5	q.o.k.o.h.e sh.e.e.k.a	q.o.k.o.h.e.y sh.e.e.k.a.s	-	0	0
+f114r.35	6	sh.e.e.k.a a.r	sh.e.e.k.a.s o.a.r	sh.e.e.k.a.r a.r	0	0
+f114r.35	7	a.r t.ch.e.d	o.a.r y.t.ch.e.d	a.r t.ch.e.d.y	0	0
+f114r.35	8	t.ch.e.d k.e.d	y.t.ch.e.d l.k.e.d	t.ch.e.d.y k.e.d.y	0	0
+f114r.35	9	k.e.d o	l.k.e.d o	k.e.d.y o	0	0
+f114r.35	10	o k.ch.d.a	o k.ch.d.a.r	o k.ch.d.a.l	0	0
+f114r.35	11	k.ch.d.a t.a.l	k.ch.d.a.r o.t.a.l	k.ch.d.a.l o.t.a.l	0	0
+f114r.36	2	a.i.k.h.d t.a.r	a.i.k.h.d.y o.t.a.r	-	0	0
+f114r.36	3	t.a.r a.i	o.t.a.r a.i.n	o.t.a.r a.i.i.n	0	1
+f114r.36	4	a.i y.k.e.o.d.a	a.i.n y.k.e.o.d.a.i.i.n	-	0	0
+f114r.36	5	y.k.e.o.d.a o.e.e.d.a.i.i.n	y.k.e.o.d.a.i.i.n q.o.e.e.d.a.i.i.n	-	0	0
+f114r.36	6	o.e.e.d.a.i.i.n o.k.a.l	q.o.e.e.d.a.i.i.n q.o.k.a.l	q.o.e.e.d.a.i.i.n q.o.k.a.l	1	0
+f114r.36	7	o.k.a.l s.a	q.o.k.a.l s.a.i.n	q.o.k.a.l s.a.i.i.n	0	1
+f114r.36	8	s.a t.ch.e.d.y	s.a.i.n o.t.ch.e.d.y	s.a.i.i.n o.t.ch.e.d.y	0	1
+f114r.37	6	y.k l.s	y.k.y o.l.s	y.k o.l.s	0	1
+f114r.37	7	l.s o.l	o.l.s o.l	l.s o.l	0	1
+f114r.37	8	o.l k.a	o.l k.a.i.i.n	o.l k.a.i.i.n	1	1
+f114r.38	2	q.o.k.ch.e.d ch.e.e	q.o.k.ch.e.d.y ch.e.e.y	q.o.k.ch.e.d.y ch.e.e.y	1	0
+f114r.38	3	ch.e.e r.a	ch.e.e.y r.a.i.i.n	ch.e.e.y r.a.r	0	1
+f114r.38	4	r.a a.r	r.a.i.i.n a.r	r.a.r a.r	0	1
+f114r.38	5	a.r a.i	a.r a.i.n	a.r a.i.i.n	0	1
+f114r.38	6	a.i a.i	a.i.n a.i.i.n	a.i.i.n a.i.i.n	0	1
+f114r.39	4	k.a.r o.e.e.d.a.i.n	o.k.a.r q.o.e.e.d.a.i.n	-	0	0
+f114r.40	2	q.o.t.e o.e.d.a.i.i.n	q.o.t.e.y q.o.e.d.a.i.i.n	q.o.t.e.y q.o.e.d.a.i.i.n	1	0
+f114r.40	3	o.e.d.a.i.i.n q.o.k.ch.e.d	q.o.e.d.a.i.i.n q.o.k.ch.e.d.y	q.o.e.d.a.i.i.n q.o.k.ch.e.d.y	1	0
+f114r.40	4	q.o.k.ch.e.d t.e.e.d	q.o.k.ch.e.d.y t.e.e.d.y	q.o.k.ch.e.d.y t.e.e.d.y	1	1
+f114r.40	5	t.e.e.d q.o.t.e.e.e.d	t.e.e.d.y q.o.t.e.e.e.d.y	-	0	0
+f114r.40	6	q.o.t.e.e.e.d o.t.a.r	q.o.t.e.e.e.d.y q.o.t.a.r	-	0	0
+f114r.40	7	o.t.a.r t.e.e.s	q.o.t.a.r o.t.e.e.s	-	0	0
+f114r.40	8	t.e.e.s o.s	o.t.e.e.s ch.o.s	-	0	0
+f114r.42	3	o.d.a.i.i.n t.a.i.i.n	q.o.d.a.i.i.n o.t.a.i.i.n	q.o.d.a.i.i.n o.t.a.i.i.n	1	0
+f114r.42	4	t.a.i.i.n o.t.a.r	o.t.a.i.i.n q.o.t.a.r	o.t.a.i.i.n q.o.t.a.r	1	0
+f114r.42	5	o.t.a.r q.o.t.ch.e	q.o.t.a.r q.o.t.ch.e.y	q.o.t.a.r q.o.t.ch.e.y	1	0
+f114r.43	4	ch.e.d.a o.s	ch.e.d.a.l ch.o.s	ch.e.d.a.i.i.n ch.o.s	0	1
+f114r.43	5	o.s r.a.l	ch.o.s o.r.a.l	ch.o.s o.r.a.l	1	1
+f114r.43	6	r.a.l t.e.d	o.r.a.l t.e.d.y	o.r.a.l t.e.d.y	1	1
+f114r.43	7	t.e.d q.o.t.ch.d	t.e.d.y q.o.t.ch.d.y	t.e.d.y q.o.t.ch.d.y	1	1
+f114r.43	8	q.o.t.ch.d o.t.a.r	q.o.t.ch.d.y q.o.t.a.r	q.o.t.ch.d.y q.o.t.a.r	1	0
+f114r.43	9	o.t.a.r e.o	q.o.t.a.r ch.e.o	q.o.t.a.r ch.e.o	1	0
+f114r.45	5	ch.d.a ch.e.d	ch.d.a.r ch.e.d.y	ch.d.a.r ch.e.d.y	1	1
+f114r.1	2	d.a.i.r.o p.ch.e.o	d.a.i.r.o.r p.ch.e.o.s	-	0	0
+f114r.1	3	p.ch.e.o y.t.a	p.ch.e.o.s y.t.a.i.i.n	p.ch.e.o.r y.t.a.r	0	0
+f114r.1	4	y.t.a t.o.d.y	y.t.a.i.i.n o.t.o.d.y	y.t.a.r o.t.o.d.y	0	1
+f114r.1	5	t.o.d.y t.e.e.e.d	o.t.o.d.y y.t.e.e.e.d	o.t.o.d.y t.e.e.e.d.y	0	0
+f114r.2	2	q.o.t.e.e.d.d d.a.i	q.o.t.e.e.d.d.y d.a.i.r	-	0	0
+f114r.2	3	d.a.i o	d.a.i.r o	d.a.i.r o	1	1
+f114r.2	4	o k.e.d	o k.e.d.y	o k.e.d.y	1	0
+f114r.2	5	k.e.d k.o.e.e.y	k.e.d.y o.k.o.e.e.y	-	0	0
+f114r.2	6	k.o.e.e.y r	o.k.o.e.e.y r	-	0	0
+f114r.2	7	r a.i	r a.i.i.n	r a.i.i.n	1	1
+f114r.2	8	a.i o.r	a.i.i.n o.o.r	a.i.i.n o.r	0	0
+f114r.2	9	o.r e.e.d	o.o.r ch.e.e.d	o.r ch.e.e.d	0	0
+f114r.2	10	e.e.d o.l	ch.e.e.d o.l	ch.e.e.d o.l	1	1
+f114r.2	11	o.l k.e.e.e	o.l k.e.e.e.d	o.l k.e.e.e.y	0	0
+f114r.4	2	p.ch.e.d.a.i.i.n y.p.ch.e.d	o.p.ch.e.d.a.i.i.n y.p.ch.e.d.y	o.p.ch.e.d.a.i.i.n y.p.ch.e.d.y	1	0
+f114r.4	3	y.p.ch.e.d d.a.l.y	y.p.ch.e.d.y o.d.a.l.y	-	0	0
+f114r.4	4	d.a.l.y ch.e.d	o.d.a.l.y ch.e.d.y	-	0	0
+f114r.4	5	ch.e.d o.p	ch.e.d.y q.o.p	-	0	0
+f114r.4	6	o.p ch.e.o.k.a	q.o.p ch.e.o.k.a.i.i.n	-	0	0
+f114r.4	7	ch.e.o.k.a sh.e.d	ch.e.o.k.a.i.i.n sh.e.d.y	ch.e.o.k.a.i.i.n sh.e.d.y	1	1
+f114r.4	8	sh.e.d p.o.d.a.i	sh.e.d.y p.o.d.a.i.r	-	0	0
+f114r.22	4	k.ch.e.d q.o.p.ch.d	k.ch.e.d.y q.o.p.ch.d.y	k.ch.e.d.y q.o.p.ch.d.y	1	0
+f114r.22	5	q.o.p.ch.d ch.d	q.o.p.ch.d.y ch.d.y	q.o.p.ch.d.y ch.d.y	1	1
+f114r.22	6	ch.d p.d.a	ch.d.y p.d.a.i.i.n	ch.d.y p.d.a.r	0	0
+f114r.22	7	p.d.a o.k.a.i.r	p.d.a.i.i.n q.o.k.a.i.r	p.d.a.r q.o.k.a.i.r	0	0
+f114r.23	2	e.o a.l	ch.e.o a.l	ch.e.o a.l	1	1
+f114r.23	3	a.l t.a	a.l t.a.i.i.n	a.l t.a.i.i.n	1	1
+f114r.23	4	t.a o.k.e.d.a.i.i.n	t.a.i.i.n q.o.k.e.d.a.i.i.n	t.a.i.i.n q.o.k.e.d.a.i.i.n	1	1
+f114r.23	5	o.k.e.d.a.i.i.n e.a.i.n	q.o.k.e.d.a.i.i.n o.e.a.i.n	-	0	0
+f114r.23	6	e.a.i.n a.l	o.e.a.i.n a.l	-	0	0
+f114r.23	7	a.l s	a.l s	a.l s	1	1
+f114r.23	8	s a.i	s a.i.n	s a.i.i.n	0	1
+f114r.27	4	o.d.a.i.i.n s.a.m	q.o.d.a.i.i.n k.s.a.m	-	0	0
+f114r.27	5	s.a.m ch.o.d.a	k.s.a.m ch.o.d.a.l	-	0	0
+f114r.30	2	ch.e.d.a k.e.e.d.y	ch.e.d.a.r o.k.e.e.d.y	ch.e.d.a.r o.k.e.e.d.y	1	1
+f114r.30	3	k.e.e.d.y l.k.e.e.d	o.k.e.e.d.y l.k.e.e.d.y	o.k.e.e.d.y l.k.e.e.d.y	1	0
+f114r.30	8	y.k.e.d k.a.i.r	y.k.e.d.y o.k.a.i.r	y.k.e.d.y o.k.a.i.r	1	1
+f114r.30	9	k.a.i.r l.k.e.e.d.y	o.k.a.i.r o.l.k.e.e.d.y	o.k.a.i.r o.l.k.e.e.d.y	1	1
+f114r.30	10	l.k.e.e.d.y o.a.i.n	o.l.k.e.e.d.y q.o.a.i.n	o.l.k.e.e.d.y q.o.a.i.n	1	0
+f114r.30	11	o.a.i.n a.i	q.o.a.i.n a.i.n	q.o.a.i.n a.i.i.n	0	1
+f114r.30	12	a.i k.e.e.y	a.i.n o.k.e.e.y	a.i.i.n o.k.e.e.y	0	1
+f114r.41	8	q.o.k.e.e.e.d q.o.t.a.i.i.i.n	q.o.k.e.e.e.d.y o.q.o.t.a.i.i.i.n	-	0	0
+f114r.24	2	l.d.a.l ch.o	o.l.d.a.l ch.o.r	-	0	0
+f114r.24	3	ch.o ch.p.ch.e.e	ch.o.r ch.p.ch.e.e.y	-	0	0
+f114r.24	4	ch.p.ch.e.e ch.cph.e	ch.p.ch.e.e.y ch.cph.e.y	-	0	0
+f114r.24	5	ch.cph.e cph.o.ch	ch.cph.e.y cph.o.ch.y	-	0	0
+f114r.24	6	cph.o.ch o.s	cph.o.ch.y ch.o.s	-	0	0
+f114r.24	7	o.s a.i.i	ch.o.s a.i.i.r	q.o.s a.i.i.r	0	1
+f114r.24	8	a.i.i ch.t	a.i.i.r ch.t.y	a.i.i.r ch.t.l	0	1
+f114r.24	9	ch.t o.p.o	ch.t.y ch.o.p.o	-	0	0
+f114r.24	10	o.p.o s.a.i	ch.o.p.o s.a.i.r	-	0	0
+f114r.24	11	s.a.i cph.y	s.a.i.r cph.y	-	0	0
+f114r.32	3	o.k.a.i.i.n t.a.i.i.n	q.o.k.a.i.i.n o.t.a.i.i.n	q.o.k.a.i.i.n o.t.a.i.i.n	1	0
+f114r.32	4	t.a.i.i.n t.a.l.k.a.i.n	o.t.a.i.i.n o.t.a.l.k.a.i.n	-	0	0
+f114r.32	5	t.a.l.k.a.i.n t.ch.e.d.a.i.n	o.t.a.l.k.a.i.n o.t.ch.e.d.a.i.n	-	0	0
+f114r.32	6	t.ch.e.d.a.i.n o.t.ch.o	o.t.ch.e.d.a.i.n q.o.t.ch.o	-	0	0
+f114r.32	7	o.t.ch.o ch.d	q.o.t.ch.o ch.d.y	q.o.t.ch.o ch.d.y	1	1
+f114r.32	8	ch.d d.a.i	ch.d.y d.a.i.r	ch.d.y d.a.i.r	1	1
+f114r.44	2	ch.e.d o.a.l	ch.e.d.y q.o.a.l	ch.e.d.y q.o.a.l	1	1
+f114r.44	3	o.a.l ch.e.e	q.o.a.l ch.e.e.y	q.o.a.l ch.e.e.y	1	0
+f114r.44	4	ch.e.e o.k.a.i.r	ch.e.e.y q.o.k.a.i.r	ch.e.e.y q.o.k.a.i.r	1	0
+f114r.44	5	o.k.a.i.r k.e.e.d.y	q.o.k.a.i.r o.k.e.e.d.y	q.o.k.a.i.r o.k.e.e.d.y	1	0
+f114r.19	2	sh.e.d.a q.o.p.ch.d	sh.e.d.a.r q.o.p.ch.d.y	sh.e.d.a.i.n q.o.p.ch.d.y	0	1
+f114r.19	3	q.o.p.ch.d d.ch.e.d	q.o.p.ch.d.y d.ch.e.d.y	q.o.p.ch.d.y d.ch.e.d.y	1	0
+f114r.19	4	d.ch.e.d d.o	d.ch.e.d.y d.o.l	d.ch.e.d.y d.o.l	1	1
+f114r.19	5	d.o q.o.p.ch.e.d	d.o.l q.o.p.ch.e.d.y	d.o.l q.o.p.ch.e.d.y	1	1
+f114r.19	6	q.o.p.ch.e.d d.a	q.o.p.ch.e.d.y d.a.i.i.n	q.o.p.ch.e.d.y d.a.i.i.n	1	1
+f114r.19	7	d.a f.ch.e.d.a.i.i.n	d.a.i.i.n o.f.ch.e.d.a.i.i.n	-	0	0
+f114r.19	8	f.ch.e.d.a.i.i.n ch.o.d.a	o.f.ch.e.d.a.i.i.n ch.o.d.a.i.i.n	-	0	0
+f114r.19	9	ch.o.d.a p.a.i.r	ch.o.d.a.i.i.n o.p.a.i.r	ch.o.d.a.i.i.n o.p.a.i.r	1	1
+f114r.19	10	p.a.i.r d.a	o.p.a.i.r d.a.r	o.p.a.i.r d.a.i.i.n	0	1
+f114r.29	2	e.e.d.y k.e.e.d	o.e.e.d.y k.e.e.d.y	o.e.e.d.y k.e.e.d.y	1	1
+f114r.29	3	k.e.e.d ch.e.e.c.k	k.e.e.d.y ch.e.e.c.k.y	-	0	0
+f114r.29	4	ch.e.e.c.k ch.e.o.d.e.e	ch.e.e.c.k.y ch.e.o.d.e.e.y	-	0	0
+f114r.29	5	ch.e.o.d.e.e k.e.e.d.e.e.d	ch.e.o.d.e.e.y k.e.e.d.e.e.d.y	-	0	0
+f114r.29	6	k.e.e.d.e.e.d d.a.i	k.e.e.d.e.e.d.y d.a.i.i.i.n	-	0	0
+f114r.29	11	sh.o ch.e.d	sh.o.l ch.e.d.y	sh.o.l ch.e.d.y	1	1
+f114r.34	2	o l	o l	o l	1	0
+f114r.34	3	l k.a	l k.a.i.i.n	l k.a.i.i.n	1	1
+f114r.34	4	k.a y	k.a.i.i.n y	k.a.i.i.n y	1	1
+f114r.34	5	y k.a	y k.a.r	y k.a.i.i.n	0	1
+f114r.34	6	k.a ch.d.a	k.a.r ch.d.a.r	k.a.i.i.n ch.d.a.r	0	1
+f114v.1	5	f.ch.e.e d.ch.e.d	f.ch.e.e.y d.ch.e.d.y	f.ch.e.e.o d.ch.e.d.y	0	1
+f114v.1	6	d.ch.e.d q.o.cph.d	d.ch.e.d.y q.o.cph.d.y	-	0	0
+f114v.1	7	q.o.cph.d t.d.a.d.y	q.o.cph.d.y o.t.d.a.d.y	-	0	0
+f114v.1	8	t.d.a.d.y o.t.e.d.a.r	o.t.d.a.d.y q.o.t.e.d.a.r	-	0	0
+f114v.6	2	e.o cth.e.d	ch.e.o cth.e.d.y	ch.e.o cth.e.d.y	1	0
+f114v.6	3	cth.e.d q.o.t.ch.e.d	cth.e.d.y q.o.t.ch.e.d.y	cth.e.d.y q.o.t.ch.e.d.y	1	0
+f114v.7	2	t.a.i.i.n ch.e.e.d.a	o.t.a.i.i.n ch.e.e.d.a.r	o.t.a.i.i.n ch.e.e.d.a.i.i.n	0	1
+f114v.7	3	ch.e.e.d.a ch.e.e	ch.e.e.d.a.r ch.e.e.y	ch.e.e.d.a.i.i.n ch.e.e.y	0	1
+f114v.7	4	ch.e.e s	ch.e.e.y s	ch.e.e.y s	1	0
+f114v.7	5	s a.i	s a.i.i.n	s a.i.i.n	1	1
+f114v.7	6	a.i ch.e.d.k	a.i.i.n ch.e.d.k.y	-	0	0
+f114v.7	7	ch.e.d.k ch.e.d.a	ch.e.d.k.y ch.e.d.a.i.i.n	-	0	0
+f114v.7	8	ch.e.d.a sh.o	ch.e.d.a.i.i.n sh.o.d	ch.e.d.a.i.i.n sh.o.l	0	1
+f114v.8	2	q.o.t.e.e.d o.k.e.d.a.i.n	q.o.t.e.e.d.y q.o.k.e.d.a.i.n	q.o.t.e.e.d.y q.o.k.e.d.a.i.n	1	0
+f114v.8	3	o.k.e.d.a.i.n ch.d.a	q.o.k.e.d.a.i.n ch.d.a.i.i.n	q.o.k.e.d.a.i.n ch.d.a.l	0	1
+f114v.8	4	ch.d.a q.o.k.e.d	ch.d.a.i.i.n q.o.k.e.d.y	ch.d.a.l q.o.k.e.d.y	0	1
+f114v.8	5	q.o.k.e.d ch.e.d.a	q.o.k.e.d.y ch.e.d.a.i.n	q.o.k.e.d.y ch.e.d.a.l	0	1
+f114v.8	6	ch.e.d.a q.o.e.e.d	ch.e.d.a.i.n q.o.e.e.d.y	ch.e.d.a.l q.o.e.e.d.y	0	1
+f114v.8	7	q.o.e.e.d q.o.t.e	q.o.e.e.d.y q.o.t.e.y	q.o.e.e.d.y q.o.t.e.y	1	0
+f114v.9	2	e.e.o.s a.i	o.e.e.o.s a.i.i.n	ch.e.e.o.s a.i.i.n	0	0
+f114v.9	3	a.i l.k.e.e.y	a.i.i.n o.l.k.e.e.y	a.i.i.n o.l.k.e.e.y	1	1
+f114v.9	4	l.k.e.e.y k.e.o	o.l.k.e.e.y k.e.o.l	o.l.k.e.e.y k.e.o.l	1	1
+f114v.9	5	k.e.o q.o.t.ch.e.e.d	k.e.o.l q.o.t.ch.e.e.d.y	k.e.o.l q.o.t.ch.e.e.d.y	1	1
+f114v.9	6	q.o.t.ch.e.e.d o.ckh.e.d	q.o.t.ch.e.e.d.y q.o.ckh.e.d	q.o.t.ch.e.e.d.y ch.o.ckh.e.d	0	0
+f114v.9	7	o.ckh.e.d s.k.a	q.o.ckh.e.d s.k.a.i.i.n	ch.o.ckh.e.d s.k.a.i.i.n	0	0
+f114v.9	8	s.k.a sh.e.e.d	s.k.a.i.i.n sh.e.e.d.y	s.k.a.i.i.n sh.e.e.d.y	1	0
+f114v.9	9	sh.e.e.d o.t.a.l	sh.e.e.d.y q.o.t.a.l	sh.e.e.d.y q.o.t.a.l	1	0
+f114v.11	2	o.t.a.i.i.n ch.d	q.o.t.a.i.i.n ch.d.y	q.o.t.a.i.i.n ch.d.y	1	1
+f114v.11	3	ch.d q.o.t.e.d	ch.d.y q.o.t.e.d.y	ch.d.y q.o.t.e.d.y	1	1
+f114v.24	2	ch.e.o.t.a q.o.t.e.o.d	ch.e.o.t.a.i.i.n q.o.t.e.o.d.y	ch.e.o.t.a.i.n q.o.t.e.o.d.y	0	0
+f114v.24	3	q.o.t.e.o.d o.k.o.d	q.o.t.e.o.d.y q.o.k.o.d	-	0	0
+f114v.25	2	a.i t.ch.e.d.y	a.i.i.n o.t.ch.e.d.y	a.i.i.n o.t.ch.e.d.y	1	1
+f114v.25	3	t.ch.e.d.y t.a.i.i.n	o.t.ch.e.d.y o.t.a.i.i.n	o.t.ch.e.d.y o.t.a.i.i.n	1	0
+f114v.26	4	s a.r.a	s a.r.a.i.i.n	s a.r.a.i.i.n	1	1
+f114v.26	5	a.r.a o.t.a	a.r.a.i.i.n q.o.t.a	-	0	0
+f114v.26	6	o.t.a l	q.o.t.a l	-	0	0
+f114v.26	7	l e.o	l ch.e.o	l ch.e.o	1	0
+f114v.26	8	e.o p.ch.d.a	ch.e.o p.ch.d.a.l	ch.e.o p.ch.d.a.r	0	0
+f114v.26	9	p.ch.d.a q.o.e.e.d	p.ch.d.a.l q.o.e.e.d.y	p.ch.d.a.r q.o.e.e.d.y	0	0
+f114v.28	2	sh.d o.t.ch.e.d	sh.d.o q.o.t.ch.e.d	sh.d.y q.o.t.ch.e.d	0	0
+f114v.28	3	o.t.ch.e.d e.e.s	q.o.t.ch.e.d ch.e.e.s	q.o.t.ch.e.d ch.e.e.s	1	1
+f114v.28	4	e.e.s a.r	ch.e.e.s a.r	ch.e.e.s a.r	1	1
+f114v.28	5	a.r a.i	a.r a.i.i.n	a.r a.i.i.n	1	1
+f114v.31	2	e.o t.ch.e.o.d.y	ch.e.o o.t.ch.e.o.d.y	-	0	0
+f114v.31	3	t.ch.e.o.d.y l.k.ch.e.d	o.t.ch.e.o.d.y l.k.ch.e.d.y	-	0	0
+f114v.31	4	l.k.ch.e.d k.o.l	l.k.ch.e.d.y o.k.o.l	l.k.ch.e.d.y o.k.o.l	1	0
+f114v.31	5	k.o.l k.a.i.i.n	o.k.o.l o.k.a.i.i.n	o.k.o.l o.k.a.i.i.n	1	1
+f114v.31	6	k.a.i.i.n t.a.i.i.n	o.k.a.i.i.n o.t.a.i.i.n	o.k.a.i.i.n o.t.a.i.i.n	1	1
+f114v.31	7	t.a.i.i.n t.a.l	o.t.a.i.i.n o.t.a.l	o.t.a.i.i.n o.t.a.l	1	0
+f114v.34	2	o.l a.i.i.n	o.l o.a.i.i.n	o.l l.a.i.i.n	0	1
+f114v.34	3	a.i.i.n a.i	o.a.i.i.n a.i.i.n	l.a.i.i.n a.i.i.n	0	1
+f114v.34	4	a.i ch.o.cth.e	a.i.i.n ch.o.cth.e.y	-	0	0
+f114v.34	5	ch.o.cth.e o.t.e.d.a.l	ch.o.cth.e.y q.o.t.e.d.a.l	-	0	0
+f114v.34	6	o.t.e.d.a.l cth.y	q.o.t.e.d.a.l o.cth.y	q.o.t.e.d.a.l o.cth.y	1	1
+f114v.34	7	cth.y s.o.t.e	o.cth.y s.o.t.e.y	-	0	0
+f114v.34	8	s.o.t.e e.o.s	s.o.t.e.y ch.e.o.s	-	0	0
+f114v.2	2	q.o.t.e.o.d ch.o.d.d	q.o.t.e.o.d.y ch.o.d.d.y	-	0	0
+f114v.2	3	ch.o.d.d t.o.l	ch.o.d.d.y o.t.o.l	-	0	0
+f114v.2	4	t.o.l ch.e.d.a	o.t.o.l ch.e.d.a.l	o.t.o.l ch.e.d.a.r	0	1
+f114v.2	5	ch.e.d.a t.a.i.n	ch.e.d.a.l o.t.a.i.n	ch.e.d.a.r o.t.a.i.n	0	1
+f114v.2	6	t.a.i.n ch.e.d.o	o.t.a.i.n ch.e.d.o.l	o.t.a.i.n ch.e.d.o.r	0	0
+f114v.2	7	ch.e.d.o ch.e.d.a	ch.e.d.o.l ch.e.d.a.i.n	ch.e.d.o.r ch.e.d.a.i.i.n	0	0
+f114v.3	2	o.t.ch.e.o d.a.i.n	q.o.t.ch.e.o o.d.a.i.n	-	0	0
+f114v.3	3	d.a.i.n o.t.a.i.n	o.d.a.i.n q.o.t.a.i.n	o.d.a.i.n q.o.t.a.i.n	1	0
+f114v.3	4	o.t.a.i.n t.a.r	q.o.t.a.i.n o.t.a.r	q.o.t.a.i.n o.t.a.r	1	0
+f114v.3	5	t.a.r o.t.ch.d	o.t.a.r q.o.t.ch.d	o.t.a.r q.o.t.ch.d	1	0
+f114v.3	6	o.t.ch.d d.o	q.o.t.ch.d d.o.l	q.o.t.ch.d d.o.l	1	1
+f114v.3	7	d.o q.o.t.ch.e.d	d.o.l q.o.t.ch.e.d.y	d.o.l q.o.t.ch.e.d.y	1	1
+f114v.3	8	q.o.t.ch.e.d ch.o.t	q.o.t.ch.e.d.y ch.o.t.y	q.o.t.ch.e.d.y ch.o.t.y	1	0
+f114v.4	4	o.t.e.d.o.l ch.e.d.a	q.o.t.e.d.o.l ch.e.d.a.r	-	0	0
+f114v.4	5	ch.e.d.a q.o.t.e.d	ch.e.d.a.r q.o.t.e.d.y	ch.e.d.a.l q.o.t.e.d.y	0	1
+f114v.4	6	q.o.t.e.d k.e.e.d.y	q.o.t.e.d.y o.k.e.e.d.y	q.o.t.e.d.y o.k.e.e.d.y	1	0
+f114v.5	2	q.o.k.e.e.d k.a.l.y	q.o.k.e.e.d.y o.k.a.l.y	q.o.k.e.e.d.y o.k.a.l.y	1	0
+f114v.5	3	k.a.l.y ch.e.e.d.a	o.k.a.l.y ch.e.e.d.a.i.n	o.k.a.l.y ch.e.e.d.a.i.i.n	0	0
+f114v.13	2	o.t.e.e.o s	q.o.t.e.e.o s	q.o.t.e.e.o s	1	0
+f114v.14	5	q.o.p.ch.e.d q.o.k.ch.e.d	q.o.p.ch.e.d.y q.o.k.ch.e.d.y	q.o.p.ch.e.d.y q.o.k.ch.e.d.y	1	0
+f114v.14	6	q.o.k.ch.e.d sh.o.d	q.o.k.ch.e.d.y sh.o.d.y	q.o.k.ch.e.d.y sh.o.d.y	1	0
+f114v.14	7	sh.o.d o.t.a.i.i.n	sh.o.d.y q.o.t.a.i.i.n	sh.o.d.y q.o.t.a.i.i.n	1	0
+f114v.15	2	ch.e.d k.a.l	ch.e.d.y o.k.a.l	ch.e.d.y o.k.a.l	1	1
+f114v.15	3	k.a.l ch.a	o.k.a.l ch.a.i.i.n	o.k.a.l ch.a.l	0	1
+f114v.15	4	ch.a o.k.o.d	ch.a.i.i.n q.o.k.o.d	-	0	0
+f114v.15	5	o.k.o.d o.k.o.l	q.o.k.o.d q.o.k.o.l	-	0	0
+f114v.15	6	o.k.o.l ch.e.e.d	q.o.k.o.l ch.e.e.d.y	q.o.k.o.l ch.e.e.d.y	1	0
+f114v.15	7	ch.e.e.d q.o.t.o.d	ch.e.e.d.y q.o.t.o.d.y	ch.e.e.d.y q.o.t.o.d.y	1	0
+f114v.15	8	q.o.t.o.d ch.e.o	q.o.t.o.d.y ch.e.o.l	q.o.t.o.d.y ch.e.o.l	1	1
+f114v.15	9	ch.e.o k.ch.e.d	ch.e.o.l k.ch.e.d.y	ch.e.o.l k.ch.e.d.y	1	1
+f114v.20	5	q.o.k.ch.e.d d.a	q.o.k.ch.e.d.y d.a.i.i.n	q.o.k.ch.e.d.y d.a.i.i.n	1	1
+f114v.20	6	d.a o.f.ch.d.a.r	d.a.i.i.n q.o.f.ch.d.a.r	-	0	0
+f114v.20	7	o.f.ch.d.a.r ch.d.o	q.o.f.ch.d.a.r ch.d.o.r	-	0	0
+f114v.20	8	ch.d.o ch.d	ch.d.o.r ch.d.y	ch.d.o.r ch.d.y	1	1
+f114v.22	3	o.k.a.i.i.n q.o.t.ch.e	q.o.k.a.i.i.n q.o.t.ch.e.y	q.o.k.a.i.i.n q.o.t.ch.e.y	1	0
+f114v.22	4	q.o.t.ch.e ch.o.ckh	q.o.t.ch.e.y ch.o.ckh.y	q.o.t.ch.e.y ch.o.ckh.y	1	0
+f114v.22	5	ch.o.ckh l.k.e.d.y	ch.o.ckh.y o.l.k.e.d.y	ch.o.ckh.y o.l.k.e.d.y	1	0
+f114v.22	6	l.k.e.d.y t.e.ch.y	o.l.k.e.d.y o.t.e.ch.y	o.l.k.e.d.y o.t.e.ch.y	1	0
+f114v.23	2	o.p.ch.e.o.s k.a.i.i.n	q.o.p.ch.e.o.s o.k.a.i.i.n	-	0	0
+f114v.23	3	k.a.i.i.n q.o.t.ch.e.d	o.k.a.i.i.n q.o.t.ch.e.d.y	o.k.a.i.i.n q.o.t.ch.e.d.y	1	1
+f114v.23	4	q.o.t.ch.e.d o.t.ch.d.a.r	q.o.t.ch.e.d.y q.o.t.ch.d.a.r	-	0	0
+f114v.23	5	o.t.ch.d.a.r e.e.o.s	q.o.t.ch.d.a.r ch.e.e.o.s	-	0	0
+f114v.23	6	e.e.o.s l.t.e.o.d.y	ch.e.e.o.s o.l.t.e.o.d.y	-	0	0
+f114v.27	6	o.t.e.o.r ch.o.k.a	q.o.t.e.o.r ch.o.k.a.i.i.n	-	0	0
+f114v.27	7	ch.o.k.a ch.d	ch.o.k.a.i.i.n ch.d.y	ch.o.k.a.i.i.n ch.d.y	1	1
+f114v.27	8	ch.d o.k.a.i.i.n	ch.d.y q.o.k.a.i.i.n	ch.d.y q.o.k.a.i.i.n	1	1
+f114v.27	9	o.k.a.i.i.n ch.o.k.e.e	q.o.k.a.i.i.n ch.o.k.e.e.y	q.o.k.a.i.i.n ch.o.k.e.e.y	1	0
+f114v.30	2	ch.e.e q.o.o.e.e	ch.e.e.y q.o.o.e.e.y	-	0	0
+f114v.30	3	q.o.o.e.e q.o.l.ch.e.e	q.o.o.e.e.y q.o.l.ch.e.e.y	-	0	0
+f114v.30	4	q.o.l.ch.e.e q.o.t.e.e	q.o.l.ch.e.e.y q.o.t.e.e.y	q.o.l.ch.e.e.y q.o.t.e.e.y	1	0
+f114v.30	5	q.o.t.e.e o.t.a.i.i.n	q.o.t.e.e.y q.o.t.a.i.i.n	q.o.t.e.e.y q.o.t.a.i.i.n	1	0
+f114v.30	6	o.t.a.i.i.n t.a.l	q.o.t.a.i.i.n o.t.a.l	q.o.t.a.i.i.n o.t.a.l	1	0
+f114v.30	7	t.a.l t.a.i.i.n	o.t.a.l o.t.a.i.i.n	o.t.a.l o.t.a.i.i.n	1	0
+f114v.30	8	t.a.i.i.n t.e.e.o	o.t.a.i.i.n o.t.e.e.o	o.t.a.i.i.n o.t.e.e.o	1	1
+f114v.32	2	ch.e.o l.e.e.y	ch.e.o.l o.l.e.e.y	ch.e.o.l o.l.e.e.y	1	1
+f114v.33	2	sh.e.e a.i.i.n	sh.e.e.y o.a.i.i.n	sh.e.e.y l.a.i.i.n	0	1
+f114v.33	3	a.i.i.n sh.e.o	o.a.i.i.n sh.e.o.l	l.a.i.i.n sh.e.o.l	0	1
+f114v.33	4	sh.e.o q.o.t.e.e	sh.e.o.l q.o.t.e.e.y	sh.e.o.l q.o.t.e.e.y	1	1
+f114v.33	5	q.o.t.e.e q.o.k.e.e.e.d	q.o.t.e.e.y q.o.k.e.e.e.d.y	-	0	0
+f114v.33	6	q.o.k.e.e.e.d e.o	q.o.k.e.e.e.d.y ch.e.o	-	0	0
+f114v.33	7	e.o cth.e.e	ch.e.o cth.e.e.y	-	0	0
+f114v.33	8	cth.e.e o.k.e.e.o	cth.e.e.y q.o.k.e.e.o	-	0	0
+f114v.36	4	sh.o.k t.ch.e.y	sh.o.k.o o.t.ch.e.y	-	0	0
+f114v.36	9	a.l k.a	a.l k.a.l	a.l k.a.l	1	1
+f114v.37	2	o.l ch.e.o.d.a.i	o.l ch.e.o.d.a.i.i.i.n	-	0	0
+f114v.37	3	ch.e.o.d.a.i o.k.a.r	ch.e.o.d.a.i.i.i.n q.o.k.a.r	-	0	0
+f114v.37	4	o.k.a.r t.a.i.i.n	q.o.k.a.r o.t.a.i.i.n	q.o.k.a.r o.t.a.i.i.n	1	1
+f114v.37	5	t.a.i.i.n t.a.l	o.t.a.i.i.n o.t.a.l	o.t.a.i.i.n o.t.a.l	1	0
+f114v.37	6	t.a.l o	o.t.a.l o	o.t.a.l o	1	0
+f114v.37	7	o k.a	o k.a.i.i.n	o k.a.i.i.n	1	1
+f114v.37	8	k.a ch.e	k.a.i.i.n ch.e.y	k.a.i.i.n ch.e.y	1	1
+f114v.37	9	ch.e t.a	ch.e.y t.a.r	ch.e.y t.a.r	1	1
+f114v.38	2	k.e.d.a.i.i.n t.a.i.i.n	o.k.e.d.a.i.i.n o.t.a.i.i.n	o.k.e.d.a.i.i.n o.t.a.i.i.n	1	0
+f114v.38	3	t.a.i.i.n q.o.t.ch.e	o.t.a.i.i.n q.o.t.ch.e.y	o.t.a.i.i.n q.o.t.ch.e.y	1	0
+f114v.38	4	q.o.t.ch.e q.o.t.e.e.o.d	q.o.t.ch.e.y q.o.t.e.e.o.d.y	-	0	0
+f114v.38	5	q.o.t.e.e.o.d t.a.i.i.n	q.o.t.e.e.o.d.y o.t.a.i.i.n	-	0	0
+f114v.38	6	t.a.i.i.n k.a.l	o.t.a.i.i.n o.k.a.l	o.t.a.i.i.n o.k.a.l	1	0
+f114v.39	4	k.e.ch.e.o.k.e t.e.o	k.e.ch.e.o.k.e.o o.t.e.o	-	0	0
+f114v.39	5	t.e.o d.a	o.t.e.o d.a.i.i.n	t.e.o.l d.a.i.i.n	0	1
+f114v.39	6	d.a k.a.i.i.n	d.a.i.i.n o.k.a.i.i.n	d.a.i.i.n o.k.a.i.i.n	1	1
+f114v.39	7	k.a.i.i.n ch.o.t	o.k.a.i.i.n ch.o.t.y	o.k.a.i.i.n ch.o.t.y	1	1
+f114v.39	8	ch.o.t d.a.i.i.n	ch.o.t.y o.d.a.i.i.n	ch.o.t.y o.d.a.i.i.n	1	0
+f114v.40	3	y t.e.e.y	y o.t.e.e.y	y o.t.e.e.y	1	0
+f114v.40	4	t.e.e.y o.t.a.i.i.n	o.t.e.e.y q.o.t.a.i.i.n	o.t.e.e.y q.o.t.a.i.i.n	1	0
+f114v.40	5	o.t.a.i.i.n e.o	q.o.t.a.i.i.n ch.e.o	q.o.t.a.i.i.n ch.e.o	1	0
+f114v.40	6	e.o l	ch.e.o l	ch.e.o l	1	0
+f114v.40	7	l t.e.e.e.y	l o.t.e.e.e.y	l o.t.e.e.e.y	1	0
+f114v.40	8	t.e.e.e.y d.a	o.t.e.e.e.y d.a.i.i.n	o.t.e.e.e.y d.a.i.i.n	1	1
+f114v.40	9	d.a t.e.e.y	d.a.i.i.n o.t.e.e.y	d.a.i.i.n o.t.e.e.y	1	1
+f114v.40	10	t.e.e.y t.e.e.e.d	o.t.e.e.y t.e.e.e.d.y	o.t.e.e.y t.e.e.e.d.y	1	0
+f114v.41	4	ch.e.o.d o.k.a.i.i.n	ch.e.o.d.y q.o.k.a.i.i.n	ch.e.o.d.y q.o.k.a.i.i.n	1	1
+f114v.41	5	o.k.a.i.i.n t.a.i.n	q.o.k.a.i.i.n o.t.a.i.n	q.o.k.a.i.i.n o.t.a.i.n	1	1
+f114v.41	6	t.a.i.n a.l	o.t.a.i.n a.l	o.t.a.i.n a.l	1	1
+f114v.41	7	a.l k.a	a.l k.a.i.n	a.l k.a.i.i.n	0	1
+f114v.18	5	t.o.d.y q.o.k.a.l.sh.e.o.d	o.t.o.d.y q.o.k.a.l.sh.e.o.d.y	-	0	0
+f114v.18	6	q.o.k.a.l.sh.e.o.d ch.o.y.p.sh.e.d	q.o.k.a.l.sh.e.o.d.y ch.o.y.p.sh.e.d.y	-	0	0
+f114v.21	2	e.e.o ch.y	ch.e.e.o ch.y	ch.e.e.o ch.y	1	1
+f114v.21	3	ch.y ch.d.a	ch.y ch.d.a.i.i.n	ch.y ch.d.a.l	0	1
+f114v.21	4	ch.d.a q.o.k.e.d	ch.d.a.i.i.n q.o.k.e.d.y	ch.d.a.l q.o.k.e.d.y	0	1
+f114v.21	5	q.o.k.e.d t.ch.e.o.d.a.i.i.n	q.o.k.e.d.y o.t.ch.e.o.d.a.i.i.n	-	0	0
+f114v.21	6	t.ch.e.o.d.a.i.i.n q.o.k.ch.d	o.t.ch.e.o.d.a.i.i.n q.o.k.ch.d.y	-	0	0
+f114v.21	7	q.o.k.ch.d t.e.d.a.l	q.o.k.ch.d.y o.t.e.d.a.l	q.o.k.ch.d.y o.t.e.d.a.l	1	0
+f114v.21	8	t.e.d.a.l d.a	o.t.e.d.a.l d.a.i.n	o.t.e.d.a.l d.a.r	0	1
+f114v.29	5	ch.e.d o.p.ch.e.o	ch.e.d.y q.o.p.ch.e.o	ch.e.d.y q.o.p.ch.e.o	1	1
+f114v.29	6	o.p.ch.e.o r	q.o.p.ch.e.o r	q.o.p.ch.e.o r	1	0
+f114v.29	7	r cph.e.o.d.y	r o.cph.e.o.d.y	-	0	0
+f114v.29	8	cph.e.o.d.y p.ch.d.y	o.cph.e.o.d.y o.p.ch.d.y	-	0	0
+f114v.16	2	o.o.l ch.e	q.o.o.l ch.e.y	-	0	0
+f114v.16	3	ch.e o.l	ch.e.y o.l	ch.e.y o.l	1	1
+f114v.16	4	o.l a.i	o.l a.i.i.n	o.l a.i.i.n	1	1
+f114v.16	5	a.i ch.e.d.a	a.i.i.n ch.e.d.a.r	a.i.i.n ch.e.d.a.i.i.n	0	1
+f114v.16	6	ch.e.d.a ch.d.a	ch.e.d.a.r ch.d.a.i.i.n	ch.e.d.a.i.i.n ch.d.a.r	0	1
+f114v.16	7	ch.d.a ch.d.a	ch.d.a.i.i.n ch.d.a.l	ch.d.a.r ch.d.a.l	0	1
+f114v.16	8	ch.d.a o.k.a.i.i.n	ch.d.a.l q.o.k.a.i.i.n	ch.d.a.l q.o.k.a.i.i.n	1	1
+f114v.16	9	o.k.a.i.i.n ch.o.k	q.o.k.a.i.i.n ch.o.k.y	q.o.k.a.i.i.n ch.o.k.y	1	0
+f114v.16	10	ch.o.k ch.o	ch.o.k.y ch.o.l	ch.o.k.y ch.o.l	1	1

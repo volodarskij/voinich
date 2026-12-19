@@ -1,0 +1,321 @@
+id	method	mask	message	capacity
+effd382ef409d2d6	parity	0	Снова морось	446
+4d7120e5519abc5e	parity	0	Вода как чай	448
+60c69cee36c23a31	parity	0	Быть метели	449
+39fda9bd4297c1b6	interval	0	Лодка на мели	448
+d136564770fc4539	none	0		439
+fe61d0450eb6ef0b	none	0		445
+9df91f6e49ec0e91	none	0		448
+017264de79d1b6eb	none	0		450
+c91f29adf88cf4e2	none	0		445
+eeabb9505843898c	parity	0	Липа в цвету	447
+bc8f4feb18c88826	none	0		447
+8fc8f88d7612e24c	none	0		445
+8a55d31f90e83898	none	0		445
+521cfc7114f380e2	none	0		447
+03c1538c879c8ae8	interval	0	Мост высок	449
+d67c0cb281972b05	none	0		448
+ed6185d6af4787d8	interval	0	Первый иней	449
+2051c72af1453dbf	parity	0	Взять моток льна	451
+d4b12fdf5fdc90b5	none	0		448
+81fbc8e335a72e82	parity	0	Двор пуст	442
+261e500e3bbf58a8	none	0		450
+fd1b14c1da7eefa5	none	0		446
+9a89beb7b9aa98a4	parity	0	Чиню часы	448
+1c186a0a05e1e861	none	0		450
+81cb7187aee05bf7	none	0		449
+cee625cc5355726e	none	0		450
+705bc8bd4edcff62	parity	0	Мост высок	449
+8376fda4f056d684	none	0		449
+b2fd02ae49496d76	parity	0	А где парус	447
+45da73629b212c77	interval	0	Легко грести	445
+f03ef2725bd406ad	none	0		448
+7182da3ddd7f9fca	interval	0	Лёд ушёл	452
+fec89bc655e5617f	none	0		447
+217b1f3097f3f36e	parity	0	Хлеб ещё горяч	449
+0184e53b3a008619	none	0		448
+12732d2cb5099edd	none	0		449
+625e461c35cd69d4	parity	0	Росы нет	450
+ea6ef09c1997ac9c	interval	0	Чем пахнет дуб	449
+7463beef086f7aad	none	0		446
+e4ac890627777904	none	0		449
+d6627816f45a5770	interval	0	Мне бы нить	445
+ccdf68e9b990a1ac	none	0		452
+a47f088b9add0622	none	0		446
+cc97fd8fcefff4d7	none	0		447
+ae1f2a71c1eff290	interval	0	Бери фонарь	447
+02174a2742c0acdc	none	0		448
+b3bba4ff34f8a4a8	none	0		452
+c165ddba171663a7	none	0		447
+8544ec3b0002816a	interval	0	Река всё шире	449
+39d2543f1be26607	parity	0	Бери фонарь	446
+af085f85e219f69f	none	0		447
+f2fff563c2b6cffa	none	0		449
+0e9d51dd5c0fa7d4	none	0		446
+6c41781d53e07c0d	parity	0	Луна над садом	449
+a17eade71971102f	parity	0	Нашёл ключ	444
+797c16271d3a9cf0	none	0		450
+6a2a604de1313d1c	none	0		447
+92176457375be261	parity	0	Сито порвалось	443
+9d992179ae2a5702	none	0		447
+7da2a6e6ecc6b1e7	interval	0	Вчера был град	449
+b0c4d93c48d509e0	none	0		450
+52dee26c52706cca	none	0		451
+d60d43452d49167c	none	0		447
+585a4f8f79eea67d	interval	0	Как тихо тут	448
+1c5d16c27c0a50d9	none	0		448
+aae0e165d0a2436f	interval	0	У печи тепло	449
+4891798ca8ef32d5	interval	0	Лес затих	449
+4e972622fb66bf84	interval	0	Пахнет мятой	445
+ac93792a17a385d2	none	0		448
+bd75c0f5935300a9	none	0		445
+3fa29d93d502756f	interval	0	Эхо в ущелье	445
+77ac8f819dde1272	none	0		450
+682ff28d56e8ba26	none	0		447
+f7b4ece93f42a65c	none	0		446
+d92f9d451e93f6ce	none	0		448
+bc5aaaae43d93c34	interval	0	Взять моток льна	447
+e069fb08edc69a5a	parity	0	Чашка остыла	451
+dcc8841acc9ba5bd	interval	0	Липа в цвету	450
+780f6e5a4cfbaf75	none	0		448
+134bdbcdbf9512c9	none	0		448
+21ac6cc5efc4769c	none	0		447
+ff8d6c961fd52138	none	0		447
+7967a02cf2f78b52	parity	0	Пойду за мхом	447
+b1045661c242f737	none	0		450
+3f4b30c9f61f0c38	none	0		443
+edc4cceca442d6a6	none	0		449
+611a9fdac88c1aa7	interval	0	Пыль на окне	448
+ca42f39436b728c8	interval	0	Поют скворцы	446
+5ad57ff1e4d294ea	none	0		448
+95a5c0a83f1c3f49	none	0		446
+f543204384ccbc79	none	0		450
+e2b10304bcaab97f	none	0		447
+b16a6f4b067be040	interval	0	Сады отцвели	449
+ade11177ef31cb1f	parity	0	Лодка на мели	450
+29a5a4c91940910d	parity	0	Следы у воды	451
+b761cca04ed541d0	none	0		448
+23ba10a3fb95f333	interval	0	Купил кувшин	450
+354d99fd4f281ce8	interval	0	Соль отсырела	449
+896cb1913935d3cd	none	0		447
+c3dd55b0ab6f1c4b	none	0		448
+19989f0b985d14e4	none	0		448
+b4df1b6edbff96e8	none	0		444
+0dcd545d8fdfc663	interval	0	Глина липнет	445
+122b4eae82b04cef	interval	0	Сушим вишню	449
+eb7c80c21df4c17b	none	0		450
+f8933a23a3d96bf4	none	0		452
+7a579c19d228e37f	interval	0	Чиню часы	446
+7765ff9a43f2a158	none	0		450
+932aed4d8aaa511e	none	0		447
+1dbc0efde408bc3d	interval	0	Я сею лён	450
+b4a0b2d3322309fc	none	0		451
+245f9c4fe3daeebf	none	0		442
+2b8455271433d16c	none	0		447
+d72f21b0fb89b02a	parity	0	Купил кувшин	447
+8b885db110f4229f	interval	0	К вечеру стихло	447
+3be4fd3375e44ac1	none	0		446
+018cd341fb1ae195	parity	0	За рощей пруд	445
+049c2ea6d0f6b0a9	interval	0	Ночью был туман	448
+112b27934795e3e8	none	0		448
+562f710c511b3d0c	interval	0	Сыр ещё мягок	449
+b5ddae1745c28d4e	none	0		449
+2c96737c45502046	none	0		448
+527cbb7b9886f776	none	0		449
+bfb728777a34e4d9	none	0		446
+b38635760fc4813a	interval	0	А где парус	448
+fcafefaa57066847	interval	0	Яблоки кислы	449
+e767f0385df0c1cd	none	0		447
+4f5260657e98632c	interval	0	Лист полыни	455
+149e496345845558	none	0		449
+bc0273cdfac1bd9e	interval	0	Следы у воды	448
+4c85c7628cddb75f	none	0		448
+2f1388231617b58d	interval	0	Скрипит ось	449
+67c90cd22a2d1650	parity	0	Лес затих	445
+b3750095886807d0	interval	0	Кто там пел	448
+4402de08e0ca0dab	none	0		446
+40dd78f70058b555	interval	0	Сито порвалось	448
+5241b35ba36832ab	none	0		451
+ed51021def0c70bb	interval	0	Три дня в море	448
+9f6efba1bd337fe9	parity	0	Лёд ушёл	461
+1bbb48a75f1afc38	parity	0	Легко грести	448
+609c3f6914e4a03a	none	0		445
+4019767726c01c29	none	0		448
+661ae303a61f9a71	none	0		445
+df893e9f89537268	none	0		452
+5de801a06b66042b	none	0		449
+48df887cfa1f4a48	none	0		446
+5022d957db37f933	parity	0	Дождь к утру	447
+92540d2e7518166d	none	0		449
+b9ce8d7b2621b300	none	0		448
+24339ac2ec94ffc5	none	0		448
+96e0931b94ad30bc	none	0		449
+b24eacd20a85fbec	none	0		447
+6125f84e17340af6	none	0		446
+6a4100886ca23266	none	0		446
+e73d9845af25d225	parity	0	Соль отсырела	449
+a96000a9b5380702	none	0		454
+0e256d0b4393fcc5	none	0		448
+9aaec251ad79e172	none	0		443
+41374d20c7eb2065	parity	0	До села час	448
+39b44f93a698aeea	none	0		447
+e2005026e3cc36f7	none	0		446
+9e7676a6ad49e4a8	parity	0	Откуда дым	448
+1164c5f5fd97e4f2	none	0		445
+9c63d8ad42af88b1	none	0		447
+132a1eb7800c7590	none	0		454
+673582c5b81408d3	none	0		448
+a5d4fcb43cbf9175	none	0		447
+84ed3fc719f13db8	none	0		448
+64100af1fac24f54	interval	0	Горсть семян	442
+cff35af9a7ecc363	parity	0	Скрипит ось	446
+8edee213bf4f2717	none	0		447
+122e6021f8539f87	none	0		448
+d78bc4bc05595c47	parity	0	К вечеру стихло	450
+f6f8b2114f2f030a	parity	0	Три дня в море	447
+b6878ee5f93d8c19	none	0		445
+4cf47023002a8a99	parity	0	У печи тепло	446
+f31eee6797d19198	none	0		446
+4f375249f2c628b1	none	0		449
+7e04e0de89a68b43	interval	0	Маки взошли	446
+3203858a0e5049e0	none	0		448
+18ab3a9033f42d75	none	0		451
+e917a1f991549c09	parity	0	Сыр ещё мягок	444
+1e7bec5ac632d5e7	interval	0	Луна над садом	447
+e2dbcf3ed3dbf408	none	0		447
+fb64760baace90f0	interval	0	Пора в путь	447
+85c0829e0e2599e1	none	0		446
+b932257086c713cd	parity	0	Мне бы нить	444
+00c589440ec123bf	none	0		444
+a3e6f58efdfe9dcf	parity	0	Сады отцвели	447
+d73c6741d2b04f85	parity	0	Зря спешили	448
+bfce70afab88245a	none	0		449
+c943c165ff75e456	none	0		447
+d3d76afec45e2015	none	0		449
+19ef660e61765060	none	0		448
+3c88fc693a830a38	none	0		448
+baa71cc00337121e	parity	0	Пахнет мятой	454
+ce645412fe261720	interval	0	Росы нет	445
+9d9d7ff93702deff	parity	0	Чем пахнет дуб	446
+b26e40c058293cb1	none	0		451
+3b9701f80d768f52	none	0		447
+61c0cb51867654b2	none	0		447
+d211c73783c0f43d	none	0		447
+bdce06387f5d1aff	none	0		447
+b228ac7a1be8bd86	interval	0	Хлеб ещё горяч	447
+c1accae6167444f9	none	0		446
+a45027257ff7143c	parity	0	Жду попутки	445
+850d66c9cb7b960b	none	0		448
+4170dcd6fa33d74c	none	0		448
+0b259363b66f1954	none	0		445
+ebb13f889fe7433f	interval	0	Тень убывает	446
+497a81329f45e37c	none	0		448
+7c08dff79a8ed37c	parity	0	Сушим вишню	451
+bc69a520584fd102	interval	0	Завтра ярмарка	447
+05e3527ad3239d3b	none	0		450
+672eaf4b2f3deb3d	none	0		448
+a341cb9b08632f8b	none	0		448
+5291dc15da784c02	interval	0	До села час	447
+1cd58ff613f06b32	none	0		449
+a52e9d760ea90e7b	none	0		446
+c8350d9f5181c59a	none	0		448
+3475a44ae80e8b71	none	0		447
+af1479ffc4bd44ff	interval	0	За рощей пруд	448
+c1a5b53a91eaa3bf	parity	0	Я сею лён	448
+10f901d93a03799a	none	0		449
+f6e44245fe9d544a	none	0		446
+dcb541d1995d6d41	interval	0	Нашёл ключ	446
+39ec02e8b54494c3	none	0		447
+9630b9d704084bff	none	0		447
+834923de544adb75	parity	0	Глина липнет	446
+b0e93f44955e1487	none	0		446
+4c7297dd41eae523	none	0		447
+0f76c0292cb0eb56	interval	0	Дождь к утру	445
+299316963966e5d4	interval	0	Жду попутки	449
+c33422184a72c421	none	0		447
+2097c957747f7c4e	interval	0	Где мой мел	450
+f58153235e55611f	none	0		447
+58cb6b5f3c97fb19	parity	0	Эхо в ущелье	445
+daee48a04e1f0020	none	0		450
+56b0b17de5344279	none	0		444
+2fe277feaa67ec12	interval	0	Шмель гудит	451
+f6a3cc0119a5ae48	none	0		444
+654dac531d69609e	none	0		448
+a59e10b4441a17a4	parity	0	Тёс повело	448
+3fe3ca60f105c038	none	0		449
+2b5a092636743ea6	parity	0	Вчера был град	443
+3c55429277d42482	parity	0	Шмель гудит	446
+e82bf5ca7023ea12	none	0		444
+1e060949a3ffd2a5	none	0		448
+3fbec29ce2365ad9	none	0		450
+4999f439271b1b7a	interval	0	Пойду за мхом	446
+4b2149ca3e7d8bbe	none	0		444
+f849a46048c8f39f	interval	0	На дне песок	446
+8ca09b3adb89e999	none	0		449
+8ebe58ad4963ee75	none	0		448
+db0acd53ccb2f84c	none	0		448
+ed9cd5dbfe83d12f	parity	0	Поют скворцы	447
+c50222ff008e3844	none	0		446
+e351ef9f0ceeba02	interval	0	Овёс по пояс	447
+4841fcdcc086e8b8	none	0		449
+e5034cfceb9d2e04	none	0		449
+6e945b9bb4d4fe9b	parity	0	Река всё шире	445
+75b5d79114b83af2	none	0		445
+bff8ce4681ed3397	none	0		453
+1b00f8cc093c945f	interval	0	Двор пуст	449
+874ac3f560a4b8c3	interval	0	Быть метели	449
+8c57fc017b69f2b2	parity	0	Овёс по пояс	448
+edff8a532d4b01a8	parity	0	Пыль на окне	449
+97e1406515554724	parity	0	Как тихо тут	451
+824b7e4f32f30922	parity	0	Ночью был туман	452
+5a1804ff73f4e31a	none	0		450
+ada11f2b5910726a	interval	0	Тёс повело	452
+95b3628b53f3a0ee	interval	0	Чашка остыла	448
+16aa5c2b30538f09	parity	0	Лист полыни	446
+44b794a05073a392	none	0		446
+1bc44f38bd3b26e9	interval	0	Откуда дым	447
+d7f4f5465396f3f6	parity	0	Яблоки кислы	450
+a578085a547d371d	parity	0	Тут рос хмель	449
+6abcea82fa7e6f13	none	0		445
+a262dbf750452c32	none	0		448
+59375baccf43a5a7	none	0		448
+97e5177f80de1a6c	none	0		452
+27cc9f880c7d9a56	none	0		449
+77f7029ce51982b2	none	0		449
+4e3fbdb16c17c03f	none	0		446
+039f0fe23d79142b	none	0		448
+fa36f1c96cb41943	none	0		448
+222a94e909430182	interval	0	Вода как чай	448
+696e66c9d224d274	none	0		445
+c9c555bb77078efc	none	0		448
+16d6cdd9e5730814	none	0		451
+a7e5083af7d2073f	none	0		447
+1d31f33eb8410ff5	none	0		447
+e4289456c2218414	none	0		448
+ea27691044e9bf7c	none	0		447
+7de019945c1e23ad	none	0		448
+355f420d80a9dfc3	none	0		448
+2cd8d8f1d7e49edf	none	0		448
+b7ed0034664a7fb9	parity	0	На дне песок	447
+f7a04797507ebf61	none	0		449
+1904f35bd89d646b	parity	0	Горсть семян	448
+8359dbc09c451433	none	0		449
+258ae59a6256a8d0	parity	0	Первый иней	449
+cd680c1f6d42feaf	none	0		447
+df1392d16e8cc969	interval	0	Снова морось	448
+3b0bcfbc2b650676	none	0		450
+ea1688d4515f0de1	none	0		447
+d97def830695a8b2	none	0		446
+1c0986d6cc7f36c0	parity	0	Кто там пел	448
+e4320681d101287e	parity	0	Завтра ярмарка	447
+a6f59da5f95150d3	none	0		448
+63aa36028f7d9202	parity	0	Маки взошли	448
+c32ec5babaf53715	interval	0	Тут рос хмель	451
+003bb9db7d63bec0	interval	0	Зря спешили	448
+af856b575e9cf018	parity	0	Пора в путь	447
+ab150a9a733c02c7	none	0		449
+ceb327608b06b302	parity	0	Где мой мел	452
+98d45e4479758b35	none	0		447
+255c4456d989e007	parity	0	Тень убывает	448
+0fc6177605de83a0	none	0		448
+d51b16557aa9dc56	none	0		447

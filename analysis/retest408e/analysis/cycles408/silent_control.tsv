@@ -1,0 +1,25 @@
+ed	units	direction	list	key
+ZL	simple	forward	signs	a=a c=s d=c e=e h=t i=l k=n l=g n=r o=b p=u r=o s=m t=p y=i z=
+ZL	simple	forward	months	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t r=n s=l t=o y=g z=
+ZL	simple	forward	notes	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t q=y r=n s=l t=o y=g z=
+ZL	simple	back	signs	a=a c=s d=c e=e h=t i=l k=n l=g n=r o=b p=u r=o s=m t=p y=i z=
+ZL	simple	back	months	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t r=n s=l t=o y=g z=
+ZL	simple	back	notes	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t q=y r=n s=l t=o y=g z=
+ZL	joined	forward	signs	a=a c=s d=c e=e h=t i=l k=n l=g n=r o=b p=u r=o s=m t=p y=i z=
+ZL	joined	forward	months	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t r=n s=l t=o y=g z=
+ZL	joined	forward	notes	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t q=y r=n s=l t=o y=g z=
+ZL	joined	back	signs	a=a c=s d=c e=e h=t i=l k=n l=g n=r o=b p=u r=o s=m t=p y=i z=
+ZL	joined	back	months	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t r=n s=l t=o y=g z=
+ZL	joined	back	notes	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t q=y r=n s=l t=o y=g z=
+IT	simple	forward	signs	a=a c=s d=c e=e h=t i=l k=n l=g n=r o=b p=u r=o s=m t=p y=i z=
+IT	simple	forward	months	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t r=n s=l t=o y=g z=
+IT	simple	forward	notes	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t q=y r=n s=l t=o y=g z=
+IT	simple	back	signs	a=a c=s d=c e=e h=t i=l k=n l=g n=r o=b p=u r=o s=m t=p y=i z=
+IT	simple	back	months	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t r=n s=l t=o y=g z=
+IT	simple	back	notes	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t q=y r=n s=l t=o y=g z=
+IT	joined	forward	signs	a=a c=s d=c e=e h=t i=l k=n l=g n=r o=b p=u r=o s=m t=p y=i z=
+IT	joined	forward	months	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t r=n s=l t=o y=g z=
+IT	joined	forward	notes	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t q=y r=n s=l t=o y=g z=
+IT	joined	back	signs	a=a c=s d=c e=e h=t i=l k=n l=g n=r o=b p=u r=o s=m t=p y=i z=
+IT	joined	back	months	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t r=n s=l t=o y=g z=
+IT	joined	back	notes	a=a c=r d=c e=d g=u h=s i=i k=m l=e n=p o=b p=t q=y r=n s=l t=o y=g z=

@@ -1,0 +1,11 @@
+sample	usable	repeated_types	pairs	trials	exact	min_pairs	min_exceptions	certificate
+strict	181	16	26	360	0	15	12	1
+strict_unrelated	181	8	13	360	0	8	5	2
+strict_8	154	13	15	360	0	7	6	1
+strict_8_unrelated	154	5	6	360	0	3	2	2
+strict_no_center	181	16	26	360	0	15	12	1
+same_joined	199	17	27	360	0	15	12	1
+ZL	264	24	47	360	0	29	19	1
+ZL_joined	276	24	47	360	0	29	19	1
+IT	295	21	39	360	0	22	15	1
+IT_joined	295	21	39	360	0	22	15	1

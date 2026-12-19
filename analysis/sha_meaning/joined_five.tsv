@@ -1,0 +1,4 @@
+rule	mode	n	normalized	line1	pos1	count1	text1	line2	pos2	count2	text2	page1	page2	sha256
+e	ZL	28	shedyqokedyqokedyqokedychedy	f84r.15	3	5	shedy qokedy qokeedy qokedy chedy	f84r.22	5	5	shedy qokedy qokeedy qokeedy chedy	f84r	f84r	cfa074fff698ba6fb5bf82504ae5dd18cfcdd305eb2795aa75534a096b04e7d4
+e	IT	28	shedyqokedyqokedyqokedychedy	f84r.15	3	5	shedy qokedy qokeedy qokedy chedy	f84r.22	5	5	shedy qokedy qokeedy qokeedy chedy	f84r	f84r	cfa074fff698ba6fb5bf82504ae5dd18cfcdd305eb2795aa75534a096b04e7d4
+e	ZL+	28	shedyqokedyqokedyqokedychedy	f84r.15	3	5	shedy qokedy qokeedy qokedy chedy	f84r.22	5	5	shedy qokedy qokeedy qokeedy chedy	f84r	f84r	cfa074fff698ba6fb5bf82504ae5dd18cfcdd305eb2795aa75534a096b04e7d4

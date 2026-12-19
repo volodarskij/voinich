@@ -1,0 +1,341 @@
+source	index	quarter	column	symbol	predicted	result
+ZL	1	1	1	o	o	match
+ZL	2	1	2	l	l	match
+ZL	3	1	3	[d:j]	d	unclear
+ZL	4	1	4	r	r	match
+ZL	5	1	5	v	v	match
+ZL	6	1	6	x	x	match
+ZL	7	1	7	k	k	match
+ZL	8	1	8	m	m	match
+ZL	9	1	9	f	p	mismatch
+ZL	10	1	10	@169;v	@169;v	match
+ZL	11	1	11	t	t	match
+ZL	12	1	12	r	r	match
+ZL	13	1	13	@170;	@170;	match
+ZL	14	1	14	@171;	@171;	match
+ZL	15	1	15	y	y	match
+ZL	16	1	16	I	c	mismatch
+ZL	17	1	17	@172;	@172;	match
+ZL	18	2	1	o	o	match
+ZL	19	2	2	l	l	match
+ZL	20	2	3	d	d	match
+ZL	21	2	4	r	r	match
+ZL	22	2	5	v	v	match
+ZL	23	2	6	x	x	match
+ZL	24	2	7	k	k	match
+ZL	25	2	8	m	m	match
+ZL	26	2	9	f	p	mismatch
+ZL	27	2	10	@169;v	@169;v	match
+ZL	28	2	11	t	t	match
+ZL	29	2	12	r	r	match
+ZL	30	2	13	@170;	@170;	match
+ZL	31	2	14	@171;	@171;	match
+ZL	32	2	15	y	y	match
+ZL	33	2	16	c	c	match
+ZL	34	2	17	@172;	@172;	match
+ZL	35	3	1	o	o	match
+ZL	36	3	2	l	l	match
+ZL	37	3	3	d	d	match
+ZL	38	3	4	r	r	match
+ZL	39	3	5	v	v	match
+ZL	40	3	6	x	x	match
+ZL	41	3	7	k	k	match
+ZL	42	3	8	m	m	match
+ZL	43	3	9	p	f	mismatch
+ZL	44	3	10	@169;v	@169;v	match
+ZL	45	3	11	t	t	match
+ZL	46	3	12	r	r	match
+ZL	47	3	13	@170;	@170;	match
+ZL	48	3	14	@171;	@171;	match
+ZL	49	3	15	y	y	match
+ZL	50	3	16	c	c	match
+ZL	51	3	17	@172;	@172;	match
+ZL	52	4	1	o	o	match
+ZL	53	4	2	l	l	match
+ZL	54	4	3	d	d	match
+ZL	55	4	4	r	r	match
+ZL	56	4	5	v	v	match
+ZL	57	4	6	x	x	match
+ZL	58	4	7	k	k	match
+ZL	59	4	8	m	m	match
+ZL	60	4	9	p	f	mismatch
+ZL	61	4	10	@169;v	@169;v	match
+ZL	62	4	11	t	t	match
+ZL	63	4	12	r	r	match
+ZL	64	4	13	@170;	@170;	match
+ZL	65	4	14	@171;	@171;	match
+ZL	66	4	15	y	y	match
+ZL	67	4	16	c	c	match
+ZL	68	4	17	@172;	@172;	match
+IT	1	1	1	o	o	match
+IT	2	1	2	l	l	match
+IT	3	1	3	d	d	match
+IT	4	1	4	r	r	match
+IT	5	1	5	v	v	match
+IT	6	1	6	x	x	match
+IT	7	1	7	k	k	match
+IT	8	1	8	k	k	match
+IT	9	1	9	f	p	mismatch
+IT	10	1	10	?		no_guess
+IT	11	1	11	t	t	match
+IT	12	1	12	r	r	match
+IT	13	1	13	?		no_guess
+IT	14	1	14	?		no_guess
+IT	15	1	15	y	y	match
+IT	16	1	16	c	c	match
+IT	17	1	17	?		no_guess
+IT	18	2	1	o	o	match
+IT	19	2	2	l	l	match
+IT	20	2	3	d	d	match
+IT	21	2	4	r	r	match
+IT	22	2	5	v	v	match
+IT	23	2	6	x	x	match
+IT	24	2	7	k	k	match
+IT	25	2	8	m	k	mismatch
+IT	26	2	9	f	p	mismatch
+IT	27	2	10	?		no_guess
+IT	28	2	11	t	t	match
+IT	29	2	12	r	r	match
+IT	30	2	13	?		no_guess
+IT	31	2	14	?		no_guess
+IT	32	2	15	y	y	match
+IT	33	2	16	c	c	match
+IT	34	2	17	?		no_guess
+IT	35	3	1	o	o	match
+IT	36	3	2	l	l	match
+IT	37	3	3	d	d	match
+IT	38	3	4	r	r	match
+IT	39	3	5	v	v	match
+IT	40	3	6	x	x	match
+IT	41	3	7	k	k	match
+IT	42	3	8	k	k	match
+IT	43	3	9	p	f	mismatch
+IT	44	3	10	?		no_guess
+IT	45	3	11	t	t	match
+IT	46	3	12	r	r	match
+IT	47	3	13	?		no_guess
+IT	48	3	14	?		no_guess
+IT	49	3	15	y	y	match
+IT	50	3	16	c	c	match
+IT	51	3	17	?		no_guess
+IT	52	4	1	o	o	match
+IT	53	4	2	l	l	match
+IT	54	4	3	d	d	match
+IT	55	4	4	r	r	match
+IT	56	4	5	v	v	match
+IT	57	4	6	x	x	match
+IT	58	4	7	k	k	match
+IT	59	4	8	k	k	match
+IT	60	4	9	p	f	mismatch
+IT	61	4	10	?		no_guess
+IT	62	4	11	t	t	match
+IT	63	4	12	r	r	match
+IT	64	4	13	?		no_guess
+IT	65	4	14	?		no_guess
+IT	66	4	15	y	y	match
+IT	67	4	16	c	c	match
+IT	68	4	17	r		no_guess
+V	1	1	1	o	o	match
+V	2	1	2	l	l	match
+V	3	1	3	d	d	match
+V	4	1	4	r	r	match
+V	5	1	5	v	v	match
+V	6	1	6	x	x	match
+V	7	1	7	k	k	match
+V	8	1	8	m	m	match
+V	9	1	9	f	p	mismatch
+V	10	1	10	?		no_guess
+V	11	1	11	t	t	match
+V	12	1	12	r	r	match
+V	13	1	13	?		no_guess
+V	14	1	14	?		no_guess
+V	15	1	15	y	y	match
+V	16	1	16	?	c	unclear
+V	17	1	17	?		no_guess
+V	18	2	1	o	o	match
+V	19	2	2	l	l	match
+V	20	2	3	d	d	match
+V	21	2	4	r	r	match
+V	22	2	5	v	v	match
+V	23	2	6	x	x	match
+V	24	2	7	k	k	match
+V	25	2	8	m	m	match
+V	26	2	9	f	p	mismatch
+V	27	2	10	?		no_guess
+V	28	2	11	t	t	match
+V	29	2	12	r	r	match
+V	30	2	13	?		no_guess
+V	31	2	14	?		no_guess
+V	32	2	15	y	y	match
+V	33	2	16	c	c	match
+V	34	2	17	?		no_guess
+V	35	3	1	o	o	match
+V	36	3	2	l	l	match
+V	37	3	3	d	d	match
+V	38	3	4	r	r	match
+V	39	3	5	v	v	match
+V	40	3	6	x	x	match
+V	41	3	7	k	k	match
+V	42	3	8	m	m	match
+V	43	3	9	p	f	mismatch
+V	44	3	10	?		no_guess
+V	45	3	11	t	t	match
+V	46	3	12	r	r	match
+V	47	3	13	?		no_guess
+V	48	3	14	?		no_guess
+V	49	3	15	y	y	match
+V	50	3	16	c	c	match
+V	51	3	17	?		no_guess
+V	52	4	1	o	o	match
+V	53	4	2	l	l	match
+V	54	4	3	d	d	match
+V	55	4	4	r	r	match
+V	56	4	5	v	v	match
+V	57	4	6	x	x	match
+V	58	4	7	k	k	match
+V	59	4	8	m	m	match
+V	60	4	9	p	f	mismatch
+V	61	4	10	?		no_guess
+V	62	4	11	t	t	match
+V	63	4	12	r	r	match
+V	64	4	13	?		no_guess
+V	65	4	14	?		no_guess
+V	66	4	15	y	y	match
+V	67	4	16	c	c	match
+V	68	4	17	?		no_guess
+U	1	1	1	o	o	match
+U	2	1	2	l	l	match
+U	3	1	3	j	d	mismatch
+U	4	1	4	r	r	match
+U	5	1	5	v	v	match
+U	6	1	6	x	x	match
+U	7	1	7	k	k	match
+U	8	1	8	m	m	match
+U	9	1	9	f	p	mismatch
+U	10	1	10	?		no_guess
+U	11	1	11	t	t	match
+U	12	1	12	r	r	match
+U	13	1	13	?		no_guess
+U	14	1	14	?		no_guess
+U	15	1	15	y	y	match
+U	16	1	16	?	c	unclear
+U	17	1	17	?		no_guess
+U	18	2	1	o	o	match
+U	19	2	2	l	l	match
+U	20	2	3	d	d	match
+U	21	2	4	r	r	match
+U	22	2	5	v	v	match
+U	23	2	6	x	x	match
+U	24	2	7	k	k	match
+U	25	2	8	m	m	match
+U	26	2	9	f	p	mismatch
+U	27	2	10	?		no_guess
+U	28	2	11	t	t	match
+U	29	2	12	r	r	match
+U	30	2	13	?		no_guess
+U	31	2	14	?		no_guess
+U	32	2	15	y	y	match
+U	33	2	16	c	c	match
+U	34	2	17	?		no_guess
+U	35	3	1	o	o	match
+U	36	3	2	l	l	match
+U	37	3	3	d	d	match
+U	38	3	4	r	r	match
+U	39	3	5	v	v	match
+U	40	3	6	x	x	match
+U	41	3	7	k	k	match
+U	42	3	8	m	m	match
+U	43	3	9	p	f	mismatch
+U	44	3	10	?		no_guess
+U	45	3	11	t	t	match
+U	46	3	12	r	r	match
+U	47	3	13	?		no_guess
+U	48	3	14	?		no_guess
+U	49	3	15	y	y	match
+U	50	3	16	c	c	match
+U	51	3	17	?		no_guess
+U	52	4	1	o	o	match
+U	53	4	2	l	l	match
+U	54	4	3	d	d	match
+U	55	4	4	r	r	match
+U	56	4	5	v	v	match
+U	57	4	6	x	x	match
+U	58	4	7	k	k	match
+U	59	4	8	m	m	match
+U	60	4	9	p	f	mismatch
+U	61	4	10	?		no_guess
+U	62	4	11	t	t	match
+U	63	4	12	r	r	match
+U	64	4	13	?		no_guess
+U	65	4	14	?		no_guess
+U	66	4	15	y	y	match
+U	67	4	16	c	c	match
+U	68	4	17	?		no_guess
+agreed_linear	1	1	1	o	o	match
+agreed_linear	2	1	2	l	l	match
+agreed_linear	3	1	3	?	d	unclear
+agreed_linear	4	1	4	r	r	match
+agreed_linear	5	1	5	v	v	match
+agreed_linear	6	1	6	x	x	match
+agreed_linear	7	1	7	k	k	match
+agreed_linear	8	1	8	?		no_guess
+agreed_linear	9	1	9	f	p	mismatch
+agreed_linear	10	1	10	?		no_guess
+agreed_linear	11	1	11	t	t	match
+agreed_linear	12	1	12	r	r	match
+agreed_linear	13	1	13	?		no_guess
+agreed_linear	14	1	14	?		no_guess
+agreed_linear	15	1	15	y	y	match
+agreed_linear	16	1	16	?	c	unclear
+agreed_linear	17	1	17	?		no_guess
+agreed_linear	18	2	1	o	o	match
+agreed_linear	19	2	2	l	l	match
+agreed_linear	20	2	3	d	d	match
+agreed_linear	21	2	4	r	r	match
+agreed_linear	22	2	5	v	v	match
+agreed_linear	23	2	6	x	x	match
+agreed_linear	24	2	7	k	k	match
+agreed_linear	25	2	8	m		no_guess
+agreed_linear	26	2	9	f	p	mismatch
+agreed_linear	27	2	10	?		no_guess
+agreed_linear	28	2	11	t	t	match
+agreed_linear	29	2	12	r	r	match
+agreed_linear	30	2	13	?		no_guess
+agreed_linear	31	2	14	?		no_guess
+agreed_linear	32	2	15	y	y	match
+agreed_linear	33	2	16	c	c	match
+agreed_linear	34	2	17	?		no_guess
+agreed_linear	35	3	1	o	o	match
+agreed_linear	36	3	2	l	l	match
+agreed_linear	37	3	3	d	d	match
+agreed_linear	38	3	4	r	r	match
+agreed_linear	39	3	5	v	v	match
+agreed_linear	40	3	6	x	x	match
+agreed_linear	41	3	7	k	k	match
+agreed_linear	42	3	8	?		no_guess
+agreed_linear	43	3	9	p	f	mismatch
+agreed_linear	44	3	10	?		no_guess
+agreed_linear	45	3	11	t	t	match
+agreed_linear	46	3	12	r	r	match
+agreed_linear	47	3	13	?		no_guess
+agreed_linear	48	3	14	?		no_guess
+agreed_linear	49	3	15	y	y	match
+agreed_linear	50	3	16	c	c	match
+agreed_linear	51	3	17	?		no_guess
+agreed_linear	52	4	1	o	o	match
+agreed_linear	53	4	2	l	l	match
+agreed_linear	54	4	3	d	d	match
+agreed_linear	55	4	4	r	r	match
+agreed_linear	56	4	5	v	v	match
+agreed_linear	57	4	6	x	x	match
+agreed_linear	58	4	7	k	k	match
+agreed_linear	59	4	8	?		no_guess
+agreed_linear	60	4	9	p	f	mismatch
+agreed_linear	61	4	10	?		no_guess
+agreed_linear	62	4	11	t	t	match
+agreed_linear	63	4	12	r	r	match
+agreed_linear	64	4	13	?		no_guess
+agreed_linear	65	4	14	?		no_guess
+agreed_linear	66	4	15	y	y	match
+agreed_linear	67	4	16	c	c	match
+agreed_linear	68	4	17	?		no_guess

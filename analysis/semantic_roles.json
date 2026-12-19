@@ -1,0 +1,166 @@
+{
+ "color_candidates": [
+  {
+   "w": "oiin",
+   "sec_entropy": 0.941,
+   "host_clusters": 6,
+   "freq": 34
+  },
+  {
+   "w": "sheo",
+   "sec_entropy": 0.772,
+   "host_clusters": 6,
+   "freq": 48
+  },
+  {
+   "w": "chedaiin",
+   "sec_entropy": 0.763,
+   "host_clusters": 6,
+   "freq": 38
+  },
+  {
+   "w": "chodaiin",
+   "sec_entropy": 0.725,
+   "host_clusters": 9,
+   "freq": 42
+  },
+  {
+   "w": "qotaiin",
+   "sec_entropy": 0.72,
+   "host_clusters": 8,
+   "freq": 75
+  },
+  {
+   "w": "sheody",
+   "sec_entropy": 0.823,
+   "host_clusters": 5,
+   "freq": 48
+  },
+  {
+   "w": "cheo",
+   "sec_entropy": 0.703,
+   "host_clusters": 8,
+   "freq": 74
+  },
+  {
+   "w": "chees",
+   "sec_entropy": 0.924,
+   "host_clusters": 4,
+   "freq": 36
+  },
+  {
+   "w": "shcthy",
+   "sec_entropy": 0.693,
+   "host_clusters": 8,
+   "freq": 32
+  },
+  {
+   "w": "okchy",
+   "sec_entropy": 0.798,
+   "host_clusters": 5,
+   "freq": 25
+  },
+  {
+   "w": "aiir",
+   "sec_entropy": 0.676,
+   "host_clusters": 6,
+   "freq": 28
+  },
+  {
+   "w": "kain",
+   "sec_entropy": 0.669,
+   "host_clusters": 6,
+   "freq": 42
+  }
+ ],
+ "plantpart_candidates": [
+  {
+   "w": "kchor",
+   "herbal_folios": 16,
+   "residual": 0.98,
+   "freq": 20
+  },
+  {
+   "w": "ctho",
+   "herbal_folios": 14,
+   "residual": 0.75,
+   "freq": 17
+  },
+  {
+   "w": "kchey",
+   "herbal_folios": 13,
+   "residual": 0.64,
+   "freq": 22
+  },
+  {
+   "w": "daiir",
+   "herbal_folios": 12,
+   "residual": 0.54,
+   "freq": 25
+  },
+  {
+   "w": "daiiin",
+   "herbal_folios": 12,
+   "residual": 0.54,
+   "freq": 20
+  },
+  {
+   "w": "tchey",
+   "herbal_folios": 11,
+   "residual": 0.45,
+   "freq": 22
+  },
+  {
+   "w": "cthey",
+   "herbal_folios": 18,
+   "residual": 0.38,
+   "freq": 45
+  },
+  {
+   "w": "chodaiin",
+   "herbal_folios": 18,
+   "residual": 0.38,
+   "freq": 42
+  },
+  {
+   "w": "ydaiin",
+   "herbal_folios": 10,
+   "residual": 0.37,
+   "freq": 17
+  },
+  {
+   "w": "ychor",
+   "herbal_folios": 10,
+   "residual": 0.37,
+   "freq": 16
+  },
+  {
+   "w": "dchol",
+   "herbal_folios": 10,
+   "residual": 0.37,
+   "freq": 18
+  },
+  {
+   "w": "sy",
+   "herbal_folios": 9,
+   "residual": 0.3,
+   "freq": 21
+  }
+ ],
+ "color_P2_z": 0.73,
+ "paradigm_z": 2.38,
+ "cluster_roles": {
+  "0": "части/признаки растений (широко по гербарию)",
+  "1": "части/признаки растений (широко по гербарию)",
+  "2": "телесные/бальнео (подписи фигур)",
+  "3": "рецептурные/процедурные",
+  "4": "части/признаки растений (широко по гербарию)",
+  "5": "телесные/бальнео (подписи фигур)",
+  "6": "рецептурные/процедурные",
+  "7": "части/признаки растений (широко по гербарию)",
+  "8": "части/признаки растений (широко по гербарию)",
+  "9": "рецептурные/процедурные",
+  "10": "части/признаки растений (широко по гербарию)",
+  "11": "части/признаки растений (широко по гербарию)"
+ }
+}

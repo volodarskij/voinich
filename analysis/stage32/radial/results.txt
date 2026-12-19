@@ -1,0 +1,37 @@
+2bf46dbeaaaab4a97075f46f503582da0eef2b352eb92277d7a3b6db1a3a0b8c
+Components at T=18, M=40: 96
+main n 67 sectors [17, 17, 16, 17] quadrants [16 17 18 16]
+anchors [ 23.39 114.09 200.35 284.46] spans [90.71 86.25 84.11 98.93]
+Sector mean step, SD, maxAbs offset relative to its own anchors [5.336 0.975 3.219]
+Sector mean step, SD, maxAbs offset relative to its own anchors [5.074 0.708 2.04 ]
+Sector mean step, SD, maxAbs offset relative to its own anchors [5.257 0.916 4.783]
+Sector mean step, SD, maxAbs offset relative to its own anchors [5.819 1.511 3.825]
+centroid step min mean max SD, CV, grid rms maxAbs [ 3.445  5.373 10.575  1.107  0.206  3.55   7.692]
+box midpoint step min mean max SD, CV, grid rms maxAbs [ 3.031  5.373 10.406  1.17   0.218  3.563  7.93 ]
+split n 68 sectors [17, 17, 17, 17] quadrants [16 17 19 16]
+anchors [ 23.39 114.09 200.35 284.46] spans [90.71 86.25 84.11 98.93]
+Sector mean step, SD, maxAbs offset relative to its own anchors [5.336 0.975 3.219]
+Sector mean step, SD, maxAbs offset relative to its own anchors [5.074 0.708 2.04 ]
+Sector mean step, SD, maxAbs offset relative to its own anchors [4.948 1.177 6.638]
+Sector mean step, SD, maxAbs offset relative to its own anchors [5.819 1.511 3.825]
+centroid step min mean max SD, CV, grid rms maxAbs [ 2.431  5.294 10.575  1.18   0.223  4.471  9.833]
+box midpoint step min mean max SD, CV, grid rms maxAbs [ 2.156  5.294 10.406  1.247  0.236  4.486 10.07 ]
+T=18, M=40, near-critical component pairs
+9.0 179.77deg n=215 182.00deg n=269
+9.0 185.04deg n=42 186.47deg n=586
+9.9 220.32deg n=476 222.75deg n=576
+10.0 99.66deg n=269 100.54deg n=437
+10.82 16.68deg n=348 17.83deg n=58
+11.0 194.60deg n=289 195.50deg n=57
+11.7 165.10deg n=894 169.61deg n=917
+13.34 184.97deg n=43 186.18deg n=88
+13.34 278.32deg n=385 279.38deg n=91
+14.14 282.79deg n=100 284.68deg n=2116
+15.0 76.19deg n=1235 79.86deg n=1327
+Pattern counts (T=14..22): [((17, 17, 16, 17), 29), ((17, 16, 16, 17), 14), ((17, 17, 17, 17), 8), ((17, 17, 15, 17), 8), ((17, 16, 15, 17), 8), ((18, 18, 17, 17), 6), ((17, 18, 16, 17), 5), ((19, 17, 16, 18), 4), ((17, 18, 17, 17), 4), ((17, 17, 16, 18), 4), ((18, 17, 17, 17), 4), ((18, 18, 18, 17), 2), ((17, 17, 18, 17), 2), ((20, 18, 17, 18), 1), ((19, 18, 17, 18), 1), ((19, 18, 16, 18), 1), ((18, 18, 17, 18), 1), ((17, 18, 17, 18), 1), ((17, 18, 16, 18), 1), ((18, 17, 18, 17), 1)]
+Center check 844 715 [17, 17, 17, 17]
+Center check 848 715 [17, 17, 16, 17]
+Center check 846 713 [17, 19, 16, 17]
+Center check 846 717 [17, 17, 16, 17]
+T>=14 105 sets. At least one center at 210-212, two at 219-224, at least one at 302-306 77 36 0
+T=12 21 sets. At least one center at 210-212, two at 219-224, at least one at 302-306 21 6 14

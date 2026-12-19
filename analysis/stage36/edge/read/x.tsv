@@ -1,0 +1,77 @@
+sample	tip	body	confidence	comment
+B001	114	82	normal	
+B002	153	82	normal	
+B003	119	82	normal	
+B004	97	82	normal	
+B005	207	82	normal	
+B006	111	82	normal	
+B007	113	83	unsure	Кончик петли близок к верхней строке
+B008	118	82	normal	
+B009	125	82	normal	
+B010	118	82	normal	
+B011	178	82	normal	
+B012	113	82	normal	
+B013	148	82	normal	
+B014	120	82	normal	
+B015	104	82	unsure	Слабый контраст
+B016	89	55	unsure	Размыты петля и начало следующего штриха
+B017	134	83	normal	
+B018	146	82	normal	
+B019	220	82	cut	Вынос уходит за правую границу
+B020	134	82	unsure	Петля соприкасается с верхней строкой
+B021	115	82	normal	
+B022	89	38	normal	
+B023	174	67	normal	
+B024	112	85	normal	
+B025	163	85	normal	
+B026	123	77	normal	
+B027	177	82	normal	
+B028	121	83	normal	
+B029	106	82	normal	
+B030	169	82	normal	
+B031	92	59	normal	
+B032	162	94	normal	
+B033	108	82	normal	
+B034	104	71	normal	
+B035	111	82	normal	
+B036	107	82	normal	
+B037	126	82	normal	
+B038	90	64	normal	
+B039	108	82	unsure	Бледная петля рядом с надстрочным штрихом
+B040	141	82	normal	
+B041	129	86	normal	
+B042	84	52	normal	
+B043	123	82	normal	
+B044	96	55	unsure	Петля очень тонкая
+B045	107	82	normal	
+B046	210	82	unsure	У петли пересечение со штрихом сверху
+B047	84	45	normal	
+B048	128	82	normal	
+B049	159	82	normal	
+B050	118	82	normal	
+B051	163	82	unsure	Слияние петли со знаком верхней строки
+B052	197	82	unsure	Верх петли касается края кадра
+B053	177	82	normal	
+B054	220	83	cut	Вынос уходит за правую границу
+B055	121	82	unsure	Бледные штрихи на пятне
+B056	220	82	cut	Вынос уходит за правую границу
+B057	133	82	normal	
+B058	111	82	normal	
+B059	121	82	normal	
+B060	156	82	normal	
+B061	103	82	normal	
+B062	142	82	normal	
+B063	104	82	normal	
+B064	125	82	normal	
+B065	220	81	cut	Вынос уходит за правую границу
+B066	125	96	normal	
+B067	220	84	cut	Правая часть петли за границей кадра
+B068	149	82	normal	
+B069	131	82	normal	
+B070	92	82	normal	
+B071	207	82	normal	
+B072	129	85	normal	
+B073	140	82	normal	
+B074	114	82	normal	
+B075	103	82	unsure	Низкая контрастность петли
+B076	106	82	normal	

@@ -1,0 +1,2220 @@
+{
+ "classes": {
+  "ar": {
+   "class": "FUNC",
+   "margin": 0.176,
+   "freq": 390
+  },
+  "shol": {
+   "class": "FUNC",
+   "margin": 0.272,
+   "freq": 174
+  },
+  "y": {
+   "class": "FUNC",
+   "margin": 0.198,
+   "freq": 320
+  },
+  "kor": {
+   "class": "NOUN",
+   "margin": 0.234,
+   "freq": 26
+  },
+  "or": {
+   "class": "FUNC",
+   "margin": 0.193,
+   "freq": 365
+  },
+  "shar": {
+   "class": "VERB",
+   "margin": 0.105,
+   "freq": 33
+  },
+  "cthar": {
+   "class": "NOUN",
+   "margin": 0.184,
+   "freq": 17
+  },
+  "dan": {
+   "class": "NOUN",
+   "margin": 0.056,
+   "freq": 15
+  },
+  "sheky": {
+   "class": "VERB",
+   "margin": 0.152,
+   "freq": 33
+  },
+  "ykaiin": {
+   "class": "VERB",
+   "margin": 0.293,
+   "freq": 45
+  },
+  "sy": {
+   "class": "NOUN",
+   "margin": 0.009,
+   "freq": 21
+  },
+  "soiin": {
+   "class": "NOUN",
+   "margin": 0.08,
+   "freq": 19
+  },
+  "oteey": {
+   "class": "FUNC",
+   "margin": 0.372,
+   "freq": 138
+  },
+  "oteos": {
+   "class": "VERB",
+   "margin": 0.13,
+   "freq": 25
+  },
+  "daiin": {
+   "class": "FUNC",
+   "margin": 0.079,
+   "freq": 796
+  },
+  "okaiin": {
+   "class": "FUNC",
+   "margin": 0.304,
+   "freq": 211
+  },
+  "sair": {
+   "class": "NOUN",
+   "margin": 0.104,
+   "freq": 29
+  },
+  "chear": {
+   "class": "VERB",
+   "margin": 0.079,
+   "freq": 49
+  },
+  "odar": {
+   "class": "NOUN",
+   "margin": 0.359,
+   "freq": 23
+  },
+  "sh": {
+   "class": "NOUN",
+   "margin": 0.323,
+   "freq": 23
+  },
+  "s": {
+   "class": "FUNC",
+   "margin": 0.154,
+   "freq": 308
+  },
+  "shody": {
+   "class": "VERB",
+   "margin": 0.457,
+   "freq": 50
+  },
+  "otchol": {
+   "class": "VERB",
+   "margin": 0.174,
+   "freq": 27
+  },
+  "chocthy": {
+   "class": "VERB",
+   "margin": 0.232,
+   "freq": 17
+  },
+  "os": {
+   "class": "NOUN",
+   "margin": 0.272,
+   "freq": 33
+  },
+  "chy": {
+   "class": "FUNC",
+   "margin": 0.316,
+   "freq": 168
+  },
+  "dain": {
+   "class": "FUNC",
+   "margin": 0.257,
+   "freq": 191
+  },
+  "chor": {
+   "class": "FUNC",
+   "margin": 0.065,
+   "freq": 198
+  },
+  "ols": {
+   "class": "NOUN",
+   "margin": 0.094,
+   "freq": 21
+  },
+  "oteol": {
+   "class": "NOUN",
+   "margin": 0.111,
+   "freq": 36
+  },
+  "ckhey": {
+   "class": "VERB",
+   "margin": 0.19,
+   "freq": 27
+  },
+  "cthey": {
+   "class": "VERB",
+   "margin": 0.237,
+   "freq": 45
+  },
+  "sho": {
+   "class": "FUNC",
+   "margin": 0.072,
+   "freq": 116
+  },
+  "d": {
+   "class": "FUNC",
+   "margin": 0.017,
+   "freq": 61
+  },
+  "oiin": {
+   "class": "VERB",
+   "margin": 0.146,
+   "freq": 34
+  },
+  "chol": {
+   "class": "FUNC",
+   "margin": 0.135,
+   "freq": 380
+  },
+  "odaiin": {
+   "class": "VERB",
+   "margin": 0.034,
+   "freq": 58
+  },
+  "chdy": {
+   "class": "FUNC",
+   "margin": 0.351,
+   "freq": 138
+  },
+  "okain": {
+   "class": "FUNC",
+   "margin": 0.356,
+   "freq": 137
+  },
+  "cthy": {
+   "class": "VERB",
+   "margin": 0.009,
+   "freq": 96
+  },
+  "r": {
+   "class": "FUNC",
+   "margin": 0.216,
+   "freq": 163
+  },
+  "char": {
+   "class": "FUNC",
+   "margin": 0.264,
+   "freq": 83
+  },
+  "shey": {
+   "class": "FUNC",
+   "margin": 0.272,
+   "freq": 272
+  },
+  "kol": {
+   "class": "VERB",
+   "margin": 0.331,
+   "freq": 38
+  },
+  "chal": {
+   "class": "VERB",
+   "margin": 0.122,
+   "freq": 46
+  },
+  "kchy": {
+   "class": "VERB",
+   "margin": 0.146,
+   "freq": 35
+  },
+  "chodaiin": {
+   "class": "VERB",
+   "margin": 0.235,
+   "freq": 42
+  },
+  "tchey": {
+   "class": "VERB",
+   "margin": 0.277,
+   "freq": 22
+  },
+  "sheo": {
+   "class": "VERB",
+   "margin": 0.064,
+   "freq": 48
+  },
+  "she": {
+   "class": "VERB",
+   "margin": 0.218,
+   "freq": 26
+  },
+  "dar": {
+   "class": "FUNC",
+   "margin": 0.245,
+   "freq": 299
+  },
+  "ain": {
+   "class": "FUNC",
+   "margin": 0.185,
+   "freq": 109
+  },
+  "chey": {
+   "class": "FUNC",
+   "margin": 0.218,
+   "freq": 350
+  },
+  "otol": {
+   "class": "FUNC",
+   "margin": 0.189,
+   "freq": 76
+  },
+  "daiiin": {
+   "class": "NOUN",
+   "margin": 0.25,
+   "freq": 20
+  },
+  "shaiin": {
+   "class": "VERB",
+   "margin": 0.172,
+   "freq": 20
+  },
+  "shear": {
+   "class": "VERB",
+   "margin": 0.171,
+   "freq": 23
+  },
+  "kaiin": {
+   "class": "FUNC",
+   "margin": 0.138,
+   "freq": 79
+  },
+  "cho": {
+   "class": "VERB",
+   "margin": 0.009,
+   "freq": 76
+  },
+  "okol": {
+   "class": "FUNC",
+   "margin": 0.278,
+   "freq": 74
+  },
+  "cthol": {
+   "class": "VERB",
+   "margin": 0.183,
+   "freq": 54
+  },
+  "ycheey": {
+   "class": "NOUN",
+   "margin": 0.049,
+   "freq": 18
+  },
+  "okeey": {
+   "class": "FUNC",
+   "margin": 0.227,
+   "freq": 183
+  },
+  "oky": {
+   "class": "FUNC",
+   "margin": 0.234,
+   "freq": 91
+  },
+  "okchey": {
+   "class": "NOUN",
+   "margin": 0.186,
+   "freq": 32
+  },
+  "dal": {
+   "class": "FUNC",
+   "margin": 0.295,
+   "freq": 230
+  },
+  "keey": {
+   "class": "FUNC",
+   "margin": 0.012,
+   "freq": 55
+  },
+  "choty": {
+   "class": "VERB",
+   "margin": 0.169,
+   "freq": 38
+  },
+  "l": {
+   "class": "FUNC",
+   "margin": 0.204,
+   "freq": 185
+  },
+  "am": {
+   "class": "FUNC",
+   "margin": 0.084,
+   "freq": 84
+  },
+  "yteey": {
+   "class": "VERB",
+   "margin": 0.208,
+   "freq": 28
+  },
+  "chody": {
+   "class": "FUNC",
+   "margin": 0.147,
+   "freq": 88
+  },
+  "ckhy": {
+   "class": "NOUN",
+   "margin": 0.266,
+   "freq": 36
+  },
+  "dol": {
+   "class": "FUNC",
+   "margin": 0.465,
+   "freq": 102
+  },
+  "dair": {
+   "class": "FUNC",
+   "margin": 0.319,
+   "freq": 106
+  },
+  "choky": {
+   "class": "NOUN",
+   "margin": 0.32,
+   "freq": 40
+  },
+  "ctho": {
+   "class": "VERB",
+   "margin": 0.182,
+   "freq": 17
+  },
+  "lol": {
+   "class": "NOUN",
+   "margin": 0.098,
+   "freq": 37
+  },
+  "qo": {
+   "class": "NOUN",
+   "margin": 0.117,
+   "freq": 50
+  },
+  "ol": {
+   "class": "FUNC",
+   "margin": 0.08,
+   "freq": 538
+  },
+  "cheol": {
+   "class": "FUNC",
+   "margin": 0.39,
+   "freq": 168
+  },
+  "shor": {
+   "class": "FUNC",
+   "margin": 0.024,
+   "freq": 90
+  },
+  "ky": {
+   "class": "NOUN",
+   "margin": 0.247,
+   "freq": 30
+  },
+  "dchor": {
+   "class": "VERB",
+   "margin": 0.116,
+   "freq": 24
+  },
+  "o": {
+   "class": "FUNC",
+   "margin": 0.304,
+   "freq": 193
+  },
+  "pol": {
+   "class": "NOUN",
+   "margin": 0.066,
+   "freq": 19
+  },
+  "ychor": {
+   "class": "NOUN",
+   "margin": 0.056,
+   "freq": 16
+  },
+  "saiin": {
+   "class": "FUNC",
+   "margin": 0.134,
+   "freq": 119
+  },
+  "dchy": {
+   "class": "VERB",
+   "margin": 0.234,
+   "freq": 26
+  },
+  "sheey": {
+   "class": "FUNC",
+   "margin": 0.326,
+   "freq": 147
+  },
+  "qokey": {
+   "class": "FUNC",
+   "margin": 0.178,
+   "freq": 107
+  },
+  "keol": {
+   "class": "VERB",
+   "margin": 0.232,
+   "freq": 21
+  },
+  "cthor": {
+   "class": "VERB",
+   "margin": 0.111,
+   "freq": 40
+  },
+  "chety": {
+   "class": "VERB",
+   "margin": 0.184,
+   "freq": 21
+  },
+  "sal": {
+   "class": "NOUN",
+   "margin": 0.131,
+   "freq": 48
+  },
+  "ykeey": {
+   "class": "FUNC",
+   "margin": 0.023,
+   "freq": 54
+  },
+  "chcthy": {
+   "class": "FUNC",
+   "margin": 0.182,
+   "freq": 80
+  },
+  "cheo": {
+   "class": "VERB",
+   "margin": 0.072,
+   "freq": 74
+  },
+  "otaiin": {
+   "class": "FUNC",
+   "margin": 0.437,
+   "freq": 151
+  },
+  "odain": {
+   "class": "NOUN",
+   "margin": 0.263,
+   "freq": 17
+  },
+  "otchy": {
+   "class": "VERB",
+   "margin": 0.395,
+   "freq": 40
+  },
+  "cheor": {
+   "class": "FUNC",
+   "margin": 0.394,
+   "freq": 93
+  },
+  "kchor": {
+   "class": "NOUN",
+   "margin": 0.17,
+   "freq": 20
+  },
+  "shy": {
+   "class": "FUNC",
+   "margin": 0.253,
+   "freq": 94
+  },
+  "dor": {
+   "class": "FUNC",
+   "margin": 0.019,
+   "freq": 64
+  },
+  "tchor": {
+   "class": "NOUN",
+   "margin": 0.142,
+   "freq": 22
+  },
+  "dam": {
+   "class": "FUNC",
+   "margin": 0.096,
+   "freq": 81
+  },
+  "cham": {
+   "class": "NOUN",
+   "margin": 0.07,
+   "freq": 17
+  },
+  "qokol": {
+   "class": "FUNC",
+   "margin": 0.406,
+   "freq": 97
+  },
+  "qodaiin": {
+   "class": "VERB",
+   "margin": 0.263,
+   "freq": 42
+  },
+  "sheol": {
+   "class": "FUNC",
+   "margin": 0.495,
+   "freq": 109
+  },
+  "qokeey": {
+   "class": "FUNC",
+   "margin": 0.079,
+   "freq": 307
+  },
+  "cheody": {
+   "class": "FUNC",
+   "margin": 0.167,
+   "freq": 88
+  },
+  "shodaiin": {
+   "class": "NOUN",
+   "margin": 0.371,
+   "freq": 22
+  },
+  "aiin": {
+   "class": "FUNC",
+   "margin": 0.146,
+   "freq": 492
+  },
+  "ckhol": {
+   "class": "VERB",
+   "margin": 0.269,
+   "freq": 21
+  },
+  "oly": {
+   "class": "FUNC",
+   "margin": 0.032,
+   "freq": 54
+  },
+  "okor": {
+   "class": "NOUN",
+   "margin": 0.317,
+   "freq": 31
+  },
+  "okal": {
+   "class": "FUNC",
+   "margin": 0.355,
+   "freq": 145
+  },
+  "ykchy": {
+   "class": "NOUN",
+   "margin": 0.242,
+   "freq": 19
+  },
+  "okeol": {
+   "class": "VERB",
+   "margin": 0.054,
+   "freq": 63
+  },
+  "ytchy": {
+   "class": "NOUN",
+   "margin": 0.233,
+   "freq": 15
+  },
+  "qokchy": {
+   "class": "VERB",
+   "margin": 0.191,
+   "freq": 66
+  },
+  "yty": {
+   "class": "NOUN",
+   "margin": 0.246,
+   "freq": 22
+  },
+  "chky": {
+   "class": "NOUN",
+   "margin": 0.243,
+   "freq": 17
+  },
+  "chaiin": {
+   "class": "VERB",
+   "margin": 0.2,
+   "freq": 45
+  },
+  "qotchy": {
+   "class": "VERB",
+   "margin": 0.196,
+   "freq": 61
+  },
+  "dy": {
+   "class": "FUNC",
+   "margin": 0.209,
+   "freq": 232
+  },
+  "qotaiin": {
+   "class": "VERB",
+   "margin": 0.059,
+   "freq": 75
+  },
+  "tchy": {
+   "class": "VERB",
+   "margin": 0.214,
+   "freq": 28
+  },
+  "odal": {
+   "class": "NOUN",
+   "margin": 0.205,
+   "freq": 15
+  },
+  "sheor": {
+   "class": "VERB",
+   "margin": 0.067,
+   "freq": 46
+  },
+  "qoty": {
+   "class": "FUNC",
+   "margin": 0.334,
+   "freq": 83
+  },
+  "otor": {
+   "class": "VERB",
+   "margin": 0.157,
+   "freq": 35
+  },
+  "okeody": {
+   "class": "NOUN",
+   "margin": 0.365,
+   "freq": 35
+  },
+  "qotol": {
+   "class": "NOUN",
+   "margin": 0.294,
+   "freq": 44
+  },
+  "ody": {
+   "class": "NOUN",
+   "margin": 0.096,
+   "freq": 44
+  },
+  "key": {
+   "class": "VERB",
+   "margin": 0.217,
+   "freq": 15
+  },
+  "oaiin": {
+   "class": "NOUN",
+   "margin": 0.174,
+   "freq": 25
+  },
+  "okey": {
+   "class": "FUNC",
+   "margin": 0.023,
+   "freq": 65
+  },
+  "qokaiin": {
+   "class": "FUNC",
+   "margin": 0.162,
+   "freq": 265
+  },
+  "qoaiin": {
+   "class": "NOUN",
+   "margin": 0.21,
+   "freq": 22
+  },
+  "otain": {
+   "class": "FUNC",
+   "margin": 0.325,
+   "freq": 95
+  },
+  "sheody": {
+   "class": "VERB",
+   "margin": 0.185,
+   "freq": 48
+  },
+  "k": {
+   "class": "NOUN",
+   "margin": 0.087,
+   "freq": 16
+  },
+  "dchol": {
+   "class": "NOUN",
+   "margin": 0.144,
+   "freq": 18
+  },
+  "qotor": {
+   "class": "NOUN",
+   "margin": 0.185,
+   "freq": 26
+  },
+  "taiin": {
+   "class": "NOUN",
+   "margin": 0.026,
+   "freq": 44
+  },
+  "chckhy": {
+   "class": "FUNC",
+   "margin": 0.314,
+   "freq": 131
+  },
+  "kar": {
+   "class": "FUNC",
+   "margin": 0.076,
+   "freq": 59
+  },
+  "ytaiin": {
+   "class": "VERB",
+   "margin": 0.317,
+   "freq": 38
+  },
+  "choy": {
+   "class": "VERB",
+   "margin": 0.197,
+   "freq": 16
+  },
+  "tar": {
+   "class": "NOUN",
+   "margin": 0.032,
+   "freq": 42
+  },
+  "al": {
+   "class": "FUNC",
+   "margin": 0.175,
+   "freq": 253
+  },
+  "chokaiin": {
+   "class": "NOUN",
+   "margin": 0.256,
+   "freq": 15
+  },
+  "sar": {
+   "class": "FUNC",
+   "margin": 0.116,
+   "freq": 76
+  },
+  "kchey": {
+   "class": "VERB",
+   "margin": 0.165,
+   "freq": 22
+  },
+  "shckhy": {
+   "class": "VERB",
+   "margin": 0.147,
+   "freq": 56
+  },
+  "kchdy": {
+   "class": "VERB",
+   "margin": 0.209,
+   "freq": 18
+  },
+  "lor": {
+   "class": "NOUN",
+   "margin": 0.02,
+   "freq": 39
+  },
+  "otam": {
+   "class": "FUNC",
+   "margin": 0.055,
+   "freq": 47
+  },
+  "qokam": {
+   "class": "NOUN",
+   "margin": 0.004,
+   "freq": 25
+  },
+  "qokor": {
+   "class": "VERB",
+   "margin": 0.299,
+   "freq": 32
+  },
+  "chockhy": {
+   "class": "NOUN",
+   "margin": 0.21,
+   "freq": 21
+  },
+  "ches": {
+   "class": "NOUN",
+   "margin": 0.009,
+   "freq": 41
+  },
+  "chain": {
+   "class": "VERB",
+   "margin": 0.259,
+   "freq": 19
+  },
+  "qoky": {
+   "class": "FUNC",
+   "margin": 0.295,
+   "freq": 138
+  },
+  "ty": {
+   "class": "VERB",
+   "margin": 0.201,
+   "freq": 20
+  },
+  "cheey": {
+   "class": "FUNC",
+   "margin": 0.354,
+   "freq": 185
+  },
+  "qotchey": {
+   "class": "VERB",
+   "margin": 0.225,
+   "freq": 18
+  },
+  "daiir": {
+   "class": "VERB",
+   "margin": 0.332,
+   "freq": 25
+  },
+  "sol": {
+   "class": "FUNC",
+   "margin": 0.012,
+   "freq": 59
+  },
+  "ey": {
+   "class": "VERB",
+   "margin": 0.265,
+   "freq": 19
+  },
+  "dchey": {
+   "class": "NOUN",
+   "margin": 0.074,
+   "freq": 16
+  },
+  "qokar": {
+   "class": "FUNC",
+   "margin": 0.39,
+   "freq": 155
+  },
+  "okar": {
+   "class": "FUNC",
+   "margin": 0.406,
+   "freq": 130
+  },
+  "qody": {
+   "class": "NOUN",
+   "margin": 0.274,
+   "freq": 19
+  },
+  "cheal": {
+   "class": "VERB",
+   "margin": 0.256,
+   "freq": 30
+  },
+  "rol": {
+   "class": "NOUN",
+   "margin": 0.253,
+   "freq": 20
+  },
+  "cheeky": {
+   "class": "VERB",
+   "margin": 0.259,
+   "freq": 24
+  },
+  "raiin": {
+   "class": "VERB",
+   "margin": 0.314,
+   "freq": 64
+  },
+  "choly": {
+   "class": "NOUN",
+   "margin": 0.229,
+   "freq": 17
+  },
+  "otar": {
+   "class": "FUNC",
+   "margin": 0.451,
+   "freq": 143
+  },
+  "sor": {
+   "class": "FUNC",
+   "margin": 0.001,
+   "freq": 47
+  },
+  "ot": {
+   "class": "VERB",
+   "margin": 0.218,
+   "freq": 15
+  },
+  "tchol": {
+   "class": "NOUN",
+   "margin": 0.247,
+   "freq": 17
+  },
+  "oraiin": {
+   "class": "NOUN",
+   "margin": 0.267,
+   "freq": 32
+  },
+  "chkaiin": {
+   "class": "NOUN",
+   "margin": 0.357,
+   "freq": 18
+  },
+  "oty": {
+   "class": "FUNC",
+   "margin": 0.382,
+   "freq": 109
+  },
+  "tor": {
+   "class": "NOUN",
+   "margin": 0.118,
+   "freq": 22
+  },
+  "kchol": {
+   "class": "NOUN",
+   "margin": 0.343,
+   "freq": 24
+  },
+  "qokchol": {
+   "class": "VERB",
+   "margin": 0.137,
+   "freq": 15
+  },
+  "sain": {
+   "class": "FUNC",
+   "margin": 0.013,
+   "freq": 63
+  },
+  "shcthy": {
+   "class": "VERB",
+   "margin": 0.129,
+   "freq": 32
+  },
+  "cheky": {
+   "class": "FUNC",
+   "margin": 0.03,
+   "freq": 62
+  },
+  "qoteey": {
+   "class": "VERB",
+   "margin": 0.189,
+   "freq": 42
+  },
+  "okchy": {
+   "class": "NOUN",
+   "margin": 0.392,
+   "freq": 25
+  },
+  "okchor": {
+   "class": "NOUN",
+   "margin": 0.308,
+   "freq": 17
+  },
+  "oldy": {
+   "class": "NOUN",
+   "margin": 0.043,
+   "freq": 26
+  },
+  "daldy": {
+   "class": "NOUN",
+   "margin": 0.046,
+   "freq": 21
+  },
+  "cthody": {
+   "class": "VERB",
+   "margin": 0.198,
+   "freq": 16
+  },
+  "otal": {
+   "class": "FUNC",
+   "margin": 0.341,
+   "freq": 129
+  },
+  "ydaiin": {
+   "class": "NOUN",
+   "margin": 0.146,
+   "freq": 17
+  },
+  "olol": {
+   "class": "NOUN",
+   "margin": 0.134,
+   "freq": 18
+  },
+  "cheos": {
+   "class": "VERB",
+   "margin": 0.215,
+   "freq": 37
+  },
+  "ykeody": {
+   "class": "NOUN",
+   "margin": 0.23,
+   "freq": 16
+  },
+  "oy": {
+   "class": "NOUN",
+   "margin": 0.23,
+   "freq": 15
+  },
+  "tol": {
+   "class": "NOUN",
+   "margin": 0.023,
+   "freq": 42
+  },
+  "chl": {
+   "class": "NOUN",
+   "margin": 0.298,
+   "freq": 27
+  },
+  "okeor": {
+   "class": "NOUN",
+   "margin": 0.261,
+   "freq": 20
+  },
+  "otey": {
+   "class": "VERB",
+   "margin": 0.107,
+   "freq": 60
+  },
+  "otody": {
+   "class": "NOUN",
+   "margin": 0.297,
+   "freq": 15
+  },
+  "sheal": {
+   "class": "VERB",
+   "margin": 0.208,
+   "freq": 18
+  },
+  "chs": {
+   "class": "VERB",
+   "margin": 0.184,
+   "freq": 15
+  },
+  "daly": {
+   "class": "NOUN",
+   "margin": 0.11,
+   "freq": 29
+  },
+  "dl": {
+   "class": "NOUN",
+   "margin": 0.067,
+   "freq": 19
+  },
+  "qor": {
+   "class": "NOUN",
+   "margin": 0.154,
+   "freq": 21
+  },
+  "olaiin": {
+   "class": "VERB",
+   "margin": 0.097,
+   "freq": 51
+  },
+  "okeeey": {
+   "class": "VERB",
+   "margin": 0.353,
+   "freq": 27
+  },
+  "chckhey": {
+   "class": "VERB",
+   "margin": 0.179,
+   "freq": 30
+  },
+  "okeeol": {
+   "class": "VERB",
+   "margin": 0.278,
+   "freq": 15
+  },
+  "cheeor": {
+   "class": "VERB",
+   "margin": 0.225,
+   "freq": 16
+  },
+  "shecthy": {
+   "class": "VERB",
+   "margin": 0.179,
+   "freq": 19
+  },
+  "ctheey": {
+   "class": "VERB",
+   "margin": 0.21,
+   "freq": 15
+  },
+  "om": {
+   "class": "NOUN",
+   "margin": 0.062,
+   "freq": 20
+  },
+  "qol": {
+   "class": "FUNC",
+   "margin": 0.027,
+   "freq": 138
+  },
+  "ykar": {
+   "class": "NOUN",
+   "margin": 0.396,
+   "freq": 34
+  },
+  "opchey": {
+   "class": "VERB",
+   "margin": 0.124,
+   "freq": 30
+  },
+  "ytar": {
+   "class": "NOUN",
+   "margin": 0.327,
+   "freq": 23
+  },
+  "teey": {
+   "class": "VERB",
+   "margin": 0.312,
+   "freq": 21
+  },
+  "qokchey": {
+   "class": "VERB",
+   "margin": 0.26,
+   "freq": 27
+  },
+  "otchey": {
+   "class": "VERB",
+   "margin": 0.152,
+   "freq": 33
+  },
+  "checthy": {
+   "class": "NOUN",
+   "margin": 0.36,
+   "freq": 30
+  },
+  "keody": {
+   "class": "VERB",
+   "margin": 0.178,
+   "freq": 21
+  },
+  "qokeol": {
+   "class": "VERB",
+   "margin": 0.263,
+   "freq": 49
+  },
+  "qockhy": {
+   "class": "VERB",
+   "margin": 0.238,
+   "freq": 17
+  },
+  "chees": {
+   "class": "VERB",
+   "margin": 0.16,
+   "freq": 36
+  },
+  "qotar": {
+   "class": "FUNC",
+   "margin": 0.07,
+   "freq": 64
+  },
+  "qokain": {
+   "class": "FUNC",
+   "margin": 0.033,
+   "freq": 278
+  },
+  "okam": {
+   "class": "FUNC",
+   "margin": 0.002,
+   "freq": 33
+  },
+  "chedy": {
+   "class": "FUNC",
+   "margin": 0.106,
+   "freq": 500
+  },
+  "ytedy": {
+   "class": "NOUN",
+   "margin": 0.304,
+   "freq": 21
+  },
+  "olchedy": {
+   "class": "NOUN",
+   "margin": 0.232,
+   "freq": 36
+  },
+  "qokedy": {
+   "class": "FUNC",
+   "margin": 0.045,
+   "freq": 267
+  },
+  "shedy": {
+   "class": "FUNC",
+   "margin": 0.045,
+   "freq": 431
+  },
+  "qokeedy": {
+   "class": "FUNC",
+   "margin": 0.038,
+   "freq": 303
+  },
+  "okedy": {
+   "class": "FUNC",
+   "margin": 0.072,
+   "freq": 112
+  },
+  "okeedy": {
+   "class": "FUNC",
+   "margin": 0.76,
+   "freq": 108
+  },
+  "air": {
+   "class": "FUNC",
+   "margin": 0.11,
+   "freq": 83
+  },
+  "shdy": {
+   "class": "VERB",
+   "margin": 0.262,
+   "freq": 42
+  },
+  "otedy": {
+   "class": "FUNC",
+   "margin": 0.345,
+   "freq": 155
+  },
+  "okchdy": {
+   "class": "NOUN",
+   "margin": 0.336,
+   "freq": 21
+  },
+  "okeo": {
+   "class": "NOUN",
+   "margin": 0.165,
+   "freq": 17
+  },
+  "qoteedy": {
+   "class": "VERB",
+   "margin": 0.07,
+   "freq": 77
+  },
+  "qotedy": {
+   "class": "FUNC",
+   "margin": 0.076,
+   "freq": 88
+  },
+  "opchedy": {
+   "class": "VERB",
+   "margin": 0.119,
+   "freq": 49
+  },
+  "yteedy": {
+   "class": "NOUN",
+   "margin": 0.23,
+   "freq": 28
+  },
+  "pchedy": {
+   "class": "NOUN",
+   "margin": 0.102,
+   "freq": 36
+  },
+  "tchedy": {
+   "class": "NOUN",
+   "margin": 0.037,
+   "freq": 34
+  },
+  "ory": {
+   "class": "NOUN",
+   "margin": 0.068,
+   "freq": 17
+  },
+  "shes": {
+   "class": "NOUN",
+   "margin": 0.208,
+   "freq": 15
+  },
+  "chos": {
+   "class": "VERB",
+   "margin": 0.382,
+   "freq": 37
+  },
+  "ldy": {
+   "class": "NOUN",
+   "margin": 0.02,
+   "freq": 22
+  },
+  "dary": {
+   "class": "NOUN",
+   "margin": 0.043,
+   "freq": 21
+  },
+  "checkhy": {
+   "class": "VERB",
+   "margin": 0.27,
+   "freq": 47
+  },
+  "lo": {
+   "class": "NOUN",
+   "margin": 0.049,
+   "freq": 18
+  },
+  "qokeor": {
+   "class": "NOUN",
+   "margin": 0.347,
+   "freq": 21
+  },
+  "ykeedy": {
+   "class": "NOUN",
+   "margin": 0.386,
+   "freq": 28
+  },
+  "qokeody": {
+   "class": "VERB",
+   "margin": 0.273,
+   "freq": 33
+  },
+  "chedaiin": {
+   "class": "VERB",
+   "margin": 0.229,
+   "freq": 38
+  },
+  "ykedy": {
+   "class": "NOUN",
+   "margin": 0.309,
+   "freq": 16
+  },
+  "sheedy": {
+   "class": "FUNC",
+   "margin": 0.326,
+   "freq": 84
+  },
+  "oteedy": {
+   "class": "FUNC",
+   "margin": 0.52,
+   "freq": 98
+  },
+  "okeeo": {
+   "class": "NOUN",
+   "margin": 0.314,
+   "freq": 20
+  },
+  "keedy": {
+   "class": "VERB",
+   "margin": 0.103,
+   "freq": 62
+  },
+  "okees": {
+   "class": "NOUN",
+   "margin": 0.219,
+   "freq": 15
+  },
+  "lkedy": {
+   "class": "VERB",
+   "margin": 0.29,
+   "freq": 26
+  },
+  "chedar": {
+   "class": "VERB",
+   "margin": 0.358,
+   "freq": 34
+  },
+  "chedal": {
+   "class": "NOUN",
+   "margin": 0.38,
+   "freq": 25
+  },
+  "ary": {
+   "class": "FUNC",
+   "margin": 0.007,
+   "freq": 23
+  },
+  "lchey": {
+   "class": "NOUN",
+   "margin": 0.188,
+   "freq": 49
+  },
+  "shal": {
+   "class": "VERB",
+   "margin": 0.2,
+   "freq": 15
+  },
+  "otchedy": {
+   "class": "VERB",
+   "margin": 0.384,
+   "freq": 33
+  },
+  "chdal": {
+   "class": "VERB",
+   "margin": 0.234,
+   "freq": 18
+  },
+  "aiiin": {
+   "class": "NOUN",
+   "margin": 0.253,
+   "freq": 44
+  },
+  "cheedy": {
+   "class": "VERB",
+   "margin": 0.209,
+   "freq": 59
+  },
+  "kchedy": {
+   "class": "VERB",
+   "margin": 0.251,
+   "freq": 21
+  },
+  "okaly": {
+   "class": "NOUN",
+   "margin": 0.098,
+   "freq": 21
+  },
+  "aiir": {
+   "class": "VERB",
+   "margin": 0.288,
+   "freq": 28
+  },
+  "qokchdy": {
+   "class": "VERB",
+   "margin": 0.042,
+   "freq": 51
+  },
+  "qokal": {
+   "class": "FUNC",
+   "margin": 0.098,
+   "freq": 193
+  },
+  "qopchdy": {
+   "class": "VERB",
+   "margin": 0.196,
+   "freq": 16
+  },
+  "chdaiin": {
+   "class": "VERB",
+   "margin": 0.164,
+   "freq": 16
+  },
+  "chedain": {
+   "class": "VERB",
+   "margin": 0.219,
+   "freq": 19
+  },
+  "kedy": {
+   "class": "VERB",
+   "margin": 0.235,
+   "freq": 47
+  },
+  "chdar": {
+   "class": "NOUN",
+   "margin": 0.18,
+   "freq": 22
+  },
+  "kal": {
+   "class": "NOUN",
+   "margin": 0.25,
+   "freq": 26
+  },
+  "tedy": {
+   "class": "VERB",
+   "margin": 0.377,
+   "freq": 40
+  },
+  "kain": {
+   "class": "VERB",
+   "margin": 0.517,
+   "freq": 42
+  },
+  "olor": {
+   "class": "NOUN",
+   "margin": 0.307,
+   "freq": 27
+  },
+  "qotal": {
+   "class": "FUNC",
+   "margin": 0.035,
+   "freq": 58
+  },
+  "olchey": {
+   "class": "VERB",
+   "margin": 0.296,
+   "freq": 25
+  },
+  "aly": {
+   "class": "NOUN",
+   "margin": 0.169,
+   "freq": 26
+  },
+  "lchedy": {
+   "class": "FUNC",
+   "margin": 0.085,
+   "freq": 116
+  },
+  "okair": {
+   "class": "VERB",
+   "margin": 0.28,
+   "freq": 19
+  },
+  "olkaiin": {
+   "class": "VERB",
+   "margin": 0.279,
+   "freq": 29
+  },
+  "olky": {
+   "class": "NOUN",
+   "margin": 0.175,
+   "freq": 21
+  },
+  "olkedy": {
+   "class": "VERB",
+   "margin": 0.262,
+   "freq": 26
+  },
+  "lshedy": {
+   "class": "VERB",
+   "margin": 0.326,
+   "freq": 40
+  },
+  "qotchedy": {
+   "class": "VERB",
+   "margin": 0.212,
+   "freq": 25
+  },
+  "qokeed": {
+   "class": "NOUN",
+   "margin": 0.343,
+   "freq": 18
+  },
+  "dchedy": {
+   "class": "NOUN",
+   "margin": 0.075,
+   "freq": 26
+  },
+  "dshedy": {
+   "class": "NOUN",
+   "margin": 0.027,
+   "freq": 34
+  },
+  "oteody": {
+   "class": "VERB",
+   "margin": 0.423,
+   "freq": 41
+  },
+  "aral": {
+   "class": "NOUN",
+   "margin": 0.108,
+   "freq": 19
+  },
+  "otchdy": {
+   "class": "NOUN",
+   "margin": 0.356,
+   "freq": 26
+  },
+  "opchdy": {
+   "class": "NOUN",
+   "margin": 0.215,
+   "freq": 18
+  },
+  "shed": {
+   "class": "NOUN",
+   "margin": 0.287,
+   "freq": 18
+  },
+  "teedy": {
+   "class": "VERB",
+   "margin": 0.25,
+   "freq": 15
+  },
+  "qokchedy": {
+   "class": "VERB",
+   "margin": 0.266,
+   "freq": 40
+  },
+  "teol": {
+   "class": "NOUN",
+   "margin": 0.255,
+   "freq": 16
+  },
+  "sheckhy": {
+   "class": "VERB",
+   "margin": 0.302,
+   "freq": 33
+  },
+  "ched": {
+   "class": "NOUN",
+   "margin": 0.273,
+   "freq": 18
+  },
+  "lkeedy": {
+   "class": "VERB",
+   "margin": 0.224,
+   "freq": 37
+  },
+  "lkeey": {
+   "class": "VERB",
+   "margin": 0.237,
+   "freq": 39
+  },
+  "olkeedy": {
+   "class": "VERB",
+   "margin": 0.356,
+   "freq": 44
+  },
+  "okchedy": {
+   "class": "VERB",
+   "margin": 0.25,
+   "freq": 24
+  },
+  "qotchdy": {
+   "class": "NOUN",
+   "margin": 0.28,
+   "freq": 22
+  },
+  "qockhey": {
+   "class": "VERB",
+   "margin": 0.189,
+   "freq": 18
+  },
+  "qokeeody": {
+   "class": "NOUN",
+   "margin": 0.272,
+   "freq": 16
+  },
+  "qokeeey": {
+   "class": "VERB",
+   "margin": 0.251,
+   "freq": 28
+  },
+  "okeeody": {
+   "class": "VERB",
+   "margin": 0.176,
+   "freq": 15
+  },
+  "opaiin": {
+   "class": "NOUN",
+   "margin": 0.265,
+   "freq": 15
+  },
+  "otaly": {
+   "class": "NOUN",
+   "margin": 0.087,
+   "freq": 21
+  },
+  "tal": {
+   "class": "VERB",
+   "margin": 0.234,
+   "freq": 25
+  },
+  "qotey": {
+   "class": "VERB",
+   "margin": 0.243,
+   "freq": 23
+  },
+  "qotain": {
+   "class": "NOUN",
+   "margin": 0.19,
+   "freq": 60
+  },
+  "qokair": {
+   "class": "VERB",
+   "margin": 0.22,
+   "freq": 21
+  },
+  "olkeey": {
+   "class": "VERB",
+   "margin": 0.242,
+   "freq": 38
+  },
+  "otair": {
+   "class": "VERB",
+   "margin": 0.284,
+   "freq": 26
+  },
+  "cheeo": {
+   "class": "NOUN",
+   "margin": 0.171,
+   "freq": 19
+  },
+  "lkar": {
+   "class": "NOUN",
+   "margin": 0.226,
+   "freq": 31
+  },
+  "sheeky": {
+   "class": "NOUN",
+   "margin": 0.239,
+   "freq": 15
+  },
+  "oteo": {
+   "class": "VERB",
+   "margin": 0.175,
+   "freq": 16
+  },
+  "qoeey": {
+   "class": "VERB",
+   "margin": 0.177,
+   "freq": 15
+  },
+  "ral": {
+   "class": "NOUN",
+   "margin": 0.192,
+   "freq": 18
+  },
+  "olkar": {
+   "class": "VERB",
+   "margin": 0.206,
+   "freq": 19
+  },
+  "lshey": {
+   "class": "VERB",
+   "margin": 0.179,
+   "freq": 16
+  },
+  "olshedy": {
+   "class": "NOUN",
+   "margin": 0.168,
+   "freq": 21
+  },
+  "lkaiin": {
+   "class": "VERB",
+   "margin": 0.159,
+   "freq": 48
+  },
+  "olkain": {
+   "class": "VERB",
+   "margin": 0.111,
+   "freq": 34
+  },
+  "lchdy": {
+   "class": "NOUN",
+   "margin": 0.209,
+   "freq": 15
+  },
+  "qopchedy": {
+   "class": "VERB",
+   "margin": 0.361,
+   "freq": 31
+  },
+  "qokeeo": {
+   "class": "VERB",
+   "margin": 0.187,
+   "freq": 18
+  },
+  "lkain": {
+   "class": "VERB",
+   "margin": 0.208,
+   "freq": 34
+  },
+  "rain": {
+   "class": "VERB",
+   "margin": 0.185,
+   "freq": 22
+  },
+  "lky": {
+   "class": "NOUN",
+   "margin": 0.186,
+   "freq": 19
+  },
+  "qoeedy": {
+   "class": "VERB",
+   "margin": 0.247,
+   "freq": 19
+  },
+  "rar": {
+   "class": "NOUN",
+   "margin": 0.211,
+   "freq": 16
+  },
+  "lkchedy": {
+   "class": "VERB",
+   "margin": 0.172,
+   "freq": 15
+  }
+ },
+ "clusters": {
+  "cho": 0,
+  "okeol": 1,
+  "otey": 2,
+  "qotain": 3,
+  "odaiin": 4,
+  "olaiin": 5,
+  "qokchdy": 6,
+  "shody": 7,
+  "qo": 3,
+  "chear": 8,
+  "lchey": 9,
+  "sal": 10,
+  "chal": 11,
+  "chaiin": 11,
+  "ody": 8,
+  "taiin": 10,
+  "olkeedy": 9,
+  "tar": 3,
+  "tol": 8,
+  "ches": 8,
+  "oteody": 3,
+  "choky": 7,
+  "lor": 8,
+  "lol": 9,
+  "chos": 8,
+  "oteol": 1,
+  "ckhy": 7,
+  "olchedy": 9,
+  "pchedy": 5,
+  "otor": 3,
+  "okeody": 1,
+  "ykar": 8,
+  "dshedy": 2,
+  "shar": 7,
+  "os": 0,
+  "oraiin": 1,
+  "okor": 8,
+  "lkar": 8,
+  "ky": 10,
+  "opchey": 4,
+  "daly": 8,
+  "yteedy": 9,
+  "ykeedy": 9,
+  "chl": 0,
+  "olor": 5,
+  "oldy": 8,
+  "kal": 10,
+  "aly": 0,
+  "dchedy": 2,
+  "otchdy": 5,
+  "otair": 6,
+  "oteos": 8,
+  "oaiin": 8,
+  "qokam": 9,
+  "odar": 0,
+  "yty": 11,
+  "tor": 8,
+  "ldy": 9,
+  "sy": 1,
+  "ols": 8,
+  "chockhy": 3,
+  "daldy": 5,
+  "qor": 8,
+  "ytedy": 11,
+  "okchdy": 2,
+  "dary": 11,
+  "okaly": 9,
+  "olky": 6,
+  "otaly": 7,
+  "daiiin": 4,
+  "rol": 5,
+  "okeor": 7,
+  "om": 8,
+  "okeeo": 0,
+  "soiin": 8,
+  "dl": 10,
+  "aral": 1,
+  "olkar": 4,
+  "dchol": 7,
+  "olol": 7,
+  "lo": 0,
+  "opchdy": 11,
+  "ched": 9,
+  "ral": 9,
+  "odain": 8,
+  "cham": 0,
+  "chky": 1,
+  "okchor": 11,
+  "ory": 5,
+  "ychor": 1,
+  "k": 10,
+  "dchey": 8,
+  "ykeody": 7,
+  "ykedy": 9,
+  "oteo": 0,
+  "dan": 4,
+  "odal": 1,
+  "oy": 6,
+  "otody": 6,
+  "okeeol": 9,
+  "okees": 3,
+  "okeeody": 1,
+  "opaiin": 8,
+  "lchdy": 9
+ },
+ "cluster_info": [
+  {
+   "id": 0,
+   "n_types": 9,
+   "n_tokens": 256,
+   "sections": [
+    [
+     "astro",
+     1.73
+    ],
+    [
+     "herbal",
+     1.11
+    ]
+   ],
+   "members": [
+    "cho",
+    "os",
+    "chl",
+    "aly",
+    "odar",
+    "okeeo",
+    "lo",
+    "cham",
+    "oteo"
+   ]
+  },
+  {
+   "id": 1,
+   "n_types": 10,
+   "n_tokens": 269,
+   "sections": [
+    [
+     "pharma",
+     2.45
+    ],
+    [
+     "astro",
+     1.88
+    ]
+   ],
+   "members": [
+    "okeol",
+    "oteol",
+    "okeody",
+    "oraiin",
+    "sy",
+    "aral",
+    "chky",
+    "ychor",
+    "odal",
+    "okeeody"
+   ]
+  },
+  {
+   "id": 2,
+   "n_types": 4,
+   "n_tokens": 141,
+   "sections": [
+    [
+     "bio",
+     1.97
+    ],
+    [
+     "astro",
+     1.57
+    ]
+   ],
+   "members": [
+    "otey",
+    "dshedy",
+    "dchedy",
+    "okchdy"
+   ]
+  },
+  {
+   "id": 3,
+   "n_types": 7,
+   "n_tokens": 264,
+   "sections": [
+    [
+     "astro",
+     1.68
+    ],
+    [
+     "cosmo",
+     1.23
+    ]
+   ],
+   "members": [
+    "qotain",
+    "qo",
+    "tar",
+    "oteody",
+    "otor",
+    "chockhy",
+    "okees"
+   ]
+  },
+  {
+   "id": 4,
+   "n_types": 5,
+   "n_tokens": 142,
+   "sections": [
+    [
+     "cosmo",
+     2.87
+    ],
+    [
+     "herbal",
+     1.34
+    ]
+   ],
+   "members": [
+    "odaiin",
+    "opchey",
+    "daiiin",
+    "olkar",
+    "dan"
+   ]
+  },
+  {
+   "id": 5,
+   "n_types": 7,
+   "n_tokens": 198,
+   "sections": [
+    [
+     "bio",
+     1.93
+    ],
+    [
+     "cosmo",
+     1.34
+    ]
+   ],
+   "members": [
+    "olaiin",
+    "pchedy",
+    "olor",
+    "otchdy",
+    "daldy",
+    "rol",
+    "ory"
+   ]
+  },
+  {
+   "id": 6,
+   "n_types": 5,
+   "n_tokens": 128,
+   "sections": [
+    [
+     "cosmo",
+     2.23
+    ],
+    [
+     "recipes",
+     1.24
+    ]
+   ],
+   "members": [
+    "qokchdy",
+    "otair",
+    "olky",
+    "oy",
+    "otody"
+   ]
+  },
+  {
+   "id": 7,
+   "n_types": 9,
+   "n_tokens": 252,
+   "sections": [
+    [
+     "pharma",
+     1.68
+    ],
+    [
+     "astro",
+     1.52
+    ]
+   ],
+   "members": [
+    "shody",
+    "choky",
+    "ckhy",
+    "shar",
+    "otaly",
+    "okeor",
+    "dchol",
+    "olol",
+    "ykeody"
+   ]
+  },
+  {
+   "id": 8,
+   "n_types": 21,
+   "n_tokens": 604,
+   "sections": [
+    [
+     "pharma",
+     1.38
+    ],
+    [
+     "astro",
+     1.37
+    ]
+   ],
+   "members": [
+    "chear",
+    "ody",
+    "tol",
+    "ches",
+    "lor",
+    "chos",
+    "ykar",
+    "okor",
+    "lkar",
+    "daly",
+    "oldy",
+    "oteos",
+    "oaiin",
+    "tor",
+    "ols",
+    "qor",
+    "om",
+    "soiin",
+    "odain",
+    "dchey",
+    "opaiin"
+   ]
+  },
+  {
+   "id": 9,
+   "n_types": 14,
+   "n_tokens": 372,
+   "sections": [
+    [
+     "bio",
+     2.06
+    ],
+    [
+     "recipes",
+     1.2
+    ]
+   ],
+   "members": [
+    "lchey",
+    "olkeedy",
+    "lol",
+    "olchedy",
+    "yteedy",
+    "ykeedy",
+    "qokam",
+    "ldy",
+    "okaly",
+    "ched",
+    "ral",
+    "ykedy",
+    "okeeol",
+    "lchdy"
+   ]
+  },
+  {
+   "id": 10,
+   "n_types": 6,
+   "n_tokens": 183,
+   "sections": [
+    [
+     "herbal",
+     1.22
+    ],
+    [
+     "cosmo",
+     1.11
+    ]
+   ],
+   "members": [
+    "sal",
+    "taiin",
+    "ky",
+    "kal",
+    "dl",
+    "k"
+   ]
+  },
+  {
+   "id": 11,
+   "n_types": 7,
+   "n_tokens": 190,
+   "sections": [
+    [
+     "herbal",
+     1.62
+    ],
+    [
+     "cosmo",
+     1.07
+    ]
+   ],
+   "members": [
+    "chal",
+    "chaiin",
+    "yty",
+    "ytedy",
+    "dary",
+    "opchdy",
+    "okchor"
+   ]
+  }
+ ]
+}

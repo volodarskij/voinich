@@ -1,0 +1,67 @@
+locus1	locus2	hand1	hand2	min_df	chain	line1	line2
+f32r.8	f34r.12	1	2	47	ar daiin dam	qo ar daiin dam	char aiin okor ar tol qokar chckhy chdal ked qokar ar daiin dam
+f33r.5	f58r.18	2	3	44	aiin okal otal	pair or aiin otaiin ol kor aiin okal otal chdal shekal qokar ?	darar shol cholraly cholaiin odaiin chaly dalar aiin okal otal
+f46v.5	f67r1.4	2	4	30	s ar air	lodaiin shedy qokedy chdy okedy dykaly daiin chedy okeedy s ar air cthy	cheodaiin ? s ar air s o ar cheey dair cthey
+f40r.3	f70r2.12	2	4	37	shy qokal chdy	shy qokal chdy chckhd otor aiir o ky okolchy qokar okam	qokal shkal dal shy qokal chdy
+f17v.20	f79r.31	1	2	34	ykeey okeey cheor	ykeey okeey cheor chol sho odaiin	polshey oltshedy sheol ykeey okeey cheor sheedy ol
+f48v.6	f81r.5	5	2	38	ol or ain	shdy qokain okar otar or otees ol or ain otal ok y tar chedy am	qol cheol okeey ol ol olaiin ol or ain
+f14v.3	f81v.4	1	2	44	dy daiin chcthy	ychy dy daiin chcthy ? ykaiin dytchy ykhhy ky dy	qokaiin okain cheeky dy ol kaiin dain dy daiin chcthy
+f86v5.23	f88r.27	2	1	49	cheey or aiin	ykaiin or aiin okol chokar sheol qokar cheey or aiin ody	qokol chol qokol qokol chol cheey or aiin oldal
+f78v.5	f89v2.16	2	1	51	dar okal dal	qor olkeey olkain ol chsey ol cheeky dar okal dal olchedy	o cthos okaiir okeos dar s siin ykeody dar okal dal dosal dar am
+f86v6.9	f89v1.6	2	1	43	sheey qokol cheol	dshor ykaiin dar sheey qokol cheol otar ar aiiin qoteeos aiin	dor sheey qokol cheol cthody qockhy dain yteey otar cthol
+f77r.45	f89v1.11	2	1	38	s ain ol	qokaiin ches lchear dal chr sl s ain ol raiin lod	osheokaiin s ain ol shodain qokar ain chekal daiin dar
+f55v.10	f94v.9	2	3	68	ol s aiin	oaiin ol s aiin okaiin oky ytaiin otar y kal ykar ol	ytar okedy okeedy qokshey otaiin y ypchdair ol s aiin oly
+f78r.37	f94v.9	2	3	68	ol s aiin	osal ol s aiin ? aiin oly	ytar okedy okeedy qokshey otaiin y ypchdair ol s aiin oly
+f82r.16	f94v.9	2	3	68	ol s aiin	qokeedy lchedy qokeedy cheey r or ol s aiin chey racty dam	ytar okedy okeedy qokshey otaiin y ypchdair ol s aiin oly
+f85r1.13	f94v.9	2	3	68	ol s aiin	rsheodar ? kar okaiin ykeeeody qotal ol s aiin ol daldy shody	ytar okedy okeedy qokshey otaiin y ypchdair ol s aiin oly
+f81r.5	f99v.34	2	1	29	ol ol olaiin	qol cheol okeey ol ol olaiin ol or ain	yoiin ol ol olaiin qockhey qokol olshy qokeeor or aiin doldam
+f82r.16	f101r.2	2	1	60	r or ol	qokeedy lchedy qokeedy cheey r or ol s aiin chey racty dam	dol chokeey chkey cthey okalchol kol o keey r or ol okol ol olchey qok chal okey qokeol kar shey teol or oiiin chol daiin
+f43v.12	f101r.5	2	1	24	oteol or aiin	yshee kedy dar chey qotedy etaiin chedy cthey oteol or aiin odain	daiin ctheol cheol okor or aiin cheol cho keeodchey okol okeol dor chol ? r aiin oteol or aiin ol chey oteeod sheol okeol chosaiin sheam
+f79r.13	f101r.5	2	1	68	or aiin ol	pshorol shckhy qotshdy qokaldy opchedy qotar or aiin ol	daiin ctheol cheol okor or aiin cheol cho keeodchey okol okeol dor chol ? r aiin oteol or aiin ol chey oteeod sheol okeol chosaiin sheam
+f86v4.7	f101r.5	2	1	68	or aiin ol	tol sh s or aiin ol keeod lcheody okedy qokeody qoain ?	daiin ctheol cheol okor or aiin cheol cho keeodchey okol okeol dor chol ? r aiin oteol or aiin ol chey oteeod sheol okeol chosaiin sheam
+f86v6.7	f101r.5	2	1	68	or aiin ol	qokaiin y lchedor or aiin ol or olkal or shedy qokal s ar archey dy	daiin ctheol cheol okor or aiin cheol cho keeodchey okol okeol dor chol ? r aiin oteol or aiin ol chey oteeod sheol okeol chosaiin sheam
+f80r.51	f101r.8	2	1	49	ol s al	talkl ol s al cheoly daiin otaly otain chey lkain olom	olaiin oteol chor oteey chokchey kor daiin shok chol chol qoky daiin ol s al ydar daiin or ory okeey daiin shey daiin okol cheor
+f82r.16	f103r.14	2	3	68	s aiin chey	qokeedy lchedy qokeedy cheey r or ol s aiin chey racty dam	okain shekain chedy qokeechy ? shey lol s aiin chey eekain chcthy qoky
+f79r.14	f103r.50	2	3	24	qol cheey chey	saral qokain checkhy qotal qol cheey chey dain chedy qol	ssheey l shey qol cheey chey qokeey okeey qokain cheey qotain
+f82v.29	f103v.6	2	3	39	qoky shedy qokaiin	daiin chey qoky shedy qokaiin olkeedy qokechedy qotar	dain shey qokeedy cheol qoeeor lshor qoky shedy qokaiin chedy qokam
+f49r.17	f103v.38	1	3	71	ol chey chey	olol ol chey chey kchy qotchol chosory	oteey l chees ol chey chey chol keechy
+f82r.16	f104r.2	2	3	68	s aiin chey	qokeedy lchedy qokeedy cheey r or ol s aiin chey racty dam	o ar aiin yteeody cheedaiin cheodar s aiin chey tair os aiin chcthedy teedaram
+f75r.28	f104r.4	2	3	28	l sheedy qokeedy	tchedy pchedy qokeey sol oldair shecthy qol l sheedy qokeedy lolchedy	o l sheedy qokeedy chedal qodaiin qodaiin chry
+f55v.9	f104r.28	2	3	68	or or aiin	ykaky qokchy okal chey or or aiin okaiin ykain otaky	olcheear chedar or aror sheey olkeechy or char cheeo l s or or aiin atam
+f79v.39	f104r.28	2	3	68	or or aiin	qokeedy ykeey sheey or or aiin yefaiin chcthhy dor yty	olcheear chedar or aror sheey olkeechy or char cheeo l s or or aiin atam
+f85r2.2	f104r.28	2	3	68	or or aiin	sain or or aiin opchdy	olcheear chedar or aror sheey olkeechy or char cheeo l s or or aiin atam
+f81v.6	f104r.45	2	3	43	l s aiin	qokain okaiin ol chedy cheol lky l s aiin okain daldy	daiin olcheeo l s aiin otain ar chedy qokaiin otaiin otaiin
+f99r.48	f104v.3	1	3	7	okeol ockhey chol	ykeol okeol ockhey chol cheodal okeo r alcheeg orar	shod chedy qotaiin odaiin okeol ockhey chol qokeedy qotair oeedaiin ol ?
+f81v.25	f104v.4	2	3	24	chey qol chedy	oshedy qotedy ? chedy y shchey ol chey qol chedy tchd oky	qoteedy chedaiin chokar qotol qotched chol chey qol chedy qoeeey qokeedy
+f82r.21	f104v.4	2	3	24	chey qol chedy	daiin cheoky lkedy salshey daiin chey qol chedy qokeey dal	qoteedy chedaiin chokar qotol qotched chol chey qol chedy qoeeey qokeedy
+f78r.38	f104v.25	2	3	42	ol aiin chedy	sar aiin oteedy ol aiin chedy	dsheey qoykeey lchedy qokedaiin ar chcthy daiin cheey sair ol aiin chedy
+f82r.16	f105r.20	2	3	68	s aiin chey	qokeedy lchedy qokeedy cheey r or ol s aiin chey racty dam	s aiin chey teol ykair paiir olkaiin olfaiin odar al airody al teedar dam
+f86v6.19	f105r.33	2	3	24	or aiiin qokaiin	pol sheopchey pchecfhey or aiiin qokaiin cholkar	okeeodair oteey lkeey teeolteedy ot okal or aiiin qokaiin ar airod
+f77v.36	f106r.10	2	3	25	qokedy lchedy qokedy	qotchy qokal shedy qokedy lchedy qokedy qol raiin chey	pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky
+f78r.19	f106v.23	2	3	29	aiin okeedy qokain	y ? aiin okeedy qokain chl	ol kalol shar chor okal chdy chol chedy qotaiin or aiin okeedy qokain
+f83r.6	f107v.35	2	3	33	qokaiin chedy qokeedy	schedy chedchy qokal olchedy qokaiin chedy qokeedy lchedy qoky	polchedy olkeey lkey chcthy lkar shedy qokaiin chedy qokeedy lol
+f78r.7	f108r.31	2	3	33	otedy qokedy qokedy	qokal otedy qokedy qokedy dal qokedy qokedy s ?	keol sheody qokedy qokeedy qokoy qoiiedy otedy qokedy qokedy qokal
+f81r.15	f108r.38	2	3	22	cheedy qokeedy otedy	sain ol cheedy qokeedy otedy	dcheeody cheedy qokeedy otedy qeeey chey
+f84r.22	f108r.48	2	3	33	qokedy qokeedy qokeedy	qotchsdy ykeedy qokal ol shedy qokedy qokeedy qokeedy chedy raiin chey otar dar	pcheedy qokeo l okeol keol dain ar otedy qokedy qokeedy qokeedy lchdy
+f81v.6	f108v.18	2	3	43	l s aiin	qokain okaiin ol chedy cheol lky l s aiin okain daldy	okeey l keedy okeal okey cheykedy qoeedy lo rair cheey ol l s aiin am
+f79r.15	f108v.20	2	3	60	r aiin ol	qokl shey qokal chedy okol dyty r aiin ol sheol lchey	polkeedal sheo kchey lotedaiin otedy opchedaiin otshedy qotey r aiin ol
+f79r.41	f108v.30	2	3	19	shedy qotain oteedy	qokain shedy qotain oteedy chkain ol ol chedy oly	polshedaiin qokeoy keol chokeol qotedy qoteedy dar raiin shedy qotain oteedy
+f84r.22	f108v.52	2	3	33	qokeedy qokeedy chedy	qotchsdy ykeedy qokal ol shedy qokedy qokeedy qokeedy chedy raiin chey otar dar	saiin cheol qokeedy qokeedy chedy qokeey cheal llchey daiin okeey qokeey
+f80r.24	f111v.18	2	3	60	r ol dain	lol chey ? r ol dain oty qoty otalor sheckhy olkeey ral ?	? shedy qoeedaiin okain ? kaiin shey otain alkain o l r ol dain
+f81v.25	f111v.32	2	3	24	chey qol chedy	oshedy qotedy ? chedy y shchey ol chey qol chedy tchd oky	tar chey tain chkar alkar chey qol chedy okain chey l cheey charan
+f82r.21	f111v.32	2	3	24	chey qol chedy	daiin cheoky lkedy salshey daiin chey qol chedy qokeey dal	tar chey tain chkar alkar chey qol chedy okain chey l cheey charan
+f84r.15	f111v.32	2	3	31	chedy okain chey	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olardy	tar chey tain chkar alkar chey qol chedy okain chey l cheey charan
+f75r.22	f111v.39	2	3	29	shey qokain chedy	odar shey qokain chedy or shey kar chedy sar	dsheey qokal chedy chcthy qokain chedy lkeey shey qokain chedy lchdy
+f80v.12	f111v.39	2	3	29	shey qokain chedy	ycheol kain shey qokain chedy qokol olkain shcthhy l	dsheey qokal chedy chcthy qokain chedy lkeey shey qokain chedy lchdy
+f82v.32	f111v.49	2	3	29	chey qokain o	sar al loraiin chey qokain o roiiin	? cheey chkain chal lor sheey qokain okain chey qokain o keey
+f101r.5	f112r.20	1	3	51	or aiin cheol	daiin ctheol cheol okor or aiin cheol cho keeodchey okol okeol dor chol ? r aiin oteol or aiin ol chey oteeod sheol okeol chosaiin sheam	qoaiin or aiin cheol keody qol keol okeeey dal aiin ody
+f102v2.22	f112r.20	1	3	51	or aiin cheol	dain or aiin cheol s oiir chol sheey qockhy ol keo r okeody okeor ?	qoaiin or aiin cheol keody qol keol okeeey dal aiin ody
+f76r.55	f112v.3	2	3	52	sheey or ar	sain sheey or ar al solshey okeedy ldaiin checkhey okedalor	qokeeor ar sheey or ar aiiin okeey l keeody sheedy qotam
+f86v5.21	f112v.9	2	3	60	ar aiin okaiin	oar ar aiin okaiin yteey ytaiin qokees aiin yteey qotey lkey	soaiin ar aiin okaiin otaiin cheekain okchedy qokchdy
+f39v.3	f112v.18	2	3	48	saiin or aiin	daiin chor okain okaii fchody saiin or aiin qokaiin ytodaiin okam	saiin or aiin chey qokeedy qokeeey qokeeody qotam olaiin am
+f82r.26	f113r.9	2	3	36	aiin oteey qokaiin	tshey qokeedy cheal lchedar ches aiin oteey qokaiin okey	dchos aiin oteey qokaiin cho okaiin cheodaiin ? le chody chotaiin
+f76r.15	f113v.2	2	3	49	al ar aiin	chorshedy qoked okees al ar aiin ar ain chckheed lchedy shedy qolair chedy	teoar ain qotar ycheey otaiir otaiin okchy lkchdy oteol ar al ar aiin okal cheyor
+f33r.7	f113v.42	2	3	68	aiin or aiin	dar chos aiin or aiin cheekaiin okain ar okeeey	pol keeo dy qoeees aiin or aiin oteol fchedy otchey dar otakeol ol
+f33r.5	f113v.43	2	3	46	or aiin otaiin	pair or aiin otaiin ol kor aiin okal otal chdal shekal qokar ?	ycheo l keey lkeees or aiin otaiin chkain olar olchedy qok aiinos
+f44r.10	f114v.16	1	3	26	choky chol dam	qokchor okchy qoto ykol choky choky chol dam	ytchedy qool chey ol aiin chedar chdaiin chdal qokaiin choky chol dam
+f83v.18	f116r.38	2	3	33	okaiin chedy qokeedy	s olkeedy qokeedy qokeedy saiin okaiin chedy qokeedy qolkeedy	daiin qokeey lshey qokaiin chkar shey okaiin chedy qokeedy raiin shy

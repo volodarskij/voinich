@@ -1,0 +1,22 @@
+Latin tokens 370208 consecutive pairs 370097 equal pairs 39 equal triples 0
+Voynich tokens 9078 consecutive pairs 7306 equal pairs 62 equal triples 2
+all folios
+6 forms 31 pairs 15 distinct 11 equal 0 attested in Latin
+all 31 null mean 16.702 null >= observed 0 / 4999
+same 11 null mean 4.945 null >= observed 13 / 4999
+different 20 null mean 11.757 null >= observed 24 / 4999
+all folios
+7 forms 62 pairs 24 distinct 19 equal 0 attested in Latin
+all 62 null mean 36.115 null >= observed 0 / 4999
+same 19 null mean 9.182 null >= observed 1 / 4999
+different 43 null mean 26.934 null >= observed 1 / 4999
+without f108
+6 forms 14 pairs 12 distinct 3 equal 0 attested in Latin
+all 14 null mean 7.665 null >= observed 45 / 4999
+same 3 null mean 1.673 null >= observed 1058 / 4999
+different 11 null mean 5.992 null >= observed 103 / 4999
+without f108
+7 forms 35 pairs 20 distinct 9 equal 0 attested in Latin
+all 35 null mean 20.294 null >= observed 2 / 4999
+same 9 null mean 5.207 null >= observed 220 / 4999
+different 26 null mean 15.087 null >= observed 7 / 4999

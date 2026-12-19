@@ -1,0 +1,12 @@
+654 586 14 r 0.5773 shift 10 -24 predicted 671 885
+654 586 22 r 0.3973 shift 8 -24 predicted 671 885
+654 586 33 r 0.32 shift 24 -5 predicted 671 885
+697 580 14 r 0.6492 shift -5 -1 predicted 751 874
+697 580 22 r 0.5359 shift -3 -4 predicted 751 874
+697 580 33 r 0.5531 shift -2 -4 predicted 751 874
+780 556 14 r 0.33 shift 24 0 predicted 906 829
+780 556 22 r 0.2688 shift 6 -24 predicted 906 829
+780 556 33 r 0.2046 shift -14 -24 predicted 906 829
+850 567 14 r 0.432 shift 16 -23 predicted 1036 850
+850 567 22 r 0.163 shift -24 -16 predicted 1036 850
+850 567 33 r 0.0516 shift 21 -23 predicted 1036 850

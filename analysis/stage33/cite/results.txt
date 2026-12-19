@@ -1,0 +1,26 @@
+reader1
+A None 48 Counter({'correct': 35, 'abstain': 13}) H_test 5.585, I_test finite lower bound 3.230
+A 0 32 Counter({'correct': 24, 'abstain': 8}) H_test 5.000, I_test finite lower bound 2.939
+A 1 16 Counter({'correct': 11, 'abstain': 5}) H_test 4.000, I_test finite lower bound 1.854
+B None 48 Counter({'abstain': 27, 'correct': 19, 'wrong': 2}) H_test 5.585, I_test finite lower bound 1.025
+B 0 32 Counter({'abstain': 20, 'correct': 12}) H_test 5.000, I_test finite lower bound 0.921
+B 1 16 Counter({'correct': 7, 'abstain': 7, 'wrong': 2}) H_test 4.000, I_test finite lower bound 0.343
+C None 48 Counter({'abstain': 44, 'wrong': 4}) 
+D None 48 Counter({'abstain': 40, 'wrong': 8}) 
+detection empirical MI 0.17602 Counter({(False, False): 84, (True, True): 56, (True, False): 40, (False, True): 12}) met [True, False, False, False]
+MS Q005 otcheo daiin 7AB3 f114v.21
+MS Q070 oteeeon oiil - None
+MS Q112 aror sheey 11E8 f104r.28
+reader2
+A None 48 Counter({'correct': 35, 'abstain': 13}) H_test 5.585, I_test finite lower bound 3.230
+A 0 32 Counter({'correct': 24, 'abstain': 8}) H_test 5.000, I_test finite lower bound 2.939
+A 1 16 Counter({'correct': 11, 'abstain': 5}) H_test 4.000, I_test finite lower bound 1.854
+B None 48 Counter({'abstain': 27, 'correct': 19, 'wrong': 2}) H_test 5.585, I_test finite lower bound 1.025
+B 0 32 Counter({'abstain': 20, 'correct': 12}) H_test 5.000, I_test finite lower bound 0.921
+B 1 16 Counter({'correct': 7, 'abstain': 7, 'wrong': 2}) H_test 4.000, I_test finite lower bound 0.343
+C None 48 Counter({'abstain': 44, 'wrong': 4}) 
+D None 48 Counter({'abstain': 41, 'wrong': 7}) 
+detection empirical MI 0.18641 Counter({(False, False): 85, (True, True): 56, (True, False): 40, (False, True): 11}) met [True, False, False, False]
+MS Q005 otcheo daiin 7AB3 f114v.21
+MS Q070 oteeeon oiil - None
+MS Q112 aror sheey 11E8 f104r.28

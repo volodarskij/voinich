@@ -1,0 +1,13 @@
+version	locus	direction	eva	shedy	collection	source	start	source_letters	first_word	first_char	last_word	last_char	context
+ZL	f84r.15	1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olardy	m	Latin	pliny_II	85040	numibinoxium	14649	4	14651	6	extrahuntur in crustumino natum faenum ibi noxium extra salubre est et
+ZL	f84r.15	-1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olardy	c	Latin	pliny_XIII	35100	iuisinimicum	5958	5	5959	8	quidem arabium pestilens africum gingiuis inimicum marmaricum uuluis et omnibus
+ZL	f84r.15	-1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olardy	c	Latin	pliny_XXI	41536	ruisinimicum	7062	3	7063	8	ideo uomitorium aluosque soluentem neruis inimicum caput grauantem et a
+ZL	f84r.15	-1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olardy	c	Latin	pliny_XXIII	31415	ruisinimicus	5169	3	5170	8	et praecordiorum capiti et neruis inimicus uuluae ac uentris fluctiones
+IT	f84r.15	1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olar dy	m	Latin	pliny_II	85040	numibinoxiume	14649	4	14652	1	extrahuntur in crustumino natum faenum ibi noxium extra salubre est et de
+IT	f84r.15	-1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olar dy	c	Latin	pliny_XIII	35099	giuisinimicum	5958	4	5959	8	quidem arabium pestilens africum gingiuis inimicum marmaricum uuluis et omnibus
+IT	f84r.15	-1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olar dy	c	Latin	pliny_XXI	41535	eruisinimicum	7062	2	7063	8	ideo uomitorium aluosque soluentem neruis inimicum caput grauantem et a
+IT	f84r.15	-1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olar dy	c	Latin	pliny_XXIII	31414	eruisinimicus	5169	2	5170	8	et praecordiorum capiti et neruis inimicus uuluae ac uentris fluctiones
+ZL+	f84r.15	1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olardy	m	Latin	pliny_II	85040	numibinoxium	14649	4	14651	6	extrahuntur in crustumino natum faenum ibi noxium extra salubre est et
+ZL+	f84r.15	-1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olardy	c	Latin	pliny_XIII	35100	iuisinimicum	5958	5	5959	8	quidem arabium pestilens africum gingiuis inimicum marmaricum uuluis et omnibus
+ZL+	f84r.15	-1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olardy	c	Latin	pliny_XXI	41536	ruisinimicum	7062	3	7063	8	ideo uomitorium aluosque soluentem neruis inimicum caput grauantem et a
+ZL+	f84r.15	-1	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olardy	c	Latin	pliny_XXIII	31415	ruisinimicus	5169	3	5170	8	et praecordiorum capiti et neruis inimicus uuluae ac uentris fluctiones

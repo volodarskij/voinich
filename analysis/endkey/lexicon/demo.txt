@@ -1,0 +1,30 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+6-1 6 missing before [('daat', None, None), ('haberentur', 185, 82), ('timentur', 109, 38), ('tenea', None, None), ('iudicaat', None, None), ('uideba', None, None)]
+6-2 6 missing before [('daba', None, None), ('daat', None, None), ('timentur', 109, 38), ('uideba', None, None), ('iudicaat', None, None), ('haberentur', 185, 82)]
+7-1 7 missing before [('uocabitis', 36, 6), ('uocabit', 177, 66), ('dantis', 553, 280), ('danmus', None, None), ('purgabitis', 2, 2), ('purgabimus', 1, 0), ('uidenmus', None, None)]
+7-2 7 missing before [('dabas', 64, 6), ('daat', None, None), ('habebas', 180, 49), ('uocabas', 17, 4), ('uocaat', None, None), ('diceres', 677, 139), ('diceat', None, None)]
+7-3 7 missing before [('dabas', 64, 6), ('daat', None, None), ('habebas', 180, 49), ('uocabas', 17, 4), ('uocaat', None, None), ('diceres', 677, 139), ('diceat', None, None)]
+one witness [('qokeedy', 'habeat'), ('qokedy', 'haberet'), ('oteedy', 'sustineat'), ('qokar', 'habemus'), ('qotaiin', 'indigetis'), ('qokey', 'habebat'), ('qokeey', 'habebit')] distinct 234 min medieval count 4
+heads {'qok': 'habe', 'qoked': 'habere', 'qokeed': 'habea', 'ok': 'tene', 'oked': 'tenere', 'okeed': 'tenea', 'sh': 'debe', 'shed': 'debere', 'she': 'debeba', 'ch': 'uide', 'ched': 'uidere', 'ot': 'sustine', 'oted': 'sustinere', 'k': 'time', 'lk': 'uale', 'qot': 'indige', 'lch': 'oporte', 'lsh': 'doce', 'olch': 'appare', 'otch': 'mane', 'qockh': 'lice', 'qopch': 'responde', 'alk': 'si', 'ar': 'facia', 'chd': 'possi', 'cheod': 'puta', 'chk': 'scia', 'chod': 'dica', 'chot': 'creda', 'd': 'da', 'l': 'ueli', 'o': 'diliga', 'od': 'iudica', 'ol': 'dice', 'olk': 'ignora', 'or': 'noueri', 'otar': 'inuenie', 'pched': 'desidera', 'pcheod': 'considera', 'qo': 'uolueri', 'r': 'uiue', 'yched': 'ea'} ends {'y': 't', 'ar': 'mus', 'al': 'nt', 'ain': 's', 'aiin': 'tis', 'edy': 'ret', 'eedy': 'at', 'ey': 'bat', 'eey': 'bit'}
+eligible [('A', 1657), ('E', 153), ('J', 94), ('D', 22), ('B', 21), ('F', 8)]
+B group ['aude', 'caue', 'debe', 'doce', 'exhibe', 'foue', 'gaude', 'habe', 'imple', 'indige', 'iube', 'posside', 'praebe', 'responde', 'retine', 'sustine', 'tace', 'tene', 'time', 'uale', 'uide']
+all exact open56 2056 exact 68 395 -1.18014 exact -1.18014
+all exact ZL 4277 exact 499 998 -0.719287 exact -0.719287
+all exact IT 4272 exact 507 1002 -0.717056 exact -0.717056
+all 6 open56 2056 6-2-31 144 395 -0.833096 6-2-31 -0.833096
+all 6 ZL 4277 6-2-31 528 998 -0.57505 6-2-81 -0.544006
+all 6 IT 4272 6-2-31 535 1002 -0.564003 6-2-81 -0.532217
+all 7 open56 2056 7-1-87 302 395 -0.740033 7-1-87 -0.740033
+all 7 ZL 4277 7-1-87 547 998 -0.685778 7-1-79 -0.665984
+all 7 IT 4272 7-1-87 554 1002 -0.678447 7-1-79 -0.658323
+medieval exact open56 2056 exact 68 395 -1.308599 exact -1.308599
+medieval exact ZL 4277 exact 499 998 -0.832204 exact -0.832204
+medieval exact IT 4272 exact 507 1002 -0.828355 exact -0.828355
+medieval 6 open56 2056 6-2-81 144 395 -0.9717 6-2-81 -0.9717
+medieval 6 ZL 4277 6-2-81 530 998 -0.657067 6-2-81 -0.657067
+medieval 6 IT 4272 6-2-81 535 1002 -0.645046 6-2-81 -0.645046
+medieval 7 open56 2056 7-1-87 192 395 -0.898637 7-1-87 -0.898637
+medieval 7 ZL 4277 7-1-87 512 998 -0.855659 7-1-85 -0.828225
+medieval 7 IT 4272 7-1-87 521 1002 -0.844053 7-1-75 -0.815274
+ot+chy extension same-lemma rows 18 [('re', 'recense'), ('re', 'redole'), ('re', 'refoue'), ('re', 'refulge'), ('re', 'reluce'), ('re', 'remane'), ('re', 'remisce'), ('re', 'remorde'), ('re', 'remoue'), ('re', 'renide'), ('re', 'reple'), ('re', 'reside'), ('re', 'resorbe'), ('re', 'resplende'), ('re', 'responde'), ('re', 'retice'), ('re', 'retine'), ('re', 'retorque')]

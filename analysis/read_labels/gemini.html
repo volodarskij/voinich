@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Два раза okaly · Близнецы · Бейнеке MS 408</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--text:#202d29;--muted:#55625d;--rule:#d8d9cf;--teal:#165954;--warm:#8f431c;--paper:#f8f7f2}
+body{margin:0;color:var(--text);background:var(--paper);font:16px/1.53 system-ui,sans-serif}
+main{width:min(1060px,93%);margin:0 auto;padding:32px 0}
+a{color:var(--teal);text-underline-offset:.2em}
+h1,h2,figure,p{margin:0}
+h1{font:400 clamp(35px,5vw,58px)/1.14 Georgia,serif;letter-spacing:-.03em;margin:19px 0 11px}
+h1 i{color:var(--teal);letter-spacing:0}
+h2{font-size:20px;line-height:1.28;margin-bottom:12px}
+p{max-width:81ch}
+p+p{margin-top:9px}
+header,.pair,.heading,.controls,.meta{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--rule);padding-bottom:12px;font-size:13px;font-weight:600;color:var(--muted)}
+.spread{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:26px 0;border-top:1px solid var(--rule);padding-top:22px}
+figure,.detail,.board{min-width:0}
+.viewport{position:relative;overflow:hidden;background:#e6d9c0;aspect-ratio:2.55;border-radius:10px}
+.viewport img{position:absolute;left:50%;top:50%;transform-origin:0 0;max-width:none;display:block}
+.overview{aspect-ratio:1/1}
+.pointer{width:10%;height:10%;position:absolute;transform:translate(-50%,-50%);border:2px solid #fff;box-shadow:0 0 0 2px var(--teal);border-radius:100%}
+.pointer span{background:var(--teal);color:white;position:absolute;left:-18px;top:-20px}
+.pointer span,.badge{display:inline-grid;width:28px;height:28px;place-items:center;border-radius:50%;font-size:14px;font-weight:650}
+.b span,.b.badge{background:var(--warm)}
+.b.pointer{box-shadow:0 0 0 2px var(--warm)}
+.pointer.b span{top:auto;bottom:-17px}
+.badge{background:var(--teal);color:white}
+.raw{margin-top:8px;font-size:13px;color:var(--muted)}
+.meta{margin:6px 0 18px;font-size:14px;color:var(--muted)}
+.meta code{color:var(--text);font:600 19px/1 ui-monospace,monospace}
+.meta>span{display:flex;gap:8px;align-items:center}
+button,select{font:inherit;background:#fff;color:inherit;border:1px solid #b6bfb8;border-radius:8px;min-height:42px;padding:8px 12px;cursor:pointer;max-width:100%}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b44f1c;outline-offset:3px}
+button:hover,select:hover{border-color:var(--teal)}
+button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+#expand{min-height:36px;font-size:14px;padding:5px 9px}
+.heading{margin-bottom:10px}
+.heading h2{margin-bottom:0}
+.board{padding:24px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.controls{justify-content:flex-start;align-items:end;gap:15px;margin-top:20px}
+.controls label,.step{display:grid;gap:6px;font-size:14px;color:var(--muted)}
+.controls select,.step>div{color:var(--text);font-size:15px}
+.step{flex:1;min-width:180px}
+.step div{display:flex;gap:9px;align-items:center}
+input{flex:1;accent-color:var(--teal);min-width:48px;width:100%;margin:0}
+.steps{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:2px;margin:20px 0 17px}
+.cell{font-variant-numeric:tabular-nums;display:grid;place-items:center;min-height:72px;font-size:13px;border-radius:4px;border:1px solid transparent;background:var(--ink);color:#29342e;line-height:1.2}
+.cell strong{font-size:11px}
+.cell .badge{height:20px;width:20px;font-size:11px}
+.cell.active{border:2px solid var(--teal)}
+.cell.active-b{border:2px solid var(--warm)}
+[data-body=J]{--ink:#c2dcd4}
+[data-body=V]{--ink:#f3d9cc}
+[data-body=M]{--ink:#ebc8d0}
+[data-body=S]{--ink:#d8d5ea}
+[data-body=H]{--ink:#eee0b7}
+.pair{justify-content:flex-start;gap:16px 25px}
+.pair>span{display:inline-flex;gap:8px;align-items:center;font-size:17px}
+#status{font-weight:650;color:var(--teal)}
+#note{margin-top:10px}
+#whole{font-size:14px;color:var(--muted);margin-top:6px}
+details{margin-top:19px}summary{cursor:pointer;color:var(--teal);font-weight:600;margin-bottom:8px}
+code{font:1em ui-monospace,monospace}
+footer{padding-top:17px;margin-top:22px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+@media(max-width:890px){.steps{grid-template-columns:repeat(15,minmax(0,1fr))}}
+@media(max-width:735px){.spread{grid-template-columns:1fr}.detail{grid-row:1}.controls{gap:12px}.pair{gap:12px}.pair>span{font-size:15px}}
+@media(max-width:530px){.steps{grid-template-columns:repeat(10,minmax(0,1fr))}.controls>label,.controls>.step{width:100%}.cell{min-height:65px;font-size:12px}main{padding-top:15px}.meta{font-size:12px}.meta code{font-size:16px}.heading{gap:9px}}
+@media print{.controls,button{display:none}.spread{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(15,minmax(0,1fr))}}
+</style></head>
+<body><main>
+<header><span>Библиотека Бейнеке · MS 408</span><span>Близнецы · f72r2</span></header>
+<h1>Два раза <i>okaly</i></h1>
+<p>Может ли одна и та же подпись всегда называть одну планету? Проверим это без ключа к алфавиту. В ряду из 16 мест одинаковая запись стоит на позициях 4 и 12.</p>
+<div class="spread">
+<figure>
+<div class="viewport overview" data-x="5112" data-y="1415" data-angle="0" data-width="2020">
+<img src="../stage38/numbers/ordinal/scans/1006203.jpg" alt="Круг Близнецов. Подпись А сверху справа, подпись Б снизу слева.">
+<div class="pointer" aria-hidden="true"><span>А</span></div><div class="pointer b" aria-hidden="true"><span>Б</span></div>
+</div>
+<figcaption class="raw">Один лист, один ряд фигур. <a href="https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg">Весь разворот в Йеле ↗</a></figcaption>
+</figure>
+<div class="detail">
+<div class="heading"><h2>Обе подписи</h2><button id="expand" type="button" aria-pressed="false">Показать окружение</button></div>
+<figure><div class="viewport sample" data-x="5416.5" data-y="755" data-angle="24.7" data-width="290"><img src="../stage38/numbers/ordinal/scans/1006203.jpg" alt="Подпись А в центре кадра. Четвёртое место ряда."></div>
+<figcaption class="meta"><span><span class="badge">А</span> f72r2.10 · место 4</span><code>okaly</code></figcaption></figure>
+<figure><div class="viewport sample" data-x="4607.5" data-y="1907.5" data-angle="-134.2" data-width="290"><img src="../stage38/numbers/ordinal/scans/1006203.jpg" alt="Подпись Б в центре кадра. Двенадцатое место ряда."></div>
+<figcaption class="meta"><span><span class="badge b">Б</span> f72r2.18 · место 12</span><code>okaly</code></figcaption></figure>
+<p class="raw">Поворот для сравнения почерка. В ZL3b и IT2a эти две подписи записаны одинаково. Буквы EVA обозначают формы знаков. Произношение неизвестно.</p>
+</div>
+</div>
+<section class="board">
+<h2>Куда попадают эти две записи</h2>
+<p>В двух таблицах Птолемея 30 градусов Близнецов распределены между пятью планетами. Попробуйте поставить А на любой градус. Если идти по ряду подряд, Б окажется на восемь шагов дальше.</p>
+<div class="controls">
+<label>Таблица<select id="mode"><option value="0">Египетская</option><option value="1">Птолемея</option></select></label>
+<label>Порядок чтения<select id="step"><option value="8">По ряду вперёд</option><option value="-8">По ряду назад</option><option value="1">Попарно через 8 мест</option></select></label>
+<div class="step"><label for="where" id="position">Положение А</label><div><button id="minus" aria-label="На один градус назад">−</button><input id="where" type="range" min="1" max="30" value="9"><button id="plus" aria-label="На один градус вперёд">+</button></div></div>
+<button id="reset">Сбросить</button>
+</div>
+<div class="steps" aria-hidden="true"></div>
+<div role="status" aria-live="polite">
+<div class="pair"><span><span class="badge">А</span><span id="one"></span></span><span><span class="badge b">Б</span><span id="two"></span></span><span id="status"></span></div>
+<p id="whole"></p>
+</div>
+<p id="note"></p>
+<div style="border-top:1px solid var(--rule);margin-top:19px;padding-top:18px">
+<h2>Проверка на остальных повторах</h2>
+<p>Отложим обе <code>okaly</code> из Близнецов. У нас осталось 15 повторяющихся записей, всего 34 места. Для каждой записи можно выбрать самую частую из выпавших ей планет. Посчитаем, сколько раз выбранная планета всё равно не подходит.</p>
+<p aria-live="polite"><strong id="loss"></strong></p><p id="counter"></p>
+<p class="raw">Показано первое расхождение в порядке записей ZL. Во всех знаках применены те же направление и сдвиг, порядок рядов как в ZL. Для Весов во второй таблице взят вариант электронной публикации. Подробности и другие варианты в <a href="HISTORICAL.md">протоколе</a>.</p>
+</div>
+</section>
+<details open><summary>Что именно опровергает повтор</summary>
+<p>Если каждая подпись занимает один градус, ряд идёт подряд и каждая полная запись всегда обозначает одну и ту же планету, два появления <code>okaly</code> должны попасть на один участок. Между ними восемь шагов. Для обеих подписей и семи промежуточных мест нужны девять позиций. Самый длинный участок в Близнецах занимает семь. Поворот ряда и смена направления не помогут.</p>
+<p>Если читать места попарно, сначала 1 и 9, затем 2 и 10, то А и Б оказываются соседями. Теперь одна планета возможна при 25 из 30 начальных положений. Из 360 проверенных вариантов попарного чтения 300 устранили это противоречие. Даже в лучшем из этих 300 случаев остаётся 10 исключений на 34 других местах. <a href="opposite.tsv">Результаты по всем порядкам</a>.</p>
+<p>Возможны иные принципы обхода, многозначность записи и другая функция подписей. Эта проверка касается только двух таблиц и сформулированных правил.</p></details>
+<details><summary>Проверить адреса и расчёты</summary>
+<p>Считаем от <code>f72r2.7</code>. Перед <code>f72r2.20</code> учтена фигура без подписи. Оба вхождения находятся до неё. <a href="../stage38/numbers/ordinal/key.tsv">Разметка порядка</a> · <a href="historical.txt">Запись таблиц</a> · <a href="witness_trials.tsv">Все проверки повторов</a> · <a href="README.md">Протокол исследования</a> · <a href="index.html">19 спорных пробелов</a>.</p>
+<p>Гипотетические названия планет относятся к ячейкам таблиц. Перевода слова <code>okaly</code> пока нет.</p>
+</details>
+<footer><p>Снимок <a href="https://collections.library.yale.edu/catalog/2002046">Beinecke Rare Book and Manuscript Library, Yale University, MS 408</a>. HTML показывает участки исходного изображения. <a href="https://www.voynich.nu/transcr.html">Транслитерации</a> Рене Зандбергена, Габриэле Ландини и Такэси Такахаси. Таблицы из <a href="https://penelope.uchicago.edu/thayer/e/roman/texts/ptolemy/tetrabiblos/1b%2A.html">«Тетрабиблоса», I.20–21</a>.</p>
+<p>Исходные координаты из <a href="https://simoneresearch.com/research/voynich/explorer/data/">Voynich Explorer</a>, Simone Systems Research и <a href="https://ryanallen.com/voynich/glyph-map.html">Ryan Allen и соавторы</a>. Привязка и повороты для просмотра по <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="../stage30/refs/NOTICE.md">Атрибуция и ограничения</a>.</p></footer>
+</main>
+<script src="other_readings.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+let wide=false;
+function resize(){
+ const all=document.querySelectorAll('.viewport');
+ for(const p of all){
+  const r=p.dataset;
+  const scale=p.clientWidth/((wide&&p.classList.contains('sample'))?550:+r.width);
+  p.firstElementChild.style.transform='scale('+scale+') rotate('+(-r.angle)+'deg) translate('+(-r.x)+'px,'+(-r.y)+'px)';
+ }
+ const origin=all[0].dataset;
+ document.querySelectorAll('.pointer').forEach((el,k)=>{
+  const v=all[k+1].dataset;
+  el.style.left=(50+100*(v.x-origin.x)/origin.width)+'%';el.style.top=(50+100*(v.y-origin.y)/origin.width)+'%';
+ });
+}
+new ResizeObserver(resize).observe(document.querySelector('main'));resize();
+$('expand').onclick=()=>{wide=!wide;$('expand').setAttribute('aria-pressed',String(wide));$('expand').textContent=wide?'Приблизить':'Показать окружение';resize()};
+const names={J:'Юпитер',H:'Меркурий',M:'Марс',S:'Сатурн',V:'Венера'};
+const short={J:'Юп',H:'Ме',M:'Ма',S:'Са',V:'Ве'};
+const boards=['H6J6V5M7S6','H7J6V7M6S4'].map(s=>s.replace(/([HJVMS])(\d)/g,(_,p,n)=>p.repeat(+n)));
+const circle=x=>(x+30)%30;
+function refresh(){
+ const T=boards[+$('mode').value],a=+$('where').value-1,d=+$('step').value,b=circle(a+d);
+ $('position').textContent='Положение А · '+(a+1)+' из 30';
+ $('where').setAttribute('aria-valuetext',(a+1)+' из 30');
+ const board=document.querySelector('.steps');board.replaceChildren();
+ let matches=0;
+ for(let i=0;i<30;i++){
+  const p=T[i],box=document.createElement('div'),special=i===a||i===b;
+  box.className='cell'+(i===a?' active':i===b?' active-b':'');box.dataset.body=p;
+  box.title=(i+1)+' · '+names[p];box.appendChild(document.createElement('strong')).textContent=short[p];
+  box.appendChild(document.createElement('span')).textContent=i+1;
+  const dot=box.appendChild(document.createElement('span'));
+  dot.textContent=i===a?'А':i===b?'Б':'';
+  if(special)dot.className='badge'+(i===b?' b':'');else dot.style.height='20px';
+  board.appendChild(box);
+  if(p===T[circle(i+d)])matches++;
+ }
+ $('one').textContent=(a+1)+' · '+names[T[a]];$('two').textContent=(b+1)+' · '+names[T[b]];
+ $('status').textContent=T[a]===T[b]?'Одна планета':'Разные планеты';
+ $('whole').textContent='Совпадений при переборе всех положений А — '+matches+' из 30.';
+ $('note').textContent=d===1?'Читаем 1 и 9, затем 2 и 10 и так далее. Теперь А и Б стоят рядом. Этот порядок подсказан самим повтором. Проверим его на других записях.':'От А до Б восемь шагов. С учётом обеих подписей нужно девять мест подряд. В этой таблице у Близнецов максимум семь.';
+ const [n,w,u,x,v,y]=otherReadings[+$('mode').value?'ptolemy_web':'egypt'][d][a];
+ $('loss').textContent='Минимум исключений при этом выборе — '+n+' из 34.';
+ $('counter').textContent='Запись '+w+' на '+u+' попадает в участок «'+names[x]+'», а на '+v+' в участок «'+names[y]+'».';
+}
+$('minus').onclick=()=>{$('where').value=1+circle(+$('where').value-2);refresh()};
+$('plus').onclick=()=>{$('where').value=1+circle(+$('where').value);refresh()};
+$('reset').onclick=()=>{$('where').value=9;$('mode').value='0';$('step').value='8';refresh()};
+for(const id of ['step','mode','where'])$(id).oninput=refresh;
+refresh();
+</script></body></html>

@@ -1,0 +1,19 @@
+tokens, windows 26700 {1: 26700, 2: 19867, 3: 14630, 4: 10551, 5: 7402, 6: 5044, 7: 3306, 8: 2065}
+None False ol X 321 19 ['al', 'ar', 'cheor', 'chl', 'chol', 'chor', 'daiin', 'dair', 'dal', 'okar', 'okol', 'ol', 'or', 'otol', 'qokal', 'r', 's', 'sar', 'tal'] 17.83 0.3853 18.55 0.5037 
+None False ol Y 218 48 ['aiin', 'ar', 'char', 'chckhy', 'chdy', 'chedy', 'cheedy', 'cheeol', 'cheey', 'cheky', 'cheody', 'cheol', 'chey', 'chor', 'chy', 'daiin', 'dain', 'dal', 'dar', 'dy', 'eedy', 'eees', 'kaiin', 'kain', 'kedy', 'keedy', 'keeol', 'keey', 'kor', 'oaiin', 'oiin', 'oky', 'ol', 'ols', 'oly', 'or', 'r', 's', 'shedy', 'sheey', 'sheody', 'sheol', 'sheor', 'shey', 'sho', 'tedy', 'teody', 'tey'] 38.3 0.0095 48.37 0.5907 
+None False al X 262 17 9.64 0.0015 16.79 0.5522 
+None False al Y 61 15 9.74 0.0105 13.28 0.2509 
+None False or X 284 25 17.65 0.008 22.5 0.2014 
+None False or Y 50 17 13.6 0.0875 16.92 0.5892 
+None False ar X 337 17 11.51 0.016 16.73 0.5467 
+None False ar Y 25 11 7.04 0.0135 9.67 0.2859 
+None False r X 760 9 2.21 0.0005 6.52 0.0655 
+None False r Y 81 12 4.64 0.0005 7.88 0.0125 
+None False l X 646 7 1.47 0.0005 6.62 0.5397 
+None False l Y 288 13 4.92 0.0005 8.26 0.007 
+ZL False ol X 379 33 31.55 0.3868 31.18 0.3083 
+ZL False ol Y 242 73 59.1 0.003 73.72 0.6117 
+ZL True ol X 435 25 23.16 0.3113 23.92 0.4178 
+ZL True ol Y 285 58 45.34 0.0025 55.12 0.2744 
+IT False ol X 391 34 29.04 0.0865 31.06 0.1774 
+IT False ol Y 256 74 58.41 0.0015 74.53 0.6052 

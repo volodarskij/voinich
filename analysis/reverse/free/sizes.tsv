@@ -1,0 +1,8 @@
+source	lang	pages	lines	paragraphs	slots	mean_lines_page	mean_paragraphs_page	mean_slots_line	mean_slots_page
+train	A	114	1524	233	11235	13.368	2.044	7.372	98.553
+train	B	58	1246	174	11558	21.483	3.0	9.276	199.276
+train	all	172	2770	407	22793	16.105	2.366	8.229	132.517
+free	A	16	261	33	2027	16.312	2.062	7.766	126.688
+free	B	16	276	40	2622	17.25	2.5	9.5	163.875
+free	all	32	537	73	4649	16.781	2.281	8.657	145.281
+held_T	B	23	1080	285	10872	46.957	12.391	10.067	472.696

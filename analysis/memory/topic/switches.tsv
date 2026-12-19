@@ -1,0 +1,17 @@
+edition	source	target	q	hand	lang	before	after
+ZL	f1r	f1v	A	1	A	T	H
+ZL	f66r	f66v	H	5	B	T	H
+ZL	f75v	f76r	M	2	B	B	T
+ZL	f76r	f76v	M	2	B	T	B
+ZL	f86v4	f86v6	N	2	B	C	T
+ZL	f86v5	f86v3	N	2	B	T	C
+ZL	f87v	f88r	O	1	A	H	P
+ZL	f89v1	f90r1	O	1	A	P	H
+IT	f1r	f1v	A	1	A	T	H
+IT	f66r	f66v	H	5	B	T	H
+IT	f75v	f76r	M	2	B	B	T
+IT	f76r	f76v	M	2	B	T	B
+IT	f86v4	f86v6	N	2	B	C	T
+IT	f86v5	f86v3	N	2	B	T	C
+IT	f87v	f88r	O	1	A	H	P
+IT	f89v1	f90r1	O	1	A	P	H

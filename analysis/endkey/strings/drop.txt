@@ -1,0 +1,5 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+different7 [1, 305, 3, 81, 36, 5, 381]
+relaxed8 [1, 5, 5, 4, 16, 6, 43, 1]
+relaxed15 [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]

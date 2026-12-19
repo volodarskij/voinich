@@ -1,0 +1,3 @@
+direction	collection	source	start	sample	input	fixed	hits	recovered
+1	Latin	macer-66	120	spiperisqu	tags tagp tagi tagp tage tagr tagi tags tagq tagu	s _ _ _ e r _ s q u	1	1
+-1	Latin	macer-66	120	uqsirepips	tagu tagq tags tagi tagr tage tagp tagi tagp tags	u q s _ r e _ _ _ s	1	1

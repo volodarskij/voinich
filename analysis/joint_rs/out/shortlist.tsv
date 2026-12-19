@@ -1,0 +1,5 @@
+book	case	rule	a	b	free	choices	disputed	first_error	available	predicted	correct
+heb.1SA	Z00000	flip	2	5	44	10	shcthy	51	36	8	2
+west.pliny_XII@0	Z00010	carry	12	7	45	10	otedy	46	36	8	1
+west.Apocalypsis	Z00010	carry	11	6	45	10	dar	51	36	8	1
+chant.805939a	Z01010	flip	25	18	45	11	otedy	47	28	8	0

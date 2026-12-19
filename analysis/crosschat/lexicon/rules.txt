@@ -1,0 +1,20 @@
+ZL ch~sh 0.05499 0.05284 0.2384
+ZL e~ 0.06378 0.05493 0.0012
+ZL i 0.02431 0.03026 0.9983
+ZL k~t 0.05794 0.05573 0.26595
+ZL l~r 0.05654 0.05025 0.0207
+ZL q 0.04527 0.04972 0.9163
+ZL f21r.1 P0 pchor o eeockhy o fychey ypchey qopcheody otaiin chan
+ZL f43v.10 P0 tarchor ar aldar chdy daldar chepy yteedy s ypchey pchedy yfor
+ZL f86v3.23 Pb tshedal ypchey shdy qopcheeody opchdy olfchey ypchey qotaiin
+ZL f101r.7 P0 cphoar oaiin ypcholy daiin otaiin otaiin yfolaiin  ypchey yphody shotey odariin  sheor ckheey ykhey qokchey cholp cheol dy
+IT ch~sh 0.05756 0.05186 0.03215
+IT e~ 0.05905 0.0535 0.0305
+IT i 0.02302 0.02963 0.9994
+IT k~t 0.06093 0.05751 0.1791
+IT l~r 0.05341 0.05022 0.14395
+IT q 0.04224 0.0459 0.8906
+IT f21r.1 P0 pchor oeeockhy ofychey ypchey qopcheody otaiin chan
+IT f43v.10 P0 tar chor ar aldar chdy daldar chepy yteedy ypchey pchedy yfor
+IT f86v3.23 Pb tshedal ypchey shdy qopcheeody opchdy olfchey ypchey qotaiin
+IT f101r.7 P0 cphoar oaiin ypcholy daiin otaiin otaiin yfolaiin fcheolain ypchey  shotey odariin sheoor sheor ckheey ykhey qokchey cholp cheol dy

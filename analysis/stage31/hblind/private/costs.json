@@ -1,0 +1,1 @@
+{"python":"3.13.5","trials":60,"title_tokens":1020,"body_tokens":81600,"bytes":1001561,"wall_seconds_by_family":{"homophones":0.07110909558832645,"suffix_noise":0.03223612578585744,"digraphs":0.04565614368766546},"wall_seconds":0.22482033539563417,"cpu_seconds":0.223101469,"maxrss_KiB_linux":26772,"paid_api_calls_in_generator":0}

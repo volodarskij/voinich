@@ -1,0 +1,22 @@
+ZL H panels 128 distinct Lf forms 4-6 104
+  direct no candidates 58 one 9 max matching 45
+n 17 obs 0 null 0.717 p 1.0 []
+n 10 obs 0 null 0.717 p 1.0 []
+  edges no candidates 84 one 13 max matching 19
+n 17 obs 1 null 0.078 p 0.0777 [('sodar', 'f87r')]
+n 10 obs 1 null 0.078 p 0.0777 [('sodar', 'f87r')]
+  space no candidates 55 one 6 max matching 49
+n 17 obs 1 null 0.795 p 0.6312 [('sodar', 'f87r')]
+n 10 obs 1 null 0.795 p 0.6312 [('sodar', 'f87r')]
+sodar ['f53r.7', 'f87r.4', 'f93r.8']
+IT H panels 128 distinct Lf forms 4-6 108
+  direct no candidates 61 one 10 max matching 46
+n 17 obs 0 null 0.852 p 1.0 []
+n 10 obs 0 null 0.852 p 1.0 []
+  edges no candidates 90 one 12 max matching 18
+n 17 obs 1 null 0.078 p 0.0777 [('sodar', 'f87r')]
+n 10 obs 1 null 0.078 p 0.0777 [('sodar', 'f87r')]
+  space no candidates 57 one 10 max matching 51
+n 17 obs 1 null 0.93 p 0.6814 [('sodar', 'f87r')]
+n 10 obs 1 null 0.93 p 0.6814 [('sodar', 'f87r')]
+sodar ['f53r.7', 'f87r.4', 'f93r.8']

@@ -1,0 +1,13 @@
+site	cue	observed	controls	hit_cue	hit_majority	mean_hit_random_control
+leaf	G	G	G,O,O,G	1	0.5	0.5
+stem	R	O	O,O,O	0	1	1.0
+fork	R	R	R,R,R	1	1	1.0
+stripe	R	O	O,O,O	0	1	1.0
+petal_r	R	O	B,B,O	0	1	1.0
+outside	G	B	B,B,O	0	1	1.0
+branch	R	O	O,O,O	0	1	1.0
+root4	R	R	R,R,O,O	1	0.5	0.5
+floret_v	R	O	O,O,O	0	1	1.0
+petal_p	B	B	B,B,O	1	1	0.6667
+petal_por	B	B	B,B,O	1	1	0.6667
+floret_p	B	O	O,O,O	0	1	1.0

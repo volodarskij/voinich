@@ -1,0 +1,8 @@
+same 49
+defaultdict(<class 'collections.Counter'>, {'.': Counter({0: 14297, 1: 6066, -1: 5886}), '<->': Counter({1: 362, 0: 335, -1: 26})})
+. mean -0.006 range [-13.  13.] p<=.025 0.0125
+<-> mean 22.4835 range [10. 34.] p<=.025 0.7565
+broad 81
+defaultdict(<class 'collections.Counter'>, {'.': Counter({0: 14297, 1: 6066, -1: 5886}), '<->': Counter({1: 362, 0: 335, -1: 26})})
+. mean -0.10725 range [-17.  17.] p<=.025 0.01775
+<-> mean 36.9355 range [21. 52.] p<=.025 0.95375

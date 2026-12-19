@@ -1,0 +1,25 @@
+id	subset	a	b	n	metric	omit	loci_a	loci_b	observed	expected	p
+ZL	M	dain	qokaiin	3	distinct	3	48	85	1	1.2462	0.7954
+ZL	M	dain	qokaiin	3	across	3	48	85	0	1.129	1.0
+ZL	M	dain	qokaiin	4	distinct	3	48	85	0	0.0	1.0
+ZL	M	dain	qokaiin	4	across	3	48	85	0	0.0	1.0
+ZL	outside	dain	qokaiin	3	distinct	4	159	178	1	0.6311	0.485
+ZL	outside	dain	qokaiin	3	across	4	159	178	1	0.6255	0.4822
+ZL	outside	dain	qokaiin	4	distinct	4	159	178	0	0.0034	1.0
+ZL	outside	dain	qokaiin	4	across	4	159	178	0	0.0034	1.0
+IT	M	dain	qokaiin	3	distinct	3	44	86	1	1.7574	0.9018
+IT	M	dain	qokaiin	3	across	3	44	86	0	1.6425	1.0
+IT	M	dain	qokaiin	4	distinct	3	44	86	0	0.0	1.0
+IT	M	dain	qokaiin	4	across	3	44	86	0	0.0	1.0
+IT	outside	dain	qokaiin	3	distinct	4	161	174	2	0.8516	0.2046
+IT	outside	dain	qokaiin	3	across	4	161	174	2	0.8488	0.2038
+IT	outside	dain	qokaiin	4	distinct	4	161	174	0	0.0002	1.0
+IT	outside	dain	qokaiin	4	across	4	161	174	0	0.0002	1.0
+K1+So1	known	zcwei	ij	3	distinct	0	5	17	2		
+K1+So1	known	zcwei	ij	3	across	0	5	17	2		
+K1+So1	known	zcwei	ij	4	distinct	0	5	17	0		
+K1+So1	known	zcwei	ij	4	across	0	5	17	0		
+K1+So1	known	zwenn	ij	3	distinct	0	1	17	2		
+K1+So1	known	zwenn	ij	3	across	0	1	17	2		
+K1+So1	known	zwenn	ij	4	distinct	0	1	17	1		
+K1+So1	known	zwenn	ij	4	across	0	1	17	1		

@@ -1,0 +1,115 @@
+bank	step	model	base	direction	impossible	example
+Hebrew	-1	silent	ה ימ	1	12	otaiin otain | otaiin otal | otaiin otedy | oteey otain | qokaiin otal
+Hebrew	-1	silent	ה ימ	-1	9	otaiin otain | otaiin otal | otaiin otedy | otedy qokain | otedy qokeedy
+Hebrew	-1	silent	י נ	1	19	okaiin otaiin | otedy okedy | otedy qokain | otedy qokedy | otedy qokeedy
+Hebrew	-1	silent	י נ	-1	19	okaiin otaiin | otedy okedy | otedy qokain | otedy qokedy | otedy qokeedy
+Hebrew	-1	silent	ימ ה	1	26	okaiin okal | okeey qokeedy | otedy qokain | otedy qokeedy | qokaiin okain
+Hebrew	-1	silent	ימ ה	-1	28	okaiin okal | okeey qokeedy | qokaiin okain | qokaiin okal | qokaiin otal
+CoReMA	1	four	h s d w	1	18	okaiin otaiin | okar okedy | okar otar | okedy qokedy | okeey qokeey
+CoReMA	1	four	h s d w	-1	18	okaiin okal | okaiin otaiin | okar okedy | okar otar | otaiin otedy
+CoReMA	1	silent	d h	1	7	otaiin otain | otaiin otal | otaiin otedy | otedy okedy | otedy qokedy
+CoReMA	1	silent	d h	-1	8	okaiin otaiin | otaiin otain | otaiin otal | otaiin otar | otaiin otedy
+CoReMA	1	silent	da de	1	0	
+CoReMA	1	silent	da de	-1	0	
+CoReMA	1	silent	da e	1	1	otaiin otedy
+CoReMA	1	silent	da e	-1	1	otaiin otedy
+CoReMA	1	silent	da i	1	0	
+CoReMA	1	silent	da i	-1	0	
+CoReMA	1	silent	da nu	1	12	okaiin otaiin | okar otar | otaiin otedy | otedy okedy | otedy qokedy
+CoReMA	1	silent	da nu	-1	17	okaiin otaiin | okar otar | otaiin otain | otaiin otal | otaiin otar
+CoReMA	-1	four	n s r nn	1	0	
+CoReMA	-1	four	n s r nn	-1	3	okaiin otaiin | qokeey qokaiin | qotchy qokchy
+CoReMA	-1	four	n s r m	1	3	otedy qokedy | qokeey qokedy | qotedy otedy
+CoReMA	-1	four	n s r m	-1	4	okaiin otaiin | qokedy otedy | qokeey qokaiin | qotedy otedy
+CoReMA	-1	four	n r s nn	1	10	otedy okedy | otedy qokain | otedy qokeedy | qokedy okedy | qokedy qoteedy
+CoReMA	-1	four	n r s nn	-1	11	okedy qokedy | okeedy qokeedy | okeey qokeey | otaiin otedy | qokedy okain
+CoReMA	-1	four	n nn s r	1	14	otaiin otain | otaiin otal | otaiin otedy | otedy okedy | oteey otain
+CoReMA	-1	four	n nn s r	-1	10	okedy qokedy | okeedy qokeedy | okeey qokeey | otedy okedy | oteey otain
+CoReMA	-1	four	n nn r s	1	8	otaiin otedy | otedy okedy | qokain otain | qokedy okedy | qokedy otedy
+CoReMA	-1	four	n nn r s	-1	6	okedy qokedy | otedy okedy | otedy qokedy | oteedy qokeedy | qokeey qokedy
+CoReMA	-1	four	n ch r s	1	20	otedy okedy | otedy qokain | otedy qokedy | otedy qokeedy | oteedy qokeedy
+CoReMA	-1	four	n ch r s	-1	23	okedy qokedy | otaiin otain | otaiin otal | otaiin otedy | otedy okedy
+CoReMA	-1	four	n ch r nn	1	18	otedy okedy | otedy qokain | otedy qokedy | otedy qokeedy | oteedy qokeedy
+CoReMA	-1	four	n ch r nn	-1	23	otaiin otain | otaiin otal | otaiin otar | otaiin otedy | otedy okedy
+CoReMA	-1	four	n nen r s	1	26	otaiin otain | otaiin otal | otaiin otedy | otedy okedy | otedy qokain
+CoReMA	-1	four	n nen r s	-1	27	okaiin otaiin | okar otar | okedy qokedy | otaiin otain | otaiin otal
+CoReMA	-1	four	n nen r nn	1	21	otaiin otain | otaiin otal | otaiin otedy | otedy okedy | otedy qokain
+CoReMA	-1	four	n nen r nn	-1	24	okaiin otaiin | okar otar | otaiin otain | otaiin otal | otaiin otar
+CoReMA	-1	four	n in r s	1	22	otaiin otedy | otedy okedy | otedy qokain | otedy qokedy | otedy qokeedy
+CoReMA	-1	four	n in r s	-1	23	okedy qokedy | otaiin otain | otaiin otal | otaiin otedy | otedy okedy
+CoReMA	-1	four	n in r m	1	19	otaiin otedy | otedy okedy | otedy qokain | otedy qokedy | otedy qokeedy
+CoReMA	-1	four	n in r m	-1	21	otaiin otain | otaiin otal | otaiin otedy | otedy okedy | otedy qokain
+CoReMA	-1	four	n m s r	1	21	otaiin otedy | otedy okedy | otedy qokain | otedy qokedy | otedy qokeedy
+CoReMA	-1	four	n m s r	-1	26	okedy qokedy | okeedy qokeedy | okeey qokeey | otaiin otain | otaiin otal
+CoReMA	-1	four	n m s nn	1	22	otaiin otedy | otedy okedy | otedy qokain | otedy qokedy | otedy qokeedy
+CoReMA	-1	four	n m s nn	-1	25	okedy qokedy | okeedy qokeedy | okeey qokeey | otaiin otain | otaiin otal
+CoReMA	-1	four	n m r s	1	14	otaiin otain | otaiin otal | otaiin otedy | otedy okedy | otedy qokain
+CoReMA	-1	four	n m r s	-1	16	okedy qokedy | otaiin otain | otaiin otal | otaiin otar | otaiin otedy
+CoReMA	-1	four	s z n r	1	6	okedy qokedy | okeey qokeey | qokaiin otal | qokedy oteedy | qokeey qokedy
+CoReMA	-1	four	s z n r	-1	7	qokaiin okain | qokaiin okal | qokaiin otal | qokedy okain | qokedy okedy
+CoReMA	-1	four	s z n nn	1	7	okedy qokedy | okeey qokeey | qokaiin otal | qokedy oteedy | qokeey qokedy
+CoReMA	-1	four	s z n nn	-1	8	qokaiin okain | qokaiin okal | qokaiin otal | qokedy okain | qokedy okedy
+CoReMA	-1	four	s in n z	1	18	okedy qokedy | okeey qokeey | otaiin otedy | otedy okedy | otedy qokain
+CoReMA	-1	four	s in n z	-1	26	okaiin otaiin | okar otar | otaiin otain | otaiin otal | otaiin otedy
+CoReMA	-1	four	s in n r	1	16	okedy qokedy | okeey qokeey | otaiin otedy | otedy okedy | otedy qokain
+CoReMA	-1	four	s in n r	-1	22	okaiin otaiin | okar otar | otaiin otain | otaiin otal | otaiin otedy
+CoReMA	-1	four	s in n nn	1	17	okedy qokedy | okeey qokeey | otaiin otedy | otedy okedy | otedy qokain
+CoReMA	-1	four	s in n nn	-1	24	okaiin otaiin | okar otar | otaiin otain | otaiin otal | otaiin otedy
+CoReMA	-1	four	r z n nn	1	1	qokaiin otal
+CoReMA	-1	four	r z n nn	-1	4	otaiin otain | otaiin otal | otaiin otedy | qokaiin otal
+CoReMA	-1	four	r z n m	1	5	otedy qokain | otedy qokedy | otedy qokeedy | qokaiin otal | qotedy otedy
+CoReMA	-1	four	r z n m	-1	8	otaiin otain | otaiin otal | otaiin otedy | otedy okedy | qokaiin otal
+CoReMA	-1	four	r s n nn	1	0	
+CoReMA	-1	four	r s n nn	-1	0	
+CoReMA	-1	four	r s n m	1	2	otedy okedy | qotedy otedy
+CoReMA	-1	four	r s n m	-1	1	qotedy otedy
+CoReMA	-1	four	r er n s	1	20	okedy qokedy | otaiin otain | otaiin otal | otaiin otar | otaiin otedy
+CoReMA	-1	four	r er n s	-1	19	okaiin otaiin | okar otar | otaiin otedy | otedy okedy | otedy qokain
+CoReMA	-1	four	r er n nn	1	19	otaiin otain | otaiin otal | otaiin otar | otaiin otedy | otedy okedy
+CoReMA	-1	four	r er n nn	-1	20	okaiin otaiin | okar otar | otaiin otain | otaiin otal | otaiin otedy
+CoReMA	-1	four	r er n m	1	20	otaiin otain | otaiin otal | otaiin otar | otaiin otedy | otedy okedy
+CoReMA	-1	four	r er n m	-1	22	okaiin otaiin | okar otar | otaiin otain | otaiin otal | otaiin otar
+CoReMA	-1	four	r nn n z	1	8	okaiin otaiin | okar otar | okedy qokedy | otaiin otedy | otedy qokedy
+CoReMA	-1	four	r nn n z	-1	7	otedy okedy | otedy qokedy | qokedy okedy | qokedy otedy | qokedy oteedy
+CoReMA	-1	four	r nn n s	1	6	okaiin otaiin | okar otar | okedy qokedy | otaiin otedy | otedy qokedy
+CoReMA	-1	four	r nn n s	-1	5	otedy okedy | otedy qokedy | qokedy okedy | qokedy otedy | qokedy oteedy
+CoReMA	-1	four	r nn n m	1	3	okaiin otaiin | okar otar | qotedy otedy
+CoReMA	-1	four	r nn n m	-1	1	otedy okedy
+CoReMA	-1	four	r cht n s	1	24	okaiin otaiin | okar otar | okedy qokedy | otaiin otain | otaiin otal
+CoReMA	-1	four	r cht n s	-1	23	okaiin okal | okaiin otaiin | okar okedy | okar otar | otaiin otain
+CoReMA	-1	four	r cht n nn	1	22	okaiin otaiin | okar otar | okedy qokedy | otaiin otain | otaiin otal
+CoReMA	-1	four	r cht n nn	-1	22	okaiin okal | okaiin otaiin | okar okedy | okar otar | otaiin otain
+CoReMA	-1	four	r in n s	1	15	okaiin otaiin | okedy qokedy | otaiin otain | otaiin otal | otaiin otedy
+CoReMA	-1	four	r in n s	-1	16	okaiin otaiin | otaiin otedy | otedy okedy | otedy qokain | otedy qokedy
+CoReMA	-1	four	r in n nn	1	12	okaiin otaiin | otaiin otain | otaiin otal | otaiin otedy | otedy okedy
+CoReMA	-1	four	r in n nn	-1	12	okaiin otaiin | otaiin otedy | otedy okedy | otedy qokedy | oteey otain
+CoReMA	-1	four	r in n m	1	12	okaiin otaiin | otaiin otain | otaiin otal | otaiin otedy | otedy okedy
+CoReMA	-1	four	r in n m	-1	10	okaiin otaiin | otaiin otedy | otedy okedy | otedy qokedy | oteey otain
+CoReMA	-1	four	r m n z	1	14	okedy qokedy | otaiin otain | otaiin otal | otaiin otedy | otedy okedy
+CoReMA	-1	four	r m n z	-1	15	otaiin otain | otaiin otal | otaiin otedy | otedy okedy | otedy qokain
+CoReMA	-1	four	r m n s	1	7	okedy qokedy | otaiin otedy | otedy okedy | otedy qokedy | qokedy otedy
+CoReMA	-1	four	r m n s	-1	13	otaiin otain | otaiin otal | otaiin otar | otaiin otedy | otedy okedy
+CoReMA	-1	four	r m n nn	1	3	otaiin otedy | otedy qokedy | qokedy otedy
+CoReMA	-1	four	r m n nn	-1	4	otaiin otedy | otedy qokedy | qokedy otedy | qotedy otedy
+CoReMA	-1	silent	n b	1	7	okaiin otaiin | okar otar | qokain otain | qokedy otedy | qokeedy oteedy
+CoReMA	-1	silent	n b	-1	7	otedy okedy | otedy qokedy | oteedy qokeedy | qokaiin otal | qokedy oteedy
+CoReMA	-1	silent	n s	1	2	otedy okedy | otedy qokedy
+CoReMA	-1	silent	n s	-1	2	okaiin otaiin | qokedy otedy
+CoReMA	-1	silent	n r	1	0	
+CoReMA	-1	silent	n r	-1	0	
+CoReMA	-1	silent	n nn	1	0	
+CoReMA	-1	silent	n nn	-1	0	
+CoReMA	-1	silent	n m	1	1	otaiin otedy
+CoReMA	-1	silent	n m	-1	1	otaiin otedy
+CoReMA	-1	silent	s n	1	6	okaiin otaiin | qokain otain | qokedy otedy | qokeedy oteedy | qokeey oteey
+CoReMA	-1	silent	s n	-1	6	otedy okedy | otedy qokedy | oteedy qokeedy | qokaiin otal | qokedy oteedy
+CoReMA	-1	silent	s z	1	0	
+CoReMA	-1	silent	s z	-1	0	
+CoReMA	-1	silent	r n	1	0	
+CoReMA	-1	silent	r n	-1	0	
+CoReMA	-1	silent	r nn	1	6	okaiin otaiin | okar otar | qokain otain | qokedy otedy | qokeedy oteedy
+CoReMA	-1	silent	r nn	-1	4	otedy okedy | otedy qokedy | oteedy qokeedy | qotchy qokchy
+CoReMA	-1	silent	r m	1	5	otaiin otain | otaiin otal | otaiin otedy | oteey otain | qotain oteedy
+CoReMA	-1	silent	r m	-1	5	otaiin otain | otaiin otal | otaiin otedy | oteey otain | qotain oteedy
+CoReMA	-1	silent	m n	1	0	
+CoReMA	-1	silent	m n	-1	0	

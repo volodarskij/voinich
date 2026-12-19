@@ -1,0 +1,1207 @@
+ed	kind	source	model	n	leaves	example
+ZL	split	qokaiin	qok aiin	76	12	f103r.19@18 f103r.20@13 f103r.20@24 f103r.43@51 f103r.53@12 f103v.6@41
+ZL	split	chey	che y	70	11	f103r.7@6 f103r.35@18 f103r.50@20 f103v.19@6 f103v.28@38 f103v.31@7
+ZL	split	chedy	che dy	70	12	f103r.45@25 f103r.53@29 f103v.17@8 f104r.1@7 f104r.7@38 f104r.17@28
+ZL	join	o l	ol	68	12	f103r.47@11 f104r.13@24 f104r.28@44 f104r.33@46 f104r.45@12 f104v.9@5
+ZL	split	otaiin	ot aiin	64	10	f103r.10@35 f104r.44@50 f104r.45@38 f104r.45@44 f104v.2@23 f104v.10@25
+ZL	split	oteey	ot eey	47	11	f103r.11@4 f103r.12@15 f103r.24@52 f103r.39@29 f103r.52@8 f103v.7@18
+ZL	split	oteedy	ot eedy	46	11	f103r.10@53 f103r.41@23 f103r.45@37 f103v.14@37 f103v.17@19 f103v.18@39
+ZL	split	otal	ot al	46	12	f103r.21@19 f103v.17@46 f103v.25@29 f104r.14@46 f105v.12@43 f105v.26@23
+ZL	split	otar	ot ar	44	12	f103r.22@54 f103v.14@49 f103v.45@41 f104r.8@52 f104r.19@12 f105r.35@34
+ZL	split	otain	ot ain	39	11	f103r.11@9 f103r.28@39 f103v.16@29 f103v.24@32 f103v.24@37 f104r.6@52
+ZL	split	cheey	che ey	39	12	f103r.50@15 f103r.50@41 f103v.4@2 f104r.44@10 f104v.7@13 f104v.25@42
+ZL	split	okaiin	ok aiin	38	12	f103r.19@1 f103r.31@19 f103r.31@47 f103v.20@12 f103v.33@21 f104r.37@1
+ZL	split	otedy	ot edy	37	9	f103r.12@39 f103r.32@27 f103r.40@35 f103v.27@37 f103v.30@30 f105r.18@37
+ZL	split	qokar	qok ar	36	11	f103r.13@22 f104r.8@34 f104r.17@23 f104v.24@56 f106r.9@36 f106v.22@24
+ZL	split	qokeey	qok eey	35	9	f103r.27@13 f103r.44@7 f103r.46@31 f103r.53@23 f103v.31@11 f103v.36@10
+ZL	split	cheol	che ol	32	10	f103r.46@15 f103v.6@16 f104r.35@36 f104v.34@35 f106r.11@8 f106v.10@8
+ZL	split	qotain	qot ain	31	10	f103r.24@32 f103r.50@46 f103v.25@23 f104r.6@40 f104v.34@11 f104v.38@18
+ZL	split	qotaiin	qot aiin	30	9	f104r.27@15 f104v.35@30 f104v.41@42 f105v.3@58 f106v.23@33 f106v.28@30
+ZL	join	y qok	yqok	29	10	f103r.17@7 f103v.34@16 f105r.21@15 f106v.5@10 f107r.14@46 f107r.40@12
+ZL	join	chedy qok	chedyqok	29	11	f103r.18@4 f103v.6@48 f104r.12@10 f104r.45@26 f104v.20@39 f104v.22@3
+ZL	split	qokain	qok ain	29	9	f103r.19@30 f103v.14@43 f103v.46@9 f104r.18@12 f104r.41@38 f104v.6@37
+ZL	split	chdy	ch dy	28	10	f103v.43@42 f104v.16@40 f105r.18@59 f106r.2@31 f106r.18@62 f106r.35@16
+ZL	join	ey qo	eyqo	27	9	f103r.19@9 f103v.40@13 f104r.16@26 f104r.27@52 f104r.44@13 f104v.7@16
+ZL	split	qoky	qok y	27	9	f103r.21@38 f103r.49@42 f103v.6@32 f103v.11@16 f104v.40@37 f106r.6@60
+ZL	split	sheey	she ey	27	11	f103r.27@26 f103r.43@11 f103v.34@6 f104r.28@21 f104v.26@7 f105r.26@5
+ZL	split	chol	ch ol	27	8	f103r.31@6 f104r.20@28 f104r.23@34 f104r.23@54 f104r.39@26 f104v.19@7
+ZL	split	qoteedy	qot eedy	27	12	f103r.45@30 f103v.4@25 f104v.4@1 f104v.10@18 f105r.28@19 f106v.41@39
+ZL	join	aiin ch	aiinch	27	11	f104r.19@3 f104v.16@23 f105v.2@44 f106r.24@46 f106r.44@15 f106v.4@13
+ZL	split	chckhy	ch ckhy	26	9	f103r.17@24 f103r.23@19 f103v.31@40 f103v.44@21 f103v.46@15 f104r.25@23
+ZL	split	qotar	qot ar	26	9	f103r.22@37 f103v.9@48 f103v.27@42 f104r.19@19 f104r.36@8 f104v.9@47
+ZL	split	cheody	che ody	25	10	f103v.33@27 f104r.13@34 f104r.20@35 f104v.30@12 f105r.2@51 f105r.14@40
+ZL	split	shey	she y	24	7	f103r.17@4 f103r.20@20 f103r.44@13 f103r.50@8 f103v.6@5 f103v.36@6
+ZL	split	dair	d air	24	9	f103v.8@16 f105r.27@1 f105v.34@22 f106r.23@14 f106r.41@1 f106v.5@61
+ZL	split	sheol	she ol	23	9	f103r.35@26 f103r.40@19 f103r.42@6 f103r.49@25 f103v.14@6 f104v.6@11
+ZL	split	char	ch ar	23	10	f103v.17@42 f103v.20@4 f104r.1@12 f104r.24@6 f104r.28@36 f104r.33@30
+ZL	split	qokchedy	qok chedy	23	6	f104r.43@15 f104v.16@44 f104v.22@8 f104v.22@22 f104v.27@27 f106r.21@8
+ZL	join	shedy qok	shedyqok	22	10	f103r.24@12 f103r.32@6 f103r.46@26 f103r.49@37 f103v.7@40 f103v.14@21
+ZL	split	lkaiin	lk aiin	22	8	f103r.52@45 f104r.24@38 f104r.41@26 f105r.15@29 f106r.40@18 f107r.8@32
+ZL	join	y che	yche	22	10	f103v.4@1 f104r.6@1 f104r.44@9 f104v.31@1 f104v.44@6 f105v.10@7
+ZL	join	s aiin	saiin	22	9	f104r.2@31 f104r.2@45 f104r.45@14 f104v.14@25 f104v.22@37 f105r.11@39
+ZL	join	aiin che	aiinche	22	9	f104v.25@53 f104v.38@46 f105v.26@29 f106r.11@4 f106r.11@13 f106r.20@3
+ZL	split	chcthy	ch cthy	21	9	f103r.22@42 f103v.29@22 f104r.40@39 f104v.25@31 f106v.4@17 f106v.43@55
+ZL	split	sain	s ain	21	10	f103v.8@1 f103v.25@1 f104r.1@64 f106v.19@38 f107v.3@1 f108r.28@1
+ZL	split	qopchedy	qo p chedy	21	10	f104r.1@16 f104r.1@31 f104r.1@56 f105r.6@17 f105r.29@38 f105v.29@41
+ZL	split	shckhy	sh ckhy	20	6	f103r.12@9 f103r.20@7 f103r.31@25 f103r.33@18 f103r.40@13 f103v.28@18
+ZL	join	y k	yk	20	9	f103r.35@21 f103v.24@44 f106v.1@56 f106v.11@54 f106v.26@27 f106v.39@11
+ZL	join	y t	yt	20	10	f104r.2@39 f104v.22@61 f105r.20@9 f105r.30@21 f106v.6@39 f107r.18@11
+ZL	split	shedy	she dy	19	9	f103r.7@40 f103r.22@32 f103r.38@47 f103v.12@9 f106v.11@39 f107v.45@29
+ZL	join	o r	or	19	8	f105v.32@54 f106r.6@29 f106r.30@15 f106r.34@21 f106v.8@10 f107v.26@45
+ZL	split	chey	ch ey	18	7	f103r.11@27 f103r.19@7 f103v.7@14 f103v.32@8 f104r.33@53 f104v.4@38
+ZL	split	chedar	che dar	18	7	f104r.28@9 f106r.16@41 f106r.24@38 f106v.44@37 f108v.21@20 f108v.32@38
+ZL	split	qotedy	qot edy	17	9	f103r.13@11 f103v.5@46 f106r.36@20 f106v.11@44 f107v.8@43 f108r.21@34
+ZL	split	chal	ch al	17	8	f103r.31@15 f104r.24@44 f106r.29@6 f106v.42@3 f107r.25@8 f107r.40@20
+ZL	join	aiin sh	aiinsh	17	7	f103r.31@21 f103v.20@14 f103v.32@21 f103v.40@29 f103v.43@16 f106r.20@15
+ZL	join	y l	yl	17	9	f103r.49@45 f103v.34@47 f103v.39@49 f105v.17@11 f107v.29@51 f108v.1@30
+ZL	join	dy qok	dyqok	17	7	f103r.54@20 f104r.10@30 f104v.16@42 f104v.31@24 f104v.40@35 f106r.7@16
+ZL	join	dy qo	dyqo	17	9	f104r.5@53 f104r.7@41 f105v.18@40 f105v.29@30 f106v.35@45 f107v.20@32
+ZL	split	chedaiin	che daiin	17	7	f104r.35@15 f104v.4@8 f104v.9@39 f104v.24@44 f105v.4@38 f105v.18@6
+ZL	split	qokey	qok ey	16	5	f103r.17@8 f103r.33@13 f103v.14@26 f107v.47@26 f107v.48@7 f108r.22@32
+ZL	split	qokal	qok al	16	9	f103r.24@17 f103r.31@31 f103r.33@30 f103r.43@26 f104r.33@25 f106r.40@35
+ZL	split	qoteey	qot eey	16	10	f103r.40@40 f103v.17@13 f104r.41@1 f104v.42@27 f106r.44@7 f107r.4@14
+ZL	split	otam	ot am	16	10	f103r.40@51 f103v.14@57 f103v.21@44 f104v.20@64 f105r.36@41 f106v.12@57
+ZL	join	ain ch	ainch	15	9	f103r.11@24 f103v.46@12 f104r.23@31 f108r.23@12 f111r.53@22 f111v.17@26
+ZL	split	sar	s ar	15	6	f103r.17@1 f103v.31@46 f104r.12@31 f104r.25@1 f104v.36@1 f104v.37@34
+ZL	split	oty	ot y	15	7	f103r.17@35 f103r.24@22 f103v.25@33 f103v.35@36 f103v.39@47 f106r.44@39
+ZL	split	kaiin	k aiin	15	7	f103r.31@10 f104r.36@40 f104v.30@7 f104v.33@18 f105v.30@39 f106v.11@55
+ZL	split	qotal	qot al	15	8	f103r.39@19 f103r.43@16 f103v.20@35 f104r.14@20 f104r.24@10 f104r.39@21
+ZL	split	qotchedy	qot chedy	15	6	f103v.9@40 f104r.12@7 f104v.8@40 f104v.20@36 f111r.6@54 f112r.8@17
+ZL	split	qodaiin	qo daiin	15	6	f104r.4@22 f104r.4@29 f104r.25@16 f104v.26@12 f105v.2@20 f106v.10@18
+ZL	split	okar	ok ar	15	6	f104r.7@49 f104r.11@36 f104r.37@30 f108r.44@10 f108v.8@45 f108v.10@30
+ZL	split	otair	ot air	15	6	f104v.2@54 f104v.30@30 f105v.7@13 f105v.20@22 f105v.30@23 f105v.30@28
+ZL	split	aiiin	ai iin	15	7	f105r.7@17 f105r.24@29 f105r.33@38 f106v.14@27 f107r.22@46 f107v.3@8
+ZL	split	lkar	lk ar	14	8	f103r.19@41 f103v.9@55 f104v.18@23 f106r.35@12 f107r.33@45 f107v.16@45
+ZL	split	lkeedy	l keedy	14	7	f103r.28@54 f103v.43@36 f104r.8@9 f104v.31@42 f107v.41@41 f108r.47@28
+ZL	split	chl	ch l	14	7	f104r.5@23 f105v.16@14 f107r.28@8 f111r.27@32 f112v.43@24 f115r.6@39
+ZL	join	edy qok	edyqok	14	8	f104r.21@5 f104r.24@51 f104v.10@8 f104v.19@37 f104v.21@9 f106v.36@7
+ZL	join	eedy qok	eedyqok	14	9	f104v.9@21 f105r.35@18 f107v.48@3 f108r.46@3 f108v.32@51 f111r.47@3
+ZL	join	daiin o	daiino	14	8	f104v.24@47 f105v.36@48 f106v.21@19 f107r.13@39 f107v.5@37 f107v.33@12
+ZL	split	qokeeey	qokee ey	13	7	f103r.28@8 f103v.32@1 f104v.40@1 f104v.44@22 f105v.34@15 f107r.3@13
+ZL	split	sheedy	she edy	13	6	f103v.12@48 f104r.4@3 f104v.19@34 f104v.21@6 f104v.35@9 f106r.40@24
+ZL	split	olaiin	ol aiin	13	8	f103v.18@33 f106v.19@26 f107v.19@6 f107v.22@8 f107v.24@5 f108v.14@27
+ZL	join	r o	ro	13	7	f104r.2@43 f104r.3@5 f104r.39@52 f105r.28@53 f105r.35@13 f105v.8@61
+ZL	split	chedal	che dal	13	6	f104r.4@16 f104r.8@28 f104r.10@4 f104v.5@27 f105v.22@15 f108r.30@6
+ZL	join	daiin ch	daiinch	13	7	f104r.4@31 f104r.15@7 f104r.25@18 f105v.34@6 f105v.35@35 f106v.24@30
+ZL	split	qokol	qok ol	13	6	f104r.9@15 f104v.11@40 f104v.11@45 f104v.20@44 f106v.24@23 f107v.8@24
+ZL	split	chear	che ar	13	7	f104r.21@15 f106r.28@42 f108v.39@28 f111v.10@41 f111v.21@55 f111v.28@14
+ZL	split	cheedy	che edy	13	7	f104v.10@5 f104v.41@36 f104v.42@21 f108r.35@42 f108r.38@9 f108v.33@45
+ZL	split	chedain	che dain	13	7	f104v.33@45 f104v.38@50 f105v.20@15 f107r.4@7 f108r.9@6 f111r.8@7
+ZL	join	aiin o	aiino	13	7	f104v.40@21 f105r.20@34 f105r.22@19 f105v.31@18 f105v.35@30 f106r.38@42
+ZL	split	lky	lk y	13	7	f106r.24@35 f106r.27@22 f107r.48@12 f107r.48@37 f108v.1@28 f108v.21@17
+ZL	join	ey q	eyq	12	6	f103r.11@29 f107r.2@55 f107v.18@12 f107v.29@41 f108r.8@44 f111r.2@20
+ZL	split	checkhy	che ckhy	12	5	f103r.13@27 f103r.38@34 f103v.28@6 f103v.34@31 f108v.24@13 f108v.50@36
+ZL	join	ar ch	arch	12	7	f103r.22@40 f103r.35@6 f104r.22@6 f104r.40@37 f107v.17@12 f108r.26@50
+ZL	split	opchedy	op chedy	12	7	f103r.24@25 f103r.30@40 f103v.17@50 f103v.30@12 f104v.1@29 f105v.13@6
+ZL	split	lkain	l kain	12	7	f103v.45@18 f104r.13@25 f107v.38@46 f107v.41@53 f108v.37@36 f111v.21@30
+ZL	join	r aiin	raiin	11	7	f103r.17@39 f104v.27@43 f105r.15@10 f105r.22@42 f105v.17@3 f107r.2@28
+ZL	split	lor	l or	11	5	f103r.21@60 f107r.2@62 f107v.40@20 f111r.4@58 f111v.10@17 f112v.25@45
+ZL	split	sheckhy	she ckhy	11	5	f103r.23@6 f103r.30@11 f103v.35@23 f103v.45@29 f108r.45@5 f108v.12@8
+ZL	join	edy qo	edyqo	11	7	f104r.1@28 f104v.11@5 f104v.32@50 f105r.26@50 f108r.15@30 f108v.18@26
+ZL	join	chedy qo	chedyqo	11	7	f104r.7@22 f106v.13@9 f107r.45@6 f107v.5@44 f112r.12@2 f113r.13@55
+ZL	split	air	ai r	11	7	f104r.10@25 f104v.37@40 f105r.14@24 f105v.8@59 f105v.22@21 f106v.24@40
+ZL	split	aiir	ai ir	11	5	f104r.23@50 f104v.1@41 f104v.36@4 f105r.19@58 f105v.29@14 f105v.33@44
+ZL	join	al ch	alch	11	8	f104r.27@25 f106v.13@21 f107r.48@5 f108r.36@33 f111r.13@28 f111v.1@10
+ZL	split	qokchy	qok chy	11	6	f104v.6@16 f104v.15@24 f104v.19@40 f106r.23@33 f106v.22@6 f107r.1@21
+ZL	split	raiin	r aiin	11	8	f104v.41@31 f105r.2@15 f106r.6@30 f106r.27@25 f106r.28@18 f108r.13@6
+ZL	join	dy qot	dyqot	11	6	f105r.6@27 f106v.16@24 f106v.29@16 f106v.33@9 f107r.50@20 f112r.11@5
+ZL	join	y kee	ykee	11	8	f105r.14@13 f106v.42@50 f107r.11@24 f108r.41@30 f108v.14@17 f111r.23@21
+ZL	split	lkchedy	lk chedy	11	4	f106r.3@12 f113r.13@40 f113r.23@55 f113r.26@10 f113r.29@32 f114v.31@19
+ZL	split	cheo	che o	11	5	f106r.21@16 f106v.8@7 f106v.21@12 f107r.33@13 f111v.10@20 f114r.16@41
+ZL	split	okain	ok ain	10	5	f103r.11@22 f103r.22@7 f103v.20@30 f103v.28@33 f106r.16@8 f106v.4@23
+ZL	split	shar	sh ar	10	7	f103r.12@31 f104r.26@1 f106v.23@8 f106v.25@13 f107r.23@9 f111r.1@11
+ZL	split	pchedy	p chedy	10	6	f103r.21@42 f103v.9@34 f103v.12@39 f104r.43@29 f104v.32@1 f106v.32@42
+ZL	join	y ok	yok	10	7	f103r.22@6 f107r.7@15 f107r.24@9 f111r.29@27 f111v.45@38 f113r.37@27
+ZL	split	okeey	oke ey	10	5	f103r.27@53 f103r.50@30 f107v.47@43 f108r.8@41 f108r.45@27 f108v.25@7
+ZL	split	yteedy	yt eedy	10	8	f103r.33@41 f104r.16@50 f104r.29@16 f104r.41@32 f105r.5@6 f107r.10@1
+ZL	join	edy qot	edyqot	10	7	f103r.40@37 f104v.8@37 f106r.10@49 f107r.3@24 f107v.5@11 f108r.6@37
+ZL	split	cheal	che al	10	4	f103r.43@4 f108v.43@8 f108v.49@22 f108v.52@36 f111r.44@55 f111r.48@46
+ZL	split	qoty	qot y	10	6	f103r.52@27 f103r.54@27 f104r.16@41 f104v.9@57 f104v.41@27 f106r.18@58
+ZL	split	cheky	che ky	10	8	f103v.5@13 f104v.14@30 f105r.34@7 f107v.4@5 f111r.19@38 f112v.36@35
+ZL	split	qokam	qok am	10	9	f103v.6@53 f104r.24@54 f106r.7@18 f107v.27@52 f107v.32@46 f108v.32@55
+ZL	join	ar o	aro	10	6	f103v.20@6 f103v.44@12 f104r.8@37 f104r.36@54 f106v.45@26 f107r.34@47
+ZL	split	otchedy	ot chedy	10	7	f104r.7@20 f106r.19@1 f108v.5@19 f112v.13@10 f113r.10@60 f113r.42@28
+ZL	split	dam	d am	10	7	f104r.9@25 f104r.22@60 f104v.1@65 f105r.20@58 f105r.24@61 f108v.5@56
+ZL	join	ar sh	arsh	10	8	f104r.19@14 f106v.13@31 f108r.19@12 f111v.19@35 f112r.37@41 f113r.31@21
+ZL	split	qokchdy	qok chdy	10	9	f104r.20@14 f105v.13@13 f106v.24@16 f107r.25@32 f112r.34@42 f112v.9@40
+ZL	split	cheor	che or	10	5	f104r.22@43 f104v.9@32 f104v.24@7 f106r.43@33 f107r.26@3 f107r.46@25
+ZL	split	lkain	lk ain	10	5	f104r.23@29 f107r.24@23 f111v.24@24 f111v.28@19 f111v.30@55 f111v.35@17
+ZL	split	kar	k ar	10	8	f104r.26@10 f105r.34@12 f105v.15@7 f106v.1@57 f106v.39@12 f107r.28@1
+ZL	split	cheeo	chee o	10	7	f104r.28@40 f104v.10@54 f106r.25@8 f107r.11@1 f111v.42@1 f113r.19@5
+ZL	join	eedy qo	eedyqo	10	7	f104v.16@4 f106v.32@18 f106v.32@24 f107v.11@47 f111r.29@56 f111v.26@28
+ZL	split	qokedy	qoke dy	10	6	f106r.23@20 f107v.2@23 f108r.26@28 f108r.27@44 f108r.30@20 f108r.31@47
+ZL	join	ol she	olshe	9	6	f103r.7@38 f103r.43@9 f111r.5@14 f111v.27@1 f112r.32@18 f113v.45@10
+ZL	join	y sh	ysh	9	8	f103r.19@13 f104r.16@44 f106v.34@20 f107r.16@41 f108r.8@10 f111r.1@36
+ZL	split	qokey	qoke y	9	7	f103r.30@18 f107v.47@21 f108v.37@23 f111r.22@64 f111v.9@46 f112v.11@22
+ZL	split	qokedy	qok edy	9	7	f103r.32@11 f105r.21@16 f108v.12@30 f108v.38@32 f111r.8@31 f111v.2@46
+ZL	split	qotey	qot ey	9	5	f103r.41@12 f103v.32@12 f104r.17@18 f108r.6@40 f108v.20@50 f108v.40@33
+ZL	split	sheal	she al	9	5	f103r.43@21 f103r.44@17 f103v.12@4 f103v.40@6 f107r.10@33 f108v.45@23
+ZL	split	okeeo	okee o	9	6	f103r.47@7 f104r.30@1 f107r.21@44 f107v.41@12 f111r.40@50 f111r.45@39
+ZL	join	ol k	olk	9	5	f103r.48@48 f103v.40@20 f106v.23@1 f107r.35@46 f107v.3@22 f107v.21@6
+ZL	split	rain	r ain	9	5	f103v.40@45 f103v.44@17 f108r.25@55 f114v.30@53 f115v.35@38 f116r.19@44
+ZL	split	qokair	qok air	9	6	f104r.11@14 f104v.31@26 f105r.35@22 f107v.8@13 f107v.10@13 f107v.13@21
+ZL	split	sheody	she ody	9	7	f104r.26@13 f106r.33@15 f106v.40@3 f107r.43@17 f108r.31@5 f112r.39@34
+ZL	split	qotchdy	qot chdy	9	5	f104v.15@59 f104v.17@38 f104v.29@36 f106v.11@27 f106v.16@26 f111r.8@62
+ZL	split	qokor	qok or	9	5	f105r.6@46 f105v.30@12 f106r.7@28 f106v.28@15 f107r.35@21 f107v.27@42
+ZL	split	chdaiin	ch daiin	9	4	f105r.18@30 f105v.36@46 f106v.24@28 f114r.6@49 f114r.10@24 f114v.8@25
+ZL	split	otol	ot ol	9	6	f105r.21@34 f106r.18@19 f106v.44@49 f107v.11@40 f112v.44@18 f113v.26@47
+ZL	split	om	o m	9	6	f107r.25@55 f107r.48@52 f108r.19@52 f108v.10@40 f111r.7@68 f113r.4@65
+ZL	split	qokchey	qok chey	9	4	f107r.36@31 f107r.38@38 f107v.11@16 f107v.38@11 f108r.6@45 f113r.25@57
+ZL	split	okey	oke y	8	5	f103r.4@24 f103v.39@17 f103v.45@1 f108v.18@17 f108v.37@28 f111r.22@28
+ZL	split	chdar	ch dar	8	6	f103r.4@28 f104r.19@7 f104v.20@59 f107v.22@23 f108r.6@52 f108r.35@19
+ZL	split	shey	sh ey	8	5	f103r.19@14 f103r.51@13 f103v.40@11 f104v.37@43 f106v.22@34 f111r.15@18
+ZL	split	shcthy	sh cthy	8	4	f103r.24@38 f103r.32@32 f103r.38@15 f106v.34@21 f111v.10@52 f111v.20@38
+ZL	split	qokechy	qoke chy	8	6	f103r.27@1 f104r.14@13 f108r.2@49 f111r.32@56 f111r.41@18 f113v.4@31
+ZL	split	oraiin	or aiin	8	7	f103r.32@38 f104r.37@24 f105v.15@52 f106v.8@1 f107r.11@31 f107v.26@1
+ZL	split	shedain	she dain	8	6	f103r.35@31 f108v.32@5 f108v.47@14 f111r.26@42 f111r.31@11 f113r.36@13
+ZL	split	shdy	sh dy	8	6	f103r.36@30 f103r.53@19 f104r.10@28 f106r.36@41 f106v.35@32 f113r.16@22
+ZL	split	lkedy	lke dy	8	4	f103v.17@25 f108r.9@23 f108r.18@39 f108r.49@49 f108r.49@54 f108v.38@45
+ZL	split	ror	r or	8	5	f103v.24@17 f106r.13@46 f106r.30@16 f111r.1@51 f112r.12@43 f115r.29@43
+ZL	split	chees	che es	8	6	f103v.38@7 f106r.2@15 f106r.25@48 f107r.45@32 f111v.50@34 f114r.37@37
+ZL	split	shol	sh ol	8	5	f103v.39@28 f104v.6@7 f104v.10@1 f107r.29@14 f107v.3@20 f108r.22@7
+ZL	join	al o	alo	8	6	f104r.12@34 f105v.10@52 f105v.28@8 f106v.26@48 f107v.3@32 f113r.4@63
+ZL	split	qoaiin	qo aiin	8	7	f104r.37@14 f105v.36@18 f108r.27@17 f112r.20@1 f113r.11@33 f113r.12@13
+ZL	split	olkaiin	olk aiin	8	6	f104r.40@8 f105r.20@24 f105v.17@33 f106v.6@23 f108r.16@7 f113r.18@19
+ZL	join	eo l	eol	8	5	f104r.43@55 f104v.7@5 f104v.29@26 f108r.49@30 f112r.7@16 f113r.11@26
+ZL	split	qotol	qot ol	8	5	f104v.4@22 f104v.11@35 f104v.17@45 f104v.19@29 f105v.3@26 f107v.5@14
+ZL	split	cheos	che os	8	6	f104v.10@49 f106r.3@27 f106v.29@25 f107r.3@8 f113v.24@17 f114v.34@45
+ZL	join	dy ch	dych	8	6	f104v.38@11 f106r.27@35 f106v.42@46 f108r.36@37 f112r.13@10 f112r.18@37
+ZL	split	okeeey	okee ey	8	7	f104v.44@16 f105r.18@24 f105r.24@16 f106v.46@24 f107r.19@39 f111v.46@26
+ZL	split	ches	che s	8	7	f105r.2@31 f106v.40@13 f111v.27@29 f113r.6@32 f114r.23@34 f115v.35@29
+ZL	split	lkeey	lk eey	8	5	f105r.33@15 f108r.37@17 f108v.47@46 f111r.8@57 f111r.27@35 f111v.38@51
+ZL	split	ycheey	yche ey	8	6	f105v.15@1 f106v.12@1 f106v.29@1 f107v.13@1 f108v.47@1 f111r.41@1
+ZL	split	chor	ch or	8	5	f105v.35@26 f106v.23@12 f107v.19@12 f113r.11@54 f113r.11@58 f113r.31@43
+ZL	split	chedy	ch edy	8	6	f105v.35@40 f106r.2@46 f108v.17@12 f113r.16@41 f113v.36@45 f114r.16@59
+ZL	split	chy	ch y	8	6	f106r.27@30 f106r.44@19 f106v.42@48 f108v.41@45 f111v.19@48 f113r.10@21
+ZL	split	sair	s air	8	5	f106v.32@36 f107r.10@51 f107r.17@1 f108v.26@1 f111v.21@1 f114r.20@1
+ZL	split	chos	ch os	8	5	f106v.46@53 f112v.26@44 f113r.8@36 f113r.46@50 f114r.40@51 f114r.43@29
+ZL	split	okedy	oke dy	8	3	f108r.27@39 f108r.33@19 f108r.33@37 f108r.36@25 f108r.47@23 f108r.50@29
+ZL	join	or che	orche	8	5	f108v.39@35 f111v.10@18 f111v.37@36 f112r.3@1 f112r.33@30 f112v.29@22
+ZL	split	oain	o ain	7	4	f103r.10@8 f103r.12@1 f107v.39@18 f111r.45@1 f111v.35@1 f112r.5@32
+ZL	split	sor	s or	7	6	f103r.10@59 f104r.15@1 f112r.13@1 f112r.32@1 f113r.6@1 f114v.25@1
+ZL	split	qopchdy	qo p chdy	7	7	f103v.5@39 f105r.26@32 f106v.9@36 f107v.5@49 f112r.35@11 f113r.34@47
+ZL	join	al sh	alsh	7	6	f103v.9@4 f107r.21@24 f107r.31@26 f108r.14@41 f111v.20@9 f113r.31@25
+ZL	join	l che	lche	7	4	f103v.19@28 f103v.31@6 f103v.38@6 f105r.5@21 f107r.24@13 f111v.27@39
+ZL	split	tar	t ar	7	5	f103v.21@37 f107r.18@12 f107r.50@52 f107v.9@48 f111v.13@55 f113r.30@43
+ZL	split	rar	r ar	7	6	f103v.30@52 f103v.42@18 f104r.20@32 f107r.19@8 f108v.39@20 f111v.21@14
+ZL	split	opchey	opch ey	7	6	f103v.33@44 f104r.12@46 f104r.16@35 f105r.28@13 f108r.35@8 f111v.45@27
+ZL	join	y r	yr	7	6	f103v.42@17 f104v.41@30 f106r.27@24 f108v.39@19 f115v.29@54 f116r.27@55
+ZL	split	chckhey	chckh ey	7	6	f103v.43@6 f104r.22@48 f104r.25@9 f111v.47@43 f113v.34@46 f115r.33@22
+ZL	split	otchdy	ot chdy	7	4	f104r.6@46 f104v.41@49 f105r.2@20 f105r.5@38 f114r.40@55 f115r.16@52
+ZL	split	odaiin	o daiin	7	5	f104r.7@14 f105r.34@15 f105v.35@34 f106v.42@38 f107v.39@39 f115r.35@46
+ZL	split	qotam	qot am	7	5	f104r.12@52 f106v.16@54 f112v.3@42 f112v.18@38 f113v.25@61 f113v.39@50
+ZL	split	shody	sh ody	7	4	f104r.16@56 f104r.29@11 f106v.6@6 f106v.31@8 f106v.35@1 f113v.30@45
+ZL	split	otor	ot or	7	6	f104r.19@49 f105v.2@60 f106v.34@51 f107r.1@27 f113v.8@52 f113v.10@51
+ZL	join	ol kee	olkee	7	5	f104r.23@36 f105v.4@31 f112v.23@5 f112v.28@18 f113v.25@47 f113v.42@2
+ZL	split	qokeeo	qokee o	7	6	f104r.30@24 f104v.14@8 f106r.6@24 f107r.24@28 f108v.9@1 f111r.32@11
+ZL	split	oteody	ot eody	7	6	f104r.37@34 f106v.28@37 f111r.15@22 f111r.18@14 f112v.31@14 f113v.4@52
+ZL	split	lchey	l chey	7	6	f104v.10@59 f106r.25@15 f106v.13@37 f111v.35@22 f113r.43@40 f115v.9@53
+ZL	split	ram	r am	7	6	f104v.15@66 f108r.37@60 f113v.11@57 f114r.30@68 f114v.36@48 f115r.19@70
+ZL	split	ytaiin	yt aiin	7	5	f104v.18@27 f104v.22@52 f105v.36@24 f106r.20@1 f107r.7@1 f107r.48@46
+ZL	split	kchedy	kch edy	7	5	f104v.32@7 f106v.6@11 f106v.35@26 f106v.35@36 f113r.14@45 f114v.15@51
+ZL	split	okchedy	okch edy	7	6	f104v.40@8 f107r.4@58 f108r.15@26 f108r.30@26 f112v.10@10 f113r.35@27
+ZL	split	aral	ar al	7	6	f105r.15@56 f106v.26@46 f108v.45@58 f113r.42@59 f113v.10@20 f114v.21@54
+ZL	join	y ch	ych	7	6	f105r.26@46 f106r.18@61 f106v.42@2 f107r.12@1 f111v.19@47 f115r.27@19
+ZL	split	okair	ok air	7	3	f105r.29@27 f105v.3@21 f105v.16@17 f107r.22@51 f107r.49@18 f107r.49@33
+ZL	split	kal	k al	7	4	f105r.35@31 f107r.25@12 f107r.31@35 f107v.3@24 f111r.17@41 f111v.26@24
+ZL	split	lkaiin	l kaiin	7	4	f105v.7@7 f106r.30@7 f107r.21@49 f113r.44@17 f113v.20@1 f113v.46@2
+ZL	split	opchedy	o p chedy	7	6	f105v.8@32 f106v.40@28 f107v.5@42 f108r.25@33 f111v.34@31 f115r.8@52
+ZL	split	okeey	ok eey	7	5	f105v.33@30 f107r.3@38 f107r.9@22 f111r.2@31 f112r.45@36 f112v.3@24
+ZL	split	ched	che d	7	5	f106r.2@42 f108r.47@47 f108v.9@46 f112r.32@43 f113r.2@44 f114r.15@57
+ZL	split	olchedy	ol chedy	7	5	f106r.6@47 f111r.6@26 f111r.9@16 f112v.43@27 f113v.14@34 f113v.43@39
+ZL	split	chody	cho dy	7	4	f106r.33@21 f106v.12@43 f107r.25@27 f107v.48@19 f112r.18@29 f115r.36@15
+ZL	split	okeol	oke ol	7	2	f107r.10@14 f107v.8@19 f107v.29@10 f108r.33@24 f108r.36@7 f108r.48@14
+ZL	split	oaiin	o aiin	7	5	f107r.19@1 f107v.32@4 f111r.19@33 f113r.46@1 f114v.33@11 f114v.34@11
+ZL	split	chaiin	ch aiin	7	5	f107r.36@20 f111r.53@25 f112v.39@23 f112v.46@9 f114r.32@11 f114v.15@18
+ZL	join	l k	lk	7	5	f107r.42@50 f108v.31@58 f111v.8@34 f111v.9@17 f113r.39@10 f113r.47@36
+ZL	split	okam	ok am	6	5	f103r.10@21 f104r.44@56 f104v.38@57 f108r.50@47 f114r.12@58 f116r.4@31
+ZL	join	ol o	olo	6	5	f103r.10@6 f103v.18@7 f106r.16@19 f111v.34@29 f113v.25@39 f114v.34@9
+ZL	join	ol ke	olke	6	4	f103r.11@49 f103v.16@34 f108r.48@17 f108v.46@33 f111v.8@13 f112r.20@16
+ZL	split	okeal	oke al	6	4	f103r.24@7 f108v.10@25 f108v.18@12 f111r.37@45 f111v.1@49 f112r.35@22
+ZL	join	iin ch	iinch	6	5	f103r.31@3 f112v.36@21 f113r.23@21 f114r.14@9 f114v.13@16 f115v.38@41
+ZL	split	chain	ch ain	6	4	f103r.35@8 f107r.31@47 f107r.50@1 f107v.7@14 f114r.7@44 f115v.39@7
+ZL	split	kain	k ain	6	5	f103r.35@22 f103v.24@45 f107r.9@52 f111r.53@21 f112v.46@37 f113v.48@34
+ZL	split	otey	ot ey	6	5	f103r.36@34 f105r.5@44 f112r.11@23 f113v.25@19 f116r.6@18 f116r.7@15
+ZL	join	iin che	iinche	6	5	f103r.46@47 f111r.10@48 f111v.29@5 f113v.31@4 f115v.38@3 f116r.37@16
+ZL	join	l ol	lol	6	5	f103r.49@11 f103v.12@26 f104r.5@25 f112v.43@26 f113v.12@19 f115v.5@22
+ZL	join	l she	lshe	6	5	f103r.50@7 f105v.26@3 f111r.4@40 f113r.6@44 f115r.40@30 f115v.29@31
+ZL	split	qokey	qok e y	6	6	f103r.54@22 f107v.40@8 f108v.42@45 f112r.19@29 f114r.17@16 f115v.44@12
+ZL	split	shal	sh al	6	3	f103v.9@6 f103v.21@7 f103v.32@25 f111r.44@41 f111v.13@41 f113r.31@23
+ZL	split	cheeey	chee ey	6	4	f103v.19@22 f104v.24@12 f106r.39@8 f113r.18@33 f113r.43@27 f113r.49@5
+ZL	split	orain	or ain	6	5	f103v.43@1 f107v.33@1 f108r.15@1 f114r.31@37 f116r.27@21 f116r.41@44
+ZL	split	tain	t ain	6	3	f103v.46@1 f107r.42@40 f107v.10@33 f111v.19@13 f111v.32@8 f111v.48@26
+ZL	join	eo d	eod	6	2	f104r.6@20 f104r.9@23 f104v.15@42 f104v.42@41 f106r.12@23 f106r.37@13
+ZL	split	qodain	qo dain	6	3	f104r.7@27 f104r.7@43 f104r.13@8 f112r.10@12 f115r.5@25 f115r.36@20
+ZL	join	s o	so	6	5	f104r.7@13 f105v.10@40 f113r.3@5 f114r.28@9 f114v.9@4 f115r.21@5
+ZL	join	edy l	edyl	6	3	f104r.8@6 f104v.32@43 f111r.13@23 f111r.32@45 f111v.23@33 f113r.37@52
+ZL	join	r sh	rsh	6	4	f104r.10@27 f104v.37@42 f105r.14@26 f113r.25@51 f113v.47@24 f114r.12@38
+ZL	split	olkeedy	ol keedy	6	4	f104r.11@40 f107v.36@26 f112r.6@25 f112v.20@19 f113r.4@8 f113r.16@8
+ZL	split	chody	ch ody	6	4	f104r.15@12 f113v.20@14 f114r.9@44 f114r.12@44 f115r.15@37 f115v.9@36
+ZL	split	alam	al am	6	5	f104r.20@56 f107r.14@25 f108r.12@54 f111r.28@64 f111v.21@60 f112r.32@47
+ZL	split	ral	r al	6	5	f104r.27@24 f106v.13@20 f108v.14@24 f108v.46@56 f113r.24@25 f115v.44@31
+ZL	split	qokl	qok l	6	5	f104r.41@22 f107r.36@38 f111v.24@39 f111v.27@36 f115r.40@27 f116r.36@47
+ZL	split	ycheo	yche o	6	4	f104v.9@1 f104v.34@1 f105r.21@1 f106v.21@1 f113r.14@1 f113v.43@1
+ZL	split	qokeedy	qok eedy	6	4	f104v.9@18 f108v.38@25 f112v.4@32 f112v.12@28 f112v.18@16 f115r.32@20
+ZL	join	or ch	orch	6	4	f104v.19@17 f111v.42@27 f113r.11@56 f113r.16@39 f113v.8@13 f115r.24@32
+ZL	split	qotchy	qot chy	6	2	f104v.22@16 f115r.7@9 f115r.17@9 f115r.38@13 f115v.9@30 f115v.33@8
+ZL	split	shor	sh or	6	5	f104v.27@8 f106r.6@1 f106r.30@28 f108r.14@43 f113r.27@16 f115v.37@6
+ZL	split	shaiin	sh aiin	6	4	f104v.30@18 f106r.20@19 f106r.40@1 f107r.21@26 f107v.14@6 f111v.50@1
+ZL	split	qoeey	qo ee y	6	5	f104v.31@32 f105r.21@11 f108v.23@13 f112v.27@19 f112v.28@49 f114r.25@22
+ZL	split	chokain	chok ain	6	4	f104v.34@23 f111v.40@18 f112r.4@8 f112v.46@20 f113r.17@37 f113r.31@50
+ZL	split	polaiin	p ol aiin	6	3	f105r.11@44 f108v.5@1 f113v.10@1 f113v.21@1 f113v.45@1 f113v.47@1
+ZL	split	qokeeody	qokee ody	6	5	f105r.14@50 f106v.41@20 f112v.18@30 f113r.46@36 f113v.19@6 f115r.25@23
+ZL	join	y qokee	yqokee	6	6	f105r.14@49 f106r.13@19 f108v.51@41 f111v.50@21 f112v.28@36 f115r.2@22
+ZL	split	laiin	l aiin	6	5	f105r.19@30 f105v.36@1 f108r.17@38 f113r.7@31 f115r.32@50 f116r.4@20
+ZL	split	kair	k air	6	3	f105v.10@31 f105v.13@26 f107r.16@46 f107r.24@19 f107r.24@34 f114v.35@6
+ZL	split	qoeedy	qo ee dy	6	4	f105v.29@32 f108r.15@33 f108v.18@29 f112v.21@18 f114v.8@45 f114v.26@44
+ZL	split	dchedy	d chedy	6	4	f105v.30@1 f108r.19@1 f108v.4@1 f112r.12@1 f115r.45@2 f115v.7@1
+ZL	split	cho	ch o	6	4	f106r.24@32 f106r.30@13 f106v.3@29 f107r.37@17 f111r.32@38 f115v.40@21
+ZL	split	taiin	t aiin	6	4	f106r.43@40 f107r.43@42 f107r.46@38 f107r.50@30 f108r.10@1 f113r.29@49
+ZL	split	chdal	ch dal	6	5	f106v.4@28 f106v.24@35 f108r.27@34 f112v.46@41 f114v.16@35 f115v.33@20
+ZL	split	ytar	yt ar	6	3	f106v.13@29 f106v.46@1 f107r.1@57 f107v.5@56 f115r.44@43 f115v.36@1
+ZL	split	shy	sh y	6	5	f106v.13@48 f107r.31@28 f108r.8@8 f111v.27@33 f116r.2@24 f116r.38@56
+ZL	join	o k	ok	6	4	f107r.24@33 f107r.33@16 f112r.5@6 f112r.45@8 f113r.31@38 f114v.37@34
+ZL	split	chkal	ch kal	6	4	f107r.48@7 f107v.2@18 f107v.15@28 f111r.31@51 f113r.46@21 f115v.27@41
+ZL	join	or o	oro	6	3	f108v.10@38 f112r.23@42 f112v.7@34 f112v.43@5 f113v.18@62 f113v.25@52
+ZL	split	ldy	l dy	6	4	f111v.10@58 f111v.31@52 f113r.34@67 f113v.47@53 f114v.15@57 f116r.8@45
+ZL	split	lkchey	lk chey	6	2	f113r.8@25 f113r.23@31 f113r.49@39 f113v.25@7 f115v.9@47 f115v.39@36
+ZL	split	checthy	che cthy	5	3	f103r.18@20 f111r.31@56 f111v.41@45 f111v.46@44 f113v.19@36
+ZL	split	oteol	ot eol	5	3	f103r.19@36 f111r.15@43 f113r.30@9 f113v.2@43 f113v.42@26
+ZL	split	lr	l r	5	4	f103r.19@56 f103r.49@6 f111r.13@26 f113v.39@55 f115v.15@25
+ZL	join	l chedy	lchedy	5	3	f103r.29@32 f106r.20@35 f111r.26@49 f111v.24@42 f111v.41@6
+ZL	split	ykeedy	ykee dy	5	4	f103r.35@45 f103v.4@32 f112v.43@34 f114r.6@30 f115v.39@12
+ZL	join	o s	os	5	3	f103r.41@39 f114r.24@57 f114v.13@12 f114v.26@21 f115r.26@20
+ZL	split	sheedy	shee dy	5	5	f103r.43@31 f104v.17@50 f113v.38@29 f114v.13@1 f116r.16@9
+ZL	split	dsheey	d she ey	5	5	f103r.54@1 f104v.25@1 f108v.50@1 f111v.39@1 f116r.40@1
+ZL	split	oly	ol y	5	2	f103v.5@59 f103v.33@50 f103v.45@45 f116r.32@52 f116r.48@46
+ZL	split	sal	s al	5	3	f103v.12@1 f103v.29@28 f111r.3@57 f112r.29@22 f112v.30@19
+ZL	split	ykeey	ykee y	5	4	f103v.24@1 f105v.10@1 f108r.13@1 f112v.28@32 f112v.46@1
+ZL	split	olkeeey	olkee ey	5	5	f103v.25@5 f104r.33@34 f108v.21@10 f112v.23@12 f113v.29@18
+ZL	split	araiin	ar aiin	5	5	f103v.29@31 f105v.8@19 f112r.34@36 f113r.24@17 f114v.26@23
+ZL	split	chokaiin	chok aiin	5	3	f103v.32@17 f106r.28@34 f106r.33@7 f106v.12@35 f113v.9@13
+ZL	split	yshey	yshe y	5	4	f103v.33@1 f103v.42@1 f105v.37@1 f113v.49@1 f114v.35@1
+ZL	split	cthedy	cth edy	5	5	f104r.3@7 f107r.14@1 f111r.22@58 f114v.6@12 f116r.28@37
+ZL	split	opchdy	opch dy	5	5	f104r.5@49 f105v.15@41 f108r.35@57 f112v.30@53 f114v.29@46
+ZL	split	qotor	qot or	5	4	f104r.12@41 f105v.25@39 f113r.45@42 f113v.13@37 f115r.16@47
+ZL	split	chodaiin	cho daiin	5	3	f104r.15@4 f107r.23@1 f107r.23@13 f114r.19@53 f114r.26@26
+ZL	split	cheodaiin	cheo daiin	5	4	f104r.15@41 f104v.1@48 f105v.22@6 f107r.19@45 f111r.13@56
+ZL	split	lkaiin	l k aiin	5	5	f104r.33@47 f105v.37@19 f106v.21@6 f107r.36@46 f113r.50@18
+ZL	split	chockhy	cho ckhy	5	4	f104v.2@16 f113r.33@22 f114v.22@26 f115r.20@14 f115v.14@27
+ZL	join	dy che	dyche	5	4	f104v.7@11 f105r.21@41 f105v.20@13 f106v.40@11 f112r.18@32
+ZL	split	ykaiin	yk aiin	5	5	f104v.24@1 f105v.1@20 f106v.13@42 f107r.28@43 f113v.23@1
+ZL	split	ary	ar y	5	4	f104v.24@61 f104v.33@61 f114r.14@63 f115r.24@55 f116r.50@28
+ZL	split	odain	o dain	5	4	f104v.40@25 f106r.22@16 f107v.33@17 f107v.47@48 f114v.3@12
+ZL	split	dar	d ar	5	5	f104v.42@43 f108v.9@7 f114r.9@54 f115r.41@1 f116r.22@49
+ZL	split	oiiin	oi iin	5	4	f105r.11@18 f105v.10@11 f113r.14@17 f114v.13@14 f115v.38@1
+ZL	split	sheo	she o	5	5	f105r.14@58 f106r.30@19 f108v.20@10 f113v.32@1 f115v.16@22
+ZL	split	oiin	o iin	5	5	f105r.30@17 f112v.38@5 f114r.14@8 f115r.43@49 f116r.37@15
+ZL	split	teey	t eey	5	4	f105r.30@22 f111r.13@52 f111r.18@36 f112r.45@14 f114v.30@49
+ZL	split	lkl	lk l	5	3	f105v.17@18 f105v.26@1 f107r.50@35 f107v.18@27 f113v.23@52
+ZL	split	olkal	olk al	5	4	f105v.34@46 f107v.12@22 f107v.22@14 f111r.27@63 f113r.51@14
+ZL	split	qokeeor	qokee or	5	5	f106r.13@20 f108v.23@1 f112v.3@1 f113v.8@8 f115r.2@23
+ZL	join	eo r	eor	5	4	f106r.13@44 f106r.28@16 f107r.36@13 f108v.25@33 f115v.35@36
+ZL	join	y qo	yqo	5	3	f106r.18@43 f106r.34@43 f108r.21@6 f108r.31@28 f111r.22@31
+ZL	split	shear	she ar	5	4	f106r.25@37 f106v.9@56 f108v.41@34 f111r.14@29 f113v.45@12
+ZL	split	lkeeey	lkee ey	5	4	f107v.30@36 f111r.34@12 f111v.22@56 f113r.49@27 f115v.14@11
+ZL	split	olkeey	olkee y	5	4	f107v.35@9 f107v.38@25 f113v.24@1 f114v.9@14 f116r.32@1
+ZL	split	okchey	okch ey	5	4	f107v.38@5 f108r.12@6 f112r.41@17 f112v.38@9 f113v.34@13
+ZL	split	oteor	ot e or	5	3	f108r.26@21 f112r.23@39 f112r.31@41 f112v.7@31 f116r.3@23
+ZL	split	teedy	t eedy	5	4	f108r.29@30 f111r.6@40 f111v.42@50 f112r.23@25 f114r.40@28
+ZL	split	keol	ke ol	5	2	f108r.31@1 f108r.48@19 f108v.30@18 f108v.46@35 f112r.20@26
+ZL	split	checkhey	che ckh ey	5	3	f108v.41@11 f111r.22@20 f111v.38@12 f112v.26@8 f112v.41@8
+ZL	split	otchey	otch ey	5	3	f113v.26@27 f113v.36@38 f113v.42@37 f114v.36@18 f115r.26@9
+ZL	split	qokeol	qok e ol	4	3	f103r.12@20 f106r.6@54 f111v.2@32 f111v.5@41
+ZL	split	sheor	she or	4	4	f103r.13@6 f104v.22@47 f107v.26@7 f108v.37@5
+ZL	split	polchedy	p ol chedy	4	4	f103r.18@1 f107v.35@1 f108r.29@1 f115r.19@36
+ZL	split	olor	ol or	4	4	f103r.20@36 f108v.39@33 f111v.36@33 f112r.29@42
+ZL	split	oky	ok y	4	4	f103r.24@57 f105r.26@44 f107v.6@38 f116r.2@37
+ZL	join	d o	do	4	4	f103r.34@5 f105v.18@48 f106r.6@16 f108r.25@32
+ZL	split	olain	ol ain	4	3	f103r.35@13 f111r.34@18 f111v.47@24 f115v.27@1
+ZL	split	sheeol	shee ol	4	4	f103r.40@7 f108v.25@1 f111r.7@37 f112v.12@22
+ZL	split	keeo	kee o	4	4	f103r.41@36 f104r.30@7 f113v.42@4 f115v.38@27
+ZL	split	shedar	she dar	4	4	f103r.45@19 f113r.37@14 f114r.19@8 f115r.44@7
+ZL	split	lchey	lch ey	4	4	f103r.47@13 f108v.25@25 f111r.14@13 f116r.28@6
+ZL	split	lcheedy	lche edy	4	4	f103r.47@24 f106r.12@6 f107v.28@12 f111v.7@41
+ZL	split	pol	p ol	4	3	f103v.12@45 f103v.20@1 f113v.42@1 f114v.11@50
+ZL	split	aram	ar am	4	4	f103v.25@40 f107r.43@55 f112r.34@26 f113v.45@51
+ZL	split	okeey	okee y	4	3	f103v.27@12 f108v.51@37 f111r.22@50 f111r.49@36
+ZL	split	chey	ch e y	4	3	f103v.29@9 f108r.44@6 f108v.50@57 f116r.24@48
+ZL	split	fchedy	f chedy	4	4	f103v.30@24 f105v.25@33 f106v.37@55 f113v.42@31
+ZL	split	lchdy	l chdy	4	3	f103v.34@48 f103v.39@50 f108r.48@54 f111v.39@54
+ZL	join	y oke	yoke	4	4	f103v.39@16 f108v.37@27 f114v.38@5 f116r.49@14
+ZL	split	keey	k eey	4	4	f103v.40@22 f108r.45@17 f111v.8@35 f112r.7@23
+ZL	split	lchedy	l chedy	4	3	f103v.43@46 f106v.3@32 f108r.49@32 f108v.9@34
+ZL	split	odar	o dar	4	3	f104r.8@39 f105r.20@38 f105v.8@62 f114r.37@1
+ZL	split	qokchd	qok chd	4	2	f104r.10@32 f104v.11@29 f104v.22@30 f113r.30@54
+ZL	split	octhy	o cthy	4	4	f104r.12@36 f106v.5@56 f112r.15@11 f114v.34@35
+ZL	split	olkchedy	olk chedy	4	3	f104r.19@24 f104r.21@20 f107r.5@1 f115v.7@40
+ZL	split	kchedy	k chedy	4	4	f104r.22@19 f107v.21@17 f114r.22@21 f115r.38@37
+ZL	split	cheedy	chee dy	4	3	f104r.22@31 f104v.7@36 f105r.13@42 f106r.46@48
+ZL	split	sheey	shee y	4	3	f104r.26@5 f104v.42@33 f108v.12@19 f115r.36@26
+ZL	split	dl	d l	4	3	f104r.27@22 f105v.17@21 f105v.25@62 f114v.2@61
+ZL	split	okeody	ok eody	4	4	f104r.30@37 f107v.31@23 f112r.30@13 f113r.21@51
+ZL	split	qopaiin	qo p aiin	4	3	f104r.30@57 f105v.21@45 f114r.42@51 f114v.36@31
+ZL	split	lshedy	lshe dy	4	3	f104r.42@2 f107r.14@7 f111r.17@10 f111v.4@25
+ZL	split	cheeody	chee ody	4	3	f104v.8@8 f104v.30@37 f107r.19@32 f113r.4@22
+ZL	split	lo	l o	4	3	f104v.8@64 f106r.25@13 f108v.14@7 f108v.18@35
+ZL	split	ycheedy	yche edy	4	4	f104v.11@1 f107r.3@20 f114r.43@1 f115r.5@1
+ZL	split	chdor	ch d or	4	3	f104v.16@16 f104v.27@35 f105v.4@22 f107v.5@19
+ZL	split	cheey	ch eey	4	3	f104v.17@9 f107r.26@12 f113r.6@8 f113v.11@13
+ZL	split	ytchedy	yt chedy	4	4	f104v.22@1 f106r.2@8 f114v.16@1 f115v.4@34
+ZL	join	edy che	edyche	4	4	f104v.24@41 f111v.47@33 f112v.25@37 f114r.6@40
+ZL	join	or sh	orsh	4	4	f104v.27@6 f106r.6@3 f113r.17@2 f115v.37@8
+ZL	split	shodaiin	sho daiin	4	4	f104v.29@5 f106r.46@11 f107v.10@1 f113r.32@1
+ZL	split	ycheol	yche ol	4	4	f104v.30@1 f106r.33@1 f108r.34@1 f112v.23@1
+ZL	split	cthey	cth ey	4	4	f104v.31@11 f106v.44@1 f108r.9@1 f113v.29@33
+ZL	split	cheeos	chee os	4	4	f104v.32@27 f113r.50@12 f114v.23@37 f115v.35@21
+ZL	split	qody	qo dy	4	3	f105r.2@57 f105r.6@25 f106v.40@9 f108r.2@62
+ZL	split	qoteody	qot eody	4	2	f105r.6@29 f105r.13@35 f114v.2@8 f114v.24@17
+ZL	split	oral	or al	4	3	f105r.16@32 f105v.10@50 f112r.40@44 f114r.43@33
+ZL	split	chkar	ch k ar	4	4	f105v.2@37 f111v.32@12 f115r.42@13 f116r.38@24
+ZL	split	olar	ol ar	4	2	f105v.4@27 f113v.10@35 f113v.32@22 f113v.43@35
+ZL	split	keeol	kee ol	4	4	f105v.4@33 f107r.11@25 f111r.37@16 f113r.13@28
+ZL	split	ky	k y	4	4	f105v.10@6 f106v.34@19 f107r.30@57 f116r.28@44
+ZL	split	chodaiin	ch odaiin	4	4	f105v.16@40 f113r.12@30 f114v.35@29 f115v.2@32
+ZL	split	olr	ol r	4	3	f105v.17@1 f111v.36@28 f116r.15@25 f116r.39@11
+ZL	split	alkaiin	al kaiin	4	2	f105v.26@39 f105v.26@49 f107v.4@35 f107v.18@45
+ZL	split	chs	ch s	4	2	f105v.26@46 f105v.37@25 f113r.3@9 f113r.15@5
+ZL	split	oteeo	ot eeo	4	4	f105v.33@17 f113v.11@8 f114v.30@44 f115v.10@29
+ZL	split	okol	ok ol	4	4	f105v.37@28 f107v.27@21 f108r.19@19 f114r.25@48
+ZL	split	qockhey	qo ckh ey	4	3	f106r.17@13 f106v.35@47 f108r.15@39 f111r.49@12
+ZL	split	saiin	s aiin	4	4	f106r.29@1 f111r.39@1 f112r.2@1 f115r.28@11
+ZL	join	dy ot	dyot	4	3	f106r.36@43 f112r.23@48 f114r.36@12 f114v.1@41
+ZL	split	aly	al y	4	4	f106v.1@54 f107r.38@54 f113r.39@65 f116r.23@49
+ZL	split	ytain	yt ain	4	3	f106v.3@38 f106v.10@25 f107r.11@19 f115v.1@21
+ZL	split	chotar	cho t ar	4	4	f106v.29@41 f113v.3@8 f114r.28@15 f115r.43@39
+ZL	split	sheky	she ky	4	4	f106v.32@12 f107r.13@12 f112r.19@20 f116r.25@5
+ZL	split	keedy	k eedy	4	3	f106v.32@17 f111r.6@49 f111v.26@27 f115r.10@21
+ZL	split	qofchedy	qo f chedy	4	4	f106v.32@28 f111r.36@18 f113r.16@26 f115r.19@62
+ZL	split	choty	ch oty	4	4	f106v.41@46 f107v.12@42 f111v.51@29 f114v.3@44
+ZL	split	alkain	al kain	4	4	f107v.2@51 f111v.1@30 f113v.40@12 f114v.25@21
+ZL	split	kedy	k edy	4	4	f107v.9@10 f111v.9@18 f112r.25@27 f116r.24@44
+ZL	split	tshedy	t shedy	4	3	f107v.11@1 f113r.37@1 f113v.36@25 f115v.21@1
+ZL	split	qokeody	qok eody	4	3	f107v.16@32 f111r.7@43 f111r.27@15 f113r.10@8
+ZL	split	raraiin	r ar aiin	4	3	f107v.28@19 f108r.9@28 f108v.5@33 f116r.29@49
+ZL	split	tchedy	t chedy	4	4	f108r.37@1 f113r.50@1 f114v.28@1 f115r.10@1
+ZL	join	d al	dal	4	4	f108r.47@50 f112r.32@46 f113r.2@47 f114r.15@60
+ZL	join	edy qoke	edyqoke	4	3	f108r.48@5 f108v.3@35 f111r.22@61 f115v.14@40
+ZL	join	a r	ar	4	2	f108v.14@23 f108v.31@56 f113v.29@31 f113v.41@14
+ZL	split	lkeeedy	lkee edy	4	3	f108v.28@34 f111r.32@41 f111r.37@21 f113v.40@40
+ZL	split	dary	dar y	4	3	f111r.6@62 f114r.6@60 f114v.20@57 f115v.45@23
+ZL	split	okechedy	oke chedy	4	2	f111r.23@53 f111r.39@37 f111v.2@38 f112r.34@13
+ZL	split	okeedy	okee dy	4	3	f111r.43@19 f112r.35@46 f112r.37@26 f114r.30@8
+ZL	split	keeey	kee ey	4	3	f111r.45@8 f111r.49@7 f115r.34@7 f116r.39@33
+ZL	split	qotody	qot ody	4	3	f113r.45@52 f113v.26@51 f114v.15@40 f116r.8@27
+ZL	split	qotchey	qot chey	4	2	f114r.42@31 f114v.22@19 f114v.38@20 f115v.3@23
+ZL	split	chety	che ty	3	2	f103r.10@25 f115r.32@45 f115v.31@38
+ZL	split	qokeol	qoke ol	3	3	f103r.11@45 f107r.21@32 f115r.24@7
+ZL	split	pchdy	pch dy	3	3	f103r.13@45 f106v.40@35 f115v.24@49
+ZL	split	qokeol	qok eol	3	3	f103r.18@9 f112v.21@45 f113r.48@39
+ZL	split	okaral	okar al	3	3	f103r.19@45 f107r.30@29 f116r.46@20
+ZL	split	otey	ot e y	3	3	f103r.24@44 f111r.27@22 f116r.19@48
+ZL	split	lkeeody	lkee ody	3	3	f103r.27@19 f111r.10@56 f113r.26@30
+ZL	split	qochey	qo ch ey	3	3	f103r.29@17 f104v.20@21 f111r.18@20
+ZL	split	chckhy	ch ckh y	3	3	f103r.38@21 f108v.23@52 f116r.50@16
+ZL	split	tshey	t shey	3	3	f103r.42@1 f108r.12@1 f114v.36@1
+ZL	split	otshedy	ot shedy	3	3	f103r.44@22 f111r.8@44 f114r.37@11
+ZL	split	qopchey	qo pch ey	3	3	f103r.52@38 f111r.36@38 f113v.25@29
+ZL	join	ey qokeey	eyqokeey	3	3	f103v.4@5 f107v.47@5 f111v.9@38
+ZL	split	pcheor	pche or	3	3	f103v.5@1 f104v.19@1 f105r.24@1
+ZL	join	ol qo	olqo	3	3	f103v.6@19 f112v.21@16 f114r.19@28
+ZL	split	kedy	ke dy	3	3	f103v.16@36 f111r.37@41 f114r.2@20
+ZL	split	chckhey	ch ckh ey	3	2	f103v.18@15 f113r.19@16 f113r.23@24
+ZL	split	oteal	ote al	3	2	f103v.20@25 f103v.27@28 f113v.7@65
+ZL	split	sheoky	she oky	3	3	f103v.21@23 f108r.6@29 f113r.27@49
+ZL	split	lchey	lche y	3	2	f103v.24@6 f111r.17@5 f111r.19@19
+ZL	split	yteey	yt eey	3	2	f103v.26@1 f103v.40@1 f106r.38@32
+ZL	split	por	p or	3	2	f103v.28@48 f113r.16@53 f113r.39@41
+ZL	join	chedy q	chedyq	3	3	f103v.31@24 f106r.23@2 f107v.31@16
+ZL	split	lshey	lshe y	3	2	f103v.34@43 f103v.35@18 f116r.38@12
+ZL	join	eey o	eeyo	3	3	f103v.36@13 f104v.5@10 f116r.46@39
+ZL	split	qoain	qo ain	3	3	f103v.40@15 f112r.23@1 f114r.30@55
+ZL	split	lteedy	l t eedy	3	3	f103v.44@39 f108v.23@58 f111v.37@47
+ZL	split	cheedaiin	chee daiin	3	3	f104r.2@15 f107r.10@38 f112v.23@28
+ZL	split	cheeody	che e ody	3	2	f104r.6@2 f113r.46@29 f113r.50@33
+ZL	split	cheeo	che eo	3	1	f104r.6@17 f104r.9@20 f104v.44@7
+ZL	split	dain	d ain	3	2	f104r.6@22 f116r.19@55 f116r.36@26
+ZL	split	chedam	che d am	3	3	f104r.6@57 f108v.9@10 f112r.26@12
+ZL	split	lkeody	lk eody	3	3	f104r.11@8 f107v.30@14 f113r.39@25
+ZL	split	chokar	chok ar	3	2	f104r.13@14 f104v.4@16 f106r.11@29
+ZL	split	okeeody	okee ody	3	3	f104r.13@40 f105r.19@35 f107v.32@9
+ZL	split	olkeeody	olkee ody	3	3	f104r.17@10 f105r.15@21 f115v.25@10
+ZL	split	cheokeey	che okeey	3	3	f104r.19@32 f108r.37@27 f111r.28@19
+ZL	split	keeody	kee ody	3	3	f104r.23@38 f105r.14@14 f112v.3@30
+ZL	split	alol	al ol	3	3	f104r.23@61 f105v.20@37 f107v.22@4
+ZL	split	aror	ar or	3	2	f104r.28@17 f106r.22@34 f106r.23@47
+ZL	split	cheedar	chee dar	3	3	f104r.29@22 f108r.36@18 f115r.29@14
+ZL	join	o l kee	olkee	3	3	f104r.30@5 f115r.34@5 f116r.39@27
+ZL	join	o lkee	olkee	3	3	f104r.30@29 f111r.32@40 f113r.35@9
+ZL	split	opam	o p am	3	3	f104r.36@56 f113v.18@64 f116r.16@52
+ZL	split	orar	or ar	3	3	f104v.1@17 f107r.38@7 f115r.43@45
+ZL	join	ar ol	arol	3	3	f104v.1@19 f111v.50@39 f113v.32@20
+ZL	split	otarar	ot ar ar	3	3	f104v.2@42 f108r.39@27 f116r.16@46
+ZL	split	oram	or am	3	3	f104v.2@59 f112r.4@33 f113r.47@56
+ZL	split	dcheol	d che ol	3	3	f104v.5@1 f108r.22@1 f115r.24@1
+ZL	split	ls	l s	3	2	f104v.8@22 f104v.22@36 f113v.45@25
+ZL	split	otaiin	o taiin	3	3	f104v.9@12 f113v.26@41 f114v.38@14
+ZL	split	cheeky	chee ky	3	3	f104v.11@23 f108v.23@38 f113r.44@1
+ZL	split	chocthy	cho cthy	3	3	f104v.15@9 f113r.23@42 f114r.45@32
+ZL	split	as	a s	3	3	f104v.16@21 f108r.41@53 f115r.14@51
+ZL	split	sheeo	shee o	3	3	f104v.20@3 f105v.34@1 f113r.35@5
+ZL	split	lcheedy	l che edy	3	1	f104v.20@8 f104v.32@39 f104v.32@46
+ZL	split	cheed	chee d	3	2	f104v.29@55 f104v.42@46 f114r.2@38
+ZL	split	odar	od ar	3	3	f104v.33@41 f105r.2@47 f108v.24@26
+ZL	split	lchal	l ch al	3	3	f104v.42@16 f111v.17@47 f113v.19@51
+ZL	join	ey qokee	eyqokee	3	3	f104v.44@20 f108v.47@5 f112v.18@28
+ZL	split	oeey	o ee y	3	3	f105r.14@46 f106v.5@7 f112r.7@19
+ZL	join	s ai	sai	3	2	f105r.14@23 f114r.24@44 f114r.25@44
+ZL	split	odal	o dal	3	3	f105r.16@18 f106v.34@33 f113v.8@33
+ZL	split	oteol	ot e ol	3	3	f105r.19@8 f106v.39@15 f112v.45@25
+ZL	split	shody	sho dy	3	3	f105r.21@38 f106v.16@21 f115r.44@22
+ZL	split	opaiin	o p aiin	3	3	f105r.22@17 f107v.16@21 f113v.25@41
+ZL	split	opair	o p air	3	2	f105r.28@54 f105v.18@49 f114r.19@61
+ZL	split	oees	o ee s	3	2	f105r.29@1 f105r.34@26 f112v.7@23
+ZL	split	ypchedy	y pch edy	3	2	f105r.29@52 f105v.20@45 f114r.4@19
+ZL	split	dor	d or	3	3	f105r.34@1 f113r.17@1 f115r.38@1
+ZL	split	otchy	ot chy	3	2	f105v.2@55 f107r.28@32 f107r.51@28
+ZL	join	y ke	yke	3	2	f105v.2@13 f108v.17@47 f108v.30@17
+ZL	split	dshedy	d shedy	3	3	f105v.3@1 f106r.44@1 f108v.41@1
+ZL	join	shedy qo	shedyqo	3	3	f105v.3@2 f108r.35@24 f114v.23@2
+ZL	split	ycheeo	ychee o	3	2	f105v.7@1 f106r.26@1 f106r.30@1
+ZL	split	tair	t air	3	2	f105v.12@47 f105v.33@8 f111r.54@1
+ZL	join	ey qok	eyqok	3	3	f105v.30@10 f112r.19@27 f114v.35@14
+ZL	split	otaiin	o t aiin	3	2	f105v.31@22 f105v.33@24 f113v.5@7
+ZL	split	okshey	ok shey	3	2	f105v.38@15 f111v.26@8 f111v.45@39
+ZL	split	qoiin	qo iin	3	2	f106r.7@7 f112r.23@6 f112v.28@27
+ZL	split	olkeey	olk eey	3	3	f106r.12@13 f107r.2@41 f116r.37@29
+ZL	split	dchedy	d ch edy	3	2	f106r.12@25 f114r.19@21 f114v.1@30
+ZL	split	otchey	ot ch ey	3	2	f106r.13@35 f106v.38@15 f111v.29@54
+ZL	split	opchedy	opch edy	3	3	f106r.15@35 f111v.45@45 f113r.37@48
+ZL	split	chdam	chd am	3	2	f106r.16@55 f106v.4@33 f112v.34@49
+ZL	split	dsheol	d she ol	3	3	f106r.18@6 f108v.38@1 f115v.3@1
+ZL	split	qopchy	qo p chy	3	2	f106r.18@44 f106v.9@43 f113r.8@44
+ZL	split	ltal	l t al	3	3	f106r.19@43 f108v.1@31 f113v.49@47
+ZL	split	soraiin	s or aiin	3	2	f106r.25@1 f106v.24@1 f115v.12@20
+ZL	split	lkeey	l keey	3	2	f106r.26@7 f111r.45@44 f111v.41@18
+ZL	split	lkshedy	lk shedy	3	3	f106r.27@8 f107v.27@25 f113r.30@20
+ZL	split	choky	ch oky	3	3	f106r.35@7 f114v.16@47 f115v.18@16
+ZL	join	d aiin	daiin	3	3	f106r.44@34 f112r.18@20 f114r.20@51
+ZL	split	rol	r ol	3	3	f106v.8@11 f107v.37@37 f114r.20@67
+ZL	split	sham	sh am	3	3	f106v.11@60 f115v.38@50 f116r.37@55
+ZL	split	lkam	lk am	3	3	f106v.13@51 f107v.17@52 f111v.4@60
+ZL	split	shdar	sh dar	3	3	f106v.18@37 f112r.34@8 f115v.34@25
+ZL	join	ol ch	olch	3	3	f106v.24@26 f112v.43@22 f114r.6@47
+ZL	split	olchey	ol chey	3	3	f106v.29@7 f113v.12@20 f115r.41@9
+ZL	split	qoeedy	qo eedy	3	3	f106v.32@22 f108r.21@7 f114r.6@1
+ZL	split	keedy	kee dy	3	2	f106v.42@51 f111r.17@57 f111v.37@42
+ZL	split	okeeo	ok eeo	3	2	f106v.44@26 f111r.9@11 f111r.29@28
+ZL	split	cheodain	cheo dain	3	3	f106v.45@11 f111v.24@1 f115v.25@24
+ZL	split	chkaiin	ch kaiin	3	3	f106v.46@30 f112v.34@34 f113r.18@26
+ZL	split	shky	sh ky	3	3	f106v.47@10 f108r.4@10 f116r.47@6
+ZL	split	ykeeol	ykee ol	3	2	f107r.1@15 f113r.51@1 f113v.29@1
+ZL	split	oteed	ot eed	3	3	f107r.2@21 f111r.17@52 f115v.27@36
+ZL	split	qor	qo r	3	3	f107r.2@26 f115v.2@29 f116r.32@15
+ZL	split	cheockhy	cheo ckhy	3	2	f107r.2@33 f107v.7@6 f115r.21@31
+ZL	split	oteeey	ot ee ey	3	3	f107r.5@13 f112v.11@16 f113v.39@21
+ZL	split	qokear	qoke ar	3	2	f107r.5@32 f111r.3@32 f111r.10@22
+ZL	join	ey o	eyo	3	2	f107r.5@17 f107v.47@46 f114v.33@9
+ZL	split	shey	sh e y	3	3	f107r.16@42 f111r.1@47 f116r.40@7
+ZL	split	okaiiin	okai iin	3	3	f107r.22@8 f112r.39@27 f113v.30@34
+ZL	split	pair	p air	3	2	f107r.30@1 f112r.31@1 f112r.34@1
+ZL	split	opal	op al	3	2	f107r.30@49 f112r.39@19 f112v.1@12
+ZL	split	chekain	che k ain	3	2	f107r.33@6 f111v.31@13 f111v.47@36
+ZL	split	chkain	ch kain	3	3	f107r.49@12 f113v.43@29 f115v.38@44
+ZL	split	lkal	lk al	3	2	f107v.6@41 f107v.9@44 f108r.18@7
+ZL	split	okchdy	ok chdy	3	3	f107v.14@45 f113r.37@28 f115v.2@52
+ZL	join	ar a	ara	3	3	f107v.23@8 f111r.34@23 f113v.47@35
+ZL	split	olkeeo	olkee o	3	3	f107v.26@40 f111r.34@4 f115v.37@17
+ZL	split	sheeky	shee ky	3	2	f108r.4@31 f108v.41@19 f111r.2@6
+ZL	split	tedam	ted am	3	2	f108r.17@52 f108v.12@58 f111r.14@40
+ZL	split	lkeedy	lke edy	3	2	f108v.3@32 f111r.11@12 f111r.29@9
+ZL	split	arain	ar ain	3	3	f108v.4@32 f111r.13@43 f112v.19@2
+ZL	join	o d	od	3	2	f108v.9@6 f114r.16@44 f114r.21@17
+ZL	split	raram	r ar am	3	3	f108v.17@57 f112v.36@51 f115v.29@55
+ZL	join	edy qokee	edyqokee	3	3	f108v.17@14 f112v.25@23 f113r.16@43
+ZL	join	dy qoke	dyqoke	3	3	f108v.17@38 f111r.32@54 f113v.4@29
+ZL	split	rair	r air	3	3	f108v.18@37 f112r.21@38 f113r.39@61
+ZL	split	qokeeol	qokee ol	3	3	f108v.19@1 f111r.28@1 f113r.16@46
+ZL	split	eees	eee s	3	3	f108v.28@23 f112v.1@38 f115v.21@33
+ZL	split	qokedar	qoke dar	3	3	f108v.32@12 f111v.4@37 f112v.15@40
+ZL	split	qokeeo	qok eeo	3	2	f108v.51@10 f115r.2@13 f115r.2@36
+ZL	split	okeeedy	okee edy	3	3	f111r.9@35 f113v.36@18 f114r.6@36
+ZL	split	shecthy	she cthy	3	1	f111r.26@7 f111r.48@21 f111v.2@25
+ZL	join	eedy q	eedyq	3	3	f111r.47@21 f112r.21@30 f114r.22@59
+ZL	split	keeor	kee or	3	3	f111r.49@31 f112v.23@7 f113v.25@49
+ZL	split	chcthey	ch cth ey	3	3	f111v.8@20 f112r.21@14 f114v.26@50
+ZL	split	shain	sh ain	3	2	f111v.20@1 f111v.36@1 f116r.2@1
+ZL	split	lain	l ain	3	3	f111v.31@25 f113v.46@13 f116r.17@20
+ZL	split	okeeor	okee or	3	2	f111v.42@23 f112r.31@35 f112r.33@26
+ZL	split	olkeedy	olkee dy	3	1	f112r.7@6 f112v.15@22 f112v.27@45
+ZL	split	qoteo	qot eo	3	2	f112r.7@13 f112v.19@18 f115r.9@25
+ZL	split	olam	ol am	3	3	f112r.36@26 f113v.3@32 f114r.26@62
+ZL	split	okchedy	ok chedy	3	2	f112r.40@19 f112v.9@33 f115v.21@41
+ZL	join	l kee	lkee	3	2	f112v.3@29 f112v.25@33 f113r.13@27
+ZL	split	shedy	sh edy	3	3	f112v.25@9 f113r.25@52 f115v.29@41
+ZL	join	r ai	rai	3	3	f112v.32@57 f113r.21@47 f115v.38@38
+ZL	split	chos	cho s	3	2	f113r.7@1 f113r.12@42 f114r.24@41
+ZL	split	lpchedy	l p chedy	3	2	f113r.13@53 f113r.27@55 f115v.8@37
+ZL	split	rchedy	rche dy	3	1	f113r.18@63 f113r.34@61 f113v.4@25
+ZL	join	o lke	olke	3	3	f113v.11@50 f114v.33@50 f115v.16@25
+ZL	join	y ol	yol	3	2	f114v.16@15 f116r.32@25 f116r.39@10
+IT	split	qokaiin	qok aiin	75	12	f103r.19@18 f103r.20@13 f103r.53@12 f103v.6@41 f103v.7@45 f103v.43@13
+IT	split	chedy	che dy	70	12	f103r.13@40 f103r.45@25 f103r.53@29 f103v.17@8 f104r.7@38 f104r.17@28
+IT	split	otaiin	ot aiin	68	9	f103r.10@35 f104r.44@50 f104r.45@38 f104v.2@23 f104v.10@25 f105r.36@50
+IT	split	qokeey	qok eey	61	10	f103r.7@19 f103r.27@13 f103r.27@31 f103r.36@24 f103r.36@38 f103r.44@7
+IT	split	okaiin	ok aiin	55	11	f103r.19@1 f103r.31@19 f103r.31@47 f103v.33@21 f104r.37@1 f104r.38@1
+IT	split	chey	che y	53	11	f103r.25@21 f103r.35@18 f103v.42@14 f104r.2@36 f105r.8@24 f105r.12@46
+IT	join	o l	ol	52	11	f103r.8@51 f104r.13@24 f104r.30@5 f104r.33@46 f104v.6@25 f104v.8@63
+IT	split	otar	ot ar	52	12	f103r.22@54 f103v.14@49 f103v.20@8 f103v.41@30 f103v.45@41 f104r.8@52
+IT	split	otain	ot ain	51	11	f103r.9@38 f103r.11@9 f103r.28@39 f103v.15@44 f103v.15@49 f103v.16@29
+IT	split	oteedy	ot eedy	50	11	f103r.10@53 f103r.16@48 f103r.26@1 f103r.41@23 f103r.45@37 f103v.14@37
+IT	split	otedy	ot edy	50	12	f103r.12@39 f103r.40@35 f103v.10@31 f103v.27@32 f103v.30@30 f103v.34@38
+IT	split	otal	ot al	50	12	f103r.21@19 f103v.17@46 f103v.23@28 f103v.25@29 f104r.18@33 f105v.12@43
+IT	split	oteey	ot eey	46	11	f103r.5@20 f103r.18@27 f103r.24@52 f103r.39@29 f103v.23@23 f103v.26@18
+IT	split	chey	ch ey	42	10	f103r.11@27 f103r.14@42 f103r.19@7 f103r.50@20 f103v.7@14 f103v.19@6
+IT	split	cheey	che ey	41	12	f103r.28@49 f103r.50@15 f103r.50@41 f103v.4@2 f103v.10@3 f103v.45@7
+IT	split	sheey	she ey	40	10	f103r.27@26 f103r.43@11 f103v.2@6 f103v.22@18 f103v.34@6 f105r.8@1
+IT	split	qokar	qok ar	39	11	f103r.13@22 f104r.8@34 f104r.17@23 f104r.32@57 f104v.24@56 f106r.9@36
+IT	split	chckhy	ch ckhy	38	10	f103r.17@24 f103r.23@19 f103r.38@21 f103v.2@42 f103v.18@15 f103v.31@40
+IT	split	qotaiin	qot aiin	38	10	f104r.5@7 f104r.27@15 f104v.3@10 f104v.13@27 f104v.35@30 f104v.41@42
+IT	split	qokey	qok ey	36	8	f103r.5@25 f103r.17@8 f103r.30@18 f103r.33@13 f103r.54@21 f103v.3@11
+IT	join	chedy qok	chedyqok	36	11	f103r.14@13 f103r.18@4 f103r.38@4 f103r.54@16 f103v.3@6 f103v.6@48
+IT	split	qokain	qok ain	36	10	f103r.19@30 f103r.20@24 f103r.25@8 f103r.38@9 f103v.46@9 f104r.18@12
+IT	split	qotain	qot ain	35	10	f103r.24@32 f103r.50@46 f103v.2@48 f103v.10@48 f103v.25@23 f104r.6@40
+IT	join	shedy qok	shedyqok	34	10	f103r.7@14 f103r.24@12 f103r.28@3 f103r.32@6 f103r.46@26 f103r.49@37
+IT	split	cheol	che ol	32	10	f103r.46@15 f103v.6@16 f104v.12@49 f104v.17@61 f104v.34@35 f106r.11@8
+IT	join	y k	yk	31	9	f103r.25@24 f103r.35@21 f103v.24@44 f106v.1@56 f106v.11@20 f106v.11@54
+IT	split	qoteedy	qot eedy	31	12	f103r.45@30 f103v.4@25 f104v.4@1 f104v.10@18 f105r.28@19 f105v.11@33
+IT	split	chol	ch ol	30	11	f104r.20@28 f104r.23@54 f104v.19@7 f104v.31@16 f105r.29@23 f106r.9@6
+IT	split	qotar	qot ar	29	10	f103r.8@36 f103r.22@37 f103v.9@47 f103v.27@37 f104r.19@19 f104r.36@8
+IT	split	qoky	qok y	29	9	f103r.14@26 f103r.14@58 f103r.21@38 f103r.49@42 f103v.1@14 f103v.6@32
+IT	split	okeey	oke ey	29	10	f103r.27@8 f103r.27@53 f103r.38@52 f103r.50@30 f103v.4@13 f103v.10@16
+IT	split	chdy	ch dy	29	10	f103v.43@42 f104v.16@40 f105r.18@59 f106r.2@31 f106r.18@62 f106v.12@24
+IT	split	lkaiin	lk aiin	28	9	f103r.9@23 f103r.52@45 f104r.24@38 f104r.41@26 f104v.13@44 f105r.15@29
+IT	split	qokeedy	qok eedy	28	9	f103v.2@21 f103v.6@9 f104v.4@56 f104v.9@18 f106r.18@12 f106r.20@25
+IT	split	sain	s ain	27	10	f103r.7@1 f103v.8@1 f103v.25@1 f104r.1@64 f106r.16@1 f106v.19@38
+IT	split	char	ch ar	27	9	f103v.15@23 f103v.17@42 f103v.20@4 f104r.1@12 f104r.24@6 f104r.28@36
+IT	split	qotedy	qot edy	25	9	f103r.13@11 f103r.15@1 f103v.5@46 f106r.1@47 f106r.36@20 f106v.11@44
+IT	split	okar	ok ar	24	7	f104r.7@49 f104r.11@36 f104r.13@30 f104r.15@17 f104r.36@45 f104r.37@20
+IT	split	air	ai r	24	10	f104r.10@25 f104r.29@31 f104v.37@40 f105r.8@14 f105r.14@24 f105v.8@59
+IT	split	qokchedy	qok chedy	24	7	f104r.43@15 f104v.16@44 f104v.22@8 f104v.22@22 f106r.21@8 f106r.24@9
+IT	split	chcthy	ch cthy	23	9	f103r.14@52 f103r.22@42 f103v.3@19 f103v.29@21 f104r.40@39 f106v.4@17
+IT	join	s aiin	saiin	23	10	f103r.14@37 f104r.45@14 f104v.14@25 f106v.29@50 f106v.40@16 f107r.2@11
+IT	split	sheol	she ol	23	9	f103r.35@26 f103r.40@19 f103r.42@6 f103r.49@25 f103v.14@6 f104v.6@11
+IT	join	aiin che	aiinche	23	9	f103r.46@46 f105v.26@29 f106r.11@4 f106r.11@13 f106r.25@4 f106r.39@16
+IT	split	cheody	che ody	23	10	f103v.33@27 f104r.13@34 f104r.20@35 f104v.30@12 f105r.14@40 f105r.30@30
+IT	split	kaiin	k aiin	22	9	f103r.31@10 f104r.15@36 f104r.32@33 f104r.36@40 f104v.29@31 f104v.30@7
+IT	split	dair	d air	22	9	f103v.8@16 f105r.27@1 f105r.32@41 f106r.4@6 f106r.8@50 f106r.23@14
+IT	join	aiin o	aiino	22	10	f103v.19@34 f104v.40@21 f105r.16@14 f105r.20@34 f105r.22@19 f105v.5@43
+IT	split	qopchedy	qo p chedy	22	10	f104r.1@16 f104r.1@31 f104r.1@56 f105r.6@17 f105r.17@40 f105r.29@38
+IT	join	chedy qo	chedyqo	22	9	f104v.4@45 f106v.13@9 f107r.27@25 f107r.27@33 f107v.5@44 f108r.15@28
+IT	join	ey qo	eyqo	21	10	f103r.19@9 f103r.25@39 f103v.41@18 f104r.16@26 f104r.27@52 f104v.25@5
+IT	join	aiin ok	aiinok	21	9	f104r.31@7 f104r.37@26 f105v.12@8 f105v.16@32 f105v.38@12 f106r.11@47
+IT	split	raiin	r aiin	21	11	f104v.41@31 f105r.2@15 f105r.22@42 f105r.29@18 f106r.6@30 f106r.11@24
+IT	split	qoteey	qot eey	20	11	f103r.1@33 f103r.40@40 f103v.17@13 f104r.41@1 f104v.42@27 f106r.42@26
+IT	split	lkar	lk ar	20	9	f103r.5@30 f103r.19@41 f103v.9@54 f104r.6@13 f104v.18@23 f106r.35@12
+IT	split	shckhy	sh ckhy	20	6	f103r.12@9 f103r.20@7 f103r.31@25 f103r.33@18 f103r.40@13 f103v.28@18
+IT	split	oty	ot y	20	9	f103r.17@35 f103r.24@22 f103v.25@33 f103v.35@37 f103v.39@47 f106r.44@39
+IT	join	edy qot	edyqot	20	10	f103r.33@44 f103r.40@37 f103v.27@34 f104r.39@44 f104v.8@37 f104v.35@12
+IT	split	okeey	ok eey	20	9	f103v.13@33 f105v.33@30 f106r.11@51 f107r.9@22 f108r.11@14 f108r.25@12
+IT	split	aiiin	ai iin	20	8	f103v.23@18 f105r.7@17 f105r.24@29 f105v.11@6 f105v.14@37 f105v.23@22
+IT	split	qotal	qot al	19	9	f103r.1@39 f103r.39@19 f103r.43@16 f103v.20@34 f103v.22@13 f104r.14@20
+IT	split	chedar	che dar	19	8	f103r.4@39 f104r.28@9 f104r.31@53 f104v.13@34 f106r.16@41 f106r.24@38
+IT	split	chal	ch al	19	6	f103r.10@17 f103r.29@29 f103r.31@15 f107r.12@6 f107r.25@8 f107r.40@20
+IT	split	sar	s ar	19	7	f103r.17@1 f103v.31@46 f104r.12@31 f104r.25@1 f104v.36@1 f104v.37@34
+IT	split	lkain	lk ain	19	7	f103v.45@18 f104r.23@29 f107r.24@23 f107v.38@46 f111v.14@50 f111v.21@30
+IT	join	dy qo	dyqo	19	9	f104r.5@53 f104v.8@51 f104v.28@40 f105v.18@40 f105v.29@30 f106r.4@30
+IT	split	cheedy	che edy	19	8	f104r.22@31 f104v.6@43 f104v.10@5 f104v.41@36 f104v.42@21 f105r.1@45
+IT	split	rain	r ain	18	8	f103r.8@20 f103v.40@44 f103v.44@17 f106v.19@22 f106v.44@22 f108r.25@55
+IT	split	shey	she y	18	8	f103r.17@4 f103r.25@4 f103r.26@31 f103v.6@5 f103v.42@6 f104v.37@43
+IT	join	ar ch	arch	18	8	f103r.22@40 f103r.35@6 f104r.22@6 f104r.40@37 f105r.11@30 f106r.24@30
+IT	join	aiin ch	aiinch	18	9	f103r.31@11 f103v.18@11 f105r.21@50 f105v.2@44 f106r.44@15 f106v.8@3
+IT	split	chody	ch ody	18	8	f104r.15@12 f106r.33@21 f106v.6@35 f106v.12@43 f107r.25@27 f107v.1@47
+IT	split	chear	che ar	18	9	f104r.21@15 f106r.28@42 f107r.14@18 f108v.39@28 f111v.10@41 f111v.14@14
+IT	join	dy qok	dyqok	17	8	f103r.4@5 f103r.53@21 f104r.10@30 f104v.16@42 f106r.7@16 f106v.6@45
+IT	split	shedy	she dy	17	8	f103r.5@15 f103r.5@46 f103r.22@32 f103v.1@51 f104r.7@33 f106v.11@39
+IT	split	otam	ot am	17	10	f103r.40@51 f103v.14@57 f103v.21@44 f104r.28@55 f104v.20@64 f105r.36@41
+IT	split	sheedy	she edy	17	9	f103r.43@31 f103v.12@48 f104r.4@3 f104v.17@50 f104v.19@34 f104v.21@6
+IT	split	qoty	qot y	17	8	f103r.52@27 f103r.54@26 f103v.2@38 f103v.3@29 f103v.23@45 f104r.16@41
+IT	join	dy qot	dyqot	17	8	f105r.6@27 f106r.2@54 f106r.44@5 f106v.29@16 f106v.33@9 f107r.50@20
+IT	split	cheal	che al	16	4	f103r.9@9 f103r.43@4 f108v.27@35 f108v.43@8 f108v.49@22 f108v.52@36
+IT	split	okain	ok ain	16	8	f103r.11@22 f103r.22@7 f103v.20@29 f103v.28@33 f106r.45@9 f107r.21@10
+IT	split	checkhy	che ckhy	16	8	f103r.13@27 f103r.38@34 f103v.28@6 f103v.34@31 f106r.5@29 f108v.2@33
+IT	join	aiin sh	aiinsh	16	6	f103r.53@15 f103v.32@21 f104r.29@7 f104v.21@15 f106v.3@6 f106v.6@26
+IT	join	y t	yt	16	9	f104r.2@39 f105r.4@52 f105r.12@49 f107v.10@32 f108r.29@29 f111r.13@51
+IT	split	qodaiin	qo daiin	16	6	f104r.4@22 f104r.25@16 f104v.23@25 f104v.26@12 f104v.28@42 f105v.2@20
+IT	split	lkeey	lk eey	16	8	f104v.39@19 f105r.33@15 f107v.43@33 f108v.16@18 f108v.47@46 f111r.8@57
+IT	split	lor	l or	15	7	f103r.21@60 f103v.10@36 f104r.14@29 f107r.2@62 f107v.40@20 f108r.22@41
+IT	split	opchedy	op chedy	15	8	f103r.24@25 f103r.30@40 f103v.17@50 f103v.30@12 f104v.6@54 f105v.13@6
+IT	split	chedal	che dal	15	7	f103r.25@29 f104r.4@16 f104r.8@28 f104r.10@4 f104v.5@27 f105v.22@15
+IT	join	y l	yl	15	9	f103r.49@5 f103r.49@45 f103v.34@47 f103v.39@49 f105v.17@11 f106r.42@42
+IT	split	chedaiin	che daiin	15	7	f104r.35@16 f104v.4@8 f104v.9@39 f105v.4@38 f105v.18@6 f105v.34@38
+IT	join	eo l	eol	15	8	f104r.45@11 f104v.7@5 f104v.20@6 f104v.29@26 f105v.7@5 f106r.25@11
+IT	join	o r	or	15	7	f104v.27@42 f106r.5@56 f106r.6@29 f106r.13@45 f106r.30@15 f106r.34@21
+IT	join	al ch	alch	15	7	f106v.13@21 f107r.48@6 f107v.22@17 f108r.3@45 f108r.36@33 f111r.13@28
+IT	split	qokchy	qok chy	14	7	f103r.27@47 f104v.6@16 f104v.15@24 f104v.19@40 f104v.28@26 f106r.23@33
+IT	split	olaiin	ol aiin	14	8	f103v.18@32 f106v.19@26 f107v.19@6 f107v.22@8 f107v.24@5 f108v.14@27
+IT	join	r o	ro	14	8	f104r.2@43 f104r.3@5 f104r.39@52 f104v.3@50 f105r.28@54 f105r.35@13
+IT	split	chl	ch l	14	9	f104r.5@23 f105v.16@14 f107r.28@8 f108v.41@45 f111r.27@32 f112v.43@24
+IT	split	chedain	che dain	14	7	f104v.33@45 f104v.38@50 f105v.20@15 f107r.4@7 f108r.9@6 f111r.8@7
+IT	split	lky	lk y	14	8	f106r.24@35 f106r.27@22 f107r.48@13 f107r.48@38 f108v.1@28 f108v.21@17
+IT	split	shey	sh ey	13	7	f103r.9@19 f103r.14@30 f103r.19@14 f103r.51@13 f103v.40@11 f107v.10@9
+IT	join	y che	yche	13	9	f103v.4@1 f104v.12@43 f105r.2@9 f106r.44@21 f108v.21@19 f111r.46@1
+IT	split	qotchedy	qot chedy	13	6	f103v.9@39 f104r.12@7 f104v.20@36 f111r.6@54 f112r.8@17 f114v.3@36
+IT	split	orain	or ain	13	8	f103v.43@1 f103v.45@36 f104v.17@56 f104v.32@21 f106v.9@18 f107v.33@1
+IT	split	shol	sh ol	13	7	f103v.46@5 f104v.10@1 f105r.17@27 f106r.1@19 f106r.42@9 f106v.7@19
+IT	join	edy qo	edyqo	13	6	f104r.7@24 f104v.11@5 f104v.16@5 f104v.32@50 f105r.26@50 f106r.32@32
+IT	split	qokol	qok ol	13	6	f104r.9@15 f104v.11@40 f104v.11@45 f104v.20@44 f106v.24@23 f107v.8@24
+IT	split	qokchdy	qok chdy	13	8	f104r.20@14 f105v.13@13 f106v.15@29 f106v.15@43 f106v.24@16 f107r.25@32
+IT	join	edy qok	edyqok	13	10	f104r.24@51 f104v.19@37 f105r.3@50 f105r.35@19 f106v.15@26 f107v.37@29
+IT	split	shdy	sh dy	12	6	f103r.1@8 f103r.36@30 f103r.53@19 f103v.3@33 f103v.37@32 f104r.10@28
+IT	split	okeol	oke ol	12	5	f103r.10@12 f104v.3@23 f107r.10@14 f107v.8@19 f107v.25@14 f107v.29@10
+IT	split	qokal	qok al	12	8	f103r.24@17 f103r.43@26 f106r.40@35 f107v.14@23 f107v.14@28 f108v.5@51
+IT	split	oraiin	or aiin	12	8	f103r.32@38 f103v.46@34 f104r.37@24 f105v.15@52 f106r.31@25 f106v.8@1
+IT	join	ol k	olk	12	7	f103r.48@48 f104r.23@56 f104v.29@29 f105r.17@29 f105r.22@36 f106r.1@21
+IT	join	edy ch	edych	12	5	f104r.1@9 f104v.27@32 f108r.3@52 f108r.19@44 f108r.33@44 f108v.34@22
+IT	split	otol	ot ol	12	8	f104r.15@21 f105r.21@34 f106r.18@19 f106v.44@49 f107v.11@40 f108r.5@63
+IT	split	aiir	aii r	12	6	f104r.23@50 f104v.1@41 f104v.36@4 f105r.28@51 f105v.29@14 f105v.33@44
+IT	split	taiin	t aiin	12	8	f105v.30@39 f106r.43@40 f107r.43@42 f107r.46@38 f107v.7@1 f107v.21@1
+IT	split	otey	ot ey	11	7	f103r.1@23 f103r.24@44 f103r.36@34 f103v.13@15 f103v.33@33 f105r.5@44
+IT	split	oteey	ote ey	11	7	f103r.11@4 f103r.12@15 f103r.25@53 f103r.52@8 f106v.10@13 f106v.45@44
+IT	split	qotey	qot ey	11	5	f103r.15@17 f103r.41@12 f103v.32@12 f104r.17@18 f108r.6@40 f108v.20@50
+IT	split	rar	r ar	11	6	f103r.16@25 f103v.30@52 f103v.42@18 f104r.20@32 f104v.39@7 f107r.19@8
+IT	split	sheckhy	she ckhy	11	5	f103r.23@6 f103r.30@11 f103v.35@24 f103v.45@29 f108r.45@5 f108v.12@8
+IT	split	okeeey	okee ey	11	8	f103r.25@35 f104v.43@36 f105r.18@24 f105r.24@16 f106v.46@24 f107r.15@38
+IT	join	y qo	yqo	11	9	f103r.52@37 f104v.37@46 f105r.6@16 f106r.18@43 f106r.34@43 f108r.21@6
+IT	split	cheky	che ky	11	8	f103v.5@13 f104v.14@30 f105r.34@7 f107v.4@5 f111r.19@38 f112v.36@35
+IT	split	qokam	qok am	11	9	f103v.6@53 f104r.24@54 f106r.4@60 f106r.7@18 f107v.27@52 f107v.32@46
+IT	split	dam	d am	11	7	f104r.9@25 f104r.22@60 f104v.1@65 f105r.20@58 f105r.24@61 f108v.5@56
+IT	split	kar	k ar	11	8	f104r.23@58 f104r.26@10 f105r.34@12 f105v.15@7 f106v.1@57 f106v.39@12
+IT	split	qotchdy	qot chdy	11	6	f104r.38@28 f104v.15@59 f104v.17@38 f104v.29@36 f105r.12@32 f106v.11@27
+IT	split	chor	ch or	11	7	f104v.20@49 f105v.35@26 f106v.2@23 f106v.23@12 f107v.19@12 f108v.36@24
+IT	split	qokor	qok or	11	5	f105r.6@46 f105v.30@12 f106r.7@28 f106v.20@29 f106v.28@15 f107r.8@45
+IT	split	ycheey	yche ey	11	7	f105v.15@1 f106v.12@1 f106v.29@1 f107v.13@1 f107v.47@1 f107v.49@26
+IT	split	okedy	oke dy	11	3	f108r.3@31 f108r.9@18 f108r.32@28 f108r.39@51 f108r.47@23 f108r.50@29
+IT	split	shar	sh ar	10	7	f103r.12@31 f103v.41@24 f104r.26@1 f106v.25@13 f107r.23@9 f111r.1@11
+IT	split	keedy	k eedy	10	7	f103r.17@13 f106v.32@17 f106v.42@51 f107v.37@40 f111r.6@49 f111v.37@42
+IT	split	pchedy	p chedy	10	7	f103r.21@42 f103r.37@1 f104r.43@29 f104v.32@1 f105v.8@39 f106v.32@42
+IT	split	kain	k ain	10	6	f103r.25@25 f103r.35@22 f103v.24@45 f103v.42@10 f106r.30@24 f106v.7@23
+IT	split	shody	sh ody	10	6	f103r.40@24 f104r.16@56 f104r.29@11 f106v.6@6 f106v.16@21 f106v.31@9
+IT	join	ol she	olshe	10	7	f103r.43@9 f103v.12@46 f104r.4@1 f104r.23@1 f104v.17@48 f111v.27@1
+IT	split	laiin	l aiin	10	8	f103r.46@45 f105r.19@30 f105v.36@1 f108r.17@38 f111v.43@50 f111v.45@4
+IT	split	oiin	o iin	10	7	f103v.39@43 f105r.30@17 f107r.15@6 f107r.39@31 f112v.38@5 f113r.21@1
+IT	join	iin ch	iinch	10	7	f104r.2@48 f104r.4@34 f105r.24@31 f107r.33@32 f107r.39@32 f112v.36@21
+IT	split	opchedy	o p chedy	10	8	f104v.1@29 f105v.8@32 f106r.15@35 f106r.22@51 f106v.40@28 f107r.38@31
+IT	split	ytaiin	yt aiin	10	6	f104v.18@27 f104v.22@52 f105v.6@52 f105v.36@24 f106r.20@1 f107r.7@1
+IT	join	or ch	orch	10	6	f104v.19@5 f104v.19@17 f104v.20@51 f106v.23@10 f107v.28@5 f112v.46@7
+IT	split	okchedy	okch edy	10	6	f104v.40@8 f107r.4@58 f107r.5@19 f108r.30@26 f112r.40@19 f112v.10@10
+IT	split	okchey	okch ey	10	6	f105r.9@21 f107r.6@49 f107v.27@9 f107v.38@5 f108r.7@1 f108r.12@6
+IT	split	olkaiin	olk aiin	10	6	f105r.20@24 f105v.7@20 f106r.8@13 f106v.6@23 f108r.16@7 f112v.47@23
+IT	split	otchedy	ot chedy	10	7	f105v.9@25 f106r.19@1 f108v.5@19 f112v.13@10 f112v.24@13 f113r.42@28
+IT	split	okal	ok al	10	7	f105v.16@36 f106v.21@30 f107r.26@34 f107r.33@49 f107r.40@44 f107v.37@8
+IT	split	lkchedy	lk chedy	10	4	f106r.3@12 f113r.13@40 f113r.23@55 f113r.26@10 f113r.29@32 f114v.31@19
+IT	split	lkeedy	lk eedy	10	6	f107v.41@41 f108r.32@17 f108v.3@16 f108v.3@32 f111r.11@12 f111r.45@54
+IT	split	okey	oke y	9	5	f103r.4@24 f103r.8@16 f103v.39@17 f108r.43@7 f111r.22@28 f112r.25@51
+IT	split	qokeol	qok eol	9	7	f103r.12@20 f103r.18@9 f104v.13@21 f106r.6@54 f107r.21@32 f111v.2@32
+IT	split	sheal	she al	9	5	f103r.43@21 f103r.44@17 f103v.12@4 f103v.40@6 f107r.10@33 f108v.45@23
+IT	join	or che	orche	9	7	f103v.10@1 f104v.26@5 f105v.18@4 f106r.27@49 f111v.37@36 f111v.42@27
+IT	split	lkeey	lke ey	9	6	f103v.19@10 f103v.33@6 f108r.37@17 f111v.6@29 f111v.39@34 f111v.46@8
+IT	split	lchey	l chey	9	7	f103v.24@6 f104v.10@59 f106r.25@15 f106v.13@37 f111r.14@13 f113r.43@40
+IT	split	opchey	opch ey	9	6	f103v.33@44 f104r.12@46 f104r.16@35 f105r.23@7 f105r.28@13 f107v.25@31
+IT	split	tain	t ain	9	5	f103v.46@1 f104r.6@52 f107r.42@40 f107v.10@33 f111v.19@13 f111v.32@8
+IT	split	qokair	qok air	9	5	f104r.11@14 f104v.31@26 f105r.35@22 f107v.1@33 f107v.8@13 f107v.10@13
+IT	split	otor	ot or	9	6	f104r.19@49 f104v.24@52 f105v.2@60 f105v.31@38 f106v.34@51 f107r.1@27
+IT	split	sheody	she ody	9	7	f104r.26@13 f106r.33@15 f106v.6@17 f107r.43@17 f108r.31@5 f112r.39@34
+IT	join	ey qok	eyqok	9	7	f104v.4@54 f106r.20@10 f107v.27@50 f107v.30@51 f108v.50@59 f111r.53@37
+IT	split	cheos	che os	9	5	f104v.10@49 f104v.17@14 f106v.29@25 f111r.24@12 f113v.24@17 f115r.30@22
+IT	split	ched	che d	9	6	f104v.12@44 f106r.2@42 f108r.4@25 f108r.43@30 f108r.47@47 f108v.39@37
+IT	split	ram	r am	9	8	f104v.15@66 f106r.5@57 f107v.25@49 f108r.37@60 f112r.7@39 f113v.11@57
+IT	join	ol ch	olch	9	6	f104v.19@9 f106r.39@36 f106v.24@26 f107r.27@43 f112v.43@22 f113v.9@27
+IT	split	shor	sh or	9	5	f104v.27@8 f106r.6@1 f106r.30@28 f106v.20@25 f106v.23@8 f108r.14@43
+IT	split	chy	ch y	9	6	f105r.11@32 f106r.27@30 f106r.44@19 f106v.42@48 f111v.19@48 f113r.10@21
+IT	split	chdaiin	ch daiin	9	5	f105r.18@30 f106v.24@28 f112v.17@26 f114r.6@49 f114r.10@24 f114v.8@25
+IT	join	ar o	aro	9	6	f106v.34@31 f106v.45@26 f107r.38@9 f107r.41@7 f112v.38@3 f113r.35@47
+IT	split	chos	ch os	9	5	f106v.46@53 f112v.26@44 f113r.8@36 f113r.46@50 f114r.24@41 f114r.40@51
+IT	split	shedain	she dain	9	6	f108v.32@5 f108v.47@14 f111r.26@42 f111r.31@11 f112v.35@6 f113r.36@13
+IT	split	aly	al y	8	7	f103r.4@45 f104v.1@45 f106v.1@54 f107r.38@54 f111v.46@57 f113r.39@66
+IT	join	ey q	eyq	8	4	f103r.11@29 f107r.2@55 f107v.18@12 f107v.29@41 f111r.2@20 f111v.48@10
+IT	join	y qok	yqok	8	5	f103r.17@7 f103v.6@8 f107r.14@47 f107v.48@27 f108r.20@8 f111r.10@37
+IT	split	shcthy	sh cthy	8	4	f103r.24@38 f103r.32@32 f103r.38@15 f106v.34@21 f111v.10@52 f111v.20@38
+IT	split	qokechy	qoke chy	8	6	f103r.27@1 f104r.14@13 f108r.2@49 f111r.32@56 f111r.41@18 f113v.4@31
+IT	join	y ch	ych	8	7	f103r.42@18 f103v.2@41 f105r.26@46 f106r.18@61 f111v.19@47 f113r.8@54
+IT	split	pol	p ol	8	6	f103v.1@1 f103v.12@45 f103v.20@1 f107v.43@1 f108v.30@1 f111v.45@1
+IT	split	shal	sh al	8	5	f103v.9@6 f103v.21@7 f103v.32@25 f107r.15@21 f108v.2@6 f111r.44@41
+IT	split	odaiin	o daiin	8	6	f104r.7@14 f104v.3@17 f105v.35@34 f106v.27@7 f114r.33@31 f115r.35@45
+IT	split	qotam	qot am	8	6	f104r.12@52 f105r.4@58 f106v.16@54 f112v.3@42 f112v.18@38 f113v.25@61
+IT	split	yteedy	yt eedy	8	7	f104r.16@50 f104r.41@32 f105r.5@6 f106r.1@13 f107r.10@1 f108r.46@1
+IT	split	chdar	ch dar	8	5	f104r.19@7 f104v.20@59 f107v.22@23 f108r.6@52 f108r.35@19 f108r.50@40
+IT	split	cheor	che or	8	5	f104r.22@43 f104v.24@7 f106r.43@33 f107r.46@25 f111v.27@48 f115r.9@33
+IT	split	qokeeo	qok eeo	8	6	f104r.31@1 f108v.9@1 f108v.51@10 f111r.32@11 f113r.20@10 f114v.33@45
+IT	split	lkaiin	l kaiin	8	5	f104r.32@43 f105v.7@7 f105v.35@12 f105v.37@19 f106r.30@7 f106v.21@6
+IT	split	qoaiin	qo aiin	8	7	f104r.37@14 f105v.36@18 f108r.27@17 f112r.20@1 f113r.11@33 f113r.12@13
+IT	split	qotol	qot ol	8	5	f104v.4@22 f104v.11@35 f104v.17@45 f104v.19@29 f105v.3@26 f107v.5@14
+IT	split	ycheo	yche o	8	7	f104v.9@1 f104v.34@1 f105r.21@1 f106v.21@1 f107v.49@1 f111v.43@1
+IT	split	cheeo	chee o	8	7	f104v.10@54 f105r.3@24 f107r.11@1 f111v.42@1 f113r.19@5 f114r.27@1
+IT	split	ycheol	yche ol	8	6	f104v.13@1 f104v.30@1 f106r.33@1 f108r.34@1 f112v.23@1 f113v.43@1
+IT	split	ary	ar y	8	5	f104v.24@61 f104v.33@61 f112v.47@33 f114r.14@63 f114v.27@54 f115r.24@55
+IT	split	tchedy	t chedy	8	7	f104v.41@1 f106r.15@23 f108r.37@1 f112r.11@1 f112v.45@20 f113r.50@1
+IT	split	ches	che s	8	5	f105r.2@31 f106v.40@13 f111v.27@29 f114r.23@34 f116r.18@52 f116r.23@39
+IT	split	keey	k eey	8	6	f105r.22@38 f106v.44@18 f108r.45@17 f111r.44@45 f112r.7@23 f115r.23@6
+IT	split	qopchdy	qo p chdy	8	6	f105r.26@32 f105r.32@34 f105v.5@8 f106r.4@32 f107v.5@49 f108v.17@33
+IT	join	eedy qok	eedyqok	8	5	f105r.26@56 f107v.48@3 f108v.5@42 f108v.32@52 f111r.45@56 f111v.29@37
+IT	join	eedy qo	eedyqo	8	7	f105r.29@34 f106v.32@18 f106v.32@24 f107v.11@47 f111r.29@56 f112r.23@26
+IT	split	dchedy	d chedy	8	5	f105v.30@1 f108r.19@1 f108v.4@1 f112r.12@1 f114r.19@21 f114v.1@30
+IT	join	dy ch	dych	8	5	f106r.27@35 f106v.42@46 f112r.13@10 f112r.18@37 f114r.9@28 f114r.9@42
+IT	split	oaiin	o aiin	8	5	f107r.19@1 f107v.32@4 f111r.19@33 f111v.38@7 f112v.6@8 f113r.46@1
+IT	split	lkain	l kain	8	4	f107r.39@38 f107v.41@53 f108v.22@29 f108v.37@36 f111v.35@57 f115r.14@15
+IT	split	qokedy	qok edy	7	5	f103r.4@7 f103r.32@11 f105r.21@16 f105r.26@60 f108v.2@10 f112r.11@33
+IT	split	qoeedy	qo eedy	7	5	f103r.7@32 f106v.32@22 f108r.21@7 f112v.21@18 f114r.6@1 f114r.38@1
+IT	split	oain	o ain	7	5	f103r.10@8 f103r.12@1 f107v.39@18 f111v.35@1 f112r.5@32 f112v.41@17
+IT	split	okam	ok am	7	4	f103r.10@21 f104r.44@56 f104v.38@57 f108r.50@47 f108v.2@60 f116r.4@31
+IT	split	checthy	che cthy	7	4	f103r.18@20 f108v.48@7 f111r.20@18 f111r.31@55 f111v.41@45 f111v.46@44
+IT	join	y sh	ysh	7	4	f103r.19@13 f103v.3@32 f104r.16@44 f106v.7@3 f106v.20@24 f106v.34@20
+IT	split	chckhey	ch ckh ey	7	6	f103r.25@14 f104r.22@48 f108v.48@22 f111v.47@43 f113r.19@16 f113r.23@24
+IT	split	chain	ch ain	7	5	f103r.35@8 f106v.7@14 f107r.31@47 f107r.50@1 f107v.7@14 f114r.7@44
+IT	split	sal	s al	7	5	f103v.12@1 f103v.29@27 f108v.27@1 f111r.3@57 f112r.29@22 f112v.30@19
+IT	split	lcheey	lche ey	7	5	f103v.15@12 f103v.45@12 f105v.9@1 f113v.17@13 f113v.24@7 f114r.21@1
+IT	split	araiin	ar aiin	7	6	f103v.29@30 f105v.8@19 f108v.2@54 f112r.34@36 f113r.24@17 f113v.2@52
+IT	split	qokeeey	qok ee ey	7	5	f103v.32@1 f104v.40@1 f104v.44@22 f108v.26@22 f112r.8@29 f112v.28@37
+IT	split	lchdy	l chdy	7	4	f103v.34@48 f103v.39@50 f103v.41@43 f106r.38@52 f108r.48@54 f111r.13@7
+IT	join	ar sh	arsh	7	6	f103v.41@22 f104r.19@14 f111v.19@35 f112r.37@41 f113r.34@39 f116r.35@42
+IT	split	oteeo	ot eeo	7	6	f104r.1@47 f105v.33@17 f111v.3@21 f113r.26@37 f113v.11@8 f114v.30@44
+IT	join	eo d	eod	7	3	f104r.6@20 f104r.9@23 f104v.15@42 f104v.42@41 f106r.12@23 f106r.37@13
+IT	split	qodain	qo dain	7	3	f104r.7@27 f104r.7@43 f104r.13@8 f112r.10@12 f115r.5@25 f115r.36@19
+IT	split	qotor	qot or	7	5	f104r.12@41 f105v.25@39 f106r.8@31 f113r.45@42 f113v.13@37 f115r.16@24
+IT	split	sor	s or	7	5	f104r.15@1 f104r.28@46 f112r.13@1 f112r.32@1 f113r.6@1 f114v.25@1
+IT	split	kchedy	k chedy	7	5	f104r.22@19 f106v.6@11 f106v.13@8 f107v.21@17 f114r.5@43 f114r.22@21
+IT	split	odain	o dain	7	4	f104v.40@25 f106r.22@16 f107v.33@17 f107v.36@45 f107v.47@48 f114r.33@43
+IT	split	okeeedy	okee edy	7	5	f104v.43@23 f111r.9@35 f111v.47@29 f112r.44@28 f112v.33@36 f113v.36@18
+IT	split	aral	ar al	7	6	f105r.15@56 f108v.10@34 f108v.45@58 f112r.40@44 f113r.42@59 f114v.21@54
+IT	split	qoeey	qo eey	7	5	f105r.21@11 f105r.28@26 f108v.23@13 f112v.27@19 f112v.28@49 f113r.12@8
+IT	split	otair	ot ai r	7	5	f105v.7@13 f105v.30@23 f106r.44@42 f107r.26@29 f107r.40@39 f113v.1@24
+IT	split	lkl	lk l	7	4	f105v.17@18 f105v.26@1 f105v.34@51 f107r.50@35 f107v.18@27 f113v.23@52
+IT	split	qokeeey	qokee ey	7	5	f105v.34@15 f107r.3@13 f108v.47@7 f108v.48@40 f111v.50@22 f112v.18@23
+IT	split	olchedy	ol chedy	7	5	f106r.6@47 f111r.6@26 f111r.9@16 f113v.14@34 f113v.43@39 f114r.27@34
+IT	join	eo r	eor	7	4	f106r.28@16 f106v.8@9 f107r.36@13 f113r.28@26 f115r.2@45 f115r.14@5
+IT	split	ytar	yt ar	7	4	f106v.13@29 f106v.46@1 f107r.1@57 f107v.5@56 f114v.12@30 f115r.44@43
+IT	split	shy	sh y	7	5	f106v.13@48 f106v.19@4 f107r.31@28 f108r.8@8 f111v.27@33 f116r.2@23
+IT	split	qokeey	qoke ey	7	4	f107r.8@20 f107v.43@14 f107v.44@17 f108v.13@11 f111v.30@36 f113r.8@19
+IT	split	om	o m	7	4	f107r.25@55 f107r.48@53 f108r.19@52 f108v.10@40 f111r.7@68 f115r.15@60
+IT	split	chaiin	ch aiin	7	5	f107r.36@20 f111r.53@25 f112v.39@23 f112v.46@9 f114r.32@11 f114v.15@18
+IT	split	teedy	t eedy	7	4	f108r.29@30 f111r.6@40 f111r.20@36 f111v.42@50 f112r.9@25 f112r.23@25
+IT	split	ldy	l dy	7	5	f111v.10@58 f111v.31@52 f113r.34@67 f113v.47@53 f114v.15@57 f115r.23@63
+IT	split	lkchey	lk chey	7	2	f113r.8@25 f113r.23@31 f113r.39@10 f113r.49@39 f113v.25@7 f115v.9@47
+IT	split	sheeky	shee ky	6	4	f103r.5@34 f108r.4@31 f108v.41@19 f111r.2@6 f111v.43@11 f116r.33@18
+IT	join	y r	yr	6	5	f103r.8@19 f103v.42@17 f104v.41@30 f105r.29@17 f106r.27@24 f108v.15@31
+IT	join	ol o	olo	6	5	f103r.10@6 f103v.18@7 f104r.14@50 f106r.16@19 f112v.6@6 f114v.34@9
+IT	split	lr	l r	6	4	f103r.19@56 f103r.49@6 f103v.13@38 f111r.13@26 f113v.39@55 f115v.15@25
+IT	split	okeal	oke al	6	4	f103r.24@7 f108v.10@25 f108v.18@12 f111r.37@45 f111v.1@49 f112r.35@22
+IT	split	qotchy	qot chy	6	3	f103r.26@12 f104v.22@16 f115r.7@9 f115r.17@9 f115v.9@30 f115v.33@8
+IT	split	qokchey	qok chey	6	5	f103r.28@8 f107r.38@38 f107v.11@16 f108r.6@45 f113r.25@57 f115r.10@14
+IT	join	ol che	olche	6	5	f103r.28@47 f104v.10@3 f108r.6@1 f108v.10@1 f112r.36@5 f116r.26@33
+IT	split	oly	ol y	6	3	f103v.5@58 f103v.33@50 f103v.45@45 f108r.11@56 f116r.32@52 f116r.48@46
+IT	split	lkedy	lke dy	6	4	f103v.17@25 f108r.18@39 f108r.49@49 f108v.38@45 f111r.37@40 f112v.36@40
+IT	join	edy qokee	edyqokee	6	5	f103v.18@41 f108v.33@48 f111r.30@6 f112v.25@23 f112v.27@27 f113r.16@43
+IT	split	oteal	ote al	6	4	f103v.20@24 f103v.27@23 f103v.28@24 f108r.3@20 f111r.16@36 f113v.7@65
+IT	split	chokaiin	chok aiin	6	4	f103v.32@17 f106r.28@34 f106r.33@7 f106v.12@35 f113v.9@13 f114v.27@24
+IT	split	yshey	yshe y	6	5	f103v.33@1 f103v.42@1 f105v.37@1 f108v.44@1 f113v.49@1 f114v.35@1
+IT	join	l kee	lkee	6	6	f103v.38@25 f104r.23@37 f108v.49@31 f112v.28@19 f113v.25@48 f114r.2@44
+IT	split	chckhey	chckh ey	6	5	f103v.43@6 f104r.25@9 f111r.24@5 f111v.16@18 f113v.34@46 f116r.47@16
+IT	split	lchedy	l chedy	6	4	f103v.43@46 f104v.29@48 f106r.4@54 f106r.6@41 f108r.49@32 f108v.9@34
+IT	split	oar	o ar	6	3	f104r.2@1 f112r.2@6 f112v.2@1 f112v.47@9 f114r.9@57 f114r.35@30
+IT	split	cheeo	che eo	6	5	f104r.6@17 f104r.9@20 f106r.25@8 f111r.46@2 f113v.27@8 f114v.21@5
+IT	split	qokeedy	qoke edy	6	4	f104r.6@33 f104v.3@38 f105r.3@46 f108v.40@12 f108v.42@50 f112v.12@28
+IT	split	otchdy	ot chdy	6	5	f104r.6@46 f105r.2@20 f113r.21@16 f113v.13@31 f114r.40@55 f115r.16@52
+IT	join	al o	alo	6	5	f104r.12@34 f105v.10@52 f106v.26@48 f107r.39@43 f107v.3@32 f115r.8@50
+IT	split	dl	d l	6	4	f104r.27@22 f104v.3@61 f105v.17@21 f105v.25@62 f111r.33@57 f114v.2@61
+IT	split	ral	r al	6	5	f104r.27@24 f106r.31@17 f106v.13@20 f108v.46@56 f112r.17@30 f115v.44@31
+IT	split	qokl	qok l	6	4	f104r.41@22 f107r.36@38 f111v.24@39 f111v.27@36 f111v.27@44 f115r.40@27
+IT	join	o lk	olk	6	6	f104v.13@43 f105v.10@29 f106r.24@34 f111v.42@5 f113r.35@9 f114r.16@12
+IT	split	ytchedy	yt chedy	6	5	f104v.14@1 f104v.22@1 f106r.2@8 f112r.28@42 f114v.16@1 f115v.4@34
+IT	split	chdor	ch d or	6	5	f104v.16@16 f104v.27@35 f105v.4@22 f107v.5@19 f114v.20@48 f115r.22@33
+IT	join	daiin ch	daiinch	6	6	f104v.28@44 f105v.14@5 f106v.24@30 f112v.17@28 f113r.25@34 f114v.16@30
+IT	split	shaiin	sh aiin	6	4	f104v.30@18 f106r.20@19 f106r.40@1 f107r.21@26 f107v.14@6 f111v.50@1
+IT	split	kchedy	kch edy	6	6	f104v.32@7 f105r.12@26 f106v.35@26 f113r.14@45 f114v.15@51 f115v.26@8
+IT	split	chokain	chok ain	6	4	f104v.34@23 f111v.40@18 f112r.4@8 f112v.46@20 f113r.17@37 f113r.22@44
+IT	split	ykaiin	yk aiin	6	4	f105r.4@1 f105v.1@20 f106v.13@42 f107r.28@43 f107v.33@42 f113v.23@1
+IT	split	olkeedy	ol keedy	6	4	f105r.4@7 f106r.21@1 f107r.16@10 f107v.36@26 f113r.4@8 f113r.16@8
+IT	split	polaiin	p ol aiin	6	3	f105r.11@44 f108v.5@1 f113v.10@1 f113v.21@1 f113v.45@1 f113v.47@1
+IT	split	otair	ot air	6	4	f105v.20@22 f105v.30@28 f105v.36@30 f106v.1@36 f112r.5@1 f114r.15@6
+IT	split	chees	che es	6	5	f105v.23@17 f106r.2@15 f106r.25@48 f107r.45@32 f111v.50@34 f114r.37@37
+IT	split	sheky	she ky	6	4	f106r.1@29 f106v.32@12 f107r.13@12 f107r.15@33 f112r.19@20 f116r.25@5
+IT	split	cho	ch o	6	5	f106r.24@32 f106r.30@13 f107r.39@35 f111r.42@20 f114r.5@49 f115r.11@59
+IT	split	chdal	ch dal	6	5	f106v.4@28 f106v.24@35 f108r.27@34 f112v.46@41 f114v.16@35 f115v.33@20
+IT	split	dair	dai r	6	4	f106v.5@61 f111r.54@14 f112r.8@36 f114r.22@17 f114r.24@66 f114r.32@57
+IT	split	lkam	lk am	6	5	f106v.13@51 f107v.17@52 f108v.31@58 f111r.42@56 f111v.4@60 f115r.22@61
+IT	split	oteody	ot eody	6	5	f106v.28@37 f111r.18@14 f112r.42@35 f112v.31@14 f113v.4@52 f115v.6@43
+IT	split	sair	s air	6	5	f106v.32@36 f107r.17@1 f108v.26@1 f111v.21@1 f114r.20@1 f114r.24@58
+IT	split	choty	ch oty	6	4	f106v.41@46 f107v.12@42 f111v.51@29 f114v.3@44 f114v.39@36 f114v.41@40
+IT	split	qor	qo r	6	4	f107r.2@26 f112r.17@23 f112v.1@35 f115v.2@29 f116r.32@15 f116r.49@36
+IT	split	qokchey	qokch ey	6	3	f107r.36@31 f107v.18@7 f107v.41@23 f114r.35@16 f115r.19@10 f115v.44@24
+IT	split	alkain	al kain	6	4	f107r.37@21 f107v.2@51 f111v.1@30 f111v.18@43 f113v.40@12 f114v.25@21
+IT	split	chkal	ch k al	6	3	f107v.2@18 f107v.15@28 f111r.31@50 f111r.33@29 f111v.17@29 f115v.27@41
+IT	join	edy qokeedy	edyqokeedy	6	4	f108r.38@12 f108v.32@24 f108v.42@29 f111r.20@44 f112v.23@40 f115r.9@15
+IT	split	sheedy	shee dy	6	4	f111r.11@32 f111r.16@49 f112v.3@36 f114v.9@46 f114v.13@1 f116r.10@37
+IT	split	oral	or al	5	4	f103r.8@58 f105r.16@32 f105v.10@50 f108v.14@23 f114r.43@34
+IT	join	ol ke	olke	5	3	f103r.11@49 f103v.40@20 f108r.48@17 f108v.46@33 f113v.42@2
+IT	split	sheor	she or	5	3	f103r.13@6 f103v.10@43 f108v.37@5 f113r.22@51 f113v.16@32
+IT	split	oteol	ote ol	5	5	f103r.19@36 f104r.43@53 f105r.19@8 f112v.45@26 f113v.2@43
+IT	split	opchy	opch y	5	3	f103r.22@58 f103v.43@31 f106r.38@10 f106v.11@50 f112v.43@48
+IT	join	y ok	yok	5	5	f103r.22@6 f111v.45@38 f113r.37@27 f114r.25@47 f115r.32@7
+IT	split	soiin	so iin	5	4	f103r.31@1 f111v.10@1 f112v.22@1 f112v.24@1 f115v.22@1
+IT	join	dy ot	dyot	5	4	f103r.36@32 f106r.36@43 f112r.23@48 f114r.36@12 f114v.1@41
+IT	split	qopchey	qo pch ey	5	4	f103r.52@38 f111r.36@38 f111v.26@40 f113v.25@29 f114v.29@11
+IT	split	olchey	ol chey	5	5	f103v.15@27 f106v.29@7 f108v.48@29 f113v.12@20 f115r.41@9
+IT	split	oteedy	ote edy	5	5	f103v.18@38 f105v.3@52 f106r.8@25 f108r.47@34 f112r.6@7
+IT	split	cheeey	chee ey	5	4	f103v.19@22 f104v.24@12 f106r.39@8 f113r.18@33 f113r.43@27
+IT	join	or ai	orai	5	5	f103v.23@16 f112v.19@23 f113v.30@12 f114r.25@61 f115v.11@9
+IT	split	aram	ar am	5	5	f103v.25@40 f107r.43@55 f112r.34@26 f113v.45@51 f116r.49@39
+IT	split	olcheey	olche ey	5	3	f103v.29@1 f106r.14@12 f106r.19@47 f107r.3@1 f107r.51@11
+IT	split	lkchdy	lk chdy	5	3	f103v.29@12 f113v.2@37 f115v.32@27 f115v.42@29 f115v.43@19
+IT	join	chedy q	chedyq	5	5	f103v.31@24 f106r.23@2 f107v.31@16 f114r.39@51 f115v.11@50
+IT	split	lshey	lshe y	5	4	f103v.34@43 f103v.41@10 f108v.16@6 f111r.12@22 f116r.38@12
+IT	split	qoain	qo ain	5	5	f103v.40@15 f111r.22@32 f112r.23@1 f114r.30@55 f116r.12@1
+IT	split	lkeedy	l keedy	5	4	f103v.43@36 f104v.31@42 f108r.47@28 f111r.12@27 f111r.22@6
+IT	split	oky	ok y	5	5	f103v.44@14 f104r.3@52 f105r.26@44 f107v.6@38 f116r.2@36
+IT	split	cheodaiin	cheo daiin	5	3	f104r.2@15 f104r.15@41 f104v.1@48 f105v.22@6 f107r.19@45
+IT	split	opchdy	opch dy	5	5	f104r.5@49 f105v.15@41 f106v.18@23 f114v.29@46 f115v.31@8
+IT	split	otchedy	ot ch edy	5	4	f104r.7@20 f106r.1@34 f113r.10@60 f114r.29@61 f114v.12@34
+IT	split	alam	al am	5	4	f104r.20@55 f107r.14@25 f108r.12@54 f111r.28@64 f111v.21@60
+IT	split	sheo	she o	5	5	f104r.23@3 f106v.2@44 f108v.20@10 f111v.15@5 f115v.16@22
+IT	split	cheey	ch eey	5	3	f104r.44@10 f104v.7@13 f104v.17@9 f106r.39@38 f115r.25@10
+IT	split	chockhy	cho ckhy	5	4	f104v.2@16 f113r.33@22 f113v.6@16 f114v.22@26 f115r.20@14
+IT	split	qotody	qot ody	5	4	f104v.6@61 f113r.45@52 f113v.26@51 f114v.15@40 f116r.8@27
+IT	split	ycheedy	yche edy	5	5	f104v.11@1 f107r.3@20 f112r.43@23 f114r.43@1 f115r.5@1
+IT	split	cheo	che o	5	4	f104v.13@40 f111v.10@20 f112r.17@26 f115v.20@23 f115v.35@12
+IT	join	edy qokeey	edyqokeey	5	2	f104v.20@12 f104v.43@27 f111r.8@22 f111r.37@25 f111v.40@38
+IT	split	qokchey	qok ch ey	5	4	f104v.23@6 f107v.38@11 f113r.7@10 f115v.42@35 f115v.44@17
+IT	split	dar	d ar	5	3	f104v.42@43 f105r.1@6 f105r.30@14 f105v.6@29 f114r.9@54
+IT	split	ycheeo	yche eo	5	4	f104v.44@6 f105v.7@1 f106r.26@1 f106r.30@1 f115r.14@1
+IT	split	cheody	ch eody	5	5	f105r.2@51 f107r.26@38 f108v.21@55 f114v.41@16 f115v.27@23
+IT	split	qoeedy	qo ee dy	5	4	f105r.12@20 f105v.29@32 f106v.12@7 f108r.15@33 f114v.8@45
+IT	join	y qokee	yqokee	5	3	f105r.14@49 f108v.16@10 f108v.44@17 f108v.47@6 f111v.50@21
+IT	join	r aiin	raiin	5	4	f105r.15@10 f105v.17@3 f107r.2@28 f111r.24@60 f112r.25@34
+IT	split	dor	d or	5	5	f105r.34@1 f107v.22@1 f113r.17@1 f114r.44@50 f115r.38@1
+IT	join	shedy qo	shedyqo	5	5	f105v.3@2 f106v.15@10 f108r.35@24 f111v.18@5 f114v.23@2
+IT	split	olar	ol ar	5	3	f105v.4@27 f113v.10@35 f113v.32@22 f113v.43@35 f116r.20@41
+IT	split	kair	k air	5	4	f105v.13@26 f105v.20@52 f106v.15@50 f107r.24@34 f114v.35@6
+IT	split	olr	ol r	5	4	f105v.17@1 f111v.36@28 f115v.38@36 f116r.15@25 f116r.39@11
+IT	join	l che	lche	5	3	f105v.23@16 f111v.27@39 f111v.27@47 f111v.38@28 f115r.6@41
+IT	join	o daiin	odaiin	5	3	f105v.24@20 f105v.32@8 f106v.1@23 f114r.27@5 f114v.39@24
+IT	split	olkal	olk al	5	4	f105v.34@46 f107v.12@22 f107v.22@14 f111r.27@63 f113r.51@14
+IT	split	okchedy	ok chedy	5	5	f106r.4@10 f108r.15@26 f112v.9@33 f114r.8@34 f115v.21@41
+IT	split	qokedy	qoke dy	5	3	f106r.23@20 f108r.26@28 f108r.27@44 f108v.31@46 f114v.21@20
+IT	split	shear	she ar	5	4	f106r.25@37 f108v.41@34 f111r.14@29 f111v.11@8 f113v.45@12
+IT	join	ain ch	ainch	5	5	f106r.32@18 f111r.24@47 f112v.39@48 f113v.21@15 f114v.8@22
+IT	split	qofchedy	qo f chedy	5	5	f106v.32@28 f107r.27@30 f111r.36@18 f113r.16@26 f115r.19@62
+IT	split	chodaiin	cho daiin	5	3	f107r.23@1 f114r.26@26 f114r.45@9 f114v.35@29 f115v.11@14
+IT	split	kal	k al	5	3	f107r.31@35 f107v.3@24 f111r.17@41 f111v.26@24 f114r.9@23
+IT	split	qokeeody	qoke eody	5	4	f107r.44@15 f112v.18@30 f113r.46@36 f113r.50@40 f115r.25@23
+IT	split	lkal	lk al	5	3	f107v.1@39 f107v.6@41 f107v.9@44 f108r.18@7 f111r.50@58
+IT	split	chkain	ch k ain	5	4	f107v.19@22 f111v.49@10 f113v.43@29 f115r.11@53 f115v.38@44
+IT	split	raraiin	r ar aiin	5	3	f107v.28@19 f108r.9@28 f108v.5@33 f108v.15@32 f116r.29@49
+IT	split	olkeey	olke ey	5	5	f107v.38@25 f111v.14@44 f113v.24@1 f114v.9@14 f116r.39@27
+IT	split	okeedy	oke edy	5	3	f108r.19@27 f108v.50@23 f111r.20@41 f112r.21@21 f112v.27@24
+IT	split	keol	ke ol	5	2	f108r.31@1 f108r.48@19 f108v.30@18 f108v.46@35 f112r.20@26
+IT	join	or o	oro	5	3	f108v.10@38 f112r.23@42 f112v.43@5 f113r.10@54 f113v.25@52
+IT	split	checkhey	che ckh ey	5	3	f108v.41@11 f111r.22@20 f111v.38@12 f112v.26@8 f112v.41@9
+IT	split	lkeeey	lkee ey	5	3	f111r.34@12 f111r.45@33 f113r.49@27 f115r.34@6 f115v.14@10
+IT	split	pchedal	pche dal	4	3	f103r.1@1 f103r.52@1 f105v.5@1 f108v.1@1
+IT	split	olshedy	ol shedy	4	2	f103r.7@12 f103v.13@19 f103v.36@21 f112r.29@8
+IT	split	okeeody	oke eody	4	3	f103r.7@25 f104r.13@40 f105r.9@9 f105v.36@11
+IT	split	chety	che ty	4	2	f103r.10@25 f103v.37@42 f115r.32@45 f115v.31@37
+IT	split	qokeol	qoke ol	4	4	f103r.11@45 f108r.48@8 f111r.42@1 f115r.24@7
+IT	split	shky	sh ky	4	4	f103r.16@59 f106v.47@9 f108r.4@10 f116r.47@6
+IT	split	polchedy	p ol chedy	4	4	f103r.18@1 f107v.35@1 f108r.29@1 f115r.19@36
+IT	split	olor	ol or	4	4	f103r.20@35 f108v.39@33 f111v.36@33 f112r.29@42
+IT	split	lkeeody	lke eody	4	4	f103r.27@19 f111r.10@56 f112v.3@29 f113v.7@13
+IT	split	olain	ol ain	4	3	f103r.35@13 f111r.34@18 f111v.47@24 f115v.27@1
+IT	split	ykeedy	yke edy	4	3	f103r.35@45 f103v.4@32 f108r.10@29 f112v.43@34
+IT	split	qokshy	qok shy	4	3	f103r.37@22 f103v.22@7 f106v.18@17 f107v.27@15
+IT	split	sheeol	shee ol	4	4	f103r.40@7 f108v.25@1 f111r.7@37 f112v.12@22
+IT	split	sheeey	shee ey	4	4	f103r.41@6 f105v.37@37 f106v.31@1 f107r.8@8
+IT	split	otshedy	ot shedy	4	4	f103r.44@22 f111r.8@44 f113v.18@16 f114r.37@11
+IT	split	shedar	she dar	4	4	f103r.45@19 f113r.37@14 f114r.19@8 f115r.44@7
+IT	split	lcheedy	lche edy	4	4	f103r.47@24 f104v.32@46 f106r.12@6 f107v.28@12
+IT	split	pcheor	pche or	4	4	f103v.5@1 f104v.19@1 f105r.24@1 f108v.15@1
+IT	split	oteey	ot e ey	4	3	f103v.7@18 f108v.50@7 f112r.29@31 f112v.1@30
+IT	join	ey qokee	eyqokee	4	4	f103v.10@6 f104v.28@16 f106r.13@18 f108v.48@38
+IT	split	dain	d ain	4	4	f103v.13@1 f104r.6@22 f111r.24@46 f116r.36@26
+IT	split	olkedy	olke dy	4	4	f103v.16@34 f108r.28@17 f112r.37@10 f114v.22@33
+IT	split	tar	t ar	4	3	f103v.21@37 f107r.18@12 f107v.9@48 f114v.37@44
+IT	split	por	p or	4	3	f103v.28@48 f105r.6@1 f113r.16@53 f113r.39@41
+IT	split	fchedy	f chedy	4	4	f103v.30@24 f105v.25@33 f106v.37@55 f113v.42@31
+IT	split	ykeey	yke ey	4	4	f103v.35@8 f105v.10@1 f108r.13@1 f116r.33@8
+IT	split	chedy	ch edy	4	4	f104r.1@7 f106r.2@46 f113r.16@41 f115v.28@22
+IT	split	chedam	che d am	4	3	f104r.6@56 f104v.12@63 f112r.26@12 f115r.6@58
+IT	split	qokchd	qok chd	4	2	f104r.10@32 f104v.11@29 f104v.22@30 f113r.30@54
+IT	split	lo	l o	4	3	f104r.12@29 f104v.8@64 f106r.25@13 f108v.18@35
+IT	split	octhy	o cthy	4	4	f104r.12@36 f106v.5@56 f112r.15@11 f114v.34@35
+IT	split	saiin	s aiin	4	4	f104r.14@32 f107v.49@6 f112r.2@1 f115v.24@23
+IT	split	olkchedy	olk chedy	4	3	f104r.19@24 f104r.21@20 f107r.5@1 f115v.7@40
+IT	split	alol	al ol	4	4	f104r.23@61 f105v.20@37 f107v.22@4 f111r.53@31
+IT	join	o d	od	4	4	f104r.29@5 f106r.4@5 f111r.24@45 f114r.21@17
+IT	split	qokeeo	qokee o	4	3	f104r.30@24 f106r.6@24 f106r.6@35 f107r.24@28
+IT	split	qopaiin	qo p aiin	4	3	f104r.30@58 f105r.1@21 f105v.21@45 f114v.36@31
+IT	join	o lke	olke	4	4	f104r.30@29 f106r.5@48 f113v.11@50 f115v.16@25
+IT	split	cheodain	cheo dain	4	4	f104r.32@49 f106v.45@11 f111v.24@1 f115v.25@24
+IT	split	kcheody	kch eody	4	4	f104r.38@21 f105r.3@17 f113r.29@25 f115r.2@52
+IT	split	oram	or am	4	3	f104v.2@59 f108v.24@54 f112r.4@33 f112r.6@37
+IT	split	shod	sho d	4	3	f104v.3@1 f105r.15@47 f114v.7@48 f114v.22@8
+IT	split	cheeky	chee ky	4	3	f104v.11@23 f108v.23@39 f113r.44@1 f113v.22@13
+IT	split	chodain	cho dain	4	4	f104v.21@33 f106v.12@13 f113r.1@53 f115v.22@20
+IT	split	sheos	she os	4	3	f104v.22@47 f104v.36@8 f106v.28@20 f107r.3@8
+IT	split	daiiin	dai iin	4	3	f104v.24@18 f113v.31@1 f114r.6@14 f114r.29@38
+IT	split	dsheey	d she ey	4	4	f104v.25@1 f108v.50@1 f111v.39@1 f116r.40@1
+IT	join	or sh	orsh	4	4	f104v.27@6 f106r.6@3 f113v.11@1 f115v.37@8
+IT	split	qokeechy	qokee chy	4	3	f104v.28@18 f106r.5@21 f111r.30@9 f111v.14@36
+IT	split	shodaiin	sho daiin	4	4	f104v.29@5 f106r.46@11 f107v.10@1 f114r.22@9
+IT	split	cheeody	che eody	4	3	f104v.30@37 f113r.4@22 f113r.50@33 f115v.24@6
+IT	split	cthey	cth ey	4	4	f104v.31@11 f106v.44@1 f108r.9@1 f113v.29@33
+IT	split	cheeos	chee os	4	4	f104v.32@26 f113r.50@12 f114v.23@37 f115v.35@21
+IT	split	cheey	chee y	4	3	f104v.39@33 f114r.25@36 f114r.41@21 f115v.32@46
+IT	join	ar a	ara	4	4	f104v.39@8 f106r.33@33 f107v.23@8 f113v.47@35
+IT	split	lchal	l ch al	4	3	f104v.42@16 f111v.12@35 f111v.17@47 f113v.19@51
+IT	split	arody	ar ody	4	4	f105r.1@56 f112r.44@49 f113r.24@28 f114v.37@47
+IT	split	odar	o d ar	4	2	f105r.2@47 f105v.8@62 f105v.14@46 f108v.24@26
+IT	split	qody	qo dy	4	3	f105r.2@57 f105r.6@25 f106v.40@9 f108r.2@62
+IT	split	yteey	yt eey	4	2	f105r.3@31 f105r.4@33 f105r.30@21 f106r.38@32
+IT	join	shey qo	sheyqo	4	4	f105r.3@3 f106v.22@34 f115r.27@40 f116r.3@28
+IT	split	oy	o y	4	3	f105r.4@51 f112r.5@36 f112v.13@8 f114r.35@10
+IT	split	arody	aro dy	4	4	f105r.6@4 f106r.4@27 f107v.44@12 f116r.19@33
+IT	split	qoteody	qot eody	4	3	f105r.6@29 f105r.13@35 f108r.41@24 f114v.24@17
+IT	split	oiiin	oi iin	4	3	f105r.11@18 f105v.10@11 f113r.14@17 f115v.38@1
+IT	split	odal	o dal	4	3	f105r.16@18 f105v.23@11 f106v.34@33 f113v.8@33
+IT	join	l she	lshe	4	3	f105r.17@13 f105v.26@3 f113r.6@44 f115r.40@30
+IT	join	y te	yte	4	4	f105r.20@9 f108v.12@23 f111r.32@21 f114r.12@30
+IT	split	opaiin	o p aiin	4	4	f105r.22@17 f107v.16@21 f113v.25@41 f114r.1@44
+IT	split	okair	ok ai r	4	2	f105r.29@27 f105v.3@21 f105v.16@17 f114r.30@43
+IT	split	ail	ai l	4	4	f105r.34@4 f106v.7@48 f108r.13@13 f115v.11@11
+IT	split	chodaiin	ch odaiin	4	4	f105v.16@40 f113r.12@30 f114r.19@53 f115v.2@32
+IT	join	d o	do	4	4	f105v.18@48 f108r.25@32 f114r.2@42 f115v.1@34
+IT	split	alkaiin	al kaiin	4	2	f105v.26@39 f105v.26@49 f107v.4@35 f107v.18@45
+IT	split	chs	ch s	4	3	f105v.26@46 f105v.37@25 f113r.3@9 f115r.35@31
+IT	split	sheeo	shee o	4	4	f105v.34@1 f106v.20@34 f108v.22@24 f113r.35@5
+IT	split	sheor	sh eor	4	3	f106r.6@5 f107v.26@7 f113r.38@6 f113v.11@3
+IT	split	qokeeor	qokee or	4	3	f106r.13@20 f108v.23@1 f108v.44@18 f112v.3@1
+IT	split	otchey	ot ch ey	4	3	f106r.13@35 f106v.38@15 f111v.29@54 f115r.26@9
+IT	split	qockhey	qo ckh ey	4	3	f106r.17@13 f106v.35@47 f108r.15@39 f111r.49@12
+IT	split	dol	d ol	4	4	f106r.38@57 f114r.19@27 f115v.26@32 f116r.22@1
+IT	split	alkeedy	al keedy	4	3	f106r.45@43 f108r.37@53 f108v.48@55 f113v.27@13
+IT	split	ytain	yt ain	4	3	f106v.3@38 f106v.10@25 f107r.11@19 f115v.1@21
+IT	split	rol	r ol	4	4	f106v.8@11 f107v.37@37 f114r.20@67 f116r.5@51
+IT	split	ches	ch e s	4	4	f106v.13@23 f112r.13@12 f113r.6@32 f116r.12@12
+IT	join	y ot	yot	4	4	f106v.19@6 f107r.48@15 f112v.13@9 f113v.38@7
+IT	split	oteol	ot eol	4	3	f106v.39@15 f111r.15@43 f113r.30@9 f113v.42@26
+IT	split	lkey	lk ey	4	3	f106v.42@56 f107v.35@15 f111r.5@29 f111v.9@31
+IT	split	cheoar	cheo ar	4	2	f106v.46@47 f113r.5@16 f113r.8@8 f113r.10@15
+IT	split	ltedy	l tedy	4	3	f107r.4@29 f107v.8@49 f108v.23@59 f111r.37@60
+IT	split	alom	alo m	4	4	f107r.10@55 f111r.52@56 f113r.17@60 f116r.25@54
+IT	split	ykeeol	yke eol	4	3	f107r.11@24 f108r.23@1 f113r.51@1 f113v.29@1
+IT	join	l k	lk	4	3	f107r.37@5 f115r.20@55 f115v.42@17 f116r.29@43
+IT	split	tair	t air	4	2	f107r.39@1 f111r.54@1 f111v.18@1 f111v.25@1
+IT	split	tshedy	t shedy	4	3	f107v.11@1 f113r.37@1 f113v.36@25 f115v.21@1
+IT	join	ol qo	olqo	4	4	f107v.33@8 f112v.21@16 f113v.25@27 f114r.19@28
+IT	split	lkedy	lk edy	4	2	f108r.24@18 f108v.7@45 f108v.34@46 f111v.9@17
+IT	split	oteor	ote or	4	3	f108r.26@21 f112r.23@39 f112v.7@31 f116r.3@23
+IT	join	edy q	edyq	4	3	f108r.43@41 f108v.18@26 f112r.43@27 f114r.43@5
+IT	join	d al	dal	4	4	f108r.47@50 f112r.32@46 f113r.2@47 f114r.15@60
+IT	split	sheed	shee d	4	4	f108v.9@29 f113r.39@44 f115r.5@20 f116r.5@5
+IT	split	lkeedy	lke edy	4	2	f108v.11@27 f111r.3@8 f111r.29@9 f111r.43@7
+IT	split	qokeeol	qokee ol	4	3	f108v.16@11 f108v.19@1 f111r.28@1 f113r.16@46
+IT	split	rair	r ai r	4	3	f108v.18@37 f112r.21@38 f113r.25@48 f113r.39@62
+IT	split	eees	eee s	4	4	f108v.28@23 f111r.33@41 f112v.1@38 f115v.21@33
+IT	split	dary	dar y	4	3	f111r.6@62 f114r.6@60 f114v.20@57 f115v.45@22
+IT	split	teey	t eey	4	2	f111r.9@57 f111r.13@52 f111r.18@36 f114v.30@49
+IT	split	okechedy	oke chedy	4	2	f111r.23@53 f111r.39@37 f111v.2@38 f112r.34@13
+IT	split	qotchey	qot chey	4	3	f111r.30@17 f114r.42@31 f115v.3@23 f115v.11@41
+IT	split	lain	l ain	4	3	f111r.40@56 f111v.31@25 f113v.46@13 f116r.17@20
+IT	split	keeey	kee ey	4	3	f111r.45@8 f111r.49@7 f115r.23@42 f116r.39@33
+IT	split	otchey	otch ey	4	3	f111v.8@4 f113v.1@10 f113v.26@27 f114v.36@18
+IT	split	qokey	qoke y	4	3	f112r.17@38 f112v.11@22 f115v.16@38 f116r.18@10
+IT	split	olam	ol am	4	4	f112r.36@26 f113v.3@32 f114r.26@62 f116r.12@54
+IT	split	otan	ota n	3	2	f103r.5@55 f103v.24@28 f116r.48@37
+IT	split	okechy	oke chy	3	3	f103r.8@24 f107v.4@10 f108r.36@1
+IT	split	sarain	s ar ain	3	3	f103r.10@59 f104v.18@42 f112v.19@1
+IT	split	pchdy	pch dy	3	3	f103r.13@45 f106v.40@35 f115v.24@50
+IT	split	tchey	tch ey	3	2	f103r.16@54 f103r.27@42 f113r.27@44
+IT	split	okaly	okal y	3	3	f103r.21@48 f114v.5@13 f116r.30@37
+IT	split	qochey	qo ch ey	3	3	f103r.29@17 f104v.23@13 f111r.18@20
+IT	split	shdar	sh dar	3	3	f103r.31@36 f106v.18@37 f115v.34@25
+IT	split	otedy	ote dy	3	2	f103r.32@27 f111r.7@55 f111v.3@16
+IT	split	qokaly	qok aly	3	2	f103r.33@30 f103r.47@18 f107v.12@32
+IT	split	lsheey	lshe ey	3	2	f103r.39@13 f103v.35@18 f108v.44@35
+IT	join	o kee	okee	3	3	f103r.41@35 f106r.32@8 f113r.11@42
+IT	split	tshey	t shey	3	3	f103r.42@1 f108r.12@1 f114v.36@1
+IT	split	lchey	lch ey	3	3	f103r.47@13 f108v.25@25 f116r.28@6
+IT	join	l ol	lol	3	3	f103r.49@11 f113v.12@19 f115v.5@22
+IT	split	dshey	d shey	3	2	f103r.54@1 f111r.11@1 f111r.23@1
+IT	split	doiin	d o iin	3	3	f103v.16@1 f105r.5@1 f111r.2@1
+IT	split	sheoky	she oky	3	3	f103v.21@23 f108r.6@29 f113r.27@49
+IT	split	olkeeey	olkee ey	3	3	f103v.25@5 f108v.21@10 f113v.29@18
+IT	split	qokan	qoka n	3	3	f103v.25@12 f111v.33@26 f116r.42@44
+IT	split	yteey	yte ey	3	2	f103v.26@1 f103v.40@1 f114r.33@20
+IT	split	pcheody	pche ody	3	3	f103v.27@1 f106v.34@37 f113r.10@1
+IT	split	arar	ar ar	3	3	f103v.27@8 f106v.27@32 f112v.31@20
+IT	split	ykeey	yk eey	3	3	f103v.28@13 f111r.26@37 f112v.28@32
+IT	split	olkam	olk am	3	2	f103v.32@34 f113v.8@22 f113v.16@51
+IT	split	qoar	qo ar	3	3	f103v.41@20 f104r.39@30 f106v.41@6
+IT	split	arol	ar ol	3	3	f103v.42@21 f106r.16@17 f113v.45@8
+IT	split	lteedy	l t eedy	3	3	f103v.44@39 f105r.17@1 f111v.37@47
+IT	split	chcthedy	ch cth edy	3	3	f104r.2@51 f111r.38@25 f115v.32@38
+IT	split	ockhedy	o ckh edy	3	3	f104r.6@26 f105v.9@32 f108r.9@53
+IT	split	odar	o dar	3	3	f104r.8@39 f105r.20@38 f114r.37@1
+IT	split	okor	ok or	3	3	f104r.8@48 f112v.8@7 f115v.7@27
+IT	split	os	o s	3	3	f104r.10@22 f105v.11@19 f113r.28@10
+IT	join	o s	os	3	3	f104r.12@30 f107v.49@5 f111r.33@6
+IT	split	chokar	chok ar	3	2	f104r.13@14 f104v.4@16 f106r.11@29
+IT	split	choaiin	cho aiin	3	3	f104r.14@6 f106v.33@1 f114v.12@7
+IT	join	cheo l	cheol	3	2	f104r.14@25 f115r.40@11 f115v.27@6
+IT	split	chodaiin	ch o daiin	3	2	f104r.15@4 f104v.23@32 f107r.23@13
+IT	split	okair	ok air	3	2	f104r.25@4 f107r.49@18 f107r.49@33
+IT	split	daiin	d aiin	3	3	f104r.29@6 f105v.15@47 f114r.19@38
+IT	split	cheedar	chee dar	3	3	f104r.29@22 f108r.36@18 f114v.7@16
+IT	split	okeeo	okee o	3	2	f104r.30@1 f107r.21@44 f107v.41@12
+IT	split	otechdy	ote chdy	3	3	f104r.30@43 f107v.5@24 f115v.4@18
+IT	split	lkechedy	lke chedy	3	3	f104r.31@38 f111r.24@34 f115v.8@48
+IT	split	olkeeey	o lkee ey	3	3	f104r.33@34 f107v.1@7 f112v.23@12
+IT	split	lkaiin	l k aiin	3	3	f104r.33@47 f107r.21@49 f113v.48@46
+IT	split	psheody	p she ody	3	3	f104r.36@1 f106v.28@1 f115r.22@1
+IT	split	opam	o p am	3	3	f104r.36@56 f113v.18@64 f116r.16@52
+IT	split	qotair	qot ai r	3	1	f104r.39@47 f104v.3@45 f104v.23@57
+IT	split	orar	or ar	3	3	f104v.1@17 f107r.38@7 f115r.43@45
+IT	split	cheekain	che ek ain	3	3	f104v.1@57 f111r.50@12 f112v.9@25
+IT	split	otarar	ot ar ar	3	3	f104v.2@42 f108r.39@27 f116r.16@46
+IT	split	qotched	qot ched	3	2	f104v.4@27 f104v.19@46 f114v.28@11
+IT	split	dcheol	d ch eol	3	3	f104v.5@1 f108r.22@1 f115r.24@1
+IT	split	ochedy	o chedy	3	3	f104v.7@30 f107v.3@34 f114v.12@1
+IT	split	cheeody	chee ody	3	3	f104v.8@8 f107r.19@32 f113r.46@29
+IT	split	ykeedy	yk eedy	3	3	f104v.8@27 f114r.6@30 f115v.39@12
+IT	split	qotchedy	qot ch edy	3	3	f104v.8@40 f114v.23@21 f115r.19@17
+IT	split	cheor	ch eor	3	3	f104v.9@32 f107v.39@6 f113v.40@7
+IT	split	chocthy	cho cthy	3	3	f104v.15@9 f113r.23@42 f114r.45@32
+IT	join	eey qo	eeyqo	3	3	f104v.23@22 f111r.30@53 f113r.12@10
+IT	join	iin che	iinche	3	3	f104v.24@4 f113v.31@4 f114r.6@17
+IT	split	sho	sh o	3	3	f104v.27@40 f106r.32@6 f111v.12@32
+IT	split	lol	l ol	3	3	f104v.29@28 f111v.10@24 f116r.5@48
+IT	split	lkair	lk air	3	3	f104v.30@51 f105v.10@30 f111r.33@19
+IT	split	yteeey	yt ee ey	3	3	f104v.33@1 f112r.43@36 f114v.35@10
+IT	split	sheody	sh eody	3	3	f104v.35@45 f106v.40@3 f115v.10@9
+IT	split	qoiiin	qo i iin	3	3	f104v.36@13 f111v.50@7 f112r.32@32
+IT	split	ysheey	yshe ey	3	3	f104v.39@1 f113v.30@1 f115v.20@1
+IT	split	tcheo	tch eo	3	3	f104v.42@38 f106r.37@10 f115r.14@36
+IT	split	paiin	p aiin	3	2	f105r.1@1 f105r.24@22 f107v.6@1
+IT	split	ry	r y	3	2	f105r.12@60 f105v.26@56 f106v.5@65
+IT	split	okeeol	okee ol	3	3	f105r.15@35 f111r.19@6 f113v.30@19
+IT	split	otedy	ot e dy	3	2	f105r.18@37 f108r.3@36 f108r.32@23
+IT	split	lkedy	l kedy	3	3	f105r.21@6 f111r.42@23 f112r.24@30
+IT	join	dy che	dyche	3	3	f105r.21@41 f106v.40@11 f113v.1@43
+IT	split	lal	l al	3	3	f105r.27@11 f108v.28@31 f111v.14@55
+IT	split	kechedy	ke chedy	3	3	f105r.28@60 f111r.38@18 f115r.10@7
+IT	split	tair	tai r	3	2	f105r.30@26 f105v.12@47 f113v.47@21
+IT	split	otchy	ot chy	3	2	f105v.2@55 f107r.28@32 f107r.51@28
+IT	split	qoedaiin	qo e daiin	3	2	f105v.3@7 f114r.11@12 f114r.40@12
+IT	split	keeol	kee ol	3	3	f105v.4@33 f111r.37@16 f113r.8@14
+IT	join	d ar	dar	3	3	f105v.8@18 f106v.18@34 f108r.43@33
+IT	split	ky	k y	3	3	f105v.10@6 f106v.34@19 f107r.30@56
+IT	split	ysheedy	yshe edy	3	3	f105v.12@1 f108v.8@1 f112r.28@1
+IT	split	orair	orai r	3	2	f105v.18@54 f115r.8@12 f115v.13@53
+IT	split	sheey	sh eey	3	3	f105v.21@11 f107r.18@37 f111r.15@13
+IT	split	opchey	o pch ey	3	3	f105v.25@27 f111v.45@27 f113v.10@57
+IT	split	otaiin	o t aiin	3	2	f105v.26@13 f105v.31@22 f113v.5@7
+IT	split	sheod	she od	3	3	f105v.36@6 f111r.27@4 f114r.12@39
+IT	split	olkeeedy	o lkee edy	3	3	f106r.4@17 f108v.32@19 f111r.13@18
+IT	split	qoiin	qo iin	3	2	f106r.7@7 f112r.23@6 f112v.28@27
+IT	split	oror	or or	3	3	f106r.8@9 f112v.10@17 f113v.12@26
+IT	split	ror	r or	3	2	f106r.13@46 f106r.30@16 f115r.29@43
+IT	split	opal	o p al	3	3	f106r.13@58 f107r.45@37 f112v.1@12
+IT	split	chdam	ch d am	3	2	f106r.16@55 f106v.4@33 f112v.34@49
+IT	split	dsheol	d she ol	3	3	f106r.18@6 f108v.38@1 f115v.3@1
+IT	split	qopchy	qo pch y	3	2	f106r.18@44 f106v.9@43 f113r.8@44
+IT	split	ltal	l t al	3	3	f106r.19@43 f108v.1@31 f113v.49@47
+IT	split	soraiin	s or aiin	3	3	f106r.25@1 f115v.12@20 f116r.33@1
+IT	split	choky	ch oky	3	3	f106r.35@7 f114v.16@47 f115v.18@16
+IT	join	dy l	dyl	3	3	f106r.38@50 f108r.17@36 f116r.21@55
+IT	join	in ch	inch	3	3	f106r.39@30 f113r.28@36 f114r.11@55
+IT	split	lar	l ar	3	3	f106r.42@54 f108v.51@64 f116r.2@26
+IT	join	d aiin	daiin	3	3	f106r.44@34 f108v.39@40 f114r.33@10
+IT	split	ykar	yk ar	3	3	f106r.46@38 f108v.27@46 f114r.6@56
+IT	split	oteo	ote o	3	3	f106v.1@20 f111r.24@42 f114v.39@21
+IT	split	charam	ch ar am	3	3	f106v.4@38 f108r.44@14 f112v.46@27
+IT	split	sham	sh am	3	3	f106v.11@60 f115v.38@50 f116r.37@55
+IT	split	chodal	cho dal	3	2	f106v.16@43 f106v.17@25 f114r.27@28
+IT	split	lam	l am	3	3	f106v.22@55 f111r.9@64 f116r.24@52
+IT	split	saraiin	s ar aiin	3	3	f106v.24@1 f113v.17@1 f116r.30@1
+IT	split	charain	ch ar ain	3	2	f106v.24@46 f108r.23@16 f108v.51@30
+IT	split	chotar	ch ot ar	3	2	f106v.29@41 f113r.17@44 f113v.3@8
+IT	split	cheom	cheo m	3	3	f106v.29@55 f111r.46@53 f112r.30@36
+IT	split	otedar	oted ar	3	3	f106v.37@45 f108r.26@46 f112v.44@30
+IT	split	okeeo	ok eeo	3	2	f106v.44@26 f111r.9@11 f111r.29@28
+IT	split	chkaiin	ch k aiin	3	3	f106v.46@30 f107r.27@45 f113r.18@26
+IT	split	cheockhy	cheo ckhy	3	2	f107r.2@33 f107v.7@6 f115r.21@31
+IT	split	olkeey	olk eey	3	3	f107r.2@41 f108v.51@53 f116r.37@29
+IT	split	qokear	qoke ar	3	2	f107r.5@32 f111r.3@32 f111r.10@22
+IT	split	cheedaiin	chee daiin	3	2	f107r.10@38 f112v.23@28 f112v.24@40
+IT	split	cthedy	cth edy	3	3	f107r.14@1 f114v.6@12 f116r.28@37
+IT	split	olal	ol al	3	3	f107r.21@6 f108r.43@36 f113v.22@24
+IT	split	chky	ch ky	3	2	f107r.33@35 f107v.11@23 f116r.44@29
+IT	split	oeedy	o eedy	3	2	f107r.39@45 f114r.15@29 f114r.29@5
+IT	split	olkar	olk ar	3	3	f107r.40@34 f111v.27@14 f113v.17@19
+IT	split	alain	al ain	3	2	f107r.49@2 f112r.41@7 f112v.14@33
+IT	split	lkeeey	lk ee ey	3	3	f107v.30@36 f108v.27@10 f111v.22@56
+IT	split	olkain	olk ain	3	3	f107v.36@39 f113r.7@36 f116r.11@50
+IT	split	chokeey	chok eey	3	2	f107v.40@1 f112r.29@15 f112v.45@7
+IT	join	edy qoke	edyqoke	3	2	f108r.2@46 f108r.48@5 f115v.14@39
+IT	split	oteeody	ote eody	3	2	f108r.4@18 f108r.11@26 f113r.2@10
+IT	split	chkaiin	ch kaiin	3	3	f108r.7@47 f112v.34@34 f113r.22@17
+IT	join	iin o	iino	3	3	f108r.12@19 f114r.41@52 f115v.1@54
+IT	split	tedam	ted am	3	2	f108r.17@52 f108v.12@58 f111r.14@40
+IT	split	okedain	oked ain	3	2	f108v.5@8 f108v.13@53 f111r.40@12
+IT	split	otedal	ote dal	3	3	f108v.7@15 f114v.21@44 f116r.15@9
+IT	split	raram	r ar am	3	3	f108v.17@57 f112v.36@51 f115v.29@55
+IT	split	cheam	che am	3	3	f108v.29@28 f111r.12@61 f116r.37@50
+IT	split	okeeor	okee or	3	3	f108v.31@52 f111v.42@23 f112r.33@26
+IT	join	ey qoke	eyqoke	3	3	f108v.45@50 f111r.31@21 f112v.18@28
+IT	split	chckhhy	ch ckh hy	3	2	f111r.8@37 f113r.2@52 f113v.20@7
+IT	split	chr	ch r	3	2	f111r.13@30 f111r.29@33 f113r.15@5
+IT	split	shecthy	she cthy	3	1	f111r.26@7 f111r.48@21 f111v.2@25
+IT	split	otedar	ote dar	3	3	f111r.26@28 f112v.32@17 f113v.5@58
+IT	split	qokeain	qoke ain	3	1	f111r.31@23 f111r.52@25 f111v.42@16
+IT	split	shedal	she dal	3	1	f111r.36@6 f111v.3@10 f111v.9@6
+IT	split	lkeeedy	lkee edy	3	3	f111r.37@21 f112v.25@33 f113v.40@40
+IT	split	oteed	ot eed	3	2	f111r.46@12 f111v.6@44 f115v.27@36
+IT	split	dcheey	d ch eey	3	3	f111r.49@1 f113r.36@1 f114v.37@1
+IT	split	chcthey	ch cth ey	3	3	f111v.8@20 f112r.21@14 f114v.26@51
+IT	split	shed	she d	3	3	f111v.10@6 f115v.6@39 f116r.11@7
+IT	split	chetar	che t ar	3	3	f111v.13@29 f113r.1@23 f116r.19@20
+IT	split	shain	sh ain	3	2	f111v.20@1 f111v.36@1 f112v.42@46
+IT	split	chetain	che t ain	3	3	f111v.22@19 f112v.22@24 f116r.13@10
+IT	split	chkar	ch k ar	3	3	f111v.32@12 f115r.42@13 f116r.38@23
+IT	split	qoteo	qot eo	3	2	f112r.7@13 f112v.19@18 f115r.9@25
+IT	split	qol	qo l	3	2	f112r.20@23 f115r.20@53 f115r.30@39
+IT	split	oteeey	ot ee ey	3	2	f112v.11@16 f113v.39@21 f113v.42@37
+IT	split	pchodain	p cho dain	3	2	f112v.15@1 f112v.27@1 f115v.18@1
+IT	split	alor	al or	3	2	f112v.29@20 f112v.47@14 f115r.20@44
+IT	split	chedol	che d ol	3	2	f112v.29@24 f114r.6@43 f114v.2@36
+IT	join	s o	so	3	3	f113r.3@5 f114r.28@9 f115r.21@5
+IT	split	lpchedy	l p chedy	3	2	f113r.13@53 f113r.27@55 f115v.8@37
+IT	split	okchdar	okch dar	3	3	f113r.14@58 f114r.35@43 f115r.22@26
+IT	split	rchedy	r chedy	3	1	f113r.18@63 f113r.34@61 f113r.35@54
+IT	split	qotchey	qot ch ey	3	2	f113r.40@52 f114v.22@19 f114v.38@20
+IT	join	ol d	old	3	1	f114r.1@6 f114r.16@15 f114r.28@46
+IT	join	eedy q	eedyq	3	2	f114r.22@59 f115r.10@56 f115r.22@50
+IT	split	ychedar	yche dar	3	1	f114r.30@1 f114r.36@1 f114v.22@1
+IT	split	lor	lo r	3	2	f115r.8@25 f115v.27@29 f116r.18@29
+toy	split	mkpgia	mk pg ia	34	11	f8r.8@55 f4r.16@1 f5r.17@16 f10r.22@16 f2r.26@18 f5r.29@12
+toy	split	ddhopm	ddh opm	31	11	f1r.1@6 f1r.1@38 f1r.1@53 f2r.2@47 f5r.29@18 f12r.36@21
+toy	split	ppc	pp c	31	11	f8r.8@40 f8r.20@1 f10r.22@26 f3r.27@32 f8r.32@6 f12r.36@32
+toy	split	slmf	sl mf	31	12	f11r.11@29 f12r.12@17 f12r.12@21 f2r.14@17 f6r.18@12 f6r.18@21
+toy	split	olmogp	o lm og p	25	9	f5r.5@7 f11r.11@17 f3r.15@32 f10r.34@19 f11r.35@23 f5r.41@13
+toy	split	srgmi	sr gm i	25	10	f7r.7@13 f3r.15@1 f3r.15@53 f8r.32@1 f9r.33@14 f11r.71@20
+toy	split	agnq	ag nq	24	11	f6r.6@34 f7r.7@18 f7r.7@26 f9r.21@14 f12r.24@18 f5r.29@30
+toy	split	eyt	ey t	23	11	f3r.3@41 f4r.4@11 f10r.10@7 f1r.25@18 f11r.35@4 f8r.44@6
+toy	split	cfi	c fi	22	11	f5r.5@36 f12r.12@1 f2r.14@29 f11r.23@1 f3r.51@8 f3r.63@25
+toy	split	pop	po p	21	11	f1r.1@25 f5r.5@17 f1r.13@16 f11r.23@9 f6r.42@1 f6r.42@4
+toy	split	mqndma	mqn d ma	21	9	f2r.2@15 f12r.24@25 f4r.28@33 f10r.34@34 f2r.38@8 f1r.49@21
+toy	split	fctqd	f c t qd	21	10	f8r.8@1 f9r.9@24 f9r.9@35 f1r.13@11 f3r.15@63 f3r.39@35
+toy	split	kqkot	k qko t	17	10	f7r.19@12 f6r.30@25 f12r.36@35 f5r.41@8 f10r.58@11 f9r.69@34

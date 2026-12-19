@@ -1,0 +1,10 @@
+ZL labels 185 107 Counter({'S': 108, 'O': 77})
+ZL root stem 1 0.0 [np.float64(0.0)]
+ZL root text 1 0.3333333333333333 [np.float64(0.3333333333333333)]
+ZL heads stem 2 0.875 [np.float64(0.75), np.float64(1.0)]
+ZL heads text 2 0.525 [np.float64(0.25), np.float64(0.8)]
+IT labels 191 108 Counter({'S': 111, 'O': 80})
+IT root stem 1 0.0 [np.float64(0.0)]
+IT root text 1 0.6666666666666666 [np.float64(0.6666666666666666)]
+IT heads stem 2 0.75 [np.float64(0.5), np.float64(1.0)]
+IT heads text 2 0.525 [np.float64(0.25), np.float64(0.8)]

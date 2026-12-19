@@ -1,0 +1,68 @@
+{
+  "all": {
+    "n": 71,
+    "exact": 58,
+    "two_or_more": 49,
+    "first_10": 32,
+    "after_10": 51,
+    "words": 25570,
+    "median_words": 319,
+    "other_hits": 49,
+    "other_pairs": 4970
+  },
+  "megenberg1482": {
+    "n": 24,
+    "exact": 16,
+    "two_or_more": 9,
+    "first_10": 12,
+    "after_10": 10,
+    "words": 4506,
+    "median_words": 159.5,
+    "other_hits": 3,
+    "other_pairs": 552
+  },
+  "gart1487": {
+    "n": 24,
+    "exact": 20,
+    "two_or_more": 19,
+    "first_10": 2,
+    "after_10": 20,
+    "words": 9986,
+    "median_words": 362.0,
+    "other_hits": 9,
+    "other_pairs": 552
+  },
+  "bock1539": {
+    "n": 8,
+    "exact": 8,
+    "two_or_more": 7,
+    "first_10": 5,
+    "after_10": 7,
+    "words": 5420,
+    "median_words": 700.0,
+    "other_hits": 9,
+    "other_pairs": 56
+  },
+  "fuchs1543": {
+    "n": 15,
+    "exact": 14,
+    "two_or_more": 14,
+    "first_10": 13,
+    "after_10": 14,
+    "words": 5658,
+    "median_words": 356,
+    "other_hits": 3,
+    "other_pairs": 210
+  },
+  "herbals": {
+    "n": 47,
+    "exact": 42,
+    "two_or_more": 40,
+    "first_10": 20,
+    "after_10": 41,
+    "words": 21064,
+    "median_words": 392,
+    "other_hits": 40,
+    "other_pairs": 2162
+  }
+}

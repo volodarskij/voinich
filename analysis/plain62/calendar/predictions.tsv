@@ -1,0 +1,301 @@
+mode	edition	month_day	class	test_address	test_label	source_labels	exact	shared
+month	ZL	08-01	53	f72v3.2	ocham	f72r2.30=ainaly	0	
+month	ZL	08-05	178	f72v3.6	otcheody	f72r2.28=chosar	0	
+month	ZL	08-08	1	f72v3.9	okaly	f70v2.3=ykary f71r.2=oteosarar f71r.13=otolchdy	0	
+month	ZL	08-12	105	f72v3.13	daiinchepy	f70v1.17=oteararaydy	0	
+month	ZL	08-16	1	f72v3.17	okaly	f70v2.3=ykary f71r.2=oteosarar f71r.13=otolchdy	0	
+month	ZL	08-17	3	f72v3.18	okaldy	f70v2.16=otalarar f70v1.8=otchodals f70v1.11=otalypsharal f72r3.5=osarsheeeo	0	
+month	ZL	08-18	63	f72v3.19	okeolyd	f70v2.5=oty f70v2.29=salols	0	
+month	ZL	08-21	43	f72v3.23	chcthhy	f70v1.16=oteoeeyotalokealar f71r.7=otaleky f72r2.17=otarcr f72r2.24=ralal	0	
+month	ZL	08-24	162	f72v3.26	odairan	f72r2.12=okeeyary	0	
+month	ZL	09-05	140	f72v2.6	oshesy	f72r1.6=ytalshdy f72r1.15=otchdal	0	
+month	ZL	09-07	70	f72v2.8	cheoetey	f70v2.12=okody f72r1.17=otainy	0	
+month	ZL	09-10	51	f72v2.11	oteodar	f70v2.14=chckhhy	0	
+month	ZL	09-11	170	f72v2.12	ofchdysd	f72r3.3=olalsy	0	
+month	ZL	09-12	43	f72v2.13	oteoyd	f70v1.16=oteoeeyotalokealar f71r.7=otaleky f72r2.17=otarcr f72r2.24=ralal	0	ote,teo
+month	ZL	09-13	103	f72v2.14	yteody	f70v1.15=oteoalalsaraly f71r.8=otalsar f71r.14=otoloaram f71v.17=sholshdy f72r2.18=okaly	0	teo
+month	ZL	09-14	123	f72v2.15	okeody	f71v.4=okolar	0	
+month	ZL	09-15	152	f72v2.16	okeoldy	f72r2.1=ofchdamy	0	
+month	ZL	09-20	103	f72v2.22	ockhol	f70v1.15=oteoalalsaraly f71r.8=otalsar f71r.14=otoloaram f71v.17=sholshdy f72r2.18=okaly	0	hol
+month	ZL	09-23	73	f72v2.25	okeeom	f70v2.15=otaly f70v2.28=oteosal f72r1.7=charalif	0	
+month	ZL	09-24	1	f72v2.26	olkar	f70v2.3=ykary f71r.2=oteosarar f71r.13=otolchdy	0	kar
+month	ZL	09-26	107	f72v2.28	cheosy	f71r.3=okldam f71v.5=otchody f72r3.8=ypaiinalaly	0	
+month	ZL	09-27	69	f72v2.29	ofcheay	f70v2.11=otaldar	0	
+month	ZL	09-28	161	f72v2.30	yteedy	f72r2.11=okal	0	
+month	ZL	10-03	3	f72v1.4	oteoly	f70v2.16=otalarar f70v1.8=otchodals f70v1.11=otalypsharal f72r3.5=osarsheeeo	0	
+month	ZL	10-10	76	f72v1.11	aiinod	f70v2.18=okeoly	0	
+month	ZL	10-12	143	f72v1.13	oteod	f72r1.9=otaiinotain	0	
+month	ZL	10-13	103	f72v1.14	yteod	f70v1.15=oteoalalsaraly f71r.8=otalsar f71r.14=otoloaram f71v.17=sholshdy f72r2.18=okaly	0	teo
+month	ZL	10-23	140	f72v1.25	okeey	f72r1.6=ytalshdy f72r1.15=otchdal	0	
+month	ZL	10-25	205	f72v1.27	oeey	f72r3.27=opalal	0	
+month	ZL	10-27	88	f72v1.29	ypaim	f70v2.31=ykolaiin f72r2.7=otaraldy	0	
+month	ZL	11-02	81	f73r.2	chockhy	f70v2.24=otalar f71v.14=otalody f72r3.13=ykolairol	0	
+month	ZL	11-06	68	f73r.7	okeody	f70v2.10=otald f72r3.29=oraiiral	0	
+month	ZL	11-09	143	f73r.10	okeey	f72r1.9=otaiinotain	0	
+month	ZL	11-10	3	f73r.11	okeedy	f70v2.16=otalarar f70v1.8=otchodals f70v1.11=otalypsharal f72r3.5=osarsheeeo	0	
+month	ZL	11-11	16	f73r.12	ykeeory	f70v2.2=otalalg f71r.11=otalaly f72r2.2=oklairdy f72r2.19=orary f72r3.15=oralkam	0	
+month	ZL	11-14	1	f73r.15	oteedyy	f70v2.3=ykary f71r.2=oteosarar f71r.13=otolchdy	0	ote
+month	ZL	11-16	103	f73r.17	chdy	f70v1.15=oteoalalsaraly f71r.8=otalsar f71r.14=otoloaram f71v.17=sholshdy f72r2.18=okaly	0	hdy
+month	ZL	11-19	6	f73r.20	okeos	f71v.11=opalorar f72r1.8=otaraldy	0	
+month	ZL	11-20	15	f73r.21	otey	f72r2.4=okairy f72r2.29=otam f72r3.10=oeeodaiin	0	
+month	ZL	11-24	205	f73r.26	oky	f72r3.27=opalal	0	
+month	ZL	11-27	73	f73r.29	chek	f70v2.15=otaly f70v2.28=oteosal f72r1.7=charalif	0	
+month	ZL	11-30	17	f73r.32	okeeos	f72r2.14=otairdy	0	
+month	ZL	12-01	59	f73v.1	okol	f70v2.9=otody	0	
+month	ZL	12-04	162	f73v.4	eeeody	f72r2.12=okeeyary	0	
+month	ZL	12-05	79	f73v.6	okeody	f70v2.22=otaram f72r1.13=ofaralar	0	
+month	ZL	12-06	88	f73v.7	sheol	f70v2.31=ykolaiin f72r2.7=otaraldy	0	
+month	ZL	12-07	68	f73v.8	odees	f70v2.10=otald f72r3.29=oraiiral	0	
+month	ZL	12-10	107	f73v.11	ofals	f71r.3=okldam f71v.5=otchody f72r3.8=ypaiinalaly	0	
+month	ZL	12-11	78	f73v.12	ykeody	f72r2.21=otolam	0	
+month	ZL	12-12	84	f73v.13	oteody	f70v2.27=okaram	0	
+month	ZL	12-14	1	f73v.15	yfaiiny	f70v2.3=ykary f71r.2=oteosarar f71r.13=otolchdy	0	
+month	ZL	12-15	63	f73v.16	ofcheesy	f70v2.5=oty f70v2.29=salols	0	
+month	ZL	12-16	110	f73v.17	oraiiny	f71r.6=okeoaly f72r2.23=otal	0	
+month	ZL	12-18	211	f73v.19	okeos	f72r3.33=oletal	0	
+month	ZL	12-19	58	f73v.20	ykeear	f72r1.4=oaiinarary	0	
+month	ZL	12-20	59	f73v.21	qokeoly	f70v2.9=otody	0	
+month	ZL	12-27	175	f73v.29	ykeee	f72r2.25=okam f72r2.27=okaldy	0	
+month	IT	08-01	53	f72v3.2	ogeom	f72r2.30=ainaly	0	
+month	IT	08-05	178	f72v3.6	oteeeody	f72r2.28=chosar	0	
+month	IT	08-08	1	f72v3.9	okoly	f70v2.3=okasy f71r.2=oteosarar f71r.13=otolchdy	0	
+month	IT	08-12	105	f72v3.13	daiinchcpy	f70v1.17=oteasaraydy	0	
+month	IT	08-16	1	f72v3.17	okaly	f70v2.3=okasy f71r.2=oteosarar f71r.13=otolchdy	0	oka
+month	IT	08-17	3	f72v3.18	okaldy	f70v2.16=otalrar f70v1.8=otchodals f70v1.11=otolypsharal f72r3.5=osassheeen	0	
+month	IT	08-21	43	f72v3.23	chcthhy	f70v1.16=oteoeeyotalokealar f71r.7=otaleky f72r2.17=otarar f72r2.24=salal	0	
+month	IT	08-24	162	f72v3.26	odairan	f72r2.12=okeeyary	0	
+month	IT	09-05	140	f72v2.6	oshesy	f72r1.6=ytalshda f72r1.15=otchdal	0	
+month	IT	09-06	149	f72v2.7	okeory	f72r1.16=okeeyary	0	oke
+month	IT	09-07	70	f72v2.8	cheoekcy	f70v2.12=okody f72r1.17=otainy	0	
+month	IT	09-10	51	f72v2.11	oteodar	f70v2.14=chckhhy	0	
+month	IT	09-11	170	f72v2.12	ofchdysd	f72r3.3=olalsy	0	
+month	IT	09-12	43	f72v2.13	oeeod	f70v1.16=oteoeeyotalokealar f71r.7=otaleky f72r2.17=otarar f72r2.24=salal	0	oee
+month	IT	09-13	103	f72v2.14	yteody	f70v1.15=oteoalolsasaly f71r.8=otalsar f71r.14=otoloaram f71v.17=sholshdy f72r2.18=okaly	0	teo
+month	IT	09-14	123	f72v2.15	okeody	f71v.4=okolar	0	
+month	IT	09-15	152	f72v2.16	okeoldy	f72r2.1=ofchdady	0	
+month	IT	09-19	43	f72v2.21	okaiin	f70v1.16=oteoeeyotalokealar f71r.7=otaleky f72r2.17=otarar f72r2.24=salal	0	
+month	IT	09-20	103	f72v2.22	oekeol	f70v1.15=oteoalolsasaly f71r.8=otalsar f71r.14=otoloaram f71v.17=sholshdy f72r2.18=okaly	0	
+month	IT	09-23	73	f72v2.25	okeeom	f70v2.15=otaly f70v2.28=oteosal f72r1.7=charalf	0	
+month	IT	09-24	1	f72v2.26	olkar	f70v2.3=okasy f71r.2=oteosarar f71r.13=otolchdy	0	
+month	IT	09-25	62	f72v2.27	oeedaly	f70v2.4=otar	0	
+month	IT	09-27	69	f72v2.29	ofcheay	f70v2.11=otaldar	0	
+month	IT	09-28	161	f72v2.30	yteedy	f72r2.11=okal	0	
+month	IT	10-03	3	f72v1.4	oteoly	f70v2.16=otalrar f70v1.8=otchodals f70v1.11=otolypsharal f72r3.5=osassheeen	0	oly
+month	IT	10-10	76	f72v1.11	aiinod	f70v2.18=okeoly	0	
+month	IT	10-11	199	f72v1.12	odody	f72r3.20=ofaisoseesaly	0	
+month	IT	10-12	143	f72v1.13	oteod	f72r1.9=otaiinotain	0	
+month	IT	10-13	103	f72v1.14	yteod	f70v1.15=oteoalolsasaly f71r.8=otalsar f71r.14=otoloaram f71v.17=sholshdy f72r2.18=okaly	0	teo
+month	IT	10-14	19	f72v1.15	okchedy	f70v2.26=dolaram	0	
+month	IT	10-23	140	f72v1.25	okeey	f72r1.6=ytalshda f72r1.15=otchdal	0	
+month	IT	10-25	205	f72v1.27	oeey	f72r3.27=opalal	0	
+month	IT	10-27	88	f72v1.29	ypain	f70v2.31=ykolaiin f72r2.7=otaraldy	0	
+month	IT	11-02	81	f73r.2	chockhy	f70v2.24=otalar f71v.14=otalody f72r3.13=ykolairol	0	
+month	IT	11-06	68	f73r.7	okeody	f70v2.10=otald f72r3.29=osaiisal	0	
+month	IT	11-09	143	f73r.10	okery	f72r1.9=otaiinotain	0	
+month	IT	11-10	3	f73r.11	oksedy	f70v2.16=otalrar f70v1.8=otchodals f70v1.11=otolypsharal f72r3.5=osassheeen	0	
+month	IT	11-11	16	f73r.12	ykeeory	f70v2.2=otalalg f71r.11=otalaly f72r2.2=oklairdy f72r2.19=orary f72r3.15=oralkam	0	
+month	IT	11-14	1	f73r.15	oteedyg	f70v2.3=okasy f71r.2=oteosarar f71r.13=otolchdy	0	ote
+month	IT	11-15	134	f73r.16	okedal	f71v.16=otarshor	0	
+month	IT	11-16	103	f73r.17	chdy	f70v1.15=oteoalolsasaly f71r.8=otalsar f71r.14=otoloaram f71v.17=sholshdy f72r2.18=okaly	0	hdy
+month	IT	11-19	6	f73r.20	okeos	f71v.11=opalorar f72r1.8=otaraldy	0	
+month	IT	11-20	15	f73r.21	otey	f72r2.4=okairy f72r2.29=otam f72r3.10=oeeeodaiin	0	
+month	IT	11-24	205	f73r.26	oky	f72r3.27=opalal	0	
+month	IT	11-27	73	f73r.29	shek	f70v2.15=otaly f70v2.28=oteosal f72r1.7=charalf	0	
+month	IT	11-30	17	f73r.32	okeos	f72r2.14=otairdy	0	
+month	IT	12-01	59	f73v.1	okol	f70v2.9=otody	0	
+month	IT	12-04	162	f73v.4	cheody	f72r2.12=okeeyary	0	
+month	IT	12-05	79	f73v.6	okeody	f70v2.22=saram f72r1.13=ofaralar	0	
+month	IT	12-06	88	f73v.7	sheol	f70v2.31=ykolaiin f72r2.7=otaraldy	0	
+month	IT	12-07	68	f73v.8	odees	f70v2.10=otald f72r3.29=osaiisal	0	
+month	IT	12-10	107	f73v.11	opals	f71r.3=okldam f71v.5=otchody f72r3.8=ypaiinaloly	0	
+month	IT	12-11	78	f73v.12	ykeody	f70v2.20=okees f72r2.21=otolam	0	
+month	IT	12-12	84	f73v.13	okeody	f70v2.27=okaram f72r1.2=oshodody	0	ody
+month	IT	12-14	1	f73v.15	yfaiiny	f70v2.3=okasy f71r.2=oteosarar f71r.13=otolchdy	0	
+month	IT	12-15	63	f73v.16	ofcheesy	f70v2.5=oty f70v2.29=salols	0	
+month	IT	12-16	110	f73v.17	oraiiny	f71r.6=okeoaly f72r2.23=otal	0	
+month	IT	12-18	211	f73v.19	okeos	f72r3.33=oletal	0	
+month	IT	12-19	58	f73v.20	ykeear	f70v1.4=otokaiman f72r1.4=oaiinarary	0	
+month	IT	12-20	59	f73v.21	qokeoly	f70v2.9=otody	0	
+month	IT	12-24	178	f73v.26	oiair	f72r2.28=chosar	0	
+month	IT	12-27	175	f73v.29	ykeeo	f72r2.25=okam f72r2.27=okaldy	0	
+month	agree	08-16	1	f72v3.17	okaly	f71r.2=oteosarar f71r.13=otolchdy	0	
+month	agree	08-17	3	f72v3.18	okaldy	f70v1.8=otchodals	0	
+month	agree	08-21	43	f72v3.23	chcthhy	f70v1.16=oteoeeyotalokealar f71r.7=otaleky	0	
+month	agree	08-24	162	f72v3.26	odairan	f72r2.12=okeeyary	0	
+month	agree	09-05	140	f72v2.6	oshesy	f72r1.15=otchdal	0	
+month	agree	09-10	51	f72v2.11	oteodar	f70v2.14=chckhhy	0	
+month	agree	09-11	170	f72v2.12	ofchdysd	f72r3.3=olalsy	0	
+month	agree	09-13	103	f72v2.14	yteody	f71r.8=otalsar f71r.14=otoloaram f71v.17=sholshdy f72r2.18=okaly	0	
+month	agree	09-14	123	f72v2.15	okeody	f71v.4=okolar	0	
+month	agree	09-23	73	f72v2.25	okeeom	f70v2.15=otaly f70v2.28=oteosal	0	
+month	agree	09-24	1	f72v2.26	olkar	f71r.2=oteosarar f71r.13=otolchdy	0	
+month	agree	09-27	69	f72v2.29	ofcheay	f70v2.11=otaldar	0	
+month	agree	09-28	161	f72v2.30	yteedy	f72r2.11=okal	0	
+month	agree	10-03	3	f72v1.4	oteoly	f70v1.8=otchodals	0	
+month	agree	10-10	76	f72v1.11	aiinod	f70v2.18=okeoly	0	
+month	agree	10-12	143	f72v1.13	oteod	f72r1.9=otaiinotain	0	
+month	agree	10-13	103	f72v1.14	yteod	f71r.8=otalsar f71r.14=otoloaram f71v.17=sholshdy f72r2.18=okaly	0	
+month	agree	10-23	140	f72v1.25	okeey	f72r1.15=otchdal	0	
+month	agree	10-25	205	f72v1.27	oeey	f72r3.27=opalal	0	
+month	agree	11-02	81	f73r.2	chockhy	f70v2.24=otalar f71v.14=otalody f72r3.13=ykolairol	0	
+month	agree	11-06	68	f73r.7	okeody	f70v2.10=otald	0	
+month	agree	11-11	16	f73r.12	ykeeory	f70v2.2=otalalg f71r.11=otalaly f72r2.2=oklairdy f72r2.19=orary f72r3.15=oralkam	0	
+month	agree	11-16	103	f73r.17	chdy	f71r.8=otalsar f71r.14=otoloaram f71v.17=sholshdy f72r2.18=okaly	0	hdy
+month	agree	11-19	6	f73r.20	okeos	f71v.11=opalorar f72r1.8=otaraldy	0	
+month	agree	11-20	15	f73r.21	otey	f72r2.4=okairy f72r2.29=otam	0	
+month	agree	11-24	205	f73r.26	oky	f72r3.27=opalal	0	
+month	agree	12-01	59	f73v.1	okol	f70v2.9=otody	0	
+month	agree	12-05	79	f73v.6	okeody	f72r1.13=ofaralar	0	
+month	agree	12-06	88	f73v.7	sheol	f70v2.31=ykolaiin f72r2.7=otaraldy	0	
+month	agree	12-07	68	f73v.8	odees	f70v2.10=otald	0	
+month	agree	12-11	78	f73v.12	ykeody	f72r2.21=otolam	0	
+month	agree	12-14	1	f73v.15	yfaiiny	f71r.2=oteosarar f71r.13=otolchdy	0	
+month	agree	12-15	63	f73v.16	ofcheesy	f70v2.5=oty f70v2.29=salols	0	
+month	agree	12-16	110	f73v.17	oraiiny	f71r.6=okeoaly f72r2.23=otal	0	
+month	agree	12-18	211	f73v.19	okeos	f72r3.33=oletal	0	
+month	agree	12-19	58	f73v.20	ykeear	f72r1.4=oaiinarary	0	
+month	agree	12-20	59	f73v.21	qokeoly	f70v2.9=otody	0	
+offset	ZL	07-23	91	f72v3.5	okey	f70v1.15=oteoalalsaraly f72r3.29=oraiiral	0	
+offset	ZL	08-01	53	f72v3.14	oteeydeeal	f72r2.13=oteeary f72r3.11=ofsholdy	0	eea,ote,tee
+offset	ZL	08-05	178	f72v3.18	okaldy	f72r3.9=oteeydaiin	0	
+offset	ZL	08-07	178	f72v3.21	choleey	f72r3.9=oteeydaiin	0	eey
+offset	ZL	08-08	1	f72v3.22	oky	f70v2.12=okody f70v1.14=otalaiin f71r.15=oteeol f71v.8=okaraiin	0	
+offset	ZL	08-12	105	f72v3.26	odairan	f71r.14=otoloaram	0	
+offset	ZL	08-16	1	f72v3.30	opal	f70v2.12=okody f70v1.14=otalaiin f71r.15=oteeol f71v.8=okaraiin	0	
+offset	ZL	08-17	3	f72v3.31	otaly	f70v2.26=dolaram f71r.5=oteolar f71r.8=otalsar	0	ota,tal
+offset	ZL	08-18	63	f72v3.32	otalyyty	f70v2.14=chckhhy f70v1.9=okolshy	0	
+offset	ZL	08-21	43	f72v2.3	oeeodaiin	f71r.13=otolchdy f71v.3=chfaly f72r2.29=otam f72r3.5=osarsheeeo	0	eeo
+offset	ZL	08-24	162	f72v2.6	oshesy	f72r2.24=ralal	0	
+offset	ZL	08-31	43	f72v2.13	oteoyd	f71r.13=otolchdy f71v.3=chfaly f72r2.29=otam f72r3.5=osarsheeeo	0	
+offset	ZL	09-06	149	f72v2.19	cheoldy	f72r2.11=okal	0	
+offset	ZL	09-10	51	f72v2.24	opalg	f70v2.2=otalalg f70v2.24=otalar	0	alg
+offset	ZL	09-11	170	f72v2.25	okeeom	f72r3.15=oralkam	0	
+offset	ZL	09-12	43	f72v2.26	olkar	f71r.13=otolchdy f71v.3=chfaly f72r2.29=otam f72r3.5=osarsheeeo	0	
+offset	ZL	09-13	103	f72v2.27	oeedaly	f71r.11=otalaly f71v.4=okolar f71v.9=otararaly f72r1.13=ofaralar f72r2.30=ainaly	0	aly
+offset	ZL	09-15	152	f72v2.29	ofcheay	f72r2.14=otairdy	0	
+offset	ZL	09-20	103	f72v1.2	oeeoty	f71r.11=otalaly f71v.4=okolar f71v.9=otararaly f72r1.13=ofaralar f72r2.30=ainaly	0	
+offset	ZL	09-23	73	f72v1.5	okeoly	f70v2.25=otalam f70v1.8=otchodals f72r2.2=oklairdy	0	
+offset	ZL	09-24	1	f72v1.6	oeees	f70v2.12=okody f70v1.14=otalaiin f71r.15=oteeol f71v.8=okaraiin	0	
+offset	ZL	09-26	107	f72v1.8	oees	f71r.16=otolchd f71v.17=sholshdy	0	
+offset	ZL	09-28	161	f72v1.10	odal	f72r2.23=otal	0	
+offset	ZL	10-10	76	f72v1.23	oeeoly	f70v2.28=oteosal	0	
+offset	ZL	10-11	199	f72v1.24	okydy	f72r3.32=aral	0	
+offset	ZL	10-12	143	f72v1.25	okeey	f72r2.4=okairy	0	
+offset	ZL	10-13	103	f72v1.26	oiiny	f71r.11=otalaly f71v.4=okolar f71v.9=otararaly f72r1.13=ofaralar f72r2.30=ainaly	0	
+offset	ZL	10-14	19	f72v1.27	oeey	f70v1.6=otaly	0	
+offset	ZL	10-23	140	f73r.4	yteeody	f72r2.1=ofchdamy f72r2.10=okaly	0	
+offset	ZL	10-31	149	f73r.13	oteeosy	f72r2.11=okal	0	
+offset	ZL	11-02	81	f73r.15	oteedyy	f72r1.9=otaiinotain f72r3.25=olfsheoral	0	
+offset	ZL	11-06	68	f73r.19	opaiin	f70v2.19=okydy	0	
+offset	ZL	11-09	143	f73r.23	okary	f72r2.4=okairy	0	oka
+offset	ZL	11-10	3	f73r.24	okeeody	f70v2.26=dolaram f71r.5=oteolar f71r.8=otalsar	0	
+offset	ZL	11-11	16	f73r.25	oyteedy	f70v2.11=otaldar f71v.7=otaiin f72r2.15=okaircham f72r2.31=okarcham f72r3.27=opalal	0	
+offset	ZL	11-14	1	f73r.28	otal	f70v2.12=okody f70v1.14=otalaiin f71r.15=oteeol f71v.8=okaraiin	0	ota,tal
+offset	ZL	11-15	134	f73r.29	chek	f72r1.11=ocholsharam	0	
+offset	ZL	11-16	103	f73r.30	ar	f71r.11=otalaly f71v.4=okolar f71v.9=otararaly f72r1.13=ofaralar f72r2.30=ainaly	0	
+offset	ZL	11-20	15	f73v.1	okol	f72r2.17=otarcr f72r3.10=oeeodaiin f72r3.22=okalar	0	
+offset	ZL	11-30	17	f73v.12	ykeody	f72r2.26=otalshy	0	
+offset	ZL	12-01	59	f73v.13	oteody	f70v2.10=otald f70v2.18=okeoly	0	
+offset	ZL	12-04	162	f73v.16	ofcheesy	f72r2.24=ralal	0	
+offset	ZL	12-05	79	f73v.17	oraiiny	f70v2.31=ykolaiin f70v1.2=otalchytaramdy f72r2.8=okalar	0	aii,iin
+offset	ZL	12-06	88	f73v.18	ykeeody	f70v1.11=otalypsharal f72r2.19=orary	0	
+offset	ZL	12-07	68	f73v.19	okeos	f70v2.19=okydy	0	
+offset	ZL	12-10	107	f73v.23	otedy	f71r.16=otolchd f71v.17=sholshdy	0	
+offset	ZL	12-11	78	f73v.24	eeed	f70v2.30=okaldal f72r3.3=olalsy	0	
+offset	ZL	12-12	84	f73v.25	oky	f70v1.7=oalcheg f72r1.14=otchoshy	0	
+offset	ZL	12-14	1	f73v.27	okal	f70v2.12=okody f70v1.14=otalaiin f71r.15=oteeol f71v.8=okaraiin	0	oka
+offset	ZL	12-15	63	f73v.28	ykey	f70v2.14=chckhhy f70v1.9=okolshy	0	
+offset	ZL	12-16	110	f73v.29	ykeee	f71v.2=chararom f72r3.4=oraiinam	0	
+offset	ZL	12-19	58	f73v.32	ypal	f70v2.9=otody f70v1.17=oteararaydy f72r1.16=okeeyary	0	
+offset	IT	07-23	91	f72v3.5	okey	f70v1.15=oteoalolsasaly f72r3.29=osaiisal	0	
+offset	IT	08-01	53	f72v3.14	oteeydchyr	f70v2.4=otar f72r2.13=oteeary f72r3.11=ofsholdy	0	ote,tee
+offset	IT	08-05	178	f72v3.18	okaldy	f72r3.9=oteeydaiin	0	
+offset	IT	08-07	178	f72v3.21	sholeey	f72r3.9=oteeydaiin	0	eey
+offset	IT	08-08	1	f72v3.22	oky	f70v2.12=okody f70v1.14=otolaiin f71r.15=oteeol f71v.8=okaraiin	0	
+offset	IT	08-12	105	f72v3.26	odairan	f71r.14=otoloaram	0	
+offset	IT	08-16	1	f72v3.30	epal	f70v2.12=okody f70v1.14=otolaiin f71r.15=oteeol f71v.8=okaraiin	0	
+offset	IT	08-17	3	f72v3.31	otaly	f70v2.26=dolaram f71r.5=oteolar f71r.8=otalsar f72r3.17=oeeesaiin	0	ota,tal
+offset	IT	08-18	63	f72v3.32	otolyyty	f70v2.14=chckhhy f70v1.9=okolshy	0	
+offset	IT	08-21	43	f72v2.3	oeeodaiin	f71r.13=otolchdy f71v.3=chfaly f72r2.29=otam f72r3.5=osassheeen	0	
+offset	IT	08-24	162	f72v2.6	oshesy	f72r2.24=salal	0	
+offset	IT	08-31	43	f72v2.13	oeeod	f71r.13=otolchdy f71v.3=chfaly f72r2.29=otam f72r3.5=osassheeen	0	
+offset	IT	09-05	140	f72v2.18	opaiinar	f72r2.1=ofchdady f72r2.10=okaly	0	
+offset	IT	09-06	149	f72v2.19	eeeoloy	f72r2.11=okal	0	
+offset	IT	09-07	70	f72v2.21	okaiin	f70v2.22=saram f72r2.12=okeeyary	0	
+offset	IT	09-10	51	f72v2.24	opalg	f70v2.2=otalalg f70v2.24=otalar	0	alg
+offset	IT	09-11	170	f72v2.25	okeeom	f72r3.15=oralkam	0	
+offset	IT	09-12	43	f72v2.26	olkar	f71r.13=otolchdy f71v.3=chfaly f72r2.29=otam f72r3.5=osassheeen	0	
+offset	IT	09-13	103	f72v2.27	oeedaly	f71r.11=otalaly f71v.4=okolar f71v.9=okararaly f72r1.13=ofaralar f72r2.30=ainaly	0	aly
+offset	IT	09-15	152	f72v2.29	ofcheay	f72r2.14=otairdy	0	
+offset	IT	09-20	103	f72v1.2	oeeoty	f71r.11=otalaly f71v.4=okolar f71v.9=okararaly f72r1.13=ofaralar f72r2.30=ainaly	0	
+offset	IT	09-23	73	f72v1.5	okeoly	f70v2.25=otalam f70v1.8=otchodals f72r2.2=oklairdy	0	
+offset	IT	09-24	1	f72v1.6	oeees	f70v2.12=okody f70v1.14=otolaiin f71r.15=oteeol f71v.8=okaraiin	0	
+offset	IT	09-25	62	f72v1.7	ocfshy	f70v2.13=opysam	0	
+offset	IT	09-26	107	f72v1.8	oees	f71r.16=otolchd f71v.17=sholshdy f72r3.20=ofaisoseesaly	0	ees
+offset	IT	09-27	69	f72v1.9	okeeoly	f70v2.20=okees	0	kee,oke
+offset	IT	09-28	161	f72v1.10	odal	f72r2.23=otal	0	
+offset	IT	10-03	3	f72v1.15	okchedy	f70v2.26=dolaram f71r.5=oteolar f71r.8=otalsar f72r3.17=oeeesaiin	0	
+offset	IT	10-10	76	f72v1.23	oeeoly	f70v2.28=oteosal	0	
+offset	IT	10-11	199	f72v1.24	okady	f72r3.32=oral	0	
+offset	IT	10-12	143	f72v1.25	okeey	f72r2.4=okairy	0	
+offset	IT	10-13	103	f72v1.26	oiiny	f71r.11=otalaly f71v.4=okolar f71v.9=okararaly f72r1.13=ofaralar f72r2.30=ainaly	0	
+offset	IT	10-14	19	f72v1.27	oeey	f70v1.6=otyly	0	
+offset	IT	10-23	140	f73r.4	yteeody	f72r2.1=ofchdady f72r2.10=okaly	0	
+offset	IT	10-27	88	f73r.9	okesdy	f70v1.11=otolypsharal f72r2.19=orary	0	
+offset	IT	10-31	149	f73r.13	oteeosy	f72r2.11=okal	0	
+offset	IT	11-02	81	f73r.15	oteedyg	f70v1.4=otokaiman f72r1.9=otaiinotain f72r3.25=olfsheoral	0	
+offset	IT	11-06	68	f73r.19	opaiin	f70v2.19=okydy	0	
+offset	IT	11-09	143	f73r.23	okary	f72r2.4=okairy	0	oka
+offset	IT	11-11	16	f73r.25	ootady	f70v2.11=otaldar f71v.7=otaiin f72r2.15=okaircham f72r2.31=okarcham f72r3.27=opalal	0	ota
+offset	IT	11-14	1	f73r.28	otal	f70v2.12=okody f70v1.14=otolaiin f71r.15=oteeol f71v.8=okaraiin	0	
+offset	IT	11-15	134	f73r.29	shek	f72r1.11=ocholcharam	0	
+offset	IT	11-16	103	f73r.30	ar	f71r.11=otalaly f71v.4=okolar f71v.9=okararaly f72r1.13=ofaralar f72r2.30=ainaly	0	
+offset	IT	11-20	15	f73v.1	okol	f72r2.17=otarar f72r3.10=oeeeodaiin f72r3.22=okalar	0	
+offset	IT	11-27	73	f73v.9	ecsy	f70v2.25=otalam f70v1.8=otchodals f72r2.2=oklairdy	0	
+offset	IT	11-30	17	f73v.12	ykeody	f72r2.26=otalshy	0	
+offset	IT	12-01	59	f73v.13	okeody	f70v2.10=otald f70v2.18=okeoly	0	keo,oke
+offset	IT	12-04	162	f73v.16	ofcheesy	f72r2.24=salal	0	
+offset	IT	12-05	79	f73v.17	oraiiny	f70v2.31=ykolaiin f70v1.2=otalchytaramdy f72r2.8=okalar	0	aii,iin
+offset	IT	12-06	88	f73v.18	ykeeody	f70v1.11=otolypsharal f72r2.19=orary	0	
+offset	IT	12-07	68	f73v.19	okeos	f70v2.19=okydy	0	
+offset	IT	12-10	107	f73v.23	otedy	f71r.16=otolchd f71v.17=sholshdy f72r3.20=ofaisoseesaly	0	
+offset	IT	12-11	78	f73v.24	ched	f70v2.30=okaldal f72r3.3=olalsy	0	
+offset	IT	12-12	84	f73v.25	oky	f70v1.7=oalcheg f72r1.14=otchoshy	0	
+offset	IT	12-14	1	f73v.27	okal	f70v2.12=okody f70v1.14=otolaiin f71r.15=oteeol f71v.8=okaraiin	0	oka
+offset	IT	12-15	63	f73v.28	ykey	f70v2.14=chckhhy f70v1.9=okolshy	0	
+offset	IT	12-16	110	f73v.29	ykeeo	f71v.2=charorom f72r3.4=oraiinam	0	
+offset	IT	12-19	58	f73v.32	ypal	f70v2.9=otody f70v1.17=oteasaraydy f72r1.16=okeeyary	0	
+offset	agree	08-05	178	f72v3.18	okaldy	f72r3.9=oteeydaiin	0	
+offset	agree	08-08	1	f72v3.22	oky	f70v2.12=okody f71r.15=oteeol f71v.8=okaraiin	0	
+offset	agree	08-12	105	f72v3.26	odairan	f71r.14=otoloaram	0	
+offset	agree	08-17	3	f72v3.31	otaly	f70v2.26=dolaram f71r.5=oteolar f71r.8=otalsar	0	ota,tal
+offset	agree	08-21	43	f72v2.3	oeeodaiin	f71r.13=otolchdy f71v.3=chfaly f72r2.29=otam	0	
+offset	agree	09-10	51	f72v2.24	opalg	f70v2.2=otalalg f70v2.24=otalar	0	alg
+offset	agree	09-11	170	f72v2.25	okeeom	f72r3.15=oralkam	0	
+offset	agree	09-12	43	f72v2.26	olkar	f71r.13=otolchdy f71v.3=chfaly f72r2.29=otam	0	
+offset	agree	09-13	103	f72v2.27	oeedaly	f71r.11=otalaly f71v.4=okolar f72r1.13=ofaralar f72r2.30=ainaly	0	aly
+offset	agree	09-15	152	f72v2.29	ofcheay	f72r2.14=otairdy	0	
+offset	agree	09-20	103	f72v1.2	oeeoty	f71r.11=otalaly f71v.4=okolar f72r1.13=ofaralar f72r2.30=ainaly	0	
+offset	agree	09-23	73	f72v1.5	okeoly	f70v2.25=otalam f70v1.8=otchodals f72r2.2=oklairdy	0	
+offset	agree	09-24	1	f72v1.6	oeees	f70v2.12=okody f71r.15=oteeol f71v.8=okaraiin	0	
+offset	agree	09-26	107	f72v1.8	oees	f71r.16=otolchd f71v.17=sholshdy	0	
+offset	agree	09-28	161	f72v1.10	odal	f72r2.23=otal	0	
+offset	agree	10-10	76	f72v1.23	oeeoly	f70v2.28=oteosal	0	
+offset	agree	10-12	143	f72v1.25	okeey	f72r2.4=okairy	0	
+offset	agree	10-13	103	f72v1.26	oiiny	f71r.11=otalaly f71v.4=okolar f72r1.13=ofaralar f72r2.30=ainaly	0	
+offset	agree	10-23	140	f73r.4	yteeody	f72r2.10=okaly	0	
+offset	agree	10-31	149	f73r.13	oteeosy	f72r2.11=okal	0	
+offset	agree	11-06	68	f73r.19	opaiin	f70v2.19=okydy	0	
+offset	agree	11-09	143	f73r.23	okary	f72r2.4=okairy	0	oka
+offset	agree	11-14	1	f73r.28	otal	f70v2.12=okody f71r.15=oteeol f71v.8=okaraiin	0	
+offset	agree	11-16	103	f73r.30	ar	f71r.11=otalaly f71v.4=okolar f72r1.13=ofaralar f72r2.30=ainaly	0	
+offset	agree	11-20	15	f73v.1	okol	f72r3.22=okalar	0	
+offset	agree	11-30	17	f73v.12	ykeody	f72r2.26=otalshy	0	
+offset	agree	12-05	79	f73v.17	oraiiny	f70v2.31=ykolaiin f70v1.2=otalchytaramdy f72r2.8=okalar	0	aii,iin
+offset	agree	12-06	88	f73v.18	ykeeody	f72r2.19=orary	0	
+offset	agree	12-07	68	f73v.19	okeos	f70v2.19=okydy	0	
+offset	agree	12-10	107	f73v.23	otedy	f71r.16=otolchd f71v.17=sholshdy	0	
+offset	agree	12-12	84	f73v.25	oky	f70v1.7=oalcheg f72r1.14=otchoshy	0	
+offset	agree	12-14	1	f73v.27	okal	f70v2.12=okody f71r.15=oteeol f71v.8=okaraiin	0	oka
+offset	agree	12-15	63	f73v.28	ykey	f70v2.14=chckhhy f70v1.9=okolshy	0	
+offset	agree	12-19	58	f73v.32	ypal	f70v2.9=otody f72r1.16=okeeyary	0	

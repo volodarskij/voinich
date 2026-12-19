@@ -1,0 +1,433 @@
+mode	task	exclusion	depth	level	control	positions	strata	informative	used	correct	opposite	fraction	mh	observed	expected	p_high	p_low	positive	negative	tied	sign_high
+ZL	Q	no77	1	page	raw	7122	6946	39	98	44	5	0.897959	8.464	44	28.45	1.38793e-07	1	13	1	1	0.000915527
+ZL	Q	no77	1	page	edge	7122	6961	35	88	38	5	0.883721	7.384	38	24.7	2.25322e-06	1	11	1	1	0.00317383
+ZL	Q	no77	1	page	third	7122	7037	18	38	17	2	0.894737	8.0	17	10.0	0.000612047	0.999934	8	2	0	0.0546875
+ZL	Q	no77	1	page	disjoint	4302	4204	20	48	23	3	0.884615	5.97778	21	13.53333	0.000583108	0.99992	8	3	0	0.113281
+ZL	Q	no77	1	bifolio	raw	7122	6736	75	225	112	20	0.848485	5.47808	105	76.64708	2.37847e-11	1	17	2	1	0.000364304
+ZL	Q	no77	1	quire	raw	7122	6315	146	560	330	65	0.835443	6.35816	264	201.54141	1.5015e-24	1				
+ZL	Q	all	1	page	raw	7282	7088	41	106	47	6	0.886792	7.87857	49	32.95	1.21753e-07	1	14	1	1	0.000488281
+ZL	Q	all	1	page	edge	7282	7104	37	96	41	6	0.87234	6.91429	43	29.2	1.8666e-06	1	12	1	1	0.00170898
+ZL	Q	all	1	page	third	7282	7185	19	41	19	2	0.904762	8.66667	19	11.33333	0.000248097	0.999976	9	2	0	0.0327148
+ZL	Q	all	1	page	disjoint	4400	4288	22	56	26	4	0.866667	5.55238	26	18.03333	0.000451841	0.99993	9	3	0	0.072998
+ZL	Q	all	1	bifolio	raw	7282	6863	79	240	119	22	0.843972	5.15079	112	82.81374	2.23112e-11	1	17	2	1	0.000364304
+ZL	Q	all	1	quire	raw	7282	6401	151	607	360	72	0.833333	6.32455	295	229.66865	1.15035e-25	1				
+ZL	Q	noM	1	page	raw	5503	5393	28	72	29	5	0.852941	5.544	29	19.53333	0.000184435	0.999968	10	1	1	0.00585938
+ZL	Q	noM	1	page	edge	5503	5401	24	63	24	5	0.827586	4.504	24	16.7	0.00186292	0.99961	8	1	1	0.0195312
+ZL	Q	noM	1	page	third	5503	5449	13	27	11	2	0.846154	5.33333	11	6.66667	0.013916	0.997803	5	2	0	0.226562
+ZL	Q	noM	1	page	disjoint	3338	3287	12	29	12	3	0.8	3.03333	10	6.95	0.0698242	0.981836	5	3	0	0.363281
+ZL	Q	noM	1	bifolio	raw	5503	5276	46	136	63	16	0.797468	3.96138	57	42.12803	9.12485e-06	0.999998	12	2	1	0.00646973
+ZL	Q	noM	1	quire	raw	5503	5035	91	333	192	45	0.810127	5.56375	138	100.97024	3.17768e-14	1				
+ZL	Q	no77	2	page	raw	5460	5455	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+ZL	Q	no77	2	page	edge	5460	5455	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+ZL	Q	no77	2	page	third	5460	5458	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	no77	2	page	disjoint	1970	1969	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+ZL	Q	no77	2	bifolio	raw	5460	5448	2	4	2	0	1.0	inf	2	1.0	0.25	1	2	0	0	0.25
+ZL	Q	no77	2	quire	raw	5460	5441	3	6	3	0	1.0	inf	3	1.5	0.125	1				
+ZL	Q	all	2	page	raw	5588	5582	2	4	2	0	1.0	inf	2	1.0	0.25	1	2	0	0	0.25
+ZL	Q	all	2	page	edge	5588	5582	2	4	2	0	1.0	inf	2	1.0	0.25	1	2	0	0	0.25
+ZL	Q	all	2	page	third	5588	5585	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+ZL	Q	all	2	page	disjoint	2012	2011	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+ZL	Q	all	2	bifolio	raw	5588	5575	3	6	3	0	1.0	inf	3	1.5	0.125	1	3	0	0	0.125
+ZL	Q	all	2	quire	raw	5588	5567	4	8	4	0	1.0	inf	4	2.0	0.0625	1				
+ZL	Q	noM	2	page	raw	4209	4206	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	noM	2	page	edge	4209	4206	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	noM	2	page	third	4209	4207	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	noM	2	page	disjoint	1558	1558	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	noM	2	bifolio	raw	4209	4204	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	noM	2	quire	raw	4209	4201	1	2	1	0	1.0	inf	1	0.5	0.5	1				
+ZL	Q	no77	3	page	raw	4095	4095	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	no77	3	page	edge	4095	4095	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	no77	3	page	third	4095	4095	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	no77	3	page	disjoint	949	949	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	no77	3	bifolio	raw	4095	4095	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	no77	3	quire	raw	4095	4095	0	0	0	0			0	0.0	1	1				
+ZL	Q	all	3	page	raw	4191	4190	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+ZL	Q	all	3	page	edge	4191	4190	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+ZL	Q	all	3	page	third	4191	4190	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+ZL	Q	all	3	page	disjoint	968	968	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	all	3	bifolio	raw	4191	4190	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+ZL	Q	all	3	quire	raw	4191	4190	1	2	1	0	1.0	inf	1	0.5	0.5	1				
+ZL	Q	noM	3	page	raw	3156	3156	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	noM	3	page	edge	3156	3156	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	noM	3	page	third	3156	3156	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	noM	3	page	disjoint	757	757	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	noM	3	bifolio	raw	3156	3156	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	Q	noM	3	quire	raw	3156	3156	0	0	0	0			0	0.0	1	1				
+ZL	E	no77	1	page	raw	444	402	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+ZL	E	no77	1	page	edge	444	403	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+ZL	E	no77	1	page	third	444	421	1	3	0	2	0.0	0.0	0	0.66667	1	0.333333	0	1	0	1
+ZL	E	no77	1	page	disjoint	398	376	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	no77	1	bifolio	raw	444	363	7	31	6	17	0.26087	1.31579	10	9.5	0.504438	0.75591	4	1	0	0.1875
+ZL	E	no77	1	quire	raw	444	299	10	70	17	28	0.377778	1.22112	20	19.47247	0.499179	0.720953				
+ZL	E	all	1	page	raw	482	431	2	9	0	9	0.0	0.0	1	2.64286	1	0.0714286	0	2	0	1
+ZL	E	all	1	page	edge	482	433	2	9	0	9	0.0	0.0	1	2.64286	1	0.0714286	0	2	0	1
+ZL	E	all	1	page	third	482	453	2	5	0	3	0.0	0.0	0	1.16667	1	0.166667	0	2	0	1
+ZL	E	all	1	page	disjoint	431	402	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+ZL	E	all	1	bifolio	raw	482	385	9	36	7	18	0.28	1.34783	12	11.33333	0.460144	0.767982	4	1	1	0.1875
+ZL	E	all	1	quire	raw	482	308	12	87	27	36	0.428571	1.16022	28	27.49042	0.501518	0.693586				
+ZL	E	noM	1	page	raw	227	209	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+ZL	E	noM	1	page	edge	227	209	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+ZL	E	noM	1	page	third	227	216	1	3	0	2	0.0	0.0	0	0.66667	1	0.333333	0	1	0	1
+ZL	E	noM	1	page	disjoint	204	196	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	noM	1	bifolio	raw	227	197	3	18	2	17	0.105263	0.47368	6	6.83333	0.891582	0.384175	1	1	0	0.75
+ZL	E	noM	1	quire	raw	227	170	5	29	5	28	0.151515	0.6008	9	9.95238	0.851199	0.373174				
+ZL	E	no77	2	page	raw	358	358	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	no77	2	page	edge	358	358	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	no77	2	page	third	358	358	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	no77	2	page	disjoint	302	302	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	no77	2	bifolio	raw	358	354	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+ZL	E	no77	2	quire	raw	358	352	1	2	0	1	0.0	0.0	0	0.5	1	0.5				
+ZL	E	all	2	page	raw	385	385	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	all	2	page	edge	385	385	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	all	2	page	third	385	385	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	all	2	page	disjoint	323	323	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	all	2	bifolio	raw	385	381	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+ZL	E	all	2	quire	raw	385	379	1	2	0	1	0.0	0.0	0	0.5	1	0.5				
+ZL	E	noM	2	page	raw	185	185	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	noM	2	page	edge	185	185	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	noM	2	page	third	185	185	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	noM	2	page	disjoint	160	160	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	noM	2	bifolio	raw	185	183	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+ZL	E	noM	2	quire	raw	185	183	1	2	0	1	0.0	0.0	0	0.5	1	0.5				
+ZL	E	no77	3	page	raw	277	277	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	no77	3	page	edge	277	277	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	no77	3	page	third	277	277	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	no77	3	page	disjoint	220	220	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	no77	3	bifolio	raw	277	277	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	no77	3	quire	raw	277	277	0	0	0	0			0	0.0	1	1				
+ZL	E	all	3	page	raw	295	295	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	all	3	page	edge	295	295	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	all	3	page	third	295	295	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	all	3	page	disjoint	233	233	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	all	3	bifolio	raw	295	295	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	all	3	quire	raw	295	295	0	0	0	0			0	0.0	1	1				
+ZL	E	noM	3	page	raw	145	145	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	noM	3	page	edge	145	145	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	noM	3	page	third	145	145	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	noM	3	page	disjoint	121	121	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	noM	3	bifolio	raw	145	145	0	0	0	0			0	0.0	1	1	0	0	0	1
+ZL	E	noM	3	quire	raw	145	145	0	0	0	0			0	0.0	1	1				
+IT	Q	no77	1	page	raw	8001	7811	40	103	47	5	0.903846	8.784	47	30.78333	5.69387e-08	1	13	1	1	0.000915527
+IT	Q	no77	1	page	edge	8001	7828	37	95	42	5	0.893617	7.944	42	27.53333	5.35451e-07	1	12	1	1	0.00170898
+IT	Q	no77	1	page	third	8001	7913	19	40	18	2	0.9	8.5	18	10.5	0.000339084	0.999965	9	2	0	0.0327148
+IT	Q	no77	1	page	disjoint	4900	4790	22	55	27	3	0.9	6.75556	25	16.36667	0.000139607	0.999983	8	3	0	0.113281
+IT	Q	no77	1	bifolio	raw	8001	7578	84	247	120	19	0.863309	6.34595	117	84.36136	1.46676e-13	1	17	2	1	0.000364304
+IT	Q	no77	1	quire	raw	8001	7099	169	638	367	76	0.828442	6.01073	287	216.66163	5.08284e-27	1				
+IT	Q	all	1	page	raw	8172	7962	42	112	50	6	0.892857	8.34307	53	36.23333	4.45165e-08	1	14	1	1	0.000488281
+IT	Q	all	1	page	edge	8172	7981	39	104	45	6	0.882353	7.57664	48	32.98333	4.0211e-07	1	13	1	1	0.000915527
+IT	Q	all	1	page	third	8172	8070	20	43	20	2	0.909091	9.16667	20	11.83333	0.000136199	0.999987	10	2	0	0.0192871
+IT	Q	all	1	page	disjoint	5006	4879	24	64	30	4	0.882353	6.40196	31	21.81667	0.000100018	0.999986	9	3	0	0.072998
+IT	Q	all	1	bifolio	raw	8172	7713	88	263	127	21	0.858108	5.94765	125	91.4947	1.40186e-13	1	17	2	1	0.000364304
+IT	Q	all	1	quire	raw	8172	7190	174	684	401	82	0.830228	6.08478	318	244.20081	1.56898e-28	1				
+IT	Q	noM	1	page	raw	6229	6103	30	78	32	5	0.864865	6.024	32	21.53333	6.32041e-05	0.99999	10	1	1	0.00585938
+IT	Q	noM	1	page	edge	6229	6113	27	71	28	5	0.848485	5.224	28	19.2	0.000403529	0.999925	9	1	1	0.0107422
+IT	Q	noM	1	page	third	6229	6169	14	29	12	2	0.857143	5.83333	12	7.16667	0.00805664	0.99882	6	2	0	0.144531
+IT	Q	noM	1	page	disjoint	3836	3773	15	37	16	3	0.842105	4.03333	14	9.45	0.0166656	0.996548	5	3	0	0.363281
+IT	Q	noM	1	bifolio	raw	6229	5969	53	151	69	16	0.811765	4.7839	67	48.62803	2.4218e-07	1	12	2	1	0.00646973
+IT	Q	noM	1	quire	raw	6229	5694	107	387	212	51	0.806084	5.62001	159	116.33681	2.37328e-16	1				
+IT	Q	no77	2	page	raw	6694	6689	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+IT	Q	no77	2	page	edge	6694	6689	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+IT	Q	no77	2	page	third	6694	6691	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	no77	2	page	disjoint	2598	2597	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+IT	Q	no77	2	bifolio	raw	6694	6681	2	4	2	0	1.0	inf	2	1.0	0.25	1	2	0	0	0.25
+IT	Q	no77	2	quire	raw	6694	6670	8	16	7	1	0.875	7.0	7	4.0	0.0351562	0.996094				
+IT	Q	all	2	page	raw	6837	6831	2	4	2	0	1.0	inf	2	1.0	0.25	1	2	0	0	0.25
+IT	Q	all	2	page	edge	6837	6831	2	4	2	0	1.0	inf	2	1.0	0.25	1	2	0	0	0.25
+IT	Q	all	2	page	third	6837	6833	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+IT	Q	all	2	page	disjoint	2650	2649	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+IT	Q	all	2	bifolio	raw	6837	6823	3	6	3	0	1.0	inf	3	1.5	0.125	1	3	0	0	0.125
+IT	Q	all	2	quire	raw	6837	6811	9	18	8	1	0.888889	8.0	8	4.5	0.0195312	0.998047				
+IT	Q	noM	2	page	raw	5210	5207	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	noM	2	page	edge	5210	5207	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	noM	2	page	third	5210	5207	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	noM	2	page	disjoint	2061	2061	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	noM	2	bifolio	raw	5210	5204	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	noM	2	quire	raw	5210	5199	3	6	3	0	1.0	inf	3	1.5	0.125	1				
+IT	Q	no77	3	page	raw	5413	5413	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	no77	3	page	edge	5413	5413	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	no77	3	page	third	5413	5413	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	no77	3	page	disjoint	1371	1371	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	no77	3	bifolio	raw	5413	5413	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	no77	3	quire	raw	5413	5413	0	0	0	0			0	0.0	1	1				
+IT	Q	all	3	page	raw	5525	5524	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+IT	Q	all	3	page	edge	5525	5524	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+IT	Q	all	3	page	third	5525	5524	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+IT	Q	all	3	page	disjoint	1398	1398	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	all	3	bifolio	raw	5525	5524	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+IT	Q	all	3	quire	raw	5525	5524	1	2	1	0	1.0	inf	1	0.5	0.5	1				
+IT	Q	noM	3	page	raw	4224	4224	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	noM	3	page	edge	4224	4224	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	noM	3	page	third	4224	4224	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	noM	3	page	disjoint	1098	1098	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	noM	3	bifolio	raw	4224	4224	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	Q	noM	3	quire	raw	4224	4224	0	0	0	0			0	0.0	1	1				
+IT	E	no77	1	page	raw	457	417	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+IT	E	no77	1	page	edge	457	418	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+IT	E	no77	1	page	third	457	436	1	3	0	2	0.0	0.0	0	0.66667	1	0.333333	0	1	0	1
+IT	E	no77	1	page	disjoint	415	392	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	no77	1	bifolio	raw	457	376	7	31	6	17	0.26087	1.31579	10	9.5	0.504438	0.75591	4	1	0	0.1875
+IT	E	no77	1	quire	raw	457	311	12	72	18	28	0.391304	1.72013	22	20.3677	0.274257	0.874825				
+IT	E	all	1	page	raw	499	450	2	9	0	9	0.0	0.0	1	2.64286	1	0.0714286	0	2	0	1
+IT	E	all	1	page	edge	499	452	2	9	0	9	0.0	0.0	1	2.64286	1	0.0714286	0	2	0	1
+IT	E	all	1	page	third	499	471	2	5	0	3	0.0	0.0	0	1.16667	1	0.166667	0	2	0	1
+IT	E	all	1	page	disjoint	453	423	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+IT	E	all	1	bifolio	raw	499	399	10	40	9	19	0.321429	1.17241	14	13.58333	0.52035	0.71095	5	1	0	0.109375
+IT	E	all	1	quire	raw	499	320	16	95	27	35	0.435484	1.48458	34	32.30397	0.289275	0.847631				
+IT	E	noM	1	page	raw	236	219	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+IT	E	noM	1	page	edge	236	219	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+IT	E	noM	1	page	third	236	226	1	3	0	2	0.0	0.0	0	0.66667	1	0.333333	0	1	0	1
+IT	E	noM	1	page	disjoint	214	207	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	noM	1	bifolio	raw	236	205	3	18	2	17	0.105263	0.47368	6	6.83333	0.891582	0.384175	1	1	0	0.75
+IT	E	noM	1	quire	raw	236	179	6	32	6	28	0.176471	0.85294	11	11.33333	0.711965	0.544876				
+IT	E	no77	2	page	raw	402	402	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	no77	2	page	edge	402	402	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	no77	2	page	third	402	402	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	no77	2	page	disjoint	347	347	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	no77	2	bifolio	raw	402	398	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+IT	E	no77	2	quire	raw	402	396	1	2	0	1	0.0	0.0	0	0.5	1	0.5				
+IT	E	all	2	page	raw	434	434	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	all	2	page	edge	434	434	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	all	2	page	third	434	434	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	all	2	page	disjoint	373	373	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	all	2	bifolio	raw	434	430	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+IT	E	all	2	quire	raw	434	427	1	2	0	1	0.0	0.0	0	0.5	1	0.5				
+IT	E	noM	2	page	raw	212	212	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	noM	2	page	edge	212	212	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	noM	2	page	third	212	212	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	noM	2	page	disjoint	185	185	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	noM	2	bifolio	raw	212	210	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+IT	E	noM	2	quire	raw	212	210	1	2	0	1	0.0	0.0	0	0.5	1	0.5				
+IT	E	no77	3	page	raw	340	340	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	no77	3	page	edge	340	340	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	no77	3	page	third	340	340	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	no77	3	page	disjoint	278	278	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	no77	3	bifolio	raw	340	340	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	no77	3	quire	raw	340	340	0	0	0	0			0	0.0	1	1				
+IT	E	all	3	page	raw	363	363	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	all	3	page	edge	363	363	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	all	3	page	third	363	363	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	all	3	page	disjoint	295	295	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	all	3	bifolio	raw	363	363	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	all	3	quire	raw	363	363	0	0	0	0			0	0.0	1	1				
+IT	E	noM	3	page	raw	184	184	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	noM	3	page	edge	184	184	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	noM	3	page	third	184	184	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	noM	3	page	disjoint	155	155	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	noM	3	bifolio	raw	184	184	0	0	0	0			0	0.0	1	1	0	0	0	1
+IT	E	noM	3	quire	raw	184	184	0	0	0	0			0	0.0	1	1				
+both	Q	no77	1	page	raw	5723	5586	33	86	38	5	0.883721	7.024	38	25.45	4.35543e-06	0.999999	10	1	1	0.00585938
+both	Q	no77	1	page	edge	5723	5595	30	78	33	5	0.868421	6.184	33	22.2	3.66376e-05	0.999994	9	1	1	0.0107422
+both	Q	no77	1	page	third	5723	5658	15	32	14	2	0.875	6.5	14	8.5	0.00347222	0.999552	7	2	0	0.0898438
+both	Q	no77	1	page	disjoint	3388	3318	16	40	19	3	0.863636	4.64444	17	11.53333	0.00521901	0.999117	6	3	0	0.253906
+both	Q	no77	1	bifolio	raw	5723	5422	62	184	91	15	0.858491	6.70691	89	64.1447	8.56105e-11	1	15	2	1	0.00117493
+both	Q	no77	1	quire	raw	5723	5081	123	457	261	55	0.825949	6.36369	220	167.90833	9.50167e-21	1				
+both	Q	all	1	page	raw	5860	5707	35	94	41	6	0.87234	6.59286	43	29.95	3.58431e-06	0.999999	11	1	1	0.00317383
+both	Q	all	1	page	edge	5860	5717	32	86	36	6	0.857143	5.84286	38	26.7	2.88067e-05	0.999995	10	1	1	0.00585938
+both	Q	all	1	page	third	5860	5784	16	35	16	2	0.888889	7.16667	16	9.83333	0.0014558	0.999833	8	2	0	0.0546875
+both	Q	all	1	page	disjoint	3472	3389	18	48	22	4	0.846154	4.40952	22	16.03333	0.00380344	0.99929	7	3	0	0.171875
+both	Q	all	1	bifolio	raw	5860	5531	66	199	98	17	0.852174	6.08152	96	70.31136	9.00544e-11	1	15	2	1	0.00117493
+both	Q	all	1	quire	raw	5860	5160	128	497	288	61	0.825215	6.26575	245	190.01468	7.93778e-22	1				
+both	Q	noM	1	page	raw	4377	4289	23	62	24	5	0.827586	4.344	24	17.03333	0.0024178	0.999488	7	1	1	0.0351562
+both	Q	noM	1	page	edge	4377	4294	20	55	20	5	0.8	3.544	20	14.7	0.0127849	0.996758	6	1	1	0.0625
+both	Q	noM	1	page	third	4377	4334	10	21	8	2	0.8	3.83333	8	5.16667	0.0664062	0.986328	4	2	0	0.34375
+both	Q	noM	1	page	disjoint	2600	2563	9	23	9	3	0.75	2.03333	7	5.45	0.245703	0.914453	3	3	0	0.65625
+both	Q	noM	1	bifolio	raw	4377	4200	36	107	48	13	0.786885	4.45601	48	35.82803	3.93518e-05	0.999992	10	2	1	0.0192871
+both	Q	noM	1	quire	raw	4377	4006	75	267	151	39	0.794737	5.2273	117	87.2881	2.01003e-11	1				
+both	Q	no77	2	page	raw	4185	4180	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+both	Q	no77	2	page	edge	4185	4180	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+both	Q	no77	2	page	third	4185	4183	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	no77	2	page	disjoint	1464	1463	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+both	Q	no77	2	bifolio	raw	4185	4174	2	4	2	0	1.0	inf	2	1.0	0.25	1	2	0	0	0.25
+both	Q	no77	2	quire	raw	4185	4170	3	6	3	0	1.0	inf	3	1.5	0.125	1				
+both	Q	all	2	page	raw	4290	4284	2	4	2	0	1.0	inf	2	1.0	0.25	1	2	0	0	0.25
+both	Q	all	2	page	edge	4290	4284	2	4	2	0	1.0	inf	2	1.0	0.25	1	2	0	0	0.25
+both	Q	all	2	page	third	4290	4287	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+both	Q	all	2	page	disjoint	1499	1498	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+both	Q	all	2	bifolio	raw	4290	4278	3	6	3	0	1.0	inf	3	1.5	0.125	1	3	0	0	0.125
+both	Q	all	2	quire	raw	4290	4273	4	8	4	0	1.0	inf	4	2.0	0.0625	1				
+both	Q	noM	2	page	raw	3179	3176	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	noM	2	page	edge	3179	3176	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	noM	2	page	third	3179	3177	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	noM	2	page	disjoint	1138	1138	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	noM	2	bifolio	raw	3179	3174	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	noM	2	quire	raw	3179	3172	1	2	1	0	1.0	inf	1	0.5	0.5	1				
+both	Q	no77	3	page	raw	2981	2981	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	no77	3	page	edge	2981	2981	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	no77	3	page	third	2981	2981	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	no77	3	page	disjoint	658	658	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	no77	3	bifolio	raw	2981	2981	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	no77	3	quire	raw	2981	2981	0	0	0	0			0	0.0	1	1				
+both	Q	all	3	page	raw	3060	3059	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+both	Q	all	3	page	edge	3060	3059	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+both	Q	all	3	page	third	3060	3059	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+both	Q	all	3	page	disjoint	674	674	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	all	3	bifolio	raw	3060	3059	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+both	Q	all	3	quire	raw	3060	3059	1	2	1	0	1.0	inf	1	0.5	0.5	1				
+both	Q	noM	3	page	raw	2252	2252	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	noM	3	page	edge	2252	2252	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	noM	3	page	third	2252	2252	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	noM	3	page	disjoint	508	508	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	noM	3	bifolio	raw	2252	2252	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	Q	noM	3	quire	raw	2252	2252	0	0	0	0			0	0.0	1	1				
+both	E	no77	1	page	raw	392	355	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+both	E	no77	1	page	edge	392	356	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+both	E	no77	1	page	third	392	371	1	3	0	2	0.0	0.0	0	0.66667	1	0.333333	0	1	0	1
+both	E	no77	1	page	disjoint	352	332	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	no77	1	bifolio	raw	392	322	6	29	5	17	0.227273	1.0	9	9.0	0.649849	0.640972	4	1	0	0.1875
+both	E	no77	1	quire	raw	392	266	10	65	15	28	0.348837	1.17688	18	17.57802	0.523898	0.701449				
+both	E	all	1	page	raw	427	383	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+both	E	all	1	page	edge	427	385	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+both	E	all	1	page	third	427	401	1	3	0	2	0.0	0.0	0	0.66667	1	0.333333	0	1	0	1
+both	E	all	1	page	disjoint	383	358	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	all	1	bifolio	raw	427	344	6	29	5	17	0.227273	1.0	9	9.0	0.649849	0.640972	4	1	0	0.1875
+both	E	all	1	quire	raw	427	277	12	79	19	33	0.365385	1.06391	25	24.80635	0.567844	0.640618				
+both	E	noM	1	page	raw	206	189	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+both	E	noM	1	page	edge	206	189	1	7	0	8	0.0	0.0	1	2.14286	1	0.142857	0	1	0	1
+both	E	noM	1	page	third	206	195	1	3	0	2	0.0	0.0	0	0.66667	1	0.333333	0	1	0	1
+both	E	noM	1	page	disjoint	185	178	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	noM	1	bifolio	raw	206	177	3	18	2	17	0.105263	0.47368	6	6.83333	0.891582	0.384175	1	1	0	0.75
+both	E	noM	1	quire	raw	206	154	5	29	5	28	0.151515	0.6008	9	9.95238	0.851199	0.373174				
+both	E	no77	2	page	raw	306	306	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	no77	2	page	edge	306	306	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	no77	2	page	third	306	306	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	no77	2	page	disjoint	258	258	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	no77	2	bifolio	raw	306	302	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+both	E	no77	2	quire	raw	306	300	1	2	0	1	0.0	0.0	0	0.5	1	0.5				
+both	E	all	2	page	raw	330	330	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	all	2	page	edge	330	330	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	all	2	page	third	330	330	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	all	2	page	disjoint	276	276	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	all	2	bifolio	raw	330	326	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+both	E	all	2	quire	raw	330	324	1	2	0	1	0.0	0.0	0	0.5	1	0.5				
+both	E	noM	2	page	raw	162	162	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	noM	2	page	edge	162	162	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	noM	2	page	third	162	162	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	noM	2	page	disjoint	138	138	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	noM	2	bifolio	raw	162	160	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+both	E	noM	2	quire	raw	162	160	1	2	0	1	0.0	0.0	0	0.5	1	0.5				
+both	E	no77	3	page	raw	220	220	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	no77	3	page	edge	220	220	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	no77	3	page	third	220	220	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	no77	3	page	disjoint	172	172	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	no77	3	bifolio	raw	220	220	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	no77	3	quire	raw	220	220	0	0	0	0			0	0.0	1	1				
+both	E	all	3	page	raw	238	238	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	all	3	page	edge	238	238	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	all	3	page	third	238	238	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	all	3	page	disjoint	185	185	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	all	3	bifolio	raw	238	238	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	all	3	quire	raw	238	238	0	0	0	0			0	0.0	1	1				
+both	E	noM	3	page	raw	118	118	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	noM	3	page	edge	118	118	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	noM	3	page	third	118	118	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	noM	3	page	disjoint	96	96	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	noM	3	bifolio	raw	118	118	0	0	0	0			0	0.0	1	1	0	0	0	1
+both	E	noM	3	quire	raw	118	118	0	0	0	0			0	0.0	1	1				
+same	Q	no77	1	page	raw	2029	2003	4	8	3	1	0.75	3.0	3	2.0	0.3125	0.9375	2	1	0	0.5
+same	Q	no77	1	page	edge	2029	2007	2	4	1	1	0.5	1.0	1	1.0	0.75	0.75	1	1	0	0.75
+same	Q	no77	1	page	third	2029	2023	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+same	Q	no77	1	page	disjoint	1216	1202	4	8	3	1	0.75	3.0	3	2.0	0.3125	0.9375	2	1	0	0.5
+same	Q	no77	1	bifolio	raw	2029	1963	8	18	8	2	0.8	5.5	7	4.0	0.0329861	0.996528	5	1	0	0.109375
+same	Q	no77	1	quire	raw	2029	1879	28	83	30	12	0.714286	4.02941	37	28.41667	0.000843927	0.999808				
+same	Q	all	1	page	raw	2105	2071	5	12	6	1	0.857143	4.5	6	4.25	0.125	0.984375	3	1	0	0.3125
+same	Q	all	1	page	edge	2105	2075	3	8	4	1	0.8	2.5	4	3.25	0.375	0.9375	2	1	0	0.5
+same	Q	all	1	page	third	2105	2094	2	5	2	1	0.666667	1.33333	2	1.83333	0.666667	0.833333	1	1	0	0.75
+same	Q	all	1	page	disjoint	1258	1238	5	12	6	1	0.857143	4.5	6	4.25	0.125	0.984375	3	1	0	0.3125
+same	Q	all	1	bifolio	raw	2105	2026	10	25	14	3	0.823529	4.17143	10	6.3	0.0201389	0.997135	5	1	0	0.109375
+same	Q	all	1	quire	raw	2105	1929	32	99	39	14	0.735849	3.95545	46	36.05	0.000324974	0.999924				
+same	Q	noM	1	page	raw	1444	1427	3	6	2	1	0.666667	2.0	2	1.5	0.5	0.875	1	1	0	0.75
+same	Q	noM	1	page	edge	1444	1429	2	4	1	1	0.5	1.0	1	1.0	0.75	0.75	1	1	0	0.75
+same	Q	noM	1	page	third	1444	1440	1	2	0	1	0.0	0.0	0	0.5	1	0.5	0	1	0	1
+same	Q	noM	1	page	disjoint	886	877	3	6	2	1	0.666667	2.0	2	1.5	0.5	0.875	1	1	0	0.75
+same	Q	noM	1	bifolio	raw	1444	1410	5	11	4	2	0.666667	3.0	4	2.66667	0.229167	0.958333	2	1	0	0.5
+same	Q	noM	1	quire	raw	1444	1371	18	52	18	7	0.72	4.3	22	16.5	0.00736913	0.998477				
+same	Q	no77	2	page	raw	1650	1650	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	no77	2	page	edge	1650	1650	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	no77	2	page	third	1650	1650	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	no77	2	page	disjoint	573	573	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	no77	2	bifolio	raw	1650	1649	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	no77	2	quire	raw	1650	1649	0	0	0	0			0	0.0	1	1				
+same	Q	all	2	page	raw	1712	1711	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+same	Q	all	2	page	edge	1712	1711	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+same	Q	all	2	page	third	1712	1711	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+same	Q	all	2	page	disjoint	593	593	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	all	2	bifolio	raw	1712	1710	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+same	Q	all	2	quire	raw	1712	1709	1	2	1	0	1.0	inf	1	0.5	0.5	1				
+same	Q	noM	2	page	raw	1169	1169	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	noM	2	page	edge	1169	1169	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	noM	2	page	third	1169	1169	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	noM	2	page	disjoint	420	420	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	noM	2	bifolio	raw	1169	1169	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	noM	2	quire	raw	1169	1169	0	0	0	0			0	0.0	1	1				
+same	Q	no77	3	page	raw	1288	1288	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	no77	3	page	edge	1288	1288	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	no77	3	page	third	1288	1288	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	no77	3	page	disjoint	286	286	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	no77	3	bifolio	raw	1288	1288	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	no77	3	quire	raw	1288	1288	0	0	0	0			0	0.0	1	1				
+same	Q	all	3	page	raw	1339	1338	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+same	Q	all	3	page	edge	1339	1338	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+same	Q	all	3	page	third	1339	1338	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+same	Q	all	3	page	disjoint	296	296	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	all	3	bifolio	raw	1339	1338	1	2	1	0	1.0	inf	1	0.5	0.5	1	1	0	0	0.5
+same	Q	all	3	quire	raw	1339	1338	1	2	1	0	1.0	inf	1	0.5	0.5	1				
+same	Q	noM	3	page	raw	915	915	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	noM	3	page	edge	915	915	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	noM	3	page	third	915	915	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	noM	3	page	disjoint	212	212	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	noM	3	bifolio	raw	915	915	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	Q	noM	3	quire	raw	915	915	0	0	0	0			0	0.0	1	1				
+same	E	no77	1	page	raw	166	155	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	1	page	edge	166	156	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	1	page	third	166	163	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	1	page	disjoint	151	144	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	1	bifolio	raw	166	143	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	1	quire	raw	166	126	3	13	2	3	0.4	1.11111	3	2.93333	0.716667	0.75				
+same	E	all	1	page	raw	190	176	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	1	page	edge	190	177	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	1	page	third	190	184	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	1	page	disjoint	172	163	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	1	bifolio	raw	190	164	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	1	quire	raw	190	138	4	17	3	4	0.428571	1.07843	4	3.93333	0.680556	0.713889				
+same	E	noM	1	page	raw	78	73	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	1	page	edge	78	73	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	1	page	third	78	76	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	1	page	disjoint	71	68	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	1	bifolio	raw	78	67	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	1	quire	raw	78	63	1	5	0	3	0.0	0.0	1	1.6	1	0.4				
+same	E	no77	2	page	raw	141	141	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	2	page	edge	141	141	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	2	page	third	141	141	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	2	page	disjoint	121	121	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	2	bifolio	raw	141	139	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	2	quire	raw	141	139	0	0	0	0			0	0.0	1	1				
+same	E	all	2	page	raw	158	158	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	2	page	edge	158	158	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	2	page	third	158	158	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	2	page	disjoint	133	133	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	2	bifolio	raw	158	156	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	2	quire	raw	158	156	0	0	0	0			0	0.0	1	1				
+same	E	noM	2	page	raw	70	70	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	2	page	edge	70	70	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	2	page	third	70	70	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	2	page	disjoint	60	60	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	2	bifolio	raw	70	69	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	2	quire	raw	70	69	0	0	0	0			0	0.0	1	1				
+same	E	no77	3	page	raw	114	114	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	3	page	edge	114	114	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	3	page	third	114	114	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	3	page	disjoint	87	87	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	3	bifolio	raw	114	114	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	no77	3	quire	raw	114	114	0	0	0	0			0	0.0	1	1				
+same	E	all	3	page	raw	129	129	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	3	page	edge	129	129	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	3	page	third	129	129	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	3	page	disjoint	98	98	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	3	bifolio	raw	129	129	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	all	3	quire	raw	129	129	0	0	0	0			0	0.0	1	1				
+same	E	noM	3	page	raw	59	59	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	3	page	edge	59	59	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	3	page	third	59	59	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	3	page	disjoint	46	46	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	3	bifolio	raw	59	59	0	0	0	0			0	0.0	1	1	0	0	0	1
+same	E	noM	3	quire	raw	59	59	0	0	0	0			0	0.0	1	1				

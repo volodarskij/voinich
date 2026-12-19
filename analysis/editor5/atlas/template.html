@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Чья рука? Атлас рукописи Войнича · MS 408</title>
+<style>
+:root{color-scheme:light;--bg:#f4f1e9;--card:#fffef9;--text:#202e2b;--green:#164b41;--hint:#536762;--brown:#894523;--r:#d6d4c8;--gold:#e5c494;--f:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.53 system-ui,Arial,sans-serif}
+html{scroll-padding-top:80px}p{margin:.47em 0 .84em}h1,h2,h3{font:normal clamp(27px,3.8vw,52px)/1.07 var(--f);margin:0 0 .3em;letter-spacing:-.025em}h2{font-size:clamp(25px,3.2vw,40px)}h3{font-size:clamp(23px,2.1vw,30px)}a{color:var(--green);text-underline-offset:.2em;text-decoration-color:#8ba399}a:hover{text-decoration-color:currentColor}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d09134;outline-offset:3px}
+button,input,select{font:inherit;color:inherit;border:1px solid #bdc5bb;background:var(--card);border-radius:8px;max-width:100%;padding:8px 13px}button{cursor:pointer;line-height:1.35}button:hover,select:hover{border-color:var(--green);background:#eff5ee}input[type=checkbox]{accent-color:var(--green)}button.on,button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}button:disabled{opacity:.42;cursor:default}
+strong{font-weight:650}code,.mono{font: .97em ui-monospace,'DejaVu Sans Mono',monospace;font-variant-numeric:tabular-nums}small,.sm,.source{font-size:13px;color:var(--hint);line-height:1.5}.sm{font-size:14px}small a{color:inherit}.wrap{max-width:1390px;margin:auto;padding:0 clamp(16px,4vw,60px)}
+header{background:#153f38;color:white}header .wrap{padding-top:27px;padding-bottom:24px;display:grid;align-items:end;grid-template-columns:1.17fr 1fr;gap:4%}header p{max-width:640px;margin:0 0 2px;color:#ebeee9;font-size:clamp(15px,1.3vw,19px)}.over{font-size:12px;line-height:1.45;letter-spacing:.13em;font-weight:650;text-transform:uppercase;color:var(--brown);margin-bottom:8px}header .over{color:var(--gold)}header h1{margin:0;text-wrap:balance;font-size:clamp(30px,3.7vw,52px)}
+nav{background:var(--card);border-bottom:1px solid var(--r);position:sticky;top:0;z-index:6}.tabs{display:flex;gap:clamp(10px,2vw,40px);overflow:auto;scrollbar-width:thin}.tabs a{font-size:15px;white-space:nowrap;display:block;padding:15px 0 12px;color:var(--hint);border-bottom:3px solid transparent;text-decoration:none}.tabs .current{color:var(--green);border-color:var(--green);font-weight:650}
+main{padding-top:30px!important;padding-bottom:38px!important}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.spread{justify-content:space-between}.lead{max-width:920px;font:normal clamp(18px,1.75vw,24px)/1.35 var(--f);margin:.42em 0 .95em}.muted{color:var(--hint)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.mainrow{display:grid;grid-template-columns:minmax(0,1.51fr) minmax(330px,1fr);gap:20px;align-items:start}.block{padding:clamp(16px,1.9vw,26px);border:1px solid var(--r);background:var(--card);border-radius:13px;overflow-wrap:anywhere;min-width:0}.space{margin-top:24px}.bar{padding:1px 0;border-top:1px solid var(--r);margin:32px 0 24px}.tint{background:#e8ede4;border-radius:10px;padding:13px 18px;font-size:15px}.note{border-left:3px solid #aa6842;padding-left:14px;margin:15px 0 2px;font-size:15px}
+figure{margin:0;min-width:0;max-width:100%}figcaption{font-size:13px;color:var(--hint);margin:6px 0;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;justify-content:space-between}figcaption b{font-weight:600;color:var(--text)}.img{padding:0;display:block;position:relative;width:100%;height:auto;overflow:hidden;border:0;border-radius:8px;background:#d7cbb4;cursor:zoom-in;line-height:0}.img:focus-visible{outline-offset:1px}.img img{width:100%;height:auto;display:block;margin:0}.img .ring,.img .rect{position:absolute;pointer-events:none;border:2px solid #08786d;box-shadow:0 0 0 1px #fffc,inset 0 0 0 1px #fffc}.img .ring{border-radius:50%}.img .rust{border-color:#a5351c}.img .rect{border-width:1.5px}.img .line{position:absolute;left:1%;width:98%;background:#ffe5c277;outline:1.6px dashed #9f411d;pointer-events:none}.img .tag{position:absolute;right:9px;bottom:9px;background:#fffef9df;color:var(--text);padding:4px 8px;line-height:1.35;font-size:12px;border-radius:4px}
+[hidden]{display:none!important}.array{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.mini figure{border:1px solid var(--r);border-radius:10px;background:var(--card);padding:8px}.mini figcaption{margin-bottom:1px}.mini figcaption b{font-size:14px}.mini .img{border-radius:5px}
+#near select,#caseQuery,#caseGroup{width:100%;font-size:15px}.ranklist{list-style:none;padding:0;margin:13px 0}.ranklist li{display:grid;grid-template-columns:27px 1fr 1fr 36px;gap:6px;align-items:center;border-bottom:1px solid #dddcd2;padding:6px 1px}.ranklist li:first-child{border-top:1px solid #dddcd2}.ranklist .num{font-variant-numeric:tabular-nums;color:#68756f}.ranklist .h5{color:var(--green);font-weight:650}.ranklist .h1{color:var(--brown)}.ranklist .h3{color:#454b84}.ranklist a{font-weight:600}
+.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.buttons button{padding:7px 11px;font-size:14px}.buttons span{margin-right:4px}.caseLayout{display:grid;grid-template-columns:minmax(260px,330px) minmax(0,1fr);gap:17px;align-items:start}.filter{display:grid;gap:9px}.index{height:60vh;min-height:320px;overflow:auto;scrollbar-width:thin;border:1px solid var(--r);border-radius:9px;background:var(--card)}.index button{border:0;border-bottom:1px solid var(--r);border-radius:0;text-align:left;width:100%;padding:10px 12px;display:block}.index button span{font-size:13px;color:var(--hint);display:block;margin-top:3px}.index .on span{color:#dde7df}.index .on{background:var(--green)}.index b{font-weight:600;font-size:15px}.detail h2{margin-bottom:4px}.detail .view{max-width:880px;margin:14px auto}.caseText{font-size:17px}.meta{background:#e6eeea;padding:5px 8px;color:var(--green);border-radius:6px;font-size:13px}.source{overflow-wrap:anywhere}.source a{margin-right:16px}.source a:last-child{margin:0}.archive{counter-reset:other}.archive h2{max-width:880px}.archive section+section{margin-top:40px;padding-top:30px;border-top:1px solid var(--r)}.keynum{font:normal 35px var(--f);color:var(--green)}.testrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:15px 0 0}.nums strong{display:block;font:normal 31px var(--f);color:var(--green)}.num{font-variant-numeric:tabular-nums}.prose{max-width:960px}.prose li{margin:.6em 0}.prose h3{margin-top:1.2em}.gel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.track{position:relative;height:48px;border-bottom:1px solid var(--hint);margin:5px 0 0}.track i{display:block;position:absolute;border-radius:3px;width:3px;height:20px;bottom:0;background:#758d85b3}.track i.hot{background:#a44522;width:5px;height:36px}.track i.ctrl{background:#204b4299}.back{margin-top:13px}.back summary{cursor:pointer;color:var(--green);font-weight:600;padding:7px 0}.answer{background:#e8ede4;padding:18px 20px;border-radius:10px}.answer p:last-child{margin-bottom:0}
+footer{padding:21px 0 32px;font-size:13px;border-top:1px solid var(--r);color:var(--hint)}dialog{width:min(96vw,1550px);background:#122c28;color:white;border:0;border-radius:10px;padding:13px;overflow:auto;max-height:96vh}dialog::backdrop{background:#14231fe0}dialog button,dialog a{color:var(--text);font-size:15px}dialog a{color:#e1eee9}dialog .photo{overflow:auto;max-height:78vh;height:auto;margin-top:9px;text-align:center;background:#091c18}dialog img{max-width:none;display:block;margin:auto}dialog .photo.fit img{max-width:100%;max-height:76vh;width:auto;height:auto;min-width:min(100%,720px);object-fit:contain}
+@media(min-width:1450px){body{font-size:17px}}@media(max-width:980px){.mainrow{grid-template-columns:1fr}.array{grid-template-columns:repeat(3,minmax(0,1fr))}.caseLayout{grid-template-columns:245px minmax(0,1fr)}.caseText{font-size:16px}.index{height:55vh}.grid{gap:12px}.tabs{gap:20px}header .wrap{grid-template-columns:1fr;gap:10px}}
+@media(max-width:740px){.grid,.caseLayout,.gel,.testrow{grid-template-columns:1fr}.array{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.index{height:132px;min-height:0}.tabs{gap:18px}.tabs a{font-size:14px;padding-top:11px;padding-bottom:9px}header .wrap{padding-top:21px;padding-bottom:19px}main{padding-top:20px!important}.block{padding:14px}.nums{gap:10px}.nums strong{font-size:26px}.mini figcaption{font-size:12px}.mini figure{padding:6px}.caseLayout{gap:12px}.note{font-size:14px}.ranklist li{font-size:15px}.buttons button{padding:6px 9px}.sm{font-size:14px}.index button{padding:7px 10px}.index button span{margin:0}.detail .view{margin-top:10px}dialog{padding:9px}dialog .row{gap:7px}}
+@media(max-width:620px){.tabs{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.tabs a{font-size:clamp(11px,3.3vw,14px);padding:7px 0 5px;text-align:center}.tabs .current{background:#e8ede4}header p{font-size:14px}.lead{text-wrap:pretty}.detail .view{max-width:100%}}
+@media print{body{background:white;color:black}header{color:black;background:white}header p,header .over{color:black}nav,.filter,button:not(.img),.buttons,dialog{display:none!important}.caseLayout{display:block}.block,figure{break-inside:avoid}.img{display:block}.wrap{padding:0}.mainrow{display:block}.bar{margin:12px 0}}
+</style></head>
+<body>
+<header><div class="wrap"><div><div class="over">Библиотека Бейнеке · MS 408</div><h1>Пятая рука в рукописи Войнича</h1></div>
+<p>Правил ли один писец работу остальных? На 26 спорных участках установить это не удалось. Самый интересный след обнаружился в шести строках основного текста.</p></div></header>
+<nav><div class="tabs wrap" aria-label="Разделы"><a href="#page" data-tab="page">Страница f65v</a><a href="#case/23" data-tab="case">Каталог · 57 мест</a><a href="#tests" data-tab="tests">Проверки по снимкам</a><a href="#about" data-tab="about">Метод и источники</a></div></nav>
+<main class="wrap" id="root"></main>
+<footer><div class="wrap">Beinecke Rare Book and Manuscript Library, Yale University · MS 408. Фрагменты получены через IIIF. Нажмите на любой снимок, чтобы рассмотреть его крупнее. Внешние ссылки требуют подключения к сети.</div></footer>
+<dialog id="zoom"><div class="row spread"><strong id="zoomTitle"></strong><div class="row"><a id="zoomSource" target="_blank" rel="noopener">Оригинал в Йеле ↗</a><button id="zoomFit">По ширине</button><button id="z2">×2</button><button id="z4">×4</button><button id="z8">×8</button><button id="zoomClose">Закрыть</button></div></div><div class="photo fit"><img id="zoomImg" alt=""></div></dialog>
+<script>
+'use strict';
+const data=/*DATA*/;
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s)),root=$('#root'),P=data.photos;
+const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const link=(text,url)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)} ↗</a>`;
+const hand=r=>r.p==='f116v'?'помета':(r.hand==='?'?'рука не указана':'рука '+r.hand);
+const aName=r=>r.word||r.p;
+function fig(id,cap='',overlay='',right,tag=''){
+ const r=P[id], title=cap||aName(r);
+ return `<figure><button class="img" type="button" data-zoom="${id}" aria-label="Увеличить ${esc(title)}"><img alt="MS 408, ${esc(title)}" width="${r.width}" height="${r.height}" src="${r.src}">${overlay}${tag?'<span class="tag">'+esc(tag)+'</span>':''}</button><figcaption><b>${esc(title)}</b><span>${right===undefined?esc(hand(r)):right}</span></figcaption></figure>`
+}
+function box(id,b,cs='rect'){
+ const [x0,y0]=P[id].xyxy.split(',').map(Number),[x,y,X,Y]=b,w=+P[id].width,h=+P[id].height;
+ return `<span class="${cs}" style="left:${100*(x-x0)/w}%;top:${100*(y-y0)/h}%;width:${100*(X-x)/w}%;height:${100*(Y-y)/h}%"></span>`
+}
+function marker(id,rad=36){const a=P[id],x=+a.x,y=+a.y;return box(id,[x-rad,y-rad,x+rad,y+rad],'ring')}
+const minis=(ids)=>`<div class="array mini">${ids.map(id=>fig(id)).join('')}</div>`;
+function zoom(id){
+ const i=P[id],d=$('#zoom');
+ $('#zoomTitle').textContent=aName(i)+' · '+i.width+' × '+i.height;
+ $('#zoomSource').href=i.url;
+ $('#zoomImg').src=i.src;$('#zoomImg').alt='Фрагмент '+aName(i);
+ d.showModal();scale(0);
+}
+function scale(k){let img=$('#zoomImg'),h=img.parentElement;h.classList.toggle('fit',!k);img.style.width=k?k*img.naturalWidth+'px':'';h.scrollLeft=(h.scrollWidth-h.clientWidth)/2;h.scrollTop=(h.scrollHeight-h.clientHeight)/2}
+document.addEventListener('click',e=>{let b=e.target.closest('[data-zoom]');if(b)zoom(b.dataset.zoom)});
+$('#zoomClose').onclick=()=>$('#zoom').close();$('#zoomFit').onclick=()=>scale(0);[2,4,8].forEach(n=>$('#z'+n).onclick=()=>scale(n));
+const models={main_mean:'Форма семи типов букв',main_adjusted:'С поправкой на фон и размер',main_curve:'Направление контура',main_high:'Только высокие k и t',main_short:'Только o, a, d, y, ch',main_closed:'Без просвета в верхней петле k',main_fair:'С поправкой на число букв',all6:'Другие буквы · e, sh, q, l, i, p',base5:'Другие буквы без p',frequent3:'Только e, q, l',main_paper:'Фон и параметры чернил',main_units:'Частоты знаков в тексте',main_pairs:'Частоты пар знаков',main_n_words:'Частоты целых слов'};
+let model='main_mean',drop='all',outlines=false;
+function page(){
+ root.innerHTML=`<div class="over">01 · Почерк всей страницы</div><h2>Кто писал по обе стороны стебля?</h2>
+ <p class="lead">Лиза Фейгин Дэвис относит f65v к руке 3. По семи типам букв четыре ближайшие страницы получили у неё номер 5. Первые три находятся на одном куске пергамена.</p>
+ <div class="mainrow"><div><div id="plant"></div>
+ <div class="row spread"><label class="sm"><input type="checkbox" id="outline" ${outlines?'checked':''}> Показать рамки k, t и двух n</label><a class="sm" href="#case/46">Строка 5 в каталоге →</a></div>
+ <div class="block space"><div class="over">Проверка по строкам</div><div class="buttons" id="lines"></div><p class="sm" id="dNote"></p></div></div>
+ <section class="block" id="near"><label class="over" for="model">Как сравнить страницы</label><select id="model">${Object.entries(models).map(([m,t])=>`<option value="${m}" ${m===model?'selected':''}>${t}</option>`).join('')}</select><div id="ranking" aria-live="polite"></div></section></div>
+ <div class="answer space"><strong>Что выдержало проверку</strong><p>Если убрать любую одну строку f65v, ближайшей по семи типам остаётся f66v. По шести другим типам вперёд выходит f8r первой руки. Из семи известных страниц руки 5 базовый поиск узнал по ближайшему соседу лишь одну, когда весь тот же бифолий исключали из сравнения.</p><p>Страница заслуживает повторной сверки. Этот результат сам по себе не датирует штрихи и не указывает, кто составил текст.</p></div>
+ <div class="bar"></div><h3>Сравните почерки на оригиналах</h3><div class="buttons" id="compare"></div><div id="pair" class="space"></div>
+ <p class="sm">Бифолий — сложенный вдвое лист пергамена. Отдельные страницы на одном бифолии могут иметь общий фон, качество поверхности и условия съёмки. Три таких страницы дают меньше независимых свидетельств, чем три разных куска пергамена.</p>
+ <div class="bar"></div><h3>Два конечных n на f65v</h3><p class="prose">Дэвис выделяет длинный низкий росчерк, уходящий влево. В первой строке f65v левый конец дуги почти над началом нижнего штриха. Во второй он выступает примерно на треть высоты малой буквы. Обе n исключены из основного сравнения.</p>
+ ${minis(Array.from({length:12},(_,i)=>'n'+(1+i)))}
+ <div class="bar"></div><h3>Как выглядит k после o</h3><p class="prose">Первой показана буква из строки, привлёкшей внимание. Для остальных страниц выбран первый доступный k между o и e. На f8r в этой выборке есть o–k–ch.</p>
+ ${minis(['k6','k8','k9','k10','k11','k12','k13','k14'])}
+ <p class="space"><a href="#tests">Посмотреть, почему тёмная k может ввести в заблуждение →</a></p>`;
+ $('#outline').onchange=e=>{outlines=e.target.checked;rank()};
+ $('#model').onchange=e=>{model=e.target.value;drop='all';rank()};
+ rank();compare('best')
+}
+function rank(){
+ const a=data.ranks.find(t=>t.label===model),b=drop==='all'?a:data.drop.find(t=>t.label===drop);
+ const c=b.near;
+ let labels={all:'Все строки',top:'1–3',bottom:'4–6'};
+ for(let i=1;i<=6;i++)labels['drop'+i]='Без '+i;
+ $('#lines').innerHTML=Object.entries(labels).map(([k,t])=>`<button aria-pressed="${drop===k}" data-drop="${k}">${t}</button>`).join('');
+ all('[data-drop]').forEach(x=>x.onclick=()=>{drop=x.dataset.drop;model='main_mean';$('#model').value=model;rank()});
+ $('#dNote').textContent=drop==='all'?'Нажмите «Без 5», чтобы исключить строку, с которой начался поиск. Любой выбор строк включает основную шкалу по семи типам букв.':'Сравнение по семи типам. '+(drop==='top'?'Взяты строки 1–3.':drop==='bottom'?'Взяты строки 4–6.':'Исключена строка '+drop.slice(-1)+'. Она отмечена пунктиром.');
+ let ov='';
+ const selected=drop.startsWith('drop')?[+drop.slice(-1)]:[];
+ for(let n of selected){const [x,y,X,Y]=data.boxes[n];ov+=box('plant',[861,y,2682,Y],'line')}
+ if(outlines)for(let t of data.high){let x=+t.x,y=+t.y;ov+=box('plant',[x,y,x+ +t.w,y+ +t.h],t.g==='n'?'rect rust':'rect')}
+ $('#plant').innerHTML=fig('plant','f65v · весь текст',ov,link('Страница целиком',P.plant.full));
+ let defaultText='Номера рук не участвуют в расчёте расстояния. Собственный бифолий f65v исключён.';
+ let more=model==='main_mean'?'В расчёт вошли 18 высоких и 92 малые буквы. Обе группы получили одинаковый вес.':model==='all6'?'48 других знаков на f65v. В выборку вошли только страницы, где нашлись все шесть типов.':model==='main_paper'?'Показатели фона, масштаба, плотности и толщины штриха также сближают f65v с восьмой тетрадью.':model.startsWith('main_')&&['units','pairs','n_words'].includes(model.slice(5))?'Сравнивается частотный состав. На него могут влиять раздел книги и содержание. Это отдельный вопрос от почерка.':'При смене метода соседство страниц меняется.';
+ $('#ranking').innerHTML=`<ol class="ranklist">${c.map((r,j)=>`<li><span class="num">${j+1}</span>${link(r.p,r.url)}<span class="h${r.h}">Рука ${r.h}</span><small>${r.sheet}</small></li>`).join('')}</ol><p>Из ${a.count} доступных страниц первая с меткой руки 3 занимает <b>${b.r3}-е</b> место, руки 5 — <b>${b.r5}-е</b>.</p><div class="sm">${defaultText} ${drop==='all'?more:''}</div>`;
+}
+function compare(which){
+ const names={best:'f66v · 5',inside:'f66r · 5',peer:'f57r · 5',other:'f41r · 5',parallel:'f58r · 3',herbal3:'f94r · 3',second:'f8r · 1'};
+ $('#compare').innerHTML=Object.entries(names).map(([k,v])=>`<button data-compare="${k}" aria-pressed="${k===which}">${v}</button>`).join('');
+ all('[data-compare]').forEach(t=>t.onclick=()=>compare(t.dataset.compare));
+ $('#pair').innerHTML=`<div class="grid">${fig('plant','f65v · H2')}${fig(which,P[which].p+' · '+P[which].sheet)}</div>`
+}
+
+const types={core:'Основная выборка',raised:'Высота и положение',other:'Другие пометы ZL',stolfi:'Пример Столфи',margin:'Поля и приписки',new:'Дополнительные случаи'};
+const kinds={overlap:'Наложение',spot:'Плотный участок',support:'Поверхность листа',faint:'Бледный след',above:'Над строкой',layout:'Расположение',trace:'Возможная обводка',tall:'Высокий знак',frame:'Ошибка рамки'};
+let filter='',query='',active='23',ring=true;
+function visible(){return data.cases.filter(c=>(!filter||c.group===filter)&&[c.id,c.word,c.eva,c.ZL,c.observation,c.limit,kinds[c.kind],hand(c)].join(' ').toLowerCase().includes(query.trim().toLowerCase()))}
+function cases(id){
+ const found=data.cases.find(a=>a.id===id);
+ active=found?id:'23';if(!visible().some(c=>c.id===active)){filter='';query=''}
+ root.innerHTML=`<div class="over">02 · Путеводитель по фрагментам</div><h2>Где можно искать правку</h2>
+ <p class="prose">В первых 26 записях объединены сомнительные места транскрипции и опубликованные фрагменты Зандбергена. Другие группы помогают проверить альтернативы. Знак вопроса после <code>corr</code> оставлен намеренно.</p>
+ <div class="caseLayout"><aside class="filter"><select id="caseGroup" aria-label="Группа"><option value="">Все группы · 57</option>${Object.entries(types).map(([k,t])=>`<option value="${k}" ${k===filter?'selected':''}>${t} · ${data.cases.filter(r=>r.group===k).length}</option>`).join('')}</select>
+ <input id="caseQuery" type="search" aria-label="Найти запись" value="${esc(query)}" placeholder="Например, f24v или рука 3"><div class="sm row spread"><span id="counter"></span><button class="sm" id="reset">Сбросить</button></div><div class="index"></div></aside><div class="block detail"></div></div>
+ <div class="space tint"><strong>Как читать обозначение</strong><p><code>f24v.6.w3</code> обозначает оборот листа 24, строку 6, третью группу в координатной разметке. На полях и возле рисунков номер строки может быть условным. Номер руки относится к основному письму по Дэвис. Автор спорного штриха остаётся неизвестным.</p></div>`;
+ $('#caseQuery').oninput=e=>{query=e.target.value;showIndex(true)};
+ $('#caseGroup').onchange=e=>{filter=e.target.value;showIndex(true)};
+ $('#reset').onclick=()=>{query='';filter='';$('#caseQuery').value='';$('#caseGroup').value='';showIndex(false)};
+ showIndex(false);
+}
+function pick(id){active=id;history.replaceState(null,'','#case/'+active);showIndex(false)}
+function showIndex(reset){
+ const rows=visible(),list=$('.index');
+ if(reset&&rows.length){active=rows[0].id;history.replaceState(null,'','#case/'+active)}
+ $('#counter').textContent='Найдено '+rows.length+' из '+data.cases.length;
+ const prev=list.scrollTop;
+ list.innerHTML=rows.map(c=>`<button data-case="${c.id}" aria-pressed="${c.id===active}" class="${c.id===active?'on':''}"><b>${c.id}　${esc(c.word)}</b><span>${esc(kinds[c.kind])} · ${esc(hand(c))}</span></button>`).join('')||'<p class="sm" style="padding:10px">Подходящих записей нет.</p>';
+ if(!rows.length){$('.detail').innerHTML='Измените запрос или сбросьте фильтр.';return}
+ list.scrollTop=reset?0:prev;
+ all('[data-case]').forEach(x=>x.onclick=()=>pick(x.dataset.case));
+ let btn=list.querySelector('.on');if(btn){
+ const b=btn.getBoundingClientRect(),l=list.getBoundingClientRect();
+ if(b.top<l.top||b.bottom>l.bottom)list.scrollTop+=b.top-l.top-(l.height-b.height)/2;
+ }
+ const idx=rows.findIndex(c=>c.id===active);
+ const c=rows[idx],id='case'+active,a=P[id],rev=data.reverse[c.reverse],opposite='rev'+c.reverse;
+ let extra='';
+ if(P[opposite])extra=`<details class="back"><summary>Участок на другой стороне · ${rev.q}</summary>${fig(opposite,rev.q+' · приблизительное положение',ring?marker(opposite,41):'',link('Снимок',P[opposite].url))}<p class="sm">${rev.use==='1'?'Положение поддержано соседними участками.':'Контроль по соседним участкам недостаточен. Приведено для визуальной сверки.'} На фото оборота сохранена исходная ориентация. Область оценки имеет погрешность.</p></details>`;
+ else if(rev)extra='<p class="sm">Совмещение оборота оказалось недостаточно точным.</p>';
+ let mark=ring?marker(id,c.group==='margin'?55:35):'';
+ if(c.id==='45'&&ring)mark=box(id,[1213,2281,1269,2387],'rect rust')+box(id,[1213,2332,1258,2387]);
+ const more=(c.id==='41')?fig('field','f17r · полоса над началом текста','','обычный свет'):'';
+ $('.detail').innerHTML=`<div class="row spread"><span class="over">${esc(types[c.group])} · № ${c.id}</span><div class="buttons"><button id="prev" ${idx===0?'disabled':''} aria-label="Предыдущий фрагмент">←</button><button id="next" ${idx===rows.length-1?'disabled':''} aria-label="Следующий фрагмент">→</button></div></div>
+ <h2>${esc(c.word)}</h2><div class="row"><span>${esc(hand(c))} · ${esc(c.sheet)}</span><code>${esc(c.eva)}</code><span class="meta">${esc(kinds[c.kind])}</span>${c.ZL?`<span class="meta">ZL · ${esc(c.ZL)}</span>`:''}</div>
+ <div class="view">${fig(id,'MS 408 · '+c.p,mark,link('Фрагмент в Йеле',a.url))}</div>
+ <div class="row spread sm"><label><input id="ring" type="checkbox" ${ring?'checked':''}> Выделить область</label><span>${idx+1} / ${rows.length}</span></div>
+ <p class="caseText">${esc(c.observation)}</p><p class="note">${esc(c.limit)}</p>
+ ${c.id==='23'?'<p class="sm">В ZL примечание следует за w4. Центр наблюдения находится над w3. Порядок в ZL — <code>cfarsar</code>, в IT — <code>cfarasr</code>.</p>':''}
+ ${more}${extra}<div class="source space">${link('Вся страница',a.full)}${c.RZ?link('Пример Зандбергена',c.RZ):''}<a href="#tests">Проверки →</a></div>`;
+ $('#prev').onclick=()=>pick(rows[idx-1].id);$('#next').onclick=()=>pick(rows[idx+1].id);
+ $('#ring').onchange=e=>{ring=e.target.checked;let open=$('.detail details')?.open;showIndex(false);if(open&&$('.detail details'))$('.detail details').open=true};
+}
+document.addEventListener('keydown',e=>{if($('#zoom').open||!location.hash.startsWith('#case')||['INPUT','SELECT'].includes(document.activeElement.tagName))return;if(e.key==='ArrowRight')$('#next')?.click();if(e.key==='ArrowLeft')$('#prev')?.click()});
+function track(g){
+ const r=data.msi.filter(a=>a.g===g),hot=r.find(a=>a.word.startsWith('f1r.15.'));
+ return `<div><div class="row spread"><b>${g==='n'?'Конечная n':'Следующая sh'}</b><span>2 из ${r.length}</span></div><div class="track" role="img" aria-label="Второй по величине контраст из ${r.length}">${r.map(a=>`<i title="${esc(a.word)} · ${a.c}" style="left:${a.c*100}%" class="${a===hot?'hot':a.word.startsWith('f1r.15.')?'ctrl':''}"></i>`).join('')}</div><div class="row spread sm"><span>Бледнее</span><span>Темнее</span></div></div>`
+}
+function tests(){
+ root.innerHTML=`<div class="archive"><div class="over">03 · Проверки по снимкам</div>
+ <section><h2>Отверстие на двух сторонах</h2>
+ <p class="lead">Один из спорных овалов целиком проходит через пергамен. На двух снимках его положение совпадает с погрешностью около четырёх пикселей.</p>
+ <div class="grid">${fig('f1verso','f1v.7 · помета corr?')}${fig('f1recto','f1r.23 · обратная сторона')}</div>
+ <p class="prose">На f1v край отверстия касается букв. На f1r тот же овал находится между штрихами над основанием строки. Видны и светлый край, и обращённый в другую сторону изгиб. Положение рассчитывалось без самого овала. Остаётся неясным, какой именно штрих считал подозрительным транскрибер.</p><a href="#case/01">Запись 01 →</a></section>
+ <section><h2>Два чтения надстрочной s</h2><div class="grid"><div>${fig('case23','f24v.6 · над последней a',box('case23',[1163,956,1201,1011]))}${fig('case31','f81v.13 · другой кандидат',marker('case31'))}</div>
+ <div class="block"><h3>Где читать s?</h3><p>На f24v.6 маленький знак расположен выше основной строки. Последовательность можно передать как <code>cfarsar</code> или <code>cfarasr</code>. Перестановка меняет чтение слова.</p><p>При сравнении с обычными s писца 1 на том же бифолии 29 из 30 и 28 из 30 букв выглядят ближе к руке 5, чем эта надстрочная s.</p>
+ <p class="note">Сравнение ограничено. В эталонах руки 5 обе обычные внутренние s происходят из одного слова. У нас нет сопоставимой серии поднятых s с известной рукой.</p><p><a href="#case/23">Запись 23 →</a></p></div></div></section>
+ <section><h2>Очень тёмное окончание daiin</h2><div class="grid"><div>${fig('wordpair','f1r.15 · daiin и начало следующей группы')}<p class="sm">Снимок Йеля в видимом свете. Для измерения контраста использованы данные другой съёмки, выполненной в семи диапазонах.</p></div><div class="block">${track('n')}<br>${track('sh')}<p class="sm">Зелёный канал 535 нм. Каждый штрих шкалы соответствует целому знаку на f1r. Медный цвет выделяет два проверяемых знака. Для сравнения n и sh взяты отдельные распределения.</p></div></div>
+ <div class="nums"><div><strong>7</strong>спектральных каналов</div><div><strong>74</strong>сечения верхней дуги n</div><div><strong>19 из 49</strong>других n с не меньшим остаточным контрастом при 870 нм</div></div>
+ <p class="prose">Видно сильное потемнение. При требовании двух пиков с падением между ними на 30 % ни одно сечение верхней дуги не даёт устойчивого разделения сразу в зелёном и ультрафиолетовом каналах. При 15 % срабатывают девять сечений, самая длинная серия — четыре. На первом из коротких штрихов i также есть короткое раздвоение.</p>
+ <div class="tint">При тесном повторении одного контура второй след легко пропустить. Даже сильное потемнение не позволяет назвать человека, различить два состава чернил или определить порядок письма.</div><p><a href="#case/39">Запись 39 →</a></p></section>
+ <section><h2>Знак над qo в конце строки</h2><div class="grid">${fig('q22','f22v.1 · открытая дужка')}${fig('q50','f50v.8 · плотная капля')}</div>
+ <p class="prose">Обе группы Зандберген записал как <code>qo'd</code>, Такахаси — как <code>qod</code>. Справа на f50v рядом проходит хвост буквы из строки выше. Две фотографии допускают разные объяснения. Ниже собраны все восемь случаев qod при выбранном разбиении ZL.</p>
+ ${minis(['qodf22v','qodf50v','qodf24r','qodf25r','qodf34r','qodf51v','qodf104r','qodf111r'])}
+ <h3 class="space">Контекст, который не повторился</h3><div class="grid">${fig('neighbours2','f99r.16 · kolsheol qoeol',box('neighbours2',[1560,918,1607,970],'ring'))}${fig('neighbours','f104v.27 · sheol sheol sheol qokchedy',box('neighbours',[1416,1883,1468,1934],'ring'))}</div>
+ <p class="prose">Над двумя qo есть маленькие следы без апострофа в ZL и IT. Оба следуют за группой, заканчивающейся на sheol. При просмотре остальных 48 совпадений, перемешанных с 96 контрольными фрагментами, убедительных повторений не было. Один сомнительный след попал в контрольную группу.</p></section>
+ <section><h2>Как петля и рамка меняют результат</h2><div class="grid"><div>${fig('opening','f82v.5 · первая строка текста',box('opening',[1562,566,1650,672],'ring'))}<p>В строке f82v.5 выделяются четыре хорошо размеченных k и t. Малые знаки остаются близки к руке 2. У k из qokedal не удалось отделить поздний штрих.</p></div><div><div id="fault"></div><div class="buttons"><button id="old" aria-pressed="true">Исходная рамка</button><button id="new" aria-pressed="false">После сверки</button><button id="none" aria-pressed="false">Без рамки</button></div><p id="faultText"></p></div></div>
+ <p class="prose">Четыре тёмные k на страницах первой руки оказались первыми по обеим шкалам в пределах своих бифолиев. В трёх примерах просвет петли почти полностью заполнен.</p>
+ ${minis(['k1','k2','k3','k4'])}
+ <div class="block space"><h3>Проверка алгоритма</h3><p>В численном описании 3 678 обычных k просвет внутри петли посчитали заполненным. Фотографии выше сохранены в исходном виде. После изменения признаков 96,9 % букв получили более высокий ранг сходства с образцами F1, а 83,4 % — с H1.</p><p>При одинаковой обработке эталонов и проверяемых знаков преимущество тёмных k снизилось с 15,9 до 7,1 процентного пункта для F1 и с 10,4 до 4,0 для H1. Вклад потемнения велик, хотя он не объясняет всю разницу.</p></div></section>
+ <p class="space"><a href="#case/01">Открыть все записи →</a></p></div>`;
+ function fault(k){
+ const old=k==='old',none=k==='none';['old','new','none'].forEach(id=>$('#'+id).setAttribute('aria-pressed',String(k===id)));
+ $('#fault').innerHTML=fig('fault','f111r.41 · qokeey',none?'':box('fault',old?[1213,2281,1269,2387]:[1213,2332,1258,2387],old?'rect rust':'rect'));
+ $('#faultText').textContent=none?'Две строки оказались очень близко.':old?'Рамка захватывает штрихи двух строк. Знак попадает в верхний 1 % обеих шкал.':'После исправления 673 и 760 из 820 других k стоят выше по двум шкалам.'
+ }
+ ;['old','new','none'].forEach(id=>$('#'+id).onclick=()=>fault(id));fault('old')
+}
+
+function about(){
+ root.innerHTML=`<div class="over">04 · Как читать результаты</div><article class="prose block">
+ <h2>Писец, редактор и автор</h2><p class="lead">Общее начертание может указывать на манеру письма. Чтобы говорить о редактуре, понадобится ещё доказать, что один писец позднее изменил работу другого. Авторство содержания требует отдельных свидетельств.</p>
+ <h3>Откуда взялись 26 мест</h3><p>Собраны 20 помет <code>corr?</code> и одна <code>erased?</code> из ZL3b. Из 12 фрагментов Рене Зандбергена семь совпали с уже учтёнными точками. Осталось 26 разных мест. Рука 1 представлена одиннадцатью, рука 2 девятью, рука 3 пятью, рука 4 одним. Частоты нельзя сравнивать как показатели аккуратности.</p>
+ <p>В исходном журнале 43 наблюдения, включая эти 26. Остальные 14 карточек добавлены после поиска. Круг служит указателем области, а не утверждением о её границах. Рамки на f111r показывают точные границы двух измерений.</p>
+ <h3>Как сопоставлены страницы</h3>
+ <p>Из координат надёжной части разметки T1 извлечены пропорции, распределение тёмных пикселей и направления границ. Семь типов сравниваются по средним векторам формы с поправкой на общую изменчивость каждого типа. У k и t вместе половина веса, у o, a, d, y, ch вместе вторая половина. Минимум — две буквы каждого типа и двадцать малых знаков. Подходят 186 страниц и панелей основных рук 1, 2, 3, 5. При анализе f65v исключены сама страница и обе стороны f58 на том же пергамене. Для других наборов букв число доступных страниц меняется.</p>
+ <p>Имена рук не входят в формулу расстояния. Они используются для отбора основной части текста и оценки качества. Четвёртая рука в основном пишет на схемах, поэтому сравнение страниц травника проведено без неё. Спорные строки, смешанная f115r и маргиналии не служат эталонами.</p>
+ <p>При проверке отдельных знаков применена другая шкала. Для каждой основной руки построены две модели. Группа F1 включает f41r, f41v, f48r, f48v. Группа H1 включает f57r, f66r, f66v. Бифолий проверяемого знака исключается из обучения. Ранг внутри бифолия не равен вероятности авторства. Сами признаки k и n учитывались при составлении исторической разметки.</p>
+ <h3>Источники и права</h3>
+ <ul><li>Снимки <a target="_blank" rel="noopener" href="https://collections.library.yale.edu/catalog/2002046">Beinecke Rare Book and Manuscript Library, Yale University, MS 408</a>. Фрагменты получены по координатам из сервиса IIIF. Файлы не ретушировались. Рамки добавляются браузером.</li>
+ <li>Классификация рук и пересмотр f66r по <a target="_blank" rel="noopener" href="https://ceur-ws.org/Vol-3313/keynote2.pdf#page=3">работе Лизы Фейгин Дэвис</a>. Состав тетради и номера рук сверены с <a target="_blank" rel="noopener" href="https://voynich.nu/q08/index.html">описанием тетради 8</a>.</li>
+ <li><a target="_blank" rel="noopener" href="https://www.voynich.nu/writing.html#nocorr">Кандидаты на исправления Рене Зандбергена</a>, <a target="_blank" rel="noopener" href="https://www.voynich.nu/transcr.html">транскрипции Зандбергена и Ландини (ZL3b) и Такахаси (IT2a)</a>. Латинские значки EVA обозначают формы, их произношение неизвестно.</li>
+ <li><a target="_blank" rel="noopener" href="https://www.ic.unicamp.br/~stolfi/voynich/00-EXPORT/04-07-15-retouching/">Жоржи Столфи об обводке</a> и <a target="_blank" rel="noopener" href="https://manuscriptroadtrip.wordpress.com/2024/09/08/multispectral-imaging-and-the-voynich-manuscript/">описание мультиспектральной съёмки</a>. Численные измерения f1r выполнены по материалам The Lazarus Project and The Chester F. Carlson Center for Imaging Science at Rochester Institute of Technology. Beinecke Rare Book &amp; Manuscript Library MS 408, f. 1r.</li>
+ <li><a target="_blank" rel="noopener" href="https://simoneresearch.com/research/voynich/explorer/data/">Simone Systems Research, Voynich Explorer</a>, data v1, decomposition v1.3.1. Ryan Allen, <a target="_blank" rel="noopener" href="https://ryanallen.com/voynich/glyph-map.html">Voynich glyph map</a>, ryanallen.com/voynich. Координаты, индексы и производные измерения адаптированы для этой проверки. Лицензия <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Для спорных мест применены точечные уточнения рамок.</li></ul>
+ <p class="note">Поисковое исследование. Описания спорных участков составлены по цифровым изображениям. Материал не проходил независимую палеографическую экспертизу.</p></article>`
+}
+function show(){
+ const [raw,arg]=location.hash.slice(1).split('/'),tab=['page','case','tests','about'].includes(raw)?raw:'page';
+ all('[data-tab]').forEach(a=>{let current=a.dataset.tab===tab;a.classList.toggle('current',current);if(current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(tab==='page')page();else if(tab==='case')cases(arg||'23');else if(tab==='tests')tests();else about();
+ window.scrollTo(0,0);
+}
+addEventListener('hashchange',show);show();
+</script></body></html>

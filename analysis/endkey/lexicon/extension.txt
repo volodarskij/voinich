@@ -1,0 +1,11 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+top 50 tokens 3222
+union (6, 'types') 2925 best ([39, 2730], 2213)
+union (7, 'types') 1471 best ([39, 2730], 2213)
+union (6, 'tokens') 2925 best ([2730, 39], 2213)
+union (7, 'tokens') 1471 best ([2730, 39], 2213)
+medieval (6, 'types') 195 best ([26, 1519], 1164)
+medieval (7, 'types') 113 best ([26, 1519], 1164)
+medieval (6, 'tokens') 195 best ([1709, 21], 1365)
+medieval (7, 'tokens') 113 best ([1707, 23], 1710)

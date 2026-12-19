@@ -1,0 +1,44 @@
+aror sheey
+ZL P natural unit after joining commas ['f104r.28']
+ZL . []
+ZL , ['f104r.28']
+ZL one word, no comma []
+ZL alternative construction arorochees ['f115r.28'] + chalsheey ['f68v3.2'] => arorsheey
+IT P natural unit after joining commas ['f104r.28']
+IT . []
+IT , []
+IT one word, no comma ['f104r.28']
+IT alternative construction arorochees ['f115r.28'] + otorsheey ['f113v.38'] => arorsheey
+single matching address in both editions after joining weak boundaries: f104r.28
+oror sheey
+ZL P natural unit after joining commas []
+ZL . []
+ZL , []
+ZL one word, no comma []
+IT P natural unit after joining commas []
+IT . []
+IT , []
+IT one word, no comma []
+single matching address in both editions after joining weak boundaries: -
+otcheo daiin
+ZL P natural unit after joining commas ['f114v.21']
+ZL . []
+ZL , []
+ZL one word, no comma ['f114v.21']
+ZL alternative construction otcheochy ['f104v.18'] + arailodaiin ['f108r.13'] => otcheodaiin
+IT P natural unit after joining commas ['f114v.21']
+IT . []
+IT , []
+IT one word, no comma ['f114v.21']
+IT alternative construction otcheochy ['f104v.18'] + otcheedaiin ['f113v.15'] => otcheodaiin
+single matching address in both editions after joining weak boundaries: f114v.21
+oteeeon oiil
+ZL P natural unit after joining commas []
+ZL . []
+ZL , []
+ZL one word, no comma []
+IT P natural unit after joining commas []
+IT . []
+IT , []
+IT one word, no comma []
+single matching address in both editions after joining weak boundaries: -

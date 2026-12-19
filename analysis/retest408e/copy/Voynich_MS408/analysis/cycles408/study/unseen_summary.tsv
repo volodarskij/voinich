@@ -1,0 +1,9 @@
+id	held	candidate	train	types	left	right	test	split	newly_split	hit	random0	random1	random2	random_ge	free_targets	free_both
+1	f70v1,f71v	signs	180	158	63	63	19	5	5	0	1859	140	0	1999	1	0
+1	f70v1,f71v	months	180	158	63	63	19	5	5	0	1970	29	0	1999	1	0
+2	f70v1,f72r1	signs	181	161	63	63	18	4	2	0	1996	3	0	1999	1	0
+2	f70v1,f72r1	months	181	161	63	63	18	4	2	0	1994	5	0	1999	2	1
+3	f71r,f71v	signs	176	155	61	61	23	5	4	1	0	1999	0	1999	1	0
+3	f71r,f71v	months	176	155	61	61	23	5	4	0	1999	0	0	1999	0	0
+4	f71r,f72r1	signs	177	158	61	61	22	4	1	0	1999	0	0	1999	0	0
+4	f71r,f72r1	months	177	158	61	61	22	4	1	0	1999	0	0	1999	1	0

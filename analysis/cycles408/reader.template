@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Читаем Войнича · MS 408</title>
+<meta name="description" content="Снимки и две транслитерации манускрипта Войнича. Пометы на полях, имена месяцев и проверка способов чтения.">
+<style>/*CSS*/</style>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header><div class="mast">
+ <div class="seal" aria-hidden="true"><svg viewBox="0 0 64 64" width="56" height="56"><g fill="none" stroke="currentColor"><circle cx="32" cy="32" r="29"/><circle cx="32" cy="32" r="26"/><circle cx="32" cy="32" r="14" stroke-dasharray="2 3"/></g><path fill="currentColor" d="M32 6L36 24 50 14 40 28 58 32 40 36 50 50 36 40 32 58 28 40 14 50 24 36 6 32 24 28 14 14 28 24Z"/><circle cx="32" cy="32" r="5" fill="#faf7ef"/></svg></div>
+ <div><div class="eyebrow">Библиотека Бейнеке · MS 408</div><h1>Читаем Войнича</h1></div>
+ <div class="meta">204 снимка &nbsp;·&nbsp; 5 386 записей<br><a href="../../Два_ключа.html">299 подписей</a> &nbsp; <a href="reading.txt">TXT</a> &nbsp; <a href="reading.tsv">TSV</a></div>
+</div>
+<nav aria-label="Разделы"><a data-tab="text" href="#text/f1r.1">Рукопись</a><a data-tab="margin" href="#margin">Поле f1r</a><a data-tab="months" href="#months/f70v2">Месяцы</a><a data-tab="notes" href="#notes">Приписки</a><a data-tab="numbers" href="#numbers/f8v">Тетради</a><a data-tab="traces" href="#traces">Развилка</a><a href="../../Кольцо_57.html">Кольцо f57v ↗</a><a href="../../Семь_подписей.html">Семь подписей ↗</a><a data-tab="forms" href="#forms/words/f71v.10/1">Петли</a><a data-tab="key" href="#key">Ключ месяца</a><a data-tab="leaf" href="#leaf">Лист 73</a><a data-tab="circle" href="#circle">Круги и повторы</a><a data-tab="work" href="#work/f1r.1">Мой ключ</a><a data-tab="about" href="#about">Как читать</a></nav>
+</header>
+<main id="content"><noscript>Для просмотра снимков и поиска включите JavaScript. <a href="reading.txt">Обе транслитерации без JavaScript</a>.</noscript></main>
+<footer><span>Beinecke Rare Book and Manuscript Library, Yale University · <a href="https://collections.library.yale.edu/catalog/2002046" target="_blank" rel="noopener">MS 408</a></span><span>Зандберген и Ландини · Такахаси · <a href="#about">Источники и оговорки</a></span></footer>
+<script id="data" type="application/json">/*RECORDS*/</script>
+<script>/*CODE*/</script>
+</body></html>

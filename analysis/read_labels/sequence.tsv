@@ -1,0 +1,301 @@
+sign	position	id	strict_eva	egypt	ptolemy_web	ptolemy_M6
+Aries	1	f70v1.2	otalchy tar am dy	J	J	J
+Aries	2	f70v1.3	opchey sal	J	J	J
+Aries	3	f70v1.4		J	J	J
+Aries	4	f70v1.5	okalal	J	J	J
+Aries	5	f70v1.6		J	J	J
+Aries	6	f70v1.7	oalcheg	J	J	J
+Aries	7	f70v1.8	otchodals	V	V	V
+Aries	8	f70v1.9	okolshy	V	V	V
+Aries	9	f70v1.10	otshshdy	V	V	V
+Aries	10	f70v1.11		V	V	V
+Aries	11	f70v1.13	okoly	V	V	V
+Aries	12	f70v1.14		V	V	V
+Aries	13	f70v1.15		H	V	V
+Aries	14	f70v1.16		H	V	V
+Aries	15	f70v1.17		H	H	H
+Aries	16	f71r.2	oteos arar	H	H	H
+Aries	17	f71r.3	okldam	H	H	H
+Aries	18	f71r.4	oteoaldy	H	H	H
+Aries	19	f71r.5	oteolar	H	H	H
+Aries	20	f71r.6	okeoaly	H	H	H
+Aries	21	f71r.7	otaleky	M	H	H
+Aries	22	f71r.8	otalsar	M	M	M
+Aries	23	f71r.9		M	M	M
+Aries	24	f71r.10		M	M	M
+Aries	25	f71r.11	otalaly	M	M	M
+Aries	26	f71r.13		S	M	M
+Aries	27	f71r.14	otoloaram	S	S	S
+Aries	28	f71r.15	oteeol	S	S	S
+Aries	29	f71r.16	otolchd	S	S	S
+Aries	30	f71r.17		S	S	S
+Taurus	1	f71v.2		V	V	V
+Taurus	2	f71v.3	chfaly	V	V	V
+Taurus	3	f71v.4	okolar	V	V	V
+Taurus	4	f71v.5	otchody	V	V	V
+Taurus	5	f71v.6		V	V	V
+Taurus	6	f71v.7	otaiin	V	V	V
+Taurus	7	f71v.8	okaraiin	V	V	V
+Taurus	8	f71v.9		V	V	V
+Taurus	9	f71v.10	opalar am dan	H	H	H
+Taurus	10	f71v.11	opalor ar	H	H	H
+Taurus	11	f71v.13		H	H	H
+Taurus	12	f71v.14	otalody	H	H	H
+Taurus	13	f71v.15	otalaiin	H	H	H
+Taurus	14	f71v.16		H	H	H
+Taurus	15	f71v.17	sholshdy	J	H	H
+Taurus	16	f72r1.2		J	J	J
+Taurus	17	f72r1.3		J	J	J
+Taurus	18	f72r1.4		J	J	J
+Taurus	19	f72r1.5	okalam	J	J	J
+Taurus	20	f72r1.6		J	J	J
+Taurus	21	f72r1.7		J	J	J
+Taurus	22	f72r1.8	otaraldy	J	J	J
+Taurus	23	f72r1.9	otaiin otain	S	S	S
+Taurus	24	f72r1.10		S	S	S
+Taurus	25	f72r1.11		S	M	M
+Taurus	26	f72r1.13	ofaralar	S	M	M
+Taurus	27	f72r1.14	otchoshy	S	M	M
+Taurus	28	f72r1.15	otchdal	M	M	M
+Taurus	29	f72r1.16	okeey ary	M	M	M
+Taurus	30	f72r1.17	otainy	M	M	M
+Gemini	1	f72r2.1		H	H	H
+Gemini	2	f72r2.2	oklairdy	H	H	H
+Gemini	3	f72r2.3	okaram	H	H	H
+Gemini	4	f72r2.4	okairy	H	H	H
+Gemini	5	f72r2.5		H	H	H
+Gemini	6	f72r2.7	otaraldy	H	H	H
+Gemini	7	f72r2.8	okalar	J	H	H
+Gemini	8	f72r2.9	okal	J	J	J
+Gemini	9	f72r2.10	okaly	J	J	J
+Gemini	10	f72r2.11	okal	J	J	J
+Gemini	11	f72r2.12	okeey ary	J	J	J
+Gemini	12	f72r2.13	oteeary	J	J	J
+Gemini	13	f72r2.14		V	J	J
+Gemini	14	f72r2.15	okaircham	V	V	V
+Gemini	15	f72r2.16	okeal	V	V	V
+Gemini	16	f72r2.17		V	V	V
+Gemini	17	f72r2.18	okaly	V	V	V
+Gemini	18	f72r2.19	orary	M	V	V
+Gemini	19	empty		M	V	V
+Gemini	20	f72r2.20	okyd	M	V	V
+Gemini	21	f72r2.21	otolam	M	M	M
+Gemini	22	f72r2.23	otal	M	M	M
+Gemini	23	f72r2.24		M	M	M
+Gemini	24	f72r2.25	okam	M	M	M
+Gemini	25	f72r2.26	otalshy	S	M	M
+Gemini	26	f72r2.27	okaldy	S	M	M
+Gemini	27	f72r2.28	chosar	S	S	S
+Gemini	28	f72r2.29	otam	S	S	S
+Gemini	29	f72r2.30	ainaly	S	S	S
+Gemini	30	f72r2.31		S	S	S
+Cancer	1	f72r3.2	olkalaiin	M	M	M
+Cancer	2	f72r3.3	olalsy	M	M	M
+Cancer	3	f72r3.4		M	M	M
+Cancer	4	f72r3.5		M	M	M
+Cancer	5	f72r3.6		M	M	M
+Cancer	6	f72r3.7		M	M	M
+Cancer	7	f72r3.8		M	J	J
+Cancer	8	f72r3.9		V	J	J
+Cancer	9	f72r3.10		V	J	J
+Cancer	10	f72r3.11	ofsholdy	V	J	J
+Cancer	11	f72r3.12	opoeey okaiin	V	J	J
+Cancer	12	f72r3.13	ykolairol	V	J	J
+Cancer	13	f72r3.15		V	J	J
+Cancer	14	f72r3.16	ytairal	H	H	H
+Cancer	15	f72r3.17		H	H	H
+Cancer	16	f72r3.18	ory	H	H	H
+Cancer	17	f72r3.19		H	H	H
+Cancer	18	f72r3.20		H	H	H
+Cancer	19	f72r3.21		H	H	H
+Cancer	20	f72r3.22	okalar	J	H	H
+Cancer	21	f72r3.23	orara	J	V	V
+Cancer	22	f72r3.24		J	V	V
+Cancer	23	f72r3.25	olfsheoral	J	V	V
+Cancer	24	f72r3.27	opalal	J	V	V
+Cancer	25	f72r3.28	yfary	J	V	V
+Cancer	26	f72r3.29		J	V	V
+Cancer	27	f72r3.30		S	V	V
+Cancer	28	f72r3.31	octho	S	S	S
+Cancer	29	f72r3.32		S	S	S
+Cancer	30	f72r3.33	oletal	S	S	S
+Leo	1	f72v3.2		J	J	J
+Leo	2	f72v3.3		J	J	J
+Leo	3	f72v3.4	okam	J	J	J
+Leo	4	f72v3.5	okey	J	J	J
+Leo	5	f72v3.6		J	J	J
+Leo	6	f72v3.7	okyeeshy	J	J	J
+Leo	7	f72v3.8		V	H	H
+Leo	8	f72v3.9		V	H	H
+Leo	9	f72v3.10		V	H	H
+Leo	10	f72v3.11	ofalals	V	H	H
+Leo	11	f72v3.12		V	H	H
+Leo	12	f72v3.13		S	H	H
+Leo	13	f72v3.14		S	H	H
+Leo	14	f72v3.15		S	S	S
+Leo	15	f72v3.16	okeeol	S	S	S
+Leo	16	f72v3.17	okaly	S	S	S
+Leo	17	f72v3.18	okaldy	S	S	S
+Leo	18	f72v3.19		S	S	S
+Leo	19	f72v3.21		H	S	S
+Leo	20	f72v3.22	oky	H	V	V
+Leo	21	f72v3.23	chcthhy	H	V	V
+Leo	22	f72v3.24		H	V	V
+Leo	23	f72v3.25		H	V	V
+Leo	24	f72v3.26		H	V	V
+Leo	25	f72v3.27	okary	M	V	V
+Leo	26	f72v3.28		M	M	M
+Leo	27	f72v3.29		M	M	M
+Leo	28	f72v3.30		M	M	M
+Leo	29	f72v3.31	otaly	M	M	M
+Leo	30	f72v3.32		M	M	M
+Virgo	1	f72v2.2	oeedey	H	H	H
+Virgo	2	f72v2.3		H	H	H
+Virgo	3	f72v2.4	okeoram	H	H	H
+Virgo	4	f72v2.5		H	H	H
+Virgo	5	f72v2.6	oshesy	H	H	H
+Virgo	6	f72v2.7		H	H	H
+Virgo	7	f72v2.8		H	H	H
+Virgo	8	f72v2.9		V	V	V
+Virgo	9	f72v2.10	sheoeky	V	V	V
+Virgo	10	f72v2.11	oteodar	V	V	V
+Virgo	11	f72v2.12	ofchdysd	V	V	V
+Virgo	12	f72v2.13		V	V	V
+Virgo	13	f72v2.14	yteody	V	V	V
+Virgo	14	f72v2.15	okeody	V	J	J
+Virgo	15	f72v2.16	okeoldy	V	J	J
+Virgo	16	f72v2.17		V	J	J
+Virgo	17	f72v2.18		V	J	J
+Virgo	18	f72v2.19		J	J	J
+Virgo	19	f72v2.21		J	S	S
+Virgo	20	f72v2.22		J	S	S
+Virgo	21	f72v2.23	oeedy	J	S	S
+Virgo	22	f72v2.24	opalg	M	S	S
+Virgo	23	f72v2.25	okeeom	M	S	S
+Virgo	24	f72v2.26	olkar	M	S	S
+Virgo	25	f72v2.27	oeedaly	M	M	M
+Virgo	26	f72v2.28		M	M	M
+Virgo	27	f72v2.29	ofcheay	M	M	M
+Virgo	28	f72v2.30	yteedy	M	M	M
+Virgo	29	f72v2.31		S	M	M
+Virgo	30	f72v2.32		S	M	M
+Libra	1	f72v1.2	oeeoty	S	S	S
+Libra	2	f72v1.3	octhy	S	S	S
+Libra	3	f72v1.4	oteoly	S	S	S
+Libra	4	f72v1.5	okeoly	S	S	S
+Libra	5	f72v1.6	oeees	S	S	S
+Libra	6	f72v1.7		S	S	S
+Libra	7	f72v1.8	oees	H	V	V
+Libra	8	f72v1.9	okeeoly	H	V	V
+Libra	9	f72v1.10	odal	H	V	V
+Libra	10	f72v1.11	aiinod	H	V	V
+Libra	11	f72v1.12		H	V	V
+Libra	12	f72v1.13	oteod	H	H	H
+Libra	13	f72v1.14	yteod	H	H	H
+Libra	14	f72v1.15		H	H	H
+Libra	15	f72v1.16		J	H	H
+Libra	16	f72v1.17	ytaly	J	H	H
+Libra	17	f72v1.18		J	J	J
+Libra	18	f72v1.19	oteofy	J	J	J
+Libra	19	f72v1.20	cheoepy	J	J	J
+Libra	20	f72v1.21	ykeedy	J	J	J
+Libra	21	f72v1.23	oeeoly	J	J	J
+Libra	22	f72v1.24		V	J	J
+Libra	23	f72v1.25	okeey	V	J	J
+Libra	24	f72v1.26	oiiny	V	J	J
+Libra	25	f72v1.27	oeey	V	S	M
+Libra	26	f72v1.28	okedy	V	S	M
+Libra	27	f72v1.29		V	S	M
+Libra	28	f72v1.30	okalair	V	S	M
+Libra	29	f72v1.31	oeeody	M	S	M
+Libra	30	f72v1.32	okeol	M	S	M
+Scorpio	1	f73r.1		M	M	M
+Scorpio	2	f73r.2	chockhy	M	M	M
+Scorpio	3	f73r.3		M	M	M
+Scorpio	4	f73r.4	yteeody	M	M	M
+Scorpio	5	f73r.6	otaly	M	M	M
+Scorpio	6	f73r.7	okeody	M	M	M
+Scorpio	7	f73r.8	oteedyl	M	V	V
+Scorpio	8	f73r.9		V	V	V
+Scorpio	9	f73r.10		V	V	V
+Scorpio	10	f73r.11		V	V	V
+Scorpio	11	f73r.12	ykeeory	V	V	V
+Scorpio	12	f73r.13	oteeosy	H	V	V
+Scorpio	13	f73r.14	shekal	H	V	V
+Scorpio	14	f73r.15		H	J	J
+Scorpio	15	f73r.16		H	J	J
+Scorpio	16	f73r.17	chdy	H	J	J
+Scorpio	17	f73r.18	dalshey	H	J	J
+Scorpio	18	f73r.19	opaiin	H	J	J
+Scorpio	19	f73r.20	okeos	H	J	J
+Scorpio	20	f73r.21	otey	J	J	J
+Scorpio	21	f73r.23	okary	J	J	J
+Scorpio	22	f73r.24		J	H	H
+Scorpio	23	f73r.25		J	H	H
+Scorpio	24	f73r.26	oky	J	H	H
+Scorpio	25	f73r.27	chefy	S	H	H
+Scorpio	26	f73r.28	otal	S	H	H
+Scorpio	27	f73r.29		S	H	H
+Scorpio	28	f73r.30	ar	S	S	S
+Scorpio	29	f73r.31	kar	S	S	S
+Scorpio	30	f73r.32		S	S	S
+Sagittarius	1	f73v.1	okol	J	J	J
+Sagittarius	2	f73v.2	oteody	J	J	J
+Sagittarius	3	f73v.3		J	J	J
+Sagittarius	4	f73v.4		J	J	J
+Sagittarius	5	f73v.6	okeody	J	J	J
+Sagittarius	6	f73v.7	sheol	J	J	J
+Sagittarius	7	f73v.8	odees	J	J	J
+Sagittarius	8	f73v.9		J	J	J
+Sagittarius	9	f73v.10		J	V	V
+Sagittarius	10	f73v.11		J	V	V
+Sagittarius	11	f73v.12	ykeody	J	V	V
+Sagittarius	12	f73v.13		J	V	V
+Sagittarius	13	f73v.14	ypaiin	V	V	V
+Sagittarius	14	f73v.15		V	V	V
+Sagittarius	15	f73v.16	ofcheesy	V	H	H
+Sagittarius	16	f73v.17	oraiiny	V	H	H
+Sagittarius	17	f73v.18	ykeeody	V	H	H
+Sagittarius	18	f73v.19	okeos	H	H	H
+Sagittarius	19	f73v.20	ykeear	H	H	H
+Sagittarius	20	f73v.21	qokeoly	H	S	S
+Sagittarius	21	f73v.23	otedy	H	S	S
+Sagittarius	22	f73v.24		S	S	S
+Sagittarius	23	f73v.25	oky	S	S	S
+Sagittarius	24	f73v.26		S	S	S
+Sagittarius	25	f73v.27	okal	S	S	S
+Sagittarius	26	f73v.28	ykey	S	M	M
+Sagittarius	27	f73v.29		M	M	M
+Sagittarius	28	f73v.30	okeod	M	M	M
+Sagittarius	29	f73v.31	ykey	M	M	M
+Sagittarius	30	f73v.32	ypal	M	M	M
+Pisces	1	f70v2.2	otalalg	V	V	V
+Pisces	2	f70v2.3		V	V	V
+Pisces	3	f70v2.4		V	V	V
+Pisces	4	f70v2.5	oty	V	V	V
+Pisces	5	f70v2.6	oky ody	V	V	V
+Pisces	6	f70v2.7		V	V	V
+Pisces	7	f70v2.8		V	V	V
+Pisces	8	f70v2.9	otody	V	V	V
+Pisces	9	f70v2.10	otald	V	J	J
+Pisces	10	f70v2.11		V	J	J
+Pisces	11	f70v2.12	okody	V	J	J
+Pisces	12	f70v2.13		V	J	J
+Pisces	13	f70v2.14	chckhhy	J	J	J
+Pisces	14	f70v2.15	otaly	J	J	J
+Pisces	15	f70v2.16		J	H	H
+Pisces	16	f70v2.17		J	H	H
+Pisces	17	f70v2.18	okeoly	H	H	H
+Pisces	18	f70v2.19	okydy	H	H	H
+Pisces	19	f70v2.20		H	H	H
+Pisces	20	f70v2.22		M	H	H
+Pisces	21	f70v2.23		M	M	M
+Pisces	22	f70v2.24	otalar	M	M	M
+Pisces	23	f70v2.25	otalam	M	M	M
+Pisces	24	f70v2.26	dolaram	M	M	M
+Pisces	25	f70v2.27	okaram	M	M	M
+Pisces	26	f70v2.28	oteosal	M	S	S
+Pisces	27	f70v2.29	salols	M	S	S
+Pisces	28	f70v2.30	okaldal	M	S	S
+Pisces	29	f70v2.31	ykolaiin	S	S	S
+Pisces	30	f70v2.33		S	S	S

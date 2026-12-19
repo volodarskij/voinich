@@ -1,0 +1,86 @@
+ZL P tokens/types 31650 7606 L loci 817
+class n mean_len word word_or_join2 substr initial_o
+L0 139 4.64 66 66 89 31
+La 5 8.4 1 1 1 4
+Lc 35 7.0 3 3 11 18
+Lf 181 6.14 85 90 112 97
+Ln 60 5.2 48 49 54 33
+Lp 2 9.0 0 0 0 1
+Ls 73 6.47 34 36 45 47
+Lt 43 6.51 22 23 30 31
+Lx 3 14.67 0 0 0 3
+Lz 276 6.57 132 148 179 210
+O Lc 18 3 3 8
+O Lf 61 25 27 32
+S Lc 17 0 0 3
+S Lf 120 60 63 80
+same length panel 26 jars over 10 panels
+  jar, Lf average per jar [('hit', np.float64(0.115), np.float64(0.342)), ('any', np.float64(0.385), np.float64(0.449))]
+same length panel+o 17 jars over 8 panels
+  jar, Lf average per jar [('hit', np.float64(0.059), np.float64(0.343)), ('any', np.float64(0.353), np.float64(0.373))]
+same length first 12 jars over 7 panels
+  jar, Lf average per jar [('hit', np.float64(0.167), np.float64(0.417)), ('any', np.float64(0.5), np.float64(0.417))]
+same length first+o 8 jars over 6 panels
+  jar, Lf average per jar [('hit', np.float64(0.125), np.float64(0.375)), ('any', np.float64(0.375), np.float64(0.375))]
+
+IT P tokens/types 34382 7042 L loci 857
+class n mean_len word word_or_join2 substr initial_o
+L0 145 4.68 67 67 90 33
+La 5 9.2 0 0 0 3
+Lc 33 6.79 4 5 11 18
+Lf 190 6.15 84 94 118 101
+Ln 63 5.3 46 47 53 37
+Lp 2 10.0 0 0 0 1
+Ls 76 6.59 31 32 41 48
+Lt 47 6.7 21 22 30 34
+Lx 1 19.0 0 0 0 1
+Lz 295 6.6 131 144 176 228
+O Lc 19 4 5 9
+O Lf 65 26 29 36
+S Lc 14 0 0 2
+S Lf 125 58 65 82
+same length panel 27 jars over 9 panels
+  jar, Lf average per jar [('hit', np.float64(0.148), np.float64(0.364)), ('any', np.float64(0.407), np.float64(0.529))]
+same length panel+o 19 jars over 9 panels
+  jar, Lf average per jar [('hit', np.float64(0.105), np.float64(0.316)), ('any', np.float64(0.368), np.float64(0.474))]
+same length first 14 jars over 8 panels
+  jar, Lf average per jar [('hit', np.float64(0.214), np.float64(0.429)), ('any', np.float64(0.5), np.float64(0.429))]
+same length first+o 8 jars over 7 panels
+  jar, Lf average per jar [('hit', np.float64(0.25), np.float64(0.25)), ('any', np.float64(0.5), np.float64(0.25))]
+
+full ZL join True min 5 matching 2
+all        n=645 mutable=440 mean_changed= 300.1 hits=249 sim=242.99 sd= 4.20 p2=0.1934
+Lc         n= 34 mutable= 23 mean_changed=  13.4 hits=  3 sim=  2.92 sd= 0.64 p2=1.0000
+no Lc      n=611 mutable=417 mean_changed= 286.6 hits=246 sim=240.07 sd= 4.14 p2=0.1950
+Lf         n=145 mutable=112 mean_changed=  71.2 hits= 53 sim= 51.08 sd= 2.03 p2=0.4832
+no Lf      n=500 mutable=328 mean_changed= 228.9 hits=196 sim=191.91 sd= 3.65 p2=0.3258
+Lz         n=244 mutable=211 mean_changed= 160.2 hits=102 sim= 98.59 sd= 3.22 p2=0.3648
+no Lz      n=401 mutable=229 mean_changed= 139.9 hits=147 sim=144.40 sd= 2.64 p2=0.4242
+L0         n= 60 mutable= 18 mean_changed=  10.6 hits=  8 sim=  8.00 sd= 0.00 p2=1.0000
+no L0      n=585 mutable=422 mean_changed= 289.5 hits=241 sim=234.99 sd= 4.20 p2=0.1934
+Ln         n= 43 mutable= 12 mean_changed=   6.3 hits= 32 sim= 32.00 sd= 0.00 p2=1.0000
+no Ln      n=602 mutable=428 mean_changed= 293.7 hits=217 sim=210.99 sd= 4.20 p2=0.1934
+Lt         n= 41 mutable= 17 mean_changed=   9.4 hits= 20 sim= 20.32 sd= 0.67 p2=1.0000
+no Lt      n=604 mutable=423 mean_changed= 290.6 hits=229 sim=222.67 sd= 4.14 p2=0.1636
+Ls         n= 68 mutable= 47 mean_changed=  29.0 hits= 30 sim= 29.08 sd= 1.40 p2=0.7676
+no Ls      n=577 mutable=393 mean_changed= 271.1 hits=219 sim=213.91 sd= 3.94 p2=0.2394
+o          n=402 mutable=300 mean_changed= 209.8 hits=173 sim=169.64 sd= 3.68 p2=0.4410
+non-o      n=243 mutable=140 mean_changed=  90.2 hits= 76 sim= 73.35 sd= 2.89 p2=0.4500
+full IT join True min 5 matching 2
+all        n=679 mutable=469 mean_changed= 322.4 hits=241 sim=233.67 sd= 4.23 p2=0.1118
+Lc         n= 32 mutable= 15 mean_changed=   9.3 hits=  4 sim=  4.50 sd= 0.87 p2=0.9892
+no Lc      n=647 mutable=454 mean_changed= 313.1 hits=237 sim=229.17 sd= 4.15 p2=0.0808
+Lf         n=153 mutable=124 mean_changed=  80.0 hits= 53 sim= 51.92 sd= 2.33 p2=0.8000
+no Lf      n=526 mutable=345 mean_changed= 242.4 hits=188 sim=181.75 sd= 3.55 p2=0.1098
+Lz         n=261 mutable=229 mean_changed= 174.5 hits=100 sim= 94.08 sd= 3.07 p2=0.0802
+no Lz      n=418 mutable=240 mean_changed= 147.9 hits=141 sim=139.60 sd= 2.92 p2=0.7572
+L0         n= 64 mutable= 22 mean_changed=  12.4 hits=  8 sim=  8.00 sd= 0.00 p2=1.0000
+no L0      n=615 mutable=447 mean_changed= 310.0 hits=233 sim=225.67 sd= 4.23 p2=0.1118
+Ln         n= 46 mutable= 15 mean_changed=   7.7 hits= 30 sim= 30.00 sd= 0.00 p2=1.0000
+no Ln      n=633 mutable=454 mean_changed= 314.7 hits=211 sim=203.67 sd= 4.23 p2=0.1118
+Lt         n= 44 mutable= 18 mean_changed=   9.4 hits= 19 sim= 19.18 sd= 0.68 p2=1.0000
+no Lt      n=635 mutable=451 mean_changed= 313.0 hits=222 sim=214.49 sd= 4.16 p2=0.0958
+Ls         n= 71 mutable= 46 mean_changed=  29.1 hits= 27 sim= 25.99 sd= 1.35 p2=0.7058
+no Ls      n=608 mutable=423 mean_changed= 293.3 hits=214 sim=207.68 sd= 4.00 p2=0.1512
+o          n=427 mutable=324 mean_changed= 227.3 hits=167 sim=161.92 sd= 3.47 p2=0.1900
+non-o      n=252 mutable=145 mean_changed=  95.1 hits= 74 sim= 71.75 sd= 2.96 p2=0.5606

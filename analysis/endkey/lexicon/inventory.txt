@@ -1,0 +1,18 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+habeo 4446 1814
+uideo 4498 1402
+teneo 528 179
+uidebat 1692 810
+dicant 2786 1110
+habebant 3231 1918
+daret 2447 1139
+tenea None None
+teneat 1610 713
+haberentur 185 82
+daat None None
+timentur 109 38
+uideba None None
+iudicaat None None
+ret 5 2
+[(141, 1648), (137, 170), (142, 136), (79, 115), (144, 100), (140, 97), (139, 86), (83, 80), (80, 77), (104, 69)]

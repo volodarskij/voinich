@@ -1,0 +1,111 @@
+ZL prefix first n positions 7699 donor n 18 32
+  gain vs base, equal leaf weights: partner 0.014646 others -0.034964 difference 0.049611
+  pooled others -0.003252 partner vs pooled 0.017898; top-1 base 4323 pooled 4342 partner 4320
+  better directions 51/68, better bifolios 26/34, exact one-sided p 0.0132157
+  one-sided Monte Carlo p (mean gain) 0.000160, matching count 9868983926484375
+  by quire A=0.01808 B=0.03698 C=0.09816 D=0.00134 E=0.05612 F=0.14975 G=0.09058 M=0.02695 T=0.02939
+IT prefix first n positions 7803 donor n 17 32
+  gain vs base, equal leaf weights: partner 0.012584 others -0.038338 difference 0.050921
+  pooled others -0.005005 partner vs pooled 0.017589; top-1 base 4363 pooled 4372 partner 4332
+  better directions 53/68, better bifolios 26/34, exact one-sided p 0.0058141
+  one-sided Monte Carlo p (mean gain) 0.000470, matching count 9868983926484375
+  by quire A=0.01368 B=0.04025 C=0.11404 D=0.00309 E=0.06677 F=0.20983 G=0.04293 M=0.01997 T=0.02918
+  positive in both readings 25
+ZL prefix all weighted positions 7699 donor n 18 32
+  gain vs base, equal leaf weights: partner 0.033056 others -0.018778 difference 0.051834
+  pooled others 0.000193 partner vs pooled 0.032863; top-1 base 4323 pooled 4343 partner 4396
+  better directions 56/68, better bifolios 28/34, exact one-sided p 0.0008441
+  one-sided Monte Carlo p (mean gain) 0.000050, matching count 9868983926484375
+  by quire A=0.05030 B=0.03756 C=0.09312 D=0.00179 E=0.06392 F=0.15913 G=0.06344 M=0.04341 T=0.01489
+IT prefix all weighted positions 7803 donor n 17 32
+  gain vs base, equal leaf weights: partner 0.031275 others -0.022939 difference 0.054213
+  pooled others -0.002369 partner vs pooled 0.033643; top-1 base 4363 pooled 4377 partner 4416
+  better directions 54/68, better bifolios 25/34, exact one-sided p 0.0219378
+  one-sided Monte Carlo p (mean gain) 0.000090, matching count 9868983926484375
+  by quire A=0.05665 B=0.03972 C=0.09905 D=0.00260 E=0.07032 F=0.20396 G=0.03090 M=0.04149 T=0.01735
+  positive in both readings 25
+ZL kt first n positions 9501 donor n 23 32
+  gain vs base, equal leaf weights: partner -0.005228 others -0.028509 difference 0.023281
+  pooled others -0.002418 partner vs pooled -0.002811; top-1 base 6398 pooled 6421 partner 6359
+  better directions 53/68, better bifolios 23/34, exact one-sided p 0.2129345
+  one-sided Monte Carlo p (mean gain) 0.026310, matching count 9868983926484375
+  by quire A=0.06239 B=0.03836 C=0.08487 D=0.01926 E=-0.03124 F=0.01880 G=0.00739 M=0.01523 T=0.00311
+IT kt first n positions 9684 donor n 23 32
+  gain vs base, equal leaf weights: partner -0.010559 others -0.031956 difference 0.021397
+  pooled others -0.003759 partner vs pooled -0.006799; top-1 base 6486 pooled 6520 partner 6445
+  better directions 46/68, better bifolios 23/34, exact one-sided p 0.1786256
+  one-sided Monte Carlo p (mean gain) 0.054910, matching count 9868983926484375
+  by quire A=0.05897 B=0.04051 C=0.09820 D=0.01959 E=-0.03677 F=0.00374 G=-0.00451 M=0.01255 T=0.00149
+  positive in both readings 22
+ZL kt all weighted positions 9501 donor n 23 32
+  gain vs base, equal leaf weights: partner 0.015023 others -0.010189 difference 0.025212
+  pooled others 0.000588 partner vs pooled 0.014435; top-1 base 6398 pooled 6428 partner 6448
+  better directions 56/68, better bifolios 28/34, exact one-sided p 0.0012496
+  one-sided Monte Carlo p (mean gain) 0.001360, matching count 9868983926484375
+  by quire A=0.06097 B=0.03380 C=0.08245 D=0.02730 E=-0.00415 F=-0.00258 G=0.00603 M=0.01376 T=0.00585
+IT kt all weighted positions 9684 donor n 23 32
+  gain vs base, equal leaf weights: partner 0.011627 others -0.015217 difference 0.026843
+  pooled others -0.002834 partner vs pooled 0.014460; top-1 base 6486 pooled 6521 partner 6547
+  better directions 53/68, better bifolios 27/34, exact one-sided p 0.0109481
+  one-sided Monte Carlo p (mean gain) 0.001500, matching count 9868983926484375
+  by quire A=0.05624 B=0.03716 C=0.09441 D=0.02776 E=0.00768 F=-0.01141 G=-0.00047 M=0.01418 T=0.00632
+  positive in both readings 27
+ZL strokes first n positions 4023 donor n 3 32
+  gain vs base, equal leaf weights: partner 0.042533 others -0.010933 difference 0.053465
+  pooled others 0.025611 partner vs pooled 0.016922; top-1 base 2606 pooled 2619 partner 2723
+  A-G N 1252 top-1 base 994 pooled 993 partner 991 gain/position 0.001451
+  M+T N 2771 top-1 base 1612 pooled 1626 partner 1732 gain/position 0.094617
+  da N 757 top-1 base 574 pooled 563 partner 562 gain/position 0.000333
+  da M N 114 top-1 base 77 pooled 72 partner 69 gain/position -0.019712
+  qok N 483 top-1 base 231 pooled 254 partner 297 gain/position 0.194398
+  better directions 47/68, better bifolios 23/34, exact one-sided p 0.1482221
+  one-sided Monte Carlo p (mean gain) 0.003900, matching count 9868983926484375
+  by quire A=-0.00676 B=0.00759 C=0.00843 D=0.09558 E=-0.01379 F=-0.00776 G=0.00304 M=0.14744 T=0.13766
+IT strokes first n positions 4066 donor n 3 32
+  gain vs base, equal leaf weights: partner 0.038245 others -0.017504 difference 0.055748
+  pooled others 0.024733 partner vs pooled 0.013512; top-1 base 2635 pooled 2598 partner 2743
+  A-G N 1255 top-1 base 1009 pooled 1009 partner 1004 gain/position -0.001708
+  M+T N 2811 top-1 base 1626 pooled 1589 partner 1739 gain/position 0.091455
+  da N 759 top-1 base 581 pooled 575 partner 570 gain/position -0.004982
+  da M N 112 top-1 base 78 pooled 74 partner 68 gain/position -0.031020
+  qok N 480 top-1 base 237 pooled 249 partner 292 gain/position 0.189575
+  better directions 44/68, better bifolios 20/34, exact one-sided p 0.3508624
+  one-sided Monte Carlo p (mean gain) 0.010840, matching count 9868983926484375
+  by quire A=-0.00810 B=0.00485 C=-0.01012 D=0.08099 E=-0.02080 F=-0.00778 G=-0.00089 M=0.12470 T=0.19812
+  positive in both readings 20
+ZL strokes all weighted positions 4023 donor n 3 32
+  gain vs base, equal leaf weights: partner 0.045268 others 0.006366 difference 0.038902
+  pooled others 0.029667 partner vs pooled 0.015601; top-1 base 2606 pooled 2609 partner 2757
+  A-G N 1252 top-1 base 994 pooled 993 partner 994 gain/position -0.000330
+  M+T N 2771 top-1 base 1612 pooled 1616 partner 1763 gain/position 0.110733
+  da N 757 top-1 base 574 pooled 564 partner 556 gain/position 0.003898
+  da M N 114 top-1 base 77 pooled 72 partner 66 gain/position 0.012547
+  qok N 483 top-1 base 231 pooled 253 partner 298 gain/position 0.218604
+  better directions 47/68, better bifolios 23/34, exact one-sided p 0.1055343
+  one-sided Monte Carlo p (mean gain) 0.011950, matching count 9868983926484375
+  by quire A=-0.00204 B=0.00736 C=0.00985 D=0.03148 E=-0.01015 F=-0.01059 G=0.00518 M=0.10559 T=0.11555
+IT strokes all weighted positions 4066 donor n 3 32
+  gain vs base, equal leaf weights: partner 0.039361 others 0.002862 difference 0.036499
+  pooled others 0.028970 partner vs pooled 0.010391; top-1 base 2635 pooled 2603 partner 2775
+  A-G N 1255 top-1 base 1009 pooled 1007 partner 1007 gain/position -0.000424
+  M+T N 2811 top-1 base 1626 pooled 1596 partner 1768 gain/position 0.099306
+  da N 759 top-1 base 581 pooled 577 partner 566 gain/position -0.000964
+  da M N 112 top-1 base 78 pooled 76 partner 67 gain/position -0.017225
+  qok N 480 top-1 base 237 pooled 251 partner 300 gain/position 0.197481
+  better directions 37/68, better bifolios 19/34, exact one-sided p 0.4109440
+  one-sided Monte Carlo p (mean gain) 0.034730, matching count 9868983926484375
+  by quire A=-0.00365 B=0.00437 C=0.00096 D=0.03051 E=-0.01405 F=-0.00939 G=0.00045 M=0.08278 T=0.13447
+  positive in both readings 19
+Sensitivity: only opposite halves of the quire qualify as donors.
+ZL prefix first n positions 7699 donor n 18 32
+  gain vs base, equal leaf weights: partner 0.014646 others -0.032753 difference 0.047400
+  pooled others -0.008769 partner vs pooled 0.023415; top-1 base 4323 pooled 4331 partner 4320
+  better directions 51/68, better bifolios 26/34, exact one-sided p 0.0089207
+  one-sided Monte Carlo p (mean gain) 0.002140, matching count 85996339200
+  by quire A=0.01430 B=0.05240 C=0.11073 D=-0.02168 E=0.03979 F=0.15742 G=0.08946 M=0.02048 T=0.02909
+IT prefix first n positions 7803 donor n 17 32
+  gain vs base, equal leaf weights: partner 0.012584 others -0.036118 difference 0.048702
+  pooled others -0.010934 partner vs pooled 0.023518; top-1 base 4363 pooled 4376 partner 4332
+  better directions 50/68, better bifolios 25/34, exact one-sided p 0.0227448
+  one-sided Monte Carlo p (mean gain) 0.003050, matching count 85996339200
+  by quire A=0.01076 B=0.05017 C=0.11906 D=-0.01695 E=0.05321 F=0.22677 G=0.04700 M=0.01235 T=0.02797

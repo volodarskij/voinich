@@ -1,0 +1,8 @@
+ZL compound 0 minlen 1 max 0 / 8
+ZL compound 0 minlen 0 max 4 / 8
+ZL compound 1 minlen 1 max 0 / 8
+ZL compound 1 minlen 0 max 4 / 8
+IT compound 0 minlen 1 max 0 / 8
+IT compound 0 minlen 0 max 4 / 8
+IT compound 1 minlen 1 max 0 / 8
+IT compound 1 minlen 0 max 4 / 8

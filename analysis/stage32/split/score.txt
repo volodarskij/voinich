@@ -1,0 +1,47 @@
+reader 1
+B01 T0 40 - conf 3 True
+B02 CB2 37 38 conf 3 True
+B03 AV0 z2 v2 conf 3 False
+B04 X0 25 - conf 3 True
+B05 X3 39 - conf 2 True
+B06 X1 39 - conf 3 True
+B07 CB3 37 38 conf 3 True
+B08 T1 45 - conf 3 True
+B09 AV2 z2 v3 conf 2 False
+B10 AV3 z2 v0 conf 2 False
+B11 CB0 37 38 conf 1 True
+B12 CB1 37 38 conf 3 True
+B13 X2 39 - conf 3 True
+B14 T2 40 - conf 3 True
+B15 AV1 z2 v0 conf 2 False
+B16 T3 40 - conf 3 True
+AV first,second,both 0 4 0
+CB first,second,both 4 4 4
+T first,second,both 4 4 4
+X first,second,both 4 4 4
+reader 2
+B01 T0 40 - conf 3 True
+B02 CB2 37 38 conf 3 True
+B03 AV0 z2 v2 conf 2 False
+B04 X0 25 - conf 3 True
+B05 X3 25 - conf 3 True
+B06 X1 39 - conf 3 True
+B07 CB3 37 38 conf 3 True
+B08 T1 45 - conf 3 True
+B09 AV2 z2 v3 conf 2 False
+B10 AV3 z2 v0 conf 1 False
+B11 CB0 37 38 conf 2 True
+B12 CB1 37 38 conf 3 True
+B13 X2 39 - conf 3 True
+B14 T2 40 - conf 3 True
+B15 AV1 z2 v0 conf 2 False
+B16 T3 40 - conf 3 True
+AV first,second,both 0 4 0
+CB first,second,both 4 4 4
+T first,second,both 4 4 4
+X first,second,both 4 4 4
+9->11 normalized for local 8th/12th centers calculated from wide native crops
+quarter 1 8-9,9-10,10-10b,10b-11,11-12 5.28 4.94 2.37 6.13 6.97 relative span for 9-11 2.196
+quarter 2 8-9,9-10,10-10b,10b-11,11-12 5.21 4.82 2.23 3.53 5.13 relative span for 9-11 2.046
+quarter 3 8-9,9-10,10-10b,10b-11,11-12 5.13 4.14 2.25 4.39 4.25 relative span for 9-11 2.297
+quarter 4 8-9,9-10,10-10b,10b-11,11-12 4.86 4.24 2.3 4.5 6.16 relative span for 9-11 2.004

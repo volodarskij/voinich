@@ -1,0 +1,151 @@
+2.9.1+cpu 2.2.4
+>>>    1s tall/pool
+ZL 1 para inner confirm 14 641 5167 ch 1 A 498.0 B 34.38 ratio 0.0690 hi 0.0967 p 0.000122 (13,1)
+ZL 1 para inner confirm 14 641 5167 ch 0 A 498.0 B 300.71 ratio 0.6038 hi 0.9261 p 0.948547 (3,11)
+ZL 1 page inner confirm 14 176 1277 ch 1 A 161.0 B 11.00 ratio 0.0683 hi 0.1880 p 0.000977 (12,2)
+ZL 1 page inner confirm 14 176 1277 ch 0 A 161.0 B 118.00 ratio 0.7329 hi 1.2198 p 0.911133 (4,9)
+IT 1 para inner confirm 14 645 5269 ch 1 A 517.0 B 39.02 ratio 0.0755 hi 0.1019 p 0.000122 (13,1)
+IT 1 para inner confirm 14 645 5269 ch 0 A 517.0 B 309.93 ratio 0.5995 hi 0.8893 p 0.958740 (2,12)
+IT 1 page inner confirm 14 176 1333 ch 1 A 168.0 B 13.00 ratio 0.0774 hi 0.1905 p 0.000793 (12,2)
+IT 1 page inner confirm 14 176 1333 ch 0 A 168.0 B 126.00 ratio 0.7500 hi 1.2011 p 0.943359 (3,8)
+>>>    2s tall/transfer
+ZL top_inner p k 635 208 13 84 1414 567.5 0.4013 0.3562 0.4476 0.4555
+ZL top_inner p ke 635 208 13 84 1414 581.5 0.4112 0.3521 0.4458 0.4658
+ZL top_inner p p 635 208 13 84 1414 878 0.6209 0.569 0.7458 0.6225
+ZL top_inner e e 197 1351 10 55 4857 4000 0.8235 0.6766 0.8609 0.7979
+ZL top_inner k k 749 602 13 100 8324 5107 0.6135 0.5839 0.6442 0.6122
+ZL top_inner k ke 749 602 13 100 8324 4023 0.4833 0.4715 0.6848 0.5964
+ZL top_inner k p 749 602 13 100 8324 3208 0.3855 0.331 0.4354 0.4056
+ZL top_inner ke k 113 84 6 27 245 163.5 0.6673   0.6353
+ZL top_inner ke ke 113 84 6 27 245 160.5 0.6551   0.6893
+ZL top_inner ke p 113 84 6 27 245 122.5 0.5   0.5583
+ZL top_inner p_vs_k e 843 1351 14 131 1.616e+04 7873 0.4871 0.3924 0.5114 0.4459
+ZL top_inner p_vs_ke e 843 197 10 58 2216 344.5 0.1555 0.1204 0.231 0.1535
+IT top_inner p k 650 219 13 93 1541 646.5 0.4195 0.4008 0.5063 0.4506
+IT top_inner p ke 650 219 13 93 1541 641 0.416 0.336 0.5585 0.4678
+IT top_inner p p 650 219 13 93 1541 952.5 0.6181 0.5484 0.7055 0.6111
+IT top_inner e e 202 1388 11 60 5027 4140 0.8236 0.6861 0.8424 0.7838
+IT top_inner k k 773 615 13 103 8642 5399 0.6247 0.57 0.6536 0.6147
+IT top_inner k ke 773 615 13 103 8642 4111 0.4757 0.4659 0.7056 0.6094
+IT top_inner k p 773 615 13 103 8642 3315 0.3836 0.3134 0.4531 0.41
+IT top_inner ke k 121 81 6 28 263 154 0.5856   0.6314
+IT top_inner ke ke 121 81 6 28 263 153 0.5817   0.6484
+IT top_inner ke p 121 81 6 28 263 131.5 0.5   0.5664
+IT top_inner p_vs_k e 869 1388 14 136 1.697e+04 8230 0.4849 0.3984 0.4987 0.4456
+IT top_inner p_vs_ke e 869 202 11 60 2318 362 0.1562 0.09697 0.2189 0.1385
+>>>    5s tall/side
+both 1414.0 0.4013
+left 1414.0 0.3865
+right 1414.0 0.4996
+previous 1414.0 0.4211
+after 1414.0 0.5212
+first_left 1414.0 0.4056
+locus 258.0 0.4244
+same_L 217.0 0.5046
+same_R 96.0 0.3229
+same_after 594.0 0.3443
+same_before 447.0 0.4441
+specific 288.0 0.434
+within_o 84.0 0.506
+within_qo 64.0 0.4141
+neither 397.0 0.432
+>>>   14s tall/outside
+ZL main p k_left [160, 57] [7, 24, np.float64(328.0), np.float64(182.5)] 0.5564 0.1208
+ZL main p k_right [160, 57] [7, 24, np.float64(328.0), np.float64(189.5)] 0.5777 
+ZL main p p_left [160, 57] [7, 24, np.float64(328.0), np.float64(170.5)] 0.5198 
+ZL main t k_left [511, 568] [11, 77, np.float64(6288.0), np.float64(3716.0)] 0.591 0.00015
+ZL main t k_right [511, 568] [11, 77, np.float64(6288.0), np.float64(3972.5)] 0.6318 
+ZL main t p_left [511, 568] [11, 77, np.float64(6288.0), np.float64(3732.0)] 0.5935 
+ZL bench p k_left [192, 62] [13, 36, np.float64(94.0), np.float64(55.5)] 0.5904 0.02605
+ZL bench t k_left [856, 844] [16, 145, np.float64(4488.0), np.float64(2549.5)] 0.5681 0.0001
+IT main p k_left [128, 52] [7, 22, np.float64(171.0), np.float64(98.0)] 0.5731 0.141
+IT main p k_right [128, 52] [7, 22, np.float64(171.0), np.float64(86.5)] 0.5058 
+IT main p p_left [128, 52] [7, 22, np.float64(171.0), np.float64(103.0)] 0.6023 
+IT main t k_left [496, 513] [12, 75, np.float64(4014.0), np.float64(2505.0)] 0.6241 5e-05
+IT main t k_right [496, 513] [12, 75, np.float64(4014.0), np.float64(2316.5)] 0.5771 
+IT main t p_left [496, 513] [12, 75, np.float64(4014.0), np.float64(2223.0)] 0.5538 
+IT bench p k_left [203, 66] [13, 38, np.float64(104.0), np.float64(65.0)] 0.625 0.003
+IT bench t k_left [901, 873] [16, 148, np.float64(4785.0), np.float64(2723.5)] 0.5692 5e-05
+>>>   22s tall/wordforms
+1807 1049 4605 40995
+IT 1 top_inner kete other_quire 204 30 7 24 26 117 155 167 145 134 125 0 7
+IT 1 top_inner kt other_quire 1384 283 136 323 334 308 1028 1005 479 504 859 71 65
+IT 1 top_inner pf everywhere 966 275 75 215 174 227 625 641 364 305 636 0 0
+IT 1 top_inner pf other_quire 854 261 83 231 180 99 542 547 238 154 470 0 0
+ZL 1 top_inner kete other_quire 196 30 5 21 28 112 148 161 141 129 106 1 4
+ZL 1 top_inner kt other_quire 1353 273 137 320 341 282 1010 976 456 486 820 74 63
+ZL 1 top_inner pf everywhere 943 266 75 220 180 202 623 620 345 275 614 0 0
+ZL 1 top_inner pf other_quire 829 251 87 236 165 90 532 524 222 136 445 0 0
+>>>   24s tall/make_test
+384 309987
+>>>   26s tall/solve_test
+384 completed
+>>>   28s tall/grade_test
+source n report means_t means_e false orientation expansion both solved
+bare 96 96 45 0 0 96 96 96 96
+expanded 96 96 49 96 0 96 96 96 96
+left 96 81 81 0 81    
+permuted 96 9 7 0 9    
+>>>   28s tall/ovals
+150 Counter({('agree', 'a'): 69, ('agree', 'o'): 32, ('outside', 'a'): 27, ('dispute', 'a'): 11, ('outside', 'o'): 9, ('multiple', '?'): 2})
+>>>   28s tall/measure
+training 24694 8926 windows 12300
+>>>   42s tall/vision
+31601 24694 23.4
+31602 24694 22.2
+31603 24694 22.0
+31604 24694 22.1
+31605 24694 22.1
+>>>  156s tall/read_ovals
+all cnn 101 69 64 32 30 0.932518115942029
+all centre 101 69 62 32 30 0.9180253623188406
+all first 101 69 61 32 28 0.8795289855072463
+all linear 101 69 51 32 24 0.7445652173913043
+all near 101 69 50 32 28 0.7998188405797102
+stable cnn 64 40 38 24 22 0.9333333333333333
+pic203 cnn 39 28 27 11 9 0.8912337662337663
+after_e cnn 13 1 0 12 12 0.5
+24 f70v1.14 1 3 otalaiin t 201 dispute a o a a a o o 0 67 aaaaa ?
+40 f73r.1 1 3 otaly t 206 dispute a o a a a a o 0 59 aaaaa ?
+43 f70v1.11 1 3 otal t 201 dispute a o a a a o o 0 81 aaaaa ?
+47 f72v3.24 1 2 laly l 204 dispute a o a a a a a 0 51 oaaaa ?
+82 f70v1.15 2 3 alals l 201 dispute a o o o o o o 1 3 ooooo o
+85 f72v3.15 1 4 chealpy e 204 dispute a o o o a a a 0 33 oaaao ?
+94 f72v3.32 1 3 otaly t 204 dispute a o a a a a o 0 81 aaaaa ?
+116 f72v3.9 1 3 okaly k 204 dispute a o o o o o o 1 0 ooooo o
+122 f72r2.5 1 4 okealar e 203 dispute a o o o o a o 0 29 oaooo ?
+129 f72r3.8 2 3 alaly l 203 dispute a o a a a a o 0 77 aaaaa ?
+147 f71v.6 1 1 alcphy - 203 dispute a o o o o o o 0 18 oaoao ?
+>>>  156s tall/review
+8 changed, minimum margin 0.0038655825144018065 to 0.9045670532872453
+>>>  156s tall/recheck
+>>>  178s tall/vision2
+31601 24694 22.8
+31602 24694 23.2
+31603 24694 22.4
+31604 24694 24.6
+31605 24694 22.6
+4.768066403926241e-07
+>>>  296s tall/correct
+fixed all cnn 101 69 64 32 31 0.948143115942029
+fixed all linear 101 69 51 32 25 0.7601902173913043
+fixed all near 101 69 50 32 29 0.8154438405797102
+fixed stable cnn 64 40 38 24 23 0.9541666666666666
+fixed pic203 cnn 39 28 27 11 10 0.9366883116883117
+fixed after_e cnn 13 1 0 12 12 0.5
+centre all cnn 101 69 64 32 31 0.948143115942029
+centre all linear 101 69 49 32 26 0.761322463768116
+centre all near 101 69 44 32 31 0.8032155797101449
+centre stable cnn 64 40 38 24 23 0.9541666666666666
+centre pic203 cnn 39 28 26 11 10 0.9188311688311688
+centre after_e cnn 13 1 0 12 12 0.5
+fixed 33 f72v3.10 otoly ? o o 0 ooooo o o o
+fixed 82 f70v1.15 alals a o o 3 ooooo o o o
+fixed 116 f72v3.9 okaly a o o 0 ooooo o o o
+fixed 122 f72r2.5 okealar a o o 29 oaooo a o ?
+centre 33 f72v3.10 otoly ? o o 0 ooooo o o o
+centre 82 f70v1.15 alals a o o 4 ooooo o o o
+centre 94 f72v3.32 otaly a o a 81 aaaaa a a a
+centre 116 f72v3.9 okaly a o o 0 ooooo o o o
+centre 122 f72r2.5 okealar a o o 32 oaooo a o ?
+Finished in 296.8 s

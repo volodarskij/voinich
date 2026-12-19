@@ -1,0 +1,85 @@
+ed	family	place	name	free	known	example_locus	position	cipher
+ZL	simple	Pisces	pisces	119	0			
+ZL	simple	Aries	aries	239	0			
+ZL	simple	Taurus	taurus	204	4	f71v.10	1	opalar
+ZL	simple	Taurus	thaurus	92	1	f71v.12	17	yokalar
+ZL	simple	Gemini	gemini	118	0			
+ZL	simple	Cancer	cancer	162	0			
+ZL	simple	Leo	leo	186	2	f72v3.1	118	ols
+ZL	simple	Virgo	uirgo	195	0			
+ZL	simple	Libra	libra	176	0			
+ZL	simple	Scorpio	scorpio	64	0			
+ZL	simple	Scorpio	scorpius	35	0			
+ZL	simple	Sagittarius	sagitarius	5	0			
+ZL	simple	Sagittarius	sagittarius	1	1	f73v.5	130	ikchyytedar
+ZL	simple	f68r1.37	sol	17	0			
+ZL	simple	f68r1.37	luna	14	0			
+ZL	simple	f68r2.6	sol	21	2	f68r2.6	31	ioq
+ZL	simple	f68r2.6	luna	13	0			
+ZL	simple	f68r2.31	sol	20	1	f68r2.31	10	ino
+ZL	simple	f68r2.31	luna	13	0			
+ZL	simple	f68r3.22	sol	33	1	f68r3.22	40	ino
+ZL	simple	f68r3.22	luna	30	0			
+ZL	silent	Pisces	pisces	6114	0			
+ZL	silent	Aries	aries	10216	0			
+ZL	silent	Taurus	taurus	11457	7	f71v.10	1	opalar
+ZL	silent	Taurus	thaurus	5446	1	f71v.12	17	yokalar
+ZL	silent	Gemini	gemini	4833	0			
+ZL	silent	Cancer	cancer	7207	0			
+ZL	silent	Leo	leo	5310	2	f72v3.1	118	ols
+ZL	silent	Virgo	uirgo	10692	0			
+ZL	silent	Libra	libra	10919	0			
+ZL	silent	Scorpio	scorpio	2825	0			
+ZL	silent	Scorpio	scorpius	1003	0			
+ZL	silent	Sagittarius	sagitarius	551	0			
+ZL	silent	Sagittarius	sagittarius	148	1	f73v.5	130	ikchyytedar
+ZL	silent	f68r1.37	sol	151	0			
+ZL	silent	f68r1.37	luna	171	0			
+ZL	silent	f68r2.6	sol	256	2	f68r2.6	31	ioq
+ZL	silent	f68r2.6	luna	388	0			
+ZL	silent	f68r2.31	sol	146	1	f68r2.31	10	ino
+ZL	silent	f68r2.31	luna	81	0			
+ZL	silent	f68r3.22	sol	527	1	f68r3.22	40	ino
+ZL	silent	f68r3.22	luna	688	0			
+IT	simple	Pisces	pisces	145	0			
+IT	simple	Aries	aries	254	0			
+IT	simple	Taurus	taurus	187	5	f71v.10	1	opalar
+IT	simple	Taurus	thaurus	79	1	f71v.12	17	yokalar
+IT	simple	Gemini	gemini	120	0			
+IT	simple	Cancer	cancer	151	0			
+IT	simple	Leo	leo	211	2	f72v3.15	4	olp
+IT	simple	Virgo	uirgo	203	0			
+IT	simple	Libra	libra	171	0			
+IT	simple	Scorpio	scorpio	64	0			
+IT	simple	Scorpio	scorpius	33	0			
+IT	simple	Sagittarius	sagitarius	11	1	f73v.5	130	ikchytedar
+IT	simple	Sagittarius	sagittarius	0	0			
+IT	simple	f68r1.37	sol	16	1	f68r1.37	20	rol
+IT	simple	f68r1.37	luna	13	0			
+IT	simple	f68r2.6	sol	20	0			
+IT	simple	f68r2.6	luna	15	0			
+IT	simple	f68r2.31	sol	26	1	f68r2.31	10	ino
+IT	simple	f68r2.31	luna	15	0			
+IT	simple	f68r3.22	sol	33	1	f68r3.22	39	ino
+IT	simple	f68r3.22	luna	30	0			
+IT	silent	Pisces	pisces	7783	0			
+IT	silent	Aries	aries	11936	0			
+IT	silent	Taurus	taurus	10067	9	f71v.10	1	opalar
+IT	silent	Taurus	thaurus	4577	1	f71v.12	17	yokalar
+IT	silent	Gemini	gemini	7876	0			
+IT	silent	Cancer	cancer	8682	0			
+IT	silent	Leo	leo	5109	2	f72v3.15	4	olp
+IT	silent	Virgo	uirgo	10528	0			
+IT	silent	Libra	libra	10923	0			
+IT	silent	Scorpio	scorpio	2678	0			
+IT	silent	Scorpio	scorpius	860	0			
+IT	silent	Sagittarius	sagitarius	563	1	f73v.5	130	ikchytedar
+IT	silent	Sagittarius	sagittarius	165	0			
+IT	silent	f68r1.37	sol	112	1	f68r1.37	20	rol
+IT	silent	f68r1.37	luna	105	0			
+IT	silent	f68r2.6	sol	345	0			
+IT	silent	f68r2.6	luna	584	0			
+IT	silent	f68r2.31	sol	205	1	f68r2.31	10	ino
+IT	silent	f68r2.31	luna	135	0			
+IT	silent	f68r3.22	sol	501	1	f68r3.22	39	ino
+IT	silent	f68r3.22	luna	647	0			

@@ -1,0 +1,41 @@
+mode	gap	i	preceding	form	next	other	j	preceding2	form2	next2	left	right	other_hand
+minus	f7v.8	6	tey	okchor	daiin	f14r.3	3	olchy	kchor	daiin	0	1	0
+minus	f7v.8	6	tey	okchor	daiin	f29v.7	2	qotcho	kchor	daiin	0	1	0
+minus	f26r.8	8	ol	ytedy	qokeedy	f78r.12	7	ol	tedy	chckhedy	1	0	0
+minus	f33v.2	4	dy	oky		f8r.5	6	dy	ky		1	0	1
+minus	f33v.2	5	oky	otal	dain	f79v.29	7	otey	tal	dain	0	1	0
+minus	f33v.4	8	chedy	ykedy	dodl	f40v.13	3	chedy	kedy	olfchedy	1	0	0
+minus	f33v.4	8	chedy	ykedy	dodl	f107v.46	7	chedy	kedy	qoteey	1	0	1
+minus	f41r.10	5	dchdaldy	ykedy	qokeedy	f113v.10	5	aral	kedy	qokeedy	0	1	1
+minus	f48v.11	3	chckhy	ykal	ytam	f66v.12	7	chckhy	kal	kal	1	0	0
+minus	f65v.6	4	shckhhcphy	ykchedy	chedy	f106v.35	6	shdy	kchedy	chedy	0	1	0
+minus	f76v.5	10	chedy	otedy	teyteg	f43v.7	5	chedy	tedy	chcthy	1	0	0
+minus	f93v.4	9	cty	ykchy	dar	f13r.3	9	ykchy	kchy	dar	0	1	0
+minus	f94v.8	6	fchd	otchy	qotchy	f19r.1	5	dy	tchy	qotchy	0	1	1
+minus	f96v.3	6	cth	ytchey	daiin	f56v.4	2	schy	tchey	daiin	0	1	0
+exact	f7v.8	6	tey	okchor	daiin	f19v.11	3		okchor	daiin	0	1	0
+exact	f9v.7	6	daiin	otal		f39r.14	8	daiin	otal	chdam	1	0	1
+exact	f9v.7	6	daiin	otal		f84v.31	3	daiin	otal	chdy	1	0	1
+exact	f9v.7	6	daiin	otal		f112v.5	5	daiin	otal	chear	1	0	1
+exact	f26r.4	5	qokedy	ytedy	chekedy	f81v.12	6	qokedy	ytedy	chetedy	1	0	0
+exact	f33v.2	5	oky	otal	dain	f80v.15	7	qoteedy	otal	dain	0	1	0
+exact	f33v.6	8	oldy	okar	chdy	f86v6.3	9	chdal	okar	chdy	0	1	0
+exact	f33v.6	8	oldy	okar	chdy	f108r.7	6	qokedy	okar	chdy	0	1	1
+exact	f38r.3	3	okaiin	otaiin	qokchol	f15r.11	2	okaiin	otaiin	chl	1	0	0
+exact	f38r.3	3	okaiin	otaiin	qokchol	f105v.34	7	okaiin	otaiin	chedaiin	1	0	1
+exact	f38r.3	3	okaiin	otaiin	qokchol	f107r.34	8	okaiin	otaiin	otar	1	0	1
+exact	f38r.3	3	okaiin	otaiin	qokchol	f107v.32	5	okaiin	otaiin	otchey	1	0	1
+exact	f38r.3	3	okaiin	otaiin	qokchol	f112v.9	4	okaiin	otaiin	cheekain	1	0	1
+exact	f38r.3	3	okaiin	otaiin	qokchol	f114v.31	7	okaiin	otaiin	otal	1	0	1
+exact	f40r.5	4	okar	okol	ol	f17v.10	4	okar	okol		1	0	1
+exact	f40r.5	4	okar	okol	ol	f89v2.8	13	dain	okol	ol	0	1	1
+exact	f48v.9	4	okal	otchedy	cheky	f108v.5	4	okal	otchedy	qokeedy	1	0	1
+exact	f50r.9	3	kchedy	ykeey	kaiin	f104v.33	3	cheeod	ykeey	kaiin	0	1	1
+exact	f55v.10	7	oky	ytaiin	otar	f86v6.29	5	oky	ytaiin	ykaiin	1	0	0
+exact	f56r.4	5	chkorchy	okar	chdy	f33v.6	4	olaiin	okar	chdy	0	1	1
+exact	f56r.4	5	chkorchy	okar	chdy	f86v6.3	9	chdal	okar	chdy	0	1	1
+exact	f56r.4	5	chkorchy	okar	chdy	f108r.7	6	qokedy	okar	chdy	0	1	1
+exact	f75r.1	2	kchedykary	okeey	qokar	f103r.13	3	qotedy	okeey	qokar	0	1	1
+exact	f93v.3	8	daiin	otal		f39r.14	8	daiin	otal	chdam	1	0	1
+exact	f93v.3	8	daiin	otal		f84v.31	3	daiin	otal	chdy	1	0	1
+exact	f93v.3	8	daiin	otal		f112v.5	5	daiin	otal	chear	1	0	1

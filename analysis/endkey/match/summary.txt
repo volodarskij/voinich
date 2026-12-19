@@ -1,0 +1,25 @@
+Latin templates 60115
+library checksum 35d53c7af01497699a3172c6a2fef9854160af487911566fa300be24ef850a1a
+All 19 masks passed the overwrite test.
+row/column agreement 1 of 70 [('lchey', 'excitatus')]
+exact matching readings 1014 of 1120 range 28 70 median 70.0
+noisy matching readings 605 of 1120 range 3 70 median 41.5
+perm matching readings 358 of 13930 range 0 10 median 2.0
+exact row words 1110/1120 templates 222/224 median gain 0.3971
+exact column words 1022/1120 templates 73/80 median gain 0.6019
+noisy row words 766/1120 templates 182/224 median gain 0.0876
+noisy column words 770/1120 templates 58/80 median gain 0.1505
+open56 row 1706 383 430 -0.9866401
+ZL row 3628 752 1050 -1.0284653
+IT row 3620 759 1044 -1.0277933
+open56 column 1706 191 181 -1.0557083
+ZL column 3628 500 552 -0.9395887
+IT column 3620 493 543 -0.9522008
+row null >= 188 of 199, p 0.945 null median -0.78317
+column null >= 199 of 199, p 1.0 null median -0.34908
+different templates 8 from 19
+most common ey [('atus', 9), ('tum', 3), ('ata', 2)]
+most common edy [('atum', 7), ('ta', 4), ('ari', 3)]
+most common eey [('ari', 8), ('ri', 3), ('at', 2)]
+most common eedy [('at', 7), ('re', 4), ('atum', 2)]
+most common y [('atae', 10), ('ntes', 4), ('entur', 2)]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "T01",
+    "source": "english",
+    "start": 22142,
+    "method": "simple"
+  },
+  {
+    "id": "T02",
+    "source": null,
+    "start": null,
+    "method": "iid+noise_18pct"
+  },
+  {
+    "id": "T03",
+    "source": "spanish",
+    "start": 48607,
+    "method": "simple"
+  },
+  {
+    "id": "T04",
+    "source": "french",
+    "start": 87635,
+    "method": "collisions"
+  },
+  {
+    "id": "T05",
+    "source": null,
+    "start": null,
+    "method": "shuffled+simple"
+  },
+  {
+    "id": "T06",
+    "source": null,
+    "start": null,
+    "method": "shuffled+collisions"
+  },
+  {
+    "id": "T07",
+    "source": null,
+    "start": null,
+    "method": "iid+simple"
+  },
+  {
+    "id": "T08",
+    "source": null,
+    "start": null,
+    "method": "iid+simple"
+  },
+  {
+    "id": "T09",
+    "source": "german",
+    "start": 24759,
+    "method": "noise_18pct"
+  },
+  {
+    "id": "T10",
+    "source": "latin",
+    "start": 6892,
+    "method": "noise_10pct"
+  },
+  {
+    "id": "T11",
+    "source": "french",
+    "start": 17402,
+    "method": "simple"
+  },
+  {
+    "id": "T12",
+    "source": null,
+    "start": null,
+    "method": "shuffled+noise_10pct"
+  },
+  {
+    "id": "T13",
+    "source": "german",
+    "start": 23186,
+    "method": "simple"
+  },
+  {
+    "id": "T14",
+    "source": null,
+    "start": null,
+    "method": "iid+alternate_25pct"
+  },
+  {
+    "id": "T15",
+    "source": null,
+    "start": null,
+    "method": "shuffled+simple"
+  },
+  {
+    "id": "T16",
+    "source": "italian",
+    "start": 62899,
+    "method": "alternate_25pct"
+  }
+]

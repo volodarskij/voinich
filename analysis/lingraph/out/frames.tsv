@@ -1,0 +1,26 @@
+readings	left	word1	word2	right	locus1	pos1	locus2	pos2	zl	it	r
+IT	ar	aiiin	aiin	okeey	f112v.3	6	f108r.11	3		.. ..	0.9815936481981491
+both	ar	aiiin	aiin	okeey	f112v.3	6	f108v.12	10	.. ..	.. ..	0.9815936481981491
+both	ar	aiiin	ar	oky	f116r.2	9	f103v.44	4	.. ..	.. ..	0.8208000459455674
+ZL	or	aiin	ain	cheol	f112r.20	3	f104v.17	11	.. ,.		0.9326382876635285
+IT	dar	aiin	ar	al	f105v.6	5	f115r.8	10		.. ..	0.8482475446254081
+ZL	lkar	aiin	ar	al	f107v.45	9	f113r.4	10	.. .,		0.8482475446254081
+both	lkar	aiin	ar	al	f107v.45	9	f113r.43	4	.. ..	.. ..	0.8482475446254081
+ZL	otain	ain	ar	ol	f103r.28	8	f113v.30	8	.. ..		0.907365503842593
+ZL	l	chedy	sheedy	qokeedy	f111r.26	10	f104r.4	3	.. ,.		0.9259270657893018
+both	qokl	chedy	sheedy	qokar	f111v.24	9	f115r.40	6	.. ..	.. ..	0.9259270657893018
+IT	ar	cheey	sheey	or	f103v.23	4	f112v.3	3		.. ..	0.8587337597745492
+ZL	dain	chey	shey	qokeedy	f108r.20	2	f103v.6	2	.. ..		0.8265583895290598
+ZL	l	kedy	keedy	okeal	f111r.37	11	f108v.18	3	,. ,.		0.965207274170064
+ZL	chckhy	okaiin	okain	okal	f107v.17	5	f111v.51	4	.. ..		0.8187019209339014
+IT	okaiin	okaiin	otaiin	otar	f113v.22	9	f107r.34	9		.. ..	0.8810678436839273
+IT	aiin	okain	otain	ar	f113v.41	3	f104r.45	6		.. ..	0.8963614298505127
+IT	okal	okar	otar	otal	f112v.8	6	f107v.21	11		.. ..	0.9192258600588901
+both	chedy	okeey	otey	chedy	f111r.47	8	f116r.6	5	.. ..	.. ..	0.7472990301071194
+IT	shey	qokaiin	qokain	chcthy	f111r.53	9	f116r.30	3		.. ..	0.9206676020132374
+both	shey	qokaiin	qokain	chedy	f103r.19	5	f111v.39	9	.. ..	.. ..	0.9206676020132374
+IT	chedy	qokaiin	qotain	chody	f107r.25	5	f115r.15	6		.. ..	0.9308929574933995
+ZL	chedy	qokaiin	qotain	chody	f107r.25	5	f115r.15	7	.. ..		0.9308929574933995
+IT	cheody	qokain	qokar	otal	f107v.26	5	f113v.23	10		.. ..	0.9052216318371523
+IT	otar	qokar	qotar	okar	f106v.2	7	f113v.11	9		.. ..	0.9556834159005678
+IT	shey	qokchy	qoty	chckhy	f116r.41	8	f103v.2	8		.. ..	0.7474554667019726

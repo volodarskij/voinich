@@ -1,0 +1,12 @@
+ZL 0 1 train bit/token 2.8789 2.4 s
+ZL 0 12 train bit/token 1.6548 17.3 s
+ZL 0 24 train bit/token 1.6128 33.5 s
+ZL 1 1 train bit/token 2.7593 2.4 s
+ZL 1 12 train bit/token 1.687 20.1 s
+ZL 1 24 train bit/token 1.646 38.7 s
+ZL 2 1 train bit/token 2.7323 2.5 s
+ZL 2 12 train bit/token 1.6418 21.6 s
+ZL 2 24 train bit/token 1.6008 42.2 s
+ZL 3 1 train bit/token 2.7029 2.5 s
+ZL 3 12 train bit/token 1.6194 22.0 s
+ZL 3 24 train bit/token 1.5765 45.0 s

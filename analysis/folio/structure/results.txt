@@ -1,0 +1,16 @@
+ZL 68 31
+sheet 31 actual/control 1.2184238994365082 2.4193159564321345 ['A2', 'A3', 'A4', 'B1', 'B2', 'B3', 'C1', 'C2', 'C3', 'C4', 'D1', 'D3', 'D4', 'E1', 'E2', 'E3', 'E4', 'F2', 'F4', 'G1', 'G3', 'G4', 'M1', 'M3', 'M4', 'M5', 'S2', 'T3', 'T4', 'T5', 'T6']
+far 22 actual/control 1.1735217944368934 2.3353665834852952 ['A2', 'A3', 'B1', 'B2', 'B3', 'C1', 'C2', 'C3', 'D1', 'D3', 'E1', 'E2', 'E3', 'F2', 'G1', 'G3', 'M1', 'M3', 'M4', 'T3', 'T4', 'T5']
+[{'test': 'sheet', 'z': np.float64(4.467), 'p': np.float64(5e-05), 'p_max': np.float64(0.0171)}, {'test': 'far', 'z': np.float64(3.358), 'p': np.float64(0.0001), 'p_max': np.float64(0.0721)}, {'test': 'sheetm', 'z': np.float64(2.801), 'p': np.float64(0.0012), 'p_max': np.float64(0.16205)}, {'test': 'sheeth', 'z': np.float64(3.053), 'p': np.float64(0.0012), 'p_max': np.float64(0.1102)}]
+nearest 16 10
+half shuffle False 30 1.1908356678675718 2.265904589626093 0.0002
+nearest 12 8
+half shuffle True 20 1.0257440211501607 2.1233547303868825 0.0006
+IT 68 31
+sheet 31 actual/control 1.2779266598201973 2.422226698443857 ['A2', 'A3', 'A4', 'B1', 'B2', 'B3', 'C1', 'C2', 'C3', 'C4', 'D1', 'D3', 'D4', 'E1', 'E2', 'E3', 'E4', 'F2', 'F4', 'G1', 'G3', 'G4', 'M1', 'M3', 'M4', 'M5', 'S2', 'T3', 'T4', 'T5', 'T6']
+far 22 actual/control 1.2407106483595047 2.3297927621912304 ['A2', 'A3', 'B1', 'B2', 'B3', 'C1', 'C2', 'C3', 'D1', 'D3', 'E1', 'E2', 'E3', 'F2', 'G1', 'G3', 'M1', 'M3', 'M4', 'T3', 'T4', 'T5']
+[{'test': 'sheet', 'z': np.float64(4.229), 'p': np.float64(5e-05), 'p_max': np.float64(0.02345)}, {'test': 'far', 'z': np.float64(3.155), 'p': np.float64(0.00025), 'p_max': np.float64(0.09745)}, {'test': 'sheetm', 'z': np.float64(2.645), 'p': np.float64(0.00175), 'p_max': np.float64(0.2051)}, {'test': 'sheeth', 'z': np.float64(2.918), 'p': np.float64(0.00235), 'p_max': np.float64(0.13745)}]
+nearest 17 10
+half shuffle False 30 1.2535965598293701 2.297275473451899 0.00015
+nearest 13 8
+half shuffle True 20 1.0666014251717375 2.1457836841051625 0.00045

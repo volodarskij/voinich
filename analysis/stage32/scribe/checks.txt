@@ -1,0 +1,18 @@
+ZL pseudo-gaps 1160 changed 239
+y[kt] original gap=36/1160 null_mu=31.74 p+=0.21627 p-=0.83777 critical=42
+y[kt] injected gap=84/1160 null_mu=40.74 p+=4.5397e-13 p-=1 critical=53
+o[kt] original gap=133/1160 null_mu=127.53 p+=0.29668 p-=0.73864 critical=147
+o[kt] injected gap=324/1160 null_mu=162.66 p+=1.9464e-46 p-=1 critical=184
+(?:qo|[oy]?)[kt] original gap=408/1160 null_mu=406.42 p+=0.46933 p-=0.55829 critical=436
+(?:qo|[oy]?)[kt] injected gap=408/1160 null_mu=406.42 p+=0.46933 p-=0.55829 critical=436
+(?:qo|[oy]?)[kt]a original gap=141/1160 null_mu=139.58 p+=0.45966 p-=0.58061 critical=160
+(?:qo|[oy]?)[kt]a injected gap=141/1160 null_mu=139.58 p+=0.45966 p-=0.58061 critical=160
+IT pseudo-gaps 1186 changed 243
+y[kt] original gap=29/1186 null_mu=30.97 p+=0.69116 p-=0.38662 critical=42
+y[kt] injected gap=76/1186 null_mu=39.29 p+=3.7909e-10 p-=1 critical=51
+o[kt] original gap=126/1186 null_mu=126.31 p+=0.53103 p-=0.51123 critical=146
+o[kt] injected gap=322/1186 null_mu=160.68 p+=5.7863e-46 p-=1 critical=182
+(?:qo|[oy]?)[kt] original gap=398/1186 null_mu=407.48 p+=0.75372 p-=0.26857 critical=437
+(?:qo|[oy]?)[kt] injected gap=398/1186 null_mu=407.48 p+=0.75372 p-=0.26857 critical=437
+(?:qo|[oy]?)[kt]a original gap=148/1186 null_mu=137.09 p+=0.14244 p-=0.8791 critical=157
+(?:qo|[oy]?)[kt]a injected gap=148/1186 null_mu=137.09 p+=0.14244 p-=0.8791 critical=157

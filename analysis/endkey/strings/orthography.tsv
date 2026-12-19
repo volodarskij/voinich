@@ -1,0 +1,13 @@
+expansion	bank	reverse	restriction	base5	add_long	both7	both8	all16
+union	452965	0	any	2453	306	1	0	0
+union	452965	0	e_diff	2442	305	0	0	0
+union	452965	1	any	699	699	1	1	1
+union	452965	1	e_diff	698	698	0	0	0
+e	475665	0	any	2753	464	4	3	3
+e	475665	0	e_diff	2738	460	0	0	0
+e	475665	1	any	1263	1263	9	5	1
+e	475665	1	e_diff	1254	1254	0	0	0
+e_ci	491133	0	any	3193	778	8	7	3
+e_ci	491133	0	e_diff	3174	770	0	0	0
+e_ci	491133	1	any	1279	1279	9	5	1
+e_ci	491133	1	e_diff	1270	1270	0	0	0

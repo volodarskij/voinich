@@ -1,0 +1,543 @@
+word	trainCount	best	posterior	second
+?.?.h.y	2	? | ? | h.y	0.99035169415787	? | ? | h | y
+?.?.o.d.a.?.?.n	0	? | ? | o.d.a | ? | ? | n	0.9585614806457639	? | ? | o | d.a | ? | ? | n
+?.a.r	4	? | a.r	0.9994527255409931	? | a | r
+?.e.e.ch.e.e.d.y	0	? | e.e | ch | e.e.d.y	0.4974606586367422	? | e.e | ch.e | e.d.y
+?.e.o.d.y	3	? | e.o.d.y	0.9980965695606024	? | e.o | d.y
+?.o.d.y	1	? | o.d.y	0.9725901944056411	? | o | d.y
+?.o.k.a.i.n	3	? | o.k | a.i.n	0.8876435411592936	? | o | k.a.i.n
+?.o.l	16	? | o.l	0.9980352468590803	? | o | l
+?.o.l.a.i.i.n	0	? | o.l | a.i.i.n	0.9979188923823891	? | o | l | a.i.i.n
+?.o.r	7	? | o.r	0.9978947177080937	? | o | r
+a	4	a	1.0	
+a.i.?.n	11	a.i | ? | n	0.9995943946811501	a | i | ? | n
+a.i.k.h.d.y	0	a.i | k.h | d.y	0.5312941324008066	a | i.k.h | d.y
+a.i.n	80	a.i.n	0.9997303484210525	a.i | n
+a.i.r.o.d.y	1	a.i.r | o.d.y	0.9519240130034909	a.i.r | o | d.y
+a.k.a.i.i.n	0	a.k | a.i.i.n	0.9384629651253135	a | k | a.i.i.n
+a.k.a.l	0	a | k.a.l	0.7020642349719377	a.k | a.l
+a.k.ch.y	0	a | k.ch.y	0.8233385663895607	a.k | ch.y
+a.k.y	2	a | k.y	0.6609616858325692	a.k | y
+a.l	161	a.l	0.9990465270211775	a | l
+a.l.a.r	1	a.l | a.r	0.9895128691662725	a.l.a.r
+a.l.ch.l	1	a.l | ch.l	0.93916683694103	a.l | ch | l
+a.l.k.a.i.n	4	a.l | k.a.i.n	0.9266919488202122	a.l.k | a.i.n
+a.l.k.a.m	2	a.l | k.a.m	0.8260502804367632	a.l.k | a.m
+a.l.k.a.r	3	a.l | k.a.r	0.869435497504004	a.l.k | a.r
+a.l.o.i.i.i.n	0	a.l.o | i.i.i.n	0.5916735527607728	a.l | o | i.i.i.n
+a.l.y	13	a.l.y	0.8556016707543262	a.l | y
+a.r	235	a.r	0.9994527255409933	a | r
+a.r.a.?.?	0	a.r | a | ? | ?	0.6387413387877147	a.r.a | ? | ?
+a.r.a.i.i.n	4	a.r | a.i.i.n	0.9993885609605236	a | r | a.i.i.n
+a.r.a.i.i.n.o.l	0	a.r | a.i.i.n | o.l	0.997425008008982	a.r | a.i.i.n | o | l
+a.r.a.l	8	a.r.a.l	0.7082738962353085	a.r | a.l
+a.r.a.m	4	a.r.a.m	0.9201982002990949	a.r | a.m
+a.r.a.r.a.l	0	a.r | a.r.a.l	0.49858088564272957	a.r.a.r | a.l
+a.r.o.r.sh.y	0	a.r | o.r | sh.y	0.6025582967037928	a.r.o.r | sh.y
+c.k.y	2	c.k | y	0.9208483866628637	c | k.y
+ch.?.d.a.l	0	ch | ? | d.a.l	0.9762782199116161	ch | ? | d | a.l
+ch.?.o.cth.e.d.y	0	ch | ? | o.cth | e.d.y	0.44871309587370484	ch | ? | o | cth.e.d.y
+ch.a.i.n	13	ch.a.i.n	0.8445823923332233	ch | a.i.n
+ch.a.k.a.i.r	0	ch.a | k.a.i.r	0.9508354485041396	ch | a | k.a.i.r
+ch.a.l	32	ch.a.l	0.9582965222431976	ch | a.l
+ch.a.r	63	ch.a.r	0.975484484241942	ch | a.r
+ch.c.t.y	0	ch | c.t | y	0.9512302374828542	ch | c | t.y
+ch.cfh.o.r	0	ch | cfh | o.r	0.9978947177080937	ch | cfh | o | r
+ch.ch.e.e.y	0	ch | ch.e.e.y	0.9822159744721012	ch | ch | e.e.y
+ch.ckh.d	2	ch.ckh | d	0.9776842055337852	ch | ckh.d
+ch.ckh.e.d.y	7	ch.ckh | e.d.y	0.825907633277869	ch | ckh.e.d.y
+ch.ckh.e.y	20	ch.ckh.e.y	0.9872029487801279	ch | ckh.e.y
+ch.ckh.h.y	1	ch.ckh | h.y	0.9543216139768214	ch | ckh.h | y
+ch.ckh.o.d.y	0	ch.ckh | o.d.y	0.963224901834254	ch.ckh | o | d.y
+ch.d.a.i.i.n	10	ch.d | a.i.i.n	0.8706673102037781	ch | d | a.i.i.n
+ch.d.a.i.r.o.d	0	ch | d.a.i.r | o.d	0.8385205441526771	ch.d | a.i.r | o.d
+ch.d.a.l	11	ch.d.a.l	0.932574761746444	ch | d.a.l
+ch.d.a.r	12	ch.d.a.r	0.9048150858871981	ch | d.a.r
+ch.d.e.d.y	0	ch.d | e.d.y	0.8701884123219301	ch | d | e.d.y
+ch.d.o.d.a.i.i.n	0	ch.d | o.d | a.i.i.n	0.6989617723456565	ch | d.o.d | a.i.i.n
+ch.d.o.l	1	ch | d.o.l	0.4876363243503635	ch.d | o.l
+ch.d.o.r	8	ch.d.o.r	0.9399881873930963	ch | d.o.r
+ch.d.y	94	ch.d.y	0.9854038529180869	ch | d.y
+ch.e.?.r.a.m	0	ch.e | ? | r.a.m	0.9323167680794863	ch.e | ? | r | a.m
+ch.e.a.l	18	ch.e.a.l	0.9519329079741647	ch.e | a.l
+ch.e.a.r	30	ch.e.a.r	0.967924765624342	ch.e | a.r
+ch.e.d	9	ch.e.d	0.9740483306085853	ch.e | d
+ch.e.d.a.?.n	1	ch.e.d.a | ? | n	0.9485220836815841	ch.e | d.a | ? | n
+ch.e.d.a.i.i.i.n	0	ch.e.d.a | i.i.i.n	0.912157460144623	ch.e | d.a | i.i.i.n
+ch.e.d.a.i.i.n	20	ch.e.d | a.i.i.n	0.9730018346596015	ch.e | d | a.i.i.n
+ch.e.d.a.l	16	ch.e | d.a.l	0.5002057837833864	ch.e.d | a.l
+ch.e.d.a.l.o.s	0	ch.e | d.a.l | o.s	0.3441459858640362	ch.e.d | a.l | o.s
+ch.e.d.a.m	4	ch.e | d.a.m	0.5501532973944891	ch.e.d | a.m
+ch.e.d.a.r	22	ch.e | d.a.r	0.5176788768532129	ch.e.d | a.r
+ch.e.d.k.y	0	ch.e.d | k.y	0.9444186202989922	ch.e.d | k | y
+ch.e.d.o.l	1	ch.e.d | o.l	0.8184286749151195	ch.e | d.o.l
+ch.e.d.y	320	ch.e.d.y	0.9921661565320508	ch | e.d.y
+ch.e.e.?.y	2	ch.e.e | ? | y	0.9971324582435048	ch.e | e | ? | y
+ch.e.e.d.a.r	3	ch.e.e | d.a.r	0.5775225146338611	ch.e.e.d | a.r
+ch.e.e.d.y	43	ch | e.e.d.y	0.5509251326019156	ch.e | e.d.y
+ch.e.e.k.y	12	ch.e.e.k | y	0.7376469810365546	ch.e.e | k.y
+ch.e.e.o.d.y	9	ch.e | e.o.d.y	0.5067703405430483	ch.e.e.o | d.y
+ch.e.e.o.s	2	ch.e.e.o | s	0.7214597706818089	ch | e.e.o.s
+ch.e.e.y	106	ch.e.e.y	0.9822159744721014	ch | e.e.y
+ch.e.k.a.l	7	ch.e.k | a.l	0.7042946714563219	ch.e | k.a.l
+ch.e.k.a.r	5	ch.e.k | a.r	0.5802892733644313	ch.e | k.a.r
+ch.e.k.e.y	2	ch.e.k | e.y	0.43699430196335787	ch.e | k.e.y
+ch.e.o	43	ch.e.o	0.992794296476117	ch.e | o
+ch.e.o.?.t.ch.e.d.a.i.i.n	0	ch.e.o | ? | t.ch.e.d | a.i.i.n	0.9749887540560894	ch.e.o | ? | t | ch.e.d | a.i.i.n
+ch.e.o.a.i.i.n	0	ch.e.o | a.i.i.n	0.9927362795231176	ch.e | o | a.i.i.n
+ch.e.o.a.r.k.e.e.o.l	0	ch.e.o | a.r | k.e.e | o.l	0.6359650660349654	ch.e.o | a.r | k.e.e.o | l
+ch.e.o.d.a.?.d.a.i.i.n	0	ch.e.o | d.a | ? | d | a.i.i.n	0.6332562092125898	ch.e.o.d | a | ? | d | a.i.i.n
+ch.e.o.d.a.i.i.i.n	0	ch.e.o | d.a | i.i.i.n	0.3851560436950697	ch.e.o.d | a | i.i.i.n
+ch.e.o.d.y	58	ch.e.o | d.y	0.3570797017189121	ch | e.o.d.y
+ch.e.o.k.e.e.a.s	0	ch.e | o.k.e.e | a.s	0.5288820325858945	ch.e.o | k.e.e.a | s
+ch.e.o.k.e.o.l	0	ch.e.o | k.e.o.l	0.85512474836417	ch.e | o.k.e | o.l
+ch.e.o.l	103	ch.e.o.l	0.9803569162241843	ch.e | o.l
+ch.e.o.r	70	ch.e.o.r	0.9842416258071133	ch.e | o.r
+ch.e.o.t.y	3	ch.e | o.t.y	0.6512666323353673	ch.e.o | t.y
+ch.e.p.?.e.d	0	ch.e.p | ? | e.d	0.9512044153089683	ch.e.p | ? | e | d
+ch.e.p.ch.a.r	0	ch.e.p | ch.a.r	0.9479697753038108	ch.e.p | ch | a.r
+ch.e.sh.y	0	ch.e | sh.y	0.9769209417562875	ch.e | sh | y
+ch.e.t.a.m	0	ch.e.t | a.m	0.5217901935275852	ch.e | t.a.m
+ch.e.y	249	ch.e.y	0.992195675780686	ch.e | y
+ch.k.a.i.i.n	11	ch.k | a.i.i.n	0.9829631072877281	ch | k | a.i.i.n
+ch.k.a.i.n	10	ch | k.a.i.n	0.5778295996579981	ch.k | a.i.n
+ch.k.a.l	10	ch.k.a.l	0.9612735111080116	ch.k | a.l
+ch.l	25	ch.l	0.9409637201522137	ch | l
+ch.o	57	ch.o	0.9904775015640669	ch | o
+ch.o.a.i.i.n	4	ch.o | a.i.i.n	0.990417431162525	ch | o | a.i.i.n
+ch.o.ckh.y	13	ch.o.ckh.y	0.9887548861522027	ch.o | ckh.y
+ch.o.cth.y	12	ch.o.cth.y	0.9829140423787234	ch.o | cth.y
+ch.o.d.a.i.?.n	1	ch.o | d.a.i | ? | n	0.6151535806453973	ch | o.d.a.i | ? | n
+ch.o.d.a.i.i.n	28	ch.o.d | a.i.i.n	0.9634435581955687	ch.o | d | a.i.i.n
+ch.o.d.a.i.n	5	ch.o.d | a.i.n	0.4934825690893448	ch.o | d.a.i.n
+ch.o.d.a.l	3	ch.o | d.a.l	0.5042627977045183	ch.o.d | a.l
+ch.o.d.a.l.r	0	ch.o | d.a.l | r	0.44935067723651806	ch.o.d | a.l | r
+ch.o.d.a.r	9	ch.o | d.a.r	0.527772602570119	ch.o.d | a.r
+ch.o.d.d.y	0	ch.o.d | d.y	0.9437351714014548	ch.o | d | d.y
+ch.o.d.y	65	ch.o.d.y	0.9694644230159996	ch.o | d.y
+ch.o.k.a.i.i.n	11	ch.o.k | a.i.i.n	0.9507221439308136	ch | o.k | a.i.i.n
+ch.o.k.a.m	1	ch.o.k | a.m	0.48144591331253445	ch | o.k.a.m
+ch.o.k.a.r	4	ch | o.k.a.r	0.4206081292537687	ch.o.k | a.r
+ch.o.k.ch.e.d.y	1	ch.o.k | ch.e.d.y	0.880689258503296	ch.o.k.ch | e.d.y
+ch.o.k.y	24	ch.o.k.y	0.9520714260948131	ch.o.k | y
+ch.o.l	310	ch.o.l	0.9869239212634543	ch | o.l
+ch.o.l.?	0	ch.o.l | ?	0.9869239212634543	ch | o.l | ?
+ch.o.l.ch.e.y	0	ch.o.l | ch.e.y	0.9481601980801351	ch.o | l.ch.e.y
+ch.o.l.k.a.i.i.n	2	ch.o.l.k | a.i.i.n	0.8394824079151765	ch.o.l | k | a.i.i.n
+ch.o.l.t.a.r	0	ch.o.l | t.a.r	0.9667834203410633	ch.o.l | t | a.r
+ch.o.p.?.e.o.d	0	ch.o.p | ? | e.o.d	0.8842224621484901	ch.o.p | ? | e.o | d
+ch.o.r	173	ch.o.r	0.9882041820322364	ch | o.r
+ch.o.s	26	ch.o.s	0.966369670352483	ch.o | s
+ch.o.t.a.i.i.n	5	ch.o.t | a.i.i.n	0.9355027334861677	ch | o.t | a.i.i.n
+ch.o.t.a.l	2	ch | o.t.a.l	0.5664462934911566	ch.o.t | a.l
+ch.o.t.a.r	5	ch | o.t.a.r	0.5237581860405062	ch.o.t | a.r
+ch.o.t.y	27	ch.o.t.y	0.9660860526094014	ch.o.t | y
+ch.o.y.p.sh.e.d.y	0	ch.o | y.p | sh.e.d.y	0.43730233894834974	ch.o.y | p | sh.e.d.y
+ch.p	0	ch.p	0.9573016164942262	ch | p
+ch.s	11	ch.s	0.9231282955497684	ch | s
+ch.s.o.m	0	ch.s | o.m	0.9207479020043915	ch | s | o.m
+ch.t.ch.o.l	0	ch.t | ch.o.l	0.6626977155385109	ch | t.ch.o.l
+ch.t.o.l	3	ch.t | o.l	0.5866782094273962	ch | t.o.l
+ch.y.k.e.o.r	0	ch.y | k.e.o.r	0.9241090287806745	ch.y | k.e | o.r
+ckh.a.r	1	ckh | a.r	0.9992383414532863	ckh | a | r
+cph.o.a.l	1	cph.o | a.l	0.9687332978563209	cph | o | a.l
+cth.a.r.a.d	0	cth.a.r | a | d	0.9363635324600105	cth | a.r | a | d
+cth.e.d.y	8	cth.e.d.y	0.9481652262412438	cth | e.d.y
+cth.o.r.o.r.a.i.i.n	0	cth.o.r | o.r | a.i.i.n	0.9717433783270639	cth.o | r.o.r | a.i.i.n
+d.a.i.i.n	586	d | a.i.i.n	0.9940864290903103	d.a.i.i | n
+d.a.i.i.r.a.l	1	d.a.i.i | r.a.l	0.47297097036047214	d | a.i.i.r | a.l
+d.a.i.n	172	d.a.i.n	0.9693815104260859	d | a.i.n
+d.a.i.r	59	d.a.i.r	0.9824121794242466	d | a.i.r
+d.a.l	163	d.a.l	0.9762782199116162	d | a.l
+d.a.l.ch.d.y	2	d.a.l | ch.d.y	0.9378121272404437	d.a | l.ch.d.y
+d.a.l.o.l	3	d.a.l | o.l	0.9548430817067022	d | a.l | o.l
+d.a.r	215	d.a.r	0.9794465873429622	d | a.r
+d.ch.e.d.y	10	d | ch.e.d.y	0.9672164382360692	d.ch | e.d.y
+d.k.ch.s	0	d | k.ch | s	0.5740381412535699	d | k | ch.s
+d.o.d.y	5	d | o.d.y	0.911531270238859	d.o | d.y
+d.o.l	88	d.o.l	0.880566110684574	d | o.l
+d.o.l.o.r	1	d.o.l | o.r	0.6628214852931605	d | o.l.o.r
+e.e.d.o.l	0	e.e.d | o.l	0.9589184036335318	e.e | d.o.l
+e.t.y	4	e.t.y	0.9930664272036166	e.t | y
+f.ch.d.y	1	f.ch | d.y	0.5991679615837201	f | ch.d.y
+f.ch.e.sh.d	0	f.ch.e | sh.d	0.7425478661384229	f.ch.e | sh | d
+f.o.l.ch.e.a.r	0	f.o.l | ch.e.a.r	0.9293549987529998	f | o.l | ch.e.a.r
+k.a.i.i.n	44	k | a.i.i.n	0.9940755841584425	k.a.i.i | n
+k.a.l	19	k.a.l	0.9733800069341595	k | a.l
+k.a.r	40	k.a.r	0.985783860911204	k | a.r
+k.ch.?.e.o.r	0	k.ch | ? | e.o.r	0.9106327798794404	k | ch | ? | e.o.r
+k.ch.d.a.r	0	k.ch | d.a.r	0.4442105402951169	k | ch.d.a.r
+k.ch.e.?	0	k.ch.e | ?	0.9671685522045841	k | ch.e | ?
+k.ch.e.d.y	10	k | ch.e.d.y	0.863173818421256	k.ch | e.d.y
+k.ch.e.e.y	2	k | ch.e.e.y	0.7278984118107866	k.ch | e.e.y
+k.ch.e.o.r	4	k | ch.e.o.r	0.639658045791156	k.ch.e | o.r
+k.ch.e.o.s	0	k.ch.e.o | s	0.49869711964088753	k | ch.e.o.s
+k.ch.e.s	0	k.ch.e | s	0.5273341854442991	k | ch.e.s
+k.ch.e.y	14	k.ch.e.y	0.9504639173461215	k | ch.e.y
+k.ch.o.l	17	k.ch.o.l	0.9509695836728613	k | ch.o.l
+k.e.ch.e.o.k.e.o	0	k.e | ch.e | o.k.e.o	0.5664167048489878	k.e | ch.e.o | k.e.o
+k.e.d.y	33	k.e.d.y	0.9778767642426481	k | e.d.y
+k.e.e.o	6	k.e.e.o	0.9940338167419123	k.e.e | o
+k.h.a.r	0	k.h | a.r	0.9925614263188413	k | h | a.r
+k.o.l	30	k.o.l	0.955056502145783	k | o.l
+k.o.l.k.y	0	k.o.l | k.y	0.591392721514676	k | o.l.k.y
+l	116	l	1.0	
+l.a.i.r	0	l | a.i.r	0.988808580454303	l.a.i | r
+l.a.r.a.m	0	l | a.r.a.m	0.7484462680649957	l.a.r | a.m
+l.ch.?.d.o	0	l.ch | ? | d.o	0.6830322113856452	l.ch | ? | d | o
+l.ch.d.a.?.i.n	0	l.ch | d.a | ? | i.n	0.7218786947642479	l.ch.d | a | ? | i.n
+l.ch.e.d.y	77	l | ch.e.d.y	0.9001908400091652	l.ch | e.d.y
+l.ch.e.o	1	l | ch.e.o	0.5332113536932235	l.ch.e.o
+l.ch.e.y	33	l.ch.e.y	0.9280335096402139	l | ch.e.y
+l.ch.o	4	l.ch.o	0.7163951055128349	l | ch.o
+l.ch.o.d	0	l | ch.o.d	0.8385822633180805	l.ch.o | d
+l.ch.o.l.k.a.i.i.n	0	l | ch.o.l.k | a.i.i.n	0.56868094860296	l.ch | o.l.k | a.i.i.n
+l.k.?.?.s	0	l.k | ? | ? | s	0.9933451759358661	l | k | ? | ? | s
+l.k.?.d.y	3	l.k | ? | d.y	0.9717931113551905	l.k | ? | d | y
+l.k.?.e.y	1	l.k | ? | e.y	0.9906616249121204	l | k | ? | e.y
+l.k.a.i.i.n	35	l.k | a.i.i.n	0.9927052556785226	l | k | a.i.i.n
+l.k.a.r	23	l.k.a.r	0.9424727746960117	l.k | a.r
+l.k.ch	0	l.k | ch	0.8246331371615224	l | k.ch
+l.k.ch.?.y	0	l.k | ch | ? | y	0.8246331371615224	l | k.ch | ? | y
+l.k.ch.d.y	4	l.k | ch.d.y	0.7239465262854794	l | k.ch.d.y
+l.k.ch.e.d.y	7	l.k | ch.e.d.y	0.9841398734935194	l | k | ch.e.d.y
+l.k.ch.e.o.l	0	l.k | ch.e.o.l	0.9689465918412586	l.k | ch.e | o.l
+l.k.ch.e.y	3	l.k | ch.e.y	0.8523722975910358	l | k.ch.e.y
+l.k.ch.o.r	0	l.k | ch.o.r	0.7643307424733671	l | k.ch.o.r
+l.k.ch.y	1	l.k | ch.y	0.6436162262665915	l | k.ch.y
+l.k.e.d.a.l	1	l.k.e | d.a.l	0.7183747965398066	l.k.e.d | a.l
+l.k.e.e.ch.e.y	0	l.k.e.e | ch.e.y	0.9817895012388594	l | k.e.e | ch.e.y
+l.k.e.e.e.y	5	l.k.e | e.e.y	0.597391913856424	l.k.e.e | e.y
+l.k.e.e.o.a.r	0	l.k.e.e | o.a.r	0.48656098743132054	l | k.e.e.o | a.r
+l.k.l	3	l.k | l	0.9752372302727711	l | k.l
+l.k.sh.?.?.y	0	l.k.sh | ? | ? | y	0.768479573733602	l.k | sh | ? | ? | y
+l.k.y	15	l.k.y	0.8398980102198259	l.k | y
+l.o.a.i.i.n	0	l.o | a.i.i.n	0.9164642137012564	l | o | a.i.i.n
+l.o.a.r	0	l.o | a.r	0.747549412114531	l | o.a.r
+l.o.r	35	l.o.r	0.9168095924971201	l | o.r
+l.p.ch.e.d.y	3	l.p | ch.e.d.y	0.564903683707746	l.p.ch | e.d.y
+l.s	10	l.s	0.813882991691073	l | s
+l.sh.d.a.i.i.n	0	l.sh.d | a.i.i.n	0.937392129286052	l | sh.d | a.i.i.n
+l.sh.e.d.y	23	l | sh.e.d.y	0.9659845028444949	l.sh.e | d.y
+l.t.a.l	2	l | t.a.l	0.7170665441609176	l.t | a.l
+o	96	o	1.0000000000000002	
+o.?.d.a.l	0	o | ? | d.a.l	0.976278219911616	o | ? | d | a.l
+o.?.o.y	0	o | ? | o.y	0.6742049877965008	o | ? | o | y
+o.a.i.i.n	16	o | a.i.i.n	0.9994467449869325	o.a.i.i | n
+o.a.l	1	o | a.l	0.5623265450858401	o.a.l
+o.a.r	6	o.a.r	0.7291606534515765	o | a.r
+o.a.r.o.r.o.l.d	0	o.a.r | o.r | o.l | d	0.37751518281474583	o.a.r | o.r.o.l | d
+o.ch.e.d.a.l	0	o | ch.e | d.a.l	0.3684313986181726	o | ch.e.d | a.l
+o.ch.e.d.y	5	o | ch.e.d.y	0.9862972612581244	o.ch | e.d.y
+o.d.a.i.i.n	45	o.d | a.i.i.n	0.9543690868572593	o | d | a.i.i.n
+o.d.a.i.n	11	o | d.a.i.n	0.5692057060831469	o.d | a.i.n
+o.d.a.l.y	0	o.d.a.l | y	0.5954324326128085	o | d.a.l.y
+o.e.?.?.?.?.?.n	0	o.e | ? | ? | ? | ? | ? | n	0.9853570895829336	o | e | ? | ? | ? | ? | ? | n
+o.e.a.i.l	0	o.e | a.i.l	0.9698375079536422	o.e | a.i | l
+o.e.a.i.n	0	o.e | a.i.n	0.9713645195918361	o | e | a.i.n
+o.e.k.y	0	o.e.k | y	0.6807191676064377	o | e.k.y
+o.e.t.e.d	0	o.e | t.e.d	0.9480430203818222	o.e | t.e | d
+o.f.a.r.a.l	0	o.f | a.r.a.l	0.6474437487891255	o.f | a.r | a.l
+o.f.ch.e.d.a.i.i.r	0	o.f | ch.e.d | a.i.i.r	0.6486384179478732	o | f.ch.e.d | a.i.i.r
+o.k.?.?.d.y	1	o.k | ? | ? | d.y	0.9770516525927646	o.k | ? | ? | d | y
+o.k.?.y	3	o.k | ? | y	0.998720339136519	o | k | ? | y
+o.k.a.?	1	o.k.a | ?	0.9725099886606945	o.k | a | ?
+o.k.a.?.n	6	o.k.a | ? | n	0.9725099886606945	o.k | a | ? | n
+o.k.a.i.?.n	2	o.k.a.i | ? | n	0.9676907200257943	o.k | a.i | ? | n
+o.k.a.i.i.i.n	3	o.k.a | i.i.i.n	0.8136988580491249	o.k.a.i | i.i.n
+o.k.a.i.i.n	138	o.k | a.i.i.n	0.9977210933970814	o | k | a.i.i.n
+o.k.a.i.n	107	o.k | a.i.n	0.8876435411592934	o | k.a.i.n
+o.k.a.l	106	o.k.a.l	0.9663318400778811	o.k | a.l
+o.k.a.l.a.l	3	o.k.a.l | a.l	0.960031868042566	o.k | a.l | a.l
+o.k.a.l.ch.d.y	0	o.k.a.l | ch.d.y	0.9363026578343484	o.k | a.l | ch.d.y
+o.k.a.l.ch.e.d.y	1	o.k.a.l | ch.e.d.y	0.9586469879067268	o.k | a.l | ch.e.d.y
+o.k.a.l.y	12	o.k.a.l | y	0.8065343870537222	o.k | a.l.y
+o.k.a.m	20	o.k.a.m	0.9393852839534524	o.k | a.m
+o.k.a.r	90	o.k.a.r	0.955612476040452	o.k | a.r
+o.k.a.r.o.l	1	o.k.a.r | o.l	0.9463158336085784	o.k | a.r | o.l
+o.k.ch.d.a.r	1	o.k | ch.d.a.r	0.5098059152382305	o.k.ch.d | a.r
+o.k.ch.d.y	7	o.k | ch.d.y	0.8261173116172632	o.k.ch.d | y
+o.k.ch.e.d.a.i.?.n	0	o.k.ch.e | d.a.i | ? | n	0.5564717725353886	o.k | ch.e | d.a.i | ? | n
+o.k.ch.e.d.a.m	1	o.k.ch.e | d.a.m	0.5091497753655382	o.k | ch.e | d.a.m
+o.k.ch.e.d.y	11	o.k | ch.e.d.y	0.9713150970857458	o.k.ch | e.d.y
+o.k.ch.e.y	27	o.k | ch.e.y	0.9447322836449012	o | k.ch.e.y
+o.k.e.d.a.i.i.n	2	o.k.e.d | a.i.i.n	0.6941348757817137	o.k.e | d | a.i.i.n
+o.k.e.e.d.y	72	o.k | e.e.d.y	0.630828676668172	o.k.e | e.d.y
+o.k.e.e.e.d.y	3	o.k.e | e.e.d.y	0.5970450814470061	o.k.e.e | e.d.y
+o.k.e.e.e.o.d.y	0	o.k.e.e | e.o.d.y	0.9902529894053371	o | k.e.e | e.o.d.y
+o.k.e.e.o	11	o.k.e.e | o	0.5422298682708712	o | k.e.e.o
+o.k.e.e.o.d.a.r	0	o.k.e.e | o.d.a.r	0.8603108825487846	o.k.e.e | o | d.a.r
+o.k.e.e.o.d.y	9	o.k.e | e.o.d.y	0.6722946251145981	o.k.e.e | o.d.y
+o.k.e.e.y	115	o.k | e.e.y	0.5793945670450352	o.k.e.e | y
+o.k.e.o.d.y	21	o.k | e.o.d.y	0.7419142681391279	o.k.e | o.d.y
+o.k.e.o.r.l	0	o.k.e | o.r | l	0.8932027181693918	o.k | e.o.r | l
+o.k.e.sh.o.s	0	o.k.e | sh.o | s	0.8915001671895938	o.k.e | sh | o.s
+o.k.o.d	1	o.k.o.d	0.7753463281229005	o.k | o.d
+o.k.o.e.e.y	0	o.k.o | e.e.y	0.4720835329764073	o.k | o.e.e.y
+o.k.o.l	50	o.k.o.l	0.8652235641581061	o.k | o.l
+o.l	398	o.l	0.9980352468590804	o | l
+o.l.a.i.i.n	24	o.l | a.i.i.n	0.9979188923823894	o | l | a.i.i.n
+o.l.a.m	3	o.l | a.m	0.9904287361126839	o | l.a.m
+o.l.a.r	7	o.l | a.r	0.9566481060732152	o.l.a.r
+o.l.ch.d.y	6	o.l | ch.d.y	0.9464978684521864	o | l.ch.d.y
+o.l.ch.e.d.a.?.i.n	0	o.l | ch.e.d.a | ? | i.n	0.9356719295540713	o.l | ch.e | d.a | ? | i.n
+o.l.ch.e.d.y	22	o.l | ch.e.d.y	0.988377435436451	o.l | ch | e.d.y
+o.l.ch.e.y	10	o.l | ch.e.y	0.9606802906207691	o | l.ch.e.y
+o.l.e.e.y	1	o.l | e.e.y	0.9858336095601617	o.l.e.e | y
+o.l.k.a.i.i.n	15	o.l.k | a.i.i.n	0.9635979854187414	o.l | k | a.i.i.n
+o.l.k.a.i.i.r	0	o.l.k | a.i.i.r	0.9543194896498846	o.l | k | a.i.i.r
+o.l.k.a.i.m	0	o.l.k | a.i.m	0.9542124240497827	o.l | k | a.i.m
+o.l.k.a.i.n	19	o.l | k.a.i.n	0.7109116153302075	o.l.k | a.i.n
+o.l.k.a.l	7	o.l | k.a.l	0.5000519678420208	o.l.k | a.l
+o.l.k.e.d.y	18	o.l | k.e.d.y	0.5397346881490143	o.l.k | e.d.y
+o.l.k.e.e.?.y	0	o.l | k.e.e | ? | y	0.7583026968775474	o | l.k.e.e | ? | y
+o.l.k.e.e.ch.y	2	o.l.k | e.e.ch.y	0.6161962538531013	o.l | k.e.e | ch.y
+o.l.k.e.e.d.y	18	o.l.k | e.e.d.y	0.6165913039839346	o.l.k.e | e.d.y
+o.l.k.e.e.o.l	1	o.l.k | e.e.o.l	0.37632238351146696	o.l.k.e | e.o.l
+o.l.k.e.e.s	1	o.l.k | e.e.s	0.6948665569792551	o.l.k.e | e.s
+o.l.k.e.e.y	21	o.l | k.e.e.y	0.7846044584781728	o.l.k | e.e.y
+o.l.o.l	9	o.l | o.l	0.9816453612937777	o | l.o.l
+o.l.s	10	o.l.s	0.6796062300685639	o.l | s
+o.l.t.e.o.d.y	0	o.l | t | e.o.d.y	0.5131497041856053	o.l.t.e | o.d.y
+o.o.r	0	o | o.r	0.9946613581695285	o.o.r
+o.p	0	o.p	0.9945340519390772	o | p
+o.p.?.e.d.y	6	o.p | ? | e.d.y	0.9938950129563907	o | p | ? | e.d.y
+o.p.a.l.o.r	0	o.p.a.l | o.r	0.810903469116541	o.p | a.l.o.r
+o.p.ch.?.y	0	o.p.ch | ? | y	0.9757957158261362	o.p | ch | ? | y
+o.p.ch.d.y	9	o.p | ch.d.y	0.48241139013790346	o.p.ch | d.y
+o.p.d.a.i.l.d.o	0	o.p | d.a.i | l | d.o	0.47156098944561237	o.p | d | a.i.l | d.o
+o.p.sh.e.d.y	0	o.p | sh.e.d.y	0.9859700959869865	o | p | sh.e.d.y
+o.q.o.t.a.i.i.i.n	0	o | q.o.t.a | i.i.i.n	0.735512591949431	o | q.o.t | a | i.i.i.n
+o.r	265	o.r	0.9978947177080936	o | r
+o.r.a.i.i.n	21	o.r | a.i.i.n	0.9976522037015189	o | r | a.i.i.n
+o.r.a.l	7	o.r.a.l	0.5815353996857822	o.r | a.l
+o.r.a.m	5	o.r | a.m	0.9685762827197629	o | r.a.m
+o.r.sh.e.o.r	0	o.r | sh.e.o.r	0.9727325914883238	o.r | sh.e | o.r
+o.s	15	o.s	0.9560900725871769	o | s
+o.s.a.i.i.n	4	o.s | a.i.i.n	0.9559928906961984	o | s | a.i.i.n
+o.sh.e.o.l	0	o | sh.e.o.l	0.972150071902844	o | sh.e | o.l
+o.t	9	o.t	0.9987556675323614	o | t
+o.t.?.d.a.r	0	o.t | ? | d.a.r	0.9782278301540137	o.t | ? | d | a.r
+o.t.a.?.i.n	3	o.t.a | ? | i.n	0.9646724881682528	o.t | a | ? | i.n
+o.t.a.i.i.n	90	o.t | a.i.i.n	0.998067740306464	o | t | a.i.i.n
+o.t.a.i.i.r	2	o.t | a.i.i.r	0.9911695908353826	o.t.a | i.i.r
+o.t.a.i.n	65	o.t | a.i.n	0.9706614777876819	o | t.a.i.n
+o.t.a.i.r.a.r	0	o.t | a.i.r | a.r	0.7857227230407132	o.t.a.i | r.a.r
+o.t.a.k.e.o.l	0	o.t.a | k.e.o.l	0.9400591910952437	o.t | a | k.e.o.l
+o.t.a.l	87	o.t.a.l	0.9639837333385607	o.t | a.l
+o.t.a.l.k.a.i.n	0	o.t.a.l | k.a.i.n	0.9494450152163231	o.t | a.l | k.a.i.n
+o.t.a.m	28	o.t.a.m	0.9587174521265011	o.t | a.m
+o.t.a.r	87	o.t.a.r	0.9614292700186775	o.t | a.r
+o.t.a.r.y	4	o.t.a.r | y	0.9262440936996553	o.t | a.r.y
+o.t.ch.a.m	4	o.t | ch.a.m	0.8567240738227323	o.t.ch | a.m
+o.t.ch.a.r	4	o.t | ch.a.r	0.8636486290739926	o.t.ch | a.r
+o.t.ch.d.y	12	o.t | ch.d.y	0.8628801205896803	o | t.ch.d.y
+o.t.ch.e.d.a.i.n	0	o.t | ch.e.d | a.i.n	0.4301718782853175	o.t | ch.e | d.a.i.n
+o.t.ch.e.d.a.i.r	0	o.t | ch.e | d.a.i.r	0.47411439432865843	o.t | ch.e.d | a.i.r
+o.t.ch.e.d.y	17	o.t | ch.e.d.y	0.9727632971266057	o.t.ch | e.d.y
+o.t.ch.e.e.d	0	o.t | ch.e.e.d	0.9129741998266718	o.t | ch.e.e | d
+o.t.ch.e.o.d.a.i.i.n	0	o.t | ch.e.o.d | a.i.i.n	0.949179904828915	o.t | ch.e.o | d | a.i.i.n
+o.t.ch.e.o.d.y	0	o.t.ch | e.o.d.y	0.5260698601474328	o.t | ch.e.o | d.y
+o.t.ch.e.y	19	o.t | ch.e.y	0.9500896385973521	o | t.ch.e.y
+o.t.ch.o.d	1	o.t | ch.o.d	0.7388569339166634	o.t.ch.o | d
+o.t.d.a.d.y	0	o.t | d.a | d.y	0.9656220658340492	o.t | d.a | d | y
+o.t.e.ch.e.e.d.y	0	o.t.e | ch | e.e.d.y	0.548805241928003	o.t.e | ch.e | e.d.y
+o.t.e.ch.y	1	o.t.e | ch.y	0.9461622115659452	o.t | e.ch.y
+o.t.e.d.a.l	2	o.t.e | d.a.l	0.6825935931667126	o.t.e.d | a.l
+o.t.e.d.y.a.r	0	o.t | e.d.y | a.r	0.8089887219293056	o.t.e | d.y | a.r
+o.t.e.e.d	5	o.t.e.e | d	0.680883177084402	o.t | e.e.d
+o.t.e.e.d.y	62	o.t | e.e.d.y	0.7772578331803537	o.t.e | e.d.y
+o.t.e.e.e.y	4	o.t.e | e.e.y	0.6004514064265302	o.t | e.e.e.y
+o.t.e.e.o	2	o.t.e.e | o	0.5007306916868994	o.t | e.e.o
+o.t.e.e.o.s	1	o.t | e.e.o.s	0.6135726670229005	o.t.e.e | o.s
+o.t.e.e.s	1	o.t.e.e | s	0.620566984360464	o.t | e.e.s
+o.t.e.e.y	72	o.t | e.e.y	0.762570981137334	o.t.e.e | y
+o.t.e.o	4	o.t.e.o	0.9737346882696467	o.t.e | o
+o.t.e.o.d.y	13	o.t | e.o.d.y	0.7870310020716518	o.t.e.o | d.y
+o.t.e.o.l	19	o.t.e | o.l	0.7091715381568205	o.t | e.o.l
+o.t.o.d.y	9	o.t | o.d.y	0.8925364418959295	o.t.o | d.y
+o.t.o.l	52	o.t.o.l	0.8882309428380508	o.t | o.l
+o.t.o.r	24	o.t.o.r	0.8532903469071184	o.t | o.r
+o.t.o.r.sh.e.e.y	0	o.t.o.r | sh.e.e.y	0.838250530711072	o.t | o.r | sh.e.e.y
+o.t.sh.?.d.y	0	o.t.sh | ? | d.y	0.6143697118584657	o.t | sh | ? | d.y
+o.t.sh.e.d.y	5	o.t | sh.e.d.y	0.9836555209741538	o.t.sh | e.d.y
+o.t.sh.s.a.i.i.n	0	o.t.sh | s | a.i.i.n	0.6273943043706204	o.t | sh | s | a.i.i.n
+o.t.y	79	o.t.y	0.9153317041055816	o.t | y
+o.y	4	o.y	0.6742049877965011	o | y
+p.a.l.sh.s.a.r	0	p.a.l | sh | s.a.r	0.7630377101669293	p | a.l | sh | s.a.r
+p.ch.d.o.l	0	p.ch.d | o.l	0.6414276259482222	p.ch | d.o.l
+p.ch.e.d.ch.d.y	0	p.ch.e.d | ch.d.y	0.9689293977204912	p.ch.e.d | ch | d.y
+p.ch.e.o.d.a.l	0	p.ch.e.o | d.a.l	0.7401677545395958	p.ch.e | o.d.a.l
+p.ch.e.o.l	4	p.ch.e | o.l	0.4706391972917697	p | ch.e.o.l
+p.ch.o.r	8	p.ch.o.r	0.9531525954872163	p | ch.o.r
+p.o.l.ch.o.r	0	p.o.l | ch.o.r	0.949447410732255	p | o.l | ch.o.r
+q.?.k.e.e.d.y	0	q | ? | k | e.e.d.y	0.5205253074828068	q | ? | k.e | e.d.y
+q.?.t.o.d.y	0	q | ? | t.o.d.y	0.9359580704349583	q | ? | t | o.d.y
+q.ch.o	0	q | ch.o	0.9904775015640669	q | ch | o
+q.e.p.o.e.p.y	0	q.e | p.o | e.p | y	0.7995678913937007	q.e | p | o.e | p.y
+q.e.t.ch.a.?	0	q.e | t.ch.a | ?	0.9572205304478365	q.e | t.ch | a | ?
+q.o	38	q.o	0.9984427457312097	q | o
+q.o.?.e.o.s.a.i.n	0	q.o | ? | e.o.s | a.i.n	0.8208570179741149	q.o | ? | e.o | s.a.i.n
+q.o.a.i.i.n	14	q.o | a.i.i.n	0.998163985538792	q | o | a.i.i.n
+q.o.ckh.e.d	0	q.o.ckh.e | d	0.9729895208989583	q.o.ckh | e.d
+q.o.cph.d.y	0	q.o | cph | d.y	0.9564103668705787	q.o | cph | d | y
+q.o.d.a.i.i.n	27	q.o.d | a.i.i.n	0.9421140604773725	q.o | d | a.i.i.n
+q.o.d.a.i.r	1	q.o | d.a.i.r	0.7688753960703275	q.o.d | a.i.r
+q.o.e.d.a.i.i.n	1	q.o.e | d | a.i.i.n	0.847286617617404	q.o | e.d | a.i.i.n
+q.o.f.ch.d.a.r	0	q.o.f.ch | d.a.r	0.7512191097336562	q.o.f | ch.d.a.r
+q.o.k	10	q.o.k	0.9994270868409003	q | o.k
+q.o.k.a.?.?.n	10	q.o.k.a | ? | ? | n	0.9533529091166723	q.o.k | a | ? | ? | n
+q.o.k.a.?.n	14	q.o.k.a | ? | n	0.9533529091166723	q.o.k | a | ? | n
+q.o.k.a.i.i.n	171	q.o.k | a.i.i.n	0.9990595642056388	q | o.k | a.i.i.n
+q.o.k.a.i.n	229	q.o.k | a.i.n	0.9743965223394293	q.o | k.a.i.n
+q.o.k.a.i.r	13	q.o.k | a.i.r	0.9619706448693179	q.o | k.a.i.r
+q.o.k.a.l	158	q.o.k | a.l	0.9601994749725054	q.o.k.a | l
+q.o.k.a.m	17	q.o.k | a.m	0.9794128894996407	q.o | k.a.m
+q.o.k.a.r	111	q.o.k | a.r	0.9627083544642882	q.o | k.a.r
+q.o.k.a.r.a.m	1	q.o.k | a.r.a.m	0.9054111634894422	q.o.k | a.r | a.m
+q.o.k.ch.?.d.y	1	q.o.k | ch | ? | d.y	0.5807181698875218	q.o.k.ch | ? | d.y
+q.o.k.ch.d.y	26	q.o.k | ch.d.y	0.9633748232930508	q.o | k.ch.d.y
+q.o.k.ch.e.d.y	23	q.o.k | ch.e.d.y	0.9886537045430616	q.o.k | ch | e.d.y
+q.o.k.ch.e.o.d.y	2	q.o.k | ch.e.o | d.y	0.29513346852306394	q.o.k | ch | e.o.d.y
+q.o.k.ch.e.y	17	q.o.k | ch.e.y	0.9843562384078323	q.o | k.ch.e.y
+q.o.k.e.ch.?	0	q.o.k.e | ch | ?	0.9960210471654765	q.o.k | e | ch | ?
+q.o.k.e.d.y	224	q.o.k | e.d.y	0.8481108884898331	q.o.k.e | d.y
+q.o.k.e.e.d.a.i.n	0	q.o.k | e.e.d | a.i.n	0.6531304123283599	q.o.k | e.e | d.a.i.n
+q.o.k.e.e.d.o.d.y	0	q.o.k | e.e.d | o.d.y	0.8486312265977801	q.o.k.e | e.d | o.d.y
+q.o.k.e.e.d.y	240	q.o.k | e.e.d.y	0.8171634884223957	q.o.k.e | e.d.y
+q.o.k.e.e.e.d.y	0	q.o.k.e | e.e.d.y	0.9924562988785691	q.o.k | e | e.e.d.y
+q.o.k.e.e.o	12	q.o.k | e.e.o	0.6446652457847591	q.o | k.e.e.o
+q.o.k.e.e.o.d.y	11	q.o.k.e | e.o.d.y	0.98397282537632	q.o.k | e.e.o | d.y
+q.o.k.e.e.y	236	q.o.k | e.e.y	0.9003927538937019	q.o.k.e | e.y
+q.o.k.e.o.l	34	q.o.k.e | o.l	0.8269113970596691	q.o.k | e.o.l
+q.o.k.o.d	5	q.o.k | o.d	0.9365041873420752	q.o.k | o | d
+q.o.k.o.d.a.i.i.n	0	q.o.k | o.d | a.i.i.n	0.9331595021883565	q.o.k | o | d | a.i.i.n
+q.o.k.o.h.e.y	0	q.o.k | o | h | e.y	0.43549975908634425	q.o.k | o | h.e | y
+q.o.k.o.l	72	q.o.k | o.l	0.9893168213956534	q.o | k.o.l
+q.o.k.o.l.k.ch.d.y	0	q.o.k | o.l | k.ch.d.y	0.5840297986762504	q.o.k | o.l.k | ch.d.y
+q.o.k.o.r	28	q.o.k | o.r	0.9878774265607879	q.o | k.o.r
+q.o.k.sh.e.o.y	0	q.o.k | sh.e.o | y	0.9592277076310156	q.o.k | sh.e | o.y
+q.o.k.y	115	q.o.k.y	0.780906602366658	q.o.k | y
+q.o.l	118	q.o.l	0.9848386084141348	q.o | l
+q.o.l.ch.e.e.y	1	q.o.l | ch.e.e.y	0.9084671971126426	q.o.l.ch | e.e.y
+q.o.p.?.i.i.n	0	q.o.p | ? | i.i.n	0.9932238010243353	q.o | p | ? | i.i.n
+q.o.p.?.y	0	q.o.p | ? | y	0.9935135947635473	q.o | p | ? | y
+q.o.p.ch.e.d.y	19	q.o.p | ch.e.d.y	0.6723138056031843	q.o.p.ch | e.d.y
+q.o.p.ch.e.o	1	q.o.p | ch.e.o	0.7968060805629135	q.o | p.ch.e.o
+q.o.p.ch.e.o.s	0	q.o.p | ch.e.o.s	0.861214980108853	q.o.p.ch | e.o.s
+q.o.p.ch.o.d.y	0	q.o.p | ch.o.d.y	0.5447579142182326	q.o.p.ch | o.d.y
+q.o.p.ch.o.l	2	q.o.p.ch | o.l	0.5118021777378452	q.o.p | ch.o.l
+q.o.s.a.i.n	0	q.o | s.a.i.n	0.9069859321087821	q.o | s | a.i.n
+q.o.t.?.e.o.l	0	q.o.t | ? | e.o.l	0.9809514274325937	q.o.t | ? | e | o.l
+q.o.t.a	0	q.o.t.a	0.8653836741628947	q.o.t | a
+q.o.t.a.i.?.n	1	q.o.t | a.i | ? | n	0.9106146095799469	q.o | t.a.i | ? | n
+q.o.t.a.i.i.n	48	q.o.t | a.i.i.n	0.9983082809111864	q | o.t | a.i.i.n
+q.o.t.a.i.n	46	q.o.t | a.i.n	0.9853001722449631	q.o | t.a.i.n
+q.o.t.a.l.y	3	q.o.t | a.l.y	0.831236506550838	q.o.t | a.l | y
+q.o.t.a.m	8	q.o.t | a.m	0.9454330525954613	q.o | t.a.m
+q.o.t.a.r	39	q.o.t | a.r	0.9402677785644115	q.o | t.a.r
+q.o.t.ch.d	1	q.o.t.ch | d	0.5059951755796293	q.o.t | ch.d
+q.o.t.ch.d.a.r	0	q.o.t | ch.d.a.r	0.5338310855803188	q.o.t.ch | d.a.r
+q.o.t.ch.d.y	14	q.o.t | ch.d.y	0.8640720111139691	q.o.t.ch | d.y
+q.o.t.ch.e.d	1	q.o.t | ch.e.d	0.924026193434579	q.o | t.ch.e.d
+q.o.t.ch.e.d.y	14	q.o.t | ch.e.d.y	0.9564354684536891	q.o.t.ch | e.d.y
+q.o.t.ch.e.e.d.y	2	q.o.t.ch | e.e.d.y	0.8161420045077963	q.o.t | ch | e.e.d.y
+q.o.t.ch.e.y	13	q.o.t | ch.e.y	0.9580789385354648	q.o | t.ch.e.y
+q.o.t.ch.o	7	q.o.t | ch.o	0.9006070000989508	q.o.t.ch | o
+q.o.t.ch.o.d.y	1	q.o.t | ch.o.d.y	0.9136687074120046	q.o.t.ch | o.d.y
+q.o.t.e.d	0	q.o.t.e | d	0.8120869059979186	q.o.t | e.d
+q.o.t.e.d.a.l	2	q.o.t.e | d.a.l	0.7144955113220133	q.o.t | e.d.a.l
+q.o.t.e.d.a.r	1	q.o.t.e | d.a.r	0.5755155035930952	q.o.t | e.d.a.r
+q.o.t.e.d.o.l	0	q.o.t.e | d.o.l	0.8510279771076843	q.o.t.e | d | o.l
+q.o.t.e.d.y	68	q.o.t | e.d.y	0.9038550397104669	q.o.t.e | d.y
+q.o.t.e.e.e.d.y	1	q.o.t.e | e.e.d.y	0.9845181558493998	q.o.t | e | e.e.d.y
+q.o.t.e.e.o.d.y	2	q.o.t.e | e.o.d.y	0.9660417574199581	q.o.t | e.e.o | d.y
+q.o.t.e.e.y	30	q.o.t | e.e.y	0.9435876764134082	q.o.t.e | e.y
+q.o.t.e.o.a.r	0	q.o.t.e | o.a.r	0.5703731658123122	q.o.t.e | o | a.r
+q.o.t.e.o.d.y	4	q.o.t | e.o.d.y	0.9333910551139976	q.o.t.e | o.d.y
+q.o.t.e.o.r	1	q.o.t.e | o.r	0.80371667313103	q.o.t | e.o.r
+q.o.t.e.y	16	q.o.t | e.y	0.6511267924088214	q.o.t.e | y
+q.o.t.o	3	q.o.t.o	0.6058923918158566	q.o.t | o
+q.o.t.o.d.y	5	q.o.t | o.d.y	0.9236999618107052	q.o.t.o | d.y
+q.o.t.o.l	33	q.o.t | o.l	0.9713461402483389	q.o | t.o.l
+q.o.t.o.r	22	q.o.t | o.r	0.9735364702868539	q.o | t.o.r
+q.o.t.y	67	q.o.t.y	0.8735025425359395	q.o.t | y
+r	99	r	1.0000000000000002	
+r.a.i.i.n	49	r | a.i.i.n	0.9994268290077833	r.a | i.i.n
+r.a.l.ch.s	0	r.a.l | ch.s	0.8202145149544415	r | a.l | ch.s
+r.a.m	7	r.a.m	0.9331563741110862	r | a.m
+r.ch.?.d.y	1	r.ch | ? | d.y	0.524449968653743	r | ch | ? | d.y
+r.ch.e.d.y	3	r | ch.e.d.y	0.9871869228574197	r.ch | e.d.y
+r.ch.s.y	0	r | ch.s | y	0.5126127441956048	r.ch | s.y
+r.l.a.i.i.n	0	r | l | a.i.i.n	0.999792851729558	r | l.a.i | i.n
+r.o.l	17	r.o.l	0.8278873930571529	r | o.l
+s	233	s	1.0	
+s.a.i.n	50	s.a.i.n	0.9111240467667799	s | a.i.n
+s.a.r	55	s.a.r	0.9416562309606517	s | a.r
+s.a.r.a.i.i.n	2	s.a.r | a.i.i.n	0.9416033442851489	s | a.r | a.i.i.n
+s.k.a.i.i.n	2	s | k | a.i.i.n	0.577323604352058	s.k | a.i.i.n
+s.o.e.s	0	s.o | e.s	0.7684818309207555	s | o.e | s
+s.o.l.p.ch.d	0	s.o.l | p.ch.d	0.8112580609722594	s | o.l | p.ch.d
+s.o.r	40	s.o.r	0.9171161209664059	s | o.r
+s.o.t.e.y	0	s | o.t.e.y	0.9167950881783716	s | o.t | e.y
+sh.a.l	12	sh.a.l	0.9274941765227899	sh | a.l
+sh.a.r	24	sh.a.r	0.9547413717128557	sh | a.r
+sh.d.o	0	sh.d | o	0.44335415873459216	sh | d.o
+sh.e.a.r	18	sh.e.a.r	0.9512557614670419	sh.e | a.r
+sh.e.d.a.r	4	sh.e | d.a.r	0.6276453090452271	sh.e.d | a.r
+sh.e.d.y	264	sh.e.d.y	0.9923084078787188	sh | e.d.y
+sh.e.e.k.a.s	0	sh.e.e.k | a.s	0.6960671669332735	sh.e.e | k.a.s
+sh.e.e.o.d.a.i.n	0	sh.e.e.o | d.a.i.n	0.9337700492137686	sh.e.e.o | d | a.i.n
+sh.e.e.y	103	sh.e.e.y	0.9823882961555277	sh | e.e.y
+sh.e.o.a.l	0	sh.e.o | a.l	0.9847825730288031	sh.e | o | a.l
+sh.e.o.e.e.d	0	sh.e.o | e.e.d	0.9403730751062863	sh.e | o.e.e.d
+sh.e.o.k.y	6	sh.e | o.k.y	0.37201240929181834	sh.e.o.k | y
+sh.e.o.l	68	sh.e.o.l	0.9756657466786985	sh.e | o.l
+sh.e.o.l.k.ch.y	0	sh.e.o.l | k.ch.y	0.9434516753250328	sh.e | o.l | k.ch.y
+sh.e.y	197	sh.e.y	0.9910180388219885	sh.e | y
+sh.o.?.y	0	sh.o | ? | y	0.9948789691138346	sh | o | ? | y
+sh.o.ckh.o.l	0	sh.o | ckh.o.l	0.9764736191152413	sh.o | ckh | o.l
+sh.o.d	7	sh.o.d	0.9105994350417501	sh.o | d
+sh.o.k.ch.y	4	sh.o | k.ch.y	0.5017856063940755	sh.o.k | ch.y
+sh.o.l	150	sh.o.l	0.9809074515516695	sh | o.l
+sh.o.l.k.e.e.ch.y	0	sh.o.l | k.e.e | ch.y	0.4990208353390353	sh.o | l.k.e.e | ch.y
+sh.o.o	0	sh.o | o	0.9948229373252477	sh | o | o
+sh.o.s	6	sh.o | s	0.8950739457923353	sh | o.s
+sh.o.t.e.o.l	0	sh.o | t.e.o.l	0.8323835601674404	sh.o.t | e.o.l
+sh.s.o.d.a.i.i.n	0	sh | s | o.d | a.i.i.n	0.6815257986550405	sh | s.o | d | a.i.i.n
+t.a.i.i.n	29	t | a.i.i.n	0.9978560880798184	t.a.i | i.n
+t.a.i.r	9	t.a.i.r	0.9794429986583898	t | a.i.r
+t.a.r	29	t.a.r	0.9800582376157178	t | a.r
+t.a.r.a.m	0	t.a.r | a.m	0.7926772277890394	t | a.r.a.m
+t.a.r.a.r	0	t.a.r | a.r	0.9385132592287122	t | a.r.a.r
+t.a.r.o.l	1	t.a.r | o.l	0.9733788710676764	t | a.r | o.l
+t.ch.d.y	8	t.ch.d.y	0.9723563458776057	t | ch.d.y
+t.ch.e.d.y	19	t | ch.e.d.y	0.7946642925574429	t.ch | e.d.y
+t.ch.o	4	t.ch.o	0.9444408083062965	t | ch.o
+t.ch.o.a.r	0	t.ch.o | a.r	0.9145053356829315	t | ch.o | a.r
+t.ch.o.d.a.i.r.o.s	0	t.ch.o.d | a.i.r | o.s	0.6184621554860059	t.ch.o | d.a.i.r | o.s
+t.e.d.ch.e.o	0	t.e.d | ch.e.o	0.9198984559357982	t.e | d.ch.e.o
+t.e.e.e.d.y	2	t.e.e | e.d.y	0.5114084242670712	t.e | e.e.d.y
+t.e.e.o	0	t.e.e.o	0.9935454772331442	t.e.e | o
+t.e.e.o.a.r	0	t.e.e.o | a.r	0.9829985327119664	t.e.e | o.a.r
+t.e.o.a.r	0	t.e.o | a.r	0.9167223812304499	t.e | o.a.r
+t.e.o.s	0	t.e.o | s	0.4389707061362033	t | e.o.s
+t.o.k.a.r.y	0	t | o.k.a.r | y	0.8224212378889698	t.o | k.a.r | y
+t.sh.?.o.d.a.r	0	t.sh | ? | o.d.a.r	0.8955446968992208	t.sh | ? | o | d.a.r
+t.sh.e.d.y	7	t | sh.e.d.y	0.7895012859916313	t.sh | e.d.y
+y	171	y	1.0000000000000002	
+y.ch.e.d.a.r	0	y.ch.e | d.a.r	0.4007088436323839	y.ch.e.d | a.r
+y.ch.e.e.o.d.a.i.i.n	0	y | ch.e.e.o | d | a.i.i.n	0.4596993587663829	y.ch.e.e | o.d | a.i.i.n
+y.ch.e.o.d	0	y | ch.e.o.d	0.7882200812552447	y.ch.e.o | d
+y.ch.e.o.d.y	1	y.ch.e.o | d.y	0.5116037286259643	y.ch | e.o.d.y
+y.k.?.e.o.l	1	y.k | ? | e.o.l	0.9600504510325094	y | k | ? | e.o.l
+y.k.a.i.i.n	21	y.k | a.i.i.n	0.976392767337981	y | k | a.i.i.n
+y.k.a.r	21	y.k.a.r	0.9173293303088181	y | k.a.r
+y.k.ch.e.sh.d	0	y.k | ch.e | sh.d	0.28206304081362005	y.k.ch.e | sh.d
+y.k.e.o.d.a.i.i.n	0	y | k.e.o.d | a.i.i.n	0.6255578771037873	y.k.e.o | d | a.i.i.n
+y.k.e.o.e.sh.y	0	y.k.e | o.e | sh.y	0.5969055665644794	y.k.e.o | e | sh.y
+y.p.ch.e.d.y	7	y.p.ch | e.d.y	0.5193586761361562	y.p | ch.e.d.y
+y.p.ch.e.e.d.y	0	y.p.ch | e.e.d.y	0.7531447511196971	y.p.ch.e | e.d.y
+y.t.a.i.i.n	18	y.t | a.i.i.n	0.9752309374918874	y | t | a.i.i.n
+y.t.a.r	12	y.t.a.r	0.8858652576173992	y | t.a.r
+y.t.e.d.sh.e.d.y	0	y.t.e | d | sh.e.d.y	0.6457319093692309	y | t.e.d | sh.e.d.y

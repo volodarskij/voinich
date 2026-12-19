@@ -1,0 +1,66 @@
+"""Exploration only. Hold source text fixed. Shuffle *which second token* follows each
+first token among edges in the manuscript. This is a conditional null on ordered pairs."""
+from links import *
+import numpy as np
+def run():
+ L=[];tops=[]
+ for ed,join in product(FILES,[0,1]):
+  R=[r for r in read(ed,join) if r.kind in ('P0','P1') and r.q=='T']
+  W=defaultdict(set)
+  for r in R:
+    for x in set(r.words):
+     for i in range(5,len(x)+1):W[x[-i:]].add(r.p)
+  def options(u,p):
+    return {i:W[u[-i:]]-{p} for i in range(5,len(u)) if W[u[-i:]]-{p}}
+  K=list(pairs(R))
+  U=[options(u,r.p) for r,i,u,v in K]
+  V=[options(v,r.p) for r,i,u,v in K]
+  good1=[i for i,x in enumerate(U) if x]; good2=[j for j,y in enumerate(V) if y]
+  # Test all pairs of distinct source sides, both left extensions nonempty.
+  for model in ['page','role','length','both','full']:
+   def group(i):
+    r,j,u,v=K[i]
+    roles=('first' if j==0 and r.start else 'restart' if j==0 else 'inside',j+2==len(r.words))
+    c=(r.p,roles,min(10,len(v)))
+    return {'page':c[:1],'role':c[1:2],'length':c[2:],'both':c[1:],'full':c}[model]
+   # When shuffling across pages re-evaluate source exclusion for that destination.
+   G=defaultdict(list)
+   for i in range(len(K)):G[group(i)].append(i)
+   rng=np.random.default_rng(41388)
+   nr=5000
+   mx=np.zeros(nr+1,dtype=int);n17=np.zeros(nr+1,dtype=int)
+   for g,I in G.items():
+    # Build edges only where a maximum of at least 14 is possible.
+    A=[i for i in I if U[i] and max(U[i])>=5]
+    if not A:continue
+    scores=np.zeros((len(A),len(I)),dtype=np.int8)
+    for t,i in enumerate(A):
+     if max(U[i])+max(len(K[j][3])-1 for j in I)<14:continue
+     for z,j in enumerate(I):
+      y=K[j][3]
+      if len(y)-1+max(U[i])<14:continue
+      D=options(y,K[i][0].p)
+      scores[t,z]=max((a+b for a,S in U[i].items() for b,Q in D.items() if len(S|Q)>=2),default=0)
+    if scores.max()<14:continue
+    ids=np.where(scores.max(axis=1)>=14)[0]
+    # The marginal distribution of the columns consumed by these rows is
+    # a uniform random sample without replacement.
+    for t in ids:
+     pi=I.index(A[t]);s=int(scores[t,pi])
+     if s>=17 and model=='page':
+      r,k,u,v=K[A[t]]
+      tops.append(dict(ed=ed,join=join,loc=r.name,k=k+1,u=u,v=v,max=s,page_slots=len(I),eligible=int((scores[t]>=17).sum())))
+    active=np.array([I.index(A[t]) for t in ids])
+    z0=scores[ids,active];mx[0]=max(mx[0],z0.max());n17[0]+=(z0>=17).sum()
+    # Sparse Fisher-Yates sampling of n columns with n much smaller than the block size
+    draw=rng.integers(len(I),size=(len(ids),nr))
+    for k in range(1,len(ids)):
+     bad=(draw[k]==draw[:k]).any(axis=0)
+     while bad.any():
+      draw[k,bad]=rng.integers(len(I),size=bad.sum())
+      bad=(draw[k]==draw[:k]).any(axis=0)
+    vv=scores[ids[:,None],draw]
+    mx[1:]=np.maximum(mx[1:],vv.max(axis=0));n17[1:]+=(vv>=17).sum(axis=0)
+   L.append(dict(ed=ed,join=join,model=model,edges=len(K),raw=int(mx[0]),n=int(n17[0]),nshuf=nr,**{'ge%d'%q:int((mx[1:]>=q).sum()) for q in range(14,19)},at_least_as_many=int((n17[1:]>=n17[0]).sum())))
+ write(T/'shift.tsv',L);write(T/'top.tsv',tops)
+if __name__=='__main__':run()

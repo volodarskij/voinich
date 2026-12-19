@@ -1,0 +1,18 @@
+same matched IT cut 39
+score (13, 0.03125, 'A=0 B=2 D=3 E=0 F=3 G=3 O=2 S=0')
+mean width 2.388, px 58.72 letters [('a', 2), ('c', 10), ('d', 8), ('o', 8), ('r', 1), ('s', 7), ('y', 3)] qo 0 value 18
+mean width 2.286, px 55.15 letters [('c', 15), ('d', 3), ('e', 1), ('k', 1), ('l', 1), ('o', 11), ('q', 2), ('s', 3), ('y', 2)] qo 2 value 5
+Y/d/s (10, 0.03125) lower-qo (2, 0.25) lower-k/t (1, 0.5)
+broad matched IT cut 65
+score (13, 0.105469, 'A=3 B=-1 D=1 E=0 F=7 G=4 O=1 Q=1 S=-3')
+mean width 2.932, px 72.58 letters [('a', 4), ('c', 15), ('d', 14), ('o', 15), ('r', 1), ('s', 10), ('y', 6)] qo 0 value 30
+mean width 2.762, px 66.00 letters [('c', 21), ('d', 8), ('e', 1), ('k', 2), ('o', 17), ('q', 2), ('r', 1), ('s', 6), ('y', 7)] qo 2 value 17
+Y/d/s (9, 0.179688) lower-qo (2, 0.25) lower-k/t (2, 0.5)
+join False 197
+join True 197
+lost [('f23v.4', 1), ('f55v.8', 1)] gained [('f7v.8', 1), ('f8r.11', 1)]
+outside []
+outside []
+raw 200 raw only [('f29v.9', 1), ('f34r.7', 2), ('f51v.6', 1)] read only []
+ZL rays [(13, 'dary'), (14, 'cheky'), (15, 'odcheey'), (16, 'chockhy'), (17, 'ockey'), (18, 'koldy'), (19, 'dy'), (20, 'olcheeg'), (21, 'oty'), (22, 'chedaly'), (23, 's'), (24, 'cheedals'), (25, 'daiiin'), (26, 'keey'), (27, 'dairal'), (28, 'aral'), (29, 'aroky')]
+IT rays [(13, 'dary'), (14, ''), (15, 'odreeey'), (16, 'cheockhy'), (17, 'oekey'), (18, 'koldy'), (19, 'oekaody'), (20, 'oloesdr'), (21, 'oty'), (22, 'chedaly'), (23, 'chokeear'), (24, 'dals'), (25, 'doiir'), (26, 'okeey'), (27, 'dairal'), (28, 'aral'), (29, 'aroka')]

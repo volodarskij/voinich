@@ -1,0 +1,346 @@
+{
+  "hashes": {
+    "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5"
+  },
+  "split": {
+    "exploration": {
+      "n": 13,
+      "counts": {
+        "same_first": 0,
+        "same_last": 0,
+        "same_any": 0,
+        "reverse_first": 2,
+        "reverse_last": 0,
+        "reverse_any": 2,
+        "offset-2_first": 0,
+        "offset-2_last": 0,
+        "offset-2_any": 0,
+        "offset-1_first": 1,
+        "offset-1_last": 0,
+        "offset-1_any": 1,
+        "offset+1_first": 1,
+        "offset+1_last": 0,
+        "offset+1_any": 1,
+        "offset+2_first": 0,
+        "offset+2_last": 0,
+        "offset+2_any": 0
+      },
+      "exact_permutations": {
+        "0": 5308934400,
+        "1": 878169600,
+        "2": 39916800
+      },
+      "raw_tail": 0.00641025641025641,
+      "seed": 40827,
+      "sensitivity": {
+        "unrestricted": {
+          "trials": 100000,
+          "reverse_first_ge": 658,
+          "maximum_ge": 4486,
+          "maximum_rate": 0.04486955130448696
+        },
+        "within_pharma_page": {
+          "trials": 100000,
+          "reverse_first_ge": 49969,
+          "maximum_ge": 74970,
+          "maximum_rate": 0.7497025029749702
+        }
+      },
+      "local_label_pools": {
+        "28": {
+          "size": 6,
+          "matching": []
+        },
+        "50": {
+          "size": 5,
+          "matching": []
+        },
+        "54": {
+          "size": 5,
+          "matching": []
+        },
+        "80": {
+          "size": 22,
+          "matching": []
+        },
+        "94": {
+          "size": 22,
+          "matching": []
+        },
+        "95": {
+          "size": 16,
+          "matching": [
+            "otoldy"
+          ]
+        },
+        "116": {
+          "size": 13,
+          "matching": []
+        },
+        "133": {
+          "size": 10,
+          "matching": [
+            "opchor"
+          ]
+        },
+        "136": {
+          "size": 10,
+          "matching": []
+        },
+        "212": {
+          "size": 2,
+          "matching": []
+        },
+        "213": {
+          "size": 2,
+          "matching": []
+        },
+        "225": {
+          "size": 11,
+          "matching": []
+        },
+        "240": {
+          "size": 4,
+          "matching": []
+        }
+      },
+      "independent_replacement_tail": 0.00625
+    },
+    "additional": {
+      "same_first": 0,
+      "same_last": 0,
+      "same_any": 0,
+      "reverse_first": 0,
+      "reverse_last": 0,
+      "reverse_any": 0,
+      "offset-2_first": 0,
+      "offset-2_last": 0,
+      "offset-2_any": 0,
+      "offset-1_first": 0,
+      "offset-1_last": 0,
+      "offset-1_any": 0,
+      "offset+1_first": 0,
+      "offset+1_last": 0,
+      "offset+1_any": 0,
+      "offset+2_first": 0,
+      "offset+2_last": 0,
+      "offset+2_any": 0
+    },
+    "first_page": [
+      {
+        "edition": "ZL",
+        "tags": {
+          "P0": 24,
+          "Pt": 4
+        },
+        "three_word_phrase_P0": [
+          "f1r.4"
+        ],
+        "endings": {
+          "f1r.6": "ydaraishy",
+          "f1r.10": "dain.os.teody",
+          "f1r.21": "otol.daiiin",
+          "f1r.28": "dchaiin"
+        },
+        "proposed_anchors": {
+          "f15v.1": "poror.orshy.choiin.dtchan.opchordy",
+          "f68r3.11": "doaro",
+          "f41v.1": "keer[e:o]dal",
+          "f2r.1": "kydainy.ypchol.daiin.otchal<->ypchaiin.ckholsy",
+          "f2r.8": "kydain.shaiin.qoy.s.shol.fodan<->yksh.olsheey.daiildy"
+        }
+      },
+      {
+        "edition": "IT",
+        "tags": {
+          "P0": 24,
+          "Pt": 4
+        },
+        "three_word_phrase_P0": [],
+        "endings": {
+          "f1r.6": "ydaraishy",
+          "f1r.10": "dain.os.teody",
+          "f1r.21": "otol.daiiin",
+          "f1r.28": "dchaiin"
+        },
+        "proposed_anchors": {
+          "f15v.1": "poror.orshy.choiin.dtchan.opchor.dy",
+          "f68r3.11": "doaro",
+          "f41v.1": "keerodal",
+          "f2r.1": "kydainy.ypchol.daiin.otchal<->ypchaiin.ckholsy",
+          "f2r.8": "kydain.shaiin.qoy.s.shol.fodan<->yksh.olsheey.daiildy"
+        }
+      }
+    ]
+  },
+  "join": {
+    "exploration": {
+      "n": 13,
+      "counts": {
+        "same_first": 0,
+        "same_last": 0,
+        "same_any": 0,
+        "reverse_first": 2,
+        "reverse_last": 0,
+        "reverse_any": 2,
+        "offset-2_first": 0,
+        "offset-2_last": 0,
+        "offset-2_any": 0,
+        "offset-1_first": 1,
+        "offset-1_last": 0,
+        "offset-1_any": 1,
+        "offset+1_first": 1,
+        "offset+1_last": 0,
+        "offset+1_any": 1,
+        "offset+2_first": 0,
+        "offset+2_last": 0,
+        "offset+2_any": 0
+      },
+      "exact_permutations": {
+        "0": 5308934400,
+        "1": 878169600,
+        "2": 39916800
+      },
+      "raw_tail": 0.00641025641025641,
+      "seed": 40827,
+      "sensitivity": {
+        "unrestricted": {
+          "trials": 100000,
+          "reverse_first_ge": 658,
+          "maximum_ge": 4486,
+          "maximum_rate": 0.04486955130448696
+        },
+        "within_pharma_page": {
+          "trials": 100000,
+          "reverse_first_ge": 49969,
+          "maximum_ge": 74970,
+          "maximum_rate": 0.7497025029749702
+        }
+      },
+      "local_label_pools": {
+        "28": {
+          "size": 6,
+          "matching": []
+        },
+        "50": {
+          "size": 5,
+          "matching": []
+        },
+        "54": {
+          "size": 5,
+          "matching": []
+        },
+        "80": {
+          "size": 22,
+          "matching": []
+        },
+        "94": {
+          "size": 22,
+          "matching": []
+        },
+        "95": {
+          "size": 16,
+          "matching": [
+            "otoldy"
+          ]
+        },
+        "116": {
+          "size": 13,
+          "matching": []
+        },
+        "133": {
+          "size": 10,
+          "matching": [
+            "opchor"
+          ]
+        },
+        "136": {
+          "size": 10,
+          "matching": []
+        },
+        "212": {
+          "size": 2,
+          "matching": []
+        },
+        "213": {
+          "size": 2,
+          "matching": []
+        },
+        "225": {
+          "size": 11,
+          "matching": []
+        },
+        "240": {
+          "size": 4,
+          "matching": []
+        }
+      },
+      "independent_replacement_tail": 0.00625
+    },
+    "additional": {
+      "same_first": 0,
+      "same_last": 0,
+      "same_any": 0,
+      "reverse_first": 0,
+      "reverse_last": 0,
+      "reverse_any": 0,
+      "offset-2_first": 0,
+      "offset-2_last": 0,
+      "offset-2_any": 0,
+      "offset-1_first": 0,
+      "offset-1_last": 0,
+      "offset-1_any": 0,
+      "offset+1_first": 0,
+      "offset+1_last": 0,
+      "offset+1_any": 0,
+      "offset+2_first": 0,
+      "offset+2_last": 0,
+      "offset+2_any": 0
+    },
+    "first_page": [
+      {
+        "edition": "ZL",
+        "tags": {
+          "P0": 24,
+          "Pt": 4
+        },
+        "three_word_phrase_P0": [],
+        "endings": {
+          "f1r.6": "ydaraishy",
+          "f1r.10": "dain.os.teody",
+          "f1r.21": "otol.daiiin",
+          "f1r.28": "dchaiin"
+        },
+        "proposed_anchors": {
+          "f15v.1": "poror.orshy.choiin.dtchan.opchordy",
+          "f68r3.11": "doaro",
+          "f41v.1": "keer[e:o]dal",
+          "f2r.1": "kydainy.ypchol.daiin.otchal<->ypchaiin.ckholsy",
+          "f2r.8": "kydain.shaiin.qoy.s.shol.fodan<->yksh.olsheey.daiildy"
+        }
+      },
+      {
+        "edition": "IT",
+        "tags": {
+          "P0": 24,
+          "Pt": 4
+        },
+        "three_word_phrase_P0": [],
+        "endings": {
+          "f1r.6": "ydaraishy",
+          "f1r.10": "dain.os.teody",
+          "f1r.21": "otol.daiiin",
+          "f1r.28": "dchaiin"
+        },
+        "proposed_anchors": {
+          "f15v.1": "poror.orshy.choiin.dtchan.opchor.dy",
+          "f68r3.11": "doaro",
+          "f41v.1": "keerodal",
+          "f2r.1": "kydainy.ypchol.daiin.otchal<->ypchaiin.ckholsy",
+          "f2r.8": "kydain.shaiin.qoy.s.shol.fodan<->yksh.olsheey.daiildy"
+        }
+      }
+    ]
+  }
+}

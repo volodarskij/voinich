@@ -1,0 +1,122 @@
+source	page	length	start	end	Lf	P	Lf_hits	P_hits	P_n	standardized_control
+ZL	f88r	4	o	l	osal okol	okol ofal	2	2	2	2.0
+ZL	f88r	5	o	r	oldar	oteor	1	1	1	1.0
+ZL	f88r	4	d	y	dary	dory	1	1	1	1.0
+ZL	f88r	4	o	m	oram	otam	1	1	1	1.0
+ZL	f88r	6	s	y	sorory	sheoky	0	1	1	1.0
+ZL	f88v	8	c	y	cheocthy	chocthey cheockhy cheockhy	1	3	3	1.0
+ZL	f88v	6	c	r	cpheor	chkeor chokar	1	1	2	0.5
+ZL	f88v	7	c	y	cheosdy	chockhy cpheody checkhy	0	3	3	1.0
+ZL	f88v	6	o	n	okaiin	oraiin odaiin olaiin	1	3	3	1.0
+ZL	f88v	7	o	y	otydary otdordy	oteeody	0	1	1	2.0
+ZL	f89r2	4	d	y	doly	deey	1	1	1	1.0
+ZL	f89r2	7	o	r	opcheor	opcheor	0	0	1	0.0
+ZL	f89r2	6	c	y	cheody	chaldy cheedy choldy cheody cheoky chckhy chchky	1	6	7	0.857143
+ZL	f89r2	7	o	n	oporain	oldaiin oldaiin	0	2	2	1.0
+ZL	f89r2	5	s	r	sodar	sheor	1	1	1	1.0
+ZL	f89r2	6	o	l	ofakal	otchol okeeol ocheol	0	2	3	0.666667
+ZL	f89r2	6	o	y	otalsy	oeckhy ockhey okeeey	1	2	3	0.666667
+ZL	f89v2	5	s	l	sheol	sheol	1	1	1	1.0
+ZL	f89v2	6	c	y	chtchy	chcthy	1	1	1	1.0
+ZL	f89v1	7	o	y	otoikhy	octhody	0	1	1	1.0
+ZL	f89v1	8	d	y	darshody	daldaldy	0	0	1	0.0
+ZL	f99r	4	o	r	okor	orar okor	1	2	2	1.0
+ZL	f99r	5	o	y	okary oekey	okeey okoly okeey okeey okeey okesy okeey	2	6	7	1.714286
+ZL	f99r	5	o	o	okolo	opsho	0	0	1	0.0
+ZL	f99r	6	o	y	otoldy okeoly	oteody okeoly opchey okoldy okeeey ockhey okeeey octhey	2	8	8	2.0
+ZL	f99r	5	c	y	choky	chory cheey chody ckhey ckhey choly ckhey ckhey chody	1	9	9	1.0
+ZL	f99r	4	o	o	oaro	okeo	0	1	1	1.0
+ZL	f99r	8	c	y	cheotchy	checkhey	0	1	1	1.0
+ZL	f99r	3	d	r	dar	dar dor	1	2	2	1.0
+ZL	f99v	6	o	y	otoldy okechy	ockhey okoldy okeedy okeeey okchey okeody olaldy	2	7	7	2.0
+ZL	f99v	4	o	y	oldy olsy olky	otey oldy	3	2	2	3.0
+ZL	f99v	5	o	y	otaly otoky osary	oteey olshy okoly	1	3	3	3.0
+ZL	f99v	4	o	l	otal	otol okol okol okal okol okol okal	1	7	7	1.0
+ZL	f99v	8	o	y	oeeesary	okaldaly	0	0	1	0.0
+ZL	f99v	4	s	y	sary	shey	1	1	1	1.0
+ZL	f99v	6	d	m	doldam	doldam	0	0	1	0.0
+ZL	f100r	5	o	r	otear	odeor	1	0	1	0.0
+ZL	f100r	7	c	y	chofary	chekeey cholody	0	2	2	1.0
+ZL	f100r	5	s	y	soity	sheey sheey	0	2	2	1.0
+ZL	f100r	4	o	l	orol	otal	1	1	1	1.0
+ZL	f100r	5	o	l	oteol	okeol	1	1	1	1.0
+ZL	f100v	6	y	l	ytchol	ykeeol	1	1	1	1.0
+ZL	f101v	4	o	l	otol okol	otal	2	1	1	2.0
+ZL	f101v	5	d	r	dokor	dorar deeor	0	0	2	0.0
+ZL	f101v	4	o	r	orar odor	okor olor	2	2	2	2.0
+ZL	f101v	6	o	r	otarar	olchor oralar	1	0	2	0.0
+ZL	f101v	5	o	y	otoly	okody okeey okeey okeey okeey	1	5	5	1.0
+ZL	f101v	6	s	y	soraly	sheody	0	1	1	1.0
+ZL	f101v	6	o	n	olaran	oraiin odaiin oraiin olaiin oraiin	0	5	5	1.0
+ZL	f102v2	4	o	r	oror	oiir	1	1	1	1.0
+ZL	f102v2	5	s	y	sachy	sheey sheey	0	2	2	1.0
+ZL	f102v2	5	o	s	okeos	oeees oiees	1	1	2	0.5
+ZL	f102v2	5	o	y	otory okody opchy	oteey okeey okeey	3	3	3	3.0
+ZL	f102v2	5	c	r	cheor	cheor cheor cheor	1	3	3	1.0
+ZL	f102v2	8	o	y	okoroeey	okeoroly	0	0	1	0.0
+ZL	f102v2	5	s	l	sarol	sheol	1	1	1	1.0
+ZL	f102v2	2	o	s	os	os	1	1	1	1.0
+ZL	f102v2	5	o	n	osain	orain	1	1	1	1.0
+ZL	f102v1	6	o	y	okeody okeody	ockhey okeody oteody	2	3	3	2.0
+ZL	f102v1	5	y	y	ypary	ykeey ychey	0	2	2	1.0
+ZL	f102v1	8	o	y	opchytcy	oroikhey	0	0	1	0.0
+IT	f88r	4	o	l	oral okol	okol ofal	2	2	2	2.0
+IT	f88r	5	o	r	oldar	oteor	1	1	1	1.0
+IT	f88r	4	d	y	dary	dory	1	1	1	1.0
+IT	f88r	4	o	m	oram	otam	1	1	1	1.0
+IT	f88r	6	s	y	sorory	sheoky	0	1	1	1.0
+IT	f88v	8	c	y	cheocthy	chocthey cheockhy cheockhy	1	3	3	1.0
+IT	f88v	6	c	r	cpheor	chkeor chokar	1	1	2	0.5
+IT	f88v	7	c	y	cheosdy	chockhy cpheody checkhy	0	3	3	1.0
+IT	f88v	6	o	n	okaiin	oraiin odoiin olaiin	1	2	3	0.666667
+IT	f88v	7	o	y	otydary otdordy	oteeody	0	1	1	2.0
+IT	f89r2	4	d	y	doly	deey	0	1	1	1.0
+IT	f89r2	7	o	r	opcheor	opcheor	0	0	1	0.0
+IT	f89r2	6	c	y	cheody	choldy cheedy choldy cheody cheoky chckhy	1	6	6	1.0
+IT	f89r2	7	o	n	oforain	oldaiin	0	1	1	1.0
+IT	f89r2	5	s	r	sodar	sheor	1	1	1	1.0
+IT	f89r2	6	o	l	ofakal	otchol okeeol	0	2	2	1.0
+IT	f89r2	6	o	y	otalsy	ockhey	1	1	1	1.0
+IT	f89v2	5	s	l	sheol	sheol	1	1	1	1.0
+IT	f89v2	8	d	n	dydariin	daldaiin	0	1	1	1.0
+IT	f89v2	6	c	y	chtody	chcthy	1	1	1	1.0
+IT	f89v1	7	o	y	otoikhy	octhody	0	1	1	1.0
+IT	f99r	5	o	y	okary okary oekey	okeey okoly okeey okeey okeey okesy okeey	3	6	7	2.571429
+IT	f99r	4	o	r	okor	orar okor	1	2	2	1.0
+IT	f99r	5	s	l	salol	sheol sheol sheol sheol sheol	1	5	5	1.0
+IT	f99r	5	o	o	okolo	opsho	0	0	1	0.0
+IT	f99r	6	o	y	otoldy okeoly	oteody okeoly opchey okoldy okeeey okeeey octhey	2	7	7	2.0
+IT	f99r	5	c	y	choky	chory cheey chody ckhey ckhey choly ckhey ckhey chody	1	9	9	1.0
+IT	f99r	4	o	o	oaro	okeo	0	1	1	1.0
+IT	f99r	8	c	y	cheotchy chockhhy	checkhey	0	1	1	2.0
+IT	f99r	3	d	r	dor	dor dor	1	2	2	1.0
+IT	f99v	6	o	y	otoldy okechy	ockhey okoldy okeedy okeeey okchey okeody olaldy	2	7	7	2.0
+IT	f99v	4	o	y	oldy olsy olky	otey oldy	3	2	2	3.0
+IT	f99v	5	o	y	otaly otoky osary	oteey olshy okoly	1	3	3	3.0
+IT	f99v	4	o	l	otal	otol okol okol okol okol okol okal	1	7	7	1.0
+IT	f99v	8	o	y	oeeesary	okoldaly	0	0	1	0.0
+IT	f99v	4	s	y	sory	shey shey	1	2	2	1.0
+IT	f100r	5	o	r	otear	odeor	1	0	1	0.0
+IT	f100r	7	c	y	chofary	chekeey cholody	0	2	2	1.0
+IT	f100r	5	o	o	osaro	oreso	0	0	1	0.0
+IT	f100r	5	s	y	soity	sheey	0	1	1	1.0
+IT	f100r	4	o	l	orol	otal	1	1	1	1.0
+IT	f100r	5	o	l	oteol	okeol	1	1	1	1.0
+IT	f100v	6	y	l	ytchol	ykeeol	1	1	1	1.0
+IT	f101v	4	o	l	otal okol	otal	2	1	1	2.0
+IT	f101v	5	d	r	dokor	dorar deeor	0	1	2	0.5
+IT	f101v	4	o	r	orar odor	okor olor	2	2	2	2.0
+IT	f101v	6	o	r	otorar	olchor olchor oralar	0	0	3	0.0
+IT	f101v	6	s	y	soraly	sheody	0	1	1	1.0
+IT	f101v	6	o	n	olaran	oraiin odaiin oraiin olaiin oraiin	0	5	5	1.0
+IT	f102v2	4	o	r	oror	oeor okar	1	2	2	1.0
+IT	f102v2	5	s	y	sachy	sheey sheey	0	2	2	1.0
+IT	f102v2	5	o	s	okeos	oeees oteos	1	2	2	1.0
+IT	f102v2	5	o	y	otory okody opchy	oreey oteey okeey okeey	3	3	4	2.25
+IT	f102v2	5	c	r	cheor	cheor cheor cheor	1	3	3	1.0
+IT	f102v2	5	s	l	sarol	sheol	1	1	1	1.0
+IT	f102v2	7	o	y	okockhy	oeoikhy odeeeey	0	0	2	0.0
+IT	f102v2	4	o	n	oran	oiin oiin	0	2	2	1.0
+IT	f102v1	6	o	y	okeody	ockhey okeody oteody	1	3	3	1.0
+IT	f102v1	5	y	y	ypory	ykeey ychey	0	2	2	1.0
+IT	f102v1	8	o	y	opchytcy	orockhey	0	0	1	0.0

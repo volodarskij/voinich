@@ -1,0 +1,7 @@
+version	id	para	nlines	line	line_before	line_after	before	after	eva_before	eva_after	midpoint	left	right
+ZL_split	f104r.28	f104r.27-29	3	2	3	10	14	18	78	80	0.44118	pchedar qokaiin qotaiin dl ral cheodl cphaiin daiin ar qekeeey qoparaiin olcheear chedar or	olkeechy or char cheeo l s or or aiin atam ysheodaiin shody yteedy cheedar or air cheoltar arodly
+ZL_split	f114v.21	f114v.20-22	3	2	5	4	15	12	85	73	0.55357	tshedain qotchody qokol shedy qokchedy daiin qofchdar chdor chdy dary dair cheeo chy chdaiin qokedy	qokchdy otedal dain aral ychedar shod qokaiin qotchey chockhy olkedy otechy ykedckhy
+ZL_join	f104r.28	f104r.27-29	3	2	3	8	14	15	78	80	0.48333	pchedar qokaiin qotaiin dl ral cheodl cphaiin daiin ar qekeeey qoparaiin olcheear chedar or	olkeechy or char cheeol s or oraiin atam ysheodaiin shody yteedy cheedar orair cheoltar arodly
+ZL_join	f114v.21	f114v.20-22	3	2	5	4	15	12	85	73	0.55357	tshedain qotchody qokol shedy qokchedy daiin qofchdar chdor chdy dary dair cheeo chy chdaiin qokedy	qokchdy otedal dain aral ychedar shod qokaiin qotchey chockhy olkedy otechy ykedckhy
+IT_split	f104r.28	f104r.27-29	3	2	3	8	14	17	78	80	0.45312	pchedar qokaiin qotaiin dl ral cheodl cphaiin daiin ar qekeeey qoparaiin olcheear chedar or	olkeechy or char cheeol sor or aiin otam ysheo daiin shody yteedy cheedar or air cheoltar arodly
+IT_split	f114v.21	f114v.20-22	3	2	5	4	15	12	85	73	0.55357	tshedain qotchody qokol shedy qokchedy daiin qofchdar chdor chdy dary dair cheeo chy chdaiin qokedy	qokchdy otedal dain aral ychedar shod qokaiin qotchey chockhy olkedy otechy ykedckhy

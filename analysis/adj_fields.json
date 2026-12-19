@@ -1,0 +1,2247 @@
+{
+ "adj_like": [
+  {
+   "w": "chdaiin",
+   "attach": 0.25,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 2,
+    "pharma": 4,
+    "recipes": 10
+   },
+   "pos": {}
+  },
+  {
+   "w": "lshey",
+   "attach": 0.312,
+   "asym": 0.6,
+   "sec": {
+    "bio": 7,
+    "recipes": 9
+   },
+   "pos": {}
+  },
+  {
+   "w": "aiir",
+   "attach": 0.357,
+   "asym": 0.2,
+   "sec": {
+    "herbal": 4,
+    "astro": 7,
+    "cosmo": 3,
+    "recipes": 14
+   },
+   "pos": {
+    "внешнее-кольцо": 1
+   }
+  },
+  {
+   "w": "okair",
+   "attach": 0.421,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 7,
+    "astro": 1,
+    "bio": 2,
+    "pharma": 1,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "cheeo",
+   "attach": 0.263,
+   "asym": 0.6,
+   "sec": {
+    "herbal": 1,
+    "recipes": 18
+   },
+   "pos": {}
+  },
+  {
+   "w": "chokaiin",
+   "attach": 0.267,
+   "asym": 0.5,
+   "sec": {
+    "herbal": 6,
+    "astro": 1,
+    "cosmo": 1,
+    "pharma": 1,
+    "recipes": 6
+   },
+   "pos": {}
+  },
+  {
+   "w": "chckhey",
+   "attach": 0.233,
+   "asym": 0.714,
+   "sec": {
+    "herbal": 5,
+    "bio": 8,
+    "cosmo": 2,
+    "pharma": 2,
+    "recipes": 13
+   },
+   "pos": {}
+  },
+  {
+   "w": "qopchdy",
+   "attach": 0.25,
+   "asym": 0.5,
+   "sec": {
+    "herbal": 2,
+    "bio": 1,
+    "pharma": 1,
+    "recipes": 12
+   },
+   "pos": {}
+  },
+  {
+   "w": "teol",
+   "attach": 0.25,
+   "asym": 0.5,
+   "sec": {
+    "herbal": 2,
+    "bio": 5,
+    "pharma": 5,
+    "recipes": 4
+   },
+   "pos": {}
+  },
+  {
+   "w": "lkaiin",
+   "attach": 0.229,
+   "asym": 0.636,
+   "sec": {
+    "bio": 6,
+    "cosmo": 3,
+    "recipes": 39
+   },
+   "pos": {}
+  },
+  {
+   "w": "qotchdy",
+   "attach": 0.318,
+   "asym": 0.143,
+   "sec": {
+    "herbal": 3,
+    "bio": 1,
+    "cosmo": 5,
+    "pharma": 2,
+    "recipes": 11
+   },
+   "pos": {}
+  },
+  {
+   "w": "shed",
+   "attach": 0.389,
+   "asym": -0.143,
+   "sec": {
+    "herbal": 3,
+    "bio": 5,
+    "recipes": 10
+   },
+   "pos": {}
+  },
+  {
+   "w": "cheos",
+   "attach": 0.243,
+   "asym": 0.333,
+   "sec": {
+    "herbal": 11,
+    "astro": 3,
+    "cosmo": 1,
+    "pharma": 10,
+    "recipes": 12
+   },
+   "pos": {}
+  },
+  {
+   "w": "daiir",
+   "attach": 0.2,
+   "asym": 0.6,
+   "sec": {
+    "herbal": 12,
+    "astro": 8,
+    "cosmo": 1,
+    "pharma": 2,
+    "recipes": 2
+   },
+   "pos": {
+    "внутреннее-кольцо": 3
+   }
+  },
+  {
+   "w": "pol",
+   "attach": 0.211,
+   "asym": 0.5,
+   "sec": {
+    "herbal": 2,
+    "bio": 8,
+    "cosmo": 2,
+    "recipes": 7
+   },
+   "pos": {}
+  },
+  {
+   "w": "qody",
+   "attach": 0.158,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 7,
+    "bio": 3,
+    "cosmo": 2,
+    "pharma": 2,
+    "recipes": 5
+   },
+   "pos": {}
+  },
+  {
+   "w": "keody",
+   "attach": 0.143,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 10,
+    "astro": 3,
+    "cosmo": 2,
+    "pharma": 3,
+    "recipes": 3
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "qoaiin",
+   "attach": 0.273,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 9,
+    "bio": 1,
+    "cosmo": 1,
+    "pharma": 3,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "ytchy",
+   "attach": 0.133,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 10,
+    "astro": 1,
+    "cosmo": 2,
+    "pharma": 1,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "qotaiin",
+   "attach": 0.187,
+   "asym": 0.429,
+   "sec": {
+    "herbal": 9,
+    "bio": 13,
+    "cosmo": 10,
+    "pharma": 3,
+    "recipes": 40
+   },
+   "pos": {}
+  },
+  {
+   "w": "chs",
+   "attach": 0.133,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 3,
+    "astro": 3,
+    "bio": 2,
+    "pharma": 3,
+    "recipes": 4
+   },
+   "pos": {}
+  },
+  {
+   "w": "olkeey",
+   "attach": 0.184,
+   "asym": 0.429,
+   "sec": {
+    "herbal": 1,
+    "bio": 18,
+    "cosmo": 4,
+    "pharma": 2,
+    "recipes": 13
+   },
+   "pos": {}
+  },
+  {
+   "w": "shcthy",
+   "attach": 0.312,
+   "asym": -0.2,
+   "sec": {
+    "herbal": 8,
+    "bio": 13,
+    "pharma": 2,
+    "recipes": 9
+   },
+   "pos": {}
+  },
+  {
+   "w": "opchedy",
+   "attach": 0.204,
+   "asym": 0.2,
+   "sec": {
+    "herbal": 5,
+    "bio": 14,
+    "cosmo": 4,
+    "recipes": 26
+   },
+   "pos": {}
+  },
+  {
+   "w": "cheo",
+   "attach": 0.257,
+   "asym": -0.053,
+   "sec": {
+    "herbal": 12,
+    "astro": 8,
+    "bio": 1,
+    "pharma": 15,
+    "recipes": 38
+   },
+   "pos": {
+    "внешнее-кольцо": 1
+   }
+  },
+  {
+   "w": "okchy",
+   "attach": 0.24,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 12,
+    "astro": 6,
+    "bio": 2,
+    "cosmo": 2,
+    "pharma": 1,
+    "recipes": 2
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "chodaiin",
+   "attach": 0.286,
+   "asym": -0.167,
+   "sec": {
+    "herbal": 19,
+    "astro": 1,
+    "bio": 1,
+    "cosmo": 1,
+    "pharma": 8,
+    "recipes": 12
+   },
+   "pos": {}
+  },
+  {
+   "w": "qodaiin",
+   "attach": 0.143,
+   "asym": 0.667,
+   "sec": {
+    "herbal": 11,
+    "cosmo": 8,
+    "pharma": 5,
+    "recipes": 18
+   },
+   "pos": {}
+  },
+  {
+   "w": "kain",
+   "attach": 0.143,
+   "asym": 0.667,
+   "sec": {
+    "herbal": 2,
+    "bio": 15,
+    "cosmo": 3,
+    "pharma": 2,
+    "recipes": 20
+   },
+   "pos": {}
+  },
+  {
+   "w": "chocthy",
+   "attach": 0.118,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 12,
+    "cosmo": 2,
+    "recipes": 3
+   },
+   "pos": {}
+  },
+  {
+   "w": "qockhy",
+   "attach": 0.235,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 6,
+    "astro": 1,
+    "bio": 1,
+    "pharma": 7,
+    "recipes": 2
+   },
+   "pos": {}
+  },
+  {
+   "w": "lkain",
+   "attach": 0.235,
+   "asym": 0.0,
+   "sec": {
+    "bio": 6,
+    "recipes": 28
+   },
+   "pos": {}
+  },
+  {
+   "w": "olkain",
+   "attach": 0.206,
+   "asym": 0.143,
+   "sec": {
+    "bio": 26,
+    "pharma": 3,
+    "recipes": 5
+   },
+   "pos": {}
+  },
+  {
+   "w": "kor",
+   "attach": 0.115,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 18,
+    "bio": 1,
+    "pharma": 6,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "she",
+   "attach": 0.154,
+   "asym": 0.5,
+   "sec": {
+    "herbal": 18,
+    "astro": 3,
+    "pharma": 2,
+    "recipes": 3
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "qotor",
+   "attach": 0.154,
+   "asym": 0.5,
+   "sec": {
+    "herbal": 18,
+    "bio": 1,
+    "cosmo": 1,
+    "recipes": 6
+   },
+   "pos": {}
+  },
+  {
+   "w": "ckhey",
+   "attach": 0.259,
+   "asym": -0.143,
+   "sec": {
+    "herbal": 14,
+    "pharma": 13
+   },
+   "pos": {}
+  },
+  {
+   "w": "cthey",
+   "attach": 0.133,
+   "asym": 0.667,
+   "sec": {
+    "herbal": 19,
+    "astro": 3,
+    "bio": 2,
+    "pharma": 17,
+    "recipes": 4
+   },
+   "pos": {}
+  },
+  {
+   "w": "qotchey",
+   "attach": 0.167,
+   "asym": 0.333,
+   "sec": {
+    "herbal": 8,
+    "bio": 2,
+    "cosmo": 1,
+    "pharma": 1,
+    "recipes": 6
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokchey",
+   "attach": 0.111,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 6,
+    "bio": 4,
+    "cosmo": 1,
+    "pharma": 1,
+    "recipes": 15
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokeeo",
+   "attach": 0.167,
+   "asym": 0.333,
+   "sec": {
+    "bio": 1,
+    "pharma": 4,
+    "recipes": 13
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokeeey",
+   "attach": 0.143,
+   "asym": 0.5,
+   "sec": {
+    "herbal": 1,
+    "bio": 4,
+    "cosmo": 2,
+    "pharma": 3,
+    "recipes": 18
+   },
+   "pos": {}
+  },
+  {
+   "w": "tchy",
+   "attach": 0.179,
+   "asym": 0.2,
+   "sec": {
+    "herbal": 25,
+    "astro": 1,
+    "bio": 1,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "kedy",
+   "attach": 0.17,
+   "asym": 0.25,
+   "sec": {
+    "herbal": 13,
+    "bio": 18,
+    "cosmo": 1,
+    "pharma": 1,
+    "recipes": 14
+   },
+   "pos": {}
+  },
+  {
+   "w": "chain",
+   "attach": 0.158,
+   "asym": 0.333,
+   "sec": {
+    "herbal": 11,
+    "bio": 1,
+    "recipes": 7
+   },
+   "pos": {}
+  },
+  {
+   "w": "chedaiin",
+   "attach": 0.237,
+   "asym": -0.111,
+   "sec": {
+    "herbal": 2,
+    "astro": 4,
+    "bio": 6,
+    "cosmo": 2,
+    "pharma": 3,
+    "recipes": 21
+   },
+   "pos": {}
+  },
+  {
+   "w": "qoteedy",
+   "attach": 0.13,
+   "asym": 0.6,
+   "sec": {
+    "herbal": 2,
+    "astro": 1,
+    "bio": 42,
+    "cosmo": 1,
+    "recipes": 31
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokeol",
+   "attach": 0.163,
+   "asym": 0.25,
+   "sec": {
+    "herbal": 7,
+    "astro": 1,
+    "bio": 1,
+    "cosmo": 1,
+    "pharma": 27,
+    "recipes": 12
+   },
+   "pos": {}
+  },
+  {
+   "w": "ty",
+   "attach": 0.25,
+   "asym": -0.2,
+   "sec": {
+    "herbal": 17,
+    "bio": 3
+   },
+   "pos": {}
+  },
+  {
+   "w": "checthy",
+   "attach": 0.133,
+   "asym": 0.5,
+   "sec": {
+    "herbal": 4,
+    "bio": 18,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokchedy",
+   "attach": 0.125,
+   "asym": 0.6,
+   "sec": {
+    "herbal": 3,
+    "bio": 6,
+    "cosmo": 1,
+    "pharma": 1,
+    "recipes": 29
+   },
+   "pos": {}
+  },
+  {
+   "w": "keedy",
+   "attach": 0.145,
+   "asym": 0.333,
+   "sec": {
+    "herbal": 9,
+    "bio": 18,
+    "cosmo": 1,
+    "recipes": 34
+   },
+   "pos": {}
+  },
+  {
+   "w": "qopchedy",
+   "attach": 0.097,
+   "asym": 1.0,
+   "sec": {
+    "bio": 8,
+    "cosmo": 2,
+    "recipes": 21
+   },
+   "pos": {}
+  },
+  {
+   "w": "kchedy",
+   "attach": 0.286,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 4,
+    "bio": 2,
+    "cosmo": 2,
+    "recipes": 13
+   },
+   "pos": {}
+  },
+  {
+   "w": "olshedy",
+   "attach": 0.286,
+   "asym": -0.333,
+   "sec": {
+    "bio": 14,
+    "cosmo": 3,
+    "recipes": 4
+   },
+   "pos": {}
+  },
+  {
+   "w": "keol",
+   "attach": 0.19,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 8,
+    "astro": 2,
+    "bio": 1,
+    "pharma": 4,
+    "recipes": 6
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokeor",
+   "attach": 0.143,
+   "asym": 0.333,
+   "sec": {
+    "herbal": 2,
+    "bio": 5,
+    "cosmo": 1,
+    "pharma": 9,
+    "recipes": 4
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokair",
+   "attach": 0.238,
+   "asym": -0.2,
+   "sec": {
+    "herbal": 6,
+    "bio": 2,
+    "pharma": 2,
+    "recipes": 11
+   },
+   "pos": {}
+  },
+  {
+   "w": "tchor",
+   "attach": 0.182,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 15,
+    "bio": 1,
+    "pharma": 5,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "rain",
+   "attach": 0.182,
+   "asym": 0.0,
+   "sec": {
+    "bio": 5,
+    "cosmo": 1,
+    "pharma": 1,
+    "recipes": 15
+   },
+   "pos": {}
+  },
+  {
+   "w": "shckhy",
+   "attach": 0.107,
+   "asym": 0.667,
+   "sec": {
+    "herbal": 4,
+    "astro": 1,
+    "bio": 28,
+    "cosmo": 2,
+    "recipes": 21
+   },
+   "pos": {}
+  },
+  {
+   "w": "oiin",
+   "attach": 0.265,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 9,
+    "astro": 3,
+    "bio": 6,
+    "cosmo": 2,
+    "pharma": 6,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "kchy",
+   "attach": 0.114,
+   "asym": 0.5,
+   "sec": {
+    "herbal": 32,
+    "astro": 2,
+    "recipes": 1
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "cheedy",
+   "attach": 0.085,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 3,
+    "astro": 2,
+    "bio": 24,
+    "cosmo": 2,
+    "pharma": 4,
+    "recipes": 24
+   },
+   "pos": {}
+  },
+  {
+   "w": "sheo",
+   "attach": 0.271,
+   "asym": -0.385,
+   "sec": {
+    "herbal": 15,
+    "astro": 5,
+    "cosmo": 1,
+    "pharma": 11,
+    "recipes": 16
+   },
+   "pos": {}
+  },
+  {
+   "w": "lkeedy",
+   "attach": 0.135,
+   "asym": 0.2,
+   "sec": {
+    "herbal": 3,
+    "bio": 4,
+    "recipes": 30
+   },
+   "pos": {}
+  },
+  {
+   "w": "olchey",
+   "attach": 0.08,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 4,
+    "bio": 14,
+    "cosmo": 1,
+    "pharma": 1,
+    "recipes": 5
+   },
+   "pos": {}
+  },
+  {
+   "w": "qotchedy",
+   "attach": 0.16,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 2,
+    "bio": 4,
+    "cosmo": 2,
+    "recipes": 17
+   },
+   "pos": {}
+  },
+  {
+   "w": "tal",
+   "attach": 0.16,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 5,
+    "astro": 5,
+    "bio": 10,
+    "cosmo": 4,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "kol",
+   "attach": 0.105,
+   "asym": 0.5,
+   "sec": {
+    "herbal": 28,
+    "astro": 1,
+    "bio": 3,
+    "pharma": 3,
+    "recipes": 3
+   },
+   "pos": {}
+  },
+  {
+   "w": "ytaiin",
+   "attach": 0.158,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 13,
+    "bio": 2,
+    "cosmo": 15,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "raiin",
+   "attach": 0.172,
+   "asym": -0.091,
+   "sec": {
+    "herbal": 3,
+    "astro": 1,
+    "bio": 13,
+    "cosmo": 3,
+    "pharma": 3,
+    "recipes": 41
+   },
+   "pos": {}
+  },
+  {
+   "w": "lkedy",
+   "attach": 0.115,
+   "asym": 0.333,
+   "sec": {
+    "herbal": 2,
+    "bio": 7,
+    "recipes": 17
+   },
+   "pos": {}
+  },
+  {
+   "w": "olkedy",
+   "attach": 0.115,
+   "asym": 0.333,
+   "sec": {
+    "herbal": 1,
+    "bio": 20,
+    "cosmo": 1,
+    "recipes": 4
+   },
+   "pos": {}
+  },
+  {
+   "w": "otchy",
+   "attach": 0.125,
+   "asym": 0.2,
+   "sec": {
+    "herbal": 27,
+    "astro": 3,
+    "bio": 2,
+    "cosmo": 2,
+    "pharma": 2,
+    "recipes": 4
+   },
+   "pos": {
+    "внутреннее-кольцо": 2
+   }
+  },
+  {
+   "w": "otchol",
+   "attach": 0.148,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 22,
+    "astro": 1,
+    "cosmo": 1,
+    "pharma": 3
+   },
+   "pos": {}
+  },
+  {
+   "w": "yteey",
+   "attach": 0.107,
+   "asym": 0.333,
+   "sec": {
+    "herbal": 6,
+    "astro": 4,
+    "bio": 3,
+    "cosmo": 8,
+    "pharma": 1,
+    "recipes": 6
+   },
+   "pos": {}
+  },
+  {
+   "w": "qoteey",
+   "attach": 0.143,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 8,
+    "astro": 1,
+    "bio": 7,
+    "cosmo": 3,
+    "pharma": 1,
+    "recipes": 22
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "shdy",
+   "attach": 0.095,
+   "asym": 0.5,
+   "sec": {
+    "herbal": 14,
+    "astro": 2,
+    "bio": 6,
+    "cosmo": 5,
+    "pharma": 3,
+    "recipes": 12
+   },
+   "pos": {}
+  },
+  {
+   "w": "olkaiin",
+   "attach": 0.138,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 3,
+    "bio": 7,
+    "cosmo": 4,
+    "pharma": 2,
+    "recipes": 13
+   },
+   "pos": {}
+  },
+  {
+   "w": "aiiin",
+   "attach": 0.159,
+   "asym": -0.143,
+   "sec": {
+    "herbal": 5,
+    "bio": 6,
+    "cosmo": 10,
+    "pharma": 3,
+    "recipes": 20
+   },
+   "pos": {}
+  },
+  {
+   "w": "ykaiin",
+   "attach": 0.133,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 17,
+    "bio": 2,
+    "cosmo": 16,
+    "pharma": 2,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "teedy",
+   "attach": 0.133,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 2,
+    "astro": 1,
+    "bio": 3,
+    "pharma": 1,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "lkchedy",
+   "attach": 0.067,
+   "asym": 1.0,
+   "sec": {
+    "bio": 2,
+    "cosmo": 2,
+    "recipes": 11
+   },
+   "pos": {}
+  },
+  {
+   "w": "sheor",
+   "attach": 0.196,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 11,
+    "bio": 11,
+    "pharma": 14,
+    "recipes": 10
+   },
+   "pos": {}
+  },
+  {
+   "w": "checkhy",
+   "attach": 0.149,
+   "asym": -0.143,
+   "sec": {
+    "herbal": 7,
+    "bio": 22,
+    "cosmo": 1,
+    "pharma": 1,
+    "recipes": 16
+   },
+   "pos": {}
+  },
+  {
+   "w": "choy",
+   "attach": 0.125,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 12,
+    "astro": 1,
+    "pharma": 2,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokor",
+   "attach": 0.188,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 11,
+    "bio": 4,
+    "cosmo": 1,
+    "pharma": 5,
+    "recipes": 11
+   },
+   "pos": {}
+  },
+  {
+   "w": "cheeor",
+   "attach": 0.312,
+   "asym": -0.6,
+   "sec": {
+    "herbal": 3,
+    "astro": 1,
+    "bio": 1,
+    "cosmo": 1,
+    "pharma": 7,
+    "recipes": 3
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokchy",
+   "attach": 0.076,
+   "asym": 0.6,
+   "sec": {
+    "herbal": 42,
+    "astro": 1,
+    "bio": 5,
+    "cosmo": 2,
+    "pharma": 2,
+    "recipes": 14
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "qokeody",
+   "attach": 0.061,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 8,
+    "astro": 2,
+    "cosmo": 2,
+    "pharma": 17,
+    "recipes": 4
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "sheckhy",
+   "attach": 0.152,
+   "asym": -0.2,
+   "sec": {
+    "herbal": 2,
+    "bio": 20,
+    "recipes": 11
+   },
+   "pos": {}
+  },
+  {
+   "w": "cthar",
+   "attach": 0.118,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 15,
+    "bio": 1,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "ctho",
+   "attach": 0.118,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 14,
+    "pharma": 3
+   },
+   "pos": {}
+  },
+  {
+   "w": "tchol",
+   "attach": 0.059,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 13,
+    "astro": 2,
+    "cosmo": 1,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "ydaiin",
+   "attach": 0.059,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 10,
+    "astro": 3,
+    "pharma": 2,
+    "recipes": 2
+   },
+   "pos": {}
+  },
+  {
+   "w": "tchedy",
+   "attach": 0.059,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 5,
+    "astro": 1,
+    "bio": 11,
+    "cosmo": 5,
+    "pharma": 2,
+    "recipes": 10
+   },
+   "pos": {}
+  },
+  {
+   "w": "chedar",
+   "attach": 0.118,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 1,
+    "astro": 2,
+    "bio": 5,
+    "cosmo": 1,
+    "pharma": 1,
+    "recipes": 24
+   },
+   "pos": {}
+  },
+  {
+   "w": "choly",
+   "attach": 0.235,
+   "asym": -0.5,
+   "sec": {
+    "herbal": 7,
+    "astro": 5,
+    "bio": 1,
+    "pharma": 4
+   },
+   "pos": {}
+  },
+  {
+   "w": "qockhey",
+   "attach": 0.167,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 3,
+    "bio": 4,
+    "pharma": 7,
+    "recipes": 4
+   },
+   "pos": {}
+  },
+  {
+   "w": "cthol",
+   "attach": 0.111,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 42,
+    "astro": 1,
+    "pharma": 9,
+    "recipes": 2
+   },
+   "pos": {}
+  },
+  {
+   "w": "ycheey",
+   "attach": 0.056,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 3,
+    "bio": 1,
+    "pharma": 4,
+    "recipes": 10
+   },
+   "pos": {}
+  },
+  {
+   "w": "kchdy",
+   "attach": 0.056,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 10,
+    "bio": 3,
+    "cosmo": 2,
+    "pharma": 2,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "chkaiin",
+   "attach": 0.056,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 10,
+    "bio": 1,
+    "pharma": 1,
+    "recipes": 6
+   },
+   "pos": {}
+  },
+  {
+   "w": "chees",
+   "attach": 0.111,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 11,
+    "astro": 4,
+    "bio": 6,
+    "cosmo": 2,
+    "pharma": 4,
+    "recipes": 9
+   },
+   "pos": {}
+  },
+  {
+   "w": "ey",
+   "attach": 0.158,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 7,
+    "astro": 3,
+    "bio": 3,
+    "pharma": 5,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "chedain",
+   "attach": 0.158,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 1,
+    "astro": 1,
+    "bio": 2,
+    "pharma": 2,
+    "recipes": 13
+   },
+   "pos": {}
+  },
+  {
+   "w": "choty",
+   "attach": 0.105,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 23,
+    "astro": 3,
+    "bio": 1,
+    "cosmo": 2,
+    "pharma": 2,
+    "recipes": 7
+   },
+   "pos": {}
+  },
+  {
+   "w": "shecthy",
+   "attach": 0.053,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 2,
+    "astro": 1,
+    "bio": 13,
+    "recipes": 3
+   },
+   "pos": {}
+  },
+  {
+   "w": "qoeedy",
+   "attach": 0.105,
+   "asym": 0.0,
+   "sec": {
+    "bio": 6,
+    "cosmo": 2,
+    "recipes": 11
+   },
+   "pos": {}
+  },
+  {
+   "w": "lkeey",
+   "attach": 0.179,
+   "asym": -0.429,
+   "sec": {
+    "herbal": 2,
+    "bio": 3,
+    "recipes": 34
+   },
+   "pos": {}
+  },
+  {
+   "w": "lshedy",
+   "attach": 0.15,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 3,
+    "bio": 22,
+    "pharma": 1,
+    "recipes": 14
+   },
+   "pos": {}
+  },
+  {
+   "w": "cthor",
+   "attach": 0.1,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 37,
+    "bio": 2,
+    "pharma": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "kchor",
+   "attach": 0.05,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 16,
+    "pharma": 3,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "tedy",
+   "attach": 0.225,
+   "asym": -0.556,
+   "sec": {
+    "herbal": 9,
+    "bio": 21,
+    "cosmo": 2,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "ckhol",
+   "attach": 0.143,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 14,
+    "astro": 1,
+    "pharma": 6
+   },
+   "pos": {}
+  },
+  {
+   "w": "shodaiin",
+   "attach": 0.045,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 9,
+    "astro": 1,
+    "cosmo": 2,
+    "pharma": 5,
+    "recipes": 5
+   },
+   "pos": {}
+  },
+  {
+   "w": "qotol",
+   "attach": 0.114,
+   "asym": -0.2,
+   "sec": {
+    "herbal": 22,
+    "bio": 7,
+    "cosmo": 3,
+    "pharma": 3,
+    "recipes": 9
+   },
+   "pos": {}
+  },
+  {
+   "w": "chdar",
+   "attach": 0.182,
+   "asym": -0.5,
+   "sec": {
+    "herbal": 2,
+    "astro": 3,
+    "bio": 3,
+    "cosmo": 3,
+    "recipes": 11
+   },
+   "pos": {}
+  },
+  {
+   "w": "tchey",
+   "attach": 0.136,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 11,
+    "bio": 2,
+    "cosmo": 3,
+    "pharma": 1,
+    "recipes": 5
+   },
+   "pos": {}
+  },
+  {
+   "w": "kchey",
+   "attach": 0.136,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 13,
+    "astro": 1,
+    "bio": 3,
+    "pharma": 1,
+    "recipes": 4
+   },
+   "pos": {}
+  },
+  {
+   "w": "sh",
+   "attach": 0.087,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 15,
+    "astro": 1,
+    "bio": 1,
+    "cosmo": 1,
+    "pharma": 2,
+    "recipes": 3
+   },
+   "pos": {}
+  },
+  {
+   "w": "shear",
+   "attach": 0.087,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 6,
+    "astro": 1,
+    "bio": 5,
+    "pharma": 2,
+    "recipes": 9
+   },
+   "pos": {}
+  },
+  {
+   "w": "ytar",
+   "attach": 0.043,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 6,
+    "astro": 2,
+    "bio": 1,
+    "cosmo": 6,
+    "pharma": 1,
+    "recipes": 7
+   },
+   "pos": {}
+  },
+  {
+   "w": "qotey",
+   "attach": 0.087,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 2,
+    "bio": 8,
+    "cosmo": 1,
+    "pharma": 1,
+    "recipes": 11
+   },
+   "pos": {}
+  },
+  {
+   "w": "sheody",
+   "attach": 0.125,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 15,
+    "astro": 4,
+    "cosmo": 4,
+    "pharma": 11,
+    "recipes": 14
+   },
+   "pos": {}
+  },
+  {
+   "w": "dchor",
+   "attach": 0.083,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 21,
+    "astro": 2,
+    "bio": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "cheeky",
+   "attach": 0.083,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 7,
+    "astro": 2,
+    "bio": 10,
+    "recipes": 5
+   },
+   "pos": {}
+  },
+  {
+   "w": "kchol",
+   "attach": 0.083,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 18,
+    "bio": 1,
+    "cosmo": 1,
+    "pharma": 3,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "okchedy",
+   "attach": 0.042,
+   "asym": 1.0,
+   "sec": {
+    "herbal": 1,
+    "astro": 1,
+    "bio": 2,
+    "cosmo": 2,
+    "pharma": 1,
+    "recipes": 17
+   },
+   "pos": {}
+  },
+  {
+   "w": "chedal",
+   "attach": 0.12,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 3,
+    "astro": 2,
+    "bio": 2,
+    "recipes": 18
+   },
+   "pos": {}
+  },
+  {
+   "w": "dchy",
+   "attach": 0.115,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 20,
+    "astro": 4,
+    "bio": 1,
+    "pharma": 1
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "sair",
+   "attach": 0.069,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 8,
+    "astro": 4,
+    "bio": 3,
+    "cosmo": 3,
+    "pharma": 2,
+    "recipes": 9
+   },
+   "pos": {
+    "внешнее-кольцо": 3
+   }
+  },
+  {
+   "w": "qotchy",
+   "attach": 0.098,
+   "asym": -0.333,
+   "sec": {
+    "herbal": 46,
+    "bio": 4,
+    "pharma": 4,
+    "recipes": 7
+   },
+   "pos": {}
+  },
+  {
+   "w": "okchey",
+   "attach": 0.062,
+   "asym": 0.0,
+   "sec": {
+    "herbal": 12,
+    "astro": 1,
+    "bio": 4,
+    "cosmo": 1,
+    "pharma": 3,
+    "recipes": 11
+   },
+   "pos": {}
+  },
+  {
+   "w": "otchedy",
+   "attach": 0.152,
+   "asym": -0.6,
+   "sec": {
+    "herbal": 2,
+    "bio": 6,
+    "cosmo": 8,
+    "recipes": 17
+   },
+   "pos": {}
+  },
+  {
+   "w": "cthy",
+   "attach": 0.073,
+   "asym": -0.429,
+   "sec": {
+    "herbal": 87,
+    "astro": 3,
+    "bio": 1,
+    "cosmo": 1,
+    "pharma": 3,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "sheky",
+   "attach": 0.03,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 9,
+    "astro": 2,
+    "bio": 14,
+    "pharma": 2,
+    "recipes": 6
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "shaiin",
+   "attach": 0.15,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 14,
+    "recipes": 6
+   },
+   "pos": {}
+  },
+  {
+   "w": "chety",
+   "attach": 0.048,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 11,
+    "astro": 2,
+    "bio": 4,
+    "pharma": 1,
+    "recipes": 3
+   },
+   "pos": {
+    "внешнее-кольцо": 1
+   }
+  },
+  {
+   "w": "ykchy",
+   "attach": 0.0,
+   "asym": 0,
+   "sec": {
+    "herbal": 15,
+    "astro": 2,
+    "cosmo": 1,
+    "pharma": 1
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "key",
+   "attach": 0.0,
+   "asym": 0,
+   "sec": {
+    "herbal": 7,
+    "astro": 2,
+    "bio": 2,
+    "pharma": 1,
+    "recipes": 3
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "cheal",
+   "attach": 0.1,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 7,
+    "astro": 2,
+    "bio": 4,
+    "pharma": 2,
+    "recipes": 15
+   },
+   "pos": {}
+  },
+  {
+   "w": "ot",
+   "attach": 0.133,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 2,
+    "astro": 4,
+    "bio": 2,
+    "recipes": 7
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokchol",
+   "attach": 0.067,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 12,
+    "pharma": 2,
+    "recipes": 1
+   },
+   "pos": {}
+  },
+  {
+   "w": "cthody",
+   "attach": 0.0,
+   "asym": 0,
+   "sec": {
+    "herbal": 8,
+    "astro": 2,
+    "pharma": 6
+   },
+   "pos": {
+    "внешнее-кольцо": 1
+   }
+  },
+  {
+   "w": "sheal",
+   "attach": 0.278,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 2,
+    "astro": 4,
+    "bio": 3,
+    "recipes": 9
+   },
+   "pos": {}
+  },
+  {
+   "w": "okeeey",
+   "attach": 0.074,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 2,
+    "astro": 3,
+    "bio": 1,
+    "cosmo": 2,
+    "pharma": 7,
+    "recipes": 12
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "ctheey",
+   "attach": 0.067,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 5,
+    "astro": 1,
+    "pharma": 7,
+    "recipes": 2
+   },
+   "pos": {}
+  },
+  {
+   "w": "teey",
+   "attach": 0.0,
+   "asym": 0,
+   "sec": {
+    "herbal": 3,
+    "astro": 4,
+    "bio": 5,
+    "pharma": 1,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "otchey",
+   "attach": 0.03,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 10,
+    "astro": 4,
+    "bio": 4,
+    "cosmo": 3,
+    "recipes": 12
+   },
+   "pos": {}
+  },
+  {
+   "w": "okeo",
+   "attach": 0.176,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 2,
+    "astro": 11,
+    "pharma": 4
+   },
+   "pos": {
+    "внешнее-кольцо": 1,
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "shes",
+   "attach": 0.0,
+   "asym": 0,
+   "sec": {
+    "herbal": 4,
+    "astro": 7,
+    "bio": 2,
+    "cosmo": 1,
+    "recipes": 1
+   },
+   "pos": {
+    "внешнее-кольцо": 1
+   }
+  },
+  {
+   "w": "shal",
+   "attach": 0.067,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 2,
+    "astro": 1,
+    "bio": 4,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "chdal",
+   "attach": 0.222,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 5,
+    "bio": 1,
+    "cosmo": 5,
+    "recipes": 7
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokeed",
+   "attach": 0.056,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 1,
+    "bio": 8,
+    "pharma": 1,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "qokeeody",
+   "attach": 0.0,
+   "asym": 0,
+   "sec": {
+    "herbal": 4,
+    "astro": 1,
+    "pharma": 3,
+    "recipes": 8
+   },
+   "pos": {}
+  },
+  {
+   "w": "sheeky",
+   "attach": 0.133,
+   "asym": -1.0,
+   "sec": {
+    "herbal": 1,
+    "bio": 8,
+    "recipes": 6
+   },
+   "pos": {}
+  },
+  {
+   "w": "qoeey",
+   "attach": 0.067,
+   "asym": -1.0,
+   "sec": {
+    "astro": 1,
+    "cosmo": 1,
+    "pharma": 4,
+    "recipes": 9
+   },
+   "pos": {
+    "внутреннее-кольцо": 1
+   }
+  },
+  {
+   "w": "lky",
+   "attach": 0.053,
+   "asym": -1.0,
+   "sec": {
+    "bio": 5,
+    "recipes": 14
+   },
+   "pos": {}
+  },
+  {
+   "w": "rar",
+   "attach": 0.125,
+   "asym": -1.0,
+   "sec": {
+    "bio": 4,
+    "pharma": 1,
+    "recipes": 11
+   },
+   "pos": {}
+  }
+ ],
+ "cluster_fields": {
+  "0": {
+   "sec": {
+    "herbal": 84,
+    "astro": 36,
+    "pharma": 24,
+    "recipes": 79,
+    "bio": 21,
+    "cosmo": 12
+   },
+   "pos": {
+    "звёзды": 1,
+    "рисунок-подпись": 1,
+    "внутреннее-кольцо": 1,
+    "зодиак-кольцо": 2,
+    "внешнее-кольцо": 1
+   }
+  },
+  "1": {
+   "sec": {
+    "herbal": 74,
+    "astro": 41,
+    "bio": 15,
+    "pharma": 67,
+    "recipes": 60,
+    "cosmo": 12
+   },
+   "pos": {
+    "внутреннее-кольцо": 6,
+    "зодиак-кольцо": 7,
+    "рисунок-подпись": 3,
+    "внешнее-кольцо": 1,
+    "звёзды": 1
+   }
+  },
+  "2": {
+   "sec": {
+    "herbal": 27,
+    "astro": 18,
+    "bio": 51,
+    "cosmo": 9,
+    "pharma": 3,
+    "recipes": 33
+   },
+   "pos": {
+    "внешнее-кольцо": 1,
+    "зодиак-кольцо": 1,
+    "рисунок-метка": 2,
+    "внутреннее-кольцо": 2,
+    "текст-метка": 1
+   }
+  },
+  "3": {
+   "sec": {
+    "herbal": 56,
+    "bio": 49,
+    "cosmo": 16,
+    "recipes": 87,
+    "pharma": 20,
+    "astro": 36
+   },
+   "pos": {
+    "зодиак-кольцо": 5,
+    "внешнее-кольцо": 2,
+    "звёзды": 1,
+    "рисунок-подпись": 1
+   }
+  },
+  "4": {
+   "sec": {
+    "herbal": 56,
+    "astro": 7,
+    "bio": 13,
+    "cosmo": 20,
+    "pharma": 12,
+    "recipes": 34
+   },
+   "pos": {
+    "звёзды": 1,
+    "зодиак-кольцо": 3,
+    "внешнее-кольцо": 1,
+    "рисунок-подпись": 1
+   }
+  },
+  "5": {
+   "sec": {
+    "herbal": 33,
+    "astro": 13,
+    "bio": 70,
+    "cosmo": 13,
+    "pharma": 19,
+    "recipes": 50
+   },
+   "pos": {
+    "зодиак-кольцо": 2,
+    "рисунок-метка": 5,
+    "рисунок-подпись": 1,
+    "звёзды": 2,
+    "ось": 1,
+    "внутреннее-кольцо": 1
+   }
+  },
+  "6": {
+   "sec": {
+    "herbal": 20,
+    "astro": 12,
+    "bio": 29,
+    "cosmo": 14,
+    "pharma": 7,
+    "recipes": 46
+   },
+   "pos": {
+    "внутреннее-кольцо": 5,
+    "зодиак-кольцо": 4,
+    "рисунок-подпись": 2
+   }
+  },
+  "7": {
+   "sec": {
+    "herbal": 112,
+    "bio": 25,
+    "cosmo": 10,
+    "pharma": 43,
+    "recipes": 31,
+    "astro": 31
+   },
+   "pos": {
+    "рисунок-подпись": 3,
+    "зодиак-кольцо": 10,
+    "внешнее-кольцо": 1,
+    "текст-метка": 2,
+    "звёзды": 2,
+    "внутреннее-кольцо": 1
+   }
+  },
+  "8": {
+   "sec": {
+    "herbal": 183,
+    "astro": 67,
+    "bio": 88,
+    "cosmo": 34,
+    "pharma": 85,
+    "recipes": 147
+   },
+   "pos": {
+    "внутреннее-кольцо": 3,
+    "зодиак-кольцо": 5,
+    "звёзды": 1,
+    "внешнее-кольцо": 2,
+    "рисунок-подпись": 4,
+    "рисунок-метка": 1
+   }
+  },
+  "9": {
+   "sec": {
+    "herbal": 50,
+    "bio": 141,
+    "cosmo": 20,
+    "pharma": 15,
+    "recipes": 129,
+    "astro": 17
+   },
+   "pos": {
+    "рисунок-метка": 3,
+    "текст-метка": 1,
+    "зодиак-кольцо": 8,
+    "внешнее-кольцо": 1
+   }
+  },
+  "10": {
+   "sec": {
+    "herbal": 66,
+    "astro": 12,
+    "bio": 34,
+    "cosmo": 10,
+    "pharma": 14,
+    "recipes": 47
+   },
+   "pos": {
+    "внутреннее-кольцо": 1,
+    "зодиак-кольцо": 1,
+    "текст-метка": 1
+   }
+  },
+  "11": {
+   "sec": {
+    "herbal": 91,
+    "astro": 14,
+    "bio": 22,
+    "cosmo": 10,
+    "pharma": 7,
+    "recipes": 46
+   },
+   "pos": {
+    "зодиак-кольцо": 1,
+    "текст-метка": 1,
+    "внешнее-кольцо": 3,
+    "рисунок-метка": 1,
+    "рисунок-подпись": 1,
+    "звёзды": 1
+   }
+  }
+ },
+ "agreement_z": -2.0,
+ "auc_english": 0.68
+}

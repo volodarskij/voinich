@@ -1,0 +1,13 @@
+kind	check	n	long_a	long_b	diff
+inside	all	49	18	0	11
+inside	atleast	41	16	0	15
+inside	alt	44	18	0	15.5
+inside	atleast-lower	26	11	0	21.5
+inside	control-clear	31	13	0	15
+inside	both-under-text	18	5	0	7.5
+word	all	15	8	0	48
+word	atleast	15	8	0	48
+word	alt	15	8	0	48
+word	atleast-lower	11	7	0	51
+word	control-clear	13	7	0	48
+word	both-under-text	2	1	0	31.0

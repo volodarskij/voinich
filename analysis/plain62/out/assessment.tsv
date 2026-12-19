@@ -1,0 +1,19 @@
+id	method	reference	size	predicted_rule	length	known24	correct_blind	any_after	extra_after
+P01	inward_from_line_edges	pliny_XIX@1	138	-	0	0	0	inward0+	
+P02	centre_left	-	141	-	0	0	1		
+P03	final	macer-66@0	110	eva.word.char-1+	110	23	1	plain+	
+P04	centre_left	isidore_XVII@54	96	eva.word.middle1+	96	20	1	plain+	
+P05	initial_in_odd_length_else_final	Dante@0	113	eva.word.alt.length.1+	113	19	1	plain+	short1+
+P06	initial_in_odd_length_else_final	-	134	-	0	0	1		
+P07	initial_even_final_odd_column	celsus_VIII@10	106	eva.line.alt.0+	106	22	1	plain+	short1+
+P08	initial_down_columns	-	122	-	0	0	1		
+P09	second_if_present	-	140	-	0	0	1		
+P10	final	-	103	-	0	0	1		
+P11	initial	-	138	-	0	0	1		
+P12	inward_from_line_edges	-	132	-	0	0	1		
+P13	initial_even_final_odd_column	-	107	-	0	0	1		
+P14	second_if_present	isidore_XVI@0	121	eva.word.char1+	121	23	1		short1+
+P15	initial	pliny_II@0	103	eva.word.char0+	103	21	1	plain+	
+P16	final_every_other_word	celsus_V@363	68	eva.edge.2.0.-1+	68	21	1	skip0+	
+P17	final_every_other_word	-	65	-	0	0	1		
+P18	initial_down_columns	macer-56@0	104	eva.grid.first.0.0.0.0+	104	24	1	columns+	

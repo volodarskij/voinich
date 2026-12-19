@@ -1,0 +1,768 @@
+mode	page	bifolio	locus	left	word	right	n_word	any	self	out	clipped	clipped_self	clipped_out
+both	f2v	A2	f2v.6.w3	chol	chor	chol	3						
+both	f3r	A3	f3r.20.w3	chol	odaiin	chol	1	f68r2.9		f68r2.9	f68r2.9		f68r2.9
+both	f8r	A1	f8r.19.w6	shol	kaiin	shol	1						
+both	f8r	A1	f8r.19.w7	kaiin	shol	kaiin	1						
+both	f17v	C1	f17v.6.w3	or	okaiin	or	1	f83v.35,f88v.14		f83v.35,f88v.14	f83v.35,f88v.14		f83v.35,f88v.14
+both	f18v	C2	f18v.7.w5	qokol	daiin	qokol	1						
+both	f19r	C3	f19r.6.w4	daiin	otytchy	daiin	1						
+both	f19v	C3	f19v.10.w2	daiin	chor	daiin	1						
+both	f21r	C4	f21r.11.w2	shol	chol	shol	3						
+both	f24r	C1	f24r.18.w3	chol	daiin	chol	3						
+both	f25r	D1	f25r.3.w7	chain	daiin	chain	2						
+both	f25v	D1	f25v.2.w8	daiin	ckhey	daiin	1						
+both	f30r	D3	f30r.11.w3	cheor	chey	cheor	2						
+both	f30r	D3	f30r.11.w4	chey	cheor	chey	3	f102v2.11		f102v2.11	f102v2.11		f102v2.11
+both	f35r	E3	f35r.9.w3	chear	aiin	chear	2						
+both	f35r	E3	f35r.12.w3	chy	chaiin	chy	3						
+both	f36v	E4	f36v.6.w2	daiin	cthor	daiin	1						
+both	f37v	E4	f37v.4.w2	dshor	dytory	dshor	1						
+both	f42r	F2	f42r.13.w3	shol	shot	shol	1						
+both	f43v	F3	f43v.6.w5	shedy	okedal	shedy	1						
+both	f45r	F4	f45r.8.w3	cthy	qodaiin	cthy	1				f68r2.9		f68r2.9
+both	f46v	F3	f46v.12.w4	chdam	chcthy	chdam	1						
+both	f49v	G1	f49v.48.w4	chor	chokaly	chor	1						
+both	f55r	G2	f55r.3.w4	chky	okar	chky	3	f80r.9		f80r.9	f80r.9		f80r.9
+both	f56v	G1	f56v.2.w4	qoteey	daiin	qoteey	3						
+both	f58v	H2	f58v.5.w5	qotaiin	sholy	qotaiin	1						
+both	f58v	H2	f58v.24.w2	qokal	daiin	qokal	2						
+both	f66r	H1	f66r.70.w3	keody	chdy	keody	3	f73r.17		f73r.17	f73r.17		f73r.17
+both	f67r2	I1	f67r2.72.w4	ydaiin	qkoy	ydaiin	1						
+both	f75r	M1	f75r.14.w8	qokain	chckhy	qokain	4						
+both	f75r	M1	f75r.18.w4	qol	shedy	qol	10						
+both	f75r	M1	f75r.35.w2	qokain	sheety	qokain	2						
+both	f75r	M1	f75r.40.w3	shedy	qokain	shedy	13				f82v.41,f89r2.29		f89r2.29
+both	f75r	M1	f75r.45.w8	otedy	qotedy	otedy	1	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8		f73v.23
+both	f75r	M1	f75r.46.w3	qokedy	sheol	qokedy	2	f73v.7,f89v2.5		f73v.7,f89v2.5	f73v.7,f89v2.5		f73v.7,f89v2.5
+both	f75v	M1	f75v.1.w3	opchedy	qokedy	opchedy	3				f72v1.28,f84r.4		f72v1.28
+both	f75v	M1	f75v.3.w9	chckhy	lkar	chckhy	1						
+both	f75v	M1	f75v.13.w9	tedy	otedy	tedy	3	f73v.23,f75v.54,f77r.3,f82v.2,f84r.8	f75v.54	f73v.23	f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f75v.54,f75v.56	f73v.23
+both	f75v	M1	f75v.39.w5	sheedy	qokeor	sheedy	1						
+both	f75v	M1	f75v.44.w8	qol	chedy	qol	3						
+both	f75v	M1	f75v.47.w2	qokain	olshey	qokain	1						
+both	f76r	M2	f76r.15.w6	ar	aiin	ar	1						
+both	f76r	M2	f76r.29.w4	shedy	qokar	shedy	3				f80r.9		
+both	f76r	M2	f76r.32.w12	chedy	rain	chedy	1						
+both	f76r	M2	f76r.34.w6	shedy	shey	shedy	9						
+both	f76r	M2	f76r.46.w4	okedy	otedy	okedy	4	f73v.23,f75v.54,f77r.3,f82v.2,f84r.8		f73v.23	f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8		f73v.23
+both	f76r	M2	f76r.46.w8	chedy	okar	chedy	5	f80r.9			f80r.9		
+both	f76r	M2	f76r.52.w3	qokedy	qokeedy	qokedy	5						
+both	f76r	M2	f76r.54.w7	olchedy	chdol	olchedy	1						
+both	f76v	M2	f76v.8.w7	okeedy	olor	okeedy	1	f68r1.20		f68r1.20	f68r1.20		f68r1.20
+both	f76v	M2	f76v.14.w5	otedy	cthedy	otedy	1						
+both	f76v	M2	f76v.20.w8	qokeedy	cheedy	qokeedy	3						
+both	f76v	M2	f76v.32.w5	chedy	qokaiin	chedy	4				f83v.35,f88v.14		f88v.14
+both	f76v	M2	f76v.41.w4	chedy	qokedy	chedy	10				f72v1.28,f84r.4		f72v1.28
+both	f77r	M3	f77r.11.w4	shedy	chol	shedy	1						
+both	f77r	M3	f77r.15.w3	shedy	qotol	shedy	1				f68r1.25,f77r.5	f77r.5	f68r1.25
+both	f77r	M3	f77r.42.w2	qokeedy	qotedy	qokeedy	5	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f77r.3	f73v.23
+both	f77v	M3	f77v.13.w8	chedy	qokal	chedy	10	f66r.13,f75v.25		f66r.13	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27
+both	f77v	M3	f77v.36.w5	qokedy	lchedy	qokedy	3						
+both	f78r	M4	f78r.8.w3	qokedy	okar	qokedy	1	f80r.9			f80r.9		
+both	f78r	M4	f78r.8.w6	shedy	ykedy	shedy	1	f75v.35			f75v.35		
+both	f78v	M4	f78v.11.w2	qol	chedy	qol	7						
+both	f78v	M4	f78v.17.w2	qol	sheedy	qol	3						
+both	f79v	M5	f79v.6.w5	chedy	qokain	chedy	8				f82v.41,f89r2.29		f89r2.29
+both	f79v	M5	f79v.12.w4	qokedy	qoteedy	qokedy	2				f82v.48		
+both	f80r	M5	f80r.27.w9	olor	checthy	olor	5						
+both	f80r	M5	f80r.38.w11	qokain	sheky	qokain	4						
+both	f80r	M5	f80r.42.w6	qokain	checthy	qokain	5						
+both	f80v	M5	f80v.16.w5	dy	qotal	dy	2				f72r2.23,f73r.28,f99v.27		f72r2.23,f73r.28,f99v.27
+both	f80v	M5	f80v.31.w8	qokain	olshey	qokain	2						
+both	f80v	M5	f80v.38.w7	rchey	qcthy	rchey	1						
+both	f81r	M4	f81r.22.w5	ol	daiin	ol	1						
+both	f81v	M4	f81v.7.w5	daiin	qokeedal	daiin	1						
+both	f81v	M4	f81v.18.w4	ol	cheky	ol	2						
+both	f82r	M3	f82r.16.w2	qokeedy	lchedy	qokeedy	4						
+both	f82r	M3	f82r.19.w2	okain	char	okain	1						
+both	f82r	M3	f82r.24.w7	qokeey	lkeey	qokeey	1						
+both	f82r	M3	f82r.29.w4	lchedy	qokeedy	lchedy	8						
+both	f82v	M3	f82v.10.w3	qokal	shoky	qokal	1						
+both	f82v	M3	f82v.11.w10	rol	qotedy	rol	2	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f82v.2	f73v.23
+both	f82v	M3	f82v.19.w3	chedy	cheal	chedy	1						
+both	f83r	M2	f83r.3.w5	chey	daiin	chey	2						
+both	f83v	M2	f83v.2.w3	shedy	qokedy	shedy	3				f72v1.28,f84r.4		f72v1.28
+both	f83v	M2	f83v.16.w5	qokeey	chal	qokeey	1						
+both	f84r	M1	f84r.15.w5	qokedy	qokeedy	qokedy	3						
+both	f84v	M1	f84v.1.w3	dar	chdy	dar	3	f73r.17		f73r.17	f73r.17		f73r.17
+both	f84v	M1	f84v.9.w4	okeedy	saiin	okeedy	2						
+both	f84v	M1	f84v.12.w7	dol	olkeedy	dol	1	f82v.39			f82v.39		
+both	f84v	M1	f84v.28.w3	shedy	qokedy	shedy	8				f72v1.28,f84r.4		f72v1.28
+both	f84v	M1	f84v.31.w4	otal	chdy	otal	3	f73r.17		f73r.17	f73r.17		f73r.17
+both	f86v6	N1	f86v6.7.w8	or	olkal	or	1						
+both	f86v5	N1	f86v5.24.w8	otaiin	olkar	otaiin	2	f72v2.26		f72v2.26	f72v2.26		f72v2.26
+both	f86v3	N1	f86v3.19.w6	chol	kchdy	chol	1						
+both	f86v3	N1	f86v3.28.w4	oteey	qoedy	oteey	2						
+both	f88r	O2	f88r.27.w2	qokol	chol	qokol	5						
+both	f89r1	O2	f89r1.8.w3	chol	qodaiin	chol	1				f68r2.9		f68r2.9
+both	f89r1	O2	f89r1.9.w5	daiin	qokeey	daiin	1				f72v1.25		f72v1.25
+both	f89v1	O2	f89v1.15.w3	daiin	cthol	daiin	1						
+both	f90r2	O1	f90r2.2.w2	saiin	ckheo	saiin	1						
+both	f90v1	O1	f90v1.10.w3	cheos	qkhey	cheos	1						
+both	f93r	Q1	f93r.2.w8	s	oteodal	s	1						
+both	f94v	Q2	f94v.2.w4	oteey	qekeey	oteey	1						
+both	f95r1	Q2	f95r1.2.w5	qokaiin	shdy	qokaiin	1						
+both	f95r1	Q2	f95r1.10.w3	chckhy	okaiin	chckhy	1	f83v.35,f88v.14		f83v.35,f88v.14	f83v.35,f88v.14		f83v.35,f88v.14
+both	f95r2	Q2	f95r2.6.w9	qokar	okar	qokar	2	f80r.9		f80r.9	f80r.9		f80r.9
+both	f99r	S1	f99r.18.w8	daiin	okeoly	daiin	1	f70v2.18,f72v1.5,f99r.25	f99r.25	f70v2.18,f72v1.5	f70v2.18,f72v1.5,f73v.21,f99r.25	f99r.25	f70v2.18,f72v1.5,f73v.21
+both	f99v	S1	f99v.22.w9	qokeol	ctheol	qokeol	1						
+both	f101r	S2	f101r.4.w4	sheeol	daiin	sheeol	3						
+both	f101r	S2	f101r.6.w3	sho	shody	sho	1						
+both	f101v	S2	f101v.20.w2	or	aiin	or	3						
+both	f101v	S2	f101v.23.w9	daiin	qockhy	daiin	1				f68r1.21		f68r1.21
+both	f102r2	S1	f102r2.18.w5	dol	shey	dol	2						
+both	f102v2	S1	f102v2.23.w3	okey	shey	okey	1						
+both	f103r	T1	f103r.8.w3	okey	chedy	okey	8						
+both	f103r	T1	f103r.9.w6	shey	lkaiin	shey	2						
+both	f103r	T1	f103r.10.w9	shedy	otaiin	shedy	1	f71v.7		f71v.7	f71v.7		f71v.7
+both	f103r	T1	f103r.26.w5	shey	olcheedar	shey	1						
+both	f103r	T1	f103r.53.w6	qokeey	chedy	qokeey	8						
+both	f104r	T2	f104r.1.w5	qopchedy	ocphedy	qopchedy	1						
+both	f104r	T2	f104r.37.w5	okar	oraiin	okar	1						
+both	f104v	T2	f104v.22.w3	qokchedy	qotchy	qokchedy	1						
+both	f104v	T2	f104v.27.w11	aiin	chpchs	aiin	1						
+both	f104v	T2	f104v.39.w12	ar	lkchs	ar	1						
+both	f105r	T3	f105r.20.w11	al	airody	al	1						
+both	f105r	T3	f105r.34.w8	al	oees	al	1	f72v1.8		f72v1.8	f72v1.8		f72v1.8
+both	f105v	T3	f105v.5.w4	daiin	chedy	daiin	2						
+both	f105v	T3	f105v.16.w7	aiin	cpheor	aiin	1	f88v.3		f88v.3	f88v.3		f88v.3
+both	f106r	T4	f106r.10.w6	qokedy	lchedy	qokedy	3						
+both	f106r	T4	f106r.11.w3	aiin	cheol	aiin	2						
+both	f106v	T4	f106v.15.w6	qokchdy	qotshdy	qokchdy	1						
+both	f106v	T4	f106v.25.w4	chol	shar	chol	1						
+both	f106v	T4	f106v.35.w7	kchedy	shdy	kchedy	1						
+both	f106v	T4	f106v.38.w3	qokeey	otchey	qokeey	1						
+both	f106v	T4	f106v.43.w3	okeey	qokeedy	okeey	2						
+both	f106v	T4	f106v.44.w3	chey	okal	chey	4	f67r2.22,f72r2.9,f72r2.11,f73v.27,f82r.36		f67r2.22,f72r2.9,f72r2.11,f73v.27,f82r.36	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36
+both	f107r	T5	f107r.17.w3	chey	losaiin	chey	1						
+both	f107r	T5	f107r.21.w9	lkaiin	okeeo	lkaiin	1						
+both	f107r	T5	f107r.23.w2	chodaiin	shar	chodaiin	1						
+both	f107v	T5	f107v.13.w6	otal	qokaiin	otal	9				f83v.35,f88v.14		f83v.35,f88v.14
+both	f107v	T5	f107v.16.w3	okal	opchol	okal	1						
+both	f107v	T5	f107v.19.w5	okaiin	chkain	okaiin	1						
+both	f107v	T5	f107v.26.w4	qokain	cheody	qokain	4	f89r2.19		f89r2.19	f89r2.19		f89r2.19
+both	f108r	T6	f108r.7.w7	okar	chdy	okar	6	f73r.17		f73r.17	f73r.17		f73r.17
+both	f108r	T6	f108r.24.w6	qotedy	qoked	qotedy	1						
+both	f108r	T6	f108r.42.w3	qokeey	qokeedy	qokeey	8						
+both	f108v	T6	f108v.3.w5	lkeedy	chedalkedy	lkeedy	1						
+both	f108v	T6	f108v.13.w4	qokeey	qokeedy	qokeey	16						
+both	f108v	T6	f108v.38.w4	qokeedy	chey	qokeedy	9						
+both	f108v	T6	f108v.39.w3	chey	lkedain	chey	1						
+both	f111r	T6	f111r.42.w9	chedy	chedyteokain	chedy	1						
+both	f111r	T6	f111r.47.w8	chedy	okeey	chedy	7	f72v1.25		f72v1.25	f72v1.25		f72v1.25
+both	f111v	T6	f111v.16.w2	qokain	sheol	qokain	1	f73v.7,f89v2.5		f73v.7,f89v2.5	f73v.7,f89v2.5		f73v.7,f89v2.5
+both	f111v	T6	f111v.19.w5	qokain	shey	qokain	6						
+both	f111v	T6	f111v.20.w6	qotain	chedy	qotain	14						
+both	f111v	T6	f111v.31.w7	chey	qokain	chey	19				f82v.41,f89r2.29		f82v.41,f89r2.29
+both	f112r	T5	f112r.11.w5	qokeey	otey	qokeey	1	f73r.21		f73r.21	f73r.21		f73r.21
+both	f112r	T5	f112r.27.w5	opchedy	kolfchdy	opchedy	1						
+both	f112v	T5	f112v.4.w6	qokeedy	okeey	qokeedy	2	f72v1.25		f72v1.25	f72v1.25		f72v1.25
+both	f112v	T5	f112v.28.w8	ykeey	qokeeey	ykeey	2						
+both	f113r	T4	f113r.33.w3	chear	okain	chear	3	f82v.41,f89r2.29		f82v.41,f89r2.29	f82v.41,f89r2.29		f82v.41,f89r2.29
+both	f113v	T4	f113v.22.w7	okaiin	cheody	okaiin	1	f89r2.19		f89r2.19	f89r2.19		f89r2.19
+both	f115r	T2	f115r.11.w3	chedy	chol	chedy	4						
+both	f115r	T2	f115r.15.w8	qotain	chody	qotain	3						
+both	f115v	T2	f115v.28.w6	chedy	chol	chedy	2						
+both	f116r	T1	f116r.6.w5	chedy	otey	chedy	2	f73r.21		f73r.21	f73r.21		f73r.21
+both	f116r	T1	f116r.17.w5	okeey	lain	okeey	1						
+both	f116r	T1	f116r.23.w5	shedy	qokal	shedy	1	f66r.13,f75v.25		f66r.13,f75v.25	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36
+both	f116r	T1	f116r.35.w3	qokeey	qokain	qokeey	12				f82v.41,f89r2.29		f82v.41,f89r2.29
+both	f116r	T1	f116r.40.w3	shey	qokey	shey	4				f72v3.5		f72v3.5
+both	f116r	T1	f116r.42.w3	qokain	sheckhy	qokain	2						
+ZL	f2v	A2	f2v.6.w3	chol	chor	chol	3						
+ZL	f3r	A3	f3r.20.w3	chol	odaiin	chol	1	f68r2.9		f68r2.9	f68r2.9		f68r2.9
+ZL	f5v	A4	f5v.3.w5	daiin	otchor	daiin	1						
+ZL	f8r	A1	f8r.19.w6	shol	kaiin	shol	2						
+ZL	f8r	A1	f8r.19.w7	kaiin	shol	kaiin	1						
+ZL	f14r	B3	f14r.12.w3	chey	keor	chey	1						
+ZL	f17v	C1	f17v.6.w3	or	okaiin	or	1	f83v.35,f88v.14		f83v.35,f88v.14	f83v.35,f88v.14		f83v.35,f88v.14
+ZL	f18v	C2	f18v.7.w5	qokol	daiin	qokol	1						
+ZL	f19r	C3	f19r.6.w4	daiin	otytchy	daiin	1						
+ZL	f19v	C3	f19v.10.w2	daiin	chor	daiin	1						
+ZL	f21r	C4	f21r.11.w2	shol	chol	shol	4						
+ZL	f24r	C1	f24r.18.w3	chol	daiin	chol	3						
+ZL	f25r	D1	f25r.3.w7	chain	daiin	chain	2						
+ZL	f25v	D1	f25v.2.w8	daiin	ckhey	daiin	1						
+ZL	f27r	D3	f27r.3.w6	chy	shol	chy	2						
+ZL	f30r	D3	f30r.11.w3	cheor	chey	cheor	4						
+ZL	f30r	D3	f30r.11.w4	chey	cheor	chey	3	f102v2.11		f102v2.11	f102v2.11		f102v2.11
+ZL	f35r	E3	f35r.9.w3	chear	aiin	chear	2						
+ZL	f35r	E3	f35r.12.w3	chy	chaiin	chy	3						
+ZL	f35v	E3	f35v.12.w3	d	aiin	d	1						
+ZL	f36v	E4	f36v.6.w2	daiin	cthor	daiin	1						
+ZL	f37v	E4	f37v.4.w2	dshor	dytory	dshor	1						
+ZL	f42r	F2	f42r.13.w3	shol	shot	shol	1						
+ZL	f43v	F3	f43v.6.w5	shedy	okedal	shedy	1						
+ZL	f45r	F4	f45r.8.w3	cthy	qodaiin	cthy	1				f68r2.9		f68r2.9
+ZL	f46v	F3	f46v.12.w4	chdam	chcthy	chdam	1						
+ZL	f49v	G1	f49v.48.w4	chor	chokaly	chor	1						
+ZL	f55r	G2	f55r.3.w4	chky	okar	chky	3	f80r.9		f80r.9	f80r.9		f80r.9
+ZL	f56v	G1	f56v.2.w4	qoteey	daiin	qoteey	4						
+ZL	f58v	H2	f58v.5.w5	qotaiin	sholy	qotaiin	1						
+ZL	f58v	H2	f58v.24.w2	qokal	daiin	qokal	2						
+ZL	f66r	H1	f66r.65.w3	shedy	okar	shedy	1	f80r.9		f80r.9	f80r.9		f80r.9
+ZL	f66r	H1	f66r.70.w3	keody	chdy	keody	3	f73r.17		f73r.17	f73r.17		f73r.17
+ZL	f66v	H1	f66v.4.w10	dal	chekal	dal	2						
+ZL	f67r2	I1	f67r2.72.w4	ydaiin	qkoy	ydaiin	1						
+ZL	f68v3	I1	f68v3.2.w4	sheey	qety	sheey	1						
+ZL	f75r	M1	f75r.14.w8	qokain	chckhy	qokain	4						
+ZL	f75r	M1	f75r.18.w4	qol	shedy	qol	12						
+ZL	f75r	M1	f75r.32.w8	shedy	qotar	shedy	3						
+ZL	f75r	M1	f75r.35.w2	qokain	sheety	qokain	2						
+ZL	f75r	M1	f75r.40.w3	shedy	qokain	shedy	16				f82v.41,f89r2.29		f89r2.29
+ZL	f75r	M1	f75r.45.w8	otedy	qotedy	otedy	1	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8		f73v.23
+ZL	f75r	M1	f75r.46.w3	qokedy	sheol	qokedy	2	f73v.7,f89v2.5		f73v.7,f89v2.5	f73v.7,f89v2.5		f73v.7,f89v2.5
+ZL	f75v	M1	f75v.1.w3	opchedy	qokedy	opchedy	3				f72v1.28,f84r.4		f72v1.28
+ZL	f75v	M1	f75v.3.w9	chckhy	lkar	chckhy	1						
+ZL	f75v	M1	f75v.13.w9	tedy	otedy	tedy	3	f73v.23,f75v.54,f77r.3,f82v.2,f84r.8	f75v.54	f73v.23	f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f75v.54,f75v.56	f73v.23
+ZL	f75v	M1	f75v.39.w5	sheedy	qokeor	sheedy	1						
+ZL	f75v	M1	f75v.44.w8	qol	chedy	qol	5						
+ZL	f75v	M1	f75v.47.w2	qokain	olshey	qokain	1						
+ZL	f76r	M2	f76r.9.w6	ain	chcphedy	ain	1						
+ZL	f76r	M2	f76r.15.w6	ar	aiin	ar	2						
+ZL	f76r	M2	f76r.29.w4	shedy	qokar	shedy	3				f80r.9		
+ZL	f76r	M2	f76r.32.w12	chedy	rain	chedy	1						
+ZL	f76r	M2	f76r.34.w6	shedy	shey	shedy	9						
+ZL	f76r	M2	f76r.46.w4	okedy	otedy	okedy	4	f73v.23,f75v.54,f77r.3,f82v.2,f84r.8		f73v.23	f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8		f73v.23
+ZL	f76r	M2	f76r.46.w8	chedy	okar	chedy	5	f80r.9			f80r.9		
+ZL	f76r	M2	f76r.52.w3	qokedy	qokeedy	qokedy	5						
+ZL	f76r	M2	f76r.54.w7	olchedy	chdol	olchedy	1						
+ZL	f76v	M2	f76v.8.w7	okeedy	olor	okeedy	1	f68r1.20		f68r1.20	f68r1.20		f68r1.20
+ZL	f76v	M2	f76v.14.w5	otedy	cthedy	otedy	1						
+ZL	f76v	M2	f76v.20.w8	qokeedy	cheedy	qokeedy	3						
+ZL	f76v	M2	f76v.32.w5	chedy	qokaiin	chedy	4				f83v.35,f88v.14		f88v.14
+ZL	f76v	M2	f76v.41.w4	chedy	qokedy	chedy	11				f72v1.28,f84r.4		f72v1.28
+ZL	f77r	M3	f77r.11.w4	shedy	chol	shedy	1						
+ZL	f77r	M3	f77r.15.w3	shedy	qotol	shedy	1				f68r1.25,f77r.5	f77r.5	f68r1.25
+ZL	f77r	M3	f77r.42.w2	qokeedy	qotedy	qokeedy	5	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f77r.3	f73v.23
+ZL	f77v	M3	f77v.13.w8	chedy	qokal	chedy	12	f66r.13,f75v.25		f66r.13	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27
+ZL	f77v	M3	f77v.36.w5	qokedy	lchedy	qokedy	4						
+ZL	f78r	M4	f78r.8.w3	qokedy	okar	qokedy	1	f80r.9			f80r.9		
+ZL	f78r	M4	f78r.8.w6	shedy	ykedy	shedy	2	f75v.35			f75v.35		
+ZL	f78v	M4	f78v.5.w5	ol	chsey	ol	1						
+ZL	f78v	M4	f78v.7.w4	shedy	otedy	shedy	3	f73v.23,f75v.54,f77r.3,f82v.2,f84r.8		f73v.23	f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8		f73v.23
+ZL	f78v	M4	f78v.11.w2	qol	chedy	qol	7						
+ZL	f78v	M4	f78v.17.w2	qol	sheedy	qol	3						
+ZL	f79r	M5	f79r.20.w2	y	shal	y	2						
+ZL	f79v	M5	f79v.6.w5	chedy	qokain	chedy	9				f82v.41,f89r2.29		f89r2.29
+ZL	f79v	M5	f79v.12.w4	qokedy	qoteedy	qokedy	2				f82v.48		
+ZL	f79v	M5	f79v.14.w7	qokeedy	rolchey	qokeedy	1						
+ZL	f79v	M5	f79v.24.w8	qokeey	oteey	qokeey	3	f75v.55			f75v.55		
+ZL	f80r	M5	f80r.27.w9	olor	checthy	olor	6						
+ZL	f80r	M5	f80r.38.w11	qokain	sheky	qokain	4						
+ZL	f80r	M5	f80r.42.w6	qokain	checthy	qokain	6						
+ZL	f80v	M5	f80v.16.w5	dy	qotal	dy	2				f72r2.23,f73r.28,f99v.27		f72r2.23,f73r.28,f99v.27
+ZL	f80v	M5	f80v.31.w8	qokain	olshey	qokain	2						
+ZL	f80v	M5	f80v.38.w7	rchey	qcthy	rchey	1						
+ZL	f81r	M4	f81r.5.w6	ol	olaiin	ol	1	f82r.44			f82r.44		
+ZL	f81r	M4	f81r.22.w5	ol	daiin	ol	1						
+ZL	f81v	M4	f81v.7.w5	daiin	qokeedal	daiin	1						
+ZL	f81v	M4	f81v.18.w4	ol	cheky	ol	2						
+ZL	f82r	M3	f82r.16.w2	qokeedy	lchedy	qokeedy	7						
+ZL	f82r	M3	f82r.19.w2	okain	char	okain	1						
+ZL	f82r	M3	f82r.24.w7	qokeey	lkeey	qokeey	1						
+ZL	f82r	M3	f82r.29.w4	lchedy	qokeedy	lchedy	11						
+ZL	f82v	M3	f82v.10.w3	qokal	shoky	qokal	1						
+ZL	f82v	M3	f82v.11.w10	rol	qotedy	rol	2	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f82v.2	f73v.23
+ZL	f82v	M3	f82v.19.w3	chedy	cheal	chedy	1						
+ZL	f83r	M2	f83r.3.w5	chey	daiin	chey	2						
+ZL	f83v	M2	f83v.2.w3	shedy	qokedy	shedy	3				f72v1.28,f84r.4		f72v1.28
+ZL	f83v	M2	f83v.11.w3	shedal	qokar	shedal	3				f80r.9		
+ZL	f83v	M2	f83v.16.w5	qokeey	chal	qokeey	1						
+ZL	f84r	M1	f84r.15.w5	qokedy	qokeedy	qokedy	5						
+ZL	f84r	M1	f84r.23.w12	ol	dain	ol	3						
+ZL	f84v	M1	f84v.1.w3	dar	chdy	dar	4	f73r.17		f73r.17	f73r.17		f73r.17
+ZL	f84v	M1	f84v.9.w4	okeedy	saiin	okeedy	2						
+ZL	f84v	M1	f84v.12.w7	dol	olkeedy	dol	1	f82v.39			f82v.39		
+ZL	f84v	M1	f84v.28.w3	shedy	qokedy	shedy	9				f72v1.28,f84r.4		f72v1.28
+ZL	f84v	M1	f84v.31.w4	otal	chdy	otal	4	f73r.17		f73r.17	f73r.17		f73r.17
+ZL	f85r1	N1	f85r1.32.w9	or	eeodaiin	or	1						
+ZL	f86v6	N1	f86v6.7.w8	or	olkal	or	1						
+ZL	f86v5	N1	f86v5.24.w8	otaiin	olkar	otaiin	2	f72v2.26		f72v2.26	f72v2.26		f72v2.26
+ZL	f86v3	N1	f86v3.4.w7	ar	aiin	ar	3						
+ZL	f86v3	N1	f86v3.19.w6	chol	kchdy	chol	1						
+ZL	f86v3	N1	f86v3.28.w4	oteey	qoedy	oteey	2						
+ZL	f87r	O1	f87r.1.w6	saiin	oteodal	saiin	1						
+ZL	f88r	O2	f88r.27.w2	qokol	chol	qokol	5						
+ZL	f89r1	O2	f89r1.8.w3	chol	qodaiin	chol	1				f68r2.9		f68r2.9
+ZL	f89r1	O2	f89r1.9.w5	daiin	qokeey	daiin	1				f72v1.25		f72v1.25
+ZL	f89r1	O2	f89r1.17.w7	daiin	ykhedy	daiin	1						
+ZL	f89r2	O2	f89r2.13.w11	chol	daiin	chol	10						
+ZL	f89v1	O2	f89v1.15.w3	daiin	cthol	daiin	1						
+ZL	f89v1	O2	f89v1.18.w2	qokol	sheol	qokol	1	f73v.7,f89v2.5		f73v.7	f73v.7,f89v2.5		f73v.7
+ZL	f90r2	O1	f90r2.2.w2	saiin	ckheo	saiin	1						
+ZL	f90v1	O1	f90v1.10.w3	cheos	qkhey	cheos	1						
+ZL	f93r	Q1	f93r.2.w8	s	oteodal	s	1						
+ZL	f94v	Q2	f94v.2.w4	oteey	qekeey	oteey	1						
+ZL	f95r1	Q2	f95r1.2.w5	qokaiin	shdy	qokaiin	1						
+ZL	f95r1	Q2	f95r1.10.w3	chckhy	okaiin	chckhy	1	f83v.35,f88v.14		f83v.35,f88v.14	f83v.35,f88v.14		f83v.35,f88v.14
+ZL	f95r2	Q2	f95r2.6.w9	qokar	okar	qokar	3	f80r.9		f80r.9	f80r.9		f80r.9
+ZL	f99r	S1	f99r.18.w8	daiin	okeoly	daiin	1	f70v2.18,f72v1.5,f99r.25	f99r.25	f70v2.18,f72v1.5	f70v2.18,f72v1.5,f73v.21,f99r.25	f99r.25	f70v2.18,f72v1.5,f73v.21
+ZL	f99v	S1	f99v.22.w9	qokeol	ctheol	qokeol	1						
+ZL	f101r	S2	f101r.4.w4	sheeol	daiin	sheeol	6						
+ZL	f101r	S2	f101r.6.w3	sho	shody	sho	1						
+ZL	f101r	S2	f101r.8.w22	daiin	shey	daiin	5						
+ZL	f101v	S2	f101v.20.w2	or	aiin	or	3						
+ZL	f101v	S2	f101v.23.w9	daiin	qockhy	daiin	1				f68r1.21		f68r1.21
+ZL	f102r2	S1	f102r2.18.w5	dol	shey	dol	3						
+ZL	f102v2	S1	f102v2.23.w3	okey	shey	okey	1						
+ZL	f103r	T1	f103r.8.w3	okey	chedy	okey	9						
+ZL	f103r	T1	f103r.9.w6	shey	lkaiin	shey	2						
+ZL	f103r	T1	f103r.10.w9	shedy	otaiin	shedy	2	f71v.7		f71v.7	f71v.7		f71v.7
+ZL	f103r	T1	f103r.20.w4	qokaiin	shey	qokaiin	9						
+ZL	f103r	T1	f103r.26.w5	shey	olcheedar	shey	1						
+ZL	f103r	T1	f103r.53.w6	qokeey	chedy	qokeey	9						
+ZL	f104r	T2	f104r.1.w5	qopchedy	ocphedy	qopchedy	1						
+ZL	f104r	T2	f104r.37.w5	okar	oraiin	okar	1						
+ZL	f104v	T2	f104v.7.w10	chedy	cheedy	chedy	5						
+ZL	f104v	T2	f104v.22.w3	qokchedy	qotchy	qokchedy	1						
+ZL	f104v	T2	f104v.27.w11	aiin	chpchs	aiin	1						
+ZL	f104v	T2	f104v.39.w12	ar	lkchs	ar	1						
+ZL	f105r	T3	f105r.20.w11	al	airody	al	1						
+ZL	f105r	T3	f105r.34.w8	al	oees	al	1	f72v1.8		f72v1.8	f72v1.8		f72v1.8
+ZL	f105v	T3	f105v.5.w4	daiin	chedy	daiin	3						
+ZL	f105v	T3	f105v.16.w7	aiin	cpheor	aiin	1	f88v.3		f88v.3	f88v.3		f88v.3
+ZL	f106r	T4	f106r.10.w6	qokedy	lchedy	qokedy	4						
+ZL	f106r	T4	f106r.11.w3	aiin	cheol	aiin	3						
+ZL	f106v	T4	f106v.15.w6	qokchdy	qotshdy	qokchdy	1						
+ZL	f106v	T4	f106v.25.w4	chol	shar	chol	2						
+ZL	f106v	T4	f106v.35.w7	kchedy	shdy	kchedy	1						
+ZL	f106v	T4	f106v.38.w3	qokeey	otchey	qokeey	1						
+ZL	f106v	T4	f106v.43.w3	okeey	qokeedy	okeey	2						
+ZL	f106v	T4	f106v.44.w3	chey	okal	chey	4	f67r2.22,f72r2.9,f72r2.11,f73v.27,f82r.36		f67r2.22,f72r2.9,f72r2.11,f73v.27,f82r.36	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36
+ZL	f107r	T5	f107r.11.w10	okaiin	okar	okaiin	1	f80r.9		f80r.9	f80r.9		f80r.9
+ZL	f107r	T5	f107r.17.w3	chey	losaiin	chey	1						
+ZL	f107r	T5	f107r.21.w9	lkaiin	okeeo	lkaiin	1						
+ZL	f107r	T5	f107r.23.w2	chodaiin	shar	chodaiin	1						
+ZL	f107v	T5	f107v.13.w6	otal	qokaiin	otal	12				f83v.35,f88v.14		f83v.35,f88v.14
+ZL	f107v	T5	f107v.16.w3	okal	opchol	okal	1						
+ZL	f107v	T5	f107v.19.w5	okaiin	chkain	okaiin	1						
+ZL	f107v	T5	f107v.26.w4	qokain	cheody	qokain	4	f89r2.19		f89r2.19	f89r2.19		f89r2.19
+ZL	f108r	T6	f108r.7.w7	okar	chdy	okar	6	f73r.17		f73r.17	f73r.17		f73r.17
+ZL	f108r	T6	f108r.24.w6	qotedy	qoked	qotedy	1						
+ZL	f108r	T6	f108r.42.w3	qokeey	qokeedy	qokeey	9						
+ZL	f108v	T6	f108v.3.w5	lkeedy	chedalkedy	lkeedy	1						
+ZL	f108v	T6	f108v.13.w4	qokeey	qokeedy	qokeey	18						
+ZL	f108v	T6	f108v.38.w4	qokeedy	chey	qokeedy	9						
+ZL	f108v	T6	f108v.39.w3	chey	lkedain	chey	1						
+ZL	f111r	T6	f111r.37.w9	l	keedy	l	3						
+ZL	f111r	T6	f111r.42.w9	chedy	chedyteokain	chedy	1						
+ZL	f111r	T6	f111r.47.w8	chedy	okeey	chedy	9	f72v1.25		f72v1.25	f72v1.25		f72v1.25
+ZL	f111v	T6	f111v.16.w2	qokain	sheol	qokain	1	f73v.7,f89v2.5		f73v.7,f89v2.5	f73v.7,f89v2.5		f73v.7,f89v2.5
+ZL	f111v	T6	f111v.19.w5	qokain	shey	qokain	6						
+ZL	f111v	T6	f111v.20.w6	qotain	chedy	qotain	14						
+ZL	f111v	T6	f111v.31.w7	chey	qokain	chey	23				f82v.41,f89r2.29		f82v.41,f89r2.29
+ZL	f112r	T5	f112r.11.w5	qokeey	otey	qokeey	1	f73r.21		f73r.21	f73r.21		f73r.21
+ZL	f112r	T5	f112r.27.w5	opchedy	kolfchdy	opchedy	1						
+ZL	f112v	T5	f112v.4.w6	qokeedy	okeey	qokeedy	3	f72v1.25		f72v1.25	f72v1.25		f72v1.25
+ZL	f112v	T5	f112v.28.w8	ykeey	qokeeey	ykeey	3						
+ZL	f113r	T4	f113r.33.w3	chear	okain	chear	4	f82v.41,f89r2.29		f82v.41,f89r2.29	f82v.41,f89r2.29		f82v.41,f89r2.29
+ZL	f113v	T4	f113v.22.w7	okaiin	cheody	okaiin	2	f89r2.19		f89r2.19	f89r2.19		f89r2.19
+ZL	f115r	T2	f115r.7.w3	chedy	qotchy	chedy	3						
+ZL	f115r	T2	f115r.11.w3	chedy	chol	chedy	4						
+ZL	f115r	T2	f115r.15.w8	qotain	chody	qotain	4						
+ZL	f115v	T2	f115v.28.w6	chedy	chol	chedy	2						
+ZL	f116r	T1	f116r.6.w5	chedy	otey	chedy	3	f73r.21		f73r.21	f73r.21		f73r.21
+ZL	f116r	T1	f116r.17.w5	okeey	lain	okeey	1						
+ZL	f116r	T1	f116r.23.w5	shedy	qokal	shedy	1	f66r.13,f75v.25		f66r.13,f75v.25	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36
+ZL	f116r	T1	f116r.35.w3	qokeey	qokain	qokeey	14				f82v.41,f89r2.29		f82v.41,f89r2.29
+ZL	f116r	T1	f116r.40.w3	shey	qokey	shey	4				f72v3.5		f72v3.5
+ZL	f116r	T1	f116r.42.w3	qokain	sheckhy	qokain	2						
+IT	f1v	A1	f1v.3.w3	ckhy	ckho	ckhy	1						
+IT	f2v	A2	f2v.6.w3	chol	chor	chol	3						
+IT	f3r	A3	f3r.20.w3	chol	odaiin	chol	1	f68r2.9		f68r2.9	f68r2.9		f68r2.9
+IT	f8r	A1	f8r.19.w6	shol	kaiin	shol	2						
+IT	f8r	A1	f8r.19.w7	kaiin	shol	kaiin	3						
+IT	f14r	B3	f14r.12.w3	chey	teor	chey	1						
+IT	f17v	C1	f17v.6.w3	or	okaiin	or	1	f83v.35,f88v.14		f83v.35,f88v.14	f83v.35,f88v.14		f83v.35,f88v.14
+IT	f18v	C2	f18v.7.w5	qokol	daiin	qokol	1						
+IT	f19r	C3	f19r.6.w5	daiin	otytchy	daiin	1						
+IT	f19v	C3	f19v.10.w2	daiin	chor	daiin	2						
+IT	f21r	C4	f21r.11.w2	shol	chol	shol	4						
+IT	f23r	C2	f23r.5.w5	chol	dair	chol	1						
+IT	f24r	C1	f24r.18.w4	chol	daiin	chol	3						
+IT	f25r	D1	f25r.3.w7	chain	daiin	chain	3						
+IT	f25v	D1	f25v.2.w8	daiin	ckhey	daiin	1						
+IT	f25v	D1	f25v.3.w5	daiin	shcfhor	daiin	1						
+IT	f30r	D3	f30r.11.w3	cheor	chey	cheor	5						
+IT	f30r	D3	f30r.11.w4	chey	cheor	chey	3	f102v2.11		f102v2.11	f102v2.11		f102v2.11
+IT	f32v	D1	f32v.8.w4	daiin	ctho	daiin	1						
+IT	f35r	E3	f35r.9.w3	chear	aiin	chear	3						
+IT	f35r	E3	f35r.12.w3	chy	chaiin	chy	4						
+IT	f36v	E4	f36v.6.w2	daiin	cthor	daiin	1						
+IT	f37v	E4	f37v.4.w2	dshor	dytory	dshor	1						
+IT	f38v	E3	f38v.1.w9	d	aiin	d	2						
+IT	f41r	F1	f41r.5.w6	dchedy	tchdy	dchedy	1						
+IT	f41r	F1	f41r.7.w8	qokedy	chedy	qokedy	2						
+IT	f41v	F1	f41v.4.w2	qokeody	okey	qokeody	2	f72v3.5		f72v3.5	f72v3.5		f72v3.5
+IT	f42r	F2	f42r.13.w3	shol	shot	shol	1						
+IT	f43v	F3	f43v.6.w5	shedy	okedal	shedy	1						
+IT	f45r	F4	f45r.8.w3	cthy	qodaiin	cthy	1				f68r2.9		f68r2.9
+IT	f46v	F3	f46v.12.w4	chdam	chcthy	chdam	1						
+IT	f47r	F2	f47r.6.w6	shol	aiin	shol	1						
+IT	f49v	G1	f49v.48.w4	chor	chokaly	chor	1						
+IT	f53v	G4	f53v.6.w4	chol	ykcheody	chol	1						
+IT	f55r	G2	f55r.3.w4	chky	okar	chky	3	f80r.9		f80r.9	f80r.9		f80r.9
+IT	f56v	G1	f56v.2.w4	qoteey	daiin	qoteey	4						
+IT	f58v	H2	f58v.5.w4	qotaiin	sholy	qotaiin	1						
+IT	f58v	H2	f58v.24.w2	qokal	daiin	qokal	3						
+IT	f66r	H1	f66r.70.w3	keody	chdy	keody	3	f73r.17		f73r.17	f73r.17		f73r.17
+IT	f67r2	I1	f67r2.72.w4	ydaiin	qkoy	ydaiin	1						
+IT	f75r	M1	f75r.14.w8	qokain	chckhy	qokain	4						
+IT	f75r	M1	f75r.18.w4	qol	shedy	qol	15						
+IT	f75r	M1	f75r.32.w8	shedy	qokar	shedy	7				f80r.9		
+IT	f75r	M1	f75r.35.w2	qokain	sheety	qokain	2						
+IT	f75r	M1	f75r.40.w3	shedy	qokain	shedy	18				f82v.41,f89r2.29		f89r2.29
+IT	f75r	M1	f75r.45.w8	otedy	qotedy	otedy	1	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8		f73v.23
+IT	f75r	M1	f75r.46.w3	qokedy	sheol	qokedy	2	f73v.7,f89v2.5		f73v.7,f89v2.5	f73v.7,f89v2.5		f73v.7,f89v2.5
+IT	f75v	M1	f75v.1.w3	opchedy	qokedy	opchedy	3				f72v1.28,f84r.4		f72v1.28
+IT	f75v	M1	f75v.3.w9	chckhy	lkar	chckhy	1						
+IT	f75v	M1	f75v.13.w9	tedy	otedy	tedy	3	f73v.23,f75v.54,f77r.3,f82v.2,f84r.8	f75v.54	f73v.23	f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f75v.54,f75v.56	f73v.23
+IT	f75v	M1	f75v.39.w5	sheedy	qokeor	sheedy	1						
+IT	f75v	M1	f75v.41.w7	ol	shey	ol	6						
+IT	f75v	M1	f75v.44.w8	qol	chedy	qol	7						
+IT	f75v	M1	f75v.47.w2	qokain	olshey	qokain	1						
+IT	f76r	M2	f76r.15.w7	ar	aiin	ar	2						
+IT	f76r	M2	f76r.25.w12	chey	lchedy	chey	7						
+IT	f76r	M2	f76r.28.w11	dal	chdy	dal	4	f73r.17		f73r.17	f73r.17		f73r.17
+IT	f76r	M2	f76r.29.w4	shedy	qokar	shedy	3				f80r.9		
+IT	f76r	M2	f76r.32.w12	chedy	rain	chedy	1						
+IT	f76r	M2	f76r.34.w6	shedy	shey	shedy	10						
+IT	f76r	M2	f76r.46.w4	okedy	otedy	okedy	4	f73v.23,f75v.54,f77r.3,f82v.2,f84r.8		f73v.23	f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8		f73v.23
+IT	f76r	M2	f76r.46.w8	chedy	okar	chedy	5	f80r.9			f80r.9		
+IT	f76r	M2	f76r.49.w8	lkar	chedy	lkar	20						
+IT	f76r	M2	f76r.52.w3	qokedy	qokeedy	qokedy	5						
+IT	f76r	M2	f76r.54.w7	olchedy	chdol	olchedy	1						
+IT	f76v	M2	f76v.8.w7	okeedy	olor	okeedy	2	f68r1.20		f68r1.20	f68r1.20		f68r1.20
+IT	f76v	M2	f76v.14.w5	otedy	cthedy	otedy	1						
+IT	f76v	M2	f76v.20.w8	qokeedy	cheedy	qokeedy	5						
+IT	f76v	M2	f76v.32.w5	chedy	qokaiin	chedy	4				f83v.35,f88v.14		f88v.14
+IT	f76v	M2	f76v.41.w4	chedy	qokedy	chedy	10				f72v1.28,f84r.4		f72v1.28
+IT	f77r	M3	f77r.11.w4	shedy	chol	shedy	1						
+IT	f77r	M3	f77r.12.w5	shedaiin	chedy	shedaiin	12						
+IT	f77r	M3	f77r.15.w3	shedy	qotol	shedy	1				f68r1.25,f77r.5	f77r.5	f68r1.25
+IT	f77r	M3	f77r.42.w2	qokeedy	qotedy	qokeedy	5	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f77r.3	f73v.23
+IT	f77v	M3	f77v.13.w8	chedy	qokal	chedy	13	f66r.13,f75v.25		f66r.13	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27
+IT	f77v	M3	f77v.36.w5	qokedy	lchedy	qokedy	4						
+IT	f78r	M4	f78r.8.w3	qokedy	okar	qokedy	1	f80r.9			f80r.9		
+IT	f78r	M4	f78r.8.w6	shedy	ykedy	shedy	2	f75v.35			f75v.35		
+IT	f78r	M4	f78r.13.w9	dy	qoteedy	dy	2				f82v.48		
+IT	f78r	M4	f78r.37.w5	aiin	shes	aiin	1						
+IT	f78v	M4	f78v.5.w5	ol	eesey	ol	1						
+IT	f78v	M4	f78v.11.w2	qol	chedy	qol	9						
+IT	f78v	M4	f78v.17.w2	qol	sheedy	qol	3						
+IT	f78v	M4	f78v.20.w3	opchedy	qokain	opchedy	5				f82v.41,f89r2.29		f89r2.29
+IT	f78v	M4	f78v.25.w6	or	sheckhedy	or	1						
+IT	f79v	M5	f79v.6.w5	chedy	qokain	chedy	9				f82v.41,f89r2.29		f89r2.29
+IT	f79v	M5	f79v.12.w4	qokedy	qoteedy	qokedy	2				f82v.48		
+IT	f80r	M5	f80r.13.w8	qokain	qokar	qokain	6				f80r.9	f80r.9	
+IT	f80r	M5	f80r.27.w9	olor	checthy	olor	6						
+IT	f80r	M5	f80r.38.w10	qokain	sheky	qokain	4						
+IT	f80r	M5	f80r.42.w5	qokain	checthy	qokain	6						
+IT	f80v	M5	f80v.16.w5	dy	qotal	dy	2				f72r2.23,f73r.28,f99v.27		f72r2.23,f73r.28,f99v.27
+IT	f80v	M5	f80v.31.w7	qokain	olshey	qokain	2						
+IT	f80v	M5	f80v.38.w8	rchey	qcthy	rchey	1						
+IT	f81r	M4	f81r.5.w7	ol	aiin	ol	1						
+IT	f81r	M4	f81r.22.w5	ol	daiin	ol	1						
+IT	f81r	M4	f81r.22.w7	ol	chedar	ol	1						
+IT	f81v	M4	f81v.7.w5	daiin	qokeedal	daiin	1						
+IT	f81v	M4	f81v.18.w4	ol	cheky	ol	2						
+IT	f82r	M3	f82r.16.w2	qokeedy	lchedy	qokeedy	7						
+IT	f82r	M3	f82r.19.w2	okain	char	okain	1						
+IT	f82r	M3	f82r.24.w7	qokeey	lkeey	qokeey	1						
+IT	f82r	M3	f82r.29.w3	lchedy	qokeedy	lchedy	11						
+IT	f82v	M3	f82v.10.w3	qokal	shoky	qokal	1						
+IT	f82v	M3	f82v.11.w10	rol	qotedy	rol	2	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f82v.2	f73v.23
+IT	f82v	M3	f82v.19.w3	chedy	cheal	chedy	2						
+IT	f82v	M3	f82v.30.w5	qokain	shedy	qokain	7						
+IT	f83r	M2	f83r.3.w5	chey	daiin	chey	2						
+IT	f83v	M2	f83v.2.w3	shedy	qokedy	shedy	3				f72v1.28,f84r.4		f72v1.28
+IT	f83v	M2	f83v.16.w5	qokeey	chal	qokeey	1						
+IT	f84r	M1	f84r.15.w5	qokedy	qokeedy	qokedy	5						
+IT	f84r	M1	f84r.18.w4	shedy	qokedy	shedy	12				f72v1.28,f84r.4	f84r.4	f72v1.28
+IT	f84v	M1	f84v.1.w3	dar	chdy	dar	4	f73r.17		f73r.17	f73r.17		f73r.17
+IT	f84v	M1	f84v.9.w4	okeedy	saiin	okeedy	3						
+IT	f84v	M1	f84v.12.w7	dol	olkeedy	dol	1	f82v.39			f82v.39		
+IT	f84v	M1	f84v.28.w3	shedy	qokedy	shedy	9				f72v1.28,f84r.4		f72v1.28
+IT	f84v	M1	f84v.31.w4	otal	chdy	otal	4	f73r.17		f73r.17	f73r.17		f73r.17
+IT	f86v6	N1	f86v6.7.w7	or	olkal	or	1						
+IT	f86v5	N1	f86v5.24.w8	otaiin	olkar	otaiin	2	f72v2.26		f72v2.26	f72v2.26		f72v2.26
+IT	f86v5	N1	f86v5.33.w3	ol	kaiin	ol	3						
+IT	f86v3	N1	f86v3.19.w6	chol	kchdy	chol	1						
+IT	f86v3	N1	f86v3.28.w4	oteey	qoedy	oteey	2						
+IT	f88r	O2	f88r.27.w2	qokol	chol	qokol	6						
+IT	f88v	O2	f88v.22.w3	dain	ykeodain	dain	1						
+IT	f89r1	O2	f89r1.8.w3	chol	qodaiin	chol	1				f68r2.9		f68r2.9
+IT	f89r1	O2	f89r1.9.w4	daiin	qokeey	daiin	1				f72v1.25		f72v1.25
+IT	f89r1	O2	f89r1.17.w7	daiin	ykeedy	daiin	1	f72v1.21		f72v1.21	f72v1.21		f72v1.21
+IT	f89v1	O2	f89v1.14.w9	dal	chdy	dal	1	f73r.17		f73r.17	f73r.17		f73r.17
+IT	f89v1	O2	f89v1.15.w3	daiin	cthol	daiin	1						
+IT	f89v1	O2	f89v1.18.w2	qokol	cheol	qokol	2						
+IT	f90r2	O1	f90r2.2.w2	saiin	ckheo	saiin	1						
+IT	f90v1	O1	f90v1.10.w3	cheos	qkhey	cheos	1						
+IT	f93r	Q1	f93r.2.w8	s	oteodal	s	1						
+IT	f94v	Q2	f94v.2.w4	oteey	qekeey	oteey	1						
+IT	f95r1	Q2	f95r1.2.w5	qokaiin	shdy	qokaiin	1						
+IT	f95r1	Q2	f95r1.8.w8	chedy	lchedy	chedy	1						
+IT	f95r1	Q2	f95r1.10.w3	chckhy	okaiin	chckhy	1	f83v.35,f88v.14		f83v.35,f88v.14	f83v.35,f88v.14		f83v.35,f88v.14
+IT	f95r2	Q2	f95r2.6.w9	qokar	okar	qokar	2	f80r.9		f80r.9	f80r.9		f80r.9
+IT	f95v2	Q2	f95v2.3.w9	okal	otain	okal	1						
+IT	f99r	S1	f99r.18.w8	daiin	okeoly	daiin	1	f70v2.18,f72v1.5,f99r.25	f99r.25	f70v2.18,f72v1.5	f70v2.18,f72v1.5,f73v.21,f99r.25	f99r.25	f70v2.18,f72v1.5,f73v.21
+IT	f99v	S1	f99v.22.w7	qokeol	ctheol	qokeol	1						
+IT	f101r	S2	f101r.4.w4	sheeol	daiin	sheeol	8						
+IT	f101r	S2	f101r.6.w3	sho	shody	sho	1						
+IT	f101r	S2	f101r.8.w22	daiin	shea	daiin	1						
+IT	f101v	S2	f101v.20.w2	or	aiin	or	3						
+IT	f101v	S2	f101v.23.w9	daiin	qockhy	daiin	1				f68r1.21		f68r1.21
+IT	f102r1	S1	f102r1.10.w7	dol	doleodaiin	dol	1						
+IT	f102r2	S1	f102r2.16.w2	cthol	dcthody	cthol	1						
+IT	f102r2	S1	f102r2.18.w5	dol	shey	dol	3						
+IT	f102v2	S1	f102v2.23.w3	okey	shey	okey	2						
+IT	f103r	T1	f103r.8.w3	okey	chedy	okey	9						
+IT	f103r	T1	f103r.9.w6	shey	lkaiin	shey	2						
+IT	f103r	T1	f103r.10.w9	shedy	otaiin	shedy	1	f71v.7		f71v.7	f71v.7		f71v.7
+IT	f103r	T1	f103r.26.w5	shey	olcheedar	shey	1						
+IT	f103r	T1	f103r.53.w6	qokeey	chedy	qokeey	9						
+IT	f104r	T2	f104r.1.w5	qopchedy	ocphedy	qopchedy	1						
+IT	f104r	T2	f104r.37.w5	okar	oraiin	okar	1						
+IT	f104v	T2	f104v.22.w3	qokchedy	qotchy	qokchedy	1						
+IT	f104v	T2	f104v.27.w11	aiin	chpchs	aiin	1						
+IT	f104v	T2	f104v.39.w11	ar	lkchs	ar	1						
+IT	f105r	T3	f105r.20.w10	al	airody	al	1						
+IT	f105r	T3	f105r.34.w8	al	oees	al	1	f72v1.8		f72v1.8	f72v1.8		f72v1.8
+IT	f105v	T3	f105v.5.w4	daiin	chedy	daiin	3						
+IT	f105v	T3	f105v.16.w7	aiin	cpheor	aiin	1	f88v.3		f88v.3	f88v.3		f88v.3
+IT	f106r	T4	f106r.6.w6	qokeeo	raiin	qokeeo	4						
+IT	f106r	T4	f106r.10.w6	qokedy	lchedy	qokedy	5						
+IT	f106r	T4	f106r.11.w3	aiin	cheol	aiin	3						
+IT	f106v	T4	f106v.15.w7	qokchdy	qotshdy	qokchdy	1						
+IT	f106v	T4	f106v.25.w4	chol	shar	chol	1						
+IT	f106v	T4	f106v.35.w6	kchedy	shdy	kchedy	1						
+IT	f106v	T4	f106v.38.w3	qokeey	otchey	qokeey	1						
+IT	f106v	T4	f106v.43.w3	okeey	qokeedy	okeey	2						
+IT	f106v	T4	f106v.44.w3	chey	okal	chey	4	f67r2.22,f72r2.9,f72r2.11,f73v.27,f82r.36		f67r2.22,f72r2.9,f72r2.11,f73v.27,f82r.36	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36
+IT	f107r	T5	f107r.11.w10	okaiin	ekar	okaiin	1						
+IT	f107r	T5	f107r.17.w3	chey	losaiin	chey	1						
+IT	f107r	T5	f107r.21.w9	lkaiin	okeeo	lkaiin	1						
+IT	f107r	T5	f107r.23.w2	chodaiin	shar	chodaiin	1						
+IT	f107v	T5	f107v.13.w6	otal	qokaiin	otal	12				f83v.35,f88v.14		f83v.35,f88v.14
+IT	f107v	T5	f107v.16.w3	okal	opchol	okal	1						
+IT	f107v	T5	f107v.19.w5	okaiin	chkain	okaiin	1						
+IT	f107v	T5	f107v.26.w4	qokain	cheody	qokain	4	f89r2.19		f89r2.19	f89r2.19		f89r2.19
+IT	f107v	T5	f107v.39.w8	okaiin	odaiin	okaiin	1	f68r2.9		f68r2.9	f68r2.9		f68r2.9
+IT	f108r	T6	f108r.7.w7	okar	chdy	okar	6	f73r.17		f73r.17	f73r.17		f73r.17
+IT	f108r	T6	f108r.24.w6	qotedy	qoked	qotedy	1						
+IT	f108r	T6	f108r.32.w6	otedy	okedy	otedy	12	f72v1.28,f84r.4		f72v1.28,f84r.4	f72v1.28,f84r.4		f72v1.28,f84r.4
+IT	f108r	T6	f108r.42.w3	qokeey	qokeedy	qokeey	10						
+IT	f108v	T6	f108v.3.w5	lkeedy	chedalkedy	lkeedy	1						
+IT	f108v	T6	f108v.13.w4	qokeey	qokeedy	qokeey	19						
+IT	f108v	T6	f108v.38.w4	qokeedy	chey	qokeedy	10						
+IT	f108v	T6	f108v.39.w3	chey	lkedain	chey	1						
+IT	f108v	T6	f108v.44.w5	shey	qokeeor	shey	1						
+IT	f111r	T6	f111r.42.w8	chedy	chedyteokain	chedy	1						
+IT	f111r	T6	f111r.47.w8	chedy	okeey	chedy	9	f72v1.25		f72v1.25	f72v1.25		f72v1.25
+IT	f111v	T6	f111v.16.w2	qokain	sheol	qokain	1	f73v.7,f89v2.5		f73v.7,f89v2.5	f73v.7,f89v2.5		f73v.7,f89v2.5
+IT	f111v	T6	f111v.19.w5	qokain	shey	qokain	6						
+IT	f111v	T6	f111v.20.w6	qotain	chedy	qotain	15						
+IT	f111v	T6	f111v.27.w10	qokl	chey	qokl	16						
+IT	f111v	T6	f111v.31.w7	chey	qokain	chey	23				f82v.41,f89r2.29		f82v.41,f89r2.29
+IT	f112r	T5	f112r.11.w5	qokeey	otey	qokeey	1	f73r.21		f73r.21	f73r.21		f73r.21
+IT	f112r	T5	f112r.27.w5	opchedy	kolfchdy	opchedy	1						
+IT	f112v	T5	f112v.4.w6	qokeedy	okeey	qokeedy	4	f72v1.25		f72v1.25	f72v1.25		f72v1.25
+IT	f112v	T5	f112v.28.w8	ykeey	qokeeey	ykeey	3						
+IT	f113r	T4	f113r.33.w3	chear	okain	chear	4	f82v.41,f89r2.29		f82v.41,f89r2.29	f82v.41,f89r2.29		f82v.41,f89r2.29
+IT	f113v	T4	f113v.22.w7	okaiin	cheody	okaiin	2	f89r2.19		f89r2.19	f89r2.19		f89r2.19
+IT	f115r	T2	f115r.11.w3	chedy	chol	chedy	4						
+IT	f115r	T2	f115r.15.w7	qotain	chody	qotain	4						
+IT	f115r	T2	f115r.22.w9	cheedy	ykhy	cheedy	1						
+IT	f115v	T2	f115v.28.w5	chedy	chol	chedy	2						
+IT	f116r	T1	f116r.6.w5	chedy	otey	chedy	3	f73r.21		f73r.21	f73r.21		f73r.21
+IT	f116r	T1	f116r.17.w5	okeey	lain	okeey	1						
+IT	f116r	T1	f116r.23.w5	shedy	qokal	shedy	1	f66r.13,f75v.25		f66r.13,f75v.25	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36
+IT	f116r	T1	f116r.35.w3	qokeey	qokain	qokeey	17				f82v.41,f89r2.29		f82v.41,f89r2.29
+IT	f116r	T1	f116r.40.w3	shey	qokey	shey	5				f72v3.5		f72v3.5
+IT	f116r	T1	f116r.42.w3	qokain	sheckhy	qokain	2						
+ZL+	f2v	A2	f2v.6.w3	chol	chor	chol	3						
+ZL+	f3r	A3	f3r.20.w3	chol	odaiin	chol	1	f68r2.9		f68r2.9	f68r2.9		f68r2.9
+ZL+	f5v	A4	f5v.3.w5	daiin	otchor	daiin	1						
+ZL+	f8r	A1	f8r.19.w6	shol	kaiin	shol	2						
+ZL+	f8r	A1	f8r.19.w7	kaiin	shol	kaiin	1						
+ZL+	f14r	B3	f14r.12.w3	chey	keor	chey	1						
+ZL+	f17v	C1	f17v.6.w3	or	okaiin	or	1	f83v.35,f88v.14		f83v.35,f88v.14	f83v.35,f88v.14		f83v.35,f88v.14
+ZL+	f18v	C2	f18v.7.w5	qokol	daiin	qokol	1						
+ZL+	f19r	C3	f19r.6.w4	daiin	otytchy	daiin	1						
+ZL+	f19v	C3	f19v.10.w2	daiin	chor	daiin	1						
+ZL+	f21r	C4	f21r.11.w2	shol	chol	shol	4						
+ZL+	f24r	C1	f24r.18.w3	chol	daiin	chol	3						
+ZL+	f25r	D1	f25r.3.w7	chain	daiin	chain	2						
+ZL+	f25v	D1	f25v.2.w8	daiin	ckhey	daiin	1						
+ZL+	f27r	D3	f27r.3.w6	chy	shol	chy	2						
+ZL+	f30r	D3	f30r.11.w3	cheor	chey	cheor	4						
+ZL+	f30r	D3	f30r.11.w4	chey	cheor	chey	3	f102v2.11		f102v2.11	f102v2.11		f102v2.11
+ZL+	f35r	E3	f35r.9.w3	chear	aiin	chear	2						
+ZL+	f35r	E3	f35r.12.w3	chy	chaiin	chy	3						
+ZL+	f35v	E3	f35v.12.w3	d	aiin	d	1						
+ZL+	f36v	E4	f36v.6.w2	daiin	cthor	daiin	1						
+ZL+	f37v	E4	f37v.4.w2	dshor	dytory	dshor	1						
+ZL+	f42r	F2	f42r.13.w3	shol	shot	shol	1						
+ZL+	f43v	F3	f43v.6.w5	shedy	okedal	shedy	1						
+ZL+	f45r	F4	f45r.8.w3	cthy	qodaiin	cthy	1				f68r2.9		f68r2.9
+ZL+	f46v	F3	f46v.12.w4	chdam	chcthy	chdam	1						
+ZL+	f55r	G2	f55r.3.w4	chky	okar	chky	3	f80r.9		f80r.9	f80r.9		f80r.9
+ZL+	f56v	G1	f56v.2.w4	qoteey	daiin	qoteey	4						
+ZL+	f58v	H2	f58v.5.w4	qotaiin	sholy	qotaiin	1						
+ZL+	f58v	H2	f58v.24.w2	qokal	daiin	qokal	2						
+ZL+	f66r	H1	f66r.65.w3	shedy	okar	shedy	1	f80r.9		f80r.9	f80r.9		f80r.9
+ZL+	f66r	H1	f66r.70.w3	keody	chdy	keody	3	f73r.17		f73r.17	f73r.17		f73r.17
+ZL+	f67r2	I1	f67r2.72.w4	ydaiin	qkoy	ydaiin	1						
+ZL+	f68v3	I1	f68v3.2.w4	sheey	qety	sheey	1						
+ZL+	f75r	M1	f75r.14.w6	qokain	chckhy	qokain	4						
+ZL+	f75r	M1	f75r.18.w4	qol	shedy	qol	12						
+ZL+	f75r	M1	f75r.32.w8	shedy	qotar	shedy	3						
+ZL+	f75r	M1	f75r.35.w2	qokain	sheety	qokain	2						
+ZL+	f75r	M1	f75r.40.w3	shedy	qokain	shedy	16				f82v.41,f89r2.29		f89r2.29
+ZL+	f75r	M1	f75r.45.w8	otedy	qotedy	otedy	1	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8		f73v.23
+ZL+	f75r	M1	f75r.46.w3	qokedy	sheol	qokedy	2	f73v.7,f89v2.5		f73v.7,f89v2.5	f73v.7,f89v2.5		f73v.7,f89v2.5
+ZL+	f75v	M1	f75v.1.w3	opchedy	qokedy	opchedy	3				f72v1.28,f84r.4		f72v1.28
+ZL+	f75v	M1	f75v.13.w9	tedy	otedy	tedy	3	f73v.23,f75v.54,f77r.3,f82v.2,f84r.8	f75v.54	f73v.23	f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f75v.54,f75v.56	f73v.23
+ZL+	f75v	M1	f75v.47.w2	qokain	olshey	qokain	2						
+ZL+	f76r	M2	f76r.29.w4	shedy	qokar	shedy	3				f80r.9		
+ZL+	f76r	M2	f76r.32.w11	chedy	rain	chedy	1						
+ZL+	f76r	M2	f76r.34.w5	shedy	shey	shedy	9						
+ZL+	f76r	M2	f76r.46.w4	okedy	otedy	okedy	4	f73v.23,f75v.54,f77r.3,f82v.2,f84r.8		f73v.23	f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8		f73v.23
+ZL+	f76r	M2	f76r.46.w8	chedy	okar	chedy	5	f80r.9			f80r.9		
+ZL+	f76r	M2	f76r.49.w8	lkar	chedy	lkar	14						
+ZL+	f76r	M2	f76r.52.w3	qokedy	qokeedy	qokedy	5						
+ZL+	f76r	M2	f76r.54.w5	olchedy	chdol	olchedy	1						
+ZL+	f76v	M2	f76v.8.w7	okeedy	olor	okeedy	1	f68r1.20		f68r1.20	f68r1.20		f68r1.20
+ZL+	f76v	M2	f76v.14.w5	otedy	cthedy	otedy	1						
+ZL+	f76v	M2	f76v.20.w8	qokeedy	cheedy	qokeedy	3						
+ZL+	f76v	M2	f76v.32.w5	chedy	qokaiin	chedy	4				f83v.35,f88v.14		f88v.14
+ZL+	f76v	M2	f76v.41.w4	chedy	qokedy	chedy	11				f72v1.28,f84r.4		f72v1.28
+ZL+	f77r	M3	f77r.11.w4	shedy	chol	shedy	1						
+ZL+	f77r	M3	f77r.15.w3	shedy	qotol	shedy	1				f68r1.25,f77r.5	f77r.5	f68r1.25
+ZL+	f77r	M3	f77r.42.w2	qokeedy	qotedy	qokeedy	5	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f77r.3	f73v.23
+ZL+	f77v	M3	f77v.13.w8	chedy	qokal	chedy	12	f66r.13,f75v.25		f66r.13	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27
+ZL+	f77v	M3	f77v.36.w5	qokedy	lchedy	qokedy	4						
+ZL+	f78r	M4	f78r.8.w3	qokedy	okar	qokedy	1	f80r.9			f80r.9		
+ZL+	f78r	M4	f78r.8.w6	shedy	ykedy	shedy	2	f75v.35			f75v.35		
+ZL+	f78v	M4	f78v.5.w5	ol	chsey	ol	1						
+ZL+	f78v	M4	f78v.11.w2	qol	chedy	qol	7						
+ZL+	f78v	M4	f78v.17.w2	qol	sheedy	qol	3						
+ZL+	f79v	M5	f79v.6.w5	chedy	qokain	chedy	9				f82v.41,f89r2.29		f89r2.29
+ZL+	f79v	M5	f79v.7.w3	qokeedy	qolkedy	qokeedy	1						
+ZL+	f79v	M5	f79v.12.w4	qokedy	qoteedy	qokedy	2				f82v.48		
+ZL+	f79v	M5	f79v.14.w7	qokeedy	rolchey	qokeedy	1						
+ZL+	f80r	M5	f80r.27.w9	olor	checthy	olor	6						
+ZL+	f80r	M5	f80r.38.w8	qokain	sheky	qokain	4						
+ZL+	f80r	M5	f80r.42.w5	qokain	checthy	qokain	6						
+ZL+	f80v	M5	f80v.16.w5	dy	qotal	dy	2				f72r2.23,f73r.28,f99v.27		f72r2.23,f73r.28,f99v.27
+ZL+	f80v	M5	f80v.31.w7	qokain	olshey	qokain	2						
+ZL+	f80v	M5	f80v.38.w7	rchey	qcthy	rchey	1						
+ZL+	f81r	M4	f81r.5.w6	ol	olaiin	ol	1	f82r.44			f82r.44		
+ZL+	f81v	M4	f81v.7.w4	daiin	qokeedal	daiin	1						
+ZL+	f81v	M4	f81v.18.w4	ol	cheky	ol	2						
+ZL+	f82r	M3	f82r.16.w2	qokeedy	lchedy	qokeedy	7						
+ZL+	f82r	M3	f82r.19.w2	okain	char	okain	1						
+ZL+	f82r	M3	f82r.24.w7	qokeey	lkeey	qokeey	1						
+ZL+	f82r	M3	f82r.29.w3	lchedy	qokeedy	lchedy	11						
+ZL+	f82v	M3	f82v.10.w3	qokal	shoky	qokal	1						
+ZL+	f82v	M3	f82v.11.w10	rol	qotedy	rol	2	f75v.56			f73v.23,f75v.54,f75v.56,f77r.3,f82v.2,f84r.8	f82v.2	f73v.23
+ZL+	f82v	M3	f82v.19.w3	chedy	cheal	chedy	1						
+ZL+	f83r	M2	f83r.3.w5	chey	daiin	chey	2						
+ZL+	f83v	M2	f83v.2.w3	shedy	qokedy	shedy	3				f72v1.28,f84r.4		f72v1.28
+ZL+	f83v	M2	f83v.11.w3	shedal	qokar	shedal	3				f80r.9		
+ZL+	f83v	M2	f83v.16.w5	qokeey	chal	qokeey	1						
+ZL+	f84r	M1	f84r.15.w5	qokedy	qokeedy	qokedy	5						
+ZL+	f84v	M1	f84v.9.w4	okeedy	saiin	okeedy	2						
+ZL+	f84v	M1	f84v.12.w7	dol	olkeedy	dol	1	f82v.39			f82v.39		
+ZL+	f84v	M1	f84v.28.w3	shedy	qokedy	shedy	9				f72v1.28,f84r.4		f72v1.28
+ZL+	f84v	M1	f84v.31.w4	otal	chdy	otal	4	f73r.17		f73r.17	f73r.17		f73r.17
+ZL+	f85r1	N1	f85r1.32.w8	or	eeodaiin	or	1						
+ZL+	f86v5	N1	f86v5.24.w8	otaiin	olkar	otaiin	2	f72v2.26		f72v2.26	f72v2.26		f72v2.26
+ZL+	f86v3	N1	f86v3.4.w7	ar	aiin	ar	3						
+ZL+	f86v3	N1	f86v3.19.w6	chol	kchdy	chol	1						
+ZL+	f86v3	N1	f86v3.28.w4	oteey	qoedy	oteey	2						
+ZL+	f87r	O1	f87r.1.w6	saiin	oteodal	saiin	1						
+ZL+	f88r	O2	f88r.27.w2	qokol	chol	qokol	5						
+ZL+	f89r1	O2	f89r1.8.w3	chol	qodaiin	chol	1				f68r2.9		f68r2.9
+ZL+	f89r1	O2	f89r1.9.w5	daiin	qokeey	daiin	1				f72v1.25		f72v1.25
+ZL+	f89r1	O2	f89r1.17.w7	daiin	ykhedy	daiin	1						
+ZL+	f89r2	O2	f89r2.13.w11	chol	daiin	chol	10						
+ZL+	f89v1	O2	f89v1.15.w3	daiin	cthol	daiin	1						
+ZL+	f89v1	O2	f89v1.18.w2	qokol	sheol	qokol	1	f73v.7,f89v2.5		f73v.7	f73v.7,f89v2.5		f73v.7
+ZL+	f90r2	O1	f90r2.2.w2	saiin	ckheo	saiin	1						
+ZL+	f90v1	O1	f90v1.10.w3	cheos	qkhey	cheos	1						
+ZL+	f93r	Q1	f93r.2.w8	s	oteodal	s	1						
+ZL+	f94v	Q2	f94v.2.w3	oteey	qekeey	oteey	1						
+ZL+	f95r1	Q2	f95r1.2.w5	qokaiin	shdy	qokaiin	1						
+ZL+	f95r1	Q2	f95r1.10.w3	chckhy	okaiin	chckhy	1	f83v.35,f88v.14		f83v.35,f88v.14	f83v.35,f88v.14		f83v.35,f88v.14
+ZL+	f95r2	Q2	f95r2.6.w8	qokar	okar	qokar	3	f80r.9		f80r.9	f80r.9		f80r.9
+ZL+	f99r	S1	f99r.18.w8	daiin	okeoly	daiin	1	f70v2.18,f72v1.5,f99r.25	f99r.25	f70v2.18,f72v1.5	f70v2.18,f72v1.5,f73v.21,f99r.25	f99r.25	f70v2.18,f72v1.5,f73v.21
+ZL+	f99r	S1	f99r.31.w4	qotol	sheoldaiin	qotol	1						
+ZL+	f99v	S1	f99v.22.w7	qokeol	ctheol	qokeol	1						
+ZL+	f101r	S2	f101r.4.w4	sheeol	daiin	sheeol	6						
+ZL+	f101r	S2	f101r.6.w3	sho	shody	sho	1						
+ZL+	f101r	S2	f101r.8.w20	daiin	shey	daiin	5						
+ZL+	f101v	S2	f101v.20.w2	or	aiin	or	3						
+ZL+	f101v	S2	f101v.23.w8	daiin	qockhy	daiin	1				f68r1.21		f68r1.21
+ZL+	f102r2	S1	f102r2.18.w5	dol	shey	dol	3						
+ZL+	f102v2	S1	f102v2.23.w3	okey	shey	okey	1						
+ZL+	f103r	T1	f103r.8.w3	okey	chedy	okey	9						
+ZL+	f103r	T1	f103r.9.w6	shey	lkaiin	shey	2						
+ZL+	f103r	T1	f103r.10.w9	shedy	otaiin	shedy	2	f71v.7		f71v.7	f71v.7		f71v.7
+ZL+	f103r	T1	f103r.20.w4	qokaiin	shey	qokaiin	9						
+ZL+	f103r	T1	f103r.26.w5	shey	olcheedar	shey	1						
+ZL+	f103r	T1	f103r.53.w6	qokeey	chedy	qokeey	9						
+ZL+	f104r	T2	f104r.1.w5	qopchedy	ocphedy	qopchedy	1						
+ZL+	f104r	T2	f104r.37.w5	okar	oraiin	okar	2						
+ZL+	f104v	T2	f104v.22.w3	qokchedy	qotchy	qokchedy	1						
+ZL+	f104v	T2	f104v.27.w10	aiin	chpchs	aiin	1						
+ZL+	f104v	T2	f104v.38.w7	oraiin	cheo	oraiin	1						
+ZL+	f105r	T3	f105r.20.w9	al	airody	al	1						
+ZL+	f105r	T3	f105r.34.w8	al	oees	al	1	f72v1.8		f72v1.8	f72v1.8		f72v1.8
+ZL+	f105v	T3	f105v.5.w4	daiin	chedy	daiin	3						
+ZL+	f105v	T3	f105v.16.w7	aiin	cpheor	aiin	1	f88v.3		f88v.3	f88v.3		f88v.3
+ZL+	f106r	T4	f106r.10.w6	qokedy	lchedy	qokedy	4						
+ZL+	f106r	T4	f106r.11.w3	aiin	cheol	aiin	3						
+ZL+	f106v	T4	f106v.15.w6	qokchdy	qotshdy	qokchdy	1						
+ZL+	f106v	T4	f106v.25.w4	chol	shar	chol	2						
+ZL+	f106v	T4	f106v.38.w3	qokeey	otchey	qokeey	1						
+ZL+	f106v	T4	f106v.43.w3	okeey	qokeedy	okeey	2						
+ZL+	f106v	T4	f106v.44.w3	chey	okal	chey	4	f67r2.22,f72r2.9,f72r2.11,f73v.27,f82r.36		f67r2.22,f72r2.9,f72r2.11,f73v.27,f82r.36	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36
+ZL+	f107r	T5	f107r.11.w9	okaiin	okar	okaiin	1	f80r.9		f80r.9	f80r.9		f80r.9
+ZL+	f107r	T5	f107r.17.w3	chey	losaiin	chey	1						
+ZL+	f107r	T5	f107r.23.w2	chodaiin	shar	chodaiin	1						
+ZL+	f107v	T5	f107v.13.w6	otal	qokaiin	otal	12				f83v.35,f88v.14		f83v.35,f88v.14
+ZL+	f107v	T5	f107v.16.w3	okal	opchol	okal	1						
+ZL+	f107v	T5	f107v.19.w5	okaiin	chkain	okaiin	1						
+ZL+	f107v	T5	f107v.26.w4	qokain	cheody	qokain	4	f89r2.19		f89r2.19	f89r2.19		f89r2.19
+ZL+	f108r	T6	f108r.7.w7	okar	chdy	okar	6	f73r.17		f73r.17	f73r.17		f73r.17
+ZL+	f108r	T6	f108r.24.w6	qotedy	qoked	qotedy	1						
+ZL+	f108r	T6	f108r.42.w3	qokeey	qokeedy	qokeey	10						
+ZL+	f108v	T6	f108v.3.w5	lkeedy	chedalkedy	lkeedy	1						
+ZL+	f108v	T6	f108v.13.w4	qokeey	qokeedy	qokeey	18						
+ZL+	f108v	T6	f108v.38.w4	qokeedy	chey	qokeedy	9						
+ZL+	f108v	T6	f108v.39.w3	chey	lkedain	chey	1						
+ZL+	f108v	T6	f108v.42.w7	qokeedy	okeedyqokey	qokeedy	1						
+ZL+	f111r	T6	f111r.42.w8	chedy	chedyteokain	chedy	1						
+ZL+	f111r	T6	f111r.47.w8	chedy	okeey	chedy	9	f72v1.25		f72v1.25	f72v1.25		f72v1.25
+ZL+	f111v	T6	f111v.16.w2	qokain	sheol	qokain	1	f73v.7,f89v2.5		f73v.7,f89v2.5	f73v.7,f89v2.5		f73v.7,f89v2.5
+ZL+	f111v	T6	f111v.19.w5	qokain	shey	qokain	5						
+ZL+	f111v	T6	f111v.20.w6	qotain	chedy	qotain	14						
+ZL+	f111v	T6	f111v.31.w7	chey	qokain	chey	23				f82v.41,f89r2.29		f82v.41,f89r2.29
+ZL+	f112r	T5	f112r.11.w5	qokeey	otey	qokeey	1	f73r.21		f73r.21	f73r.21		f73r.21
+ZL+	f112r	T5	f112r.27.w5	opchedy	kolfchdy	opchedy	1						
+ZL+	f112v	T5	f112v.4.w6	qokeedy	okeey	qokeedy	3	f72v1.25		f72v1.25	f72v1.25		f72v1.25
+ZL+	f112v	T5	f112v.28.w8	ykeey	qokeeey	ykeey	3						
+ZL+	f113r	T4	f113r.33.w3	chear	okain	chear	4	f82v.41,f89r2.29		f82v.41,f89r2.29	f82v.41,f89r2.29		f82v.41,f89r2.29
+ZL+	f113v	T4	f113v.22.w7	okaiin	cheody	okaiin	2	f89r2.19		f89r2.19	f89r2.19		f89r2.19
+ZL+	f115r	T2	f115r.11.w3	chedy	chol	chedy	4						
+ZL+	f115r	T2	f115r.15.w7	qotain	chody	qotain	4						
+ZL+	f115v	T2	f115v.28.w5	chedy	chol	chedy	2						
+ZL+	f116r	T1	f116r.6.w5	chedy	otey	chedy	3	f73r.21		f73r.21	f73r.21		f73r.21
+ZL+	f116r	T1	f116r.17.w5	okeey	lain	okeey	1						
+ZL+	f116r	T1	f116r.23.w5	shedy	qokal	shedy	1	f66r.13,f75v.25		f66r.13,f75v.25	f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36		f66r.13,f67r2.22,f72r2.9,f72r2.11,f73v.27,f75v.25,f82r.36
+ZL+	f116r	T1	f116r.35.w3	qokeey	qokain	qokeey	14				f82v.41,f89r2.29		f82v.41,f89r2.29
+ZL+	f116r	T1	f116r.40.w3	shey	qokey	shey	4				f72v3.5		f72v3.5
+ZL+	f116r	T1	f116r.42.w3	qokain	sheckhy	qokain	2						

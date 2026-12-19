@@ -1,0 +1,34 @@
+{
+  "01": {
+    "train": "WHEN THE BELL RINGS ",
+    "test": "OPEN THE BOX"
+  },
+  "06": {
+    "train": "THE RED THREAD MARKS",
+    "test": " THE PASSAGE"
+  },
+  "07": {
+    "train": "KEEP THESE PAGES AWA",
+    "test": "Y FROM WATER"
+  },
+  "11": {
+    "train": "BURN THIS LETTER BEF",
+    "test": "ORE YOU SAIL"
+  },
+  "18": {
+    "train": "THE OLD WELL LIES BE",
+    "test": "YOND THE OAK"
+  },
+  "19": {
+    "train": "MEET ME WHERE THE TW",
+    "test": "O ROADS JOIN"
+  },
+  "23": {
+    "train": "THE ROAD IS CLEAR AF",
+    "test": "TER THE RAIN"
+  },
+  "24": {
+    "train": "HIDE THIS MAP IN THE",
+    "test": " HOLLOW TREE"
+  }
+}

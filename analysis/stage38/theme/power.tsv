@@ -1,0 +1,9 @@
+model	rate	n	mean	wins
+exact	0	1	0.730952	1
+exact	0.25	100	0.752682	96
+exact	0.5	100	0.819714	100
+exact	1.0	1	0.946032	1
+changed	0	1	0.656349	0
+changed	0.25	100	0.70769	32
+changed	0.5	100	0.817762	100
+changed	1.0	1	0.955556	1

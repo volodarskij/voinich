@@ -1,0 +1,1 @@
+HITS (score within 0.70 of language self-score)

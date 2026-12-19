@@ -1,0 +1,44 @@
+ZL
+at least 3/4 76 / 358 rarest [(16, 'dd', 3, 'f49v,f66r,f76r'), (23, 'chcph', 3, 'f66r,f75v,f76r'), (26, 'lp', 3, 'f66r,f75v,f76r'), (29, 'rd', 3, 'f49v,f66r,f75v'), (36, 'rsh', 3, 'f66r,f75v,f76r'), (38, 'as', 3, 'f66r,f75v,f76r'), (45, 'shckh', 4, 'f49v,f66r,f75v,f76r'), (57, 'ysh', 3, 'f66r,f75v,f76r'), (65, 'shd', 3, 'f66r,f75v,f76r')]
+f49r 1 27 326
+f49v 1 40 463
+f50r 0 31 312
+f65v 0 17 118
+f66r 1 145 1065
+f66v 0 53 378
+f75r 0 182 1393
+f75v 0 121 1076
+f76r 1 195 1797
+f76v 0 194 1471
+d G ['f49v'] K 2 N 427 exposures [40] [0.821222 0.178778]
+d H ['f66r'] K 1 N 390 exposures [145] [0.628205 0.371795]
+d M ['f75v', 'f76r'] K 2 N 2653 exposures [121, 195] [0.775927 0.217366 0.006707]
+d at least 3 0.017695
+all G ['f49v'] K 2 N 4576 exposures [463] [0.807857 0.192143]
+all H ['f66r'] K 1 N 4431 exposures [1065] [0.759648 0.240352]
+all M ['f75v', 'f76r'] K 2 N 23542 exposures [1076, 1797] [0.770814 0.222208 0.006978]
+all at least 3 0.0129576
+d whole pages at least 3 0.0194423
+flat whole pages at least 3 0.0053728
+IT
+at least 3/4 77 / 378 rarest [(15, 'chcfh', 3, 'f49v,f66r,f76r'), (18, 'dd', 3, 'f49v,f66r,f76r'), (24, 'lp', 3, 'f66r,f75v,f76r'), (27, 'rd', 3, 'f49v,f66r,f75v'), (46, 'shckh', 4, 'f49v,f66r,f75v,f76r'), (54, 'as', 3, 'f66r,f75v,f76r'), (62, 'ysh', 3, 'f66r,f75v,f76r'), (66, 'shd', 3, 'f66r,f75v,f76r'), (69, 'hy', 3, 'f49v,f66r,f75v')]
+f49r 1 29 350
+f49v 1 39 479
+f50r 0 33 340
+f65v 0 18 135
+f66r 1 145 1075
+f66v 0 60 409
+f75r 0 183 1394
+f75v 0 122 1082
+f76r 1 197 1847
+f76v 0 196 1504
+d G ['f49v'] K 2 N 450 exposures [39] [0.834001 0.165999]
+d H ['f66r'] K 1 N 408 exposures [145] [0.644608 0.355392]
+d M ['f75v', 'f76r'] K 2 N 2690 exposures [122, 197] [0.776849 0.216505 0.006645]
+d at least 3 0.0158454
+all G ['f49v'] K 2 N 4913 exposures [479] [0.814495 0.185505]
+all H ['f66r'] K 1 N 4625 exposures [1075] [0.767568 0.232432]
+all M ['f75v', 'f76r'] K 2 N 23972 exposures [1082, 1847] [0.770556 0.222488 0.006956]
+all at least 3 0.0122002
+d whole pages at least 3 0.018207
+flat whole pages at least 3 0.0053728

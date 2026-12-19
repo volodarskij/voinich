@@ -1,0 +1,10 @@
+text	test	reversed	a	b	score	coords	triples
+ZL	tail	0	f75v.43	f78v.20	2	17,25 51,33	ol chedy qol | ol shedy qokedy
+ZL	tail	0	f75v.43	f84v.7	2	17,80 51,89	ol chedy qol | ol shedy qokedy
+ZL	tail	0	f78v.20	f84v.7	2	25,80 33,89	ol chedy qol | ol shedy qokedy
+ZL	local	0	f35v	f38v	2	48,8 68,31	d aiin d | okeey d aiin
+ZL	local	0	f75v	f78v	2	196,200 230,208	ol chedy qol | ol shedy qokedy
+ZL	local	0	f75v	f84v	2	196,114 230,123	ol chedy qol | ol shedy qokedy
+ZL	local	0	f78v	f84v	2	200,114 208,123	ol chedy qol | ol shedy qokedy
+IT	tail	0	f75v.43	f84v.3	2	18,104 52,113	ol chedy qol | ol shedy qokedy
+IT	local	0	f75v	f84v	2	194,113 228,122	ol chedy qol | ol shedy qokedy

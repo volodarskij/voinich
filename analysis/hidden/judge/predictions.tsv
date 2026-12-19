@@ -1,0 +1,321 @@
+id	score	message	method	parity_llr
+effd382ef409d2d6	2	Снова морось	parity	17.833257
+4d7120e5519abc5e	2	Вода как чай	parity	17.921624
+60c69cee36c23a31	2	Быть метели	parity	24.007894
+39fda9bd4297c1b6	2	Лодка на мели	arithmetic	-40.089637
+d136564770fc4539	1		parity_candidate	58.497171
+fe61d0450eb6ef0b	0		unresolved	-66.334092
+9df91f6e49ec0e91	0		unresolved	-86.979124
+017264de79d1b6eb	0		unresolved	-34.104947
+c91f29adf88cf4e2	0		unresolved	-78.576882
+eeabb9505843898c	2	Липа в цвету	parity	17.230867
+bc8f4feb18c88826	0		unresolved	-60.791916
+8fc8f88d7612e24c	0		unresolved	-68.911320
+8a55d31f90e83898	0		unresolved	-72.312372
+521cfc7114f380e2	1		parity_candidate	15.613223
+03c1538c879c8ae8	2	Мост высок	arithmetic	-43.346947
+d67c0cb281972b05	1		parity_candidate	27.832415
+ed6185d6af4787d8	2	Первый иней	arithmetic	-52.665039
+2051c72af1453dbf	2	Взять моток льна	parity	21.791550
+d4b12fdf5fdc90b5	1		parity_candidate	16.965207
+81fbc8e335a72e82	2	Двор пуст	parity	18.054298
+261e500e3bbf58a8	1		parity_candidate	32.482990
+fd1b14c1da7eefa5	0		unresolved	-46.027355
+9a89beb7b9aa98a4	2	Чиню часы	parity	16.352296
+1c186a0a05e1e861	0		unresolved	-32.817458
+81cb7187aee05bf7	0		unresolved	-97.681784
+cee625cc5355726e	0		unresolved	-65.546719
+705bc8bd4edcff62	2	Мост высок	parity	18.854063
+8376fda4f056d684	0		unresolved	-58.072187
+b2fd02ae49496d76	2	А где парус	parity	21.924390
+45da73629b212c77	2	Легко грести	arithmetic	-48.695857
+f03ef2725bd406ad	0		unresolved	-73.488522
+7182da3ddd7f9fca	2	Лёд ушёл	arithmetic	-58.429945
+fec89bc655e5617f	0		unresolved	-46.491451
+217b1f3097f3f36e	2	Хлеб ещё горяч	parity	21.632139
+0184e53b3a008619	0		unresolved	-36.055895
+12732d2cb5099edd	1		parity_candidate	13.336840
+625e461c35cd69d4	2	Росы нет	parity	30.753471
+ea6ef09c1997ac9c	2	Чем пахнет дуб	arithmetic	-52.520313
+7463beef086f7aad	1		parity_candidate	15.160397
+e4ac890627777904	0		unresolved	-74.946780
+d6627816f45a5770	2	Мне бы нить	arithmetic	-44.055191
+ccdf68e9b990a1ac	1		parity_candidate	18.244012
+a47f088b9add0622	1		parity_candidate	30.958444
+cc97fd8fcefff4d7	0		unresolved	-35.282810
+ae1f2a71c1eff290	2	Бери фонарь	arithmetic	-61.629864
+02174a2742c0acdc	1		parity_candidate	18.634319
+b3bba4ff34f8a4a8	0		unresolved	-72.911186
+c165ddba171663a7	0		unresolved	-71.202195
+8544ec3b0002816a	2	Река всё шире	arithmetic	-55.845492
+39d2543f1be26607	2	Бери фонарь	parity	22.809136
+af085f85e219f69f	1		parity_candidate	29.110751
+f2fff563c2b6cffa	0		unresolved	-41.838664
+0e9d51dd5c0fa7d4	0		unresolved	-63.273924
+6c41781d53e07c0d	2	Луна над садом	parity	28.668066
+a17eade71971102f	2	Нашёл ключ	parity	23.249082
+797c16271d3a9cf0	0		unresolved	-20.067150
+6a2a604de1313d1c	0		unresolved	-103.333547
+92176457375be261	2	Сито порвалось	parity	15.552312
+9d992179ae2a5702	1		parity_candidate	18.222816
+7da2a6e6ecc6b1e7	2	Вчера был град	arithmetic	-51.895257
+b0c4d93c48d509e0	0		unresolved	-49.497987
+52dee26c52706cca	0		unresolved	-26.815428
+d60d43452d49167c	0		unresolved	-37.610676
+585a4f8f79eea67d	2	Как тихо тут	arithmetic	-20.173889
+1c5d16c27c0a50d9	0		unresolved	-72.194524
+aae0e165d0a2436f	2	У печи тепло	arithmetic	-55.611062
+4891798ca8ef32d5	2	Лес затих	arithmetic	-30.270933
+4e972622fb66bf84	2	Пахнет мятой	arithmetic	-27.038052
+ac93792a17a385d2	0		unresolved	-34.169488
+bd75c0f5935300a9	1		parity_candidate	29.080068
+3fa29d93d502756f	2	Эхо в ущелье	arithmetic	-37.732587
+77ac8f819dde1272	0		unresolved	-35.670315
+682ff28d56e8ba26	0		unresolved	-54.497190
+f7b4ece93f42a65c	0		unresolved	-57.320773
+d92f9d451e93f6ce	1		parity_candidate	31.242405
+bc5aaaae43d93c34	2	Взять моток льна	arithmetic	-66.816250
+e069fb08edc69a5a	2	Чашка остыла	parity	23.753104
+dcc8841acc9ba5bd	2	Липа в цвету	arithmetic	-91.800305
+780f6e5a4cfbaf75	0		unresolved	-37.103845
+134bdbcdbf9512c9	0		unresolved	-49.214019
+21ac6cc5efc4769c	0		unresolved	-86.688049
+ff8d6c961fd52138	0		unresolved	-46.904276
+7967a02cf2f78b52	2	Пойду за мхом	parity	34.715555
+b1045661c242f737	0		unresolved	-50.224972
+3f4b30c9f61f0c38	1		parity_candidate	23.736099
+edc4cceca442d6a6	0		unresolved	-87.054833
+611a9fdac88c1aa7	2	Пыль на окне	arithmetic	-81.791316
+ca42f39436b728c8	2	Поют скворцы	arithmetic	-53.633061
+5ad57ff1e4d294ea	0		unresolved	-66.037177
+95a5c0a83f1c3f49	0		unresolved	-49.158507
+f543204384ccbc79	1		parity_candidate	20.062176
+e2b10304bcaab97f	0		unresolved	-77.343073
+b16a6f4b067be040	2	Сады отцвели	arithmetic	-13.865285
+ade11177ef31cb1f	2	Лодка на мели	parity	13.311222
+29a5a4c91940910d	2	Следы у воды	parity	15.307108
+b761cca04ed541d0	0		unresolved	-94.324061
+23ba10a3fb95f333	2	Купил кувшин	arithmetic	-83.527671
+354d99fd4f281ce8	2	Соль отсырела	arithmetic	-72.131959
+896cb1913935d3cd	1		parity_candidate	27.071935
+c3dd55b0ab6f1c4b	1		parity_candidate	10.133932
+19989f0b985d14e4	1		parity_candidate	29.170140
+b4df1b6edbff96e8	0		unresolved	-42.660528
+0dcd545d8fdfc663	2	Глина липнет	arithmetic	-54.961345
+122b4eae82b04cef	2	Сушим вишню	arithmetic	-68.987088
+eb7c80c21df4c17b	0		unresolved	-47.789214
+f8933a23a3d96bf4	0		unresolved	-36.283368
+7a579c19d228e37f	2	Чиню часы	arithmetic	-37.582639
+7765ff9a43f2a158	1		parity_candidate	20.848679
+932aed4d8aaa511e	0		unresolved	-55.076772
+1dbc0efde408bc3d	2	Я сею лён	arithmetic	-32.015542
+b4a0b2d3322309fc	1		parity_candidate	21.536984
+245f9c4fe3daeebf	0		unresolved	-58.732098
+2b8455271433d16c	0		unresolved	-58.993950
+d72f21b0fb89b02a	2	Купил кувшин	parity	14.356289
+8b885db110f4229f	2	К вечеру стихло	arithmetic	-63.523629
+3be4fd3375e44ac1	0		unresolved	-54.321618
+018cd341fb1ae195	2	За рощей пруд	parity	20.282910
+049c2ea6d0f6b0a9	2	Ночью был туман	arithmetic	-49.422078
+112b27934795e3e8	1		parity_candidate	24.903518
+562f710c511b3d0c	2	Сыр ещё мягок	arithmetic	-31.010846
+b5ddae1745c28d4e	0		unresolved	-40.720081
+2c96737c45502046	1		parity_candidate	18.593609
+527cbb7b9886f776	0		unresolved	-53.355697
+bfb728777a34e4d9	1		parity_candidate	17.754685
+b38635760fc4813a	2	А где парус	arithmetic	-33.907892
+fcafefaa57066847	2	Яблоки кислы	arithmetic	-79.664389
+e767f0385df0c1cd	0		unresolved	-24.449417
+4f5260657e98632c	2	Лист полыни	arithmetic	-71.978269
+149e496345845558	0		unresolved	-50.659098
+bc0273cdfac1bd9e	2	Следы у воды	arithmetic	-56.931217
+4c85c7628cddb75f	0		unresolved	-57.460109
+2f1388231617b58d	2	Скрипит ось	arithmetic	-43.081970
+67c90cd22a2d1650	2	Лес затих	parity	21.318313
+b3750095886807d0	2	Кто там пел	arithmetic	-64.269862
+4402de08e0ca0dab	0		unresolved	-108.543330
+40dd78f70058b555	2	Сито порвалось	arithmetic	-24.760576
+5241b35ba36832ab	0		unresolved	-42.574475
+ed51021def0c70bb	2	Три дня в море	arithmetic	-71.412582
+9f6efba1bd337fe9	2	Лёд ушёл	parity	27.879018
+1bbb48a75f1afc38	2	Легко грести	parity	13.803405
+609c3f6914e4a03a	0		unresolved	-53.411342
+4019767726c01c29	1		parity_candidate	35.749782
+661ae303a61f9a71	0		unresolved	-73.203060
+df893e9f89537268	0		unresolved	-14.055195
+5de801a06b66042b	0		unresolved	-65.389837
+48df887cfa1f4a48	0		unresolved	-49.354816
+5022d957db37f933	2	Дождь к утру	parity	20.424340
+92540d2e7518166d	1		parity_candidate	12.761237
+b9ce8d7b2621b300	0		unresolved	-69.463186
+24339ac2ec94ffc5	0		unresolved	-22.885076
+96e0931b94ad30bc	1		parity_candidate	12.071340
+b24eacd20a85fbec	0		unresolved	-37.511952
+6125f84e17340af6	1		parity_candidate	35.003742
+6a4100886ca23266	1		parity_candidate	27.345653
+e73d9845af25d225	2	Соль отсырела	parity	19.671607
+a96000a9b5380702	0		unresolved	-100.341660
+0e256d0b4393fcc5	0		unresolved	-34.622518
+9aaec251ad79e172	0		unresolved	-57.972608
+41374d20c7eb2065	2	До села час	parity	29.031326
+39b44f93a698aeea	1		parity_candidate	23.722751
+e2005026e3cc36f7	1		parity_candidate	19.574100
+9e7676a6ad49e4a8	2	Откуда дым	parity	22.246804
+1164c5f5fd97e4f2	0		unresolved	-54.062950
+9c63d8ad42af88b1	0		unresolved	-57.696859
+132a1eb7800c7590	1		parity_candidate	34.486546
+673582c5b81408d3	0		unresolved	-57.560765
+a5d4fcb43cbf9175	0		unresolved	-60.640061
+84ed3fc719f13db8	0		unresolved	-69.440130
+64100af1fac24f54	2	Горсть семян	arithmetic	-78.648282
+cff35af9a7ecc363	2	Скрипит ось	parity	32.020812
+8edee213bf4f2717	0		unresolved	-17.762340
+122e6021f8539f87	0		unresolved	-57.614394
+d78bc4bc05595c47	2	К вечеру стихло	parity	21.982495
+f6f8b2114f2f030a	2	Три дня в море	parity	15.242523
+b6878ee5f93d8c19	1		parity_candidate	15.451672
+4cf47023002a8a99	2	У печи тепло	parity	22.546455
+f31eee6797d19198	1		parity_candidate	12.254644
+4f375249f2c628b1	0		unresolved	-34.700701
+7e04e0de89a68b43	2	Маки взошли	arithmetic	-46.867934
+3203858a0e5049e0	0		unresolved	-58.703856
+18ab3a9033f42d75	0		unresolved	-45.552578
+e917a1f991549c09	2	Сыр ещё мягок	parity	16.410570
+1e7bec5ac632d5e7	2	Луна над садом	arithmetic	-77.767616
+e2dbcf3ed3dbf408	0		unresolved	-42.641951
+fb64760baace90f0	2	Пора в путь	arithmetic	-59.496858
+85c0829e0e2599e1	0		unresolved	-66.791014
+b932257086c713cd	2	Мне бы нить	parity	15.373458
+00c589440ec123bf	0		unresolved	-77.044298
+a3e6f58efdfe9dcf	2	Сады отцвели	parity	8.482709
+d73c6741d2b04f85	2	Зря спешили	parity	22.766911
+bfce70afab88245a	1		parity_candidate	19.491454
+c943c165ff75e456	0		unresolved	-31.196043
+d3d76afec45e2015	0		unresolved	-62.611048
+19ef660e61765060	1		parity_candidate	26.022513
+3c88fc693a830a38	0		unresolved	-23.616707
+baa71cc00337121e	2	Пахнет мятой	parity	23.097978
+ce645412fe261720	2	Росы нет	arithmetic	-95.216058
+9d9d7ff93702deff	2	Чем пахнет дуб	parity	16.960898
+b26e40c058293cb1	0		unresolved	-69.241158
+3b9701f80d768f52	0		unresolved	-51.081554
+61c0cb51867654b2	0		unresolved	-58.983927
+d211c73783c0f43d	0		unresolved	-16.044156
+bdce06387f5d1aff	1		parity_candidate	12.733208
+b228ac7a1be8bd86	2	Хлеб ещё горяч	arithmetic	-63.264761
+c1accae6167444f9	0		unresolved	-39.723365
+a45027257ff7143c	2	Жду попутки	parity	14.197787
+850d66c9cb7b960b	0		unresolved	-32.903287
+4170dcd6fa33d74c	0		unresolved	-39.719115
+0b259363b66f1954	0		unresolved	-41.945316
+ebb13f889fe7433f	2	Тень убывает	arithmetic	-47.858388
+497a81329f45e37c	0		unresolved	-61.207043
+7c08dff79a8ed37c	2	Сушим вишню	parity	17.260987
+bc69a520584fd102	2	Завтра ярмарка	arithmetic	-73.121814
+05e3527ad3239d3b	0		unresolved	-34.502432
+672eaf4b2f3deb3d	1		parity_candidate	28.301093
+a341cb9b08632f8b	0		unresolved	-44.021669
+5291dc15da784c02	2	До села час	arithmetic	-68.950707
+1cd58ff613f06b32	0		unresolved	-63.897876
+a52e9d760ea90e7b	1		parity_candidate	33.998593
+c8350d9f5181c59a	0		unresolved	-58.356372
+3475a44ae80e8b71	0		unresolved	-46.191962
+af1479ffc4bd44ff	2	За рощей пруд	arithmetic	-68.268257
+c1a5b53a91eaa3bf	2	Я сею лён	parity	24.531635
+10f901d93a03799a	1		parity_candidate	21.451905
+f6e44245fe9d544a	0		unresolved	-81.007498
+dcb541d1995d6d41	2	Нашёл ключ	arithmetic	-31.698218
+39ec02e8b54494c3	1		parity_candidate	18.841848
+9630b9d704084bff	0		unresolved	-49.691470
+834923de544adb75	2	Глина липнет	parity	16.161656
+b0e93f44955e1487	0		unresolved	-69.192648
+4c7297dd41eae523	0		unresolved	-47.847787
+0f76c0292cb0eb56	2	Дождь к утру	arithmetic	-47.719629
+299316963966e5d4	2	Жду попутки	arithmetic	-58.774067
+c33422184a72c421	0		unresolved	-81.767220
+2097c957747f7c4e	2	Где мой мел	arithmetic	-52.706157
+f58153235e55611f	1		parity_candidate	24.017687
+58cb6b5f3c97fb19	2	Эхо в ущелье	parity	45.678839
+daee48a04e1f0020	1		parity_candidate	35.131498
+56b0b17de5344279	1		parity_candidate	56.867381
+2fe277feaa67ec12	2	Шмель гудит	arithmetic	-56.322769
+f6a3cc0119a5ae48	0		unresolved	-52.215094
+654dac531d69609e	0		unresolved	-47.509046
+a59e10b4441a17a4	2	Тёс повело	parity	32.244883
+3fe3ca60f105c038	0		unresolved	-45.478636
+2b5a092636743ea6	2	Вчера был град	parity	11.383160
+3c55429277d42482	2	Шмель гудит	parity	26.587550
+e82bf5ca7023ea12	0		unresolved	-71.093565
+1e060949a3ffd2a5	1		parity_candidate	25.867350
+3fbec29ce2365ad9	1		parity_candidate	36.640624
+4999f439271b1b7a	2	Пойду за мхом	arithmetic	-44.161486
+4b2149ca3e7d8bbe	0		unresolved	-15.475472
+f849a46048c8f39f	2	На дне песок	arithmetic	-15.849856
+8ca09b3adb89e999	0		unresolved	-47.010158
+8ebe58ad4963ee75	0		unresolved	-25.771007
+db0acd53ccb2f84c	0		unresolved	-56.046937
+ed9cd5dbfe83d12f	2	Поют скворцы	parity	19.530603
+c50222ff008e3844	1		parity_candidate	35.917128
+e351ef9f0ceeba02	2	Овёс по пояс	arithmetic	-73.547318
+4841fcdcc086e8b8	1		parity_candidate	15.964606
+e5034cfceb9d2e04	1		parity_candidate	10.102575
+6e945b9bb4d4fe9b	2	Река всё шире	parity	10.352465
+75b5d79114b83af2	0		unresolved	-53.641491
+bff8ce4681ed3397	0		unresolved	-38.096036
+1b00f8cc093c945f	2	Двор пуст	arithmetic	-65.419372
+874ac3f560a4b8c3	2	Быть метели	arithmetic	-70.034744
+8c57fc017b69f2b2	2	Овёс по пояс	parity	17.058067
+edff8a532d4b01a8	2	Пыль на окне	parity	23.780661
+97e1406515554724	2	Как тихо тут	parity	15.026427
+824b7e4f32f30922	2	Ночью был туман	parity	43.645110
+5a1804ff73f4e31a	1		parity_candidate	15.546620
+ada11f2b5910726a	2	Тёс повело	arithmetic	-44.769779
+95b3628b53f3a0ee	2	Чашка остыла	arithmetic	-20.255146
+16aa5c2b30538f09	2	Лист полыни	parity	15.585333
+44b794a05073a392	0		unresolved	-61.873774
+1bc44f38bd3b26e9	2	Откуда дым	arithmetic	-24.435178
+d7f4f5465396f3f6	2	Яблоки кислы	parity	8.266642
+a578085a547d371d	2	Тут рос хмель	parity	23.186478
+6abcea82fa7e6f13	1		parity_candidate	23.448877
+a262dbf750452c32	1		parity_candidate	57.410647
+59375baccf43a5a7	1		parity_candidate	13.972241
+97e5177f80de1a6c	0		unresolved	-41.134379
+27cc9f880c7d9a56	1		parity_candidate	25.175413
+77f7029ce51982b2	1		parity_candidate	27.506524
+4e3fbdb16c17c03f	1		parity_candidate	12.920834
+039f0fe23d79142b	0		unresolved	-58.274148
+fa36f1c96cb41943	0		unresolved	-41.214694
+222a94e909430182	2	Вода как чай	arithmetic	-72.857124
+696e66c9d224d274	1		parity_candidate	35.477365
+c9c555bb77078efc	0		unresolved	-32.897795
+16d6cdd9e5730814	0		unresolved	-94.666458
+a7e5083af7d2073f	0		unresolved	-30.555221
+1d31f33eb8410ff5	0		unresolved	-64.184559
+e4289456c2218414	1		parity_candidate	18.345317
+ea27691044e9bf7c	0		unresolved	-54.448869
+7de019945c1e23ad	1		parity_candidate	18.478458
+355f420d80a9dfc3	0		unresolved	-70.653768
+2cd8d8f1d7e49edf	0		unresolved	-62.151179
+b7ed0034664a7fb9	2	На дне песок	parity	37.302226
+f7a04797507ebf61	1		parity_candidate	19.709554
+1904f35bd89d646b	2	Горсть семян	parity	27.626763
+8359dbc09c451433	1		parity_candidate	19.219048
+258ae59a6256a8d0	2	Первый иней	parity	31.600333
+cd680c1f6d42feaf	0		unresolved	-93.979431
+df1392d16e8cc969	2	Снова морось	arithmetic	-61.891508
+3b0bcfbc2b650676	0		unresolved	-40.189275
+ea1688d4515f0de1	0		unresolved	-57.723409
+d97def830695a8b2	1		parity_candidate	19.232617
+1c0986d6cc7f36c0	2	Кто там пел	parity	13.388774
+e4320681d101287e	2	Завтра ярмарка	parity	23.598300
+a6f59da5f95150d3	1		parity_candidate	27.381789
+63aa36028f7d9202	2	Маки взошли	parity	26.163652
+c32ec5babaf53715	2	Тут рос хмель	arithmetic	-34.974740
+003bb9db7d63bec0	2	Зря спешили	arithmetic	-37.487387
+af856b575e9cf018	2	Пора в путь	parity	12.877897
+ab150a9a733c02c7	0		unresolved	-47.829661
+ceb327608b06b302	2	Где мой мел	parity	23.065501
+98d45e4479758b35	0		unresolved	-44.723817
+255c4456d989e007	2	Тень убывает	parity	34.126733
+0fc6177605de83a0	1		parity_candidate	39.785963
+d51b16557aa9dc56	0		unresolved	-73.290956

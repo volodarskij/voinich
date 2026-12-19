@@ -1,0 +1,113 @@
+/home/codex/projects/voinich/Войнич_63_разности.zip 296 47143365
+. sha256sum -c --quiet inputs.sha256 outputs.sha256
+. core.py
+heb 39 1197042
+herb 71 127572
+manual 12 240
+recipe 59 1981476
+west 622 3046923
+total 803 6353253
+projection g++ -std=c++17 -Wall -O3 -march=native -fopenmp project.cpp -o project
+edit g++ -std=c++17 -Wall -O3 -march=native stream.cpp -o stream
+chant g++ -std=c++17 -Wall -O3 -march=native fixed.cpp -o fixed
+tolerant g++ -std=c++17 -Wall -O3 -march=native errors.cpp -o errors
+projection check.py
+Compared 40 queries, 11 sources, 186948 distinct seeds, 27882 matches
+Positive 60 of 60 all predictions >=16 60
+projection inspect_hits.py ZL IT mix1 mix2 mix3 ZL+
+ZL [163244684, 23334922500, 1831493834, 18146, 25] without nulls 408 starts 5224
+('f115r', -1, 'f115r.20:2.6', 'f115r.19:8.3', 'heb.NEH', 16923, 25, 0, 29, 'dehckldoehclmarydehcfoqydehct', 'jebnpgjebngktjebnamtjebnu')
+('f115r', -1, 'f115r.20:2.6', 'f115r.19:8.3', 'heb.NEH', 16923, 25, 0, 29, 'dehckldoehclmarydehcfoqydehct', 'jebnpgjebngktjebnamtjebnu')
+IT [122891550, 48023715160, 2304789544, 19718, 25] without nulls 431 starts 5749
+('f115r', -1, 'f115r.20:2.6', 'f115r.19:8.3', 'heb.NEH', 16923, 25, 0, 29, 'dehckldoehclmarydehcfoqydehct', 'jebnpgjebngktjebnamtjebnu')
+('f115r', -1, 'f115r.20:2.6', 'f115r.19:8.3', 'heb.NEH', 16923, 25, 0, 29, 'dehckldoehclmarydehcfoqydehct', 'jebnpgjebngktjebnamtjebnu')
+mix1 [163244684, 23334922500, 1857523866, 18757, 24] without nulls 366 starts 4856
+('f108r', -1, 'f108r.49:5.4', 'f108r.49:2.1', 'west.Apocalypsis', 7846, 24, 0, 24, 'ekoqydeekoqydeekoqydehcl', 'sanctussanctussanctusdom')
+('f75v', 1, 'f75v.47:6.3', 'f75v.47:10.7', 'recipe.wo4', 8699, 24, 0, 28, 'tarqokainolsheyqokainolshedy', 'yrvndainguotevndainguote')
+mix2 [163244684, 23334922500, 1851158066, 15417, 24] without nulls 289 starts 4568
+('f108r', -1, 'f108r.39:4.7', 'f108r.38:4.4', 'heb.JER', 73546, 24, 0, 34, 'niadhclodetloropydeekoqydeehcydoee', 'ubvjlajdtkejddejddlaejdd')
+('f108r', -1, 'f108r.39:4.7', 'f108r.38:4.4', 'heb.JER', 73546, 24, 0, 34, 'niadhclodetloropydeekoqydeehcydoee', 'ubvjlajdtkejddejddlaejdd')
+mix3 [163244684, 23334922500, 1855702916, 17710, 24] without nulls 323 starts 4693
+('f80v', -1, 'f80v.19:1.8', 'f80v.17:7.7', 'recipe.wo9', 115383, 24, 0, 42, 'ydloehspniiakoloqydehcyniakoroydeklolakoqy', 'einstuckleinspeckfeinkle')
+('f82v', -1, 'f82v.22:4.3', 'f82v.21:8.3', 'heb.ISA', 59836, 24, 0, 33, 'toqyehskloqydehcniakoqyehcniadnia', 'ufmqjkfmqjgtpkfmqjgtpgtp')
+ZL+ [162560290, 23285208808, 1827354284, 18136, 25] without nulls 407 starts 5218
+('f115r', -1, 'f115r.20:2.6', 'f115r.19:8.3', 'heb.NEH', 16923, 25, 0, 29, 'dehckldoehclmarydehcfoqydehct', 'jebnpgjebngktjebnamtjebnu')
+('f115r', -1, 'f115r.20:2.6', 'f115r.19:8.3', 'heb.NEH', 16923, 25, 0, 29, 'dehckldoehclmarydehcfoqydehct', 'jebnpgjebngktjebnamtjebnu')
+projection shared.py ZL IT mix1 mix2 mix3 ZL+
+Shared key synthetic subset 2
+ZL 19 different 9 [(19, 10), (18, 6), (17, 2), (11, 1)]
+IT 20 different 10 [(19, 10), (18, 6), (17, 2), (11, 2)]
+mix1 8 different 8 [(15, 5), (17, 2), (16, 1)]
+mix2 4 different 2 [(16, 2), (19, 2)]
+mix3 21 different 17 [(14, 6), (19, 4), (10, 4), (9, 3), (17, 2), (18, 2)]
+ZL+ 19 different 9 [(19, 10), (18, 6), (17, 2), (11, 1)]
+projection anchored.py
+120 distance checks and 500 optional deletion checks
+edit extract.py test
+Independent comparison of 798 hits ok
+edit examine.py
+['ZL', '2007603', '504493462', '19', '26', '0', '0', 2, 3]
+['IT', '2167152', '593197741', '25', '29', '0', '0', 2, 8]
+['mix', '2005457', '505760285', '21', '26', '0', '0', 8, 10]
+chant search.py check
+independent pairs 1196
+independent pairs 1781
+independent pairs 1306
+chant local.py
+chant reflection.py
+134 [('sanctus', 134)]
+tolerant query.py
+174111 20245375
+plain 47792 34214 6295702
+shuffled 49462 47282 6661670
+tolerant verify.py
+1 8827 anchors
+2 3376 anchors
+4 232 anchors
+6 21 anchors
+positive controls 144
+tolerant report.py
+('plain', 14, 34214, 5850920, 17983340, 80086545, 990, 0, 0, 0, 0, 0)
+('shuffled', 14, 47282, 6047004, 17983340, 84502411, 0, 0, 0, 0, 0, 0)
+('loose', 14, 34214, 5850920, 17983340, 80086545, 7256, 7940, 564, 1, 8, 34)
+('sloose', 14, 47282, 6047004, 17983340, 84502411, 40, 0, 0, 0, 0, 0)
+. view.py
+wo7first 1 19 f80r.30:4.1 f80r.30:7.3 e u
+wo7second 1 19 f106r.25:5.1 f106r.25:8.3 e u
+sanctus 1 24 f108r.49:5.4 f108r.49:1.6 y i
+sanctus2 1 21 f77r.42:5.4 f77r.42:2.3 t d
+neh 3 25 f115r.20:2.6 f115r.19:8.1 q q
+psalm 8 19 f114v.14:4.3 f114v.14:9.5 e i
+chant build.py
+34 independent interface checks
+. sha256sum -c --quiet inputs.sha256 outputs.sha256
+read.html: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match
+Traceback (most recent call last):
+  File "/tmp/tmpk7tycjro/analysis/delta63/reproduce.py", line 68, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/tmp/tmpk7tycjro/analysis/delta63/reproduce.py", line 66, in main
+    check()
+    ~~~~~^^
+  File "/tmp/tmpk7tycjro/analysis/delta63/reproduce.py", line 14, in check
+    run('.','sha256sum','-c','--quiet','inputs.sha256','outputs.sha256')
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/tmpk7tycjro/analysis/delta63/reproduce.py", line 10, in run
+    subprocess.run(args,cwd=B/folder,check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '('sha256sum', '-c', '--quiet', 'inputs.sha256', 'outputs.sha256')' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/home/codex/projects/voinich/analysis/delta63/bundle.py", line 51, in <module>
+    test(dest,'--full' if '--full' in sys.argv else '--fast')
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codex/projects/voinich/analysis/delta63/bundle.py", line 47, in test
+    subprocess.run([sys.executable,'-B','reproduce.py',mode],cwd=f,check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', 'reproduce.py', '--fast']' returned non-zero exit status 1.

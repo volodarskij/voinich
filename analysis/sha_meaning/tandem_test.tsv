@@ -1,0 +1,5 @@
+dir	rule	pairs	max_C	max_D	longer_D	D_gt_C
+1	basic	73	3	2	2	1
+1	all_CD	67	3	2	2	1
+-1	basic	65	3	1	0	0
+-1	all_CD	63	3	1	0	0

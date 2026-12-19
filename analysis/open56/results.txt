@@ -1,0 +1,35 @@
+freq 135
+position 161
+flat 134
+hier 130
+all 7416 6046
+position 161 891 0 0
+cache 213 948 13 51
+morph 7 473 0 3
+graph 10 75 1 5
+copy16 63 457 8 24
+state 184 945 0 0
+char 135 908 12 88
+mix 157 925 16 105
+adapt 143 1079 32 134
+new 2512 1142
+position 0 0 0 0
+cache 0 5 13 51
+morph 0 1 0 3
+graph 0 2 1 5
+copy16 1 15 8 24
+state 0 0 0 0
+char 0 0 12 88
+mix 0 0 16 105
+adapt 0 3 32 134
+unique 2445 1075
+position 0 0 0 0
+cache 0 0 0 0
+morph 0 1 0 3
+graph 0 2 1 4
+copy16 0 0 3 5
+state 0 0 0 0
+char 0 0 12 71
+mix 0 0 4 62
+adapt 0 1 17 91
+CI [-1.71548384  0.14561658]

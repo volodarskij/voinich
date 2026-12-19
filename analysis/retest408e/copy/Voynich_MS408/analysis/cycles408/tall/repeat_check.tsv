@@ -1,0 +1,67 @@
+series	control	method	total	a	a_hit	o	o_hit	balanced
+fixed	all	cnn	101	69	64	32	31	0.94814311594
+fixed	all	linear	101	69	51	32	25	0.76019021739
+fixed	all	near	101	69	50	32	29	0.81544384058
+fixed	stable	cnn	64	40	38	24	23	0.95416666667
+fixed	stable	linear	64	40	38	24	23	0.95416666667
+fixed	stable	near	64	40	38	24	23	0.95416666667
+fixed	pic203	cnn	39	28	27	11	10	0.93668831169
+fixed	pic203	linear	39	28	20	11	8	0.72077922078
+fixed	pic203	near	39	28	21	11	10	0.82954545455
+fixed	rest	cnn	62	41	37	21	21	0.9512195122
+fixed	rest	linear	62	41	31	21	17	0.78281068525
+fixed	rest	near	62	41	29	21	19	0.80603948897
+fixed	after_e	cnn	13	1	0	12	12	0.5
+fixed	after_e	linear	13	1	0	12	9	0.375
+fixed	after_e	near	13	1	0	12	11	0.45833333333
+fixed	first	cnn	6	0	0	6	6	
+fixed	first	linear	6	0	0	6	5	
+fixed	first	near	6	0	0	6	6	
+fixed	t	cnn	23	20	19	3	3	0.975
+fixed	t	linear	23	20	14	3	2	0.68333333333
+fixed	t	near	23	20	15	3	2	0.70833333333
+fixed	k	cnn	22	16	14	6	5	0.85416666667
+fixed	k	linear	22	16	10	6	5	0.72916666667
+fixed	k	near	22	16	11	6	5	0.76041666667
+fixed	p	cnn	5	5	4	0	0	
+fixed	p	linear	5	5	4	0	0	
+fixed	p	near	5	5	3	0	0	
+fixed	other	cnn	32	27	27	5	5	1
+fixed	other	linear	32	27	23	5	4	0.82592592593
+fixed	other	near	32	27	21	5	5	0.88888888889
+fixed	disputed_pages	cnn	63	47	43	16	15	0.92619680851
+fixed	disputed_pages	linear	63	47	34	16	12	0.73670212766
+fixed	disputed_pages	near	63	47	34	16	15	0.83045212766
+centre	all	cnn	101	69	64	32	31	0.94814311594
+centre	all	linear	101	69	49	32	26	0.76132246377
+centre	all	near	101	69	44	32	31	0.80321557971
+centre	stable	cnn	64	40	38	24	23	0.95416666667
+centre	stable	linear	64	40	38	24	23	0.95416666667
+centre	stable	near	64	40	38	24	23	0.95416666667
+centre	pic203	cnn	39	28	26	11	10	0.91883116883
+centre	pic203	linear	39	28	18	11	9	0.73051948052
+centre	pic203	near	39	28	18	11	10	0.77597402597
+centre	rest	cnn	62	41	38	21	21	0.96341463415
+centre	rest	linear	62	41	31	21	17	0.78281068525
+centre	rest	near	62	41	26	21	21	0.81707317073
+centre	after_e	cnn	13	1	0	12	12	0.5
+centre	after_e	linear	13	1	0	12	9	0.375
+centre	after_e	near	13	1	0	12	12	0.5
+centre	first	cnn	6	0	0	6	6	
+centre	first	linear	6	0	0	6	6	
+centre	first	near	6	0	0	6	6	
+centre	t	cnn	23	20	18	3	3	0.95
+centre	t	linear	23	20	14	3	2	0.68333333333
+centre	t	near	23	20	11	3	3	0.775
+centre	k	cnn	22	16	14	6	5	0.85416666667
+centre	k	linear	22	16	8	6	5	0.66666666667
+centre	k	near	22	16	9	6	5	0.69791666667
+centre	p	cnn	5	5	5	0	0	
+centre	p	linear	5	5	4	0	0	
+centre	p	near	5	5	4	0	0	
+centre	other	cnn	32	27	27	5	5	1
+centre	other	linear	32	27	23	5	4	0.82592592593
+centre	other	near	32	27	20	5	5	0.87037037037
+centre	disputed_pages	cnn	63	47	42	16	15	0.91555851064
+centre	disputed_pages	linear	63	47	32	16	13	0.74667553191
+centre	disputed_pages	near	63	47	30	16	15	0.78789893617

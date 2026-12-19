@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Войнич · Где обрывается псалом на f114v</title>
+<style>/*BASE*/
+#words{display:flex;gap:14px 22px;flex-wrap:wrap;margin:15px 0 10px}.word{display:flex;border-bottom:1px solid #c5cbbe}
+.char{display:flex;flex-flow:column;align-items:center;font:20px/1.48 ui-monospace,monospace;width:1.04em}
+.char b{color:#15574a}.skip{color:#857e71}.skip span{text-decoration:line-through}.skip b{color:#a39782}
+.lose{background:#efd5c4}.lose b,.wrong{color:#8e3017}.later{opacity:.68}
+.latin{font:clamp(16px,2.1vw,25px)/1.44 ui-monospace,monospace;letter-spacing:.02em;overflow-wrap:anywhere}
+.pair{display:grid;grid-template-columns:125px 1fr;align-items:baseline;color:#15574a}
+#key{display:block;font:16px/1.6 ui-monospace,monospace;margin:7px 0 12px;overflow-wrap:anywhere}
+.lead{max-width:81ch}.limit{color:#515951}
+@media(max-width:640px){.pair{display:block;margin-top:8px}.pair .small{display:block}.char{font-size:17px}#words{gap:10px 14px}}
+</style></head>
+<body><main>
+<small>Beinecke MS 408 &nbsp; / &nbsp; f114v &nbsp; / &nbsp; строка 14</small>
+<h1>Псалом обрывается на двадцатой букве</h1>
+<p class="lead">Один способ вычёркивания даёт четыре латинских слова. Ещё семь способов дают ровно ту же фразу. Все восемь ошибаются в одном месте, внутри последней группы.</p>
+<figure>
+<svg viewBox="1045 970 1495 220" role="img" aria-label="Последние шесть групп строки 14. Указатель над местом, где перестаёт совпадать псалом.">
+<image href="../stage38/cache/f114v.jpg" width="2671" height="3697"/>
+<path d="M2392 997l13 27 13-27Z" fill="#883619" stroke="#fff4e0" stroke-width="2"/>
+</svg>
+<figcaption><a href="../stage38/cache/f114v.jpg">Снимок Yale</a>. Треугольник указывает на стык <code>ch</code> и <code>e</code> в <code>ofcheds</code>. Обе транскрипции согласны в чтении этих шести групп.</figcaption>
+</figure>
+<section>
+<div class="bar"><h2>Проверить подстановку</h2><label>Ключ &nbsp;<select id="sel" aria-label="Ключ"></select></label></div>
+<p class="sub">Сверху знаки транскрипции EVA, снизу буквы, полученные заменой. Зачёркнутые знаки пропускаются везде. Переключите ключ, чтобы увидеть, где выбор неоднозначен.</p>
+<div id="words"></div>
+<div class="sub">Правило для выбранного варианта</div>
+<div id="key"></div>
+<div class="pair"><span class="small">Получено</span><div class="latin" id="read"></div></div>
+<div class="pair"><span class="small">Псалом</span><div class="latin">DEUS DEUS MEUS RESPICE <b class="wrong">I</b>N ME</div></div>
+<p id="result" aria-live="polite"></p>
+<p>Пробелы в латинском чтении расставлены по <a href="https://la.wikisource.org/wiki/Vulgata_Clementina/Liber_Psalmorum#Caput_21">Псалму 21, стих 2</a>. Чтобы закончить словом <em>respice</em>, пришлось бы остановиться внутри <code>ofcheds</code>. <a href="psalm_ink/README.md">На снимке</a> в этом месте нет видимого пробела.</p>
+</section>
+<section>
+<h2>Что получилось на других листах</h2>
+<p>После выбора этой фразы проверены все восемь таблиц. Для четырёх ещё неизвестных знаков можно было подобрать значения заново. В обоих направлениях за пределами f114v лучшее совпадение с началом любого из 2 527 стихов Псалтири составило 10 букв. У продолжения <em>in me quare…</em> во всей книге совпало максимум пять.</p>
+<p>При перестановке блоков соседних слов внутри строк ZL результат в 19 букв появился в 50 из 199 опытов. В 35 сохранился исходный отрезок, в 18 нашёлся другой, в трёх случилось и то и другое. Это проверка уже выбранного псалма. Оснований приписывать эту молитву автору рукописи пока нет.</p>
+<p class="sub"><a href="../stage61/reader.html#f114v.14">Весь лист</a> · <a href="out/fixed.tsv">Продолжение строки</a> · <a href="psalm_check/README.md">Независимый перебор</a> · <a href="out/allkeys.tsv">Все восемь проверок</a> · <a href="f111r.html">Другой пример на f111r</a></p>
+</section>
+<footer>Рукопись из <a href="https://collections.library.yale.edu/catalog/2002046">Beinecke Rare Book and Manuscript Library, Yale University</a>. Координаты по <a href="../stage30/refs/NOTICE.md">Voynich Explorer и карте Райана Аллена</a>. Версии транскрипций ZL3b и IT2a. Выбор языка и источника остаётся гипотезой.</footer>
+</main>
+<script>
+const data=/*DATA*/, el=id=>document.getElementById(id);
+for(let j=0;j<data.keys.length;j++)el('sel').add(new Option((j+1)+' из 8',j));
+function refresh(){
+ const [symbols,skip]=data.keys[Number(el('sel').value)];
+ const key=Object.fromEntries([...symbols].map((s,i)=>[s,'DEUSMRPIC'[i]]));
+ let text='';
+ el('words').innerHTML=data.words.map(w=>'<div class="word">'+[...w].map(c=>{
+ const v=key[c];if(v)text+=v;
+ return '<div class="char '+(!v?'skip':text.length===20?'lose':text.length>20?'later':'')+'"><span>'+c+'</span><b>'+(v||'·')+'</b></div>';
+ }).join('')+'</div>').join('');
+ el('key').textContent=Object.entries(key).map(([k,v])=>k+'→'+v).join('  ')+'  /  убрать '+skip.split('').join(' ');
+ el('read').innerHTML=[text.slice(0,4),text.slice(4,8),text.slice(8,12),text.slice(12,19)].join(' ')+' <b class="wrong">'+text[19]+'</b>'+text.slice(20)+'…';
+ el('result').textContent='Ключ '+(Number(el('sel').value)+1)+'. В первой группе знак e уже передаёт U. Тот же знак сразу после h снова даёт U. Псалом требует I.';
+}
+el('sel').onchange=refresh;refresh();
+</script></body></html>

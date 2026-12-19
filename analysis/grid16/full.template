@@ -1,0 +1,57 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Войнич · Строки и биты</title>
+<style>
+*{box-sizing:border-box}body{margin:2.5vw auto;padding:0 4vw;max-width:1450px;background:#f8f6ed;color:#1b3337;font:16px/1.5 system-ui}h1{font:36px Georgia;margin:5px 0 18px}nav{display:flex;flex-wrap:wrap;gap:8px}select,button{padding:8px;border-radius:6px;border:1px solid #cbc9bb;background:white;color:inherit;font:inherit;cursor:pointer}
+main{overflow:auto;max-height:53vh;background:#f1efe4;border-block:1px solid #bbb;padding:6px 0}
+.row{display:flex;gap:3px;white-space:pre;align-items:center;width:max-content;min-width:100%;padding:2px;cursor:pointer;font:15px monospace}
+.row:hover,.on{background:#e2dcc7}.on{box-shadow:inset 4px 0 #b24121}
+b{width:63px;text-align:right;padding-right:10px;color:#516466}i{display:grid;place-items:center;width:24px;height:24px;border-radius:3px;font:15px monospace;color:white}
+p{margin:12px 0;font-size:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;background:white;padding:12px;border-radius:6px}small{color:#516466}
+</style>
+<h1>Войнич · Строки и биты</h1>
+<nav><select id="book" aria-label="Источник"><option>ZL</option><option>IT</option><option>LSI</option><option>V101</option></select><select id="page" aria-label="Лист"></select>
+<select id="mode" aria-label="Представление"><option>Матрица · 16 классов</option><option>Биты классов</option><option>XOR с верхней строкой</option><option>Исходные записи</option><option>Коды токенов · 16 бит</option><option>Байты · HEX</option><option>Байты · биты</option></select>
+<select id="align" aria-label="Выравнивание"><option>Слева</option><option>Справа</option><option>Зеркально</option></select>
+<button id="copy">Копировать строку</button></nav>
+<p id="info"></p><main></main><small>Выберите строку для разбора. В исходных записях слева показан номер строки файла.</small><pre></pre>
+<script>
+const data=DATA_HERE,grid=GRID_HERE;
+const [book,page,mode,align]=document.querySelectorAll('select'),box=document.querySelector('main'),note=document.querySelector('p'),detail=document.querySelector('pre');
+const colors=['#144d4b','#277370','#34857a','#417069','#763320','#9a4c26','#aa552d','#8b4637','#353d72','#484f96','#5966a0','#584479','#6a5039','#705b21','#796732','#565e5c'];
+let selected=45,output='';
+function load(){
+let old=page.value||'f108r',raw=data[book.value][1],list=[...new Set(raw.map(x=>x[0]))];
+page.replaceChildren(...list.map(x=>new Option(x)));if(list.includes(old))page.value=old;
+draw()}
+function draw(){
+let b=book.value,p=page.value,[dict,lines]=data[b],g=grid[b+' '+p],a=align.selectedIndex;
+for(let i=0;i<3;i++)mode.options[i].disabled=!g;
+if(!g&&mode.selectedIndex<3)mode.selectedIndex=3;
+let m=mode.selectedIndex;align.disabled=m>=3;box.replaceChildren();
+let rows=[];
+if(m<3){
+let max=Math.max(...g.map(x=>x[3].length));
+for(let [n,link,w,h] of g){
+let s=a==1?h.padStart(max):a==2?[...h].reverse().join(''):h;
+let prev=rows.at(-1)?.[4]||'';
+let code=m==2?[...s].map((c,i)=>link&&/[0-9A-F]/.test(c)&&/[0-9A-F]/.test(prev[i])?(parseInt(c,16)^parseInt(prev[i],16)).toString(16).toUpperCase():' ').join(''):s;
+if(m==1)code=[...s].map(c=>c==' '?'    ':c=='?'?'????':parseInt(c,16).toString(2).padStart(4,'0')).join('');
+rows.push([n,code,w.join(' '),link,s,h])}
+note.textContent=m==2?'XOR по позициям слов. Ноль означает совпадение класса. Пропуски и разрывы оставлены пустыми.':'Начала по группам 0–3 o/a · 4–7 qo/da · 8–B ch/sh · C–F прочие. Внутри группы окончания y, n, l/r, прочие. Знак ? означает неясное чтение.'
+}else{
+lines.forEach(([pg,seq],i)=>{if(pg!=p)return;
+let hex=seq.map(j=>dict[j]).join(''),bytes=Uint8Array.from(hex.match(/../g)||[],c=>parseInt(c,16)),text=b=='V101'?Array.from(bytes,v=>String.fromCharCode(v)).join(''):new TextDecoder().decode(bytes);
+let code=m==3?text.trimEnd():m==4?seq.map(x=>x.toString(16).padStart(4,'0')).join(' '):m==5?hex:Array.from(bytes,v=>v.toString(2).padStart(8,'0')).join(' ');
+rows.push([i+1,code,text,true,null,hex])})
+note.textContent='Все записи файла, включая служебные строки. Привязка к листу по последнему распознанному адресу. '+(b=='V101'?'Байты V101 показаны как Latin-1.':'') }
+if(!rows.some(r=>r[0]==selected))selected=rows[0][0];
+for(let [n,code,text,link,s,h] of rows){
+let div=document.createElement('div');div.className='row';let label=document.createElement('b');label.textContent=n;div.append(label);
+if(!link)div.style.borderTop='2px solid #c7c3b4';
+if(m<3)for(let c of code){let cell=document.createElement('i');cell.textContent=c;cell.style.background=m==1?(c=='1'?'#14665e':c=='0'?'#9caaa8':'#aaa'):colors[parseInt(c,16)]||'#aaa';if(c==' ')cell.style.visibility='hidden';div.append(cell)}
+else div.append(document.createTextNode(code));
+function choose(){box.querySelector('.on')?.classList.remove('on');div.classList.add('on');selected=n;output=code;detail.textContent=b+' · '+p+' · '+n+'\n'+text.trimEnd()+'\n'+(m<3?'HEX классов  ':'HEX байтов  ')+h+'\n'+code}
+div.onclick=choose;box.append(div);if(n==selected)choose()}
+box.querySelector('.on')?.scrollIntoView({block:'nearest'})}
+book.onchange=load;page.onchange=()=>{selected=-1;draw()};mode.onchange=align.onchange=draw;
+document.querySelector('button').onclick=async()=>{try{await navigator.clipboard.writeText(output)}catch{prompt('Код строки',output)}};load()
+</script></html>

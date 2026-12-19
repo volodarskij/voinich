@@ -1,0 +1,39 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Войнич · Один рисунок из двадцати</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f4f1e9;color:#242f2a;font:16px/1.45 system-ui;max-width:1260px;padding:2.5vw}h1{font:normal clamp(30px,5vw,62px)/1.07 Georgia;margin:12px 0 20px;letter-spacing:-.03em}p{max-width:840px}small,.k{color:#576960}.k{font:bold 12px system-ui;letter-spacing:2px;text-transform:uppercase}
+nav,.pick,header,.legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav{padding:16px 0;border-top:1px solid #bbb9aa}select,button{font:inherit;background:#fffcf4;border:1px solid #b6bbaf;color:#254238;border-radius:6px;padding:8px 11px;cursor:pointer}button:hover{background:#e8e4d7}label{font-size:14px}.pick{margin-left:auto}
+header{background:#163e35;color:white;border-radius:12px;padding:20px;gap:22px}
+header div{flex:1;min-width:120px}header b{font:34px Georgia;display:block}header span{font-size:14px;color:#c7e1d5}#sample{flex:3;min-width:215px;font:16px/1.55 monospace;overflow-wrap:anywhere}
+#grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}#grid button{min-width:0;border:2px solid transparent;padding:8px;position:relative;text-align:left;background:#fffdf6}#grid button.true{border:3px solid #146651;background:#d3eddf}#grid button.best{outline:2px solid #b7652f;outline-offset:-3px}
+#grid img{width:100%;height:clamp(135px,17vw,226px);object-fit:contain;display:block}#grid b{display:block;margin:6px 0 1px;font-size:15px}#grid span{font-size:12px}.legend{margin:18px 0;font-size:14px}.legend b{color:#13664f}.legend strong{color:#aa5021}
+dialog{max-width:min(96vw,600px);max-height:94vh;background:#f7f5ea;border:0;border-radius:10px;color:inherit}dialog::backdrop{background:#171f1dcf}dialog img{max-height:60vh;max-width:100%;display:block;margin:auto}a{color:#106458}footer{margin:24px 0;color:#526058}
+@media(max-width:760px){#grid{grid-template-columns:repeat(3,1fr)}.pick{margin-left:0}header{gap:10px}#sample{flex-basis:100%}}@media(max-width:480px){#grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+<body><div class=k>Beinecke MS 408 · 85 заданий · гербарий</div>
+<h1>Один рисунок из двадцати</h1>
+<p>Может ли модель узнать растение по записи на той же странице? В каждом задании все 20 рисунков взяты из тетрадей, исключённых из обучения. Смените страницу или способ прогноза, чтобы сравнить порядок кандидатов.</p>
+<nav><label>Страница <select id="page"></select></label><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Вперёд">→</button><label>Прогноз <select id="model"></select></label><div class=pick><button id="hit">Успех</button><button id="miss">Промах</button></div></nav>
+<header id="metrics"></header>
+<div class=legend><b>● Верный рисунок</b><strong>● Первое место модели</strong><span>Выберите снимок для просмотра. При равных баллах место общее.</span></div>
+<div id="grid"></div>
+<footer>Для прогноза по словам модель видит все выбранные группы страницы, вверху показано начало транскрипции ZL. Фотографии здесь служат для сверки. Модель сопоставляет прогноз с разметкой деталей растения и долями трёх цветов. По словам среднее место составило 9,89 из 20 против 9,84 при перестановке рисунков внутри бифолиев. Надёжного преимущества нет. Источник снимков — <a href="https://collections.library.yale.edu/catalog/2002046">Йель, Beinecke MS 408</a>.</footer>
+<dialog id="modal"><form method="dialog"><button>Закрыть</button></form><div id="zoom"></div></dialog>
+<script>
+const [data,tests,pics]=/*RAW*/;
+const el=id=>document.getElementById(id),pg=el('page'),model=el('model'),by=Object.fromEntries(data.map(d=>[d.p,d])),T=Object.fromEntries(tests.map(t=>[t.id,t])),ids=Object.keys(T).sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
+const models={ZL:'Слова ZL',IT:'Слова IT',trigrams:'Тройки букв',layout:'Вёрстка',ink:'Штрихи',control:'Вёрстка и штрихи',plus:'Контроль и слова',positive:'Встроенная метка'};
+ids.forEach(p=>pg.add(new Option(p,p)));for(const [v,k] of Object.entries(models))model.add(new Option(k,v));
+function ranked(t){let s=t.scores[model.value];return t.choice.map((p,i)=>{let win=s.filter(v=>v>s[i]).length,eq=s.filter(v=>v===s[i]).length;return {p,rank:win+(eq+1)/2,first:win===0,credit:win===0?1/eq:0}}).sort((a,b)=>a.rank-b.rank)}
+function answer(p){return ranked(T[p]).find(d=>d.p===p)}
+function zoom(p){let d=by[p];el('zoom').innerHTML='<img alt="'+p+'" src="data:image/jpeg;base64,'+pics[p]+'"><p><a target="_blank" rel="noopener" href="'+d.url+'">'+p+' · Йель ↗</a></p>'+['Головки (2 означает две и более)','Синий','Красный','Боковые части','Ветвление корня'].map((l,i)=>l+' — '+(d.lab[i]??'нет оценки')).join('<br>');el('modal').showModal()}
+function draw(){
+ let p=pg.value,r=answer(p),all=ids.map(answer),avg=all.reduce((a,b)=>a+b.rank,0)/all.length,total=all.reduce((a,b)=>a+b.credit,0);
+ el('metrics').innerHTML='<div><span>Место '+p+'</span><b>'+r.rank+' / 20</b></div><div><span>В среднем</span><b>'+avg.toFixed(2).replace('.',',')+'</b></div><div><span>Первое место</span><b>'+Number(total.toFixed(2))+' / 85</b></div><div id="sample">'+by[p].words+' …</div>';
+ let g=el('grid');g.replaceChildren();for(const x of ranked(T[p])){
+ let b=document.createElement('button');b.className=(x.p===p?'true ':x.first?'best ':'');b.innerHTML='<img loading="lazy" src="data:image/jpeg;base64,'+pics[x.p]+'" alt="Снимок '+x.p+'"><b>'+x.rank+' · '+x.p+'</b><span>'+(x.p===p?'Верно':x.first?'Выбор модели':'')+'</span>';b.onclick=()=>zoom(x.p);g.append(b)}
+}
+pg.onchange=model.onchange=draw;function move(n){pg.selectedIndex=(pg.selectedIndex+n+ids.length)%ids.length;draw()}
+el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1);el('hit').onclick=()=>{pg.value=ids.find(p=>answer(p).first);draw()};el('miss').onclick=()=>{pg.value=ids.reduce((a,b)=>answer(a).rank>=answer(b).rank?a:b);draw()};draw();
+</script></body></html>

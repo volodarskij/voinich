@@ -1,0 +1,21 @@
+ZL False 11 obs 0.818
+page movable 12 expected 0.333 p 0.0002
+left movable 11 expected 0.432 p 0.0009
+right movable 12 expected 0.474 p 0.0089
+edges movable 13 expected 0.341 p 0.0007
+two movable 10 expected 0.466 p 0.0011
+within movable 3 expected 0.67 p 0.0943
+IT False 16 obs 0.656
+page movable 21 expected 0.265 p 0.0002
+left movable 21 expected 0.292 p 0.0005
+right movable 20 expected 0.457 p 0.0319
+edges movable 22 expected 0.262 p 0.0006
+two movable 19 expected 0.417 p 0.0108
+within movable 6 expected 0.532 p 0.1117
+ZL True 8 obs 0.875
+page movable 9 expected 0.344 p 0.0008
+left movable 9 expected 0.382 p 0.0005
+right movable 9 expected 0.521 p 0.0198
+edges movable 10 expected 0.35 p 0.0013
+two movable 8 expected 0.583 p 0.0262
+within movable 2 expected 0.735 p 0.1864

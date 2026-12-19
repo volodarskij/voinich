@@ -1,0 +1,13 @@
+selection	n	measure	actual	average	exceed	permutations	fraction
+all	7	exact	1	0.1429	720	5040	0.142857
+all	7	near	2	0.2857	120	5040	0.02381
+all	7	total_distance	23	27.8571	242	5040	0.048016
+without_okeoly	6	exact	0	0.0	720	720	1.0
+without_okeoly	6	near	1	0.1667	120	720	0.166667
+without_okeoly	6	total_distance	23	24.8333	188	720	0.261111
+without_both	5	exact	0	0.0	120	120	1.0
+without_both	5	near	0	0.0	120	120	1.0
+without_both	5	total_distance	22	22.2	70	120	0.583333
+similar_length	7	exact	1	0.5	6	12	0.5
+similar_length	7	near	2	0.8333	2	12	0.166667
+similar_length	7	total_distance	23	26.1667	2	12	0.166667

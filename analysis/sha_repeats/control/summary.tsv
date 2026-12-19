@@ -1,0 +1,11 @@
+edition	metric	observed	N	mean	min	median	max	ge_observed	p_upper
+ZL	adjacent_equal	283	499	280.679	234	280	320	223	0.4480
+ZL	pairs_2	16901	499	7857.611	7315	7862	8463	0	0.0020
+ZL	pairs_3	203	499	39.523	24	39	59	0	0.0020
+ZL	pairs_4	1	499	0.275	0	0	2	121	0.2440
+ZL	max_run_3	4	499	1.928	1	2	4	1	0.0040
+IT	adjacent_equal	292	499	272.098	231	273	312	39	0.0800
+IT	pairs_2	14803	499	7463.357	7003	7463	8056	0	0.0020
+IT	pairs_3	168	499	38.299	23	38	57	0	0.0020
+IT	pairs_4	2	499	0.261	0	0	3	13	0.0280
+IT	max_run_3	4	499	1.916	1	2	4	1	0.0040

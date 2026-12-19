@@ -1,0 +1,17 @@
+book	page	unit	metric	cutAfter	max	p
+ZL	f114r	line	raw	22	14.96635	0.0022
+ZL	f114r	line	residual	22	1.7629	0.0054
+ZL	f114r	block	raw	22	14.96635	0.0175
+ZL	f114r	block	residual	22	1.7629	0.0083
+ZL	f114v	line	raw	20	10.57718	0.0191
+ZL	f114v	line	residual	20	1.37459	0.0038
+ZL	f114v	block	raw	20	10.57718	0.0525
+ZL	f114v	block	residual	20	1.37459	0.0043
+IT	f114r	line	raw	22	13.52172	0.0056
+IT	f114r	line	residual	22	1.55063	0.0202
+IT	f114r	block	raw	22	13.52172	0.0219
+IT	f114r	block	residual	22	1.55063	0.0163
+IT	f114v	line	raw	21	6.57976	0.0849
+IT	f114v	line	residual	12	1.29652	0.0163
+IT	f114v	block	raw	21	6.57976	0.1986
+IT	f114v	block	residual	12	1.29652	0.044

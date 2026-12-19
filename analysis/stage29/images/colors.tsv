@@ -1,0 +1,9 @@
+book	map	feat	star_hit	nstar	nonstar_hit	n_nonstar	filled_pred	filled	plain_pred	plain	accuracy	alternate	of
+ZL	row	mid	83	107	10	260	46	56	37	51	60	98	99
+ZL	row	pf	60	107	2	260	29	56	31	51	49	98	99
+ZL	nearest	mid	71	107	22	260	38	56	33	51	56	98	99
+ZL	nearest	pf	49	107	13	260	22	56	27	51	46	98	99
+IT	row	mid	83	107	11	260	46	56	37	51	60	98	99
+IT	row	pf	60	107	2	260	29	56	31	51	49	98	99
+IT	nearest	mid	71	107	23	260	38	56	33	51	56	98	99
+IT	nearest	pf	49	107	13	260	22	56	27	51	46	98	99

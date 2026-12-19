@@ -1,0 +1,81 @@
+id	score	message	method	parity_llr
+5ea9c456d0c316d9	2	Тут конюшня	arithmetic	-46.493188
+c82961c2eb05efc0	0		unresolved	-70.560506
+e717e8f92b251531	0		unresolved	-39.378528
+ff552f117d029bc2	2	Сундук открыт	parity	14.603556
+9ad6451f01954d25	0		unresolved	-55.620676
+d8b1de33b8efa273	1		parity_candidate	26.033939
+8afa40c7fe8a3735	1		parity_candidate	25.802251
+9c348d39fc9d72e4	0		unresolved	-52.771834
+7f21e57d0daa2557	1		parity_candidate	16.271761
+dde8b11a68ceb86c	2	Мыло в ящике	parity	20.008501
+80a55145cd6245cb	2	Печать цела	parity	29.109389
+1ded450210fccbf8	2	Тишина в саду	parity	21.203239
+bbda13d9f728ca0f	0		unresolved	-62.656067
+17e3ce347c787f25	0		unresolved	-38.378954
+c0693a0e0e808441	0		unresolved	-46.078635
+5403aadee61070d6	1		parity_candidate	36.327682
+bcb52829d983bb6d	0		unresolved	-63.849839
+61e901d0159377b0	0		unresolved	-53.613623
+b0aeae58b34bf10c	1		parity_candidate	25.881427
+0dead97ef3d5d30a	2	Балка трещит	arithmetic	-37.998726
+9dea2de04bf5c83c	2	Перо упало	parity	18.609229
+25f8e796e58015ab	0		unresolved	-74.353958
+1b8c324f5b577039	0		unresolved	-34.474209
+dc819b843745fee7	0		unresolved	-75.530535
+8ffe9b2741042d82	0		unresolved	-57.007206
+58071c56d23a792a	0		unresolved	-44.652675
+4b997b5d9693c480	0		unresolved	-46.110356
+2898658fc46d473a	1		parity_candidate	9.603228
+7ce577563ad20651	0		unresolved	-37.325465
+2f7da639e8c72e22	1		parity_candidate	17.074273
+5141bc0fbd598df0	2	Вылез жук	parity	12.111507
+e1bb05b517aad03d	0		unresolved	-54.749956
+be08186780ff5375	2	Ткань синяя	parity	20.794636
+70235bcf60f635b5	2	Берег крут	arithmetic	-75.449853
+db35fbbf08495e30	2	Жду на углу	parity	19.685367
+05e6e768da1f39b8	0		unresolved	-33.952742
+c2370af8dde77014	0		unresolved	-53.945549
+3a6d87b432d3bdac	1		parity_candidate	43.922684
+68cd2be192a8a673	2	Свет погас	parity	16.108357
+1414cb8a9a589647	2	Письмо пришло	parity	16.732712
+2ff0ec25516f7c1f	1		parity_candidate	20.290910
+29debb6b563e136a	1		parity_candidate	27.587196
+c086d44b0c722421	2	Юг за холмом	arithmetic	-32.044593
+e69632b1911473d9	0		unresolved	-38.062360
+9ba8a1cee9349abb	2	Вёсла в лодке	arithmetic	-67.910112
+7bad55e97bc9bf7e	0		unresolved	-62.497233
+b05421effc901e28	0		unresolved	-91.354668
+651f7435d667c1b9	2	Мак зацвёл	arithmetic	-44.153174
+cfaeb5f96cd45b14	1		parity_candidate	38.552267
+2ed0ce422208ccc0	0		unresolved	-57.192210
+5dd04b88afde5a88	2	Ведро течёт	arithmetic	-58.315041
+3630296f9cbe1dc9	0		unresolved	-30.340816
+9a870ee83c59e257	2	Клубок унёс	parity	26.440627
+dcafa1be18a4d79e	0		unresolved	-53.107156
+b7cfafe04880a8df	2	Изба пуста	arithmetic	-51.160749
+7764cf017d308c6f	0		unresolved	-31.310273
+5fe56c3846dfb6c5	2	Две монеты	parity	14.357921
+cae342f318680cab	0		unresolved	-37.827083
+daee675dc518dd53	2	Куры во дворе	parity	15.649906
+dde586fe9e6571f5	1		parity_candidate	42.049483
+40b26004404cf23d	1		parity_candidate	8.778817
+e237ff48ddc38813	2	Яркий луч	parity	35.328844
+ceb81c549928a291	2	Стул у окна	arithmetic	-45.742213
+432dcbc5f4785c29	0		unresolved	-64.069173
+afac3ac5a90f5405	2	Нитка тонка	arithmetic	-48.516067
+68b4e5009fcb53ea	2	Хлеб подгорел	parity	24.275716
+32745978f8d5bb0d	0		unresolved	-54.427702
+f336051f29d02693	0		unresolved	-73.607141
+f236a6e499bbb337	0		unresolved	-78.782919
+a7f2f8bf91b2f204	2	Филин молчит	arithmetic	-45.004254
+f5acade9a2e0cd80	2	Пустой кошель	parity	19.926999
+240579b1a3426998	2	Гул за стеной	arithmetic	-55.301383
+2f48cda5bffc2a8e	2	Сломан обруч	arithmetic	-29.562094
+3a4e128a7cb2526e	1		parity_candidate	26.103730
+3837e45eaba54568	2	Мост починили	arithmetic	-43.632964
+d085ba0e31299631	2	Яма у ворот	arithmetic	-52.404740
+1c89f1625e49cd54	1		parity_candidate	23.038543
+853413a3e6178278	0		unresolved	-50.145510
+e63c6c1a3afe272a	2	Скала вдали	arithmetic	-63.885106
+fd9177e020535c56	1		parity_candidate	34.772969

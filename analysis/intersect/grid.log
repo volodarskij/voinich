@@ -1,0 +1,27 @@
+forms 64 labels 25 pairs 218
+{'bank': 'Latin', 'order': 1, 'words': 51270, 'large_rows': 2773, 'pairs': 5793, 'max2_if16': 356, 'eg2': 'co i', 'fours': 1376, 'max4_if16': 46, 'eg4': 'con de in re', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'Latin', 'order': -1, 'words': 51270, 'large_rows': 1744, 'pairs': 9168, 'max2_if16': 2279, 'eg2': 'm s', 'fours': 36931, 'max4_if16': 647, 'eg4': 'a um o is', 'shared_q': 140, 'max_q_if16': 313, 'egq': 'i o is os'}
+{'bank': 'Dante', 'order': 1, 'words': 12614, 'large_rows': 486, 'pairs': 438, 'max2_if16': 90, 'eg2': 'c p', 'fours': 6, 'max4_if16': 20, 'eg4': 'c f m p', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'Dante', 'order': -1, 'words': 12614, 'large_rows': 447, 'pairs': 897, 'max2_if16': 914, 'eg2': 'a o', 'fours': 538, 'max4_if16': 259, 'eg4': 'a e i o', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'Vulgata', 'order': 1, 'words': 14383, 'large_rows': 788, 'pairs': 235, 'max2_if16': 38, 'eg2': 'inu u', 'fours': 0, 'max4_if16': 0, 'eg4': '', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'Vulgata', 'order': -1, 'words': 14383, 'large_rows': 511, 'pairs': 1283, 'max2_if16': 553, 'eg2': 'm s', 'fours': 753, 'max4_if16': 82, 'eg4': 'a i um o', 'shared_q': 5, 'max_q_if16': 49, 'egq': 'i o is os'}
+{'bank': 'Hebrew', 'order': 1, 'words': 39622, 'large_rows': 1030, 'pairs': 14813, 'max2_if16': 1423, 'eg2': 'ה ו', 'fours': 53020, 'max4_if16': 413, 'eg4': 'ב ה ו ל', 'shared_q': 332, 'max_q_if16': 183, 'egq': 'וי ות י ת'}
+{'bank': 'Hebrew', 'order': -1, 'words': 39622, 'large_rows': 1024, 'pairs': 14955, 'max2_if16': 1372, 'eg2': 'ה ו', 'fours': 53692, 'max4_if16': 268, 'eg4': 'ה ו כ מ', 'shared_q': 190, 'max_q_if16': 106, 'egq': 'י ימ תמ ת'}
+{'bank': 'CoReMA', 'order': 1, 'words': 30370, 'large_rows': 1149, 'pairs': 4353, 'max2_if16': 443, 'eg2': 'b p', 'fours': 1772, 'max4_if16': 38, 'eg4': 'b d p w', 'shared_q': 7, 'max_q_if16': 34, 'egq': 'b geb gep p'}
+{'bank': 'CoReMA', 'order': -1, 'words': 30370, 'large_rows': 961, 'pairs': 4416, 'max2_if16': 1109, 'eg2': 'e en', 'fours': 6085, 'max4_if16': 151, 'eg4': 'e en s es', 'shared_q': 94, 'max_q_if16': 66, 'egq': 'ten tten t tt'}
+{'bank': 'english', 'order': 1, 'words': 7819, 'large_rows': 262, 'pairs': 63, 'max2_if16': 37, 'eg2': 'b f', 'fours': 0, 'max4_if16': 0, 'eg4': '', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'english', 'order': -1, 'words': 7819, 'large_rows': 276, 'pairs': 116, 'max2_if16': 308, 'eg2': 'ed ing', 'fours': 1, 'max4_if16': 24, 'eg4': 'ed e ing es', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'french', 'order': 1, 'words': 12001, 'large_rows': 445, 'pairs': 73, 'max2_if16': 43, 'eg2': 'c p', 'fours': 0, 'max4_if16': 0, 'eg4': '', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'french', 'order': -1, 'words': 12001, 'large_rows': 399, 'pairs': 454, 'max2_if16': 791, 'eg2': 'e es', 'fours': 410, 'max4_if16': 108, 'eg4': 'a er ait é', 'shared_q': 3, 'max_q_if16': 27, 'egq': 'a e ant ent'}
+{'bank': 'german', 'order': 1, 'words': 6221, 'large_rows': 237, 'pairs': 35, 'max2_if16': 31, 'eg2': 's w', 'fours': 0, 'max4_if16': 0, 'eg4': '', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'german', 'order': -1, 'words': 6221, 'large_rows': 217, 'pairs': 98, 'max2_if16': 344, 'eg2': 'e en', 'fours': 9, 'max4_if16': 36, 'eg4': 'e en er es', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'spanish', 'order': 1, 'words': 22943, 'large_rows': 1148, 'pairs': 3037, 'max2_if16': 100, 'eg2': 'c p', 'fours': 31441, 'max4_if16': 38, 'eg4': 'dej hall llev tom', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'spanish', 'order': -1, 'words': 22943, 'large_rows': 783, 'pairs': 3090, 'max2_if16': 1244, 'eg2': 'a o', 'fours': 38330, 'max4_if16': 390, 'eg4': 'a o as os', 'shared_q': 53, 'max_q_if16': 390, 'egq': 'a o as os'}
+{'bank': 'finnish', 'order': 1, 'words': 20101, 'large_rows': 868, 'pairs': 215, 'max2_if16': 115, 'eg2': 'k s', 'fours': 0, 'max4_if16': 0, 'eg4': '', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'finnish', 'order': -1, 'words': 20101, 'large_rows': 737, 'pairs': 1037, 'max2_if16': 682, 'eg2': 'n t', 'fours': 169, 'max4_if16': 63, 'eg4': 'lla lle n t', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'portuguese', 'order': 1, 'words': 8884, 'large_rows': 339, 'pairs': 78, 'max2_if16': 40, 'eg2': 'd n', 'fours': 1, 'max4_if16': 16, 'eg4': 'deix pass tom torn', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'portuguese', 'order': -1, 'words': 8884, 'large_rows': 284, 'pairs': 505, 'max2_if16': 565, 'eg2': 'a o', 'fours': 518, 'max4_if16': 143, 'eg4': 'a o as os', 'shared_q': 8, 'max_q_if16': 143, 'egq': 'a o as os'}
+{'bank': 'polish', 'order': 1, 'words': 11730, 'large_rows': 419, 'pairs': 28, 'max2_if16': 33, 'eg2': 'd p', 'fours': 0, 'max4_if16': 0, 'eg4': '', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'polish', 'order': -1, 'words': 11730, 'large_rows': 384, 'pairs': 284, 'max2_if16': 248, 'eg2': 'a y', 'fours': 29, 'max4_if16': 28, 'eg4': 'a y ą ę', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'swedish', 'order': 1, 'words': 8477, 'large_rows': 304, 'pairs': 41, 'max2_if16': 30, 'eg2': 'r s', 'fours': 0, 'max4_if16': 0, 'eg4': '', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}
+{'bank': 'swedish', 'order': -1, 'words': 8477, 'large_rows': 255, 'pairs': 129, 'max2_if16': 126, 'eg2': 'a ade', 'fours': 0, 'max4_if16': 0, 'eg4': '', 'shared_q': 0, 'max_q_if16': 0, 'egq': ''}

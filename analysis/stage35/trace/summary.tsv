@@ -1,0 +1,138 @@
+subset	end	N	median_height	high	closed25	closed35	closed45	all4	all5	three	sm_rn	sm_rm	md_rm	lg_rm	lg_all	lg_own
+pilot	m	16	1.0	13	8	7	7	iin=1 l=2 r=13	iin=1 m=13 r=2	iin=1 r=15	n=3 r=13	m=10 r=6	m=13 r=3	m=14 r=2	l=5 n=3 r=8	l=1 m=12 n=2 r=1
+pilot	r	38	0.95833	30	7	7	6	l=1 r=37	l=1 m=2 r=35	r=38	n=2 r=36	m=13 r=25	m=3 r=35	m=3 r=35	l=1 n=1 r=36	l=1 m=1 n=1 r=35
+pilot	n	80	0.39583	6	1	1	1	iin=41 in=39	iin=41 in=38 m=1	iin=41 in=39	n=77 r=3	m=41 r=39	m=22 r=58	m=59 r=21	l=7 n=70 r=3	l=7 m=1 n=70 r=2
+pilot	in	36	0.39583	1	1	1	1	iin=2 in=34	iin=2 in=34	iin=2 in=34	n=34 r=2	m=13 r=23	m=5 r=31	m=24 r=12	l=3 n=32 r=1	l=3 n=32 r=1
+pilot	iin	44	0.39583	5	0	0	0	iin=39 in=5	iin=39 in=4 m=1	iin=39 in=5	n=43 r=1	m=28 r=16	m=17 r=27	m=35 r=9	l=4 n=38 r=2	l=4 m=1 n=38 r=1
+pilot	l	41	0.375	13	3	3	3	in=1 l=35 r=5	in=1 l=35 m=1 r=4	in=1 r=40	n=24 r=17	m=20 r=21	m=13 r=28	m=20 r=21	l=29 n=1 r=11	l=29 m=1 n=1 r=10
+test	m	102	0.875	91	71	68	57	NA=20 in=13 l=12 r=57	NA=20 l=4 m=73 r=5	NA=20 in=13 r=69	n=8 r=94	m=56 r=46	m=76 r=26	m=90 r=12	l=29 n=39 r=34	l=6 m=82 n=7 r=7
+test	r	283	0.95833	215	19	8	7	NA=34 iin=1 in=3 l=12 r=233	NA=34 iin=1 in=3 l=12 m=5 r=228	NA=34 iin=1 in=3 r=245	n=32 r=251	m=85 r=198	m=34 r=249	m=11 r=272	l=6 n=20 r=257	l=6 m=5 n=17 r=255
+test	n	547	0.375	36	6	4	3	NA=41 iin=321 in=175 r=10	NA=41 iin=321 in=174 m=3 r=8	NA=41 iin=321 in=175 r=10	n=536 r=11	m=67 r=480	m=65 r=482	m=158 r=389	l=25 n=509 r=13	l=24 m=6 n=504 r=13
+test	in	171	0.375	11	2	1	1	NA=2 iin=5 in=154 r=10	NA=2 iin=5 in=153 m=3 r=8	NA=2 iin=5 in=154 r=10	n=169 r=2	m=23 r=148	m=26 r=145	m=41 r=130	l=11 n=158 r=2	l=11 m=2 n=156 r=2
+test	iin	376	0.375	25	4	3	2	NA=39 iin=316 in=21	NA=39 iin=316 in=21	NA=39 iin=316 in=21	n=367 r=9	m=44 r=332	m=39 r=337	m=117 r=259	l=14 n=351 r=11	l=13 m=4 n=348 r=11
+test	l	227	0.5	107	33	29	26	NA=12 iin=1 in=3 l=194 r=17	NA=12 iin=1 in=3 l=192 m=2 r=17	NA=12 iin=5 in=3 r=207	n=78 r=149	m=77 r=150	m=81 r=146	m=62 r=165	l=172 n=44 r=11	l=167 m=21 n=29 r=10
+test_good	m	97	0.875	86	71	67	56	NA=16 in=13 l=12 r=56	NA=16 l=4 m=73 r=4	NA=16 in=13 r=68	n=4 r=93	m=53 r=44	m=74 r=23	m=88 r=9	l=29 n=35 r=33	l=6 m=81 n=4 r=6
+test_good	r	247	0.91667	189	15	8	7	NA=26 iin=1 in=2 l=8 r=210	NA=26 iin=1 in=2 l=8 m=5 r=205	NA=26 iin=1 in=2 r=218	n=20 r=227	m=75 r=172	m=30 r=217	m=8 r=239	l=3 n=16 r=228	l=3 m=4 n=14 r=226
+test_good	n	453	0.375	22	6	3	2	NA=26 iin=271 in=148 r=8	NA=26 iin=271 in=147 m=2 r=7	NA=26 iin=271 in=148 r=8	n=445 r=8	m=46 r=407	m=54 r=399	m=124 r=329	l=20 n=425 r=8	l=20 m=2 n=423 r=8
+test_good	in	146	0.375	6	2	1	1	NA=2 iin=2 in=134 r=8	NA=2 iin=2 in=133 m=2 r=7	NA=2 iin=2 in=134 r=8	n=144 r=2	m=19 r=127	m=23 r=123	m=36 r=110	l=9 n=136 r=1	l=9 n=136 r=1
+test_good	iin	307	0.33333	16	4	2	1	NA=24 iin=269 in=14	NA=24 iin=269 in=14	NA=24 iin=269 in=14	n=301 r=6	m=27 r=280	m=31 r=276	m=88 r=219	l=11 n=289 r=7	l=11 m=2 n=287 r=7
+test_good	l	158	0.85417	88	17	14	11	NA=10 in=3 l=137 r=8	NA=10 in=3 l=136 m=1 r=8	NA=10 iin=3 in=3 r=142	n=36 r=122	m=60 r=98	m=62 r=96	m=25 r=133	l=135 n=16 r=7	l=132 m=9 n=10 r=7
+da	m	43	0.875	36	33	32	28	NA=12 in=4 l=5 r=22	NA=12 l=1 m=28 r=2	NA=12 in=4 r=27	n=5 r=38	m=21 r=22	m=29 r=14	m=37 r=6	l=12 n=17 r=14	l=3 m=32 n=5 r=3
+da	r	75	0.91667	58	4	2	2	NA=9 iin=1 in=1 l=6 r=58	NA=9 iin=1 in=1 l=6 m=1 r=57	NA=9 iin=1 in=1 r=64	n=9 r=66	m=20 r=55	m=11 r=64	m=3 r=72	l=1 n=6 r=68	l=1 m=2 n=5 r=67
+da	n	217	0.33333	15	1	0	0	NA=23 iin=126 in=67 r=1	NA=23 iin=126 in=66 m=1 r=1	NA=23 iin=126 in=67 r=1	n=214 r=3	m=29 r=188	m=25 r=192	m=67 r=150	l=11 n=203 r=3	l=10 m=1 n=203 r=3
+da	in	63	0.375	4	0	0	0	iin=3 in=59 r=1	iin=3 in=58 m=1 r=1	iin=3 in=59 r=1	n=63	m=9 r=54	m=10 r=53	m=14 r=49	l=7 n=55 r=1	l=7 n=55 r=1
+da	iin	154	0.33333	11	1	0	0	NA=23 iin=123 in=8	NA=23 iin=123 in=8	NA=23 iin=123 in=8	n=151 r=3	m=20 r=134	m=15 r=139	m=53 r=101	l=4 n=148 r=2	l=3 m=1 n=148 r=2
+da	l	52	0.375	19	5	5	5	NA=3 in=1 l=46 r=2	NA=3 in=1 l=46 r=2	NA=3 in=1 r=48	n=19 r=33	m=19 r=33	m=21 r=31	m=15 r=37	l=36 n=14 r=2	l=36 m=5 n=9 r=2
+not_da	m	59	0.875	55	38	36	29	NA=8 in=9 l=7 r=35	NA=8 l=3 m=45 r=3	NA=8 in=9 r=42	n=3 r=56	m=35 r=24	m=47 r=12	m=53 r=6	l=17 n=22 r=20	l=3 m=50 n=2 r=4
+not_da	r	208	0.95833	157	15	6	5	NA=25 in=2 l=6 r=175	NA=25 in=2 l=6 m=4 r=171	NA=25 in=2 r=181	n=23 r=185	m=65 r=143	m=23 r=185	m=8 r=200	l=5 n=14 r=189	l=5 m=3 n=12 r=188
+not_da	n	330	0.375	21	5	4	3	NA=18 iin=195 in=108 r=9	NA=18 iin=195 in=108 m=2 r=7	NA=18 iin=195 in=108 r=9	n=322 r=8	m=38 r=292	m=40 r=290	m=91 r=239	l=14 n=306 r=10	l=14 m=5 n=301 r=10
+not_da	in	108	0.375	7	2	1	1	NA=2 iin=2 in=95 r=9	NA=2 iin=2 in=95 m=2 r=7	NA=2 iin=2 in=95 r=9	n=106 r=2	m=14 r=94	m=16 r=92	m=27 r=81	l=4 n=103 r=1	l=4 m=2 n=101 r=1
+not_da	iin	222	0.375	14	3	3	2	NA=16 iin=193 in=13	NA=16 iin=193 in=13	NA=16 iin=193 in=13	n=216 r=6	m=24 r=198	m=24 r=198	m=64 r=158	l=10 n=203 r=9	l=10 m=3 n=200 r=9
+not_da	l	175	0.70833	88	28	24	21	NA=9 iin=1 in=2 l=148 r=15	NA=9 iin=1 in=2 l=146 m=2 r=15	NA=9 iin=5 in=2 r=159	n=59 r=116	m=58 r=117	m=60 r=115	m=47 r=128	l=136 n=30 r=9	l=131 m=16 n=20 r=8
+dam	m	17	0.83333	14	12	11	10	NA=7 in=1 l=1 r=8	NA=7 m=9 r=1	NA=7 in=1 r=9	n=4 r=13	m=6 r=11	m=11 r=6	m=14 r=3	l=4 n=8 r=5	l=1 m=11 n=3 r=2
+atlast	m	67	0.875	64	46	45	35	NA=7 in=8 l=7 r=45	NA=7 l=3 m=53 r=4	NA=7 in=8 r=52	n=6 r=61	m=41 r=26	m=50 r=17	m=60 r=7	l=20 n=23 r=24	l=6 m=52 n=6 r=3
+atlast	r	11	0.875	9	4	3	3	NA=1 l=1 r=9	NA=1 l=1 r=9	NA=1 r=10	n=2 r=9	m=6 r=5	m=3 r=8	r=11	l=2 n=1 r=8	l=2 n=1 r=8
+atlast	n	41	0.33333	4	3	1	1	NA=8 iin=18 in=14 r=1	NA=8 iin=18 in=13 m=1 r=1	NA=8 iin=18 in=14 r=1	n=39 r=2	m=10 r=31	m=11 r=30	m=14 r=27	l=6 n=35	l=5 m=2 n=34
+atlast	in	15	0.375	0	0	0	0	in=14 r=1	in=13 m=1 r=1	in=14 r=1	n=15	m=3 r=12	m=4 r=11	m=2 r=13	l=2 n=13	l=2 n=13
+atlast	iin	26	0.33333	4	3	1	1	NA=8 iin=18	NA=8 iin=18	NA=8 iin=18	n=24 r=2	m=7 r=19	m=7 r=19	m=12 r=14	l=4 n=22	l=3 m=2 n=21
+atlast	l	25	0.75	14	13	10	8	NA=1 l=17 r=7	NA=1 l=17 r=7	NA=1 r=24	n=9 r=16	m=5 r=20	m=7 r=18	m=9 r=16	l=17 n=7 r=1	l=16 m=4 n=4 r=1
+inner	m	35	0.83333	27	25	23	22	NA=13 in=5 l=5 r=12	NA=13 l=1 m=20 r=1	NA=13 in=5 r=17	n=2 r=33	m=15 r=20	m=26 r=9	m=30 r=5	l=9 n=16 r=10	m=30 n=1 r=4
+inner	r	272	0.95833	206	15	5	4	NA=33 iin=1 in=3 l=11 r=224	NA=33 iin=1 in=3 l=11 m=5 r=219	NA=33 iin=1 in=3 r=235	n=30 r=242	m=79 r=193	m=31 r=241	m=11 r=261	l=4 n=19 r=249	l=4 m=5 n=16 r=247
+inner	n	506	0.375	32	3	3	2	NA=33 iin=303 in=161 r=9	NA=33 iin=303 in=161 m=2 r=7	NA=33 iin=303 in=161 r=9	n=497 r=9	m=57 r=449	m=54 r=452	m=144 r=362	l=19 n=474 r=13	l=19 m=4 n=470 r=13
+inner	in	156	0.375	11	2	1	1	NA=2 iin=5 in=140 r=9	NA=2 iin=5 in=140 m=2 r=7	NA=2 iin=5 in=140 r=9	n=154 r=2	m=20 r=136	m=22 r=134	m=39 r=117	l=9 n=145 r=2	l=9 m=2 n=143 r=2
+inner	iin	350	0.375	21	1	2	1	NA=31 iin=298 in=21	NA=31 iin=298 in=21	NA=31 iin=298 in=21	n=343 r=7	m=37 r=313	m=32 r=318	m=105 r=245	l=10 n=329 r=11	l=10 m=2 n=327 r=11
+inner	l	202	0.45833	93	20	19	18	NA=11 iin=1 in=3 l=177 r=10	NA=11 iin=1 in=3 l=175 m=2 r=10	NA=11 iin=5 in=3 r=183	n=69 r=133	m=72 r=130	m=74 r=128	m=53 r=149	l=155 n=37 r=10	l=151 m=17 n=25 r=9
+hand1	m	17	0.79167	11	13	10	7	NA=13 l=4	NA=13 m=4	NA=13 r=4	n=2 r=15	m=8 r=9	m=13 r=4	m=16 r=1	l=3 n=8 r=6	l=1 m=14 n=1 r=1
+hand1	r	25	0.91667	16	4	0	0	NA=21 l=2 r=2	NA=21 l=2 r=2	NA=21 r=4	n=4 r=21	m=10 r=15	m=4 r=21	m=1 r=24	l=3 r=22	l=3 m=1 r=21
+hand1	n	32	0.375	2	2	0	0	NA=21 iin=7 in=4	NA=21 iin=7 in=4	NA=21 iin=7 in=4	n=31 r=1	m=14 r=18	m=6 r=26	m=15 r=17	l=1 n=30 r=1	l=1 m=1 n=29 r=1
+hand1	in	5	0.25	0	0	0	0	NA=1 in=4	NA=1 in=4	NA=1 in=4	n=5	m=1 r=4	r=5	r=5	n=5	n=5
+hand1	iin	27	0.375	2	2	0	0	NA=20 iin=7	NA=20 iin=7	NA=20 iin=7	n=26 r=1	m=13 r=14	m=6 r=21	m=15 r=12	l=1 n=25 r=1	l=1 m=1 n=24 r=1
+hand1	l	12	0.16667	4	4	2	2	NA=5 in=1 l=5 r=1	NA=5 in=1 l=5 r=1	NA=5 in=1 r=6	n=2 r=10	m=3 r=9	m=5 r=7	m=2 r=10	l=9 n=1 r=2	l=8 m=1 n=1 r=2
+hand2	m	11	0.875	11	7	7	8	NA=7 in=2 l=2	NA=7 l=1 m=3	NA=7 in=2 r=2	n=1 r=10	m=6 r=5	m=7 r=4	m=8 r=3	l=4 n=7	l=1 m=6 n=4
+hand2	r	22	0.97917	18	0	0	0	NA=13 iin=1 l=1 r=7	NA=13 iin=1 l=1 r=7	NA=13 iin=1 r=8	n=4 r=18	m=10 r=12	r=22	r=22	r=22	r=22
+hand2	n	47	0.33333	6	0	0	0	NA=20 iin=15 in=11 r=1	NA=20 iin=15 in=11 m=1	NA=20 iin=15 in=11 r=1	n=44 r=3	m=2 r=45	m=3 r=44	m=25 r=22	l=3 n=43 r=1	l=2 m=1 n=43 r=1
+hand2	in	12	0.35417	2	0	0	0	NA=1 in=10 r=1	NA=1 in=10 m=1	NA=1 in=10 r=1	n=10 r=2	r=12	m=1 r=11	m=9 r=3	l=2 n=9 r=1	l=2 n=9 r=1
+hand2	iin	35	0.33333	4	0	0	0	NA=19 iin=15 in=1	NA=19 iin=15 in=1	NA=19 iin=15 in=1	n=34 r=1	m=2 r=33	m=2 r=33	m=16 r=19	l=1 n=34	m=1 n=34
+hand2	l	18	0.89583	11	3	3	2	NA=7 l=10 r=1	NA=7 l=10 r=1	NA=7 r=11	n=7 r=11	m=4 r=14	m=9 r=9	m=4 r=14	l=13 n=2 r=3	l=12 m=1 n=2 r=3
+hand3	m	74	0.875	69	51	51	42	in=11 l=6 r=57	l=3 m=66 r=5	in=11 r=63	n=5 r=69	m=42 r=32	m=56 r=18	m=66 r=8	l=22 n=24 r=28	l=4 m=62 n=2 r=6
+hand3	r	236	0.91667	181	15	8	7	in=3 l=9 r=224	in=3 l=9 m=5 r=219	in=3 r=233	n=24 r=212	m=65 r=171	m=30 r=206	m=10 r=226	l=3 n=20 r=213	l=3 m=4 n=17 r=212
+hand3	n	468	0.375	28	4	4	3	iin=299 in=160 r=9	iin=299 in=159 m=2 r=8	iin=299 in=160 r=9	n=461 r=7	m=51 r=417	m=56 r=412	m=118 r=350	l=21 n=436 r=11	l=21 m=4 n=432 r=11
+hand3	in	154	0.375	9	2	1	1	iin=5 in=140 r=9	iin=5 in=139 m=2 r=8	iin=5 in=140 r=9	n=154	m=22 r=132	m=25 r=129	m=32 r=122	l=9 n=144 r=1	l=9 m=2 n=142 r=1
+hand3	iin	314	0.375	19	2	3	2	iin=294 in=20	iin=294 in=20	iin=294 in=20	n=307 r=7	m=29 r=285	m=31 r=283	m=86 r=228	l=12 n=292 r=10	l=12 m=2 n=290 r=10
+hand3	l	197	0.45833	92	26	24	22	iin=1 in=2 l=179 r=15	iin=1 in=2 l=177 m=2 r=15	iin=5 in=2 r=190	n=69 r=128	m=70 r=127	m=67 r=130	m=56 r=141	l=150 n=41 r=6	l=147 m=19 n=26 r=5
+f104r	m	12	0.875	9	9	9	6	in=2 r=10	m=11 r=1	in=2 r=10	n=2 r=10	m=4 r=8	m=6 r=6	m=12	l=1 n=4 r=7	m=12
+f104r	r	54	0.875	35	2	0	0	l=2 r=52	l=2 m=1 r=51	r=54	n=5 r=49	m=18 r=36	m=12 r=42	m=3 r=51	n=4 r=50	m=2 n=2 r=50
+f104r	n	71	0.375	5	1	1	1	iin=54 in=17	iin=54 in=17	iin=54 in=17	n=70 r=1	m=3 r=68	m=6 r=65	m=15 r=56	l=2 n=65 r=4	l=2 m=1 n=64 r=4
+f104r	in	16	0.375	1	0	0	0	iin=1 in=15	iin=1 in=15	iin=1 in=15	n=16	r=16	m=2 r=14	m=5 r=11	n=15 r=1	m=1 n=14 r=1
+f104r	iin	55	0.375	4	1	1	1	iin=53 in=2	iin=53 in=2	iin=53 in=2	n=54 r=1	m=3 r=52	m=4 r=51	m=10 r=45	l=2 n=50 r=3	l=2 n=50 r=3
+f104r	l	26	0.5	12	3	3	3	l=23 r=3	l=23 r=3	r=26	n=9 r=17	m=11 r=15	m=12 r=14	m=7 r=19	l=20 n=6	l=19 m=4 n=3
+f104v	m	6	0.83333	6	4	4	4	l=1 r=5	l=1 m=5	r=6	n=1 r=5	m=3 r=3	m=5 r=1	m=5 r=1	l=1 n=2 r=3	m=3 n=2 r=1
+f104v	r	29	0.95833	23	0	0	0	l=2 r=27	l=2 m=1 r=26	r=29	n=3 r=26	m=5 r=24	m=2 r=27	m=2 r=27	n=4 r=25	m=1 n=3 r=25
+f104v	n	68	0.375	3	0	0	0	iin=50 in=17 r=1	iin=50 in=17 r=1	iin=50 in=17 r=1	n=66 r=2	m=3 r=65	m=10 r=58	m=32 r=36	n=67 r=1	m=2 n=65 r=1
+f104v	in	16	0.39583	0	0	0	0	in=15 r=1	in=15 r=1	in=15 r=1	n=16	r=16	m=4 r=12	m=5 r=11	n=16	m=1 n=15
+f104v	iin	52	0.375	3	0	0	0	iin=50 in=2	iin=50 in=2	iin=50 in=2	n=50 r=2	m=3 r=49	m=6 r=46	m=27 r=25	n=51 r=1	m=1 n=50 r=1
+f104v	l	3	1.16667	2	1	1	1	l=1 r=2	l=1 r=2	r=3	n=1 r=2	m=1 r=2	m=2 r=1	m=2 r=1	l=2 n=1	l=2 m=1
+f108r	m	14	0.89583	14	11	10	7	in=7 l=1 r=6	l=1 m=13	in=7 r=7	r=14	m=9 r=5	m=11 r=3	m=12 r=2	l=3 n=6 r=5	l=2 m=11 r=1
+f108r	r	29	1.0	23	6	3	1	r=29	m=1 r=28	r=29	n=2 r=27	m=8 r=21	m=1 r=28	m=1 r=28	n=2 r=27	n=2 r=27
+f108r	n	57	0.33333	3	2	2	1	iin=34 in=22 r=1	iin=34 in=22 r=1	iin=34 in=22 r=1	n=57	m=1 r=56	m=5 r=52	m=8 r=49	l=3 n=53 r=1	l=3 m=1 n=52 r=1
+f108r	in	21	0.33333	2	1	1	1	iin=1 in=19 r=1	iin=1 in=19 r=1	iin=1 in=19 r=1	n=21	r=21	m=3 r=18	m=4 r=17	l=2 n=19	l=2 n=19
+f108r	iin	36	0.33333	1	1	1	0	iin=33 in=3	iin=33 in=3	iin=33 in=3	n=36	m=1 r=35	m=2 r=34	m=4 r=32	l=1 n=34 r=1	l=1 m=1 n=33 r=1
+f108r	l	40	1.0625	24	4	4	3	l=38 r=2	l=38 r=2	r=40	n=10 r=30	m=20 r=20	m=4 r=36	m=10 r=30	l=31 n=8 r=1	l=31 m=1 n=7 r=1
+f111r	m	15	0.875	14	7	8	8	in=2 r=13	m=14 r=1	in=2 r=13	n=2 r=13	m=9 r=6	m=11 r=4	m=14 r=1	l=7 n=6 r=2	l=1 m=14
+f111r	r	39	0.95833	33	1	1	2	r=39	m=2 r=37	r=39	n=4 r=35	m=13 r=26	m=9 r=30	m=2 r=37	n=5 r=34	n=5 r=34
+f111r	n	78	0.375	6	0	0	0	iin=39 in=36 r=3	iin=39 in=36 m=1 r=2	iin=39 in=36 r=3	n=77 r=1	m=31 r=47	m=18 r=60	m=24 r=54	l=6 n=72	l=6 n=72
+f111r	in	39	0.41667	2	0	0	0	iin=1 in=35 r=3	iin=1 in=35 m=1 r=2	iin=1 in=35 r=3	n=39	m=17 r=22	m=9 r=30	m=9 r=30	l=5 n=34	l=5 n=34
+f111r	iin	39	0.33333	4	0	0	0	iin=38 in=1	iin=38 in=1	iin=38 in=1	n=38 r=1	m=14 r=25	m=9 r=30	m=15 r=24	l=1 n=38	l=1 n=38
+f111r	l	44	0.45833	19	6	4	3	iin=1 l=41 r=2	iin=1 l=41 r=2	iin=3 r=41	n=13 r=31	m=16 r=28	m=19 r=25	m=15 r=29	l=31 n=13	l=30 m=9 n=5
+f114r	m	7	0.79167	7	5	5	3	r=7	m=6 r=1	r=7	r=7	m=5 r=2	m=5 r=2	m=6 r=1	l=2 n=4 r=1	m=6 r=1
+f114r	r	26	0.875	20	1	1	1	l=2 r=24	l=2 r=24	r=26	n=5 r=21	m=6 r=20	m=4 r=22	r=26	n=4 r=22	n=4 r=22
+f114r	n	101	0.375	5	1	0	0	iin=75 in=25 r=1	iin=75 in=24 m=1 r=1	iin=75 in=25 r=1	n=99 r=2	m=6 r=95	m=12 r=89	m=28 r=73	l=5 n=94 r=2	l=5 n=94 r=2
+f114r	in	20	0.33333	1	1	0	0	in=19 r=1	in=18 m=1 r=1	in=19 r=1	n=20	r=20	m=4 r=16	m=3 r=17	l=2 n=18	l=2 n=18
+f114r	iin	81	0.375	4	0	0	0	iin=75 in=6	iin=75 in=6	iin=75 in=6	n=79 r=2	m=6 r=75	m=8 r=73	m=25 r=56	l=3 n=76 r=2	l=3 n=76 r=2
+f114r	l	21	0.41667	9	2	1	1	l=19 r=2	l=19 r=2	iin=1 r=20	n=8 r=13	m=7 r=14	m=12 r=9	m=5 r=16	l=15 n=5 r=1	l=15 m=1 n=4 r=1
+f115v	m	11	1.0	11	7	7	6	l=3 r=8	l=1 m=9 r=1	r=11	r=11	m=8 r=3	m=9 r=2	m=9 r=2	l=5 n=1 r=5	m=9 r=2
+f115v	r	22	0.9375	18	1	1	1	l=2 r=20	l=2 r=20	r=22	n=2 r=20	m=4 r=18	m=1 r=21	r=22	l=1 r=21	l=1 r=21
+f115v	n	51	0.41667	3	0	0	0	iin=20 in=29 r=2	iin=20 in=29 r=2	iin=20 in=29 r=2	n=50 r=1	m=7 r=44	m=4 r=47	m=6 r=45	l=2 n=48 r=1	l=2 n=48 r=1
+f115v	in	31	0.41667	2	0	0	0	iin=2 in=27 r=2	iin=2 in=27 r=2	iin=2 in=27 r=2	n=31	m=5 r=26	m=3 r=28	m=4 r=27	n=31	n=31
+f115v	iin	20	0.33333	1	0	0	0	iin=18 in=2	iin=18 in=2	iin=18 in=2	n=19 r=1	m=2 r=18	m=1 r=19	m=2 r=18	l=2 n=17 r=1	l=2 n=17 r=1
+f115v	l	14	1.04167	8	5	5	5	l=14	l=13 m=1	iin=1 r=13	n=4 r=10	m=5 r=9	m=2 r=12	m=5 r=9	l=9 n=4 r=1	l=9 m=2 n=3
+f46r	m	4	0.875	4	3	3	3	NA=4	NA=4	NA=4	r=4	m=3 r=1	m=3 r=1	m=3 r=1	l=3 n=1	m=3 n=1
+f46r	r	6	1.10417	6	0	0	0	NA=6	NA=6	NA=6	r=6	m=3 r=3	r=6	r=6	r=6	r=6
+f46r	n	11	0.375	2	0	0	0	NA=11	NA=11	NA=11	n=10 r=1	m=1 r=10	m=1 r=10	m=5 r=6	l=1 n=10	m=1 n=10
+f46r	in	1	0.375	0	0	0	0	NA=1	NA=1	NA=1	n=1	r=1	r=1	m=1	n=1	n=1
+f46r	iin	10	0.35417	2	0	0	0	NA=10	NA=10	NA=10	n=9 r=1	m=1 r=9	m=1 r=9	m=4 r=6	l=1 n=9	m=1 n=9
+f46r	l	5	0.79167	4	1	1	1	NA=5	NA=5	NA=5	n=2 r=3	m=1 r=4	m=2 r=3	m=3 r=2	l=2 n=1 r=2	l=1 m=1 n=1 r=2
+f46v	m	3	0.875	3	1	1	2	NA=3	NA=3	NA=3	n=1 r=2	m=1 r=2	m=2 r=1	m=2 r=1	n=3	m=1 n=2
+f46v	r	7	0.79167	5	0	0	0	NA=7	NA=7	NA=7	n=2 r=5	m=3 r=4	r=7	r=7	r=7	r=7
+f46v	n	9	0.33333	1	0	0	0	NA=9	NA=9	NA=9	n=9	m=1 r=8	m=1 r=8	r=9	n=9	n=9
+f46v	iin	9	0.33333	1	0	0	0	NA=9	NA=9	NA=9	n=9	m=1 r=8	m=1 r=8	r=9	n=9	n=9
+f46v	l	2	0.72916	1	0	0	0	NA=2	NA=2	NA=2	n=1 r=1	r=2	r=2	r=2	l=2	l=2
+f58v	m	9	0.875	8	8	8	8	l=1 r=8	m=8 r=1	r=9	r=9	m=4 r=5	m=9	m=8 r=1	l=3 n=1 r=5	l=1 m=7 r=1
+f58v	r	37	0.95833	29	4	2	2	in=3 l=1 r=33	in=3 l=1 r=33	in=3 r=34	n=3 r=34	m=11 r=26	m=1 r=36	m=2 r=35	l=2 n=1 r=34	l=2 m=1 n=1 r=33
+f58v	n	42	0.29167	3	0	1	1	iin=27 in=14 r=1	iin=27 in=14 r=1	iin=27 in=14 r=1	n=42	r=42	m=1 r=41	m=5 r=37	l=3 n=37 r=2	l=3 n=37 r=2
+f58v	in	11	0.29167	1	0	0	0	in=10 r=1	in=10 r=1	in=10 r=1	n=11	r=11	r=11	m=2 r=9	n=11	n=11
+f58v	iin	31	0.29167	2	0	1	1	iin=27 in=4	iin=27 in=4	iin=27 in=4	n=31	r=31	m=1 r=30	m=3 r=28	l=3 n=26 r=2	l=3 n=26 r=2
+f58v	l	49	0.29167	18	5	6	6	in=2 l=43 r=4	in=2 l=42 m=1 r=4	in=2 r=47	n=24 r=25	m=10 r=39	m=16 r=33	m=12 r=37	l=42 n=4 r=3	l=41 m=1 n=4 r=3
+f6v	m	6	0.25	2	6	5	4	NA=6	NA=6	NA=6	r=6	m=2 r=4	m=4 r=2	m=6	n=6	m=6
+f6v	r	9	0.16667	4	1	0	0	NA=9	NA=9	NA=9	n=2 r=7	m=5 r=4	m=2 r=7	r=9	l=1 r=8	l=1 r=8
+f6v	n	4	0.27083	0	1	0	0	NA=4	NA=4	NA=4	n=3 r=1	m=3 r=1	m=1 r=3	m=2 r=2	n=3 r=1	m=1 n=2 r=1
+f6v	iin	4	0.27083	0	1	0	0	NA=4	NA=4	NA=4	n=3 r=1	m=3 r=1	m=1 r=3	m=2 r=2	n=3 r=1	m=1 n=2 r=1
+f6v	l	2	0.14583	0	0	0	0	NA=2	NA=2	NA=2	r=2	r=2	r=2	r=2	l=2	l=2
+f84v	m	4	0.85417	4	3	3	3	in=2 l=2	l=1 m=3	in=2 r=2	r=4	m=2 r=2	m=2 r=2	m=3 r=1	l=1 n=3	l=1 m=2 n=1
+f84v	r	9	1.0	7	0	0	0	iin=1 l=1 r=7	iin=1 l=1 r=7	iin=1 r=8	n=2 r=7	m=4 r=5	r=9	r=9	r=9	r=9
+f84v	n	27	0.33333	3	0	0	0	iin=15 in=11 r=1	iin=15 in=11 m=1	iin=15 in=11 r=1	n=25 r=2	r=27	m=1 r=26	m=20 r=7	l=2 n=24 r=1	l=2 n=24 r=1
+f84v	in	11	0.33333	2	0	0	0	in=10 r=1	in=10 m=1	in=10 r=1	n=9 r=2	r=11	m=1 r=10	m=8 r=3	l=2 n=8 r=1	l=2 n=8 r=1
+f84v	iin	16	0.35417	1	0	0	0	iin=15 in=1	iin=15 in=1	iin=15 in=1	n=16	r=16	r=16	m=12 r=4	n=16	n=16
+f84v	l	11	1.0	6	2	2	1	l=10 r=1	l=10 r=1	r=11	n=4 r=7	m=3 r=8	m=7 r=4	m=1 r=10	l=9 n=1 r=1	l=9 n=1 r=1
+f89v2	m	7	0.875	6	4	4	3	NA=7	NA=7	NA=7	n=2 r=5	m=4 r=3	m=5 r=2	m=6 r=1	n=2 r=5	m=5 n=1 r=1
+f89v2	r	12	0.9375	9	3	0	0	NA=12	NA=12	NA=12	n=1 r=11	m=3 r=9	m=1 r=11	m=1 r=11	r=12	m=1 r=11
+f89v2	n	17	0.41667	1	1	0	0	NA=17	NA=17	NA=17	n=17	m=11 r=6	m=5 r=12	m=11 r=6	l=1 n=16	l=1 n=16
+f89v2	in	1	0.375	0	0	0	0	NA=1	NA=1	NA=1	n=1	m=1	r=1	r=1	n=1	n=1
+f89v2	iin	16	0.41667	1	1	0	0	NA=16	NA=16	NA=16	n=16	m=10 r=6	m=5 r=11	m=11 r=5	l=1 n=15	l=1 n=15
+f89v2	l	3	0.125	0	1	0	0	NA=3	NA=3	NA=3	n=1 r=2	r=3	m=2 r=1	r=3	l=3	l=3
+f93r	m	4	0.95833	3	3	1	0	l=4	m=4	r=4	r=4	m=2 r=2	m=4	m=4	l=3 r=1	l=1 m=3
+f93r	r	4	0.875	3	0	0	0	l=2 r=2	l=2 r=2	r=4	n=1 r=3	m=2 r=2	m=1 r=3	r=4	l=2 r=2	l=2 r=2
+f93r	n	11	0.25	1	0	0	0	iin=7 in=4	iin=7 in=4	iin=7 in=4	n=11	r=11	r=11	m=2 r=9	n=11	n=11
+f93r	in	4	0.22917	0	0	0	0	in=4	in=4	in=4	n=4	r=4	r=4	r=4	n=4	n=4
+f93r	iin	7	0.29167	1	0	0	0	iin=7	iin=7	iin=7	n=7	r=7	r=7	m=2 r=5	n=7	n=7
+f93r	l	7	0.79167	4	3	2	2	in=1 l=5 r=1	in=1 l=5 r=1	in=1 r=6	n=1 r=6	m=3 r=4	m=3 r=4	m=2 r=5	l=4 n=1 r=2	l=3 m=1 n=1 r=2

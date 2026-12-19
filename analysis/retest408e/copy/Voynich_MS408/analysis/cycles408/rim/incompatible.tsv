@@ -1,0 +1,509 @@
+decode	minimum	names	n	ok	input	output	key
+0	1	T	1	0	saturnus	dolchsody	-
+0	1	J	1	0	iuppiter	okal	-
+0	1	V	1	1	venus	okainam	e=k n=a s=nam u=i v=o
+0	1	m	1	0	mercurius	opcholdy	-
+0	1	S	1	1	sol	ofaroeoldan	l=aroeoldan o=f s=o
+0	1	L	1	1	luna	ytoaiin	a=aiin l=y n=o u=t
+0	1	M	1	1	mars	yfain	a=f m=y r=a s=in
+0	1	T,J	2	0	saturnus iuppiter	dolchsody okal	-
+0	1	T,V	2	0	saturnus venus	dolchsody okainam	-
+0	1	T,m	2	0	saturnus mercurius	dolchsody opcholdy	-
+0	1	T,S	2	0	saturnus sol	dolchsody ofaroeoldan	-
+0	1	T,L	2	0	saturnus luna	dolchsody ytoaiin	-
+0	1	T,M	2	0	saturnus mars	dolchsody yfain	-
+0	1	J,V	2	0	iuppiter venus	okal okainam	-
+0	1	J,m	2	0	iuppiter mercurius	okal opcholdy	-
+0	1	J,S	2	0	iuppiter sol	okal ofaroeoldan	-
+0	1	J,L	2	0	iuppiter luna	okal ytoaiin	-
+0	1	J,M	2	0	iuppiter mars	okal yfain	-
+0	1	V,m	2	0	venus mercurius	okainam opcholdy	-
+0	1	V,S	2	0	venus sol	okainam ofaroeoldan	-
+0	1	V,L	2	0	venus luna	okainam ytoaiin	-
+0	1	V,M	2	0	venus mars	okainam yfain	-
+0	1	m,S	2	0	mercurius sol	opcholdy ofaroeoldan	-
+0	1	m,L	2	0	mercurius luna	opcholdy ytoaiin	-
+0	1	m,M	2	0	mercurius mars	opcholdy yfain	-
+0	1	S,L	2	0	sol luna	ofaroeoldan ytoaiin	-
+0	1	S,M	2	0	sol mars	ofaroeoldan yfain	-
+0	1	L,M	2	0	luna mars	ytoaiin yfain	-
+0	1	T,J,V	3	0	saturnus iuppiter venus	dolchsody okal okainam	-
+0	1	T,J,m	3	0	saturnus iuppiter mercurius	dolchsody okal opcholdy	-
+0	1	T,J,S	3	0	saturnus iuppiter sol	dolchsody okal ofaroeoldan	-
+0	1	T,J,L	3	0	saturnus iuppiter luna	dolchsody okal ytoaiin	-
+0	1	T,J,M	3	0	saturnus iuppiter mars	dolchsody okal yfain	-
+0	1	T,V,m	3	0	saturnus venus mercurius	dolchsody okainam opcholdy	-
+0	1	T,V,S	3	0	saturnus venus sol	dolchsody okainam ofaroeoldan	-
+0	1	T,V,L	3	0	saturnus venus luna	dolchsody okainam ytoaiin	-
+0	1	T,V,M	3	0	saturnus venus mars	dolchsody okainam yfain	-
+0	1	T,m,S	3	0	saturnus mercurius sol	dolchsody opcholdy ofaroeoldan	-
+0	1	T,m,L	3	0	saturnus mercurius luna	dolchsody opcholdy ytoaiin	-
+0	1	T,m,M	3	0	saturnus mercurius mars	dolchsody opcholdy yfain	-
+0	1	T,S,L	3	0	saturnus sol luna	dolchsody ofaroeoldan ytoaiin	-
+0	1	T,S,M	3	0	saturnus sol mars	dolchsody ofaroeoldan yfain	-
+0	1	T,L,M	3	0	saturnus luna mars	dolchsody ytoaiin yfain	-
+0	1	J,V,m	3	0	iuppiter venus mercurius	okal okainam opcholdy	-
+0	1	J,V,S	3	0	iuppiter venus sol	okal okainam ofaroeoldan	-
+0	1	J,V,L	3	0	iuppiter venus luna	okal okainam ytoaiin	-
+0	1	J,V,M	3	0	iuppiter venus mars	okal okainam yfain	-
+0	1	J,m,S	3	0	iuppiter mercurius sol	okal opcholdy ofaroeoldan	-
+0	1	J,m,L	3	0	iuppiter mercurius luna	okal opcholdy ytoaiin	-
+0	1	J,m,M	3	0	iuppiter mercurius mars	okal opcholdy yfain	-
+0	1	J,S,L	3	0	iuppiter sol luna	okal ofaroeoldan ytoaiin	-
+0	1	J,S,M	3	0	iuppiter sol mars	okal ofaroeoldan yfain	-
+0	1	J,L,M	3	0	iuppiter luna mars	okal ytoaiin yfain	-
+0	1	V,m,S	3	0	venus mercurius sol	okainam opcholdy ofaroeoldan	-
+0	1	V,m,L	3	0	venus mercurius luna	okainam opcholdy ytoaiin	-
+0	1	V,m,M	3	0	venus mercurius mars	okainam opcholdy yfain	-
+0	1	V,S,L	3	0	venus sol luna	okainam ofaroeoldan ytoaiin	-
+0	1	V,S,M	3	0	venus sol mars	okainam ofaroeoldan yfain	-
+0	1	V,L,M	3	0	venus luna mars	okainam ytoaiin yfain	-
+0	1	m,S,L	3	0	mercurius sol luna	opcholdy ofaroeoldan ytoaiin	-
+0	1	m,S,M	3	0	mercurius sol mars	opcholdy ofaroeoldan yfain	-
+0	1	m,L,M	3	0	mercurius luna mars	opcholdy ytoaiin yfain	-
+0	1	S,L,M	3	0	sol luna mars	ofaroeoldan ytoaiin yfain	-
+0	1	T,J,V,m	4	0	saturnus iuppiter venus mercurius	dolchsody okal okainam opcholdy	-
+0	1	T,J,V,S	4	0	saturnus iuppiter venus sol	dolchsody okal okainam ofaroeoldan	-
+0	1	T,J,V,L	4	0	saturnus iuppiter venus luna	dolchsody okal okainam ytoaiin	-
+0	1	T,J,V,M	4	0	saturnus iuppiter venus mars	dolchsody okal okainam yfain	-
+0	1	T,J,m,S	4	0	saturnus iuppiter mercurius sol	dolchsody okal opcholdy ofaroeoldan	-
+0	1	T,J,m,L	4	0	saturnus iuppiter mercurius luna	dolchsody okal opcholdy ytoaiin	-
+0	1	T,J,m,M	4	0	saturnus iuppiter mercurius mars	dolchsody okal opcholdy yfain	-
+0	1	T,J,S,L	4	0	saturnus iuppiter sol luna	dolchsody okal ofaroeoldan ytoaiin	-
+0	1	T,J,S,M	4	0	saturnus iuppiter sol mars	dolchsody okal ofaroeoldan yfain	-
+0	1	T,J,L,M	4	0	saturnus iuppiter luna mars	dolchsody okal ytoaiin yfain	-
+0	1	T,V,m,S	4	0	saturnus venus mercurius sol	dolchsody okainam opcholdy ofaroeoldan	-
+0	1	T,V,m,L	4	0	saturnus venus mercurius luna	dolchsody okainam opcholdy ytoaiin	-
+0	1	T,V,m,M	4	0	saturnus venus mercurius mars	dolchsody okainam opcholdy yfain	-
+0	1	T,V,S,L	4	0	saturnus venus sol luna	dolchsody okainam ofaroeoldan ytoaiin	-
+0	1	T,V,S,M	4	0	saturnus venus sol mars	dolchsody okainam ofaroeoldan yfain	-
+0	1	T,V,L,M	4	0	saturnus venus luna mars	dolchsody okainam ytoaiin yfain	-
+0	1	T,m,S,L	4	0	saturnus mercurius sol luna	dolchsody opcholdy ofaroeoldan ytoaiin	-
+0	1	T,m,S,M	4	0	saturnus mercurius sol mars	dolchsody opcholdy ofaroeoldan yfain	-
+0	1	T,m,L,M	4	0	saturnus mercurius luna mars	dolchsody opcholdy ytoaiin yfain	-
+0	1	T,S,L,M	4	0	saturnus sol luna mars	dolchsody ofaroeoldan ytoaiin yfain	-
+0	1	J,V,m,S	4	0	iuppiter venus mercurius sol	okal okainam opcholdy ofaroeoldan	-
+0	1	J,V,m,L	4	0	iuppiter venus mercurius luna	okal okainam opcholdy ytoaiin	-
+0	1	J,V,m,M	4	0	iuppiter venus mercurius mars	okal okainam opcholdy yfain	-
+0	1	J,V,S,L	4	0	iuppiter venus sol luna	okal okainam ofaroeoldan ytoaiin	-
+0	1	J,V,S,M	4	0	iuppiter venus sol mars	okal okainam ofaroeoldan yfain	-
+0	1	J,V,L,M	4	0	iuppiter venus luna mars	okal okainam ytoaiin yfain	-
+0	1	J,m,S,L	4	0	iuppiter mercurius sol luna	okal opcholdy ofaroeoldan ytoaiin	-
+0	1	J,m,S,M	4	0	iuppiter mercurius sol mars	okal opcholdy ofaroeoldan yfain	-
+0	1	J,m,L,M	4	0	iuppiter mercurius luna mars	okal opcholdy ytoaiin yfain	-
+0	1	J,S,L,M	4	0	iuppiter sol luna mars	okal ofaroeoldan ytoaiin yfain	-
+0	1	V,m,S,L	4	0	venus mercurius sol luna	okainam opcholdy ofaroeoldan ytoaiin	-
+0	1	V,m,S,M	4	0	venus mercurius sol mars	okainam opcholdy ofaroeoldan yfain	-
+0	1	V,m,L,M	4	0	venus mercurius luna mars	okainam opcholdy ytoaiin yfain	-
+0	1	V,S,L,M	4	0	venus sol luna mars	okainam ofaroeoldan ytoaiin yfain	-
+0	1	m,S,L,M	4	0	mercurius sol luna mars	opcholdy ofaroeoldan ytoaiin yfain	-
+0	1	T,J,V,m,S	5	0	saturnus iuppiter venus mercurius sol	dolchsody okal okainam opcholdy ofaroeoldan	-
+0	1	T,J,V,m,L	5	0	saturnus iuppiter venus mercurius luna	dolchsody okal okainam opcholdy ytoaiin	-
+0	1	T,J,V,m,M	5	0	saturnus iuppiter venus mercurius mars	dolchsody okal okainam opcholdy yfain	-
+0	1	T,J,V,S,L	5	0	saturnus iuppiter venus sol luna	dolchsody okal okainam ofaroeoldan ytoaiin	-
+0	1	T,J,V,S,M	5	0	saturnus iuppiter venus sol mars	dolchsody okal okainam ofaroeoldan yfain	-
+0	1	T,J,V,L,M	5	0	saturnus iuppiter venus luna mars	dolchsody okal okainam ytoaiin yfain	-
+0	1	T,J,m,S,L	5	0	saturnus iuppiter mercurius sol luna	dolchsody okal opcholdy ofaroeoldan ytoaiin	-
+0	1	T,J,m,S,M	5	0	saturnus iuppiter mercurius sol mars	dolchsody okal opcholdy ofaroeoldan yfain	-
+0	1	T,J,m,L,M	5	0	saturnus iuppiter mercurius luna mars	dolchsody okal opcholdy ytoaiin yfain	-
+0	1	T,J,S,L,M	5	0	saturnus iuppiter sol luna mars	dolchsody okal ofaroeoldan ytoaiin yfain	-
+0	1	T,V,m,S,L	5	0	saturnus venus mercurius sol luna	dolchsody okainam opcholdy ofaroeoldan ytoaiin	-
+0	1	T,V,m,S,M	5	0	saturnus venus mercurius sol mars	dolchsody okainam opcholdy ofaroeoldan yfain	-
+0	1	T,V,m,L,M	5	0	saturnus venus mercurius luna mars	dolchsody okainam opcholdy ytoaiin yfain	-
+0	1	T,V,S,L,M	5	0	saturnus venus sol luna mars	dolchsody okainam ofaroeoldan ytoaiin yfain	-
+0	1	T,m,S,L,M	5	0	saturnus mercurius sol luna mars	dolchsody opcholdy ofaroeoldan ytoaiin yfain	-
+0	1	J,V,m,S,L	5	0	iuppiter venus mercurius sol luna	okal okainam opcholdy ofaroeoldan ytoaiin	-
+0	1	J,V,m,S,M	5	0	iuppiter venus mercurius sol mars	okal okainam opcholdy ofaroeoldan yfain	-
+0	1	J,V,m,L,M	5	0	iuppiter venus mercurius luna mars	okal okainam opcholdy ytoaiin yfain	-
+0	1	J,V,S,L,M	5	0	iuppiter venus sol luna mars	okal okainam ofaroeoldan ytoaiin yfain	-
+0	1	J,m,S,L,M	5	0	iuppiter mercurius sol luna mars	okal opcholdy ofaroeoldan ytoaiin yfain	-
+0	1	V,m,S,L,M	5	0	venus mercurius sol luna mars	okainam opcholdy ofaroeoldan ytoaiin yfain	-
+0	1	T,J,V,m,S,L	6	0	saturnus iuppiter venus mercurius sol luna	dolchsody okal okainam opcholdy ofaroeoldan ytoaiin	-
+0	1	T,J,V,m,S,M	6	0	saturnus iuppiter venus mercurius sol mars	dolchsody okal okainam opcholdy ofaroeoldan yfain	-
+0	1	T,J,V,m,L,M	6	0	saturnus iuppiter venus mercurius luna mars	dolchsody okal okainam opcholdy ytoaiin yfain	-
+0	1	T,J,V,S,L,M	6	0	saturnus iuppiter venus sol luna mars	dolchsody okal okainam ofaroeoldan ytoaiin yfain	-
+0	1	T,J,m,S,L,M	6	0	saturnus iuppiter mercurius sol luna mars	dolchsody okal opcholdy ofaroeoldan ytoaiin yfain	-
+0	1	T,V,m,S,L,M	6	0	saturnus venus mercurius sol luna mars	dolchsody okainam opcholdy ofaroeoldan ytoaiin yfain	-
+0	1	J,V,m,S,L,M	6	0	iuppiter venus mercurius sol luna mars	okal okainam opcholdy ofaroeoldan ytoaiin yfain	-
+0	1	T,J,V,m,S,L,M	7	0	saturnus iuppiter venus mercurius sol luna mars	dolchsody okal okainam opcholdy ofaroeoldan ytoaiin yfain	-
+0	0	T	1	1	saturnus	dolchsody	a=_ n=dolchsody r=_ s=_ t=_ u=_
+0	0	J	1	1	iuppiter	okal	e=_ i=_ p=_ r=okal t=_ u=_
+0	0	V	1	1	venus	okainam	e=_ n=_ s=okainam u=_ v=_
+0	0	m	1	1	mercurius	opcholdy	c=_ e=_ i=_ m=_ r=_ s=opcholdy u=_
+0	0	S	1	1	sol	ofaroeoldan	l=ofaroeoldan o=_ s=_
+0	0	L	1	1	luna	ytoaiin	a=ytoaiin l=_ n=_ u=_
+0	0	M	1	1	mars	yfain	a=_ m=_ r=_ s=yfain
+0	0	T,J	2	1	saturnus iuppiter	dolchsody okal	a=do e=oka i=_ n=chsody p=_ r=l s=_ t=_ u=_
+0	0	T,V	2	1	saturnus venus	dolchsody okainam	a=_ e=okainam n=_ r=dolchsody s=_ t=_ u=_ v=_
+0	0	T,m	2	1	saturnus mercurius	dolchsody opcholdy	a=_ c=_ e=_ i=opcholdy m=_ n=dolchsody r=_ s=_ t=_ u=_
+0	0	T,S	2	1	saturnus sol	dolchsody ofaroeoldan	a=_ l=ofaroeoldan n=dolchsody o=_ r=_ s=_ t=_ u=_
+0	0	T,L	2	1	saturnus luna	dolchsody ytoaiin	a=_ l=ytoaiin n=_ r=dolchsody s=_ t=_ u=_
+0	0	T,M	2	1	saturnus mars	dolchsody yfain	a=_ m=yfain n=dolchsody r=_ s=_ t=_ u=_
+0	0	J,V	2	1	iuppiter venus	okal okainam	e=_ i=_ n=_ p=_ r=okal s=okainam t=_ u=_ v=_
+0	0	J,m	2	1	iuppiter mercurius	okal opcholdy	c=_ e=l i=_ m=opcho p=_ r=_ s=dy t=oka u=_
+0	0	J,S	2	1	iuppiter sol	okal ofaroeoldan	e=_ i=_ l=ofaroeoldan o=_ p=_ r=okal s=_ t=_ u=_
+0	0	J,L	2	1	iuppiter luna	okal ytoaiin	a=ytoaiin e=_ i=_ l=_ n=_ p=_ r=okal t=_ u=_
+0	0	J,M	2	1	iuppiter mars	okal yfain	a=_ e=okal i=_ m=_ p=_ r=_ s=yfain t=_ u=_
+0	0	V,m	2	1	venus mercurius	okainam opcholdy	c=_ e=_ i=opcholdy m=_ n=okainam r=_ s=_ u=_ v=_
+0	0	V,S	2	1	venus sol	okainam ofaroeoldan	e=_ l=ofaroeoldan n=_ o=_ s=_ u=okainam v=_
+0	0	V,L	2	1	venus luna	okainam ytoaiin	a=ytoaiin e=_ l=_ n=_ s=okainam u=_ v=_
+0	0	V,M	2	1	venus mars	okainam yfain	a=_ e=_ m=_ n=_ r=yfain s=_ u=okainam v=_
+0	0	m,S	2	1	mercurius sol	opcholdy ofaroeoldan	c=_ e=_ i=opcholdy l=ofaroeoldan m=_ o=_ r=_ s=_ u=_
+0	0	m,L	2	1	mercurius luna	opcholdy ytoaiin	a=ytoaiin c=_ e=_ i=_ l=_ m=_ n=_ r=_ s=opcholdy u=_
+0	0	m,M	2	1	mercurius mars	opcholdy yfain	a=yfain c=_ e=_ i=opcholdy m=_ r=_ s=_ u=_
+0	0	S,L	2	1	sol luna	ofaroeoldan ytoaiin	a=ytoaiin l=_ n=_ o=ofaroeoldan s=_ u=_
+0	0	S,M	2	1	sol mars	ofaroeoldan yfain	a=_ l=ofaroeoldan m=_ o=_ r=yfain s=_
+0	0	L,M	2	1	luna mars	ytoaiin yfain	a=_ l=_ m=_ n=ytoaiin r=_ s=yfain u=_
+0	0	T,J,V	3	0	saturnus iuppiter venus	dolchsody okal okainam	-
+0	0	T,J,m	3	0	saturnus iuppiter mercurius	dolchsody okal opcholdy	-
+0	0	T,J,S	3	1	saturnus iuppiter sol	dolchsody okal ofaroeoldan	a=do e=oka i=_ l=ofaroeoldan n=chsody o=_ p=_ r=l s=_ t=_ u=_
+0	0	T,J,L	3	0	saturnus iuppiter luna	dolchsody okal ytoaiin	-
+0	0	T,J,M	3	1	saturnus iuppiter mars	dolchsody okal yfain	a=_ e=okal i=_ m=yfain n=dolchsody p=_ r=_ s=_ t=_ u=_
+0	0	T,V,m	3	1	saturnus venus mercurius	dolchsody okainam opcholdy	a=_ c=_ e=_ i=opcholdy m=_ n=_ r=_ s=_ t=dolchsody u=_ v=okainam
+0	0	T,V,S	3	1	saturnus venus sol	dolchsody okainam ofaroeoldan	a=_ e=okainam l=ofaroeoldan n=_ o=_ r=dolchsody s=_ t=_ u=_ v=_
+0	0	T,V,L	3	1	saturnus venus luna	dolchsody okainam ytoaiin	a=_ e=okainam l=ytoaiin n=_ r=dolchsody s=_ t=_ u=_ v=_
+0	0	T,V,M	3	1	saturnus venus mars	dolchsody okainam yfain	a=_ e=okainam m=yfain n=_ r=_ s=_ t=dolchsody u=_ v=_
+0	0	T,m,S	3	1	saturnus mercurius sol	dolchsody opcholdy ofaroeoldan	a=_ c=_ e=_ i=opcholdy l=ofaroeoldan m=_ n=dolchsody o=_ r=_ s=_ t=_ u=_
+0	0	T,m,L	3	1	saturnus mercurius luna	dolchsody opcholdy ytoaiin	a=_ c=_ e=_ i=opcholdy l=ytoaiin m=_ n=_ r=_ s=_ t=dolchsody u=_
+0	0	T,m,M	3	0	saturnus mercurius mars	dolchsody opcholdy yfain	-
+0	0	T,S,L	3	0	saturnus sol luna	dolchsody ofaroeoldan ytoaiin	-
+0	0	T,S,M	3	1	saturnus sol mars	dolchsody ofaroeoldan yfain	a=_ l=ofaroeoldan m=yfain n=dolchsody o=_ r=_ s=_ t=_ u=_
+0	0	T,L,M	3	1	saturnus luna mars	dolchsody ytoaiin yfain	a=_ l=ytoaiin m=yfain n=_ r=_ s=_ t=dolchsody u=_
+0	0	J,V,m	3	1	iuppiter venus mercurius	okal okainam opcholdy	c=opcholdy e=_ i=_ m=_ n=okainam p=_ r=_ s=_ t=okal u=_ v=_
+0	0	J,V,S	3	1	iuppiter venus sol	okal okainam ofaroeoldan	e=_ i=_ l=ofaroeoldan n=okainam o=_ p=_ r=okal s=_ t=_ u=_ v=_
+0	0	J,V,L	3	1	iuppiter venus luna	okal okainam ytoaiin	a=ytoaiin e=_ i=_ l=_ n=_ p=_ r=okal s=okainam t=_ u=_ v=_
+0	0	J,V,M	3	1	iuppiter venus mars	okal okainam yfain	a=yfain e=_ i=_ m=_ n=okainam p=_ r=_ s=_ t=okal u=_ v=_
+0	0	J,m,S	3	1	iuppiter mercurius sol	okal opcholdy ofaroeoldan	c=dy e=l i=_ l=ofaroeoldan m=opcho o=_ p=_ r=_ s=_ t=oka u=_
+0	0	J,m,L	3	1	iuppiter mercurius luna	okal opcholdy ytoaiin	a=ytoaiin c=_ e=l i=_ l=_ m=opcho n=_ p=_ r=_ s=dy t=oka u=_
+0	0	J,m,M	3	1	iuppiter mercurius mars	okal opcholdy yfain	a=yfain c=opcholdy e=_ i=_ m=_ p=_ r=_ s=_ t=okal u=_
+0	0	J,S,L	3	1	iuppiter sol luna	okal ofaroeoldan ytoaiin	a=ytoaiin e=_ i=_ l=_ n=_ o=ofaroeoldan p=_ r=okal s=_ t=_ u=_
+0	0	J,S,M	3	1	iuppiter sol mars	okal ofaroeoldan yfain	a=yfain e=okal i=_ l=ofaroeoldan m=_ o=_ p=_ r=_ s=_ t=_ u=_
+0	0	J,L,M	3	1	iuppiter luna mars	okal ytoaiin yfain	a=_ e=okal i=_ l=_ m=_ n=ytoaiin p=_ r=_ s=yfain t=_ u=_
+0	0	V,m,S	3	1	venus mercurius sol	okainam opcholdy ofaroeoldan	c=_ e=_ i=opcholdy l=ofaroeoldan m=_ n=okainam o=_ r=_ s=_ u=_ v=_
+0	0	V,m,L	3	1	venus mercurius luna	okainam opcholdy ytoaiin	a=ytoaiin c=_ e=_ i=opcholdy l=_ m=_ n=_ r=_ s=_ u=_ v=okainam
+0	0	V,m,M	3	1	venus mercurius mars	okainam opcholdy yfain	a=yfain c=_ e=_ i=opcholdy m=_ n=okainam r=_ s=_ u=_ v=_
+0	0	V,S,L	3	1	venus sol luna	okainam ofaroeoldan ytoaiin	a=ytoaiin e=okainam l=_ n=_ o=ofaroeoldan s=_ u=_ v=_
+0	0	V,S,M	3	1	venus sol mars	okainam ofaroeoldan yfain	a=_ e=_ l=ofaroeoldan m=_ n=_ o=_ r=yfain s=_ u=okainam v=_
+0	0	V,L,M	3	1	venus luna mars	okainam ytoaiin yfain	a=_ e=okainam l=ytoaiin m=_ n=_ r=yfain s=_ u=_ v=_
+0	0	m,S,L	3	1	mercurius sol luna	opcholdy ofaroeoldan ytoaiin	a=ytoaiin c=_ e=_ i=opcholdy l=_ m=_ n=_ o=ofaroeoldan r=_ s=_ u=_
+0	0	m,S,M	3	1	mercurius sol mars	opcholdy ofaroeoldan yfain	a=yfain c=_ e=_ i=opcholdy l=ofaroeoldan m=_ o=_ r=_ s=_ u=_
+0	0	m,L,M	3	0	mercurius luna mars	opcholdy ytoaiin yfain	-
+0	0	S,L,M	3	1	sol luna mars	ofaroeoldan ytoaiin yfain	a=_ l=_ m=_ n=ytoaiin o=ofaroeoldan r=yfain s=_ u=_
+0	0	T,J,V,m	4	0	saturnus iuppiter venus mercurius	dolchsody okal okainam opcholdy	-
+0	0	T,J,V,S	4	0	saturnus iuppiter venus sol	dolchsody okal okainam ofaroeoldan	-
+0	0	T,J,V,L	4	0	saturnus iuppiter venus luna	dolchsody okal okainam ytoaiin	-
+0	0	T,J,V,M	4	0	saturnus iuppiter venus mars	dolchsody okal okainam yfain	-
+0	0	T,J,m,S	4	0	saturnus iuppiter mercurius sol	dolchsody okal opcholdy ofaroeoldan	-
+0	0	T,J,m,L	4	0	saturnus iuppiter mercurius luna	dolchsody okal opcholdy ytoaiin	-
+0	0	T,J,m,M	4	0	saturnus iuppiter mercurius mars	dolchsody okal opcholdy yfain	-
+0	0	T,J,S,L	4	0	saturnus iuppiter sol luna	dolchsody okal ofaroeoldan ytoaiin	-
+0	0	T,J,S,M	4	1	saturnus iuppiter sol mars	dolchsody okal ofaroeoldan yfain	a=_ e=okal i=_ l=ofaroeoldan m=yfain n=dolchsody o=_ p=_ r=_ s=_ t=_ u=_
+0	0	T,J,L,M	4	0	saturnus iuppiter luna mars	dolchsody okal ytoaiin yfain	-
+0	0	T,V,m,S	4	1	saturnus venus mercurius sol	dolchsody okainam opcholdy ofaroeoldan	a=_ c=_ e=_ i=opcholdy l=ofaroeoldan m=_ n=_ o=_ r=_ s=_ t=dolchsody u=_ v=okainam
+0	0	T,V,m,L	4	1	saturnus venus mercurius luna	dolchsody okainam opcholdy ytoaiin	a=_ c=_ e=_ i=opcholdy l=ytoaiin m=_ n=_ r=_ s=_ t=dolchsody u=_ v=okainam
+0	0	T,V,m,M	4	0	saturnus venus mercurius mars	dolchsody okainam opcholdy yfain	-
+0	0	T,V,S,L	4	0	saturnus venus sol luna	dolchsody okainam ofaroeoldan ytoaiin	-
+0	0	T,V,S,M	4	1	saturnus venus sol mars	dolchsody okainam ofaroeoldan yfain	a=_ e=okainam l=ofaroeoldan m=yfain n=_ o=_ r=_ s=_ t=dolchsody u=_ v=_
+0	0	T,V,L,M	4	1	saturnus venus luna mars	dolchsody okainam ytoaiin yfain	a=_ e=okainam l=ytoaiin m=yfain n=_ r=_ s=_ t=dolchsody u=_ v=_
+0	0	T,m,S,L	4	0	saturnus mercurius sol luna	dolchsody opcholdy ofaroeoldan ytoaiin	-
+0	0	T,m,S,M	4	0	saturnus mercurius sol mars	dolchsody opcholdy ofaroeoldan yfain	-
+0	0	T,m,L,M	4	0	saturnus mercurius luna mars	dolchsody opcholdy ytoaiin yfain	-
+0	0	T,S,L,M	4	0	saturnus sol luna mars	dolchsody ofaroeoldan ytoaiin yfain	-
+0	0	J,V,m,S	4	1	iuppiter venus mercurius sol	okal okainam opcholdy ofaroeoldan	c=opcholdy e=_ i=_ l=ofaroeoldan m=_ n=okainam o=_ p=_ r=_ s=_ t=okal u=_ v=_
+0	0	J,V,m,L	4	1	iuppiter venus mercurius luna	okal okainam opcholdy ytoaiin	a=ytoaiin c=opcholdy e=_ i=_ l=_ m=_ n=_ p=_ r=_ s=_ t=okal u=_ v=okainam
+0	0	J,V,m,M	4	1	iuppiter venus mercurius mars	okal okainam opcholdy yfain	a=yfain c=opcholdy e=_ i=_ m=_ n=okainam p=_ r=_ s=_ t=okal u=_ v=_
+0	0	J,V,S,L	4	1	iuppiter venus sol luna	okal okainam ofaroeoldan ytoaiin	a=ytoaiin e=_ i=_ l=_ n=_ o=ofaroeoldan p=_ r=okal s=_ t=_ u=_ v=okainam
+0	0	J,V,S,M	4	1	iuppiter venus sol mars	okal okainam ofaroeoldan yfain	a=yfain e=_ i=_ l=ofaroeoldan m=_ n=okainam o=_ p=_ r=_ s=_ t=okal u=_ v=_
+0	0	J,V,L,M	4	1	iuppiter venus luna mars	okal okainam ytoaiin yfain	a=_ e=_ i=_ l=ytoaiin m=yfain n=_ p=_ r=_ s=_ t=okal u=_ v=okainam
+0	0	J,m,S,L	4	1	iuppiter mercurius sol luna	okal opcholdy ofaroeoldan ytoaiin	a=ytoaiin c=dy e=l i=_ l=_ m=opcho n=_ o=ofaroeoldan p=_ r=_ s=_ t=oka u=_
+0	0	J,m,S,M	4	1	iuppiter mercurius sol mars	okal opcholdy ofaroeoldan yfain	a=yfain c=opcholdy e=_ i=_ l=ofaroeoldan m=_ o=_ p=_ r=_ s=_ t=okal u=_
+0	0	J,m,L,M	4	0	iuppiter mercurius luna mars	okal opcholdy ytoaiin yfain	-
+0	0	J,S,L,M	4	1	iuppiter sol luna mars	okal ofaroeoldan ytoaiin yfain	a=in e=okal i=_ l=_ m=yfa n=ytoai o=ofaroeoldan p=_ r=_ s=_ t=_ u=_
+0	0	V,m,S,L	4	1	venus mercurius sol luna	okainam opcholdy ofaroeoldan ytoaiin	a=ytoaiin c=_ e=_ i=opcholdy l=_ m=_ n=_ o=ofaroeoldan r=_ s=_ u=_ v=okainam
+0	0	V,m,S,M	4	1	venus mercurius sol mars	okainam opcholdy ofaroeoldan yfain	a=yfain c=_ e=_ i=opcholdy l=ofaroeoldan m=_ n=okainam o=_ r=_ s=_ u=_ v=_
+0	0	V,m,L,M	4	0	venus mercurius luna mars	okainam opcholdy ytoaiin yfain	-
+0	0	V,S,L,M	4	0	venus sol luna mars	okainam ofaroeoldan ytoaiin yfain	-
+0	0	m,S,L,M	4	0	mercurius sol luna mars	opcholdy ofaroeoldan ytoaiin yfain	-
+0	0	T,J,V,m,S	5	0	saturnus iuppiter venus mercurius sol	dolchsody okal okainam opcholdy ofaroeoldan	-
+0	0	T,J,V,m,L	5	0	saturnus iuppiter venus mercurius luna	dolchsody okal okainam opcholdy ytoaiin	-
+0	0	T,J,V,m,M	5	0	saturnus iuppiter venus mercurius mars	dolchsody okal okainam opcholdy yfain	-
+0	0	T,J,V,S,L	5	0	saturnus iuppiter venus sol luna	dolchsody okal okainam ofaroeoldan ytoaiin	-
+0	0	T,J,V,S,M	5	0	saturnus iuppiter venus sol mars	dolchsody okal okainam ofaroeoldan yfain	-
+0	0	T,J,V,L,M	5	0	saturnus iuppiter venus luna mars	dolchsody okal okainam ytoaiin yfain	-
+0	0	T,J,m,S,L	5	0	saturnus iuppiter mercurius sol luna	dolchsody okal opcholdy ofaroeoldan ytoaiin	-
+0	0	T,J,m,S,M	5	0	saturnus iuppiter mercurius sol mars	dolchsody okal opcholdy ofaroeoldan yfain	-
+0	0	T,J,m,L,M	5	0	saturnus iuppiter mercurius luna mars	dolchsody okal opcholdy ytoaiin yfain	-
+0	0	T,J,S,L,M	5	0	saturnus iuppiter sol luna mars	dolchsody okal ofaroeoldan ytoaiin yfain	-
+0	0	T,V,m,S,L	5	0	saturnus venus mercurius sol luna	dolchsody okainam opcholdy ofaroeoldan ytoaiin	-
+0	0	T,V,m,S,M	5	0	saturnus venus mercurius sol mars	dolchsody okainam opcholdy ofaroeoldan yfain	-
+0	0	T,V,m,L,M	5	0	saturnus venus mercurius luna mars	dolchsody okainam opcholdy ytoaiin yfain	-
+0	0	T,V,S,L,M	5	0	saturnus venus sol luna mars	dolchsody okainam ofaroeoldan ytoaiin yfain	-
+0	0	T,m,S,L,M	5	0	saturnus mercurius sol luna mars	dolchsody opcholdy ofaroeoldan ytoaiin yfain	-
+0	0	J,V,m,S,L	5	1	iuppiter venus mercurius sol luna	okal okainam opcholdy ofaroeoldan ytoaiin	a=ytoaiin c=opcholdy e=_ i=_ l=_ m=_ n=_ o=ofaroeoldan p=_ r=_ s=_ t=okal u=_ v=okainam
+0	0	J,V,m,S,M	5	1	iuppiter venus mercurius sol mars	okal okainam opcholdy ofaroeoldan yfain	a=yfain c=opcholdy e=_ i=_ l=ofaroeoldan m=_ n=okainam o=_ p=_ r=_ s=_ t=okal u=_ v=_
+0	0	J,V,m,L,M	5	0	iuppiter venus mercurius luna mars	okal okainam opcholdy ytoaiin yfain	-
+0	0	J,V,S,L,M	5	0	iuppiter venus sol luna mars	okal okainam ofaroeoldan ytoaiin yfain	-
+0	0	J,m,S,L,M	5	0	iuppiter mercurius sol luna mars	okal opcholdy ofaroeoldan ytoaiin yfain	-
+0	0	V,m,S,L,M	5	0	venus mercurius sol luna mars	okainam opcholdy ofaroeoldan ytoaiin yfain	-
+0	0	T,J,V,m,S,L	6	0	saturnus iuppiter venus mercurius sol luna	dolchsody okal okainam opcholdy ofaroeoldan ytoaiin	-
+0	0	T,J,V,m,S,M	6	0	saturnus iuppiter venus mercurius sol mars	dolchsody okal okainam opcholdy ofaroeoldan yfain	-
+0	0	T,J,V,m,L,M	6	0	saturnus iuppiter venus mercurius luna mars	dolchsody okal okainam opcholdy ytoaiin yfain	-
+0	0	T,J,V,S,L,M	6	0	saturnus iuppiter venus sol luna mars	dolchsody okal okainam ofaroeoldan ytoaiin yfain	-
+0	0	T,J,m,S,L,M	6	0	saturnus iuppiter mercurius sol luna mars	dolchsody okal opcholdy ofaroeoldan ytoaiin yfain	-
+0	0	T,V,m,S,L,M	6	0	saturnus venus mercurius sol luna mars	dolchsody okainam opcholdy ofaroeoldan ytoaiin yfain	-
+0	0	J,V,m,S,L,M	6	0	iuppiter venus mercurius sol luna mars	okal okainam opcholdy ofaroeoldan ytoaiin yfain	-
+0	0	T,J,V,m,S,L,M	7	0	saturnus iuppiter venus mercurius sol luna mars	dolchsody okal okainam opcholdy ofaroeoldan ytoaiin yfain	-
+1	1	T	1	0	dolchsody	saturnus	-
+1	1	J	1	1	okal	iuppiter	a=p k=u l=piter o=i
+1	1	V	1	0	okainam	venus	-
+1	1	m	1	0	opcholdy	mercurius	-
+1	1	S	1	0	ofaroeoldan	sol	-
+1	1	L	1	0	ytoaiin	luna	-
+1	1	M	1	0	yfain	mars	-
+1	1	T,J	2	0	dolchsody okal	saturnus iuppiter	-
+1	1	T,V	2	0	dolchsody okainam	saturnus venus	-
+1	1	T,m	2	0	dolchsody opcholdy	saturnus mercurius	-
+1	1	T,S	2	0	dolchsody ofaroeoldan	saturnus sol	-
+1	1	T,L	2	0	dolchsody ytoaiin	saturnus luna	-
+1	1	T,M	2	0	dolchsody yfain	saturnus mars	-
+1	1	J,V	2	0	okal okainam	iuppiter venus	-
+1	1	J,m	2	0	okal opcholdy	iuppiter mercurius	-
+1	1	J,S	2	0	okal ofaroeoldan	iuppiter sol	-
+1	1	J,L	2	0	okal ytoaiin	iuppiter luna	-
+1	1	J,M	2	0	okal yfain	iuppiter mars	-
+1	1	V,m	2	0	okainam opcholdy	venus mercurius	-
+1	1	V,S	2	0	okainam ofaroeoldan	venus sol	-
+1	1	V,L	2	0	okainam ytoaiin	venus luna	-
+1	1	V,M	2	0	okainam yfain	venus mars	-
+1	1	m,S	2	0	opcholdy ofaroeoldan	mercurius sol	-
+1	1	m,L	2	0	opcholdy ytoaiin	mercurius luna	-
+1	1	m,M	2	0	opcholdy yfain	mercurius mars	-
+1	1	S,L	2	0	ofaroeoldan ytoaiin	sol luna	-
+1	1	S,M	2	0	ofaroeoldan yfain	sol mars	-
+1	1	L,M	2	0	ytoaiin yfain	luna mars	-
+1	1	T,J,V	3	0	dolchsody okal okainam	saturnus iuppiter venus	-
+1	1	T,J,m	3	0	dolchsody okal opcholdy	saturnus iuppiter mercurius	-
+1	1	T,J,S	3	0	dolchsody okal ofaroeoldan	saturnus iuppiter sol	-
+1	1	T,J,L	3	0	dolchsody okal ytoaiin	saturnus iuppiter luna	-
+1	1	T,J,M	3	0	dolchsody okal yfain	saturnus iuppiter mars	-
+1	1	T,V,m	3	0	dolchsody okainam opcholdy	saturnus venus mercurius	-
+1	1	T,V,S	3	0	dolchsody okainam ofaroeoldan	saturnus venus sol	-
+1	1	T,V,L	3	0	dolchsody okainam ytoaiin	saturnus venus luna	-
+1	1	T,V,M	3	0	dolchsody okainam yfain	saturnus venus mars	-
+1	1	T,m,S	3	0	dolchsody opcholdy ofaroeoldan	saturnus mercurius sol	-
+1	1	T,m,L	3	0	dolchsody opcholdy ytoaiin	saturnus mercurius luna	-
+1	1	T,m,M	3	0	dolchsody opcholdy yfain	saturnus mercurius mars	-
+1	1	T,S,L	3	0	dolchsody ofaroeoldan ytoaiin	saturnus sol luna	-
+1	1	T,S,M	3	0	dolchsody ofaroeoldan yfain	saturnus sol mars	-
+1	1	T,L,M	3	0	dolchsody ytoaiin yfain	saturnus luna mars	-
+1	1	J,V,m	3	0	okal okainam opcholdy	iuppiter venus mercurius	-
+1	1	J,V,S	3	0	okal okainam ofaroeoldan	iuppiter venus sol	-
+1	1	J,V,L	3	0	okal okainam ytoaiin	iuppiter venus luna	-
+1	1	J,V,M	3	0	okal okainam yfain	iuppiter venus mars	-
+1	1	J,m,S	3	0	okal opcholdy ofaroeoldan	iuppiter mercurius sol	-
+1	1	J,m,L	3	0	okal opcholdy ytoaiin	iuppiter mercurius luna	-
+1	1	J,m,M	3	0	okal opcholdy yfain	iuppiter mercurius mars	-
+1	1	J,S,L	3	0	okal ofaroeoldan ytoaiin	iuppiter sol luna	-
+1	1	J,S,M	3	0	okal ofaroeoldan yfain	iuppiter sol mars	-
+1	1	J,L,M	3	0	okal ytoaiin yfain	iuppiter luna mars	-
+1	1	V,m,S	3	0	okainam opcholdy ofaroeoldan	venus mercurius sol	-
+1	1	V,m,L	3	0	okainam opcholdy ytoaiin	venus mercurius luna	-
+1	1	V,m,M	3	0	okainam opcholdy yfain	venus mercurius mars	-
+1	1	V,S,L	3	0	okainam ofaroeoldan ytoaiin	venus sol luna	-
+1	1	V,S,M	3	0	okainam ofaroeoldan yfain	venus sol mars	-
+1	1	V,L,M	3	0	okainam ytoaiin yfain	venus luna mars	-
+1	1	m,S,L	3	0	opcholdy ofaroeoldan ytoaiin	mercurius sol luna	-
+1	1	m,S,M	3	0	opcholdy ofaroeoldan yfain	mercurius sol mars	-
+1	1	m,L,M	3	0	opcholdy ytoaiin yfain	mercurius luna mars	-
+1	1	S,L,M	3	0	ofaroeoldan ytoaiin yfain	sol luna mars	-
+1	1	T,J,V,m	4	0	dolchsody okal okainam opcholdy	saturnus iuppiter venus mercurius	-
+1	1	T,J,V,S	4	0	dolchsody okal okainam ofaroeoldan	saturnus iuppiter venus sol	-
+1	1	T,J,V,L	4	0	dolchsody okal okainam ytoaiin	saturnus iuppiter venus luna	-
+1	1	T,J,V,M	4	0	dolchsody okal okainam yfain	saturnus iuppiter venus mars	-
+1	1	T,J,m,S	4	0	dolchsody okal opcholdy ofaroeoldan	saturnus iuppiter mercurius sol	-
+1	1	T,J,m,L	4	0	dolchsody okal opcholdy ytoaiin	saturnus iuppiter mercurius luna	-
+1	1	T,J,m,M	4	0	dolchsody okal opcholdy yfain	saturnus iuppiter mercurius mars	-
+1	1	T,J,S,L	4	0	dolchsody okal ofaroeoldan ytoaiin	saturnus iuppiter sol luna	-
+1	1	T,J,S,M	4	0	dolchsody okal ofaroeoldan yfain	saturnus iuppiter sol mars	-
+1	1	T,J,L,M	4	0	dolchsody okal ytoaiin yfain	saturnus iuppiter luna mars	-
+1	1	T,V,m,S	4	0	dolchsody okainam opcholdy ofaroeoldan	saturnus venus mercurius sol	-
+1	1	T,V,m,L	4	0	dolchsody okainam opcholdy ytoaiin	saturnus venus mercurius luna	-
+1	1	T,V,m,M	4	0	dolchsody okainam opcholdy yfain	saturnus venus mercurius mars	-
+1	1	T,V,S,L	4	0	dolchsody okainam ofaroeoldan ytoaiin	saturnus venus sol luna	-
+1	1	T,V,S,M	4	0	dolchsody okainam ofaroeoldan yfain	saturnus venus sol mars	-
+1	1	T,V,L,M	4	0	dolchsody okainam ytoaiin yfain	saturnus venus luna mars	-
+1	1	T,m,S,L	4	0	dolchsody opcholdy ofaroeoldan ytoaiin	saturnus mercurius sol luna	-
+1	1	T,m,S,M	4	0	dolchsody opcholdy ofaroeoldan yfain	saturnus mercurius sol mars	-
+1	1	T,m,L,M	4	0	dolchsody opcholdy ytoaiin yfain	saturnus mercurius luna mars	-
+1	1	T,S,L,M	4	0	dolchsody ofaroeoldan ytoaiin yfain	saturnus sol luna mars	-
+1	1	J,V,m,S	4	0	okal okainam opcholdy ofaroeoldan	iuppiter venus mercurius sol	-
+1	1	J,V,m,L	4	0	okal okainam opcholdy ytoaiin	iuppiter venus mercurius luna	-
+1	1	J,V,m,M	4	0	okal okainam opcholdy yfain	iuppiter venus mercurius mars	-
+1	1	J,V,S,L	4	0	okal okainam ofaroeoldan ytoaiin	iuppiter venus sol luna	-
+1	1	J,V,S,M	4	0	okal okainam ofaroeoldan yfain	iuppiter venus sol mars	-
+1	1	J,V,L,M	4	0	okal okainam ytoaiin yfain	iuppiter venus luna mars	-
+1	1	J,m,S,L	4	0	okal opcholdy ofaroeoldan ytoaiin	iuppiter mercurius sol luna	-
+1	1	J,m,S,M	4	0	okal opcholdy ofaroeoldan yfain	iuppiter mercurius sol mars	-
+1	1	J,m,L,M	4	0	okal opcholdy ytoaiin yfain	iuppiter mercurius luna mars	-
+1	1	J,S,L,M	4	0	okal ofaroeoldan ytoaiin yfain	iuppiter sol luna mars	-
+1	1	V,m,S,L	4	0	okainam opcholdy ofaroeoldan ytoaiin	venus mercurius sol luna	-
+1	1	V,m,S,M	4	0	okainam opcholdy ofaroeoldan yfain	venus mercurius sol mars	-
+1	1	V,m,L,M	4	0	okainam opcholdy ytoaiin yfain	venus mercurius luna mars	-
+1	1	V,S,L,M	4	0	okainam ofaroeoldan ytoaiin yfain	venus sol luna mars	-
+1	1	m,S,L,M	4	0	opcholdy ofaroeoldan ytoaiin yfain	mercurius sol luna mars	-
+1	1	T,J,V,m,S	5	0	dolchsody okal okainam opcholdy ofaroeoldan	saturnus iuppiter venus mercurius sol	-
+1	1	T,J,V,m,L	5	0	dolchsody okal okainam opcholdy ytoaiin	saturnus iuppiter venus mercurius luna	-
+1	1	T,J,V,m,M	5	0	dolchsody okal okainam opcholdy yfain	saturnus iuppiter venus mercurius mars	-
+1	1	T,J,V,S,L	5	0	dolchsody okal okainam ofaroeoldan ytoaiin	saturnus iuppiter venus sol luna	-
+1	1	T,J,V,S,M	5	0	dolchsody okal okainam ofaroeoldan yfain	saturnus iuppiter venus sol mars	-
+1	1	T,J,V,L,M	5	0	dolchsody okal okainam ytoaiin yfain	saturnus iuppiter venus luna mars	-
+1	1	T,J,m,S,L	5	0	dolchsody okal opcholdy ofaroeoldan ytoaiin	saturnus iuppiter mercurius sol luna	-
+1	1	T,J,m,S,M	5	0	dolchsody okal opcholdy ofaroeoldan yfain	saturnus iuppiter mercurius sol mars	-
+1	1	T,J,m,L,M	5	0	dolchsody okal opcholdy ytoaiin yfain	saturnus iuppiter mercurius luna mars	-
+1	1	T,J,S,L,M	5	0	dolchsody okal ofaroeoldan ytoaiin yfain	saturnus iuppiter sol luna mars	-
+1	1	T,V,m,S,L	5	0	dolchsody okainam opcholdy ofaroeoldan ytoaiin	saturnus venus mercurius sol luna	-
+1	1	T,V,m,S,M	5	0	dolchsody okainam opcholdy ofaroeoldan yfain	saturnus venus mercurius sol mars	-
+1	1	T,V,m,L,M	5	0	dolchsody okainam opcholdy ytoaiin yfain	saturnus venus mercurius luna mars	-
+1	1	T,V,S,L,M	5	0	dolchsody okainam ofaroeoldan ytoaiin yfain	saturnus venus sol luna mars	-
+1	1	T,m,S,L,M	5	0	dolchsody opcholdy ofaroeoldan ytoaiin yfain	saturnus mercurius sol luna mars	-
+1	1	J,V,m,S,L	5	0	okal okainam opcholdy ofaroeoldan ytoaiin	iuppiter venus mercurius sol luna	-
+1	1	J,V,m,S,M	5	0	okal okainam opcholdy ofaroeoldan yfain	iuppiter venus mercurius sol mars	-
+1	1	J,V,m,L,M	5	0	okal okainam opcholdy ytoaiin yfain	iuppiter venus mercurius luna mars	-
+1	1	J,V,S,L,M	5	0	okal okainam ofaroeoldan ytoaiin yfain	iuppiter venus sol luna mars	-
+1	1	J,m,S,L,M	5	0	okal opcholdy ofaroeoldan ytoaiin yfain	iuppiter mercurius sol luna mars	-
+1	1	V,m,S,L,M	5	0	okainam opcholdy ofaroeoldan ytoaiin yfain	venus mercurius sol luna mars	-
+1	1	T,J,V,m,S,L	6	0	dolchsody okal okainam opcholdy ofaroeoldan ytoaiin	saturnus iuppiter venus mercurius sol luna	-
+1	1	T,J,V,m,S,M	6	0	dolchsody okal okainam opcholdy ofaroeoldan yfain	saturnus iuppiter venus mercurius sol mars	-
+1	1	T,J,V,m,L,M	6	0	dolchsody okal okainam opcholdy ytoaiin yfain	saturnus iuppiter venus mercurius luna mars	-
+1	1	T,J,V,S,L,M	6	0	dolchsody okal okainam ofaroeoldan ytoaiin yfain	saturnus iuppiter venus sol luna mars	-
+1	1	T,J,m,S,L,M	6	0	dolchsody okal opcholdy ofaroeoldan ytoaiin yfain	saturnus iuppiter mercurius sol luna mars	-
+1	1	T,V,m,S,L,M	6	0	dolchsody okainam opcholdy ofaroeoldan ytoaiin yfain	saturnus venus mercurius sol luna mars	-
+1	1	J,V,m,S,L,M	6	0	okal okainam opcholdy ofaroeoldan ytoaiin yfain	iuppiter venus mercurius sol luna mars	-
+1	1	T,J,V,m,S,L,M	7	0	dolchsody okal okainam opcholdy ofaroeoldan ytoaiin yfain	saturnus iuppiter venus mercurius sol luna mars	-
+1	0	T	1	1	dolchsody	saturnus	c=_ d=_ h=_ l=_ o=_ s=_ y=saturnus
+1	0	J	1	1	okal	iuppiter	a=_ k=_ l=iuppiter o=_
+1	0	V	1	1	okainam	venus	a=_ i=_ k=_ m=venus n=_ o=_
+1	0	m	1	1	opcholdy	mercurius	c=_ d=_ h=_ l=_ o=_ p=_ y=mercurius
+1	0	S	1	1	ofaroeoldan	sol	a=_ d=_ e=_ f=_ l=_ n=sol o=_ r=_
+1	0	L	1	1	ytoaiin	luna	a=_ i=_ n=luna o=_ t=_ y=_
+1	0	M	1	1	yfain	mars	a=_ f=_ i=_ n=mars y=_
+1	0	T,J	2	1	dolchsody okal	saturnus iuppiter	a=iuppiter c=_ d=_ h=_ k=_ l=_ o=_ s=_ y=saturnus
+1	0	T,V	2	1	dolchsody okainam	saturnus venus	a=_ c=_ d=_ h=_ i=_ k=_ l=_ m=venus n=_ o=_ s=_ y=saturnus
+1	0	T,m	2	1	dolchsody opcholdy	saturnus mercurius	c=_ d=_ h=_ l=_ o=_ p=mercuri s=saturn y=us
+1	0	T,S	2	1	dolchsody ofaroeoldan	saturnus sol	a=_ c=_ d=_ e=_ f=_ h=_ l=_ n=sol o=_ r=_ s=_ y=saturnus
+1	0	T,L	2	1	dolchsody ytoaiin	saturnus luna	a=_ c=_ d=_ h=_ i=_ l=_ n=luna o=_ s=saturnus t=_ y=_
+1	0	T,M	2	1	dolchsody yfain	saturnus mars	a=_ c=_ d=_ f=_ h=_ i=_ l=_ n=mars o=_ s=saturnus y=_
+1	0	J,V	2	1	okal okainam	iuppiter venus	a=_ i=_ k=_ l=iuppiter m=venus n=_ o=_
+1	0	J,m	2	1	okal opcholdy	iuppiter mercurius	a=iuppiter c=_ d=_ h=_ k=_ l=_ o=_ p=_ y=mercurius
+1	0	J,S	2	1	okal ofaroeoldan	iuppiter sol	a=_ d=_ e=_ f=_ k=iuppiter l=_ n=sol o=_ r=_
+1	0	J,L	2	1	okal ytoaiin	iuppiter luna	a=_ i=_ k=_ l=iuppiter n=luna o=_ t=_ y=_
+1	0	J,M	2	1	okal yfain	iuppiter mars	a=_ f=_ i=_ k=_ l=iuppiter n=mars o=_ y=_
+1	0	V,m	2	1	okainam opcholdy	venus mercurius	a=_ c=_ d=_ h=_ i=_ k=_ l=_ m=venus n=_ o=_ p=_ y=mercurius
+1	0	V,S	2	1	okainam ofaroeoldan	venus sol	a=_ d=sol e=_ f=_ i=_ k=_ l=_ m=venus n=_ o=_ r=_
+1	0	V,L	2	1	okainam ytoaiin	venus luna	a=_ i=_ k=_ m=venus n=_ o=_ t=luna y=_
+1	0	V,M	2	1	okainam yfain	venus mars	a=_ f=mars i=_ k=_ m=venus n=_ o=_ y=_
+1	0	m,S	2	1	opcholdy ofaroeoldan	mercurius sol	a=_ c=_ d=_ e=_ f=_ h=_ l=_ n=sol o=_ p=_ r=_ y=mercurius
+1	0	m,L	2	1	opcholdy ytoaiin	mercurius luna	a=_ c=_ d=mercurius h=_ i=_ l=_ n=luna o=_ p=_ t=_ y=_
+1	0	m,M	2	1	opcholdy yfain	mercurius mars	a=_ c=_ d=mercurius f=_ h=_ i=_ l=_ n=mars o=_ p=_ y=_
+1	0	S,L	2	1	ofaroeoldan ytoaiin	sol luna	a=_ d=sol e=_ f=_ i=_ l=_ n=_ o=_ r=_ t=luna y=_
+1	0	S,M	2	1	ofaroeoldan yfain	sol mars	a=_ d=sol e=_ f=_ i=mars l=_ n=_ o=_ r=_ y=_
+1	0	L,M	2	1	ytoaiin yfain	luna mars	a=_ f=mars i=_ n=_ o=luna t=_ y=_
+1	0	T,J,V	3	0	dolchsody okal okainam	saturnus iuppiter venus	-
+1	0	T,J,m	3	1	dolchsody okal opcholdy	saturnus iuppiter mercurius	a=iuppiter c=_ d=_ h=_ k=_ l=_ o=_ p=mercuri s=saturn y=us
+1	0	T,J,S	3	1	dolchsody okal ofaroeoldan	saturnus iuppiter sol	a=_ c=_ d=_ e=_ f=_ h=_ k=iuppiter l=_ n=sol o=_ r=_ s=_ y=saturnus
+1	0	T,J,L	3	1	dolchsody okal ytoaiin	saturnus iuppiter luna	a=_ c=_ d=_ h=_ i=_ k=iuppiter l=_ n=luna o=_ s=saturnus t=_ y=_
+1	0	T,J,M	3	1	dolchsody okal yfain	saturnus iuppiter mars	a=r c=_ d=_ f=ma h=_ i=_ k=iuppite l=_ n=s o=_ s=saturnus y=_
+1	0	T,V,m	3	1	dolchsody okainam opcholdy	saturnus venus mercurius	a=_ c=_ d=_ h=_ i=_ k=_ l=_ m=venus n=_ o=_ p=mercuri s=saturn y=us
+1	0	T,V,S	3	1	dolchsody okainam ofaroeoldan	saturnus venus sol	a=_ c=_ d=_ e=sol f=_ h=_ i=_ k=_ l=_ m=venus n=_ o=_ r=_ s=_ y=saturnus
+1	0	T,V,L	3	1	dolchsody okainam ytoaiin	saturnus venus luna	a=_ c=_ d=_ h=_ i=_ k=_ l=_ m=venus n=_ o=_ s=saturnus t=luna y=_
+1	0	T,V,M	3	1	dolchsody okainam yfain	saturnus venus mars	a=_ c=_ d=_ f=mar h=_ i=s k=venu l=_ m=_ n=_ o=_ s=saturnus y=_
+1	0	T,m,S	3	1	dolchsody opcholdy ofaroeoldan	saturnus mercurius sol	a=_ c=_ d=_ e=_ f=_ h=_ l=_ n=sol o=_ p=mercuri r=_ s=saturn y=us
+1	0	T,m,L	3	1	dolchsody opcholdy ytoaiin	saturnus mercurius luna	a=_ c=_ d=_ h=_ i=_ l=_ n=luna o=_ p=mercurius s=saturnus t=_ y=_
+1	0	T,m,M	3	1	dolchsody opcholdy yfain	saturnus mercurius mars	a=_ c=_ d=_ f=_ h=_ i=_ l=_ n=mars o=_ p=mercurius s=saturnus y=_
+1	0	T,S,L	3	1	dolchsody ofaroeoldan ytoaiin	saturnus sol luna	a=_ c=_ d=_ e=sol f=_ h=_ i=_ l=_ n=_ o=_ r=_ s=saturnus t=luna y=_
+1	0	T,S,M	3	1	dolchsody ofaroeoldan yfain	saturnus sol mars	a=_ c=_ d=_ e=sol f=_ h=_ i=mars l=_ n=_ o=_ r=_ s=saturnus y=_
+1	0	T,L,M	3	1	dolchsody ytoaiin yfain	saturnus luna mars	a=_ c=_ d=_ f=mars h=_ i=_ l=_ n=_ o=_ s=saturnus t=luna y=_
+1	0	J,V,m	3	0	okal okainam opcholdy	iuppiter venus mercurius	-
+1	0	J,V,S	3	0	okal okainam ofaroeoldan	iuppiter venus sol	-
+1	0	J,V,L	3	1	okal okainam ytoaiin	iuppiter venus luna	a=_ i=_ k=_ l=iuppiter m=venus n=_ o=_ t=luna y=_
+1	0	J,V,M	3	1	okal okainam yfain	iuppiter venus mars	a=_ f=mars i=_ k=_ l=iuppiter m=venus n=_ o=_ y=_
+1	0	J,m,S	3	1	okal opcholdy ofaroeoldan	iuppiter mercurius sol	a=_ c=_ d=_ e=_ f=_ h=_ k=iuppiter l=_ n=sol o=_ p=_ r=_ y=mercurius
+1	0	J,m,L	3	1	okal opcholdy ytoaiin	iuppiter mercurius luna	a=_ c=_ d=mercurius h=_ i=_ k=iuppiter l=_ n=luna o=_ p=_ t=_ y=_
+1	0	J,m,M	3	1	okal opcholdy yfain	iuppiter mercurius mars	a=r c=_ d=mercurius f=ma h=_ i=_ k=iuppite l=_ n=s o=_ p=_ y=_
+1	0	J,S,L	3	1	okal ofaroeoldan ytoaiin	iuppiter sol luna	a=_ d=sol e=_ f=_ i=_ k=iuppiter l=_ n=_ o=_ r=_ t=luna y=_
+1	0	J,S,M	3	1	okal ofaroeoldan yfain	iuppiter sol mars	a=_ d=sol e=_ f=_ i=mars k=iuppiter l=_ n=_ o=_ r=_ y=_
+1	0	J,L,M	3	1	okal ytoaiin yfain	iuppiter luna mars	a=_ f=mars i=_ k=_ l=iuppiter n=_ o=_ t=luna y=_
+1	0	V,m,S	3	1	okainam opcholdy ofaroeoldan	venus mercurius sol	a=_ c=_ d=_ e=sol f=_ h=_ i=_ k=_ l=_ m=venus n=_ o=_ p=_ r=_ y=mercurius
+1	0	V,m,L	3	1	okainam opcholdy ytoaiin	venus mercurius luna	a=_ c=_ d=mercurius h=_ i=_ k=_ l=_ m=venus n=_ o=_ p=_ t=luna y=_
+1	0	V,m,M	3	1	okainam opcholdy yfain	venus mercurius mars	a=_ c=_ d=mercurius f=mar h=_ i=s k=venu l=_ m=_ n=_ o=_ p=_ y=_
+1	0	V,S,L	3	1	okainam ofaroeoldan ytoaiin	venus sol luna	a=_ d=sol e=_ f=_ i=_ k=_ l=_ m=venus n=_ o=_ r=_ t=luna y=_
+1	0	V,S,M	3	1	okainam ofaroeoldan yfain	venus sol mars	a=_ d=sol e=_ f=_ i=s k=venu l=_ m=_ n=_ o=_ r=_ y=mar
+1	0	V,L,M	3	1	okainam ytoaiin yfain	venus luna mars	a=_ f=mars i=_ k=_ m=venus n=_ o=_ t=luna y=_
+1	0	m,S,L	3	1	opcholdy ofaroeoldan ytoaiin	mercurius sol luna	a=_ c=_ d=_ e=sol f=_ h=mercurius i=_ l=_ n=_ o=_ p=_ r=_ t=luna y=_
+1	0	m,S,M	3	1	opcholdy ofaroeoldan yfain	mercurius sol mars	a=_ c=_ d=_ e=sol f=_ h=mercurius i=mars l=_ n=_ o=_ p=_ r=_ y=_
+1	0	m,L,M	3	1	opcholdy ytoaiin yfain	mercurius luna mars	a=_ c=_ d=mercurius f=mars h=_ i=_ l=_ n=_ o=_ p=_ t=luna y=_
+1	0	S,L,M	3	0	ofaroeoldan ytoaiin yfain	sol luna mars	-
+1	0	T,J,V,m	4	0	dolchsody okal okainam opcholdy	saturnus iuppiter venus mercurius	-
+1	0	T,J,V,S	4	0	dolchsody okal okainam ofaroeoldan	saturnus iuppiter venus sol	-
+1	0	T,J,V,L	4	0	dolchsody okal okainam ytoaiin	saturnus iuppiter venus luna	-
+1	0	T,J,V,M	4	0	dolchsody okal okainam yfain	saturnus iuppiter venus mars	-
+1	0	T,J,m,S	4	1	dolchsody okal opcholdy ofaroeoldan	saturnus iuppiter mercurius sol	a=_ c=_ d=_ e=_ f=_ h=_ k=iuppiter l=_ n=sol o=_ p=mercuri r=_ s=saturn y=us
+1	0	T,J,m,L	4	1	dolchsody okal opcholdy ytoaiin	saturnus iuppiter mercurius luna	a=_ c=_ d=_ h=_ i=_ k=iuppiter l=_ n=luna o=_ p=mercurius s=saturnus t=_ y=_
+1	0	T,J,m,M	4	1	dolchsody okal opcholdy yfain	saturnus iuppiter mercurius mars	a=r c=_ d=_ f=ma h=_ i=_ k=iuppite l=_ n=s o=_ p=mercurius s=saturnus y=_
+1	0	T,J,S,L	4	1	dolchsody okal ofaroeoldan ytoaiin	saturnus iuppiter sol luna	a=_ c=_ d=_ e=sol f=_ h=_ i=_ k=iuppiter l=_ n=_ o=_ r=_ s=saturnus t=luna y=_
+1	0	T,J,S,M	4	1	dolchsody okal ofaroeoldan yfain	saturnus iuppiter sol mars	a=_ c=_ d=_ e=sol f=_ h=_ i=mars k=iuppiter l=_ n=_ o=_ r=_ s=saturnus y=_
+1	0	T,J,L,M	4	1	dolchsody okal ytoaiin yfain	saturnus iuppiter luna mars	a=_ c=_ d=_ f=mars h=_ i=_ k=iuppiter l=_ n=_ o=_ s=saturnus t=luna y=_
+1	0	T,V,m,S	4	1	dolchsody okainam opcholdy ofaroeoldan	saturnus venus mercurius sol	a=_ c=_ d=_ e=sol f=_ h=_ i=_ k=_ l=_ m=venus n=_ o=_ p=mercuri r=_ s=saturn y=us
+1	0	T,V,m,L	4	1	dolchsody okainam opcholdy ytoaiin	saturnus venus mercurius luna	a=_ c=_ d=_ h=_ i=_ k=_ l=_ m=venus n=_ o=_ p=mercurius s=saturnus t=luna y=_
+1	0	T,V,m,M	4	1	dolchsody okainam opcholdy yfain	saturnus venus mercurius mars	a=_ c=_ d=_ f=mar h=_ i=s k=venu l=_ m=_ n=_ o=_ p=mercurius s=saturnus y=_
+1	0	T,V,S,L	4	1	dolchsody okainam ofaroeoldan ytoaiin	saturnus venus sol luna	a=_ c=_ d=_ e=sol f=_ h=_ i=_ k=_ l=_ m=venus n=_ o=_ r=_ s=saturnus t=luna y=_
+1	0	T,V,S,M	4	0	dolchsody okainam ofaroeoldan yfain	saturnus venus sol mars	-
+1	0	T,V,L,M	4	1	dolchsody okainam ytoaiin yfain	saturnus venus luna mars	a=_ c=_ d=_ f=mars h=_ i=_ k=_ l=_ m=venus n=_ o=_ s=saturnus t=luna y=_
+1	0	T,m,S,L	4	1	dolchsody opcholdy ofaroeoldan ytoaiin	saturnus mercurius sol luna	a=_ c=_ d=_ e=sol f=_ h=_ i=_ l=_ n=_ o=_ p=mercurius r=_ s=saturnus t=luna y=_
+1	0	T,m,S,M	4	1	dolchsody opcholdy ofaroeoldan yfain	saturnus mercurius sol mars	a=_ c=_ d=_ e=sol f=_ h=_ i=mars l=_ n=_ o=_ p=mercurius r=_ s=saturnus y=_
+1	0	T,m,L,M	4	1	dolchsody opcholdy ytoaiin yfain	saturnus mercurius luna mars	a=_ c=_ d=_ f=mars h=_ i=_ l=_ n=_ o=_ p=mercurius s=saturnus t=luna y=_
+1	0	T,S,L,M	4	0	dolchsody ofaroeoldan ytoaiin yfain	saturnus sol luna mars	-
+1	0	J,V,m,S	4	0	okal okainam opcholdy ofaroeoldan	iuppiter venus mercurius sol	-
+1	0	J,V,m,L	4	0	okal okainam opcholdy ytoaiin	iuppiter venus mercurius luna	-
+1	0	J,V,m,M	4	0	okal okainam opcholdy yfain	iuppiter venus mercurius mars	-
+1	0	J,V,S,L	4	0	okal okainam ofaroeoldan ytoaiin	iuppiter venus sol luna	-
+1	0	J,V,S,M	4	0	okal okainam ofaroeoldan yfain	iuppiter venus sol mars	-
+1	0	J,V,L,M	4	1	okal okainam ytoaiin yfain	iuppiter venus luna mars	a=_ f=mars i=_ k=_ l=iuppiter m=venus n=_ o=_ t=luna y=_
+1	0	J,m,S,L	4	1	okal opcholdy ofaroeoldan ytoaiin	iuppiter mercurius sol luna	a=_ c=_ d=_ e=sol f=_ h=mercurius i=_ k=iuppiter l=_ n=_ o=_ p=_ r=_ t=luna y=_
+1	0	J,m,S,M	4	1	okal opcholdy ofaroeoldan yfain	iuppiter mercurius sol mars	a=_ c=_ d=_ e=sol f=_ h=mercurius i=mars k=iuppiter l=_ n=_ o=_ p=_ r=_ y=_
+1	0	J,m,L,M	4	1	okal opcholdy ytoaiin yfain	iuppiter mercurius luna mars	a=_ c=_ d=curius f=mars h=m i=_ k=iuppit l=er n=_ o=_ p=_ t=luna y=_
+1	0	J,S,L,M	4	0	okal ofaroeoldan ytoaiin yfain	iuppiter sol luna mars	-
+1	0	V,m,S,L	4	1	okainam opcholdy ofaroeoldan ytoaiin	venus mercurius sol luna	a=_ c=_ d=_ e=sol f=_ h=mercurius i=_ k=_ l=_ m=venus n=_ o=_ p=_ r=_ t=luna y=_
+1	0	V,m,S,M	4	0	okainam opcholdy ofaroeoldan yfain	venus mercurius sol mars	-
+1	0	V,m,L,M	4	1	okainam opcholdy ytoaiin yfain	venus mercurius luna mars	a=_ c=_ d=mercurius f=mars h=_ i=_ k=_ l=_ m=venus n=_ o=_ p=_ t=luna y=_
+1	0	V,S,L,M	4	0	okainam ofaroeoldan ytoaiin yfain	venus sol luna mars	-
+1	0	m,S,L,M	4	0	opcholdy ofaroeoldan ytoaiin yfain	mercurius sol luna mars	-
+1	0	T,J,V,m,S	5	0	dolchsody okal okainam opcholdy ofaroeoldan	saturnus iuppiter venus mercurius sol	-
+1	0	T,J,V,m,L	5	0	dolchsody okal okainam opcholdy ytoaiin	saturnus iuppiter venus mercurius luna	-
+1	0	T,J,V,m,M	5	0	dolchsody okal okainam opcholdy yfain	saturnus iuppiter venus mercurius mars	-
+1	0	T,J,V,S,L	5	0	dolchsody okal okainam ofaroeoldan ytoaiin	saturnus iuppiter venus sol luna	-
+1	0	T,J,V,S,M	5	0	dolchsody okal okainam ofaroeoldan yfain	saturnus iuppiter venus sol mars	-
+1	0	T,J,V,L,M	5	0	dolchsody okal okainam ytoaiin yfain	saturnus iuppiter venus luna mars	-
+1	0	T,J,m,S,L	5	1	dolchsody okal opcholdy ofaroeoldan ytoaiin	saturnus iuppiter mercurius sol luna	a=_ c=_ d=_ e=sol f=_ h=_ i=_ k=iuppiter l=_ n=_ o=_ p=mercurius r=_ s=saturnus t=luna y=_
+1	0	T,J,m,S,M	5	1	dolchsody okal opcholdy ofaroeoldan yfain	saturnus iuppiter mercurius sol mars	a=_ c=_ d=_ e=sol f=_ h=_ i=mars k=iuppiter l=_ n=_ o=_ p=mercurius r=_ s=saturnus y=_
+1	0	T,J,m,L,M	5	1	dolchsody okal opcholdy ytoaiin yfain	saturnus iuppiter mercurius luna mars	a=_ c=_ d=_ f=mars h=_ i=_ k=iuppiter l=_ n=_ o=_ p=mercurius s=saturnus t=luna y=_
+1	0	T,J,S,L,M	5	0	dolchsody okal ofaroeoldan ytoaiin yfain	saturnus iuppiter sol luna mars	-
+1	0	T,V,m,S,L	5	1	dolchsody okainam opcholdy ofaroeoldan ytoaiin	saturnus venus mercurius sol luna	a=_ c=_ d=_ e=sol f=_ h=_ i=_ k=_ l=_ m=venus n=_ o=_ p=mercurius r=_ s=saturnus t=luna y=_
+1	0	T,V,m,S,M	5	0	dolchsody okainam opcholdy ofaroeoldan yfain	saturnus venus mercurius sol mars	-
+1	0	T,V,m,L,M	5	1	dolchsody okainam opcholdy ytoaiin yfain	saturnus venus mercurius luna mars	a=_ c=_ d=_ f=mars h=_ i=_ k=_ l=_ m=venus n=_ o=_ p=mercurius s=saturnus t=luna y=_
+1	0	T,V,S,L,M	5	0	dolchsody okainam ofaroeoldan ytoaiin yfain	saturnus venus sol luna mars	-
+1	0	T,m,S,L,M	5	0	dolchsody opcholdy ofaroeoldan ytoaiin yfain	saturnus mercurius sol luna mars	-
+1	0	J,V,m,S,L	5	0	okal okainam opcholdy ofaroeoldan ytoaiin	iuppiter venus mercurius sol luna	-
+1	0	J,V,m,S,M	5	0	okal okainam opcholdy ofaroeoldan yfain	iuppiter venus mercurius sol mars	-
+1	0	J,V,m,L,M	5	0	okal okainam opcholdy ytoaiin yfain	iuppiter venus mercurius luna mars	-
+1	0	J,V,S,L,M	5	0	okal okainam ofaroeoldan ytoaiin yfain	iuppiter venus sol luna mars	-
+1	0	J,m,S,L,M	5	0	okal opcholdy ofaroeoldan ytoaiin yfain	iuppiter mercurius sol luna mars	-
+1	0	V,m,S,L,M	5	0	okainam opcholdy ofaroeoldan ytoaiin yfain	venus mercurius sol luna mars	-
+1	0	T,J,V,m,S,L	6	0	dolchsody okal okainam opcholdy ofaroeoldan ytoaiin	saturnus iuppiter venus mercurius sol luna	-
+1	0	T,J,V,m,S,M	6	0	dolchsody okal okainam opcholdy ofaroeoldan yfain	saturnus iuppiter venus mercurius sol mars	-
+1	0	T,J,V,m,L,M	6	0	dolchsody okal okainam opcholdy ytoaiin yfain	saturnus iuppiter venus mercurius luna mars	-
+1	0	T,J,V,S,L,M	6	0	dolchsody okal okainam ofaroeoldan ytoaiin yfain	saturnus iuppiter venus sol luna mars	-
+1	0	T,J,m,S,L,M	6	0	dolchsody okal opcholdy ofaroeoldan ytoaiin yfain	saturnus iuppiter mercurius sol luna mars	-
+1	0	T,V,m,S,L,M	6	0	dolchsody okainam opcholdy ofaroeoldan ytoaiin yfain	saturnus venus mercurius sol luna mars	-
+1	0	J,V,m,S,L,M	6	0	okal okainam opcholdy ofaroeoldan ytoaiin yfain	iuppiter venus mercurius sol luna mars	-
+1	0	T,J,V,m,S,L,M	7	0	dolchsody okal okainam opcholdy ofaroeoldan ytoaiin yfain	saturnus iuppiter venus mercurius sol luna mars	-

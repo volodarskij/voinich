@@ -1,0 +1,30 @@
+ZL p/f first Counter({(False, False): 3029, (True, True): 354, (True, False): 303, (False, True): 43})
+positive 464 464 movable 464 expected 95.9 p 0.0001
+dam 6 47 movable 40 expected 5.63 p 1
+dam vs m 6 47 movable 17 expected 3.95 p 0.2811
+dam internal 0 19 movable 11 expected 0.13 p 1
+s 2 34 movable 18 expected 1.77 p 1
+s internal 0 127 movable 51 expected 0.62 p 1
+dain 3 26 movable 23 expected 2.78 p 1
+dain internal 0 157 movable 101 expected 1.02 p 0.7102
+dal 1 42 movable 38 expected 5.95 p 0.0202
+dal internal 0 118 movable 83 expected 0.86 p 0.8397
+daiin 17 110 movable 87 expected 11.1 p 0.073
+daiin internal 1 608 movable 335 expected 4.22 p 0.1454
+m 40 545 movable 492 expected 85.86 p 0.0001
+m internal 0 220 movable 129 expected 1.6 p 0.3963
+IT p/f first Counter({(False, False): 3116, (True, True): 367, (True, False): 340, (False, True): 44})
+positive 500 500 movable 500 expected 102.32 p 0.0001
+dam 6 53 movable 46 expected 6.25 p 1
+dam vs m 6 53 movable 19 expected 4.85 p 0.6668
+dam internal 0 23 movable 12 expected 0.13 p 1
+s 1 35 movable 20 expected 2.01 p 0.7748
+s internal 1 145 movable 63 expected 0.81 p 1
+dain 3 28 movable 25 expected 3.17 p 1
+dain internal 0 158 movable 121 expected 1.21 p 0.5865
+dal 1 43 movable 39 expected 5.94 p 0.0199
+dal internal 0 160 movable 119 expected 1.14 p 0.636
+daiin 17 114 movable 90 expected 10.92 p 0.0584
+daiin internal 2 651 movable 395 expected 4.88 p 0.2614
+m 45 611 movable 555 expected 95.72 p 0.0001
+m internal 0 251 movable 149 expected 1.85 p 0.3096

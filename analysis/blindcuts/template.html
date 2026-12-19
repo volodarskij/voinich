@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Войнич · Строки без пробелов</title>
+<style>
+:root{--ink:#172e42;--dim:#516678;--edge:#d1dce0;--bg:#f4f4ee;--paper:#fff;--green:#006859;--coral:#b2431d;--purple:#68539e;--pale:#e7efef;--gold:#ffdf98}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1220px;margin:auto;padding:28px 30px 42px}
+h1,h2,p{margin:0}h1,h2{font-family:Georgia,serif;letter-spacing:-.03em;font-weight:400;line-height:1.13}
+h1{font-size:clamp(35px,5vw,55px);margin:7px 0 10px}h2{font-size:26px}
+.small,footer,small{font-size:14px;color:var(--dim)}.eyebrow{font-size:12px;color:var(--green);font-weight:750;text-transform:uppercase;letter-spacing:.13em}
+.row,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.line{justify-content:space-between}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}.box{border:1px solid var(--edge);background:var(--paper);padding:21px;border-radius:15px;min-width:0}.stack>*+*{margin-top:14px}
+button,input,select{font:inherit;color:inherit;max-width:100%;accent-color:var(--green)}button,select{background:white;border:1px solid #bacbd0;border-radius:8px;cursor:pointer;padding:8px 11px}button:hover,select:hover{border-color:var(--ink);background:var(--pale)}button:focus-visible,select:focus-visible{outline:3px solid #e8a543;outline-offset:3px}
+.controls{margin:20px 0 15px;border-block:1px solid #c7d1d2;padding:14px 0}.controls label{color:var(--dim);font-size:14px}label select{margin-left:7px;color:var(--ink);font-weight:500}.tag{padding:7px 12px;border-radius:8px;color:#fff;background:var(--ink);font-weight:600}.big{font-size:24px}.match{color:var(--green)}.extra{color:var(--coral)}.lost{color:var(--purple)}
+.mono,.join,.orig{font-family:ui-monospace,monospace;font-size:17px;line-height:1.7;overflow-wrap:anywhere}.join{font-weight:600}.join span{display:inline-block;margin:1px 5px 1px 0;padding:0 6px;background:#edf3f5;border-radius:4px}.orig{word-spacing:3px}.marker{font-size:18px;font-weight:700}
+.cellrow{display:flex;flex-wrap:wrap;row-gap:14px;margin:17px 0 12px}.cellrow button{flex:1 0 16px;max-width:29px;position:relative;text-align:center;padding:0;border:1px solid transparent;border-radius:4px;line-height:1.1;display:grid;justify-items:center;align-content:end;height:103px}
+.cellrow button:hover{background:#e8edef}.cellrow button.marked{border-color:var(--ink);background:#fff0c8}
+.cellrow button b{display:block;width:100%;text-align:left;padding-left:1px;margin:6px 0 0;font:600 16px ui-monospace,monospace;color:var(--ink)}
+.cellrow button i{border-radius:2px 2px 0 0;width:58%;margin-left:33%;background:currentColor;display:block;min-height:1px}
+.cellrow button em{font-size:16px;font-weight:700;position:absolute;bottom:2px;right:-3px;font-style:normal}
+.cellrow button.plain{color:#92a6ae}.cellrow button.end{cursor:default}
+.cap{font-size:14px;color:var(--dim);font-weight:600}.legend{gap:16px;font-size:14px}.legend b{font-size:19px}
+.focus{background:#f1f5f5;padding:13px 15px;border-radius:9px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}.focus strong{font:600 23px ui-monospace,monospace}.focus b{font-size:18px}
+.lead{max-width:865px;color:var(--dim)}.answers{display:grid;gap:10px;border-top:1px solid var(--edge);padding-top:12px}.answers>div{display:grid;grid-template-columns:144px 1fr;align-items:start}.answers .cap{padding-top:4px}mark{background:var(--gold);color:var(--ink);padding:1px 2px;border-radius:3px}.answers span.sel{background:var(--gold)}
+.method{color:var(--green);background:transparent;text-align:left;border:none;padding:4px 2px;font-weight:550;line-height:1.25}.method.active{color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:7px 4px;border-bottom:1px solid var(--edge);text-align:right}td:first-child,th:first-child{text-align:left}th{font-weight:550;color:var(--dim)}
+footer{margin-top:22px;border-top:1px solid var(--edge);padding:16px 0}.track{height:9px;background:var(--pale);border-radius:4px;margin-top:3px}.track i{display:block;background:var(--green);height:100%;border-radius:4px}.link{color:var(--green);text-decoration:underline;text-underline-offset:3px;padding:2px 4px;background:none;border:none}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.cellrow button{flex-basis:20px}.answers>div{grid-template-columns:1fr}.controls{gap:10px}.row{gap:8px}.box{padding:15px}main{padding:18px 12px}.mono,.join,.orig{font-size:15px}.focus{align-items:flex-start}.cellrow button em{right:0}.legend{font-size:13px}label select{margin-left:4px}.cap{font-size:13px}.cellrow button{height:96px}.small{font-size:13px}}
+@media(max-width:500px){td,th{font-size:12px;padding:7px 2px}h2{font-size:23px}.cellrow button{flex-basis:22px}.controls label{display:grid;gap:4px}.controls select{margin-left:0}.cellrow button b{padding-left:2px}.method{font-size:12px}}
+.cellrow{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr))}.cellrow button em{font-size:13px;width:9px;right:-1px;bottom:2px}.cellrow button b{font-size:15px;padding:0}.cellrow button i{width:53%}.cellrow button.end{min-height:0}
+</style></head>
+<body><main>
+<header><div class="line"><span class="eyebrow">Рукопись Войнича &nbsp; / &nbsp; MS 408</span><span class="small">Тетрадь T · 23 страницы</span></div>
+<h1>Строки без пробелов</h1>
+<p class="lead">Обучили модели на слитном тексте других тетрадей. Здесь можно сопоставить их разбиение с пробелами в двух транскрипциях и проверить отдельный стык.</p></header>
+<div class="line controls"><div class="row"><label>Чтение<select id="ed" onchange="changeEd(this.value)"><option>ZL</option><option>IT</option></select></label>
+<label>Страница<select id="page" onchange="go(lines(this.value)[0])"></select></label><label>Строка<select id="line" onchange="go(this.value)"></select></label>
+<button id="prev" onclick="step(-1)" aria-label="Предыдущая строка">←</button><button id="next" onclick="step(1)" aria-label="Следующая строка">→</button></div>
+<div class="row"><label>Метод<select id="method" onchange="choose(this.value)"></select></label></div></div>
+<div class="stack">
+<article class="box stack">
+<div class="line"><h2 id="title"></h2><div class="row legend"><span class="match"><b>│</b> Совпадение</span><span class="extra"><b>+</b> Лишний разрыв</span><span class="lost"><b>×</b> Пропуск</span></div></div>
+<div id="chart" class="cellrow"></div>
+<p class="small" id="guide"></p>
+<div id="details" class="focus" aria-live="polite"></div>
+<div id="words" class="answers"></div>
+<div class="line"><span id="hint" class="small"></span><button class="link" id="example" onclick="go('f103r.19',19)">Пример qok | aiin</button></div>
+</article>
+<section class="grid">
+<article class="box stack"><div class="eyebrow">Все строки выбранной транскрипции</div><h2>Где модель делит текст</h2><div class="stack" id="meters"></div><p class="small" id="counts"></p><p class="small">Совпадение с транскрипцией показывает, какие границы следуют из формы записи. Оно не подтверждает значение слова.</p></article>
+<article class="box stack"><div class="eyebrow">Сравнение методов</div><h2>От знака к блоку</h2><div id="results"></div>
+<p class="small">F1 объединяет точность и полноту границ, выше лучше. Биты на знак измеряют потери при прогнозе всей слитной строки, ниже лучше. Прочерк означает, что показатель не рассчитывался.</p></article>
+</section>
+</div>
+<footer>Транскрипции ZL3b Рене Зандбергена и Габриэля Ландини и IT2a Такеси Такахаси. Символы EVA могут быть частью одного глифа. Промежутки измерены на подвыборке снимков Beinecke Rare Book and Manuscript Library, Yale University, MS 408. Привязка по данным Simone Systems Research и Ryan Allen, Voynich glyph map, ryanallen.com/voynich, CC BY 4.0. Обе транскрипции относятся к одной рукописи.</footer>
+</main><script>
+const data=___DATA___;
+const $=k=>document.getElementById(k),fmt=(x,n=1)=>Number(x).toFixed(n).replace('.',','),pct=x=>fmt(100*x)+'%',cnt=x=>Number(x).toLocaleString('ru-RU');
+const names={hidden:'Transformer · 512',large:'Transformer · 2 048',hybrid:'Transformer + BPE',open:'Transformer + GRU',bpe:'BPE',char:'По знакам · 48',wide:'По знакам · 64'};
+const hints={hidden:'512 частых блоков и одиночных символов. Основной опыт.',large:'Увеличенный словарь. Один запуск.',hybrid:'512 единиц из слияний BPE. Transformer сам решает, как их сочетать.',open:'Блоки от 1 до 16 символов. GRU может собрать незнакомый блок по знакам.',bpe:'Простое слияние частых соседей без нейросети.'};
+let ed='ZL',id='f103r.19',method='hidden',selected=19;
+const options=(a,v,fn=x=>x)=>a.map(x=>'<option value="'+x+'" '+(x==v?'selected':'')+'>'+fn(x)+'</option>').join('');
+const ids=()=>Object.keys(data[ed].lines),lines=p=>ids().filter(k=>k.split('.')[0]==p);
+function changeEd(v){
+ let p=id.split('.')[0];ed=v;
+ if(!data[ed].lines[id]){go(lines(p)[0]);return}
+ go(id,selected)
+}
+function step(n){let a=ids();go(a[(a.indexOf(id)+n+a.length)%a.length])}
+function go(next,at){id=next;let r=data[ed].lines[id];selected=at==null?r.g.indexOf('.'):at;selected=Math.max(0,Math.min(selected,r.g.length-1));render()}
+function choose(k){method=k;render()}
+function get(r,i,k=method){return k=='bpe'?+r.bpe[i]:r[k][i]/100000}
+function cls(r,i){
+ let cut=get(r,i)>=.5,ref=r.g[i]!='-';
+ return ref?(cut?'match':'lost'):(cut?'extra':'plain')
+}
+function string(r,raw){
+ let t='',s=0;
+ for(let j=0;j<r.text.length;j++){
+  if(j==r.g.length||(raw?r.g[j]!='-':get(r,j)>=.5)){
+   const active=s<=selected+1&&j>=selected;
+   const tag=raw?(active?'mark':'span'):'span';
+   t+='<'+tag+(active?' class="sel"':'')+'>'+r.text.slice(s,j+1)+'</'+tag+'>';
+   if(raw&&j<r.g.length)t+=r.g[j]==','?' <b class="lost">,</b> ':' ';
+   s=j+1
+  }
+ }
+ return t
+}
+function resizeChart(){
+ const size=data[ed].lines[id].text.length,available=Math.max(1,Math.floor($('chart').clientWidth/(window.innerWidth<740?23:18)));
+ $('chart').style.setProperty('--cols',Math.ceil(size/Math.ceil(size/available)))
+}
+window.addEventListener('resize',resizeChart);
+function inspect(j){
+ selected=j;
+ const r=data[ed].lines[id],at=r.g[j],prob=get(r,j),cut=prob>=.5;
+ const txt=at=='-'?'Внутри слова':at==','?'Спорный разделитель':'Пробел в записи';
+ const gap=r.ink&&r.ink[j]!=null?'Пустая полоса на снимке '+fmt(r.ink[j],2)+' h':'';
+ let left=j, right=j+2;
+ while(left>0&&r.g[left-1]=='-'&&j-left<6)left--;
+ while(right<r.text.length&&r.g[right-1]=='-'&&right-j<8)right++;
+ $('details').innerHTML='<div><small>После знака '+(j+1)+'</small><br><strong>'+r.text.slice(left,j+1)+'│'+r.text.slice(j+1,right)+'</strong></div><div><small>'+txt+'</small><br><b class="'+cls(r,j)+'">'+(cut?'Модель делит':'Модель соединяет')+(method=='bpe'?'':' · '+pct(prob))+'</b></div><span class="small">'+gap+'</span>';
+ $('words').innerHTML='<div><div class="cap">Запись '+ed+'</div><div class="orig">'+string(r,true)+'</div></div><div><div class="cap">Разбиение</div><div class="join">'+string(r,false)+'</div></div>';
+ for(const b of $('chart').querySelectorAll('button[data-k]'))b.classList.toggle('marked',+b.dataset.k==j)
+}
+function meter(t,v,c){return '<div><div class="line"><span>'+t+'</span><b>'+pct(v)+'</b></div><div class="track"><i style="width:'+(v*100)+'%;background:'+c+'"></i></div></div>'}
+function render(){
+ let ctx=data[ed],pg=id.split('.')[0],r=ctx.lines[id],m=ctx.metrics[method];
+ $('ed').value=ed;$('page').innerHTML=options([...new Set(ids().map(x=>x.split('.')[0]))],pg);
+ $('line').innerHTML=options(lines(pg),id,x=>x.split('.')[1]);
+ $('method').innerHTML=options(Object.keys(hints),method,k=>names[k]);
+ $('title').textContent=id+' · '+ed;
+ let chart='';
+ for(let j=0;j<r.g.length;j++){
+  const group=cls(r,j),p=get(r,j),mark={match:'│',lost:'×',extra:'+',plain:''}[group];
+  const tip='После знака '+(j+1)+' · '+r.text.slice(j,j+2)+' · '+(method=='bpe'?(p?'разрыв':'вместе'):pct(p));
+  chart+='<button data-k="'+j+'" aria-label="'+tip+'" title="'+tip+'" class="'+group+'" onclick="inspect('+j+')"><i style="height:'+(p*67)+'px"></i><b>'+r.text[j]+'</b><em>'+mark+'</em></button>'
+ }
+ $('chart').innerHTML=chart+'<button class="end" disabled><b>'+r.text.slice(-1)+'</b></button>';
+ $('guide').textContent='Выберите знак, чтобы проверить стык справа от него. '+(method=='bpe'?'Столбик отмечает разрыв.':'Высота столбика — оценка границы после чтения всей строки. Порог 50%.')+' Запятая в ZL означает сомнение в наличии пробела. h — высота тела строки.';
+ resizeChart();inspect(selected);
+ $('hint').textContent=hints[method];
+ $('meters').innerHTML=meter('Найдено исходных границ',m.recall,'var(--green)')+meter('Доля верных среди предложенных',m.precision,'#376693')+meter('Целиком восстановлено слов',m.units_correct/m.units,'#7257a0');
+ $('counts').textContent='На '+cnt(m.lines)+' строках модель предложила '+cnt(m.pred)+' разрывов. Совпало с разметкой '+cnt(m.hits)+' из '+cnt(m.gold)+' исходных разделителей'+(ed=='ZL'?', включая спорные':'')+'. Полностью совпавших строк — '+cnt(m.lines_correct)+'.';
+ let rows='<tr><th>Метод</th><th>F1</th><th>Бит/знак</th></tr>';
+ for(let k in names){
+  let action=hints[k]?'<button class="method '+(method==k?'active':'')+'" onclick="choose(\''+k+'\')">'+names[k]+'</button>':names[k];
+  rows+='<tr><td>'+action+'</td><td>'+(ctx.metrics[k]?fmt(ctx.metrics[k].f1,3):'—')+'</td><td>'+(ctx.costs[k]?fmt(ctx.costs[k],4):'—')+'</td></tr>'
+ }
+ $('results').innerHTML='<table>'+rows+'</table>'
+}
+render()
+</script></body></html>

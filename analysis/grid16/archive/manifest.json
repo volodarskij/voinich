@@ -1,0 +1,34 @@
+{
+  "ZL": {
+    "source": "data/ZL3b-n.txt",
+    "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "bytes": 411671,
+    "lines": 8510,
+    "tokens": 178877,
+    "types": 9582
+  },
+  "IT": {
+    "source": "analysis/stage27/IT2a-n.txt",
+    "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "bytes": 342104,
+    "lines": 5444,
+    "tokens": 139942,
+    "types": 8466
+  },
+  "LSI": {
+    "source": "analysis/stage41/source/LSI.txt",
+    "sha256": "3f3f2af18cde10efe75c582f49b07b651c3397022fcbfa5854fecc424c121afa",
+    "bytes": 1754295,
+    "lines": 38939,
+    "tokens": 786537,
+    "types": 15631
+  },
+  "V101": {
+    "source": "data/voyn_101.txt",
+    "sha256": "f278a451d873c520f7ab509c4af12152698a1d3efd2353924e177a565c17ba7e",
+    "bytes": 248567,
+    "lines": 4486,
+    "tokens": 111273,
+    "types": 9600
+  }
+}

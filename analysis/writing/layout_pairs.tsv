@@ -1,0 +1,41 @@
+src	variant	scope	pe	fe	ke	te	pe_loci	fe_loci
+ZL	first	any	5	1	4024	1884	f103r.2 f26v.9 f50r.1 f68v1.3 fRos.42	f103r.8
+ZL	first	P	3	1	3605	1435	f103r.2 f26v.9 f50r.1	f103r.8
+ZL	first	L	1	0	81	75	fRos.42	
+ZL	first	C	0	0	267	351		
+ZL	first	R	1	0	71	23	f68v1.3	
+ZL	last	any	5	1	4027	1882	f103r.2 f26v.9 f41r.1 f68v1.3 fRos.42	f57v.4
+ZL	last	P	3	0	3607	1432	f103r.2 f26v.9 f41r.1	
+ZL	last	L	1	0	82	76	fRos.42	
+ZL	last	C	0	1	267	351		f57v.4
+ZL	last	R	1	0	71	23	f68v1.3	
+ZL	mask	any	4	0	4004	1868	f103r.2 f26v.9 f68v1.3 fRos.42	
+ZL	mask	P	2	0	3589	1421	f103r.2 f26v.9	
+ZL	mask	L	1	0	80	75	fRos.42	
+ZL	mask	C	0	0	264	349		
+ZL	mask	R	1	0	71	23	f68v1.3	
+ZL	join	any	5	2	4026	1885	f103r.2 f26v.9 f50r.1 f68v1.3 fRos.42	f103r.8 f48v.7
+ZL	join	P	3	2	3607	1436	f103r.2 f26v.9 f50r.1	f103r.8 f48v.7
+ZL	join	L	1	0	81	75	fRos.42	
+ZL	join	C	0	0	267	351		
+ZL	join	R	1	0	71	23	f68v1.3	
+ZL	raw	any	5	1	4024	1884	f103r.2 f26v.9 f50r.1 f68v1.3 fRos.42	f103r.8
+ZL	raw	P	3	1	3605	1435	f103r.2 f26v.9 f50r.1	f103r.8
+ZL	raw	L	1	0	81	75	fRos.42	
+ZL	raw	C	0	0	267	351		
+ZL	raw	R	1	0	71	23	f68v1.3	
+IT	first	any	5	4	3915	1823	f103r.2 f114r.22 f114r.24 f50r.1 f89r1.19	f26r.7 f46r.9 f48v.7 f66v.9
+IT	first	P	5	4	3570	1437	f103r.2 f114r.22 f114r.24 f50r.1 f89r1.19	f26r.7 f46r.9 f48v.7 f66v.9
+IT	first	L	0	0	70	54		
+IT	first	C	0	0	219	310		
+IT	first	R	0	0	56	22		
+IT	join	any	5	4	3915	1823	f103r.2 f114r.22 f114r.24 f50r.1 f89r1.19	f26r.7 f46r.9 f48v.7 f66v.9
+IT	join	P	5	4	3570	1437	f103r.2 f114r.22 f114r.24 f50r.1 f89r1.19	f26r.7 f46r.9 f48v.7 f66v.9
+IT	join	L	0	0	70	54		
+IT	join	C	0	0	219	310		
+IT	join	R	0	0	56	22		
+IT	raw	any	5	4	3915	1823	f103r.2 f114r.22 f114r.24 f50r.1 f89r1.19	f26r.7 f46r.9 f48v.7 f66v.9
+IT	raw	P	5	4	3570	1437	f103r.2 f114r.22 f114r.24 f50r.1 f89r1.19	f26r.7 f46r.9 f48v.7 f66v.9
+IT	raw	L	0	0	70	54		
+IT	raw	C	0	0	219	310		
+IT	raw	R	0	0	56	22		

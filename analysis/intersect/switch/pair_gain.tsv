@@ -1,0 +1,7 @@
+mode	task	subset	base	added	n	gain_bits	gain_pp	positive	quires	q025	q975
+ZL	different_tail	all	base	full	894	0.0426255	5.5928	11	14	0.0277047	0.0838213
+ZL	different_tail	outside_MT	base	full	181	0.0692822	8.2873	9	12	0.0252649	0.1106258
+IT	different_tail	all	base	full	950	0.0396214	3.7895	12	14	0.0312742	0.0711184
+IT	different_tail	outside_MT	base	full	192	0.0606747	5.7292	10	12	0.0277343	0.0955997
+ZL+	different_tail	all	base	full	867	0.0470628	4.6136	10	14	0.0312737	0.0809066
+ZL+	different_tail	outside_MT	base	full	178	0.0658821	6.1798	8	12	0.018129	0.1053199

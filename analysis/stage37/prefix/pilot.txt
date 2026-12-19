@@ -1,0 +1,64 @@
+pilot 30 folios Counter({'I': 9020, 'F': 2333, 'L': 1176, 'P': 259}) alpha 0.00625
+CV all
+A 11353 A=11.071 R=13.646 W=12.121 K=12.219 U=12.438 Z=13.670 best A
+R 601 A=11.361 R=7.916 W=10.711 K=8.976 U=12.293 Z=10.782 best R
+W 95 A=10.245 R=10.219 W=9.171 K=9.483 U=9.608 Z=9.776 best W
+U 149 A=14.580 R=15.186 W=14.042 K=13.935 U=12.984 Z=14.253 best U
+CV bench
+A 3040 A=7.755 R=8.674 W=9.430 K=9.007 U=9.073 Z=8.902 D=14.143 best A
+R 131 A=6.495 R=6.601 W=7.907 K=7.782 U=7.840 Z=6.234 D=12.253 best Z
+W 66 A=6.563 R=7.046 W=7.310 K=7.494 U=7.298 Z=6.425 D=14.229 best Z
+U 58 A=10.704 R=11.073 W=10.991 K=10.763 U=10.440 Z=10.590 D=16.872 best U
+D 22706 A=14.471 R=12.425 W=11.848 K=11.861 U=11.938 Z=15.022 D=11.071 best D
+CV o
+A 2563 A=8.687 R=10.819 W=11.412 K=11.675 U=11.156 Z=14.151 D=11.674 best A
+R 58 A=7.546 R=7.021 W=7.390 K=8.192 U=7.997 Z=6.788 D=9.484 best Z
+W 16 A=8.910 R=7.594 W=8.623 K=8.340 U=8.673 Z=7.182 D=10.846 best Z
+U 64 A=12.712 R=11.979 W=12.074 K=12.419 U=11.398 Z=11.934 D=13.484 best U
+D 11353 A=15.468 R=12.451 W=11.607 K=11.507 U=12.396 Z=14.747 D=11.071 best D
+CV ol
+A 342 A=7.552 R=8.579 W=9.209 K=8.835 U=8.468 Z=10.343 M=7.793 D=9.165 best A
+R 8 A=8.042 R=8.997 W=9.381 K=9.269 U=8.729 Z=10.974 M=7.599 D=9.176 best M
+W 2 A=5.944 R=7.887 W=7.443 K=7.564 U=8.237 Z=5.345 M=8.651 D=7.296 best Z
+U 31 A=9.565 R=9.439 W=9.754 K=9.520 U=9.374 Z=10.203 M=9.855 D=9.764 best U
+D 11353 A=12.779 R=11.280 W=11.041 K=11.057 U=11.481 Z=12.190 M=12.842 D=11.071 best W
+pilot all A observed 18 E= 85.71 pAll=4.03e-34 pHalf=6.19e-06 max=63/149
+  simulated null reject_full=0.0054 reject_half=0.0000
+  simulated half reject_full=1.0000 reject_half=0.0064
+  simulated R reject_full=1.0000 reject_half=0.9786
+  simulated W reject_full=1.0000 reject_half=0.9858
+pilot bench A observed 7 E= 27.37 pAll=1.18e-10 pHalf=0.591 max=39/58
+  simulated null reject_full=0.0027 reject_half=0.0000
+  simulated half reject_full=1.0000 reject_half=0.0018
+  simulated R reject_full=1.0000 reject_half=0.4727
+  simulated W reject_full=1.0000 reject_half=0.2263
+pilot bench D observed 7 E= 25.86 pAll=7.71e-09 pHalf=0.517 max=40/58
+  simulated null reject_full=0.0026 reject_half=0.0000
+  simulated half reject_full=1.0000 reject_half=0.0015
+  simulated R reject_full=1.0000 reject_half=0.4698
+  simulated W reject_full=1.0000 reject_half=0.2320
+pilot o A observed 11 E= 47.73 pAll=3.53e-26 pHalf=5.79e-05 max=27/64
+  simulated null reject_full=0.0035 reject_half=0.0000
+  simulated half reject_full=1.0000 reject_half=0.0037
+  simulated R reject_full=1.0000 reject_half=0.7587
+  simulated W reject_full=1.0000 reject_half=0.9997
+pilot o D observed 11 E= 30.43 pAll=2.06e-08 pHalf=0.878 max=46/64
+  simulated null reject_full=0.0065 reject_half=0.0000
+  simulated half reject_full=1.0000 reject_half=0.0013
+  simulated R reject_full=0.9971 reject_half=0.0003
+  simulated W reject_full=1.0000 reject_half=0.0735
+pilot ol A observed 6 E= 16.37 pAll=8.23e-05 pHalf=0.359 max=24/31
+  simulated null reject_full=0.0046 reject_half=0.0000
+  simulated half reject_full=0.8906 reject_half=0.0042
+  simulated R reject_full=0.0003 reject_half=0.0000
+  simulated W reject_full=1.0000 reject_half=1.0000
+pilot ol M observed 6 E= 14.83 pAll=0.000686 pHalf=0.537 max=27/31
+  simulated null reject_full=0.0028 reject_half=0.0000
+  simulated half reject_full=0.7278 reject_half=0.0030
+  simulated R reject_full=0.0000 reject_half=0.0000
+  simulated W reject_full=1.0000 reject_half=1.0000
+pilot ol D observed 6 E= 12.27 pAll=0.00699 pHalf=0.968 max=31/31
+  simulated null reject_full=0.0024 reject_half=0.0000
+  simulated half reject_full=0.8967 reject_half=0.0000
+  simulated R reject_full=0.0000 reject_half=0.0000
+  simulated W reject_full=1.0000 reject_half=0.0000

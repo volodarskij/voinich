@@ -1,0 +1,5 @@
+repeat books 15 abstain 0 exact 15 correct addresses 180 false readings 0 bits 432.532
+edges books 15 abstain 0 exact 15 correct addresses 180 false readings 0 bits 432.532
+none books 30 abstain 30 exact 0 correct addresses 0 false readings 0 bits 0.000
+exact message content 865.064 bits
+random degree-matched unconstrained graphs 20000 Counter({(0, 0): 14308, (1, 0): 2446, (0, 1): 2345, (1, 1): 362, (2, 0): 230, (0, 2): 223, (2, 1): 48, (1, 2): 33, (2, 2): 5}) one rule uniquely matches 0.23955

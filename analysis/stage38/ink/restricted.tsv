@@ -1,0 +1,15 @@
+query	control	zone	places	comparisons	score
+text6	hinge	main	10	20	0.583333
+text6	hinge	M	3	8	0.805556
+text6	grid	main	10	18	0.7
+text6	grid	M	4	24	0.851786
+text6	background	main	29	78	0.772414
+text6	background	M	9	21	0.928571
+text3	hinge	main	10	20	0.583333
+text3	hinge	M	3	8	0.805556
+hinge	text6	main	23	53	0.865942
+hinge	text6	M	7	8	0.714286
+hinge	background	main	29	78	0.908621
+hinge	background	M	9	21	0.944444
+grid	hinge	main	10	20	0.7
+grid	hinge	M	3	8	0

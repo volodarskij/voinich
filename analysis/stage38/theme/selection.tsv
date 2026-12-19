@@ -1,0 +1,25 @@
+book	held	positive	negative	weights
+ZL	all	dain dal	s dam	0.29866 0.22635 -0.20807 -0.14436
+ZL	A	dain cthy	s shol	0.23079 0.17469 -0.15783 -0.12515
+ZL	B	dain dal	s dam	0.26166 0.19294 -0.18993 -0.14149
+ZL	C	dain cthy	s dam	0.26880 0.17589 -0.18142 -0.13448
+ZL	D	dain dal	shy dam	0.22119 0.19434 -0.19003 -0.17637
+ZL	E	dain dal	s shy	0.29152 0.23247 -0.18617 -0.14853
+ZL	F	dain dal	s kchy	0.26107 0.22577 -0.17315 -0.13619
+ZL	G	dain dal	s kchy	0.25695 0.19355 -0.18502 -0.15158
+join	all	dain dal	s shy	0.28573 0.24646 -0.21278 -0.20419
+join	A	dain dal	s qoky	0.21640 0.17554 -0.19395 -0.16542
+join	B	dain dal	s qokol	0.24829 0.21212 -0.16622 -0.16470
+join	C	dain dal	s shy	0.25541 0.19532 -0.17822 -0.14588
+join	D	dal dain	shy s	0.21363 0.20622 -0.22625 -0.17940
+join	E	dain dal	shy s	0.26225 0.25300 -0.21692 -0.19313
+join	F	dain dal	s shy	0.25936 0.24553 -0.20159 -0.18130
+join	G	dain dal	s otchor	0.26647 0.18360 -0.16416 -0.15382
+IT	all	dain dal	s dam	0.24915 0.17603 -0.21889 -0.16383
+IT	A	dain chey	s qoky	0.21477 0.16333 -0.18641 -0.16044
+IT	B	dain dal	s dam	0.21214 0.14263 -0.18689 -0.16087
+IT	C	dain chey	s aiin	0.22795 0.15191 -0.20066 -0.17661
+IT	D	dain dal	shy dam	0.17298 0.14454 -0.21124 -0.19533
+IT	E	dain dal	s shy	0.22569 0.18175 -0.21489 -0.17059
+IT	F	dain dal	s cheor	0.21050 0.17520 -0.18485 -0.17614
+IT	G	dain dal	kchy s	0.23083 0.15142 -0.17588 -0.15328

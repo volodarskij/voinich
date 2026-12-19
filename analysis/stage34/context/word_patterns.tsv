@@ -1,0 +1,7 @@
+version	phrase	following	pattern_source	pattern_mark	equal
+ZL_split	valsch vbren so nim geis milch	olkeechy or char cheeo l s	ABCDEF	ABCDEF	True
+ZL_split	valsch vbren so nim gaf mich o	olkeechy or char cheeo l s or	ABCDEFB	ABCDEFG	False
+ZL_join	valsch vbren so nim geis milch	olkeechy or char cheeol s or	ABCDEB	ABCDEF	False
+ZL_join	valsch vbren so nim gaf mich o	olkeechy or char cheeol s or oraiin	ABCDEBF	ABCDEFG	False
+IT_split	valsch vbren so nim geis milch	olkeechy or char cheeol sor or	ABCDEB	ABCDEF	False
+IT_split	valsch vbren so nim gaf mich o	olkeechy or char cheeol sor or aiin	ABCDEBF	ABCDEFG	False

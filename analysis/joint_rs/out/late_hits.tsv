@@ -1,0 +1,3 @@
+case	book	offset0	dir	rule	a	b	errors	available	predetermined	tail_errors	passed
+Z00000	control.spanish	889104	1	period3	14	0	1	36	8	10	0
+Z00010	control.finnish	28750	-1	flip	18	4	1	36	8	9	0

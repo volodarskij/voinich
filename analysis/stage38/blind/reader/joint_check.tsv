@@ -1,0 +1,52 @@
+book	kind	n_changed	auc_or_max	p_global	p_within
+B01	thinning	-	1.0000		
+B02	word	63	0.8372		
+B03	word	125	1.0000		
+B04	word	56	0.7630		
+B05	word	125	1.0000		
+B06	word	125	1.0000		
+B07	copy		0.6811	0.110	0.080
+B08	copy		0.6773	0.090	0.037
+B09	copy		0.6343	0.366	0.314
+B10	copy		0.5873	0.624	0.642
+B11	word	62	0.7864		
+B12	copy		0.6035	0.525	0.435
+B13	thinning	-	1.0000		
+B14	word	125	1.0000		
+B15	word	67	0.8022		
+B16	word	125	1.0000		
+B17	word	125	1.0000		
+B18	thinning	-	1.0000		
+B19	copy		0.6013	0.506	0.640
+B20	word	125	1.0000		
+B21	word	125	1.0000		
+B22	copy		0.6981	0.046	0.017
+B23	word	57	0.7598		
+B24	copy		0.6525	0.164	0.181
+B25	thinning	-	1.0000		
+B26	word	125	1.0000		
+B27	word	125	1.0000		
+B28	thinning	-	1.0000		
+B29	word	125	1.0000		
+B30	copy		0.5297	0.924	0.936
+B31	thinning	-	1.0000		
+B32	word	125	1.0000		
+B33	word	60	0.7985		
+B34	word	125	1.0000		
+B35	word	66	0.8318		
+B36	thinning	-	1.0000		
+B37	word	125	1.0000		
+B38	word	60	0.7635		
+B39	word	125	1.0000		
+B40	word	125	1.0000		
+B41	word	68	0.8349		
+B42	word	125	1.0000		
+B43	word	125	1.0000		
+B44	word	125	1.0000		
+B45	word	68	0.8431		
+B46	thinning	-	1.0000		
+B47	copy		0.5976	0.542	0.354
+B48	copy		0.5325	0.939	0.866
+B49	thinning	-	1.0000		
+B50	thinning	-	1.0000		
+B51	word	125	1.0000		

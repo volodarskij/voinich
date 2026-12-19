@@ -1,0 +1,31 @@
+control	test	kind	mode	score	random_mean	p	bonf24	order
+width	strict	geometry	adj	0.2949403	0.650802	0.001559969	0.03743925	o y l d c a r s n ch t
+height	strict	geometry	adj	0.3043165	0.650802	0.002099958	0.05039899	c ch a o y l d s n r t
+width	strict	geometry	gap_corr	0.6139023	0.0004348706	0.002879942	0.06911862	o y l d c a r s n ch t
+height	strict	geometry	gap_corr	0.8492583	0.0004348706	1.99996e-05	0.0004799904	c ch a o y l d s n r t
+nearest	strict	ink	adj	1.211375	1.525806	0.0009199816	0.02207956	d l t s r n y ch a o c
+nearest	strict	ink	gap_corr	0.6780117	0.001203108	1.99996e-05	0.0004799904	d l t s r n y ch a o c
+freq	strict	freq	adj	1	4.00093	5.99988e-05	0.001439971	o a y d n r ch l s t c
+freq	strict	freq	gap_corr	0.8659274	0.0008522015	1.99996e-05	0.0004799904	o a y d n r ch l s t c
+freq	strict	freq	direct	0.957391	-0.0007615332	1.99996e-05	0.0004799904	o a y d n r ch l s t c
+first	strict	first	adj	1	4.002317	1.99996e-05	0.0004799904	a ch y s l r t n o d c
+first	strict	first	gap_corr	0.8659274	0.0004586959	1.99996e-05	0.0004799904	a ch y s l r t n o d c
+first	strict	first	direct	0.957391	-0.001044982	1.99996e-05	0.0004799904	a ch y s l r t n o d c
+width	expanded	geometry	adj	0.4258755	0.6812488	0.01425971	0.3422332	o y l d c a r s n k ch t
+height	expanded	geometry	adj	0.3053562	0.6812488	0.0002599948	0.006239875	c ch a o y l d s n r k t
+width	expanded	geometry	gap_corr	0.5379907	-1.173008e-05	0.002259955	0.05423892	o y l d c a r s n k ch t
+height	expanded	geometry	gap_corr	0.8565851	-1.173008e-05	1.99996e-05	0.0004799904	c ch a o y l d s n r k t
+nearest	expanded	ink	adj	1.19849	1.51478	5.99988e-05	0.001439971	d l t k s r n y ch a o c
+nearest	expanded	ink	gap_corr	0.6496014	0.0001831642	1.99996e-05	0.0004799904	d l t k s r n y ch a o c
+freq	expanded	freq	adj	1	4.331689	1.99996e-05	0.0004799904	o a y d n r ch k l s t c
+freq	expanded	freq	gap_corr	0.906263	-9.321972e-05	1.99996e-05	0.0004799904	o a y d n r ch k l s t c
+freq	expanded	freq	direct	0.971087	0.000454914	1.99996e-05	0.0004799904	o a y d n r ch k l s t c
+first	expanded	first	adj	1	4.337569	3.99992e-05	0.0009599808	a ch y s k l r t n o d c
+first	expanded	first	gap_corr	0.906263	-0.0002529942	1.99996e-05	0.0004799904	a ch y s k l r t n o d c
+first	expanded	first	direct	0.971087	6.517414e-05	1.99996e-05	0.0004799904	a ch y s k l r t n o d c
+width	printed	geometry	adj	0.4661842	0.7081647	0.005579888	0.1339173	l o d r y a b n s c in f p t ch
+height	printed	geometry	adj	0.357637	0.7081647	7.99984e-05	0.001919962	c a o ch l d y in n b s r t p f
+width	printed	geometry	gap_corr	0.5651818	-0.0008533474	5.99988e-05	0.001439971	l o d r y a b n s c in f p t ch
+height	printed	geometry	gap_corr	0.7037812	-0.0008533474	1.99996e-05	0.0004799904	c a o ch l d y in n b s r t p f
+nearest	printed	ink	adj	4.166521	4.875418	1.99996e-05	0.0004799904	d f t n in r s y b c ch a o p l
+nearest	printed	ink	gap_corr	0.2688264	0.0001094972	0.02103958	0.5049499	d f t n in r s y b c ch a o p l

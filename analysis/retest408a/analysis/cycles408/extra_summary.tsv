@@ -1,0 +1,13 @@
+variant	fit	test	wrap	keys	min_signs	max_signs	ten	min_panels	max_panels	twelve
+m0100	IT	ZL	0	28	7	8	0	7	9	0
+m0100	IT	ZL	1	28	7	8	0	7	9	0
+m0100	IT	IT	0	28	10	10	28	10	11	0
+m0100	IT	IT	1	28	10	10	28	10	11	0
+m0100	IT	H	0	28	10	10	28	10	11	0
+m0100	IT	H	1	28	10	10	28	10	11	0
+m0000	ZL	ZL	0	264	9	10	260	9	10	0
+m0000	ZL	ZL	1	264	10	10	264	10	10	0
+m0000	ZL	IT	0	264	7	9	0	7	9	0
+m0000	ZL	IT	1	264	7	9	0	7	9	0
+m0000	ZL	H	0	264	7	9	0	7	9	0
+m0000	ZL	H	1	264	7	9	0	7	9	0

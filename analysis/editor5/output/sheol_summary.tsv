@@ -1,0 +1,5 @@
+group	sample	n	sets	clear	maybe	bad
+case	all	48	48	0	0	0
+case	exact_sets	37	37	0	0	0
+control	all	96	48	0	1	0
+control	exact_sets	74	37	0	0	0

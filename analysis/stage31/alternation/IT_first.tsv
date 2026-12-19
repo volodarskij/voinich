@@ -1,0 +1,35 @@
+first	form	other	all_companions
+f6r.5	tar	f6r.2 kar	f6r.2/5=kar,f6r.5/1=tar
+f33v.2	kchdy	-	f33v.2/1=kchdy,f33v.5/1=tchdy
+f33v.5	tchdy	-	f33v.2/1=kchdy,f33v.5/1=tchdy
+f39v.9	tar	f39v.1 kar	f39v.1/8=kar,f39v.9/1=tar,f39v.14/1=tar
+f39v.14	tar	f39v.1 kar	f39v.1/8=kar,f39v.9/1=tar,f39v.14/1=tar
+f40r.9	taiin	f40r.2 kaiin	f40r.2/6=kaiin,f40r.9/1=taiin
+f48v.9	tor	f48v.3 kor	f48v.3/2=kor,f48v.9/1=tor
+f50r.4	tchdy	f50r.3 kchdy	f50r.3/7=kchdy,f50r.4/1=tchdy
+f51r.9	tol	f51r.12 kol	f51r.9/1=tol,f51r.12/3=kol
+f54v.6	tol	-	f54v.6/1=tol,f54v.10/1=kol,f54v.12/1=tol
+f54v.10	kol	-	f54v.6/1=tol,f54v.10/1=kol,f54v.12/1=tol
+f54v.12	tol	-	f54v.6/1=tol,f54v.10/1=kol,f54v.12/1=tol
+f58r.10	tal	f58r.8 kal	f58r.2/6=tal,f58r.8/8=kal,f58r.10/1=tal,f58r.27/6=tal
+f75r.28	tchedy	f75r.1 kchedy	f75r.1/6=kchedy,f75r.28/1=tchedy
+f79r.4	teey	f79r.37 keey	f79r.4/1=teey,f79r.37/7=keey
+f80r.49	tain	f80r.47 kain	f80r.36/3=tain,f80r.47/6=kain,f80r.49/1=tain,f80r.52/11=kain
+f85r1.3	tarar	f85r1.27 karar	f85r1.3/1=tarar,f85r1.27/8=karar
+f85r1.5	tchedy	f85r1.5 kchedy	f85r1.5/1=tchedy,f85r1.5/2=kchedy
+f86v6.5	tar	f86v6.40 kar	f86v6.5/1=tar,f86v6.21/5=tar,f86v6.21/9=tar,f86v6.40/9=kar
+f86v6.16	taiin	f86v6.37 kaiin	f86v6.16/1=taiin,f86v6.37/9=kaiin,f86v6.43/7=taiin
+f90r1.8	kor	f90r1.2 tor	f90r1.2/2=tor,f90r1.8/1=kor
+f90v2.8	teeos	f90v2.3 keeos	f90v2.3/4=keeos,f90v2.8/1=teeos
+f93r.19	tchor	-	f93r.19/1=tchor,f93r.22/1=kchor
+f93r.22	kchor	-	f93r.19/1=tchor,f93r.22/1=kchor
+f99r.30	tol	f99r.16 kol	f99r.16/5=kol,f99r.16/9=kol,f99r.30/1=tol
+f103v.46	tain	f103v.24 kain	f103v.24/12=kain,f103v.42/3=kain,f103v.46/1=tain
+f107r.28	kar	f107r.18 tar	f107r.18/3=tar,f107r.28/1=kar,f107r.50/12=tar
+f107r.39	tair	f107r.24 kair	f107r.24/4=kair,f107r.24/7=kair,f107r.39/1=tair
+f107v.7	taiin	f107v.12 kaiin	f107v.7/1=taiin,f107v.12/4=kaiin,f107v.21/1=taiin,f107v.21/3=kaiin,f107v.21/9=kaiin
+f107v.21	taiin	f107v.12 kaiin	f107v.7/1=taiin,f107v.12/4=kaiin,f107v.21/1=taiin,f107v.21/3=kaiin,f107v.21/9=kaiin
+f112v.31	tar	f112v.32 kar	f112v.31/1=tar,f112v.32/8=kar,f112v.43/10=kar
+f112v.37	teedal	f112v.28 keedal	f112v.28/2=keedal,f112v.37/1=teedal
+f113r.50	tchedy	f113r.14 kchedy	f113r.14/9=kchedy,f113r.50/1=tchedy
+f114v.28	tchedy	f114v.15 kchedy	f114v.15/10=kchedy,f114v.28/1=tchedy

@@ -1,0 +1,19 @@
+@de trials=10 declared=8 correct_pairs=196 total_pairs=206 covered=0.8 right_declared=8 forced_correct=8 pairs=43 bits=54.264 raw_correct=10 raw_declare_correct=10 available=50
+@en trials=10 declared=1 correct_pairs=197 total_pairs=213 covered=0.804 right_declared=1 forced_correct=4 pairs=36 bits=39.298 raw_correct=5 raw_declare_correct=1 available=25
+@la trials=10 declared=8 correct_pairs=181 total_pairs=198 covered=0.8 right_declared=8 forced_correct=8 pairs=43 bits=54.247 raw_correct=10 raw_declare_correct=10 available=50
+all trials=30 declared=17 correct_pairs=574 total_pairs=617 covered=0.801 right_declared=17 forced_correct=20 pairs=122 bits=147.809 raw_correct=25 raw_declare_correct=21 available=125
+digraphs trials=9 declared=6 correct_pairs=216 total_pairs=217 covered=0.999 right_declared=6 forced_correct=6 pairs=39 bits=51.221 raw_correct=6 raw_declare_correct=6 available=35
+digraphs/de trials=3 declared=3 correct_pairs=73 total_pairs=74 covered=0.999 right_declared=3 forced_correct=3 pairs=15 bits=20.339 raw_correct=3 raw_declare_correct=3 available=15
+digraphs/en trials=3 declared=0 correct_pairs=74 total_pairs=74 covered=1.0 right_declared=0 forced_correct=0 pairs=9 bits=10.549 raw_correct=0 raw_declare_correct=0 available=5
+digraphs/la trials=3 declared=3 correct_pairs=69 total_pairs=69 covered=0.998 right_declared=3 forced_correct=3 pairs=15 bits=20.333 raw_correct=3 raw_declare_correct=3 available=15
+disjoint trials=15 declared=0 correct_pairs=283 total_pairs=299 covered=0.804
+homophones trials=15 declared=11 correct_pairs=356 total_pairs=364 covered=0.997 right_declared=11 forced_correct=13 pairs=71 bits=96.587 raw_correct=13 raw_declare_correct=11 available=66
+homophones/de trials=5 declared=5 correct_pairs=123 total_pairs=125 covered=1.0 right_declared=5 forced_correct=5 pairs=25 bits=33.925 raw_correct=5 raw_declare_correct=5 available=25
+homophones/en trials=5 declared=1 correct_pairs=122 total_pairs=126 covered=0.999 right_declared=1 forced_correct=3 pairs=21 bits=28.749 raw_correct=3 raw_declare_correct=1 available=16
+homophones/la trials=5 declared=5 correct_pairs=111 total_pairs=113 covered=0.993 right_declared=5 forced_correct=5 pairs=25 bits=33.914 raw_correct=5 raw_declare_correct=5 available=25
+mosaic trials=15 declared=0 correct_pairs=286 total_pairs=308 covered=0.804
+null trials=30 declared=0 correct_pairs=569 total_pairs=607 covered=0.804
+suffix_noise trials=6 declared=0 correct_pairs=2 total_pairs=36 covered=0.013 right_declared=0 forced_correct=1 pairs=12 bits=0.0 raw_correct=6 raw_declare_correct=4 available=24
+suffix_noise/de trials=2 declared=0 correct_pairs=0 total_pairs=7 covered=0.0 right_declared=0 forced_correct=0 pairs=3 bits=0.0 raw_correct=2 raw_declare_correct=2 available=10
+suffix_noise/en trials=2 declared=0 correct_pairs=1 total_pairs=13 covered=0.021 right_declared=0 forced_correct=1 pairs=6 bits=0.0 raw_correct=2 raw_declare_correct=0 available=4
+suffix_noise/la trials=2 declared=0 correct_pairs=1 total_pairs=16 covered=0.018 right_declared=0 forced_correct=0 pairs=3 bits=0.0 raw_correct=2 raw_declare_correct=2 available=10

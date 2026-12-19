@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Войнич · Две записи</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f1e9;color:#242b28;font:16px/1.48 system-ui,sans-serif}
+main{width:min(1190px,94%);margin:30px auto 42px}h1{font:normal clamp(38px,5vw,58px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:8px 0}p,h2{margin:0}
+header,.head,.ctrl,.nav,.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,.head{justify-content:space-between}.tag,.label{font-weight:680;letter-spacing:1.55px;font-size:12px;color:#226251;text-transform:uppercase}
+.note,footer,small{font-size:14px;color:#59635c}.intro{max-width:68ch}.nav{gap:4px;padding:4px;border-radius:10px;background:#e5e4d9}
+button,select{font:inherit;background:#fcfbf6;border:1px solid #c9cabe;color:#29322c;border-radius:8px;cursor:pointer;padding:9px 13px;min-height:42px}
+button:focus-visible,select:focus-visible{outline:3px solid #b27226}button:hover{background:#e5eadf}
+.nav button{border:0;background:transparent;font-size:15px}.nav button.on,.main{background:#245d4e;color:white}.main:hover{background:#174537}
+.ctrl{margin:20px 0 12px;align-items:end;display:grid;grid-template-columns:130px minmax(210px,1fr) 118px 135px auto}
+.ctrl label{display:grid;gap:4px;font-size:13px;font-weight:510;color:#59635c;min-width:0}select{font-size:16px;min-width:0;width:100%}
+.row{gap:7px}.msg{margin:12px 0;padding:14px 18px;background:#e2ebe2;border-left:3px solid #387d63;border-radius:0 6px 6px 0;color:#214d3d}
+#describe{min-height:24px}.paper{margin:14px 0 10px;border:1px solid #dcdacb;background:#fffcf4;border-radius:13px;overflow:hidden}
+.grid{display:grid;grid-template-columns:1fr 1fr}.grid.solo{grid-template-columns:1fr;max-width:830px;margin:auto}
+.grid>div{padding:9px 20px;min-width:0;overflow-wrap:anywhere}.grid>div+div{border-left:1px solid #e6e3d8}
+.grid.title>div{font-size:16px;font-weight:650;padding:16px 21px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;color:#245d4e}
+.grid.title{background:#f6f4ea}.grid.title.solo{background:inherit}
+.line{font:clamp(17px,1.65vw,22px)/1.47 Georgia,serif;border-top:1px solid #eeeae0}
+.line.headline:not(:nth-child(2)){border-top:2px solid #c5bca4;padding-top:10px}.ln{display:grid;grid-template-columns:27px 1fr}
+.num{font:12px system-ui;color:#747669;margin-top:6px}.w{display:inline;padding:0;min-height:auto;line-height:inherit;border:0;border-radius:3px;background:transparent;color:inherit;overflow-wrap:anywhere;max-width:100%;vertical-align:baseline}
+.w:hover,.w.hit{color:#754214;background:#ffe4ac}.block{display:inline}.blank{color:#88877f}.line:nth-child(odd){background:#fcfaf1}
+details{font-size:14px;margin-top:12px}summary{cursor:pointer;color:#245d4e;font-weight:600}#inspect{font-size:14px;min-height:36px;margin-top:8px}#inspect strong{font:600 19px Georgia,serif}
+.wrap{overflow:auto}table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}th,td{text-align:right;padding:6px 12px;border-bottom:1px solid #dbdbca}th{font-size:13px;font-weight:550;color:#59635c}
+#read{min-height:26px;margin:12px 0 4px;color:#235d4a;font-weight:560}
+footer{margin-top:24px;border-top:1px solid #dcdacb;padding-top:14px}
+[hidden]{display:none!important}.ctrl.single{grid-template-columns:minmax(120px,210px) auto;justify-content:start}
+@media(max-width:850px){.ctrl{grid-template-columns:1fr 1fr 1fr}.ctrl label:nth-child(2){grid-column:span 2}.grid>div{padding:8px}.grid.title>div{padding:12px 8px}.ln{grid-template-columns:21px 1fr}.line{font-size:18px}}
+@media(max-width:580px){main{margin:16px auto;width:95%}.nav{gap:2px;width:100%;justify-content:space-between}.nav button{font-size:13px;padding:6px 5px}
+.ctrl{grid-template-columns:1fr 1fr;gap:8px}.ctrl label:nth-child(2){grid-column:1 / -1;grid-row:1}.ctrl label:nth-child(4){grid-column:1}.ctrl button{padding:6px 10px}.line{font-size:16px}.ln{display:block}.num{display:block;margin:0 0 2px}.grid.title>div{font-size:14px}#random{font-size:14px}select{padding:6px}.label{letter-spacing:.5px}th,td{padding:5px 7px}.ctrl.single{grid-template-columns:1fr 1fr}}
+@media(max-width:580px){table{width:100%;font-size:12px}th,td{font-size:12px;padding:5px 2px}th{font-size:11px}}
+</style></head>
+<body><main>
+<header><div><div class="tag">Beinecke MS 408 · Войнич</div><h1>Две записи</h1></div>
+<div class="nav"><button data-mode="compare" class="on">Сравнение</button><button data-mode="quiz">Угадать оригинал</button><button data-mode="free">Книга</button></div></header>
+<p id="intro" class="intro">Загрузка книг…</p>
+<div id="app" hidden>
+<section class="ctrl" id="controls">
+<label>Транскрипция<select id="edition"><option>ZL</option><option>IT</option></select></label>
+<label>Генератор<select id="model"></select></label>
+<label>Образец<select id="seed"></select></label>
+<label>Страница<select id="page"></select></label>
+<div class="row"><button id="prev" aria-label="Предыдущая страница">←</button><button id="next" aria-label="Следующая страница">→</button></div>
+</section>
+<p id="describe" class="note"></p>
+<div class="head"><div id="read" aria-live="polite"></div><button id="random" class="main" hidden>Другая пара</button></div>
+<section id="paper" class="paper"></section>
+<div class="head"><span class="note" id="range"></span><div class="row" id="pager"><button id="up">Выше</button><button id="down">Ниже</button></div></div>
+<details id="test"><summary>Как различить эти страницы по пяти группам знаков</summary><p class="note" id="diagnostic"></p></details><section id="inspect" aria-live="polite"></section>
+<p class="note" id="hint"></p></div>
+<footer>В каждой паре сохранены число мест в строках и позиции пропущенных слов. Многоточие обозначает пропуск. Слова показаны в транскрипции EVA. Содержание имитации создано статистической моделью без заданного сообщения. Расчёты выполнены заранее, всё работает локально.<br>Beinecke Rare Book and Manuscript Library, Yale University. ZL — René Zandbergen и Gabriel Landini. IT — Takeshi Takahashi.</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+const models={
+feedback:['LSTM с поправкой страницы','Сеть учитывает, какие знаки встречались после предыдущего знака чаще или реже, чем она ожидала.'],
+neural:['LSTM','Сеть выбирает каждый следующий знак и момент окончания слова. Память обнуляется при смене страницы.'],
+layers:['LSTM с двумя поправками','Дополнительная поправка учитывает недавние знаки. Вес прошлого уменьшается вдвое за 60 шагов.'],
+tempered:['LSTM со слабой второй поправкой','Вторая поправка действует с весом ¼. Вес подобран после просмотра первых результатов.'],
+full:['Полная смесь правил','Модель выбирает между буквами, словарём, частотами страницы, повторением и правкой недавнего слова.'],
+page:['Словарь и память страницы','Словарный прогноз дополнен переходами знаков и словами с начала страницы.'],
+copy:['Словарь и копирование','Доступны повторение и правка одного знака в недавнем слове.'],
+lex:['Буквы и словарь','Словарь учитывает группу, позицию и предыдущее слово в строке.'],
+letters:['Буквенная модель','Учитывает до четырёх предыдущих знаков в текущем слове, роль в строке и группу A/B.'],
+latent:['Скрытые состояния','26 состояний описывают переходы внутри слова. У этой модели нет памяти между словами.']}
+let db,mode='compare',start=0,answer=0,attempted=false,n=0,wins=0,chosen='',lastPage='f1r'
+const edition=()=>$('edition').value, data=()=>db[edition()], free=()=>mode==='free', quiz=()=>mode==='quiz', curr=()=>$('page').value
+const box=(tag,cls,text)=>{let item=document.createElement(tag);item.className=cls;if(text!=null)item.textContent=text;return item}
+const options=(id,a)=>$(id).replaceChildren(...a.map(([v,t])=>new Option(t,v)))
+const pct=x=>(100*Number(x)).toFixed(1).replace('.',',')+'%'
+const fix=(x,p=2)=>Number(x).toFixed(p).replace('.',',')
+function pair(){
+ if(free())return [db.free[curr()]]
+ const a=data(),b=a.exp
+ return [b.real[0][curr()],b[$('model').value][+$('seed').value][curr()]].map(v=>v.map(r=>r.map(j=>a.words[j])))
+}
+function selectWord(w,j,i,synthetic){
+ chosen=w;const rows=pair(),ins=$('inspect')
+ document.querySelectorAll('.w').forEach(t=>t.classList.toggle('hit',t.textContent===w))
+ const counts=rows.map(a=>a.flat().filter(z=>z===w).length)
+ if(quiz()&&answer===1&&!attempted)counts.reverse()
+ ins.replaceChildren(box('strong','',w),document.createTextNode('  ·  '+(free()?'На странице '+counts[0]:quiz()&&!attempted?'Слева '+counts[0]+' · справа '+counts[1]:'В оригинале '+counts[0]+' · в имитации '+counts[1])))
+ if(free() || quiz()&&!attempted || !synthetic || curr()!=='f1r' || $('model').value!=='feedback'||$('seed').value!=='0')return
+ const id='f1r.'+data().info.f1r[2][j]+'.w'+(i+1), trace=data().trace[id]
+ if(!trace)return
+ ins.append(box('p','note','Как возникло слово в имитации · '+id+'. Для каждого знака показана вероятность его выбора до и после поправки.'))
+ const scroll=box('div','wrap'),tab=box('table','')
+ const head=tab.insertRow()
+ for(let text of ['За чем','Знак','Было','Прогноз','До','После'])head.append(box('th','',text))
+ for(const [x,a,k,e,b,c] of trace){
+   const tr=tab.insertRow()
+   for(let v of [a==='^'?'начала':a,x==='$'?'конец':x,k,fix(e),pct(b),pct(c)])tr.insertCell().textContent=v
+ }
+ scroll.append(tab);ins.append(scroll)
+}
+function choose(side){
+ if(attempted)return
+ attempted=true;n++
+ if(side===answer)wins++
+ render()
+ $('read').textContent=(side===answer?'Верно. ':'Промах. ')+'Оригинал '+(answer===0?'слева':'справа')+'. Ваш счёт '+wins+' из '+n+'.'
+}
+function render(){
+ const p=curr(),m=$('model').value, pages=pair(), order=free()?[0]:quiz()?[answer,1-answer]:[0,1]
+ const info=free()?null:data().info[p]
+ $('intro').textContent=free()?'32 искусственные страницы без образца разметки. Модель выбрала даже число строк и длину каждого абзаца.':quiz()?'В каждой паре одна запись взята из рукописи. Выберите её. После ответа откроются названия.':'Слева строки рукописи. Справа те же места заново заполнены генератором. Нажмите на слово, чтобы найти его повторы.'
+ $('random').hidden=!quiz()
+ const des=$('describe')
+ if(free())des.textContent='Группа '+p[0].toUpperCase()+' · образец 0 · сеть LSTM, обученная без тетради T.'
+ else{const [acc,bits]=data().scores[m];des.textContent=models[m][1]+(quiz()&&!attempted?'':' В среднем по всей редакции '+fix(bits,3)+' бита на слово. Классификатор без доступа к генератору узнал оригинал в '+fix(acc,1)+'% пар.')}
+ $('read').textContent=quiz()?'Ваш счёт '+wins+' из '+n:free()?'Страница '+p+' · '+pages[0].flat().length+' слов':p+' · тетрадь '+info[0]+' · группа '+(info[1]==='-'?'неизвестна':info[1])
+ const sheet=$('paper');sheet.replaceChildren();$('inspect').replaceChildren()
+ const head=box('div','grid title'+(free()?' solo':''))
+ const end=Math.min(start+8,pages[0].length)
+ order.forEach((v,side)=>{
+   const title=box('div','',free()?'Искусственная книга':quiz()&&!attempted?(side?'Запись Б':'Запись А'):v?'Имитация':'Рукопись · '+edition())
+   if(quiz()&&!attempted){const b=box('button','main','Оригинал');b.id='pick'+side;b.onclick=()=>choose(side);title.append(b)}
+   head.append(title)
+ })
+ sheet.append(head)
+ for(let j=start;j<end;j++){
+   let mark=(free()?db.heads[p]:info[3]).includes(j)
+   const row=box('div','grid line'+(free()?' solo':'')+(mark?' headline':''))
+   for(const v of order){
+     const x=box('div','ln'),content=box('div','block')
+     x.append(box('span','num',free()?j+1:info[2][j]),content)
+     pages[v][j].forEach((w,i)=>{
+        const word=w?box('button','w',w):box('span','blank','…')
+        if(w){word.onclick=()=>selectWord(w,j,i,v);word.classList.toggle('hit',chosen===w)}
+        content.append(word,' ')
+     })
+     row.append(x)
+   }
+   sheet.append(row)
+ }
+ $('range').textContent='Строки по порядку '+(start+1)+'–'+end+' из '+pages[0].length
+ $('up').hidden=!start;$('down').hidden=end>=pages[0].length
+ $('test').hidden=free()||m!=='feedback'||(quiz()&&!attempted)
+ if(!$('test').hidden){
+  const ar=data().anomaly[p],v=ar[0],w=ar[+$('seed').value+1]
+  $('diagnostic').textContent='Если известен генератор, можно сравнить частоты k/t, p/f, o/y/q, остальных знаков и концов слов с его прогнозом. Сумма квадратов стандартизованных отклонений на этой странице равна '+fix(v)+' для рукописи и '+fix(w)+' для имитации. При выборе большего значения здесь '+(v>w?'побеждает рукопись.':'побеждает имитация.')+' Во всей редакции этот тест выбрал рукопись в '+pct(data().group_rate)+' пар. Классификатор наверху использует только свойства записанных строк.'
+ }
+ const demo=mode==='compare'&&p==='f1r'&&m==='feedback'&&$('seed').value==='0'
+ $('hint').textContent=demo?'Нажмите на любое слово справа, чтобы разобрать его по знакам. «Было» и «Прогноз» относятся к более ранним случаям с таким же предыдущим знаком.':free()?'У этой книги нет подлинного аналога. Формы в ней созданы по выученным вероятностям.':'Для пошагового разбора выберите f1r, LSTM с поправкой страницы, образец 0.'
+ if(demo&&start===0&&!chosen)selectWord(pages[1][0][5],0,5,true)
+}
+function reset(){
+ start=0;attempted=false;answer=crypto.getRandomValues(new Uint32Array(1))[0]%2;chosen='';render()
+}
+function pagesList(){
+ options('page',Object.keys(free()?db.free:data().info).map(x=>[x,x]))
+ if(!free())$('page').value=lastPage
+}
+function changeMode(m){
+ if(!free())lastPage=curr()
+ mode=m
+ document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('on',b.dataset.mode===mode))
+ for(const k of ['edition','seed','model'])$(k).parentNode.hidden=free()
+ $('controls').classList.toggle('single',free())
+ pagesList()
+ if(quiz())randomize();else reset()
+}
+function changePage(num){const v=$('page');v.selectedIndex=(v.selectedIndex+num+v.length)%v.length;reset()}
+function randomize(){
+ const v=$('page')
+ changePage(1+Math.floor(Math.random()*(v.length-1)))
+}
+async function initialize(){
+ const raw=Uint8Array.from(atob('GZIP_DATA'),x=>x.charCodeAt(0))
+ db=await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+ options('model',Object.entries(models).map(([m,list])=>[m,list[0]]));options('seed',Array.from({length:6},(_,i)=>[i,i]))
+ pagesList()
+ for(let id of ['edition','page','model','seed'])$(id).onchange=reset
+ document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>changeMode(b.dataset.mode))
+ $('next').onclick=()=>changePage(1);$('prev').onclick=()=>changePage(-1)
+ $('down').onclick=()=>{start+=8;chosen='';render()};$('up').onclick=()=>{start-=8;chosen='';render()}
+ $('random').onclick=randomize
+ $('app').hidden=false;reset()
+}
+initialize().catch(e=>{$('intro').textContent='Не удалось открыть сжатые данные. Откройте файл в современном браузере.';console.error(e)})
+</script></body></html>

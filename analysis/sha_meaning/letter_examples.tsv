@@ -1,0 +1,19 @@
+unit	direction	kind	goal	group	book	run_word_start	unit_start	A	B	C	D	E	missed	missing
+letter	1	any	pairs	Latin	macer-01	1	40	a	r	u	m	a	0	
+letter	1	any	triples	Latin	macer-01	1	75	e	c	u	s	e	0	
+letter	1	any	all	Latin	macer-01	1	128	e	n	i	s	e	0	
+letter	1	five	pairs	Latin	macer-01	1	365	r	e	n	s	u	0	
+letter	1	five	triples	Latin	macer-01	1	373	r	a	l	u	m	0	
+letter	1	five	all	Latin	macer-01	1	852	a	n	i	s	u	0	
+letter	1	CD_only	pairs	Latin	pliny_II	1	6105	a	l	i	i	n	0	
+letter	1	CD_only	triples	Latin	pliny_II	1	6105	a	l	i	i	n	0	
+letter	1	CD_only	all	Latin	pliny_II	1	6105	a	l	i	i	n	0	
+letter	-1	any	pairs	Latin	macer-01	1	42	r	t	a	m	u	0	
+letter	-1	any	triples	Latin	macer-01	1	130	i	d	e	s	i	0	
+letter	-1	any	all	Latin	macer-01	1	392	a	t	i	l	e	0	
+letter	-1	five	pairs	Latin	macer-01	1	42	r	t	a	m	u	0	
+letter	-1	five	triples	Latin	macer-01	1	392	a	t	i	l	e	0	
+letter	-1	five	all	Latin	macer-01	1	392	a	t	i	l	e	0	
+letter	-1	CD_only	pairs	Latin	pliny_II	1	6106	c	n	i	i	l	0	
+letter	-1	CD_only	triples	Latin	pliny_II	1	10598	m	a	i	i	l	0	
+letter	-1	CD_only	all	Latin	pliny_II	1	10598	m	a	i	i	l	0	

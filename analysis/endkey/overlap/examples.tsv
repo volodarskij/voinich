@@ -1,0 +1,3075 @@
+dictionary	reverse	empty	missing	stage	A_ends	A_starts	max_pairs	first_max_insertion	shorter_starts	E_ends_if_survive
+open56	0	0	0	6	y,ar,al,aiin,ain	36	5	ed	ch,ok,ot,qok,sh	y,edy,eedy,eody,am
+open56	0	0	1	6	y,ar,al,aiin,ain	36	5	ed	ch,ok,ot,qok,sh	y,edy,eedy,chdy,am
+open56	0	0	2	6	y,ar,al,aiin,ain	36	5	ed	ch,ok,ot,qok,sh	y,dy,edy,eey,or
+open56	0	1	0	6	y,ar,aiin,al,ain	37	6	k	ch,∅,l,o,ol,qo	y,edy,eedy,eody,am
+open56	0	1	1	6	y,ar,aiin,al,ain	37	6	k	ch,∅,l,o,ol,qo	y,edy,eedy,chdy,am
+open56	0	1	2	6	y,ar,aiin,al,ain	37	6	k	ch,∅,l,o,ol,qo	y,dy,chy,ody,ol
+open56	1	1	1	6	∅,o,oq,l,lo	35	7	k	la,nia,niia,ra,ydehc,yehc,y	∅,k,d,kl,ko
+open56	1	1	2	6	∅,o,oq,l,lo	35	7	k	la,nia,niia,ra,ydehc,yehc,y	∅,k,d,eko,koq
+Latin	0	0	1	3	i,is,a,um,o	440	4	at	gran,liber,sicc,uenen	
+Latin	0	0	2	4	i,is,a,um,o	440	4	at	gran,liber,sicc,uenen	
+Latin	0	0	2	3	i,is,a,um,e	131	3	issim	alt,clar,long	
+Latin	0	0	2	3	i,is,a,um,ae	290	3	issim	alt,clar,long	
+Latin	0	0	2	3	i,is,a,o,e	84	3	issim	alt,clar,long	
+Latin	0	0	2	3	i,is,a,o,ae	274	3	issim	alt,clar,long	
+Latin	0	0	2	3	i,is,a,o,os	213	3	in	can,lat,qu	
+Latin	0	0	2	3	i,is,a,e,ae	78	3	issim	alt,clar,long	
+Latin	0	0	2	4	i,is,a,ae,am	221	3	issim	alt,frigid,long	
+Latin	0	0	2	3	i,is,um,o,us	351	3	c	medi,modi,su	
+Latin	0	0	2	3	i,is,um,o,e	89	3	issim	alt,clar,long	
+Latin	0	0	2	3	i,is,um,o,ae	258	3	issim	alt,clar,long	
+Latin	0	0	2	3	i,is,um,o,os	275	3	c	medi,modi,su	
+Latin	0	0	2	3	i,is,um,us,os	245	3	c	medi,modi,su	
+Latin	0	0	2	3	i,is,um,e,ae	74	3	issim	alt,clar,long	
+Latin	0	0	2	3	i,is,o,us,os	249	3	c	medi,modi,su	
+Latin	0	0	2	3	i,is,o,e,ae	66	3	issim	alt,clar,long	
+Latin	0	0	1	3	i,a,um,o,us	358	4	issim	cert,clar,grat,long	
+Latin	0	0	2	4	i,a,um,o,us	358	4	issim	cert,clar,grat,long	
+Latin	0	0	2	3	i,a,um,o,e	89	3	issim	alt,clar,long	
+Latin	0	0	0	3	i,a,um,o,ae	308	6	issim	alt,cert,clar,grat,long,tut	
+Latin	0	0	1	3	i,a,um,o,ae	308	6	issim	alt,cert,clar,grat,long,tut	
+Latin	0	0	2	4	i,a,um,o,ae	308	6	issim	alt,cert,clar,grat,long,tut	
+Latin	0	0	2	4	i,a,um,o,am	283	3	issim	alt,grat,long	
+Latin	0	0	2	3	i,a,um,o,os	231	3	issim	cert,clar,tut	
+Latin	0	0	1	3	i,a,um,us,ae	267	4	issim	cert,clar,grat,long	
+Latin	0	0	2	4	i,a,um,us,ae	267	4	issim	cert,clar,grat,long	
+Latin	0	0	2	3	i,a,um,e,ae	82	3	issim	alt,clar,long	
+Latin	0	0	2	4	i,a,um,ae,am	248	3	issim	alt,grat,long	
+Latin	0	0	2	3	i,a,um,ae,os	181	3	issim	cert,clar,tut	
+Latin	0	0	1	3	i,a,o,us,ae	242	4	issim	cert,clar,grat,long	
+Latin	0	0	2	4	i,a,o,us,ae	242	4	issim	cert,clar,grat,long	
+Latin	0	0	2	3	i,a,o,e,ae	72	3	issim	alt,clar,long	
+Latin	0	0	2	4	i,a,o,ae,am	227	3	issim	alt,grat,long	
+Latin	0	0	2	3	i,a,o,ae,os	173	3	issim	cert,clar,tut	
+Latin	0	0	1	3	i,um,o,us,ae	236	4	issim	cert,clar,grat,long	
+Latin	0	0	2	4	i,um,o,us,ae	236	4	issim	cert,clar,grat,long	
+Latin	0	0	1	3	i,um,o,us,os	270	4	c	medi,modi,su,suc	
+Latin	0	0	2	3	i,um,o,us,os	270	4	c	medi,modi,su,suc	
+Latin	0	0	2	3	i,um,o,e,ae	69	3	issim	alt,clar,long	
+Latin	0	0	2	3	i,um,o,ae,am	219	3	issim	alt,grat,long	
+Latin	0	0	2	3	i,um,o,ae,os	164	3	issim	cert,clar,tut	
+Latin	0	0	2	3	is,a,um,o,us	366	3	issim	clar,long,nou	
+Latin	0	0	1	3	is,a,um,o,e	90	4	issim	alt,clar,lat,long	
+Latin	0	0	2	4	is,a,um,o,e	90	4	issim	alt,clar,lat,long	
+Latin	0	0	1	3	is,a,um,o,ae	331	4	issim	alt,clar,long,nou	
+Latin	0	0	2	3	is,a,um,o,ae	331	4	issim	alt,clar,long,nou	
+Latin	0	0	2	3	is,a,um,o,am	290	3	issim	alt,long,nou	
+Latin	0	0	1	3	is,a,um,us,ae	272	4	issim	candid,clar,long,nou	
+Latin	0	0	2	4	is,a,um,us,ae	272	4	issim	candid,clar,long,nou	
+Latin	0	0	2	3	is,a,um,e,ae	85	3	issim	alt,clar,long	
+Latin	0	0	2	3	is,a,um,ae,am	265	3	issim	alt,long,nou	
+Latin	0	0	2	3	is,a,o,us,ae	252	3	issim	clar,long,nou	
+Latin	0	0	2	3	is,a,o,e,ae	74	3	issim	alt,clar,long	
+Latin	0	0	2	3	is,a,o,ae,am	243	3	issim	alt,long,nou	
+Latin	0	0	2	3	is,um,o,us,ae	247	3	issim	clar,long,nou	
+Latin	0	0	2	3	is,um,o,us,os	258	3	c	medi,modi,su	
+Latin	0	0	2	3	is,um,o,e,ae	72	3	issim	alt,clar,long	
+Latin	0	0	2	3	is,um,o,ae,am	227	3	issim	alt,long,nou	
+Latin	0	0	0	3	a,um,o,us,ae	299	6	issim	ampl,cert,clar,grat,long,nou	
+Latin	0	0	1	3	a,um,o,us,ae	299	6	issim	ampl,cert,clar,grat,long,nou	
+Latin	0	0	2	4	a,um,o,us,ae	299	6	issim	ampl,cert,clar,grat,long,nou	
+Latin	0	0	2	3	a,um,o,us,am	277	3	issim	grat,long,nou	
+Latin	0	0	2	3	a,um,o,us,as	212	3	issim	dur,grat,nou	
+Latin	0	0	2	4	a,um,o,us,os	216	3	issim	ampl,cert,clar	
+Latin	0	0	2	3	a,um,o,e,ae	78	3	issim	alt,clar,long	
+Latin	0	0	1	3	a,um,o,ae,am	275	4	issim	alt,grat,long,nou	
+Latin	0	0	2	4	a,um,o,ae,am	275	4	issim	alt,grat,long,nou	
+Latin	0	0	1	3	a,um,o,ae,os	187	4	issim	ampl,cert,clar,tut	
+Latin	0	0	2	3	a,um,o,ae,os	187	4	issim	ampl,cert,clar,tut	
+Latin	0	0	2	4	a,um,us,e,ae	66	3	issim	apt,clar,long	
+Latin	0	0	1	3	a,um,us,ae,am	236	4	issim	apt,grat,long,nou	
+Latin	0	0	2	4	a,um,us,ae,am	236	4	issim	apt,grat,long,nou	
+Latin	0	0	2	4	a,um,us,ae,os	172	3	issim	ampl,cert,clar	
+Latin	0	0	2	3	a,um,e,ae,am	74	3	issim	alt,apt,long	
+Latin	0	0	2	3	a,o,us,ae,am	208	3	issim	grat,long,nou	
+Latin	0	0	2	4	a,o,us,ae,os	155	3	issim	ampl,cert,clar	
+Latin	0	0	2	3	um,o,us,ae,am	207	3	issim	grat,long,nou	
+Latin	0	0	2	4	um,o,us,ae,os	154	3	issim	ampl,cert,clar	
+Latin	0	0	2	3	e,es,em,ibus,esque	99	3	ior	breu,grau,tenu	
+Latin	0	1	1	3	a,i,is,um,o	441	4	at	gran,liber,sicc,uenen	
+Latin	0	1	2	4	a,i,is,um,o	441	4	at	gran,liber,sicc,uenen	
+Latin	0	1	2	3	a,i,is,um,e	132	3	issim	alt,clar,long	
+Latin	0	1	2	3	a,i,is,um,ae	291	3	issim	alt,clar,long	
+Latin	0	1	2	3	a,i,is,um,am	255	3	t	al,or,∅	
+Latin	0	1	2	3	a,i,is,o,e	85	3	issim	alt,clar,long	
+Latin	0	1	2	3	a,i,is,o,ae	275	3	issim	alt,clar,long	
+Latin	0	1	2	3	a,i,is,o,os	214	3	in	can,lat,qu	
+Latin	0	1	2	2	a,i,is,o,orum	136	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,is,o,arum	74	3	qu	ali,e,∅	
+Latin	0	1	2	3	a,i,is,e,ae	79	3	issim	alt,clar,long	
+Latin	0	1	2	4	a,i,is,ae,am	222	3	issim	alt,frigid,long	
+Latin	0	1	2	2	a,i,is,ae,os	178	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,is,ae,orum	73	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,is,ae,arum	78	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,is,os,orum	77	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,is,os,arum	51	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,is,orum,arum	39	3	qu	ali,e,∅	
+Latin	0	1	2	3	a,i,um,o,e	90	3	issim	alt,clar,long	
+Latin	0	1	1	3	a,i,um,o,us	359	4	issim	cert,clar,grat,long	
+Latin	0	1	2	4	a,i,um,o,us	359	4	issim	cert,clar,grat,long	
+Latin	0	1	0	3	a,i,um,o,ae	309	6	issim	alt,cert,clar,grat,long,tut	
+Latin	0	1	1	3	a,i,um,o,ae	309	6	issim	alt,cert,clar,grat,long,tut	
+Latin	0	1	2	4	a,i,um,o,ae	309	6	issim	alt,cert,clar,grat,long,tut	
+Latin	0	1	2	4	a,i,um,o,am	284	3	issim	alt,grat,long	
+Latin	0	1	2	3	a,i,um,o,os	232	3	issim	cert,clar,tut	
+Latin	0	1	2	3	a,i,um,e,ae	83	3	issim	alt,clar,long	
+Latin	0	1	1	3	a,i,um,us,ae	268	4	issim	cert,clar,grat,long	
+Latin	0	1	2	4	a,i,um,us,ae	268	4	issim	cert,clar,grat,long	
+Latin	0	1	2	3	a,i,um,us,am	245	3	t	al,me,∅	
+Latin	0	1	2	4	a,i,um,ae,am	249	3	issim	alt,grat,long	
+Latin	0	1	2	3	a,i,um,ae,os	182	3	issim	cert,clar,tut	
+Latin	0	1	2	3	a,i,o,e,ae	73	3	issim	alt,clar,long	
+Latin	0	1	1	3	a,i,o,us,ae	243	4	issim	cert,clar,grat,long	
+Latin	0	1	2	4	a,i,o,us,ae	243	4	issim	cert,clar,grat,long	
+Latin	0	1	2	4	a,i,o,ae,am	228	3	issim	alt,grat,long	
+Latin	0	1	2	3	a,i,o,ae,os	174	3	issim	cert,clar,tut	
+Latin	0	1	2	2	a,i,o,ae,orum	69	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,o,ae,arum	70	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,o,os,orum	72	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,o,os,arum	49	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,o,orum,arum	37	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,ae,os,orum	58	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,ae,os,arum	51	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,i,ae,orum,arum	38	3	qu	ali,e,∅	
+Latin	0	1	1	3	a,is,um,o,e	91	4	issim	alt,clar,lat,long	
+Latin	0	1	2	4	a,is,um,o,e	91	4	issim	alt,clar,lat,long	
+Latin	0	1	2	3	a,is,um,o,us	367	3	issim	clar,long,nou	
+Latin	0	1	1	3	a,is,um,o,ae	332	4	issim	alt,clar,long,nou	
+Latin	0	1	2	3	a,is,um,o,ae	332	4	issim	alt,clar,long,nou	
+Latin	0	1	2	3	a,is,um,o,am	291	3	issim	alt,long,nou	
+Latin	0	1	2	3	a,is,um,e,ae	86	3	issim	alt,clar,long	
+Latin	0	1	1	3	a,is,um,us,ae	273	4	issim	candid,clar,long,nou	
+Latin	0	1	2	4	a,is,um,us,ae	273	4	issim	candid,clar,long,nou	
+Latin	0	1	2	3	a,is,um,ae,am	266	3	issim	alt,long,nou	
+Latin	0	1	2	3	a,is,o,e,ae	75	3	issim	alt,clar,long	
+Latin	0	1	2	3	a,is,o,us,ae	253	3	issim	clar,long,nou	
+Latin	0	1	2	3	a,is,o,ae,am	244	3	issim	alt,long,nou	
+Latin	0	1	2	3	a,is,o,ae,as	209	3	e	ar,aur,∅	
+Latin	0	1	2	2	a,is,o,ae,os	185	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,is,o,ae,orum	76	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,is,o,ae,arum	80	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,is,o,os,orum	75	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,is,o,os,arum	50	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,is,o,orum,arum	39	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,is,ae,os,orum	59	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,is,ae,os,arum	56	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,is,ae,orum,arum	42	3	qu	ali,e,∅	
+Latin	0	1	2	3	a,um,o,e,ae	79	3	issim	alt,clar,long	
+Latin	0	1	0	3	a,um,o,us,ae	300	6	issim	ampl,cert,clar,grat,long,nou	
+Latin	0	1	1	3	a,um,o,us,ae	300	6	issim	ampl,cert,clar,grat,long,nou	
+Latin	0	1	2	4	a,um,o,us,ae	300	6	issim	ampl,cert,clar,grat,long,nou	
+Latin	0	1	2	3	a,um,o,us,am	278	3	issim	grat,long,nou	
+Latin	0	1	2	3	a,um,o,us,as	213	3	issim	dur,grat,nou	
+Latin	0	1	2	4	a,um,o,us,os	217	3	issim	ampl,cert,clar	
+Latin	0	1	2	2	a,um,o,us,u	54	3	act	∅,i,t	
+Latin	0	1	1	3	a,um,o,ae,am	276	4	issim	alt,grat,long,nou	
+Latin	0	1	2	4	a,um,o,ae,am	276	4	issim	alt,grat,long,nou	
+Latin	0	1	1	3	a,um,o,ae,os	188	4	issim	ampl,cert,clar,tut	
+Latin	0	1	2	3	a,um,o,ae,os	188	4	issim	ampl,cert,clar,tut	
+Latin	0	1	2	4	a,um,e,us,ae	67	3	issim	apt,clar,long	
+Latin	0	1	2	3	a,um,e,ae,am	75	3	issim	alt,apt,long	
+Latin	0	1	1	3	a,um,us,ae,am	237	4	issim	apt,grat,long,nou	
+Latin	0	1	2	4	a,um,us,ae,am	237	4	issim	apt,grat,long,nou	
+Latin	0	1	2	4	a,um,us,ae,os	173	3	issim	ampl,cert,clar	
+Latin	0	1	2	3	a,o,us,ae,am	209	3	issim	grat,long,nou	
+Latin	0	1	2	4	a,o,us,ae,os	156	3	issim	ampl,cert,clar	
+Latin	0	1	2	2	a,o,ae,os,orum	56	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,o,ae,os,arum	49	3	qu	ali,e,∅	
+Latin	0	1	2	2	a,o,ae,orum,arum	38	3	qu	ali,e,∅	
+Latin	0	1	2	3	i,is,um,o,e	90	3	issim	alt,clar,long	
+Latin	0	1	2	4	i,is,um,o,us	352	3	c	medi,modi,su	
+Latin	0	1	2	3	i,is,um,o,ae	259	3	e	aur,∅,myrt	
+Latin	0	1	2	4	i,is,um,o,os	276	3	c	medi,modi,su	
+Latin	0	1	2	3	i,is,um,e,ae	75	3	issim	alt,clar,long	
+Latin	0	1	2	4	i,is,um,us,os	246	3	c	medi,modi,su	
+Latin	0	1	2	3	i,is,o,e,ae	67	3	issim	alt,clar,long	
+Latin	0	1	2	4	i,is,o,us,os	250	3	c	medi,modi,su	
+Latin	0	1	2	2	i,is,o,ae,os	161	3	qu	ali,e,∅	
+Latin	0	1	2	2	i,is,o,ae,orum	68	3	qu	ali,e,∅	
+Latin	0	1	2	2	i,is,o,ae,arum	67	3	qu	ali,e,∅	
+Latin	0	1	2	2	i,is,o,os,orum	128	3	qu	ali,e,∅	
+Latin	0	1	2	2	i,is,o,os,arum	47	3	qu	ali,e,∅	
+Latin	0	1	2	2	i,is,o,orum,arum	35	3	qu	ali,e,∅	
+Latin	0	1	2	2	i,is,ae,os,orum	56	3	qu	ali,e,∅	
+Latin	0	1	2	2	i,is,ae,os,arum	51	3	qu	ali,e,∅	
+Latin	0	1	2	2	i,is,ae,orum,arum	38	3	qu	ali,e,∅	
+Latin	0	1	2	3	i,um,o,e,ae	70	3	issim	alt,clar,long	
+Latin	0	1	1	3	i,um,o,us,ae	237	4	issim	cert,clar,grat,long	
+Latin	0	1	2	4	i,um,o,us,ae	237	4	issim	cert,clar,grat,long	
+Latin	0	1	1	3	i,um,o,us,os	271	4	c	medi,modi,su,suc	
+Latin	0	1	2	4	i,um,o,us,os	271	4	c	medi,modi,su,suc	
+Latin	0	1	2	3	i,um,o,ae,am	220	3	issim	alt,grat,long	
+Latin	0	1	2	3	i,um,o,ae,os	165	3	issim	cert,clar,tut	
+Latin	0	1	2	2	i,o,ae,os,orum	54	3	qu	ali,e,∅	
+Latin	0	1	2	2	i,o,ae,os,arum	47	3	qu	ali,e,∅	
+Latin	0	1	2	2	i,o,ae,orum,arum	35	3	qu	ali,e,∅	
+Latin	0	1	2	3	is,um,o,e,ae	73	3	issim	alt,clar,long	
+Latin	0	1	2	3	is,um,o,us,ae	248	3	issim	clar,long,nou	
+Latin	0	1	2	3	is,um,o,us,os	259	3	c	medi,modi,su	
+Latin	0	1	2	3	is,um,o,ae,am	228	3	issim	alt,long,nou	
+Latin	0	1	2	2	is,o,ae,os,orum	55	3	qu	ali,e,∅	
+Latin	0	1	2	2	is,o,ae,os,arum	48	3	qu	ali,e,∅	
+Latin	0	1	2	2	is,o,ae,orum,arum	37	3	qu	ali,e,∅	
+Latin	0	1	2	3	um,o,us,ae,am	208	3	issim	grat,long,nou	
+Latin	0	1	2	4	um,o,us,ae,os	155	3	issim	ampl,cert,clar	
+Latin	0	1	2	3	e,es,ibus,em,esque	99	3	ior	breu,grau,tenu	
+LatinRef	0	0	1	3	i,is,a,um,o	479	4	at	gran,liber,sicc,uenen	
+LatinRef	0	0	2	4	i,is,a,um,o	479	4	at	gran,liber,sicc,uenen	
+LatinRef	0	0	2	4	i,is,a,um,us	352	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,is,a,um,e	134	3	issim	alt,clar,long	
+LatinRef	0	0	1	3	i,is,a,um,ae	318	4	t	al,me,or,ui	
+LatinRef	0	0	2	4	i,is,a,um,ae	318	4	t	al,me,or,ui	
+LatinRef	0	0	1	3	i,is,a,um,am	276	4	t	al,me,or,ui	
+LatinRef	0	0	2	3	i,is,a,um,am	276	4	t	al,me,or,ui	
+LatinRef	0	0	2	4	i,is,a,o,us	321	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,is,a,o,e	86	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,is,a,o,ae	299	3	issim	alt,clar,long	
+LatinRef	0	0	2	3	i,is,a,o,os	241	3	in	can,lat,qu	
+LatinRef	0	0	2	4	i,is,a,us,e	67	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,is,a,us,ae	254	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,is,a,e,ae	80	3	issim	alt,clar,long	
+LatinRef	0	0	1	3	i,is,a,ae,am	241	4	t	al,me,or,ui	
+LatinRef	0	0	2	4	i,is,a,ae,am	241	4	t	al,me,or,ui	
+LatinRef	0	0	2	4	i,is,a,ae,os	203	3	issim	clar,frigid,pauc	
+LatinRef	0	0	2	4	i,is,um,o,us	386	3	c	medi,modi,su	
+LatinRef	0	0	2	3	i,is,um,o,e	92	3	issim	alt,clar,long	
+LatinRef	0	0	2	3	i,is,um,o,ae	283	3	issim	alt,clar,long	
+LatinRef	0	0	2	3	i,is,um,o,os	305	3	c	medi,modi,su	
+LatinRef	0	0	2	4	i,is,um,us,e	71	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,is,um,us,ae	243	3	issim	alt,clar,long	
+LatinRef	0	0	2	3	i,is,um,us,am	216	3	u	s,t,ui	
+LatinRef	0	0	2	3	i,is,um,us,os	276	3	c	medi,modi,su	
+LatinRef	0	0	2	3	i,is,um,e,ae	76	3	issim	alt,clar,long	
+LatinRef	0	0	2	2	i,is,um,e,es	95	3	ion	leg,pot,reg	
+LatinRef	0	0	2	2	i,is,um,e,ibus	108	3	ion	leg,pot,reg	
+LatinRef	0	0	1	3	i,is,um,ae,am	219	4	t	al,me,or,ui	
+LatinRef	0	0	2	3	i,is,um,ae,am	219	4	t	al,me,or,ui	
+LatinRef	0	0	2	2	i,is,um,es,ibus	84	3	ion	leg,pot,reg	
+LatinRef	0	0	2	4	i,is,o,us,e	67	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,is,o,us,ae	227	3	issim	alt,clar,long	
+LatinRef	0	0	2	3	i,is,o,us,os	277	3	c	medi,modi,su	
+LatinRef	0	0	2	3	i,is,o,e,ae	68	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,is,us,e,ae	59	3	issim	alt,clar,long	
+LatinRef	0	0	2	2	i,is,e,es,ibus	189	3	ion	leg,pot,reg	
+LatinRef	0	0	0	3	i,a,um,o,us	381	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	1	3	i,a,um,o,us	381	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	2	4	i,a,um,o,us	381	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	2	4	i,a,um,o,e	92	3	issim	alt,clar,long	
+LatinRef	0	0	0	3	i,a,um,o,ae	330	7	issim	alt,cert,clar,copios,grat,long,tut	
+LatinRef	0	0	1	3	i,a,um,o,ae	330	7	issim	alt,cert,clar,copios,grat,long,tut	
+LatinRef	0	0	2	4	i,a,um,o,ae	330	7	issim	alt,cert,clar,copios,grat,long,tut	
+LatinRef	0	0	2	4	i,a,um,o,am	300	3	issim	alt,grat,long	
+LatinRef	0	0	2	4	i,a,um,o,os	254	3	issim	cert,clar,tut	
+LatinRef	0	0	2	4	i,a,um,us,e	77	3	issim	alt,clar,long	
+LatinRef	0	0	0	3	i,a,um,us,ae	295	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	1	3	i,a,um,us,ae	295	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	2	4	i,a,um,us,ae	295	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	2	4	i,a,um,us,am	262	3	issim	alt,grat,long	
+LatinRef	0	0	2	4	i,a,um,e,ae	85	3	issim	alt,clar,long	
+LatinRef	0	0	0	3	i,a,um,ae,am	264	5	t	al,me,or,tu,ui	
+LatinRef	0	0	1	3	i,a,um,ae,am	264	5	t	al,me,or,tu,ui	
+LatinRef	0	0	2	4	i,a,um,ae,am	264	5	t	al,me,or,tu,ui	
+LatinRef	0	0	2	3	i,a,um,ae,as	206	3	s	or,tu,ui	
+LatinRef	0	0	2	4	i,a,um,ae,os	206	3	issim	cert,clar,tut	
+LatinRef	0	0	2	3	i,a,um,am,as	188	3	t	me,or,tu	
+LatinRef	0	0	2	4	i,a,o,us,e	71	3	issim	alt,clar,long	
+LatinRef	0	0	0	3	i,a,o,us,ae	265	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	1	3	i,a,o,us,ae	265	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	2	4	i,a,o,us,ae	265	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	2	4	i,a,o,us,am	241	3	issim	alt,grat,long	
+LatinRef	0	0	2	4	i,a,o,e,ae	75	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,a,o,ae,am	245	3	issim	alt,grat,long	
+LatinRef	0	0	2	4	i,a,o,ae,os	192	3	issim	cert,clar,tut	
+LatinRef	0	0	2	4	i,a,us,e,ae	68	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,a,us,ae,am	207	3	issim	alt,grat,long	
+LatinRef	0	0	2	3	i,a,ae,am,as	180	3	t	me,or,tu	
+LatinRef	0	0	2	4	i,um,o,us,e	73	3	issim	alt,clar,long	
+LatinRef	0	0	0	3	i,um,o,us,ae	259	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	1	3	i,um,o,us,ae	259	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	2	4	i,um,o,us,ae	259	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	0	2	4	i,um,o,us,am	242	3	issim	alt,grat,long	
+LatinRef	0	0	0	3	i,um,o,us,os	297	5	c	medi,modi,su,suc,un	
+LatinRef	0	0	1	3	i,um,o,us,os	297	5	c	medi,modi,su,suc,un	
+LatinRef	0	0	2	3	i,um,o,us,os	297	5	c	medi,modi,su,suc,un	
+LatinRef	0	0	2	3	i,um,o,e,ae	72	3	issim	alt,clar,long	
+LatinRef	0	0	2	3	i,um,o,ae,am	235	3	issim	alt,grat,long	
+LatinRef	0	0	2	3	i,um,o,ae,os	184	3	issim	cert,clar,tut	
+LatinRef	0	0	2	4	i,um,us,e,ae	64	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,um,us,ae,am	202	3	issim	alt,grat,long	
+LatinRef	0	0	2	2	i,um,e,es,ibus	84	3	ion	leg,pot,reg	
+LatinRef	0	0	2	3	i,um,ae,am,as	167	3	t	me,or,tu	
+LatinRef	0	0	2	4	i,o,us,e,ae	59	3	issim	alt,clar,long	
+LatinRef	0	0	2	4	i,o,us,ae,am	188	3	issim	alt,grat,long	
+LatinRef	0	0	1	3	is,a,um,o,us	404	4	issim	alt,clar,long,nou	
+LatinRef	0	0	2	4	is,a,um,o,us	404	4	issim	alt,clar,long,nou	
+LatinRef	0	0	1	3	is,a,um,o,e	96	4	issim	alt,clar,lat,long	
+LatinRef	0	0	2	4	is,a,um,o,e	96	4	issim	alt,clar,lat,long	
+LatinRef	0	0	1	3	is,a,um,o,ae	363	4	issim	alt,clar,long,nou	
+LatinRef	0	0	2	4	is,a,um,o,ae	363	4	issim	alt,clar,long,nou	
+LatinRef	0	0	2	3	is,a,um,o,am	313	3	issim	alt,long,nou	
+LatinRef	0	0	2	3	is,a,um,o,os	262	3	issim	clar,lat,nou	
+LatinRef	0	0	2	4	is,a,um,us,e	74	3	issim	alt,clar,long	
+LatinRef	0	0	0	3	is,a,um,us,ae	308	5	issim	alt,candid,clar,long,nou	
+LatinRef	0	0	1	3	is,a,um,us,ae	308	5	issim	alt,candid,clar,long,nou	
+LatinRef	0	0	2	6	is,a,um,us,ae	308	5	issim	alt,candid,clar,long,nou	us,issimus,ioribus,ius,i
+LatinRef	0	0	2	3	is,a,um,us,am	268	3	issim	alt,long,nou	
+LatinRef	0	0	2	3	is,a,um,us,as	215	3	s	tu,uer,ui	
+LatinRef	0	0	2	4	is,a,um,e,ae	88	3	issim	alt,clar,long	
+LatinRef	0	0	1	3	is,a,um,ae,am	287	4	t	al,me,or,ui	
+LatinRef	0	0	2	3	is,a,um,ae,am	287	4	t	al,me,or,ui	
+LatinRef	0	0	2	3	is,a,um,ae,as	234	3	s	tu,uer,ui	
+LatinRef	0	0	2	4	is,a,o,us,e	67	3	issim	alt,clar,long	
+LatinRef	0	0	1	3	is,a,o,us,ae	281	4	issim	alt,clar,long,nou	
+LatinRef	0	0	2	4	is,a,o,us,ae	281	4	issim	alt,clar,long,nou	
+LatinRef	0	0	2	3	is,a,o,us,am	243	3	issim	alt,long,nou	
+LatinRef	0	0	2	4	is,a,o,e,ae	77	3	issim	alt,clar,long	
+LatinRef	0	0	2	3	is,a,o,ae,am	266	3	issim	alt,long,nou	
+LatinRef	0	0	2	3	is,a,o,ae,as	225	3	e	ar,aur,sol	
+LatinRef	0	0	2	4	is,a,us,e,ae	65	3	issim	alt,clar,long	
+LatinRef	0	0	2	3	is,a,us,ae,am	211	3	issim	alt,long,nou	
+LatinRef	0	0	2	2	is,a,us,ae,as	173	3	s	tu,uer,ui	
+LatinRef	0	0	2	3	is,a,ae,am,as	306	3	ul	fer,membran,pil	
+LatinRef	0	0	2	4	is,um,o,us,e	70	3	issim	alt,clar,long	
+LatinRef	0	0	1	3	is,um,o,us,ae	277	4	issim	alt,clar,long,nou	
+LatinRef	0	0	2	4	is,um,o,us,ae	277	4	issim	alt,clar,long,nou	
+LatinRef	0	0	2	3	is,um,o,us,am	241	3	issim	alt,long,nou	
+LatinRef	0	0	2	3	is,um,o,us,os	293	3	c	medi,modi,su	
+LatinRef	0	0	2	3	is,um,o,e,ae	75	3	issim	alt,clar,long	
+LatinRef	0	0	2	3	is,um,o,ae,am	247	3	issim	alt,long,nou	
+LatinRef	0	0	2	4	is,um,us,e,ae	63	3	issim	alt,clar,long	
+LatinRef	0	0	2	3	is,um,us,ae,am	202	3	issim	alt,long,nou	
+LatinRef	0	0	2	2	is,um,us,ae,as	166	3	s	tu,uer,ui	
+LatinRef	0	0	2	2	is,um,e,es,ibus	102	3	ion	leg,pot,reg	
+LatinRef	0	0	2	4	is,o,us,e,ae	57	3	issim	alt,clar,long	
+LatinRef	0	0	2	3	is,o,us,ae,am	190	3	issim	alt,long,nou	
+LatinRef	0	0	2	3	is,e,es,em,ibus	249	3	ior	grau,moll,tenu	
+LatinRef	0	0	2	2	is,e,es,em,ibusque	55	3	ior	grau,moll,tenu	
+LatinRef	0	0	2	2	is,e,es,ibus,ibusque	56	3	ior	grau,moll,tenu	
+LatinRef	0	0	2	2	is,e,em,ibus,ibusque	56	3	ior	grau,moll,tenu	
+LatinRef	0	0	2	2	is,es,em,ibus,ibusque	54	3	ior	grau,moll,tenu	
+LatinRef	0	0	2	4	a,um,o,us,e	78	3	issim	alt,clar,long	
+LatinRef	0	0	0	3	a,um,o,us,ae	323	7	issim	alt,ampl,cert,clar,grat,long,nou	
+LatinRef	0	0	1	3	a,um,o,us,ae	323	7	issim	alt,ampl,cert,clar,grat,long,nou	
+LatinRef	0	0	2	6	a,um,o,us,ae	323	7	issim	alt,ampl,cert,clar,grat,long,nou	us,issimus,ioribus,ius,ior
+LatinRef	0	0	1	3	a,um,o,us,am	293	4	issim	alt,grat,long,nou	
+LatinRef	0	0	2	4	a,um,o,us,am	293	4	issim	alt,grat,long,nou	
+LatinRef	0	0	2	3	a,um,o,us,as	226	3	issim	dur,grat,nou	
+LatinRef	0	0	1	3	a,um,o,us,os	246	4	issim	ampl,cert,clar,nou	
+LatinRef	0	0	2	4	a,um,o,us,os	246	4	issim	ampl,cert,clar,nou	
+LatinRef	0	0	2	4	a,um,o,e,ae	82	3	issim	alt,clar,long	
+LatinRef	0	0	1	3	a,um,o,ae,am	292	4	issim	alt,grat,long,nou	
+LatinRef	0	0	2	4	a,um,o,ae,am	292	4	issim	alt,grat,long,nou	
+LatinRef	0	0	0	3	a,um,o,ae,os	210	5	issim	ampl,cert,clar,nou,tut	
+LatinRef	0	0	1	3	a,um,o,ae,os	210	5	issim	ampl,cert,clar,nou,tut	
+LatinRef	0	0	2	4	a,um,o,ae,os	210	5	issim	ampl,cert,clar,nou,tut	
+LatinRef	0	0	1	3	a,um,us,e,ae	72	4	issim	alt,apt,clar,long	
+LatinRef	0	0	2	4	a,um,us,e,ae	72	4	issim	alt,apt,clar,long	
+LatinRef	0	0	2	4	a,um,us,e,am	72	3	issim	alt,apt,long	
+LatinRef	0	0	0	3	a,um,us,ae,am	252	5	issim	alt,apt,grat,long,nou	
+LatinRef	0	0	1	3	a,um,us,ae,am	252	5	issim	alt,apt,grat,long,nou	
+LatinRef	0	0	2	4	a,um,us,ae,am	252	5	issim	alt,apt,grat,long,nou	
+LatinRef	0	0	2	2	a,um,us,ae,as	195	3	s	tu,uer,ui	
+LatinRef	0	0	1	3	a,um,us,ae,os	195	4	issim	ampl,cert,clar,nou	
+LatinRef	0	0	2	4	a,um,us,ae,os	195	4	issim	ampl,cert,clar,nou	
+LatinRef	0	0	2	4	a,um,e,ae,am	80	3	issim	alt,apt,long	
+LatinRef	0	0	2	3	a,um,ae,am,as	213	3	t	me,or,tu	
+LatinRef	0	0	2	4	a,o,us,e,ae	64	3	issim	alt,clar,long	
+LatinRef	0	0	1	3	a,o,us,ae,am	225	4	issim	alt,grat,long,nou	
+LatinRef	0	0	2	4	a,o,us,ae,am	225	4	issim	alt,grat,long,nou	
+LatinRef	0	0	1	3	a,o,us,ae,os	179	4	issim	ampl,cert,clar,nou	
+LatinRef	0	0	2	4	a,o,us,ae,os	179	4	issim	ampl,cert,clar,nou	
+LatinRef	0	0	2	4	a,us,e,ae,am	62	3	issim	alt,apt,long	
+LatinRef	0	0	2	4	um,o,us,e,ae	60	3	issim	alt,clar,long	
+LatinRef	0	0	1	3	um,o,us,ae,am	222	4	issim	alt,grat,long,nou	
+LatinRef	0	0	2	4	um,o,us,ae,am	222	4	issim	alt,grat,long,nou	
+LatinRef	0	0	1	3	um,o,us,ae,os	177	4	issim	ampl,cert,clar,nou	
+LatinRef	0	0	2	4	um,o,us,ae,os	177	4	issim	ampl,cert,clar,nou	
+LatinRef	0	0	2	4	um,us,e,ae,am	60	3	issim	alt,apt,long	
+LatinRef	0	0	2	3	e,es,em,ibus,esque	110	3	ior	breu,grau,tenu	
+LatinRef	0	0	2	2	e,es,em,ibus,ibusque	58	3	ior	grau,moll,tenu	
+LatinRef	0	1	2	5	∅,is,i,a,um	113	3	at	d,liber,par	
+LatinRef	0	1	1	3	is,i,a,um,o	480	4	at	gran,liber,sicc,uenen	
+LatinRef	0	1	2	4	is,i,a,um,o	480	4	at	gran,liber,sicc,uenen	
+LatinRef	0	1	2	4	is,i,a,um,e	135	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	is,i,a,um,us	353	3	issim	alt,clar,long	
+LatinRef	0	1	1	3	is,i,a,um,ae	319	4	t	al,me,or,ui	
+LatinRef	0	1	2	4	is,i,a,um,ae	319	4	t	al,me,or,ui	
+LatinRef	0	1	0	3	is,i,a,um,am	277	5	t	al,me,or,∅,ui	
+LatinRef	0	1	1	3	is,i,a,um,am	277	5	t	al,me,or,∅,ui	
+LatinRef	0	1	2	3	is,i,a,um,am	277	5	t	al,me,or,∅,ui	
+LatinRef	0	1	2	4	is,i,a,o,e	87	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	is,i,a,o,us	322	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	is,i,a,o,ae	300	3	issim	alt,clar,long	
+LatinRef	0	1	2	3	is,i,a,o,os	242	3	in	can,lat,qu	
+LatinRef	0	1	2	2	is,i,a,o,orum	151	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,a,o,arum	79	3	qu	ali,e,∅	
+LatinRef	0	1	2	4	is,i,a,e,us	68	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	is,i,a,e,ae	81	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	is,i,a,us,ae	255	3	issim	alt,clar,long	
+LatinRef	0	1	2	3	is,i,a,us,am	219	3	t	al,me,∅	
+LatinRef	0	1	1	3	is,i,a,ae,am	242	4	t	al,me,or,ui	
+LatinRef	0	1	2	4	is,i,a,ae,am	242	4	t	al,me,or,ui	
+LatinRef	0	1	2	4	is,i,a,ae,os	204	3	issim	clar,frigid,pauc	
+LatinRef	0	1	2	2	is,i,a,ae,orum	91	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,a,ae,arum	83	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,a,os,orum	97	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,a,os,arum	59	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,a,orum,arum	46	3	qu	ali,e,∅	
+LatinRef	0	1	2	3	is,i,um,o,e	93	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	is,i,um,o,us	387	3	c	medi,modi,su	
+LatinRef	0	1	2	3	is,i,um,o,ae	284	3	e	aur,∅,myrt	
+LatinRef	0	1	1	3	is,i,um,o,os	306	4	c	∅,medi,modi,su	
+LatinRef	0	1	2	4	is,i,um,o,os	306	4	c	∅,medi,modi,su	
+LatinRef	0	1	2	4	is,i,um,e,us	72	3	issim	alt,clar,long	
+LatinRef	0	1	2	3	is,i,um,e,ae	77	3	issim	alt,clar,long	
+LatinRef	0	1	2	2	is,i,um,e,es	96	3	ion	leg,pot,reg	
+LatinRef	0	1	2	2	is,i,um,e,ibus	109	3	ion	leg,pot,reg	
+LatinRef	0	1	2	4	is,i,um,us,ae	244	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	is,i,um,us,am	217	3	s	∅,tu,ui	
+LatinRef	0	1	2	4	is,i,um,us,os	277	3	c	medi,modi,su	
+LatinRef	0	1	1	3	is,i,um,ae,am	220	4	t	al,me,or,ui	
+LatinRef	0	1	2	3	is,i,um,ae,am	220	4	t	al,me,or,ui	
+LatinRef	0	1	2	2	is,i,um,es,ibus	85	3	ion	leg,pot,reg	
+LatinRef	0	1	2	4	is,i,o,e,us	68	3	issim	alt,clar,long	
+LatinRef	0	1	2	3	is,i,o,e,ae	69	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	is,i,o,us,ae	228	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	is,i,o,us,os	278	3	c	medi,modi,su	
+LatinRef	0	1	2	2	is,i,o,ae,os	181	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,o,ae,orum	80	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,o,ae,arum	71	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,o,os,orum	146	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,o,os,arum	54	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,o,orum,arum	40	3	qu	ali,e,∅	
+LatinRef	0	1	2	4	is,i,e,us,ae	60	3	issim	alt,clar,long	
+LatinRef	0	1	2	2	is,i,e,es,ibus	190	3	ion	leg,pot,reg	
+LatinRef	0	1	2	2	is,i,ae,os,orum	73	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,ae,os,arum	57	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,ae,orum,arum	43	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,i,os,orum,arum	37	3	qu	ali,e,∅	
+LatinRef	0	1	1	3	is,a,um,o,e	97	4	issim	alt,clar,lat,long	
+LatinRef	0	1	2	4	is,a,um,o,e	97	4	issim	alt,clar,lat,long	
+LatinRef	0	1	1	3	is,a,um,o,us	405	4	issim	alt,clar,long,nou	
+LatinRef	0	1	2	4	is,a,um,o,us	405	4	issim	alt,clar,long,nou	
+LatinRef	0	1	1	3	is,a,um,o,ae	364	4	issim	alt,clar,long,nou	
+LatinRef	0	1	2	4	is,a,um,o,ae	364	4	issim	alt,clar,long,nou	
+LatinRef	0	1	2	3	is,a,um,o,am	314	3	issim	alt,long,nou	
+LatinRef	0	1	2	3	is,a,um,o,os	263	3	issim	clar,lat,nou	
+LatinRef	0	1	2	4	is,a,um,e,us	75	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	is,a,um,e,ae	89	3	issim	alt,clar,long	
+LatinRef	0	1	0	3	is,a,um,us,ae	309	5	issim	alt,candid,clar,long,nou	
+LatinRef	0	1	1	3	is,a,um,us,ae	309	5	issim	alt,candid,clar,long,nou	
+LatinRef	0	1	2	6	is,a,um,us,ae	309	5	issim	alt,candid,clar,long,nou	us,issimus,ioribus,ius,i
+LatinRef	0	1	2	3	is,a,um,us,am	269	3	issim	alt,long,nou	
+LatinRef	0	1	2	3	is,a,um,us,as	216	3	s	tu,uer,ui	
+LatinRef	0	1	1	3	is,a,um,ae,am	288	4	t	al,me,or,ui	
+LatinRef	0	1	2	3	is,a,um,ae,am	288	4	t	al,me,or,ui	
+LatinRef	0	1	2	3	is,a,um,ae,as	235	3	s	tu,uer,ui	
+LatinRef	0	1	2	4	is,a,o,e,us	68	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	is,a,o,e,ae	78	3	issim	alt,clar,long	
+LatinRef	0	1	1	3	is,a,o,us,ae	282	4	issim	alt,clar,long,nou	
+LatinRef	0	1	2	4	is,a,o,us,ae	282	4	issim	alt,clar,long,nou	
+LatinRef	0	1	2	3	is,a,o,us,am	244	3	issim	alt,long,nou	
+LatinRef	0	1	2	3	is,a,o,ae,am	267	3	issim	alt,long,nou	
+LatinRef	0	1	1	3	is,a,o,ae,as	226	4	e	ar,aur,∅,sol	
+LatinRef	0	1	2	3	is,a,o,ae,as	226	4	e	ar,aur,∅,sol	
+LatinRef	0	1	2	2	is,a,o,ae,os	209	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,a,o,ae,orum	88	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,a,o,ae,arum	86	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,a,o,os,orum	89	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,a,o,os,arum	57	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,a,o,orum,arum	44	3	qu	ali,e,∅	
+LatinRef	0	1	2	4	is,a,e,us,ae	66	3	issim	alt,clar,long	
+LatinRef	0	1	2	3	is,a,us,ae,am	212	3	issim	alt,long,nou	
+LatinRef	0	1	2	3	is,a,us,ae,as	174	3	s	tu,uer,ui	
+LatinRef	0	1	2	3	is,a,ae,am,as	307	3	ul	fer,membran,pil	
+LatinRef	0	1	2	2	is,a,ae,os,orum	75	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,a,ae,os,arum	62	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,a,ae,orum,arum	47	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,a,os,orum,arum	39	3	qu	ali,e,∅	
+LatinRef	0	1	2	4	is,um,o,e,us	71	3	issim	alt,clar,long	
+LatinRef	0	1	2	3	is,um,o,e,ae	76	3	issim	alt,clar,long	
+LatinRef	0	1	1	3	is,um,o,us,ae	278	4	issim	alt,clar,long,nou	
+LatinRef	0	1	2	4	is,um,o,us,ae	278	4	issim	alt,clar,long,nou	
+LatinRef	0	1	2	3	is,um,o,us,am	242	3	issim	alt,long,nou	
+LatinRef	0	1	2	4	is,um,o,us,os	294	3	c	medi,modi,su	
+LatinRef	0	1	2	3	is,um,o,ae,am	248	3	issim	alt,long,nou	
+LatinRef	0	1	2	4	is,um,e,us,ae	64	3	issim	alt,clar,long	
+LatinRef	0	1	2	2	is,um,e,es,ibus	103	3	ion	leg,pot,reg	
+LatinRef	0	1	2	3	is,um,us,ae,am	203	3	issim	alt,long,nou	
+LatinRef	0	1	2	3	is,um,us,ae,as	167	3	s	tu,uer,ui	
+LatinRef	0	1	2	4	is,o,e,us,ae	58	3	issim	alt,clar,long	
+LatinRef	0	1	2	3	is,o,us,ae,am	191	3	issim	alt,long,nou	
+LatinRef	0	1	2	2	is,o,ae,os,orum	67	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,o,ae,os,arum	53	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,o,ae,orum,arum	41	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,o,os,orum,arum	34	3	qu	ali,e,∅	
+LatinRef	0	1	2	3	is,e,es,em,ibus	250	3	ior	grau,moll,tenu	
+LatinRef	0	1	2	2	is,e,es,em,ibusque	55	3	ior	grau,moll,tenu	
+LatinRef	0	1	2	2	is,e,es,ibus,ibusque	56	3	ior	grau,moll,tenu	
+LatinRef	0	1	2	2	is,e,em,ibus,ibusque	56	3	ior	grau,moll,tenu	
+LatinRef	0	1	2	2	is,ae,os,orum,arum	36	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	is,es,em,ibus,ibusque	54	3	ior	grau,moll,tenu	
+LatinRef	0	1	2	4	i,a,um,o,e	93	3	issim	alt,clar,long	
+LatinRef	0	1	0	3	i,a,um,o,us	382	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	1	3	i,a,um,o,us	382	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	2	4	i,a,um,o,us	382	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	0	3	i,a,um,o,ae	331	7	issim	alt,cert,clar,copios,grat,long,tut	
+LatinRef	0	1	1	3	i,a,um,o,ae	331	7	issim	alt,cert,clar,copios,grat,long,tut	
+LatinRef	0	1	2	4	i,a,um,o,ae	331	7	issim	alt,cert,clar,copios,grat,long,tut	
+LatinRef	0	1	2	4	i,a,um,o,am	301	3	issim	alt,grat,long	
+LatinRef	0	1	2	4	i,a,um,o,os	255	3	c	∅,medi,un	
+LatinRef	0	1	2	4	i,a,um,e,us	78	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	i,a,um,e,ae	86	3	issim	alt,clar,long	
+LatinRef	0	1	0	3	i,a,um,us,ae	296	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	1	3	i,a,um,us,ae	296	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	2	4	i,a,um,us,ae	296	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	1	3	i,a,um,us,am	263	4	t	al,me,∅,tu	
+LatinRef	0	1	2	4	i,a,um,us,am	263	4	t	al,me,∅,tu	
+LatinRef	0	1	0	3	i,a,um,ae,am	265	5	t	al,me,or,tu,ui	
+LatinRef	0	1	1	3	i,a,um,ae,am	265	5	t	al,me,or,tu,ui	
+LatinRef	0	1	2	4	i,a,um,ae,am	265	5	t	al,me,or,tu,ui	
+LatinRef	0	1	2	3	i,a,um,ae,as	207	3	s	or,tu,ui	
+LatinRef	0	1	2	4	i,a,um,ae,os	207	3	issim	cert,clar,tut	
+LatinRef	0	1	2	3	i,a,um,am,as	189	3	t	me,or,tu	
+LatinRef	0	1	2	4	i,a,o,e,us	72	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	i,a,o,e,ae	76	3	issim	alt,clar,long	
+LatinRef	0	1	0	3	i,a,o,us,ae	266	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	1	3	i,a,o,us,ae	266	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	2	4	i,a,o,us,ae	266	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	2	4	i,a,o,us,am	242	3	issim	alt,grat,long	
+LatinRef	0	1	2	4	i,a,o,ae,am	246	3	issim	alt,grat,long	
+LatinRef	0	1	2	4	i,a,o,ae,os	193	3	issim	cert,clar,tut	
+LatinRef	0	1	2	2	i,a,o,ae,orum	79	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	i,a,o,ae,arum	73	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	i,a,o,os,orum	82	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	i,a,o,os,arum	54	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	i,a,o,orum,arum	40	3	qu	ali,e,∅	
+LatinRef	0	1	2	4	i,a,e,us,ae	69	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	i,a,us,ae,am	208	3	issim	alt,grat,long	
+LatinRef	0	1	2	3	i,a,ae,am,as	181	3	t	me,or,tu	
+LatinRef	0	1	2	2	i,a,ae,os,orum	72	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	i,a,ae,os,arum	56	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	i,a,ae,orum,arum	43	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	i,a,os,orum,arum	36	3	qu	ali,e,∅	
+LatinRef	0	1	2	4	i,um,o,e,us	74	3	issim	alt,clar,long	
+LatinRef	0	1	2	3	i,um,o,e,ae	73	3	issim	alt,clar,long	
+LatinRef	0	1	0	3	i,um,o,us,ae	260	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	1	3	i,um,o,us,ae	260	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	2	4	i,um,o,us,ae	260	5	issim	alt,cert,clar,grat,long	
+LatinRef	0	1	2	4	i,um,o,us,am	243	3	issim	alt,grat,long	
+LatinRef	0	1	0	3	i,um,o,us,os	298	5	c	medi,modi,su,suc,un	
+LatinRef	0	1	1	3	i,um,o,us,os	298	5	c	medi,modi,su,suc,un	
+LatinRef	0	1	2	4	i,um,o,us,os	298	5	c	medi,modi,su,suc,un	
+LatinRef	0	1	2	3	i,um,o,ae,am	236	3	issim	alt,grat,long	
+LatinRef	0	1	2	3	i,um,o,ae,os	185	3	issim	cert,clar,tut	
+LatinRef	0	1	2	4	i,um,e,us,ae	65	3	issim	alt,clar,long	
+LatinRef	0	1	2	2	i,um,e,es,ibus	85	3	ion	leg,pot,reg	
+LatinRef	0	1	2	4	i,um,us,ae,am	203	3	issim	alt,grat,long	
+LatinRef	0	1	2	3	i,um,ae,am,as	168	3	t	me,or,tu	
+LatinRef	0	1	2	4	i,o,e,us,ae	60	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	i,o,us,ae,am	189	3	issim	alt,grat,long	
+LatinRef	0	1	2	2	i,o,ae,os,orum	64	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	i,o,ae,os,arum	51	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	i,o,ae,orum,arum	38	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	i,ae,os,orum,arum	35	3	qu	ali,e,∅	
+LatinRef	0	1	2	4	a,um,o,e,us	79	3	issim	alt,clar,long	
+LatinRef	0	1	2	4	a,um,o,e,ae	83	3	issim	alt,clar,long	
+LatinRef	0	1	0	3	a,um,o,us,ae	324	7	issim	alt,ampl,cert,clar,grat,long,nou	
+LatinRef	0	1	1	3	a,um,o,us,ae	324	7	issim	alt,ampl,cert,clar,grat,long,nou	
+LatinRef	0	1	2	6	a,um,o,us,ae	324	7	issim	alt,ampl,cert,clar,grat,long,nou	us,issimus,ioribus,ius,ior
+LatinRef	0	1	1	3	a,um,o,us,am	294	4	issim	alt,grat,long,nou	
+LatinRef	0	1	2	4	a,um,o,us,am	294	4	issim	alt,grat,long,nou	
+LatinRef	0	1	2	3	a,um,o,us,as	227	3	issim	dur,grat,nou	
+LatinRef	0	1	1	3	a,um,o,us,os	247	4	issim	ampl,cert,clar,nou	
+LatinRef	0	1	2	4	a,um,o,us,os	247	4	issim	ampl,cert,clar,nou	
+LatinRef	0	1	2	2	a,um,o,us,u	59	3	act	∅,i,t	
+LatinRef	0	1	1	3	a,um,o,ae,am	293	4	issim	alt,grat,long,nou	
+LatinRef	0	1	2	4	a,um,o,ae,am	293	4	issim	alt,grat,long,nou	
+LatinRef	0	1	0	3	a,um,o,ae,os	211	5	issim	ampl,cert,clar,nou,tut	
+LatinRef	0	1	1	3	a,um,o,ae,os	211	5	issim	ampl,cert,clar,nou,tut	
+LatinRef	0	1	2	4	a,um,o,ae,os	211	5	issim	ampl,cert,clar,nou,tut	
+LatinRef	0	1	1	3	a,um,e,us,ae	73	4	issim	alt,apt,clar,long	
+LatinRef	0	1	2	4	a,um,e,us,ae	73	4	issim	alt,apt,clar,long	
+LatinRef	0	1	2	4	a,um,e,us,am	73	3	issim	alt,apt,long	
+LatinRef	0	1	2	4	a,um,e,ae,am	81	3	issim	alt,apt,long	
+LatinRef	0	1	0	3	a,um,us,ae,am	253	5	issim	alt,apt,grat,long,nou	
+LatinRef	0	1	1	3	a,um,us,ae,am	253	5	issim	alt,apt,grat,long,nou	
+LatinRef	0	1	2	4	a,um,us,ae,am	253	5	issim	alt,apt,grat,long,nou	
+LatinRef	0	1	2	3	a,um,us,ae,as	196	3	s	tu,uer,ui	
+LatinRef	0	1	1	3	a,um,us,ae,os	196	4	issim	ampl,cert,clar,nou	
+LatinRef	0	1	2	4	a,um,us,ae,os	196	4	issim	ampl,cert,clar,nou	
+LatinRef	0	1	2	3	a,um,ae,am,as	214	3	t	me,or,tu	
+LatinRef	0	1	2	4	a,o,e,us,ae	65	3	issim	alt,clar,long	
+LatinRef	0	1	1	3	a,o,us,ae,am	226	4	issim	alt,grat,long,nou	
+LatinRef	0	1	2	4	a,o,us,ae,am	226	4	issim	alt,grat,long,nou	
+LatinRef	0	1	1	3	a,o,us,ae,os	180	4	issim	ampl,cert,clar,nou	
+LatinRef	0	1	2	4	a,o,us,ae,os	180	4	issim	ampl,cert,clar,nou	
+LatinRef	0	1	2	2	a,o,ae,os,orum	65	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	a,o,ae,os,arum	53	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	a,o,ae,orum,arum	41	3	qu	ali,e,∅	
+LatinRef	0	1	2	2	a,o,os,orum,arum	34	3	qu	ali,e,∅	
+LatinRef	0	1	2	4	a,e,us,ae,am	63	3	issim	alt,apt,long	
+LatinRef	0	1	2	2	a,ae,os,orum,arum	35	3	qu	ali,e,∅	
+LatinRef	0	1	2	4	um,o,e,us,ae	61	3	issim	alt,clar,long	
+LatinRef	0	1	1	3	um,o,us,ae,am	223	4	issim	alt,grat,long,nou	
+LatinRef	0	1	2	4	um,o,us,ae,am	223	4	issim	alt,grat,long,nou	
+LatinRef	0	1	1	3	um,o,us,ae,os	178	4	issim	ampl,cert,clar,nou	
+LatinRef	0	1	2	4	um,o,us,ae,os	178	4	issim	ampl,cert,clar,nou	
+LatinRef	0	1	2	4	um,e,us,ae,am	61	3	issim	alt,apt,long	
+LatinRef	0	1	2	3	e,es,em,ibus,esque	110	3	ior	breu,grau,tenu	
+LatinRef	0	1	2	2	e,es,em,ibus,ibusque	58	3	ior	grau,moll,tenu	
+LatinAll	0	0	0	3	i,is,a,um,o	543	5	at	d,gran,liber,sicc,uenen	
+LatinAll	0	0	1	3	i,is,a,um,o	543	5	at	d,gran,liber,sicc,uenen	
+LatinAll	0	0	2	4	i,is,a,um,o	543	5	at	d,gran,liber,sicc,uenen	
+LatinAll	0	0	2	4	i,is,a,um,e	168	3	at	d,liber,uoc	
+LatinAll	0	0	1	3	i,is,a,um,us	409	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	i,is,a,um,us	409	4	issim	alt,clar,long,nou	
+LatinAll	0	0	1	3	i,is,a,um,ae	353	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	i,is,a,um,ae	353	4	issim	alt,clar,long,nou	
+LatinAll	0	0	1	3	i,is,a,um,am	316	4	t	al,me,or,ui	
+LatinAll	0	0	2	3	i,is,a,um,am	316	4	t	al,me,or,ui	
+LatinAll	0	0	2	3	i,is,a,um,as	255	3	en	ali,d,ser	
+LatinAll	0	0	2	3	i,is,a,um,umque	122	3	at	d,gran,sicc	
+LatinAll	0	0	2	4	i,is,a,o,e	114	3	issim	alt,clar,long	
+LatinAll	0	0	1	3	i,is,a,o,us	368	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	i,is,a,o,us	368	4	issim	alt,clar,long,nou	
+LatinAll	0	0	1	3	i,is,a,o,ae	328	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	i,is,a,o,ae	328	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	3	i,is,a,o,am	300	3	issim	alt,long,nou	
+LatinAll	0	0	2	3	i,is,a,o,os	281	3	in	can,lat,qu	
+LatinAll	0	0	2	3	i,is,a,o,umque	111	3	at	d,gran,sicc	
+LatinAll	0	0	2	4	i,is,a,e,us	94	3	issim	alt,clar,long	
+LatinAll	0	0	2	4	i,is,a,e,ae	102	3	issim	alt,clar,long	
+LatinAll	0	0	1	3	i,is,a,us,ae	295	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	i,is,a,us,ae	295	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	3	i,is,a,us,am	257	3	issim	alt,long,nou	
+LatinAll	0	0	1	3	i,is,a,ae,am	278	4	issim	alt,frigid,long,nou	
+LatinAll	0	0	2	4	i,is,a,ae,am	278	4	issim	alt,frigid,long,nou	
+LatinAll	0	0	2	3	i,is,a,ae,as	228	3	t	me,or,ui	
+LatinAll	0	0	1	3	i,is,a,ae,os	237	4	issim	clar,frigid,nou,pauc	
+LatinAll	0	0	2	4	i,is,a,ae,os	237	4	issim	clar,frigid,nou,pauc	
+LatinAll	0	0	2	3	i,is,a,am,as	211	3	t	me,or,ui	
+LatinAll	0	0	2	4	i,is,um,o,e	122	3	issim	alt,clar,long	
+LatinAll	0	0	1	3	i,is,um,o,us	450	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	i,is,um,o,us	450	4	issim	alt,clar,long,nou	
+LatinAll	0	0	1	3	i,is,um,o,ae	312	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	i,is,um,o,ae	312	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	3	i,is,um,o,am	290	3	at	d,s,sicc	
+LatinAll	0	0	2	3	i,is,um,o,os	357	3	c	medi,modi,su	
+LatinAll	0	0	2	3	i,is,um,o,umque	129	3	at	d,gran,sicc	
+LatinAll	0	0	2	4	i,is,um,e,us	103	3	issim	alt,clar,long	
+LatinAll	0	0	2	3	i,is,um,e,ae	95	3	issim	alt,clar,long	
+LatinAll	0	0	2	2	i,is,um,e,es	114	3	ion	leg,pot,reg	
+LatinAll	0	0	2	2	i,is,um,e,ibus	125	3	ion	leg,pot,reg	
+LatinAll	0	0	1	3	i,is,um,us,ae	281	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	i,is,um,us,ae	281	4	issim	alt,clar,long,nou	
+LatinAll	0	0	1	3	i,is,um,us,am	254	4	u	ann,s,t,ui	
+LatinAll	0	0	2	4	i,is,um,us,am	254	4	u	ann,s,t,ui	
+LatinAll	0	0	2	3	i,is,um,us,os	332	3	c	medi,modi,su	
+LatinAll	0	0	1	3	i,is,um,ae,am	251	4	t	al,me,or,ui	
+LatinAll	0	0	2	3	i,is,um,ae,am	251	4	t	al,me,or,ui	
+LatinAll	0	0	2	3	i,is,um,ae,as	203	3	t	me,or,ui	
+LatinAll	0	0	2	3	i,is,um,am,as	189	3	t	me,or,ui	
+LatinAll	0	0	2	2	i,is,um,es,ibus	103	3	ion	leg,pot,reg	
+LatinAll	0	0	2	4	i,is,o,e,us	91	3	issim	alt,clar,long	
+LatinAll	0	0	2	3	i,is,o,e,ae	83	3	issim	alt,clar,long	
+LatinAll	0	0	2	2	i,is,o,e,em	39	3	al	qu,s,t	
+LatinAll	0	0	1	3	i,is,o,us,ae	260	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	i,is,o,us,ae	260	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	3	i,is,o,us,am	234	3	issim	alt,long,nou	
+LatinAll	0	0	2	3	i,is,o,us,os	326	3	c	medi,modi,su	
+LatinAll	0	0	2	3	i,is,o,ae,am	237	3	issim	alt,long,nou	
+LatinAll	0	0	2	3	i,is,o,am,as	193	3	t	dic,me,or	
+LatinAll	0	0	2	4	i,is,e,us,ae	77	3	issim	alt,clar,long	
+LatinAll	0	0	2	2	i,is,e,es,ibus	219	3	ion	leg,pot,reg	
+LatinAll	0	0	2	3	i,is,us,ae,am	201	3	issim	alt,long,nou	
+LatinAll	0	0	2	3	i,is,ae,am,as	185	3	t	me,or,ui	
+LatinAll	0	0	2	4	i,a,um,o,e	124	3	issim	alt,clar,long	
+LatinAll	0	0	0	3	i,a,um,o,us	436	7	issim	alt,antiqu,cert,clar,grat,long,nou	
+LatinAll	0	0	1	3	i,a,um,o,us	436	7	issim	alt,antiqu,cert,clar,grat,long,nou	
+LatinAll	0	0	2	4	i,a,um,o,us	436	7	issim	alt,antiqu,cert,clar,grat,long,nou	
+LatinAll	0	0	0	3	i,a,um,o,ae	365	8	issim	alt,cert,clar,copios,grat,long,nou,tut	
+LatinAll	0	0	1	3	i,a,um,o,ae	365	8	issim	alt,cert,clar,copios,grat,long,nou,tut	
+LatinAll	0	0	2	4	i,a,um,o,ae	365	8	issim	alt,cert,clar,copios,grat,long,nou,tut	
+LatinAll	0	0	1	3	i,a,um,o,am	346	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	4	i,a,um,o,am	346	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	3	i,a,um,o,as	264	3	issim	grat,nou,uetust	
+LatinAll	0	0	1	3	i,a,um,o,os	299	4	issim	cert,clar,nou,tut	
+LatinAll	0	0	2	4	i,a,um,o,os	299	4	issim	cert,clar,nou,tut	
+LatinAll	0	0	2	3	i,a,um,o,orum	197	3	at	gran,sign,uenen	
+LatinAll	0	0	2	3	i,a,um,o,umque	133	3	at	d,gran,sicc	
+LatinAll	0	0	2	4	i,a,um,e,us	111	3	issim	alt,clar,long	
+LatinAll	0	0	2	4	i,a,um,e,ae	109	3	issim	alt,clar,long	
+LatinAll	0	0	0	3	i,a,um,us,ae	338	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	0	1	3	i,a,um,us,ae	338	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	0	2	4	i,a,um,us,ae	338	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	0	0	3	i,a,um,us,am	307	5	issim	alt,grat,long,nou,plen	
+LatinAll	0	0	1	3	i,a,um,us,am	307	5	issim	alt,grat,long,nou,plen	
+LatinAll	0	0	2	6	i,a,um,us,am	307	5	issim	alt,grat,long,nou,plen	us,issimus,ioribus,ius,ior
+LatinAll	0	0	2	3	i,a,um,us,os	286	3	issim	cert,clar,nou	
+LatinAll	0	0	0	3	i,a,um,ae,am	301	6	t	al,me,oper,or,tu,ui	
+LatinAll	0	0	1	3	i,a,um,ae,am	301	6	t	al,me,oper,or,tu,ui	
+LatinAll	0	0	2	4	i,a,um,ae,am	301	6	t	al,me,oper,or,tu,ui	
+LatinAll	0	0	1	3	i,a,um,ae,as	229	4	t	me,or,tu,ui	
+LatinAll	0	0	2	3	i,a,um,ae,as	229	4	t	me,or,tu,ui	
+LatinAll	0	0	1	3	i,a,um,ae,os	239	4	issim	cert,clar,nou,tut	
+LatinAll	0	0	2	4	i,a,um,ae,os	239	4	issim	cert,clar,nou,tut	
+LatinAll	0	0	1	3	i,a,um,am,as	218	4	t	me,or,tu,ui	
+LatinAll	0	0	2	3	i,a,um,am,as	218	4	t	me,or,tu,ui	
+LatinAll	0	0	2	4	i,a,o,e,us	97	3	issim	alt,clar,long	
+LatinAll	0	0	2	4	i,a,o,e,ae	92	3	issim	alt,clar,long	
+LatinAll	0	0	0	3	i,a,o,us,ae	301	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	0	1	3	i,a,o,us,ae	301	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	0	2	4	i,a,o,us,ae	301	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	0	1	3	i,a,o,us,am	276	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	4	i,a,o,us,am	276	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	3	i,a,o,us,os	261	3	issim	cert,clar,nou	
+LatinAll	0	0	1	3	i,a,o,ae,am	279	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	4	i,a,o,ae,am	279	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	3	i,a,o,ae,as	219	3	t	me,or,tu	
+LatinAll	0	0	1	3	i,a,o,ae,os	221	4	issim	cert,clar,nou,tut	
+LatinAll	0	0	2	4	i,a,o,ae,os	221	4	issim	cert,clar,nou,tut	
+LatinAll	0	0	2	3	i,a,o,am,as	214	3	t	me,or,tu	
+LatinAll	0	0	2	4	i,a,e,us,ae	87	3	issim	alt,clar,long	
+LatinAll	0	0	1	3	i,a,us,ae,am	239	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	4	i,a,us,ae,am	239	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	3	i,a,us,ae,os	203	3	issim	cert,clar,nou	
+LatinAll	0	0	1	3	i,a,ae,am,as	206	4	t	me,or,tu,ui	
+LatinAll	0	0	2	3	i,a,ae,am,as	206	4	t	me,or,tu,ui	
+LatinAll	0	0	2	4	i,um,o,e,us	106	3	issim	alt,clar,long	
+LatinAll	0	0	2	3	i,um,o,e,ae	89	3	issim	alt,clar,long	
+LatinAll	0	0	0	3	i,um,o,us,ae	295	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	0	1	3	i,um,o,us,ae	295	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	0	2	4	i,um,o,us,ae	295	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	0	1	3	i,um,o,us,am	277	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	4	i,um,o,us,am	277	4	issim	alt,grat,long,nou	
+LatinAll	0	0	0	3	i,um,o,us,os	353	5	c	medi,modi,su,suc,un	
+LatinAll	0	0	1	3	i,um,o,us,os	353	5	c	medi,modi,su,suc,un	
+LatinAll	0	0	2	3	i,um,o,us,os	353	5	c	medi,modi,su,suc,un	
+LatinAll	0	0	1	3	i,um,o,ae,am	268	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	3	i,um,o,ae,am	268	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	3	i,um,o,ae,as	210	3	t	me,or,tu	
+LatinAll	0	0	1	3	i,um,o,ae,os	214	4	issim	cert,clar,nou,tut	
+LatinAll	0	0	2	3	i,um,o,ae,os	214	4	issim	cert,clar,nou,tut	
+LatinAll	0	0	2	3	i,um,o,am,as	204	3	t	me,or,tu	
+LatinAll	0	0	2	4	i,um,e,us,ae	84	3	issim	alt,clar,long	
+LatinAll	0	0	2	2	i,um,e,es,ibus	99	3	ion	leg,pot,reg	
+LatinAll	0	0	1	3	i,um,us,ae,am	233	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	4	i,um,us,ae,am	233	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	3	i,um,us,ae,os	203	3	issim	cert,clar,nou	
+LatinAll	0	0	1	3	i,um,ae,am,as	189	4	t	me,or,tu,ui	
+LatinAll	0	0	2	3	i,um,ae,am,as	189	4	t	me,or,tu,ui	
+LatinAll	0	0	2	4	i,o,e,us,ae	74	3	issim	alt,clar,long	
+LatinAll	0	0	1	3	i,o,us,ae,am	213	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	4	i,o,us,ae,am	213	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	3	i,o,us,ae,os	189	3	issim	cert,clar,nou	
+LatinAll	0	0	2	3	i,o,ae,am,as	184	3	t	me,or,tu	
+LatinAll	0	0	1	3	is,a,um,o,e	126	4	issim	alt,clar,lat,long	
+LatinAll	0	0	2	4	is,a,um,o,e	126	4	issim	alt,clar,lat,long	
+LatinAll	0	0	1	3	is,a,um,o,us	449	4	at	mut,nud,seru,sicc	
+LatinAll	0	0	2	4	is,a,um,o,us	449	4	at	mut,nud,seru,sicc	
+LatinAll	0	0	1	3	is,a,um,o,ae	386	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	is,a,um,o,ae	386	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	3	is,a,um,o,am	345	3	issim	alt,long,nou	
+LatinAll	0	0	2	3	is,a,um,o,os	297	3	issim	clar,lat,nou	
+LatinAll	0	0	1	3	is,a,um,o,umque	128	4	at	d,gran,seru,sicc	
+LatinAll	0	0	2	4	is,a,um,o,umque	128	4	at	d,gran,seru,sicc	
+LatinAll	0	0	2	4	is,a,um,e,us	105	3	issim	alt,clar,long	
+LatinAll	0	0	2	4	is,a,um,e,ae	107	3	issim	alt,clar,long	
+LatinAll	0	0	0	3	is,a,um,us,ae	343	5	issim	alt,candid,clar,long,nou	
+LatinAll	0	0	1	3	is,a,um,us,ae	343	5	issim	alt,candid,clar,long,nou	
+LatinAll	0	0	2	6	is,a,um,us,ae	343	5	issim	alt,candid,clar,long,nou	us,issimus,ioribus,ius,i
+LatinAll	0	0	2	3	is,a,um,us,am	301	3	issim	alt,long,nou	
+LatinAll	0	0	2	3	is,a,um,us,as	236	3	s	tu,uer,ui	
+LatinAll	0	0	1	3	is,a,um,ae,am	311	4	t	al,me,or,ui	
+LatinAll	0	0	2	3	is,a,um,ae,am	311	4	t	al,me,or,ui	
+LatinAll	0	0	2	3	is,a,um,ae,as	251	3	s	tu,uer,ui	
+LatinAll	0	0	2	3	is,a,um,am,as	233	3	t	me,or,ui	
+LatinAll	0	0	2	4	is,a,o,e,us	92	3	issim	alt,clar,long	
+LatinAll	0	0	2	4	is,a,o,e,ae	94	3	issim	alt,clar,long	
+LatinAll	0	0	1	3	is,a,o,us,ae	312	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	is,a,o,us,ae	312	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	3	is,a,o,us,am	271	3	issim	alt,long,nou	
+LatinAll	0	0	2	3	is,a,o,ae,am	287	3	issim	alt,long,nou	
+LatinAll	0	0	2	3	is,a,o,ae,as	244	3	e	ar,aur,sol	
+LatinAll	0	0	2	4	is,a,e,us,ae	83	3	issim	alt,clar,long	
+LatinAll	0	0	2	3	is,a,us,ae,am	238	3	issim	alt,long,nou	
+LatinAll	0	0	2	2	is,a,us,ae,as	196	3	s	tu,uer,ui	
+LatinAll	0	0	2	3	is,a,ae,am,as	353	3	t	me,or,ui	
+LatinAll	0	0	2	4	is,um,o,e,us	98	3	issim	alt,clar,long	
+LatinAll	0	0	2	3	is,um,o,e,ae	92	3	issim	alt,clar,long	
+LatinAll	0	0	1	3	is,um,o,us,ae	307	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	4	is,um,o,us,ae	307	4	issim	alt,clar,long,nou	
+LatinAll	0	0	2	3	is,um,o,us,am	269	3	issim	alt,long,nou	
+LatinAll	0	0	2	3	is,um,o,us,os	340	3	c	medi,modi,su	
+LatinAll	0	0	2	3	is,um,o,ae,am	268	3	issim	alt,long,nou	
+LatinAll	0	0	2	4	is,um,e,us,ae	82	3	issim	alt,clar,long	
+LatinAll	0	0	2	2	is,um,e,es,ibus	113	3	ion	leg,pot,reg	
+LatinAll	0	0	2	3	is,um,us,ae,am	225	3	issim	alt,long,nou	
+LatinAll	0	0	2	2	is,um,us,ae,as	184	3	s	tu,uer,ui	
+LatinAll	0	0	2	3	is,um,ae,am,as	201	3	t	me,or,ui	
+LatinAll	0	0	2	4	is,o,e,us,ae	73	3	issim	alt,clar,long	
+LatinAll	0	0	2	3	is,o,us,ae,am	207	3	issim	alt,long,nou	
+LatinAll	0	0	2	3	is,e,es,em,ibus	280	3	ior	grau,moll,tenu	
+LatinAll	0	0	2	2	is,e,es,em,ibusque	57	3	ior	grau,moll,tenu	
+LatinAll	0	0	2	2	is,e,es,ibus,ibusque	56	3	ior	grau,moll,tenu	
+LatinAll	0	0	2	2	is,e,em,ibus,ibusque	57	3	ior	grau,moll,tenu	
+LatinAll	0	0	2	2	is,es,em,ibus,ibusque	56	3	ior	grau,moll,tenu	
+LatinAll	0	0	2	4	a,um,o,e,us	110	3	issim	alt,clar,long	
+LatinAll	0	0	2	4	a,um,o,e,ae	101	3	issim	alt,clar,long	
+LatinAll	0	0	0	3	a,um,o,us,ae	356	7	issim	alt,ampl,cert,clar,grat,long,nou	
+LatinAll	0	0	1	3	a,um,o,us,ae	356	7	issim	alt,ampl,cert,clar,grat,long,nou	
+LatinAll	0	0	2	6	a,um,o,us,ae	356	7	issim	alt,ampl,cert,clar,grat,long,nou	us,issimus,ioribus,ius,ior
+LatinAll	0	0	1	3	a,um,o,us,am	322	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	4	a,um,o,us,am	322	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	3	a,um,o,us,as	251	3	issim	dur,grat,nou	
+LatinAll	0	0	1	3	a,um,o,us,os	283	4	issim	ampl,cert,clar,nou	
+LatinAll	0	0	2	4	a,um,o,us,os	283	4	issim	ampl,cert,clar,nou	
+LatinAll	0	0	1	3	a,um,o,ae,am	314	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	4	a,um,o,ae,am	314	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	3	a,um,o,ae,as	244	3	s	or,tu,uer	
+LatinAll	0	0	0	3	a,um,o,ae,os	237	5	issim	ampl,cert,clar,nou,tut	
+LatinAll	0	0	1	3	a,um,o,ae,os	237	5	issim	ampl,cert,clar,nou,tut	
+LatinAll	0	0	2	4	a,um,o,ae,os	237	5	issim	ampl,cert,clar,nou,tut	
+LatinAll	0	0	2	3	a,um,o,am,as	236	3	t	me,or,tu	
+LatinAll	0	0	1	3	a,um,e,us,ae	96	4	issim	alt,apt,clar,long	
+LatinAll	0	0	2	4	a,um,e,us,ae	96	4	issim	alt,apt,clar,long	
+LatinAll	0	0	2	4	a,um,e,us,am	101	3	issim	alt,apt,long	
+LatinAll	0	0	2	4	a,um,e,ae,am	99	3	issim	alt,apt,long	
+LatinAll	0	0	0	3	a,um,us,ae,am	279	5	issim	alt,apt,grat,long,nou	
+LatinAll	0	0	1	3	a,um,us,ae,am	279	5	issim	alt,apt,grat,long,nou	
+LatinAll	0	0	2	4	a,um,us,ae,am	279	5	issim	alt,apt,grat,long,nou	
+LatinAll	0	0	2	2	a,um,us,ae,as	211	3	s	tu,uer,ui	
+LatinAll	0	0	1	3	a,um,us,ae,os	222	4	issim	ampl,cert,clar,nou	
+LatinAll	0	0	2	4	a,um,us,ae,os	222	4	issim	ampl,cert,clar,nou	
+LatinAll	0	0	1	3	a,um,ae,am,as	231	4	t	me,or,tu,ui	
+LatinAll	0	0	2	3	a,um,ae,am,as	231	4	t	me,or,tu,ui	
+LatinAll	0	0	2	4	a,o,e,us,ae	81	3	issim	alt,clar,long	
+LatinAll	0	0	1	3	a,o,us,ae,am	244	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	4	a,o,us,ae,am	244	4	issim	alt,grat,long,nou	
+LatinAll	0	0	1	3	a,o,us,ae,os	203	4	issim	ampl,cert,clar,nou	
+LatinAll	0	0	2	4	a,o,us,ae,os	203	4	issim	ampl,cert,clar,nou	
+LatinAll	0	0	2	3	a,o,ae,am,as	214	3	t	me,or,tu	
+LatinAll	0	0	2	4	a,e,us,ae,am	79	3	issim	alt,apt,long	
+LatinAll	0	0	2	4	um,o,e,us,ae	78	3	issim	alt,clar,long	
+LatinAll	0	0	1	3	um,o,us,ae,am	240	4	issim	alt,grat,long,nou	
+LatinAll	0	0	2	4	um,o,us,ae,am	240	4	issim	alt,grat,long,nou	
+LatinAll	0	0	1	3	um,o,us,ae,os	203	4	issim	ampl,cert,clar,nou	
+LatinAll	0	0	2	4	um,o,us,ae,os	203	4	issim	ampl,cert,clar,nou	
+LatinAll	0	0	2	3	um,o,ae,am,as	200	3	t	me,or,tu	
+LatinAll	0	0	2	4	um,e,us,ae,am	76	3	issim	alt,apt,long	
+LatinAll	0	0	2	6	s,t,tis,tur,mus	34	3	bi	da,habe,uide	t,bit,bant,bat,nt
+LatinAll	0	0	2	4	e,it,at,unt,et	46	3	er	descend,occid,ostend	
+LatinAll	0	0	2	3	e,es,em,ibus,esque	118	3	ior	breu,grau,tenu	
+LatinAll	0	0	2	2	e,es,em,ibus,ibusque	61	3	ior	grau,moll,tenu	
+LatinAll	0	0	2	2	it,at,ere,ant,enda	45	3	uc	ed,perd,prod	
+LatinAll	0	1	2	5	∅,i,is,a,um	132	3	at	d,liber,par	
+LatinAll	0	1	2	6	∅,i,is,um,o	108	3	at	d,liber,s	∅,at,ata,atum,atus
+LatinAll	0	1	2	3	∅,i,is,e,em	88	3	ent	d,l,sed	
+LatinAll	0	1	2	6	∅,i,is,es,em	84	3	ent	d,par,sed	∅,ent,are,at,et
+LatinAll	0	1	2	4	∅,i,is,es,ibus	71	3	ent	par,sed,uir	
+LatinAll	0	1	2	5	∅,i,a,um,o	125	3	at	d,liber,uiti	
+LatinAll	0	1	2	5	∅,is,a,o,e	41	3	at	d,leu,liber	
+LatinAll	0	1	2	6	∅,t,tur,nt,ntur	71	3	re	da,tene,uide	∅,re,bant,bantur,ns
+LatinAll	0	1	0	3	i,is,a,um,o	544	5	at	d,gran,liber,sicc,uenen	
+LatinAll	0	1	1	3	i,is,a,um,o	544	5	at	d,gran,liber,sicc,uenen	
+LatinAll	0	1	2	4	i,is,a,um,o	544	5	at	d,gran,liber,sicc,uenen	
+LatinAll	0	1	2	4	i,is,a,um,e	169	3	at	d,liber,uoc	
+LatinAll	0	1	1	3	i,is,a,um,us	410	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	i,is,a,um,us	410	4	issim	alt,clar,long,nou	
+LatinAll	0	1	1	3	i,is,a,um,ae	354	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	i,is,a,um,ae	354	4	issim	alt,clar,long,nou	
+LatinAll	0	1	0	3	i,is,a,um,am	317	5	t	al,me,or,∅,ui	
+LatinAll	0	1	1	3	i,is,a,um,am	317	5	t	al,me,or,∅,ui	
+LatinAll	0	1	2	3	i,is,a,um,am	317	5	t	al,me,or,∅,ui	
+LatinAll	0	1	2	4	i,is,a,um,as	256	3	en	ali,d,ser	
+LatinAll	0	1	2	3	i,is,a,um,umque	123	3	at	d,gran,sicc	
+LatinAll	0	1	2	4	i,is,a,o,e	115	3	issim	alt,clar,long	
+LatinAll	0	1	1	3	i,is,a,o,us	369	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	i,is,a,o,us	369	4	issim	alt,clar,long,nou	
+LatinAll	0	1	1	3	i,is,a,o,ae	329	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	i,is,a,o,ae	329	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	3	i,is,a,o,am	301	3	e	aur,d,∅	
+LatinAll	0	1	2	3	i,is,a,o,os	282	3	in	can,lat,qu	
+LatinAll	0	1	2	2	i,is,a,o,orum	201	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,is,a,o,arum	88	3	qu	ali,e,∅	
+LatinAll	0	1	2	3	i,is,a,o,umque	112	3	at	d,gran,sicc	
+LatinAll	0	1	2	4	i,is,a,e,us	95	3	issim	alt,clar,long	
+LatinAll	0	1	2	4	i,is,a,e,ae	103	3	issim	alt,clar,long	
+LatinAll	0	1	1	3	i,is,a,us,ae	296	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	i,is,a,us,ae	296	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	3	i,is,a,us,am	258	3	issim	alt,long,nou	
+LatinAll	0	1	1	3	i,is,a,ae,am	279	4	issim	alt,frigid,long,nou	
+LatinAll	0	1	2	4	i,is,a,ae,am	279	4	issim	alt,frigid,long,nou	
+LatinAll	0	1	2	3	i,is,a,ae,as	229	3	t	me,or,ui	
+LatinAll	0	1	1	3	i,is,a,ae,os	238	4	issim	clar,frigid,nou,pauc	
+LatinAll	0	1	2	4	i,is,a,ae,os	238	4	issim	clar,frigid,nou,pauc	
+LatinAll	0	1	2	2	i,is,a,ae,orum	112	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,is,a,ae,arum	99	3	qu	ali,e,∅	
+LatinAll	0	1	2	3	i,is,a,am,as	212	3	t	me,or,ui	
+LatinAll	0	1	2	2	i,is,a,os,orum	134	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,is,a,os,arum	68	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,is,a,orum,arum	55	3	qu	ali,e,∅	
+LatinAll	0	1	2	4	i,is,um,o,e	123	3	issim	alt,clar,long	
+LatinAll	0	1	1	3	i,is,um,o,us	451	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	i,is,um,o,us	451	4	issim	alt,clar,long,nou	
+LatinAll	0	1	1	3	i,is,um,o,ae	313	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	i,is,um,o,ae	313	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	i,is,um,o,am	291	3	at	d,s,sicc	
+LatinAll	0	1	1	3	i,is,um,o,os	358	4	c	∅,medi,modi,su	
+LatinAll	0	1	2	4	i,is,um,o,os	358	4	c	∅,medi,modi,su	
+LatinAll	0	1	2	3	i,is,um,o,umque	130	3	at	d,gran,sicc	
+LatinAll	0	1	2	4	i,is,um,e,us	104	3	issim	alt,clar,long	
+LatinAll	0	1	2	3	i,is,um,e,ae	96	3	issim	alt,clar,long	
+LatinAll	0	1	2	2	i,is,um,e,es	115	3	ion	leg,pot,reg	
+LatinAll	0	1	2	2	i,is,um,e,ibus	126	3	ion	leg,pot,reg	
+LatinAll	0	1	1	3	i,is,um,us,ae	282	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	i,is,um,us,ae	282	4	issim	alt,clar,long,nou	
+LatinAll	0	1	1	3	i,is,um,us,am	255	4	u	ann,s,t,ui	
+LatinAll	0	1	2	4	i,is,um,us,am	255	4	u	ann,s,t,ui	
+LatinAll	0	1	2	4	i,is,um,us,os	333	3	c	medi,modi,su	
+LatinAll	0	1	1	3	i,is,um,ae,am	252	4	t	al,me,or,ui	
+LatinAll	0	1	2	3	i,is,um,ae,am	252	4	t	al,me,or,ui	
+LatinAll	0	1	2	3	i,is,um,ae,as	204	3	t	me,or,ui	
+LatinAll	0	1	2	3	i,is,um,am,as	190	3	t	me,or,ui	
+LatinAll	0	1	2	2	i,is,um,es,ibus	104	3	ion	leg,pot,reg	
+LatinAll	0	1	2	4	i,is,o,e,us	92	3	issim	alt,clar,long	
+LatinAll	0	1	2	3	i,is,o,e,ae	84	3	issim	alt,clar,long	
+LatinAll	0	1	2	3	i,is,o,e,em	40	3	al	qu,s,t	
+LatinAll	0	1	1	3	i,is,o,us,ae	261	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	i,is,o,us,ae	261	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	i,is,o,us,am	235	3	issim	alt,long,nou	
+LatinAll	0	1	2	4	i,is,o,us,os	327	3	c	medi,modi,su	
+LatinAll	0	1	2	3	i,is,o,ae,am	238	3	issim	alt,long,nou	
+LatinAll	0	1	2	2	i,is,o,ae,os	211	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,is,o,ae,orum	102	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,is,o,ae,arum	79	3	qu	ali,e,∅	
+LatinAll	0	1	2	3	i,is,o,am,as	194	3	t	dic,me,or	
+LatinAll	0	1	2	2	i,is,o,os,orum	185	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,is,o,os,arum	61	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,is,o,orum,arum	48	3	qu	ali,e,∅	
+LatinAll	0	1	2	4	i,is,e,us,ae	78	3	issim	alt,clar,long	
+LatinAll	0	1	2	2	i,is,e,es,ibus	220	3	ion	leg,pot,reg	
+LatinAll	0	1	2	3	i,is,us,ae,am	202	3	issim	alt,long,nou	
+LatinAll	0	1	2	3	i,is,ae,am,as	186	3	t	me,or,ui	
+LatinAll	0	1	2	2	i,is,ae,os,orum	97	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,is,ae,os,arum	64	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,is,ae,orum,arum	50	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,is,os,orum,arum	45	3	qu	ali,e,∅	
+LatinAll	0	1	2	4	i,a,um,o,e	125	3	issim	alt,clar,long	
+LatinAll	0	1	0	3	i,a,um,o,us	437	7	issim	alt,antiqu,cert,clar,grat,long,nou	
+LatinAll	0	1	1	3	i,a,um,o,us	437	7	issim	alt,antiqu,cert,clar,grat,long,nou	
+LatinAll	0	1	2	4	i,a,um,o,us	437	7	issim	alt,antiqu,cert,clar,grat,long,nou	
+LatinAll	0	1	0	3	i,a,um,o,ae	366	8	issim	alt,cert,clar,copios,grat,long,nou,tut	
+LatinAll	0	1	1	3	i,a,um,o,ae	366	8	issim	alt,cert,clar,copios,grat,long,nou,tut	
+LatinAll	0	1	2	4	i,a,um,o,ae	366	8	issim	alt,cert,clar,copios,grat,long,nou,tut	
+LatinAll	0	1	0	3	i,a,um,o,am	347	5	t	me,or,rap,∅,tu	
+LatinAll	0	1	1	3	i,a,um,o,am	347	5	t	me,or,rap,∅,tu	
+LatinAll	0	1	2	4	i,a,um,o,am	347	5	t	me,or,rap,∅,tu	
+LatinAll	0	1	2	3	i,a,um,o,as	265	3	issim	grat,nou,uetust	
+LatinAll	0	1	1	3	i,a,um,o,os	300	4	issim	cert,clar,nou,tut	
+LatinAll	0	1	2	4	i,a,um,o,os	300	4	issim	cert,clar,nou,tut	
+LatinAll	0	1	2	3	i,a,um,o,orum	198	3	at	gran,sign,uenen	
+LatinAll	0	1	2	3	i,a,um,o,umque	134	3	at	d,gran,sicc	
+LatinAll	0	1	2	4	i,a,um,e,us	112	3	issim	alt,clar,long	
+LatinAll	0	1	2	4	i,a,um,e,ae	110	3	issim	alt,clar,long	
+LatinAll	0	1	0	3	i,a,um,us,ae	339	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	1	1	3	i,a,um,us,ae	339	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	1	2	4	i,a,um,us,ae	339	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	1	0	3	i,a,um,us,am	308	5	issim	alt,grat,long,nou,plen	
+LatinAll	0	1	1	3	i,a,um,us,am	308	5	issim	alt,grat,long,nou,plen	
+LatinAll	0	1	2	6	i,a,um,us,am	308	5	issim	alt,grat,long,nou,plen	us,issimus,ioribus,ius,ior
+LatinAll	0	1	2	3	i,a,um,us,os	287	3	issim	cert,clar,nou	
+LatinAll	0	1	0	3	i,a,um,ae,am	302	6	t	al,me,oper,or,tu,ui	
+LatinAll	0	1	1	3	i,a,um,ae,am	302	6	t	al,me,oper,or,tu,ui	
+LatinAll	0	1	2	4	i,a,um,ae,am	302	6	t	al,me,oper,or,tu,ui	
+LatinAll	0	1	1	3	i,a,um,ae,as	230	4	t	me,or,tu,ui	
+LatinAll	0	1	2	3	i,a,um,ae,as	230	4	t	me,or,tu,ui	
+LatinAll	0	1	1	3	i,a,um,ae,os	240	4	issim	cert,clar,nou,tut	
+LatinAll	0	1	2	4	i,a,um,ae,os	240	4	issim	cert,clar,nou,tut	
+LatinAll	0	1	1	3	i,a,um,am,as	219	4	t	me,or,tu,ui	
+LatinAll	0	1	2	4	i,a,um,am,as	219	4	t	me,or,tu,ui	
+LatinAll	0	1	2	4	i,a,o,e,us	98	3	issim	alt,clar,long	
+LatinAll	0	1	2	4	i,a,o,e,ae	93	3	issim	alt,clar,long	
+LatinAll	0	1	0	3	i,a,o,us,ae	302	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	1	1	3	i,a,o,us,ae	302	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	1	2	4	i,a,o,us,ae	302	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	1	1	3	i,a,o,us,am	277	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	4	i,a,o,us,am	277	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	3	i,a,o,us,os	262	3	issim	cert,clar,nou	
+LatinAll	0	1	1	3	i,a,o,ae,am	280	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	4	i,a,o,ae,am	280	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	3	i,a,o,ae,as	220	3	t	me,or,tu	
+LatinAll	0	1	1	3	i,a,o,ae,os	222	4	issim	cert,clar,nou,tut	
+LatinAll	0	1	2	4	i,a,o,ae,os	222	4	issim	cert,clar,nou,tut	
+LatinAll	0	1	2	2	i,a,o,ae,orum	98	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,a,o,ae,arum	82	3	qu	ali,e,∅	
+LatinAll	0	1	2	3	i,a,o,am,as	215	3	t	me,or,tu	
+LatinAll	0	1	2	2	i,a,o,os,orum	119	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,a,o,os,arum	61	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,a,o,orum,arum	48	3	qu	ali,e,∅	
+LatinAll	0	1	2	4	i,a,e,us,ae	88	3	issim	alt,clar,long	
+LatinAll	0	1	1	3	i,a,us,ae,am	240	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	4	i,a,us,ae,am	240	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	3	i,a,us,ae,os	204	3	issim	cert,clar,nou	
+LatinAll	0	1	1	3	i,a,ae,am,as	207	4	t	me,or,tu,ui	
+LatinAll	0	1	2	4	i,a,ae,am,as	207	4	t	me,or,tu,ui	
+LatinAll	0	1	2	2	i,a,ae,os,orum	93	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,a,ae,os,arum	63	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,a,ae,orum,arum	50	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,a,os,orum,arum	44	3	qu	ali,e,∅	
+LatinAll	0	1	2	4	i,um,o,e,us	107	3	issim	alt,clar,long	
+LatinAll	0	1	2	3	i,um,o,e,ae	90	3	issim	alt,clar,long	
+LatinAll	0	1	0	3	i,um,o,us,ae	296	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	1	1	3	i,um,o,us,ae	296	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	1	2	4	i,um,o,us,ae	296	6	issim	alt,cert,clar,grat,long,nou	
+LatinAll	0	1	1	3	i,um,o,us,am	278	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	4	i,um,o,us,am	278	4	issim	alt,grat,long,nou	
+LatinAll	0	1	0	3	i,um,o,us,os	354	5	c	medi,modi,su,suc,un	
+LatinAll	0	1	1	3	i,um,o,us,os	354	5	c	medi,modi,su,suc,un	
+LatinAll	0	1	2	4	i,um,o,us,os	354	5	c	medi,modi,su,suc,un	
+LatinAll	0	1	1	3	i,um,o,ae,am	269	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	3	i,um,o,ae,am	269	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	3	i,um,o,ae,as	211	3	t	me,or,tu	
+LatinAll	0	1	1	3	i,um,o,ae,os	215	4	issim	cert,clar,nou,tut	
+LatinAll	0	1	2	3	i,um,o,ae,os	215	4	issim	cert,clar,nou,tut	
+LatinAll	0	1	2	3	i,um,o,am,as	205	3	t	me,or,tu	
+LatinAll	0	1	2	4	i,um,e,us,ae	85	3	issim	alt,clar,long	
+LatinAll	0	1	2	2	i,um,e,es,ibus	100	3	ion	leg,pot,reg	
+LatinAll	0	1	1	3	i,um,us,ae,am	234	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	4	i,um,us,ae,am	234	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	3	i,um,us,ae,os	204	3	issim	cert,clar,nou	
+LatinAll	0	1	1	3	i,um,ae,am,as	190	4	t	me,or,tu,ui	
+LatinAll	0	1	2	3	i,um,ae,am,as	190	4	t	me,or,tu,ui	
+LatinAll	0	1	2	4	i,o,e,us,ae	75	3	issim	alt,clar,long	
+LatinAll	0	1	1	3	i,o,us,ae,am	214	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	4	i,o,us,ae,am	214	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	3	i,o,us,ae,os	190	3	issim	cert,clar,nou	
+LatinAll	0	1	2	3	i,o,ae,am,as	185	3	t	me,or,tu	
+LatinAll	0	1	2	2	i,o,ae,os,orum	87	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,o,ae,os,arum	57	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,o,ae,orum,arum	45	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,o,os,orum,arum	40	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	i,ae,os,orum,arum	41	3	qu	ali,e,∅	
+LatinAll	0	1	1	3	is,a,um,o,e	127	4	issim	alt,clar,lat,long	
+LatinAll	0	1	2	4	is,a,um,o,e	127	4	issim	alt,clar,lat,long	
+LatinAll	0	1	1	3	is,a,um,o,us	450	4	at	mut,nud,seru,sicc	
+LatinAll	0	1	2	4	is,a,um,o,us	450	4	at	mut,nud,seru,sicc	
+LatinAll	0	1	1	3	is,a,um,o,ae	387	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	is,a,um,o,ae	387	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	3	is,a,um,o,am	346	3	e	aur,d,∅	
+LatinAll	0	1	2	3	is,a,um,o,os	298	3	issim	clar,lat,nou	
+LatinAll	0	1	1	3	is,a,um,o,umque	129	4	at	d,gran,seru,sicc	
+LatinAll	0	1	2	4	is,a,um,o,umque	129	4	at	d,gran,seru,sicc	
+LatinAll	0	1	2	4	is,a,um,e,us	106	3	issim	alt,clar,long	
+LatinAll	0	1	2	4	is,a,um,e,ae	108	3	issim	alt,clar,long	
+LatinAll	0	1	0	3	is,a,um,us,ae	344	5	issim	alt,candid,clar,long,nou	
+LatinAll	0	1	1	3	is,a,um,us,ae	344	5	issim	alt,candid,clar,long,nou	
+LatinAll	0	1	2	6	is,a,um,us,ae	344	5	issim	alt,candid,clar,long,nou	us,issimus,ioribus,ius,i
+LatinAll	0	1	2	3	is,a,um,us,am	302	3	issim	alt,long,nou	
+LatinAll	0	1	2	3	is,a,um,us,as	237	3	s	tu,uer,ui	
+LatinAll	0	1	1	3	is,a,um,ae,am	312	4	t	al,me,or,ui	
+LatinAll	0	1	2	3	is,a,um,ae,am	312	4	t	al,me,or,ui	
+LatinAll	0	1	2	4	is,a,um,ae,as	252	3	s	tu,uer,ui	
+LatinAll	0	1	2	3	is,a,um,am,as	234	3	t	me,or,ui	
+LatinAll	0	1	2	4	is,a,o,e,us	93	3	issim	alt,clar,long	
+LatinAll	0	1	2	4	is,a,o,e,ae	95	3	issim	alt,clar,long	
+LatinAll	0	1	1	3	is,a,o,us,ae	313	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	is,a,o,us,ae	313	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	3	is,a,o,us,am	272	3	issim	alt,long,nou	
+LatinAll	0	1	2	3	is,a,o,ae,am	288	3	e	ar,aur,∅	
+LatinAll	0	1	1	3	is,a,o,ae,as	245	4	e	ar,aur,∅,sol	
+LatinAll	0	1	2	3	is,a,o,ae,as	245	4	e	ar,aur,∅,sol	
+LatinAll	0	1	2	2	is,a,o,ae,os	237	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	is,a,o,ae,orum	103	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	is,a,o,ae,arum	92	3	qu	ali,e,∅	
+LatinAll	0	1	2	3	is,a,o,am,as	222	3	e	ar,aur,∅	
+LatinAll	0	1	2	3	is,a,o,am,os	206	3	e	ar,d,∅	
+LatinAll	0	1	2	2	is,a,o,os,orum	118	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	is,a,o,os,arum	64	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	is,a,o,orum,arum	51	3	qu	ali,e,∅	
+LatinAll	0	1	2	4	is,a,e,us,ae	84	3	issim	alt,clar,long	
+LatinAll	0	1	2	3	is,a,us,ae,am	239	3	issim	alt,long,nou	
+LatinAll	0	1	2	3	is,a,us,ae,as	197	3	s	tu,uer,ui	
+LatinAll	0	1	2	3	is,a,ae,am,as	354	3	e	ar,aur,∅	
+LatinAll	0	1	2	2	is,a,ae,os,orum	96	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	is,a,ae,os,arum	69	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	is,a,ae,orum,arum	53	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	is,a,os,orum,arum	46	3	qu	ali,e,∅	
+LatinAll	0	1	2	4	is,um,o,e,us	99	3	issim	alt,clar,long	
+LatinAll	0	1	2	3	is,um,o,e,ae	93	3	issim	alt,clar,long	
+LatinAll	0	1	1	3	is,um,o,us,ae	308	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	is,um,o,us,ae	308	4	issim	alt,clar,long,nou	
+LatinAll	0	1	2	4	is,um,o,us,am	270	3	issim	alt,long,nou	
+LatinAll	0	1	2	4	is,um,o,us,os	341	3	c	medi,modi,su	
+LatinAll	0	1	2	3	is,um,o,ae,am	269	3	issim	alt,long,nou	
+LatinAll	0	1	2	4	is,um,e,us,ae	83	3	issim	alt,clar,long	
+LatinAll	0	1	2	2	is,um,e,es,ibus	114	3	ion	leg,pot,reg	
+LatinAll	0	1	2	3	is,um,us,ae,am	226	3	issim	alt,long,nou	
+LatinAll	0	1	2	3	is,um,us,ae,as	185	3	s	tu,uer,ui	
+LatinAll	0	1	2	3	is,um,ae,am,as	202	3	t	me,or,ui	
+LatinAll	0	1	2	4	is,o,e,us,ae	74	3	issim	alt,clar,long	
+LatinAll	0	1	2	3	is,o,us,ae,am	208	3	issim	alt,long,nou	
+LatinAll	0	1	2	3	is,o,ae,am,as	192	3	e	ar,aur,∅	
+LatinAll	0	1	2	2	is,o,ae,os,orum	88	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	is,o,ae,os,arum	59	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	is,o,ae,orum,arum	47	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	is,o,os,orum,arum	41	3	qu	ali,e,∅	
+LatinAll	0	1	2	3	is,e,es,em,ibus	281	3	ior	grau,moll,tenu	
+LatinAll	0	1	2	2	is,e,es,em,ibusque	57	3	ior	grau,moll,tenu	
+LatinAll	0	1	2	2	is,e,es,ibus,ibusque	56	3	ior	grau,moll,tenu	
+LatinAll	0	1	2	2	is,e,em,ibus,ibusque	57	3	ior	grau,moll,tenu	
+LatinAll	0	1	2	2	is,ae,os,orum,arum	42	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	is,es,em,ibus,ibusque	56	3	ior	grau,moll,tenu	
+LatinAll	0	1	2	4	a,um,o,e,us	111	3	issim	alt,clar,long	
+LatinAll	0	1	2	4	a,um,o,e,ae	102	3	issim	alt,clar,long	
+LatinAll	0	1	0	3	a,um,o,us,ae	357	7	issim	alt,ampl,cert,clar,grat,long,nou	
+LatinAll	0	1	1	3	a,um,o,us,ae	357	7	issim	alt,ampl,cert,clar,grat,long,nou	
+LatinAll	0	1	2	6	a,um,o,us,ae	357	7	issim	alt,ampl,cert,clar,grat,long,nou	us,issimus,ioribus,ius,ior
+LatinAll	0	1	1	3	a,um,o,us,am	323	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	4	a,um,o,us,am	323	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	3	a,um,o,us,as	252	3	issim	dur,grat,nou	
+LatinAll	0	1	1	3	a,um,o,us,os	284	4	issim	ampl,cert,clar,nou	
+LatinAll	0	1	2	4	a,um,o,us,os	284	4	issim	ampl,cert,clar,nou	
+LatinAll	0	1	2	2	a,um,o,us,u	61	3	act	∅,i,t	
+LatinAll	0	1	1	3	a,um,o,ae,am	315	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	4	a,um,o,ae,am	315	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	3	a,um,o,ae,as	245	3	s	or,tu,uer	
+LatinAll	0	1	0	3	a,um,o,ae,os	238	5	issim	ampl,cert,clar,nou,tut	
+LatinAll	0	1	1	3	a,um,o,ae,os	238	5	issim	ampl,cert,clar,nou,tut	
+LatinAll	0	1	2	4	a,um,o,ae,os	238	5	issim	ampl,cert,clar,nou,tut	
+LatinAll	0	1	2	3	a,um,o,am,as	237	3	t	me,or,tu	
+LatinAll	0	1	1	3	a,um,e,us,ae	97	4	issim	alt,apt,clar,long	
+LatinAll	0	1	2	4	a,um,e,us,ae	97	4	issim	alt,apt,clar,long	
+LatinAll	0	1	2	4	a,um,e,us,am	102	3	issim	alt,apt,long	
+LatinAll	0	1	2	4	a,um,e,ae,am	100	3	issim	alt,apt,long	
+LatinAll	0	1	0	3	a,um,us,ae,am	280	5	issim	alt,apt,grat,long,nou	
+LatinAll	0	1	1	3	a,um,us,ae,am	280	5	issim	alt,apt,grat,long,nou	
+LatinAll	0	1	2	4	a,um,us,ae,am	280	5	issim	alt,apt,grat,long,nou	
+LatinAll	0	1	2	3	a,um,us,ae,as	212	3	s	tu,uer,ui	
+LatinAll	0	1	1	3	a,um,us,ae,os	223	4	issim	ampl,cert,clar,nou	
+LatinAll	0	1	2	4	a,um,us,ae,os	223	4	issim	ampl,cert,clar,nou	
+LatinAll	0	1	1	3	a,um,ae,am,as	232	4	t	me,or,tu,ui	
+LatinAll	0	1	2	3	a,um,ae,am,as	232	4	t	me,or,tu,ui	
+LatinAll	0	1	2	4	a,o,e,us,ae	82	3	issim	alt,clar,long	
+LatinAll	0	1	1	3	a,o,us,ae,am	245	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	4	a,o,us,ae,am	245	4	issim	alt,grat,long,nou	
+LatinAll	0	1	1	3	a,o,us,ae,os	204	4	issim	ampl,cert,clar,nou	
+LatinAll	0	1	2	4	a,o,us,ae,os	204	4	issim	ampl,cert,clar,nou	
+LatinAll	0	1	2	3	a,o,ae,am,as	215	3	e	ar,aur,∅	
+LatinAll	0	1	2	2	a,o,ae,os,orum	84	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	a,o,ae,os,arum	59	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	a,o,ae,orum,arum	47	3	qu	ali,e,∅	
+LatinAll	0	1	2	2	a,o,os,orum,arum	41	3	qu	ali,e,∅	
+LatinAll	0	1	2	4	a,e,us,ae,am	80	3	issim	alt,apt,long	
+LatinAll	0	1	2	2	a,ae,os,orum,arum	41	3	qu	ali,e,∅	
+LatinAll	0	1	2	6	s,t,tis,tur,mus	35	3	bi	da,habe,uide	t,bit,∅,nt,ndum
+LatinAll	0	1	2	2	s,tis,te,tes,tem	78	3	den	ar,∅,ui	
+LatinAll	0	1	2	4	um,o,e,us,ae	79	3	issim	alt,clar,long	
+LatinAll	0	1	1	3	um,o,us,ae,am	241	4	issim	alt,grat,long,nou	
+LatinAll	0	1	2	4	um,o,us,ae,am	241	4	issim	alt,grat,long,nou	
+LatinAll	0	1	1	3	um,o,us,ae,os	204	4	issim	ampl,cert,clar,nou	
+LatinAll	0	1	2	4	um,o,us,ae,os	204	4	issim	ampl,cert,clar,nou	
+LatinAll	0	1	2	3	um,o,ae,am,as	201	3	t	me,or,tu	
+LatinAll	0	1	2	4	um,e,us,ae,am	77	3	issim	alt,apt,long	
+LatinAll	0	1	2	2	o,ae,os,orum,arum	38	3	qu	ali,e,∅	
+LatinAll	0	1	2	3	e,es,em,ibus,esque	118	3	ior	breu,grau,tenu	
+LatinAll	0	1	2	2	e,es,em,ibus,ibusque	61	3	ior	grau,moll,tenu	
+LatinAll	0	1	2	4	e,it,at,unt,et	46	3	er	descend,occid,ostend	
+LatinAll	0	1	2	2	it,at,ere,ant,enda	45	3	uc	ed,perd,prod	
+Hebrew	0	0	0	3	ה,ו,י,ת,ימ	158	5	ע	השב,ושמ,יד,שב,שמ	
+Hebrew	0	0	1	4	ה,ו,י,ת,ימ	158	5	ע	השב,ושמ,יד,שב,שמ	
+Hebrew	0	0	2	6	ה,ו,י,ת,ימ	158	5	ע	השב,ושמ,יד,שב,שמ	ה,רה,נה,ריה,ור
+Hebrew	0	0	2	6	ה,ו,י,ת,כ	106	3	ר	אמ,כפ,שמ	ה,רה,נה,ריה,ר
+Hebrew	0	0	1	3	ה,ו,י,ת,תי	137	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	0	2	6	ה,ו,י,ת,תי	137	4	ע	השב,ושמ,שב,שמ	ה,רה,נה,ריה,ר
+Hebrew	0	0	2	3	ה,ו,י,ת,נו	88	3	ע	יד,שב,שמ	
+Hebrew	0	0	2	6	ה,ו,י,ת,תמ	100	3	ר	אמ,ושמ,שמ	ה,רה,לה,נה,ימ
+Hebrew	0	0	2	4	ה,ו,י,מ,ימ	106	3	ת	אמ,ב,שפ	
+Hebrew	0	0	2	4	ה,ו,י,מ,כ	147	3	ת	אמ,ב,רע	
+Hebrew	0	0	2	4	ה,ו,י,ימ,כ	136	3	ר	אמ,כפ,שמ	
+Hebrew	0	0	0	3	ה,ו,י,ימ,ות	127	5	ר	אמ,בכ,חצ,קצ,שמ	
+Hebrew	0	0	1	3	ה,ו,י,ימ,ות	127	5	ר	אמ,בכ,חצ,קצ,שמ	
+Hebrew	0	0	2	4	ה,ו,י,ימ,ות	127	5	ר	אמ,בכ,חצ,קצ,שמ	
+Hebrew	0	0	1	3	ה,ו,י,ימ,תי	118	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	0	2	4	ה,ו,י,ימ,תי	118	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	0	2	3	ה,ו,י,ימ,נו	87	3	ע	יד,שב,שמ	
+Hebrew	0	0	2	4	ה,ו,י,ימ,יה	110	3	ר	חצ,כפ,שב	
+Hebrew	0	0	2	4	ה,ו,י,ימ,יכ	99	3	נ	אב,מת,שמ	
+Hebrew	0	0	2	4	ה,ו,י,כ,תי	88	3	ר	אמ,ב,שמ	
+Hebrew	0	0	2	3	ה,ו,י,כ,יה	80	3	ר	ב,כפ,עז	
+Hebrew	0	0	2	4	ה,ו,ת,ימ,כ	83	3	ר	אמ,כפ,שמ	
+Hebrew	0	0	1	3	ה,ו,ת,ימ,תי	121	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	0	2	6	ה,ו,ת,ימ,תי	121	4	ע	השב,ושמ,שב,שמ	ה,רה,נה,תה,י
+Hebrew	0	0	2	3	ה,ו,ת,ימ,נו	77	3	ע	יד,שב,שמ	
+Hebrew	0	0	2	4	ה,ו,ת,ימ,יה	84	3	ר	כפ,עש,שב	
+Hebrew	0	0	2	3	ה,ו,ת,כ,תי	93	3	א	ב,וב,מל	
+Hebrew	0	0	2	4	ה,ו,ת,תי,תמ	106	3	ע	ושב,ושמ,שמ	
+Hebrew	0	0	2	3	ה,ו,מ,ימ,ות	71	3	ר	בכ,ה,שמ	
+Hebrew	0	0	2	4	ה,ו,מ,כ,ות	67	3	י	ה,כל,על	
+Hebrew	0	0	2	4	ה,ו,מ,כ,נ	68	3	י	אל,ה,עינ	
+Hebrew	0	0	0	3	ה,ו,מ,כ,נו	124	7	י	בת,דרכ,יד,כל,עינ,על,רגל	
+Hebrew	0	0	1	3	ה,ו,מ,כ,נו	124	7	י	בת,דרכ,יד,כל,עינ,על,רגל	
+Hebrew	0	0	2	6	ה,ו,מ,כ,נו	124	7	י	בת,דרכ,יד,כל,עינ,על,רגל	מ,ימ,יהמ,יכמ,ות
+Hebrew	0	0	2	4	ה,ו,מ,כ,תמ	54	3	י	ה,כל,על	
+Hebrew	0	0	0	3	ה,ו,מ,כ,כמ	118	8	י	אל,בת,דרכ,זקנ,יד,כל,על,רגל	
+Hebrew	0	0	1	3	ה,ו,מ,כ,כמ	118	8	י	אל,בת,דרכ,זקנ,יד,כל,על,רגל	
+Hebrew	0	0	2	6	ה,ו,מ,כ,כמ	118	8	י	אל,בת,דרכ,זקנ,יד,כל,על,רגל	ו,יו,ינו,נו,י
+Hebrew	0	0	2	4	ה,ו,מ,כ,המ	75	3	י	אל,כל,על	
+Hebrew	0	0	2	4	ה,ו,מ,ות,תמ	35	3	י	ה,כל,על	
+Hebrew	0	0	0	3	ה,ו,מ,נו,כמ	76	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	0	1	3	ה,ו,מ,נו,כמ	76	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	0	2	6	ה,ו,מ,נו,כמ	76	6	י	בת,דרכ,יד,כל,על,רגל	מ,ימ,יהמ,יכמ,י
+Hebrew	0	0	2	3	ה,ו,מ,כמ,המ	57	3	י	אל,כל,על	
+Hebrew	0	0	2	4	ה,ו,ימ,כ,ות	69	3	ר	אמ,ה,שמ	
+Hebrew	0	0	2	4	ה,ו,כ,ות,תמ	37	3	י	ה,כל,על	
+Hebrew	0	0	2	4	ה,ו,כ,נו,תמ	48	3	י	בנ,כל,על	
+Hebrew	0	0	0	3	ה,ו,כ,נו,כמ	84	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	0	1	3	ה,ו,כ,נו,כמ	84	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	0	2	4	ה,ו,כ,נו,כמ	84	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	0	2	3	ה,ו,כ,כמ,המ	62	3	י	אל,כל,על	
+Hebrew	0	0	2	4	ה,י,ת,מ,ימ	88	3	ח	אר,פ,שמ	
+Hebrew	0	0	2	3	ה,י,ת,מ,ות	69	3	ר	בא,הד,שמ	
+Hebrew	0	0	0	3	ה,י,ת,ימ,כ	99	6	ר	אמ,בא,כפ,מ,שמ,ש	
+Hebrew	0	0	1	6	ה,י,ת,ימ,כ	99	6	ר	אמ,בא,כפ,מ,שמ,ש	ה,רה,לה,נה,נ
+Hebrew	0	0	2	6	ה,י,ת,ימ,כ	99	6	ר	אמ,בא,כפ,מ,שמ,ש	ה,רה,ונה,נה,ר
+Hebrew	0	0	0	3	ה,י,ת,ימ,ות	120	5	ר	אמ,בא,מ,עב,שמ	
+Hebrew	0	0	1	6	ה,י,ת,ימ,ות	120	5	ר	אמ,בא,מ,עב,שמ	ה,רה,נה,לה,ר
+Hebrew	0	0	2	6	ה,י,ת,ימ,ות	120	5	ר	אמ,בא,מ,עב,שמ	ה,רה,לה,נה,ר
+Hebrew	0	0	0	3	ה,י,ת,ימ,תי	116	5	ע	השב,ושמ,קר,שב,שמ	
+Hebrew	0	0	1	6	ה,י,ת,ימ,תי	116	5	ע	השב,ושמ,קר,שב,שמ	ה,רה,נה,ריה,ור
+Hebrew	0	0	2	6	ה,י,ת,ימ,תי	116	5	ע	השב,ושמ,קר,שב,שמ	ה,מה,לה,רה,מ
+Hebrew	0	0	2	3	ה,י,ת,ימ,נו	75	3	ב	יש,קר,ש	
+Hebrew	0	0	2	4	ה,י,ת,ימ,יה	96	3	ר	כפ,פ,שב	
+Hebrew	0	0	1	3	ה,י,ת,ימ,יו	77	4	ר	עב,פ,שמ,ש	
+Hebrew	0	0	2	4	ה,י,ת,ימ,יו	77	4	ר	עב,פ,שמ,ש	
+Hebrew	0	0	2	4	ה,י,ת,ימ,יכ	75	3	נ	מת,פ,שמ	
+Hebrew	0	0	1	4	ה,י,ת,כ,ות	77	4	ר	אמ,בא,מ,שמ	
+Hebrew	0	0	2	6	ה,י,ת,כ,ות	77	4	ר	אמ,בא,מ,שמ	ה,רה,חה,נה,ר
+Hebrew	0	0	2	6	ה,י,ת,כ,תי	83	3	ר	אמ,שמ,ש	ה,רה,ונה,נה,ר
+Hebrew	0	0	2	3	ה,י,ת,תי,ני	42	3	א	ב,קר,ש	
+Hebrew	0	0	2	3	ה,י,ת,תי,תה	45	3	א	ב,ש,שנ	
+Hebrew	0	0	2	3	ה,י,מ,ימ,ות	67	3	ר	בא,בכ,שמ	
+Hebrew	0	0	1	4	ה,י,ימ,כ,ות	80	4	ר	אמ,בא,מ,שמ	
+Hebrew	0	0	2	6	ה,י,ימ,כ,ות	80	4	ר	אמ,בא,מ,שמ	ה,רה,לה,נה,ר
+Hebrew	0	0	2	6	ה,י,ימ,כ,תי	79	3	ר	אמ,שמ,ש	ה,רה,ונה,נה,ר
+Hebrew	0	0	2	3	ה,י,ימ,יה,יו	85	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	3	ה,י,ימ,יה,יכ	80	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	3	ה,י,ימ,יה,יהמ	67	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	3	ה,י,ימ,יה,ינו	55	3	נ	ב,מפ,פ	
+Hebrew	0	0	1	3	ה,י,ימ,יו,יכ	90	4	נ	אב,מפ,מת,פ	
+Hebrew	0	0	2	4	ה,י,ימ,יו,יכ	90	4	נ	אב,מפ,מת,פ	
+Hebrew	0	0	2	4	ה,י,ימ,יו,יהמ	73	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	4	ה,י,ימ,יכ,יהמ	72	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	3	ה,י,יה,יו,יכ	74	3	נ	אב,מפ,פ	
+Hebrew	0	0	1	3	ה,י,יה,יו,יהמ	63	4	נ	אב,ופ,מפ,פ	
+Hebrew	0	0	2	4	ה,י,יה,יו,יהמ	63	4	נ	אב,ופ,מפ,פ	
+Hebrew	0	0	2	3	ה,י,יה,יכ,יהמ	58	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	4	ה,י,יו,יכ,יהמ	69	3	נ	אב,מפ,פ	
+Hebrew	0	0	1	3	ה,ת,מ,כ,תי	69	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	4	ה,ת,מ,כ,תי	69	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	4	ה,ת,מ,כ,נ	40	3	ני	ב,וב,ש	
+Hebrew	0	0	1	3	ה,ת,מ,כ,נו	58	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	5	ה,ת,מ,כ,נו	58	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	4	ה,ת,מ,תי,נ	35	3	ני	ב,וב,ש	
+Hebrew	0	0	1	3	ה,ת,מ,תי,נו	52	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	4	ה,ת,מ,תי,נו	52	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	4	ה,ת,מ,נ,נו	34	3	ני	ב,וב,ש	
+Hebrew	0	0	1	4	ה,ת,ימ,כ,ות	64	4	ר	אמ,בא,מ,שמ	
+Hebrew	0	0	2	6	ה,ת,ימ,כ,ות	64	4	ר	אמ,בא,מ,שמ	ה,רה,לה,נה,י
+Hebrew	0	0	2	6	ה,ת,ימ,כ,תי	67	3	א	ב,מל,קר	ה,רה,ונה,נה,ר
+Hebrew	0	0	2	6	ה,ת,ימ,ר,תו	34	3	מ	אש,ב,ש	ה,מה,נה,רה,רי
+Hebrew	0	0	2	4	ה,ת,ימ,ר,רה	37	3	מ	אש,ב,ש	
+Hebrew	0	0	1	2	ה,ת,כ,תי,נו	57	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	4	ה,ת,כ,תי,נו	57	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	4	ה,ת,ר,תי,רה	39	3	א	ב,פ,ש	
+Hebrew	0	0	2	4	ה,ת,ר,רה,רי	34	3	א	ב,פ,ש	
+Hebrew	0	0	2	4	ה,ת,תי,נ,נו	36	3	ני	ב,וב,ש	
+Hebrew	0	0	2	3	ה,ת,תי,נו,ני	41	3	א	ב,מ,קר	
+Hebrew	0	0	2	4	ה,מ,ימ,כ,ות	50	3	ר	בא,ה,שמ	
+Hebrew	0	0	1	3	ה,מ,כ,תי,נו	45	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	4	ה,מ,כ,תי,נו	45	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	4	ה,מ,כ,נ,נו	47	3	ני	ב,וב,ש	
+Hebrew	0	0	0	3	ה,מ,כ,נו,כמ	77	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	0	1	3	ה,מ,כ,נו,כמ	77	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	0	2	6	ה,מ,כ,נו,כמ	77	6	י	בת,דרכ,יד,כל,על,רגל	מ,ימ,יהמ,יכמ,ו
+Hebrew	0	0	2	3	ה,מ,כ,נו,המ	56	3	ני	ב,וב,ש	
+Hebrew	0	0	1	3	ה,מ,כ,כמ,המ	58	4	י	אלה,אל,כל,על	
+Hebrew	0	0	2	3	ה,מ,כ,כמ,המ	58	4	י	אלה,אל,כל,על	
+Hebrew	0	0	2	3	ה,ימ,יה,יו,יכ	67	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	3	ה,ימ,יה,יו,יהמ	58	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	3	ה,ימ,יה,יכ,יהמ	53	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	4	ה,ימ,יו,יכ,יהמ	62	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	3	ה,יה,יו,יכ,יהמ	54	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	3	ו,י,ת,מ,ימ	75	3	ע	ב,ויד,שמ	
+Hebrew	0	0	1	3	ו,י,ת,ימ,כ	91	4	ר	אמ,א,כפ,שמ	
+Hebrew	0	0	2	5	ו,י,ת,ימ,כ	91	4	ר	אמ,א,כפ,שמ	
+Hebrew	0	0	1	3	ו,י,ת,ימ,ות	109	4	ר	אח,אמ,א,שמ	
+Hebrew	0	0	2	5	ו,י,ת,ימ,ות	109	4	ר	אח,אמ,א,שמ	
+Hebrew	0	0	1	3	ו,י,ת,ימ,תי	106	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	0	2	6	ו,י,ת,ימ,תי	106	4	ע	השב,ושמ,שב,שמ	ו,מו,רו,תו,מ
+Hebrew	0	0	1	3	ו,י,ת,ימ,נו	69	4	ע	ויד,יד,שב,שמ	
+Hebrew	0	0	2	4	ו,י,ת,ימ,נו	69	4	ע	ויד,יד,שב,שמ	
+Hebrew	0	0	2	3	ו,י,ת,ימ,א	42	3	ע	ב,ושמ,שמ	
+Hebrew	0	0	2	4	ו,י,ת,ימ,תמ	82	3	ע	ב,ושמ,שמ	
+Hebrew	0	0	1	3	ו,י,ת,ימ,יה	85	4	ר	אח,א,כפ,שב	
+Hebrew	0	0	2	5	ו,י,ת,ימ,יה	85	4	ר	אח,א,כפ,שב	
+Hebrew	0	0	2	3	ו,י,ת,ימ,נה	36	3	ע	ב,שב,שמ	
+Hebrew	0	0	2	4	ו,י,ת,ימ,יו	76	3	ר	אח,בע,שמ	
+Hebrew	0	0	2	4	ו,י,ת,כ,ות	71	3	ר	אמ,א,שמ	
+Hebrew	0	0	2	3	ו,י,ת,ות,תי	82	3	מ	א,חל,עצ	
+Hebrew	0	0	2	4	ו,י,מ,ימ,כ	93	3	מ	א,מש,עצ	
+Hebrew	0	0	2	3	ו,י,מ,ימ,ות	63	3	ר	א,בכ,שמ	
+Hebrew	0	0	2	4	ו,י,ימ,כ,ות	76	3	ר	אמ,א,שמ	
+Hebrew	0	0	2	4	ו,י,ימ,ות,יה	67	3	ר	אח,א,חצ	
+Hebrew	0	0	2	4	ו,י,ימ,ות,יכ	63	3	ר	אח,א,חצ	
+Hebrew	0	0	2	4	ו,י,ימ,יה,יכ	78	3	ר	אח,א,חצ	
+Hebrew	0	0	2	4	ו,י,ות,יה,יכ	47	3	ר	אח,א,חצ	
+Hebrew	0	0	2	5	ו,ת,מ,כ,תי	64	3	מ	א,עצ,ת	
+Hebrew	0	0	2	4	ו,ת,ימ,כ,ות	58	3	ר	אמ,א,שמ	
+Hebrew	0	0	2	4	ו,מ,ימ,כ,ות	49	3	ר	א,ה,שמ	
+Hebrew	0	0	0	3	ו,מ,כ,נו,כמ	89	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	0	1	3	ו,מ,כ,נו,כמ	89	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	0	2	6	ו,מ,כ,נו,כמ	89	6	י	בת,דרכ,יד,כל,על,רגל	מ,ימ,יהמ,יכמ,ה
+Hebrew	0	0	2	3	ו,מ,כ,כמ,המ	63	3	י	אל,כל,על	
+Hebrew	0	0	2	4	ו,ימ,ות,יה,יכ	42	3	ר	אח,א,חצ	
+Hebrew	0	0	2	6	י,ת,מ,ימ,כ	67	3	מ	א,עצ,ש	י,רי,ני,תי,נה
+Hebrew	0	0	2	4	י,ת,מ,ימ,ות	52	3	ר	א,בא,שמ	
+Hebrew	0	0	2	4	י,ת,מ,ימ,תי	58	3	מ	א,עצ,ש	
+Hebrew	0	0	2	4	י,ת,מ,כ,ות	49	3	ר	א,בא,שמ	
+Hebrew	0	0	2	4	י,ת,מ,כ,תי	55	3	מ	א,עצ,ש	
+Hebrew	0	0	0	3	י,ת,ימ,כ,ות	68	5	ר	אמ,א,בא,מ,שמ	
+Hebrew	0	0	1	4	י,ת,ימ,כ,ות	68	5	ר	אמ,א,בא,מ,שמ	
+Hebrew	0	0	2	6	י,ת,ימ,כ,ות	68	5	ר	אמ,א,בא,מ,שמ	י,רי,ני,תי,לה
+Hebrew	0	0	2	4	י,ת,ימ,כ,תי	68	3	מ	א,עצ,ש	
+Hebrew	0	0	2	3	י,ת,ימ,ות,יו	56	3	ר	אח,עב,שמ	
+Hebrew	0	0	2	4	י,ת,ימ,ות,יכ	52	3	ר	אח,א,צר	
+Hebrew	0	0	2	4	י,ת,ימ,תי,נו	58	3	ב	א,קר,ש	
+Hebrew	0	0	2	4	י,ת,ימ,תי,תמ	77	3	מ	א,ב,ש	
+Hebrew	0	0	2	4	י,ת,ימ,תי,תו	62	3	מ	א,ב,ש	
+Hebrew	0	0	2	4	י,ת,ימ,תמ,תו	59	3	מ	א,ב,ש	
+Hebrew	0	0	2	4	י,ת,ימ,יה,יכ	54	3	ר	אח,א,פ	
+Hebrew	0	0	2	3	י,ת,כ,תי,נו	46	3	ת	א,ב,מ	
+Hebrew	0	0	2	4	י,ת,כ,תי,תו	42	3	מ	א,וא,ש	
+Hebrew	0	0	2	4	י,ת,תי,נו,ני	40	3	ב	א,ב,קר	
+Hebrew	0	0	2	4	י,ת,תי,תמ,תו	56	3	ח	א,וא,ש	
+Hebrew	0	0	2	3	י,ת,יו,יכ,יהמ	50	3	ר	אח,מאח,פ	
+Hebrew	0	0	2	4	י,מ,ימ,כ,ות	52	3	ר	א,בא,שמ	
+Hebrew	0	0	2	4	י,מ,ימ,כ,תי	51	3	מ	א,עצ,ש	
+Hebrew	0	0	2	4	י,מ,ימ,כ,נ	38	3	מ	א,ד,ש	
+Hebrew	0	0	2	3	י,ימ,ות,יה,יכ	52	3	ר	אח,א,חצ	
+Hebrew	0	0	2	3	י,ימ,תי,תמ,תו	45	3	מ	א,ב,ש	
+Hebrew	0	0	2	3	י,ימ,יה,יו,יכ	84	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	3	י,ימ,יה,יו,יהמ	71	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	3	י,ימ,יה,יכ,יהמ	67	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	3	י,ימ,יו,יכ,יהמ	88	3	נ	אב,מפ,פ	
+Hebrew	0	0	1	3	י,יה,יו,יכ,יהמ	75	4	נ	אב,בפ,מפ,פ	
+Hebrew	0	0	2	4	י,יה,יו,יכ,יהמ	75	4	נ	אב,בפ,מפ,פ	
+Hebrew	0	0	2	3	ת,מ,ימ,כ,ות	39	3	ר	א,בא,שמ	
+Hebrew	0	0	2	4	ת,מ,ימ,כ,תי	45	3	מ	א,עצ,ש	
+Hebrew	0	0	1	3	ת,מ,כ,תי,נו	43	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	3	ת,מ,כ,תי,נו	43	4	ני	ב,וב,פ,ש	
+Hebrew	0	0	2	3	ת,ימ,תי,תמ,תו	50	3	מ	א,ב,ש	
+Hebrew	0	0	2	3	ימ,יה,יו,יכ,יהמ	62	3	נ	אב,מפ,פ	
+Hebrew	0	0	2	4	יו,יכ,יהמ,ינו,יכמ	49	3	ת	אב,בנ,ובנ	
+Hebrew	0	1	0	3	∅,ה,ו,י,מ	200	5	ב	בלב,חל,חר,לב,משכ	
+Hebrew	0	1	1	3	∅,ה,ו,י,מ	200	5	ב	בלב,חל,חר,לב,משכ	
+Hebrew	0	1	2	6	∅,ה,ו,י,מ	200	5	ב	בלב,חל,חר,לב,משכ	∅,ב,בה,בו,בי
+Hebrew	0	1	0	4	∅,ה,ו,י,ת	227	6	ר	אמ,ושמ,כפ,נד,שב,שמ	
+Hebrew	0	1	1	6	∅,ה,ו,י,ת	227	6	ר	אמ,ושמ,כפ,נד,שב,שמ	∅,נ,ר,ות,כ
+Hebrew	0	1	2	6	∅,ה,ו,י,ת	227	6	ר	אמ,ושמ,כפ,נד,שב,שמ	∅,נ,א,ות,כ
+Hebrew	0	1	0	4	∅,ה,ו,י,ימ	247	8	ר	אמ,אש,בכ,חצ,כפ,קצ,שב,שמ	
+Hebrew	0	1	1	6	∅,ה,ו,י,ימ	247	8	ר	אמ,אש,בכ,חצ,כפ,קצ,שב,שמ	∅,ע,עת,עה,עימ
+Hebrew	0	1	2	6	∅,ה,ו,י,ימ	247	8	ר	אמ,אש,בכ,חצ,כפ,קצ,שב,שמ	∅,נ,יו,יכ,ת
+Hebrew	0	1	1	4	∅,ה,ו,י,כ	235	4	ב	אי,בלב,לב,עז	
+Hebrew	0	1	2	6	∅,ה,ו,י,כ	235	4	ב	אי,בלב,לב,עז	∅,ב,בה,בו,בי
+Hebrew	0	1	0	3	∅,ה,ו,י,ות	172	5	ב	הר,חר,לב,עז,ער	
+Hebrew	0	1	1	5	∅,ה,ו,י,ות	172	5	ב	הר,חר,לב,עז,ער	
+Hebrew	0	1	2	6	∅,ה,ו,י,ות	172	5	ב	הר,חר,לב,עז,ער	∅,ב,בה,בו,בי
+Hebrew	0	1	1	6	∅,ה,ו,י,תי	165	4	ע	השב,ושמ,שב,שמ	∅,ע,ר,עו,ת
+Hebrew	0	1	2	6	∅,ה,ו,י,תי	165	4	ע	השב,ושמ,שב,שמ	∅,ע,ימ,עה,עימ
+Hebrew	0	1	2	6	∅,ה,ו,י,נו	140	3	ע	יד,שב,שמ	∅,ע,ות,ימ,ת
+Hebrew	0	1	2	6	∅,ה,ו,י,תמ	121	3	ר	אמ,ושמ,שמ	∅,ר,ימ,כ,כמ
+Hebrew	0	1	1	3	∅,ה,ו,י,יה	133	4	ר	חצ,כפ,עז,שב	
+Hebrew	0	1	2	6	∅,ה,ו,י,יה	133	4	ר	חצ,כפ,עז,שב	∅,ר,ור,ות,ימ
+Hebrew	0	1	2	6	∅,ה,ו,י,יכ	116	3	נ	אב,מת,שמ	∅,נ,יו,ימ,נה
+Hebrew	0	1	2	6	∅,ה,ו,מ,ת	146	3	י	על,שלמ,שמר	∅,י,ות,יה,יהמ
+Hebrew	0	1	1	3	∅,ה,ו,מ,ימ	134	4	ר	בכ,ה,עש,שמ	
+Hebrew	0	1	2	6	∅,ה,ו,מ,ימ	134	4	ר	בכ,ה,עש,שמ	∅,ר,ור,ות,י
+Hebrew	0	1	0	4	∅,ה,ו,מ,כ	254	19	י	אהב,אל,אפ,בת,דמ,דרכ,ועבד,זקנ,יד,כל,עינ,על,עמ,עצ,ער,קרא,רגל,רע,שלמ	
+Hebrew	0	1	1	6	∅,ה,ו,מ,כ	254	19	י	אהב,אל,אפ,בת,דמ,דרכ,ועבד,זקנ,יד,כל,עינ,על,עמ,עצ,ער,קרא,רגל,רע,שלמ	∅,י,ד,יה,יכ
+Hebrew	0	1	2	6	∅,ה,ו,מ,כ	254	19	י	אהב,אל,אפ,בת,דמ,דרכ,ועבד,זקנ,יד,כל,עינ,על,עמ,עצ,ער,קרא,רגל,רע,שלמ	∅,י,א,ונ,יה
+Hebrew	0	1	2	6	∅,ה,ו,מ,ר	55	3	י	אפ,חצ,עמ	∅,י,יה,יו,יכ
+Hebrew	0	1	2	6	∅,ה,ו,מ,ות	107	3	ר	בכ,ה,שמ	∅,ר,ימ,רה,רו
+Hebrew	0	1	2	6	∅,ה,ו,מ,תי	103	3	ר	בש,עש,שמ	∅,ר,ור,נה,רה
+Hebrew	0	1	0	3	∅,ה,ו,מ,נ	96	5	י	אל,ידעת,עינ,ראש,שמע	
+Hebrew	0	1	1	3	∅,ה,ו,מ,נ	96	5	י	אל,ידעת,עינ,ראש,שמע	
+Hebrew	0	1	2	6	∅,ה,ו,מ,נ	96	5	י	אל,ידעת,עינ,ראש,שמע	∅,י,ונ,ימ,כ
+Hebrew	0	1	0	3	∅,ה,ו,מ,נו	153	9	י	בת,דרכ,יד,כל,מעל,עינ,על,פשע,רגל	
+Hebrew	0	1	1	3	∅,ה,ו,מ,נו	153	9	י	בת,דרכ,יד,כל,מעל,עינ,על,פשע,רגל	
+Hebrew	0	1	2	6	∅,ה,ו,מ,נו	153	9	י	בת,דרכ,יד,כל,מעל,עינ,על,פשע,רגל	∅,י,א,ות,יכמ
+Hebrew	0	1	0	3	∅,ה,ו,מ,כמ	127	9	י	אל,בת,דרכ,זקנ,יד,כל,על,ראש,רגל	
+Hebrew	0	1	1	3	∅,ה,ו,מ,כמ	127	9	י	אל,בת,דרכ,זקנ,יד,כל,על,ראש,רגל	
+Hebrew	0	1	2	6	∅,ה,ו,מ,כמ	127	9	י	אל,בת,דרכ,זקנ,יד,כל,על,ראש,רגל	∅,י,א,ונ,כ
+Hebrew	0	1	1	3	∅,ה,ו,מ,המ	83	4	י	אל,ביד,כל,על	
+Hebrew	0	1	2	6	∅,ה,ו,מ,המ	83	4	י	אל,ביד,כל,על	∅,י,יה,יו,יכ
+Hebrew	0	1	0	4	∅,ה,ו,ת,ימ	199	6	ע	הר,השב,ושמ,יד,שב,שמ	
+Hebrew	0	1	1	6	∅,ה,ו,ת,ימ	199	6	ע	הר,השב,ושמ,יד,שב,שמ	∅,ע,ר,י,עו
+Hebrew	0	1	2	6	∅,ה,ו,ת,ימ	199	6	ע	הר,השב,ושמ,יד,שב,שמ	∅,ע,א,י,עה
+Hebrew	0	1	2	6	∅,ה,ו,ת,כ	139	3	י	ימ,על,שלמ	∅,י,א,ות,יה
+Hebrew	0	1	2	6	∅,ה,ו,ת,ות	152	3	ע	הר,זר,שב	∅,ע,ימ,עה,עת
+Hebrew	0	1	0	4	∅,ה,ו,ת,תי	195	7	ר	אמ,ואמ,ושב,עצ,עש,שב,שמ	
+Hebrew	0	1	1	6	∅,ה,ו,ת,תי	195	7	ר	אמ,ואמ,ושב,עצ,עש,שב,שמ	∅,ע,ר,י,עו
+Hebrew	0	1	2	6	∅,ה,ו,ת,תי	195	7	ר	אמ,ואמ,ושב,עצ,עש,שב,שמ	∅,ע,י,ימ,עו
+Hebrew	0	1	2	6	∅,ה,ו,ת,נו	123	3	י	ימ,על,שנ	∅,י,א,ות,יה
+Hebrew	0	1	1	3	∅,ה,ו,ת,תמ	138	4	ר	אמ,ושב,ושמ,שמ	
+Hebrew	0	1	2	6	∅,ה,ו,ת,תמ	138	4	ר	אמ,ושב,ושמ,שמ	∅,ע,י,עו,ר
+Hebrew	0	1	2	6	∅,ה,ו,ת,יה	105	3	ר	כפ,עש,שב	∅,ר,ור,ות,י
+Hebrew	0	1	1	4	∅,ה,ו,ימ,כ	142	4	ר	אמ,ה,כפ,שמ	
+Hebrew	0	1	2	6	∅,ה,ו,ימ,כ	142	4	ר	אמ,ה,כפ,שמ	∅,ר,ור,ות,י
+Hebrew	0	1	0	3	∅,ה,ו,ימ,ות	152	7	ר	אמ,בכ,ה,חצ,נע,קצ,שמ	
+Hebrew	0	1	1	6	∅,ה,ו,ימ,ות	152	7	ר	אמ,בכ,ה,חצ,נע,קצ,שמ	∅,ר,מ,יכ,רו
+Hebrew	0	1	2	6	∅,ה,ו,ימ,ות	152	7	ר	אמ,בכ,ה,חצ,נע,קצ,שמ	∅,ר,ב,רה,רו
+Hebrew	0	1	1	3	∅,ה,ו,ימ,תי	148	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	1	2	6	∅,ה,ו,ימ,תי	148	4	ע	השב,ושמ,שב,שמ	∅,ע,י,עה,עימ
+Hebrew	0	1	2	6	∅,ה,ו,ימ,נו	100	3	ע	יד,שב,שמ	∅,ע,ות,י,ת
+Hebrew	0	1	1	3	∅,ה,ו,ימ,יה	116	4	ר	חצ,כפ,עש,שב	
+Hebrew	0	1	2	6	∅,ה,ו,ימ,יה	116	4	ר	חצ,כפ,עש,שב	∅,ר,ור,ות,י
+Hebrew	0	1	1	3	∅,ה,ו,ימ,יכ	99	4	נ	אב,מת,עד,שמ	
+Hebrew	0	1	2	6	∅,ה,ו,ימ,יכ	99	4	נ	אב,מת,עד,שמ	∅,נ,א,ות,י
+Hebrew	0	1	1	3	∅,ה,ו,כ,ר	49	4	י	אפ,ימ,כפ,עמ	
+Hebrew	0	1	2	6	∅,ה,ו,כ,ר	49	4	י	אפ,ימ,כפ,עמ	∅,י,יה,יו,יכ
+Hebrew	0	1	2	6	∅,ה,ו,כ,ות	101	3	ר	אמ,ה,שמ	∅,ר,יכ,ימ,לה
+Hebrew	0	1	2	6	∅,ה,ו,כ,נ	78	3	י	אל,עד,עינ	∅,י,ות,יה,יהמ
+Hebrew	0	1	0	3	∅,ה,ו,כ,נו	160	10	י	בנ,בת,דרכ,יד,ימ,כל,עד,עינ,על,רגל	
+Hebrew	0	1	1	6	∅,ה,ו,כ,נו	160	10	י	בנ,בת,דרכ,יד,ימ,כל,עד,עינ,על,רגל	∅,י,תי,יה,יהמ
+Hebrew	0	1	2	6	∅,ה,ו,כ,נו	160	10	י	בנ,בת,דרכ,יד,ימ,כל,עד,עינ,על,רגל	∅,י,א,ות,ח
+Hebrew	0	1	2	6	∅,ה,ו,כ,תמ	79	3	י	בנ,כל,על	∅,י,א,ות,יו
+Hebrew	0	1	0	3	∅,ה,ו,כ,כמ	137	11	י	אל,בת,דבר,דרכ,זקנ,יד,כל,נביא,עבד,על,רגל	
+Hebrew	0	1	1	3	∅,ה,ו,כ,כמ	137	11	י	אל,בת,דבר,דרכ,זקנ,יד,כל,נביא,עבד,על,רגל	
+Hebrew	0	1	2	6	∅,ה,ו,כ,כמ	137	11	י	אל,בת,דבר,דרכ,זקנ,יד,כל,נביא,עבד,על,רגל	∅,י,א,ונ,יו
+Hebrew	0	1	1	3	∅,ה,ו,כ,המ	88	4	י	אל,ואל,כל,על	
+Hebrew	0	1	2	6	∅,ה,ו,כ,המ	88	4	י	אל,ואל,כל,על	∅,י,יה,יו,יכ
+Hebrew	0	1	2	6	∅,ה,ו,תי,נו	100	3	י	אב,בנ,שנ	∅,י,א,ות,יה
+Hebrew	0	1	1	3	∅,ה,ו,תי,תמ	125	4	ר	אמ,בש,ושב,שמ	
+Hebrew	0	1	2	6	∅,ה,ו,תי,תמ	125	4	ר	אמ,בש,ושב,שמ	∅,ע,י,עה,עו
+Hebrew	0	1	2	6	∅,ה,ו,נ,נו	64	3	י	אב,עד,עינ	∅,י,ות,יה,יכ
+Hebrew	0	1	1	3	∅,ה,ו,נו,תמ	76	4	י	אב,בנ,כל,על	
+Hebrew	0	1	2	6	∅,ה,ו,נו,תמ	76	4	י	אב,בנ,כל,על	∅,י,א,ות,יה
+Hebrew	0	1	0	3	∅,ה,ו,נו,כמ	85	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	1	3	∅,ה,ו,נו,כמ	85	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	2	6	∅,ה,ו,נו,כמ	85	6	י	בת,דרכ,יד,כל,על,רגל	∅,י,א,ות,יכמ
+Hebrew	0	1	2	6	∅,ה,ו,כמ,המ	65	3	י	אל,כל,על	∅,י,יה,כ,מ
+Hebrew	0	1	2	6	∅,ה,י,מ,ת	116	3	ר	בא,הד,שמ	∅,ר,ו,ור,ות
+Hebrew	0	1	2	6	∅,ה,י,מ,ימ	136	3	ר	בא,בכ,שמ	∅,ר,ו,ור,ות
+Hebrew	0	1	2	6	∅,ה,י,מ,כ	165	3	ב	בלב,בקר,לב	∅,ב,בה,בו,בי
+Hebrew	0	1	1	3	∅,ה,י,מ,ות	97	4	ר	בא,בכ,הד,שמ	
+Hebrew	0	1	2	6	∅,ה,י,מ,ות	97	4	ר	בא,בכ,הד,שמ	∅,ר,ו,ור,ימ
+Hebrew	0	1	2	6	∅,ה,י,מ,נו	89	3	ת	בא,לקח,עני	∅,ת,ימ,תה,תי
+Hebrew	0	1	0	4	∅,ה,י,ת,ימ	202	7	ר	אמ,בא,כפ,עב,פ,שב,שמ	
+Hebrew	0	1	1	6	∅,ה,י,ת,ימ	202	7	ר	אמ,בא,כפ,עב,פ,שב,שמ	∅,ע,ר,ו,עו
+Hebrew	0	1	2	6	∅,ה,י,ת,ימ	202	7	ר	אמ,בא,כפ,עב,פ,שב,שמ	∅,ב,בה,בימ,יה
+Hebrew	0	1	1	3	∅,ה,י,ת,כ	121	4	ר	אמ,בא,כפ,שמ	
+Hebrew	0	1	2	6	∅,ה,י,ת,כ	121	4	ר	אמ,בא,כפ,שמ	∅,ר,ו,ור,ות
+Hebrew	0	1	0	3	∅,ה,י,ת,ות	148	5	ר	אמ,בא,הד,עב,שמ	
+Hebrew	0	1	1	3	∅,ה,י,ת,ות	148	5	ר	אמ,בא,הד,עב,שמ	
+Hebrew	0	1	2	6	∅,ה,י,ת,ות	148	5	ר	אמ,בא,הד,עב,שמ	∅,ר,ו,ור,ימ
+Hebrew	0	1	0	3	∅,ה,י,ת,תי	149	5	ע	השב,ושמ,קר,שב,שמ	
+Hebrew	0	1	1	6	∅,ה,י,ת,תי	149	5	ע	השב,ושמ,קר,שב,שמ	∅,ע,ר,ו,עו
+Hebrew	0	1	2	6	∅,ה,י,ת,תי	149	5	ע	השב,ושמ,קר,שב,שמ	∅,א,ות,ימ,תו
+Hebrew	0	1	2	6	∅,ה,י,ת,נו	98	3	ע	יד,שב,שמ	∅,ע,ו,ות,ימ
+Hebrew	0	1	2	6	∅,ה,י,ת,תמ	116	3	ר	אמ,ושמ,שמ	∅,ר,ו,ימ,כ
+Hebrew	0	1	1	3	∅,ה,י,ת,יה	109	4	ר	או,כפ,פ,שב	
+Hebrew	0	1	2	6	∅,ה,י,ת,יה	109	4	ר	או,כפ,פ,שב	∅,ר,ור,יו,ימ
+Hebrew	0	1	2	6	∅,ה,י,ת,יו	91	3	ר	עב,פ,שמ	∅,ר,ור,ימ,רה
+Hebrew	0	1	2	6	∅,ה,י,ת,יכ	80	3	נ	מת,פ,שמ	∅,נ,יו,ימ,כ
+Hebrew	0	1	1	6	∅,ה,י,ימ,כ	153	4	ר	אמ,בא,כפ,שמ	∅,ר,ת,ו,ור
+Hebrew	0	1	2	6	∅,ה,י,ימ,כ	153	4	ר	אמ,בא,כפ,שמ	∅,ר,ו,ור,ות
+Hebrew	0	1	0	3	∅,ה,י,ימ,ות	154	7	ר	אמ,בא,בכ,חצ,עב,קצ,שמ	
+Hebrew	0	1	1	3	∅,ה,י,ימ,ות	154	7	ר	אמ,בא,בכ,חצ,עב,קצ,שמ	
+Hebrew	0	1	2	6	∅,ה,י,ימ,ות	154	7	ר	אמ,בא,בכ,חצ,עב,קצ,שמ	∅,ב,בה,בו,בי
+Hebrew	0	1	0	3	∅,ה,י,ימ,תי	132	5	ע	השב,ושמ,קר,שב,שמ	
+Hebrew	0	1	1	3	∅,ה,י,ימ,תי	132	5	ע	השב,ושמ,קר,שב,שמ	
+Hebrew	0	1	2	6	∅,ה,י,ימ,תי	132	5	ע	השב,ושמ,קר,שב,שמ	∅,ע,ו,עה,עימ
+Hebrew	0	1	2	6	∅,ה,י,ימ,נו	96	3	ע	יד,שב,שמ	∅,ע,ו,ות,ת
+Hebrew	0	1	1	3	∅,ה,י,ימ,יה	134	4	ר	חצ,כפ,פ,שב	
+Hebrew	0	1	2	6	∅,ה,י,ימ,יה	134	4	ר	חצ,כפ,פ,שב	∅,ר,ו,ור,ות
+Hebrew	0	1	2	6	∅,ה,י,ימ,יו	119	3	נ	אב,מת,פ	∅,נ,יכ,נו,ת
+Hebrew	0	1	1	3	∅,ה,י,ימ,יכ	121	4	נ	אב,מת,פ,שמ	
+Hebrew	0	1	2	6	∅,ה,י,ימ,יכ	121	4	נ	אב,מת,פ,שמ	∅,נ,ו,יו,נה
+Hebrew	0	1	2	6	∅,ה,י,ימ,תו	86	3	ר	אמ,יש,עב	∅,ר,ור,רה,רו
+Hebrew	0	1	2	6	∅,ה,י,כ,ות	99	3	ר	אמ,בא,שמ	∅,ר,ו,ור,ימ
+Hebrew	0	1	2	5	∅,ה,י,כ,נו	100	3	ע	יד,יש,שמ	
+Hebrew	0	1	2	6	∅,ה,י,תי,תמ	99	3	ר	אמ,מכ,שמ	∅,ר,ור,ות,ימ
+Hebrew	0	1	2	6	∅,ה,י,יו,יכ	100	3	נ	אב,מת,פ	∅,נ,ימ,נה,נו
+Hebrew	0	1	2	6	∅,ה,מ,ת,ימ	104	3	ר	בא,עש,שמ	∅,ר,ו,ור,ות
+Hebrew	0	1	2	6	∅,ה,מ,ת,כ	102	3	י	על,עש,שלמ	∅,י,ו,ות,יה
+Hebrew	0	1	2	6	∅,ה,מ,ת,ות	85	3	ר	בא,הד,שמ	∅,ר,ו,ור,י
+Hebrew	0	1	2	6	∅,ה,מ,ימ,כ	95	3	ר	בא,ה,שמ	∅,ר,ו,ות,לה
+Hebrew	0	1	1	3	∅,ה,מ,ימ,ות	83	4	ר	בא,בכ,ה,שמ	
+Hebrew	0	1	2	6	∅,ה,מ,ימ,ות	83	4	ר	בא,בכ,ה,שמ	∅,ר,ו,ור,י
+Hebrew	0	1	2	6	∅,ה,מ,כ,ר	38	3	י	אפ,עמ,עש	∅,י,ו,יה,יכ
+Hebrew	0	1	2	6	∅,ה,מ,כ,ות	74	3	ר	בא,ה,שמ	∅,ר,ו,ימ,כמ
+Hebrew	0	1	2	6	∅,ה,מ,כ,נ	72	3	י	אלה,אל,עינ	∅,י,יה,יהמ,יו
+Hebrew	0	1	0	3	∅,ה,מ,כ,נו	133	9	י	בת,דרכ,יד,כל,עינ,על,עש,פ,רגל	
+Hebrew	0	1	1	3	∅,ה,מ,כ,נו	133	9	י	בת,דרכ,יד,כל,עינ,על,עש,פ,רגל	
+Hebrew	0	1	2	6	∅,ה,מ,כ,נו	133	9	י	בת,דרכ,יד,כל,עינ,על,עש,פ,רגל	∅,י,א,ו,ות
+Hebrew	0	1	0	3	∅,ה,מ,כ,כמ	126	9	י	אלה,אל,בת,דרכ,זקנ,יד,כל,על,רגל	
+Hebrew	0	1	1	4	∅,ה,מ,כ,כמ	126	9	י	אלה,אל,בת,דרכ,זקנ,יד,כל,על,רגל	
+Hebrew	0	1	2	6	∅,ה,מ,כ,כמ	126	9	י	אלה,אל,בת,דרכ,זקנ,יד,כל,על,רגל	∅,י,א,ו,ונ
+Hebrew	0	1	1	3	∅,ה,מ,כ,המ	80	4	י	אלה,אל,כל,על	
+Hebrew	0	1	2	6	∅,ה,מ,כ,המ	80	4	י	אלה,אל,כל,על	∅,י,א,יו,כמ
+Hebrew	0	1	2	6	∅,ה,מ,ות,נו	48	3	י	כל,מלכ,על	∅,י,א,ו,יכמ
+Hebrew	0	1	2	6	∅,ה,מ,ות,כמ	37	3	י	כל,מלכ,על	∅,י,א,ו,יכמ
+Hebrew	0	1	2	6	∅,ה,מ,תי,תמ	64	3	ר	בש,מכ,שמ	∅,ר,ור,רה,רו
+Hebrew	0	1	2	6	∅,ה,מ,נ,כמ	40	3	י	אלה,אל,ראש	∅,י,יה,ימ,כ
+Hebrew	0	1	0	3	∅,ה,מ,נו,כמ	79	7	י	בת,דרכ,יד,כל,מלכ,על,רגל	
+Hebrew	0	1	1	3	∅,ה,מ,נו,כמ	79	7	י	בת,דרכ,יד,כל,מלכ,על,רגל	
+Hebrew	0	1	2	6	∅,ה,מ,נו,כמ	79	7	י	בת,דרכ,יד,כל,מלכ,על,רגל	∅,י,א,ו,ות
+Hebrew	0	1	1	3	∅,ה,מ,כמ,המ	62	4	י	אלה,אל,כל,על	
+Hebrew	0	1	2	6	∅,ה,מ,כמ,המ	62	4	י	אלה,אל,כל,על	∅,י,א,יו,כ
+Hebrew	0	1	1	3	∅,ה,ת,ימ,כ	96	4	ר	אמ,בא,כפ,שמ	
+Hebrew	0	1	2	6	∅,ה,ת,ימ,כ	96	4	ר	אמ,בא,כפ,שמ	∅,ר,ו,ור,ות
+Hebrew	0	1	1	3	∅,ה,ת,ימ,ות	151	4	ר	אמ,בא,עב,שמ	
+Hebrew	0	1	2	6	∅,ה,ת,ימ,ות	151	4	ר	אמ,בא,עב,שמ	∅,ב,בה,בימ,י
+Hebrew	0	1	0	3	∅,ה,ת,ימ,תי	140	5	ע	השב,ושמ,קר,שב,שמ	
+Hebrew	0	1	1	3	∅,ה,ת,ימ,תי	140	5	ע	השב,ושמ,קר,שב,שמ	
+Hebrew	0	1	2	6	∅,ה,ת,ימ,תי	140	5	ע	השב,ושמ,קר,שב,שמ	∅,ע,ו,י,עו
+Hebrew	0	1	2	6	∅,ה,ת,ימ,נו	83	3	ע	יד,שב,שמ	∅,ע,ו,ות,י
+Hebrew	0	1	2	6	∅,ה,ת,ימ,תמ	111	3	ר	אמ,דב,שמ	∅,ר,לה,רה,רו
+Hebrew	0	1	2	6	∅,ה,ת,ימ,א	52	3	ע	גב,ושמ,שמ	∅,ע,ח,י,כ
+Hebrew	0	1	1	4	∅,ה,ת,ימ,יה	100	4	ר	כפ,עש,פ,שב	
+Hebrew	0	1	2	6	∅,ה,ת,ימ,יה	100	4	ר	כפ,עש,פ,שב	∅,ר,ו,ור,ות
+Hebrew	0	1	2	6	∅,ה,ת,ימ,יו	83	3	ר	עב,פ,שמ	∅,ר,ור,י,רה
+Hebrew	0	1	2	6	∅,ה,ת,ימ,יכ	76	3	נ	מת,פ,שמ	∅,נ,י,יו,כ
+Hebrew	0	1	2	6	∅,ה,ת,כ,ות	82	3	ר	אמ,בא,שמ	∅,ר,ו,ור,י
+Hebrew	0	1	2	6	∅,ה,ת,כ,נו	77	3	י	ימ,על,עש	∅,י,ו,ות,יה
+Hebrew	0	1	2	6	∅,ה,ת,תי,תמ	134	3	ע	ושב,ושמ,שמ	∅,ע,ו,י,עו
+Hebrew	0	1	1	3	∅,ה,ימ,כ,ות	78	4	ר	אמ,בא,ה,שמ	
+Hebrew	0	1	2	6	∅,ה,ימ,כ,ות	78	4	ר	אמ,בא,ה,שמ	∅,ר,ו,ור,י
+Hebrew	0	1	2	6	∅,ה,ימ,ות,יו	71	3	ר	ה,עב,שמ	∅,ר,רה,רו,רי
+Hebrew	0	1	2	6	∅,ה,ימ,יו,יכ	88	3	נ	אב,מת,פ	∅,נ,י,נה,נו
+Hebrew	0	1	2	6	∅,ה,כ,נ,נו	49	3	י	עד,עינ,שפט	∅,י,ו,יה,ימ
+Hebrew	0	1	2	6	∅,ה,כ,נו,תמ	50	3	י	בנ,כל,על	∅,י,א,ו,יו
+Hebrew	0	1	0	3	∅,ה,כ,נו,כמ	86	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	1	3	∅,ה,כ,נו,כמ	86	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	2	6	∅,ה,כ,נו,כמ	86	6	י	בת,דרכ,יד,כל,על,רגל	∅,י,א,ו,ות
+Hebrew	0	1	1	3	∅,ה,כ,כמ,המ	64	4	י	אלה,אל,כל,על	
+Hebrew	0	1	2	6	∅,ה,כ,כמ,המ	64	4	י	אלה,אל,כל,על	∅,י,א,יו,מ
+Hebrew	0	1	1	3	∅,ו,י,מ,כ	202	4	ת	אמ,בת,עצ,רע	
+Hebrew	0	1	2	6	∅,ו,י,מ,כ	202	4	ת	אמ,בת,עצ,רע	∅,ת,ה,ות,יכ
+Hebrew	0	1	2	6	∅,ו,י,מ,ות	94	3	ב	בחר,חר,לב	∅,ב,בה,בו,בי
+Hebrew	0	1	2	6	∅,ו,י,מ,נו	100	3	ת	חטא,לקח,שלח	∅,ת,ה,ימ,תו
+Hebrew	0	1	2	6	∅,ו,י,מ,יכ	76	3	ת	עצ,שלח,שמ	∅,ת,ה,ימ,כ
+Hebrew	0	1	0	4	∅,ו,י,ת,ימ	181	6	ע	השב,ויד,ושמ,יד,שב,שמ	
+Hebrew	0	1	1	6	∅,ו,י,ת,ימ	181	6	ע	השב,ויד,ושמ,יד,שב,שמ	∅,ע,ר,ה,עו
+Hebrew	0	1	2	6	∅,ו,י,ת,ימ	181	6	ע	השב,ויד,ושמ,יד,שב,שמ	∅,ע,א,ה,ות
+Hebrew	0	1	2	6	∅,ו,י,ת,כ	120	3	ע	יד,מנ,שמ	∅,ע,ה,ות,ימ
+Hebrew	0	1	2	6	∅,ו,י,ת,ות	135	3	ר	אח,אמ,שמ	∅,ר,ור,יכ,ימ
+Hebrew	0	1	1	6	∅,ו,י,ת,תי	148	4	ע	השב,ושמ,שב,שמ	∅,ע,ר,ה,עו
+Hebrew	0	1	2	6	∅,ו,י,ת,תי	148	4	ע	השב,ושמ,שב,שמ	∅,ע,ה,ימ,עו
+Hebrew	0	1	1	3	∅,ו,י,ת,נו	92	4	ע	ויד,יד,שב,שמ	
+Hebrew	0	1	2	6	∅,ו,י,ת,נו	92	4	ע	ויד,יד,שב,שמ	∅,ע,ה,ות,ימ
+Hebrew	0	1	2	6	∅,ו,י,ת,תמ	109	3	ר	אמ,ושמ,שמ	∅,ר,ה,ימ,כ
+Hebrew	0	1	2	6	∅,ו,י,ת,יה	102	3	ר	אח,כפ,שב	∅,ר,ור,ות,ימ
+Hebrew	0	1	2	6	∅,ו,י,ימ,כ	168	3	ר	אמ,כפ,שמ	∅,ר,ה,ור,ות
+Hebrew	0	1	0	3	∅,ו,י,ימ,ות	142	6	ר	אח,אמ,בכ,חצ,קצ,שמ	
+Hebrew	0	1	1	3	∅,ו,י,ימ,ות	142	6	ר	אח,אמ,בכ,חצ,קצ,שמ	
+Hebrew	0	1	2	6	∅,ו,י,ימ,ות	142	6	ר	אח,אמ,בכ,חצ,קצ,שמ	∅,ר,ה,ור,יכ
+Hebrew	0	1	1	3	∅,ו,י,ימ,תי	129	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	1	2	6	∅,ו,י,ימ,תי	129	4	ע	השב,ושמ,שב,שמ	∅,ע,ה,עה,עימ
+Hebrew	0	1	1	3	∅,ו,י,ימ,נו	93	4	ע	ויד,יד,שב,שמ	
+Hebrew	0	1	2	6	∅,ו,י,ימ,נו	93	4	ע	ויד,יד,שב,שמ	∅,ע,ה,ות,ת
+Hebrew	0	1	1	3	∅,ו,י,ימ,יה	126	4	ר	אח,חצ,כפ,שב	
+Hebrew	0	1	2	6	∅,ו,י,ימ,יה	126	4	ר	אח,חצ,כפ,שב	∅,ר,ה,ור,ות
+Hebrew	0	1	2	6	∅,ו,י,ימ,יו	131	3	ר	אח,בת,שמ	∅,ר,יכ,יכמ,ת
+Hebrew	0	1	2	6	∅,ו,י,ימ,יכ	130	3	נ	אב,מת,שמ	∅,נ,ה,יו,נה
+Hebrew	0	1	2	6	∅,ו,י,יו,יכ	118	3	ת	עד,פקד,שמ	∅,ת,ה,ות,ימ
+Hebrew	0	1	2	6	∅,ו,מ,ימ,ות	74	3	ר	בכ,ה,שמ	∅,ר,ה,רה,רו
+Hebrew	0	1	2	6	∅,ו,מ,כ,ר	39	3	י	אפ,עמ,שמ	∅,י,ה,יו,יכ
+Hebrew	0	1	0	3	∅,ו,מ,כ,נו	159	7	י	בת,דרכ,יד,כל,עינ,על,רגל	
+Hebrew	0	1	1	3	∅,ו,מ,כ,נו	159	7	י	בת,דרכ,יד,כל,עינ,על,רגל	
+Hebrew	0	1	2	6	∅,ו,מ,כ,נו	159	7	י	בת,דרכ,יד,כל,עינ,על,רגל	∅,י,א,ה,ות
+Hebrew	0	1	0	3	∅,ו,מ,כ,כמ	156	10	י	אל,בדבר,בת,דרכ,זקנ,יד,כל,על,רגל,שמ	
+Hebrew	0	1	1	3	∅,ו,מ,כ,כמ	156	10	י	אל,בדבר,בת,דרכ,זקנ,יד,כל,על,רגל,שמ	
+Hebrew	0	1	2	6	∅,ו,מ,כ,כמ	156	10	י	אל,בדבר,בת,דרכ,זקנ,יד,כל,על,רגל,שמ	∅,י,א,ה,ונ
+Hebrew	0	1	2	6	∅,ו,מ,כ,המ	99	3	י	אל,כל,על	∅,י,ה,יה,יו
+Hebrew	0	1	0	3	∅,ו,מ,נו,כמ	92	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	1	3	∅,ו,מ,נו,כמ	92	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	2	6	∅,ו,מ,נו,כמ	92	6	י	בת,דרכ,יד,כל,על,רגל	∅,י,א,ה,ות
+Hebrew	0	1	2	6	∅,ו,מ,כמ,המ	69	3	י	אל,כל,על	∅,י,ה,יה,כ
+Hebrew	0	1	2	6	∅,ו,ת,ימ,כ	95	3	ר	אמ,כפ,שמ	∅,ר,ה,ור,ות
+Hebrew	0	1	2	6	∅,ו,ת,ימ,ות	124	3	ר	אח,אמ,שמ	∅,ר,ור,י,יכ
+Hebrew	0	1	1	3	∅,ו,ת,ימ,תי	131	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	1	2	6	∅,ו,ת,ימ,תי	131	4	ע	השב,ושמ,שב,שמ	∅,ע,ה,י,עו
+Hebrew	0	1	1	3	∅,ו,ת,ימ,נו	81	4	ע	ויד,יד,שב,שמ	
+Hebrew	0	1	2	6	∅,ו,ת,ימ,נו	81	4	ע	ויד,יד,שב,שמ	∅,ע,ה,ות,י
+Hebrew	0	1	1	3	∅,ו,ת,ימ,יה	92	4	ר	אח,כפ,עש,שב	
+Hebrew	0	1	2	6	∅,ו,ת,ימ,יה	92	4	ר	אח,כפ,עש,שב	∅,ר,ה,ור,ות
+Hebrew	0	1	2	6	∅,ו,ת,תי,תמ	122	3	ע	ושב,ושמ,שמ	∅,ע,ה,י,עו
+Hebrew	0	1	2	6	∅,ו,ימ,כ,ות	79	3	ר	אמ,ה,שמ	∅,ר,ה,יכ,לה
+Hebrew	0	1	2	6	∅,ו,ימ,ות,יו	72	3	ר	אח,ה,שמ	∅,ר,יכ,רו,רי
+Hebrew	0	1	2	6	∅,ו,כ,נו,תמ	49	3	י	בנ,כל,על	∅,י,א,ה,יו
+Hebrew	0	1	0	3	∅,ו,כ,נו,כמ	101	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	1	3	∅,ו,כ,נו,כמ	101	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	2	6	∅,ו,כ,נו,כמ	101	6	י	בת,דרכ,יד,כל,על,רגל	∅,י,א,ה,ות
+Hebrew	0	1	2	6	∅,ו,כ,כמ,המ	76	3	י	אל,כל,על	∅,י,ה,יה,מ
+Hebrew	0	1	2	6	∅,י,מ,ת,ות	71	3	ר	בא,הד,שמ	∅,ר,ה,ו,ור
+Hebrew	0	1	2	6	∅,י,מ,ימ,ות	71	3	ר	בא,בכ,שמ	∅,ר,ה,ו,ור
+Hebrew	0	1	2	6	∅,י,מ,כ,ות	71	3	ר	בא,לב,שמ	∅,ר,ה,ו,כמ
+Hebrew	0	1	1	3	∅,י,ת,ימ,כ	103	4	ר	אמ,בא,כפ,שמ	
+Hebrew	0	1	2	6	∅,י,ת,ימ,כ	103	4	ר	אמ,בא,כפ,שמ	∅,ר,ה,ו,ור
+Hebrew	0	1	0	3	∅,י,ת,ימ,ות	132	6	ר	אח,אמ,בא,עב,צר,שמ	
+Hebrew	0	1	1	3	∅,י,ת,ימ,ות	132	6	ר	אח,אמ,בא,עב,צר,שמ	
+Hebrew	0	1	2	6	∅,י,ת,ימ,ות	132	6	ר	אח,אמ,בא,עב,צר,שמ	∅,ר,ה,ו,ור
+Hebrew	0	1	0	3	∅,י,ת,ימ,תי	119	5	ע	השב,ושמ,קר,שב,שמ	
+Hebrew	0	1	1	3	∅,י,ת,ימ,תי	119	5	ע	השב,ושמ,קר,שב,שמ	
+Hebrew	0	1	2	6	∅,י,ת,ימ,תי	119	5	ע	השב,ושמ,קר,שב,שמ	∅,ע,ה,ו,עו
+Hebrew	0	1	1	5	∅,י,ת,ימ,נו	75	4	ע	ויד,יד,שב,שמ	
+Hebrew	0	1	2	6	∅,י,ת,ימ,נו	75	4	ע	ויד,יד,שב,שמ	∅,ע,ה,ו,ות
+Hebrew	0	1	1	3	∅,י,ת,ימ,יה	100	4	ר	אח,כפ,פ,שב	
+Hebrew	0	1	2	6	∅,י,ת,ימ,יה	100	4	ר	אח,כפ,פ,שב	∅,ר,ה,ור,יכ
+Hebrew	0	1	1	3	∅,י,ת,ימ,יו	89	4	ר	אח,עב,פ,שמ	
+Hebrew	0	1	2	6	∅,י,ת,ימ,יו	89	4	ר	אח,עב,פ,שמ	∅,ר,ה,ור,רה
+Hebrew	0	1	2	6	∅,י,ת,ימ,יכ	81	3	נ	מת,פ,שמ	∅,נ,ה,ור,נה
+Hebrew	0	1	2	6	∅,י,ת,כ,ות	78	3	נ	את,לב,קר	∅,נ,א,ה,נו
+Hebrew	0	1	2	6	∅,י,ת,ות,יו	63	3	ר	אח,עב,שמ	∅,ר,ור,ימ,רו
+Hebrew	0	1	2	6	∅,י,ת,יו,יכ	70	3	ר	אח,מאח,פ	∅,ר,ור,רי,ריה
+Hebrew	0	1	2	6	∅,י,ת,יו,יהמ	58	3	ר	אח,מאח,פ	∅,ר,ור,יכ,רי
+Hebrew	0	1	2	6	∅,י,ת,יכ,יהמ	53	3	ר	אח,מאח,פ	∅,ר,ור,יו,רי
+Hebrew	0	1	2	6	∅,י,ימ,כ,ות	86	3	ר	אמ,בא,שמ	∅,ר,ה,ו,ור
+Hebrew	0	1	2	6	∅,י,ימ,ות,יו	79	3	ר	אח,עב,שמ	∅,ר,ור,רו,רי
+Hebrew	0	1	2	6	∅,י,ימ,ות,יכ	72	3	ר	אח,חצ,צר	∅,ר,ור,יה,יו
+Hebrew	0	1	2	6	∅,י,ימ,יה,יכ	96	3	ר	אח,חצ,פ	∅,ר,ור,יו,רו
+Hebrew	0	1	2	6	∅,י,ימ,יו,יכ	131	3	נ	אב,מת,פ	∅,נ,ה,נה,נו
+Hebrew	0	1	2	6	∅,י,יה,יו,יכ	91	3	ר	אח,ואח,פ	∅,ר,ור,ימ,רו
+Hebrew	0	1	2	6	∅,י,יה,יו,יהמ	78	3	ר	אח,ואח,פ	∅,ר,ור,יכ,ימ
+Hebrew	0	1	2	6	∅,י,יה,יכ,יהמ	72	3	ר	אח,ואח,פ	∅,ר,ור,יו,ימ
+Hebrew	0	1	1	3	∅,י,יו,יכ,יהמ	99	4	ר	אח,ואח,מאח,פ	
+Hebrew	0	1	2	6	∅,י,יו,יכ,יהמ	99	4	ר	אח,ואח,מאח,פ	∅,ר,ור,יה,ימ
+Hebrew	0	1	2	6	∅,י,יו,יכ,ינו	66	3	ות	אב,ובנ,שנ	∅,ות,ה,ו,יה
+Hebrew	0	1	2	6	∅,מ,ימ,כ,ות	52	3	ר	בא,ה,שמ	∅,ר,ה,ו,כמ
+Hebrew	0	1	0	3	∅,מ,כ,נו,כמ	90	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	1	3	∅,מ,כ,נו,כמ	90	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	2	6	∅,מ,כ,נו,כמ	90	6	י	בת,דרכ,יד,כל,על,רגל	∅,י,א,ה,ו
+Hebrew	0	1	1	5	∅,מ,כ,כמ,המ	72	4	י	אלה,אל,כל,על	
+Hebrew	0	1	2	6	∅,מ,כ,כמ,המ	72	4	י	אלה,אל,כל,על	∅,י,א,ה,יו
+Hebrew	0	1	2	6	∅,ת,ימ,כ,ות	64	3	ר	אמ,בא,שמ	∅,ר,ה,ו,ור
+Hebrew	0	1	2	6	∅,ת,ימ,ות,יו	59	3	ר	אח,עב,שמ	∅,ר,ור,י,רו
+Hebrew	0	1	2	6	∅,ת,תי,תמ,תיכ	45	3	ו	אב,במ,חטא	∅,ו,ה,ות,י
+Hebrew	0	1	2	6	∅,ת,יו,יכ,יהמ	48	3	ר	אח,מאח,פ	∅,ר,ור,י,רי
+Hebrew	0	1	2	6	∅,יה,יו,יכ,יהמ	66	3	ר	אח,ואח,פ	∅,ר,ור,י,ימ
+Hebrew	0	1	2	6	∅,יכ,יהמ,ינו,יכמ	44	3	ות	אב,בנ,ובנ	∅,ות,ה,ו,י
+Hebrew	0	1	2	4	ה,ו,י,מ,ימ	106	3	ת	אמ,ב,שפ	
+Hebrew	0	1	2	4	ה,ו,י,מ,כ	147	3	ת	אמ,ב,רע	
+Hebrew	0	1	0	3	ה,ו,י,ת,ימ	158	5	ע	השב,ושמ,יד,שב,שמ	
+Hebrew	0	1	1	6	ה,ו,י,ת,ימ	158	5	ע	השב,ושמ,יד,שב,שמ	ה,רה,נה,∅,ות
+Hebrew	0	1	2	6	ה,ו,י,ת,ימ	158	5	ע	השב,ושמ,יד,שב,שמ	ה,רה,∅,נה,ור
+Hebrew	0	1	2	6	ה,ו,י,ת,כ	106	3	ר	אמ,כפ,שמ	ה,רה,∅,נה,ור
+Hebrew	0	1	1	3	ה,ו,י,ת,תי	137	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	1	2	6	ה,ו,י,ת,תי	137	4	ע	השב,ושמ,שב,שמ	ה,רה,∅,נה,ור
+Hebrew	0	1	2	3	ה,ו,י,ת,נו	88	3	ע	יד,שב,שמ	
+Hebrew	0	1	2	6	ה,ו,י,ת,תמ	100	3	ר	אמ,ושמ,שמ	ה,רה,∅,לה,ימ
+Hebrew	0	1	2	6	ה,ו,י,ימ,כ	136	3	ר	אמ,כפ,שמ	ה,רה,∅,נה,ור
+Hebrew	0	1	0	3	ה,ו,י,ימ,ות	127	5	ר	אמ,בכ,חצ,קצ,שמ	
+Hebrew	0	1	1	3	ה,ו,י,ימ,ות	127	5	ר	אמ,בכ,חצ,קצ,שמ	
+Hebrew	0	1	2	6	ה,ו,י,ימ,ות	127	5	ר	אמ,בכ,חצ,קצ,שמ	ה,רה,∅,ריה,ור
+Hebrew	0	1	1	3	ה,ו,י,ימ,תי	118	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	1	2	6	ה,ו,י,ימ,תי	118	4	ע	השב,ושמ,שב,שמ	ה,רה,∅,נה,ור
+Hebrew	0	1	2	4	ה,ו,י,ימ,נו	87	3	ע	יד,שב,שמ	
+Hebrew	0	1	2	6	ה,ו,י,ימ,יה	110	3	ר	חצ,כפ,שב	ו,רו,∅,יו,ות
+Hebrew	0	1	2	6	ה,ו,י,ימ,יכ	99	3	נ	אב,מת,שמ	ו,נו,∅,יו,נ
+Hebrew	0	1	2	4	ה,ו,י,כ,תי	88	3	ר	אמ,ב,שמ	
+Hebrew	0	1	2	3	ה,ו,י,כ,יה	80	3	ר	ב,כפ,עז	
+Hebrew	0	1	2	4	ה,ו,מ,ימ,ות	71	3	ר	בכ,ה,שמ	
+Hebrew	0	1	2	6	ה,ו,מ,כ,ות	67	3	י	ה,כל,על	ו,יו,∅,נו,א
+Hebrew	0	1	2	5	ה,ו,מ,כ,נ	68	3	י	אל,ה,עינ	
+Hebrew	0	1	0	3	ה,ו,מ,כ,נו	124	7	י	בת,דרכ,יד,כל,עינ,על,רגל	
+Hebrew	0	1	1	3	ה,ו,מ,כ,נו	124	7	י	בת,דרכ,יד,כל,עינ,על,רגל	
+Hebrew	0	1	2	6	ה,ו,מ,כ,נו	124	7	י	בת,דרכ,יד,כל,עינ,על,רגל	ו,יו,∅,ינו,י
+Hebrew	0	1	2	6	ה,ו,מ,כ,תמ	54	3	י	ה,כל,על	ו,יו,∅,נו,א
+Hebrew	0	1	0	3	ה,ו,מ,כ,כמ	118	8	י	אל,בת,דרכ,זקנ,יד,כל,על,רגל	
+Hebrew	0	1	1	3	ה,ו,מ,כ,כמ	118	8	י	אל,בת,דרכ,זקנ,יד,כל,על,רגל	
+Hebrew	0	1	2	6	ה,ו,מ,כ,כמ	118	8	י	אל,בת,דרכ,זקנ,יד,כל,על,רגל	ו,יו,∅,ינו,ות
+Hebrew	0	1	2	6	ה,ו,מ,כ,המ	75	3	י	אל,כל,על	מ,ימ,∅,כמ,יה
+Hebrew	0	1	2	6	ה,ו,מ,ות,תמ	35	3	י	ה,כל,על	ו,יו,∅,נו,יה
+Hebrew	0	1	0	3	ה,ו,מ,נו,כמ	76	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	1	3	ה,ו,מ,נו,כמ	76	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	2	6	ה,ו,מ,נו,כמ	76	6	י	בת,דרכ,יד,כל,על,רגל	ו,יו,∅,ינו,י
+Hebrew	0	1	2	4	ה,ו,מ,כמ,המ	57	3	י	אל,כל,על	
+Hebrew	0	1	2	6	ה,ו,ת,ימ,כ	83	3	ר	אמ,כפ,שמ	ה,רה,∅,נה,ור
+Hebrew	0	1	1	3	ה,ו,ת,ימ,תי	121	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	1	2	6	ה,ו,ת,ימ,תי	121	4	ע	השב,ושמ,שב,שמ	ה,רה,∅,נה,ור
+Hebrew	0	1	2	3	ה,ו,ת,ימ,נו	77	3	ע	יד,שב,שמ	
+Hebrew	0	1	2	6	ה,ו,ת,ימ,יה	84	3	ר	כפ,עש,שב	ה,רה,∅,נה,ות
+Hebrew	0	1	2	3	ה,ו,ת,כ,תי	93	3	א	ב,וב,מל	
+Hebrew	0	1	2	6	ה,ו,ת,תי,תמ	106	3	ע	ושב,ושמ,שמ	ה,רה,∅,נה,י
+Hebrew	0	1	2	6	ה,ו,ימ,כ,ות	69	3	ר	אמ,ה,שמ	ה,רה,∅,לה,ר
+Hebrew	0	1	2	6	ה,ו,כ,ות,תמ	37	3	י	ה,כל,על	ו,יו,∅,נו,יה
+Hebrew	0	1	2	6	ה,ו,כ,נו,תמ	48	3	י	בנ,כל,על	ה,יה,∅,תה,י
+Hebrew	0	1	0	3	ה,ו,כ,נו,כמ	84	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	1	3	ה,ו,כ,נו,כמ	84	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	2	6	ה,ו,כ,נו,כמ	84	6	י	בת,דרכ,יד,כל,על,רגל	ו,יו,∅,ינו,י
+Hebrew	0	1	2	4	ה,ו,כ,כמ,המ	62	3	י	אל,כל,על	
+Hebrew	0	1	2	4	ה,י,מ,ת,ימ	88	3	ח	אר,פ,שמ	
+Hebrew	0	1	2	4	ה,י,מ,ת,ות	69	3	ר	בא,הד,שמ	
+Hebrew	0	1	2	4	ה,י,מ,ימ,ות	67	3	ר	בא,בכ,שמ	
+Hebrew	0	1	0	3	ה,י,ת,ימ,כ	99	6	ר	אמ,בא,כפ,מ,שמ,ש	
+Hebrew	0	1	1	6	ה,י,ת,ימ,כ	99	6	ר	אמ,בא,כפ,מ,שמ,ש	ה,רה,לה,נה,נ
+Hebrew	0	1	2	6	ה,י,ת,ימ,כ	99	6	ר	אמ,בא,כפ,מ,שמ,ש	ה,רה,∅,לה,ו
+Hebrew	0	1	0	3	ה,י,ת,ימ,ות	120	5	ר	אמ,בא,מ,עב,שמ	
+Hebrew	0	1	1	6	ה,י,ת,ימ,ות	120	5	ר	אמ,בא,מ,עב,שמ	ה,רה,נה,לה,ר
+Hebrew	0	1	2	6	ה,י,ת,ימ,ות	120	5	ר	אמ,בא,מ,עב,שמ	ה,רה,∅,לה,ו
+Hebrew	0	1	0	3	ה,י,ת,ימ,תי	116	5	ע	השב,ושמ,קר,שב,שמ	
+Hebrew	0	1	1	6	ה,י,ת,ימ,תי	116	5	ע	השב,ושמ,קר,שב,שמ	ה,רה,נה,ריה,ור
+Hebrew	0	1	2	6	ה,י,ת,ימ,תי	116	5	ע	השב,ושמ,קר,שב,שמ	ה,מה,לה,רה,מ
+Hebrew	0	1	2	4	ה,י,ת,ימ,נו	75	3	ב	יש,קר,ש	
+Hebrew	0	1	2	6	ה,י,ת,ימ,יה	96	3	ר	כפ,פ,שב	ה,רה,∅,נה,ור
+Hebrew	0	1	1	3	ה,י,ת,ימ,יו	77	4	ר	עב,פ,שמ,ש	
+Hebrew	0	1	2	4	ה,י,ת,ימ,יו	77	4	ר	עב,פ,שמ,ש	
+Hebrew	0	1	2	6	ה,י,ת,ימ,יכ	75	3	נ	מת,פ,שמ	י,ני,∅,תי,יו
+Hebrew	0	1	1	4	ה,י,ת,כ,ות	77	4	ר	אמ,בא,מ,שמ	
+Hebrew	0	1	2	6	ה,י,ת,כ,ות	77	4	ר	אמ,בא,מ,שמ	ה,רה,∅,לה,ו
+Hebrew	0	1	2	6	ה,י,ת,כ,תי	83	3	ר	אמ,שמ,ש	ה,רה,ונה,נה,ר
+Hebrew	0	1	2	3	ה,י,ת,תי,ני	42	3	א	ב,קר,ש	
+Hebrew	0	1	2	3	ה,י,ת,תי,תה	45	3	א	ב,ש,שנ	
+Hebrew	0	1	1	4	ה,י,ימ,כ,ות	80	4	ר	אמ,בא,מ,שמ	
+Hebrew	0	1	2	6	ה,י,ימ,כ,ות	80	4	ר	אמ,בא,מ,שמ	ה,רה,∅,לה,ו
+Hebrew	0	1	2	6	ה,י,ימ,כ,תי	79	3	ר	אמ,שמ,ש	ה,רה,ונה,נה,ר
+Hebrew	0	1	2	4	ה,י,ימ,יה,יו	85	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	4	ה,י,ימ,יה,יכ	80	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	4	ה,י,ימ,יה,יהמ	67	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	3	ה,י,ימ,יה,ינו	55	3	נ	ב,מפ,פ	
+Hebrew	0	1	1	3	ה,י,ימ,יו,יכ	90	4	נ	אב,מפ,מת,פ	
+Hebrew	0	1	2	6	ה,י,ימ,יו,יכ	90	4	נ	אב,מפ,מת,פ	ה,נה,∅,יה,יהמ
+Hebrew	0	1	2	6	ה,י,ימ,יו,יהמ	73	3	נ	אב,מפ,פ	ה,נה,∅,יה,יכ
+Hebrew	0	1	2	6	ה,י,ימ,יכ,יהמ	72	3	נ	אב,מפ,פ	ה,נה,∅,יה,יו
+Hebrew	0	1	2	4	ה,י,יה,יו,יכ	74	3	נ	אב,מפ,פ	
+Hebrew	0	1	1	3	ה,י,יה,יו,יהמ	63	4	נ	אב,ופ,מפ,פ	
+Hebrew	0	1	2	4	ה,י,יה,יו,יהמ	63	4	נ	אב,ופ,מפ,פ	
+Hebrew	0	1	2	4	ה,י,יה,יכ,יהמ	58	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	6	ה,י,יו,יכ,יהמ	69	3	נ	אב,מפ,פ	ה,נה,∅,יה,ימ
+Hebrew	0	1	1	3	ה,מ,ת,כ,תי	69	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	4	ה,מ,ת,כ,תי	69	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	4	ה,מ,ת,כ,נ	40	3	ני	ב,וב,ש	
+Hebrew	0	1	1	3	ה,מ,ת,כ,נו	58	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	5	ה,מ,ת,כ,נו	58	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	4	ה,מ,ת,תי,נ	35	3	ני	ב,וב,ש	
+Hebrew	0	1	1	3	ה,מ,ת,תי,נו	52	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	4	ה,מ,ת,תי,נו	52	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	4	ה,מ,ת,נ,נו	34	3	ני	ב,וב,ש	
+Hebrew	0	1	2	6	ה,מ,ימ,כ,ות	50	3	ר	בא,ה,שמ	ה,רה,∅,לה,ר
+Hebrew	0	1	1	3	ה,מ,כ,תי,נו	45	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	4	ה,מ,כ,תי,נו	45	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	4	ה,מ,כ,נ,נו	47	3	ני	ב,וב,ש	
+Hebrew	0	1	0	3	ה,מ,כ,נו,כמ	77	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	1	3	ה,מ,כ,נו,כמ	77	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	2	6	ה,מ,כ,נו,כמ	77	6	י	בת,דרכ,יד,כל,על,רגל	מ,ימ,∅,יהמ,ו
+Hebrew	0	1	2	3	ה,מ,כ,נו,המ	56	3	ני	ב,וב,ש	
+Hebrew	0	1	1	4	ה,מ,כ,כמ,המ	58	4	י	אלה,אל,כל,על	
+Hebrew	0	1	2	4	ה,מ,כ,כמ,המ	58	4	י	אלה,אל,כל,על	
+Hebrew	0	1	1	4	ה,ת,ימ,כ,ות	64	4	ר	אמ,בא,מ,שמ	
+Hebrew	0	1	2	6	ה,ת,ימ,כ,ות	64	4	ר	אמ,בא,מ,שמ	ה,רה,∅,לה,ו
+Hebrew	0	1	2	6	ה,ת,ימ,כ,תי	67	3	א	ב,מל,קר	ה,רה,ונה,נה,ר
+Hebrew	0	1	2	6	ה,ת,ימ,ר,תו	34	3	מ	אש,ב,ש	ה,מה,נה,רה,רי
+Hebrew	0	1	2	4	ה,ת,ימ,ר,רה	37	3	מ	אש,ב,ש	
+Hebrew	0	1	1	2	ה,ת,כ,תי,נו	57	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	4	ה,ת,כ,תי,נו	57	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	4	ה,ת,ר,תי,רה	39	3	א	ב,פ,ש	
+Hebrew	0	1	2	4	ה,ת,ר,רה,רי	34	3	א	ב,פ,ש	
+Hebrew	0	1	2	4	ה,ת,תי,נ,נו	36	3	ני	ב,וב,ש	
+Hebrew	0	1	2	3	ה,ת,תי,נו,ני	41	3	א	ב,מ,קר	
+Hebrew	0	1	2	4	ה,ימ,יה,יו,יכ	67	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	4	ה,ימ,יה,יו,יהמ	58	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	4	ה,ימ,יה,יכ,יהמ	53	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	6	ה,ימ,יו,יכ,יהמ	62	3	נ	אב,מפ,פ	ה,נה,∅,יה,י
+Hebrew	0	1	2	4	ה,יה,יו,יכ,יהמ	54	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	3	ו,י,מ,ת,ימ	75	3	ע	ב,ויד,שמ	
+Hebrew	0	1	2	4	ו,י,מ,ימ,כ	93	3	מ	א,מש,עצ	
+Hebrew	0	1	2	3	ו,י,מ,ימ,ות	63	3	ר	א,בכ,שמ	
+Hebrew	0	1	1	3	ו,י,ת,ימ,כ	91	4	ר	אמ,א,כפ,שמ	
+Hebrew	0	1	2	6	ו,י,ת,ימ,כ	91	4	ר	אמ,א,כפ,שמ	ו,רו,∅,תו,ה
+Hebrew	0	1	1	3	ו,י,ת,ימ,ות	109	4	ר	אח,אמ,א,שמ	
+Hebrew	0	1	2	6	ו,י,ת,ימ,ות	109	4	ר	אח,אמ,א,שמ	ו,רו,∅,תו,ור
+Hebrew	0	1	1	3	ו,י,ת,ימ,תי	106	4	ע	השב,ושמ,שב,שמ	
+Hebrew	0	1	2	6	ו,י,ת,ימ,תי	106	4	ע	השב,ושמ,שב,שמ	ו,מו,רו,תו,מ
+Hebrew	0	1	1	3	ו,י,ת,ימ,נו	69	4	ע	ויד,יד,שב,שמ	
+Hebrew	0	1	2	4	ו,י,ת,ימ,נו	69	4	ע	ויד,יד,שב,שמ	
+Hebrew	0	1	2	4	ו,י,ת,ימ,תמ	82	3	ע	ב,ושמ,שמ	
+Hebrew	0	1	2	3	ו,י,ת,ימ,א	42	3	ע	ב,ושמ,שמ	
+Hebrew	0	1	1	3	ו,י,ת,ימ,יה	85	4	ר	אח,א,כפ,שב	
+Hebrew	0	1	2	6	ו,י,ת,ימ,יה	85	4	ר	אח,א,כפ,שב	ו,רו,∅,יו,ות
+Hebrew	0	1	2	4	ו,י,ת,ימ,יו	76	3	ר	אח,בע,שמ	
+Hebrew	0	1	2	3	ו,י,ת,ימ,נה	36	3	ע	ב,שב,שמ	
+Hebrew	0	1	2	4	ו,י,ת,כ,ות	71	3	ר	אמ,א,שמ	
+Hebrew	0	1	2	3	ו,י,ת,ות,תי	82	3	מ	א,חל,עצ	
+Hebrew	0	1	2	4	ו,י,ימ,כ,ות	76	3	ר	אמ,א,שמ	
+Hebrew	0	1	2	4	ו,י,ימ,ות,יה	67	3	ר	אח,א,חצ	
+Hebrew	0	1	2	4	ו,י,ימ,ות,יכ	63	3	ר	אח,א,חצ	
+Hebrew	0	1	2	4	ו,י,ימ,יה,יכ	78	3	ר	אח,א,חצ	
+Hebrew	0	1	2	4	ו,י,ות,יה,יכ	47	3	ר	אח,א,חצ	
+Hebrew	0	1	2	5	ו,מ,ת,כ,תי	64	3	מ	א,עצ,ת	
+Hebrew	0	1	2	4	ו,מ,ימ,כ,ות	49	3	ר	א,ה,שמ	
+Hebrew	0	1	0	3	ו,מ,כ,נו,כמ	89	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	1	3	ו,מ,כ,נו,כמ	89	6	י	בת,דרכ,יד,כל,על,רגל	
+Hebrew	0	1	2	6	ו,מ,כ,נו,כמ	89	6	י	בת,דרכ,יד,כל,על,רגל	ו,יו,∅,ינו,ה
+Hebrew	0	1	2	4	ו,מ,כ,כמ,המ	63	3	י	אל,כל,על	
+Hebrew	0	1	2	4	ו,ת,ימ,כ,ות	58	3	ר	אמ,א,שמ	
+Hebrew	0	1	2	4	ו,ימ,ות,יה,יכ	42	3	ר	אח,א,חצ	
+Hebrew	0	1	2	6	י,מ,ת,ימ,כ	67	3	מ	א,עצ,ש	י,רי,ני,תי,נה
+Hebrew	0	1	2	4	י,מ,ת,ימ,ות	52	3	ר	א,בא,שמ	
+Hebrew	0	1	2	4	י,מ,ת,ימ,תי	58	3	מ	א,עצ,ש	
+Hebrew	0	1	2	4	י,מ,ת,כ,ות	49	3	ר	א,בא,שמ	
+Hebrew	0	1	2	6	י,מ,ת,כ,תי	55	3	מ	א,עצ,ש	מ,∅,ימ,כמ,ה
+Hebrew	0	1	2	4	י,מ,ימ,כ,ות	52	3	ר	א,בא,שמ	
+Hebrew	0	1	2	4	י,מ,ימ,כ,תי	51	3	מ	א,עצ,ש	
+Hebrew	0	1	2	4	י,מ,ימ,כ,נ	38	3	מ	א,ד,ש	
+Hebrew	0	1	0	3	י,ת,ימ,כ,ות	68	5	ר	אמ,א,בא,מ,שמ	
+Hebrew	0	1	1	4	י,ת,ימ,כ,ות	68	5	ר	אמ,א,בא,מ,שמ	
+Hebrew	0	1	2	6	י,ת,ימ,כ,ות	68	5	ר	אמ,א,בא,מ,שמ	י,רי,∅,תי,ה
+Hebrew	0	1	2	4	י,ת,ימ,כ,תי	68	3	מ	א,עצ,ש	
+Hebrew	0	1	2	4	י,ת,ימ,ות,יו	56	3	ר	אח,עב,שמ	
+Hebrew	0	1	2	4	י,ת,ימ,ות,יכ	52	3	ר	אח,א,צר	
+Hebrew	0	1	2	4	י,ת,ימ,תי,נו	58	3	ב	א,קר,ש	
+Hebrew	0	1	2	4	י,ת,ימ,תי,תמ	77	3	מ	א,ב,ש	
+Hebrew	0	1	2	4	י,ת,ימ,תי,תו	62	3	מ	א,ב,ש	
+Hebrew	0	1	2	4	י,ת,ימ,תמ,תו	59	3	מ	א,ב,ש	
+Hebrew	0	1	2	4	י,ת,ימ,יה,יכ	54	3	ר	אח,א,פ	
+Hebrew	0	1	2	3	י,ת,כ,תי,נו	46	3	ת	א,ב,מ	
+Hebrew	0	1	2	4	י,ת,כ,תי,תו	42	3	מ	א,וא,ש	
+Hebrew	0	1	2	4	י,ת,תי,נו,ני	40	3	ב	א,ב,קר	
+Hebrew	0	1	2	4	י,ת,תי,תמ,תו	56	3	ח	א,וא,ש	
+Hebrew	0	1	2	4	י,ת,יו,יכ,יהמ	50	3	ר	אח,מאח,פ	
+Hebrew	0	1	2	3	י,ימ,ות,יה,יכ	52	3	ר	אח,א,חצ	
+Hebrew	0	1	2	3	י,ימ,תי,תמ,תו	45	3	מ	א,ב,ש	
+Hebrew	0	1	2	4	י,ימ,יה,יו,יכ	84	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	4	י,ימ,יה,יו,יהמ	71	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	4	י,ימ,יה,יכ,יהמ	67	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	4	י,ימ,יו,יכ,יהמ	88	3	נ	אב,מפ,פ	
+Hebrew	0	1	1	3	י,יה,יו,יכ,יהמ	75	4	נ	אב,בפ,מפ,פ	
+Hebrew	0	1	2	6	י,יה,יו,יכ,יהמ	75	4	נ	אב,בפ,מפ,פ	י,רי,∅,תי,ימ
+Hebrew	0	1	2	3	מ,ת,ימ,כ,ות	39	3	ר	א,בא,שמ	
+Hebrew	0	1	2	4	מ,ת,ימ,כ,תי	45	3	מ	א,עצ,ש	
+Hebrew	0	1	1	3	מ,ת,כ,תי,נו	43	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	3	מ,ת,כ,תי,נו	43	4	ני	ב,וב,פ,ש	
+Hebrew	0	1	2	3	ת,ימ,תי,תמ,תו	50	3	מ	א,ב,ש	
+Hebrew	0	1	2	4	ימ,יה,יו,יכ,יהמ	62	3	נ	אב,מפ,פ	
+Hebrew	0	1	2	6	יו,יכ,יהמ,ינו,יכמ	49	3	ת	אב,בנ,ובנ	יו,תיו,∅,ו,ה
+Hebrew	1	0	0	3	ו,ה,מ,ב,ל	261	6	מ	הכלמ,הלע,הנק,לדג,מי,רבד	
+Hebrew	1	0	1	4	ו,ה,מ,ב,ל	261	6	מ	הכלמ,הלע,הנק,לדג,מי,רבד	
+Hebrew	1	0	2	6	ו,ה,מ,ב,ל	261	6	מ	הכלמ,הלע,הנק,לדג,מי,רבד	ו,או,בו,יו,א
+Hebrew	1	0	2	4	ו,ה,מ,ב,י	132	3	ע	בר,קש,רש	
+Hebrew	1	0	1	3	ו,ה,מ,ב,כ	165	4	א	הל,הש,לכ,מד	
+Hebrew	1	0	2	6	ו,ה,מ,ב,כ	165	4	א	הל,הש,לכ,מד	ו,או,בו,מו,א
+Hebrew	1	0	0	3	ו,ה,מ,ב,הו	159	6	ש	לכ,לק,מימ,ריע,תב,תיב	
+Hebrew	1	0	1	3	ו,ה,מ,ב,הו	159	6	ש	לכ,לק,מימ,ריע,תב,תיב	
+Hebrew	1	0	2	6	ו,ה,מ,ב,הו	159	6	ש	לכ,לק,מימ,ריע,תב,תיב	ו,או,יו,מו,א
+Hebrew	1	0	1	3	ו,ה,מ,ב,בו	149	4	א	הל,מד,רש,תורצ	
+Hebrew	1	0	2	4	ו,ה,מ,ב,בו	149	4	א	הל,מד,רש,תורצ	
+Hebrew	1	0	0	3	ו,ה,מ,ב,מו	122	5	מ	האר,הכלמ,הנק,לע,רבד	
+Hebrew	1	0	1	3	ו,ה,מ,ב,מו	122	5	מ	האר,הכלמ,הנק,לע,רבד	
+Hebrew	1	0	2	3	ו,ה,מ,ב,מו	122	5	מ	האר,הכלמ,הנק,לע,רבד	
+Hebrew	1	0	2	6	ו,ה,מ,ב,לו	105	3	א	לכ,נב,רש	ו,או,יו,תו,א
+Hebrew	1	0	2	4	ו,ה,מ,ל,י	139	3	ע	בר,הש,רש	
+Hebrew	1	0	2	4	ו,ה,מ,ל,כ	171	3	א	הש,לכ,מד	
+Hebrew	1	0	2	6	ו,ה,מ,ל,הו	152	3	א	לכ,מד,נב	ו,או,יו,מו,א
+Hebrew	1	0	1	3	ו,ה,מ,ל,מו	115	4	מ	הכלמ,הנק,נכש,רבד	
+Hebrew	1	0	2	3	ו,ה,מ,ל,מו	115	4	מ	הכלמ,הנק,נכש,רבד	
+Hebrew	1	0	2	6	ו,ה,מ,ל,לו	119	3	א	לכ,נב,רש	ו,או,יו,תו,א
+Hebrew	1	0	2	3	ו,ה,מ,י,יו	117	3	מ	חש,כל,לע	
+Hebrew	1	0	2	3	ו,ה,מ,א,מו	58	3	ק	הש,מד,מי	
+Hebrew	1	0	1	3	ו,ה,ב,ל,י	145	4	א	לכ,מש,רמ,רש	
+Hebrew	1	0	2	6	ו,ה,ב,ל,י	145	4	א	לכ,מש,רמ,רש	ו,או,בו,יו,א
+Hebrew	1	0	2	4	ו,ה,ב,ל,א	99	3	ש	לכ,מימ,רב	
+Hebrew	1	0	0	3	ו,ה,ב,ל,כ	192	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	
+Hebrew	1	0	1	6	ו,ה,ב,ל,כ	192	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	ו,או,הו,יו,א
+Hebrew	1	0	2	6	ו,ה,ב,ל,כ	192	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	ו,או,בו,הו,א
+Hebrew	1	0	0	3	ו,ה,ב,ל,הו	190	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	
+Hebrew	1	0	1	3	ו,ה,ב,ל,הו	190	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	
+Hebrew	1	0	2	6	ו,ה,ב,ל,הו	190	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	ו,או,בו,יו,א
+Hebrew	1	0	2	3	ו,ה,ב,ל,מו	111	3	מ	הכלמ,הנק,רבד	
+Hebrew	1	0	0	3	ו,ה,ב,ל,לו	142	5	א	המ,לכ,מש,נב,רש	
+Hebrew	1	0	1	3	ו,ה,ב,ל,לו	142	5	א	המ,לכ,מש,נב,רש	
+Hebrew	1	0	2	6	ו,ה,ב,ל,לו	142	5	א	המ,לכ,מש,נב,רש	ו,או,בו,יו,א
+Hebrew	1	0	2	6	ו,ה,ב,י,כ	86	3	א	לכ,מש,רמ	ו,או,מו,תו,א
+Hebrew	1	0	2	6	ו,ה,ב,י,לו	61	3	א	לכ,מש,רש	ו,או,בו,יו,א
+Hebrew	1	0	2	4	ו,ה,ב,ת,כ	65	3	ע	בר,הל,רב	
+Hebrew	1	0	1	3	ו,ה,ב,כ,הו	128	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	0	2	6	ו,ה,ב,כ,הו	128	4	א	המ,לכ,מד,מישנ	ו,או,בו,יו,א
+Hebrew	1	0	2	4	ו,ה,ב,כ,מו	74	3	א	הל,לכ,רמ	
+Hebrew	1	0	2	6	ו,ה,ב,כ,לו	84	3	א	המ,לכ,מש	ו,או,בו,יו,א
+Hebrew	1	0	2	4	ו,ה,ב,הו,לו	85	3	א	המ,לכ,נב	
+Hebrew	1	0	2	6	ו,ה,ל,י,ת	130	3	א	בר,מש,רמ	ו,או,חו,תו,א
+Hebrew	1	0	2	6	ו,ה,ל,י,יו	129	3	א	בר,לכ,מש	ו,או,בו,מו,א
+Hebrew	1	0	2	6	ו,ה,ל,י,כ	94	3	א	לכ,מש,רמ	ו,או,מו,תו,א
+Hebrew	1	0	2	6	ו,ה,ל,י,לו	67	3	א	לכ,מש,רש	ו,או,בו,יו,א
+Hebrew	1	0	2	4	ו,ה,ל,א,ת	90	3	ש	נכ,רב,רמ	
+Hebrew	1	0	1	3	ו,ה,ל,כ,הו	132	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	0	2	6	ו,ה,ל,כ,הו	132	4	א	המ,לכ,מד,מישנ	ו,או,בו,יו,א
+Hebrew	1	0	2	6	ו,ה,ל,כ,לו	91	3	א	המ,לכ,מש	ו,או,בו,יו,א
+Hebrew	1	0	2	4	ו,ה,ל,הו,לו	94	3	א	המ,לכ,נב	
+Hebrew	1	0	2	4	ו,ה,י,ת,יו	139	3	א	בר,מש,פס	
+Hebrew	1	0	2	4	ו,ה,י,ת,כ	69	3	א	מש,פס,רמ	
+Hebrew	1	0	2	4	ו,ה,י,יו,כ	69	3	א	לכ,מש,פס	
+Hebrew	1	0	1	3	ו,מ,ב,ל,כ	185	4	א	הש,ינב,לכ,מד	
+Hebrew	1	0	2	6	ו,מ,ב,ל,כ	185	4	א	הש,ינב,לכ,מד	ו,או,בו,מו,א
+Hebrew	1	0	2	6	ו,מ,ב,ל,הו	128	3	א	לכ,מד,נב	ו,או,יו,מו,א
+Hebrew	1	0	0	3	ו,מ,ב,ל,מו	144	5	מ	הכלמ,הנק,מוק,רבד,רה	
+Hebrew	1	0	1	3	ו,מ,ב,ל,מו	144	5	מ	הכלמ,הנק,מוק,רבד,רה	
+Hebrew	1	0	2	3	ו,מ,ב,ל,מו	144	5	מ	הכלמ,הנק,מוק,רבד,רה	
+Hebrew	1	0	1	3	ו,מ,ב,ל,לו	147	4	א	ינב,לכ,נב,רש	
+Hebrew	1	0	2	6	ו,מ,ב,ל,לו	147	4	א	ינב,לכ,נב,רש	ו,או,בו,תו,א
+Hebrew	1	0	2	3	ו,מ,ב,ת,בו	51	3	ע	בר,הל,רוב	
+Hebrew	1	0	2	6	ו,ב,ל,י,כ	93	3	א	לכ,מש,רמ	ו,או,מו,תו,א
+Hebrew	1	0	2	6	ו,ב,ל,י,לו	74	3	א	לכ,מש,רש	ו,או,בו,יו,א
+Hebrew	1	0	1	3	ו,ב,ל,כ,הו	118	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	0	2	6	ו,ב,ל,כ,הו	118	4	א	המ,לכ,מד,מישנ	ו,או,בו,יו,א
+Hebrew	1	0	1	3	ו,ב,ל,כ,לו	94	4	א	המ,ינב,לכ,מש	
+Hebrew	1	0	2	6	ו,ב,ל,כ,לו	94	4	א	המ,ינב,לכ,מש	ו,או,בו,יו,א
+Hebrew	1	0	2	4	ו,ב,ל,הו,לו	78	3	א	המ,לכ,נב	
+Hebrew	1	0	2	4	ה,מ,ב,ל,א	89	3	ש	לכ,מימ,תומ	
+Hebrew	1	0	2	4	ה,מ,ב,ל,כ	166	3	א	הש,לכ,מד	
+Hebrew	1	0	2	4	ה,מ,ב,ל,הו	139	3	א	לכ,מד,נב	
+Hebrew	1	0	2	3	ה,מ,ב,ל,בו	127	3	ר	שא,תא,תוא	
+Hebrew	1	0	2	3	ה,מ,ב,ל,מו	116	3	מ	הכלמ,הנק,רבד	
+Hebrew	1	0	2	3	ה,מ,ב,ל,לו	114	3	א	לכ,נב,רש	
+Hebrew	1	0	2	3	ה,מ,ב,י,הו	72	3	ש	לכ,לק,מכ	
+Hebrew	1	0	2	4	ה,מ,ב,א,מו	59	3	ק	הנ,הר,הש	
+Hebrew	1	0	2	4	ה,מ,ב,ת,בו	54	3	ע	בר,הל,הנ	
+Hebrew	1	0	2	3	ה,מ,ב,נ,מו	51	3	כ	ה,יר,ר	
+Hebrew	1	0	2	6	ה,מ,ב,ש,מו	37	3	כ	ה,יר,ר	ש,כש,בש,מש,אב
+Hebrew	1	0	2	4	ה,מ,א,ת,או	70	3	ע	הל,הנ,הש	
+Hebrew	1	0	2	3	ה,מ,א,ת,מו	59	3	ע	הל,הנ,הש	
+Hebrew	1	0	2	3	ה,מ,א,כ,הו	40	3	מ	כל,מי,תו	
+Hebrew	1	0	2	3	ה,מ,א,או,מו	48	3	ע	הל,הנ,הש	
+Hebrew	1	0	2	3	ה,מ,ת,או,מו	44	3	ע	הל,הנ,הש	
+Hebrew	1	0	2	2	ה,מ,מה,מל,מב	37	3	כל	ה,מי,תו	
+Hebrew	1	0	2	3	ה,ב,ל,י,כ	90	3	א	לכ,מש,רמ	
+Hebrew	1	0	2	3	ה,ב,ל,י,לו	64	3	א	לכ,מש,רש	
+Hebrew	1	0	2	3	ה,ב,ל,א,נ	48	3	ש	ומ,רב,תומ	
+Hebrew	1	0	2	4	ה,ב,ל,א,הו	56	3	ש	ומ,לכ,מימ	
+Hebrew	1	0	2	3	ה,ב,ל,כ,נ	54	3	ש	ה,ומ,רב	
+Hebrew	1	0	1	3	ה,ב,ל,כ,הו	130	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	0	2	3	ה,ב,ל,כ,הו	130	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	0	2	3	ה,ב,ל,כ,לו	87	3	א	המ,לכ,מש	
+Hebrew	1	0	2	3	ה,ב,ל,הו,בו	102	3	י	מימ,נ,ני	
+Hebrew	1	0	2	3	ה,ב,ל,הו,לו	90	3	א	המ,לכ,נב	
+Hebrew	1	0	2	3	ה,ב,י,א,יו	77	3	ס	ור,רפ,רת	
+Hebrew	1	0	2	4	ה,ב,א,ת,או	66	3	ת	ונ,כ,מ	
+Hebrew	1	0	2	3	ה,א,ת,או,מו	44	3	ע	הל,הנ,הש	
+Hebrew	1	0	2	4	ה,ש,שו,שה,שב	35	3	כ	מ,נ,ר	
+Hebrew	1	0	2	2	מ,ב,ל,ת,תו	62	3	ק	אר,בר,רצ	
+Hebrew	1	0	2	4	מ,ב,א,בו,מו	42	3	ש	הנ,ית,ל	
+Hebrew	1	0	2	3	מ,ב,כ,בו,מו	66	3	כ	ה,ל,ר	
+Hebrew	1	0	2	4	מ,ב,ש,בו,מו	36	3	א	ה,הל,ת	
+Hebrew	1	0	2	4	מ,א,ת,או,מו	65	3	ע	הל,הנ,הש	
+Hebrew	1	0	2	4	ב,א,ת,ש,או	36	3	מ	ות,ית,ת	
+Hebrew	1	0	2	4	ב,א,או,אל,אב	35	3	ש	מ,רו,תמ	
+Hebrew	1	0	2	3	י,ת,יו,או,תו	77	3	ק	אר,בר,מ	
+Hebrew	1	0	2	4	י,ת,יו,תו,יה	40	3	ו	אצ,בש,דר	
+Hebrew	1	0	2	3	א,ת,ש,או,שו	37	3	מ	הנ,ות,ית	
+Hebrew	1	0	2	3	א,ש,שו,שה,שב	35	3	מ	הנ,נ,ש	
+Hebrew	1	0	2	3	א,או,אל,אב,אמ	49	3	י	הש,ל,ש	
+Hebrew	1	0	2	4	ש,ע,עו,עב,עמ	34	3	ב	הר,רו,תר	
+Hebrew	1	0	2	3	ש,שו,שה,שי,שיו	35	3	כ	ב,מ,נ	
+Hebrew	1	1	0	6	∅,ו,ה,ב,מ	349	9	א	הבר,הל,הש,לכ,מד,מת,נב,רש,תורצ	∅,ע,א,ח,אה
+Hebrew	1	1	1	6	∅,ו,ה,ב,מ	349	9	א	הבר,הל,הש,לכ,מד,מת,נב,רש,תורצ	∅,א,ח,אב,אה
+Hebrew	1	1	2	6	∅,ו,ה,ב,מ	349	9	א	הבר,הל,הש,לכ,מד,מת,נב,רש,תורצ	∅,א,אב,אבו,אה
+Hebrew	1	1	0	6	∅,ו,ה,ב,ל	410	13	מ	הכלמ,הלע,הנק,הנש,חבז,לדג,מי,ניב,רבד,רוצ,רפס,שדק,תולע	∅,א,ח,כ,אה
+Hebrew	1	1	1	6	∅,ו,ה,ב,ל	410	13	מ	הכלמ,הלע,הנק,הנש,חבז,לדג,מי,ניב,רבד,רוצ,רפס,שדק,תולע	∅,א,וח,י,ע
+Hebrew	1	1	2	6	∅,ו,ה,ב,ל	410	13	מ	הכלמ,הלע,הנק,הנש,חבז,לדג,מי,ניב,רבד,רוצ,רפס,שדק,תולע	∅,א,אב,אבו,אה
+Hebrew	1	1	0	3	∅,ו,ה,ב,י	188	5	ע	בר,נש,קש,רד,רש	
+Hebrew	1	1	1	6	∅,ו,ה,ב,י	188	5	ע	בר,נש,קש,רד,רש	∅,ע,ח,יו,עב
+Hebrew	1	1	2	6	∅,ו,ה,ב,י	188	5	ע	בר,נש,קש,רד,רש	∅,א,אב,אה,או
+Hebrew	1	1	1	3	∅,ו,ה,ב,א	139	4	ש	לכ,מימ,רב,תמ	
+Hebrew	1	1	2	6	∅,ו,ה,ב,א	139	4	ש	לכ,מימ,רב,תמ	∅,ש,אה,אל,י
+Hebrew	1	1	2	6	∅,ו,ה,ב,ת	145	3	א	לב,מש,רמ	∅,א,אב,אה,או
+Hebrew	1	1	0	6	∅,ו,ה,ב,כ	239	9	א	הל,המ,הש,לכ,מד,מישנ,מש,רמ,רפ	∅,א,ח,ע,אב
+Hebrew	1	1	1	6	∅,ו,ה,ב,כ	239	9	א	הל,המ,הש,לכ,מד,מישנ,מש,רמ,רפ	∅,א,ח,אב,אה
+Hebrew	1	1	2	6	∅,ו,ה,ב,כ	239	9	א	הל,המ,הש,לכ,מד,מישנ,מש,רמ,רפ	∅,א,אב,אבו,או
+Hebrew	1	1	2	6	∅,ו,ה,ב,נ	117	3	ש	הרע,לק,רב	∅,ש,שב,שה,שו
+Hebrew	1	1	0	3	∅,ו,ה,ב,הו	245	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	
+Hebrew	1	1	1	6	∅,ו,ה,ב,הו	245	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	∅,א,ש,אב,אה
+Hebrew	1	1	2	6	∅,ו,ה,ב,הו	245	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	∅,א,אב,אבו,ל
+Hebrew	1	1	1	3	∅,ו,ה,ב,בו	229	4	א	הל,מד,רש,תורצ	
+Hebrew	1	1	2	6	∅,ו,ה,ב,בו	229	4	א	הל,מד,רש,תורצ	∅,א,אב,אה,או
+Hebrew	1	1	0	3	∅,ו,ה,ב,מו	135	5	מ	האר,הכלמ,הנק,לע,רבד	
+Hebrew	1	1	1	3	∅,ו,ה,ב,מו	135	5	מ	האר,הכלמ,הנק,לע,רבד	
+Hebrew	1	1	2	6	∅,ו,ה,ב,מו	135	5	מ	האר,הכלמ,הנק,לע,רבד	∅,א,אב,אה,או
+Hebrew	1	1	0	3	∅,ו,ה,ב,לו	159	5	א	המ,לכ,מש,נב,רש	
+Hebrew	1	1	1	6	∅,ו,ה,ב,לו	159	5	א	המ,לכ,מש,נב,רש	∅,א,ל,אב,אה
+Hebrew	1	1	2	6	∅,ו,ה,ב,לו	159	5	א	המ,לכ,מש,נב,רש	∅,א,אב,אה,או
+Hebrew	1	1	0	6	∅,ו,ה,מ,ל	339	7	מ	הכלמ,הלע,הנק,לדג,מי,נכש,רבד	∅,ע,א,ב,אה
+Hebrew	1	1	1	6	∅,ו,ה,מ,ל	339	7	מ	הכלמ,הלע,הנק,לדג,מי,נכש,רבד	∅,א,ב,אב,אבו
+Hebrew	1	1	2	6	∅,ו,ה,מ,ל	339	7	מ	הכלמ,הלע,הנק,לדג,מי,נכש,רבד	∅,א,אב,אבו,אה
+Hebrew	1	1	1	3	∅,ו,ה,מ,י	185	4	ע	בר,הש,קש,רש	
+Hebrew	1	1	2	6	∅,ו,ה,מ,י	185	4	ע	בר,הש,קש,רש	∅,ע,א,אה,או
+Hebrew	1	1	2	6	∅,ו,ה,מ,א	131	3	ק	הש,מד,מי	∅,ק,ב,כ,ל
+Hebrew	1	1	2	6	∅,ו,ה,מ,ת	157	3	ע	בר,הל,הש	∅,ע,א,אה,או
+Hebrew	1	1	2	6	∅,ו,ה,מ,יו	145	3	ת	כלה,קזח,רבע	∅,ת,א,י,ל
+Hebrew	1	1	1	6	∅,ו,ה,מ,כ	201	4	א	הל,הש,לכ,מד	∅,ע,א,אה,ב
+Hebrew	1	1	2	6	∅,ו,ה,מ,כ	201	4	א	הל,הש,לכ,מד	∅,א,אב,אבו,ב
+Hebrew	1	1	0	3	∅,ו,ה,מ,הו	204	6	ש	לכ,לק,מימ,ריע,תב,תיב	
+Hebrew	1	1	1	6	∅,ו,ה,מ,הו	204	6	ש	לכ,לק,מימ,ריע,תב,תיב	∅,ש,י,ב,ל
+Hebrew	1	1	2	6	∅,ו,ה,מ,הו	204	6	ש	לכ,לק,מימ,ריע,תב,תיב	∅,א,אב,אה,או
+Hebrew	1	1	1	3	∅,ו,ה,מ,בו	161	4	א	הל,מד,רש,תורצ	
+Hebrew	1	1	2	6	∅,ו,ה,מ,בו	161	4	א	הל,מד,רש,תורצ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,ה,מ,או	90	3	ע	הל,הש,רש	∅,ע,א,אב,אה
+Hebrew	1	1	0	3	∅,ו,ה,מ,מו	150	7	מ	האר,הכל,הכלמ,הנק,לע,נכש,רבד	
+Hebrew	1	1	1	3	∅,ו,ה,מ,מו	150	7	מ	האר,הכל,הכלמ,הנק,לע,נכש,רבד	
+Hebrew	1	1	2	6	∅,ו,ה,מ,מו	150	7	מ	האר,הכל,הכלמ,הנק,לע,נכש,רבד	∅,ק,א,ב,כ
+Hebrew	1	1	2	6	∅,ו,ה,מ,לו	133	3	א	לכ,נב,רש	∅,א,אב,אה,או
+Hebrew	1	1	0	3	∅,ו,ה,ל,י	200	5	א	בר,לכ,מש,רמ,רש	
+Hebrew	1	1	1	6	∅,ו,ה,ל,י	200	5	א	בר,לכ,מש,רמ,רש	∅,א,ע,אה,או
+Hebrew	1	1	2	6	∅,ו,ה,ל,י	200	5	א	בר,לכ,מש,רמ,רש	∅,א,אב,אה,או
+Hebrew	1	1	0	3	∅,ו,ה,ל,א	134	6	ש	המ,לכ,מימ,נכ,רב,רמ	
+Hebrew	1	1	1	6	∅,ו,ה,ל,א	134	6	ש	המ,לכ,מימ,נכ,רב,רמ	∅,ש,ד,ע,שה
+Hebrew	1	1	2	6	∅,ו,ה,ל,א	134	6	ש	המ,לכ,מימ,נכ,רב,רמ	∅,ק,ב,כ,קה
+Hebrew	1	1	1	6	∅,ו,ה,ל,ת	161	4	ש	נכ,רב,רמ,תב	∅,ש,א,ע,שה
+Hebrew	1	1	2	6	∅,ו,ה,ל,ת	161	4	ש	נכ,רב,רמ,תב	∅,א,אה,או,אל
+Hebrew	1	1	2	6	∅,ו,ה,ל,יו	164	3	א	בר,לכ,מש	∅,א,אה,אהו,או
+Hebrew	1	1	0	3	∅,ו,ה,ל,כ	241	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	
+Hebrew	1	1	1	6	∅,ו,ה,ל,כ	241	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	∅,א,ח,אב,אה
+Hebrew	1	1	2	6	∅,ו,ה,ל,כ	241	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	∅,א,אב,אה,אהו
+Hebrew	1	1	0	3	∅,ו,ה,ל,הו	246	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	
+Hebrew	1	1	1	6	∅,ו,ה,ל,הו	246	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	∅,א,ש,אב,אה
+Hebrew	1	1	2	6	∅,ו,ה,ל,הו	246	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	∅,א,אב,אבו,ב
+Hebrew	1	1	0	3	∅,ו,ה,ל,מו	133	5	מ	הכלמ,הנק,טפש,נכש,רבד	
+Hebrew	1	1	1	3	∅,ו,ה,ל,מו	133	5	מ	הכלמ,הנק,טפש,נכש,רבד	
+Hebrew	1	1	2	6	∅,ו,ה,ל,מו	133	5	מ	הכלמ,הנק,טפש,נכש,רבד	∅,מ,א,ב,י
+Hebrew	1	1	0	3	∅,ו,ה,ל,לו	184	6	א	המ,לכ,מש,נב,רש,שי	
+Hebrew	1	1	1	6	∅,ו,ה,ל,לו	184	6	א	המ,לכ,מש,נב,רש,שי	∅,א,ש,אב,אה
+Hebrew	1	1	2	6	∅,ו,ה,ל,לו	184	6	א	המ,לכ,מש,נב,רש,שי	∅,א,אב,אה,אהו
+Hebrew	1	1	1	6	∅,ו,ה,י,ת	198	4	א	בר,מש,פס,רמ	∅,א,ח,אה,או
+Hebrew	1	1	2	6	∅,ו,ה,י,ת	198	4	א	בר,מש,פס,רמ	∅,א,אה,אהו,או
+Hebrew	1	1	1	3	∅,ו,ה,י,יו	192	4	א	בר,לכ,מש,פס	
+Hebrew	1	1	2	6	∅,ו,ה,י,יו	192	4	א	בר,לכ,מש,פס	∅,א,אה,אהו,או
+Hebrew	1	1	1	3	∅,ו,ה,י,כ	114	4	א	לכ,מש,פס,רמ	
+Hebrew	1	1	2	6	∅,ו,ה,י,כ	114	4	א	לכ,מש,פס,רמ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,ה,י,בו	78	3	ח	בר,לב,רק	∅,ח,ב,חו,חי
+Hebrew	1	1	2	6	∅,ו,ה,י,לו	74	3	א	לכ,מש,רש	∅,א,אב,או,ב
+Hebrew	1	1	2	6	∅,ו,ה,א,ת	120	3	ע	הל,הש,רב	∅,ע,אה,ב,כ
+Hebrew	1	1	2	6	∅,ו,ה,א,מו	62	3	ק	הש,מד,מי	∅,ק,ב,כ,ל
+Hebrew	1	1	1	3	∅,ו,ה,ת,יו	153	4	א	בר,מש,נמ,פס	
+Hebrew	1	1	2	6	∅,ו,ה,ת,יו	153	4	א	בר,מש,נמ,פס	∅,א,אה,אהו,או
+Hebrew	1	1	2	6	∅,ו,ה,ת,כ	89	3	א	מש,פס,רמ	∅,א,אה,או,אכ
+Hebrew	1	1	2	6	∅,ו,ה,יו,כ	90	3	א	לכ,מש,פס	∅,א,אה,אהו,או
+Hebrew	1	1	1	3	∅,ו,ה,כ,הו	152	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	1	2	6	∅,ו,ה,כ,הו	152	4	א	המ,לכ,מד,מישנ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,ה,כ,מו	85	3	א	הל,לכ,רמ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,ה,כ,לו	105	3	א	המ,לכ,מש	∅,א,אב,ב,ל
+Hebrew	1	1	2	6	∅,ו,ה,הו,לו	108	3	א	המ,לכ,נב	∅,א,אב,אה,ב
+Hebrew	1	1	0	6	∅,ו,ב,מ,ל	397	9	ע	בר,הז,ימ,יתש,מימ,נד,רפ,רש,תד	∅,ע,י,א,יו
+Hebrew	1	1	1	6	∅,ו,ב,מ,ל	397	9	ע	בר,הז,ימ,יתש,מימ,נד,רפ,רש,תד	∅,ע,א,אה,אל
+Hebrew	1	1	2	6	∅,ו,ב,מ,ל	397	9	ע	בר,הז,ימ,יתש,מימ,נד,רפ,רש,תד	∅,א,אב,אבו,אה
+Hebrew	1	1	2	6	∅,ו,ב,מ,י	172	3	ע	בר,קש,רש	∅,ע,ה,יו,עב
+Hebrew	1	1	1	6	∅,ו,ב,מ,ת	143	4	ע	בר,הל,ול,רוב	∅,ע,ח,חו,עב
+Hebrew	1	1	2	6	∅,ו,ב,מ,ת	143	4	ע	בר,הל,ול,רוב	∅,ע,א,או,ג
+Hebrew	1	1	0	3	∅,ו,ב,מ,כ	226	5	א	הל,הש,ינב,לכ,מד	
+Hebrew	1	1	1	6	∅,ו,ב,מ,כ	226	5	א	הל,הש,ינב,לכ,מד	∅,ע,א,אה,ה
+Hebrew	1	1	2	6	∅,ו,ב,מ,כ	226	5	א	הל,הש,ינב,לכ,מד	∅,א,אב,אבו,ה
+Hebrew	1	1	0	3	∅,ו,ב,מ,הו	167	6	ש	לכ,לק,מימ,ריע,תב,תיב	
+Hebrew	1	1	1	6	∅,ו,ב,מ,הו	167	6	ש	לכ,לק,מימ,ריע,תב,תיב	∅,ש,י,ה,ל
+Hebrew	1	1	2	6	∅,ו,ב,מ,הו	167	6	ש	לכ,לק,מימ,ריע,תב,תיב	∅,א,אב,אה,או
+Hebrew	1	1	1	3	∅,ו,ב,מ,בו	214	4	א	הל,מד,רש,תורצ	
+Hebrew	1	1	2	6	∅,ו,ב,מ,בו	214	4	א	הל,מד,רש,תורצ	∅,א,אב,אה,או
+Hebrew	1	1	0	3	∅,ו,ב,מ,מו	181	7	מ	האר,הכלמ,הנק,לע,מוק,רבד,רה	
+Hebrew	1	1	1	3	∅,ו,ב,מ,מו	181	7	מ	האר,הכלמ,הנק,לע,מוק,רבד,רה	
+Hebrew	1	1	2	3	∅,ו,ב,מ,מו	181	7	מ	האר,הכלמ,הנק,לע,מוק,רבד,רה	
+Hebrew	1	1	1	6	∅,ו,ב,מ,לו	157	4	א	ינב,לכ,נב,רש	∅,א,ל,אב,או
+Hebrew	1	1	2	6	∅,ו,ב,מ,לו	157	4	א	ינב,לכ,נב,רש	∅,א,אב,אה,או
+Hebrew	1	1	1	3	∅,ו,ב,ל,י	188	4	א	לכ,מש,רמ,רש	
+Hebrew	1	1	2	6	∅,ו,ב,ל,י	188	4	א	לכ,מש,רמ,רש	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,ב,ל,א	133	3	ש	לכ,מימ,רב	∅,ש,אה,ה,כ
+Hebrew	1	1	0	3	∅,ו,ב,ל,כ	251	10	א	המ,הש,ינב,יפ,לכ,מד,מישנ,מש,רמ,רפ	
+Hebrew	1	1	1	6	∅,ו,ב,ל,כ	251	10	א	המ,הש,ינב,יפ,לכ,מד,מישנ,מש,רמ,רפ	∅,א,ה,אב,אה
+Hebrew	1	1	2	6	∅,ו,ב,ל,כ	251	10	א	המ,הש,ינב,יפ,לכ,מד,מישנ,מש,רמ,רפ	∅,א,אב,אה,אהו
+Hebrew	1	1	0	3	∅,ו,ב,ל,הו	192	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	
+Hebrew	1	1	1	6	∅,ו,ב,ל,הו	192	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	∅,א,ש,אב,אה
+Hebrew	1	1	2	6	∅,ו,ב,ל,הו	192	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	∅,א,אב,אבו,ה
+Hebrew	1	1	1	3	∅,ו,ב,ל,בו	224	4	ב	דר,המה,יכ,ירש	
+Hebrew	1	1	2	6	∅,ו,ב,ל,בו	224	4	ב	דר,המה,יכ,ירש	∅,ח,חל,כ,ש
+Hebrew	1	1	0	3	∅,ו,ב,ל,מו	160	5	מ	הכלמ,הנק,מוק,רבד,רה	
+Hebrew	1	1	1	3	∅,ו,ב,ל,מו	160	5	מ	הכלמ,הנק,מוק,רבד,רה	
+Hebrew	1	1	2	6	∅,ו,ב,ל,מו	160	5	מ	הכלמ,הנק,מוק,רבד,רה	∅,מ,א,או,י
+Hebrew	1	1	0	3	∅,ו,ב,ל,לו	217	6	א	המ,ינב,לכ,מש,נב,רש	
+Hebrew	1	1	1	3	∅,ו,ב,ל,לו	217	6	א	המ,ינב,לכ,מש,נב,רש	
+Hebrew	1	1	2	6	∅,ו,ב,ל,לו	217	6	א	המ,ינב,לכ,מש,נב,רש	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,ב,ל,ר	36	3	א	מש,תומ,תמ	∅,א,אב,או,ה
+Hebrew	1	1	2	6	∅,ו,ב,י,כ	112	3	א	לכ,מש,רמ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,ב,י,בו	92	3	ח	בר,לב,רס	∅,ח,א,אל,ה
+Hebrew	1	1	2	6	∅,ו,ב,י,לו	80	3	א	לכ,מש,רש	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,ב,ת,כ	83	3	ע	בר,הל,רב	∅,ע,א,אה,ה
+Hebrew	1	1	2	6	∅,ו,ב,ת,בו	68	3	ע	בר,הל,רוב	∅,ע,ה,ח,חו
+Hebrew	1	1	1	3	∅,ו,ב,כ,הו	128	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	1	2	6	∅,ו,ב,כ,הו	128	4	א	המ,לכ,מד,מישנ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,ב,כ,מו	90	3	א	הל,לכ,רמ	∅,א,אב,אה,או
+Hebrew	1	1	1	3	∅,ו,ב,כ,לו	100	4	א	המ,ינב,לכ,מש	
+Hebrew	1	1	2	6	∅,ו,ב,כ,לו	100	4	א	המ,ינב,לכ,מש	∅,א,אב,או,אל
+Hebrew	1	1	2	6	∅,ו,ב,הו,לו	86	3	א	המ,לכ,נב	∅,א,אב,אה,ה
+Hebrew	1	1	2	6	∅,ו,מ,ל,י	189	3	ע	בר,הש,רש	∅,ע,א,אה,או
+Hebrew	1	1	1	3	∅,ו,מ,ל,כ	226	4	א	הש,ינב,לכ,מד	
+Hebrew	1	1	2	6	∅,ו,מ,ל,כ	226	4	א	הש,ינב,לכ,מד	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,מ,ל,הו	156	3	א	לכ,מד,נב	∅,א,אב,אה,או
+Hebrew	1	1	0	3	∅,ו,מ,ל,מו	177	6	מ	הכלמ,הנק,מוק,נכש,רבד,רה	
+Hebrew	1	1	1	3	∅,ו,מ,ל,מו	177	6	מ	הכלמ,הנק,מוק,נכש,רבד,רה	
+Hebrew	1	1	2	3	∅,ו,מ,ל,מו	177	6	מ	הכלמ,הנק,מוק,נכש,רבד,רה	
+Hebrew	1	1	1	3	∅,ו,מ,ל,לו	192	4	א	ינב,לכ,נב,רש	
+Hebrew	1	1	2	6	∅,ו,מ,ל,לו	192	4	א	ינב,לכ,נב,רש	∅,א,אב,אה,או
+Hebrew	1	1	2	4	∅,ו,מ,א,כ	75	3	כ	הל,יל,רפ	
+Hebrew	1	1	2	6	∅,ו,מ,א,מו	83	3	ק	הש,מד,מי	∅,ק,ב,ה,כ
+Hebrew	1	1	2	6	∅,ו,מ,ת,בו	58	3	ע	בר,הל,רוב	∅,ע,ב,ה,ח
+Hebrew	1	1	2	6	∅,ו,ל,י,ת	200	3	א	בר,מש,רמ	∅,א,אה,או,אל
+Hebrew	1	1	2	6	∅,ו,ל,י,יו	199	3	א	בר,לכ,מש	∅,א,אה,אהו,או
+Hebrew	1	1	2	6	∅,ו,ל,י,כ	121	3	א	לכ,מש,רמ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,ל,י,לו	107	3	א	לכ,מש,רש	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ו,ל,א,ת	127	3	ש	נכ,רב,רמ	∅,ש,ה,ע,שא
+Hebrew	1	1	1	3	∅,ו,ל,כ,הו	136	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	1	2	6	∅,ו,ל,כ,הו	136	4	א	המ,לכ,מד,מישנ	∅,א,אב,אה,או
+Hebrew	1	1	1	3	∅,ו,ל,כ,לו	119	4	א	המ,ינב,לכ,מש	
+Hebrew	1	1	2	6	∅,ו,ל,כ,לו	119	4	א	המ,ינב,לכ,מש	∅,א,אב,או,אל
+Hebrew	1	1	2	6	∅,ו,ל,הו,לו	96	3	א	המ,לכ,נב	∅,א,אב,אה,ב
+Hebrew	1	1	2	6	∅,ו,י,ת,יו	268	3	א	בר,מש,פס	∅,א,אה,אהו,או
+Hebrew	1	1	2	6	∅,ו,י,ת,כ	95	3	א	מש,פס,רמ	∅,א,אה,או,אכ
+Hebrew	1	1	2	6	∅,ו,י,יו,כ	94	3	א	לכ,מש,פס	∅,א,אה,אהו,או
+Hebrew	1	1	2	3	∅,ו,י,יו,תו	155	3	י	ואר,רש,שר	
+Hebrew	1	1	0	4	∅,ה,ב,מ,ל	297	7	ש	ה,יב,לכ,מימ,תא,תב,תומ	
+Hebrew	1	1	1	6	∅,ה,ב,מ,ל	297	7	ש	ה,יב,לכ,מימ,תא,תב,תומ	∅,ע,א,אה,ו
+Hebrew	1	1	2	6	∅,ה,ב,מ,ל	297	7	ש	ה,יב,לכ,מימ,תא,תב,תומ	∅,א,אב,אבו,אה
+Hebrew	1	1	2	6	∅,ה,ב,מ,י	144	3	ע	בר,קש,רש	∅,ע,ו,יו,עב
+Hebrew	1	1	1	3	∅,ה,ב,מ,א	120	4	ש	הנ,לכ,מימ,תומ	
+Hebrew	1	1	2	6	∅,ה,ב,מ,א	120	4	ש	הנ,לכ,מימ,תומ	∅,ש,אב,או,הו
+Hebrew	1	1	2	6	∅,ה,ב,מ,ת	124	3	ע	בר,הל,הנ	∅,ע,א,או,בו
+Hebrew	1	1	1	6	∅,ה,ב,מ,כ	193	4	א	הל,הש,לכ,מד	∅,ע,א,אה,ו
+Hebrew	1	1	2	6	∅,ה,ב,מ,כ	193	4	א	הל,הש,לכ,מד	∅,א,אב,אבו,ו
+Hebrew	1	1	2	6	∅,ה,ב,מ,נ	100	3	ש	ה,לק,תומ	∅,ש,י,ל,שמ
+Hebrew	1	1	0	3	∅,ה,ב,מ,הו	177	6	ש	לכ,לק,מימ,ריע,תב,תיב	
+Hebrew	1	1	1	6	∅,ה,ב,מ,הו	177	6	ש	לכ,לק,מימ,ריע,תב,תיב	∅,ש,י,ו,ל
+Hebrew	1	1	2	6	∅,ה,ב,מ,הו	177	6	ש	לכ,לק,מימ,ריע,תב,תיב	∅,א,אב,אה,או
+Hebrew	1	1	1	3	∅,ה,ב,מ,בו	168	4	א	הל,מד,רש,תורצ	
+Hebrew	1	1	2	6	∅,ה,ב,מ,בו	168	4	א	הל,מד,רש,תורצ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ה,ב,מ,או	80	3	ע	הל,הנ,רש	∅,ע,א,אב,אמ
+Hebrew	1	1	0	3	∅,ה,ב,מ,מו	151	6	מ	האר,הכלמ,הנק,לע,מירצ,רבד	
+Hebrew	1	1	1	3	∅,ה,ב,מ,מו	151	6	מ	האר,הכלמ,הנק,לע,מירצ,רבד	
+Hebrew	1	1	2	6	∅,ה,ב,מ,מו	151	6	מ	האר,הכלמ,הנק,לע,מירצ,רבד	∅,ש,בו,שב,שה
+Hebrew	1	1	2	6	∅,ה,ב,מ,לו	118	3	א	לכ,נב,רש	∅,א,אב,אה,או
+Hebrew	1	1	1	3	∅,ה,ב,ל,י	157	4	א	לכ,מש,רמ,רש	
+Hebrew	1	1	2	6	∅,ה,ב,ל,י	157	4	א	לכ,מש,רמ,רש	∅,א,אב,אה,או
+Hebrew	1	1	1	3	∅,ה,ב,ל,א	108	4	ש	לכ,מימ,רב,תומ	
+Hebrew	1	1	2	6	∅,ה,ב,ל,א	108	4	ש	לכ,מימ,רב,תומ	∅,ש,אה,ו,כ
+Hebrew	1	1	2	6	∅,ה,ב,ל,ת	126	3	ק	בר,רב,רצ	∅,ק,א,ח,כ
+Hebrew	1	1	0	3	∅,ה,ב,ל,כ	218	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	
+Hebrew	1	1	1	6	∅,ה,ב,ל,כ	218	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	∅,א,ח,אב,אה
+Hebrew	1	1	2	6	∅,ה,ב,ל,כ	218	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	∅,א,אב,אה,אהו
+Hebrew	1	1	2	6	∅,ה,ב,ל,נ	97	3	ש	ה,רב,תומ	∅,ש,כ,שב,שה
+Hebrew	1	1	0	3	∅,ה,ב,ל,הו	215	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	
+Hebrew	1	1	1	6	∅,ה,ב,ל,הו	215	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	∅,א,ש,אב,אה
+Hebrew	1	1	2	6	∅,ה,ב,ל,הו	215	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	∅,א,אב,אבו,ו
+Hebrew	1	1	2	6	∅,ה,ב,ל,בו	182	3	מ	ה,רבד,תולע	∅,מ,כ,מב,מה
+Hebrew	1	1	2	6	∅,ה,ב,ל,מו	128	3	מ	הכלמ,הנק,רבד	∅,מ,ו,מב,מה
+Hebrew	1	1	0	3	∅,ה,ב,ל,לו	156	5	א	המ,לכ,מש,נב,רש	
+Hebrew	1	1	1	3	∅,ה,ב,ל,לו	156	5	א	המ,לכ,מש,נב,רש	
+Hebrew	1	1	2	6	∅,ה,ב,ל,לו	156	5	א	המ,לכ,מש,נב,רש	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ה,ב,י,א	106	3	ס	לב,רפ,רת	∅,ס,אב,ו,ש
+Hebrew	1	1	2	6	∅,ה,ב,י,כ	96	3	א	לכ,מש,רמ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ה,ב,י,לו	64	3	א	לכ,מש,רש	∅,א,אב,או,בו
+Hebrew	1	1	2	6	∅,ה,ב,א,ת	95	3	ע	הל,הנ,רב	∅,ע,ד,ח,ש
+Hebrew	1	1	2	5	∅,ה,ב,א,ש	45	3	מ	ות,מי,מת	
+Hebrew	1	1	2	6	∅,ה,ב,א,בו	59	3	ש	הנ,מימ,רכ	∅,ש,כו,ע,עו
+Hebrew	1	1	2	6	∅,ה,ב,ת,כ	74	3	ע	בר,הל,רב	∅,ע,א,אה,ו
+Hebrew	1	1	2	6	∅,ה,ב,ת,בו	64	3	ע	בר,הל,הנ	∅,ע,א,או,ח
+Hebrew	1	1	1	3	∅,ה,ב,כ,הו	140	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	1	2	6	∅,ה,ב,כ,הו	140	4	א	המ,לכ,מד,מישנ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ה,ב,כ,מו	85	3	א	הל,לכ,רמ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ה,ב,כ,לו	88	3	א	המ,לכ,מש	∅,א,אב,ו,ל
+Hebrew	1	1	2	6	∅,ה,ב,הו,לו	91	3	א	המ,לכ,נב	∅,א,אב,אה,ו
+Hebrew	1	1	2	6	∅,ה,ב,ש,שו	38	3	מ	ה,ות,מי	∅,מ,כ,מו,מש
+Hebrew	1	1	2	6	∅,ה,מ,ל,י	153	3	ע	בר,הש,רש	∅,ע,א,אה,או
+Hebrew	1	1	2	6	∅,ה,מ,ל,א	107	3	ש	לכ,מימ,תומ	∅,ש,אל,ב,בו
+Hebrew	1	1	2	6	∅,ה,מ,ל,כ	187	3	א	הש,לכ,מד	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ה,מ,ל,הו	161	3	א	לכ,מד,נב	∅,א,אב,אה,או
+Hebrew	1	1	1	3	∅,ה,מ,ל,מו	136	4	מ	הכלמ,הנק,נכש,רבד	
+Hebrew	1	1	2	4	∅,ה,מ,ל,מו	136	4	מ	הכלמ,הנק,נכש,רבד	
+Hebrew	1	1	2	6	∅,ה,מ,ל,לו	134	3	א	לכ,נב,רש	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ה,מ,א,ת	97	3	מ	הנ,כל,מיר	∅,ע,אב,או,ב
+Hebrew	1	1	2	4	∅,ה,מ,א,ש	38	3	מ	הנ,מי,מיר	
+Hebrew	1	1	2	6	∅,ה,מ,א,או	83	3	ע	הל,הנ,הש	∅,ע,אב,ב,ש
+Hebrew	1	1	1	3	∅,ה,מ,א,מו	69	4	ק	הנ,הש,מד,מי	
+Hebrew	1	1	2	6	∅,ה,מ,א,מו	69	4	ק	הנ,הש,מד,מי	∅,ע,או,ב,עו
+Hebrew	1	1	2	6	∅,ה,מ,ת,בו	52	3	ע	בר,הל,הנ	∅,ע,א,או,ב
+Hebrew	1	1	2	6	∅,ה,מ,ת,או	71	3	ע	הל,הנ,הש	∅,ע,א,אב,ב
+Hebrew	1	1	2	6	∅,ה,מ,ת,מו	76	3	ע	הל,הנ,הש	∅,ע,א,או,ב
+Hebrew	1	1	2	6	∅,ה,מ,או,מו	52	3	ע	הל,הנ,הש	∅,ע,א,ב,עו
+Hebrew	1	1	2	5	∅,ה,מ,מו,מל	59	3	ל	הכ,ה,תא	
+Hebrew	1	1	2	6	∅,ה,ל,י,ת	140	3	א	בר,מש,רמ	∅,א,אה,או,אל
+Hebrew	1	1	2	6	∅,ה,ל,י,יו	139	3	א	בר,לכ,מש	∅,א,אה,אהו,או
+Hebrew	1	1	2	6	∅,ה,ל,י,כ	103	3	א	לכ,מש,רמ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ה,ל,י,לו	70	3	א	לכ,מש,רש	∅,א,אב,או,ב
+Hebrew	1	1	2	6	∅,ה,ל,א,ת	96	3	ש	נכ,רב,רמ	∅,ש,ו,ע,שא
+Hebrew	1	1	2	6	∅,ה,ל,א,נ	66	3	ש	רב,רמ,תומ	∅,ש,ב,ו,כ
+Hebrew	1	1	1	3	∅,ה,ל,כ,הו	142	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	1	2	6	∅,ה,ל,כ,הו	142	4	א	המ,לכ,מד,מישנ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ה,ל,כ,לו	95	3	א	המ,לכ,מש	∅,א,אב,ב,ו
+Hebrew	1	1	2	6	∅,ה,ל,הו,לו	101	3	א	המ,לכ,נב	∅,א,אב,אה,ב
+Hebrew	1	1	2	6	∅,ה,י,ת,יו	167	3	א	בר,מש,פס	∅,א,אה,אהו,או
+Hebrew	1	1	2	6	∅,ה,י,ת,כ	76	3	א	מש,פס,רמ	∅,א,אה,או,אכ
+Hebrew	1	1	2	6	∅,ה,י,יו,כ	75	3	א	לכ,מש,פס	∅,א,אה,אהו,או
+Hebrew	1	1	2	6	∅,ה,א,ת,ש	39	3	מ	הנ,ות,מיר	∅,מ,וע,מו,ע
+Hebrew	1	1	2	6	∅,ה,א,ת,או	83	3	ע	הל,הנ,הש	∅,ע,אב,ב,מ
+Hebrew	1	1	2	6	∅,ה,א,ת,מו	53	3	ע	הל,הנ,הש	∅,ע,או,אמ,ב
+Hebrew	1	1	1	3	∅,ה,א,ש,שו	35	4	מ	הל,הנ,ות,מי	
+Hebrew	1	1	2	6	∅,ה,א,ש,שו	35	4	מ	הל,הנ,ות,מי	∅,מ,או,אמ,ב
+Hebrew	1	1	2	6	∅,ה,א,או,מו	50	3	ע	הל,הנ,הש	∅,ע,אב,ב,ש
+Hebrew	1	1	2	6	∅,ה,ת,או,מו	45	3	ע	הל,הנ,הש	∅,ע,א,אמ,ב
+Hebrew	1	1	2	6	∅,ב,מ,ל,א	113	3	ש	לכ,מימ,תומ	∅,ש,אל,בו,ה
+Hebrew	1	1	1	3	∅,ב,מ,ל,כ	204	4	א	הש,ינב,לכ,מד	
+Hebrew	1	1	2	6	∅,ב,מ,ל,כ	204	4	א	הש,ינב,לכ,מד	∅,א,אב,אה,אהו
+Hebrew	1	1	2	6	∅,ב,מ,ל,הו	136	3	א	לכ,מד,נב	∅,א,אב,אה,או
+Hebrew	1	1	0	3	∅,ב,מ,ל,מו	163	6	מ	הכלמ,הנק,מוק,נוע,רבד,רה	
+Hebrew	1	1	1	3	∅,ב,מ,ל,מו	163	6	מ	הכלמ,הנק,מוק,נוע,רבד,רה	
+Hebrew	1	1	2	4	∅,ב,מ,ל,מו	163	6	מ	הכלמ,הנק,מוק,נוע,רבד,רה	
+Hebrew	1	1	1	3	∅,ב,מ,ל,לו	160	4	א	ינב,לכ,נב,רש	
+Hebrew	1	1	2	6	∅,ב,מ,ל,לו	160	4	א	ינב,לכ,נב,רש	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ב,מ,ת,כ	73	3	ש	הל,ול,תב	∅,ש,א,ג,ו
+Hebrew	1	1	1	6	∅,ב,מ,ת,בו	58	4	ע	בר,הל,הנ,רוב	∅,ע,ח,ה,חו
+Hebrew	1	1	2	6	∅,ב,מ,ת,בו	58	4	ע	בר,הל,הנ,רוב	∅,ע,א,או,ה
+Hebrew	1	1	2	6	∅,ב,ל,י,כ	106	3	א	לכ,מש,רמ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ב,ל,י,לו	78	3	א	לכ,מש,רש	∅,א,אב,אה,או
+Hebrew	1	1	1	3	∅,ב,ל,כ,הו	129	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	1	2	6	∅,ב,ל,כ,הו	129	4	א	המ,לכ,מד,מישנ	∅,א,אב,אה,או
+Hebrew	1	1	2	6	∅,ב,ל,כ,ש	45	3	מ	ה,הש,מי	∅,מ,אב,ה,מו
+Hebrew	1	1	1	3	∅,ב,ל,כ,לו	100	4	א	המ,ינב,לכ,מש	
+Hebrew	1	1	2	6	∅,ב,ל,כ,לו	100	4	א	המ,ינב,לכ,מש	∅,א,אב,או,אל
+Hebrew	1	1	2	6	∅,ב,ל,הו,לו	82	3	א	המ,לכ,נב	∅,א,אב,אה,ה
+Hebrew	1	1	2	6	∅,מ,ל,י,ת	151	3	ע	בר,הש,רצ	∅,ע,א,או,ב
+Hebrew	1	1	2	6	∅,מ,א,ת,או	98	3	ע	הל,הנ,הש	∅,ע,אב,ב,ה
+Hebrew	1	1	2	6	∅,מ,א,ת,מו	73	3	ע	הל,הנ,הש	∅,ע,או,ב,ה
+Hebrew	1	1	2	6	∅,מ,א,או,מו	66	3	ע	הל,הנ,הש	∅,ע,ב,בל,ש
+Hebrew	1	1	2	6	∅,מ,ת,או,מו	62	3	ע	הל,הנ,הש	∅,ע,א,ב,ה
+Hebrew	1	1	2	4	∅,ל,א,ת,נ	72	3	ע	הש,רב,רצ	
+Hebrew	1	1	1	3	∅,י,א,יו,יה	43	4	ו	דל,לכ,מת,שר	
+Hebrew	1	1	2	6	∅,י,א,יו,יה	43	4	ו	דל,לכ,מת,שר	∅,ו,או,וי,תו
+Hebrew	1	1	1	3	∅,י,ת,יו,תו	161	4	ו	אצ,בש,דר,פס	
+Hebrew	1	1	2	6	∅,י,ת,יו,תו	161	4	ו	אצ,בש,דר,פס	∅,ו,א,או,וה
+Hebrew	1	1	0	3	∅,י,ת,יו,יה	56	5	ו	אצ,בש,דל,דר,עד	
+Hebrew	1	1	1	3	∅,י,ת,יו,יה	56	5	ו	אצ,בש,דל,דר,עד	
+Hebrew	1	1	2	6	∅,י,ת,יו,יה	56	5	ו	אצ,בש,דל,דר,עד	∅,ו,א,או,וה
+Hebrew	1	1	2	6	∅,י,ת,תו,יה	40	3	ו	אצ,בש,דר	∅,ו,א,או,וה
+Hebrew	1	1	2	6	∅,י,יו,או,יה	36	3	ו	אצ,מת,עד	∅,ו,א,וי,ויו
+Hebrew	1	1	1	6	∅,י,יו,תו,יה	40	4	ו	אצ,בש,דר,לכ	∅,ו,א,או,וי
+Hebrew	1	1	2	6	∅,י,יו,תו,יה	40	4	ו	אצ,בש,דר,לכ	∅,ו,א,או,וה
+Hebrew	1	1	2	6	∅,א,ת,או,מו	62	3	ע	הל,הנ,הש	∅,ע,אמ,ב,ה
+Hebrew	1	1	2	6	∅,ת,יו,תו,יה	35	3	ו	אצ,בש,דר	∅,ו,א,או,וה
+Hebrew	1	1	2	6	∅,ש,שו,שה,של	37	3	ל	המ,הש,מימ	∅,ל,א,אה,אל
+Hebrew	1	1	0	3	ו,ה,ב,מ,ל	261	6	מ	הכלמ,הלע,הנק,לדג,מי,רבד	
+Hebrew	1	1	1	6	ו,ה,ב,מ,ל	261	6	מ	הכלמ,הלע,הנק,לדג,מי,רבד	ו,עו,בו,∅,ע
+Hebrew	1	1	2	6	ו,ה,ב,מ,ל	261	6	מ	הכלמ,הלע,הנק,לדג,מי,רבד	ו,או,∅,אבו,א
+Hebrew	1	1	2	6	ו,ה,ב,מ,י	132	3	ע	בר,קש,רש	ו,עו,∅,יו,ע
+Hebrew	1	1	1	4	ו,ה,ב,מ,כ	165	4	א	הל,הש,לכ,מד	
+Hebrew	1	1	2	6	ו,ה,ב,מ,כ	165	4	א	הל,הש,לכ,מד	ו,או,∅,אהו,א
+Hebrew	1	1	0	3	ו,ה,ב,מ,הו	159	6	ש	לכ,לק,מימ,ריע,תב,תיב	
+Hebrew	1	1	1	4	ו,ה,ב,מ,הו	159	6	ש	לכ,לק,מימ,ריע,תב,תיב	
+Hebrew	1	1	2	6	ו,ה,ב,מ,הו	159	6	ש	לכ,לק,מימ,ריע,תב,תיב	ו,או,∅,יו,א
+Hebrew	1	1	1	3	ו,ה,ב,מ,בו	149	4	א	הל,מד,רש,תורצ	
+Hebrew	1	1	2	6	ו,ה,ב,מ,בו	149	4	א	הל,מד,רש,תורצ	ו,או,∅,אלו,א
+Hebrew	1	1	0	3	ו,ה,ב,מ,מו	122	5	מ	האר,הכלמ,הנק,לע,רבד	
+Hebrew	1	1	1	3	ו,ה,ב,מ,מו	122	5	מ	האר,הכלמ,הנק,לע,רבד	
+Hebrew	1	1	2	4	ו,ה,ב,מ,מו	122	5	מ	האר,הכלמ,הנק,לע,רבד	
+Hebrew	1	1	2	6	ו,ה,ב,מ,לו	105	3	א	לכ,נב,רש	ו,או,∅,יו,א
+Hebrew	1	1	1	3	ו,ה,ב,ל,י	145	4	א	לכ,מש,רמ,רש	
+Hebrew	1	1	2	6	ו,ה,ב,ל,י	145	4	א	לכ,מש,רמ,רש	ו,או,∅,אלו,א
+Hebrew	1	1	2	6	ו,ה,ב,ל,א	99	3	ש	לכ,מימ,רב	ה,שה,∅,אה,כ
+Hebrew	1	1	0	3	ו,ה,ב,ל,כ	192	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	
+Hebrew	1	1	1	6	ו,ה,ב,ל,כ	192	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	ו,או,הו,∅,א
+Hebrew	1	1	2	6	ו,ה,ב,ל,כ	192	8	א	המ,הש,לכ,מד,מישנ,מש,רמ,רפ	ו,או,∅,אהו,א
+Hebrew	1	1	0	3	ו,ה,ב,ל,הו	190	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	
+Hebrew	1	1	1	3	ו,ה,ב,ל,הו	190	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	
+Hebrew	1	1	2	6	ו,ה,ב,ל,הו	190	7	א	המ,לכ,מד,מינב,מישנ,נב,תמ	ו,או,∅,אהו,א
+Hebrew	1	1	2	4	ו,ה,ב,ל,מו	111	3	מ	הכלמ,הנק,רבד	
+Hebrew	1	1	0	3	ו,ה,ב,ל,לו	142	5	א	המ,לכ,מש,נב,רש	
+Hebrew	1	1	1	3	ו,ה,ב,ל,לו	142	5	א	המ,לכ,מש,נב,רש	
+Hebrew	1	1	2	6	ו,ה,ב,ל,לו	142	5	א	המ,לכ,מש,נב,רש	ו,או,∅,אהו,א
+Hebrew	1	1	2	6	ו,ה,ב,י,כ	86	3	א	לכ,מש,רמ	ו,או,∅,איו,א
+Hebrew	1	1	2	6	ו,ה,ב,י,לו	61	3	א	לכ,מש,רש	ו,או,∅,בו,א
+Hebrew	1	1	2	6	ו,ה,ב,ת,כ	65	3	ע	בר,הל,רב	ו,עו,∅,חו,א
+Hebrew	1	1	1	3	ו,ה,ב,כ,הו	128	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	1	2	6	ו,ה,ב,כ,הו	128	4	א	המ,לכ,מד,מישנ	ו,או,∅,אלו,א
+Hebrew	1	1	2	6	ו,ה,ב,כ,מו	74	3	א	הל,לכ,רמ	ו,או,∅,אלו,א
+Hebrew	1	1	2	6	ו,ה,ב,כ,לו	84	3	א	המ,לכ,מש	ו,או,∅,בו,א
+Hebrew	1	1	2	6	ו,ה,ב,הו,לו	85	3	א	המ,לכ,נב	ו,או,∅,יו,א
+Hebrew	1	1	2	6	ו,ה,מ,ל,י	139	3	ע	בר,הש,רש	ו,עו,∅,או,ב
+Hebrew	1	1	2	6	ו,ה,מ,ל,כ	171	3	א	הש,לכ,מד	ו,או,∅,אהו,א
+Hebrew	1	1	2	6	ו,ה,מ,ל,הו	152	3	א	לכ,מד,נב	ו,או,∅,יו,א
+Hebrew	1	1	1	3	ו,ה,מ,ל,מו	115	4	מ	הכלמ,הנק,נכש,רבד	
+Hebrew	1	1	2	4	ו,ה,מ,ל,מו	115	4	מ	הכלמ,הנק,נכש,רבד	
+Hebrew	1	1	2	6	ו,ה,מ,ל,לו	119	3	א	לכ,נב,רש	ו,או,∅,יו,א
+Hebrew	1	1	2	3	ו,ה,מ,י,יו	117	3	מ	חש,כל,לע	
+Hebrew	1	1	2	4	ו,ה,מ,א,מו	58	3	ק	הש,מד,מי	
+Hebrew	1	1	2	6	ו,ה,ל,י,ת	130	3	א	בר,מש,רמ	ו,או,∅,חו,א
+Hebrew	1	1	2	6	ו,ה,ל,י,יו	129	3	א	בר,לכ,מש	ו,או,∅,אהו,א
+Hebrew	1	1	2	6	ו,ה,ל,י,כ	94	3	א	לכ,מש,רמ	ו,או,∅,אלו,א
+Hebrew	1	1	2	6	ו,ה,ל,י,לו	67	3	א	לכ,מש,רש	ו,או,∅,בו,א
+Hebrew	1	1	2	6	ו,ה,ל,א,ת	90	3	ש	נכ,רב,רמ	ו,שו,∅,שיו,ש
+Hebrew	1	1	1	3	ו,ה,ל,כ,הו	132	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	1	2	6	ו,ה,ל,כ,הו	132	4	א	המ,לכ,מד,מישנ	ו,או,∅,אהו,א
+Hebrew	1	1	2	6	ו,ה,ל,כ,לו	91	3	א	המ,לכ,מש	ו,או,∅,בו,א
+Hebrew	1	1	2	6	ו,ה,ל,הו,לו	94	3	א	המ,לכ,נב	ו,או,∅,אהו,א
+Hebrew	1	1	2	6	ו,ה,י,ת,יו	139	3	א	בר,מש,פס	ו,או,∅,אהו,א
+Hebrew	1	1	2	6	ו,ה,י,ת,כ	69	3	א	מש,פס,רמ	ו,או,∅,תו,א
+Hebrew	1	1	2	6	ו,ה,י,יו,כ	69	3	א	לכ,מש,פס	ו,או,∅,אהו,א
+Hebrew	1	1	1	3	ו,ב,מ,ל,כ	185	4	א	הש,ינב,לכ,מד	
+Hebrew	1	1	2	6	ו,ב,מ,ל,כ	185	4	א	הש,ינב,לכ,מד	ו,או,∅,אהו,א
+Hebrew	1	1	2	6	ו,ב,מ,ל,הו	128	3	א	לכ,מד,נב	ו,או,∅,יו,א
+Hebrew	1	1	0	3	ו,ב,מ,ל,מו	144	5	מ	הכלמ,הנק,מוק,רבד,רה	
+Hebrew	1	1	1	3	ו,ב,מ,ל,מו	144	5	מ	הכלמ,הנק,מוק,רבד,רה	
+Hebrew	1	1	2	4	ו,ב,מ,ל,מו	144	5	מ	הכלמ,הנק,מוק,רבד,רה	
+Hebrew	1	1	1	3	ו,ב,מ,ל,לו	147	4	א	ינב,לכ,נב,רש	
+Hebrew	1	1	2	6	ו,ב,מ,ל,לו	147	4	א	ינב,לכ,נב,רש	ו,או,∅,אלו,א
+Hebrew	1	1	2	4	ו,ב,מ,ת,בו	51	3	ע	בר,הל,רוב	
+Hebrew	1	1	2	6	ו,ב,ל,י,כ	93	3	א	לכ,מש,רמ	ו,או,∅,אלו,א
+Hebrew	1	1	2	6	ו,ב,ל,י,לו	74	3	א	לכ,מש,רש	ו,או,∅,בו,א
+Hebrew	1	1	1	3	ו,ב,ל,כ,הו	118	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	1	2	6	ו,ב,ל,כ,הו	118	4	א	המ,לכ,מד,מישנ	ו,או,∅,אלו,א
+Hebrew	1	1	1	3	ו,ב,ל,כ,לו	94	4	א	המ,ינב,לכ,מש	
+Hebrew	1	1	2	6	ו,ב,ל,כ,לו	94	4	א	המ,ינב,לכ,מש	ו,או,∅,בו,א
+Hebrew	1	1	2	6	ו,ב,ל,הו,לו	78	3	א	המ,לכ,נב	ו,או,∅,יו,א
+Hebrew	1	1	2	5	ה,ב,מ,ל,א	89	3	ש	לכ,מימ,תומ	
+Hebrew	1	1	2	6	ה,ב,מ,ל,כ	166	3	א	הש,לכ,מד	ה,עה,∅,אה,א
+Hebrew	1	1	2	5	ה,ב,מ,ל,הו	139	3	א	לכ,מד,נב	
+Hebrew	1	1	2	4	ה,ב,מ,ל,בו	127	3	ר	שא,תא,תוא	
+Hebrew	1	1	2	4	ה,ב,מ,ל,מו	116	3	מ	הכלמ,הנק,רבד	
+Hebrew	1	1	2	4	ה,ב,מ,ל,לו	114	3	א	לכ,נב,רש	
+Hebrew	1	1	2	3	ה,ב,מ,י,הו	72	3	ש	לכ,לק,מכ	
+Hebrew	1	1	2	4	ה,ב,מ,א,מו	59	3	ק	הנ,הר,הש	
+Hebrew	1	1	2	4	ה,ב,מ,ת,בו	54	3	ע	בר,הל,הנ	
+Hebrew	1	1	2	3	ה,ב,מ,נ,מו	51	3	כ	ה,יר,ר	
+Hebrew	1	1	2	6	ה,ב,מ,ש,מו	37	3	כ	ה,יר,ר	ש,כש,בש,מש,אב
+Hebrew	1	1	2	4	ה,ב,ל,י,כ	90	3	א	לכ,מש,רמ	
+Hebrew	1	1	2	4	ה,ב,ל,י,לו	64	3	א	לכ,מש,רש	
+Hebrew	1	1	2	3	ה,ב,ל,א,נ	48	3	ש	ומ,רב,תומ	
+Hebrew	1	1	2	4	ה,ב,ל,א,הו	56	3	ש	ומ,לכ,מימ	
+Hebrew	1	1	2	3	ה,ב,ל,כ,נ	54	3	ש	ה,ומ,רב	
+Hebrew	1	1	1	3	ה,ב,ל,כ,הו	130	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	1	2	4	ה,ב,ל,כ,הו	130	4	א	המ,לכ,מד,מישנ	
+Hebrew	1	1	2	4	ה,ב,ל,כ,לו	87	3	א	המ,לכ,מש	
+Hebrew	1	1	2	3	ה,ב,ל,הו,בו	102	3	י	מימ,נ,ני	
+Hebrew	1	1	2	4	ה,ב,ל,הו,לו	90	3	א	המ,לכ,נב	
+Hebrew	1	1	2	3	ה,ב,י,א,יו	77	3	ס	ור,רפ,רת	
+Hebrew	1	1	2	4	ה,ב,א,ת,או	66	3	ת	ונ,כ,מ	
+Hebrew	1	1	2	4	ה,מ,א,ת,או	70	3	ע	הל,הנ,הש	
+Hebrew	1	1	2	4	ה,מ,א,ת,מו	59	3	ע	הל,הנ,הש	
+Hebrew	1	1	2	3	ה,מ,א,כ,הו	40	3	מ	כל,מי,תו	
+Hebrew	1	1	2	4	ה,מ,א,או,מו	48	3	ע	הל,הנ,הש	
+Hebrew	1	1	2	4	ה,מ,ת,או,מו	44	3	ע	הל,הנ,הש	
+Hebrew	1	1	2	2	ה,מ,מה,מל,מב	37	3	כל	ה,מי,תו	
+Hebrew	1	1	2	4	ה,א,ת,או,מו	44	3	ע	הל,הנ,הש	
+Hebrew	1	1	2	4	ה,ש,שו,שה,שב	35	3	כ	מ,נ,ר	
+Hebrew	1	1	2	2	ב,מ,ל,ת,תו	62	3	ק	אר,בר,רצ	
+Hebrew	1	1	2	4	ב,מ,א,בו,מו	42	3	ש	הנ,ית,ל	
+Hebrew	1	1	2	3	ב,מ,כ,בו,מו	66	3	כ	ה,ל,ר	
+Hebrew	1	1	2	4	ב,מ,ש,בו,מו	36	3	א	ה,הל,ת	
+Hebrew	1	1	2	4	ב,א,ת,ש,או	36	3	מ	ות,ית,ת	
+Hebrew	1	1	2	4	ב,א,או,אל,אב	35	3	ש	מ,רו,תמ	
+Hebrew	1	1	2	4	מ,א,ת,או,מו	65	3	ע	הל,הנ,הש	
+Hebrew	1	1	2	3	י,ת,יו,או,תו	77	3	ק	אר,בר,מ	
+Hebrew	1	1	2	6	י,ת,יו,תו,יה	40	3	ו	אצ,בש,דר	יו,ויו,∅,ו,א
+Hebrew	1	1	2	3	א,ת,ש,או,שו	37	3	מ	הנ,ות,ית	
+Hebrew	1	1	2	3	א,ש,שו,שה,שב	35	3	מ	הנ,נ,ש	
+Hebrew	1	1	2	3	א,או,אל,אב,אמ	49	3	י	הש,ל,ש	
+Hebrew	1	1	2	4	ש,ע,עו,עב,עמ	34	3	ב	הר,רו,תר	
+Hebrew	1	1	2	3	ש,שו,שה,שי,שיו	35	3	כ	ב,מ,נ	
+CoReMA-full	0	0	2	4	en,t,s,e,te	36	3	t	rech,rich,schu	
+CoReMA-full	0	0	0	3	en,t,e,ten,te	45	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-full	0	0	1	3	en,t,e,ten,te	45	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-full	0	0	2	3	en,t,e,ten,te	45	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-full	0	0	2	4	en,s,n,e,er	45	3	n	du,ey,in	
+CoReMA-full	0	0	2	4	en,s,n,e,ß	35	3	n	du,gru,in	
+CoReMA-full	0	0	2	4	en,s,e,er,enn	60	3	n	du,dun,in	
+CoReMA-full	0	0	2	3	en,s,e,er,em	65	3	t	guet,gut,lind	
+CoReMA-full	0	0	2	3	en,s,e,enn,es	78	3	t	brat,guet,gut	
+CoReMA-full	0	0	1	3	en,e,er,enn,em	59	4	t	guet,guot,gut,rot	
+CoReMA-full	0	0	2	3	en,e,er,enn,em	59	4	t	guet,guot,gut,rot	
+CoReMA-full	0	0	2	4	s,n,r,nn,m	56	3	ne	ei,ey,i	
+CoReMA-full	0	0	2	4	s,z,ß,sen,sz	34	8	s	au,hai,hei,la,spi,sto,sue,wei	
+CoReMA-full	0	0	0	3	s,z,ß,sen,se	36	8	s	gro,hei,spi,sto,sue,wei,wey,wi	
+CoReMA-full	0	0	1	3	s,z,ß,sen,se	36	8	s	gro,hei,spi,sto,sue,wei,wey,wi	
+CoReMA-full	0	0	2	6	s,z,ß,sen,se	36	8	s	gro,hei,spi,sto,sue,wei,wey,wi	z,sz,ssz,zz,ss
+CoReMA-full	0	0	1	3	s,z,ß,ss,sz	56	4	e	gemu,lo,mu,sto	
+CoReMA-full	0	0	2	4	s,z,ß,ss,sz	56	4	e	gemu,lo,mu,sto	
+CoReMA-full	0	0	1	3	s,ß,sen,ss,sz	43	4	s	au,la,sue,wei	
+CoReMA-full	0	0	2	4	s,ß,sen,ss,sz	43	4	s	au,la,sue,wei	
+CoReMA-full	0	0	0	3	s,ß,ss,sz,ssen	52	6	e	fu,kreb,mu,nu,sto,su	
+CoReMA-full	0	0	1	3	s,ß,ss,sz,ssen	52	6	e	fu,kreb,mu,nu,sto,su	
+CoReMA-full	0	0	2	4	s,ß,ss,sz,ssen	52	6	e	fu,kreb,mu,nu,sto,su	
+CoReMA-full	0	0	2	4	s,ß,ss,sz,se	34	3	e	lo,spi,sto	
+CoReMA-full	0	0	2	4	s,ß,ss,sz,sß	38	3	e	fu,mu,su	
+CoReMA-full	0	1	1	3	∅,en,s,t,e	140	4	t	guet,rech,rich,schu	
+CoReMA-full	0	1	2	4	∅,en,s,t,e	140	4	t	guet,rech,rich,schu	
+CoReMA-full	0	1	2	4	∅,en,s,t,enn	83	3	t	gemach,guet,rich	
+CoReMA-full	0	1	2	4	∅,en,s,t,ten	60	3	t	gemach,rich,schu	
+CoReMA-full	0	1	2	3	∅,en,s,t,z	58	3	s	las,wei,wi	
+CoReMA-full	0	1	2	4	∅,en,s,t,te	41	3	t	rech,rich,schu	
+CoReMA-full	0	1	1	3	∅,en,s,n,e	97	4	n	du,ey,gru,in	
+CoReMA-full	0	1	2	4	∅,en,s,n,e	97	4	n	du,ey,gru,in	
+CoReMA-full	0	1	0	3	∅,en,s,n,er	53	6	n	ai,ay,di,du,ey,in	
+CoReMA-full	0	1	1	4	∅,en,s,n,er	53	6	n	ai,ay,di,du,ey,in	
+CoReMA-full	0	1	2	4	∅,en,s,n,er	53	6	n	ai,ay,di,du,ey,in	
+CoReMA-full	0	1	1	3	∅,en,s,n,es	51	4	n	ai,di,ey,gru	
+CoReMA-full	0	1	2	4	∅,en,s,n,es	51	4	n	ai,di,ey,gru	
+CoReMA-full	0	1	0	3	∅,en,s,n,ß	43	5	n	du,grue,gru,in,wei	
+CoReMA-full	0	1	1	3	∅,en,s,n,ß	43	5	n	du,grue,gru,in,wei	
+CoReMA-full	0	1	2	5	∅,en,s,n,ß	43	5	n	du,grue,gru,in,wei	
+CoReMA-full	0	1	1	3	∅,en,s,e,er	123	4	n	du,dun,ey,in	
+CoReMA-full	0	1	2	6	∅,en,s,e,er	123	4	n	du,dun,ey,in	∅,n,es,g,ß
+CoReMA-full	0	1	0	3	∅,en,s,e,enn	145	6	t	brat,guet,gut,rich,richt,ros	
+CoReMA-full	0	1	1	3	∅,en,s,e,enn	145	6	t	brat,guet,gut,rich,richt,ros	
+CoReMA-full	0	1	2	6	∅,en,s,e,enn	145	6	t	brat,guet,gut,rich,richt,ros	∅,n,ne,nen,ner
+CoReMA-full	0	1	2	6	∅,en,s,e,ten	54	3	t	rich,schu,wi	∅,t,te,tte,tten
+CoReMA-full	0	1	1	3	∅,en,s,e,z	70	4	s	di,sues,weis,wi	
+CoReMA-full	0	1	2	3	∅,en,s,e,z	70	4	s	di,sues,weis,wi	
+CoReMA-full	0	1	1	3	∅,en,s,e,es	146	4	t	brat,brot,guet,gut	
+CoReMA-full	0	1	2	6	∅,en,s,e,es	146	4	t	brat,brot,guet,gut	∅,n,ne,nen,ner
+CoReMA-full	0	1	2	6	∅,en,s,e,ß	69	3	n	du,gru,in	∅,n,ne,nen,ner
+CoReMA-full	0	1	2	6	∅,en,s,e,em	101	3	t	guet,gut,lind	∅,t,enn,er,te
+CoReMA-full	0	1	1	3	∅,en,s,e,te	40	4	t	rech,rich,schu,wi	
+CoReMA-full	0	1	2	6	∅,en,s,e,te	40	4	t	rech,rich,schu,wi	∅,t,cz,ten,tes
+CoReMA-full	0	1	2	5	∅,en,s,er,enn	63	3	n	du,dun,in	
+CoReMA-full	0	1	0	3	∅,en,s,er,es	76	5	n	ai,di,din,dun,ey	
+CoReMA-full	0	1	1	3	∅,en,s,er,es	76	5	n	ai,di,din,dun,ey	
+CoReMA-full	0	1	2	6	∅,en,s,er,es	76	5	n	ai,di,din,dun,ey	∅,n,e,g,ß
+CoReMA-full	0	1	2	6	∅,en,s,er,em	74	3	t	guet,gut,lind	∅,t,e,enn,te
+CoReMA-full	0	1	2	6	∅,en,s,enn,es	82	3	t	brat,guet,gut	∅,t,e,er,te
+CoReMA-full	0	1	2	5	∅,en,s,ten,te	34	3	t	rich,schu,wi	
+CoReMA-full	0	1	2	3	∅,en,s,z,es	38	3	s	di,las,wi	
+CoReMA-full	0	1	2	4	∅,en,s,z,ß	41	3	s	gro,wei,wi	
+CoReMA-full	0	1	0	3	∅,en,s,z,sen	36	5	s	di,gro,hir,wei,wi	
+CoReMA-full	0	1	1	3	∅,en,s,z,sen	36	5	s	di,gro,hir,wei,wi	
+CoReMA-full	0	1	2	3	∅,en,s,z,sen	36	5	s	di,gro,hir,wei,wi	
+CoReMA-full	0	1	2	6	∅,en,s,ß,ss	35	3	n	du,grue,wei	∅,n,ne,nes,ns
+CoReMA-full	0	1	1	3	∅,en,t,e,enn	115	4	t	al,guet,rich,werd	
+CoReMA-full	0	1	2	3	∅,en,t,e,enn	115	4	t	al,guet,rich,werd	
+CoReMA-full	0	1	0	3	∅,en,t,e,ten	81	9	t	all,al,dri,har,hech,her,rich,ro,schu	
+CoReMA-full	0	1	1	3	∅,en,t,e,ten	81	9	t	all,al,dri,har,hech,her,rich,ro,schu	
+CoReMA-full	0	1	2	4	∅,en,t,e,ten	81	9	t	all,al,dri,har,hech,her,rich,ro,schu	
+CoReMA-full	0	1	1	3	∅,en,t,e,es	82	4	t	all,al,guet,her	
+CoReMA-full	0	1	2	3	∅,en,t,e,es	82	4	t	all,al,guet,her	
+CoReMA-full	0	1	0	3	∅,en,t,e,te	61	9	t	al,dri,har,hech,her,rech,rich,ro,schu	
+CoReMA-full	0	1	1	3	∅,en,t,e,te	61	9	t	al,dri,har,hech,her,rech,rich,ro,schu	
+CoReMA-full	0	1	2	4	∅,en,t,e,te	61	9	t	al,dri,har,hech,her,rech,rich,ro,schu	
+CoReMA-full	0	1	1	3	∅,en,t,enn,ten	64	4	t	al,gemach,or,rich	
+CoReMA-full	0	1	2	3	∅,en,t,enn,ten	64	4	t	al,gemach,or,rich	
+CoReMA-full	0	1	2	3	∅,en,t,ten,es	34	3	t	all,al,her	
+CoReMA-full	0	1	0	3	∅,en,t,ten,te	59	9	t	al,dri,har,hech,her,kal,rich,ro,schu	
+CoReMA-full	0	1	1	3	∅,en,t,ten,te	59	9	t	al,dri,har,hech,her,kal,rich,ro,schu	
+CoReMA-full	0	1	2	4	∅,en,t,ten,te	59	9	t	al,dri,har,hech,her,kal,rich,ro,schu	
+CoReMA-full	0	1	0	3	∅,en,t,ten,tenn	42	5	t	al,dri,hech,rich,ro	
+CoReMA-full	0	1	1	3	∅,en,t,ten,tenn	42	5	t	al,dri,hech,rich,ro	
+CoReMA-full	0	1	2	3	∅,en,t,ten,tenn	42	5	t	al,dri,hech,rich,ro	
+CoReMA-full	0	1	1	3	∅,en,n,e,er	60	4	n	du,ey,eyn,in	
+CoReMA-full	0	1	2	4	∅,en,n,e,er	60	4	n	du,ey,eyn,in	
+CoReMA-full	0	1	2	4	∅,en,n,e,enn	65	3	n	bru,du,in	
+CoReMA-full	0	1	2	4	∅,en,n,e,ß	36	3	n	du,gru,in	
+CoReMA-full	0	1	1	3	∅,en,n,e,ne	35	5	n	bru,du,ey,gru,ker	
+CoReMA-full	0	1	2	4	∅,en,n,e,ne	35	5	n	bru,du,ey,gru,ker	
+CoReMA-full	0	1	2	4	∅,en,n,er,es	34	3	n	ai,di,ey	
+CoReMA-full	0	1	1	3	∅,en,e,er,enn	100	4	t	guet,guot,gut,rot	
+CoReMA-full	0	1	2	6	∅,en,e,er,enn	100	4	t	guet,guot,gut,rot	∅,t,em,es,s
+CoReMA-full	0	1	2	6	∅,en,e,er,z	35	3	s	di,heis,wi	∅,s,se,sem,sen
+CoReMA-full	0	1	0	3	∅,en,e,er,em	89	5	t	guet,guot,gut,lind,rot	
+CoReMA-full	0	1	1	3	∅,en,e,er,em	89	5	t	guet,guot,gut,lind,rot	
+CoReMA-full	0	1	2	6	∅,en,e,er,em	89	5	t	guet,guot,gut,lind,rot	∅,t,enn,es,s
+CoReMA-full	0	1	2	6	∅,en,e,enn,z	46	3	t	al,guot,rich	∅,t,s,te,ten
+CoReMA-full	0	1	0	3	∅,en,e,enn,es	106	5	t	al,brat,guet,gut,s	
+CoReMA-full	0	1	1	3	∅,en,e,enn,es	106	5	t	al,brat,guet,gut,s	
+CoReMA-full	0	1	2	6	∅,en,e,enn,es	106	5	t	al,brat,guet,gut,s	∅,t,em,er,s
+CoReMA-full	0	1	0	3	∅,en,e,enn,em	94	5	t	alt,guet,guot,gut,rot	
+CoReMA-full	0	1	1	3	∅,en,e,enn,em	94	5	t	alt,guet,guot,gut,rot	
+CoReMA-full	0	1	2	6	∅,en,e,enn,em	94	5	t	alt,guet,guot,gut,rot	∅,t,er,es,s
+CoReMA-full	0	1	2	5	∅,en,e,ten,es	36	3	t	all,al,her	
+CoReMA-full	0	1	0	3	∅,en,e,ten,te	50	9	t	al,dri,har,hech,her,rich,ro,schu,wi	
+CoReMA-full	0	1	1	6	∅,en,e,ten,te	50	9	t	al,dri,har,hech,her,rich,ro,schu,wi	∅,t,s,tes,tt
+CoReMA-full	0	1	2	6	∅,en,e,ten,te	50	9	t	al,dri,har,hech,her,rich,ro,schu,wi	∅,t,cz,s,tt
+CoReMA-full	0	1	1	3	∅,en,e,es,em	86	4	t	all,guet,gut,kalt	
+CoReMA-full	0	1	2	6	∅,en,e,es,em	86	4	t	all,guet,gut,kalt	∅,t,enn,er,s
+CoReMA-full	0	1	1	3	∅,en,e,es,ew	38	4	t	all,guet,gut,hert	
+CoReMA-full	0	1	2	6	∅,en,e,es,ew	38	4	t	all,guet,gut,hert	∅,t,em,enn,er
+CoReMA-full	0	1	2	6	∅,en,e,em,ew	38	3	t	all,guet,gut	∅,t,enn,er,es
+CoReMA-full	0	1	1	3	∅,en,er,enn,em	59	4	t	guet,guot,gut,rot	
+CoReMA-full	0	1	2	6	∅,en,er,enn,em	59	4	t	guet,guot,gut,rot	∅,t,e,es,ew
+CoReMA-full	0	1	2	6	∅,en,enn,es,em	63	3	t	gebrat,guet,gut	∅,t,tem,ten,tenn
+CoReMA-full	0	1	2	4	∅,s,t,n,nn	51	3	n	a,mache,pre	
+CoReMA-full	0	1	0	3	∅,s,t,n,st	45	6	e	dun,full,leg,mach,thu,tu	
+CoReMA-full	0	1	1	3	∅,s,t,n,st	45	6	e	dun,full,leg,mach,thu,tu	
+CoReMA-full	0	1	2	6	∅,s,t,n,st	45	6	e	dun,full,leg,mach,thu,tu	∅,e,en,enn,est
+CoReMA-full	0	1	2	6	∅,s,t,n,tt	49	3	e	full,mach,thu	∅,e,en,et,st
+CoReMA-full	0	1	1	3	∅,s,t,n,ns	35	4	n	ge,pre,v,wa	
+CoReMA-full	0	1	2	6	∅,s,t,n,ns	35	4	n	ge,pre,v,wa	n,nn,ren,ssen,r
+CoReMA-full	0	1	2	4	∅,s,t,e,ten	53	3	t	gu,rich,schu	
+CoReMA-full	0	1	2	4	∅,s,t,e,z	51	3	s	lo,mu,wi	
+CoReMA-full	0	1	1	3	∅,s,t,e,te	42	4	t	gu,rech,rich,schu	
+CoReMA-full	0	1	2	4	∅,s,t,e,te	42	4	t	gu,rech,rich,schu	
+CoReMA-full	0	1	2	3	∅,s,t,e,ts	42	3	t	gu,rich,schu	
+CoReMA-full	0	1	1	3	∅,s,t,ten,te	42	4	t	guo,gu,rich,schu	
+CoReMA-full	0	1	2	4	∅,s,t,ten,te	42	4	t	guo,gu,rich,schu	
+CoReMA-full	0	1	0	3	∅,s,t,z,st	36	5	s	fa,i,la,le,mu	
+CoReMA-full	0	1	1	3	∅,s,t,z,st	36	5	s	fa,i,la,le,mu	
+CoReMA-full	0	1	2	5	∅,s,t,z,st	36	5	s	fa,i,la,le,mu	
+CoReMA-full	0	1	0	3	∅,s,t,z,ß	48	9	s	e,fa,hei,i,la,mue,mu,wei,wi	
+CoReMA-full	0	1	1	3	∅,s,t,z,ß	48	9	s	e,fa,hei,i,la,mue,mu,wei,wi	
+CoReMA-full	0	1	2	4	∅,s,t,z,ß	48	9	s	e,fa,hei,i,la,mue,mu,wei,wi	
+CoReMA-full	0	1	0	3	∅,s,t,z,sen	39	8	s	e,hei,la,le,lo,mu,wei,wi	
+CoReMA-full	0	1	1	3	∅,s,t,z,sen	39	8	s	e,hei,la,le,lo,mu,wei,wi	
+CoReMA-full	0	1	2	4	∅,s,t,z,sen	39	8	s	e,hei,la,le,lo,mu,wei,wi	
+CoReMA-full	0	1	1	3	∅,s,t,st,tt	43	4	e	full,mach,seud,thu	
+CoReMA-full	0	1	2	6	∅,s,t,st,tt	43	4	e	full,mach,seud,thu	∅,e,en,est,et
+CoReMA-full	0	1	1	3	∅,s,t,st,ß	46	4	s	fa,i,la,mu	
+CoReMA-full	0	1	2	3	∅,s,t,st,ß	46	4	s	fa,i,la,mu	
+CoReMA-full	0	1	1	3	∅,s,t,ß,sen	35	6	s	e,hei,la,mu,wei,wi	
+CoReMA-full	0	1	2	4	∅,s,t,ß,sen	35	6	s	e,hei,la,mu,wei,wi	
+CoReMA-full	0	1	2	3	∅,s,t,ß,ss	42	3	s	i,la,wei	
+CoReMA-full	0	1	2	4	∅,s,t,ß,sz	39	3	s	hei,la,wei	
+CoReMA-full	0	1	2	4	∅,s,t,ss,sz	34	3	s	la,pre,wei	
+CoReMA-full	0	1	0	3	∅,s,n,e,er	51	5	n	du,ei,ey,i,in	
+CoReMA-full	0	1	1	3	∅,s,n,e,er	51	5	n	du,ei,ey,i,in	
+CoReMA-full	0	1	2	6	∅,s,n,e,er	51	5	n	du,ei,ey,i,in	s,ns,nes,ss,ß
+CoReMA-full	0	1	2	4	∅,s,n,e,nn	35	3	n	ey,i,ma	
+CoReMA-full	0	1	2	4	∅,s,n,e,es	52	3	n	ei,ey,gru	
+CoReMA-full	0	1	0	3	∅,s,n,e,ß	49	6	n	du,ei,gru,i,in,ma	
+CoReMA-full	0	1	1	4	∅,s,n,e,ß	49	6	n	du,ei,gru,i,in,ma	
+CoReMA-full	0	1	2	6	∅,s,n,e,ß	49	6	n	du,ei,gru,i,in,ma	n,nn,en,nnen,nne
+CoReMA-full	0	1	1	3	∅,s,n,er,es	35	4	n	ai,di,ei,ey	
+CoReMA-full	0	1	2	5	∅,s,n,er,es	35	4	n	ai,di,ei,ey	
+CoReMA-full	0	1	1	5	∅,s,n,r,nn	85	4	ne	du,ei,ey,i	
+CoReMA-full	0	1	2	6	∅,s,n,r,nn	85	4	ne	du,ei,ey,i	∅,ne,er,nen,ner
+CoReMA-full	0	1	1	5	∅,s,n,r,m	80	4	ine	a,e,ke,se	
+CoReMA-full	0	1	2	6	∅,s,n,r,m	80	4	ine	a,e,ke,se	∅,ine,in,inen,yn
+CoReMA-full	0	1	1	4	∅,s,n,nn,m	80	4	ne	ei,ey,grue,i	
+CoReMA-full	0	1	2	6	∅,s,n,nn,m	80	4	ne	ei,ey,grue,i	∅,ne,e,nen,ner
+CoReMA-full	0	1	2	4	∅,s,n,nn,ß	41	3	n	i,ma,pre	
+CoReMA-full	0	1	1	3	∅,s,n,nn,ne	37	4	n	a,ey,i,ma	
+CoReMA-full	0	1	2	4	∅,s,n,nn,ne	37	4	n	a,ey,i,ma	
+CoReMA-full	0	1	1	3	∅,s,n,nn,ns	45	4	n	i,ma,pre,we	
+CoReMA-full	0	1	2	6	∅,s,n,nn,ns	45	4	n	i,ma,pre,we	n,in,ren,ssen,r
+CoReMA-full	0	1	2	5	∅,s,n,ß,ss	45	3	n	du,grue,wei	
+CoReMA-full	0	1	2	5	∅,s,e,er,enn	61	3	n	du,dun,in	
+CoReMA-full	0	1	2	6	∅,s,e,er,es	81	3	n	dun,ei,ey	∅,n,g,nen,ns
+CoReMA-full	0	1	1	6	∅,s,e,er,ß	39	4	n	du,ei,i,in	∅,n,nn,ner,ns
+CoReMA-full	0	1	2	6	∅,s,e,er,ß	39	4	n	du,ei,i,in	∅,n,ch,nn,nnen
+CoReMA-full	0	1	2	6	∅,s,e,er,em	67	3	t	guet,gut,lind	∅,t,en,enn,te
+CoReMA-full	0	1	2	6	∅,s,e,enn,es	79	3	t	brat,guet,gut	∅,t,en,er,te
+CoReMA-full	0	1	2	6	∅,s,e,ten,te	34	4	t	gu,rich,schu,wi	∅,t,cz,tes,ts
+CoReMA-full	0	1	2	3	∅,s,e,z,es	38	3	s	di,lo,wi	
+CoReMA-full	0	1	2	5	∅,s,e,es,ß	48	3	n	ei,gru,wi	
+CoReMA-full	0	1	2	6	∅,s,r,nn,m	54	3	ne	ei,ey,i	∅,ne,er,n,nen
+CoReMA-full	0	1	1	3	∅,s,z,st,ß	36	4	s	fa,i,la,mu	
+CoReMA-full	0	1	2	3	∅,s,z,st,ß	36	4	s	fa,i,la,mu	
+CoReMA-full	0	1	0	3	∅,s,z,ß,sen	43	9	s	e,gro,hei,la,mu,na,wei,wey,wi	
+CoReMA-full	0	1	1	3	∅,s,z,ß,sen	43	9	s	e,gro,hei,la,mu,na,wei,wey,wi	
+CoReMA-full	0	1	2	4	∅,s,z,ß,sen	43	9	s	e,gro,hei,la,mu,na,wei,wey,wi	
+CoReMA-full	0	1	1	3	∅,s,z,ß,ss	47	4	s	i,la,wei,wey	
+CoReMA-full	0	1	2	4	∅,s,z,ß,ss	47	4	s	i,la,wei,wey	
+CoReMA-full	0	1	1	3	∅,s,z,ß,sz	43	4	s	hei,la,nu,wei	
+CoReMA-full	0	1	2	3	∅,s,z,ß,sz	43	4	s	hei,la,nu,wei	
+CoReMA-full	0	1	0	3	∅,s,z,ß,se	36	5	s	gro,hei,wei,wey,wi	
+CoReMA-full	0	1	1	3	∅,s,z,ß,se	36	5	s	gro,hei,wei,wey,wi	
+CoReMA-full	0	1	2	4	∅,s,z,ß,se	36	5	s	gro,hei,wei,wey,wi	
+CoReMA-full	0	1	0	3	∅,s,z,sen,se	37	7	s	di,gro,hei,lo,wei,wey,wi	
+CoReMA-full	0	1	1	3	∅,s,z,sen,se	37	7	s	di,gro,hei,lo,wei,wey,wi	
+CoReMA-full	0	1	2	4	∅,s,z,sen,se	37	7	s	di,gro,hei,lo,wei,wey,wi	
+CoReMA-full	0	1	2	3	∅,s,z,ss,sz	40	3	s	gew,la,wei	
+CoReMA-full	0	1	2	4	∅,s,ß,sen,se	34	5	s	gro,hei,wei,wey,wi	
+CoReMA-full	0	1	2	5	∅,s,ß,ss,sz	56	3	e	lo,mu,nu	
+CoReMA-full	0	1	2	4	∅,t,n,r,tt	34	3	r	ha,he,her	
+CoReMA-full	0	1	2	6	∅,t,n,st,tt	39	3	e	full,mach,thu	∅,e,en,et,s
+CoReMA-full	0	1	0	3	∅,t,e,ten,te	49	9	t	al,dri,gu,har,hech,her,rich,ro,schu	
+CoReMA-full	0	1	1	3	∅,t,e,ten,te	49	9	t	al,dri,gu,har,hech,her,rich,ro,schu	
+CoReMA-full	0	1	2	4	∅,t,e,ten,te	49	9	t	al,dri,gu,har,hech,her,rich,ro,schu	
+CoReMA-full	0	1	1	3	∅,t,ten,te,ts	35	6	t	bra,bro,gue,gu,rich,schu	
+CoReMA-full	0	1	2	4	∅,t,ten,te,ts	35	6	t	bra,bro,gue,gu,rich,schu	
+CoReMA-full	0	1	0	3	∅,t,ten,te,tenn	42	9	t	al,bra,dri,gue,guo,gu,hech,rich,ro	
+CoReMA-full	0	1	1	4	∅,t,ten,te,tenn	42	9	t	al,bra,dri,gue,guo,gu,hech,rich,ro	
+CoReMA-full	0	1	2	4	∅,t,ten,te,tenn	42	9	t	al,bra,dri,gue,guo,gu,hech,rich,ro	
+CoReMA-full	0	1	2	4	∅,n,e,er,es	36	3	n	ei,ey,si	
+CoReMA-full	0	1	2	6	∅,n,r,nn,m	78	3	ne	ei,ey,i	∅,ne,er,nen,s
+CoReMA-full	0	1	2	3	∅,n,nn,nen,ne	37	3	n	da,ey,i	
+CoReMA-full	0	1	1	3	∅,e,er,enn,em	58	4	t	guet,guot,gut,rot	
+CoReMA-full	0	1	2	6	∅,e,er,enn,em	58	4	t	guet,guot,gut,rot	∅,t,en,es,s
+CoReMA-full	0	1	2	5	∅,e,er,es,em	59	3	ein	d,k,s	
+CoReMA-full	0	1	2	6	en,s,t,e,te	37	3	t	rech,rich,schu	s,ts,∅,tes,ten
+CoReMA-full	0	1	2	6	en,s,n,e,er	46	3	in	∅,se,s	n,nn,∅,nen,ner
+CoReMA-full	0	1	2	2	en,s,n,e,es	47	3	in	∅,se,s	
+CoReMA-full	0	1	2	5	en,s,n,e,ß	35	3	n	du,gru,in	
+CoReMA-full	0	1	2	5	en,s,e,er,enn	61	3	n	du,dun,in	
+CoReMA-full	0	1	2	3	en,s,e,er,es	77	3	in	∅,se,s	
+CoReMA-full	0	1	2	4	en,s,e,er,em	66	3	s	di,∅,weys	
+CoReMA-full	0	1	2	4	en,s,e,enn,es	79	3	t	brat,guet,gut	
+CoReMA-full	0	1	0	3	en,t,e,ten,te	46	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-full	0	1	1	3	en,t,e,ten,te	46	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-full	0	1	2	4	en,t,e,ten,te	46	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-full	0	1	2	3	en,e,er,enn,es	54	3	t	guet,gut,∅	
+CoReMA-full	0	1	0	3	en,e,er,enn,em	60	5	t	guet,guot,gut,rot,∅	
+CoReMA-full	0	1	1	3	en,e,er,enn,em	60	5	t	guet,guot,gut,rot,∅	
+CoReMA-full	0	1	2	4	en,e,er,enn,em	60	5	t	guet,guot,gut,rot,∅	
+CoReMA-full	0	1	2	3	en,e,er,es,em	59	3	ein	∅,k,s	
+CoReMA-full	0	1	2	3	en,e,enn,es,em	60	3	t	guet,gut,∅	
+CoReMA-full	0	1	2	3	en,er,enn,es,em	41	3	t	guet,gut,∅	
+CoReMA-full	0	1	2	6	s,n,r,nn,m	57	3	i	a,e,∅	s,nes,∅,ns,ne
+CoReMA-full	0	1	2	4	s,z,ß,sen,sz	34	8	s	au,hai,hei,la,spi,sto,sue,wei	
+CoReMA-full	0	1	0	3	s,z,ß,sen,se	36	8	s	gro,hei,spi,sto,sue,wei,wey,wi	
+CoReMA-full	0	1	1	3	s,z,ß,sen,se	36	8	s	gro,hei,spi,sto,sue,wei,wey,wi	
+CoReMA-full	0	1	2	6	s,z,ß,sen,se	36	8	s	gro,hei,spi,sto,sue,wei,wey,wi	s,ss,∅,ns,n
+CoReMA-full	0	1	1	3	s,z,ß,ss,sz	56	4	e	gemu,lo,mu,sto	
+CoReMA-full	0	1	2	4	s,z,ß,ss,sz	56	4	e	gemu,lo,mu,sto	
+CoReMA-full	0	1	1	3	s,ß,sen,ss,sz	43	4	s	au,la,sue,wei	
+CoReMA-full	0	1	2	4	s,ß,sen,ss,sz	43	4	s	au,la,sue,wei	
+CoReMA-full	0	1	0	3	s,ß,ss,sz,ssen	52	6	e	fu,kreb,mu,nu,sto,su	
+CoReMA-full	0	1	1	3	s,ß,ss,sz,ssen	52	6	e	fu,kreb,mu,nu,sto,su	
+CoReMA-full	0	1	2	4	s,ß,ss,sz,ssen	52	6	e	fu,kreb,mu,nu,sto,su	
+CoReMA-full	0	1	2	4	s,ß,ss,sz,se	34	3	e	lo,spi,sto	
+CoReMA-full	0	1	2	4	s,ß,ss,sz,sß	38	3	e	fu,mu,su	
+CoReMA-full	0	1	2	3	e,er,enn,es,em	39	3	t	guet,gut,∅	
+CoReMA-short	0	0	2	4	en,t,s,e,te	35	3	t	rech,rich,schu	
+CoReMA-short	0	0	2	3	en,t,e,̅n,ten	45	3	t	all,al,her	
+CoReMA-short	0	0	1	3	en,t,e,̅n,es	50	4	t	all,al,guet,her	
+CoReMA-short	0	0	2	3	en,t,e,̅n,es	50	4	t	all,al,guet,her	
+CoReMA-short	0	0	2	3	en,t,e,̅n,te	37	3	t	al,her,rech	
+CoReMA-short	0	0	0	3	en,t,e,ten,te	42	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	0	1	3	en,t,e,ten,te	42	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	0	2	3	en,t,e,ten,te	42	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	0	2	4	en,t,e,ten,t̅n	34	6	t	al,dri,hech,her,rich,ro	
+CoReMA-short	0	0	1	3	en,s,e,̅n,er	57	4	t	guet,gut,lind,rech	
+CoReMA-short	0	0	2	3	en,s,e,̅n,er	57	4	t	guet,gut,lind,rech	
+CoReMA-short	0	0	2	3	en,s,e,̅n,enn	78	3	t	guet,richt,ros	
+CoReMA-short	0	0	2	3	en,s,e,̅n,em	50	3	t	guet,gut,lind	
+CoReMA-short	0	0	2	4	en,s,e,er,̅	43	3	n	dun,ey,in	
+CoReMA-short	0	0	2	3	en,s,e,er,em	54	3	t	guet,gut,lind	
+CoReMA-short	0	0	2	3	en,s,e,e̅,es	76	3	t	brat,guet,gut	
+CoReMA-short	0	0	1	3	en,e,̅n,er,e̅	55	4	t	guet,guot,gut,rot	
+CoReMA-short	0	0	2	3	en,e,̅n,er,e̅	55	4	t	guet,guot,gut,rot	
+CoReMA-short	0	0	2	3	en,e,̅n,er,enn	48	3	t	guet,guot,rot	
+CoReMA-short	0	0	0	3	en,e,̅n,er,em	43	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	0	1	3	en,e,̅n,er,em	43	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	0	2	3	en,e,̅n,er,em	43	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	0	2	3	en,e,̅n,e̅,enn	109	3	t	guet,guot,rot	
+CoReMA-short	0	0	1	3	en,e,̅n,e̅,es	68	4	t	all,guet,gut,hert	
+CoReMA-short	0	0	2	3	en,e,̅n,e̅,es	68	4	t	all,guet,gut,hert	
+CoReMA-short	0	0	1	3	en,e,̅n,e̅,em	51	4	t	guet,guot,gut,rot	
+CoReMA-short	0	0	2	3	en,e,̅n,e̅,em	51	4	t	guet,guot,gut,rot	
+CoReMA-short	0	0	2	3	en,e,̅n,enn,em	49	3	t	guet,guot,rot	
+CoReMA-short	0	0	2	3	en,e,̅n,es,em	45	3	t	guet,gut,kalt	
+CoReMA-short	0	0	2	3	en,e,er,e̅,enn	48	3	t	guet,guot,rot	
+CoReMA-short	0	0	1	3	en,e,er,e̅,em	53	4	t	guet,guot,gut,rot	
+CoReMA-short	0	0	2	3	en,e,er,e̅,em	53	4	t	guet,guot,gut,rot	
+CoReMA-short	0	0	2	3	en,e,er,enn,em	42	3	t	guet,guot,rot	
+CoReMA-short	0	0	2	3	en,e,e̅,enn,em	53	3	t	guet,guot,rot	
+CoReMA-short	0	0	2	3	en,̅n,er,e̅,enn	38	3	t	guet,guot,rot	
+CoReMA-short	0	0	2	3	en,̅n,er,enn,em	34	3	t	guet,guot,rot	
+CoReMA-short	0	0	2	3	en,̅n,e̅,enn,̕n	77	3	t	geprat,gesot,prat	
+CoReMA-short	0	0	1	3	en,̅n,e̅,enn,em	48	4	t	gesot,guet,guot,rot	
+CoReMA-short	0	0	2	3	en,̅n,e̅,enn,em	48	4	t	gesot,guet,guot,rot	
+CoReMA-short	0	0	2	3	en,̅n,e̅,enn,ens	34	3	t	geprat,gesot,prat	
+CoReMA-short	0	0	2	3	en,̅n,e̅,enn,ꝭ	37	3	t	gesot,guet,schnit	
+CoReMA-short	0	0	2	3	en,̅n,e̅,es,em	42	3	t	gesot,guet,gut	
+CoReMA-short	0	0	2	3	en,er,e̅,enn,em	36	3	t	guet,guot,rot	
+CoReMA-short	0	0	2	3	en,e̅,enn,es,em	44	3	t	gebrat,gesot,guet	
+CoReMA-short	0	0	0	3	t,ten,te,t̅n,te̅	40	5	t	gue,guo,gu,her,ro	
+CoReMA-short	0	0	1	3	t,ten,te,t̅n,te̅	40	5	t	gue,guo,gu,her,ro	
+CoReMA-short	0	0	2	5	t,ten,te,t̅n,te̅	40	5	t	gue,guo,gu,her,ro	
+CoReMA-short	0	0	2	4	s,n,̅,r,m	53	3	ne	ei,ey,i	
+CoReMA-short	0	0	2	4	s,n,̅,nn,m	55	3	ne	ei,grue,i	
+CoReMA-short	0	0	2	4	s,n,̅,m,n̅	41	3	ne	ei,ey,grue	
+CoReMA-short	0	0	1	3	s,z,ß,ss,sz	57	4	e	gemu,lo,mu,sto	
+CoReMA-short	0	0	2	4	s,z,ß,ss,sz	57	4	e	gemu,lo,mu,sto	
+CoReMA-short	0	0	1	3	s,z,ß,sen,se	35	8	s	gro,hei,spi,sto,sue,wei,wey,wi	
+CoReMA-short	0	0	2	6	s,z,ß,sen,se	35	8	s	gro,hei,spi,sto,sue,wei,wey,wi	z,sz,ssz,zz,ss
+CoReMA-short	0	0	1	3	s,ß,ss,sen,sz	42	4	s	au,la,sue,wei	
+CoReMA-short	0	0	2	4	s,ß,ss,sen,sz	42	4	s	au,la,sue,wei	
+CoReMA-short	0	0	0	3	s,ß,ss,sz,ssen	47	5	e	fu,kreb,nu,sto,su	
+CoReMA-short	0	0	1	3	s,ß,ss,sz,ssen	47	5	e	fu,kreb,nu,sto,su	
+CoReMA-short	0	0	2	4	s,ß,ss,sz,ssen	47	5	e	fu,kreb,nu,sto,su	
+CoReMA-short	0	0	2	4	s,ß,ss,sz,se	34	3	e	lo,spi,sto	
+CoReMA-short	0	0	2	4	s,ß,ss,sz,sß	38	3	e	fu,mu,su	
+CoReMA-short	0	0	2	3	e,̅n,e̅,enn,em	38	3	t	guet,guot,rot	
+CoReMA-short	0	1	1	3	∅,en,t,s,e	134	4	t	guet,rech,rich,schu	
+CoReMA-short	0	1	2	4	∅,en,t,s,e	134	4	t	guet,rech,rich,schu	
+CoReMA-short	0	1	2	4	∅,en,t,s,̅n	106	3	t	gemach,guet,rech	
+CoReMA-short	0	1	2	3	∅,en,t,s,enn	63	3	t	gemach,guet,rich	
+CoReMA-short	0	1	2	3	∅,en,t,s,z	52	3	s	las,wei,wi	
+CoReMA-short	0	1	2	4	∅,en,t,s,ten	54	3	t	gemach,rich,schu	
+CoReMA-short	0	1	2	4	∅,en,t,s,te	39	3	t	rech,rich,schu	
+CoReMA-short	0	1	0	3	∅,en,t,e,̅n	130	5	t	all,al,guet,her,rech	
+CoReMA-short	0	1	1	3	∅,en,t,e,̅n	130	5	t	all,al,guet,her,rech	
+CoReMA-short	0	1	2	3	∅,en,t,e,̅n	130	5	t	all,al,guet,her,rech	
+CoReMA-short	0	1	1	3	∅,en,t,e,enn	86	4	t	al,guet,rich,werd	
+CoReMA-short	0	1	2	3	∅,en,t,e,enn	86	4	t	al,guet,rich,werd	
+CoReMA-short	0	1	0	3	∅,en,t,e,ten	73	9	t	all,al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	1	3	∅,en,t,e,ten	73	9	t	all,al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	2	4	∅,en,t,e,ten	73	9	t	all,al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	1	3	∅,en,t,e,es	79	4	t	all,al,guet,her	
+CoReMA-short	0	1	2	3	∅,en,t,e,es	79	4	t	all,al,guet,her	
+CoReMA-short	0	1	0	3	∅,en,t,e,te	59	9	t	al,dri,har,hech,her,rech,rich,ro,schu	
+CoReMA-short	0	1	1	3	∅,en,t,e,te	59	9	t	al,dri,har,hech,her,rech,rich,ro,schu	
+CoReMA-short	0	1	2	4	∅,en,t,e,te	59	9	t	al,dri,har,hech,her,rech,rich,ro,schu	
+CoReMA-short	0	1	0	3	∅,en,t,e,t̅n	38	6	t	al,dri,hech,her,rich,ro	
+CoReMA-short	0	1	1	3	∅,en,t,e,t̅n	38	6	t	al,dri,hech,her,rich,ro	
+CoReMA-short	0	1	2	4	∅,en,t,e,t̅n	38	6	t	al,dri,hech,her,rich,ro	
+CoReMA-short	0	1	2	3	∅,en,t,̅n,enn	90	3	t	al,gemach,guet	
+CoReMA-short	0	1	0	3	∅,en,t,̅n,ten	65	5	t	all,al,gemach,her,or	
+CoReMA-short	0	1	1	3	∅,en,t,̅n,ten	65	5	t	all,al,gemach,her,or	
+CoReMA-short	0	1	2	3	∅,en,t,̅n,ten	65	5	t	all,al,gemach,her,or	
+CoReMA-short	0	1	1	3	∅,en,t,̅n,es	57	4	t	all,al,guet,her	
+CoReMA-short	0	1	2	3	∅,en,t,̅n,es	57	4	t	all,al,guet,her	
+CoReMA-short	0	1	2	3	∅,en,t,̅n,te	43	3	t	al,her,rech	
+CoReMA-short	0	1	2	3	∅,en,t,enn,ten	44	3	t	al,gemach,rich	
+CoReMA-short	0	1	0	3	∅,en,t,ten,te	52	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	1	3	∅,en,t,ten,te	52	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	2	4	∅,en,t,ten,te	52	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	0	3	∅,en,t,ten,t̅n	52	7	t	al,dri,hech,her,rich,rin,ro	
+CoReMA-short	0	1	1	3	∅,en,t,ten,t̅n	52	7	t	al,dri,hech,her,rich,rin,ro	
+CoReMA-short	0	1	2	3	∅,en,t,ten,t̅n	52	7	t	al,dri,hech,her,rich,rin,ro	
+CoReMA-short	0	1	2	3	∅,en,t,ten,tenn	34	3	t	hech,rich,ro	
+CoReMA-short	0	1	2	4	∅,en,s,n,e	81	3	n	du,ey,gru	
+CoReMA-short	0	1	0	3	∅,en,s,n,er	42	5	n	ai,ay,di,du,ey	
+CoReMA-short	0	1	1	3	∅,en,s,n,er	42	5	n	ai,ay,di,du,ey	
+CoReMA-short	0	1	2	4	∅,en,s,n,er	42	5	n	ai,ay,di,du,ey	
+CoReMA-short	0	1	1	3	∅,en,s,n,es	45	4	n	ai,di,ey,gru	
+CoReMA-short	0	1	2	4	∅,en,s,n,es	45	4	n	ai,di,ey,gru	
+CoReMA-short	0	1	2	4	∅,en,s,n,ß	38	3	n	du,grue,gru	
+CoReMA-short	0	1	0	3	∅,en,s,e,̅n	160	6	t	guet,gut,lind,rech,richt,ros	
+CoReMA-short	0	1	1	3	∅,en,s,e,̅n	160	6	t	guet,gut,lind,rech,richt,ros	
+CoReMA-short	0	1	2	6	∅,en,s,e,̅n	160	6	t	guet,gut,lind,rech,richt,ros	∅,t,em,te,ten
+CoReMA-short	0	1	2	6	∅,en,s,e,̅	85	3	n	dun,ey,in	∅,n,er,es,ne
+CoReMA-short	0	1	1	3	∅,en,s,e,er	111	4	n	du,dun,ey,in	
+CoReMA-short	0	1	2	6	∅,en,s,e,er	111	4	n	du,dun,ey,in	∅,n,es,g,ß
+CoReMA-short	0	1	2	6	∅,en,s,e,e̅	125	3	n	dun,gru,in	∅,n,es,ne,nen
+CoReMA-short	0	1	1	3	∅,en,s,e,enn	110	4	t	guet,rich,richt,ros	
+CoReMA-short	0	1	2	6	∅,en,s,e,enn	110	4	t	guet,rich,richt,ros	∅,t,te,ten,tenn
+CoReMA-short	0	1	1	3	∅,en,s,e,z	66	4	s	di,sues,weis,wi	
+CoReMA-short	0	1	2	3	∅,en,s,e,z	66	4	s	di,sues,weis,wi	
+CoReMA-short	0	1	1	3	∅,en,s,e,es	136	4	t	brat,brot,guet,gut	
+CoReMA-short	0	1	2	6	∅,en,s,e,es	136	4	t	brat,brot,guet,gut	∅,n,ne,nen,ß
+CoReMA-short	0	1	2	6	∅,en,s,e,ß	65	3	n	du,gru,in	∅,n,ne,nen,ner
+CoReMA-short	0	1	1	3	∅,en,s,e,te	37	4	t	rech,rich,schu,wi	
+CoReMA-short	0	1	2	6	∅,en,s,e,te	37	4	t	rech,rich,schu,wi	∅,t,cz,ten,tes
+CoReMA-short	0	1	2	6	∅,en,s,e,em	83	3	t	guet,gut,lind	∅,t,er,te,ten
+CoReMA-short	0	1	1	3	∅,en,s,̅n,er	59	4	t	guet,gut,lind,rech	
+CoReMA-short	0	1	2	6	∅,en,s,̅n,er	59	4	t	guet,gut,lind,rech	∅,t,e,em,te
+CoReMA-short	0	1	1	3	∅,en,s,̅n,e̅	96	4	t	guet,gut,prat,prot	
+CoReMA-short	0	1	2	6	∅,en,s,̅n,e̅	96	4	t	guet,gut,prat,prot	∅,t,e,em,es
+CoReMA-short	0	1	0	3	∅,en,s,̅n,enn	96	5	t	gemach,guet,prat,richt,ros	
+CoReMA-short	0	1	1	3	∅,en,s,̅n,enn	96	5	t	gemach,guet,prat,richt,ros	
+CoReMA-short	0	1	2	6	∅,en,s,̅n,enn	96	5	t	gemach,guet,prat,richt,ros	∅,t,e,es,e̅
+CoReMA-short	0	1	2	6	∅,en,s,̅n,em	52	3	t	guet,gut,lind	∅,t,e,er,te
+CoReMA-short	0	1	2	6	∅,en,s,̅,er	47	3	n	dun,ey,in	∅,n,e,es,ne
+CoReMA-short	0	1	0	3	∅,en,s,er,es	69	5	n	ai,di,din,dun,ey	
+CoReMA-short	0	1	1	3	∅,en,s,er,es	69	5	n	ai,di,din,dun,ey	
+CoReMA-short	0	1	2	6	∅,en,s,er,es	69	5	n	ai,di,din,dun,ey	∅,n,e,g,ß
+CoReMA-short	0	1	2	6	∅,en,s,er,em	57	3	t	guet,gut,lind	∅,t,e,te,ten
+CoReMA-short	0	1	2	6	∅,en,s,e̅,es	81	3	t	brat,guet,gut	∅,t,e,er,te
+CoReMA-short	0	1	2	3	∅,en,s,z,es	36	3	s	di,las,wi	
+CoReMA-short	0	1	2	4	∅,en,s,z,ß	37	3	s	gro,wei,wi	
+CoReMA-short	0	1	2	3	∅,en,s,z,sen	34	5	s	di,gro,hir,wei,wi	
+CoReMA-short	0	1	0	3	∅,en,e,̅n,er	88	6	t	guet,guot,gut,lind,rech,rot	
+CoReMA-short	0	1	1	3	∅,en,e,̅n,er	88	6	t	guet,guot,gut,lind,rech,rot	
+CoReMA-short	0	1	2	6	∅,en,e,̅n,er	88	6	t	guet,guot,gut,lind,rech,rot	∅,t,em,enn,es
+CoReMA-short	0	1	0	3	∅,en,e,̅n,e̅	164	6	t	all,guet,guot,gut,hert,rot	
+CoReMA-short	0	1	1	3	∅,en,e,̅n,e̅	164	6	t	all,guet,guot,gut,hert,rot	
+CoReMA-short	0	1	2	6	∅,en,e,̅n,e̅	164	6	t	all,guet,guot,gut,hert,rot	∅,t,em,enn,er
+CoReMA-short	0	1	0	3	∅,en,e,̅n,enn	151	7	t	al,guet,guot,hecht,richt,ros,rot	
+CoReMA-short	0	1	1	3	∅,en,e,̅n,enn	151	7	t	al,guet,guot,hecht,richt,ros,rot	
+CoReMA-short	0	1	2	6	∅,en,e,̅n,enn	151	7	t	al,guet,guot,hecht,richt,ros,rot	∅,t,em,er,es
+CoReMA-short	0	1	2	6	∅,en,e,̅n,ten	50	3	t	all,al,her	∅,t,es,te,t̅n
+CoReMA-short	0	1	0	3	∅,en,e,̅n,es	99	7	t	all,al,guet,gut,her,hert,kalt	
+CoReMA-short	0	1	1	4	∅,en,e,̅n,es	99	7	t	all,al,guet,gut,her,hert,kalt	
+CoReMA-short	0	1	2	6	∅,en,e,̅n,es	99	7	t	all,al,guet,gut,her,hert,kalt	∅,t,em,enn,er
+CoReMA-short	0	1	2	6	∅,en,e,̅n,te	37	3	t	al,her,rech	∅,t,ten,tes,te̅
+CoReMA-short	0	1	0	3	∅,en,e,̅n,em	72	7	t	alt,guet,guot,gut,kalt,lind,rot	
+CoReMA-short	0	1	1	3	∅,en,e,̅n,em	72	7	t	alt,guet,guot,gut,kalt,lind,rot	
+CoReMA-short	0	1	2	6	∅,en,e,̅n,em	72	7	t	alt,guet,guot,gut,kalt,lind,rot	∅,t,enn,er,es
+CoReMA-short	0	1	1	3	∅,en,e,̅n,ew	42	4	t	all,guet,gut,hert	
+CoReMA-short	0	1	2	6	∅,en,e,̅n,ew	42	4	t	all,guet,gut,hert	∅,t,em,er,es
+CoReMA-short	0	1	2	6	∅,en,e,̅n,̅m	39	3	t	guet,gut,rot	∅,t,em,er,es
+CoReMA-short	0	1	2	6	∅,en,e,̅,er	62	3	n	dun,ey,in	∅,n,es,ne,nen
+CoReMA-short	0	1	1	3	∅,en,e,er,e̅	91	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	6	∅,en,e,er,e̅	91	4	t	guet,guot,gut,rot	∅,t,em,enn,es
+CoReMA-short	0	1	2	6	∅,en,e,er,enn	75	3	t	guet,guot,rot	∅,t,em,es,e̅
+CoReMA-short	0	1	2	6	∅,en,e,er,z	36	3	s	di,heis,wi	∅,s,se,sem,sen
+CoReMA-short	0	1	0	3	∅,en,e,er,em	77	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	1	1	3	∅,en,e,er,em	77	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	1	2	6	∅,en,e,er,em	77	5	t	guet,guot,gut,lind,rot	∅,t,enn,es,e̅
+CoReMA-short	0	1	1	3	∅,en,e,e̅,enn	140	4	t	guet,guot,rot,s	
+CoReMA-short	0	1	2	6	∅,en,e,e̅,enn	140	4	t	guet,guot,rot,s	∅,t,em,er,es
+CoReMA-short	0	1	0	3	∅,en,e,e̅,es	99	6	t	all,brat,guet,gut,hert,s	
+CoReMA-short	0	1	1	3	∅,en,e,e̅,es	99	6	t	all,brat,guet,gut,hert,s	
+CoReMA-short	0	1	2	6	∅,en,e,e̅,es	99	6	t	all,brat,guet,gut,hert,s	∅,t,em,enn,er
+CoReMA-short	0	1	1	3	∅,en,e,e̅,em	81	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	6	∅,en,e,e̅,em	81	4	t	guet,guot,gut,rot	∅,t,enn,er,es
+CoReMA-short	0	1	1	3	∅,en,e,e̅,ew	41	4	t	all,guet,gut,hert	
+CoReMA-short	0	1	2	6	∅,en,e,e̅,ew	41	4	t	all,guet,gut,hert	∅,t,em,er,es
+CoReMA-short	0	1	2	6	∅,en,e,enn,z	46	3	t	al,guot,rich	∅,t,s,te,ten
+CoReMA-short	0	1	2	6	∅,en,e,enn,es	83	3	t	al,guet,s	∅,t,s,te,ten
+CoReMA-short	0	1	2	6	∅,en,e,enn,em	67	3	t	guet,guot,rot	∅,t,er,es,e̅
+CoReMA-short	0	1	0	3	∅,en,e,ten,te	46	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	1	6	∅,en,e,ten,te	46	8	t	al,dri,har,hech,her,rich,ro,schu	∅,t,s,tes,te̅
+CoReMA-short	0	1	2	6	∅,en,e,ten,te	46	8	t	al,dri,har,hech,her,rich,ro,schu	∅,t,cz,s,tt
+CoReMA-short	0	1	0	3	∅,en,e,ten,t̅n	38	6	t	al,dri,hech,her,rich,ro	
+CoReMA-short	0	1	1	3	∅,en,e,ten,t̅n	38	6	t	al,dri,hech,her,rich,ro	
+CoReMA-short	0	1	2	6	∅,en,e,ten,t̅n	38	6	t	al,dri,hech,her,rich,ro	∅,t,cz,te,tenn
+CoReMA-short	0	1	2	6	∅,en,e,es,em	77	3	t	guet,gut,kalt	∅,t,er,e̅,s
+CoReMA-short	0	1	1	3	∅,en,e,es,ew	37	4	t	all,guet,gut,hert	
+CoReMA-short	0	1	2	6	∅,en,e,es,ew	37	4	t	all,guet,gut,hert	∅,t,em,er,e̅
+CoReMA-short	0	1	1	3	∅,en,̅n,er,e̅	62	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	6	∅,en,̅n,er,e̅	62	4	t	guet,guot,gut,rot	∅,t,e,em,enn
+CoReMA-short	0	1	2	6	∅,en,̅n,er,enn	52	3	t	guet,guot,rot	∅,t,e,em,es
+CoReMA-short	0	1	2	6	∅,en,̅n,er,̕	52	3	t	guet,gut,vnt	∅,t,ten,t̅n,z
+CoReMA-short	0	1	0	3	∅,en,̅n,er,em	45	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	1	1	3	∅,en,̅n,er,em	45	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	1	2	6	∅,en,̅n,er,em	45	5	t	guet,guot,gut,lind,rot	∅,t,e,enn,es
+CoReMA-short	0	1	0	3	∅,en,̅n,e̅,enn	135	6	t	geprat,guet,guot,prat,rot,schnit	
+CoReMA-short	0	1	1	3	∅,en,̅n,e̅,enn	135	6	t	geprat,guet,guot,prat,rot,schnit	
+CoReMA-short	0	1	2	6	∅,en,̅n,e̅,enn	135	6	t	geprat,guet,guot,prat,rot,schnit	∅,t,e,em,er
+CoReMA-short	0	1	1	3	∅,en,̅n,e̅,es	74	4	t	all,guet,gut,hert	
+CoReMA-short	0	1	2	6	∅,en,̅n,e̅,es	74	4	t	all,guet,gut,hert	∅,t,e,em,er
+CoReMA-short	0	1	2	6	∅,en,̅n,e̅,̕n	89	3	t	geprat,gut,prat	∅,t,en̅,s,ten
+CoReMA-short	0	1	1	3	∅,en,̅n,e̅,em	57	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	6	∅,en,̅n,e̅,em	57	4	t	guet,guot,gut,rot	∅,t,e,enn,er
+CoReMA-short	0	1	2	6	∅,en,̅n,e̅,ꝭ	42	3	t	guet,gut,schnit	∅,t,e,ten,t̅n
+CoReMA-short	0	1	2	6	∅,en,̅n,e̅,ew	34	4	t	all,guet,gut,hert	∅,t,e,em,er
+CoReMA-short	0	1	2	6	∅,en,̅n,e̅,̅m	35	3	t	guet,gut,rot	∅,t,e,em,er
+CoReMA-short	0	1	2	6	∅,en,̅n,enn,em	57	3	t	guet,guot,rot	∅,t,e,er,es
+CoReMA-short	0	1	2	6	∅,en,̅n,es,em	51	3	t	guet,gut,kalt	∅,t,e,er,e̅
+CoReMA-short	0	1	2	6	∅,en,er,e̅,enn	51	3	t	guet,guot,rot	∅,t,e,em,es
+CoReMA-short	0	1	1	3	∅,en,er,e̅,̕	48	4	t	guet,gut,lut,ort	
+CoReMA-short	0	1	2	6	∅,en,er,e̅,̕	48	4	t	guet,gut,lut,ort	∅,t,ten,ter,te̅
+CoReMA-short	0	1	1	3	∅,en,er,e̅,em	55	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	6	∅,en,er,e̅,em	55	4	t	guet,guot,gut,rot	∅,t,e,enn,es
+CoReMA-short	0	1	2	6	∅,en,er,enn,em	43	3	t	guet,guot,rot	∅,t,e,es,e̅
+CoReMA-short	0	1	2	6	∅,en,e̅,enn,es	66	3	t	gebrat,guet,s	∅,t,ten,tenn,te̅
+CoReMA-short	0	1	1	3	∅,en,e̅,enn,em	60	4	t	gebrat,guet,guot,rot	
+CoReMA-short	0	1	2	6	∅,en,e̅,enn,em	60	4	t	gebrat,guet,guot,rot	∅,t,e,er,es
+CoReMA-short	0	1	2	6	∅,en,e̅,enn,ens	36	3	t	gebrat,geprat,prat	∅,t,en̅,ten,̅n
+CoReMA-short	0	1	2	6	∅,en,e̅,es,em	64	3	t	gebrat,guet,gut	∅,t,tem,ten,̅n
+CoReMA-short	0	1	0	3	∅,t,s,n,̅	58	6	n	a,mache,pre,thu,v,wa	
+CoReMA-short	0	1	1	6	∅,t,s,n,̅	58	6	n	a,mache,pre,thu,v,wa	∅,e,en,enn,e̅
+CoReMA-short	0	1	2	6	∅,t,s,n,̅	58	6	n	a,mache,pre,thu,v,wa	∅,e,en,enn,et
+CoReMA-short	0	1	0	3	∅,t,s,n,st	44	6	e	dun,full,leg,mach,thu,tu	
+CoReMA-short	0	1	1	3	∅,t,s,n,st	44	6	e	dun,full,leg,mach,thu,tu	
+CoReMA-short	0	1	2	6	∅,t,s,n,st	44	6	e	dun,full,leg,mach,thu,tu	∅,e,en,enn,est
+CoReMA-short	0	1	2	6	∅,t,s,n,tt	48	3	e	full,mach,thu	∅,e,en,et,st
+CoReMA-short	0	1	1	3	∅,t,s,n,n̅	37	4	n	a,mache,pre,wa	
+CoReMA-short	0	1	2	4	∅,t,s,n,n̅	37	4	n	a,mache,pre,wa	
+CoReMA-short	0	1	2	4	∅,t,s,n,ns	34	4	n	ge,pre,v,wa	
+CoReMA-short	0	1	2	4	∅,t,s,e,z	51	3	s	lo,mu,wi	
+CoReMA-short	0	1	2	4	∅,t,s,e,ten	48	3	t	gu,rich,schu	
+CoReMA-short	0	1	1	3	∅,t,s,e,te	42	4	t	gu,rech,rich,schu	
+CoReMA-short	0	1	2	4	∅,t,s,e,te	42	4	t	gu,rech,rich,schu	
+CoReMA-short	0	1	2	3	∅,t,s,e,ts	42	3	t	gu,rich,schu	
+CoReMA-short	0	1	2	4	∅,t,s,̅n,z	36	3	l	a,al,wa	
+CoReMA-short	0	1	0	3	∅,t,s,z,st	36	5	s	fa,i,la,le,mu	
+CoReMA-short	0	1	1	3	∅,t,s,z,st	36	5	s	fa,i,la,le,mu	
+CoReMA-short	0	1	2	5	∅,t,s,z,st	36	5	s	fa,i,la,le,mu	
+CoReMA-short	0	1	0	3	∅,t,s,z,ß	48	9	s	e,fa,hei,i,la,mue,mu,wei,wi	
+CoReMA-short	0	1	1	3	∅,t,s,z,ß	48	9	s	e,fa,hei,i,la,mue,mu,wei,wi	
+CoReMA-short	0	1	2	4	∅,t,s,z,ß	48	9	s	e,fa,hei,i,la,mue,mu,wei,wi	
+CoReMA-short	0	1	0	3	∅,t,s,z,sen	36	7	s	e,hei,la,lo,mu,wei,wi	
+CoReMA-short	0	1	1	3	∅,t,s,z,sen	36	7	s	e,hei,la,lo,mu,wei,wi	
+CoReMA-short	0	1	2	4	∅,t,s,z,sen	36	7	s	e,hei,la,lo,mu,wei,wi	
+CoReMA-short	0	1	1	3	∅,t,s,ten,te	40	4	t	guo,gu,rich,schu	
+CoReMA-short	0	1	2	4	∅,t,s,ten,te	40	4	t	guo,gu,rich,schu	
+CoReMA-short	0	1	2	4	∅,t,s,ten,t̅n	35	3	t	guo,gu,rich	
+CoReMA-short	0	1	1	3	∅,t,s,st,tt	43	4	e	full,mach,seud,thu	
+CoReMA-short	0	1	2	6	∅,t,s,st,tt	43	4	e	full,mach,seud,thu	∅,e,en,est,et
+CoReMA-short	0	1	1	3	∅,t,s,st,ß	46	4	s	fa,i,la,mu	
+CoReMA-short	0	1	2	3	∅,t,s,st,ß	46	4	s	fa,i,la,mu	
+CoReMA-short	0	1	2	3	∅,t,s,ß,ss	42	3	s	i,la,wei	
+CoReMA-short	0	1	2	4	∅,t,s,ß,sz	39	3	s	hei,la,wei	
+CoReMA-short	0	1	2	4	∅,t,s,ss,sz	34	3	s	la,pre,wei	
+CoReMA-short	0	1	1	3	∅,t,n,̅,st	38	4	e	dun,hab,leg,mach	
+CoReMA-short	0	1	2	6	∅,t,n,̅,st	38	4	e	dun,hab,leg,mach	∅,e,en,es,s
+CoReMA-short	0	1	0	3	∅,t,n,̅,n̅	52	7	n	a,da,de,ha,mache,pre,wa	
+CoReMA-short	0	1	1	3	∅,t,n,̅,n̅	52	7	n	a,da,de,ha,mache,pre,wa	
+CoReMA-short	0	1	2	6	∅,t,n,̅,n̅	52	7	n	a,da,de,ha,mache,pre,wa	t,nt,st,tt,nn
+CoReMA-short	0	1	2	6	∅,t,n,st,tt	39	3	e	full,mach,thu	∅,e,en,et,s
+CoReMA-short	0	1	2	3	∅,t,e,̅n,ten	46	3	t	all,al,her	
+CoReMA-short	0	1	1	3	∅,t,e,̅n,es	50	4	t	all,al,guet,her	
+CoReMA-short	0	1	2	3	∅,t,e,̅n,es	50	4	t	all,al,guet,her	
+CoReMA-short	0	1	2	3	∅,t,e,̅n,te	36	3	t	al,her,rech	
+CoReMA-short	0	1	0	3	∅,t,e,ten,te	48	9	t	al,dri,gu,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	1	3	∅,t,e,ten,te	48	9	t	al,dri,gu,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	2	4	∅,t,e,ten,te	48	9	t	al,dri,gu,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	0	3	∅,t,e,ten,t̅n	38	7	t	al,dri,gu,hech,her,rich,ro	
+CoReMA-short	0	1	1	3	∅,t,e,ten,t̅n	38	7	t	al,dri,gu,hech,her,rich,ro	
+CoReMA-short	0	1	2	4	∅,t,e,ten,t̅n	38	7	t	al,dri,gu,hech,her,rich,ro	
+CoReMA-short	0	1	2	3	∅,t,̅n,ten,t̅n	39	3	t	al,her,kal	
+CoReMA-short	0	1	0	3	∅,t,ten,te,t̅n	51	11	t	al,dri,gue,guo,gu,hech,her,kal,rich,ro,so	
+CoReMA-short	0	1	1	4	∅,t,ten,te,t̅n	51	11	t	al,dri,gue,guo,gu,hech,her,kal,rich,ro,so	
+CoReMA-short	0	1	2	4	∅,t,ten,te,t̅n	51	11	t	al,dri,gue,guo,gu,hech,her,kal,rich,ro,so	
+CoReMA-short	0	1	2	4	∅,t,ten,te,ts	34	6	t	bra,bro,gue,gu,rich,schu	
+CoReMA-short	0	1	1	3	∅,t,ten,te,te̅	35	6	t	bra,gue,guo,gu,her,ro	
+CoReMA-short	0	1	2	4	∅,t,ten,te,te̅	35	6	t	bra,gue,guo,gu,her,ro	
+CoReMA-short	0	1	0	3	∅,t,ten,t̅n,te̅	39	7	t	gue,guo,gu,her,pra,pro,ro	
+CoReMA-short	0	1	1	3	∅,t,ten,t̅n,te̅	39	7	t	gue,guo,gu,her,pra,pro,ro	
+CoReMA-short	0	1	2	4	∅,t,ten,t̅n,te̅	39	7	t	gue,guo,gu,her,pra,pro,ro	
+CoReMA-short	0	1	2	3	∅,s,n,e,̅	51	3	n	ei,ey,i	
+CoReMA-short	0	1	1	3	∅,s,n,e,er	46	4	n	du,ei,ey,i	
+CoReMA-short	0	1	2	6	∅,s,n,e,er	46	4	n	du,ei,ey,i	s,ns,nes,ss,ß
+CoReMA-short	0	1	2	4	∅,s,n,e,es	49	3	n	ei,ey,gru	
+CoReMA-short	0	1	1	3	∅,s,n,e,ß	46	4	n	du,ei,gru,i	
+CoReMA-short	0	1	2	6	∅,s,n,e,ß	46	4	n	du,ei,gru,i	n,nn,nen,nnen,ne̅
+CoReMA-short	0	1	2	5	∅,s,n,̅,r	72	3	ne	ei,ey,i	
+CoReMA-short	0	1	2	6	∅,s,n,̅,z	36	3	e	ein,leg,mach	∅,e,en,enn,e̅
+CoReMA-short	0	1	2	6	∅,s,n,̅,nn	77	3	ne	ei,grue,i	∅,ne,m,nen,ns
+CoReMA-short	0	1	1	3	∅,s,n,̅,st	43	4	e	ain,dun,leg,mach	
+CoReMA-short	0	1	2	6	∅,s,n,̅,st	43	4	e	ain,dun,leg,mach	∅,e,en,es,est
+CoReMA-short	0	1	0	3	∅,s,n,̅,n̅	68	7	n	a,i,mache,ma,pre,wa,we	
+CoReMA-short	0	1	1	4	∅,s,n,̅,n̅	68	7	n	a,i,mache,ma,pre,wa,we	
+CoReMA-short	0	1	2	6	∅,s,n,̅,n̅	68	7	n	a,i,mache,ma,pre,wa,we	∅,ne,m,nen,ns
+CoReMA-short	0	1	1	4	∅,s,n,̅,m	74	4	ne	ei,ey,grue,i	
+CoReMA-short	0	1	2	6	∅,s,n,̅,m	74	4	ne	ei,ey,grue,i	∅,ne,nen,ne̅,ns
+CoReMA-short	0	1	0	3	∅,s,n,̅,ß	42	7	n	ei,grue,i,ma,pre,swei,wei	
+CoReMA-short	0	1	1	5	∅,s,n,̅,ß	42	7	n	ei,grue,i,ma,pre,swei,wei	
+CoReMA-short	0	1	2	5	∅,s,n,̅,ß	42	7	n	ei,grue,i,ma,pre,swei,wei	
+CoReMA-short	0	1	2	4	∅,s,n,̅,ne	35	3	n	ei,ey,i	
+CoReMA-short	0	1	0	3	∅,s,n,̅,ns	47	8	n	grue,i,ma,pre,v,wa,wei,we	
+CoReMA-short	0	1	1	3	∅,s,n,̅,ns	47	8	n	grue,i,ma,pre,v,wa,wei,we	
+CoReMA-short	0	1	2	6	∅,s,n,̅,ns	47	8	n	grue,i,ma,pre,v,wa,wei,we	n,nn,ren,r̅n,r
+CoReMA-short	0	1	2	6	∅,s,n,r,nn	62	3	ne	du,ei,i	∅,ne,m,ns,n̅
+CoReMA-short	0	1	1	3	∅,s,n,r,m	68	4	ine	a,e,ke,se	
+CoReMA-short	0	1	2	6	∅,s,n,r,m	68	4	ine	a,e,ke,se	∅,ine,in,ines,ins
+CoReMA-short	0	1	2	6	∅,s,n,nn,m	64	3	ne	ei,grue,i	∅,ne,nem,nen,nes
+CoReMA-short	0	1	2	5	∅,s,n,nn,ns	37	3	i	a,e,we	
+CoReMA-short	0	1	2	6	∅,s,n,n̅,m	45	3	ne	ei,ey,grue	∅,ne,nem,nen,nes
+CoReMA-short	0	1	0	3	∅,s,n,n̅,ns	38	6	n	du,i,ma,pre,wa,we	
+CoReMA-short	0	1	1	3	∅,s,n,n̅,ns	38	6	n	du,i,ma,pre,wa,we	
+CoReMA-short	0	1	2	6	∅,s,n,n̅,ns	38	6	n	du,i,ma,pre,wa,we	n,nn,ren,r̅n,ch
+CoReMA-short	0	1	2	4	∅,s,n,ß,ss	45	3	n	du,grue,wei	
+CoReMA-short	0	1	1	3	∅,s,e,̅n,er	62	4	t	guet,gut,lind,rech	
+CoReMA-short	0	1	2	6	∅,s,e,̅n,er	62	4	t	guet,gut,lind,rech	∅,t,em,en,te
+CoReMA-short	0	1	2	6	∅,s,e,̅n,enn	79	3	t	guet,richt,ros	∅,t,en,te,ten
+CoReMA-short	0	1	2	6	∅,s,e,̅n,em	51	3	t	guet,gut,lind	∅,t,en,er,te
+CoReMA-short	0	1	0	3	∅,s,e,̅,er	50	5	n	dun,ei,ey,i,in	
+CoReMA-short	0	1	1	5	∅,s,e,̅,er	50	5	n	dun,ei,ey,i,in	
+CoReMA-short	0	1	2	6	∅,s,e,̅,er	50	5	n	dun,ei,ey,i,in	∅,n,d,ne,ß
+CoReMA-short	0	1	2	6	∅,s,e,̅,es	52	3	n	dun,ei,ey	∅,n,er,g,ne
+CoReMA-short	0	1	2	6	∅,s,e,er,es	75	3	n	dun,ei,ey	∅,n,g,ne,̅
+CoReMA-short	0	1	1	3	∅,s,e,er,ß	38	4	n	du,ei,i,in	
+CoReMA-short	0	1	2	6	∅,s,e,er,ß	38	4	n	du,ei,i,in	∅,n,ch,r,ss
+CoReMA-short	0	1	2	6	∅,s,e,er,em	56	3	t	guet,gut,lind	∅,t,en,te,ten
+CoReMA-short	0	1	2	6	∅,s,e,e̅,es	79	3	t	brat,guet,gut	∅,t,en,er,te
+CoReMA-short	0	1	2	3	∅,s,e,z,es	39	3	s	di,lo,wi	
+CoReMA-short	0	1	2	5	∅,s,e,es,ß	48	3	n	ei,gru,wi	
+CoReMA-short	0	1	2	5	∅,s,̅,r,m	50	3	ne	ei,ey,i	
+CoReMA-short	0	1	2	6	∅,s,̅,nn,m	47	3	ne	ei,grue,i	∅,ne,n,nen,ns
+CoReMA-short	0	1	2	6	∅,s,̅,n̅,m	35	3	ne	ei,ey,grue	∅,ne,n,nen,ne̅
+CoReMA-short	0	1	1	3	∅,s,z,st,ß	36	4	s	fa,i,la,mu	
+CoReMA-short	0	1	2	3	∅,s,z,st,ß	36	4	s	fa,i,la,mu	
+CoReMA-short	0	1	0	3	∅,s,z,ß,sen	41	9	s	e,gro,hei,la,mu,na,wei,wey,wi	
+CoReMA-short	0	1	1	3	∅,s,z,ß,sen	41	9	s	e,gro,hei,la,mu,na,wei,wey,wi	
+CoReMA-short	0	1	2	4	∅,s,z,ß,sen	41	9	s	e,gro,hei,la,mu,na,wei,wey,wi	
+CoReMA-short	0	1	1	3	∅,s,z,ß,ss	47	4	s	i,la,wei,wey	
+CoReMA-short	0	1	2	4	∅,s,z,ß,ss	47	4	s	i,la,wei,wey	
+CoReMA-short	0	1	1	3	∅,s,z,ß,sz	43	4	s	hei,la,nu,wei	
+CoReMA-short	0	1	2	3	∅,s,z,ß,sz	43	4	s	hei,la,nu,wei	
+CoReMA-short	0	1	0	3	∅,s,z,ß,se	36	5	s	gro,hei,wei,wey,wi	
+CoReMA-short	0	1	1	3	∅,s,z,ß,se	36	5	s	gro,hei,wei,wey,wi	
+CoReMA-short	0	1	2	4	∅,s,z,ß,se	36	5	s	gro,hei,wei,wey,wi	
+CoReMA-short	0	1	0	3	∅,s,z,sen,se	36	7	s	di,gro,hei,lo,wei,wey,wi	
+CoReMA-short	0	1	1	3	∅,s,z,sen,se	36	7	s	di,gro,hei,lo,wei,wey,wi	
+CoReMA-short	0	1	2	4	∅,s,z,sen,se	36	7	s	di,gro,hei,lo,wei,wey,wi	
+CoReMA-short	0	1	2	3	∅,s,z,ss,sz	40	3	s	gew,la,wei	
+CoReMA-short	0	1	2	5	∅,s,ß,ss,sz	55	3	e	lo,mu,nu	
+CoReMA-short	0	1	2	5	∅,n,̅,r,m	65	3	ne	ei,ey,i	
+CoReMA-short	0	1	2	6	∅,n,̅,nn,m	65	3	ne	ei,grue,i	∅,ne,nen,ne̅,ns
+CoReMA-short	0	1	2	6	∅,n,̅,n̅,m	44	3	ne	ei,ey,grue	∅,ne,nen,ne̅,nn
+CoReMA-short	0	1	0	3	∅,n,̅,n̅,ns	40	5	n	i,ma,pre,wa,we	
+CoReMA-short	0	1	1	3	∅,n,̅,n̅,ns	40	5	n	i,ma,pre,wa,we	
+CoReMA-short	0	1	2	4	∅,n,̅,n̅,ns	40	5	n	i,ma,pre,wa,we	
+CoReMA-short	0	1	1	3	∅,e,̅n,er,e̅	55	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	6	∅,e,̅n,er,e̅	55	4	t	guet,guot,gut,rot	∅,t,em,en,enn
+CoReMA-short	0	1	2	6	∅,e,̅n,er,enn	48	3	t	guet,guot,rot	∅,t,em,en,es
+CoReMA-short	0	1	0	3	∅,e,̅n,er,em	43	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	1	1	3	∅,e,̅n,er,em	43	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	1	2	6	∅,e,̅n,er,em	43	5	t	guet,guot,gut,lind,rot	∅,t,en,enn,es
+CoReMA-short	0	1	2	6	∅,e,̅n,e̅,enn	104	3	t	guet,guot,rot	∅,t,em,en,er
+CoReMA-short	0	1	1	3	∅,e,̅n,e̅,es	66	4	t	all,guet,gut,hert	
+CoReMA-short	0	1	2	6	∅,e,̅n,e̅,es	66	4	t	all,guet,gut,hert	∅,t,em,en,er
+CoReMA-short	0	1	1	3	∅,e,̅n,e̅,em	48	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	6	∅,e,̅n,e̅,em	48	4	t	guet,guot,gut,rot	∅,t,en,enn,er
+CoReMA-short	0	1	2	6	∅,e,̅n,enn,em	48	3	t	guet,guot,rot	∅,t,en,er,es
+CoReMA-short	0	1	2	6	∅,e,̅n,es,em	44	3	t	guet,gut,kalt	∅,t,en,er,e̅
+CoReMA-short	0	1	2	6	∅,e,̅,er,es	34	3	n	dun,ei,ey	∅,n,g,ne,s
+CoReMA-short	0	1	2	6	∅,e,er,e̅,enn	48	3	t	guet,guot,rot	∅,t,em,en,es
+CoReMA-short	0	1	1	3	∅,e,er,e̅,em	52	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	6	∅,e,er,e̅,em	52	4	t	guet,guot,gut,rot	∅,t,en,enn,es
+CoReMA-short	0	1	2	6	∅,e,er,enn,em	42	3	t	guet,guot,rot	∅,t,en,es,e̅
+CoReMA-short	0	1	2	6	∅,e,e̅,enn,em	52	3	t	guet,guot,rot	∅,t,en,er,es
+CoReMA-short	0	1	2	6	∅,̅n,er,e̅,enn	35	3	t	guet,guot,rot	∅,t,e,em,en
+CoReMA-short	0	1	2	6	∅,̅n,e̅,enn,em	44	3	t	guet,guot,rot	∅,t,e,en,er
+CoReMA-short	0	1	2	6	∅,er,e̅,enn,em	34	3	t	guet,guot,rot	∅,t,e,en,es
+CoReMA-short	0	1	2	6	en,t,s,e,te	36	3	t	rech,rich,schu	s,ts,∅,tes,ten
+CoReMA-short	0	1	2	4	en,t,e,̅n,ten	45	3	t	all,al,her	
+CoReMA-short	0	1	1	3	en,t,e,̅n,es	50	4	t	all,al,guet,her	
+CoReMA-short	0	1	2	4	en,t,e,̅n,es	50	4	t	all,al,guet,her	
+CoReMA-short	0	1	2	4	en,t,e,̅n,te	37	3	t	al,her,rech	
+CoReMA-short	0	1	0	3	en,t,e,ten,te	43	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	1	3	en,t,e,ten,te	43	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	2	4	en,t,e,ten,te	43	8	t	al,dri,har,hech,her,rich,ro,schu	
+CoReMA-short	0	1	2	6	en,t,e,ten,t̅n	34	6	t	al,dri,hech,her,rich,ro	e,te,∅,tte,tt
+CoReMA-short	0	1	1	3	en,s,e,̅n,er	57	4	t	guet,gut,lind,rech	
+CoReMA-short	0	1	2	4	en,s,e,̅n,er	57	4	t	guet,gut,lind,rech	
+CoReMA-short	0	1	2	4	en,s,e,̅n,enn	78	3	t	guet,richt,ros	
+CoReMA-short	0	1	2	4	en,s,e,̅n,em	50	3	t	guet,gut,lind	
+CoReMA-short	0	1	2	6	en,s,e,̅,er	44	3	n	dun,ey,in	en,nen,∅,n,es
+CoReMA-short	0	1	2	3	en,s,e,er,es	68	3	s	di,∅,wi	
+CoReMA-short	0	1	2	4	en,s,e,er,em	55	3	s	di,∅,weys	
+CoReMA-short	0	1	2	4	en,s,e,e̅,es	76	3	t	brat,guet,gut	
+CoReMA-short	0	1	1	3	en,e,̅n,er,e̅	55	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	4	en,e,̅n,er,e̅	55	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	4	en,e,̅n,er,enn	48	3	t	guet,guot,rot	
+CoReMA-short	0	1	0	3	en,e,̅n,er,em	43	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	1	1	3	en,e,̅n,er,em	43	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	1	2	4	en,e,̅n,er,em	43	5	t	guet,guot,gut,lind,rot	
+CoReMA-short	0	1	2	4	en,e,̅n,e̅,enn	109	3	t	guet,guot,rot	
+CoReMA-short	0	1	1	3	en,e,̅n,e̅,es	68	4	t	all,guet,gut,hert	
+CoReMA-short	0	1	2	4	en,e,̅n,e̅,es	68	4	t	all,guet,gut,hert	
+CoReMA-short	0	1	1	3	en,e,̅n,e̅,em	51	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	4	en,e,̅n,e̅,em	51	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	4	en,e,̅n,enn,em	49	3	t	guet,guot,rot	
+CoReMA-short	0	1	2	4	en,e,̅n,es,em	45	3	t	guet,gut,kalt	
+CoReMA-short	0	1	2	4	en,e,er,e̅,enn	48	3	t	guet,guot,rot	
+CoReMA-short	0	1	1	3	en,e,er,e̅,em	53	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	2	4	en,e,er,e̅,em	53	4	t	guet,guot,gut,rot	
+CoReMA-short	0	1	1	3	en,e,er,enn,em	43	4	t	guet,guot,rot,∅	
+CoReMA-short	0	1	2	4	en,e,er,enn,em	43	4	t	guet,guot,rot,∅	
+CoReMA-short	0	1	2	3	en,e,er,es,em	52	3	ein	∅,k,s	
+CoReMA-short	0	1	2	4	en,e,e̅,enn,em	53	3	t	guet,guot,rot	
+CoReMA-short	0	1	2	4	en,̅n,er,e̅,enn	38	3	t	guet,guot,rot	
+CoReMA-short	0	1	2	4	en,̅n,er,enn,em	34	3	t	guet,guot,rot	
+CoReMA-short	0	1	2	3	en,̅n,e̅,enn,̕n	77	3	t	geprat,gesot,prat	
+CoReMA-short	0	1	1	3	en,̅n,e̅,enn,em	48	4	t	gesot,guet,guot,rot	
+CoReMA-short	0	1	2	4	en,̅n,e̅,enn,em	48	4	t	gesot,guet,guot,rot	
+CoReMA-short	0	1	2	3	en,̅n,e̅,enn,ens	34	3	t	geprat,gesot,prat	
+CoReMA-short	0	1	2	3	en,̅n,e̅,enn,ꝭ	37	3	t	gesot,guet,schnit	
+CoReMA-short	0	1	2	3	en,̅n,e̅,es,em	42	3	t	gesot,guet,gut	
+CoReMA-short	0	1	2	4	en,er,e̅,enn,em	36	3	t	guet,guot,rot	
+CoReMA-short	0	1	2	3	en,e̅,enn,es,em	44	3	t	gebrat,gesot,guet	
+CoReMA-short	0	1	0	3	t,ten,te,t̅n,te̅	40	5	t	gue,guo,gu,her,ro	
+CoReMA-short	0	1	1	3	t,ten,te,t̅n,te̅	40	5	t	gue,guo,gu,her,ro	
+CoReMA-short	0	1	2	6	t,ten,te,t̅n,te̅	40	5	t	gue,guo,gu,her,ro	t,tt,∅,dt,cz
+CoReMA-short	0	1	2	4	s,n,̅,r,m	54	3	ine	a,∅,se	
+CoReMA-short	0	1	2	5	s,n,̅,nn,m	56	3	ne	ei,grue,i	
+CoReMA-short	0	1	2	6	s,n,̅,n̅,m	42	3	ne	ei,ey,grue	n,nen,∅,nn,ne
+CoReMA-short	0	1	2	5	s,n,r,nn,m	44	3	i	a,e,∅	
+CoReMA-short	0	1	1	3	s,z,ß,sen,se	35	8	s	gro,hei,spi,sto,sue,wei,wey,wi	
+CoReMA-short	0	1	2	6	s,z,ß,sen,se	35	8	s	gro,hei,spi,sto,sue,wei,wey,wi	s,ss,∅,ns,n
+CoReMA-short	0	1	1	3	s,z,ß,ss,sz	57	4	e	gemu,lo,mu,sto	
+CoReMA-short	0	1	2	4	s,z,ß,ss,sz	57	4	e	gemu,lo,mu,sto	
+CoReMA-short	0	1	1	3	s,ß,sen,ss,sz	42	4	s	au,la,sue,wei	
+CoReMA-short	0	1	2	4	s,ß,sen,ss,sz	42	4	s	au,la,sue,wei	
+CoReMA-short	0	1	0	3	s,ß,ss,sz,ssen	47	5	e	fu,kreb,nu,sto,su	
+CoReMA-short	0	1	1	3	s,ß,ss,sz,ssen	47	5	e	fu,kreb,nu,sto,su	
+CoReMA-short	0	1	2	4	s,ß,ss,sz,ssen	47	5	e	fu,kreb,nu,sto,su	
+CoReMA-short	0	1	2	4	s,ß,ss,sz,se	34	3	e	lo,spi,sto	
+CoReMA-short	0	1	2	4	s,ß,ss,sz,sß	38	3	e	fu,mu,su	
+CoReMA-short	0	1	2	4	e,̅n,e̅,enn,em	38	3	t	guet,guot,rot	

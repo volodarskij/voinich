@@ -1,0 +1,30 @@
+Independent comparison of 798 hits ok
+('check', 185162, 62140883, 87467, 73, 53247, 12916)
+controls 23 24
+f14r 25 after 9.8
+f26v 50 after 19.4
+f39r 75 after 29.2
+f51v 100 after 42.7
+f70r2 125 after 55.7
+f86v5 150 after 98.8
+f99v 175 after 113.8
+f113r 200 after 169.3
+('ZL', 2007603, 504493462, 19, 26, 0, 0)
+f14r 25 after 11.2
+f26v 50 after 22.5
+f39r 75 after 33.8
+f51v 100 after 47.5
+f70r2 125 after 62.0
+f86v5 150 after 107.7
+f99v 175 after 123.8
+f113r 200 after 181.3
+('IT', 2167152, 593197741, 25, 29, 0, 0)
+f14r 25 after 11.3
+f26v 50 after 21.3
+f39r 75 after 31.4
+f51v 100 after 44.3
+f70r2 125 after 58.7
+f86v5 150 after 105.7
+f99v 175 after 120.9
+f113r 200 after 174.1
+('mix', 2005457, 505760285, 21, 26, 0, 0)

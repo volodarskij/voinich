@@ -1,0 +1,108 @@
+a	b	n	both	frames
+chedy	qokeey	8	1	chedy _ dal | chedy _ qokain | daiin _ daiin | okaiin _ qokeedy | okal _ qokal | qokeedy _ qokar | qokeedy _ raiin | shedy _ qokeedy
+chol	daiin	7	1	chol _ chol | chol _ cthy | chol _ daiin | chol _ dar | ckhey _ dain | daiin _ y | qokol _ qokol
+chedy	shedy	7	1	chedy _ qokain | okaiin _ qokeedy | ol _ qokedy | qokaiin _ qokain | qokaiin _ qokeedy | qokal _ chcthy | qokal _ qokaiin
+qokedy	qokeedy	5	1	okedy _ qokal | qokedy _ dar | qokedy _ qokeedy | qokeedy _ chedy | qokeey _ oteedy
+chedy	shey	4	1	ain _ qokain | cheol _ qokeey | daiin _ daiin | okey _ okey
+lchedy	qokeedy	4	1	chey _ chedy | lshedy _ cheedy | qokedy _ qokedy | qokeedy _ qokeedy
+chedy	chey	4	1	daiin _ lchedy | otain _ lkain | qokaiin _ qokain | qokaiin _ qokeedy
+chedy	sheey	4	1	okaiin _ qokain | ol _ qokedy | ol _ qotal | qokain _ qol
+qokedy	shedy	4	1	chedy _ qokain | otedy _ qokedy | otedy _ qokeedy | qokain _ qokaiin
+chol	cthol	3	1	chol _ chody | chor _ sho | daiin _ cthy
+chy	ol	3	1	chol _ chaiin | okol _ chor | or _ s
+chol	cthy	3	1	chor _ daiin | daiin _ cthy | sho _ daiin
+chedy	qokar	3	1	daiin _ chol | qokaiin _ qokain | qokeedy _ qokeey
+cheey	daiin	3	1	daiin _ ctho | daiin _ dal | ol _ daiin
+qokaiin	shedy	3	1	qoteedy _ shedy | shedy _ chedy | shedy _ ol
+qokain	qokeey	3	1	chedy _ checthy | chey _ o | kedy _ qokedy
+okedy	qokeedy	3	1	chedy _ lol | otedy _ okedy | qokedy _ qokeedy
+ol	qokaiin	3	1	chedy _ chdy | okar _ ykar | shey _ shedy
+qokal	qokar	3	1	qokeey _ lchedy | shedy _ shedy | shey _ shedy
+qokeedy	qokeey	3	1	qokeedy _ qokar | sheol _ shedy | shey _ cheol
+qokedy	qokeey	3	1	chedy _ qokain | shedy _ qokain | shedy _ qokeedy
+okain	qokar	3	1	chedy _ chey | cheedy _ chedy | qokaiin _ okar
+chear	okaiin	2	1	daiin _ or | qokain _ ol
+chol	dol	2	0	chol _ kor | chol _ shol
+chol	ykaiin	2	1	chol _ dar | chor _ daiin
+chol	ol	2	1	chol _ dar | daiin _ s
+chody	daiin	2	1	cho _ daiin | chol _ dar
+chody	ol	2	1	chol _ dar | dair _ cheol
+chor	qokeey	2	1	daiin _ daiin | qokeey _ ol
+chor	cthol	2	0	daiin _ chos | daiin _ daiin
+cthol	okaiin	2	0	chol _ chody | chol _ s
+chol	okaiin	2	1	chol _ chody | daiin _ cthy
+daiin	y	2	1	chol _ daiin | qokal _ shedy
+daiin	qoky	2	0	chol _ daiin | qotchy _ daiin
+cthy	ykaiin	2	1	chor _ daiin | daiin _ dy
+cheky	chol	2	1	chor _ daiin | qokaiin _ rar
+chol	otaiin	2	1	chol _ dain | shedy _ shedy
+chckhy	shy	2	1	daiin _ chor | okaiin _ daiin
+daiin	kar	2	1	chor _ cthy | sheey _ sheody
+chedy	chol	2	0	or _ daiin | otol _ daiin
+chckhy	shey	2	1	daiin _ okaiin | qokain _ qokain
+dol	ol	2	0	shey _ sheey | shey _ shey
+qokol	s	2	1	cthy _ daiin | ol _ chey
+chedy	sheol	2	1	ol _ lchey | qoky _ daiin
+cthy	otaiin	2	1	daiin _ otaiin | okaiin _ otal
+daiin	qokal	2	1	chckhy _ dal | cheky _ dain
+dy	qokain	2	1	kedy _ qokedy | shol _ chckhy
+daiin	s	2	1	cphaiin _ ar | daiin _ y
+qokal	shey	2	1	dy _ dar | shedy _ shedy
+daiin	okal	2	1	aiin _ otam | chey _ chey
+chor	s	2	1	chedy _ ar | qokeey _ ol
+okal	qokeey	2	1	chey _ chedy | qokeey _ ol
+chey	okeedy	2	1	aiin _ qokain | daiin _ qoky
+olor	s	2	0	ol _ aiin | ol _ chey
+dar	qokal	2	1	qokeedy _ okedy | shedy _ chedy
+qokaiin	qokal	2	0	shedy _ chedy | shey _ chedy
+qokaiin	qotain	2	1	chedy _ otaiin | shedy _ chedy
+oteey	qokeedy	2	1	qokeedy _ qokedy | qokeey _ qokeey
+chal	chedy	2	1	qokain _ qol | qokeey _ qokeey
+chey	qokeedy	2	1	qokedy _ dar | qokeedy _ qokeey
+ar	s	2	0	al _ aiin | ody _ aiin
+r	s	2	0	al _ aiin | ol _ aiin
+or	r	2	1	kar _ aiin | ol _ ain
+ol	qokedy	2	1	chedy _ chdy | cheky _ shedy
+otaiin	shey	2	1	aiin _ ol | shedy _ shedy
+d	s	2	0	aiin _ aiin | chor _ aiin
+qoeedy	shedy	2	0	shedy _ ol | shedy _ qokaiin
+qokal	shedy	2	1	shedy _ ol | sheky _ qokeey
+qokchedy	qoky	2	1	okedy _ chedy | shedy _ daiin
+qokchedy	qokeey	2	0	shedy _ daiin | shedy _ qokeey
+chdy	shedy	2	1	qokedy _ okedy | shedy _ qokar
+chedal	qokaiin	2	0	lsheedy _ chedy | qokeey _ chedy
+qokaiin	qokedy	2	0	chedy _ chdy | chedy _ okar
+chol	okar	2	1	chedy _ chedy | shedy _ shedy
+qokain	qokal	2	1	shedy _ shedy | shey _ chedy
+chol	qokal	2	1	chedy _ chedy | shedy _ shedy
+ol	qokal	2	0	shedy _ shedy | shey _ shedy
+checkhy	chedy	2	1	daiin _ ykeey | qokar _ qokain
+chody	qoky	2	1	chedy _ daiin | qokeedy _ chey
+ol	or	2	1	dair _ cheol | or _ aiin
+dar	otar	2	1	okar _ ol | qokain _ ar
+qokain	qotor	2	1	shedy _ sheol | shol _ ar
+lchedy	lkaiin	2	1	chey _ chedy | qokedy _ qokaiin
+eees	r	2	0	ol _ aiin | qol _ aiin
+chedy	shckhy	2	1	qokaiin _ lchedy | qokain _ ol
+aiin	al	2	1	ar _ ar | otar _ chdy
+char	dar	2	0	al _ ar | qokain _ ar
+qokal	qokeey	2	1	al _ qokaiin | qokeey _ lchedy
+dal	saiin	2	1	al _ cheody | qokal _ ol
+chedy	keey	2	1	l _ qokain | qoky _ qokol
+lkar	qokain	2	1	chcthy _ shedy | chedy _ ol
+cheky	qokedy	2	1	okedy _ dal | qokeedy _ lkedy
+qokaiin	qokar	2	1	chedy _ chy | shey _ shedy
+qokain	qoty	2	1	chedy _ dal | shey _ chckhy
+qokaiin	qokain	2	1	chey _ otain | shey _ chedy
+chey	olchey	2	1	dain _ qokeedy | ol _ qok
+lkain	qokar	2	1	chedy _ chey | shey _ shedy
+chedy	qokedy	2	1	qokeedy _ qokeey | shedy _ qokal
+chey	shedy	2	1	qokaiin _ qokeedy | shedy _ qokaiin
+qokedy	qotey	2	1	qokeedy _ qokeey | ychedy _ okedy
+chedy	qokeedy	2	1	okeedy _ olkeedy | qokeedy _ qokeey
+cheol	chol	2	1	ain _ ol | qokol _ otar
+qokedy	sheedy	2	1	otedy _ qokeedy | qokain _ qokaiin
+otar	qokain	2	1	checkhy _ chedy | otaiin _ otal
+cheey	shedy	2	1	qokain _ qotain | sain _ qokeey
+ar	chey	2	1	dair _ okaiin | otain _ lkain
+chcthy	qoteedy	2	1	ol _ ykeedy | qokaiin _ otaiin

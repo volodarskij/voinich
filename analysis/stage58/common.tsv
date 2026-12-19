@@ -1,0 +1,5 @@
+model	shared_contexts	count
+8	*,^,a,c,i,o,y	7
+16	*,^,a,c,d,e,h,i,k,o,q,s,t,y,^y	15
+32	*,^,a,c,d,e,f,h,i,k,l,o,p,q,s,t,y,^d,^l,^o,^s,^y,ck,ct,ee,hc,ii,qo,^ol	29
+64	*,^,a,c,d,e,f,h,i,k,l,o,p,q,s,t,y,^a,^c,^d,^k,^l,^o,^r,^s,^t,^y,ai,cf,ck,cp,ct,ed,ee,ek,eo,es,hc,he,ho,hs,ii,ik,kh,oc,os,qo,th,^al,^ar,^ch,^dy,^ol,^or,^sh,hec,hee	57

@@ -1,0 +1,12 @@
+one 39 39 Counter({('r', 'r'): 18, ('l', 'l'): 7, ('m', 'm'): 7, ('n', 'n'): 4, ('g', 'g'): 2, ('s', 's'): 1})
+{'reader': 'one', 'id': '02', 'loc': 'B', 'a': '?', 'b': '?', 'pick': 'm', 'conf': '0.65', 'tp': 7, 'class_size': 7, 'predicted': 7}
+{'reader': 'one', 'id': '09', 'loc': 'f17r.1.w3', 'a': 'r', 'b': '-', 'pick': 'r', 'conf': '0.94', 'tp': 18, 'class_size': 18, 'predicted': 18}
+{'reader': 'one', 'id': '13', 'loc': 'A', 'a': '?', 'b': '?', 'pick': 'l', 'conf': '0.56', 'tp': 7, 'class_size': 7, 'predicted': 7}
+{'reader': 'one', 'id': '31', 'loc': 'f17r.9.w4', 'a': 's', 'b': 'r', 'pick': 's', 'conf': '0.85', 'tp': 1, 'class_size': 1, 'predicted': 1}
+{'reader': 'one', 'id': '40', 'loc': 'f17r.1.w4', 'a': 'g', 'b': '-', 'pick': 'm', 'conf': '0.88', 'tp': 7, 'class_size': 7, 'predicted': 7}
+two 39 34 Counter({('r', 'r'): 13, ('l', 'l'): 7, ('m', 'm'): 7, ('r', 's'): 5, ('n', 'n'): 4, ('g', 'g'): 2, ('s', 's'): 1})
+{'reader': 'two', 'id': '02', 'loc': 'B', 'a': '?', 'b': '?', 'pick': 'm', 'conf': '0.61', 'tp': 7, 'class_size': 7, 'predicted': 7}
+{'reader': 'two', 'id': '09', 'loc': 'f17r.1.w3', 'a': 'r', 'b': '-', 'pick': 's', 'conf': '0.68', 'tp': 1, 'class_size': 1, 'predicted': 6}
+{'reader': 'two', 'id': '13', 'loc': 'A', 'a': '?', 'b': '?', 'pick': 's', 'conf': '0.46', 'tp': 1, 'class_size': 1, 'predicted': 6}
+{'reader': 'two', 'id': '31', 'loc': 'f17r.9.w4', 'a': 's', 'b': 'r', 'pick': 's', 'conf': '0.93', 'tp': 1, 'class_size': 1, 'predicted': 6}
+{'reader': 'two', 'id': '40', 'loc': 'f17r.1.w4', 'a': 'g', 'b': '-', 'pick': 'g', 'conf': '0.77', 'tp': 2, 'class_size': 2, 'predicted': 2}

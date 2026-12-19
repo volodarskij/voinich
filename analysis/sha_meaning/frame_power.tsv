@@ -1,0 +1,9 @@
+kind	control	frames	full_p	simulations	reject	power_half
+daiin	page	9	1.12476e-15	1999	1520	0.76038
+daiin	length	9	1.299e-07	1999	1815	0.907954
+daiin	type	9	1.36166e-06	1999	1708	0.854427
+daiin	type_freq	9	3.15657e-05	1999	1415	0.707854
+equal	page	169	8.14736e-311	1999	1999	1.0
+equal	length	169	4.33154e-188	1999	1999	1.0
+equal	type	166	7.02259e-151	1999	1999	1.0
+equal	type_freq	166	3.95461e-78	1999	1999	1.0

@@ -1,0 +1,49 @@
+fitted	test	list	scope	compatible	names	additional_key
+ZL	ZL	morgan	others	0		
+ZL	ZL	morgan	all	2	scorpius sagitarius	
+ZL	ZL	common	others	0		
+ZL	ZL	common	all	0		
+ZL	ZL	both	others	0		
+ZL	ZL	both	all	2	scorpius sagitarius	
+ZL	ZL	months	others	1	maius	s=m
+ZL	ZL	months	all	1	maius	s=m
+ZL	ZL	notes	others	0		
+ZL	ZL	notes	all	0		
+ZL	ZL	mixed	others	0		
+ZL	ZL	mixed	all	1	sagitarius	
+ZL	IT	morgan	others	0		
+ZL	IT	morgan	all	0		
+ZL	IT	common	others	0		
+ZL	IT	common	all	0		
+ZL	IT	both	others	0		
+ZL	IT	both	all	0		
+ZL	IT	months	others	1	maius	s=m
+ZL	IT	months	all	1	maius	s=m
+ZL	IT	notes	others	0		
+ZL	IT	notes	all	0		
+ZL	IT	mixed	others	0		
+ZL	IT	mixed	all	0		
+IT	ZL	morgan	others	0		
+IT	ZL	morgan	all	1	sagitarius	
+IT	ZL	common	others	0		
+IT	ZL	common	all	0		
+IT	ZL	both	others	0		
+IT	ZL	both	all	1	sagitarius	
+IT	ZL	months	others	0		
+IT	ZL	months	all	0		
+IT	ZL	notes	others	0		
+IT	ZL	notes	all	0		
+IT	ZL	mixed	others	0		
+IT	ZL	mixed	all	1	sagitarius	
+IT	IT	morgan	others	0		
+IT	IT	morgan	all	1	sagitarius	
+IT	IT	common	others	0		
+IT	IT	common	all	1	scorpio	
+IT	IT	both	others	0		
+IT	IT	both	all	2	scorpio sagitarius	
+IT	IT	months	others	0		
+IT	IT	months	all	0		
+IT	IT	notes	others	0		
+IT	IT	notes	all	0		
+IT	IT	mixed	others	0		
+IT	IT	mixed	all	2	scorpio sagitarius	

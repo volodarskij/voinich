@@ -1,0 +1,16 @@
+962ee3ef2d94e97c2a60cbee71872d3532b9ab89077e64d888332743ab100a79  ../../reverse/probe.py
+38b00ff8a8d80049a175eb309f6f4f8e47db4fefcc9a6cf6fc722489c22badb8  ../../reverse/corpus.py
+a06dd9fc23903bdd9ba8102a6f8d4b3b338470f6fe7c896f79c1a3212dddd76c  ../../memory/sequence/inputs.py
+8b7acf7dd6621ed3d8ded8257d470e9fa77ae806226824f08d0dfa1e139db3f9  ../../memory/sequence/models.py
+e75518289a0e2de9d862b2c597aa5be2f8460e9f415a2ae0b6a2f2117edc69c6  ../../memory/sequence/train.py
+4a80ccdf716516cd8b0fc718d3a560abd018b5b88b5765a48dfd9c3792e216f2  ../../stage30/iv.py
+e4b0fab49c6777898d32ccc4388ced455e9f511dbd4872e436bdcd2df7b471bd  ../../ai33/scribe/prepare.py
+afb810fce3b98d72586465396063c48e2972a1bf43df4dd0bd17c681a7c56942  ../../memory/sequence/ZL/weights/rnn_34_0.pt
+ce3d89ab5a085a6534d519df03734d2b87dd9ff9755d66884e135850beb02cfd  ../../memory/sequence/ZL/weights/rnn_97_0.pt
+a6791aecbd52582ccf823122fe7f9fae48ef385896e09ee2c3aed74bf4ffaeb8  ../../memory/sequence/ZL/weights/lstm_34_0.pt
+19dbc2bf2df45fcc05fcaafea4b62c431de3c35048f27ad408ae3c2d8c2ce261  ../../memory/sequence/ZL/weights/lstm_97_0.pt
+545f00db804675c7cacc61980d74be67af588c1221db04669c176286fb6ae672  ../../memory/sequence/ZL/weights/mamba_34_0.pt
+0e9138ad8f060078c2765facf852572af46c8d8a46aae605cd8c9d4f0945c641  ../../memory/sequence/ZL/weights/mamba_97_0.pt
+aa31e784dad570ee0cb30c622a7eea0152cef29bc27c4ed3090a450ff6206713  ../public/challenge.jsonl
+ad29288d91c7633ff6b9c8f6c0b77d489ccb1d3880b7446fbacfe081b51808ab  ../public/negative.jsonl
+a24b015fdd0b35c61e43c084c126986813611fb6a0d019c89d41d885b9949c3a  ../private/truth.tsv

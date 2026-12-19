@@ -1,0 +1,35 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+base 6->7 34 2
+base 6 chosen [1543, 71, 1161, 19, 41, 22, 50] ceiling [71, 1161, 26, 56, 28, 60]
+base 7 chosen [612, 42, 757, 13, 35, 14, 36] ceiling [42, 757, 15, 35, 15, 36]
+leading [('aiin', 174, 2), ('ar', 127, 0), ('daiin', 104, 2), ('qokaiin', 102, 0), ('okaiin', 86, 0), ('okeey', 80, 0), ('otaiin', 67, 0), ('or', 65, 2), ('y', 60, 2), ('oteey', 52, 1), ('otar', 51, 1), ('otedy', 48, 0), ('okeedy', 39, 0)]
+first misses [('ar', 127), ('qokaiin', 102), ('okaiin', 86), ('okeey', 80), ('otaiin', 67), ('otedy', 48)]
+pairs []
+paradigms 6->7 1631 781
+paradigms 6 chosen [2362, 62, 1294, 27, 44, 27, 41] ceiling [75, 1294, 40, 89, 42, 91]
+paradigms 7 chosen [2362, 62, 1294, 27, 44, 27, 41] ceiling [71, 1294, 36, 89, 35, 91]
+leading [('aiin', 174, 311), ('ar', 127, 313), ('daiin', 104, 157), ('qokaiin', 102, 455), ('okaiin', 86, 109), ('okeey', 80, 203), ('otaiin', 67, 429), ('or', 65, 104), ('y', 60, 398), ('oteey', 52, 509), ('otar', 51, 396), ('otedy', 48, 264), ('okeedy', 39, 261)]
+first misses [('qokeeody', 7), ('okeeody', 6), ('okeody', 5), ('oteor', 4), ('qokeody', 4), ('keody', 3)]
+pairs [['paradigms', 7, 'or', 'odaiin', 65, 16, 104, 85, 0], ['paradigms', 7, 'o', 'oty', 38, 19, 64, 325, 0]]
+positive 6->7 416 203
+positive 6 chosen [231, 61, 1052, 14, 20, 15, 22] ceiling [67, 1052, 32, 75, 33, 77]
+positive 7 chosen [1328, 67, 1036, 20, 40, 21, 37] ceiling [67, 1036, 21, 45, 24, 55]
+leading [('aiin', 174, 55), ('ar', 127, 54), ('daiin', 104, 35), ('qokaiin', 102, 109), ('okaiin', 86, 44), ('okeey', 80, 59), ('otaiin', 67, 97), ('or', 65, 12), ('y', 60, 83), ('oteey', 52, 135), ('otar', 51, 74), ('otedy', 48, 92), ('okeedy', 39, 39)]
+first misses [('oteody', 8), ('qokeeody', 7), ('okeeody', 6), ('otedar', 6), ('keeody', 5), ('okeody', 5)]
+pairs [['positive', 7, 'daiin', 'or', 104, 65, 35, 12, 0], ['positive', 7, 'daiin', 'keedy', 104, 28, 35, 16, 0], ['positive', 7, 'okaiin', 'o', 86, 38, 44, 6, 0], ['positive', 7, 'okeey', 'o', 80, 38, 59, 6, 0]]
+medieval 6->7 195 113
+medieval 6 chosen [1308, 63, 1008, 22, 45, 24, 47] ceiling [63, 1008, 23, 45, 24, 47]
+medieval 7 chosen [2013, 49, 918, 12, 20, 14, 25] ceiling [51, 918, 20, 38, 22, 47]
+leading [('aiin', 174, 29), ('ar', 127, 28), ('daiin', 104, 24), ('qokaiin', 102, 54), ('okaiin', 86, 12), ('okeey', 80, 11), ('otaiin', 67, 41), ('or', 65, 7), ('y', 60, 31), ('oteey', 52, 86), ('otar', 51, 33), ('otedy', 48, 34), ('okeedy', 39, 18)]
+first misses [('qokeeo', 10), ('oteody', 8), ('qokeeody', 7), ('okeeody', 6), ('otedar', 6), ('keeody', 5)]
+pairs [['medieval', 7, 'ar', 'okaiin', 127, 86, 28, 12, 0], ['medieval', 7, 'aiin', 'okar', 174, 38, 29, 11, 0], ['medieval', 7, 'ar', 'or', 127, 65, 28, 7, 0], ['medieval', 7, 'qokaiin', 'okeey', 102, 80, 54, 11, 0]]
+union 6->7 2925 1471
+union 6 chosen [313, 101, 1550, 43, 101, 45, 107] ceiling [110, 1550, 63, 132, 71, 145]
+leading [('aiin', 174, 2311), ('ar', 127, 2340), ('daiin', 104, 822), ('qokaiin', 102, 1577), ('okaiin', 86, 809), ('okeey', 80, 641), ('otaiin', 67, 1323), ('or', 65, 1603), ('y', 60, 2925), ('oteey', 52, 1301), ('otar', 51, 1357), ('otedy', 48, 962), ('okeedy', 39, 1042)]
+first misses [('qokeeodaiin', 2), ('yteody', 2), ('yteeody', 2), ('dardyr', 1), ('eeykeody', 1), ('kedydy', 1)]
+pairs []
+union 7 chosen [313, 101, 1550, 43, 101, 45, 107] ceiling [110, 1550, 63, 130, 68, 141]
+leading [('aiin', 174, 1127), ('ar', 127, 1175), ('daiin', 104, 378), ('qokaiin', 102, 727), ('okaiin', 86, 322), ('okeey', 80, 468), ('otaiin', 67, 726), ('or', 65, 769), ('y', 60, 1471), ('oteey', 52, 1038), ('otar', 51, 780), ('otedy', 48, 522), ('okeedy', 39, 553)]
+first misses [('qokeeody', 7), ('qokeody', 4), ('qokeeodaiin', 2), ('yteody', 2), ('yteeody', 2), ('dardyr', 1)]
+pairs []

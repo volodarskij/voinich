@@ -1,0 +1,24 @@
+ZL equal absence 9 24 0.534
+ZL equal neighbours 9 24 0.597
+ZL equal compound 9 24 0.446
+ZL equal_o absence 7 16 0.532
+ZL equal_o neighbours 7 16 0.567
+ZL equal_o compound 7 16 0.381
+ZL whole absence 9 26 0.652
+ZL whole neighbours 9 26 0.65
+ZL whole compound 9 26 0.516
+ZL jar-row 1 9 0.29616345542684824 0.30272486025380213 0.7367
+ZL jar-row 2 9 0.04943552800447642 0.05811931562185705 0.8838
+ZL jar-row 3 9 0.0067021166847555744 0.012896505625495536 0.9488
+IT equal absence 9 25 0.545
+IT equal neighbours 9 25 0.577
+IT equal compound 9 25 0.548
+IT equal_o absence 9 18 0.515
+IT equal_o neighbours 9 18 0.475
+IT equal_o compound 9 18 0.549
+IT whole absence 9 27 0.641
+IT whole neighbours 9 27 0.643
+IT whole compound 9 27 0.561
+IT jar-row 1 9 0.306029715281534 0.30653309161173403 0.5163
+IT jar-row 2 9 0.06759930352936305 0.06479103956149047 0.3499
+IT jar-row 3 9 0.020543993258113628 0.017650770002159075 0.283

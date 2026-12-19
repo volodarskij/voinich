@@ -1,0 +1,7 @@
+book	next_a	plus	minus	observed	p_fixed	p_max	mean_best	N
+ZL	0	dain dal	dam	0.772619	0.0004	0.0012	0.649189	20000
+ZL	1	dain dal	dam	0.772619	0.0002	0.00085	0.6476	20000
+join	0	dain dal	dam	0.769048	0.00065	0.00195	0.646038	20000
+join	1	dain dal	dam	0.769048	0.00045	0.00145	0.644926	20000
+IT	0	dain dal	dam	0.756349	0.0006	0.00355	0.639396	20000
+IT	1	dain dal	dam	0.756349	0.001	0.00375	0.642101	20000

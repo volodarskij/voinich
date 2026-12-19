@@ -1,0 +1,14 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+K-fixed de n o mina ta ti s T choices 2074 histogram [(1, 1756), (2, 307), (3, 5), (4, 5), (6, 1)]
+K-fixed e n a rra ta ti s T choices 2065 histogram [(1, 1551), (2, 500), (3, 7), (4, 7)]
+K-fixed e n a rra uiga ti s T choices 2054 histogram [(1, 1565), (2, 489)]
+K-fixed e n a ta uiga ti s T choices 2065 histogram [(1, 1551), (2, 500), (3, 7), (4, 7)]
+K-fixed e n o da tesce ti s T choices 2056 histogram [(1, 1540), (2, 503), (3, 3), (4, 10)]
+K-fixed pra e d ic uc t is T choices 6471 histogram [(0, 6), (1, 6109), (2, 356)]
+full K plus any single requirement from T, unsatisfiable smallest additions 15 [['qotey', 'qoteey'], ['qotey', 'qoteedy'], ['qotey', 'oteey'], ['qotey', 'oteedy'], ['qoteey', 'qotedy'], ['qoteey', 'otey'], ['qoteey', 'otedy'], ['qotedy', 'oteey'], ['qotedy', 'oteedy'], ['qoteedy', 'otey'], ['qoteedy', 'otedy'], ['otey', 'oteey'], ['otey', 'oteedy'], ['oteey', 'otedy'], ['otedy', 'oteedy']]
+best T out of 10 / 14 6 8 solutions missing at most one Counter()
+T patterns, prefix+suffix splits with insertion 285294 179
+K misses including insertions, E/EE unordered [((False, 1), 10), ((False, 2), 5), ((False, 3), 67), ((False, 4), 1), ((False, 5), 58), ((False, 6), 97), ((False, 7), 536), ((False, 8), 171), ((False, 9), 765), ((False, 10), 939), ((False, 11), 3254)]
+K losses for exactly one omission Counter({'qokeeody': 10, 'qokeody': 10})
+oriented solutions with one loss 20 Counter({'qokeeody': 10, 'qokeody': 10})

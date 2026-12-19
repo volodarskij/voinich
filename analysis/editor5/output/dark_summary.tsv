@@ -1,0 +1,385 @@
+feat	how	g	h	model	pages	page_g	blocks	sample	dark	shift	low	high	one_sided
+delta	all	n	ALL	F	132	132	44	4383	387.0	0.021007	-0.034509	0.076278	0.239075
+delta	all	n	1	F	72	72	26	1224	97.0	0.125524	0.074058	0.177609	6e-05
+delta	all	kn	ALL	F	172	282	47	11217	1011.0	0.096941	0.058722	0.136628	2e-05
+delta	all	kn	1	F	101	151	27	2656	210.0	0.171944	0.12597	0.217138	2e-05
+delta	all	n	ALL	H	132	132	44	4383	387.0	0.028458	-0.019194	0.074394	0.125557
+delta	all	n	1	H	72	72	26	1224	97.0	0.079469	0.019751	0.132176	0.00676
+delta	all	kn	ALL	H	172	282	47	11217	1011.0	0.069874	0.035091	0.104495	0.00024
+delta	all	kn	1	H	101	151	27	2656	210.0	0.126674	0.082721	0.16698	4e-05
+delta	all	n	ALL	both	132	132	44	4383	387.0	0.008373			
+delta	all	n	1	both	72	72	26	1224	97.0	0.009945			
+delta	all	kn	ALL	both	172	282	47	11217	1011.0	0.045671			
+delta	all	kn	1	both	101	151	27	2656	210.0	0.071456			
+delta	all	n	ALL	two	132	132	44	4383	387.0	-0.000734			
+delta	all	n	1	two	72	72	26	1224	97.0	0.0			
+delta	all	kn	ALL	two	172	282	47	11217	1011.0	-0.000233			
+delta	all	kn	1	two	101	151	27	2656	210.0	0.0			
+delta	loose	n	ALL	F	132	132	44	4383	387.0	0.02145	-0.033992	0.076678	0.234255
+delta	loose	n	1	F	72	72	26	1224	97.0	0.126273			
+delta	loose	kn	ALL	F	171	280	47	11188	1006.0	0.094292	0.056627	0.134011	4e-05
+delta	loose	kn	1	F	100	150	27	2644	208.0	0.169542			
+delta	loose	n	ALL	H	132	132	44	4383	387.0	0.029331	-0.017632	0.074845	0.115878
+delta	loose	n	1	H	72	72	26	1224	97.0	0.080947			
+delta	loose	kn	ALL	H	171	280	47	11188	1006.0	0.066998	0.031492	0.102523	0.00044
+delta	loose	kn	1	H	100	150	27	2644	208.0	0.127534			
+delta	loose	n	ALL	both	132	132	44	4383	387.0	0.008373			
+delta	loose	n	1	both	72	72	26	1224	97.0	0.009945			
+delta	loose	kn	ALL	both	171	280	47	11188	1006.0	0.045522			
+delta	loose	kn	1	both	100	150	27	2644	208.0	0.073646			
+delta	loose	n	ALL	two	132	132	44	4383	387.0	-0.000734			
+delta	loose	n	1	two	72	72	26	1224	97.0	0.0			
+delta	loose	kn	ALL	two	171	280	47	11188	1006.0	-0.000208			
+delta	loose	kn	1	two	100	150	27	2644	208.0	0.0			
+delta	strict	n	ALL	F	130	130	44	4356	384.0	0.016168	-0.039918	0.071843	0.293914
+delta	strict	n	1	F	70	70	26	1197	95.0	0.121745			
+delta	strict	kn	ALL	F	157	246	45	10698	925.0	0.070639	0.029902	0.113183	0.00082
+delta	strict	kn	1	F	89	122	26	2250	172.0	0.137055			
+delta	strict	n	ALL	H	130	130	44	4356	384.0	0.02321	-0.024569	0.069775	0.175896
+delta	strict	n	1	H	70	70	26	1197	95.0	0.078205			
+delta	strict	kn	ALL	H	157	246	45	10698	925.0	0.056002	0.019095	0.093813	0.0027
+delta	strict	kn	1	H	89	122	26	2250	172.0	0.109757			
+delta	strict	n	ALL	both	130	130	44	4356	384.0	0.001837			
+delta	strict	n	1	both	70	70	26	1197	95.0	0.00975			
+delta	strict	kn	ALL	both	157	246	45	10698	925.0	0.031557			
+delta	strict	kn	1	both	89	122	26	2250	172.0	0.051634			
+delta	strict	n	ALL	two	130	130	44	4356	384.0	-0.000556			
+delta	strict	n	1	two	70	70	26	1197	95.0	0.0			
+delta	strict	kn	ALL	two	157	246	45	10698	925.0	6.8e-05			
+delta	strict	kn	1	two	89	122	26	2250	172.0	0.0			
+contrast	all	n	ALL	F	132	132	44	4383	387.0	4.3e-05	-0.05532	0.058783	0.50365
+contrast	all	n	1	F	72	72	26	1224	97.0	0.073056			
+contrast	all	kn	ALL	F	172	282	47	11217	1011.0	0.065154	0.029424	0.101686	0.00058
+contrast	all	kn	1	F	101	151	27	2656	210.0	0.12181			
+contrast	all	n	ALL	H	132	132	44	4383	387.0	-0.013856	-0.066291	0.038221	0.698646
+contrast	all	n	1	H	72	72	26	1224	97.0	0.016877			
+contrast	all	kn	ALL	H	172	282	47	11217	1011.0	0.024929	-0.013973	0.063674	0.110518
+contrast	all	kn	1	H	101	151	27	2656	210.0	0.061456			
+contrast	all	n	ALL	both	132	132	44	4383	387.0	-0.002873			
+contrast	all	n	1	both	72	72	26	1224	97.0	-0.000123			
+contrast	all	kn	ALL	both	172	282	47	11217	1011.0	0.025986			
+contrast	all	kn	1	both	101	151	27	2656	210.0	0.039786			
+contrast	all	n	ALL	two	132	132	44	4383	387.0	-0.000383			
+contrast	all	n	1	two	72	72	26	1224	97.0	0.0			
+contrast	all	kn	ALL	two	172	282	47	11217	1011.0	-0.000269			
+contrast	all	kn	1	two	101	151	27	2656	210.0	0.0			
+delta	all	n	2	F	29	29	9	921	81.0	-0.180029	-0.287407	-0.081131	0.996094
+delta	all	kn	2	F	36	65	10	2822	256.0	-0.027196	-0.067142	0.018025	0.871094
+delta	all	n	2	H	29	29	9	921	81.0	-0.068447	-0.182408	0.040959	0.853516
+delta	all	kn	2	H	36	65	10	2822	256.0	-0.039199	-0.101787	0.011675	0.868164
+delta	all	n	2	both	29	29	9	921	81.0	-0.012751			
+delta	all	kn	2	both	36	65	10	2822	256.0	0.004187			
+delta	all	n	2	two	29	29	9	921	81.0	-0.000514			
+delta	all	kn	2	two	36	65	10	2822	256.0	0.000898			
+delta	loose	n	2	F	29	29	9	921	81.0	-0.180029			
+delta	loose	kn	2	F	36	65	10	2822	254.0	-0.026048			
+delta	loose	n	2	H	29	29	9	921	81.0	-0.068447			
+delta	loose	kn	2	H	36	65	10	2822	254.0	-0.051487			
+delta	loose	n	2	both	29	29	9	921	81.0	-0.012751			
+delta	loose	kn	2	both	36	65	10	2822	254.0	-0.002432			
+delta	loose	n	2	two	29	29	9	921	81.0	-0.000514			
+delta	loose	kn	2	two	36	65	10	2822	254.0	0.000873			
+delta	strict	n	2	F	29	29	9	921	81.0	-0.177189			
+delta	strict	kn	2	F	34	60	9	2739	235.0	-0.032021			
+delta	strict	n	2	H	29	29	9	921	81.0	-0.073735			
+delta	strict	kn	2	H	34	60	9	2739	235.0	-0.025444			
+delta	strict	n	2	both	29	29	9	921	81.0	-0.011649			
+delta	strict	kn	2	both	34	60	9	2739	235.0	-0.003921			
+delta	strict	n	2	two	29	29	9	921	81.0	-0.000514			
+delta	strict	kn	2	two	34	60	9	2739	235.0	0.001591			
+contrast	all	n	2	F	29	29	9	921	81.0	-0.102598			
+contrast	all	kn	2	F	36	65	10	2822	256.0	-0.029243			
+contrast	all	n	2	H	29	29	9	921	81.0	-0.026247			
+contrast	all	kn	2	H	36	65	10	2822	256.0	-0.038497			
+contrast	all	n	2	both	29	29	9	921	81.0	-0.012751			
+contrast	all	kn	2	both	36	65	10	2822	256.0	0.003861			
+contrast	all	n	2	two	29	29	9	921	81.0	-0.000514			
+contrast	all	kn	2	two	36	65	10	2822	256.0	-0.001086			
+delta	all	n	3	F	30	30	8	2216	207.0	-0.111078	-0.167763	-0.055547	0.992188
+delta	all	kn	3	F	30	60	8	5654	538.0	0.002724	-0.042655	0.043415	0.449219
+delta	all	n	3	H	30	30	8	2216	207.0	-0.062045	-0.093446	-0.030247	0.996094
+delta	all	kn	3	H	30	60	8	5654	538.0	0.00438	-0.030478	0.039664	0.410156
+delta	all	n	3	both	30	30	8	2216	207.0	-0.005259			
+delta	all	kn	3	both	30	60	8	5654	538.0	0.019591			
+delta	all	n	3	two	30	30	8	2216	207.0	-0.003456			
+delta	all	kn	3	two	30	60	8	5654	538.0	-0.002491			
+delta	loose	n	3	F	30	30	8	2216	207.0	-0.111078			
+delta	loose	kn	3	F	30	59	8	5637	537.0	0.003333			
+delta	loose	n	3	H	30	30	8	2216	207.0	-0.062045			
+delta	loose	kn	3	H	30	59	8	5637	537.0	0.007254			
+delta	loose	n	3	both	30	30	8	2216	207.0	-0.005259			
+delta	loose	kn	3	both	30	59	8	5637	537.0	0.019599			
+delta	loose	n	3	two	30	30	8	2216	207.0	-0.003456			
+delta	loose	kn	3	two	30	59	8	5637	537.0	-0.002311			
+delta	strict	n	3	F	30	30	8	2216	206.0	-0.110375			
+delta	strict	kn	3	F	30	59	8	5637	512.0	0.001168			
+delta	strict	n	3	H	30	30	8	2216	206.0	-0.06146			
+delta	strict	kn	3	H	30	59	8	5637	512.0	-0.005253			
+delta	strict	n	3	both	30	30	8	2216	206.0	-0.004239			
+delta	strict	kn	3	both	30	59	8	5637	512.0	0.015169			
+delta	strict	n	3	two	30	30	8	2216	206.0	-0.002479			
+delta	strict	kn	3	two	30	59	8	5637	512.0	-0.001409			
+contrast	all	n	3	F	30	30	8	2216	207.0	-0.10115			
+contrast	all	kn	3	F	30	60	8	5654	538.0	-0.004001			
+contrast	all	n	3	H	30	30	8	2216	207.0	-0.054028			
+contrast	all	kn	3	H	30	60	8	5654	538.0	-0.01435			
+contrast	all	n	3	both	30	30	8	2216	207.0	0.011446			
+contrast	all	kn	3	both	30	60	8	5654	538.0	0.020401			
+contrast	all	n	3	two	30	30	8	2216	207.0	-0.00153			
+contrast	all	kn	3	two	30	60	8	5654	538.0	-0.000221			
+delta	all	k	ALL	F	150	150	47	6834	624.0	0.159183	0.117238	0.201542	2e-05
+delta	all	k	1	F	79	79	27	1432	113.0	0.209193	0.144682	0.26987	2e-05
+delta	all	k	ALL	H	150	150	47	6834	624.0	0.103705	0.052285	0.1545	0.00012
+delta	all	k	1	H	79	79	27	1432	113.0	0.157139	0.078384	0.228672	0.0003
+delta	all	k	ALL	both	150	150	47	6834	624.0	0.089885			
+delta	all	k	1	both	79	79	27	1432	113.0	0.138271			
+delta	all	k	ALL	two	150	150	47	6834	624.0	0.000221			
+delta	all	k	1	two	79	79	27	1432	113.0	0.0			
+delta	loose	k	ALL	F	148	148	47	6805	619.0	0.154344	0.110447	0.198838	2e-05
+delta	loose	k	1	F	78	78	27	1420	111.0	0.202368			
+delta	loose	k	ALL	H	148	148	47	6805	619.0	0.09818	0.047125	0.149799	0.00022
+delta	loose	k	1	H	78	78	27	1420	111.0	0.155917			
+delta	loose	k	ALL	both	148	148	47	6805	619.0	0.089493			
+delta	loose	k	1	both	78	78	27	1420	111.0	0.141495			
+delta	loose	k	ALL	two	148	148	47	6805	619.0	0.000287			
+delta	loose	k	1	two	78	78	27	1420	111.0	0.0			
+delta	strict	k	ALL	F	116	116	42	6342	541.0	0.116655	0.057457	0.174461	0.00026
+delta	strict	k	1	F	52	52	23	1053	77.0	0.152854			
+delta	strict	k	ALL	H	116	116	42	6342	541.0	0.084804	0.019019	0.150604	0.0081
+delta	strict	k	1	H	52	52	23	1053	77.0	0.143348			
+delta	strict	k	ALL	both	116	116	42	6342	541.0	0.067111			
+delta	strict	k	1	both	52	52	23	1053	77.0	0.108986			
+delta	strict	k	ALL	two	116	116	42	6342	541.0	0.000727			
+delta	strict	k	1	two	52	52	23	1053	77.0	0.0			
+contrast	all	k	ALL	F	150	150	47	6834	624.0	0.132399	0.083664	0.181017	4e-05
+contrast	all	k	1	F	79	79	27	1432	113.0	0.185805			
+contrast	all	k	ALL	H	150	150	47	6834	624.0	0.055806	0.00287	0.109192	0.02418
+contrast	all	k	1	H	79	79	27	1432	113.0	0.097054			
+contrast	all	k	ALL	both	150	150	47	6834	624.0	0.056486			
+contrast	all	k	1	both	79	79	27	1432	113.0	0.084843			
+contrast	all	k	ALL	two	150	150	47	6834	624.0	-0.000179			
+contrast	all	k	1	two	79	79	27	1432	113.0	0.0			
+delta	all	k	2	F	36	36	10	1901	175.0	0.076822	0.010572	0.132972	0.026367
+delta	all	k	2	H	36	36	10	1901	175.0	-0.009485	-0.089772	0.062366	0.586914
+delta	all	k	2	both	36	36	10	1901	175.0	0.017917			
+delta	all	k	2	two	36	36	10	1901	175.0	0.002259			
+delta	loose	k	2	F	36	36	10	1901	173.0	0.076969			
+delta	loose	k	2	H	36	36	10	1901	173.0	-0.031997			
+delta	loose	k	2	both	36	36	10	1901	173.0	0.006463			
+delta	loose	k	2	two	36	36	10	1901	173.0	0.00221			
+delta	strict	k	2	F	31	31	9	1818	154.0	0.069386			
+delta	strict	k	2	H	31	31	9	1818	154.0	0.000984			
+delta	strict	k	2	both	31	31	9	1818	154.0	0.004116			
+delta	strict	k	2	two	31	31	9	1818	154.0	0.003696			
+contrast	all	k	2	F	36	36	10	1901	175.0	0.032684			
+contrast	all	k	2	H	36	36	10	1901	175.0	-0.026868			
+contrast	all	k	2	both	36	36	10	1901	175.0	0.017265			
+contrast	all	k	2	two	36	36	10	1901	175.0	-0.001709			
+delta	all	k	3	F	30	30	8	3438	331.0	0.116526	0.065237	0.174424	0.003906
+delta	all	k	3	H	30	30	8	3438	331.0	0.070804	0.024031	0.118561	0.019531
+delta	all	k	3	both	30	30	8	3438	331.0	0.04444			
+delta	all	k	3	two	30	30	8	3438	331.0	-0.001525			
+delta	loose	k	3	F	29	29	8	3421	330.0	0.120248			
+delta	loose	k	3	H	29	29	8	3421	330.0	0.077889			
+delta	loose	k	3	both	29	29	8	3421	330.0	0.045575			
+delta	loose	k	3	two	29	29	8	3421	330.0	-0.001076			
+delta	strict	k	3	F	29	29	8	3421	306.0	0.114856			
+delta	strict	k	3	H	29	29	8	3421	306.0	0.050341			
+delta	strict	k	3	both	29	29	8	3421	306.0	0.034368			
+delta	strict	k	3	two	29	29	8	3421	306.0	-0.00034			
+contrast	all	k	3	F	30	30	8	3438	331.0	0.093148			
+contrast	all	k	3	H	30	30	8	3438	331.0	0.025328			
+contrast	all	k	3	both	30	30	8	3438	331.0	0.029356			
+contrast	all	k	3	two	30	30	8	3438	331.0	0.001087			
+delta	all	s	ALL	F	64	64	26	1110	88.0	0.04068			
+delta	all	s	1	F	26	26	13	358	29.0	0.128458			
+delta	all	s	ALL	H	64	64	26	1110	88.0	-0.006895			
+delta	all	s	1	H	26	26	13	358	29.0	0.010888			
+delta	all	s	ALL	both	64	64	26	1110	88.0	-0.005291			
+delta	all	s	1	both	26	26	13	358	29.0	-0.011745			
+delta	all	s	ALL	two	64	64	26	1110	88.0	0.0			
+delta	all	s	1	two	26	26	13	358	29.0	0.0			
+delta	loose	s	ALL	F	61	61	26	1064	84.0	0.063988			
+delta	loose	s	1	F	24	24	13	331	27.0	0.14632			
+delta	loose	s	ALL	H	61	61	26	1064	84.0	-0.000477			
+delta	loose	s	1	H	24	24	13	331	27.0	0.010275			
+delta	loose	s	ALL	both	61	61	26	1064	84.0	-0.021739			
+delta	loose	s	1	both	24	24	13	331	27.0	-0.015865			
+delta	loose	s	ALL	two	61	61	26	1064	84.0	0.0			
+delta	loose	s	1	two	24	24	13	331	27.0	0.0			
+delta	strict	s	ALL	F	53	53	25	950	67.0	0.009423			
+delta	strict	s	1	F	20	20	12	282	21.0	0.034432			
+delta	strict	s	ALL	H	53	53	25	950	67.0	-0.038622			
+delta	strict	s	1	H	20	20	12	282	21.0	-0.10105			
+delta	strict	s	ALL	both	53	53	25	950	67.0	-0.035741			
+delta	strict	s	1	both	20	20	12	282	21.0	-0.083333			
+delta	strict	s	ALL	two	53	53	25	950	67.0	0.0			
+delta	strict	s	1	two	20	20	12	282	21.0	0.0			
+contrast	all	s	ALL	F	64	64	26	1110	88.0	-0.011309			
+contrast	all	s	1	F	26	26	13	358	29.0	0.015696			
+contrast	all	s	ALL	H	64	64	26	1110	88.0	-0.053632			
+contrast	all	s	1	H	26	26	13	358	29.0	-0.053715			
+contrast	all	s	ALL	both	64	64	26	1110	88.0	0.017459			
+contrast	all	s	1	both	26	26	13	358	29.0	0.044383			
+contrast	all	s	ALL	two	64	64	26	1110	88.0	0.0			
+contrast	all	s	1	two	26	26	13	358	29.0	0.0			
+delta	all	s	2	F	15	15	6	264	21.0	-0.127829			
+delta	all	s	2	H	15	15	6	264	21.0	-0.088848			
+delta	all	s	2	both	15	15	6	264	21.0	-0.005264			
+delta	all	s	2	two	15	15	6	264	21.0	0.0			
+delta	loose	s	2	F	15	15	6	264	21.0	-0.115778			
+delta	loose	s	2	H	15	15	6	264	21.0	-0.077887			
+delta	loose	s	2	both	15	15	6	264	21.0	-0.020833			
+delta	loose	s	2	two	15	15	6	264	21.0	0.0			
+delta	strict	s	2	F	14	14	6	247	19.0	-0.125181			
+delta	strict	s	2	H	14	14	6	247	19.0	-0.100066			
+delta	strict	s	2	both	14	14	6	247	19.0	-0.003086			
+delta	strict	s	2	two	14	14	6	247	19.0	0.0			
+contrast	all	s	2	F	15	15	6	264	21.0	-0.125991			
+contrast	all	s	2	H	15	15	6	264	21.0	-0.131035			
+contrast	all	s	2	both	15	15	6	264	21.0	-0.005264			
+contrast	all	s	2	two	15	15	6	264	21.0	0.0			
+delta	all	s	3	F	23	23	7	488	38.0	0.022099			
+delta	all	s	3	H	23	23	7	488	38.0	0.030327			
+delta	all	s	3	both	23	23	7	488	38.0	0.006672			
+delta	all	s	3	two	23	23	7	488	38.0	0.0			
+delta	loose	s	3	F	22	22	7	469	36.0	0.06517			
+delta	loose	s	3	H	22	22	7	469	36.0	0.045905			
+delta	loose	s	3	both	22	22	7	469	36.0	-0.033425			
+delta	loose	s	3	two	22	22	7	469	36.0	0.0			
+delta	strict	s	3	F	19	19	7	421	27.0	0.081928			
+delta	strict	s	3	H	19	19	7	421	27.0	0.121065			
+delta	strict	s	3	both	19	19	7	421	27.0	0.017857			
+delta	strict	s	3	two	19	19	7	421	27.0	0.0			
+contrast	all	s	3	F	23	23	7	488	38.0	0.036838			
+contrast	all	s	3	H	23	23	7	488	38.0	0.012866			
+contrast	all	s	3	both	23	23	7	488	38.0	-0.013065			
+contrast	all	s	3	two	23	23	7	488	38.0	0.0			
+delta	all	sh	ALL	F	83	83	35	2315	203.0	-0.028619			
+delta	all	sh	1	F	39	39	19	585	48.0	-0.058991			
+delta	all	sh	ALL	H	83	83	35	2315	203.0	0.026502			
+delta	all	sh	1	H	39	39	19	585	48.0	-0.001422			
+delta	all	sh	ALL	both	83	83	35	2315	203.0	0.004518			
+delta	all	sh	1	both	39	39	19	585	48.0	0.008772			
+delta	all	sh	ALL	two	83	83	35	2315	203.0	0.0			
+delta	all	sh	1	two	39	39	19	585	48.0	0.0			
+delta	loose	sh	ALL	F	81	81	34	2295	199.0	-0.050949			
+delta	loose	sh	1	F	37	37	18	565	44.0	-0.088536			
+delta	loose	sh	ALL	H	81	81	34	2295	199.0	0.024174			
+delta	loose	sh	1	H	37	37	18	565	44.0	0.000811			
+delta	loose	sh	ALL	both	81	81	34	2295	199.0	0.006632			
+delta	loose	sh	1	both	37	37	18	565	44.0	0.013889			
+delta	loose	sh	ALL	two	81	81	34	2295	199.0	0.0			
+delta	loose	sh	1	two	37	37	18	565	44.0	0.0			
+delta	strict	sh	ALL	F	68	68	31	2123	160.0	-0.033368			
+delta	strict	sh	1	F	27	27	15	440	29.0	-0.073667			
+delta	strict	sh	ALL	H	68	68	31	2123	160.0	0.036917			
+delta	strict	sh	1	H	27	27	15	440	29.0	0.013565			
+delta	strict	sh	ALL	both	68	68	31	2123	160.0	0.016787			
+delta	strict	sh	1	both	27	27	15	440	29.0	0.033333			
+delta	strict	sh	ALL	two	68	68	31	2123	160.0	0.0			
+delta	strict	sh	1	two	27	27	15	440	29.0	0.0			
+contrast	all	sh	ALL	F	83	83	35	2315	203.0	0.014554			
+contrast	all	sh	1	F	39	39	19	585	48.0	0.029803			
+contrast	all	sh	ALL	H	83	83	35	2315	203.0	0.011538			
+contrast	all	sh	1	H	39	39	19	585	48.0	-0.014302			
+contrast	all	sh	ALL	both	83	83	35	2315	203.0	0.020102			
+contrast	all	sh	1	both	39	39	19	585	48.0	0.008772			
+contrast	all	sh	ALL	two	83	83	35	2315	203.0	0.0			
+contrast	all	sh	1	two	39	39	19	585	48.0	0.0			
+delta	all	sh	2	F	17	17	7	641	59.0	0.005482			
+delta	all	sh	2	H	17	17	7	641	59.0	0.127246			
+delta	all	sh	2	both	17	17	7	641	59.0	-0.008224			
+delta	all	sh	2	two	17	17	7	641	59.0	0.0			
+delta	loose	sh	2	F	17	17	7	641	59.0	-0.014577			
+delta	loose	sh	2	H	17	17	7	641	59.0	0.101952			
+delta	loose	sh	2	both	17	17	7	641	59.0	-0.010583			
+delta	loose	sh	2	two	17	17	7	641	59.0	0.0			
+delta	strict	sh	2	F	15	15	7	606	52.0	0.013029			
+delta	strict	sh	2	H	15	15	7	606	52.0	0.109673			
+delta	strict	sh	2	both	15	15	7	606	52.0	-0.013348			
+delta	strict	sh	2	two	15	15	7	606	52.0	0.0			
+contrast	all	sh	2	F	17	17	7	641	59.0	-0.051773			
+contrast	all	sh	2	H	17	17	7	641	59.0	0.011735			
+contrast	all	sh	2	both	17	17	7	641	59.0	-0.008224			
+contrast	all	sh	2	two	17	17	7	641	59.0	0.0			
+delta	all	sh	3	F	25	25	8	1066	94.0	0.018184			
+delta	all	sh	3	H	25	25	8	1066	94.0	0.028794			
+delta	all	sh	3	both	25	25	8	1066	94.0	0.011811			
+delta	all	sh	3	two	25	25	8	1066	94.0	0.0			
+delta	loose	sh	3	F	25	25	8	1066	94.0	0.005145			
+delta	loose	sh	3	H	25	25	8	1066	94.0	0.035477			
+delta	loose	sh	3	both	25	25	8	1066	94.0	0.011879			
+delta	loose	sh	3	two	25	25	8	1066	94.0	0.0			
+delta	strict	sh	3	F	25	25	8	1066	78.0	0.009328			
+delta	strict	sh	3	H	25	25	8	1066	78.0	0.05261			
+delta	strict	sh	3	both	25	25	8	1066	78.0	0.01423			
+delta	strict	sh	3	two	25	25	8	1066	78.0	0.0			
+contrast	all	sh	3	F	25	25	8	1066	94.0	0.009264			
+contrast	all	sh	3	H	25	25	8	1066	94.0	0.040442			
+contrast	all	sh	3	both	25	25	8	1066	94.0	0.011811			
+contrast	all	sh	3	two	25	25	8	1066	94.0	0.0			
+delta	all	t	ALL	F	120	120	44	3453	303.0	0.077812			
+delta	all	t	1	F	63	63	26	895	70.0	0.105893			
+delta	all	t	ALL	H	120	120	44	3453	303.0	0.090789			
+delta	all	t	1	H	63	63	26	895	70.0	0.088694			
+delta	all	t	ALL	both	120	120	44	3453	303.0	0.010787			
+delta	all	t	1	both	63	63	26	895	70.0	0.004143			
+delta	all	t	ALL	two	120	120	44	3453	303.0	-0.000126			
+delta	all	t	1	two	63	63	26	895	70.0	0.0			
+delta	loose	t	ALL	F	118	118	44	3427	300.0	0.091292			
+delta	loose	t	1	F	61	61	26	869	67.0	0.108541			
+delta	loose	t	ALL	H	118	118	44	3427	300.0	0.098472			
+delta	loose	t	1	H	61	61	26	869	67.0	0.085248			
+delta	loose	t	ALL	both	118	118	44	3427	300.0	0.002346			
+delta	loose	t	1	both	61	61	26	869	67.0	-0.010907			
+delta	loose	t	ALL	two	118	118	44	3427	300.0	-0.000227			
+delta	loose	t	1	two	61	61	26	869	67.0	0.0			
+contrast	all	t	ALL	F	120	120	44	3453	303.0	0.036486			
+contrast	all	t	1	F	63	63	26	895	70.0	0.089363			
+contrast	all	t	ALL	H	120	120	44	3453	303.0	0.010611			
+contrast	all	t	1	H	63	63	26	895	70.0	0.041221			
+contrast	all	t	ALL	both	120	120	44	3453	303.0	0.012397			
+contrast	all	t	1	both	63	63	26	895	70.0	0.004143			
+contrast	all	t	ALL	two	120	120	44	3453	303.0	-0.000126			
+contrast	all	t	1	two	63	63	26	895	70.0	0.0			
+delta	strict	t	ALL	F	91	91	37	3050	246.0	0.130441			
+delta	strict	t	1	F	43	43	23	599	45.0	0.157972			
+delta	strict	t	ALL	H	91	91	37	3050	246.0	0.056952			
+delta	strict	t	1	H	43	43	23	599	45.0	0.046243			
+delta	strict	t	ALL	both	91	91	37	3050	246.0	0.010882			
+delta	strict	t	1	both	43	43	23	599	45.0	0.0			
+delta	strict	t	ALL	two	91	91	37	3050	246.0	0.0			
+delta	strict	t	1	two	43	43	23	599	45.0	0.0			
+delta	all	t	2	F	24	24	8	677	58.0	0.021965			
+delta	all	t	2	H	24	24	8	677	58.0	0.144269			
+delta	all	t	2	both	24	24	8	677	58.0	-0.00528			
+delta	all	t	2	two	24	24	8	677	58.0	-0.000694			
+delta	loose	t	2	F	24	24	8	677	58.0	0.066604			
+delta	loose	t	2	H	24	24	8	677	58.0	0.181472			
+delta	loose	t	2	both	24	24	8	677	58.0	-0.005747			
+delta	loose	t	2	two	24	24	8	677	58.0	-0.00125			
+contrast	all	t	2	F	24	24	8	677	58.0	-0.124386			
+contrast	all	t	2	H	24	24	8	677	58.0	-0.137099			
+contrast	all	t	2	both	24	24	8	677	58.0	-0.00528			
+contrast	all	t	2	two	24	24	8	677	58.0	-0.000694			
+delta	strict	t	2	F	20	20	5	628	43.0	0.06597			
+delta	strict	t	2	H	20	20	5	628	43.0	0.055051			
+delta	strict	t	2	both	20	20	5	628	43.0	-0.000989			
+delta	strict	t	2	two	20	20	5	628	43.0	0.0			
+delta	all	t	3	F	30	30	8	1846	172.0	0.049918			
+delta	all	t	3	H	30	30	8	1846	172.0	0.055862			
+delta	all	t	3	both	30	30	8	1846	172.0	-0.011354			
+delta	all	t	3	two	30	30	8	1846	172.0	0.0			
+delta	loose	t	3	F	30	30	8	1846	172.0	0.053607			
+delta	loose	t	3	H	30	30	8	1846	172.0	0.055793			
+delta	loose	t	3	both	30	30	8	1846	172.0	-0.008404			
+delta	loose	t	3	two	30	30	8	1846	172.0	0.0			
+delta	strict	t	3	F	26	26	8	1800	156.0	0.020935			
+delta	strict	t	3	H	26	26	8	1800	156.0	0.047133			
+delta	strict	t	3	both	26	26	8	1800	156.0	-0.011551			
+delta	strict	t	3	two	26	26	8	1800	156.0	0.0			
+contrast	all	t	3	F	30	30	8	1846	172.0	0.033179			
+contrast	all	t	3	H	30	30	8	1846	172.0	0.031288			
+contrast	all	t	3	both	30	30	8	1846	172.0	-0.002502			
+contrast	all	t	3	two	30	30	8	1846	172.0	0.0			

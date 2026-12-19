@@ -1,0 +1,16 @@
+mode	second	scope	left	right	starts	book	offset0	sample
+ZL	f77r.15	second	0	0	79	pliny_II	457	srursusocc
+ZL	f77r.15	second	1	-3	230	macer-06	617	tossolacan
+ZL	f78v.24	two	0	0	2	celsus_VII	71506	mtergorisprotinust
+ZL	f78v.24	second	0	0	11708	macer-01	328	erosociat
+ZL	f78v.24	second	1	-3	1738	macer-02	473	aslumbric
+ZL	f83v.31	second	0	0	217	macer-11	813	subti
+ZL	f83v.31	second	1	-3	490	macer-01	281	hocqu
+IT	f77r.15	second	0	0	26	pliny_II	457	srursusoc
+IT	f77r.15	second	1	-3	12	pliny_XVI	56397	tossuosfr
+IT	f77v.33	second	0	0	636	macer-02	345	ugatbibit
+IT	f77v.33	second	1	-3	1	isidore_XVI	36633	otouybrat
+IT	f83v.31	second	0	0	217	macer-11	813	subti
+IT	f83v.31	second	1	-3	490	macer-01	281	hocqu
+ZL+	f77r.15	second	0	0	26	pliny_II	457	srursuso
+ZL+	f77r.15	second	1	-3	12	pliny_XVI	56397	tossuosf

@@ -1,0 +1,5 @@
+test	kind	n	correct	pair_win
+strict	geometry	11	8	0.9727273
+strict	ink	11	11	1
+expanded	geometry	12	9	0.9772727
+expanded	ink	12	12	1

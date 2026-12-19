@@ -1,0 +1,141 @@
+edition	set	mode	direction	metric	observed	baseline	ge	n	perm_ge	samples	best
+ZL	edge	ordinal	1	cover	0	0	24	24	50000	50000	0
+ZL	edge	ordinal	1	lcs4	0	0.083333	24	24	50000	50000	1
+ZL	edge	ordinal	1	length	9	9.25	15	24	35460	50000	13
+ZL	edge	ordinal	1	similarity	1.160859	1.188769	11	24	25615	50000	2.123918
+ZL	edge	ordinal	1	exact_word	0	0	24	24	50000	50000	0
+ZL	edge	ordinal	-1	cover	0	0	24	24	50000	50000	0
+ZL	edge	ordinal	-1	lcs4	0	0.083333	24	24	50000	50000	1
+ZL	edge	ordinal	-1	length	9	9.25	15	24	35624	50000	13
+ZL	edge	ordinal	-1	similarity	1.266775	1.188769	9	24	18804	50000	2.123918
+ZL	edge	ordinal	-1	exact_word	0	0	24	24	50000	50000	0
+ZL	edge	angle	1	cover	0	0	24	24	50000	50000	0
+ZL	edge	angle	1	lcs4	0	0.083333	24	24	50000	50000	1
+ZL	edge	angle	1	length	9	9.25	16	24	35563	50000	12
+ZL	edge	angle	1	similarity	1.160859	1.188769	14	24	26340	50000	1.82197
+ZL	edge	angle	1	exact_word	0	0	24	24	50000	50000	0
+ZL	edge	angle	-1	cover	0	0	24	24	50000	50000	0
+ZL	edge	angle	-1	lcs4	0	0.083333	24	24	50000	50000	1
+ZL	edge	angle	-1	length	9	9.25	14	24	35601	50000	13
+ZL	edge	angle	-1	similarity	1.233442	1.188769	11	24	20836	50000	2.063312
+ZL	edge	angle	-1	exact_word	0	0	24	24	50000	50000	0
+ZL	caption	ordinal	1	cover	0	0	24	24	50000	50000	0
+ZL	caption	ordinal	1	lcs4	0	0	24	24	50000	50000	0
+ZL	caption	ordinal	1	length	9	8.916667	17	24	29431	50000	11
+ZL	caption	ordinal	1	similarity	0.959957	1.20925	18	24	39232	50000	2.356061
+ZL	caption	ordinal	1	exact_word	0	0	24	24	50000	50000	0
+ZL	caption	ordinal	-1	cover	0	0	24	24	50000	50000	0
+ZL	caption	ordinal	-1	lcs4	0	0	24	24	50000	50000	0
+ZL	caption	ordinal	-1	length	9	8.916667	17	24	29240	50000	11
+ZL	caption	ordinal	-1	similarity	1.294553	1.20925	7	24	19891	50000	2.356061
+ZL	caption	ordinal	-1	exact_word	0	0	24	24	50000	50000	0
+ZL	caption	angle	1	cover	0	0	24	24	50000	50000	0
+ZL	caption	angle	1	lcs4	0	0	24	24	50000	50000	0
+ZL	caption	angle	1	length	7	8.916667	23	24	50000	50000	11
+ZL	caption	angle	1	similarity	0.737734	1.20925	24	24	45209	50000	2.356061
+ZL	caption	angle	1	exact_word	0	0	24	24	50000	50000	0
+ZL	caption	angle	-1	cover	0	0	24	24	50000	50000	0
+ZL	caption	angle	-1	lcs4	0	0	24	24	50000	50000	0
+ZL	caption	angle	-1	length	12	8.916667	2	24	667	50000	12
+ZL	caption	angle	-1	similarity	1.933442	1.20925	1	24	360	50000	1.933442
+ZL	caption	angle	-1	exact_word	0	0	24	24	50000	50000	0
+ZL	rays	angle	1	cover	0	0	34	34			0
+ZL	rays	angle	1	lcs4	0	0.470588	34	34			2
+ZL	rays	angle	1	length	11	11.705882	21	34			17
+ZL	rays	angle	1	similarity	1.069174	1.112334	16	34			1.468863
+ZL	rays	angle	1	exact_word	0	0	34	34			0
+ZL	rays	angle	-1	cover	0	0	34	34			0
+ZL	rays	angle	-1	lcs4	0	0.470588	34	34			1
+ZL	rays	angle	-1	length	12	11.705882	24	34			14
+ZL	rays	angle	-1	similarity	1.312472	1.112334	3	34			1.420336
+ZL	rays	angle	-1	exact_word	0	0	34	34			0
+ZL	behind	ordinal	1	cover	0	0	24	24	50000	50000	0
+ZL	behind	ordinal	1	lcs4	1	0.5	11	24	23406	50000	2
+ZL	behind	ordinal	1	length	12	11.583333	13	24	27196	50000	15
+ZL	behind	ordinal	1	similarity	0.94755	1.081464	19	24	39224	50000	1.288312
+ZL	behind	ordinal	1	exact_word	0	0	24	24	50000	50000	0
+ZL	behind	ordinal	-1	cover	0	0	24	24	50000	50000	0
+ZL	behind	ordinal	-1	lcs4	0	0.5	24	24	50000	50000	2
+ZL	behind	ordinal	-1	length	11	11.583333	18	24	36106	50000	15
+ZL	behind	ordinal	-1	similarity	1.220795	1.081464	7	24	10128	50000	1.288312
+ZL	behind	ordinal	-1	exact_word	0	0	24	24	50000	50000	0
+ZL	behind	angle	1	cover	0	0	24	24	50000	50000	0
+ZL	behind	angle	1	lcs4	1	0.5	11	24	23406	50000	2
+ZL	behind	angle	1	length	14	11.583333	6	24	8748	50000	15
+ZL	behind	angle	1	similarity	1.22136	1.081464	4	24	7564	50000	1.465584
+ZL	behind	angle	1	exact_word	0	0	24	24	50000	50000	0
+ZL	behind	angle	-1	cover	0	0	24	24	50000	50000	0
+ZL	behind	angle	-1	lcs4	0	0.5	24	24	50000	50000	1
+ZL	behind	angle	-1	length	11	11.583333	18	24	35215	50000	14
+ZL	behind	angle	-1	similarity	1.106509	1.081464	13	24	21810	50000	1.342857
+ZL	behind	angle	-1	exact_word	0	0	24	24	50000	50000	0
+IT	edge	ordinal	1	cover	0	0	24	24	50000	50000	0
+IT	edge	ordinal	1	lcs4	0	0.083333	24	24	50000	50000	1
+IT	edge	ordinal	1	length	9	9.333333	14	24	35642	50000	13
+IT	edge	ordinal	1	similarity	1.160859	1.198464	13	24	27443	50000	2.046898
+IT	edge	ordinal	1	exact_word	0	0	24	24	50000	50000	0
+IT	edge	ordinal	-1	cover	0	0	24	24	50000	50000	0
+IT	edge	ordinal	-1	lcs4	0	0.083333	24	24	50000	50000	1
+IT	edge	ordinal	-1	length	10	9.333333	11	24	21940	50000	13
+IT	edge	ordinal	-1	similarity	1.207612	1.198464	10	24	24695	50000	2.046898
+IT	edge	ordinal	-1	exact_word	0	0	24	24	50000	50000	0
+IT	edge	angle	1	cover	0	0	24	24	50000	50000	0
+IT	edge	angle	1	lcs4	0	0.083333	24	24	50000	50000	1
+IT	edge	angle	1	length	9	9.333333	20	24	36492	50000	12
+IT	edge	angle	1	similarity	1.160859	1.198464	13	24	27447	50000	1.645743
+IT	edge	angle	1	exact_word	0	0	24	24	50000	50000	0
+IT	edge	angle	-1	cover	0	0	24	24	50000	50000	0
+IT	edge	angle	-1	lcs4	0	0.083333	24	24	50000	50000	1
+IT	edge	angle	-1	length	10	9.333333	10	24	21936	50000	13
+IT	edge	angle	-1	similarity	1.28539	1.198464	8	24	19844	50000	2.188312
+IT	edge	angle	-1	exact_word	0	0	24	24	50000	50000	0
+IT	caption	ordinal	1	cover	0	0	24	24	50000	50000	0
+IT	caption	ordinal	1	lcs4	0	0	24	24	50000	50000	0
+IT	caption	ordinal	1	length	9	8.833333	14	24	29213	50000	11
+IT	caption	ordinal	1	similarity	0.848846	1.171717	21	24	42787	50000	2.280664
+IT	caption	ordinal	1	exact_word	0	0	24	24	50000	50000	0
+IT	caption	ordinal	-1	cover	0	0	24	24	50000	50000	0
+IT	caption	ordinal	-1	lcs4	0	0	24	24	50000	50000	0
+IT	caption	ordinal	-1	length	9	8.833333	14	24	28945	50000	11
+IT	caption	ordinal	-1	similarity	1.092532	1.171717	13	24	30044	50000	2.280664
+IT	caption	ordinal	-1	exact_word	0	0	24	24	50000	50000	0
+IT	caption	angle	1	cover	0	0	24	24	50000	50000	0
+IT	caption	angle	1	lcs4	0	0	24	24	50000	50000	0
+IT	caption	angle	1	length	6	8.833333	24	24	50000	50000	11
+IT	caption	angle	1	similarity	0.612734	1.171717	24	24	47579	50000	2.280664
+IT	caption	angle	1	exact_word	0	0	24	24	50000	50000	0
+IT	caption	angle	-1	cover	0	0	24	24	50000	50000	0
+IT	caption	angle	-1	lcs4	0	0	24	24	50000	50000	0
+IT	caption	angle	-1	length	12	8.833333	2	24	846	50000	12
+IT	caption	angle	-1	similarity	2.044553	1.171717	2	24	349	50000	2.181457
+IT	caption	angle	-1	exact_word	0	0	24	24	50000	50000	0
+IT	rays	angle	1	cover	0	0	34	34			0
+IT	rays	angle	1	lcs4	0	0.352941	34	34			2
+IT	rays	angle	1	length	11	11.647059	25	34			15
+IT	rays	angle	1	similarity	1.046508	1.055951	16	34			1.354073
+IT	rays	angle	1	exact_word	0	0	34	34			0
+IT	rays	angle	-1	cover	0	0	34	34			0
+IT	rays	angle	-1	lcs4	0	0.352941	34	34			1
+IT	rays	angle	-1	length	12	11.647059	18	34			14
+IT	rays	angle	-1	similarity	1.099947	1.055951	14	34			1.315256
+IT	rays	angle	-1	exact_word	0	0	34	34			0
+IT	behind	ordinal	1	cover	0	0	24	24	50000	50000	0
+IT	behind	ordinal	1	lcs4	1	0.416667	9	24	20135	50000	2
+IT	behind	ordinal	1	length	12	11.666667	12	24	27742	50000	15
+IT	behind	ordinal	1	similarity	0.92998	1.051199	19	24	39000	50000	1.298297
+IT	behind	ordinal	1	exact_word	0	0	24	24	50000	50000	0
+IT	behind	ordinal	-1	cover	0	0	24	24	50000	50000	0
+IT	behind	ordinal	-1	lcs4	0	0.416667	24	24	50000	50000	2
+IT	behind	ordinal	-1	length	10	11.666667	24	24	46738	50000	15
+IT	behind	ordinal	-1	similarity	1.052234	1.051199	13	24	24591	50000	1.298297
+IT	behind	ordinal	-1	exact_word	0	0	24	24	50000	50000	0
+IT	behind	angle	1	cover	0	0	24	24	50000	50000	0
+IT	behind	angle	1	lcs4	1	0.416667	9	24	20135	50000	2
+IT	behind	angle	1	length	14	11.666667	4	24	6648	50000	15
+IT	behind	angle	1	similarity	1.220864	1.051199	4	24	3278	50000	1.346446
+IT	behind	angle	1	exact_word	0	0	24	24	50000	50000	0
+IT	behind	angle	-1	cover	0	0	24	24	50000	50000	0
+IT	behind	angle	-1	lcs4	0	0.416667	24	24	50000	50000	1
+IT	behind	angle	-1	length	11	11.666667	21	24	37868	50000	14
+IT	behind	angle	-1	similarity	0.990048	1.051199	15	24	32610	50000	1.329574
+IT	behind	angle	-1	exact_word	0	0	24	24	50000	50000	0

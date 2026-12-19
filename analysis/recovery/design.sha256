@@ -1,0 +1,6 @@
+78b2eab3712cbe33ba752e549e571d95e955e54dcdab91d58abc18ba9a7919a3  PLAN.md
+aa31e784dad570ee0cb30c622a7eea0152cef29bc27c4ed3090a450ff6206713  public/dev.jsonl
+ad29288d91c7633ff6b9c8f6c0b77d489ccb1d3880b7446fbacfe081b51808ab  public/train.jsonl
+c4009beae0c8c7ba6a48c847218f43e2d6b9e2672ef2bc906b277ab94535f527  ../hidden/writer/generate.py
+23925921fcf799c65a08f1e8ba33ee85433e858c8e41c08b7b3be9163a7faad8  ../reverse/neural/model.py
+8d6ceb45e9b4b5320e9f21ecf579f2c53b025f4a064f72ca35c6f076c7dc841e  ../reverse/neural/weights/ZL_0.pt

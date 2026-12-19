@@ -1,0 +1,9 @@
+corpus,seed,estimated_pct,rounding_bound_pp
+it,28,66.325,0.051
+it,73,67.123,0.051
+latin,28,57.566,0.051
+latin,73,56.383,0.051
+shuffle,28,50.3,0.051
+shuffle,73,49.509,0.051
+zl,28,67.62,0.051
+zl,73,68.244,0.051

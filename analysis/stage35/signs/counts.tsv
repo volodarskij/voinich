@@ -1,0 +1,17 @@
+book	join_commas	L	target	instances	alone	loci
+ZL	0	892	daiin	5	0	f66r.82 f67r2.56 f69r.19 f72r3.9 f72v3.13
+ZL	0	892	dam	2	1	f65r.1 f99r.40
+ZL	0	892	dain	0	0	
+ZL	0	892	dar	5	1	f67v1.4 f69r.7 f78r.44 f99r.35 f99v.5
+ZL	1	892	daiin	1	0	f67r2.56
+ZL	1	892	dam	1	1	f99r.40
+ZL	1	892	dain	0	0	
+ZL	1	892	dar	4	1	f67v1.4 f69r.7 f99r.35 f99v.5
+IT	0	883	daiin	7	0	f67r2.56 f69r.19 f72r3.9 f72v3.13 f72v2.3 f82v.3 f89v1.24
+IT	0	883	dam	2	1	f65r.1 f99r.40
+IT	0	883	dain	1	0	f82r.10
+IT	0	883	dar	4	0	f69r.7 f70v2.11 f71r.17 f99v.5
+IT	1	883	daiin	7	0	f67r2.56 f69r.19 f72r3.9 f72v3.13 f72v2.3 f82v.3 f89v1.24
+IT	1	883	dam	2	1	f65r.1 f99r.40
+IT	1	883	dain	1	0	f82r.10
+IT	1	883	dar	4	0	f69r.7 f70v2.11 f71r.17 f99v.5

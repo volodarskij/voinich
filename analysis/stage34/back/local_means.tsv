@@ -1,0 +1,7 @@
+group	image	n	ncc	q95	max_null	ge	n_control
+texture	PSC	8	0.18393	0.02967	0.06238	0	340
+texture	PCA	8	0.17049	0.03064	0.05812	0	340
+strong	PSC	5	0.07103	0.05017	0.0699	0	340
+strong	PCA	5	0.18491	0.04875	0.08985	0	340
+below	PSC	1	0.30491	0.14368	0.25983	0	340
+below	PCA	1	0.48143	0.11411	0.21009	0	340

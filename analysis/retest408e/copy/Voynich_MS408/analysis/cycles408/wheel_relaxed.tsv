@@ -1,0 +1,66 @@
+word	base	skeleton	count	types	examples
+fachys	obikp	obikp	0	0	
+fachys	obikp	obiip	0	0	
+fachys	obikp	?bikp	17	17	allec apium faece focis frisi iedur opium poros rudem rudes salpa salpe succi succo
+fachys	obikp	o?ikp	17	17	aedis duras duris duros durus esset iunge lauer opulo pilas ramis ramos ramus stans
+fachys	obikp	ob?kp	9	9	adimi aquis cxxui exiit ferme nauio naxio petra ualli
+fachys	obikp	obi?p	9	9	batia fugat fugit fusus globi maior pales remos utili
+fachys	obikp	obik?	8	8	aedui aliam cubat iudex lesbo radat sella sputo
+otchol	exiel	exiel	0	0	
+otchol	exiel	?xiel	8	8	aegro aluos asyla bonum bonus cicer totis uapor
+otchol	exiel	e?iel	5	5	pinei pingi sardo tunde uiuos
+otchol	exiel	ex?el	14	14	animo debet decet delet dicat drabe ileum ilium illum mulli salso ulmos uolgo zonae
+otchol	exiel	exi?l	9	9	biles bilis hamio libro norit olcen stare surio uluas
+otchol	exiel	exie?	15	15	aigno albas areae aream areas ectus fores foret gigno ligno signo syrus tarso thuri
+otchdy	exiak	exiak	0	0	
+otchdy	exiak	exiai	0	0	
+otchdy	exiak	?xiak	7	7	aries cotem cotes crude fuere hosce noxio
+otchdy	exiak	e?iak	9	9	bouem citri cymas educi igneo naris solia testo tosto
+otchdy	exiak	ex?ak	15	15	acuat atram cedat celat decas demas denas fenum ferum fetum iride lucil radii uerno
+otchdy	exiak	exi?k	9	9	aulos cantu carie carne exuri pisis ritus salua silua
+otchdy	exiak	exia?	12	12	aduri amare caron caros dicar dotem dotes foras libya paene prope regno
+daldy	ablak	ablak	0	0	
+daldy	ablak	ablai	0	0	
+daldy	ablak	?blak	13	13	ausus breue breui chios coxis dicas fusus ketos micas quain sicas susum tusus
+daldy	ablak	a?lak	16	16	abydi bulbi coxae empto fanni ictis istis larem lasso lesbo maias maiis maius omnia
+daldy	ablak	ab?ak	7	7	acido bimum binum freni oxeia phono sarka
+daldy	ablak	abl?k	12	12	canum conum exspu fingi fungi hiero pruno quilo quino uanas uanos ueste
+daldy	ablak	abla?	6	6	cybia cycli digit noctu puero scito
+sholdy	?elak	?elak	12	12	aplon casta caste casti fugam fugat maias mania pales sales tales uiris
+sholdy	?elak	?elai	8	8	anuli carra cordi itane lerna penes silua xilua
+sholdy	?elak	??lak	310	304	abiga absit abydi acrem actis acuto aedui aerem alcas algor aliam aliud altis aluei
+sholdy	?elak	?e?ak	298	294	abigi adalo addit adsid aegos aenos aesto aloen annis ansis apion aplon aptae arare
+sholdy	?elak	?el?k	286	279	adhuc adsum aedem aenae aerae aesum agnum agria aixoi allex amore amyci angue anisi
+sholdy	?elak	?ela?	388	194	aenea aeneo alios alunt anima animi animo annua annui annum annuo annus antic antid
+daraiin	abcb?f	abcb?f	1	1	musaei
+daraiin	abcb?f	?bcb?f	23	23	abunde apiago aureos bacchi belgae biduum centro clamor cracca eriore inmiti kuknoi kuknon labare
+daraiin	abcb?f	a?cb?f	8	8	belgis eicere insitu israel matius mitius musaei xylina
+daraiin	abcb?f	ab?b?f	17	17	beluas blongo bullas coelum collum dakrua deteri elixum falsum filium folium fuluum ieiuno musaei
+daraiin	abcb?f	abc??f	19	19	cannam cimbri coenam conexo crebri cribri defici defigi defixi futuro ligata lignea minaei musaei
+daraiin	abcb?f	abcb??	18	18	acopon defert epopon gaudio musaei nudato puberi puleum studio uentem uenter uentis uentos uentre
+roloty	celexk	celexk	0	0	
+roloty	celexk	celexi	0	0	
+roloty	celexk	?elexk	0	0	
+roloty	celexk	c?lexk	0	0	
+roloty	celexk	ce?exk	0	0	
+roloty	celexk	cel?xk	0	0	
+roloty	celexk	cele?k	0	0	
+roloty	celexk	celex?	0	0	
+sory	peck	peck	2	2	igne mccl
+sory	peck	peci	0	0	
+sory	peck	?eck	78	77	acia acor aima alga amfi appi apti arta arte arti atra bibi bima boca
+sory	peck	p?ck	96	94	agni alni ambo amni anni asse axes axis belo boas boos buxi caro ciet
+sory	peck	pe?k	128	125	acri adam adum alio annu apio aput arae arce arpe arte asio auro baca
+sory	peck	pec?	103	103	actu adeo aera aere aeri agit alba aluo anum arcu area arsi ausa bito
+ataiin	bxb?f	bxb?f	10	10	aereo duxit munus noctu pecus sanum senum sinum sonum stent
+ataiin	bxb?f	?xb?f	259	255	acere acori acres acris adalo aereo agunt algis alica amomo amuli annui antid aplon
+ataiin	bxb?f	b?b?f	296	148	actis actus aeger aereo aetas algor altis altos altus alumu amare aptis aptos aptus
+ataiin	bxb?f	bx??f	285	278	acuta aegro aelio aeneo aequo aereo aesto afros agmen alibi aloen aluta amant ambit
+ataiin	bxb?f	bxb??	281	274	ablui acopa acore adice aenum aequi aerae aerea aerei aerem aereo aerii aeris agnum
+opchedy	esi?ak	esi?ak	0	0	
+opchedy	esi?ak	esi?ai	1	1	eubeoa
+opchedy	esi?ak	?si?ak	19	19	africi argiue badius carina dubium durius farina harena lynceo marina ocreis radius subdat texere
+opchedy	esi?ak	e?i?ak	20	20	baebio batiae effuso facile fidunt funera funeta iunceo lxxxui lycaeo metron neruis noctem primos
+opchedy	esi?ak	es??ak	25	25	aperit ericen libras lineas linias meatui necare nemore perite petate planum plenum polyid portat
+opchedy	esi?ak	esi??k	11	11	amauit ancona crimen crinon criton cupide gallos gaulos hasque umerum xciiii
+opchedy	esi?ak	esi?a?	9	9	audiui coctos erepta eubeoa petili pruina unguem unguen ungues

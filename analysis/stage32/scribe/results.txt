@@ -1,0 +1,90 @@
+
+== ZL ACEGOSHTJ join True 16622 372
+Mass | line x last
+y[kt]                              gap=45/372 null_mu=20.98 p+=3.9613e-11 p-=1 critical=29
+[kt]                               gap=1/372 null_mu=14.09 p+=1 p-=1.6199e-06 critical=22
+qo[kt]                             gap=12/372 null_mu=18.69 p+=0.97928 p-=0.04117 critical=27
+o[kt]                              gap=60/372 null_mu=44.71 p+=0.0015161 p-=0.99921 critical=55
+(?:qo|y?)[kt]                      gap=58/372 null_mu=53.76 p+=0.25001 p-=0.80238 critical=66
+(?:qo|[oy]?)t                      gap=56/372 null_mu=37.51 p+=3.8502e-05 p-=0.99998 critical=47
+  conditional power (fixed margins) odds 1.5 / 2 / 2.5 0.435 0.884 0.988
+  page x last x prev_y gap=56/372 null_mu=36.10 p+=8.9493e-05 p-=0.99996 critical=47
+(?:qo|[oy]?)k                      gap=62/372 null_mu=60.97 p+=0.45955 p-=0.6078 critical=73
+(?:qo|[oy]?)[kt]                   gap=118/372 null_mu=98.48 p+=0.0024189 p-=0.99848 critical=113
+(?:cth|(?:qo|[oylsd]?)t)           gap=60/372 null_mu=48.29 p+=0.013815 p-=0.99166 critical=59
+(?:c[kt]h|(?:qo|[oylsd]?)[kt])     gap=125/372 null_mu=113.08 p+=0.052359 p-=0.96105 critical=128
+[dsy]ch                            gap=24/372 null_mu=9.11 p+=7.0955e-10 p-=1 critical=14
+so                                 gap=15/372 null_mu=8.87 p+=0.0024862 p-=0.99947 critical=14
+Third=e,c,s | y[kt]
+lang gap=35/45 null_mu=22.48 p+=2.7611e-05 p-=0.99999 critical=29
+ stratum | ordinary- ordinary+ gap- gap+ [(('-', 'k'), [1, 0, 0, 1]), (('-', 't'), [1, 2, 0, 2]), (('A', 'k'), [54, 60, 2, 11]), (('A', 't'), [57, 25, 5, 14]), (('B', 'k'), [45, 52, 1, 6]), (('B', 't'), [21, 37, 2, 1])]
+quire gap=35/45 null_mu=22.60 p+=5.4781e-06 p-=1 critical=29
+  real word pools | (e,c,s / total) bare, qo, y
+('-', 'k') [(0, 0), (1, 2), (0, 1)]
+('-', 't') [(1, 1), (0, 0), (2, 3)]
+('A', 'k') [(136, 206), (197, 353), (60, 114)]
+('A', 't') [(61, 101), (72, 129), (25, 82)]
+('B', 'k') [(174, 298), (677, 1137), (52, 97)]
+('B', 't') [(84, 140), (212, 415), (37, 58)]
+  synthetic ready mean ecs 19.82 power 0.011
+  synthetic added y mean ecs 27.45 power 0.5088
+  synthetic qo to y mean ecs 25.09 power 0.237
+  synthetic mixture mean ecs 25.32 power 0.2678
+  synthetic strong mean ecs 37.2 power 0.9997
+
+== ZL BDFMQIN join True 10350 351
+Mass | line x last
+y[kt]                              gap=36/351 null_mu=20.56 p+=2.8118e-06 p-=1 critical=28
+[kt]                               gap=1/351 null_mu=13.28 p+=1 p-=4.2621e-06 critical=21
+qo[kt]                             gap=10/351 null_mu=29.46 p+=1 p-=7.1967e-07 critical=39
+o[kt]                              gap=56/351 null_mu=37.87 p+=0.0001012 p-=0.99996 critical=48
+(?:qo|y?)[kt]                      gap=47/351 null_mu=63.31 p+=0.99844 p-=0.0027841 critical=76
+(?:qo|[oy]?)t                      gap=50/351 null_mu=43.42 p+=0.10227 p-=0.92944 critical=54
+  conditional power (fixed margins) odds 1.5 / 2 / 2.5 0.482 0.925 0.996
+  page x last x prev_y gap=50/351 null_mu=43.86 p+=0.15485 p-=0.88312 critical=56
+(?:qo|[oy]?)k                      gap=53/351 null_mu=57.76 p+=0.82949 p-=0.2213 critical=70
+(?:qo|[oy]?)[kt]                   gap=103/351 null_mu=101.18 p+=0.42037 p-=0.63639 critical=115
+(?:cth|(?:qo|[oylsd]?)t)           gap=57/351 null_mu=55.95 p+=0.45509 p-=0.61726 critical=68
+(?:c[kt]h|(?:qo|[oylsd]?)[kt])     gap=113/351 null_mu=116.63 p+=0.71943 p-=0.33018 critical=132
+[dsy]ch                            gap=15/351 null_mu=8.22 p+=0.0016258 p-=0.99963 critical=13
+so                                 gap=7/351 null_mu=3.16 p+=0.0082634 p-=0.99884 critical=7
+Third=e,c,s | y[kt]
+lang gap=24/36 null_mu=20.90 p+=0.16972 p-=0.90826 critical=27
+ stratum | ordinary- ordinary+ gap- gap+ [(('-', 't'), [1, 3, 0, 1]), (('A', 'k'), [15, 17, 4, 4]), (('A', 't'), [12, 21, 4, 6]), (('B', 'k'), [38, 55, 2, 8]), (('B', 't'), [52, 49, 2, 5])]
+quire gap=24/36 null_mu=24.04 p+=0.59484 p-=0.57546 critical=29
+  real word pools | (e,c,s / total) bare, qo, y
+('-', 't') [(0, 1), (1, 1), (3, 4)]
+('A', 'k') [(65, 97), (30, 57), (17, 32)]
+('A', 't') [(39, 57), (39, 76), (21, 33)]
+('B', 'k') [(80, 141), (511, 1073), (55, 93)]
+('B', 't') [(77, 132), (145, 311), (49, 101)]
+  synthetic ready mean ecs 20.6 power 0.0078
+  synthetic added y mean ecs 22.64 power 0.0439
+  synthetic qo to y mean ecs 18.09 power 0.0012
+  synthetic mixture mean ecs 21.11 power 0.0134
+  synthetic strong mean ecs 30.44 power 0.9104
+quire B gap=10/70 null_mu=10.33 p+=0.63313 p-=0.54304 critical=16
+quire D gap=10/92 null_mu=10.18 p+=0.60866 p-=0.57001 critical=16
+quire F gap=14/74 null_mu=11.82 p+=0.23541 p-=0.86972 critical=18
+quire M gap=6/58 null_mu=3.84 p+=0.16174 p-=0.9358 critical=8
+quire Q gap=9/49 null_mu=7.06 p+=0.23335 p-=0.88629 critical=12
+quire I gap=1/4 null_mu=0.20 p+=0.2 p-=1 critical=2
+quire N gap=0/4 null_mu=0.00 p+=1 p-=1 critical=1
+
+== ZL BDFMQIN join False 10366 353
+(?:qo|[oy]?)t gap=50/353 null_mu=44.48 p+=0.15075 p-=0.89125 critical=55
+Third=e,c,s | y[kt]
+lang gap=24/36 null_mu=20.85 p+=0.16409 p-=0.91225 critical=27
+quire gap=24/36 null_mu=24.14 p+=0.61272 p-=0.56061 critical=30
+
+== IT BDFMQIN join True 11317 351
+(?:qo|[oy]?)t gap=49/351 null_mu=45.04 p+=0.23867 p-=0.81852 critical=56
+Third=e,c,s | y[kt]
+lang gap=25/37 null_mu=21.48 p+=0.13656 p-=0.92893 critical=28
+quire gap=25/37 null_mu=24.23 p+=0.45744 p-=0.70276 critical=30
+
+== IT BDFMQIN join False 11317 351
+(?:qo|[oy]?)t gap=49/351 null_mu=45.04 p+=0.23867 p-=0.81852 critical=56
+Third=e,c,s | y[kt]
+lang gap=25/37 null_mu=21.48 p+=0.13656 p-=0.92893 critical=28
+quire gap=25/37 null_mu=24.23 p+=0.45744 p-=0.70276 critical=30

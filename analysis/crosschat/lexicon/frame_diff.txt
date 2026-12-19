@@ -1,0 +1,12 @@
+ZL True full 880 832.5 0.0092
+ZL True spaced 163 161.3 0.4358
+ZL True one 66 59.0 0.0858
+ZL False full 339 309.8 0.0066
+ZL False spaced 57 54.5 0.2916
+ZL False one 30 25.5 0.0994
+IT True full 1063 1008.3 0.0064
+IT True spaced 219 218.6 0.5026
+IT True one 76 63.4 0.0084
+IT False full 455 420.3 0.0046
+IT False spaced 81 73.7 0.0708
+IT False one 31 29.8 0.4136

@@ -1,0 +1,18 @@
+Войнич-B: 2500 слов, склеено в 34 писцовых единиц
+единицы: y o d e k ch a l r t sh aiin q ee s p m ckh ain f air cth i eee iin...
+
+[latin] контроль: доля реальных слов в самом latin = 100% (эталон 100%)
+[italian] контроль: доля реальных слов в самом italian = 100% (эталон 100%)
+[german] контроль: доля реальных слов в самом german = 100% (эталон 100%)
+
+язык     |  три-скор | РЕАЛ.СЛОВ | НУЛЬ-слов |  скелет | НУЛЬ-скел
+------------------------------------------------------------------
+latin    |    -3.951 |     14.4% |      4.1% |   76.0% |     21.3%
+         примеры декода: bcrtes tik atstycti psbprs sbpris mptyt pris iprs niutisserfrs pris
+italian  |    -3.921 |     22.9% |      6.4% |   84.3% |     23.3%
+         примеры декода: pstisa irh diaicsir eapeta apetra ueici etra reta orpiraastbta etra
+german   |    -3.964 |     19.6% |      6.3% |   66.8% |     24.5%
+         примеры декода: ibrlan lef klnljble gnigrn nigren mgljl gren egrn uehlennarbrn gren
+
+Чтение: если РЕАЛ.СЛОВ << контроля (≈100%) и на уровне ~10% — даже на склеенных
+единицах Войнич НЕ вскрывается моноподстановкой -> он не 1:1 шифр (verbose/номенклатор).

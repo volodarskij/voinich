@@ -1,0 +1,72 @@
+T1 7945
+all base 7945 0.95588 0.62845
+all line 7945 0.95001 0.62291
+all prefix 7945 0.92589 0.62845
+all first 7945 0.91147 0.63461
+all whole 7945 0.91859 0.62756
+all shared 7945 0.91813 0.62794
+f113-114 base 554 1.05403 0.50542
+f113-114 line 554 1.06243 0.52708
+f113-114 prefix 554 1.03309 0.50542
+f113-114 first 554 1.04819 0.5361
+f113-114 whole 554 1.06415 0.51986
+f113-114 shared 554 1.08101 0.50542
+other base 7391 0.94852 0.63767
+other line 7391 0.94158 0.63009
+other prefix 7391 0.91785 0.63767
+other first 7391 0.90122 0.642
+other whole 7391 0.90767 0.63564
+other shared 7391 0.90592 0.63713
+newFrame base 777 1.01488 0.54955
+newFrame line 777 0.98201 0.58816
+newFrame prefix 777 0.98523 0.54955
+newFrame first 777 0.96826 0.57915
+newFrame whole 777 0.98523 0.54955
+newFrame shared 777 0.98624 0.55341
+qox base 3337 0.86988 0.74528
+qox line 3337 0.87134 0.69853
+qox prefix 3337 0.82682 0.74528
+qox first 3337 0.79836 0.74528
+qox whole 3337 0.80553 0.74138
+qox shared 3337 0.80398 0.74168
+permutation ['T1', 'basic', np.float64(0.00775838636907769), np.float64(-0.0019249910228579278), np.float64(0.0017088464123606365), 0.0005, np.float64(0.21889003251012104), 0.0005]
+permutation ['T1', 'first', np.float64(0.00775838636907769), np.float64(0.007072553671381958), np.float64(0.009731410697914604), 0.3425, np.float64(0.11804418351526273), 0.0005]
+motif all Counter({np.str_('qokedy'): 236, np.str_('qokaiin'): 200, np.str_('qotedy'): 73, np.str_('qotaiin'): 62})
+motif f113-114 Counter({np.str_('qokaiin'): 26, np.str_('qotaiin'): 13, np.str_('qokedy'): 5, np.str_('qotedy'): 3})
+motif permutation 236 246.05195498945497 0.00635
+ZL 10152
+all base 10152 0.96234 0.61889
+all line 10152 0.95411 0.62599
+all prefix 10152 0.93311 0.61889
+all first 10152 0.92012 0.62973
+all whole 10152 0.9261 0.61485
+all shared 10152 0.92628 0.62461
+f113-114 base 606 1.05027 0.4967
+f113-114 line 606 1.05797 0.51815
+f113-114 prefix 606 1.03921 0.4967
+f113-114 first 606 1.05054 0.52475
+f113-114 whole 606 1.07098 0.50495
+f113-114 shared 606 1.08664 0.5198
+other base 9546 0.95675 0.62665
+other line 9546 0.94752 0.63283
+other prefix 9546 0.92638 0.62665
+other first 9546 0.91184 0.63639
+other whole 9546 0.9169 0.62183
+other shared 9546 0.9161 0.63126
+newFrame base 964 1.02387 0.52801
+newFrame line 964 0.98903 0.5861
+newFrame prefix 964 0.99407 0.52801
+newFrame first 964 0.97849 0.5695
+newFrame whole 964 0.99407 0.52801
+newFrame shared 964 0.99274 0.52386
+qox base 4139 0.88107 0.73907
+qox line 4139 0.88237 0.69461
+qox prefix 4139 0.83517 0.73907
+qox first 4139 0.81086 0.73907
+qox whole 4139 0.81903 0.73762
+qox shared 4139 0.81839 0.73834
+permutation ['ZL', 'basic', np.float64(0.006828894782540476), np.float64(-0.0020453018463128924), np.float64(0.0009283093522628375), 0.0005, np.float64(0.1945410835622393), 0.0005]
+permutation ['ZL', 'first', np.float64(0.006828894782540476), np.float64(0.00601381757965392), np.float64(0.00834752922969306), 0.295, np.float64(0.09429740209424065), 0.0005]
+motif all Counter({np.str_('qokedy'): 274, np.str_('qokaiin'): 265, np.str_('qotedy'): 87, np.str_('qotaiin'): 79})
+motif f113-114 Counter({np.str_('qokaiin'): 27, np.str_('qotaiin'): 15, np.str_('qokedy'): 5, np.str_('qotedy'): 3})
+motif permutation 274 286.56492289100646 0.0017

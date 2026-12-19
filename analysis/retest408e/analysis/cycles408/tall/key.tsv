@@ -1,0 +1,385 @@
+task	source	p_means	e	inserted
+u001	bare	k	0	1471
+u002	bare	t	0	1347
+u003	expanded	t	1	214
+u004	bare	t	0	1248
+u005	bare	t	0	1415
+u006	permuted			885
+u007	expanded	k	1	205
+u008	left			812
+u009	left			755
+u010	left			893
+u011	permuted			873
+u012	bare	t	0	1368
+u013	expanded	t	1	223
+u014	expanded	k	1	147
+u015	permuted			841
+u016	left			844
+u017	permuted			831
+u018	left			752
+u019	expanded	t	1	221
+u020	bare	k	0	1351
+u021	permuted			859
+u022	bare	k	0	1352
+u023	left			790
+u024	permuted			857
+u025	expanded	t	1	158
+u026	bare	k	0	1404
+u027	bare	t	0	1357
+u028	permuted			841
+u029	bare	t	0	1384
+u030	permuted			814
+u031	expanded	k	1	217
+u032	permuted			806
+u033	left			885
+u034	permuted			840
+u035	bare	k	0	1438
+u036	permuted			829
+u037	bare	t	0	1281
+u038	permuted			824
+u039	left			842
+u040	permuted			832
+u041	expanded	k	1	143
+u042	left			892
+u043	permuted			843
+u044	permuted			828
+u045	bare	t	0	1397
+u046	expanded	t	1	185
+u047	expanded	k	1	209
+u048	left			838
+u049	left			820
+u050	expanded	t	1	186
+u051	permuted			854
+u052	permuted			828
+u053	left			798
+u054	permuted			833
+u055	left			868
+u056	left			806
+u057	expanded	k	1	168
+u058	expanded	t	1	209
+u059	left			889
+u060	bare	t	0	1438
+u061	expanded	t	1	152
+u062	expanded	t	1	156
+u063	left			774
+u064	left			848
+u065	bare	t	0	1575
+u066	left			832
+u067	expanded	k	1	198
+u068	left			846
+u069	bare	k	0	1268
+u070	permuted			893
+u071	expanded	k	1	178
+u072	expanded	t	1	192
+u073	left			841
+u074	left			772
+u075	expanded	t	1	194
+u076	bare	t	0	1269
+u077	bare	k	0	1290
+u078	permuted			843
+u079	expanded	t	1	177
+u080	left			838
+u081	expanded	k	1	187
+u082	bare	t	0	1428
+u083	permuted			847
+u084	permuted			817
+u085	left			861
+u086	bare	t	0	1309
+u087	bare	k	0	1347
+u088	bare	t	0	1307
+u089	bare	t	0	1215
+u090	expanded	k	1	192
+u091	permuted			803
+u092	left			808
+u093	left			829
+u094	bare	t	0	1473
+u095	left			924
+u096	permuted			929
+u097	left			810
+u098	bare	k	0	1503
+u099	bare	t	0	1276
+u100	expanded	t	1	180
+u101	bare	t	0	1238
+u102	bare	k	0	1418
+u103	permuted			845
+u104	left			823
+u105	expanded	t	1	200
+u106	bare	t	0	1405
+u107	permuted			850
+u108	expanded	t	1	184
+u109	left			818
+u110	bare	k	0	1339
+u111	expanded	k	1	179
+u112	expanded	k	1	177
+u113	bare	t	0	1346
+u114	left			844
+u115	left			898
+u116	permuted			833
+u117	bare	t	0	1303
+u118	left			818
+u119	expanded	t	1	205
+u120	expanded	k	1	197
+u121	left			794
+u122	left			864
+u123	left			866
+u124	permuted			808
+u125	permuted			803
+u126	expanded	k	1	200
+u127	bare	t	0	1383
+u128	expanded	t	1	221
+u129	expanded	k	1	207
+u130	bare	t	0	1344
+u131	bare	k	0	1486
+u132	left			851
+u133	expanded	t	1	215
+u134	permuted			900
+u135	left			870
+u136	permuted			880
+u137	expanded	t	1	192
+u138	left			827
+u139	bare	k	0	1430
+u140	bare	k	0	1535
+u141	left			842
+u142	bare	k	0	1331
+u143	expanded	k	1	206
+u144	expanded	k	1	198
+u145	expanded	k	1	168
+u146	left			827
+u147	expanded	t	1	222
+u148	expanded	k	1	209
+u149	bare	t	0	1418
+u150	permuted			864
+u151	left			802
+u152	left			824
+u153	expanded	t	1	188
+u154	bare	t	0	1408
+u155	bare	k	0	1254
+u156	left			807
+u157	bare	t	0	1301
+u158	expanded	t	1	188
+u159	expanded	k	1	181
+u160	bare	k	0	1341
+u161	bare	k	0	1332
+u162	bare	t	0	1379
+u163	expanded	k	1	179
+u164	left			850
+u165	left			751
+u166	bare	t	0	1171
+u167	permuted			804
+u168	permuted			849
+u169	left			844
+u170	bare	t	0	1335
+u171	permuted			883
+u172	expanded	k	1	176
+u173	left			847
+u174	expanded	k	1	201
+u175	left			815
+u176	bare	t	0	1420
+u177	permuted			775
+u178	permuted			818
+u179	expanded	t	1	233
+u180	permuted			794
+u181	permuted			827
+u182	permuted			839
+u183	bare	k	0	1356
+u184	bare	k	0	1254
+u185	expanded	t	1	191
+u186	permuted			835
+u187	expanded	k	1	191
+u188	bare	k	0	1126
+u189	expanded	k	1	203
+u190	expanded	t	1	205
+u191	left			854
+u192	permuted			884
+u193	permuted			897
+u194	left			878
+u195	permuted			878
+u196	left			906
+u197	bare	t	0	1508
+u198	permuted			899
+u199	bare	k	0	1153
+u200	permuted			843
+u201	permuted			795
+u202	bare	k	0	1463
+u203	left			881
+u204	permuted			813
+u205	bare	t	0	1415
+u206	expanded	t	1	220
+u207	left			842
+u208	bare	t	0	1324
+u209	permuted			794
+u210	permuted			793
+u211	bare	k	0	1380
+u212	expanded	t	1	194
+u213	expanded	t	1	215
+u214	left			867
+u215	permuted			898
+u216	permuted			798
+u217	bare	k	0	1322
+u218	expanded	t	1	208
+u219	permuted			816
+u220	expanded	k	1	198
+u221	left			841
+u222	bare	k	0	1328
+u223	permuted			818
+u224	bare	k	0	1591
+u225	permuted			861
+u226	expanded	t	1	191
+u227	permuted			848
+u228	permuted			800
+u229	permuted			874
+u230	expanded	k	1	155
+u231	permuted			871
+u232	bare	k	0	1364
+u233	left			781
+u234	left			874
+u235	expanded	t	1	201
+u236	permuted			830
+u237	permuted			867
+u238	bare	t	0	1282
+u239	left			882
+u240	bare	k	0	1440
+u241	permuted			835
+u242	bare	k	0	1413
+u243	bare	k	0	1321
+u244	expanded	k	1	206
+u245	expanded	k	1	203
+u246	left			802
+u247	permuted			861
+u248	left			887
+u249	bare	k	0	1211
+u250	left			846
+u251	left			830
+u252	permuted			864
+u253	left			877
+u254	permuted			814
+u255	bare	k	0	1343
+u256	bare	k	0	1187
+u257	bare	k	0	1330
+u258	permuted			890
+u259	left			847
+u260	permuted			871
+u261	permuted			788
+u262	bare	k	0	1528
+u263	permuted			789
+u264	left			786
+u265	expanded	k	1	192
+u266	permuted			849
+u267	expanded	k	1	186
+u268	expanded	t	1	218
+u269	bare	k	0	1294
+u270	expanded	k	1	195
+u271	expanded	t	1	199
+u272	bare	k	0	1301
+u273	expanded	t	1	187
+u274	left			785
+u275	expanded	k	1	205
+u276	permuted			843
+u277	bare	t	0	1210
+u278	expanded	t	1	186
+u279	left			835
+u280	bare	t	0	1477
+u281	bare	t	0	1293
+u282	bare	k	0	1355
+u283	expanded	k	1	203
+u284	left			842
+u285	permuted			762
+u286	permuted			844
+u287	permuted			830
+u288	expanded	t	1	178
+u289	permuted			841
+u290	left			809
+u291	expanded	k	1	205
+u292	expanded	k	1	200
+u293	left			840
+u294	bare	k	0	1312
+u295	permuted			884
+u296	permuted			855
+u297	permuted			858
+u298	permuted			844
+u299	left			820
+u300	left			809
+u301	left			813
+u302	expanded	t	1	210
+u303	permuted			877
+u304	permuted			898
+u305	left			901
+u306	permuted			833
+u307	bare	k	0	1382
+u308	bare	t	0	1320
+u309	left			846
+u310	left			802
+u311	permuted			833
+u312	permuted			756
+u313	permuted			728
+u314	expanded	t	1	188
+u315	expanded	t	1	209
+u316	permuted			832
+u317	left			775
+u318	left			790
+u319	expanded	k	1	194
+u320	left			827
+u321	expanded	k	1	186
+u322	bare	t	0	1345
+u323	expanded	t	1	182
+u324	expanded	t	1	182
+u325	bare	t	0	1268
+u326	expanded	t	1	168
+u327	expanded	k	1	205
+u328	expanded	k	1	186
+u329	expanded	k	1	199
+u330	bare	t	0	1358
+u331	bare	k	0	1430
+u332	left			814
+u333	bare	k	0	1375
+u334	left			789
+u335	bare	k	0	1399
+u336	expanded	k	1	188
+u337	expanded	k	1	231
+u338	left			882
+u339	left			724
+u340	expanded	k	1	237
+u341	permuted			809
+u342	left			825
+u343	expanded	t	1	205
+u344	expanded	k	1	209
+u345	expanded	t	1	190
+u346	permuted			771
+u347	permuted			802
+u348	left			869
+u349	left			819
+u350	permuted			869
+u351	left			904
+u352	left			843
+u353	bare	k	0	1348
+u354	permuted			834
+u355	permuted			830
+u356	left			820
+u357	bare	k	0	1340
+u358	bare	t	0	1480
+u359	bare	k	0	1496
+u360	expanded	t	1	190
+u361	expanded	t	1	190
+u362	permuted			797
+u363	expanded	t	1	267
+u364	left			870
+u365	bare	k	0	1302
+u366	bare	t	0	1430
+u367	expanded	k	1	183
+u368	permuted			836
+u369	expanded	t	1	182
+u370	bare	k	0	1294
+u371	left			840
+u372	left			906
+u373	left			861
+u374	permuted			823
+u375	bare	t	0	1410
+u376	left			825
+u377	expanded	t	1	219
+u378	permuted			841
+u379	left			904
+u380	bare	t	0	1449
+u381	bare	k	0	1359
+u382	left			863
+u383	bare	k	0	1433
+u384	expanded	k	1	201

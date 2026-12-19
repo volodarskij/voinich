@@ -1,0 +1,11 @@
+book	word	n	pages	interior	st	en	before	after	ambig
+ZL	ALL	9531	109	5996	1305	1314	525	534	1272
+ZL	dain	85	49	38	10	17	10	11	9
+ZL	dal	53	38	23	0	20	8	3	10
+ZL	s	141	69	91	5	23	16	6	51
+ZL	dam	41	30	14	0	22	5	1	4
+join	ALL	8841	109	5337	1301	1309	524	532	0
+join	dain	76	46	30	10	16	10	11	0
+join	dal	43	32	17	0	19	5	3	0
+join	s	90	50	53	0	21	13	3	0
+join	dam	37	28	11	0	21	5	1	0

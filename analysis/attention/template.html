@@ -1,0 +1,103 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Тетрадь T · Место слова и абзаца</title>
+<style>
+:root{--ink:#172f35;--muted:#51696e;--green:#006757;--rust:#9c4524;--border:#d5ded9;--cream:#f6f5f0;--soft:#e6f0ed;--light:#eff2f0;--pop:#f2bf75}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);font:16px/1.53 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}main{max-width:1100px;margin:auto;padding:28px 30px}
+button,select{font:inherit;color:inherit;background:#fff;border:1px solid #b9c9c6;border-radius:8px;cursor:pointer;padding:9px 14px;max-width:100%}button:enabled:hover,select:hover{border-color:var(--green);box-shadow:0 0 0 1px var(--green)}
+:focus-visible{outline:3px solid #ce8533;outline-offset:3px}button:disabled{cursor:default}button.active,.go{color:white;background:var(--green);border-color:var(--green)}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.16;letter-spacing:-.025em}h1{font-size:clamp(34px,5vw,54px);margin-top:5px}h2{font-size:29px}h3{font-size:17px}
+.small,small,footer{font-size:14px;color:var(--muted)}.cap{font:700 12px/1.5 system-ui;letter-spacing:.13em;text-transform:uppercase;color:var(--green)}
+.line,.row,.tabs,.tabs div{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.line,.tabs{justify-content:space-between}.tabs{border-block:1px solid var(--border);padding:13px 0;margin:20px 0}.tabs div{gap:6px}.tabs button{background:transparent;border-color:transparent;font-weight:600}.tabs button.active{background:var(--ink);color:white}.tabs select{padding-block:8px}label{max-width:100%}label select{margin-left:5px}
+.panel{padding:24px;border:1px solid var(--border);background:white;border-radius:16px;min-width:0}.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}.flow>*+*{margin-top:16px}.choices{display:grid;gap:9px}
+.choices button{font:600 clamp(17px,2.4vw,25px)/1.35 ui-monospace,monospace;text-align:center;padding:17px 5px;background:#fcfcfa;overflow-wrap:anywhere}
+.choices button.good{color:var(--green);background:var(--soft);border-color:var(--green)}.choices button.bad{background:#fff1e8;border-color:#bc7e6a;color:var(--rust)}
+.lead{max-width:830px;color:var(--muted);margin:10px 0 0}.accent{color:var(--green)}.minus{color:var(--rust)}.box{padding:15px 18px;background:var(--light);border-radius:11px}
+.big{font:normal clamp(44px,5vw,62px)/1.05 Georgia,serif;color:var(--green)}.track{height:11px;background:var(--light);margin:6px 0;border-radius:3px;position:relative}.track i{display:block;background:var(--green);height:100%;border-radius:3px}.track.half:after{content:"";position:absolute;left:50%;height:17px;top:-3px;border-right:2px solid #163b43}
+code,.mono{font:15px/1.75 ui-monospace,monospace;overflow-wrap:anywhere}mark{background:#ffdfa4;color:#352411;padding:2px 0}.muted{color:var(--muted)}.small b{color:var(--ink)}.link{color:var(--green);font-weight:600;border:0;padding:4px 0;text-decoration:underline;background:none;text-underline-offset:3px}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(40px,1fr));gap:7px}.cell{padding:4px 0;text-align:center;border:1px solid transparent;line-height:1.2}.cell b,.cell span{display:block}.cell b{font-size:21px}.cell span{font-size:12px;margin:3px 0}
+.s1{background:#e5e3f5;color:#4f4484}.s2{background:#f8e6d3;color:#844717}.s3{background:#dcebf6;color:#195176}.s4{background:#dceee2;color:#195c42}
+.cell.pick{box-shadow:0 0 0 2px var(--ink)}.bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-height:110px;border-bottom:1px solid var(--border);font-size:12px;color:var(--muted);gap:3px}.bar i{display:block;width:60%;max-width:55px;background:var(--green);border-radius:4px 4px 0 0}.bar b{color:var(--ink);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:right;border-bottom:1px solid var(--border);padding:8px 3px}th:first-child,td:first-child{text-align:left}th{font-weight:600}footer{margin-top:24px;border-top:1px solid var(--border);padding:15px 0}
+.occurs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(295px,100%),1fr));gap:12px}.occurs button{min-width:0;text-align:left;padding:14px}.occurs div{display:flex;gap:4px;margin:6px 0}.occurs b{flex:1;padding:5px 0;border-radius:4px;text-align:center}.occurs small{font-size:13px}
+#motif{font-family:ui-monospace,monospace}.sub{color:var(--muted);font-size:14px;margin-bottom:6px}.stack{display:grid;gap:8px}.article{font-size:17px}
+@media(max-width:720px){main{padding:20px 12px}.grid{grid-template-columns:1fr}.panel{padding:16px}.tabs{margin-top:16px}.tabs button{padding:7px 9px;font-size:14px}.tabs div{gap:2px}.tabs label{font-size:14px}.strip{grid-template-columns:repeat(auto-fit,minmax(34px,1fr))}.bar{font-size:11px}.row{gap:10px}label select{display:block;margin:4px 0 0}.tabs select{display:inline;margin:0}td,th{font-size:12px}.text{font-size:14px}.big{font-size:42px}}
+</style></head><body><main>
+<header><div class="line"><span class="cap">Рукопись Войнича &nbsp; / &nbsp; MS 408</span><span class="small">12 листов · 23 страницы</span></div>
+<h1>Порядок в тетради T</h1>
+<p class="lead">Какие следы оставляет соседство? Два слова удаётся расставить чаще, чем при случайном выборе. На уровне абзацев общий шаблон пока не прослеживается.</p></header>
+<nav class="tabs"><div><button id="wTab" onclick="tab('w')">Пары слов</button><button id="pTab" onclick="tab('p')">Внимание</button><button id="mTab" onclick="tab('m')">Цепочки</button></div><label>Транскрипция &nbsp;<select id="ed" onchange="edition(this.value)"><option>ZL</option><option>IT</option></select></label></nav>
+<section id="content"></section>
+<footer>Рукопись Beinecke Rare Book and Manuscript Library, Yale University, MS 408. Транскрипции ZL3b Рене Зандбергена и Габриэля Ландини и IT2a Такеси Такахаси. Одна рукопись в двух прочтениях. Опыты по тетради T продолжили предыдущий поиск, в котором она выделилась среди других тетрадей. Здесь исследуются свойства записи. Перевод остаётся неизвестным.</footer>
+</main><script>
+const data=___DATA___;
+const el=id=>document.getElementById(id), num=(x,n=1)=>x.toFixed(n).replace('.',','),pct=x=>num(100*x)+'%',repr=n=>n.toLocaleString('ru-RU');
+const button=(txt,fn,cls='')=>'<button class="'+cls+'" onclick="'+fn+'">'+txt+'</button>';
+const options=(items,sel,labels=items)=>items.map((x,i)=>'<option '+(x==sel?'selected ':'')+'value="'+x+'">'+labels[i]+'</option>').join('');
+const delta=x=>x==null?'—':'<b class="'+(x<0?'minus':'accent')+'">'+(x>0?'+':'')+num(x,3)+'</b>';
+let ed='ZL',mode='w',src='T',pg='f105r',n=8,focus=null,motif='4444234',source='номера',size=7;
+let q,position,answer,rounds=0,wins=0;
+function tab(v){mode=v;render()}
+function edition(v){
+ const match=data[ed].pages[pg][n-1].match;
+ if(v!=ed){ed=v;n=match||Math.min(n,data[v].pages[pg].length);focus=null;reset()}
+ render()
+}
+function render(){
+ for(let k of ['w','p','m']){let b=el(k+'Tab');b.className=k==mode?'active':'';b.setAttribute('aria-pressed',mode==k)}
+ el('ed').value=ed;
+ el('content').innerHTML=mode=='w'?words():mode=='p'?attention():patterns()
+}
+function reset(){rounds=0;wins=0;next(false)}
+function next(redraw=true){
+ const items=data[ed].examples[src];q=items[Math.floor(Math.random()*items.length)];
+ position=Math.random()<.5?0:1;answer=null;if(redraw)render()
+}
+function choose(k){if(answer!==null)return;answer=k;rounds++;wins+=k==position;render();el('next').focus({preventScroll:true})}
+function openPara(p,i,f=null){pg=p;n=i;focus=f;tab('p')}
+function quote(s,j){let t=s.split(' ');return t.slice(0,j).join(' ')+' <mark>'+t.slice(j,j+2).join(' ')+'</mark> '+t.slice(j+2).join(' ')}
+function metric(title,value,col='var(--green)'){
+ return '<div><div class="line"><span>'+title+'</span><b>'+pct(value)+'</b></div><div class="track half"><i style="width:'+100*value+'%;background:'+col+'"></i></div></div>'
+}
+function words(){
+ let items=data[ed].examples[src], acc=k=>items.filter(a=>a[k]>.5).length/items.length;
+ let [p,i,l,j,form,single,joint]=q, rec=data[ed].pages[p][i-1],s=rec.text[l],t=s.split(' '),a=t[j],b=t[j+1];
+ let done=answer!==null,win=answer===position,ok=joint>.5;
+ let choices=[0,1].map(k=>'<button class="'+(!done?'':k==position?'good':k==answer?'bad':'')+'" '+(done?'disabled':'onclick="choose('+k+')"')+'>'+(k==position?a+' '+b:b+' '+a)+'</button>').join('');
+ let result=done?'<div class="box stack" role="status"><h3>'+(win?'Верно':'В строке другой порядок')+' · '+(ok?'модель угадала':'модель ошиблась')+'</h3><span class="small">'+rec.ids[l]+' · '+ed+' · абзац '+i+'</span><div class="mono">'+quote(s,j)+'</div><p class="small">Вероятность, которую модель дала порядку в строке, составила <b>'+pct(joint)+'</b>. При оценке слов по отдельности — '+pct(form)+'.</p><div>'+button('К абзацу','openPara(q[0],q[1],[q[2],q[3]])','link')+'</div></div>':'<p class="small">Сначала выберите вариант. Откроется строка с правильным ответом и оценкой модели. Вопросы выбираются случайно с возвращением.</p>';
+ return '<div class="grid"><article class="panel flow"><div class="cap">Два возможных порядка</div><h2>Как записана пара?</h2><p>Оба слова уже известны. В обучающих примерах эта пара не встречалась ни в одном направлении.</p><div class="choices">'+choices+'</div>'+result+'<div class="line"><span class="small">Верных ответов &nbsp; <b>'+wins+' из '+rounds+'</b></span><button id="next" class="go" onclick="next()">'+(done?'Следующая пара':'Пропустить')+' →</button></div></article>'+
+ '<aside class="panel flow"><label class="small">Обучение <select id="src" onchange="src=this.value;reset();render()">'+options(['T','outside'],src,['Другие листы T','Только вне T'])+'</select></label><div><div class="big">'+pct(acc(6))+'</div><p>верных ответов модели из '+repr(items.length)+' вхождений</p></div>'+
+ metric('Слова по отдельности',acc(4),'#879e9c')+metric('Стык по одному знаку',acc(5),'#629b92')+metric('Стык по 1–2 знака',acc(6))+'<p class="small">Чёрточка отмечает 50% при случайном выборе. К свойствам отдельных слов добавляем сочетания конца одного с началом другого. Берём разные слова внутри строки без её крайних ячеек.</p><p class="small">При смене обучения меняется набор новых пар. Это другой способ проверить те же страницы.</p></aside></div>'
+}
+function attention(){
+ let pages=data[ed].pages,items=pages[pg],r=items[n-1];
+ let match=r.match?button('Открыть '+(ed=='ZL'?'IT':'ZL')+' · §'+r.match,"edition(ed=='ZL'?'IT':'ZL')",'link'):'Нет строгого соответствия';
+ let strip=items.map((a,i)=>button('<span>'+(i+1)+'</span><b>'+a.s+'</b>','openPara(pg,'+(i+1)+')','cell s'+a.s+(n==i+1?' pick':''))).join('');
+ let txt=r.text.map((line,i)=>'<div class="mono"><span class="muted">'+r.ids[i]+'</span> &nbsp; '+(focus&&i==focus[0]?quote(line,focus[1]):line)+'</div>').join('');
+ let header='<article class="panel flow"><div class="line"><div class="row"><label>Страница <select id="page" onchange="openPara(this.value,Math.min(n,data[ed].pages[this.value].length))">'+options(Object.keys(pages),pg)+'</select></label><b>Абзац '+n+' из '+items.length+'</b></div><div class="small">'+match+'</div></div><div class="strip">'+strip+'</div><p class="small">Выберите абзац. Сверху его номер, внизу — состояние после чтения по марковской модели. Метки IT приведены к нумерации ZL. Разметка границ может различаться.</p></article>';
+ let reader='<article class="panel flow"><div class="line"><h2>'+pg+' · §'+n+'</h2><span class="small">'+r.words+' слов</span></div><div class="stack">'+txt+'</div><div class="small">Квадрат обозначает пропуск или неясное чтение.</div></article>';
+ if(!r.w)return '<div class="flow">'+header+'<p class="box">Первый абзац открывает страницу. Предыстории для прогноза ещё нет.</p>'+reader+'</div>';
+ let bars=r.w.map((v,i)=>'<div class="bar" title="Абзац '+(i+1)+' · '+pct(v)+'"><span>'+pct(v)+'</span><i style="height:'+Math.max(1,72*v/Math.max(...r.w))+'px"></i><b>'+(i+1)+'</b></div>').join('');
+ let probs=(lab,arr)=>'<tr><td>'+lab+'</td>'+arr.map(x=>'<td>'+pct(x)+'</td>').join('')+'</tr>';
+ let weights='<div class="panel flow"><h2>Что видит Transformer</h2><div class="strip">'+bars+'</div><p class="small">Веса внимания к прочитанным абзацам, в среднем по двум головам и трём запускам. Высота относительно самого большого веса. Большой вес сам по себе не доказывает полезность абзаца.</p>'+
+ '<h3>Вероятности до чтения §'+n+'</h3><table><tr><th>Модель</th><th>1</th><th>2</th><th>3</th><th>4</th></tr>'+probs('С шагом',r.order)+probs('Без шага',r.bag)+probs('Смесь',r.mix)+'</table><p class="small">Шаг — расстояние от прочитанного абзаца до цели. Обе версии выделяют последнего соседа. Смесь поровну объединяет Transformer с шагом и марковскую модель.</p></div>';
+ let impact='<div class="panel flow"><h3>Выигрыш для §'+n+' в битах</h3><table><tr><td>Учёт расстояния</td><td>'+delta(r.gain[0])+'</td></tr><tr><td>Исходный порядок ранних абзацев</td><td>'+delta(r.gain[1])+'</td></tr><tr><td>Смесь против марковской модели</td><td>'+delta(r.gain[2])+'</td></tr></table><p class="small">Плюс означает более точный прогноз текста. Во второй строке последний сосед остаётся на месте, более ранние абзацы перемешаны 199 раз. Сравнение возможно с §4.</p></div>';
+ return '<div class="flow">'+header+'<div class="grid">'+weights+'<div class="flow">'+impact+'<div class="box"><h3>Вся тетрадь · 262 прогноза</h3><p>Учёт расстояния даёт '+(ed=='ZL'?'+0,0063':'−0,0108')+' бита на абзац. Интервал по листам включает ноль. Стабильного преимущества в двух прочтениях нет.</p></div></div></div>'+reader+'</div>'
+}
+function patterns(){
+ let mm=data[ed].motifs;
+ let pool=Object.keys(mm).filter(x=>source=='номера'?/^[0-9]/.test(x):/^[A-Z]/.test(x));
+ let sizes=[...new Set(pool.map(x=>x.length))].sort();
+ if(!sizes.includes(size))size=sizes[sizes.length-1];
+ let list=pool.filter(x=>x.length==size).sort((a,b)=>mm[b].length-mm[a].length||a.localeCompare(b));
+ if(!list.includes(motif))motif=list[0];
+ let hit=mm[motif],count=new Set(hit.map(a=>a[0].slice(0,-1))).size;
+ let boxes=hit.map(([p,i,j],index)=>{
+   let cells=data[ed].pages[p].slice(i-1,j).map(a=>'<b class="s'+a.s+'">'+a.s+'</b>').join('');
+   return button('<strong>'+p+' · §'+i+'–'+j+'</strong><div>'+cells+'</div><small>К прогнозу последнего абзаца →</small>',"openPara('"+p+"',"+j+")")
+ }).join('');
+ return '<div class="flow"><article class="panel flow"><h2>Повторы на разных листах</h2><div class="row"><label>Запись <select id="style" onchange="source=this.value;render()">'+options(['номера','форма'],source,['Номера состояний','Схема повторов'])+'</select></label><label>Длина <select id="len" onchange="size=+this.value;render()">'+options(sizes,size)+'</select></label><label>Цепочка <select id="motif" onchange="motif=this.value;render()">'+options(list,motif)+'</select></label></div>'+
+ '<p class="small">Каждая цифра обозначает состояние целого абзаца после чтения марковской моделью. В буквенной записи первым разным состояниям назначаются A, B, C и D. Например, 224 и 113 имеют общую схему AAB.</p></article>'+
+ '<div class="box"><h3>Найдено вхождений — '+hit.length+' · Листов — '+count+'</h3><p class="small">Повторы могут перекрываться. При сохранении переходов между соседними состояниями на каждой странице проверка не выявила убедительного избытка повторов. Для отдельных цепочек значимость не оценивалась.</p></div><div class="occurs">'+boxes+'</div></div>'
+}
+reset();render()
+</script></body></html>

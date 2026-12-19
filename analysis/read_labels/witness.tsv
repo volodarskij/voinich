@@ -1,0 +1,13 @@
+sample	same_label	a	b	sign_a	sign_b	rejected
+strict	okaly	f72r2.10	f72r2.18	Gemini	Gemini	360
+strict_unrelated	otaly	f72v3.31	f73r.6	Leo	Scorpio	328
+strict_unrelated	otaly	f70v2.15	f73r.6	Pisces	Scorpio	306
+strict_8	okaly	f72r2.10	f72r2.18	Gemini	Gemini	360
+strict_8_unrelated	okeoly	f70v2.18	f72v1.5	Pisces	Libra	327
+strict_8_unrelated	otal	f72r2.23	f73r.28	Gemini	Scorpio	303
+strict_no_center	okaly	f72r2.10	f72r2.18	Gemini	Gemini	360
+same_joined	okaly	f72r2.10	f72r2.18	Gemini	Gemini	360
+ZL	okaly	f72r2.10	f72r2.18	Gemini	Gemini	360
+ZL_joined	okaly	f72r2.10	f72r2.18	Gemini	Gemini	360
+IT	okaly	f72r2.10	f72r2.18	Gemini	Gemini	360
+IT_joined	okaly	f72r2.10	f72r2.18	Gemini	Gemini	360

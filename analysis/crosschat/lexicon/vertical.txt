@@ -1,0 +1,17 @@
+rs disputed 72
+4502 522 loss [0.14203 0.14238 0.14248] correct [4299 4302 4298] quires+ 7 12
+64 25 loss [1.00708 0.99737 1.00807] correct [41 41 41] quires+ 6 11
+kt disputed 39
+7855 2804 loss [0.20378 0.20358 0.2036 ] correct [7355 7347 7350] quires+ 7 12
+38 14 loss [0.62079 0.62556 0.61718] correct [31 30 31] quires+ 4 10
+ao disputed 34
+2687 2240 loss [0.13183 0.13323 0.13192] correct [2576 2574 2575] quires+ 5 12
+33 7 loss [2.11178 2.10097 2.12335] correct [12 12 11] quires+ 5 9
+gm disputed 14
+626 608 loss [0.06423 0.06517 0.063  ] correct [616 616 616] quires+ 8 12
+14 5 loss [2.77607 2.81808 2.81259] correct [5 5 5] quires+ 2 7
+oy disputed 12
+5375 3135 loss [0.15317 0.14636 0.15323] correct [5125 5120 5126] quires+ 10 12
+7 3 loss [1.64069 1.63403 1.64302] correct [3 3 3] quires+ 2 3
+km disputed 0
+5659 608 loss [0.02938 0.01846 0.02756] correct [5607 5629 5613] quires+ 12 12

@@ -1,0 +1,13 @@
+traits [] width 0 keep 0 mean 0.513 pass 3 stricter 3 of 120
+traits [0, 2, 3, 4] width 1 keep 1 mean 0.870 pass 120 stricter 120 of 120
+traits [0, 2, 3, 4] width 1 keep 0.75 mean 0.736 pass 93 stricter 81 of 120
+traits [0, 2, 3, 4] width 1 keep 0.5 mean 0.614 pass 24 stricter 21 of 120
+traits [0, 2, 3, 4] width 2 keep 1 mean 0.897 pass 120 stricter 120 of 120
+traits [0, 2, 3, 4] width 2 keep 0.75 mean 0.778 pass 106 stricter 98 of 120
+traits [0, 2, 3, 4] width 2 keep 0.5 mean 0.654 pass 44 stricter 32 of 120
+traits [3] width 1 keep 1 mean 0.589 pass 18 stricter 14 of 120
+traits [3] width 1 keep 0.75 mean 0.567 pass 14 stricter 9 of 120
+traits [3] width 1 keep 0.5 mean 0.510 pass 6 stricter 5 of 120
+traits [3] width 2 keep 1 mean 0.586 pass 14 stricter 13 of 120
+traits [3] width 2 keep 0.75 mean 0.578 pass 14 stricter 11 of 120
+traits [3] width 2 keep 0.5 mean 0.538 pass 4 stricter 3 of 120

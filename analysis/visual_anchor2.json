@@ -1,0 +1,42 @@
+[
+ {
+  "feat": "flower_shape",
+  "real": 0.275,
+  "perm_null": 0.182,
+  "block_null": 0.188,
+  "z_block": 2.06,
+  "p_block": 0.049,
+  "pos_baseline": 0.127,
+  "strict": false
+ },
+ {
+  "feat": "root_type",
+  "real": 0.388,
+  "perm_null": 0.3,
+  "block_null": 0.293,
+  "z_block": 2.0,
+  "p_block": 0.019,
+  "pos_baseline": 0.291,
+  "strict": false
+ },
+ {
+  "feat": "flower_color",
+  "real": 0.571,
+  "perm_null": 0.59,
+  "block_null": 0.591,
+  "z_block": -0.61,
+  "p_block": 0.78,
+  "pos_baseline": 0.637,
+  "strict": false
+ },
+ {
+  "feat": "leaf_shape",
+  "real": 0.346,
+  "perm_null": 0.338,
+  "block_null": 0.338,
+  "z_block": 0.33,
+  "p_block": 0.486,
+  "pos_baseline": 0.206,
+  "strict": false
+ }
+]

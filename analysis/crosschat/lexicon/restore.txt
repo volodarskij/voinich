@@ -1,0 +1,66 @@
+ZL False False 363 Counter({'s': 176, 'dain': 84, 'dal': 63, 'dam': 40})
+prior in 90 301 1.8252 0.445
+prior out 16 62 1.5463 0.677
+layout in 90 301 1.7442 0.432
+layout out 16 62 1.5162 0.581
+context in 90 301 1.7878 0.465
+context out 16 62 1.2492 0.661
+heads_model in 90 301 1.7744 0.452
+heads_model out 16 62 1.233 0.694
+fake in 90 301 0.9405 0.704
+fake out 16 62 0.5449 0.855
+ZL False True 931 Counter({'daiin': 427, 's': 176, 'dar': 112, 'dain': 84, 'dal': 63, 'dam': 40, 'dair': 29})
+prior in 103 821 2.2477 0.484
+prior out 18 110 2.4062 0.273
+layout in 103 821 2.1579 0.512
+layout out 18 110 2.2192 0.382
+context in 103 821 2.1935 0.515
+context out 18 110 2.0503 0.418
+heads_model in 103 821 2.1988 0.513
+heads_model out 18 110 2.0357 0.418
+fake in 103 821 1.626 0.621
+fake out 18 110 1.5038 0.527
+IT False False 336 Counter({'s': 150, 'dain': 79, 'dal': 63, 'dam': 44})
+prior in 89 276 1.8998 0.399
+prior out 16 60 1.6288 0.667
+layout in 89 276 1.8226 0.377
+layout out 16 60 1.5873 0.567
+context in 89 276 1.8644 0.384
+context out 16 60 1.3728 0.617
+heads_model in 89 276 1.8636 0.402
+heads_model out 16 60 1.367 0.617
+fake in 89 276 0.9737 0.63
+fake out 16 60 0.6544 0.833
+IT False True 920 Counter({'daiin': 443, 's': 150, 'dar': 111, 'dain': 79, 'dal': 63, 'dam': 44, 'dair': 30})
+prior in 102 809 2.2337 0.506
+prior out 18 111 2.4329 0.306
+layout in 102 809 2.213 0.491
+layout out 18 111 2.2958 0.342
+context in 102 809 2.2575 0.493
+context out 18 111 2.1533 0.414
+heads_model in 102 809 2.2633 0.483
+heads_model out 18 111 2.1512 0.414
+fake in 102 809 1.6736 0.588
+fake out 18 111 1.6296 0.514
+ZL True False 279 Counter({'s': 115, 'dain': 75, 'dal': 52, 'dam': 37})
+prior in 86 233 1.9344 0.373
+prior out 16 46 1.7185 0.609
+layout in 86 233 1.8617 0.361
+layout out 16 46 1.7343 0.522
+context in 86 233 1.9096 0.399
+context out 16 46 1.4789 0.5
+heads_model in 86 233 1.8877 0.386
+heads_model out 16 46 1.456 0.565
+fake in 86 233 1.073 0.635
+fake out 16 46 0.7646 0.783
+ZL True True 815 Counter({'daiin': 408, 's': 115, 'dar': 104, 'dain': 75, 'dal': 52, 'dam': 37, 'dair': 24})
+prior in 102 724 2.1621 0.522
+prior out 18 91 2.363 0.33
+layout in 102 724 2.1259 0.512
+layout out 18 91 2.2562 0.319
+context in 102 724 2.1503 0.517
+context out 18 91 2.1126 0.374
+heads_model in 102 724 2.1571 0.507
+heads_model out 18 91 2.1002 0.374
+fake in 102 724 1.614 0.609
+fake out 18 91 1.5596 0.462

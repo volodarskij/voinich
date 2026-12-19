@@ -1,0 +1,2 @@
+mode	rings	N	read	missing	ge2	ge4	need2	need4	direct	cycle	null_mean	null_q025	null_q975	ge_obs	iterations	p
+geometry	23	250	233	17	43	1	227	181	44	118	118.2076	114	122	12655	19999	0.6328

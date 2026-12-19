@@ -1,0 +1,78 @@
+{
+ "step0": [
+  {
+   "feat": "flower_color",
+   "nfolios": 91,
+   "classes": {
+    "blue": 60,
+    "red": 15,
+    "tan_brown": 16
+   },
+   "vocab": 418,
+   "base": 0.659,
+   "real": 0.571,
+   "null": 0.59,
+   "z": -0.59,
+   "p": 0.771,
+   "signal": false
+  },
+  {
+   "feat": "root_type",
+   "nfolios": 103,
+   "classes": {
+    "fibrous": 30,
+    "forked": 37,
+    "rhizome_segmented": 16,
+    "taproot": 11,
+    "tuber": 9
+   },
+   "vocab": 461,
+   "base": 0.359,
+   "real": 0.388,
+   "null": 0.303,
+   "z": 1.67,
+   "p": 0.075,
+   "signal": false
+  },
+  {
+   "feat": "leaf_shape",
+   "nfolios": 107,
+   "classes": {
+    "crescent": 7,
+    "divided_fine": 13,
+    "linear": 7,
+    "palmate_lobed": 15,
+    "pinnate": 11,
+    "serrated": 13,
+    "simple_broad": 41
+   },
+   "vocab": 473,
+   "base": 0.383,
+   "real": 0.346,
+   "null": 0.34,
+   "z": 0.21,
+   "p": 0.483,
+   "signal": false
+  },
+  {
+   "feat": "flower_shape",
+   "nfolios": 102,
+   "classes": {
+    "bell": 14,
+    "cluster": 18,
+    "round_head": 22,
+    "small_buds": 23,
+    "spiky_thistle": 12,
+    "star": 13
+   },
+   "vocab": 458,
+   "base": 0.225,
+   "real": 0.275,
+   "null": 0.175,
+   "z": 2.26,
+   "p": 0.03,
+   "signal": true
+  }
+ ],
+ "any_signal": true
+}

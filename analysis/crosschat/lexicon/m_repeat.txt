@@ -1,0 +1,16 @@
+ZL targets 466
+r 73 39 90.67 [ 74. 108.] 0.98415
+l 86 47 78.34 [63. 95.] 0.1948
+in 86 37 72.03 [57. 89.] 0.0517
+iin 131 49 135.21 [117. 154.] 0.68595
+long [{'source': 'f54v.5', 'match': 'f18v.6', 'previous': 's', 'word': 'am', 'alternative': 'ar', 'suffix': 'r', 'long': 1, 'before': 'chy', 'other': 'chy'}, {'source': 'f80v.21', 'match': 'f33r.5', 'previous': 'okal', 'word': 'otam', 'alternative': 'otal', 'suffix': 'l', 'long': 1, 'before': 'aiin', 'other': 'aiin'}, {'source': 'f103v.6', 'match': 'f83v.30', 'previous': 'chedy', 'word': 'qokam', 'alternative': 'qokal', 'suffix': 'l', 'long': 1, 'before': 'qokaiin', 'other': 'qokaiin'}, {'source': 'f43v.4', 'match': 'f80r.43', 'previous': 'checkhy', 'word': 'okam', 'alternative': 'okain', 'suffix': 'in', 'long': 1, 'before': 'qokar', 'other': 'qokar'}, {'source': 'f79r.16', 'match': 'f111v.19', 'previous': 'shey', 'word': 'qokam', 'alternative': 'qokain', 'suffix': 'in', 'long': 1, 'before': 'qokain', 'other': 'qokain'}]
+alternatives [('g:m', 14), ('m:g', 7), ('m:r', 2), ('@175;:m', 2), ('r:m', 1), ('m:d', 1), ('Gemswurtz', 1), ('g:m:d', 1), ('m:@175;', 1), ('m:j', 1)]
+IT targets 616
+r 116 61 132.64 [111. 155.] 0.94185
+l 127 56 122.13 [102. 143.] 0.3336
+in 110 48 99.6 [ 81. 120.] 0.1605
+iin 225 56 223.8 [199. 248.] 0.48035
+long [{'source': 'f17v.19', 'match': 'f9v.2', 'previous': 'chol', 'word': 'chom', 'alternative': 'chor', 'suffix': 'r', 'long': 1, 'before': 'cthor', 'other': 'cthor'}, {'source': 'f54v.5', 'match': 'f18v.6', 'previous': 's', 'word': 'am', 'alternative': 'ar', 'suffix': 'r', 'long': 1, 'before': 'chy', 'other': 'chy'}, {'source': 'f104r.28', 'match': 'f85r1.33', 'previous': 'aiin', 'word': 'otam', 'alternative': 'otar', 'suffix': 'r', 'long': 1, 'before': 'or', 'other': 'or'}, {'source': 'f104r.28', 'match': 'f86v5.13', 'previous': 'aiin', 'word': 'otam', 'alternative': 'otar', 'suffix': 'r', 'long': 1, 'before': 'or', 'other': 'or'}, {'source': 'f111r.46', 'match': 'f94r.7', 'previous': 'aiin', 'word': 'cheom', 'alternative': 'cheor', 'suffix': 'r', 'long': 1, 'before': 'or', 'other': 'or'}, {'source': 'f80v.21', 'match': 'f33r.5', 'previous': 'okal', 'word': 'otam', 'alternative': 'otal', 'suffix': 'l', 'long': 1, 'before': 'aiin', 'other': 'aiin'}]
+alternatives []
+Counter({'same': 560, 'other': 95, 'r': 3, 'im': 2, 'l': 2, 'g': 1, '?': 1, 'rolm': 1, 'n': 1, 'd': 1, 'ram': 1, 'isaim': 1})
+Counter({'same': 560, 'other': 97, '?': 53, 'g': 18, 'ram': 2, 'il': 2, 'lchom': 1, 'im': 1, 'y': 1, 'r': 1, 'lam': 1})

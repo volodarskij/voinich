@@ -1,0 +1,27 @@
+bank	order	words	large_rows	pairs	max2_if16	eg2	fours	max4_if16	eg4	shared_q	max_q_if16	egq
+Latin	1	51270	2773	5793	356	co i	1376	46	con de in re	0	0	
+Latin	-1	51270	1744	9168	2279	m s	36931	647	a um o is	140	313	i o is os
+Dante	1	12614	486	438	90	c p	6	20	c f m p	0	0	
+Dante	-1	12614	447	897	914	a o	538	259	a e i o	0	0	
+Vulgata	1	14383	788	235	38	inu u	0	0		0	0	
+Vulgata	-1	14383	511	1283	553	m s	753	82	a i um o	5	49	i o is os
+Hebrew	1	39622	1030	14813	1423	ה ו	53020	413	ב ה ו ל	332	183	וי ות י ת
+Hebrew	-1	39622	1024	14955	1372	ה ו	53692	268	ה ו כ מ	190	106	י ימ תמ ת
+CoReMA	1	30370	1149	4353	443	b p	1772	38	b d p w	7	34	b geb gep p
+CoReMA	-1	30370	961	4416	1109	e en	6085	151	e en s es	94	66	ten tten t tt
+english	1	7819	262	63	37	b f	0	0		0	0	
+english	-1	7819	276	116	308	ed ing	1	24	ed e ing es	0	0	
+french	1	12001	445	73	43	c p	0	0		0	0	
+french	-1	12001	399	454	791	e es	410	108	a er ait é	3	27	a e ant ent
+german	1	6221	237	35	31	s w	0	0		0	0	
+german	-1	6221	217	98	344	e en	9	36	e en er es	0	0	
+spanish	1	22943	1148	3037	100	c p	31441	38	dej hall llev tom	0	0	
+spanish	-1	22943	783	3090	1244	a o	38330	390	a o as os	53	390	a o as os
+finnish	1	20101	868	215	115	k s	0	0		0	0	
+finnish	-1	20101	737	1037	682	n t	169	63	lla lle n t	0	0	
+portuguese	1	8884	339	78	40	d n	1	16	deix pass tom torn	0	0	
+portuguese	-1	8884	284	505	565	a o	518	143	a o as os	8	143	a o as os
+polish	1	11730	419	28	33	d p	0	0		0	0	
+polish	-1	11730	384	284	248	a y	29	28	a y ą ę	0	0	
+swedish	1	8477	304	41	30	r s	0	0		0	0	
+swedish	-1	8477	255	129	126	a ade	0	0		0	0	

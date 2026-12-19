@@ -1,0 +1,4 @@
+40
+Full coverage impossible after dropping four types 40
+Necessary costs [80, 44, 38, 33] additional type 32
+Five or more exclusions cost at least 227

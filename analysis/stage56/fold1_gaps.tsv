@@ -1,0 +1,9 @@
+split	null	book	candidates	exceptions	expected_test	observed_test
+ends	independent	ZL	491	20	2654.7139035469145	25
+ends	independent	IT	491	22	2745.1924059261673	28
+ends	chain	ZL	0	0	0	0
+ends	chain	IT	0	0	0	0
+thirds	independent	ZL	470	16	2555.1442736514045	21
+thirds	independent	IT	470	17	2641.475885921984	23
+thirds	chain	ZL	0	0	0	0
+thirds	chain	IT	0	0	0	0

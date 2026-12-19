@@ -1,0 +1,24 @@
+page	bi	phase	id	side	focus	line	height	distance	group	match	first
+f76v	M2	test	L02	L	535	f76v.16	543.45	0.353	f76v.16 f76v.17 f76v.18	f76v.16	polshdal
+f76v	M2	test	L03	L	719	f76v.24	713.02	0.25	f76v.24 f76v.25 f76v.26	f76v.25	qokeey
+f76v	M2	test	L04	L	958	f76v.33	963.13	0.214	f76v.33 f76v.34 f76v.35	f76v.34	saiin
+f77r	M3	test	L02	L	847	f77r.36	838.59	0.371	f77r.36 f77r.37 f77r.38	f77r.38	dshedy
+f77v	M3	test	L02	L	826	f77v.29	834.21	0.377	f77v.29 f77v.30 f77v.31	f77v.29	
+f77v	M3	test	R02	R	917	f77v.33	910.84	0.283	f77v.33 f77v.34 f77v.35		qokaiin
+f78r	M4	test	R02	R	1125	f78r.41	1118.26	0.279	f78r.41 f78r.42 f78r.43		ykain
+f79r	M5	pilot	L02	L	375	f79r.12	365.65	0.418	f79r.12 f79r.13 f79r.14	f79r.13	qokchy
+f79r	M5	pilot	L03	L	568	f79r.20	558.77	0.413	f79r.20 f79r.21 f79r.22	f79r.21	y
+f79r	M5	pilot	L04	L	757	f79r.28	755.02	0.089	f79r.28 f79r.29 f79r.30		y
+f79r	M5	pilot	L05	L	1145	f79r.44	1155.38	0.464	f79r.44		ody
+f79v	M5	test	L02	L	340	f79v.9	332.11	0.334	f79v.9 f79v.10 f79v.11	f79v.10	sar
+f79v	M5	test	L03	L	675	f79v.24	674.71	0.012	f79v.24 f79v.25 f79v.26		ycheear
+f80v	M5	test	L03	L	522	f80v.17	526.78	0.224	f80v.17 f80v.18 f80v.19	f80v.19	solcheol
+f80v	M5	test	L04	L	803	f80v.28	808.15	0.242	f80v.28 f80v.29 f80v.30	f80v.30	olcheol
+f80v	M5	test	R02	R	522	f80v.17	523.39	0.065	f80v.17 f80v.18 f80v.19	f80v.19	solcheol
+f80v	M5	test	R03	R	861	f80v.31	867.16	0.289	f80v.31 f80v.32 f80v.33		qol
+f82v	M3	test	R02	R	578	f82v.20	569.61	0.376	f82v.20 f82v.21 f82v.22	f82v.20	tolsheol
+f82v	M3	test	L02	L	536	f82v.18	530.42	0.25	f82v.18 f82v.19 f82v.20	f82v.20	ykeedy
+f83r	M2	pilot	L02	L	298	f83r.8	292.44	0.236	f83r.8 f83r.9 f83r.10	f83r.9	pchedal
+f83r	M2	pilot	L03	L	491	f83r.16	491.02	0.001	f83r.16 f83r.17 f83r.18	f83r.18	tchedy
+f83r	M2	pilot	L04	L	809	f83r.24	708.33	4.272			soiiin
+f84v	M1	test	R02	R	764	f84v.27	775.67	0.496	f84v.27 f84v.28 f84v.29		y

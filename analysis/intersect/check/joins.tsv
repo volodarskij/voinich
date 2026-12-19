@@ -1,0 +1,9 @@
+bank	direction78	direction83	n78	n83	shedy78	shedy83	intersection	compatible_pairs
+Latin	1	1	3	6	an	cipt	-	0
+Latin	-1	-1	10	20	rt	su	-	0
+Latin	1	-1	3	20	an	su	-	0
+Latin	-1	1	10	6	rt	cipt	t	13
+Latin+Vulgata	1	1	6	8	an	ciptu	-	0
+Latin+Vulgata	-1	-1	10	24	rt	su	-	0
+Latin+Vulgata	1	-1	6	24	an	su	-	0
+Latin+Vulgata	-1	1	10	8	rt	ciptu	t	13

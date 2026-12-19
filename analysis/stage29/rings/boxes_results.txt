@@ -1,0 +1,46 @@
+Pages ['f70v2', 'f70v1', 'f71r', 'f71v']
+Geometry {'labels': 69, 'boxed_labels': 67, 'good_labels': 65, 'safe_labels': 0, 'words': 242, 'boxed_words': 239, 'good_words': 229, 'safe_words': 0, 'backward': 6, 'edges': 236, 'large_label': 9, 'large_word': 4} absolute deviations p50 / p90: angle(word vs proxy) [9.43, 16.64] angle(label vs figure) [17.63, 36.79] word radius % [1.17, 6.64]
+Nearest ZL: exact pairs, observed nearest, expected nearest, P(0) 2 1 0.3 0.72
+ZL outer boxes available 64 (24, 12.035, 0.1172141) (24, 15.5, 0.125) exact ±30°, nearest, total 1 1 1
+ exact: [('f70v2.22', 'otaram', 'f70v2.21', 2.3, 'f70v2.22')]
+ZL outer figure available 64 (26, 11.635, 0.0682499) (26, 17.5, 0.125) exact ±30°, nearest, total 1 1 1
+ZL outer proxy available 64 (22, 11.153, 0.1344212) (22, 18.0, 0.4375) exact ±30°, nearest, total 1 1 1
+ZL inner boxes available 64 (13, 11.647, 0.2970612) (13, 15.5, 0.9921875) exact ±30°, nearest, total 0 0 1
+ exact: [('f71r.15', 'oteeol', 'f71r.18', 159.0, 'f71r.13')]
+ZL outer boxes filtered 62 (4, 5.285, 0.7935089) (4, 3.5, 0.5) exact ±30°, nearest, total 0 0 0
+ZL outer figure filtered 62 (5, 4.972, 0.5372528) (5, 5.0, 0.6875) exact ±30°, nearest, total 0 0 0
+ZL outer proxy filtered 62 (6, 4.91, 0.3667639) (6, 5.5, 0.5) exact ±30°, nearest, total 0 0 0
+ZL inner boxes filtered 62 (13, 9.997, 0.24065) (13, 12.0, 0.34375) exact ±30°, nearest, total 0 0 1
+IT outer boxes available 66 (9, 9.753, 0.6360706) (9, 8.0, 0.4375) exact ±30°, nearest, total 0 0 0
+ exact: []
+IT outer figure available 66 (11, 9.335, 0.3462894) (11, 10.0, 0.4375) exact ±30°, nearest, total 0 0 0
+IT outer proxy available 66 (12, 9.171, 0.2354612) (12, 15.5, 0.96875) exact ±30°, nearest, total 0 0 0
+IT inner boxes available 66 (15, 12.435, 0.2492047) (15, 16.0, 0.890625) exact ±30°, nearest, total 0 0 1
+ exact: [('f71r.15', 'oteeol', 'f71r.18', 159.0, 'f71r.13')]
+IT outer boxes filtered 64 (3, 6.01, 0.9481111) (3, 5.0, 0.875) exact ±30°, nearest, total 0 0 0
+IT outer figure filtered 64 (5, 5.735, 0.5826361) (5, 7.0, 0.828125) exact ±30°, nearest, total 0 0 0
+IT outer proxy filtered 64 (10, 5.997, 0.117325) (10, 10.0, 0.65625) exact ±30°, nearest, total 0 0 0
+IT inner boxes filtered 64 (15, 10.458, 0.2208944) (15, 14.0, 0.34375) exact ±30°, nearest, total 0 0 1
+Pages ['f72r1', 'f72r2', 'f72r3', 'f72v3', 'f72v2', 'f72v1', 'f73r', 'f73v']
+Geometry {'labels': 211, 'boxed_labels': 207, 'good_labels': 201, 'safe_labels': 0, 'words': 568, 'boxed_words': 559, 'good_words': 547, 'safe_words': 0, 'backward': 14, 'edges': 553, 'large_label': 13, 'large_word': 34} absolute deviations p50 / p90: angle(word vs proxy) [8.6, 23.22] angle(label vs figure) [12.11, 24.25] word radius % [1.13, 3.19]
+Nearest ZL: exact pairs, observed nearest, expected nearest, P(0) 9 0 0.572 0.5276
+ZL outer boxes available 182 (62, 55.477, 0.2683354) (62, 61.5, 0.5) exact ±30°, nearest, total 1 0 2
+ exact: [('f73v.12', 'ykeody', 'f73v.5', 122.1, 'f73v.6'), ('f73v.13', 'oteody', 'f73v.5', 18.6, 'f73v.12')]
+ZL outer figure available 182 (56, 53.13, 0.3932873) (56, 59.0, 0.7920227) exact ±30°, nearest, total 1 0 2
+ZL outer proxy available 182 (64, 56.835, 0.2654921) (64, 62.5, 0.3778076) exact ±30°, nearest, total 1 0 2
+ZL inner boxes available 182 (39, 46.632, 0.6525839) (39, 34.5, 0.4056854) exact ±30°, nearest, total 1 0 7
+ exact: [('f72r2.9', 'okal', 'f72r2.22', 171.5, 'f72r2.16'), ('f72r2.10', 'okaly', 'f72r2.22', 114.6, 'f72r2.14'), ('f72r2.11', 'okal', 'f72r2.22', 142.5, 'f72r2.16'), ('f72r2.18', 'okaly', 'f72r2.22', 89.8, 'f72r2.14'), ('f72v3.16', 'okeeol', 'f72v3.20', 108.5, 'f72v3.12'), ('f73r.19', 'opaiin', 'f73r.22', 90.2, 'f73r.7'), ('f73v.13', 'oteody', 'f73v.22', 13.4, 'f73v.14')]
+ZL outer boxes filtered 177 (62, 55.854, 0.2815756) (62, 61.5, 0.5) exact ±30°, nearest, total 1 0 2
+ZL outer figure filtered 177 (56, 53.371, 0.401981) (56, 60.0, 0.8527069) exact ±30°, nearest, total 1 0 2
+ZL outer proxy filtered 177 (64, 57.235, 0.2775873) (64, 63.5, 0.5) exact ±30°, nearest, total 1 0 2
+ZL inner boxes filtered 177 (35, 45.999, 0.7330344) (35, 32.5, 0.4757385) exact ±30°, nearest, total 1 0 7
+IT outer boxes available 197 (56, 48.699, 0.2281028) (56, 52.5, 0.230957) exact ±30°, nearest, total 0 0 1
+ exact: [('f73v.12', 'ykeody', 'f73v.5', 122.1, 'f73v.6')]
+IT outer figure available 197 (46, 46.815, 0.5171191) (46, 49.5, 0.826355) exact ±30°, nearest, total 0 0 1
+IT outer proxy available 197 (54, 51.033, 0.3614743) (54, 52.0, 0.3222656) exact ±30°, nearest, total 0 0 1
+IT inner boxes available 197 (31, 46.008, 0.8134192) (31, 33.5, 0.7638092) exact ±30°, nearest, total 0 0 7
+ exact: [('f72r2.9', 'okal', 'f72r2.22', 171.5, 'f72r2.16'), ('f72r2.10', 'okaly', 'f72r2.22', 114.6, 'f72r2.14'), ('f72r2.11', 'okal', 'f72r2.22', 142.5, 'f72r2.16'), ('f72r2.18', 'okaly', 'f72r2.22', 89.8, 'f72r2.14'), ('f72v3.10', 'otoly', 'f72v3.20', 175.9, 'f72v3.18'), ('f72v3.16', 'okeeol', 'f72v3.20', 108.5, 'f72v3.12'), ('f73r.19', 'opaiin', 'f73r.22', 90.2, 'f73r.7')]
+IT outer boxes filtered 192 (56, 48.602, 0.2261315) (56, 52.5, 0.230957) exact ±30°, nearest, total 0 0 1
+IT outer figure filtered 192 (46, 46.65, 0.5091214) (46, 49.5, 0.8291016) exact ±30°, nearest, total 0 0 1
+IT outer proxy filtered 192 (54, 51.409, 0.3744205) (54, 54.0, 0.5585938) exact ±30°, nearest, total 0 0 1
+IT inner boxes filtered 192 (30, 44.888, 0.8141343) (30, 32.0, 0.7263794) exact ±30°, nearest, total 0 0 7

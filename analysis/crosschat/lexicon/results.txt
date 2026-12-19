@@ -1,0 +1,14 @@
+ZL 203 [33084, 22515, 17897]
+ZL copy hits 4781 10232 options 6980 mean 0.3955 null 0.3635 p 5e-05
+ZL min hits 5938 10232 options 20452 mean 0.5018 null 0.4758 p 5e-05
+ZL all hits 6312 10232 options 22379 mean 0.5305 null 0.5046 p 5e-05
+ZL new hits 1531 10232 options 15399 mean 0.135 null 0.1411 p 0.92275
+ZL top20 hits 452 10232 options 1100 mean 0.0539 null 0.0588 p 0.957
+ZL conditional hits 1531 5451 options 15399 mean 0.2365 null 0.2341 p 0.34855
+IT 203 [33356, 22992, 18351]
+IT copy hits 4614 10271 options 7110 mean 0.3726 null 0.3475 p 5e-05
+IT min hits 5745 10271 options 20944 mean 0.4772 null 0.4567 p 0.00025
+IT all hits 6159 10271 options 22937 mean 0.5091 null 0.4873 p 0.0001
+IT new hits 1545 10271 options 15827 mean 0.1365 null 0.1398 p 0.77705
+IT top20 hits 461 10271 options 1100 mean 0.0547 null 0.0572 p 0.8058
+IT conditional hits 1545 5657 options 15827 mean 0.2301 null 0.2269 p 0.2941

@@ -1,0 +1,5 @@
+image	group	n	ncc	q95	max_null	ge	n_control
+PSC	all	28	0.1593	0.01222	0.03132	0	340
+PSC	stable	23	0.18028	0.01345	0.03432	0	340
+PCA	all	28	0.23488	0.01448	0.04028	0	340
+PCA	stable	23	0.26168	0.01529	0.0397	0	340

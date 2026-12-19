@@ -1,0 +1,7 @@
+mode	books	items	valid	meaning	correct	base
+carry	12	288	10	0	263	269
+same_marks_without_intent	12	288	10	0	263	269
+twin	12	288	10	0	263	267
+one	12	288	11	0	205	198
+copy	12	288	11	0	266	266
+noise	12	288	1	0		

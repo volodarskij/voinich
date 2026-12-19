@@ -1,0 +1,5 @@
+source	runs	exact	correct_pairs	random_pairs
+open56	500	201	1310	276
+ZL	500	485	1970	274
+IT	500	487	1974	272
+strict	500	376	1744	294

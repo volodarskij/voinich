@@ -1,0 +1,24 @@
+ZL
+gap 723 paragraph first 127 raw k,t 2 k,t after shielding letter Counter({'o': 116, 'y': 81, 'd': 2, '-': 2, 's': 1}) initial high incl p,f 2
+inside paragraph only 596 k,t 0
+mid 8359 paragraph first 1334 raw k,t 455 k,t after shielding letter Counter({'o': 849, '-': 455, 'y': 190, 's': 4, 'd': 4}) initial high incl p,f 506
+inside paragraph only 7025 k,t 399
+any test gaps 723 obs 2 mean 38.988 p lower 5e-05 variable groups 102
+prefix test gaps 202 obs 2 mean 47.52 p lower 5e-05 variable groups 75
+same-tail test gaps 202 obs 2 mean 7.49 p lower 0.0003 variable groups 12
+same-quire-tail test gaps 202 obs 2 mean 18.382 p lower 5e-05 variable groups 42
+same-row test gaps 723 obs 2 mean 34.604 p lower 5e-05 variable groups 175
+same-page-first test gaps 127 obs 2 mean 3.909 p lower 0.2253 variable groups 30
+same-page-mid test gaps 596 obs 0 mean 34.839 p lower 5e-05 variable groups 92
+IT
+gap 764 paragraph first 135 raw k,t 2 k,t after shielding letter Counter({'o': 119, 'y': 86, 'd': 2, '-': 2, 's': 1}) initial high incl p,f 2
+inside paragraph only 629 k,t 0
+mid 8892 paragraph first 1584 raw k,t 555 k,t after shielding letter Counter({'o': 827, '-': 555, 'y': 208, 's': 5, 'd': 3}) initial high incl p,f 614
+inside paragraph only 7308 k,t 482
+any test gaps 764 obs 2 mean 46.683 p lower 5e-05 variable groups 101
+prefix test gaps 210 obs 2 mean 54.862 p lower 5e-05 variable groups 76
+same-tail test gaps 210 obs 2 mean 9.188 p lower 5e-05 variable groups 17
+same-quire-tail test gaps 210 obs 2 mean 23.345 p lower 5e-05 variable groups 52
+same-row test gaps 764 obs 2 mean 42.362 p lower 5e-05 variable groups 221
+same-page-first test gaps 135 obs 2 mean 5.049 p lower 0.09855 variable groups 38
+same-page-mid test gaps 629 obs 0 mean 41.769 p lower 5e-05 variable groups 93

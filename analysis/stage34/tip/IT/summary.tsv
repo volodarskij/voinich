@@ -1,0 +1,7 @@
+mode	q	n	aa	oo	balance	gt	eq	lt
+stable	all	43	35	36	0.8256	35	2	6
+stable	T	11	9	9	0.8182	8	1	2
+stable	notT	32	26	27	0.8281	27	1	4
+protocol	all	58	46	47	0.8017	41	4	13
+protocol	T	18	14	14	0.7778	12	2	4
+protocol	notT	40	32	33	0.8125	29	2	9

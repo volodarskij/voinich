@@ -1,0 +1,237 @@
+feature	n	id
+contact-H	73	f75r_09 f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f75v_05 f75v_06 f75v_08 f75v_28 f78r_01 f78r_03 f78r_04 f78r_06 f78r_09 f78r_10 f78r_14 f78r_15 f78v_02 f78v_03 f78v_05 f78v_06 f78v_07 f78v_08 f78v_09 f79r_03 f79r_04 f80r_09 f80r_10 f80r_11 f80r_13 f80v_06 f81r_02 f81r_03 f81r_04 f81r_05 f81r_06 f81r_09 f81r_10 f81r_11 f81r_12 f81v_03 f81v_06 f81v_07 f81v_08 f81v_12 f81v_13 f81v_15 f82r_09 f82r_11 f84r_05 f84r_07 f84r_08 f84r_10 f84r_15 f84r_16 f84r_18 f84r_19 f84r_20 f84r_26 f84r_27 f84r_28 f84v_03 f84v_05 f84v_06 f84v_07 f84v_08 f84v_09 f84v_10 f84v_13 f84v_14 f84v_15
+contact-H+deeper	22	f75r_09 f75r_13 f75v_05 f78r_01 f78r_04 f78r_09 f78r_10 f78r_15 f79r_03 f79r_04 f80r_09 f80r_13 f82r_11 f84r_16 f84r_18 f84r_19 f84r_20 f84r_26 f84r_27 f84r_28 f84v_09 f84v_10
+contact-H+event-F	20	f75v_28 f78r_04 f78r_09 f78r_10 f78r_14 f78v_02 f78v_03 f78v_05 f78v_06 f79r_04 f80v_06 f81r_06 f81v_06 f81v_07 f81v_08 f82r_09 f84r_20 f84r_28 f84v_09 f84v_15
+contact-H+event-N	40	f75r_09 f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f75v_05 f78r_01 f78r_03 f78r_06 f78v_07 f78v_08 f78v_09 f79r_03 f80r_09 f80r_10 f80r_11 f80r_13 f81r_02 f81r_03 f81r_11 f81r_12 f81v_03 f81v_15 f82r_11 f84r_05 f84r_07 f84r_08 f84r_15 f84r_16 f84r_18 f84r_19 f84r_26 f84r_27 f84v_05 f84v_06 f84v_08 f84v_10 f84v_13
+contact-H+face-L	54	f75v_05 f75v_06 f75v_08 f75v_28 f78r_03 f78r_04 f78r_09 f78r_10 f78r_14 f78r_15 f78v_02 f78v_03 f78v_05 f78v_06 f78v_07 f78v_08 f78v_09 f79r_04 f80r_09 f80r_10 f80v_06 f81r_02 f81r_03 f81r_04 f81r_05 f81r_06 f81r_09 f81r_10 f81r_11 f81r_12 f81v_03 f81v_06 f81v_07 f81v_08 f81v_12 f81v_13 f81v_15 f82r_11 f84r_08 f84r_10 f84r_15 f84r_16 f84r_18 f84r_19 f84r_20 f84r_26 f84r_27 f84r_28 f84v_03 f84v_07 f84v_09 f84v_10 f84v_14 f84v_15
+contact-H+face-R	19	f75r_09 f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f78r_01 f78r_06 f79r_03 f80r_11 f80r_13 f82r_09 f84r_05 f84r_07 f84v_05 f84v_06 f84v_08 f84v_13
+contact-H+hip-L	1	f82r_09
+contact-H+hip-R	19	f75v_28 f78r_04 f78r_09 f78r_10 f78r_14 f78v_02 f78v_03 f78v_05 f78v_06 f79r_04 f80v_06 f81r_06 f81v_06 f81v_07 f81v_08 f84r_20 f84r_28 f84v_09 f84v_15
+contact-H+knee	31	f75r_09 f75r_13 f75v_04 f75v_05 f75v_08 f78r_01 f78r_03 f78r_04 f78r_09 f78r_10 f78r_14 f78r_15 f79r_03 f79r_04 f80r_09 f80r_10 f80r_13 f80v_06 f82r_11 f84r_16 f84r_18 f84r_19 f84r_20 f84r_26 f84r_27 f84r_28 f84v_03 f84v_05 f84v_09 f84v_10 f84v_13
+contact-H+reach-B	1	f81r_02
+contact-H+reach-L	15	f75r_09 f75v_05 f75v_28 f78r_04 f79r_04 f80r_10 f80v_06 f81r_03 f81r_09 f81r_10 f81v_15 f82r_11 f84r_08 f84r_26 f84v_09
+contact-H+reach-R	20	f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f78r_06 f79r_03 f80r_09 f80r_11 f80r_13 f81v_03 f82r_09 f84r_05 f84r_07 f84r_10 f84v_05 f84v_08 f84v_10 f84v_13
+contact-H+upright	66	f75r_09 f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f75v_05 f75v_06 f75v_08 f75v_28 f78r_01 f78r_03 f78r_04 f78r_09 f78r_10 f78r_15 f78v_02 f78v_03 f78v_05 f78v_06 f78v_07 f78v_08 f78v_09 f79r_03 f79r_04 f80r_09 f80r_10 f80r_11 f80r_13 f80v_06 f81r_02 f81r_03 f81r_04 f81r_05 f81r_06 f81r_09 f81r_10 f81r_11 f81r_12 f81v_03 f81v_06 f81v_07 f81v_08 f81v_12 f81v_13 f81v_15 f82r_09 f82r_11 f84r_05 f84r_07 f84r_08 f84r_10 f84r_15 f84r_16 f84r_18 f84r_19 f84r_20 f84r_26 f84r_27 f84r_28 f84v_06 f84v_08 f84v_09 f84v_10 f84v_15
+contact-HP	1	f81v_16
+contact-HP+event-N	1	f81v_16
+contact-HP+face-L	1	f81v_16
+contact-HP+upright	1	f81v_16
+contact-P	44	f75r_08 f75v_10 f75v_29 f76v_04 f76v_05 f77r_01 f77r_02 f77r_03 f77r_04 f77v_01 f77v_02 f77v_03 f77v_04 f77v_05 f78r_12 f79r_01 f79r_02 f79v_02 f79v_03 f80r_15 f80v_01 f80v_07 f81r_01 f81r_08 f82r_01 f82r_02 f82r_03 f82r_04 f82r_08 f82v_01 f82v_02 f82v_03 f82v_04 f82v_05 f82v_08 f83r_01 f83r_02 f83r_03 f83r_04 f83r_05 f83v_01 f83v_02 f83v_03 f83v_04
+contact-P+deeper	13	f75r_08 f76v_04 f77r_02 f78r_12 f79r_01 f79r_02 f80r_15 f82r_03 f82v_03 f82v_08 f83r_02 f83r_05 f83v_03
+contact-P+event-F	5	f77v_03 f79r_02 f82v_05 f83r_04 f83r_05
+contact-P+event-N	36	f75r_08 f75v_10 f75v_29 f76v_04 f76v_05 f77r_01 f77r_02 f77r_03 f77r_04 f77v_01 f77v_02 f77v_04 f78r_12 f79r_01 f79v_02 f80r_15 f80v_07 f81r_01 f81r_08 f82r_01 f82r_02 f82r_03 f82r_04 f82r_08 f82v_01 f82v_02 f82v_03 f82v_04 f82v_08 f83r_01 f83r_02 f83r_03 f83v_01 f83v_02 f83v_03 f83v_04
+contact-P+face-C	4	f76v_05 f77v_02 f80v_01 f83v_03
+contact-P+face-L	20	f75r_08 f75v_10 f75v_29 f77r_02 f77v_03 f77v_05 f78r_12 f79r_01 f79r_02 f79v_03 f81r_01 f81r_08 f82r_02 f82r_08 f82v_02 f82v_03 f82v_05 f82v_08 f83r_05 f83v_04
+contact-P+face-R	19	f76v_04 f77r_01 f77r_03 f77r_04 f77v_01 f77v_04 f79v_02 f80r_15 f80v_07 f82r_01 f82r_03 f82v_01 f82v_04 f83r_01 f83r_02 f83r_03 f83r_04 f83v_01 f83v_02
+contact-P+held	3	f79v_02 f80r_15 f80v_01
+contact-P+hip-L	1	f83r_04
+contact-P+hip-R	4	f77v_03 f79r_02 f82v_05 f83r_05
+contact-P+knee	17	f75r_08 f76v_04 f77r_02 f77v_01 f78r_12 f79r_01 f79r_02 f79v_02 f80r_15 f82r_03 f82v_03 f82v_04 f82v_05 f82v_08 f83r_02 f83r_05 f83v_03
+contact-P+mouth	35	f75r_08 f76v_04 f77r_01 f77r_02 f77r_03 f77r_04 f77v_01 f77v_02 f77v_03 f77v_04 f77v_05 f79v_02 f79v_03 f80r_15 f80v_01 f82r_01 f82r_02 f82r_03 f82r_04 f82r_08 f82v_01 f82v_02 f82v_03 f82v_04 f82v_05 f82v_08 f83r_01 f83r_02 f83r_03 f83r_04 f83r_05 f83v_01 f83v_02 f83v_03 f83v_04
+contact-P+object-disk	1	f79v_02
+contact-P+object-lobed	1	f80r_15
+contact-P+object-spindle	1	f80v_01
+contact-P+pose	10	f75r_08 f76v_04 f77r_02 f80r_15 f82r_03 f82v_03 f82v_08 f83r_02 f83r_05 f83v_03
+contact-P+reach-B	3	f77v_02 f82v_02 f83v_03
+contact-P+reach-L	11	f75v_29 f76v_04 f77r_02 f77v_03 f77v_05 f79r_01 f79r_02 f79v_03 f81r_01 f82r_02 f83v_04
+contact-P+reach-R	16	f77r_01 f77r_03 f77r_04 f77v_01 f79v_02 f80r_15 f80v_01 f82r_01 f82v_01 f82v_04 f82v_08 f83r_01 f83r_02 f83r_04 f83v_01 f83v_02
+contact-P+upright	40	f75r_08 f75v_10 f75v_29 f76v_04 f77r_01 f77r_02 f77r_03 f77r_04 f77v_01 f77v_02 f77v_03 f77v_04 f77v_05 f78r_12 f79r_01 f79r_02 f79v_03 f80r_15 f80v_01 f81r_01 f81r_08 f82r_01 f82r_02 f82r_03 f82r_08 f82v_01 f82v_02 f82v_03 f82v_04 f82v_05 f82v_08 f83r_01 f83r_02 f83r_03 f83r_04 f83r_05 f83v_01 f83v_02 f83v_03 f83v_04
+contact-PH	2	f78r_05 f81r_07
+contact-PH+event-N	2	f78r_05 f81r_07
+contact-PH+face-L	1	f81r_07
+contact-PH+face-R	1	f78r_05
+contact-PH+reach-R	1	f78r_05
+contact-PH+upright	1	f81r_07
+contact-PW	1	f80v_05
+contact-PW+event-N	1	f80v_05
+contact-PW+face-R	1	f80v_05
+contact-PW+mouth	1	f80v_05
+contact-PW+upright	1	f80v_05
+contact-W	10	f76v_01 f76v_02 f80r_16 f80v_02 f80v_04 f84r_04 f84r_06 f84r_09 f84r_11 f84v_11
+contact-W+deeper	2	f76v_02 f80v_04
+contact-W+event-F	1	f80v_02
+contact-W+event-N	7	f76v_01 f76v_02 f84r_04 f84r_06 f84r_09 f84r_11 f84v_11
+contact-W+face-L	6	f80r_16 f80v_02 f80v_04 f84r_04 f84r_06 f84r_11
+contact-W+face-R	4	f76v_01 f76v_02 f84r_09 f84v_11
+contact-W+hip-R	1	f80v_02
+contact-W+knee	2	f76v_02 f80v_04
+contact-W+mouth	4	f76v_01 f80r_16 f80v_02 f80v_04
+contact-W+pose	1	f80v_04
+contact-W+reach-B	1	f84r_11
+contact-W+reach-L	4	f80r_16 f80v_02 f80v_04 f84r_06
+contact-W+reach-R	4	f76v_01 f76v_02 f84r_09 f84v_11
+contact-W+upright	10	f76v_01 f76v_02 f80r_16 f80v_02 f80v_04 f84r_04 f84r_06 f84r_09 f84r_11 f84v_11
+deeper	58	f75r_02 f75r_06 f75r_08 f75r_09 f75r_11 f75r_13 f75v_05 f75v_07 f76v_02 f76v_04 f77r_02 f78r_01 f78r_02 f78r_04 f78r_09 f78r_10 f78r_12 f78r_13 f78r_15 f79r_01 f79r_02 f79r_03 f79r_04 f79r_05 f79r_07 f80r_01 f80r_02 f80r_04 f80r_05 f80r_06 f80r_09 f80r_13 f80r_15 f80v_03 f80v_04 f82r_03 f82r_11 f82v_03 f82v_08 f83r_02 f83r_05 f83v_03 f84r_13 f84r_16 f84r_18 f84r_19 f84r_20 f84r_22 f84r_26 f84r_27 f84r_28 f84r_30 f84r_31 f84r_32 f84r_33 f84v_04 f84v_09 f84v_10
+deeper+event-F	17	f75r_02 f75v_07 f78r_02 f78r_04 f78r_09 f78r_10 f78r_13 f79r_02 f79r_04 f80r_04 f80v_03 f83r_05 f84r_20 f84r_28 f84r_31 f84r_32 f84v_09
+deeper+event-N	32	f75r_08 f75r_09 f75r_13 f75v_05 f76v_02 f76v_04 f77r_02 f78r_01 f78r_12 f79r_01 f79r_03 f80r_02 f80r_05 f80r_06 f80r_09 f80r_13 f80r_15 f82r_03 f82r_11 f82v_03 f82v_08 f83r_02 f83v_03 f84r_16 f84r_18 f84r_19 f84r_22 f84r_26 f84r_27 f84r_30 f84r_33 f84v_10
+deeper+face-C	1	f83v_03
+deeper+face-L	42	f75r_02 f75r_06 f75r_08 f75r_11 f75v_05 f75v_07 f77r_02 f78r_02 f78r_04 f78r_09 f78r_10 f78r_12 f78r_13 f78r_15 f79r_01 f79r_02 f79r_04 f79r_07 f80r_02 f80r_04 f80r_05 f80r_09 f80v_04 f82r_11 f82v_03 f82v_08 f83r_05 f84r_13 f84r_16 f84r_18 f84r_19 f84r_20 f84r_22 f84r_26 f84r_27 f84r_28 f84r_30 f84r_31 f84r_32 f84r_33 f84v_09 f84v_10
+deeper+face-R	15	f75r_09 f75r_13 f76v_02 f76v_04 f78r_01 f79r_03 f79r_05 f80r_01 f80r_06 f80r_13 f80r_15 f80v_03 f82r_03 f83r_02 f84v_04
+deeper+held	4	f80r_15 f80v_03 f84r_13 f84r_22
+deeper+hip-L	1	f80v_03
+deeper+hip-R	16	f75r_02 f75v_07 f78r_02 f78r_04 f78r_09 f78r_10 f78r_13 f79r_02 f79r_04 f80r_04 f83r_05 f84r_20 f84r_28 f84r_31 f84r_32 f84v_09
+deeper+knee	58	f75r_02 f75r_06 f75r_08 f75r_09 f75r_11 f75r_13 f75v_05 f75v_07 f76v_02 f76v_04 f77r_02 f78r_01 f78r_02 f78r_04 f78r_09 f78r_10 f78r_12 f78r_13 f78r_15 f79r_01 f79r_02 f79r_03 f79r_04 f79r_05 f79r_07 f80r_01 f80r_02 f80r_04 f80r_05 f80r_06 f80r_09 f80r_13 f80r_15 f80v_03 f80v_04 f82r_03 f82r_11 f82v_03 f82v_08 f83r_02 f83r_05 f83v_03 f84r_13 f84r_16 f84r_18 f84r_19 f84r_20 f84r_22 f84r_26 f84r_27 f84r_28 f84r_30 f84r_31 f84r_32 f84r_33 f84v_04 f84v_09 f84v_10
+deeper+mouth	12	f75r_08 f76v_04 f77r_02 f80r_15 f80v_03 f80v_04 f82r_03 f82v_03 f82v_08 f83r_02 f83r_05 f83v_03
+deeper+object-cup	1	f84r_22
+deeper+object-disk	1	f84r_13
+deeper+object-lobed	1	f80r_15
+deeper+object-star	1	f80v_03
+deeper+pose	12	f75r_08 f76v_04 f77r_02 f80r_15 f80v_03 f80v_04 f82r_03 f82v_03 f82v_08 f83r_02 f83r_05 f83v_03
+deeper+reach-B	1	f83v_03
+deeper+reach-L	14	f75r_09 f75v_05 f76v_04 f77r_02 f78r_02 f78r_04 f79r_01 f79r_02 f79r_04 f80v_04 f82r_11 f84r_26 f84r_31 f84v_09
+deeper+reach-R	12	f75r_13 f76v_02 f79r_03 f80r_02 f80r_09 f80r_13 f80r_15 f80v_03 f82v_08 f83r_02 f84r_33 f84v_10
+deeper+upright	55	f75r_02 f75r_06 f75r_08 f75r_09 f75r_11 f75r_13 f75v_05 f75v_07 f76v_02 f76v_04 f77r_02 f78r_01 f78r_02 f78r_04 f78r_09 f78r_10 f78r_12 f78r_13 f78r_15 f79r_01 f79r_02 f79r_03 f79r_04 f79r_05 f79r_07 f80r_01 f80r_02 f80r_04 f80r_05 f80r_06 f80r_09 f80r_13 f80r_15 f80v_03 f80v_04 f82r_03 f82r_11 f82v_03 f82v_08 f83r_02 f83r_05 f83v_03 f84r_13 f84r_16 f84r_18 f84r_19 f84r_20 f84r_26 f84r_27 f84r_28 f84r_30 f84r_31 f84r_32 f84v_09 f84v_10
+event-F	45	f75r_01 f75r_02 f75r_03 f75r_04 f75v_07 f75v_28 f77v_03 f78r_02 f78r_04 f78r_09 f78r_10 f78r_13 f78r_14 f78v_02 f78v_03 f78v_05 f78v_06 f79r_02 f79r_04 f79r_06 f80r_03 f80r_04 f80v_02 f80v_03 f80v_06 f81r_06 f81v_04 f81v_05 f81v_06 f81v_07 f81v_08 f81v_10 f81v_11 f82r_09 f82v_05 f83r_04 f83r_05 f84r_14 f84r_20 f84r_28 f84r_31 f84r_32 f84v_02 f84v_09 f84v_15
+event-F+face-L	42	f75r_01 f75r_02 f75r_03 f75r_04 f75v_07 f75v_28 f77v_03 f78r_02 f78r_04 f78r_09 f78r_10 f78r_13 f78r_14 f78v_02 f78v_03 f78v_05 f78v_06 f79r_02 f79r_04 f79r_06 f80r_03 f80r_04 f80v_02 f80v_06 f81r_06 f81v_04 f81v_05 f81v_06 f81v_07 f81v_08 f81v_10 f81v_11 f82v_05 f83r_05 f84r_14 f84r_20 f84r_28 f84r_31 f84r_32 f84v_02 f84v_09 f84v_15
+event-F+face-R	3	f80v_03 f82r_09 f83r_04
+event-F+held	3	f75r_04 f80v_03 f84r_14
+event-F+hip-L	3	f80v_03 f82r_09 f83r_04
+event-F+hip-R	42	f75r_01 f75r_02 f75r_03 f75r_04 f75v_07 f75v_28 f77v_03 f78r_02 f78r_04 f78r_09 f78r_10 f78r_13 f78r_14 f78v_02 f78v_03 f78v_05 f78v_06 f79r_02 f79r_04 f79r_06 f80r_03 f80r_04 f80v_02 f80v_06 f81r_06 f81v_04 f81v_05 f81v_06 f81v_07 f81v_08 f81v_10 f81v_11 f82v_05 f83r_05 f84r_14 f84r_20 f84r_28 f84r_31 f84r_32 f84v_02 f84v_09 f84v_15
+event-F+knee	21	f75r_02 f75v_07 f78r_02 f78r_04 f78r_09 f78r_10 f78r_13 f78r_14 f79r_02 f79r_04 f80r_04 f80v_03 f80v_06 f82v_05 f83r_05 f84r_20 f84r_28 f84r_31 f84r_32 f84v_02 f84v_09
+event-F+mouth	6	f77v_03 f80v_02 f80v_03 f82v_05 f83r_04 f83r_05
+event-F+object-disk	1	f84r_14
+event-F+object-star	1	f80v_03
+event-F+object-stick	1	f75r_04
+event-F+pose	2	f80v_03 f83r_05
+event-F+reach-L	10	f75v_28 f77v_03 f78r_02 f78r_04 f79r_02 f79r_04 f80v_02 f80v_06 f84r_31 f84v_09
+event-F+reach-R	3	f80v_03 f82r_09 f83r_04
+event-F+upright	42	f75r_01 f75r_02 f75r_03 f75r_04 f75v_07 f75v_28 f77v_03 f78r_02 f78r_04 f78r_09 f78r_10 f78r_13 f78v_02 f78v_03 f78v_05 f78v_06 f79r_02 f79r_04 f79r_06 f80r_03 f80r_04 f80v_02 f80v_03 f80v_06 f81r_06 f81v_04 f81v_05 f81v_06 f81v_07 f81v_08 f81v_10 f81v_11 f82r_09 f82v_05 f83r_04 f83r_05 f84r_20 f84r_28 f84r_31 f84r_32 f84v_09 f84v_15
+event-N	118	f75r_07 f75r_08 f75r_09 f75r_12 f75r_13 f75r_14 f75v_01 f75v_02 f75v_03 f75v_04 f75v_05 f75v_10 f75v_24 f75v_29 f76v_01 f76v_02 f76v_03 f76v_04 f76v_05 f77r_01 f77r_02 f77r_03 f77r_04 f77v_01 f77v_02 f77v_04 f77v_06 f77v_07 f78r_01 f78r_03 f78r_05 f78r_06 f78r_07 f78r_12 f78v_04 f78v_07 f78v_08 f78v_09 f79r_01 f79r_03 f79v_01 f79v_02 f79v_04 f80r_02 f80r_05 f80r_06 f80r_09 f80r_10 f80r_11 f80r_12 f80r_13 f80r_15 f80v_05 f80v_07 f80v_09 f80v_11 f80v_12 f81r_01 f81r_02 f81r_03 f81r_07 f81r_08 f81r_11 f81r_12 f81v_01 f81v_03 f81v_09 f81v_14 f81v_15 f81v_16 f82r_01 f82r_02 f82r_03 f82r_04 f82r_05 f82r_06 f82r_07 f82r_08 f82r_11 f82r_13 f82v_01 f82v_02 f82v_03 f82v_04 f82v_06 f82v_08 f83r_01 f83r_02 f83r_03 f83v_01 f83v_02 f83v_03 f83v_04 f84r_02 f84r_04 f84r_05 f84r_06 f84r_07 f84r_08 f84r_09 f84r_11 f84r_12 f84r_15 f84r_16 f84r_18 f84r_19 f84r_22 f84r_24 f84r_26 f84r_27 f84r_30 f84r_33 f84v_05 f84v_06 f84v_08 f84v_10 f84v_11 f84v_13
+event-N+face-C	3	f76v_05 f77v_02 f83v_03
+event-N+face-L	63	f75r_07 f75r_08 f75r_14 f75v_05 f75v_10 f75v_29 f77r_02 f77v_07 f78r_03 f78r_12 f78v_04 f78v_07 f78v_08 f78v_09 f79r_01 f79v_04 f80r_02 f80r_05 f80r_09 f80r_10 f80r_12 f80v_09 f80v_11 f80v_12 f81r_01 f81r_02 f81r_03 f81r_07 f81r_08 f81r_11 f81r_12 f81v_01 f81v_03 f81v_09 f81v_14 f81v_15 f81v_16 f82r_02 f82r_06 f82r_07 f82r_08 f82r_11 f82r_13 f82v_02 f82v_03 f82v_08 f83v_04 f84r_02 f84r_04 f84r_06 f84r_08 f84r_11 f84r_12 f84r_15 f84r_16 f84r_18 f84r_19 f84r_22 f84r_26 f84r_27 f84r_30 f84r_33 f84v_10
+event-N+face-R	51	f75r_09 f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f75v_24 f76v_01 f76v_02 f76v_03 f76v_04 f77r_01 f77r_03 f77r_04 f77v_01 f77v_04 f77v_06 f78r_01 f78r_05 f78r_06 f78r_07 f79r_03 f79v_01 f79v_02 f80r_06 f80r_11 f80r_13 f80r_15 f80v_05 f80v_07 f82r_01 f82r_03 f82r_05 f82v_01 f82v_04 f82v_06 f83r_01 f83r_02 f83r_03 f83v_01 f83v_02 f84r_05 f84r_07 f84r_09 f84r_24 f84v_05 f84v_06 f84v_08 f84v_11 f84v_13
+event-N+held	8	f76v_03 f77v_07 f79v_01 f79v_02 f80r_12 f80r_15 f82r_13 f84r_22
+event-N+knee	43	f75r_08 f75r_09 f75r_13 f75v_04 f75v_05 f76v_02 f76v_04 f77r_02 f77v_01 f78r_01 f78r_03 f78r_12 f79r_01 f79r_03 f79v_02 f80r_02 f80r_05 f80r_06 f80r_09 f80r_10 f80r_13 f80r_15 f80v_12 f82r_03 f82r_05 f82r_11 f82v_03 f82v_04 f82v_08 f83r_02 f83v_03 f84r_16 f84r_18 f84r_19 f84r_22 f84r_24 f84r_26 f84r_27 f84r_30 f84r_33 f84v_05 f84v_10 f84v_13
+event-N+mouth	37	f75r_08 f76v_01 f76v_03 f76v_04 f77r_01 f77r_02 f77r_03 f77r_04 f77v_01 f77v_02 f77v_04 f77v_06 f77v_07 f79v_01 f79v_02 f80r_12 f80r_15 f80v_05 f82r_01 f82r_02 f82r_03 f82r_04 f82r_05 f82r_08 f82v_01 f82v_02 f82v_03 f82v_04 f82v_06 f82v_08 f83r_01 f83r_02 f83r_03 f83v_01 f83v_02 f83v_03 f83v_04
+event-N+object-cup	1	f84r_22
+event-N+object-disk	3	f77v_07 f79v_02 f82r_13
+event-N+object-lobed	1	f80r_15
+event-N+object-loop	2	f76v_03 f80r_12
+event-N+object-star	1	f79v_01
+event-N+pose	9	f75r_08 f76v_04 f77r_02 f80r_15 f82r_03 f82v_03 f82v_08 f83r_02 f83v_03
+event-N+reach-B	5	f77v_02 f81r_02 f82v_02 f83v_03 f84r_11
+event-N+reach-L	18	f75r_09 f75v_05 f75v_29 f76v_04 f77r_02 f77v_07 f79r_01 f80r_10 f81r_01 f81r_03 f81v_15 f82r_02 f82r_11 f82r_13 f83v_04 f84r_06 f84r_08 f84r_26
+event-N+reach-R	48	f75r_07 f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f76v_01 f76v_02 f76v_03 f77r_01 f77r_03 f77r_04 f77v_01 f78r_05 f78r_06 f78r_07 f79r_03 f79v_01 f79v_02 f80r_02 f80r_09 f80r_11 f80r_13 f80r_15 f80v_12 f81v_03 f81v_14 f82r_01 f82r_05 f82r_06 f82v_01 f82v_04 f82v_08 f83r_01 f83r_02 f83v_01 f83v_02 f84r_05 f84r_07 f84r_09 f84r_24 f84r_33 f84v_05 f84v_08 f84v_10 f84v_11 f84v_13
+event-N+upright	106	f75r_08 f75r_09 f75r_12 f75r_13 f75r_14 f75v_01 f75v_02 f75v_03 f75v_04 f75v_05 f75v_10 f75v_24 f75v_29 f76v_01 f76v_02 f76v_03 f76v_04 f77r_01 f77r_02 f77r_03 f77r_04 f77v_01 f77v_02 f77v_04 f77v_06 f77v_07 f78r_01 f78r_03 f78r_12 f78v_04 f78v_07 f78v_08 f78v_09 f79r_01 f79r_03 f79v_01 f79v_04 f80r_02 f80r_05 f80r_06 f80r_09 f80r_10 f80r_11 f80r_12 f80r_13 f80r_15 f80v_05 f80v_09 f80v_11 f80v_12 f81r_01 f81r_02 f81r_03 f81r_07 f81r_08 f81r_11 f81r_12 f81v_01 f81v_03 f81v_09 f81v_14 f81v_15 f81v_16 f82r_01 f82r_02 f82r_03 f82r_05 f82r_06 f82r_07 f82r_08 f82r_11 f82r_13 f82v_01 f82v_02 f82v_03 f82v_04 f82v_06 f82v_08 f83r_01 f83r_02 f83r_03 f83v_01 f83v_02 f83v_03 f83v_04 f84r_02 f84r_04 f84r_05 f84r_06 f84r_07 f84r_08 f84r_09 f84r_11 f84r_12 f84r_15 f84r_16 f84r_18 f84r_19 f84r_24 f84r_26 f84r_27 f84r_30 f84v_06 f84v_08 f84v_10 f84v_11
+face-C	4	f76v_05 f77v_02 f80v_01 f83v_03
+face-C+held	1	f80v_01
+face-C+knee	1	f83v_03
+face-C+mouth	3	f77v_02 f80v_01 f83v_03
+face-C+object-spindle	1	f80v_01
+face-C+pose	1	f83v_03
+face-C+reach-B	2	f77v_02 f83v_03
+face-C+reach-R	1	f80v_01
+face-C+upright	3	f77v_02 f80v_01 f83v_03
+face-L	155	f75r_01 f75r_02 f75r_03 f75r_04 f75r_05 f75r_06 f75r_07 f75r_08 f75r_10 f75r_11 f75r_14 f75v_05 f75v_06 f75v_07 f75v_08 f75v_09 f75v_10 f75v_11 f75v_12 f75v_13 f75v_14 f75v_15 f75v_17 f75v_18 f75v_20 f75v_21 f75v_22 f75v_23 f75v_25 f75v_27 f75v_28 f75v_29 f77r_02 f77v_03 f77v_05 f77v_07 f78r_02 f78r_03 f78r_04 f78r_08 f78r_09 f78r_10 f78r_11 f78r_12 f78r_13 f78r_14 f78r_15 f78v_01 f78v_02 f78v_03 f78v_04 f78v_05 f78v_06 f78v_07 f78v_08 f78v_09 f79r_01 f79r_02 f79r_04 f79r_06 f79r_07 f79v_03 f79v_04 f80r_02 f80r_03 f80r_04 f80r_05 f80r_07 f80r_08 f80r_09 f80r_10 f80r_12 f80r_14 f80r_16 f80v_02 f80v_04 f80v_06 f80v_09 f80v_11 f80v_12 f81r_01 f81r_02 f81r_03 f81r_04 f81r_05 f81r_06 f81r_07 f81r_08 f81r_09 f81r_10 f81r_11 f81r_12 f81r_13 f81v_01 f81v_02 f81v_03 f81v_04 f81v_05 f81v_06 f81v_07 f81v_08 f81v_09 f81v_10 f81v_11 f81v_12 f81v_13 f81v_14 f81v_15 f81v_16 f82r_02 f82r_06 f82r_07 f82r_08 f82r_11 f82r_13 f82r_15 f82r_16 f82v_02 f82v_03 f82v_05 f82v_08 f83r_05 f83v_04 f84r_02 f84r_04 f84r_06 f84r_08 f84r_10 f84r_11 f84r_12 f84r_13 f84r_14 f84r_15 f84r_16 f84r_18 f84r_19 f84r_20 f84r_22 f84r_25 f84r_26 f84r_27 f84r_28 f84r_29 f84r_30 f84r_31 f84r_32 f84r_33 f84v_01 f84v_02 f84v_03 f84v_07 f84v_09 f84v_10 f84v_14 f84v_15
+face-L+held	7	f75r_04 f77v_07 f80r_12 f82r_13 f84r_13 f84r_14 f84r_22
+face-L+hip-R	42	f75r_01 f75r_02 f75r_03 f75r_04 f75v_07 f75v_28 f77v_03 f78r_02 f78r_04 f78r_09 f78r_10 f78r_13 f78r_14 f78v_02 f78v_03 f78v_05 f78v_06 f79r_02 f79r_04 f79r_06 f80r_03 f80r_04 f80v_02 f80v_06 f81r_06 f81v_04 f81v_05 f81v_06 f81v_07 f81v_08 f81v_10 f81v_11 f82v_05 f83r_05 f84r_14 f84r_20 f84r_28 f84r_31 f84r_32 f84v_02 f84v_09 f84v_15
+face-L+knee	52	f75r_02 f75r_06 f75r_08 f75r_11 f75v_05 f75v_07 f75v_08 f77r_02 f78r_02 f78r_03 f78r_04 f78r_08 f78r_09 f78r_10 f78r_12 f78r_13 f78r_14 f78r_15 f79r_01 f79r_02 f79r_04 f79r_07 f80r_02 f80r_04 f80r_05 f80r_09 f80r_10 f80v_04 f80v_06 f80v_12 f82r_11 f82v_03 f82v_05 f82v_08 f83r_05 f84r_13 f84r_16 f84r_18 f84r_19 f84r_20 f84r_22 f84r_26 f84r_27 f84r_28 f84r_30 f84r_31 f84r_32 f84r_33 f84v_02 f84v_03 f84v_09 f84v_10
+face-L+mouth	18	f75r_08 f77r_02 f77v_03 f77v_05 f77v_07 f79v_03 f80r_12 f80r_16 f80v_02 f80v_04 f82r_02 f82r_08 f82v_02 f82v_03 f82v_05 f82v_08 f83r_05 f83v_04
+face-L+object-cup	1	f84r_22
+face-L+object-disk	4	f77v_07 f82r_13 f84r_13 f84r_14
+face-L+object-loop	1	f80r_12
+face-L+object-stick	1	f75r_04
+face-L+pose	6	f75r_08 f77r_02 f80v_04 f82v_03 f82v_08 f83r_05
+face-L+reach-B	3	f81r_02 f82v_02 f84r_11
+face-L+reach-L	33	f75v_05 f75v_28 f75v_29 f77r_02 f77v_03 f77v_05 f77v_07 f78r_02 f78r_04 f78v_01 f79r_01 f79r_02 f79r_04 f79v_03 f80r_10 f80r_16 f80v_02 f80v_04 f80v_06 f81r_01 f81r_03 f81r_09 f81r_10 f81v_15 f82r_02 f82r_11 f82r_13 f83v_04 f84r_06 f84r_08 f84r_26 f84r_31 f84v_09
+face-L+reach-R	11	f75r_07 f80r_02 f80r_09 f80v_12 f81v_03 f81v_14 f82r_06 f82v_08 f84r_10 f84r_33 f84v_10
+face-L+upright	139	f75r_01 f75r_02 f75r_03 f75r_04 f75r_05 f75r_06 f75r_08 f75r_10 f75r_11 f75r_14 f75v_05 f75v_06 f75v_07 f75v_08 f75v_09 f75v_10 f75v_11 f75v_12 f75v_13 f75v_14 f75v_15 f75v_17 f75v_18 f75v_25 f75v_27 f75v_28 f75v_29 f77r_02 f77v_03 f77v_05 f77v_07 f78r_02 f78r_03 f78r_04 f78r_08 f78r_09 f78r_10 f78r_11 f78r_12 f78r_13 f78r_15 f78v_01 f78v_02 f78v_03 f78v_04 f78v_05 f78v_06 f78v_07 f78v_08 f78v_09 f79r_01 f79r_02 f79r_04 f79r_06 f79r_07 f79v_03 f79v_04 f80r_02 f80r_03 f80r_04 f80r_05 f80r_07 f80r_08 f80r_09 f80r_10 f80r_12 f80r_14 f80r_16 f80v_02 f80v_04 f80v_06 f80v_09 f80v_11 f80v_12 f81r_01 f81r_02 f81r_03 f81r_04 f81r_05 f81r_06 f81r_07 f81r_08 f81r_09 f81r_10 f81r_11 f81r_12 f81r_13 f81v_01 f81v_02 f81v_03 f81v_04 f81v_05 f81v_06 f81v_07 f81v_08 f81v_09 f81v_10 f81v_11 f81v_12 f81v_13 f81v_14 f81v_15 f81v_16 f82r_02 f82r_06 f82r_07 f82r_08 f82r_11 f82r_13 f82v_02 f82v_03 f82v_05 f82v_08 f83r_05 f83v_04 f84r_02 f84r_04 f84r_06 f84r_08 f84r_10 f84r_11 f84r_12 f84r_13 f84r_15 f84r_16 f84r_18 f84r_19 f84r_20 f84r_25 f84r_26 f84r_27 f84r_28 f84r_29 f84r_30 f84r_31 f84r_32 f84v_09 f84v_10 f84v_15
+face-R	68	f75r_09 f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f75v_19 f75v_24 f75v_26 f76v_01 f76v_02 f76v_03 f76v_04 f77r_01 f77r_03 f77r_04 f77v_01 f77v_04 f77v_06 f78r_01 f78r_05 f78r_06 f78r_07 f79r_03 f79r_05 f79v_01 f79v_02 f80r_01 f80r_06 f80r_11 f80r_13 f80r_15 f80v_03 f80v_05 f80v_07 f80v_10 f82r_01 f82r_03 f82r_05 f82r_09 f82r_12 f82r_14 f82v_01 f82v_04 f82v_06 f82v_07 f83r_01 f83r_02 f83r_03 f83r_04 f83v_01 f83v_02 f84r_01 f84r_03 f84r_05 f84r_07 f84r_09 f84r_17 f84r_21 f84r_24 f84v_04 f84v_05 f84v_06 f84v_08 f84v_11 f84v_12 f84v_13
+face-R+held	5	f76v_03 f79v_01 f79v_02 f80r_15 f80v_03
+face-R+hip-L	3	f80v_03 f82r_09 f83r_04
+face-R+knee	23	f75r_09 f75r_13 f75v_04 f76v_02 f76v_04 f77v_01 f78r_01 f79r_03 f79r_05 f79v_02 f80r_01 f80r_06 f80r_13 f80r_15 f80v_03 f82r_03 f82r_05 f82v_04 f83r_02 f84r_24 f84v_04 f84v_05 f84v_13
+face-R+mouth	26	f76v_01 f76v_03 f76v_04 f77r_01 f77r_03 f77r_04 f77v_01 f77v_04 f77v_06 f79v_01 f79v_02 f80r_15 f80v_03 f80v_05 f82r_01 f82r_03 f82r_05 f82v_01 f82v_04 f82v_06 f83r_01 f83r_02 f83r_03 f83r_04 f83v_01 f83v_02
+face-R+object-disk	1	f79v_02
+face-R+object-lobed	1	f80r_15
+face-R+object-loop	1	f76v_03
+face-R+object-star	2	f79v_01 f80v_03
+face-R+pose	5	f76v_04 f80r_15 f80v_03 f82r_03 f83r_02
+face-R+reach-L	2	f75r_09 f76v_04
+face-R+reach-R	41	f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f76v_01 f76v_02 f76v_03 f77r_01 f77r_03 f77r_04 f77v_01 f78r_05 f78r_06 f78r_07 f79r_03 f79v_01 f79v_02 f80r_11 f80r_13 f80r_15 f80v_03 f82r_01 f82r_05 f82r_09 f82v_01 f82v_04 f83r_01 f83r_02 f83r_04 f83v_01 f83v_02 f84r_05 f84r_07 f84r_09 f84r_24 f84v_05 f84v_08 f84v_11 f84v_13
+face-R+upright	53	f75r_09 f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f75v_24 f75v_26 f76v_01 f76v_02 f76v_03 f76v_04 f77r_01 f77r_03 f77r_04 f77v_01 f77v_04 f77v_06 f78r_01 f79r_03 f79r_05 f79v_01 f80r_01 f80r_06 f80r_11 f80r_13 f80r_15 f80v_03 f80v_05 f82r_01 f82r_03 f82r_05 f82r_09 f82v_01 f82v_04 f82v_06 f82v_07 f83r_01 f83r_02 f83r_03 f83r_04 f83v_01 f83v_02 f84r_01 f84r_03 f84r_05 f84r_07 f84r_09 f84r_24 f84v_06 f84v_08 f84v_11
+held	13	f75r_04 f76v_03 f77v_07 f79v_01 f79v_02 f80r_12 f80r_15 f80v_01 f80v_03 f82r_13 f84r_13 f84r_14 f84r_22
+held+hip-L	1	f80v_03
+held+hip-R	2	f75r_04 f84r_14
+held+knee	5	f79v_02 f80r_15 f80v_03 f84r_13 f84r_22
+held+mouth	8	f76v_03 f77v_07 f79v_01 f79v_02 f80r_12 f80r_15 f80v_01 f80v_03
+held+object-cup	1	f84r_22
+held+object-disk	5	f77v_07 f79v_02 f82r_13 f84r_13 f84r_14
+held+object-lobed	1	f80r_15
+held+object-loop	2	f76v_03 f80r_12
+held+object-spindle	1	f80v_01
+held+object-star	2	f79v_01 f80v_03
+held+object-stick	1	f75r_04
+held+pose	2	f80r_15 f80v_03
+held+reach-L	2	f77v_07 f82r_13
+held+reach-R	6	f76v_03 f79v_01 f79v_02 f80r_15 f80v_01 f80v_03
+held+upright	10	f75r_04 f76v_03 f77v_07 f79v_01 f80r_12 f80r_15 f80v_01 f80v_03 f82r_13 f84r_13
+hip-L	3	f80v_03 f82r_09 f83r_04
+hip-L+knee	1	f80v_03
+hip-L+mouth	2	f80v_03 f83r_04
+hip-L+object-star	1	f80v_03
+hip-L+pose	1	f80v_03
+hip-L+reach-R	3	f80v_03 f82r_09 f83r_04
+hip-L+upright	3	f80v_03 f82r_09 f83r_04
+hip-R	42	f75r_01 f75r_02 f75r_03 f75r_04 f75v_07 f75v_28 f77v_03 f78r_02 f78r_04 f78r_09 f78r_10 f78r_13 f78r_14 f78v_02 f78v_03 f78v_05 f78v_06 f79r_02 f79r_04 f79r_06 f80r_03 f80r_04 f80v_02 f80v_06 f81r_06 f81v_04 f81v_05 f81v_06 f81v_07 f81v_08 f81v_10 f81v_11 f82v_05 f83r_05 f84r_14 f84r_20 f84r_28 f84r_31 f84r_32 f84v_02 f84v_09 f84v_15
+hip-R+knee	20	f75r_02 f75v_07 f78r_02 f78r_04 f78r_09 f78r_10 f78r_13 f78r_14 f79r_02 f79r_04 f80r_04 f80v_06 f82v_05 f83r_05 f84r_20 f84r_28 f84r_31 f84r_32 f84v_02 f84v_09
+hip-R+mouth	4	f77v_03 f80v_02 f82v_05 f83r_05
+hip-R+object-disk	1	f84r_14
+hip-R+object-stick	1	f75r_04
+hip-R+pose	1	f83r_05
+hip-R+reach-L	10	f75v_28 f77v_03 f78r_02 f78r_04 f79r_02 f79r_04 f80v_02 f80v_06 f84r_31 f84v_09
+hip-R+upright	39	f75r_01 f75r_02 f75r_03 f75r_04 f75v_07 f75v_28 f77v_03 f78r_02 f78r_04 f78r_09 f78r_10 f78r_13 f78v_02 f78v_03 f78v_05 f78v_06 f79r_02 f79r_04 f79r_06 f80r_03 f80r_04 f80v_02 f80v_06 f81r_06 f81v_04 f81v_05 f81v_06 f81v_07 f81v_08 f81v_10 f81v_11 f82v_05 f83r_05 f84r_20 f84r_28 f84r_31 f84r_32 f84v_09 f84v_15
+knee	76	f75r_02 f75r_06 f75r_08 f75r_09 f75r_11 f75r_13 f75v_04 f75v_05 f75v_07 f75v_08 f76v_02 f76v_04 f77r_02 f77v_01 f78r_01 f78r_02 f78r_03 f78r_04 f78r_08 f78r_09 f78r_10 f78r_12 f78r_13 f78r_14 f78r_15 f79r_01 f79r_02 f79r_03 f79r_04 f79r_05 f79r_07 f79v_02 f80r_01 f80r_02 f80r_04 f80r_05 f80r_06 f80r_09 f80r_10 f80r_13 f80r_15 f80v_03 f80v_04 f80v_06 f80v_12 f82r_03 f82r_05 f82r_11 f82v_03 f82v_04 f82v_05 f82v_08 f83r_02 f83r_05 f83v_03 f84r_13 f84r_16 f84r_18 f84r_19 f84r_20 f84r_22 f84r_24 f84r_26 f84r_27 f84r_28 f84r_30 f84r_31 f84r_32 f84r_33 f84v_02 f84v_03 f84v_04 f84v_05 f84v_09 f84v_10 f84v_13
+knee+mouth	17	f75r_08 f76v_04 f77r_02 f77v_01 f79v_02 f80r_15 f80v_03 f80v_04 f82r_03 f82r_05 f82v_03 f82v_04 f82v_05 f82v_08 f83r_02 f83r_05 f83v_03
+knee+object-cup	1	f84r_22
+knee+object-disk	2	f79v_02 f84r_13
+knee+object-lobed	1	f80r_15
+knee+object-star	1	f80v_03
+knee+pose	12	f75r_08 f76v_04 f77r_02 f80r_15 f80v_03 f80v_04 f82r_03 f82v_03 f82v_08 f83r_02 f83r_05 f83v_03
+knee+reach-B	1	f83v_03
+knee+reach-L	16	f75r_09 f75v_05 f76v_04 f77r_02 f78r_02 f78r_04 f79r_01 f79r_02 f79r_04 f80r_10 f80v_04 f80v_06 f82r_11 f84r_26 f84r_31 f84v_09
+knee+reach-R	21	f75r_13 f75v_04 f76v_02 f77v_01 f79r_03 f79v_02 f80r_02 f80r_09 f80r_13 f80r_15 f80v_03 f80v_12 f82r_05 f82v_04 f82v_08 f83r_02 f84r_24 f84r_33 f84v_05 f84v_10 f84v_13
+knee+upright	67	f75r_02 f75r_06 f75r_08 f75r_09 f75r_11 f75r_13 f75v_04 f75v_05 f75v_07 f75v_08 f76v_02 f76v_04 f77r_02 f77v_01 f78r_01 f78r_02 f78r_03 f78r_04 f78r_08 f78r_09 f78r_10 f78r_12 f78r_13 f78r_15 f79r_01 f79r_02 f79r_03 f79r_04 f79r_05 f79r_07 f80r_01 f80r_02 f80r_04 f80r_05 f80r_06 f80r_09 f80r_10 f80r_13 f80r_15 f80v_03 f80v_04 f80v_06 f80v_12 f82r_03 f82r_05 f82r_11 f82v_03 f82v_04 f82v_05 f82v_08 f83r_02 f83r_05 f83v_03 f84r_13 f84r_16 f84r_18 f84r_19 f84r_20 f84r_24 f84r_26 f84r_27 f84r_28 f84r_30 f84r_31 f84r_32 f84v_09 f84v_10
+mouth	48	f75r_08 f76v_01 f76v_03 f76v_04 f77r_01 f77r_02 f77r_03 f77r_04 f77v_01 f77v_02 f77v_03 f77v_04 f77v_05 f77v_06 f77v_07 f79v_01 f79v_02 f79v_03 f80r_12 f80r_15 f80r_16 f80v_01 f80v_02 f80v_03 f80v_04 f80v_05 f82r_01 f82r_02 f82r_03 f82r_04 f82r_05 f82r_08 f82v_01 f82v_02 f82v_03 f82v_04 f82v_05 f82v_06 f82v_08 f83r_01 f83r_02 f83r_03 f83r_04 f83r_05 f83v_01 f83v_02 f83v_03 f83v_04
+mouth+object-disk	2	f77v_07 f79v_02
+mouth+object-lobed	1	f80r_15
+mouth+object-loop	2	f76v_03 f80r_12
+mouth+object-spindle	1	f80v_01
+mouth+object-star	2	f79v_01 f80v_03
+mouth+pose	12	f75r_08 f76v_04 f77r_02 f80r_15 f80v_03 f80v_04 f82r_03 f82v_03 f82v_08 f83r_02 f83r_05 f83v_03
+mouth+reach-B	3	f77v_02 f82v_02 f83v_03
+mouth+reach-L	11	f76v_04 f77r_02 f77v_03 f77v_05 f77v_07 f79v_03 f80r_16 f80v_02 f80v_04 f82r_02 f83v_04
+mouth+reach-R	21	f76v_01 f76v_03 f77r_01 f77r_03 f77r_04 f77v_01 f79v_01 f79v_02 f80r_15 f80v_01 f80v_03 f82r_01 f82r_05 f82v_01 f82v_04 f82v_08 f83r_01 f83r_02 f83r_04 f83v_01 f83v_02
+mouth+upright	46	f75r_08 f76v_01 f76v_03 f76v_04 f77r_01 f77r_02 f77r_03 f77r_04 f77v_01 f77v_02 f77v_03 f77v_04 f77v_05 f77v_06 f77v_07 f79v_01 f79v_03 f80r_12 f80r_15 f80r_16 f80v_01 f80v_02 f80v_03 f80v_04 f80v_05 f82r_01 f82r_02 f82r_03 f82r_05 f82r_08 f82v_01 f82v_02 f82v_03 f82v_04 f82v_05 f82v_06 f82v_08 f83r_01 f83r_02 f83r_03 f83r_04 f83r_05 f83v_01 f83v_02 f83v_03 f83v_04
+object-cup	1	f84r_22
+object-disk	5	f77v_07 f79v_02 f82r_13 f84r_13 f84r_14
+object-disk+reach-L	2	f77v_07 f82r_13
+object-disk+reach-R	1	f79v_02
+object-disk+upright	3	f77v_07 f82r_13 f84r_13
+object-lobed	1	f80r_15
+object-lobed+pose	1	f80r_15
+object-lobed+reach-R	1	f80r_15
+object-lobed+upright	1	f80r_15
+object-loop	2	f76v_03 f80r_12
+object-loop+reach-R	1	f76v_03
+object-loop+upright	2	f76v_03 f80r_12
+object-spindle	1	f80v_01
+object-spindle+reach-R	1	f80v_01
+object-spindle+upright	1	f80v_01
+object-star	2	f79v_01 f80v_03
+object-star+pose	1	f80v_03
+object-star+reach-R	2	f79v_01 f80v_03
+object-star+upright	2	f79v_01 f80v_03
+object-stick	1	f75r_04
+object-stick+upright	1	f75r_04
+pose	12	f75r_08 f76v_04 f77r_02 f80r_15 f80v_03 f80v_04 f82r_03 f82v_03 f82v_08 f83r_02 f83r_05 f83v_03
+pose+reach-B	1	f83v_03
+pose+reach-L	3	f76v_04 f77r_02 f80v_04
+pose+reach-R	4	f80r_15 f80v_03 f82v_08 f83r_02
+pose+upright	12	f75r_08 f76v_04 f77r_02 f80r_15 f80v_03 f80v_04 f82r_03 f82v_03 f82v_08 f83r_02 f83r_05 f83v_03
+reach-B	5	f77v_02 f81r_02 f82v_02 f83v_03 f84r_11
+reach-B+upright	5	f77v_02 f81r_02 f82v_02 f83v_03 f84r_11
+reach-L	35	f75r_09 f75v_05 f75v_28 f75v_29 f76v_04 f77r_02 f77v_03 f77v_05 f77v_07 f78r_02 f78r_04 f78v_01 f79r_01 f79r_02 f79r_04 f79v_03 f80r_10 f80r_16 f80v_02 f80v_04 f80v_06 f81r_01 f81r_03 f81r_09 f81r_10 f81v_15 f82r_02 f82r_11 f82r_13 f83v_04 f84r_06 f84r_08 f84r_26 f84r_31 f84v_09
+reach-L+upright	35	f75r_09 f75v_05 f75v_28 f75v_29 f76v_04 f77r_02 f77v_03 f77v_05 f77v_07 f78r_02 f78r_04 f78v_01 f79r_01 f79r_02 f79r_04 f79v_03 f80r_10 f80r_16 f80v_02 f80v_04 f80v_06 f81r_01 f81r_03 f81r_09 f81r_10 f81v_15 f82r_02 f82r_11 f82r_13 f83v_04 f84r_06 f84r_08 f84r_26 f84r_31 f84v_09
+reach-R	53	f75r_07 f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f76v_01 f76v_02 f76v_03 f77r_01 f77r_03 f77r_04 f77v_01 f78r_05 f78r_06 f78r_07 f79r_03 f79v_01 f79v_02 f80r_02 f80r_09 f80r_11 f80r_13 f80r_15 f80v_01 f80v_03 f80v_12 f81v_03 f81v_14 f82r_01 f82r_05 f82r_06 f82r_09 f82v_01 f82v_04 f82v_08 f83r_01 f83r_02 f83r_04 f83v_01 f83v_02 f84r_05 f84r_07 f84r_09 f84r_10 f84r_24 f84r_33 f84v_05 f84v_08 f84v_10 f84v_11 f84v_13
+reach-R+upright	45	f75r_12 f75r_13 f75v_01 f75v_02 f75v_03 f75v_04 f76v_01 f76v_02 f76v_03 f77r_01 f77r_03 f77r_04 f77v_01 f79r_03 f79v_01 f80r_02 f80r_09 f80r_11 f80r_13 f80r_15 f80v_01 f80v_03 f80v_12 f81v_03 f81v_14 f82r_01 f82r_05 f82r_06 f82r_09 f82v_01 f82v_04 f82v_08 f83r_01 f83r_02 f83r_04 f83v_01 f83v_02 f84r_05 f84r_07 f84r_09 f84r_10 f84r_24 f84v_08 f84v_10 f84v_11
+upright	196	f75r_01 f75r_02 f75r_03 f75r_04 f75r_05 f75r_06 f75r_08 f75r_09 f75r_10 f75r_11 f75r_12 f75r_13 f75r_14 f75v_01 f75v_02 f75v_03 f75v_04 f75v_05 f75v_06 f75v_07 f75v_08 f75v_09 f75v_10 f75v_11 f75v_12 f75v_13 f75v_14 f75v_15 f75v_16 f75v_17 f75v_18 f75v_24 f75v_25 f75v_26 f75v_27 f75v_28 f75v_29 f76v_01 f76v_02 f76v_03 f76v_04 f77r_01 f77r_02 f77r_03 f77r_04 f77v_01 f77v_02 f77v_03 f77v_04 f77v_05 f77v_06 f77v_07 f78r_01 f78r_02 f78r_03 f78r_04 f78r_08 f78r_09 f78r_10 f78r_11 f78r_12 f78r_13 f78r_15 f78v_01 f78v_02 f78v_03 f78v_04 f78v_05 f78v_06 f78v_07 f78v_08 f78v_09 f79r_01 f79r_02 f79r_03 f79r_04 f79r_05 f79r_06 f79r_07 f79v_01 f79v_03 f79v_04 f80r_01 f80r_02 f80r_03 f80r_04 f80r_05 f80r_06 f80r_07 f80r_08 f80r_09 f80r_10 f80r_11 f80r_12 f80r_13 f80r_14 f80r_15 f80r_16 f80v_01 f80v_02 f80v_03 f80v_04 f80v_05 f80v_06 f80v_09 f80v_11 f80v_12 f81r_01 f81r_02 f81r_03 f81r_04 f81r_05 f81r_06 f81r_07 f81r_08 f81r_09 f81r_10 f81r_11 f81r_12 f81r_13 f81v_01 f81v_02 f81v_03 f81v_04 f81v_05 f81v_06 f81v_07 f81v_08 f81v_09 f81v_10 f81v_11 f81v_12 f81v_13 f81v_14 f81v_15 f81v_16 f82r_01 f82r_02 f82r_03 f82r_05 f82r_06 f82r_07 f82r_08 f82r_09 f82r_11 f82r_13 f82v_01 f82v_02 f82v_03 f82v_04 f82v_05 f82v_06 f82v_07 f82v_08 f83r_01 f83r_02 f83r_03 f83r_04 f83r_05 f83v_01 f83v_02 f83v_03 f83v_04 f84r_01 f84r_02 f84r_03 f84r_04 f84r_05 f84r_06 f84r_07 f84r_08 f84r_09 f84r_10 f84r_11 f84r_12 f84r_13 f84r_15 f84r_16 f84r_18 f84r_19 f84r_20 f84r_24 f84r_25 f84r_26 f84r_27 f84r_28 f84r_29 f84r_30 f84r_31 f84r_32 f84v_06 f84v_08 f84v_09 f84v_10 f84v_11 f84v_15

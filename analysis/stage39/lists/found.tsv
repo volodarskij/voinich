@@ -1,0 +1,25 @@
+id	subset	a	b	n	pattern	p	l	i	w
+ZL	M	dain	qokaiin	3	* chedy qokeedy	f83r	27	1	dain
+ZL	M	dain	qokaiin	3	* chedy qokeedy	f83r	6	5	qokaiin
+ZL	outside	dain	qokaiin	3	* chey qokeedy	f108r	20	1	dain
+ZL	outside	dain	qokaiin	3	* chey qokeedy	f105r	8	5	qokaiin
+IT	M	dain	qokaiin	3	* chedy qokeedy	f83r	27	1	dain
+IT	M	dain	qokaiin	3	* chedy qokeedy	f83r	6	5	qokaiin
+IT	outside	dain	qokaiin	3	* chey qokeedy	f108r	20	1	dain
+IT	outside	dain	qokaiin	3	* chey qokeedy	f105r	8	5	qokaiin
+IT	outside	dain	qokaiin	3	* al al	f108v	36	9	dain
+IT	outside	dain	qokaiin	3	* al al	f106v	43	6	qokaiin
+K1+So1	known	zcwei	ij	3	* oder iij	k1_018v	N013	4	zcwei
+K1+So1	known	zcwei	ij	3	* oder iij	so1_011v	N022	4	ij
+K1+So1	known	zcwei	ij	3	* oder iij	so1_018v	N008	5	ij
+K1+So1	known	zcwei	ij	3	* ader iij	k1_029r	N009	1	zcwei
+K1+So1	known	zcwei	ij	3	* ader iij	k1_023r	N030	3	ij
+K1+So1	known	zwenn	ij	3	ye * oder	so1_018r	N011	2	zwenn
+K1+So1	known	zwenn	ij	3	ye * oder	so1_011v	N022	4	ij
+K1+So1	known	zwenn	ij	3	ye * oder	so1_018v	N008	5	ij
+K1+So1	known	zwenn	ij	3	* oder iij	so1_018r	N011	2	zwenn
+K1+So1	known	zwenn	ij	3	* oder iij	so1_011v	N022	4	ij
+K1+So1	known	zwenn	ij	3	* oder iij	so1_018v	N008	5	ij
+K1+So1	known	zwenn	ij	4	ye * oder iij	so1_018r	N011	2	zwenn
+K1+So1	known	zwenn	ij	4	ye * oder iij	so1_011v	N022	4	ij
+K1+So1	known	zwenn	ij	4	ye * oder iij	so1_018v	N008	5	ij

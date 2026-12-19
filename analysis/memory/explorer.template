@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Войнич · Память страницы</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#242b28;background:#f5f3ed;font:16px/1.5 system-ui,sans-serif}
+main{width:min(920px,94%);margin:32px auto}h1{font:normal clamp(32px,5vw,52px)/1.13 Georgia,serif;letter-spacing:-1px;margin:6px 0 12px}
+h2{font-size:17px;font-weight:600;margin:0 0 12px}p{margin:6px 0}
+.note,small{font-size:14px;color:#535d58}.mark{font-size:12px;color:#286754;letter-spacing:2px;text-transform:uppercase;font-weight:650}
+.controls,nav{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 12px}
+.controls label{display:grid;flex:1;gap:4px;font-size:13px;color:#535d58;min-width:105px}
+select,button{background:#fffcf6;color:#242b28;padding:8px 11px;font:inherit;border:1px solid #c8c8bc;border-radius:7px;min-height:42px}
+select{font-size:16px;width:100%}button{cursor:pointer}button:hover{background:#e5eee7}button:focus-visible,select:focus-visible{outline:3px solid #338476}
+.panel{padding:clamp(12px,3vw,26px);border:1px solid #dfded4;border-radius:12px;background:#fffefa;margin-top:14px}
+.context{font:clamp(19px,3vw,24px)/1.7 Georgia,serif;margin:12px 0 20px;overflow-wrap:anywhere}
+mark{background:#f4e3b4;padding:3px 4px;color:#543f15;border-radius:4px}nav{align-items:center;margin-top:12px;gap:7px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+#result{color:#1c624f;font-weight:600;font-size:17px}#result.error{color:#95452e}
+.plot{display:grid;gap:12px;margin-top:18px}.row{display:grid;grid-template-columns:125px 1fr 1fr;gap:12px;align-items:center}
+.word{font:19px Georgia,serif;overflow-wrap:anywhere}.sub{color:#62655e;font-size:13px}.cell{display:flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
+.track{width:100%;height:13px;background:#f2f1e9;border-radius:4px;overflow:hidden}.track b{display:block;height:100%;background:#a29d88}
+.cell:last-child b{background:#26715e}.cell span{min-width:54px;text-align:right;font-size:14px}
+table{width:100%;font-size:14px;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:8px 0;border-bottom:1px solid #eae8df}
+th{font-size:13px;color:#535d58;font-weight:500}th:first-child,td:first-child{text-align:left}
+label{cursor:pointer}details{margin:18px 0;color:#525c56;font-size:14px}summary{cursor:pointer;font-weight:600}input{accent-color:#216b56}
+@media(max-width:600px){main{margin:18px auto}.controls{display:grid;grid-template-columns:1fr 1fr}.row{grid-template-columns:minmax(65px,1fr) 1.4fr 1.4fr;gap:6px}.cell{display:grid;gap:0;justify-items:start}.track{height:8px}.cell span{min-width:auto}.word{font-size:16px}nav button{font-size:14px}td{word-break:break-word}}
+@media(max-width:390px){select{padding:7px 4px;font-size:14px}th{font-size:12px}th+th,td+td{padding-left:6px}th{overflow-wrap:anywhere}td:first-child{width:24%}}
+</style></head>
+<body><main>
+<div class="mark">MS 408 · Войнич</div>
+<h1>Память страницы</h1>
+<p>Как меняется прогноз, если учесть, какие варианты встречались чаще ожидаемого?</p>
+<div class="controls">
+<label>Транскрипция<select id="edition"><option>ZL</option><option>IT</option></select></label>
+<label>Задача<select id="task"><option value="1">Начало слова</option><option value="0">Знак k или t</option></select></label>
+<label>Страница<select id="page"></select></label>
+<label>Строка и место<select id="location"></select></label>
+</div>
+<nav><button id="prev" aria-label="Предыдущее место">←</button><button id="next" aria-label="Следующее место">→</button><button id="win">Поправка помогла</button><button id="lose">Поправка помешала</button></nav>
+<section class="panel">
+<div class="head"><div class="mark" id="position"></div><small id="sample"></small></div>
+<div class="context" id="context"></div>
+<div id="result" aria-live="polite"></div>
+<p class="note" id="answer"></p>
+<div class="plot" id="plot"></div>
+<div style="margin-top:22px"><label><input id="distant" type="checkbox"> Убрать из поправки текущую строку и близкие формы</label></div>
+</section>
+<section class="panel" id="counts">
+<h2>Что встретилось раньше на странице</h2>
+<table><thead><tr><th>Вариант</th><th>Было</th><th>Прогноз</th><th>Множитель</th></tr></thead><tbody id="evidence"></tbody></table>
+<p class="note">В столбце «Прогноз» указана сумма вероятностей, которые модель давала этому варианту раньше. Множитель равен (4 + было) / (4 + прогноз). После умножения вероятности снова приводятся к сумме 100%.</p>
+</section>
+<details><summary>Как читать результат</summary>
+<p>Оба прогноза получены для тетради, исключённой из обучения модели. Исходный прогноз берётся из предыдущего опыта с четырьмя модулями и сводкой страницы. Поправка учитывает только предыдущие решения той же задачи. Она не исправляет оригинал.</p>
+<p>Для начала слова возможны четыре варианта перед k или t — пропуск, o, y и qo. При исключении близких форм отбрасываются шаблоны с той же видимой частью или отличием на одну правку. Сама исходная модель сохраняет свой контекст.</p>
+<p>Спорные пробелы разделяют слова. Многоточие заменяет неуверенное чтение. Слова справа от пропуска показаны для ориентира. Модель их не видит. Чтение сверяется с транскрипцией, оно может быть спорным.</p>
+<p>Yale University, Beinecke MS 408. ZL — René Zandbergen и Gabriel Landini. IT — Takeshi Takahashi. Координаты для предыдущей модели — Simone Systems Research, Voynich Explorer, по данным Ryan Allen, Voynich glyph map, ryanallen.com/voynich (CC BY 4.0). Все вычисления выполнены заранее.</p>
+</details>
+</main><script>
+const all=DATA_REPLACE
+const el=id=>document.getElementById(id)
+const data=()=>all[el('edition').value],pages=()=>data().tasks[+el('task').value]
+const list=()=>pages()[el('page').value],current=()=>list()[el('location').selectedIndex]
+function choices(id,items){el(id).replaceChildren(...items.map(([a,b])=>new Option(b,a)))}
+function setPages(){choices('page',Object.keys(pages()).map(k=>[k,k]));setTargets()}
+function setTargets(){choices('location',list().map(r=>[r[0],r[0].split('.').slice(1).join(' · ')]));render()}
+const pct=v=>(v*100).toFixed(1).replace('.',',')+'%'
+const nums=v=>v.toFixed(2).replace('.',',')
+function render(){
+ const row=current()
+ const [id,mask,real,before,after,far,obs,exp,orig,adj,omit]=row
+ const distant=el('distant').checked, final=distant?far:after, probs=distant?omit:adj
+ const [pg,ln,w]=id.split('.'),target=+w.slice(1)-1
+ el('position').textContent=pg+' · строка '+ln+' · слово '+(target+1)
+ el('sample').textContent='Задание '+(el('location').selectedIndex+1)+' из '+list().length+' на странице'
+ const context=el('context');context.replaceChildren()
+ data().lines[pg+'.'+ln].forEach((word,i)=>{const entry=document.createElement(i===target?'mark':'span');entry.textContent=i===target?mask.replace('*','?'):word;context.append(entry,' ')})
+ el('result').textContent=before+' → '+final+(final===real?' · совпало':' · ошибка')
+ el('result').classList.toggle('error',real!==final)
+ el('answer').textContent='В '+el('edition').value+' записано '+real+'.'
+ const opts=+el('task').value?['','o','y','qo']:['k','t']
+ const plot=el('plot')
+ plot.innerHTML='<div class="row sub"><span>Чтение</span><span>До поправки</span><span>С поправкой</span></div>'
+ el('counts').hidden=distant;el('evidence').replaceChildren()
+ for(let i=0;i<opts.length;i++){
+   const word=mask.replace('*',opts[i])
+   const block=document.createElement('div')
+   block.className='row'
+   const label=document.createElement('span');label.className='word';label.textContent=word;block.append(label)
+   for(const v of [orig[i],probs[i]]){
+     const bar=document.createElement('div');bar.className='cell'
+     bar.innerHTML='<div class="track"><b style="width:'+100*v+'%"></b></div><span>'+pct(v)+'</span>'
+     block.append(bar)
+   }
+   plot.append(block)
+   const tr=el('evidence').insertRow()
+   for(const x of [opts[i]||'без начала',obs[i],nums(exp[i]),'× '+nums((4+obs[i])/(4+exp[i]))])tr.insertCell().textContent=x
+ }
+}
+function go(num){
+ const flat=Object.values(pages()).flat(),start=flat.indexOf(current()),picked=el('distant').checked?5:4
+ for(let k=1;k<=flat.length;k++){
+   let row=flat[(start+k*Math.sign(num)+flat.length)%flat.length]
+   if(Math.abs(num)===1 || (num===2 && row[2]!==row[3] && row[2]===row[picked]) || (num===3 && row[2]===row[3] && row[2]!==row[picked])){
+     el('page').value=row[0].split('.')[0];setTargets();el('location').value=row[0];render();return
+   }
+ }
+}
+for(const id of ['edition','task'])el(id).onchange=setPages
+el('page').onchange=setTargets;el('location').onchange=render;el('distant').onchange=render
+el('prev').onclick=()=>go(-1);el('next').onclick=()=>go(1);el('win').onclick=()=>go(2);el('lose').onclick=()=>go(3)
+setPages();el('location').value='f1r.3.w4';render()
+</script></body></html>

@@ -1,0 +1,61 @@
+group	h	pos	N	mid	n_all10	n_four10	better_avg	better_max
+kt	ALL	all	1334	0.50329	2	4	2	2
+kt	ALL	first	31	0.48788	1	1	1	1
+kt	ALL	start	245	0.51106	0	1	0	0
+kt	ALL	other	1058	0.50176	1	2	1	1
+kt	1	all	210	0.49689	0	0	0	0
+kt	1	first	8	0.56633	0	0	0	0
+kt	1	start	14	0.63936	0	0	0	0
+kt	1	other	188	0.48501	0	0	0	0
+kt	2	all	305	0.51857	1	1	1	1
+kt	2	first	6	0.23074	1	1	1	1
+kt	2	start	28	0.46962	0	0	0	0
+kt	2	other	271	0.52429	0	0	0	0
+kt	3	all	803	0.50191	1	3	1	1
+kt	3	first	14	0.51964	0	0	0	0
+kt	3	start	202	0.51068	0	1	0	0
+kt	3	other	587	0.49942	1	2	1	1
+kt	4	all	16	0.48208	0	0	0	0
+kt	4	first	3	0.46126	0	0	0	0
+kt	4	start	1	0.32175	0	0	0	0
+kt	4	other	12	0.49131	0	0	0	0
+short	ALL	all	3398	0.5044	0	41	270	418
+short	ALL	first	173	0.50293	0	4	20	20
+short	ALL	start	453	0.5091	0	14	29	25
+short	ALL	other	2772	0.50385	0	23	221	373
+short	1	all	1309	0.50591	0	6	116	206
+short	1	first	104	0.52121	0	0	10	7
+short	1	start	101	0.51916	0	1	6	9
+short	1	other	1104	0.50211	0	5	100	190
+short	2	all	866	0.50523	0	4	75	122
+short	2	first	31	0.42769	0	1	7	10
+short	2	start	79	0.51703	0	0	6	7
+short	2	other	756	0.50606	0	3	62	105
+short	3	all	1169	0.5034	0	31	76	78
+short	3	first	30	0.47436	0	3	3	1
+short	3	start	263	0.50018	0	13	17	8
+short	3	other	876	0.50444	0	15	56	69
+short	4	all	54	0.50396	0	0	3	12
+short	4	first	8	0.51946	0	0	0	2
+short	4	start	10	0.50582	0	0	0	1
+short	4	other	36	0.49937	0	0	3	9
+n	ALL	all	2516	0.50615	50	0		
+n	ALL	first	113	0.54372	2	0		
+n	ALL	start	318	0.48082	11	0		
+n	ALL	other	2085	0.50966	37	0		
+n	1	all	890	0.50532	7	0		
+n	1	first	70	0.58636	1	0		
+n	1	start	66	0.57067	0	0		
+n	1	other	754	0.49123	6	0		
+n	2	all	609	0.51177	20	0		
+n	2	first	15	0.45098	0	0		
+n	2	start	37	0.49699	0	0		
+n	2	other	557	0.51786	20	0		
+n	3	all	984	0.50236	21	0		
+n	3	first	24	0.36671	1	0		
+n	3	start	209	0.4476	10	0		
+n	3	other	751	0.5198	10	0		
+n	4	all	33	0.5	2	0		
+n	4	first	4	0.45625	0	0		
+n	4	start	6	0.4875	1	0		
+n	4	other	23	0.5	1	0		

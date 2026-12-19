@@ -1,0 +1,19 @@
+fit {'firstLR': 0.83728, 'firstRL': 0.841, 'lastLR': 0.89291, 'lastRL': 0.9068}
+ZL firstLR
+O n=16 exact=0 meanError=0.8373 pairWin=13.0/28 p=0.74691 permutations=5184
+S n=8 exact=0 meanError=0.8327 pairWin=2.0/14 p=1.00000 permutations=72
+Scomplete n=5 exact=0 meanError=0.8407 pairWin=1.0/8 p=1.00000 permutations=12
+S lengths n=8 exact=1 meanError=0.2118 pairWin=7.0/14 p=1.00000 permutations=72
+S reverse n=8 exact=0 meanError=0.7644 pairWin=7.5/14 p=0.38889 permutations=72
+fit {'firstLR': 0.0, 'firstRL': 0.49167, 'lastLR': 0.9375, 'lastRL': 0.95312}
+control firstLR n=8 exact=8 meanError=0.0000 pairWin=14.0/14 p=0.01389 permutations=72
+control lengths n=8 exact=8 meanError=0.0000 pairWin=11.0/14 p=0.11111 permutations=72
+IT firstLR
+O n=17 exact=0 meanError=0.8076 pairWin=15.5/32 p=0.65123 permutations=15552
+S n=8 exact=0 meanError=0.8093 pairWin=4.0/14 p=0.97222 permutations=72
+Scomplete n=6 exact=0 meanError=0.8416 pairWin=3.0/12 p=0.97222 permutations=36
+S lengths n=8 exact=1 meanError=0.2066 pairWin=7.0/14 p=0.66667 permutations=72
+S reverse n=8 exact=0 meanError=0.7624 pairWin=7.5/14 p=0.38889 permutations=72
+fit {'firstLR': 0.0, 'firstRL': 0.38431, 'lastLR': 0.95098, 'lastRL': 0.94412}
+control firstLR n=8 exact=8 meanError=0.0000 pairWin=14.0/14 p=0.01389 permutations=72
+control lengths n=8 exact=8 meanError=0.0000 pairWin=12.0/14 p=0.05556 permutations=72

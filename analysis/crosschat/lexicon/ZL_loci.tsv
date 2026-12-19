@@ -1,0 +1,455 @@
+line	kind	first	last	n	ms	raw
+f1r.10	Pt	dain	teody	3		dain.os.teody<$>
+f1r.21	Pt	otol	daiiin	2		otol.daiiin<$>
+f2r.15	L0	ios	on	3		ios.an.on
+f8r.8	Pt	dcho	dain	2		dcho.dain<$>
+f8r.21	Pt	schol	saim	2	saim	schol.saim<$>
+f9r.10	Pc	oraiin	chkor	2		ytcha[s:r].oraiin.chkor<$>
+f16r.4	Pc	dainod	ychealod	2		dainod.ychealod<$>
+f17r.13	Lx	oteeeon	oiil	2		oteeeon.oiil
+f18r.14	Pc	ychekch	kchaiin	2		ychekch,y.kchaiin<$>
+f19v.14	Pr	otchol	cthol	3		otchol,cheaiin.cthol<$>
+f22v.16	Pc	saiinchy	daldalol	2		saiinchy.daldalol<$>
+f24r.20	Pc	sam	chorly	2	sam	sam.chorly<$>
+f25r.7	Pt	dair	otosy	3		dair.otaiir.otosy<$>
+f28v.6	Pr	daiin	chkaiin	2		daiin.chkaiin<$>
+f31r.16	Pc	oteor	aiicthy	2		oteor.aiicthy<$>
+f36v.5	P1	tchor	cphchar	4		<%>tchor.ckhoiin.daiin.cphchar
+f36v.6	P1	daiin	dys	5		daiin.cthor.daiin.dal.dys
+f36v.7	P1	qoky	shan	4		qoky.keol.okchor.o,s,ch[y:a],shan
+f36v.8	P1	ykshy	yky	5		ykshy.ytchy.dol.y,tydy.yky
+f36v.9	P1	okaiin	chory	3		okaiin.y,kcholqod.chory
+f36v.10	P1	ykchotchy	daiild	3		ykchotchy.daiin.daiild
+f36v.11	P1	oty	ytoryd	3		oty.chcthy.ytoryd
+f36v.12	P1	ytol	chd	4		ytol.kchy.oty,chd
+f36v.13	P1	oky	oty	4		oky.she.cthol.oty
+f36v.14	P1	soiin	chtain	2		soiin.chtain<$>
+f39r.16	Pc	oteol	ykdy	5		oteol.cholkal.qokal.dar.ykdy<$>
+f40v.19	Pc	pchedy	arody	4		pchedy.chetar.ofair.arody<$>
+f42r.15	Pr	pchody	dodaiin	3		pchody.otshey.dodaiin<$>
+f42r.23	Pr	okchol	kolschees	3		okchol,shol.kolschees<$>
+f42v.16	Pt	okor	odeey	2		okor.odeey<$>
+f46v.8	Pt	okeedchsy	aickyy	5		okeedchsy.qokeedy.chetedar.or.ai{cky}y
+f46v.9	P1	yteedy	daim	5	daim	yteedy.shedy.che{ck}edy.chtedy.daim
+f46v.10	P1	sheol	om	6	daim om	sheol.[a:o]r.chey.okaiin.daim.oty.om
+f46v.11	P1	tolshey	dam	5	dam	tolshey.otedy.chocpheod.oty.dam
+f46v.12	P1	dair	chdam	5	chdam chdam	dair.aly.chdam.chcthy.chdam
+f46v.13	P1	ykar	chedy	2		ykar.chedy<$>
+f48r.8	Pr	otchdain	dr	7	dam	otchdain.shol.oteol.oteoly.ykeey.dam,dr
+f48r.9	Pc	yteched	okeoam	4	okeoam	yteched.ar.olkey.okeoam<$>
+f57v.2	Cc	sal	aiin	32	rkedam daram	v.sal,y.soeos.vs.ar.okees.o.d.soefchees.l,g.sos.okey.defo.f.o.rkedam.sh.ofol.sar.ddal.yty.s.y.daiir.otey.dshdy.dkal[s:r].oty,pchchy.a.r.opaiin.dal.karody.v,r,okeey.daram.qokar.okal.okal.d.o.l.shkeal.dy,das.o.k.sher.s,aiin
+f57v.13	Ro	ocfhor	okear	2		ocfhor,okear
+f58v.22	Pc	okar	shekealy	3		okar.sheey.shekealy<$>
+f65r.1	Lp	otaim	alam	3	otaim dam alam	otaim,dam.alam
+f66r.82	Lx	otcheo	cheg	5		otcheo,daiin.chty.ykees,cheg
+f67r1.5	Cc	soairol	ykaros	34	daram	soairol.shdy.chokeody.ykeedal.ol.oteodaiin.cho{ikh}edy.ot.chteokaiin.choteedy.otor.epchy.chpar.ar.sheees.deedy.soeteed.octheey.s.o.eokeot.y.choteoky.chockhy.okees.sor.aiin.daram.schdes.chdar.dar.dchschdy.dar.dar.ar.otardar.ykaros
+f67r1.6	Cc	dair	aldy	37		dair.al.cheol.dal.oekaiin.sol.daiin.eetees.saiin.ykeos.l.chy.otodaiin.chetejy.otar.dair.ar.chedar.okeedy.ot[e:i]odaiin.ychsy.chekeey.ot.dol.al.cheor.okeo,r.oiin.cheeky.ary.okeo,keds.oshey.shchey.chol.dair.dain.cho.dar.aldy
+f67r1.7	Cc	archeo	chparam	27	chparam	archeo,r.qoikeey.oteeos.cheockhey.oteochedy.okechdar.dararal.okeorar.sotey.dair.yteey.oteo.s.oteees.oteo.otee[s:e']y.sheokeey.oteodal.chokeed.sar.ain.y.oto.keedais.deeety.okeey.teodain.chekchy.dair.chparam
+f67r1.11	Ri	ykees	ary	2		ykees.ary
+f67r1.13	Ri	oteey	dar	2		oteey.dar
+f67r1.14	Ri	yto	daiir	2		yto,daiir
+f67r1.17	Ri	okeol	sal	2		okeol.sal
+f67r1.18	Ri	okeey	sar	2		okeey.sar
+f67r2.1	L0	ykshy	aram	2	aram	ykshy.s.aram
+f67r2.2	L0	ykecho	eesydy	3		ykecho.ols.eesydy
+f67r2.3	L0	shs	okar	2		[{c'}:@164;]ey.shs.okar
+f67r2.4	L0	shekchy	sykos	2		shekchy.sykos
+f67r2.5	L0	ykeody	okchy	2		ykeody.okchy
+f67r2.7	L0	ykchy	ykchys	3		ykchy.kchey.ykchys
+f67r2.9	L0	ykar	ykaly	2		ykar.ykaly
+f67r2.10	L0	lkshy	okar	3		lkshy,kchy.okar
+f67r2.11	L0	chky	chy	3		chky.chykchs.chy
+f67r2.12	L0	ykees	ykchos	2		ykees.ykchos
+f67r2.13	Pb	opodchol	aldy	3		<%>opodchol.s.ain.aldy
+f67r2.14	Pb	soeey	oldy	3		soeey.doiin.oldy<$>
+f67r2.17	Pb	otchey	dy	3		otchey.soraiir.dy
+f67r2.18	Pb	qopchy	dal	3		qopchy.daiin.dal<$>
+f67r2.19	Pb	ydchos	amy	4		<%>ydchos.ain.ar.amy
+f67r2.20	Pb	chocfhy	saral	2		chocfhy.saral
+f67r2.21	Pb	sain	ar	3	am	sain.am.ar<$>
+f67r2.23	Pb	oparchy	salsain	2		<%>oparchy.salsain
+f67r2.24	Pb	sodar	ar	3		sodar.ofar.ar
+f67r2.26	Pb	yteoor	ykor	3		<%>yteoor.yto.ykor
+f67r2.27	Pb	okeo	am	3	am	okeo,r.aiin.am<$>
+f67r2.29	Pb	ytody	saiin	2		<%>ytody.saiin
+f67r2.30	Pb	ochol	olol	2		ochol.olol<$>
+f67r2.32	Pb	dosar	alaiin	4		<%>dosar.odas.air.alaiin
+f67r2.33	Pb	dokan	odal	3		dokan.oear.odal<$>
+f67r2.34	L0	ofar	oeoldan	2		ofar.oeoldan
+f67r2.35	Pb	chol	okol	2		<%>chol.[g:d]iin.okol
+f67r2.36	Pb	ytor	or	3		ytor.daiin.or<$>
+f67r2.38	Pb	otoldos	octhole	2		<%>otoldos.octhole
+f67r2.39	Pb	sor	dy	3		sor.chedaiin.dy
+f67r2.40	Pb	yteos	og	3		yteos.oiin.og<$>
+f67r2.41	Pb	ytoeopchey	chekody	2		<%>ytoeopchey.chekody
+f67r2.42	Pb	sosho	ockhy	3		sosho.chos.ockhy
+f67r2.43	Pb	daiin	qsg	4		daiin.aiin.os.qsg<$>
+f67r2.44	Pb	ofydy	aiin	3		<%>ofydy.sheody.aiin
+f67r2.45	Pb	ycheody	odaiiin	3		ycheody.es.odaiiin
+f67r2.46	Pb	yekees	oraly	2		yekees.oraly<$>
+f67r2.48	Pb	todaiin	dy	3		<%>todaiin.dain.dy
+f67r2.49	Pb	os	aiin	3		os,choer.aiin
+f67r2.56	Ls	tol	daiin	2		tol.daiin
+f67r2.57	Ls	otar	dy	2		otar,dy
+f67v2.4	Pb	daiin	okor	3		daiin.[t:k]aedaiin.ar.okor<$>
+f67v2.5	Pb	okeey	salal	3		<%>okeey.keoy.salal
+f67v2.6	Pb	ykaralam	odam	3	ykaralam odam	ykaralam.olalade.odam<$>
+f67v2.7	Pb	taol	dam	4	dam	<%>taol.daig.sakar.dam
+f67v2.8	Pb	solair	daly	4		solair.cphey.solal.daly<$>
+f67v2.9	Pb	okeal	okaldam	3	okaldam	<%>okeal.o?ol.ar.okaldam
+f67v2.10	Pb	koain	oar	4		koain.opal.ol.of[o:y]lain.oar<$>
+f67v2.11	Ro	dcheeor	ochepalain	2		dcheeor.ochepalain
+f67v2.13	Ro	okydseog	oeepoaly	2		okydseog.oeepoaly
+f67v2.14	Ri	ykaly	char	2		o?r.ykaly.char
+f67v2.15	Ro	chekais	okolaim	2	okolaim	o.chekais.okolaim
+f67v2.16	Ri	okar	olkao	3		okar.alet.olkao
+f67v2.17	Ro	qokoaiin	ocfhhy	2		qokoaiin.ocfhhy
+f67v2.18	Ri	okeeey	oekchdy	2		okeeey.oekchdy
+f67v2.19	La	soaiin	dalam	2	dalam	soaiin.dalam
+f67v2.22	La	okchos	am	2	am	okchos,am
+f67v1.3	L0	okal	ary	2		okal.ary
+f67v1.4	L0	dar	echkalal	2		dar.echkalal
+f67v1.5	L0	okol	aldy	2		okol.aldy
+f67v1.12	L0	ols	aiiny	2		ols,aiiny
+f67v1.13	Ro	otorkeol	dary	3		otorkeol.orsheey.dary
+f67v1.14	Ro	okechey	cheky	3		okechey.cheody.cheky
+f67v1.15	Ro	otechodor	odcheey	2		otechodor.odcheey
+f67v1.16	Ro	chockhey	chockhy	2		chockhey.chockhy
+f67v1.17	Ro	yteeey	ockey	4		yteeey.keeochy.dair.ockey
+f67v1.18	Ro	keechey	koldy	3		keechey.chy.koldy
+f67v1.19	Ro	pchodaiin	dy	4		pchodaiin.otch.oekeey.dy
+f67v1.20	Ro	dcheeos	olcheeg	4		dcheeos.qokeeeody.eeis.olcheeg
+f67v1.21	Ro	ykeeo	oty	5		ykeeo.cheo.daiin.ypcheg.oty
+f67v1.22	Ro	opcheey	chedaly	4		opcheey.chso.cheey.chedaly
+f67v1.24	Ro	osheey	cheedals	3		osheey.keeody.cheedals
+f67v1.25	Ro	okar	daiiin	3		okar.shey.qokche[o:a]r.daiiin
+f67v1.26	Ro	oeees	keey	2		oeees.ote[ch:ee]y.o,keey
+f67v1.27	Ro	okeeodaiin	dairal	3		okeeodaiin.saii.dairal
+f67v1.28	Ro	oksheeody	aral	3		oksheeody.or.aral
+f67v1.29	Ro	olar	aroky	2		olar.aroky
+f68r1.37	Cc	oky	oygy	4		oky.okchdy.okardy.q[?:k]ear.oygy
+f68r2.6	Cc	okeo	qoiol	5		okeo.ok[a:?]r.ok[y:o].okozy.okaesy.qokool.chio.qoiol
+f68r2.25	Ls	odair	chol	2		odair.chol
+f68r3.1	Cc	odeed	okeoeiiir	36		odeed.oteedy,cheoteey.oshchey.chokol.cheody.chedy.oteodaiin.otchodal.sol.cheor.oteo.choteey.oeteody.opcheody.dchedy.daiin.oteeody.dascheedy.oteeody.qoeee{ct}{c@204;}g.dcheeo.okeodly.do.ls.oschaiin.cheockhedchy.chodal.cheod[a:y].chol,al.oteodched.okedy.qokeey.shoky.dol.daleeed.okeoeiiir
+f68r3.2	Ri	toees	qokchdy	5		toees.ykeo,she.qokolchey.qokchdy
+f68r3.3	Ri	tochedy	okald	5		tochedy.chocphy.qokchdy.dyl.okald
+f68r3.4	Ri	dchy	ockhydar	5		dchy,kchy.daiir.chok.ockhydar
+f68r3.5	Ri	qokol	okchdy	6		qokol.chdchol.qoteey.che,kechy.okchdy
+f68r3.6	Ri	dchokchy	okolshy	4		dchokchy.{c'hh}y.okey.oteos.okolshy
+f68r3.8	Ri	keeoty	oteey	5		keeoty.oteey.daiin.dcheeody.oteey
+f68r3.9	Ri	dchey	otchal	5		dchey.qokeey.dcheey.daiir.otchal
+f68r3.10	Ls	dchol	day	2		dchol,day
+f68r3.15	Ls	chky	oky	2		chky.oky
+f68r3.22	Cc	otcheody	oly	10		otcheody.chokchy.okol.cheol.dar.cho.keol.dolaiin.okeol.oly
+f68v3.5	Cc	oky	chshek	50		oky.otol.ees.choty.cheda[s:r].otchdy.s.ar.oekaiin.oteol.dar.cheo.dais.qoeeo,kaiin.okchey.dal.cheky.ykos.[y:q]akeg.s.ol.ay.ykoees.yty.dy.dy.chody.otol.ol,ees.oty.dar.qotay.otoy.chey.kodar.dar.sheody.shees.daiin.oteeoaly.oteeosol.ol.okol.olsey.tol.cheol.okeey.choekcheey.okchy.qokchshy.dchol.chshek
+f68v3.7	Ri	al	okeody	4		r.al.chdail.schekol.okeody
+f68v3.8	Ri	okeol	okos	8		okeol.cheody.qoekeey.ocheky.eeody.okchdy.oko.okos
+f68v3.10	Ri	qokeody	chedy	7		qokeody.okeey.chekchy.chckhy.okal,ody.chedy
+f68v3.11	Ri	ycheeo	okeeg	4		ycheeo.key.qokal.okeeg
+f68v3.12	Ri	ochey	saiir	6		ochey.chekchy.dkeeeg.cheekey.teokechey.saiir
+f68v3.13	Ri	ydaiil	okchyd	4		ydaiil.ol.chek.okchyd
+f68v3.14	Cc	okosy	ykeeol	10		okosy.okchy.okol.choekey.okeoeeey.ol.yko[?n:in].otairo[s:r].orol.orkeeey.olkeeoly.ykeeol
+f68v3.17	Pb	roar	daly	4		<%>roar.ykeol.darol.daly
+f68v3.18	Pb	solaiin	dy	4		solaiin.{ckhh}y.olekeey.dy
+f68v3.19	Pb	ykeol	dar	3		ykeol.ctheepoey.dar<$>
+f68v2.6	Cc	okeadaiin	sary	28		okeadaiin.ykeeody.shsdy.shyokeey.dalches.oko[s:r].cheky.otees.oteydy.okechoy.yteody.chetedy.cheda[d:m]y.[@150;:ch]eectheey.otychdy.oteey.cpheeo,dy.otey.[ch:ee]key.daiin.chey.da[iir:iis].oteeys.sar.o[ckhee:{ck}eee]y.dor,chy.okchy.qokeechy.dal.chy.chokeeey.sary
+f68v2.7	Ro	otey	dalar	2		otey.dalar
+f68v2.8	Ro	otosey	sary	2		otosey<->sary
+f68v2.9	Ro	yshesas	shy	3		yshesas.ar.shy
+f68v2.10	Ro	socths	chety	2		socths.chety
+f68v2.11	Ro	oteoys	orasaly	2		oteoys<->orasaly
+f68v2.12	Ro	yteody	chetey	2		yteody.chetey
+f68v2.13	Ro	oteeos	alamchy	2		oteeos.alamchy
+f68v2.14	Ro	otchdy	chetal	2		otchdy<->chetal
+f68v2.15	Ro	adairchdy	aiin	2		adairchdy.aiin
+f68v2.16	Ro	dchedal	daiin	2		dchedal.daiin
+f68v2.17	Ro	ykeeepol	ypchy	2		ykeeepol<->ypchy
+f68v2.18	Ro	choteey	dary	2		choteey.dary
+f68v1.1	Cc	shes	dokeey	37		shes.ol.keey.shes.chteey.sheely.shes.yee[g:j].shokeolls.ees.aiir.ol.cho.aiin.ykeeykeey.ches.chotey.y,keey.shes.aiin.okeyteey.cthody.ches[o:y]kcho,teody.chockhy.otol.okeody.cheos.chkorchy.dy.dy.shety.oteey.dair.chotedy.chey.dal.daiin.dokeey
+f68v1.2	Cc	chear	opain	32		chear.s.oteey.dain.dycheckhy.oteeos.oteol.okeo[r:s].okeeody.sho.ykeod.oteeol.okeeos.or.chos.or.o{cko}.aiin.chol.ykeey.sheo.s.cheoekeey.cheodaiir.cheekchey.chkeody.okchy.teeos.[sh:e'e].cheo,eky.okey.d?leed.s.aly.oteotey.otechs.opain
+f68v1.3	Ro	dair	dy	3		dair.apeeety.dy
+f68v1.7	Ro	otol	otaly	3		otol.ches.otaly
+f68v1.8	Ro	okeey	chekeys	3		okeey.chek.chekeys
+f68v1.9	Ro	dar	shokey	3		dar.shes.shokey
+f68v1.10	Ro	oteodain	sam	2	sam	oteodain.sam
+f69r.5	L0	oteos	otaike	2		oteos.ch[o:?]p.otaike
+f69r.6	L0	ar	chtaly	3		ar.odair.chtaly
+f69r.7	L0	oto	archol	3		oto.dar.archol
+f69r.8	L0	okeey	dy	3		okeey.chey,dy
+f69r.9	L0	dcho	ar	3		dcho,char,ar
+f69r.10	L0	ytal	al	3		ytal.air.al
+f69r.11	L0	shy	chtairy	2		shy.chtairy
+f69r.12	L0	yt	oetear	2		yt.oetear
+f69r.13	L0	ytey	cholam	2	cholam	ytey.cholam
+f69r.14	L0	dair	chdy	4		dair.ar.yteey.chdy
+f69r.15	L0	okair	air	3		okair.os,air
+f69r.17	L0	chetar	araly	2		chetar.araly
+f69r.18	L0	dair	alody	2		dair,alody
+f69r.19	L0	dal	otalam	3	otalam	dal,daiin.otalam
+f69r.21	Ro	chodchy	chotal	2		chodchy.chotal
+f69r.22	Ro	okeo	qotam	3	qotam	okeo.sho.qotam
+f69r.23	Ro	okeodar	oteody	2		okeodar.oteody
+f69r.24	Ro	ykeeos	dar	4		ykeeos.al,dair,dar
+f69r.25	Ro	ykeey	oky	3		ykeey.dal.oky
+f69r.26	Ro	doly	chyky	4		doly.dal.dar.chyky
+f69r.27	Ro	okchol	daly	3		okchol.qokol.daly
+f69r.28	Ro	ykechody	otar	2		ykechody.otar
+f69r.29	Ro	dary	aloly	3		dary.dar.aloly
+f69r.30	Ro	okeeocthy	ar	3		okeeocthy.okar.ar
+f69r.31	Ro	chey	cthorary	3		chey.ar.cthorary
+f69r.32	Ro	sair	sairam	3	sairam	sair.chekey.sairam
+f69r.34	Ro	sol	okeytam	3	okeytam	sol.aiir.okeytam
+f69r.35	Ro	okeos	ald	3		okeos.ar,ald
+f69r.36	Ro	docheeo	sar	3		docheeo.kody.sar
+f69r.37	Ro	dchokey	shkchodyal	2		dchokey.shkchodyal
+f69r.38	Ro	chor	ral	3		chor.al.[a:y]lchy.ral
+f69r.39	Ro	sair	otedy	4		sair,al.okody.otedy
+f69r.40	Ro	okody	sar	3		okody.cheody.sar
+f69r.41	Ro	chokeod	okeey	2		chokeod.okeey
+f69r.42	Ro	dkochy	dy	3		dkochy.cthody.dy
+f69r.43	Cc	okoeese	alaiin	8		okoeese.daiikey.oees.chear,yteey.oteeodar.ch[y:o].okeeos.alaiin
+f69v.1	Cc	dair	char	33		dair.cheyky.otaza.sar,ar,chykar.okoirsh,ar.chetody.okeeos.o,tey.otokeeey.okeeody.okeey.doiir.{c@204;}teeo.y.chey.ot.y.okedy.chsdy.okeod.y.dy.choaiin.okar.okar.chol.chees.yto.odair.oty.oteeo.dar.o,eykeody.dchor.char
+f69v.2	Cc	chol	chey	30	oaram	yka{c@204;}.chol.ykar.dal.ykady.[i:?]okeeor.cheey.choly.ykeeal.cheo[?:s].oaram.ockhy.sheey.aiin,y.daii[a:?]l.cheody.cheal.yetey.chear,y,dy.ykey.ch.y.dy.chol.ykar.ol,y.ykeeody,chey.dal,ody.airchy.choky.ychey.chey
+f69v.3	Cc	doair	oteey	27		doair.otaldal.dair.@240;.chdy.otoar.ar,@240;,chy.qoteor.cho.qotair.chda.oteeal.cheor,ar,air.oteody.ytyd,a.dchy.otoly.okeodal.oteoarar.cheteese?r.dair.chey.okody.dal.oteey.oteey
+f69v.4	Ri	okeey	sar	2		okeey,sar
+f69v.5	Ri	okeo	dy	2		okeo,dy
+f69v.25	Ri	okeey	dy	2		okeey,dy
+f69v.31	Ri	oar	alys	2		oar.alys
+f70r1.2	Cc	oteody	soly	31		oteody.choekeeos.alair,dy.okol.okeey.dasy.ot[a:o]rsheod.okchody.oteos.okes.okeys.[e:i]y.okchol.sairody.o.chopcheopchy.chol,air.shekchy.choteody.oteeshs.opcheody.otol.choky.chody.chotey.sheal,ar.ykeody.oteey.chedaiin.chotar.soly
+f70r1.3	Cc	okeodar	dy	34		okeodar.chy.oteody.tochady.okchody.ytar.ytory.okeol.choly.yk,y.okchedy.chkal.ofchon.qokal.opolaiin.okeos.oty.dal.cheokeey,dal.cheo.al.oteeoky.chety.chodalar.okal.chear.aly.oteos,ar.os,al.okolair.dy
+f70r1.5	Ri	ytcheos	aly	2		ytcheos,aly
+f70r1.6	Ri	otchy	yky	3		otchy.dar.yky
+f70r1.7	Ri	opar	ykchy	2		opar.ykchy
+f70r1.8	Ri	saikchy	dam	2	dam	y,saikchy.dam
+f70r1.9	Ri	otair	oroldy	2		otair,oroldy
+f70r1.10	Ri	dchal	daim	2	daim	dchal.daim
+f70r1.11	Ri	yteody	sam	2	sam	yteody.sam
+f70r1.12	Ri	okchy	daldy	2		okchy,daldy
+f70r1.13	Cc	tshey	oteeed	15		tshey.ol.oteey.ched,ar.oteos.cheor.alal.otar.ar,y.oteodchey.keody.oteos,al.oteeed
+f70r2.1	P1	otchey	aram	9	aram	<%>otchey.sheol.chkey.shep.al.r.ar.chly.sheteal.aram
+f70r2.3	P1	ykeeo	oteog	8		ykeeo.y.s.ald.shey.cthy.shekey.qokal,aiir.oteog
+f70r2.4	P1	daiin	dam	8	dam	daiin.okeey.shoaiin.{ckhh}ey.otal.shshy.tal.dam
+f70r2.5	P1	tal	dal	7		tal.cheeog.dal.chcthy.qotal.ddl[a:o]r.chal.dal
+f70r2.6	P1	ytar	otaldal	8		ytar.ar.al.yol.al.aloees.ytaiir.otaldal
+f70r2.7	P1	daiin	dy	7		daiin.daiin.she.tal.qokal.chol{ckhh}y.dy
+f70r2.8	P1	ytals	oparam	6	dalam oparam	ytals.alal.dalam.dal.cthol.oparam
+f70r2.10	P1	shokal	okal	6		shokal.chol,kshody.tol.cheey.okal
+f70r2.11	P1	daiin	chotals	5		daiin.chotal.qokal.chol.chotals
+f70r2.12	P1	qokal	chdy	6		qokal.shkal.dal.shy.qokal.chdy
+f70r2.13	P1	qotal	cham	6	cham	qotal,che,y.key.okechy.chdy.cham
+f70r2.14	P1	okaiin	ary	4		okaiin.ch{cthh}y.s.or.ary<$>
+f70r2.15	Cc	sal	dar	36	am kam	sal.air.am.shedy.chokal.cho{ikh}y.shokeey.choky.chol.dy.okeeal.o,teedy.dgr.dair,aiin.okees.okeear.ar,alekeey.ar,kam.oteoodalry.chekeoar.chokey.dar.dcheoky.otai.do{ith}y.dair.otchetchar.okear.okeeo.lal.kch[g:?].okar.ar,dar
+f70r2.16	Cc	otar	ockhh	29	choteosam	otar.ar.chedal.oaral.aldaiin.ykeeedaiis.sheo.l,dar.chol.ykees.aiir,dl.cheey.[s:r]keeod.oteeodar.aiin.aral.daiir.sheedal.sheodaiin.choar.chol.chot[e:i]oly.cho.oteey.chotey.choeky.chedy.choteosam.oteodar.o{ckhh}
+f70r2.17	Cc	oches	dl	31	aim chtam	oches,air.chese.ctheey.sheeody.shopcho.yteody.ykaldy.oteeos.aiin.sh[e:?]y.shee.farar.aim.cheoteeodal.sho.choetchaldy.dal.aiir,ches.otesar.dalol.chtam.opaiir.chokeo.oteedy.oteeo.okol.chotal.otol,al.dl
+f70r2.18	Cc	otoy	dy	30		otoy.ar,arodchedy.cheocphey.oteeos.ees.cheal.sheeey.okeedaly.cheeoekey.yk[ee:ei]d[{cr}:ar].oteey.s.al.s.air.oteody.oteody.dar.aiir.ody.cheeos,chey.daiin.otoeeseor.air.chedy.okodar.al.sho.chotol.dal,dy
+f70v2.1	Cc	okcheo	oteeam	38	oteeam	okcheo.dar.otey.ykeey.tchy.otsheo.oteotey.she[y:o].shecth.opcheoldair.dateey.sal.ody.choteey.choeteedy.oteoteotsho.yteos.alain.sheodaly.{c@162;h}o.aiin.cholkal.chokear.oteody.cholaiin.oteeoal.al.sheeos.okey.chol,dy.otees.cho.s.ola[r:n].otoaiin.oteeody.sos.todaiin.chokain.otalal.oteeam
+f70v2.6	Lz	oky	ody	2		oky.ody
+f70v2.7	Lz	oty	ar	2		oty.ar
+f70v2.16	Lz	otal	arar	2		otal.arar
+f70v2.21	Cc	otar	alos	30	am	daii@197;amdy.otar.am.aral.otair,chedaiin.oteey.dair.shchey.daiin.chalaly.oteody.chotol.chedy.oteotey.oteeeor,ar.alody.daiir.oteedar.oteey.teey.dalal.cheoltey.oteedy.sheeteey.?okeeol.ykeeos.shey.ykair.arar.alos
+f70v2.22	Lz	otar	am	2	am	otar.am
+f70v2.23	Lz	otar	al	2		otar,al
+f70v2.32	Cc	otal	daim	21	daim	otal.daly.oteoal.dal,aildy.otaiin.ar.oteey.shal.o.qoteeal.ar.al.otaiin.al.teodaiin.oteeo,cthey.oteeos.oteos.aiin.daim
+f70v1.1	Cc	dalalody	sheal	34		dalalody.oteoshey.okoksheo.shokey.raiin.otor.ochy.s.a[ir:is].cheody.cheey.oteo,[ch:ee]y.daiir.chcthy.dlal.oteodaiin.ykeody.oteody.sheo.daiin.oteedy.chetalchs.zar.shoteeody.okeeo,dal.cheody.okchoteees.oteeody.cheokeo.otaiin.shes.to,ar.oly.daly.sheal
+f70v1.2	Lz	otalchy	dy	4	am	otalchy.tar.am.dy
+f70v1.3	Lz	opchey	sal	2		opchey.sal
+f70v1.11	Lz	otal	ypsharal	2		otal.ypsharal
+f70v1.12	Cc	daiin	dal	21		daiin.okey.otodal.cheokeeo.okeodal.shol.olaiin.saiin.sheo.qokeeol.otchykey.chekeal.oteosaiin.chekey.okeolol.chees.o?eey.opotey.dal,al,s.otecheo.dal
+f70v1.15	Lz	oteo	araly	3		oteo.alals.araly
+f70v1.16	Lz	oteoeey	okealar	3		oteoeey.otal.okealar
+f70v1.17	Lz	otear	araydy	2		otear.araydy
+f71r.1	Cc	olkeeody	choly	36		olkeeody.okody.okeeedy.oky,chy.okeodar.okeoky.oteody.oto.otol.oteeyar.yko,oar.aiin.oekeeey.okeo,keo,keody.okeodar,chy.s.aiin.otokeoar.or.ar.al.otol.al.shckhy.oteeeodar.oteody.otol,aiin.shoekey.solalald.cheeokeeo.[ch:?]oe[k:t]y.choly
+f71r.2	Lz	oteos	arar	2		oteos.arar
+f71r.10	Lz	oteotey	rary	2		oteotey.rary
+f71r.18	Cc	oteeol	okeol	9		oteeol.otal,chs.char.cheky.chotshy.okeeody.oteey.chekea'.okeol
+f71v.1	Cc	osheo	okaikaly	36	okam	osheo.parar.oteeodaiin.she.ateey.daiin.oteokeey.dal.al.oteey.teey,dy.otchy.keey.sheeo.ochey.?chey.otcheodal.sheealody.cheol.otar.okam.oteodar.chpchy.{cp}ar.al.aiin.oteoshar.okeodaly.oteey.teeey.oteey.keor.or.arol.cheols.okaikaly
+f71v.2	Lz	char	arom	2	arom	char.arom
+f71v.9	Lz	otar	aly	3		otar.ar,aly
+f71v.10	Lz	opalar	dan	3	am	opalar.am.dan
+f71v.11	Lz	opalor	ar	2		opalor.ar
+f71v.12	Cc	chal	sheeor	30		chal.oteeos.al.sheky.okalar,ar,okeo,dar.oty.oto,kaiin.chey.tal.otchr.chtos.cheor.shepchol.otor.sheo.shopcho.ar.aly.okeo.cheey.otal.al.shldy.otaly.okol.sheeor
+f71v.18	Cc	okeey	kal	11		okeey.okeosar.otaiin.chkeeal.okal.cheekaiin.okaiin.okchor.dar.oteey.kal
+f72r1.1	Cc	oteeo	okaiin	40	otam otam chotam	oteeo.cthey.chlol.cheol.olcheor.al.oteey.chedal.oteedy.okeodaly.chol.chokeol.cheo?ky.okaiir.okeedy.sheoltey.cheor.aiin.ydal.okochey.sho.okalshey.shol.chalaiin.chekeol.kol.otos.ar.aiin.otam.otam.chotam.sal.okeo.dar.ar.a[d:j]al.dar.okeeas.aiin.oteey.okaiin
+f72r1.4	Lz	oaiin	ary	3		oaiin,ar,ary
+f72r1.7	Lz	char	alif	2		char.alif
+f72r1.9	Lz	otaiin	otain	2		otaiin.otain
+f72r1.10	Lz	otalef	ainam	3	ainam	otalef,ys.ainam
+f72r1.11	Lz	ochol	sharam	2	sharam	ochol,sharam
+f72r1.12	Cc	oteodar	qokar	26		oteodar.ytey.otey.shetey.chokshor.okalal.otaiin.sheolaiin.otaiin.chetey.cheolor.oteo,teeody.otar.chokaiin.okaiin.al.alo.cheedy.otear,ar.cheky.chokal.otar.al,o,qokar
+f72r1.16	Lz	okeey	ary	2		okeey.ary
+f72r1.18	Cc	okeeols	chckhy	11		okeeols.aroly.okees.alaiin.okeor.chol.o.oteos.aiin.chal.otaiin.[a:o]tchor.chckhy
+f72r2.6	Cc	oteos	otees	35		oteos.aiin.okeo,daiin.okeey.cheo.keodal.chol.okeol.ol{ckhh}y.oteeykeey.tey.okalaiin.okalchal,chey.al.o.keey.daiin.otar.al.chotaiin.otchey.qoeeeo,s.[ckh:?]al.chekaiin.otaiin.chy.d.r.aiin.al.y.{chh}o.chekaiin.okedal.qokeodal.saiin.otois.otees
+f72r2.12	Lz	okeey	ary	2		okeey.ary
+f72r2.14	Lz	otair	dy	2		otair,dy
+f72r2.22	Cc	oteey	aiin	25		oteey.tey.teodal.chokaly.ol.cheol.ol.aiin.oteo,daiin.shokal.otey.otaiin.otaly,dal.okaly.dalchdy.{ch'}eteeey.okal.shey.qoteeody.sheycthy.chotal,chas.otoees.aiin
+f72r3.1	Cc	okeey	chorain	44		okeey.chekoy.oteo.ykeey.chedaiin.okeeol.cheeor.chocthar.ar.oteody.oteedy.okeolaiin.oteey.okarar.???.???teo.sheol.al.alaiiin.okeos.alaiin.okor.o,keodar.okee.s,ar,aiin.chekackhy.chokees.oteedy.chekar.okar,choly.ches,os.oiin.okeeey.cheey.ches.okeody.chealdy.shocthy.choteey.sheoly.{oh}eol.sheey.chorain
+f72r3.8	Lz	ypaiin	alaly	2		ypaiin.alaly
+f72r3.9	Lz	oteey	daiin	2		oteey,daiin
+f72r3.12	Lz	opoeey	okaiin	2		opoeey.okaiin
+f72r3.14	Cc	otochedy	ykoly	36		otochedy.otey.o,koey.sheedy.oteodar.ykeolol.y,air.oteos.cheo,l,aiin.ykeeoly.otaiin.shear.oiiin.oral.o,tealy.cheokeor.oteody.o{ck}es.otees,chteos,doteey.sosor.oteol.shol.cheeg.okeody.{ch'}eol.shey.sheysy.shoteey.cheor.yoeteey.okeeol.chy.okeeo.ykoly
+f72r3.19	Lz	ochey	fydy	2		ochey,fydy
+f72r3.21	Lz	ykaraiin	airal	2		ykaraiin.airal
+f72r3.24	Lz	olaiin	olaikhy	2		olaiin.ola{ikh}y
+f72r3.26	Cc	oteey	ckhol	22	am am	oteey.[a:?]rary.eee[r:s],che@212;shees.opcholalaiin.oteeor.am.sheal.o[k:t]aipchy.oteees,ar.am.olaiin.otedar.olol.choty.oteol.sheshdy.chedy.chedy.dy.shes.eedy.sheol.shy,ckhol
+f72r3.30	Lz	ytoar	shar	2		ytoar.shar
+f72r3.34	Cc	okeos	koly	9		okeos.aiin,olaiin.oraiin.octheolarl.okeeody.oteos.aiin,koly
+f72v3.1	Cc	soees	chokary	37		soees,otchs.otedar.oteody.oteodal.oteos.oteokchd?.oteody.sheokeey.sheody.shedykeal.ckhodys.okoleeolar.okeey.shedy.otey,sho.shol.teody.okolshey.ykeed?y.y.okechdy.olaiin.shokeedy.chol.choepchey.teey,teody.ches.okechedy.otechol.cheor.cheey.daiin.oyteeedar.???.shecthy.otycheedy.oteeoly.chokary
+f72v3.12	Lz	sheeos	ocfhhy	2		sheeos.o{cfhh}y
+f72v3.13	Lz	daiin	chepy	2		daiin,chepy
+f72v3.14	Lz	oteey	deeal	2		oteey.deeal
+f72v3.32	Lz	otaly	yty	2		otaly,yty
+f72v3.33	Cc	ar	cheor	11		okesee[s:r],ar,chkeeol.okeolaiin.chalal.ykeeodarar.oleeody,shedy.solar.aldy.oteor.cheor
+f72v2.1	Cc	otos	okolsaiin	31		otos,chs.oty.oteos.oty.chotey.dchy.chopchy.otychal.ctheo,l,shey.tchol,s.choraiin.cheka{iph}y.oteeos,aly.okeedy.cheockhy.ar?k?aly.che??.okedl.okedy.sheos.okeeor.cheey.okeey.teey.cheeey.okeolol.sheeoeky.oekeeo,r,aiin.olalka[in:ir].okolsaiin
+f72v2.5	Lz	air	aim	2	aim	air,aim
+f72v2.20	Cc	oteesody	ar	28	am	oteesody.otey.oteeos.sheoty.yteeg.dchsaiin.shol.okeees.air,am,shey.qokeodal.oteotey.oteoldy.oteal,chedy.chotalal.okal,cheol.sar,aiin.cheokealy.sardy.otol.chekar.alteol.oltar,ar
+f72v2.33	Cc	otaiin	rary	12		otaiin.otshedy.chokeedy.otes,al,al,ar.chetolain.sheodaly.sheokey.okealy.rary
+f72v1.1	Cc	oteos	otechety	37		oteos.alar.otar.air.chpaly.oteody.okchesal.otear.alshey.oleealy.sh?tey.oteos.alal.dals,alchol.ytolaiin.ydaiin.chotar.y,tal.oto.shoty.otey.okchedaly.chdar,y.s,ar,otedy.otorar.shedy.opsheytey.opairaly.choshydy.otar.cheedy.otaraiin.cheeky.okolar.ychey.otechety
+f72v1.33	Cc	otalal	am	10	yotoam am	otalal.dalal.ykeols.oteo,r,aiin.yotoam.oteey.saiin.oteeos,am
+f73r.5	Cc	ypolcheey	alcheky	30	ykeydam	ypolcheey.salchedal.chepchey.daraly.oteos,air,ar.oteosdal.chot[oe:ee]y.soteees,alshey.[{oh}:ch]es.al,chees.che[o:a]ly.jeiii?.choteey.cheteey.cheteeeos,aiin.chetchody.chedar.ar.cheteey.ote{co}s,ar.airalor.shetee.yteey.cheody.ykeydam.oteos.alar.alcheky
+f73r.22	Cc	oteey	cheesy	23	am oram	oteey.dar.al.opaiin.olalaiin.s.air,am.chopchedy.chdar.oram.otareees.olteey.okees.otar,chey.oteas,ochor.oparchey.daiin.qocheey.s,cheey.dal.cheesy
+f73r.33	Cc	osaiin	oteodal	7		osaiin.chedain.oteey.chedaly.okechs.chepcheesaly.oteodal
+f73v.5	Cc	otoar	orary	34		otoar.ykeody.okodeey.qopchey.opaiin.qoteedy.dpy.otedy,shedy.qokeody.cheor,al.okegal.oteody.shedy.otesalod.air,chy.ykeesaly.y.keoly,dys.opchey.dy.toly.chfaikchy.ytedar.eeey.qokeey.oty.yteedy.choldy.qokalaiin.ykaipy.orary
+f73v.22	Cc	alshy	daly	20	chokeedam	oteoto[s:r].alshy.oteolain.chokeedam.otody.qoty.shedy.chdy.tchol.oteody.cheytey.choty.o[k:t]ey,dy.okecholy.otey.chodaiin.chey.okeedy.saly.ar.daly
+f73v.33	Cc	otedchor	otaram	9	otolam otaram	otedchor.alar.olkcho.otolam.o,kees,char,y.ytaly.alaly.otaram
+f75r.47	Pb	sal	okeedy	2		<%>sal.okeedy
+f75r.48	Pb	daly	ychey	2		daly.ychey
+f75r.49	Pb	sols	dara	2		sols.dara
+f75v.23	Ln	dal	shd	2		dal,shd
+f75v.50	Lt	otal	opal	2		otal.opal
+f75v.51	Lt	okeey	lol	2		okeey.lol
+f75v.57	Pb	okedy	oly	4		<%>okedy.qek,y,tedar.oly
+f75v.58	Pb	alchedy	solkedy	2		s,alchedy.solkedy
+f75v.59	Pb	qokeedy	olkol	2		qokeedy.qok[o:a]l.olkol<$>
+f75v.60	P1	kolkedy	lol	6		<%>kolkedy.qokedy.qoky.lpchdy.qotchdy.lol
+f75v.61	P1	oksheyqolkeey	otchdy	5		oksheyqolkeey.lchdy.soiin.ol.otchdy
+f75v.62	P1	ykeechy	qoly	6		ykeechy.qokeedy.daiin.ol.olsheey.qoly
+f75v.63	P1	oteey	olyly	6		oteey.qol,chey.qokey.oldy.olyly
+f75v.64	P1	sshey	ldy	6		sshey.qol.dy.qokar.shey.ldy
+f75v.65	P1	qokal	daiin	5		qokal.dain.dain.o,qoky.daiin
+f75v.66	P1	okal	ly	5		okal.sheedy.qoteedy.qokchy,ly
+f75v.67	P1	ykeedy	shety	4		ykeedy.qokain.otain.shety
+f75v.68	P1	cthey	ldy	5		o,cthey.shedy.otol.chckhey.ldy
+f75v.69	P1	okeshey	chey	5		okeshey.olkedy.olkedy.qol,chey
+f75v.70	P1	qokey	orol	4		qokey.olchedy.otey.orol<$>
+f77v.1	Lt	okain	kal	2		okain.y,kal
+f77v.2	Lt	otol	shedy	2		otol.shedy
+f78r.44	Lt	dar	aloifhy	2		dar,alo{ifh}y
+f81v.28	Lt	otain	olkal	2		otain.olkal
+f82r.19	Pr	okain	lchy	5		okain.char.okain.qokeedy.lchy<$>
+f83r.25	P1	qokeedy	otal	6		<%>qokeedy.qolchey.qokeey.qokedy.chedy.otal
+f83r.26	P1	otchey	qokylddy	6		otchey.qokeey.qoky.tol.shedy.qokylddy
+f83r.27	P1	dain	shckhedy	5		dain.chedy.qokeedy.shckhedy.shckhedy
+f83r.28	P1	saiin	oldy	6		saiin.cheeky.sheey.qokedy.shedy.oldy
+f83r.29	P1	cheey	oldy	4		salche'dy.cheey.qody.kesd.oldy
+f83r.31	P1	techedy	ldy	4		<%>techedy.qotchedy.okeedy,ldy
+f83r.32	P1	qokchedy	qokey	3		[?:s]cheol.qokchedy.lchedy.qokey
+f83r.33	P1	sy	sain	5		sy.s,aiin.sheekchy.qokey.sain
+f83r.34	P1	shky	qokchy	4		shky.lchedy.dolshed.qokchy
+f83r.35	P1	saiin	chdy	5		saiin.cheky.okeeol.okain.chdy
+f83r.36	P1	aiin	qoky	5		so[r:s],aiin.shy.shey.lshedy,qoky
+f83r.37	P1	sol	shedy	5		sol.lkedy.lchedy.qokol.shedy
+f83r.38	P1	or	dairydy	4		or.chey.qockhey.dairydy
+f83r.39	P1	qokain	chckhal	4		qokain.shey.kain.chckhal
+f83r.40	P1	solchedy	chedaiin	3		solchedy.olchedy.chedaiin
+f83r.41	P1	solkey	dal	4		solkey.lchedy.qolkain.dal
+f83r.42	P1	sol	lchdy	5		sol.ol.chcthdy.l.chedy.lchdy
+f83r.43	P1	daiin	sar	5		daiin.sheol.chedy.qotal.sar
+f83r.44	P1	skar	shedy	2		skar.shedy<$>
+f83r.47	Pb	otchdy	shedal	3		<%>otchdy.qokchdy.shedal
+f83r.48	Pb	dal	aiin	5		dal.cheol.lol.chdal.aiin
+f83r.49	Pb	sol	chedy	3		sol.daiiin.chedy<$>
+f83r.52	Pb	solkeey	ol	4		<%>solkeey.qekey.raly.ol
+f83r.53	Pb	solchkal	ol	4		solchkal.cheol.qotar.ol
+f83r.54	Pb	daiin	ldalor	5		daiin.ol.dain.chey.ldalor
+f83r.55	Pb	sol	cthal	3		sol.rtain.cthal<$>
+f84r.2	Ln	or	shekar	2		or.shekar
+f84r.37	P1	qoteedy	dam	8	dam	qoteedy.qokol.otedy.shedy.qokeedy.dal,ol,dam
+f84r.38	P1	or	olky	8		s,or,olchdy.lshedy.qokchy.dol.otedy.ytchor,olky
+f84r.39	P1	dshedy	qokeedy	6		dshedy.sheedy.qokedy.chedy.teedy.qokeedy
+f84r.40	P1	qokeedy	olkeedy	6		qokeedy.dkedy.olshedy.qokal.shckhy.olkeedy
+f84r.41	P1	dsheedy	saiin	6		dsheedy.oteedy.qotar.chekar.orshedy.saiin
+f84r.42	P1	okaiin	qotedy	6		okaiin.otchdy.qokain.shedy.qokeey.qotedy
+f84r.43	P1	qokain	okeedy	6		qokain.otchedy.skeey.rcheky.dal.okeedy
+f84r.44	P1	ykedy	ory	8		ykedy.qotedy.chcthy.ol,chcthy.dar.ar,ory
+f84r.45	P1	yteolchedy	dam	6	dam	yteolchedy.qokor.shekedy.okedy.{cthh}y.dam
+f84r.46	P1	qokedy	okedy	5		d[ch:?]edy.qokedy.ar.oror.okedy.okedy<$>
+f84v.1	P1	otdy	oram	5	oram	<%>otdy.dar.chdy.dar,oram
+f84v.2	P1	soiin	okaly	4		soiin.okeeey.sol.okaly<$>
+f84v.48	Pb	dair	oldy	2		dair,oldy
+f85r1.19	Pr	okchy	lam	5	dam lam	okchy.okchdy.otchedy.dam.lam<$>
+f85r1.35	Pc	ar	otchedy	5		s,ar,chedar.olpchdy.otol.otchedy<$>
+f85r2.1	Cc	odeedy	chcphdar	34		odeedy.otedy.opaees.ar.chcthy.otchdy.otody.otar.chepaiin.otodar.otodaiin.opaiin.otaiin.qopchas.otchedy.olkaiin.odar.aloees.otchedy.qotedaiin.odar.octhody.shedaiin.olaiin.olfor.daiin.ol.lkech[ch:?].os.aiin.oteedy.dar.otees.opaiin.chcphdar
+f85r2.2	Pb	sain	opchdy	5		<%>sain.or.or,aiin.opchdy
+f85r2.3	Pb	qotor	ary	5		qotor.sheedy.shodaiin.olfar,ary
+f85r2.4	Pb	dair	daiin	5		dair.sheo.oraiin.chol,daiin
+f85r2.5	Pb	ockhdar	shoral	3		ockhdar.olkar.shoral
+f85r2.7	Pb	pchedeey	fcheey	5		<%>pchedeey.olkey.qokedy.sheos.fcheey
+f85r2.8	Pb	otchedy	oloqorain	6		otchedy.chotey.qocthey.oteey.ol.oloqorain
+f85r2.9	Pb	daiin	chckhey	6		daiin.qotaiin.tchedy.otedy.qotchdy.chckhey
+f85r2.10	Pb	ytchedy	qotom	6	qotom	ytchedy,qodar.qotedar.qokar.qotchd.qotom
+f85r2.11	Pb	soiis	chokcom	4	chokcom	soiis,aiin.shedaiin.chok{co}m<$>
+f85r2.12	Pb	otchs	sorain	4		<%>otchs.shedor.chey,sorain
+f85r2.13	Pb	or	chy	5		or.shedy.tedy.sodaiiin.chy
+f85r2.14	Pb	ytedar	arody	3		ytedar.chz[s:r].aiin.arody
+f85r2.15	Pb	ypshedy	am	5	am	ypshedy.dar.chedy.or,am
+f85r2.16	Pb	oteey	chey	5		oteey.qodaiin.odain.an.chey
+f85r2.17	Pb	orar	ain	3		orar.oldar.ain<$>
+f85r2.18	Pb	okees	sary	5		<%>okees.olaiin.qokal.chdy.sary
+f85r2.19	Pb	qokshedy	chedy	5		qokshedy.qodain.chckhy.ykeedy.chedy
+f85r2.20	Pb	or	shedy	7		or,aiin.ckhed[a:y].or.ain.olchey.qokal.shedy
+f85r2.21	Pb	qokeody	qodaiin	5		qokeody.qoekedy.dody.shedy.qodaiin
+f85r2.22	Pb	los	og	7		los,ar.shedy.qokshey.qose?y.or.aiin,og
+f85r2.23	Pb	ol	sheoly	5		ol.lcheol.chol.ol.sheoly<$>
+f85r2.24	Cc	okees	aram	12	aram	okees.ochar.oted[o:a]r.ochedy.otody.olchedy.oteedo.ar.or.airol.otees.ar.aram
+f86v4.1	Cc	opos	dl	37		opos.os.sheody.pch???ar.odsheo.qody.cheepchdy.lpchedy.olkar.shdar.dchdor.qopcher,ches.os,eeedar.odaiin.pcheodar.chdair.orarorchy.shar.opchsey.otedy.ch{cphh}y.chedy.sarshed.odar.sheey.scheor.al.cheefar.shetchy.qoteol.otor.shar.qoteshy.do???.ofor.arar.dl
+f86v4.2	Cc	oeeey	sam	30	sam	oeeey.[o:y].daiin.otedaiin.otedy.oteey.chedaiin.octhedy.chy.shedaiin.chotaiin.oraiin.otodeee[?:o].ar.yteeody.oteedaraiin.shedaiin.chdar.shedy.qotedaiin.chedy.tchdy.chetdy.chedy.qotar.chedy.chckhy.daiin.otedy.seeedy.yteey.sam
+f86v4.3	Cc	tchey	fcheom	34	fcheom	tchey.dair,alody.shes.qeeor.or.odarchdy.chdy.orcheos.o[s:r],ain.or.otee[d:?].chedees.oteedy.qoty.otedy.shedy.otedy.dar,shd.shy,y.schdy.chdeedy.dodar.oiin.or.oiin.sar,orchedy.qotchdy.dchdes.ar.sheody.opcho.fcheom
+f86v4.4	Cc	pchedar	otoldyl	33	dam	pchedar.ar.o{cp}or.otees.oes.a[iir:iin].olkeor.dar.ain.desy.doeedey.opchedy.shedaiin.dar.otedy.dain.otey.dam.otedy.daiin.chocthy.dtedair.chody.sheos.otedos.qokechy.pchdeedy.dan.ol.dol.oty.sho.pol.otoldyl
+f86v4.9	Pc	dar	yy	4		dar.oleey.ol.yy<$>
+f86v5.39	Pr	yteody	dy	5		yteody.chedy.qoteey.octhy.dy<$>
+f86v3.1	Pb	tchedy	qokaiin	7		<%>tchedy.qokeedy.qoedy.qopchy.raiin.olpchey.qokaiin
+f86v3.2	Pb	rain	kaiin	7		rain.ychedy.qoeeey.otair.cheody.ytain.q[y:o],kaiin
+f86v3.3	Pb	taiin	am	7	am	taiin.ytaiin.ytaiin.ytaiin.or.ar.yta[s:r].am
+f86v3.4	Pb	ykaiin	am	8	am	ykaiin.qoeedy.q[a:o]r.aiin.yteeey.ar.aiin.ar.am
+f86v3.5	Pb	qotaiin	ytam	5	ytam	y{ch'}eey.qotaiin.chdy.yp{ch'}eor.ytain.otain.ytam
+f86v3.6	Pb	daiinls	aiin	8		daiinls,aiin.chcthy.ykaiin.ykaiin.chdar.ar,aiin
+f86v3.7	Pb	sain	ytam	7	ytam	sain.ytaiin.ytapy.odeeey.dal.dair.ytam
+f86v3.8	Pb	sor	otair	4		sor,aiin.otey.otair<$>
+f86v3.9	Pb	tchol	dady	13		<%>tchol.olkey.cfhy,aiin.opchedy.okchedy.or,acheody.shol.shedy.yteey.daiin.dady
+f86v3.10	Pb	ychey	am	11	am	ychey.olkeeey.qotchedy.qokeey.qotchedar.sheedy.qokaiin.qokedy.ykaiin.qotaiior.am
+f86v3.11	Pb	tcheod	oteeodam	10	oteeodam	tcheod.oteey.yteeody.chdy.chedos.shedy.cheos.[ol:?]s.aiir.sheey.ytee{ch'}eey.oteeodam
+f86v3.12	Pb	yteedy	otam	10	daim otam	yteedy.ykeey.daim.choaiin.checkhy.{c'y}keeeochy.tcheey.otodaiin.opaiin.otchey.otam
+f86v3.13	Pb	osheey	cholkain	10		osheey.orsheey.tcheody.qokain.qodaiin.olkar.chedaiin.y.chedy.qokady.cholkain
+f86v3.14	Pb	ar	okchor	7		ar.aiin.shodain.shor.chalkar.shekshol.okchor<$>
+f86v3.23	Pb	tshedal	qotaiin	8		<%>tshedal.ypchey.shdy.qopcheeody.opchdy.olfchey.ypchey.qotaiin
+f86v3.24	Pb	dshedy	ykaiin	8		dshedy.qokeey.qotee[?:y].shedy.qokaiin.chdy.otar.otaiin.ykaiin
+f86v3.25	Pb	qodaiin	am	10	am	qodaiin.y,ochedy.qotchey.qoky.daiin.chdy.oteedy.qoty.daiin.am
+f86v3.26	Pb	shor	aiin	9		shor.yteey.oteedy.shedaiin.sheey.otaiin.ytaiin.otodar.aiin
+f86v3.27	Pb	teeos	cheedaiin	8		teeos.aiin.yteey.qoteey.otchey.qoteeody.cheeor.cheedaiin
+f86v3.28	Pb	ycheeody	olteey	5		ycheeody.daii[s:r].oteey.qoedy.oteey.olteey<$>
+f86v3.29	Pb	toeeedchy	ytcheodar	5		<%>toeeedchy.okchey.qokchedy.shedy.ytcheodar
+f86v3.31	Pb	tchedy	lkam	7	lkam	tchedy.chy.tchey.otchedy.qokal.oeedy.lkam
+f86v3.32	Pb	oees	cheody	6		oees.aiiin.yteeedy.chedy.qotaiin.cheody
+f86v3.33	Pb	ytchey	am	7	am	ytchey.otaiin.kshd.qotar.chear.or,am
+f86v3.34	Pb	yteeo	am	7	am	yteeo,dy.chedy.qokal.yteey.qokar.am
+f86v3.36	Pb	ykeeedy	okeeey	4		ykeeedy.qoteey.qodaiin.okeeey<$>
+f88r.24	Lf	otor	am	2	am	otor,am
+f88v.4	Lf	otar	arody	2		otar.arody
+f89r1.12	Lf	chol	ches	2		chol,ches
+f89r1.14	Lf	okaiin	dan	2		okaiin,dan
+f89r2.10	Lf	okol	dy	3		okol.shol.dy
+f89v2.12	Lf	otair	chody	2		otair.chody
+f89v1.23	Lf	opol	olaiin	2		opol,olaiin
+f90r1.9	Pr	ykodar	okam	4	okam	ykodar.qoekchy.shokol.okam<$>
+f94r.9	Pc	otar	dytchdy	3		otar,chdy.dytchdy<$>
+f99v.3	Lf	otor	chy	2		otor<->chy
+f99v.5	Lf	dar	ary	2		dar<->ary
+f99v.28	Lf	chor	olekor	2		chor.olekor
+f100r.5	Lf	sar	daiindy	3		sar,char<->daiindy
+f100v.13	Lf	chos	ctharal	2		chos.ctharal
+f101v.28	Pc	teol	qkar	8		teol.cheol.etchey.???cheo,r.cheol.cthol.cholaiin.chol,qkar<$>
+f105r.10	Pr	sairy	ytam	4	ytam	sairy.ore.daiindy.ytam<$>
+f105r.37	Pc	otoiir	otaly	4		otoiir.chedaiin.otair.otaly<$>
+f108v.53	Pr	olchar	otedy	5		olchar.ol,chedy.lshy.otedy<$>
+f114r.34	Pr	ytain	alkam	5	alkam	ytain.o,l,kaiin.y,kar.chdar.alkam<$>
+f116v.1	Lx	oror	sheey	2		oror.sheey

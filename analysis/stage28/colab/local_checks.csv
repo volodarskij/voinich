@@ -1,0 +1,11 @@
+source,task,model,n,correct_with_half_ties,ties,accuracy_pct
+zl,main,adjacent3,3702,2509.5,81,67.79
+zl,eo,adjacent3,103,59.0,4,57.28
+zl,eo,from_left,103,53.5,7,51.94
+zl,eo,from_right,103,61.0,8,59.22
+it,main,adjacent3,3704,2459.5,85,66.4
+it,eo,adjacent3,103,57.0,4,55.34
+it,eo,from_left,103,54.5,7,52.91
+it,eo,from_right,103,58.0,10,56.31
+latin,main,adjacent3,1784,1233.5,1,69.14
+shuffle,main,adjacent3,3700,1857.5,55,50.2

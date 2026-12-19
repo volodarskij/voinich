@@ -1,0 +1,22 @@
+merged_set	group	keys	minimum_size	minimum_sets	forms
+0	f66_54_55	34		0	qokeeody,qokeody,okedy,ykeeody,okeody,qokeey,dyky
+0	f66_51_55	0	7	1	qokeeody,qokeody,okedy,ykeeody,okeody,qokeey,dyky,qokeedy
+0	f66_long	10		0	qokeeody,qokeody,qokeey,qokey,qokeedy,qokedy,qoky,oky,okedy,okeody,kedy,keody
+0	f66	0	7	20	qokeeody,qokeody,qokeey,qokey,qokeedy,qokedy,qoky,oky,okedy,okeody,kedy,keody,kody,ykeeody,dyky,dy
+0	qok_ok	12		0	qokeeody,qokeody,qoky,qokey,qokeey,qokedy,qokeedy,oky,okey,okeey,okedy,okeedy
+0	other_long	0	5	1	qokeeody,qokeody,dyky,kedy,keedy,keeody,keody,kody,oeedy,okedy,okeedy,okeeo,okeeody,okeey,okeody,okey,qody,qoedy,qoeedy,qoeeody,qoeey,qoked,qokedy,qokeed,qokeedy,qokeeo,qokeey,qokeo,qokeod,qokey,qoky,ykeedy,ykeeody,ykeey
+0	all	0	5	1	qokeeody,qokeody,dy,dyky,kedy,keedy,keeo,keeody,keey,keody,key,kody,ky,o,ody,oeedy,oeey,ok,okedy,okeedy,okeeo,okeeody,okeey,okeody,okey,oky,oy,qo,qody,qoedy,qoeedy,qoeeody,qoeey,qok,qoked,qokedy,qokeed,qokeedy,qokeeo,qokeey,qokeo,qokeod,qokey,qoky,y,ykeedy,ykeeody,ykeey
+1	f66_54_55	2		0	qokeeody,qokeody,okedy,ykeeody,okeody,qokeey,dyky
+1	f66_51_55	1		0	qokeeody,qokeody,okedy,ykeeody,okeody,qokeey,dyky,qokeedy
+1	f66_long	16		0	qokeeody,qokeody,qokeey,qokey,qokeedy,qokedy,qoky,oky,okedy,okeody,kedy,keody
+1	f66	0	7	4	qokeeody,qokeody,qokeey,qokey,qokeedy,qokedy,qoky,oky,okedy,okeody,kedy,keody,kody,ykeeody,dyky,dy
+1	qok_ok	39		0	qokeeody,qokeody,qoky,qokey,qokeey,qokedy,qokeedy,oky,okey,okeey,okedy,okeedy
+1	other_long	0	5	2	qokeeody,qokeody,dyky,kedy,keedy,keeody,keody,kody,oeedy,okedy,okeedy,okeeo,okeeody,okeey,okeody,okey,qody,qoedy,qoeedy,qoeeody,qoeey,qoked,qokedy,qokeed,qokeedy,qokeeo,qokeey,qokeo,qokeod,qokey,qoky,ykeedy,ykeeody,ykeey
+1	all	0	5	2	qokeeody,qokeody,dy,dyky,kedy,keedy,keeo,keeody,keey,keody,key,kody,ky,o,ody,oeedy,oeey,ok,okedy,okeedy,okeeo,okeeody,okeey,okeody,okey,oky,oy,qo,qody,qoedy,qoeedy,qoeeody,qoeey,qok,qoked,qokedy,qokeed,qokeedy,qokeeo,qokeey,qokeo,qokeod,qokey,qoky,y,ykeedy,ykeeody,ykeey
+2	f66_54_55	36		0	qokeeody,qokeody,okedy,ykeeody,okeody,qokeey,dyky
+2	f66_51_55	1		0	qokeeody,qokeody,okedy,ykeeody,okeody,qokeey,dyky,qokeedy
+2	f66_long	26		0	qokeeody,qokeody,qokeey,qokey,qokeedy,qokedy,qoky,oky,okedy,okeody,kedy,keody
+2	f66	0	8	16	qokeeody,qokeody,qokeey,qokey,qokeedy,qokedy,qoky,oky,okedy,okeody,kedy,keody,kody,ykeeody,dyky,dy
+2	qok_ok	51		0	qokeeody,qokeody,qoky,qokey,qokeey,qokedy,qokeedy,oky,okey,okeey,okedy,okeedy
+2	other_long	0	5	1	qokeeody,qokeody,dyky,kedy,keedy,keeody,keody,kody,oeedy,okedy,okeedy,okeeo,okeeody,okeey,okeody,okey,qody,qoedy,qoeedy,qoeeody,qoeey,qoked,qokedy,qokeed,qokeedy,qokeeo,qokeey,qokeo,qokeod,qokey,qoky,ykeedy,ykeeody,ykeey
+2	all	0	5	1	qokeeody,qokeody,dy,dyky,kedy,keedy,keeo,keeody,keey,keody,key,kody,ky,o,ody,oeedy,oeey,ok,okedy,okeedy,okeeo,okeeody,okeey,okeody,okey,oky,oy,qo,qody,qoedy,qoeedy,qoeeody,qoeey,qok,qoked,qokedy,qokeed,qokeedy,qokeeo,qokeey,qokeo,qokeod,qokey,qoky,y,ykeedy,ykeeody,ykeey

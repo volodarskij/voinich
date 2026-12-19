@@ -1,0 +1,9 @@
+mode	excluded	model	word	inDictionary	best	posterior	wholeDaiin
+withoutStandalone	586	blocks	d.a.i.i.n	1	d.a.i.i.n	0.9744108460845637	0.9744108460845637
+withoutStandalone	586	blocks	o.t.ch.e.o.d.a.i.i.n	1	o.t.ch.e | o.d.a.i.i.n	0.6773483998773399	0.11856285376732555
+withoutStandalone	586	slots	d.a.i.i.n	1	∅ | d.a.i.i.n | ∅	0.8383958741763771	0.8383958741763771
+withoutStandalone	586	slots	o.t.ch.e.o.d.a.i.i.n	1	o.t.ch.e | o.d.a.i.i.n | ∅	0.9240578622150676	0.0720008651494983
+withoutAll	900	blocks	d.a.i.i.n	0	d | a.i.i.n	0.9503399003719692	0.0
+withoutAll	900	blocks	o.t.ch.e.o.d.a.i.i.n	0	o.t | ch.e.o.d | a.i.i.n	0.8219284748021517	0.0
+withoutAll	900	slots	d.a.i.i.n	0	d | a.i.i.n | ∅	0.988855975833033	3.289274730655436e-06
+withoutAll	900	slots	o.t.ch.e.o.d.a.i.i.n	0	o.t | ch.e.o.d | a.i.i.n	0.6785777536130352	0.00010569756815830693

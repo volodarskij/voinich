@@ -1,0 +1,9 @@
+unit	collection	direction	source	start	row_size	constraints	train_hits	known_fourth	matches_fourth	first_is_correct
+word	Vulgata	1	Evangelium_Secundum_Matthaeum	15726	20	14	1	7	1	1
+word	Vulgata	-1	Evangelium_Secundum_Matthaeum	15726	20	14	1	7	1	1
+word	Hebrew	1	JER	14320	20	16	1	10	1	1
+word	Hebrew	-1	JER	14320	20	16	1	10	1	1
+letter	Dante	1	Dante	325179	16	32	1	12	1	1
+letter	Dante	-1	Dante	325179	16	32	1	12	1	1
+letter	Latin	1	celsus_II	43947	16	31	1	13	1	1
+letter	Latin	-1	celsus_II	43947	16	31	1	13	1	1

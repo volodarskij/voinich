@@ -1,0 +1,26 @@
+ZL
+raw
+level all -0.2 split median -0.144
+change all -0.263 split median -0.15
+qo r/v all 0.413 split median 0.282
+f10 k,qo [[0.269, 0.421], [0.435, 0.579]]
+f38 k,qo [[0.706, 0.65], [0.062, 0.167]]
+f75 k,qo [[0.797, 0.773], [0.635, 0.631]]
+f83 k,qo [[0.609, 0.773], [0.731, 0.762]]
+adjusted
+level all -0.461 split median -0.255
+change all -0.596 split median -0.235
+qo r/v all 0.444 split median 0.296
+IT
+raw
+level all -0.191 split median -0.162
+change all -0.191 split median -0.134
+qo r/v all 0.487 split median 0.331
+f10 k,qo [[0.25, 0.353], [0.435, 0.688]]
+f38 k,qo [[0.722, 0.667], [0.125, 0.158]]
+f75 k,qo [[0.793, 0.773], [0.629, 0.646]]
+f83 k,qo [[0.625, 0.755], [0.721, 0.765]]
+adjusted
+level all -0.503 split median -0.325
+change all -0.519 split median -0.235
+qo r/v all 0.54 split median 0.373

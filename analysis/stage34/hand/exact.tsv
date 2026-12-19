@@ -1,0 +1,33 @@
+mode	pair	selection	counts	closer	total	fraction
+standard	AB	all	16,85,31,138	664896	5818080	0.11428
+standard	AB	context	16,14,13,31	13364	90272	0.14804
+standard	AB	span1	5 starts	5	122	0.04098
+standard	AB	span3	21 starts	443	5566	0.07959
+standard	CD	all	103,88	2523	9064	0.27835
+standard	CD	context	83,68	1748	5644	0.30971
+standard	CD	span1	37 starts	66	246	0.26829
+standard	CD	span3	39 starts	293	1111	0.26373
+light	AB	all	16,85,31,138	806065	5818080	0.13854
+light	AB	context	16,14,13,31	15527	90272	0.172
+light	AB	span1	5 starts	9	122	0.07377
+light	AB	span3	21 starts	590	5566	0.106
+light	CD	all	103,88	2448	9064	0.27008
+light	CD	context	83,68	1732	5644	0.30687
+light	CD	span1	37 starts	67	246	0.27236
+light	CD	span3	39 starts	281	1111	0.25293
+dark	AB	all	16,85,31,138	1070063	5818080	0.18392
+dark	AB	context	16,14,13,31	22955	90272	0.25429
+dark	AB	span1	5 starts	11	122	0.09016
+dark	AB	span3	21 starts	821	5566	0.1475
+dark	CD	all	103,88	2807	9064	0.30969
+dark	CD	context	83,68	1922	5644	0.34054
+dark	CD	span1	37 starts	73	246	0.29675
+dark	CD	span3	39 starts	338	1111	0.30423
+boxes	AB	all	16,85,31,138	1456075	5818080	0.25027
+boxes	AB	context	16,14,13,31	26830	90272	0.29721
+boxes	AB	span1	5 starts	16	122	0.13115
+boxes	AB	span3	21 starts	1005	5566	0.18056
+boxes	CD	all	103,88	4394	9064	0.48477
+boxes	CD	context	83,68	3017	5644	0.53455
+boxes	CD	span1	37 starts	117	246	0.47561
+boxes	CD	span3	39 starts	517	1111	0.46535

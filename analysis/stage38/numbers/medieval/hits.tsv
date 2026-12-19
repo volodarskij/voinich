@@ -1,0 +1,89 @@
+текст	проверка	сторона	строка	позиция	первая_запись	слово_X	вторая_запись
+W1	мера	006r	N023	2	j	libra	
+W1	мера	007r	N009	2	ij	libra	
+W1	мера	008v	N032	3	ij	libra	
+W1	мера	010r	N023	6	j	libra	
+W1	мера	011r	N002	2	j	libra	
+W1	связка	009r	N018	12	ij	oder	iij
+W1	связка	024v	N033	2	ij	oder	iij
+W1	связка	029v	N017	2	ij	oder	iij
+Wo2	мера	101r	N003	8	iiij	lot	
+Wo2	мера	101r	N014	5	ij	lot	
+Wo2	мера	101r	N018	7	ij	lot	
+Wo2	мера	101v	N015	5	iiij	lot	
+Wo2	мера	112r	N009	1	iij	lot	
+Wo2	мера	112r	N009	6	ij	lot	
+Wo2	мера	114r	N002	5	iij	lot	
+Wo2	мера	114r	N003	3	ij	lot	
+Wo2	мера	114r	N017	6	iij	lot	
+Wo2	мера	114r	N018	1	j	lot	
+Wo2	мера	114r	N018	4	ij	lot	
+ZL_dan	мера	f103v	19	1	daiin	chey	
+ZL_dan	мера	f108r	20	1	dain	chey	
+ZL_dan	мера	f111v	4	1	daiin	chey	
+ZL_dan	мера	f114r	9	3	daiin	chey	
+ZL_dan	мера	f116r	17	1	dain	chey	
+ZL_dan	мера	f116r	27	1	daiin	chey	
+ZL_dan	мера	f116r	36	7	dain	chey	
+ZL_dan	мера	f17v	19	1	dain	chey	
+ZL_dan	мера	f27r	3	9	daiin	chey	
+ZL_dan	мера	f32v	2	4	daiin	chey	
+ZL_dan	мера	f34r	4	2	daiin	chey	
+ZL_dan	мера	f76r	32	5	dain	chey	
+ZL_dan	мера	f76r	42	1	dain	chey	
+ZL_dan	мера	f76r	42	4	daiin	chey	
+ZL_dan	мера	f82r	21	5	daiin	chey	
+ZL_dan	мера	f82r	23	5	daiin	chey	
+ZL_dan	мера	f82v	21	1	dain	chey	
+ZL_dan	мера	f82v	29	1	daiin	chey	
+ZL_dan	мера	f83r	3	5	daiin	chey	
+ZL_dan	мера	f83r	54	3	dain	chey	
+ZL_dan	связка	f81v	4	7	dain	dy	daiin
+ZL_dan	связка	f84v	11	7	dain	dy	daiin
+ZL_an	мера	f101r	5	19	aiin	ol	
+ZL_an	мера	f103r	28	8	ain	ol	
+ZL_an	мера	f105v	11	2	aiiin	ol	
+ZL_an	мера	f108v	20	10	aiin	ol	
+ZL_an	мера	f55v	3	9	aiin	ol	
+ZL_an	мера	f75r	5	7	ain	ol	
+ZL_an	мера	f77r	45	8	ain	ol	
+ZL_an	мера	f78v	29	8	aiiin	ol	
+ZL_an	мера	f79r	13	8	aiin	ol	
+ZL_an	мера	f79r	15	8	aiin	ol	
+ZL_an	мера	f85r1	13	9	aiin	ol	
+ZL_an	мера	f85r1	29	2	aiin	ol	
+ZL_an	мера	f86v4	7	5	aiin	ol	
+ZL_an	мера	f86v6	7	5	aiin	ol	
+ZL_an	мера	f86v6	23	11	ain	ol	
+ZL_an	мера	f89r2	28	5	ain	ol	
+ZL_an	мера	f89v1	9	6	aiin	ol	
+ZL_an	мера	f89v1	11	3	ain	ol	
+ZL_dan_Q20	мера	f103v	19	1	daiin	chey	
+ZL_dan_Q20	мера	f108r	20	1	dain	chey	
+ZL_dan_Q20	мера	f111v	4	1	daiin	chey	
+ZL_dan_Q20	мера	f114r	9	3	daiin	chey	
+ZL_dan_Q20	мера	f116r	17	1	dain	chey	
+ZL_dan_Q20	мера	f116r	27	1	daiin	chey	
+ZL_dan_Q20	мера	f116r	36	7	dain	chey	
+ZL_dan_слитно	мера	f103v	19	1	daiin	chey	
+ZL_dan_слитно	мера	f108r	20	1	dain	chey	
+ZL_dan_слитно	мера	f111v	4	1	daiin	chey	
+ZL_dan_слитно	мера	f114r	9	3	daiin	chey	
+ZL_dan_слитно	мера	f116r	17	1	dain	chey	
+ZL_dan_слитно	мера	f116r	27	1	daiin	chey	
+ZL_dan_слитно	мера	f116r	36	7	dain	chey	
+ZL_dan_слитно	мера	f17v	19	1	dain	chey	
+ZL_dan_слитно	мера	f27r	3	9	daiin	chey	
+ZL_dan_слитно	мера	f32v	2	4	daiin	chey	
+ZL_dan_слитно	мера	f34r	4	2	daiin	chey	
+ZL_dan_слитно	мера	f76r	32	4	dain	chey	
+ZL_dan_слитно	мера	f76r	42	1	dain	chey	
+ZL_dan_слитно	мера	f76r	42	4	daiin	chey	
+ZL_dan_слитно	мера	f82r	21	5	daiin	chey	
+ZL_dan_слитно	мера	f82r	23	5	daiin	chey	
+ZL_dan_слитно	мера	f82v	21	1	dain	chey	
+ZL_dan_слитно	мера	f82v	29	1	daiin	chey	
+ZL_dan_слитно	мера	f83r	3	5	daiin	chey	
+ZL_dan_слитно	мера	f83r	54	3	dain	chey	
+ZL_dan_слитно	связка	f81v	4	6	dain	dy	daiin
+ZL_dan_слитно	связка	f84v	11	7	dain	dy	daiin

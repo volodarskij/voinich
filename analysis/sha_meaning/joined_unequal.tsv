@@ -1,0 +1,27 @@
+rule	mode	n	normalized	line1	pos1	count1	text1	line2	pos2	count2	text2	page1	page2	sha256
+raw	ZL	5	oloro	f23v.12	3	1	oloro	f102v2.19	6	5	o l o r o	f23v	f102v2	ac62438d9f261c87b501f943ff9f7bea5dd26d70b4b22d650ae7dbe4417e5cce
+raw	ZL	13	daiindaiindal	f66r.68	3	3	daiin daiin dal	f35v.12	2	5	d aiin d aiin dal	f66r	f35v	052bb490d45a5a70de310e37f9943e24a0ad28c6ad46ced5ccdea8ff880ce2b2
+raw	ZL	5	lorol	f75r.24	6	2	lor ol	f102v2.19	7	5	l o r o l	f75r	f102v2	4c63b4bce45b5e308e7d7cd687946a900cc1e52e7fc4ebea0090685ca5799708
+raw	ZL	14	lshedyqolchedy	f76r.19	9	2	lshedy qolchedy	f75r.33	2	5	l shedy qo l chedy	f76r	f75r	0a28ed4de95012dc87976990f210458882f81f9ae3774fc2b330dc9ee624389b
+raw	ZL	6	olorol	f79v.1	7	1	olorol	f102v2.19	6	6	o l o r o l	f79v	f102v2	62be3d2a8d6fb07e1cc479689a6d860a834a52b8d211e3d9d0b4edfe5f18246c
+raw	ZL	6	olorol	f81v.7	1	2	olor ol	f102v2.19	6	6	o l o r o l	f81v	f102v2	62be3d2a8d6fb07e1cc479689a6d860a834a52b8d211e3d9d0b4edfe5f18246c
+raw	ZL	19	shedyqolchedyqokain	f81v.17	4	3	shedy qolchedy qokain	f75r.33	3	5	shedy qo l chedy qokain	f81v	f75r	6ab0dbe10dee0a873c6c2f19889b32e518375ded29021415c249ff3746d3a90e
+raw	ZL	5	lorol	f115r.24	10	2	lor ol	f102v2.19	7	5	l o r o l	f115r	f102v2	4c63b4bce45b5e308e7d7cd687946a900cc1e52e7fc4ebea0090685ca5799708
+e	ZL	5	oloro	f23v.12	3	1	oloro	f102v2.19	6	5	o l o r o	f23v	f102v2	ac62438d9f261c87b501f943ff9f7bea5dd26d70b4b22d650ae7dbe4417e5cce
+e	ZL	13	daiindaiindal	f66r.68	3	3	daiin daiin dal	f35v.12	2	5	d aiin d aiin dal	f66r	f35v	052bb490d45a5a70de310e37f9943e24a0ad28c6ad46ced5ccdea8ff880ce2b2
+e	ZL	5	lorol	f75r.24	6	2	lor ol	f102v2.19	7	5	l o r o l	f75r	f102v2	4c63b4bce45b5e308e7d7cd687946a900cc1e52e7fc4ebea0090685ca5799708
+e	ZL	14	lshedyqolchedy	f76r.19	9	2	lshedy qolchedy	f75r.33	2	5	l shedy qo l chedy	f76r	f75r	0a28ed4de95012dc87976990f210458882f81f9ae3774fc2b330dc9ee624389b
+e	ZL	6	olorol	f79v.1	7	1	olorol	f102v2.19	6	6	o l o r o l	f79v	f102v2	62be3d2a8d6fb07e1cc479689a6d860a834a52b8d211e3d9d0b4edfe5f18246c
+e	ZL	6	olorol	f81v.7	1	2	olor ol	f102v2.19	6	6	o l o r o l	f81v	f102v2	62be3d2a8d6fb07e1cc479689a6d860a834a52b8d211e3d9d0b4edfe5f18246c
+e	ZL	19	shedyqolchedyqokain	f81v.17	4	3	shedy qolchedy qokain	f75r.33	3	5	shedy qo l chedy qokain	f81v	f75r	6ab0dbe10dee0a873c6c2f19889b32e518375ded29021415c249ff3746d3a90e
+e	ZL	15	qokeylkedylkedy	f108r.49	8	3	qokeey lkedy lkedy	f111r.37	7	5	qokeey l keedy l kedy	f108r	f111r	9b583c55b56e944d0bad7cec85999fb76f7b167553469659472207997f51a192
+e	ZL	5	lorol	f115r.24	10	2	lor ol	f102v2.19	7	5	l o r o l	f115r	f102v2	4c63b4bce45b5e308e7d7cd687946a900cc1e52e7fc4ebea0090685ca5799708
+q	ZL	5	oloro	f23v.12	3	1	oloro	f102v2.19	6	5	o l o r o	f23v	f102v2	ac62438d9f261c87b501f943ff9f7bea5dd26d70b4b22d650ae7dbe4417e5cce
+q	ZL	13	daiindaiindal	f66r.68	3	3	daiin daiin dal	f35v.12	2	5	d aiin d aiin dal	f66r	f35v	052bb490d45a5a70de310e37f9943e24a0ad28c6ad46ced5ccdea8ff880ce2b2
+q	ZL	5	lorol	f75r.24	6	2	lor ol	f102v2.19	7	5	l o r o l	f75r	f102v2	4c63b4bce45b5e308e7d7cd687946a900cc1e52e7fc4ebea0090685ca5799708
+q	ZL	13	lshedyolchedy	f76r.19	9	2	lshedy qolchedy	f75r.33	2	5	l shedy qo l chedy	f76r	f75r	309292a009da31d0ed7257c012f065f173e6a572cf66916c3cd711df13f1160a
+q	ZL	6	olorol	f79v.1	7	1	olorol	f102v2.19	6	6	o l o r o l	f79v	f102v2	62be3d2a8d6fb07e1cc479689a6d860a834a52b8d211e3d9d0b4edfe5f18246c
+q	ZL	6	olorol	f81v.7	1	2	olor ol	f102v2.19	6	6	o l o r o l	f81v	f102v2	62be3d2a8d6fb07e1cc479689a6d860a834a52b8d211e3d9d0b4edfe5f18246c
+q	ZL	17	shedyolchedyokain	f81v.17	4	3	shedy qolchedy qokain	f75r.33	3	5	shedy qo l chedy qokain	f81v	f75r	f15a7248c154cb365b5b7ba712b475820e7b2e2a1ef3960a9388b2832f460a5a
+q	ZL	6	olorol	f84r.14	10	3	qol or ol	f102v2.19	6	6	o l o r o l	f84r	f102v2	62be3d2a8d6fb07e1cc479689a6d860a834a52b8d211e3d9d0b4edfe5f18246c
+q	ZL	5	lorol	f115r.24	10	2	lor ol	f102v2.19	7	5	l o r o l	f115r	f102v2	4c63b4bce45b5e308e7d7cd687946a900cc1e52e7fc4ebea0090685ca5799708

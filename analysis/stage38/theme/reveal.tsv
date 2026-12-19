@@ -1,0 +1,286 @@
+book	f	id	p	sheet	score	n	obs	two	four	visible
+ZL	heads	X01	f90v1	O1	-0.11519472	80	2	0	-1	s
+ZL	heads	X02	f94r	Q2	-0.027368722	72	2	1	0	dal dam
+ZL	heads	X03	f95v2	Q2	0.018749154	54	2	1	0	dain s
+ZL	heads	X04	f96r	Q1	-0.014652163	74	1	0	-1	s
+ZL	heads	X05	f95r1	Q2	0.026706469	79	2	0	0	
+ZL	heads	X06	f90r1	O1	-0.020942298	64	2	0	-1	s
+ZL	heads	X07	f87v	O1	0.001478391	86	2	1	0	dain s
+ZL	heads	X08	f57r	H1	0.003317761	71	2	1	0	dal s
+ZL	heads	X09	f65v	H2	0.012994903	39	?	0	0	
+ZL	heads	X10	f90v2	O1	-0.079620192	54	2	0	-1	s
+ZL	heads	X11	f96v	Q1	0.056887798	55	2	1	1	dain
+ZL	heads	X12	f93v	Q1	-0.077556242	71	2	0	-1	s
+ZL	heads	X13	f93r	Q1	0.083476993	115	1	2	0	dain dal dam s
+ZL	heads	X14	f87r	O1	-0.060372646	87	2	1	0	dal s
+ZL	heads	X15	f94v	Q2	-0.024374802	85	1	0	-1	s
+ZL	heads	X16	f95v1	Q2	0.10851795	102	2	2	1	dain dal s
+ZL	heads	X17	f66v	H1	0.029752609	87	2	1	0	dal s
+ZL	heads	X18	f90r2	O1	0.035920838	39	2	0	-1	s
+ZL	heads	X19	f95r2	Q2	0.009043929	62	2	0	0	
+ZL	blue	X01	f90v1	O1	-0.036916178	80	1	0	-1	s
+ZL	blue	X02	f94r	Q2	0.00863827	72	1	1	0	dal dam
+ZL	blue	X03	f95v2	Q2	0.047388445	54	0	1	0	dain s
+ZL	blue	X04	f96r	Q1	-0.048472203	74	?	0	-1	s
+ZL	blue	X05	f95r1	Q2	0.035089429	79	1	0	0	
+ZL	blue	X06	f90r1	O1	-0.040577827	64	1	0	-1	s
+ZL	blue	X07	f87v	O1	0.018268382	86	0	1	0	dain s
+ZL	blue	X08	f57r	H1	-0.006190883	71	1	1	0	dal s
+ZL	blue	X09	f65v	H2	-0.002787322	39	1	0	0	
+ZL	blue	X10	f90v2	O1	-0.033130672	54	0	0	-1	s
+ZL	blue	X11	f96v	Q1	0.043357731	55	0	1	1	dain
+ZL	blue	X12	f93v	Q1	-0.000135675	71	0	0	-1	s
+ZL	blue	X13	f93r	Q1	0.003983196	115	0	2	0	dain dal dam s
+ZL	blue	X14	f87r	O1	0.030992091	87	?	1	0	dal s
+ZL	blue	X15	f94v	Q2	0.009803142	85	0	0	-1	s
+ZL	blue	X16	f95v1	Q2	0.014951395	102	1	2	1	dain dal s
+ZL	blue	X17	f66v	H1	0.031601764	87	1	1	0	dal s
+ZL	blue	X18	f90r2	O1	-0.051256211	39	0	0	-1	s
+ZL	blue	X19	f95r2	Q2	-0.009066084	62	0	0	0	
+ZL	red	X01	f90v1	O1	-0.026127349	80	0	0	-1	s
+ZL	red	X02	f94r	Q2	-0.056940105	72	0	1	0	dal dam
+ZL	red	X03	f95v2	Q2	-0.063311179	54	0	1	0	dain s
+ZL	red	X04	f96r	Q1	-0.034825415	74	0	0	-1	s
+ZL	red	X05	f95r1	Q2	-0.074874655	79	?	0	0	
+ZL	red	X06	f90r1	O1	0.005785218	64	0	0	-1	s
+ZL	red	X07	f87v	O1	-0.050896945	86	1	1	0	dain s
+ZL	red	X08	f57r	H1	0.013043734	71	0	1	0	dal s
+ZL	red	X09	f65v	H2	-0.059210814	39	0	0	0	
+ZL	red	X10	f90v2	O1	-0.054199963	54	0	0	-1	s
+ZL	red	X11	f96v	Q1	-0.022365631	55	?	1	1	dain
+ZL	red	X12	f93v	Q1	0.00447717	71	1	0	-1	s
+ZL	red	X13	f93r	Q1	0.000595563	115	0	2	0	dain dal dam s
+ZL	red	X14	f87r	O1	0.008060619	87	0	1	0	dal s
+ZL	red	X15	f94v	Q2	-0.05157576	85	0	0	-1	s
+ZL	red	X16	f95v1	Q2	-0.033148506	102	0	2	1	dain dal s
+ZL	red	X17	f66v	H1	0.003240147	87	0	1	0	dal s
+ZL	red	X18	f90r2	O1	-0.015575563	39	0	0	-1	s
+ZL	red	X19	f95r2	Q2	-0.010205511	62	0	0	0	
+ZL	sides	X01	f90v1	O1	-0.000948937	80	1	0	-1	s
+ZL	sides	X02	f94r	Q2	0.037041025	72	1	1	0	dal dam
+ZL	sides	X03	f95v2	Q2	-0.006117881	54	0	1	0	dain s
+ZL	sides	X04	f96r	Q1	-0.01229207	74	1	0	-1	s
+ZL	sides	X05	f95r1	Q2	0.026077743	79	1	0	0	
+ZL	sides	X06	f90r1	O1	0.022800412	64	0	0	-1	s
+ZL	sides	X07	f87v	O1	0.021118696	86	?	1	0	dain s
+ZL	sides	X08	f57r	H1	-0.008527595	71	1	1	0	dal s
+ZL	sides	X09	f65v	H2	-0.032493196	39	0	0	0	
+ZL	sides	X10	f90v2	O1	-0.011475096	54	1	0	-1	s
+ZL	sides	X11	f96v	Q1	0.009405504	55	1	1	1	dain
+ZL	sides	X12	f93v	Q1	0.00050315	71	1	0	-1	s
+ZL	sides	X13	f93r	Q1	0.033807149	115	1	2	0	dain dal dam s
+ZL	sides	X14	f87r	O1	-0.004909816	87	1	1	0	dal s
+ZL	sides	X15	f94v	Q2	-0.039747764	85	0	0	-1	s
+ZL	sides	X16	f95v1	Q2	-0.011037274	102	1	2	1	dain dal s
+ZL	sides	X17	f66v	H1	-0.014767628	87	0	1	0	dal s
+ZL	sides	X18	f90r2	O1	-0.025970905	39	1	0	-1	s
+ZL	sides	X19	f95r2	Q2	0.019310412	62	0	0	0	
+ZL	root	X01	f90v1	O1	0.042518242	80	1	0	-1	s
+ZL	root	X02	f94r	Q2	-0.006587535	72	1	1	0	dal dam
+ZL	root	X03	f95v2	Q2	-0.024232463	54	1	1	0	dain s
+ZL	root	X04	f96r	Q1	0.028164162	74	1	0	-1	s
+ZL	root	X05	f95r1	Q2	0.017956034	79	1	0	0	
+ZL	root	X06	f90r1	O1	-0.026464307	64	1	0	-1	s
+ZL	root	X07	f87v	O1	0.002473907	86	1	1	0	dain s
+ZL	root	X08	f57r	H1	-0.000125355	71	1	1	0	dal s
+ZL	root	X09	f65v	H2	0.003945366	39	1	0	0	
+ZL	root	X10	f90v2	O1	0.004714954	54	1	0	-1	s
+ZL	root	X11	f96v	Q1	0.00038346	55	0	1	1	dain
+ZL	root	X12	f93v	Q1	-0.022796144	71	1	0	-1	s
+ZL	root	X13	f93r	Q1	-0.005367802	115	1	2	0	dain dal dam s
+ZL	root	X14	f87r	O1	-0.00817952	87	1	1	0	dal s
+ZL	root	X15	f94v	Q2	-0.03244144	85	1	0	-1	s
+ZL	root	X16	f95v1	Q2	-0.009469723	102	1	2	1	dain dal s
+ZL	root	X17	f66v	H1	-0.000472742	87	1	1	0	dal s
+ZL	root	X18	f90r2	O1	0.013697802	39	1	0	-1	s
+ZL	root	X19	f95r2	Q2	0.00965005	62	1	0	0	
+join	heads	X01	f90v1	O1	-0.135004659	78	2	0	-1	s
+join	heads	X02	f94r	Q2	-0.051095571	69	2	1	0	dal dam
+join	heads	X03	f95v2	Q2	-0.004021444	52	2	1	0	dain s
+join	heads	X04	f96r	Q1	-0.022766481	74	1	0	-1	s
+join	heads	X05	f95r1	Q2	0.031026035	76	2	0	0	
+join	heads	X06	f90r1	O1	-0.045589342	63	2	0	-1	s
+join	heads	X07	f87v	O1	-0.006299611	81	2	1	0	dain s
+join	heads	X08	f57r	H1	-0.00327574	70	2	1	0	dal s
+join	heads	X09	f65v	H2	0.011010104	37	?	0	0	
+join	heads	X10	f90v2	O1	-0.095341616	51	2	0	-1	s
+join	heads	X11	f96v	Q1	0.039593704	53	2	1	1	dain
+join	heads	X12	f93v	Q1	-0.063117234	71	2	0	-1	s
+join	heads	X13	f93r	Q1	0.052763743	114	1	2	0	dain dal dam s
+join	heads	X14	f87r	O1	-0.067025868	83	2	1	0	dal s
+join	heads	X15	f94v	Q2	-0.052779994	80	1	0	-1	s
+join	heads	X16	f95v1	Q2	0.107395404	97	2	2	2	dain dal
+join	heads	X17	f66v	H1	0.023455475	85	2	1	0	dal s
+join	heads	X18	f90r2	O1	0.010612944	38	2	0	-1	s
+join	heads	X19	f95r2	Q2	0.004280499	60	2	0	0	
+join	blue	X01	f90v1	O1	-0.057119236	78	1	0	-1	s
+join	blue	X02	f94r	Q2	0.032555421	69	1	1	0	dal dam
+join	blue	X03	f95v2	Q2	0.022627006	52	0	1	0	dain s
+join	blue	X04	f96r	Q1	-0.031549115	74	?	0	-1	s
+join	blue	X05	f95r1	Q2	0.022179957	76	1	0	0	
+join	blue	X06	f90r1	O1	-0.037175508	63	1	0	-1	s
+join	blue	X07	f87v	O1	0.032266305	81	0	1	0	dain s
+join	blue	X08	f57r	H1	-0.002797072	70	1	1	0	dal s
+join	blue	X09	f65v	H2	0.003919093	37	1	0	0	
+join	blue	X10	f90v2	O1	-0.051942572	51	0	0	-1	s
+join	blue	X11	f96v	Q1	0.033608916	53	0	1	1	dain
+join	blue	X12	f93v	Q1	-0.002849531	71	0	0	-1	s
+join	blue	X13	f93r	Q1	-0.012728648	114	0	2	0	dain dal dam s
+join	blue	X14	f87r	O1	0.025307412	83	?	1	0	dal s
+join	blue	X15	f94v	Q2	-0.017003713	80	0	0	-1	s
+join	blue	X16	f95v1	Q2	0.023502124	97	1	2	2	dain dal
+join	blue	X17	f66v	H1	0.018677496	85	1	1	0	dal s
+join	blue	X18	f90r2	O1	-0.03888503	38	0	0	-1	s
+join	blue	X19	f95r2	Q2	-0.018029912	60	0	0	0	
+join	red	X01	f90v1	O1	-0.031570294	78	0	0	-1	s
+join	red	X02	f94r	Q2	-0.045780848	69	0	1	0	dal dam
+join	red	X03	f95v2	Q2	-0.058294251	52	0	1	0	dain s
+join	red	X04	f96r	Q1	-0.013355798	74	0	0	-1	s
+join	red	X05	f95r1	Q2	-0.049549407	76	?	0	0	
+join	red	X06	f90r1	O1	0.027803565	63	0	0	-1	s
+join	red	X07	f87v	O1	-0.041846662	81	1	1	0	dain s
+join	red	X08	f57r	H1	-0.005983811	70	0	1	0	dal s
+join	red	X09	f65v	H2	-0.038624892	37	0	0	0	
+join	red	X10	f90v2	O1	-0.053545587	51	0	0	-1	s
+join	red	X11	f96v	Q1	-0.018679918	53	?	1	1	dain
+join	red	X12	f93v	Q1	-0.003507843	71	1	0	-1	s
+join	red	X13	f93r	Q1	-0.011482114	114	0	2	0	dain dal dam s
+join	red	X14	f87r	O1	-0.017289855	83	0	1	0	dal s
+join	red	X15	f94v	Q2	-0.059538415	80	0	0	-1	s
+join	red	X16	f95v1	Q2	-0.031762872	97	0	2	2	dain dal
+join	red	X17	f66v	H1	-0.009675979	85	0	1	0	dal s
+join	red	X18	f90r2	O1	0.003581004	38	0	0	-1	s
+join	red	X19	f95r2	Q2	-0.00410366	60	0	0	0	
+join	sides	X01	f90v1	O1	-0.00724651	78	1	0	-1	s
+join	sides	X02	f94r	Q2	0.016857828	69	1	1	0	dal dam
+join	sides	X03	f95v2	Q2	0.011802128	52	0	1	0	dain s
+join	sides	X04	f96r	Q1	-0.015002559	74	1	0	-1	s
+join	sides	X05	f95r1	Q2	-0.001919084	76	1	0	0	
+join	sides	X06	f90r1	O1	0.015305075	63	0	0	-1	s
+join	sides	X07	f87v	O1	0.031480256	81	?	1	0	dain s
+join	sides	X08	f57r	H1	-0.000175949	70	1	1	0	dal s
+join	sides	X09	f65v	H2	-0.018711609	37	0	0	0	
+join	sides	X10	f90v2	O1	0.010596982	51	1	0	-1	s
+join	sides	X11	f96v	Q1	0.009141859	53	1	1	1	dain
+join	sides	X12	f93v	Q1	-0.009029537	71	1	0	-1	s
+join	sides	X13	f93r	Q1	0.034022132	114	1	2	0	dain dal dam s
+join	sides	X14	f87r	O1	0.001322363	83	1	1	0	dal s
+join	sides	X15	f94v	Q2	-0.027678735	80	0	0	-1	s
+join	sides	X16	f95v1	Q2	0.013462945	97	1	2	2	dain dal
+join	sides	X17	f66v	H1	-0.007318472	85	0	1	0	dal s
+join	sides	X18	f90r2	O1	-0.000797951	38	1	0	-1	s
+join	sides	X19	f95r2	Q2	0.00522536	60	0	0	0	
+join	root	X01	f90v1	O1	0.023458967	78	1	0	-1	s
+join	root	X02	f94r	Q2	-0.021015068	69	1	1	0	dal dam
+join	root	X03	f95v2	Q2	-0.023408986	52	1	1	0	dain s
+join	root	X04	f96r	Q1	0.031080803	74	1	0	-1	s
+join	root	X05	f95r1	Q2	-0.00828232	76	1	0	0	
+join	root	X06	f90r1	O1	-0.01101438	63	1	0	-1	s
+join	root	X07	f87v	O1	0.016836404	81	1	1	0	dain s
+join	root	X08	f57r	H1	0.011280415	70	1	1	0	dal s
+join	root	X09	f65v	H2	-0.000959554	37	1	0	0	
+join	root	X10	f90v2	O1	0.026265874	51	1	0	-1	s
+join	root	X11	f96v	Q1	-0.003319196	53	0	1	1	dain
+join	root	X12	f93v	Q1	-0.013250718	71	1	0	-1	s
+join	root	X13	f93r	Q1	-0.008972942	114	1	2	0	dain dal dam s
+join	root	X14	f87r	O1	0.006960197	83	1	1	0	dal s
+join	root	X15	f94v	Q2	-0.028801533	80	1	0	-1	s
+join	root	X16	f95v1	Q2	-0.006606743	97	1	2	2	dain dal
+join	root	X17	f66v	H1	0.012704072	85	1	1	0	dal s
+join	root	X18	f90r2	O1	0.002623848	38	1	0	-1	s
+join	root	X19	f95r2	Q2	0.000428027	60	1	0	0	
+IT	heads	X01	f90v1	O1	-0.128070596	81	2	0	-1	s
+IT	heads	X02	f94r	Q2	-0.074275254	74	2	1	0	dal dam
+IT	heads	X03	f95v2	Q2	0.03056906	55	2	1	0	dain s
+IT	heads	X04	f96r	Q1	-0.036211327	77	1	0	-1	s
+IT	heads	X05	f95r1	Q2	0.009947661	79	2	0	0	
+IT	heads	X06	f90r1	O1	-0.024892	66	2	0	-1	s
+IT	heads	X07	f87v	O1	-0.041873652	86	2	1	0	dain s
+IT	heads	X08	f57r	H1	-0.024380016	77	2	1	0	dal s
+IT	heads	X09	f65v	H2	0.001483093	42	?	0	0	
+IT	heads	X10	f90v2	O1	-0.026990756	61	2	1	0	dain s
+IT	heads	X11	f96v	Q1	-0.024143362	57	2	1	0	dain s
+IT	heads	X12	f93v	Q1	-0.061194965	74	2	0	-1	s
+IT	heads	X13	f93r	Q1	0.023272774	115	1	2	0	dain dal dam s
+IT	heads	X14	f87r	O1	-0.07467692	86	2	1	0	dal s
+IT	heads	X15	f94v	Q2	-0.055458333	85	1	0	-1	s
+IT	heads	X16	f95v1	Q2	0.063002945	102	2	2	1	dain dal s
+IT	heads	X17	f66v	H1	0.007761281	93	2	1	0	dal s
+IT	heads	X18	f90r2	O1	-0.0200227	38	2	0	-1	s
+IT	heads	X19	f95r2	Q2	0.010933407	64	2	0	0	
+IT	blue	X01	f90v1	O1	-0.065542528	81	1	0	-1	s
+IT	blue	X02	f94r	Q2	0.003678322	74	1	1	0	dal dam
+IT	blue	X03	f95v2	Q2	0.035426498	55	0	1	0	dain s
+IT	blue	X04	f96r	Q1	-0.06279335	77	?	0	-1	s
+IT	blue	X05	f95r1	Q2	0.009250656	79	1	0	0	
+IT	blue	X06	f90r1	O1	-0.04480122	66	1	0	-1	s
+IT	blue	X07	f87v	O1	0.017465202	86	0	1	0	dain s
+IT	blue	X08	f57r	H1	-0.014658787	77	1	1	0	dal s
+IT	blue	X09	f65v	H2	0.009125297	42	1	0	0	
+IT	blue	X10	f90v2	O1	0.00199022	61	0	1	0	dain s
+IT	blue	X11	f96v	Q1	0.009229299	57	0	1	0	dain s
+IT	blue	X12	f93v	Q1	-0.005166655	74	0	0	-1	s
+IT	blue	X13	f93r	Q1	0.005097147	115	0	2	0	dain dal dam s
+IT	blue	X14	f87r	O1	0.016719293	86	?	1	0	dal s
+IT	blue	X15	f94v	Q2	0.012663507	85	0	0	-1	s
+IT	blue	X16	f95v1	Q2	-0.00685597	102	1	2	1	dain dal s
+IT	blue	X17	f66v	H1	0.022261926	93	1	1	0	dal s
+IT	blue	X18	f90r2	O1	-0.0413244	38	0	0	-1	s
+IT	blue	X19	f95r2	Q2	-0.005314161	64	0	0	0	
+IT	red	X01	f90v1	O1	-0.037382738	81	0	0	-1	s
+IT	red	X02	f94r	Q2	-0.100306975	74	0	1	0	dal dam
+IT	red	X03	f95v2	Q2	-0.077586833	55	0	1	0	dain s
+IT	red	X04	f96r	Q1	-0.033024822	77	0	0	-1	s
+IT	red	X05	f95r1	Q2	-0.065804799	79	?	0	0	
+IT	red	X06	f90r1	O1	-0.010829941	66	0	0	-1	s
+IT	red	X07	f87v	O1	-0.063252673	86	1	1	0	dain s
+IT	red	X08	f57r	H1	0.004333142	77	0	1	0	dal s
+IT	red	X09	f65v	H2	-0.031460587	42	0	0	0	
+IT	red	X10	f90v2	O1	-0.058410324	61	0	1	0	dain s
+IT	red	X11	f96v	Q1	-0.064283387	57	?	1	0	dain s
+IT	red	X12	f93v	Q1	-0.014535333	74	1	0	-1	s
+IT	red	X13	f93r	Q1	-0.028117963	115	0	2	0	dain dal dam s
+IT	red	X14	f87r	O1	-0.027778975	86	0	1	0	dal s
+IT	red	X15	f94v	Q2	-0.063024907	85	0	0	-1	s
+IT	red	X16	f95v1	Q2	-0.05561728	102	0	2	1	dain dal s
+IT	red	X17	f66v	H1	-0.012316829	93	0	1	0	dal s
+IT	red	X18	f90r2	O1	-0.059898318	38	0	0	-1	s
+IT	red	X19	f95r2	Q2	-0.009048747	64	0	0	0	
+IT	sides	X01	f90v1	O1	0.009842947	81	1	0	-1	s
+IT	sides	X02	f94r	Q2	0.026550176	74	1	1	0	dal dam
+IT	sides	X03	f95v2	Q2	-0.004358147	55	0	1	0	dain s
+IT	sides	X04	f96r	Q1	0.014300308	77	1	0	-1	s
+IT	sides	X05	f95r1	Q2	0.031250337	79	1	0	0	
+IT	sides	X06	f90r1	O1	0.010346166	66	0	0	-1	s
+IT	sides	X07	f87v	O1	0.011719122	86	?	1	0	dain s
+IT	sides	X08	f57r	H1	-0.014216029	77	1	1	0	dal s
+IT	sides	X09	f65v	H2	-0.029970757	42	0	0	0	
+IT	sides	X10	f90v2	O1	0.008702461	61	1	1	0	dain s
+IT	sides	X11	f96v	Q1	0.019506056	57	1	1	0	dain s
+IT	sides	X12	f93v	Q1	-0.003641439	74	1	0	-1	s
+IT	sides	X13	f93r	Q1	0.019665603	115	1	2	0	dain dal dam s
+IT	sides	X14	f87r	O1	0.025012992	86	1	1	0	dal s
+IT	sides	X15	f94v	Q2	-0.021116841	85	0	0	-1	s
+IT	sides	X16	f95v1	Q2	-0.003747976	102	1	2	1	dain dal s
+IT	sides	X17	f66v	H1	-0.016079112	93	0	1	0	dal s
+IT	sides	X18	f90r2	O1	-0.013534798	38	1	0	-1	s
+IT	sides	X19	f95r2	Q2	0.025082039	64	0	0	0	
+IT	root	X01	f90v1	O1	0.000150661	81	1	0	-1	s
+IT	root	X02	f94r	Q2	-0.003377973	74	1	1	0	dal dam
+IT	root	X03	f95v2	Q2	-0.028061462	55	1	1	0	dain s
+IT	root	X04	f96r	Q1	0.015858816	77	1	0	-1	s
+IT	root	X05	f95r1	Q2	0.016856199	79	1	0	0	
+IT	root	X06	f90r1	O1	-0.012329894	66	1	0	-1	s
+IT	root	X07	f87v	O1	-0.004550047	86	1	1	0	dain s
+IT	root	X08	f57r	H1	0.003701503	77	1	1	0	dal s
+IT	root	X09	f65v	H2	0.005755391	42	1	0	0	
+IT	root	X10	f90v2	O1	-0.011105702	61	1	1	0	dain s
+IT	root	X11	f96v	Q1	-0.00184556	57	0	1	0	dain s
+IT	root	X12	f93v	Q1	-0.013052705	74	1	0	-1	s
+IT	root	X13	f93r	Q1	-0.003008947	115	1	2	0	dain dal dam s
+IT	root	X14	f87r	O1	0.003049443	86	1	1	0	dal s
+IT	root	X15	f94v	Q2	-0.021544079	85	1	0	-1	s
+IT	root	X16	f95v1	Q2	-0.005069396	102	1	2	1	dain dal s
+IT	root	X17	f66v	H1	-0.000796198	93	1	1	0	dal s
+IT	root	X18	f90r2	O1	0.043075866	38	1	0	-1	s
+IT	root	X19	f95r2	Q2	0.001403457	64	1	0	0	

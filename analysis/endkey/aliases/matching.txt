@@ -1,0 +1,8 @@
+open56 best ch+sh|k+ok|lk+qok|ot+qot training rank 1 of 105
+synthetic ['open56', 500, 201, 1310, 276]
+ZL best ch+sh|k+qot|lk+qok|ok+ot training rank 2 of 105
+synthetic ['ZL', 500, 485, 1970, 274]
+IT best ch+sh|k+qot|lk+qok|ok+ot training rank 2 of 105
+synthetic ['IT', 500, 487, 1974, 272]
+strict best ch+sh|k+qot|lk+qok|ok+ot training rank 2 of 105
+synthetic ['strict', 500, 376, 1744, 294]

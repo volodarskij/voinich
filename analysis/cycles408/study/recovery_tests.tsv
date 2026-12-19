@@ -1,0 +1,73 @@
+kind	list	class	target	raw	condition	known	trueL	trueR	left	right	guess	parsed	true_cut	right_answer	oracle	oracle_right	full_key_right
+dense	signs	1	ar	ir	repeat	2	i	r	i	r	ar	1	1	1	ar	1	1
+dense	signs	1	ar	ixi	new_cell	1	i	xi				0	0	0	an	0	1
+dense	signs	1	ar	ixx	new_cell	1	i	xx				0	0	0	az	0	1
+dense	signs	1	ar	vvr	new_cell	1	vv	r				0	0	0	dr	0	1
+dense	signs	1	ar	vvxi	new_cell	0	vv	xi				0	0	0	dn	0	1
+dense	signs	1	ar	vvxx	new_cell	0	vv	xx				0	0	0	dz	0	1
+dense	signs	1	ar	xdr	new_cell	1	xd	r				0	0	0	ir	0	1
+dense	signs	1	ar	xdxi	new_cell	0	xd	xi				0	0	0	in	0	1
+dense	signs	1	ar	xdxx	new_cell	0	xd	xx				0	0	0	iz	0	1
+dense	signs	2	ta	ff	repeat	2	f	f	f	f	ta	1	1	1	ta	1	1
+dense	signs	2	ta	fq	recombine	2	f	q	f	q	ta	1	1	1	ta	1	1
+dense	signs	2	ta	fn	recombine	2	f	n	f	n	ta	1	1	1	ta	1	1
+dense	signs	2	ta	ymf	new_cell	1	ym	f				0	0	0	na	0	1
+dense	signs	2	ta	ymq	new_cell	1	ym	q				0	0	0	na	0	1
+dense	signs	2	ta	ymn	new_cell	1	ym	n				0	0	0	na	0	1
+dense	signs	2	ta	xaf	new_cell	1	xa	f				0	0	0	ha	0	1
+dense	signs	2	ta	xaq	new_cell	1	xa	q				0	0	0	ha	0	1
+dense	signs	2	ta	xan	new_cell	1	xa	n				0	0	0	ha	0	1
+dense	months	1	ap	eq	repeat	2	e	q	e	q	ap	1	1	1	ap	1	1
+dense	months	1	ap	ea	new_cell	1	e	a	e	a	ab	1	1	0	ab	0	1
+dense	months	1	ap	evt	new_cell	1	e	vt				0	0	0	ab	0	1
+dense	months	1	ap	aq	recombine	2	a	q	a	q	ap	1	1	1	ap	1	1
+dense	months	1	ap	aa	new_cell	1	a	a	a	a	ab	1	1	0	ab	0	1
+dense	months	1	ap	avt	new_cell	1	a	vt				0	0	0	ab	0	1
+dense	months	1	ap	tq	new_cell	1	t	q	t	q	fp	1	1	0	fp	0	1
+dense	months	1	ap	ta	new_cell	0	t	a	t	a	fb	1	1	0	fb	0	1
+dense	months	1	ap	tvt	new_cell	0	t	vt				0	0	0	fb	0	1
+dense	months	2	ma	dr	repeat	2	d	r	d	r	ma	1	1	1	ma	1	1
+dense	months	2	ma	dl	recombine	2	d	l	d	l	ma	1	1	1	ma	1	1
+dense	months	2	ma	dvd	new_cell	1	d	vd				0	0	0	mi	0	1
+dense	months	2	ma	lr	recombine	2	l	r	l	r	ma	1	1	1	ma	1	1
+dense	months	2	ma	ll	repeat	2	l	l	l	l	ma	1	1	1	ma	1	1
+dense	months	2	ma	lvd	new_cell	1	l	vd				0	0	0	mi	0	1
+dense	months	2	ma	vxr	new_cell	1	vx	r				0	0	0	ea	0	1
+dense	months	2	ma	vxl	new_cell	1	vx	l				0	0	0	ea	0	1
+dense	months	2	ma	vxvd	new_cell	0	vx	vd				0	0	0	ei	0	1
+shaped	signs	1	ar	koram	repeat	2	k	oram	k	oram	ar	1	1	1	ar	1	1
+shaped	signs	1	ar	kalair	new_cell	1	k	alair	k	alair	am	1	1	0	au	0	1
+shaped	signs	1	ar	keary	new_cell	1	k	eary	k	eary	ab	1	1	0	ah	0	1
+shaped	signs	1	ar	saloloram	new_cell	1	salol	oram	salol	oram	fr	1	1	0	or	0	1
+shaped	signs	1	ar	salolalair	new_cell	0	salol	alair	salol	alair	fm	1	1	0	ou	0	1
+shaped	signs	1	ar	saloleary	new_cell	0	salol	eary	salol	eary	fb	1	1	0	oh	0	1
+shaped	signs	1	ar	otchooram	new_cell	1	otcho	oram				0	0	0	br	0	1
+shaped	signs	1	ar	otchoalair	new_cell	0	otcho	alair				0	0	0	bu	0	1
+shaped	signs	1	ar	otchoeary	new_cell	0	otcho	eary				0	0	0	bh	0	1
+shaped	signs	2	ta	okaly	repeat	2	okal	y	okal	y	ta	1	1	1	ta	1	1
+shaped	signs	2	ta	okaloaldy	recombine	2	okal	oaldy	okal	oaldy	ta	1	1	1	ta	1	1
+shaped	signs	2	ta	okaleoepy	recombine	2	okal	eoepy	okal	eoepy	ta	1	1	1	ta	1	1
+shaped	signs	2	ta	otaly	new_cell	1	otal	y	otal	y	ya	1	1	0	da	0	1
+shaped	signs	2	ta	otaloaldy	new_cell	1	otal	oaldy	otal	oaldy	ya	1	1	0	da	0	1
+shaped	signs	2	ta	otaleoepy	new_cell	1	otal	eoepy	otal	eoepy	ya	1	1	0	da	0	1
+shaped	signs	2	ta	dalshey	new_cell	1	dalshe	y	dalshe	y	ha	1	1	0	ia	0	1
+shaped	signs	2	ta	dalsheoaldy	new_cell	1	dalshe	oaldy	dalshe	oaldy	ha	1	1	0	ia	0	1
+shaped	signs	2	ta	dalsheeoepy	new_cell	1	dalshe	eoepy	dalshe	eoepy	ha	1	1	0	ia	0	1
+shaped	months	1	ap	olkoly	repeat	2	olk	oly	olk	oly	ap	1	1	1	ap	1	1
+shaped	months	1	ap	olkolar	new_cell	1	olk	olar				0	0	0	ai	0	1
+shaped	months	1	ap	olko	new_cell	1	olk	o				0	0	0	aa	0	1
+shaped	months	1	ap	okolsholy	recombine	2	okolsh	oly	okolsh	oly	ap	1	1	1	ap	1	1
+shaped	months	1	ap	okolsholar	new_cell	1	okolsh	olar				0	0	0	ai	0	1
+shaped	months	1	ap	okolsho	new_cell	1	okolsh	o				0	0	0	aa	0	1
+shaped	months	1	ap	ykololy	new_cell	1	ykol	oly	ykolol	y	pm	1	0	0	vp	0	1
+shaped	months	1	ap	ykololar	new_cell	0	ykol	olar	ykolol	ar	pc	1	0	0	vi	0	1
+shaped	months	1	ap	ykolo	new_cell	0	ykol	o				0	0	0	va	0	1
+shaped	months	2	ma	odalair	repeat	2	od	alair	od	alair	ma	1	1	1	ma	1	1
+shaped	months	2	ma	odoram	recombine	2	od	oram	od	oram	ma	1	1	1	ma	1	1
+shaped	months	2	ma	ododaiin	new_cell	1	od	odaiin	od	odaiin	mz	1	1	0	mc	0	1
+shaped	months	2	ma	ytairalair	recombine	2	ytair	alair	ytair	alair	ma	1	1	1	ma	1	1
+shaped	months	2	ma	ytairoram	repeat	2	ytair	oram	ytair	oram	ma	1	1	1	ma	1	1
+shaped	months	2	ma	ytairodaiin	new_cell	1	ytair	odaiin	ytair	odaiin	mz	1	1	0	mc	0	1
+shaped	months	2	ma	oletaalair	new_cell	1	oleta	alair	oleta	alair	pa	1	1	0	ta	0	1
+shaped	months	2	ma	oletaoram	new_cell	1	oleta	oram	oleta	oram	pa	1	1	0	ta	0	1
+shaped	months	2	ma	oletaodaiin	new_cell	0	oleta	odaiin	oleta	odaiin	pz	1	1	0	tc	0	1

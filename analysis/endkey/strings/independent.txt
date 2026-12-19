@@ -1,0 +1,19 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+hinges 21277
+possible prefixes 19616 with one inserted branch and OK 39
+independent 16572251
+independent_y 7290608
+internal 86837
+internal_y 8507
+length3 1681887
+length3_y 143793
+plusOK 799
+plusOK_both 6
+plusOK_y 6
+split 87193
+split_y 8512
+unique 84392
+unique_y 8427
+Epaths 381 Tpaths 3 solutions 10
+same complete list 10

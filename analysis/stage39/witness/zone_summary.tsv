@@ -1,0 +1,7 @@
+book	zone	n_units_with_i	n_units	n_words_with_i	n_known_words	n_unclear	p_coverage_if_shuffled
+ZL	red	0	12	0	27	1	
+ZL	Pb	12	12	25	90	0	0.2571
+ZL	Ls	1	12	1	17	0	
+IT	red	0	12	0	24	1	
+IT	Pb	12	12	24	86	1	0.21996
+IT	Ls	1	12	1	13	0	

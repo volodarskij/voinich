@@ -1,0 +1,7 @@
+mode	metric	observed	mean	min	max	ge	trials
+IT	pairs3	168	139.008	106	181	9	499
+IT	pairs4	2	1.3928	0	6	202	499
+IT	max_run	4	2.9178	2	5	72	499
+IT	run4	1	0.1443	0	1	72	499
+IT	ABCD	2	0.1323	0	2	4	499
+IT	ABCDDE	1	0	0	0	0	499

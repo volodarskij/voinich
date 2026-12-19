@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Войнич · Проверка шести слов на f111r</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#282d2b;background:#f8f6f0;font:16px/1.46 system-ui,sans-serif}
+main{width:min(1100px,93%);margin:32px auto 44px}h1{font:normal clamp(31px,4vw,47px)/1.08 Georgia,serif;letter-spacing:-.7px;margin:6px 0 11px}
+small,.small{font-size:12px;letter-spacing:1.55px;text-transform:uppercase;color:#7a422d;font-weight:650}p{margin:0 0 14px}a{color:#145c54;text-underline-offset:3px}
+figure{margin:20px 0 10px}svg{display:block;width:100%;background:#dfd1af}figcaption,footer,.sub{font-size:14px;color:#535952}
+figcaption{padding:7px 0}section{border-top:1px solid #ccc9be;padding:16px 0 3px}.choice{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+button,select{cursor:pointer;color:inherit;background:#fffefa;border:1px solid #aeb8af;padding:8px 13px;border-radius:4px;font:inherit;min-height:42px}
+button[aria-pressed=true]{color:white;background:#16564c;border-color:#16564c}
+button:hover,select:hover{border-color:#16564c}button:focus-visible,select:focus-visible{outline:3px solid #916b25;outline-offset:3px}
+code,.mono{font:16px/1.5 ui-monospace,monospace}#reading{font-size:clamp(15px,2vw,20px);margin:11px 0 4px;display:block;overflow-wrap:anywhere}mark{background:#f2dfbd;color:#653d19}
+h2{font:normal 26px/1.19 Georgia,serif;margin:3px 0 5px}
+.bar{margin:7px 0 4px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#result{color:#803a24;background:#f3e7d8;padding:11px 14px;margin:14px 0;font-weight:600}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #dbdbd1}th{font-size:14px;color:#535952;font-weight:550}
+.he{font:23px/1.05 Georgia,serif;direction:rtl;unicode-bidi:isolate}tr.ok td:last-child{color:#196755}tr.bad{background:#f4e7de}tr.bad td:last-child{color:#8e3017;font-weight:600}
+#map{display:flex;gap:7px 17px;flex-wrap:wrap;margin:0 0 15px;padding:8px 0}#map span{white-space:nowrap}footer{margin-top:18px;border-top:1px solid #ccc9be;padding-top:13px}
+@media(max-width:640px){main{margin-top:18px}body{font-size:15px}.choice{gap:6px}button{padding:8px}td,th{padding:6px 3px;font-size:13px}.he{font-size:20px}.mono{font-size:14px}th:nth-child(3),td:nth-child(3){display:none}figcaption{font-size:13px}}
+</style></head>
+<body><main>
+<small>Beinecke MS 408 &nbsp; / &nbsp; f111r &nbsp; / &nbsp; строки 13–14</small>
+<h1>Совпали шесть слов. Что дальше?</h1>
+<p>Если в каждом слове перемешать буквы, конец строки можно подогнать под стих из Книги Царей. Ни один из восьми возможных ключей не объясняет соседей этой фразы.</p>
+<figure>
+<svg viewBox="1300 767 965 132" role="img" aria-label="Конец тринадцатой строки. Выделены спорная буква и пробел.">
+<image href="../stage38/cache/f111r.jpg" width="2622" height="3783"/>
+<g fill="none" stroke="#98421e" stroke-width="2.2"><rect x="1595" y="829" width="36" height="35" rx="4"/><path d="M2093 800v42M2088 800h10M2088 842h10"/></g>
+</svg>
+<figcaption><a href="../stage38/cache/f111r.jpg">Снимок Yale</a>. Рамка отмечает спорное <code>a</code> или <code>o</code>. Черта указывает возможный пробел между <code>o</code> и <code>d</code>. Слово справа от отрывка начинается на следующей строке.</figcaption>
+</figure>
+<section>
+<div class="choice"><strong>Транскрипция</strong><button id="it" aria-pressed="true">IT · Такахаси</button><button id="zl" aria-pressed="false">ZL · Зандберген и Ландини</button></div>
+<code id="reading"></code>
+<p id="edition" class="sub"></p>
+</section>
+<section>
+<div class="bar"><h2>Проверка ключа</h2><label>Вариант &nbsp;<select id="sel" aria-label="Вариант ключа"></select></label></div>
+<p class="sub">Составные знаки <code>sh, ch, in, iin, ee</code> считаем за одну букву. После замены сравниваем наборы букв с учётом повторов. В столбцах на иврите конечные формы приведены к обычным.</p>
+<div id="map"></div>
+<table><thead><tr><th>Место</th><th>Запись</th><th>Единицы</th><th>Замена</th><th>Стих</th><th>Состав</th></tr></thead><tbody id="body"></tbody></table>
+<p id="result" aria-live="polite"></p>
+<p>У слова слева <code>dain</code> первый знак <code>d</code> может передавать только <bdi lang="he">כ</bdi> или <bdi lang="he">ל</bdi>. Обеих букв в слове <bdi lang="he">אשר</bdi> нет. В слове справа <code>dchedar</code> шесть знаков с двумя <code>d</code>. У источника пять разных букв. Перестановка этих расхождений не исправит.</p>
+</section>
+<section>
+<h2>Сколько таких совпадений бывает случайно?</h2>
+<p>В 23 из 39 повторов после перемешивания слов внутри строк хотя бы в одной транскрипции нашлось совпадение на шесть слов где-либо в тексте. Каждый раз сравнивались те же книги, направления и способы выделения знаков.</p>
+<p class="sub"><a href="out/six_keys.tsv">Все ключи</a> · <a href="out/six_shuffle.tsv">Перемешивания</a> · <a href="glance/README.md">Проверка формы и расстояния</a> · <a href="../stage61/reader.html#f111r.13">Весь лист</a></p>
+</section>
+<footer>Рукопись из <a href="https://collections.library.yale.edu/catalog/2002046">Beinecke Rare Book and Manuscript Library, Yale University</a>. Координаты по <a href="../stage30/refs/NOTICE.md">Voynich Explorer и карте Райана Аллена</a>. Для сравнения взят <a href="https://ebible.org/hebwlc/1KI22.htm">Westminster Leningrad Codex, 1 Kings 22, стих 39</a>. Значения знаков рукописи остаются неизвестными.</footer>
+</main>
+<script>
+const data={"keys": [{"E": "נ", "F": "ע", "a": "ו", "d": "כ", "iin": "ל", "e": "ה", "ee": "א", "t": "ר", "in": "י", "r": "ת", "o": "ב", "y": "ש"}, {"E": "נ", "F": "ע", "a": "ו", "d": "כ", "iin": "ל", "e": "ה", "ee": "א", "t": "ר", "in": "ת", "r": "י", "o": "ב", "y": "ש"}, {"E": "נ", "F": "ע", "a": "ו", "d": "כ", "iin": "ל", "e": "ה", "ee": "ר", "t": "א", "in": "י", "r": "ת", "o": "ב", "y": "ש"}, {"E": "נ", "F": "ע", "a": "ו", "d": "כ", "iin": "ל", "e": "ה", "ee": "ר", "t": "א", "in": "ת", "r": "י", "o": "ב", "y": "ש"}, {"E": "נ", "F": "ע", "a": "ו", "d": "ל", "iin": "כ", "e": "ה", "ee": "א", "t": "ר", "in": "י", "r": "ת", "o": "ב", "y": "ש"}, {"E": "נ", "F": "ע", "a": "ו", "d": "ל", "iin": "כ", "e": "ה", "ee": "א", "t": "ר", "in": "ת", "r": "י", "o": "ב", "y": "ש"}, {"E": "נ", "F": "ע", "a": "ו", "d": "ל", "iin": "כ", "e": "ה", "ee": "ר", "t": "א", "in": "י", "r": "ת", "o": "ב", "y": "ש"}, {"E": "נ", "F": "ע", "a": "ו", "d": "ל", "iin": "כ", "e": "ה", "ee": "ר", "t": "א", "in": "ת", "r": "י", "o": "ב", "y": "ש"}], "target": ["אשר", "עשה", "ובית", "השנ", "אשר", "בנה", "וכל", "הערימ"]}, el=id=>document.getElementById(id);
+let it=true;
+const orig={E:'ch',F:'sh'}, wrap=t=>'<bdi lang="he" dir="rtl" class="he">'+t+'</bdi>';
+for(let j=0;j<data.keys.length;j++)el('sel').add(new Option((j+1)+' из 8',j));
+function show(){
+ const key=data.keys[Number(el('sel').value)];
+ el('it').setAttribute('aria-pressed',it);el('zl').setAttribute('aria-pressed',!it);
+ el('reading').innerHTML='dain &nbsp; shey <mark>'+(it?'orain':'arain')+'</mark> chey teey <mark>'+(it?'cheo daiin':'cheodaiin')+'</mark> &nbsp; / &nbsp; dchedar';
+ el('edition').textContent=it?'Шесть раздельных групп. Оба спорных места нужны для совпадения.':'Пять групп. Объединённое слово сравниваем с двумя целевыми вместе, чтобы дать ключу дополнительную свободу.';
+ el('map').innerHTML=Object.entries(key).map(([k,v])=>'<span><code>'+(orig[k]||k)+'</code> → '+wrap(v)+'</span>').join('');
+ const rows=[['Слева','d a in'],['1','F e y'],['2',(it?'o':'a')+' r a in'],['3','E e y'],['4','t ee y'],['5','E e o'],['6','d a iin'],['Справа','d E e d a r']];
+ const target=[...data.target];
+ if(!it){rows.splice(5,2,['5 + 6','E e o d a iin']);target.splice(5,2,target[5]+' '+target[6])}
+ const canon=s=>[...s.replaceAll(' ','')].sort().join('');
+ el('body').innerHTML=rows.map(([where,s],i)=>{
+    const seq=s.split(' '),units=seq.map(k=>orig[k]||k),t=seq.map(k=>key[k]).join(''),ok=canon(t)===canon(target[i]);
+    return '<tr class="'+(ok?'ok':'bad')+'"><td>'+where+'</td><td class="mono">'+units.join('')+'</td><td class="mono">'+units.join(' · ')+'</td><td>'+wrap(t)+'</td><td>'+wrap(target[i])+'</td><td>'+(ok?'совпал':'разный')+'</td></tr>';
+ }).join('');
+ el('result').textContent=it?'Подходят все шесть слов внутри отрывка. Обе проверки за его границами провалены.':'Уже второе слово расходится. В arain два одинаковых знака, а в целевом слове все буквы разные.';
+}
+el('it').onclick=()=>{it=true;show()};el('zl').onclick=()=>{it=false;show()};el('sel').onchange=show;show();
+</script></body></html>

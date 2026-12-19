@@ -1,0 +1,324 @@
+book	fold	k	groups
+ZL	A	19	o e a y d i k l r t n q s h c p f m g
+ZL	A	18	oq e a y d i k l r t n s h c p f m g
+ZL	A	17	oqc e a y d i k l r t n s h p f m g
+ZL	A	16	oqc e ai y d k l r t n s h p f m g
+ZL	A	15	oqc e ai y d k l r tf n s h p m g
+ZL	A	14	oqc e aig y d k l r tf n s h p m
+ZL	A	13	oqc e aig y d k l r tfp n s h m
+ZL	A	12	oqc eh aig y d k l r tfp n s m
+ZL	A	11	oqc eh aig y d ktfp l r n s m
+ZL	A	10	oqc ehaig y d ktfp l r n s m
+ZL	A	9	oqc ehaig y d ktfpm l r n s
+ZL	A	8	oqc ehaigd y ktfpm l r n s
+ZL	A	7	oqc ehaigd y ktfpmn l r s
+ZL	A	6	oqc ehaigd y ktfpmn l rs
+ZL	A	5	oqc ehaigdy ktfpmn l rs
+ZL	A	4	oqcehaigdy ktfpmn l rs
+ZL	A	3	oqcehaigdy ktfpmnrs l
+ZL	A	2	oqcehaigdyl ktfpmnrs
+ZL	A	1	oqcehaigdylktfpmnrs
+ZL	B	19	o e a y d i k l r t n q s h c p f m g
+ZL	B	18	oq e a y d i k l r t n s h c p f m g
+ZL	B	17	oqc e a y d i k l r t n s h p f m g
+ZL	B	16	oqc e a y d i k l r tf n s h p m g
+ZL	B	15	oqc e ai y d k l r tf n s h p m g
+ZL	B	14	oqc e ai y d k l r tf n s hg p m
+ZL	B	13	oqc e ai y d kp l r tf n s hg m
+ZL	B	12	oqc e ai y d kptf l r n s hg m
+ZL	B	11	oqcai e y d kptf l r n s hg m
+ZL	B	10	oqcai ehg y d kptf l r n s m
+ZL	B	9	oqcai ehg y d kptfm l r n s
+ZL	B	8	oqcai ehgd y kptfm l r n s
+ZL	B	7	oqcai ehgd y kptfmn l r s
+ZL	B	6	oqcai ehgd y kptfmn l rs
+ZL	B	5	oqcai ehgdy kptfmn l rs
+ZL	B	4	oqcaiehgdy kptfmn l rs
+ZL	B	3	oqcaiehgdy kptfmnrs l
+ZL	B	2	oqcaiehgdyl kptfmnrs
+ZL	B	1	oqcaiehgdylkptfmnrs
+ZL	C	19	o e a y d i k l r t n q s h c p f m g
+ZL	C	18	oq e a y d i k l r t n s h c p f m g
+ZL	C	17	oqc e a y d i k l r t n s h p f m g
+ZL	C	16	oqc e a y d i k l r tf n s h p m g
+ZL	C	15	oqc e ai y d k l r tf n s h p m g
+ZL	C	14	oqc e ai y d k l r tf n s hg p m
+ZL	C	13	oqc e ai y d k l r tfp n s hg m
+ZL	C	12	oqc e ai y d ktfp l r n s hg m
+ZL	C	11	oqc ehg ai y d ktfp l r n s m
+ZL	C	10	oqcai ehg y d ktfp l r n s m
+ZL	C	9	oqcai ehg y d ktfp l r nm s
+ZL	C	8	oqcai ehg y d ktfpnm l r s
+ZL	C	7	oqcai ehgd y ktfpnm l r s
+ZL	C	6	oqcai ehgd y ktfpnm l rs
+ZL	C	5	oqcai ehgdy ktfpnm l rs
+ZL	C	4	oqcaiehgdy ktfpnm l rs
+ZL	C	3	oqcaiehgdy ktfpnmrs l
+ZL	C	2	oqcaiehgdyl ktfpnmrs
+ZL	C	1	oqcaiehgdylktfpnmrs
+ZL	D	19	o e a y d i k l r t n q s h c p f m g
+ZL	D	18	oq e a y d i k l r t n s h c p f m g
+ZL	D	17	oqc e a y d i k l r t n s h p f m g
+ZL	D	16	oqc e ai y d k l r t n s h p f m g
+ZL	D	15	oqc e ai y d kf l r t n s h p m g
+ZL	D	14	oqc e ai y d kf l r tp n s h m g
+ZL	D	13	oqc e ai y d kf l r tp n s hg m
+ZL	D	12	oqc ehg ai y d kf l r tp n s m
+ZL	D	11	oqc ehg ai y d kftp l r n s m
+ZL	D	10	oqcai ehg y d kftp l r n s m
+ZL	D	9	oqcai ehg y d kftpm l r n s
+ZL	D	8	oqcai ehgd y kftpm l r n s
+ZL	D	7	oqcai ehgd y kftpmn l r s
+ZL	D	6	oqcai ehgd y kftpmn l rs
+ZL	D	5	oqcai ehgdy kftpmn l rs
+ZL	D	4	oqcaiehgdy kftpmn l rs
+ZL	D	3	oqcaiehgdy kftpmnrs l
+ZL	D	2	oqcaiehgdyl kftpmnrs
+ZL	D	1	oqcaiehgdylkftpmnrs
+ZL	E	19	o e a y d i k l r t n q s h c p f m g
+ZL	E	18	oq e a y d i k l r t n s h c p f m g
+ZL	E	17	oqc e a y d i k l r t n s h p f m g
+ZL	E	16	oqc e a y d i k l r tf n s h p m g
+ZL	E	15	oqc e ai y d k l r tf n s h p m g
+ZL	E	14	oqc e ai y d k l r tf n s hg p m
+ZL	E	13	oqc e ai y d kp l r tf n s hg m
+ZL	E	12	oqc e ai y d kptf l r n s hg m
+ZL	E	11	oqc e aihg y d kptf l r n s m
+ZL	E	10	oqc eaihg y d kptf l r n s m
+ZL	E	9	oqc eaihg y d kptf l r nm s
+ZL	E	8	oqc eaihg y d kptfnm l r s
+ZL	E	7	oqc eaihgd y kptfnm l r s
+ZL	E	6	oqc eaihgd y kptfnm l rs
+ZL	E	5	oqc eaihgdy kptfnm l rs
+ZL	E	4	oqceaihgdy kptfnm l rs
+ZL	E	3	oqceaihgdy kptfnmrs l
+ZL	E	2	oqceaihgdy kptfnmrsl
+ZL	E	1	oqceaihgdykptfnmrsl
+ZL	F	19	o e a y d i k l r t n q s h c p f m g
+ZL	F	18	oq e a y d i k l r t n s h c p f m g
+ZL	F	17	oqc e a y d i k l r t n s h p f m g
+ZL	F	16	oqc e a y d i k l r tf n s h p m g
+ZL	F	15	oqc e ai y d k l r tf n s h p m g
+ZL	F	14	oqc e ai y d k l r tfp n s h m g
+ZL	F	13	oqc e ai y d k l r tfp n s hg m
+ZL	F	12	oqc e ai y d ktfp l r n s hg m
+ZL	F	11	oqc e aihg y d ktfp l r n s m
+ZL	F	10	oqc eaihg y d ktfp l r n s m
+ZL	F	9	oqc eaihg y d ktfpm l r n s
+ZL	F	8	oqc eaihgd y ktfpm l r n s
+ZL	F	7	oqc eaihgd y ktfpmn l r s
+ZL	F	6	oqc eaihgd y ktfpmn l rs
+ZL	F	5	oqceaihgd y ktfpmn l rs
+ZL	F	4	oqceaihgdy ktfpmn l rs
+ZL	F	3	oqceaihgdy ktfpmnrs l
+ZL	F	2	oqceaihgdy ktfpmnrsl
+ZL	F	1	oqceaihgdyktfpmnrsl
+ZL	G	19	o e a y d i k l r t n q s h c p f m g
+ZL	G	18	oq e a y d i k l r t n s h c p f m g
+ZL	G	17	oqc e a y d i k l r t n s h p f m g
+ZL	G	16	oqc e a y d if k l r t n s h p m g
+ZL	G	15	oqc e a y d ifk l r t n s h p m g
+ZL	G	14	oqc e a y d ifk l r tp n s h m g
+ZL	G	13	oqc e a y d ifk l r tp n s hg m
+ZL	G	12	oqc e a y d ifktp l r n s hg m
+ZL	G	11	oqca e y d ifktp l r n s hg m
+ZL	G	10	oqca ehg y d ifktp l r n s m
+ZL	G	9	oqca ehg y d ifktpm l r n s
+ZL	G	8	oqca ehg y d ifktpmn l r s
+ZL	G	7	oqca ehgd y ifktpmn l r s
+ZL	G	6	oqca ehgd y ifktpmn l rs
+ZL	G	5	oqca ehgdy ifktpmn l rs
+ZL	G	4	oqcaehgdy ifktpmn l rs
+ZL	G	3	oqcaehgdy ifktpmnrs l
+ZL	G	2	oqcaehgdyl ifktpmnrs
+ZL	G	1	oqcaehgdylifktpmnrs
+ZL	H	19	o e a y d i k l r t n q s h c p f m g
+ZL	H	18	oq e a y d i k l r t n s h c p f m g
+ZL	H	17	oqc e a y d i k l r t n s h p f m g
+ZL	H	16	oqc e a y d i k l r tf n s h p m g
+ZL	H	15	oqc e ai y d k l r tf n s h p m g
+ZL	H	14	oqc e ai y d k l r tf n s hg p m
+ZL	H	13	oqc e ai y d kp l r tf n s hg m
+ZL	H	12	oqc e ai y d kptf l r n s hg m
+ZL	H	11	oqc e aihg y d kptf l r n s m
+ZL	H	10	oqc eaihg y d kptf l r n s m
+ZL	H	9	oqc eaihg y d kptfm l r n s
+ZL	H	8	oqc eaihg y d kptfmn l r s
+ZL	H	7	oqc eaihgd y kptfmn l r s
+ZL	H	6	oqc eaihgd y kptfmn l rs
+ZL	H	5	oqceaihgd y kptfmn l rs
+ZL	H	4	oqceaihgdy kptfmn l rs
+ZL	H	3	oqceaihgdy kptfmnrs l
+ZL	H	2	oqceaihgdy kptfmnrsl
+ZL	H	1	oqceaihgdykptfmnrsl
+ZL	I	19	o e a y d i k l r t n q s h c p f m g
+ZL	I	18	oq e a y d i k l r t n s h c p f m g
+ZL	I	17	oqc e a y d i k l r t n s h p f m g
+ZL	I	16	oqc e a y d i k l r tf n s h p m g
+ZL	I	15	oqc e ai y d k l r tf n s h p m g
+ZL	I	14	oqc e ai y d k l r tf n s hg p m
+ZL	I	13	oqc e ai y d kp l r tf n s hg m
+ZL	I	12	oqc e ai y d kptf l r n s hg m
+ZL	I	11	oqc ehg ai y d kptf l r n s m
+ZL	I	10	oqcai ehg y d kptf l r n s m
+ZL	I	9	oqcai ehg y d kptfm l r n s
+ZL	I	8	oqcai ehg y d kptfmn l r s
+ZL	I	7	oqcai ehgd y kptfmn l r s
+ZL	I	6	oqcai ehgd y kptfmn l rs
+ZL	I	5	oqcai ehgdy kptfmn l rs
+ZL	I	4	oqcaiehgdy kptfmn l rs
+ZL	I	3	oqcaiehgdy kptfmnrs l
+ZL	I	2	oqcaiehgdyl kptfmnrs
+ZL	I	1	oqcaiehgdylkptfmnrs
+ZL	J	19	o e a y d i k l r t n q s h c p f m g
+ZL	J	18	oq e a y d i k l r t n s h c p f m g
+ZL	J	17	oqc e a y d i k l r t n s h p f m g
+ZL	J	16	oqc e a y d i k l r tf n s h p m g
+ZL	J	15	oqc e ai y d k l r tf n s h p m g
+ZL	J	14	oqc e ai y d kp l r tf n s h m g
+ZL	J	13	oqc e ai y d kp l r tf n s hg m
+ZL	J	12	oqc e ai y d kptf l r n s hg m
+ZL	J	11	oqc ehg ai y d kptf l r n s m
+ZL	J	10	oqcai ehg y d kptf l r n s m
+ZL	J	9	oqcai ehg y d kptfm l r n s
+ZL	J	8	oqcai ehgd y kptfm l r n s
+ZL	J	7	oqcai ehgd y kptfmn l r s
+ZL	J	6	oqcai ehgd y kptfmn l rs
+ZL	J	5	oqcai ehgdy kptfmn l rs
+ZL	J	4	oqcaiehgdy kptfmn l rs
+ZL	J	3	oqcaiehgdy kptfmnrs l
+ZL	J	2	oqcaiehgdyl kptfmnrs
+ZL	J	1	oqcaiehgdylkptfmnrs
+ZL	M	19	o e a y d i k l r t n q s h c p f m g
+ZL	M	18	oq e a y d i k l r t n s h c p f m g
+ZL	M	17	oqc e a y d i k l r t n s h p f m g
+ZL	M	16	oqc e a y d i k l r tf n s h p m g
+ZL	M	15	oqc e ai y d k l r tf n s h p m g
+ZL	M	14	oqc e ai y d k l r tf n s hg p m
+ZL	M	13	oqc e ai y d k l r tfp n s hg m
+ZL	M	12	oqc e ai y d ktfp l r n s hg m
+ZL	M	11	oqc ehg ai y d ktfp l r n s m
+ZL	M	10	oqcai ehg y d ktfp l r n s m
+ZL	M	9	oqcai ehg y d ktfpm l r n s
+ZL	M	8	oqcai ehg y d ktfpmn l r s
+ZL	M	7	oqcai ehgd y ktfpmn l r s
+ZL	M	6	oqcai ehgd y ktfpmn l rs
+ZL	M	5	oqcai ehgdy ktfpmn l rs
+ZL	M	4	oqcaiehgdy ktfpmn l rs
+ZL	M	3	oqcaiehgdy ktfpmnrs l
+ZL	M	2	oqcaiehgdyl ktfpmnrs
+ZL	M	1	oqcaiehgdylktfpmnrs
+ZL	N	19	o e a y d i k l r t n q s h c p f m g
+ZL	N	18	oq e a y d i k l r t n s h c p f m g
+ZL	N	17	oqc e a y d i k l r t n s h p f m g
+ZL	N	16	oqc e ai y d k l r t n s h p f m g
+ZL	N	15	oqc e ai y d k l r tf n s h p m g
+ZL	N	14	oqc e aig y d k l r tf n s h p m
+ZL	N	13	oqc e aig y d kp l r tf n s h m
+ZL	N	12	oqc e aig y d kptf l r n s h m
+ZL	N	11	oqc eh aig y d kptf l r n s m
+ZL	N	10	oqc ehaig y d kptf l r n s m
+ZL	N	9	oqc ehaig y d kptfm l r n s
+ZL	N	8	oqc ehaigd y kptfm l r n s
+ZL	N	7	oqc ehaigd y kptfmn l r s
+ZL	N	6	oqc ehaigd y kptfmn l rs
+ZL	N	5	oqcehaigd y kptfmn l rs
+ZL	N	4	oqcehaigdy kptfmn l rs
+ZL	N	3	oqcehaigdy kptfmnrs l
+ZL	N	2	oqcehaigdyl kptfmnrs
+ZL	N	1	oqcehaigdylkptfmnrs
+ZL	O	19	o e a y d i k l r t n q s h c p f m g
+ZL	O	18	oq e a y d i k l r t n s h c p f m g
+ZL	O	17	oqc e a y d i k l r t n s h p f m g
+ZL	O	16	oqc e ai y d k l r t n s h p f m g
+ZL	O	15	oqc e ai y d kf l r t n s h p m g
+ZL	O	14	oqc e ai y d kf l r t n s hg p m
+ZL	O	13	oqc e ai y d kf l r tp n s hg m
+ZL	O	12	oqc e ai y d kftp l r n s hg m
+ZL	O	11	oqc ehg ai y d kftp l r n s m
+ZL	O	10	oqcai ehg y d kftp l r n s m
+ZL	O	9	oqcai ehg y d kftpm l r n s
+ZL	O	8	oqcai ehgd y kftpm l r n s
+ZL	O	7	oqcai ehgd y kftpmn l r s
+ZL	O	6	oqcai ehgd y kftpmn l rs
+ZL	O	5	oqcai ehgdy kftpmn l rs
+ZL	O	4	oqcaiehgdy kftpmn l rs
+ZL	O	3	oqcaiehgdy kftpmnrs l
+ZL	O	2	oqcaiehgdyl kftpmnrs
+ZL	O	1	oqcaiehgdylkftpmnrs
+ZL	Q	19	o e a y d i k l r t n q s h c p f m g
+ZL	Q	18	oq e a y d i k l r t n s h c p f m g
+ZL	Q	17	oqc e a y d i k l r t n s h p f m g
+ZL	Q	16	oqc e a y d i k l r tf n s h p m g
+ZL	Q	15	oqc e ai y d k l r tf n s h p m g
+ZL	Q	14	oqc e ai y d kp l r tf n s h m g
+ZL	Q	13	oqc e aig y d kp l r tf n s h m
+ZL	Q	12	oqc e aig y d kptf l r n s h m
+ZL	Q	11	oqc eh aig y d kptf l r n s m
+ZL	Q	10	oqcaig eh y d kptf l r n s m
+ZL	Q	9	oqcaig eh y d kptfm l r n s
+ZL	Q	8	oqcaig eh y d kptfmn l r s
+ZL	Q	7	oqcaig ehd y kptfmn l r s
+ZL	Q	6	oqcaig ehd y kptfmn l rs
+ZL	Q	5	oqcaig ehdy kptfmn l rs
+ZL	Q	4	oqcaigehdy kptfmn l rs
+ZL	Q	3	oqcaigehdy kptfmnrs l
+ZL	Q	2	oqcaigehdyl kptfmnrs
+ZL	Q	1	oqcaigehdylkptfmnrs
+ZL	S	19	o e a y d i k l r t n q s h c p f m g
+ZL	S	18	oq e a y d i k l r t n s h c p f m g
+ZL	S	17	oqc e a y d i k l r t n s h p f m g
+ZL	S	16	oqc e a y d i k l r tf n s h p m g
+ZL	S	15	oqc e ai y d k l r tf n s h p m g
+ZL	S	14	oqc e aig y d k l r tf n s h p m
+ZL	S	13	oqc e aig y d ktf l r n s h p m
+ZL	S	12	oqc e aig y d ktfp l r n s h m
+ZL	S	11	oqc eh aig y d ktfp l r n s m
+ZL	S	10	oqcaig eh y d ktfp l r n s m
+ZL	S	9	oqcaig eh y d ktfpm l r n s
+ZL	S	8	oqcaig ehd y ktfpm l r n s
+ZL	S	7	oqcaig ehd y ktfpmn l r s
+ZL	S	6	oqcaig ehd y ktfpmn l rs
+ZL	S	5	oqcaig ehdy ktfpmn l rs
+ZL	S	4	oqcaigehdy ktfpmn l rs
+ZL	S	3	oqcaigehdy ktfpmnrs l
+ZL	S	2	oqcaigehdyl ktfpmnrs
+ZL	S	1	oqcaigehdylktfpmnrs
+ZL	T	19	o e a y d i k l r t n q s h c p f m g
+ZL	T	18	oq e a y d i k l r t n s h c p f m g
+ZL	T	17	oqc e a y d i k l r t n s h p f m g
+ZL	T	16	oqc e a y d ig k l r t n s h p f m
+ZL	T	15	oqc e a y d ig k l r tf n s h p m
+ZL	T	14	oqc e ah y d ig k l r tf n s p m
+ZL	T	13	oqc e ah y d ig kp l r tf n s m
+ZL	T	12	oqc e ahig y d kp l r tf n s m
+ZL	T	11	oqc e ahig y d kptf l r n s m
+ZL	T	10	oqc eahig y d kptf l r n s m
+ZL	T	9	oqc eahig y d kptfm l r n s
+ZL	T	8	oqc eahigd y kptfm l r n s
+ZL	T	7	oqc eahigd y kptfmn l r s
+ZL	T	6	oqc eahigd y kptfmn l rs
+ZL	T	5	oqceahigd y kptfmn l rs
+ZL	T	4	oqceahigdy kptfmn l rs
+ZL	T	3	oqceahigdy kptfmnl rs
+ZL	T	2	oqceahigdy kptfmnlrs
+ZL	T	1	oqceahigdykptfmnlrs
+ZL	ALL	19	o e a y d i k l r t n q s h c p f m g
+ZL	ALL	18	oq e a y d i k l r t n s h c p f m g
+ZL	ALL	17	oqc e a y d i k l r t n s h p f m g
+ZL	ALL	16	oqc e a y d i k l r tf n s h p m g
+ZL	ALL	15	oqc e ai y d k l r tf n s h p m g
+ZL	ALL	14	oqc e ai y d k l r tf n s hg p m
+ZL	ALL	13	oqc e ai y d kp l r tf n s hg m
+ZL	ALL	12	oqc e ai y d kptf l r n s hg m
+ZL	ALL	11	oqc ehg ai y d kptf l r n s m
+ZL	ALL	10	oqcai ehg y d kptf l r n s m
+ZL	ALL	9	oqcai ehg y d kptfm l r n s
+ZL	ALL	8	oqcai ehgd y kptfm l r n s
+ZL	ALL	7	oqcai ehgd y kptfmn l r s
+ZL	ALL	6	oqcai ehgd y kptfmn l rs
+ZL	ALL	5	oqcai ehgdy kptfmn l rs
+ZL	ALL	4	oqcaiehgdy kptfmn l rs
+ZL	ALL	3	oqcaiehgdy kptfmnrs l
+ZL	ALL	2	oqcaiehgdyl kptfmnrs
+ZL	ALL	1	oqcaiehgdylkptfmnrs

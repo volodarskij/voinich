@@ -1,0 +1,6 @@
+level	A	B	pairs	unique	patterns	trials	mean	low	high	p	changes	covered	correct	position
+letters_word	649	1180	7027	1773	120	199	979.683	921.95	1045.1	0.005	10478	10478	3612	2246
+letters_line	359	895	0	0	0	39	0.0	0.0	0.0	1.0	0	0	0	0
+window	22	99	4	4	3	199	13.291	8.0	20.049999999999983	1.0	28	12	0	0
+line	11	47	0	0	0	199	0.055	0.0	1.0	1.0	0	0	0	0
+paragraph	2	15	0	0	0	199	0.0	0.0	0.0	1.0	0	0	0	0

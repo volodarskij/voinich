@@ -1,0 +1,3 @@
+16 solutions, A+O=B for 16
+Known contrasts [('e', 'ea', 'n', 't', 'a')]
+Observed {'eo': 11, 'eeo': 10, 'eed': 9, 'eeody': 7} most possible {'eo': 2, 'eeo': 0, 'eed': 0, 'eeody': 0}

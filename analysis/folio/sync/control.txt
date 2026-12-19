@@ -1,0 +1,24 @@
+ZL okt False 3276 [1246  760  876  394]
+line 488 98 113.37 0.0233
+page_context 1993 251 254.86 0.7105
+line_context 155 35 38.0 0.53445
+ZL p False 1105 [756 193 116  40]
+line 100 23 16.6 0.0352
+page_context 293 32 20.39 0.00065
+line_context 38 13 6.65 0.00065
+ZL p True 1105 [756 193 116  40]
+line 100 23 16.6 0.0352
+page_context 117 13 10.86 0.3724
+line_context 11 4 2.08 0.1032
+IT okt False 3410 [1295  801  904  410]
+line 545 109 124.8 0.0261
+page_context 2049 257 260.85 0.71505
+line_context 159 34 38.0 0.38955
+IT p False 1137 [778 208 111  40]
+line 104 23 16.57 0.03715
+page_context 309 30 19.42 0.00125
+line_context 40 12 7.42 0.01745
+IT p True 1137 [778 208 111  40]
+line 104 23 16.57 0.03715
+page_context 129 13 10.8 0.382
+line_context 9 2 1.58 1.0

@@ -1,0 +1,50 @@
+book	quire	panel	row	query	complete	labels	predicted	actual	distance
+ZL	S	f102v2	1	f102v2.1	False	oror chor sachy okol otory	ocsoo	porshols	0.625
+ZL	S	f102v2	2	f102v2.2	False	cheor okoroeey opchy sarol olrodar	cooso	soaimy	0.8333333333333334
+ZL	O	f88r	1	f88r.1	True	osal orald oldar otoky otaly	ooooo	otorchety	0.7777777777777778
+ZL	O	f88r	2	f88r.12	True	oram dary okol sorory otyda	odoso	otaldy	0.8333333333333334
+ZL	O	f88r	3	f88r.23	True	otoram ofaldo	oo	ofyskydal	0.8888888888888888
+ZL	O	f88v	1	f88v.1	True	cheocthy cpheor otararody otokol	ccoo	okalyd	1.0
+ZL	O	f88v	2	f88v.11	False	cheosdy okaiin	co	otoram	0.8333333333333334
+ZL	O	f88v	3	f88v.27	False	otydary otdordy	oo	daramdal	1.0
+ZL	O	f89r1	1	f89r1.1	True	qkol oldam otoldy ararchodaiin	qooa	okchshy	1.0
+ZL	O	f89r1	2	f89r1.11	True	cholches otorain okaiindan	coo	ykyd	1.0
+ZL	O	f89r1	3	f89r1.24	False	saldam ydcpody	sy	ykocfhy	0.8571428571428571
+ZL	O	f89r2	1	f89r2.1	False	doly saloiinsheol opcheor	dso	odory	0.8
+ZL	O	f89r2	4	f89r2.29	False	ofakal otalsy ytarem otolarol	ooyo	okain	0.8
+ZL	O	f89v1	1	f89v1.1	True	otoikhy otchar darshody	ood	okoraldy	0.625
+ZL	O	f89v1	2	f89v1.21	True	otorshos opololaiin opaldaiin	ooo	koeeorain	0.7777777777777778
+ZL	O	f89v2	1	f89v2.1	True	okam darcheor chokaro sheol chokam	odcsc	choeesy	0.7142857142857143
+ZL	O	f89v2	2	f89v2.11	True	otairchody dykaran opcheedey	odo	otory	0.6
+ZL	O	f89v2	3	f89v2.23	True	otaram chtchy daseky	ocd	opaloiiry	0.8888888888888888
+ZL	S	f99r	1	f99r.1	True	okary okolo darar oky salo ain aro okor otalam ralol skeeal otoldy okary	oodosaaoorsoo	okaradag	0.8461538461538461
+ZL	S	f99r	2	f99r.19	True	oaro aloly choky oky okeoly yteold cheotchy	oacooyc	oparal	0.8571428571428571
+ZL	S	f99r	3	f99r.32	False	okos oekey dar rcheyet saiiny sory dam	oodrssd	tsholdy	1.0
+ZL	S	f99v	1	f99v.1	True	otoldy otorchy oldy darary otaly olsy arol otoky	ooodooao	okaramy	0.875
+ZL	S	f99v	2	f99v.14	True	oeeesary daiiinc sary saiino otolsar osary	odssoo	okoldody	0.75
+ZL	S	f99v	3	f99v.25	True	okechy otal chorolekor okeodor olky doldam	oocood	darolaly	0.875
+IT	S	f102v2	1	f102v2.1	False	oror eeor sachy otol otory	oesoo	porshols	0.625
+IT	S	f102v2	2	f102v2.2	False	cheor okoroeey opchy sarol olrodar	cooso	soedy	0.8
+IT	O	f88r	1	f88r.1	True	oral orald oldar otoky otaly	ooooo	otorchety	0.7777777777777778
+IT	O	f88r	2	f88r.12	True	oram dary okol sorory otyda	odoso	otaldy	0.8333333333333334
+IT	O	f88r	3	f88r.23	True	otoram ofaldo	oo	ofyskydal	0.8888888888888888
+IT	O	f88v	1	f88v.1	True	cheocthy cpheor otararody otokol	ccoo	okolyd	0.8333333333333334
+IT	O	f88v	2	f88v.11	True	otory cheosdy okaiin	oco	otoram	0.6666666666666666
+IT	O	f88v	3	f88v.27	False	otydary otdordy	oo	daramdal	1.0
+IT	O	f89r1	1	f89r1.1	True	qkol oldam otoldy ararchodaiin	qooa	okchshy	1.0
+IT	O	f89r1	2	f89r1.11	True	cholches otorain okaiindan	coo	ykyd	1.0
+IT	O	f89r1	3	f89r1.24	True	saldam sydarary ydcphdy	ssy	ykocfhy	0.8571428571428571
+IT	O	f89r2	1	f89r2.1	False	doly saloiinsheol opcheor	dso	odory	0.8
+IT	O	f89r2	2	f89r2.9	True	okolsholdy opcharoiin	oo	otoldy	0.6666666666666666
+IT	O	f89r2	4	f89r2.29	False	ofakal otalsy ytarem otolarol	ooyo	okain	0.8
+IT	O	f89v1	1	f89v1.1	True	otoikhy otchar darshody	ood	okoraldy	0.625
+IT	O	f89v1	2	f89v1.21	True	otorchos opololaiin opaldaiin	ooo	koeeorain	0.7777777777777778
+IT	O	f89v2	1	f89v2.1	True	okam darcheos chokaro sheol chokam	odcsc	choeesy	0.7142857142857143
+IT	O	f89v2	2	f89v2.11	True	otairchody dydariin opcheedoy	odo	okory	0.6
+IT	O	f89v2	3	f89v2.23	True	otaram chtody dareky	ocd	opaloiiry	0.8888888888888888
+IT	S	f99r	1	f99r.1	True	okary okolo darar oky salo ain oro okor otalam salol skeeal otoldy okary	oodosaooossoo	okoramog	0.6923076923076923
+IT	S	f99r	2	f99r.19	True	oaro aloly choky oky okeoly yteold cheotchy	oacooyc	oparal	0.8571428571428571
+IT	S	f99r	3	f99r.32	True	okos oekey dor chockhhy rcheyot saiiny rory dam	oodcrsrd	tsholdy	1.0
+IT	S	f99v	1	f99v.1	True	otoldy otorchy oldy darary otaly olsy arol otoky	ooodooao	otaramy	0.875
+IT	S	f99v	2	f99v.14	True	oeeesary daiiine sory saiino otolsar osary	odssoo	okoldody	0.75
+IT	S	f99v	3	f99v.25	True	okechy otal chorolekor okeodor olky doldam	oocood	darolaly	0.875

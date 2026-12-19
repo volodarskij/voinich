@@ -1,0 +1,22 @@
+IIIF 443 6151697
+measured Counter({'word': 419, 'single': 46, 'negative': 33, 'ring_other': 20, 'positive': 4, 'ref': 1})
+folio count 160
+group, words total, words with box, raw @ codes in selected words
+rare 140 128 139
+uncertain_single 20 14 10
+uncertain 149 126 0
+c 2 2 0
+r 168 157 5
+RF_single 24 19 6
+without box, @ words [('f101v.23.w16', 'keeol@138;'), ('f49v.11.w1', '@140;'), ('f49v.21.w1', '@192;'), ('f49v.27.w1', '@140;'), ('f49v.29.w1', '@164;'), ('f49v.35.w1', '@192;'), ('f49v.41.w1', '@140;'), ('f68r1.30.w1', '@167;oeeod{c@196;h}y'), ('f68r2.31.w12', '@231;@232;@233;@234;'), ('f72r2.32.w15', '@211;y'), ('fRos.33.w2', 'o@213;ol{c@133;h}y'), ('fRos.134.w1', 'o@214;alda')]
+code counts across complete sources
+ZL Counter({'r': 149, '@_alone': 16, '?': 1})
+RF Counter({'r': 145, '@_alone': 33, '?': 1})
+IT Counter({'r': 81, '?': 10, 'c': 1, 'c then qoteey': 1})
+GC f278a451d873c520f7ab509c4af12152698a1d3efd2353924e177a565c17ba7e
+0xca [('<57v.2nd_ring', [17, 34, 51, 67]), ('<57v.3rd_ring', [26]), ('<66r.glyph_column', [27])]
+0xcb [('<66r.glyph_column', [23])]
+0xc8 [('<57v.2nd_ring', [16])]
+closest external hits
+0.12434 [('f49v.5', '0.10443'), ('f49v.52.w2', '0.10601'), ('f69v.26.w2', '0.11343'), ('f103r.1.w5', '0.11795'), ('f56r.16.w4', '0.12115'), ('f76r.50.w2', '0.12129')]
+top C37 [('f112r.44.w5', '0.11026'), ('f45v.6.w1', '0.13046'), ('f49v.3', '0.15637'), ('f27r.5.w5', '0.16076'), ('f72v3.1.w7', '0.16446'), ('f114v.39.w2', '0.16683'), ('f78v.1.w1', '0.16745'), ('f78v.16.w4', '0.16807')]

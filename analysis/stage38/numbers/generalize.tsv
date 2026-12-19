@@ -1,0 +1,73 @@
+book	region	stem	kind	first	n	hits	same	expectation	p
+ZL	M	d	next	2	1	1	0		
+ZL	M	d	next	3	1	1	0		
+ZL	M	d	link	2	3	2	0	0.0305	0.0005
+ZL	M	d	link	3	2	0	0	0.0104	1.0
+ZL	M	d	unit	2	3	1	1	0.0004	0.0005
+ZL	M	d	unit	3	2	0	0	0.0004	1.0
+ZL	M	other	next	2	1	1	0		
+ZL	M	other	next	3	2	2	0		
+ZL	M	other	link	2	3	0	0	0.0216	1.0
+ZL	M	other	link	3	5	0	0	0.0297	1.0
+ZL	M	other	unit	2	5	0	0	0.0015	1.0
+ZL	M	other	unit	3	6	0	0	0.0013	1.0
+ZL	rest	d	next	2	4	4	0		
+ZL	rest	d	next	3	7	7	0		
+ZL	rest	d	link	2	3	0	0	0.0108	1.0
+ZL	rest	d	link	3	3	0	0	0.0741	1.0
+ZL	rest	d	unit	2	2	0	0	0.0	1.0
+ZL	rest	d	unit	3	9	0	0	0.0006	1.0
+ZL	rest	other	next	2	4	4	0		
+ZL	rest	other	next	3	2	2	0		
+ZL	rest	other	link	2	4	0	0	0.0145	1.0
+ZL	rest	other	link	3	6	0	0	0.0116	1.0
+ZL	rest	other	unit	2	12	0	0	0.003	1.0
+ZL	rest	other	unit	3	21	0	0	0.0049	1.0
+join	M	d	next	2	1	1	0		
+join	M	d	next	3	1	1	0		
+join	M	d	link	2	4	2	0	0.0369	0.0005
+join	M	d	link	3	2	0	0	0.0058	1.0
+join	M	d	unit	2	3	1	1	0.001	0.0011
+join	M	d	unit	3	2	0	0	0.0001	1.0
+join	M	other	next	2	1	1	0		
+join	M	other	next	3	2	2	0		
+join	M	other	link	2	3	0	0	0.0216	1.0
+join	M	other	link	3	4	0	0	0.0164	1.0
+join	M	other	unit	2	5	0	0	0.0018	1.0
+join	M	other	unit	3	6	0	0	0.0007	1.0
+join	rest	d	next	2	4	4	0		
+join	rest	d	next	3	6	6	0		
+join	rest	d	link	2	3	0	0	0.0124	1.0
+join	rest	d	link	3	1	0	0	0.0	1.0
+join	rest	d	unit	2	1	0	0	0.0	1.0
+join	rest	d	unit	3	4	0	0	0.0	1.0
+join	rest	other	next	2	3	3	0		
+join	rest	other	next	3	2	2	0		
+join	rest	other	link	2	4	0	0	0.0077	1.0
+join	rest	other	link	3	5	0	0	0.0	1.0
+join	rest	other	unit	2	11	0	0	0.0032	1.0
+join	rest	other	unit	3	19	0	0	0.0048	1.0
+IT	M	d	next	2	1	1	0		
+IT	M	d	next	3	1	1	0		
+IT	M	d	link	2	4	2	0	0.0392	0.0006
+IT	M	d	link	3	2	0	0	0.0089	1.0
+IT	M	d	unit	2	3	1	1	0.0007	0.0008
+IT	M	d	unit	3	2	0	0	0.0001	1.0
+IT	M	other	next	2	1	1	0		
+IT	M	other	next	3	2	2	0		
+IT	M	other	link	2	1	0	0	0.0105	1.0
+IT	M	other	link	3	4	0	0	0.0187	1.0
+IT	M	other	unit	2	3	0	0	0.0013	1.0
+IT	M	other	unit	3	6	0	0	0.0014	1.0
+IT	rest	d	next	2	3	3	0		
+IT	rest	d	next	3	6	6	0		
+IT	rest	d	link	2	3	0	0	0.009	1.0
+IT	rest	d	link	3	2	0	0	0.0658	1.0
+IT	rest	d	unit	2	2	0	0	0.0	1.0
+IT	rest	d	unit	3	7	0	0	0.0006	1.0
+IT	rest	other	next	2	3	3	0		
+IT	rest	other	next	3	4	4	0		
+IT	rest	other	link	2	4	0	0	0.0157	1.0
+IT	rest	other	link	3	8	0	0	0.0092	1.0
+IT	rest	other	unit	2	12	0	0	0.0024	1.0
+IT	rest	other	unit	3	24	0	0	0.0071	1.0

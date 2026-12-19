@@ -1,0 +1,17 @@
+dataset	line	contacts	text
+ZL	f57r.3	0	qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+ZL	f66r.54	1	qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+ZL	f96r.2	1	ytol oteeor sheol oteey qokeody qokeeody cthey
+IT	f66r.54	1	qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+IT	f96r.2	1	ytol oteeor sheol oteey qokeody qokeeody cthey
+strict	f66r.54	1	qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+strict	f96r.2	1	ytol oteeor sheol oteey qokeody qokeeody cthey
+ZL_all	f57r.3	0	qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+ZL_all	f66r.54	1	qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+ZL_all	f96r.2	1	ytol oteeor sheol oteey qokeody qokeeody cthey
+IT_all	f66r.54	1	qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+IT_all	f96r.2	1	ytol oteeor sheol oteey qokeody qokeeody cthey
+strict_all	f66r.54	1	qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+strict_all	f96r.2	1	ytol oteeor sheol oteey qokeody qokeeody cthey
+f66r	f66r.54	1	qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+f96r	f96r.2	1	ytol oteeor sheol oteey qokeody qokeeody cthey

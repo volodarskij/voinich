@@ -1,0 +1,1785 @@
+table	ed	page	sign	expected	list	right	locus	start	cipher	target	level	context	chunks
+0	IT	f70v2	0	mars	notes	1	f70v2.21	36	rS	mars	part	.otchy.dai[r.sh]chey.daiin	ma rs
+0	IT	f70v1	1	aberil	notes	0	f70v1.1	115	rS	mars	part	ekalchs.da[r.sh]oteeody.o	ma rs
+0	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+0	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+0	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+0	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+0	IT	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+0	IT	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+0	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	m ay
+0	IT	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]or	ma rs
+0	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+0	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+0	IT	f72r2	3	iong	notes	0	f72r2.6	44	Thy	augst	part	.okeol.ol[cthhy].oteeykee	au gs t
+0	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+0	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+0	IT	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.otai[pchy.ot]eees.ar.a	s ep t e br
+0	IT	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]or	ma rs
+0	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+0	IT	f72v3	5	augst	notes	0	f72v3.20	8	rS	mars	part	etoteea[r.sh]os.otchy.?	ma rs
+0	IT	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+0	IT	f72v2	6	septebr	notes	1	f72v2.1	29	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ycoyl.ctheo	s ep t e br
+0	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+0	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+0	IT	f72v1	7	octebre	notes	0	f72v1.1	136	rS	mars	part	dy.oto.ra[r.sh]edy.opshey	ma rs
+0	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	m ay
+0	IT	f73r	8	nouebre	notes	0	f73r.5	141	rS	mars	part	r.air.alo[r.sh]etch.ytchy.	ma rs
+0	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+0	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+0	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+0	ZL	f70v2	0	mars	notes	1	f70v2.21	40	rS	mars	part	oteey.dai[r.sh]chey.daiin	ma rs
+0	ZL	f70v1	1	aberil	notes	0	f70v1.1	114	rS	mars	part	etalchs.za[r.sh]oteeody.o	ma rs
+0	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+0	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+0	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+0	ZL	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+0	ZL	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+0	ZL	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]?r	ma rs
+0	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+0	ZL	f72r3	4	iollet	notes	0	f72r3.5	4	rS	mars	part	osa[rsh]eeeo	ma rs
+0	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+0	ZL	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.o?ai[pchy.ot]eees,ar.a	s ep t e br
+0	ZL	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]ar	ma rs
+0	ZL	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+0	ZL	f72v2	6	septebr	notes	1	f72v2.1	28	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ychal.ctheo,	s ep t e br
+0	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+0	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+0	ZL	f72v1	7	octebre	notes	0	f72v1.1	135	rS	mars	part	edy.otora[r.sh]edy.opshey	ma rs
+0	ZL	f72v1	7	octebre	notes	0	f72v1.22	105	pCyot	septebr	part	.shaldy.che[pchy.ot]ey.tea?	s ep t e br
+0	ZL	f73r	8	nouebre	notes	0	f73r.5	142	rS	mars	part	ar.airalo[r.sh]etee.ytee	ma rs
+0	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+0	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+0	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+1	IT	f70v2	0	mars	notes	1	f70v2.21	36	rS	mars	part	.otchy.dai[r.sh]chey.daiin	ma rs
+1	IT	f70v1	1	aberil	notes	0	f70v1.1	115	rS	mars	part	ekalchs.da[r.sh]oteeody.o	ma rs
+1	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+1	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+1	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+1	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+1	IT	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+1	IT	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+1	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	ma y
+1	IT	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]or	ma rs
+1	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+1	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+1	IT	f72r2	3	iong	notes	0	f72r2.6	44	Thy	augst	part	.okeol.ol[cthhy].oteeykee	au gs t
+1	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+1	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+1	IT	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.otai[pchy.ot]eees.ar.a	s ep t e br
+1	IT	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]or	ma rs
+1	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+1	IT	f72v3	5	augst	notes	0	f72v3.20	8	rS	mars	part	etoteea[r.sh]os.otchy.?	ma rs
+1	IT	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+1	IT	f72v2	6	septebr	notes	1	f72v2.1	29	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ycoyl.ctheo	s ep t e br
+1	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+1	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+1	IT	f72v1	7	octebre	notes	0	f72v1.1	136	rS	mars	part	dy.oto.ra[r.sh]edy.opshey	ma rs
+1	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	ma y
+1	IT	f73r	8	nouebre	notes	0	f73r.5	141	rS	mars	part	r.air.alo[r.sh]etch.ytchy.	ma rs
+1	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+1	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+1	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+1	ZL	f70v2	0	mars	notes	1	f70v2.21	40	rS	mars	part	oteey.dai[r.sh]chey.daiin	ma rs
+1	ZL	f70v1	1	aberil	notes	0	f70v1.1	114	rS	mars	part	etalchs.za[r.sh]oteeody.o	ma rs
+1	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+1	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+1	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+1	ZL	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+1	ZL	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+1	ZL	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]?r	ma rs
+1	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+1	ZL	f72r3	4	iollet	notes	0	f72r3.5	4	rS	mars	part	osa[rsh]eeeo	ma rs
+1	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+1	ZL	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.o?ai[pchy.ot]eees,ar.a	s ep t e br
+1	ZL	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]ar	ma rs
+1	ZL	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+1	ZL	f72v2	6	septebr	notes	1	f72v2.1	28	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ychal.ctheo,	s ep t e br
+1	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+1	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+1	ZL	f72v1	7	octebre	notes	0	f72v1.1	135	rS	mars	part	edy.otora[r.sh]edy.opshey	ma rs
+1	ZL	f72v1	7	octebre	notes	0	f72v1.22	105	pCyot	septebr	part	.shaldy.che[pchy.ot]ey.tea?	s ep t e br
+1	ZL	f73r	8	nouebre	notes	0	f73r.5	142	rS	mars	part	ar.airalo[r.sh]etee.ytee	ma rs
+1	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+1	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+1	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+2	IT	f70v2	0	mars	notes	1	f70v2.21	36	rS	mars	part	.otchy.dai[r.sh]chey.daiin	ma rs
+2	IT	f70v1	1	aberil	notes	0	f70v1.1	115	rS	mars	part	ekalchs.da[r.sh]oteeody.o	ma rs
+2	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+2	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+2	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+2	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+2	IT	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+2	IT	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+2	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	m ay
+2	IT	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]or	ma rs
+2	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+2	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+2	IT	f72r2	3	iong	notes	0	f72r2.6	44	Thy	augst	part	.okeol.ol[cthhy].oteeykee	au gs t
+2	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+2	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+2	IT	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.otai[pchy.ot]eees.ar.a	s ep t e br
+2	IT	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]or	ma rs
+2	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+2	IT	f72v3	5	augst	notes	0	f72v3.20	8	rS	mars	part	etoteea[r.sh]os.otchy.?	ma rs
+2	IT	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+2	IT	f72v2	6	septebr	notes	1	f72v2.1	29	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ycoyl.ctheo	s ep t e br
+2	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+2	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+2	IT	f72v1	7	octebre	notes	0	f72v1.1	136	rS	mars	part	dy.oto.ra[r.sh]edy.opshey	ma rs
+2	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	m ay
+2	IT	f73r	8	nouebre	notes	0	f73r.5	141	rS	mars	part	r.air.alo[r.sh]etch.ytchy.	ma rs
+2	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+2	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+2	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+2	ZL	f70v2	0	mars	notes	1	f70v2.21	40	rS	mars	part	oteey.dai[r.sh]chey.daiin	ma rs
+2	ZL	f70v1	1	aberil	notes	0	f70v1.1	114	rS	mars	part	etalchs.za[r.sh]oteeody.o	ma rs
+2	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+2	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+2	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+2	ZL	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+2	ZL	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+2	ZL	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]?r	ma rs
+2	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+2	ZL	f72r3	4	iollet	notes	0	f72r3.5	4	rS	mars	part	osa[rsh]eeeo	ma rs
+2	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+2	ZL	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.o?ai[pchy.ot]eees,ar.a	s ep t e br
+2	ZL	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]ar	ma rs
+2	ZL	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+2	ZL	f72v2	6	septebr	notes	1	f72v2.1	28	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ychal.ctheo,	s ep t e br
+2	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+2	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+2	ZL	f72v1	7	octebre	notes	0	f72v1.1	135	rS	mars	part	edy.otora[r.sh]edy.opshey	ma rs
+2	ZL	f72v1	7	octebre	notes	0	f72v1.22	105	pCyot	septebr	part	.shaldy.che[pchy.ot]ey.tea?	s ep t e br
+2	ZL	f73r	8	nouebre	notes	0	f73r.5	142	rS	mars	part	ar.airalo[r.sh]etee.ytee	ma rs
+2	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+2	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+2	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+3	IT	f70v2	0	mars	notes	1	f70v2.21	36	rS	mars	part	.otchy.dai[r.sh]chey.daiin	ma rs
+3	IT	f70v1	1	aberil	notes	0	f70v1.1	115	rS	mars	part	ekalchs.da[r.sh]oteeody.o	ma rs
+3	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+3	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+3	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+3	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+3	IT	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+3	IT	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+3	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	ma y
+3	IT	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]or	ma rs
+3	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+3	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+3	IT	f72r2	3	iong	notes	0	f72r2.6	44	Thy	augst	part	.okeol.ol[cthhy].oteeykee	au gs t
+3	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+3	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+3	IT	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.otai[pchy.ot]eees.ar.a	s ep t e br
+3	IT	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]or	ma rs
+3	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+3	IT	f72v3	5	augst	notes	0	f72v3.20	8	rS	mars	part	etoteea[r.sh]os.otchy.?	ma rs
+3	IT	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+3	IT	f72v2	6	septebr	notes	1	f72v2.1	29	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ycoyl.ctheo	s ep t e br
+3	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+3	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+3	IT	f72v1	7	octebre	notes	0	f72v1.1	136	rS	mars	part	dy.oto.ra[r.sh]edy.opshey	ma rs
+3	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	ma y
+3	IT	f73r	8	nouebre	notes	0	f73r.5	141	rS	mars	part	r.air.alo[r.sh]etch.ytchy.	ma rs
+3	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+3	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+3	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+3	ZL	f70v2	0	mars	notes	1	f70v2.21	40	rS	mars	part	oteey.dai[r.sh]chey.daiin	ma rs
+3	ZL	f70v1	1	aberil	notes	0	f70v1.1	114	rS	mars	part	etalchs.za[r.sh]oteeody.o	ma rs
+3	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+3	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+3	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+3	ZL	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+3	ZL	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+3	ZL	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]?r	ma rs
+3	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+3	ZL	f72r3	4	iollet	notes	0	f72r3.5	4	rS	mars	part	osa[rsh]eeeo	ma rs
+3	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+3	ZL	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.o?ai[pchy.ot]eees,ar.a	s ep t e br
+3	ZL	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]ar	ma rs
+3	ZL	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+3	ZL	f72v2	6	septebr	notes	1	f72v2.1	28	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ychal.ctheo,	s ep t e br
+3	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+3	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+3	ZL	f72v1	7	octebre	notes	0	f72v1.1	135	rS	mars	part	edy.otora[r.sh]edy.opshey	ma rs
+3	ZL	f72v1	7	octebre	notes	0	f72v1.22	105	pCyot	septebr	part	.shaldy.che[pchy.ot]ey.tea?	s ep t e br
+3	ZL	f73r	8	nouebre	notes	0	f73r.5	142	rS	mars	part	ar.airalo[r.sh]etee.ytee	ma rs
+3	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+3	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+3	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+4	IT	f70v2	0	mars	notes	1	f70v2.21	36	rS	mars	part	.otchy.dai[r.sh]chey.daiin	ma rs
+4	IT	f70v1	1	aberil	notes	0	f70v1.1	115	rS	mars	part	ekalchs.da[r.sh]oteeody.o	ma rs
+4	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+4	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+4	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+4	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+4	IT	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+4	IT	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+4	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	m ay
+4	IT	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]or	ma rs
+4	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+4	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+4	IT	f72r2	3	iong	notes	0	f72r2.6	44	Thy	augst	part	.okeol.ol[cthhy].oteeykee	au gs t
+4	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+4	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+4	IT	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.otai[pchy.ot]eees.ar.a	se p t e br
+4	IT	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]or	ma rs
+4	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+4	IT	f72v3	5	augst	notes	0	f72v3.20	8	rS	mars	part	etoteea[r.sh]os.otchy.?	ma rs
+4	IT	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+4	IT	f72v2	6	septebr	notes	1	f72v2.1	29	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ycoyl.ctheo	se p t e br
+4	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+4	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+4	IT	f72v1	7	octebre	notes	0	f72v1.1	136	rS	mars	part	dy.oto.ra[r.sh]edy.opshey	ma rs
+4	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	m ay
+4	IT	f73r	8	nouebre	notes	0	f73r.5	141	rS	mars	part	r.air.alo[r.sh]etch.ytchy.	ma rs
+4	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+4	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+4	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+4	ZL	f70v2	0	mars	notes	1	f70v2.21	40	rS	mars	part	oteey.dai[r.sh]chey.daiin	ma rs
+4	ZL	f70v1	1	aberil	notes	0	f70v1.1	114	rS	mars	part	etalchs.za[r.sh]oteeody.o	ma rs
+4	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+4	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+4	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+4	ZL	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+4	ZL	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+4	ZL	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]?r	ma rs
+4	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+4	ZL	f72r3	4	iollet	notes	0	f72r3.5	4	rS	mars	part	osa[rsh]eeeo	ma rs
+4	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+4	ZL	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.o?ai[pchy.ot]eees,ar.a	se p t e br
+4	ZL	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]ar	ma rs
+4	ZL	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+4	ZL	f72v2	6	septebr	notes	1	f72v2.1	28	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ychal.ctheo,	se p t e br
+4	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+4	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+4	ZL	f72v1	7	octebre	notes	0	f72v1.1	135	rS	mars	part	edy.otora[r.sh]edy.opshey	ma rs
+4	ZL	f72v1	7	octebre	notes	0	f72v1.22	105	pCyot	septebr	part	.shaldy.che[pchy.ot]ey.tea?	se p t e br
+4	ZL	f73r	8	nouebre	notes	0	f73r.5	142	rS	mars	part	ar.airalo[r.sh]etee.ytee	ma rs
+4	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+4	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+4	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+5	IT	f70v2	0	mars	notes	1	f70v2.21	36	rS	mars	part	.otchy.dai[r.sh]chey.daiin	ma rs
+5	IT	f70v1	1	aberil	notes	0	f70v1.1	115	rS	mars	part	ekalchs.da[r.sh]oteeody.o	ma rs
+5	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+5	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+5	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+5	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+5	IT	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+5	IT	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+5	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	ma y
+5	IT	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]or	ma rs
+5	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+5	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+5	IT	f72r2	3	iong	notes	0	f72r2.6	44	Thy	augst	part	.okeol.ol[cthhy].oteeykee	au gs t
+5	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+5	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+5	IT	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.otai[pchy.ot]eees.ar.a	se p t e br
+5	IT	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]or	ma rs
+5	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+5	IT	f72v3	5	augst	notes	0	f72v3.20	8	rS	mars	part	etoteea[r.sh]os.otchy.?	ma rs
+5	IT	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+5	IT	f72v2	6	septebr	notes	1	f72v2.1	29	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ycoyl.ctheo	se p t e br
+5	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+5	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+5	IT	f72v1	7	octebre	notes	0	f72v1.1	136	rS	mars	part	dy.oto.ra[r.sh]edy.opshey	ma rs
+5	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	ma y
+5	IT	f73r	8	nouebre	notes	0	f73r.5	141	rS	mars	part	r.air.alo[r.sh]etch.ytchy.	ma rs
+5	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+5	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+5	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+5	ZL	f70v2	0	mars	notes	1	f70v2.21	40	rS	mars	part	oteey.dai[r.sh]chey.daiin	ma rs
+5	ZL	f70v1	1	aberil	notes	0	f70v1.1	114	rS	mars	part	etalchs.za[r.sh]oteeody.o	ma rs
+5	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+5	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+5	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+5	ZL	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+5	ZL	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+5	ZL	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]?r	ma rs
+5	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+5	ZL	f72r3	4	iollet	notes	0	f72r3.5	4	rS	mars	part	osa[rsh]eeeo	ma rs
+5	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+5	ZL	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.o?ai[pchy.ot]eees,ar.a	se p t e br
+5	ZL	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]ar	ma rs
+5	ZL	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+5	ZL	f72v2	6	septebr	notes	1	f72v2.1	28	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ychal.ctheo,	se p t e br
+5	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+5	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+5	ZL	f72v1	7	octebre	notes	0	f72v1.1	135	rS	mars	part	edy.otora[r.sh]edy.opshey	ma rs
+5	ZL	f72v1	7	octebre	notes	0	f72v1.22	105	pCyot	septebr	part	.shaldy.che[pchy.ot]ey.tea?	se p t e br
+5	ZL	f73r	8	nouebre	notes	0	f73r.5	142	rS	mars	part	ar.airalo[r.sh]etee.ytee	ma rs
+5	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+5	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+5	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+6	IT	f70v2	0	mars	notes	1	f70v2.21	36	rS	mars	part	.otchy.dai[r.sh]chey.daiin	ma rs
+6	IT	f70v1	1	aberil	notes	0	f70v1.1	115	rS	mars	part	ekalchs.da[r.sh]oteeody.o	ma rs
+6	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+6	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+6	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+6	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+6	IT	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+6	IT	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+6	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	m ay
+6	IT	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]or	ma rs
+6	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+6	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+6	IT	f72r2	3	iong	notes	0	f72r2.6	44	Thy	augst	part	.okeol.ol[cthhy].oteeykee	au gs t
+6	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+6	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+6	IT	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.otai[pchy.ot]eees.ar.a	se p t e br
+6	IT	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]or	ma rs
+6	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+6	IT	f72v3	5	augst	notes	0	f72v3.20	8	rS	mars	part	etoteea[r.sh]os.otchy.?	ma rs
+6	IT	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+6	IT	f72v2	6	septebr	notes	1	f72v2.1	29	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ycoyl.ctheo	se p t e br
+6	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+6	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+6	IT	f72v1	7	octebre	notes	0	f72v1.1	136	rS	mars	part	dy.oto.ra[r.sh]edy.opshey	ma rs
+6	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	m ay
+6	IT	f73r	8	nouebre	notes	0	f73r.5	141	rS	mars	part	r.air.alo[r.sh]etch.ytchy.	ma rs
+6	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+6	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+6	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+6	ZL	f70v2	0	mars	notes	1	f70v2.21	40	rS	mars	part	oteey.dai[r.sh]chey.daiin	ma rs
+6	ZL	f70v1	1	aberil	notes	0	f70v1.1	114	rS	mars	part	etalchs.za[r.sh]oteeody.o	ma rs
+6	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+6	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+6	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+6	ZL	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+6	ZL	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+6	ZL	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]?r	ma rs
+6	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+6	ZL	f72r3	4	iollet	notes	0	f72r3.5	4	rS	mars	part	osa[rsh]eeeo	ma rs
+6	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+6	ZL	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.o?ai[pchy.ot]eees,ar.a	se p t e br
+6	ZL	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]ar	ma rs
+6	ZL	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+6	ZL	f72v2	6	septebr	notes	1	f72v2.1	28	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ychal.ctheo,	se p t e br
+6	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+6	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+6	ZL	f72v1	7	octebre	notes	0	f72v1.1	135	rS	mars	part	edy.otora[r.sh]edy.opshey	ma rs
+6	ZL	f72v1	7	octebre	notes	0	f72v1.22	105	pCyot	septebr	part	.shaldy.che[pchy.ot]ey.tea?	se p t e br
+6	ZL	f73r	8	nouebre	notes	0	f73r.5	142	rS	mars	part	ar.airalo[r.sh]etee.ytee	ma rs
+6	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+6	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+6	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+7	IT	f70v2	0	mars	notes	1	f70v2.21	36	rS	mars	part	.otchy.dai[r.sh]chey.daiin	ma rs
+7	IT	f70v1	1	aberil	notes	0	f70v1.1	115	rS	mars	part	ekalchs.da[r.sh]oteeody.o	ma rs
+7	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+7	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+7	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+7	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+7	IT	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+7	IT	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+7	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	ma y
+7	IT	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]or	ma rs
+7	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+7	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+7	IT	f72r2	3	iong	notes	0	f72r2.6	44	Thy	augst	part	.okeol.ol[cthhy].oteeykee	au gs t
+7	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+7	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+7	IT	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.otai[pchy.ot]eees.ar.a	se p t e br
+7	IT	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]or	ma rs
+7	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+7	IT	f72v3	5	augst	notes	0	f72v3.20	8	rS	mars	part	etoteea[r.sh]os.otchy.?	ma rs
+7	IT	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+7	IT	f72v2	6	septebr	notes	1	f72v2.1	29	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ycoyl.ctheo	se p t e br
+7	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+7	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+7	IT	f72v1	7	octebre	notes	0	f72v1.1	136	rS	mars	part	dy.oto.ra[r.sh]edy.opshey	ma rs
+7	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	ma y
+7	IT	f73r	8	nouebre	notes	0	f73r.5	141	rS	mars	part	r.air.alo[r.sh]etch.ytchy.	ma rs
+7	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+7	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+7	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+7	ZL	f70v2	0	mars	notes	1	f70v2.21	40	rS	mars	part	oteey.dai[r.sh]chey.daiin	ma rs
+7	ZL	f70v1	1	aberil	notes	0	f70v1.1	114	rS	mars	part	etalchs.za[r.sh]oteeody.o	ma rs
+7	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+7	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+7	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+7	ZL	f71v	2	may	notes	0	f71v.12	59	rS	mars	part	.chtos.cheo[r.sh]epchol.oto	ma rs
+7	ZL	f71v	2	may	notes	0	f71v.12	69	rS	mars	part	epchol.oto[r.sh]eo.shopcho.	ma rs
+7	ZL	f71v	2	may	notes	0	f71v.16	4	rS	mars	part	ota[r.sh]?r	ma rs
+7	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+7	ZL	f72r3	4	iollet	notes	0	f72r3.5	4	rS	mars	part	osa[rsh]eeeo	ma rs
+7	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+7	ZL	f72r3	4	iollet	notes	0	f72r3.26	49	pCyot	septebr	part	sheal.o?ai[pchy.ot]eees,ar.a	se p t e br
+7	ZL	f72r3	4	iollet	notes	0	f72r3.30	5	rS	mars	part	ytoa[r.sh]ar	ma rs
+7	ZL	f72v3	5	augst	notes	1	f72v3.23	2	Thy	augst	part	ch[cthhy]	au gs t
+7	ZL	f72v2	6	septebr	notes	1	f72v2.1	28	pCyot	septebr	part	ey.dchy.cho[pchy.ot]ychal.ctheo,	se p t e br
+7	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+7	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+7	ZL	f72v1	7	octebre	notes	0	f72v1.1	135	rS	mars	part	edy.otora[r.sh]edy.opshey	ma rs
+7	ZL	f72v1	7	octebre	notes	0	f72v1.22	105	pCyot	septebr	part	.shaldy.che[pchy.ot]ey.tea?	se p t e br
+7	ZL	f73r	8	nouebre	notes	0	f73r.5	142	rS	mars	part	ar.airalo[r.sh]etee.ytee	ma rs
+7	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+7	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+7	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+8	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+8	IT	f70v2	0	mars	notes	1	f70v2.1	142	lS	mars	part	eeeo.al.o[l.sh]eeor.okey	ma rs
+8	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+8	IT	f70v1	1	aberil	notes	0	f70v1.9	4	lS	mars	part	oko[lsh]y	ma rs
+8	IT	f70v1	1	aberil	notes	0	f70v1.12	29	lS	mars	part	eo.okeoda[l.sh]ol.olaiin	ma rs
+8	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+8	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+8	IT	f71r	1	aberil	notes	0	f71r.1	121	lS	mars	part	al.otol.a[l.sh]ckhey.oteee	ma rs
+8	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+8	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+8	IT	f71r	1	aberil	notes	0	f71r.12	24	lS	mars	part	oteesaey.[lsh]eotey.oka	ma rs
+8	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+8	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+8	IT	f71v	2	may	notes	0	f71v.1	83	lS	mars	part	?.???eoda[l.sh]eeolody.a	ma rs
+8	IT	f71v	2	may	notes	1	f71v.6	2	lP	may	part	o[lcph]y	ma y
+8	IT	f71v	2	may	notes	0	f71v.12	11	lS	mars	part	.oteeos.a[l.sh]sky.okala	ma rs
+8	IT	f71v	2	may	notes	0	f71v.12	96	lS	mars	part	ey.otal.a[l.sh]ldy.otaly	ma rs
+8	IT	f71v	2	may	notes	0	f71v.12	109	lS	mars	part	otaly.oko[l.sh]eeor	ma rs
+8	IT	f71v	2	may	notes	0	f71v.17	3	lS	mars	part	sho[lsh]dy	ma rs
+8	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+8	IT	f72r1	2	may	notes	0	f72r1.1	107	lS	mars	part	ey.sho.oka[lsh]ey.shol.cha	ma rs
+8	IT	f72r1	2	may	notes	0	f72r1.6	4	lS	mars	part	yta[l.sh]da	ma rs
+8	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+8	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+8	IT	f72r2	3	iong	notes	0	f72r2.22	86	lS	mars	part	teeey.oka[l.sh]ey.qoteeo	ma rs
+8	IT	f72r2	3	iong	notes	0	f72r2.26	4	lS	mars	part	ota[lsh]y	ma rs
+8	IT	f72r3	4	iollet	notes	0	f72r3.1	213	lS	mars	part	eoly.oheo[l.sh]eey.chorai	ma rs
+8	IT	f72r3	4	iollet	notes	0	f72r3.14	126	lS	mars	part	??or.oteo[l.sh]ol.cheem.o	ma rs
+8	IT	f72r3	4	iollet	notes	0	f72r3.14	143	lS	mars	part	keody.sheo[l.sh]ey.sheysy.	ma rs
+8	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+8	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+8	IT	f72r3	4	iollet	notes	0	f72r3.26	86	lS	mars	part	choty.oteo[l.sh]eshdy.chedy	ma rs
+8	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+8	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+8	IT	f72v2	6	septebr	notes	0	f72v2.1	42	lS	mars	part	ycoyl.ctheo[l.sh]ey.tchols.	ma rs
+8	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	s ep t e br
+8	IT	f72v2	6	septebr	notes	0	f72v2.1	154	lS	mars	part	ey.ekeolo[l.sh]eeoeky.oe	ma rs
+8	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+8	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+8	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+8	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+8	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+8	IT	f72v1	7	octebre	notes	0	f72v1.1	41	lS	mars	part	l.otear.a[lsh]ey.oleeal	ma rs
+8	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+8	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+8	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+8	IT	f72v1	7	octebre	notes	0	f72v1.22	45	lS	mars	part	.ofalar.a[lsh]dy.chpar.a	ma rs
+8	IT	f73r	8	nouebre	notes	0	f73r.5	60	lS	mars	part	soteees.a[lsh]ey.ches.al	ma rs
+8	IT	f73r	8	nouebre	notes	0	f73r.18	3	lS	mars	part	da[lsh]ey	ma rs
+8	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+8	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+8	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+8	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+8	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+8	IT	f73v	9	decebre	notes	0	f73v.22	9	lS	mars	part	oteotor.a[lsh]y.oteolai	ma rs
+8	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+8	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+8	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+8	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+8	ZL	f70v2	0	mars	notes	1	f70v2.1	143	lS	mars	part	oteeoal.a[l.sh]eeos.okey	ma rs
+8	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+8	ZL	f70v1	1	aberil	notes	0	f70v1.9	4	lS	mars	part	oko[lsh]y	ma rs
+8	ZL	f70v1	1	aberil	notes	0	f70v1.12	29	lS	mars	part	eo.okeoda[l.sh]ol.olaiin	ma rs
+8	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+8	ZL	f71r	1	aberil	notes	0	f71r.1	121	lS	mars	part	al.otol.a[l.sh]ckhy.oteeeo	ma rs
+8	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+8	ZL	f71r	1	aberil	notes	0	f71r.12	24	lS	mars	part	oteeschey.[lsh]eotey.oka	ma rs
+8	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+8	ZL	f71v	2	may	notes	0	f71v.1	83	lS	mars	part	y.otcheoda[l.sh]eealody.ch	ma rs
+8	ZL	f71v	2	may	notes	1	f71v.6	2	lP	may	part	a[lcph]y	ma y
+8	ZL	f71v	2	may	notes	0	f71v.12	11	lS	mars	part	.oteeos.a[l.sh]eky.okala	ma rs
+8	ZL	f71v	2	may	notes	0	f71v.12	96	lS	mars	part	ey.otal.a[l.sh]ldy.otaly	ma rs
+8	ZL	f71v	2	may	notes	0	f71v.12	109	lS	mars	part	otaly.oko[l.sh]eeor	ma rs
+8	ZL	f71v	2	may	notes	0	f71v.17	3	lS	mars	part	sho[lsh]dy	ma rs
+8	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+8	ZL	f72r1	2	may	notes	0	f72r1.1	106	lS	mars	part	ey.sho.oka[lsh]ey.shol.cha	ma rs
+8	ZL	f72r1	2	may	notes	0	f72r1.6	4	lS	mars	part	yta[lsh]dy	ma rs
+8	ZL	f72r1	2	may	notes	0	f72r1.11	4	lS	mars	part	ocho[l,sh]aram	ma rs
+8	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+8	ZL	f72r2	3	iong	notes	0	f72r2.22	87	lS	mars	part	teeey.oka[l.sh]ey.qoteeo	ma rs
+8	ZL	f72r2	3	iong	notes	0	f72r2.26	4	lS	mars	part	ota[lsh]y	ma rs
+8	ZL	f72r3	4	iollet	notes	0	f72r3.1	216	lS	mars	part	eoly.oheo[l.sh]eey.chorai	ma rs
+8	ZL	f72r3	4	iollet	notes	0	f72r3.14	128	lS	mars	part	osor.oteo[l.sh]ol.cheeg.o	ma rs
+8	ZL	f72r3	4	iollet	notes	0	f72r3.14	146	lS	mars	part	eody.ch?eo[l.sh]ey.sheysy.	ma rs
+8	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+8	ZL	f72r3	4	iollet	notes	0	f72r3.26	86	lS	mars	part	choty.oteo[l.sh]eshdy.chedy	ma rs
+8	ZL	f72r3	4	iollet	notes	0	f72r3.26	112	lS	mars	part	.eedy.sheo[l.sh]y,ckhol	ma rs
+8	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+8	ZL	f72v3	5	augst	notes	0	f72v3.1	109	lS	mars	part	teody.oko[lsh]ey.ykeed?	ma rs
+8	ZL	f72v2	6	septebr	notes	0	f72v2.1	40	lS	mars	part	ychal.ctheo,[l,sh]ey.tchol,s	ma rs
+8	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	s ep t e br
+8	ZL	f72v2	6	septebr	notes	0	f72v2.1	140	lS	mars	part	ey.okeolo[l.sh]eeoeky.oe	ma rs
+8	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+8	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+8	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+8	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+8	ZL	f72v1	7	octebre	notes	0	f72v1.1	41	lS	mars	part	l.otear.a[lsh]ey.oleeal	ma rs
+8	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+8	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+8	ZL	f72v1	7	octebre	notes	0	f72v1.22	44	lS	mars	part	.ofalar.a[lsh]dy.chpar,a	ma rs
+8	ZL	f73r	8	nouebre	notes	0	f73r.5	60	lS	mars	part	soteees,a[lsh]ey.?es.al	ma rs
+8	ZL	f73r	8	nouebre	notes	0	f73r.18	3	lS	mars	part	da[lsh]ey	ma rs
+8	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+8	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+8	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+8	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+8	ZL	f73v	9	decebre	notes	0	f73v.22	9	lS	mars	part	oteoto?.a[lsh]y.oteolai	ma rs
+8	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+8	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+9	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+9	IT	f70v2	0	mars	notes	0	f70v2.1	142	lS	may	part	eeeo.al.o[l.sh]eeor.okey	ma y
+9	IT	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+9	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+9	IT	f70v1	1	aberil	notes	0	f70v1.9	4	lS	may	part	oko[lsh]y	ma y
+9	IT	f70v1	1	aberil	notes	0	f70v1.12	29	lS	may	part	eo.okeoda[l.sh]ol.olaiin	ma y
+9	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+9	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+9	IT	f71r	1	aberil	notes	0	f71r.1	121	lS	may	part	al.otol.a[l.sh]ckhey.oteee	ma y
+9	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+9	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+9	IT	f71r	1	aberil	notes	0	f71r.12	24	lS	may	part	oteesaey.[lsh]eotey.oka	ma y
+9	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+9	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+9	IT	f71v	2	may	notes	1	f71v.1	83	lS	may	part	?.???eoda[l.sh]eeolody.a	ma y
+9	IT	f71v	2	may	notes	1	f71v.12	11	lS	may	part	.oteeos.a[l.sh]sky.okala	ma y
+9	IT	f71v	2	may	notes	1	f71v.12	96	lS	may	part	ey.otal.a[l.sh]ldy.otaly	ma y
+9	IT	f71v	2	may	notes	1	f71v.12	109	lS	may	part	otaly.oko[l.sh]eeor	ma y
+9	IT	f71v	2	may	notes	1	f71v.17	3	lS	may	part	sho[lsh]dy	ma y
+9	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+9	IT	f72r1	2	may	notes	1	f72r1.1	107	lS	may	part	ey.sho.oka[lsh]ey.shol.cha	ma y
+9	IT	f72r1	2	may	notes	1	f72r1.6	4	lS	may	part	yta[l.sh]da	ma y
+9	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+9	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+9	IT	f72r2	3	iong	notes	0	f72r2.22	86	lS	may	part	teeey.oka[l.sh]ey.qoteeo	ma y
+9	IT	f72r2	3	iong	notes	0	f72r2.26	4	lS	may	part	ota[lsh]y	ma y
+9	IT	f72r3	4	iollet	notes	0	f72r3.1	213	lS	may	part	eoly.oheo[l.sh]eey.chorai	ma y
+9	IT	f72r3	4	iollet	notes	0	f72r3.14	126	lS	may	part	??or.oteo[l.sh]ol.cheem.o	ma y
+9	IT	f72r3	4	iollet	notes	0	f72r3.14	143	lS	may	part	keody.sheo[l.sh]ey.sheysy.	ma y
+9	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+9	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+9	IT	f72r3	4	iollet	notes	0	f72r3.26	86	lS	may	part	choty.oteo[l.sh]eshdy.chedy	ma y
+9	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+9	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+9	IT	f72v2	6	septebr	notes	0	f72v2.1	42	lS	may	part	ycoyl.ctheo[l.sh]ey.tchols.	ma y
+9	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	s ep t e br
+9	IT	f72v2	6	septebr	notes	0	f72v2.1	154	lS	may	part	ey.ekeolo[l.sh]eeoeky.oe	ma y
+9	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+9	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+9	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+9	IT	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+9	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+9	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+9	IT	f72v1	7	octebre	notes	0	f72v1.1	41	lS	may	part	l.otear.a[lsh]ey.oleeal	ma y
+9	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+9	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+9	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+9	IT	f72v1	7	octebre	notes	0	f72v1.22	45	lS	may	part	.ofalar.a[lsh]dy.chpar.a	ma y
+9	IT	f73r	8	nouebre	notes	0	f73r.5	60	lS	may	part	soteees.a[lsh]ey.ches.al	ma y
+9	IT	f73r	8	nouebre	notes	0	f73r.18	3	lS	may	part	da[lsh]ey	ma y
+9	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+9	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+9	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+9	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+9	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+9	IT	f73v	9	decebre	notes	0	f73v.22	9	lS	may	part	oteotor.a[lsh]y.oteolai	ma y
+9	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+9	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+9	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+9	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+9	ZL	f70v2	0	mars	notes	0	f70v2.1	143	lS	may	part	oteeoal.a[l.sh]eeos.okey	ma y
+9	ZL	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+9	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+9	ZL	f70v1	1	aberil	notes	0	f70v1.9	4	lS	may	part	oko[lsh]y	ma y
+9	ZL	f70v1	1	aberil	notes	0	f70v1.12	29	lS	may	part	eo.okeoda[l.sh]ol.olaiin	ma y
+9	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+9	ZL	f71r	1	aberil	notes	0	f71r.1	121	lS	may	part	al.otol.a[l.sh]ckhy.oteeeo	ma y
+9	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+9	ZL	f71r	1	aberil	notes	0	f71r.12	24	lS	may	part	oteeschey.[lsh]eotey.oka	ma y
+9	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+9	ZL	f71v	2	may	notes	1	f71v.1	83	lS	may	part	y.otcheoda[l.sh]eealody.ch	ma y
+9	ZL	f71v	2	may	notes	1	f71v.12	11	lS	may	part	.oteeos.a[l.sh]eky.okala	ma y
+9	ZL	f71v	2	may	notes	1	f71v.12	96	lS	may	part	ey.otal.a[l.sh]ldy.otaly	ma y
+9	ZL	f71v	2	may	notes	1	f71v.12	109	lS	may	part	otaly.oko[l.sh]eeor	ma y
+9	ZL	f71v	2	may	notes	1	f71v.17	3	lS	may	part	sho[lsh]dy	ma y
+9	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+9	ZL	f72r1	2	may	notes	1	f72r1.1	106	lS	may	part	ey.sho.oka[lsh]ey.shol.cha	ma y
+9	ZL	f72r1	2	may	notes	1	f72r1.6	4	lS	may	part	yta[lsh]dy	ma y
+9	ZL	f72r1	2	may	notes	1	f72r1.11	4	lS	may	part	ocho[l,sh]aram	ma y
+9	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+9	ZL	f72r2	3	iong	notes	0	f72r2.22	87	lS	may	part	teeey.oka[l.sh]ey.qoteeo	ma y
+9	ZL	f72r2	3	iong	notes	0	f72r2.26	4	lS	may	part	ota[lsh]y	ma y
+9	ZL	f72r3	4	iollet	notes	0	f72r3.1	216	lS	may	part	eoly.oheo[l.sh]eey.chorai	ma y
+9	ZL	f72r3	4	iollet	notes	0	f72r3.14	128	lS	may	part	osor.oteo[l.sh]ol.cheeg.o	ma y
+9	ZL	f72r3	4	iollet	notes	0	f72r3.14	146	lS	may	part	eody.ch?eo[l.sh]ey.sheysy.	ma y
+9	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+9	ZL	f72r3	4	iollet	notes	0	f72r3.26	86	lS	may	part	choty.oteo[l.sh]eshdy.chedy	ma y
+9	ZL	f72r3	4	iollet	notes	0	f72r3.26	112	lS	may	part	.eedy.sheo[l.sh]y,ckhol	ma y
+9	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+9	ZL	f72v3	5	augst	notes	0	f72v3.1	109	lS	may	part	teody.oko[lsh]ey.ykeed?	ma y
+9	ZL	f72v2	6	septebr	notes	0	f72v2.1	40	lS	may	part	ychal.ctheo,[l,sh]ey.tchol,s	ma y
+9	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	s ep t e br
+9	ZL	f72v2	6	septebr	notes	0	f72v2.1	140	lS	may	part	ey.okeolo[l.sh]eeoeky.oe	ma y
+9	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+9	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+9	ZL	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+9	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+9	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+9	ZL	f72v1	7	octebre	notes	0	f72v1.1	41	lS	may	part	l.otear.a[lsh]ey.oleeal	ma y
+9	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+9	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+9	ZL	f72v1	7	octebre	notes	0	f72v1.22	44	lS	may	part	.ofalar.a[lsh]dy.chpar,a	ma y
+9	ZL	f73r	8	nouebre	notes	0	f73r.5	60	lS	may	part	soteees,a[lsh]ey.?es.al	ma y
+9	ZL	f73r	8	nouebre	notes	0	f73r.18	3	lS	may	part	da[lsh]ey	ma y
+9	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+9	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+9	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+9	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+9	ZL	f73v	9	decebre	notes	0	f73v.22	9	lS	may	part	oteoto?.a[lsh]y.oteolai	ma y
+9	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+9	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+10	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+10	IT	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+10	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+10	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+10	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+10	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+10	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+10	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+10	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+10	IT	f71v	2	may	notes	1	f71v.6	2	lP	may	part	o[lcph]y	ma y
+10	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+10	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+10	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+10	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+10	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+10	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+10	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+10	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	s ep t e br
+10	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+10	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+10	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+10	IT	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+10	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+10	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+10	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+10	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+10	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+10	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+10	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+10	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+10	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+10	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+10	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+10	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+10	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+10	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+10	ZL	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+10	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+10	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+10	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+10	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+10	ZL	f71v	2	may	notes	1	f71v.6	2	lP	may	part	a[lcph]y	ma y
+10	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+10	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+10	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+10	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+10	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	s ep t e br
+10	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+10	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+10	ZL	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+10	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+10	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+10	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+10	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+10	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+10	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+10	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+10	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+10	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+10	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+11	IT	f70v2	0	mars	notes	1	f70v2.21	37	SC	mars	part	tchy.dair.[shch]ey.daiin.	ma rs
+11	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+11	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+11	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+11	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+11	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	m ay
+11	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+11	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+11	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+11	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+11	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+11	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+11	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	s ep t e br
+11	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+11	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+11	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	m ay
+11	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+11	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+11	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+11	ZL	f70v2	0	mars	notes	1	f70v2.21	41	SC	mars	part	eey.dair.[shch]ey.daiin.	ma rs
+11	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+11	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+11	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+11	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+11	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+11	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	s ep t e br
+11	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+11	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+11	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+11	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+11	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+12	IT	f70v2	0	mars	notes	1	f70v2.21	37	SC	mars	part	tchy.dair.[shch]ey.daiin.	ma rs
+12	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+12	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+12	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+12	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+12	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	ma y
+12	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+12	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+12	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+12	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+12	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+12	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+12	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	s ep t e br
+12	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+12	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+12	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	ma y
+12	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+12	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+12	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+12	ZL	f70v2	0	mars	notes	1	f70v2.21	41	SC	mars	part	eey.dair.[shch]ey.daiin.	ma rs
+12	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+12	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+12	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+12	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+12	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+12	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	s ep t e br
+12	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+12	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+12	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+12	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+12	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+13	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+13	IT	f70v2	0	mars	notes	1	f70v2.1	142	lS	mars	part	eeeo.al.o[l.sh]eeor.okey	ma rs
+13	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+13	IT	f70v1	1	aberil	notes	0	f70v1.9	4	lS	mars	part	oko[lsh]y	ma rs
+13	IT	f70v1	1	aberil	notes	0	f70v1.12	29	lS	mars	part	eo.okeoda[l.sh]ol.olaiin	ma rs
+13	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+13	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+13	IT	f71r	1	aberil	notes	0	f71r.1	121	lS	mars	part	al.otol.a[l.sh]ckhey.oteee	ma rs
+13	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+13	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+13	IT	f71r	1	aberil	notes	0	f71r.12	24	lS	mars	part	oteesaey.[lsh]eotey.oka	ma rs
+13	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+13	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+13	IT	f71v	2	may	notes	0	f71v.1	83	lS	mars	part	?.???eoda[l.sh]eeolody.a	ma rs
+13	IT	f71v	2	may	notes	1	f71v.6	2	lP	may	part	o[lcph]y	ma y
+13	IT	f71v	2	may	notes	0	f71v.12	11	lS	mars	part	.oteeos.a[l.sh]sky.okala	ma rs
+13	IT	f71v	2	may	notes	0	f71v.12	96	lS	mars	part	ey.otal.a[l.sh]ldy.otaly	ma rs
+13	IT	f71v	2	may	notes	0	f71v.12	109	lS	mars	part	otaly.oko[l.sh]eeor	ma rs
+13	IT	f71v	2	may	notes	0	f71v.17	3	lS	mars	part	sho[lsh]dy	ma rs
+13	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+13	IT	f72r1	2	may	notes	0	f72r1.1	107	lS	mars	part	ey.sho.oka[lsh]ey.shol.cha	ma rs
+13	IT	f72r1	2	may	notes	0	f72r1.6	4	lS	mars	part	yta[l.sh]da	ma rs
+13	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+13	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+13	IT	f72r2	3	iong	notes	0	f72r2.22	86	lS	mars	part	teeey.oka[l.sh]ey.qoteeo	ma rs
+13	IT	f72r2	3	iong	notes	0	f72r2.26	4	lS	mars	part	ota[lsh]y	ma rs
+13	IT	f72r3	4	iollet	notes	0	f72r3.1	213	lS	mars	part	eoly.oheo[l.sh]eey.chorai	ma rs
+13	IT	f72r3	4	iollet	notes	0	f72r3.14	126	lS	mars	part	??or.oteo[l.sh]ol.cheem.o	ma rs
+13	IT	f72r3	4	iollet	notes	0	f72r3.14	143	lS	mars	part	keody.sheo[l.sh]ey.sheysy.	ma rs
+13	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+13	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+13	IT	f72r3	4	iollet	notes	0	f72r3.26	86	lS	mars	part	choty.oteo[l.sh]eshdy.chedy	ma rs
+13	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+13	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+13	IT	f72v2	6	septebr	notes	0	f72v2.1	42	lS	mars	part	ycoyl.ctheo[l.sh]ey.tchols.	ma rs
+13	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	s ep t e br
+13	IT	f72v2	6	septebr	notes	0	f72v2.1	154	lS	mars	part	ey.ekeolo[l.sh]eeoeky.oe	ma rs
+13	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+13	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+13	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+13	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+13	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+13	IT	f72v1	7	octebre	notes	0	f72v1.1	41	lS	mars	part	l.otear.a[lsh]ey.oleeal	ma rs
+13	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+13	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+13	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+13	IT	f72v1	7	octebre	notes	0	f72v1.22	45	lS	mars	part	.ofalar.a[lsh]dy.chpar.a	ma rs
+13	IT	f73r	8	nouebre	notes	0	f73r.5	60	lS	mars	part	soteees.a[lsh]ey.ches.al	ma rs
+13	IT	f73r	8	nouebre	notes	0	f73r.18	3	lS	mars	part	da[lsh]ey	ma rs
+13	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+13	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+13	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+13	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+13	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+13	IT	f73v	9	decebre	notes	0	f73v.22	9	lS	mars	part	oteotor.a[lsh]y.oteolai	ma rs
+13	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+13	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+13	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+13	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+13	ZL	f70v2	0	mars	notes	1	f70v2.1	143	lS	mars	part	oteeoal.a[l.sh]eeos.okey	ma rs
+13	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+13	ZL	f70v1	1	aberil	notes	0	f70v1.9	4	lS	mars	part	oko[lsh]y	ma rs
+13	ZL	f70v1	1	aberil	notes	0	f70v1.12	29	lS	mars	part	eo.okeoda[l.sh]ol.olaiin	ma rs
+13	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+13	ZL	f71r	1	aberil	notes	0	f71r.1	121	lS	mars	part	al.otol.a[l.sh]ckhy.oteeeo	ma rs
+13	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+13	ZL	f71r	1	aberil	notes	0	f71r.12	24	lS	mars	part	oteeschey.[lsh]eotey.oka	ma rs
+13	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+13	ZL	f71v	2	may	notes	0	f71v.1	83	lS	mars	part	y.otcheoda[l.sh]eealody.ch	ma rs
+13	ZL	f71v	2	may	notes	1	f71v.6	2	lP	may	part	a[lcph]y	ma y
+13	ZL	f71v	2	may	notes	0	f71v.12	11	lS	mars	part	.oteeos.a[l.sh]eky.okala	ma rs
+13	ZL	f71v	2	may	notes	0	f71v.12	96	lS	mars	part	ey.otal.a[l.sh]ldy.otaly	ma rs
+13	ZL	f71v	2	may	notes	0	f71v.12	109	lS	mars	part	otaly.oko[l.sh]eeor	ma rs
+13	ZL	f71v	2	may	notes	0	f71v.17	3	lS	mars	part	sho[lsh]dy	ma rs
+13	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+13	ZL	f72r1	2	may	notes	0	f72r1.1	106	lS	mars	part	ey.sho.oka[lsh]ey.shol.cha	ma rs
+13	ZL	f72r1	2	may	notes	0	f72r1.6	4	lS	mars	part	yta[lsh]dy	ma rs
+13	ZL	f72r1	2	may	notes	0	f72r1.11	4	lS	mars	part	ocho[l,sh]aram	ma rs
+13	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+13	ZL	f72r2	3	iong	notes	0	f72r2.22	87	lS	mars	part	teeey.oka[l.sh]ey.qoteeo	ma rs
+13	ZL	f72r2	3	iong	notes	0	f72r2.26	4	lS	mars	part	ota[lsh]y	ma rs
+13	ZL	f72r3	4	iollet	notes	0	f72r3.1	216	lS	mars	part	eoly.oheo[l.sh]eey.chorai	ma rs
+13	ZL	f72r3	4	iollet	notes	0	f72r3.14	128	lS	mars	part	osor.oteo[l.sh]ol.cheeg.o	ma rs
+13	ZL	f72r3	4	iollet	notes	0	f72r3.14	146	lS	mars	part	eody.ch?eo[l.sh]ey.sheysy.	ma rs
+13	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+13	ZL	f72r3	4	iollet	notes	0	f72r3.26	86	lS	mars	part	choty.oteo[l.sh]eshdy.chedy	ma rs
+13	ZL	f72r3	4	iollet	notes	0	f72r3.26	112	lS	mars	part	.eedy.sheo[l.sh]y,ckhol	ma rs
+13	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+13	ZL	f72v3	5	augst	notes	0	f72v3.1	109	lS	mars	part	teody.oko[lsh]ey.ykeed?	ma rs
+13	ZL	f72v2	6	septebr	notes	0	f72v2.1	40	lS	mars	part	ychal.ctheo,[l,sh]ey.tchol,s	ma rs
+13	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	s ep t e br
+13	ZL	f72v2	6	septebr	notes	0	f72v2.1	140	lS	mars	part	ey.okeolo[l.sh]eeoeky.oe	ma rs
+13	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+13	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+13	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+13	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+13	ZL	f72v1	7	octebre	notes	0	f72v1.1	41	lS	mars	part	l.otear.a[lsh]ey.oleeal	ma rs
+13	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+13	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+13	ZL	f72v1	7	octebre	notes	0	f72v1.22	44	lS	mars	part	.ofalar.a[lsh]dy.chpar,a	ma rs
+13	ZL	f73r	8	nouebre	notes	0	f73r.5	60	lS	mars	part	soteees,a[lsh]ey.?es.al	ma rs
+13	ZL	f73r	8	nouebre	notes	0	f73r.18	3	lS	mars	part	da[lsh]ey	ma rs
+13	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+13	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+13	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+13	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+13	ZL	f73v	9	decebre	notes	0	f73v.22	9	lS	mars	part	oteoto?.a[lsh]y.oteolai	ma rs
+13	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+13	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+14	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+14	IT	f70v2	0	mars	notes	0	f70v2.1	142	lS	may	part	eeeo.al.o[l.sh]eeor.okey	ma y
+14	IT	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+14	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+14	IT	f70v1	1	aberil	notes	0	f70v1.9	4	lS	may	part	oko[lsh]y	ma y
+14	IT	f70v1	1	aberil	notes	0	f70v1.12	29	lS	may	part	eo.okeoda[l.sh]ol.olaiin	ma y
+14	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+14	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+14	IT	f71r	1	aberil	notes	0	f71r.1	121	lS	may	part	al.otol.a[l.sh]ckhey.oteee	ma y
+14	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+14	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+14	IT	f71r	1	aberil	notes	0	f71r.12	24	lS	may	part	oteesaey.[lsh]eotey.oka	ma y
+14	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+14	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+14	IT	f71v	2	may	notes	1	f71v.1	83	lS	may	part	?.???eoda[l.sh]eeolody.a	ma y
+14	IT	f71v	2	may	notes	1	f71v.12	11	lS	may	part	.oteeos.a[l.sh]sky.okala	ma y
+14	IT	f71v	2	may	notes	1	f71v.12	96	lS	may	part	ey.otal.a[l.sh]ldy.otaly	ma y
+14	IT	f71v	2	may	notes	1	f71v.12	109	lS	may	part	otaly.oko[l.sh]eeor	ma y
+14	IT	f71v	2	may	notes	1	f71v.17	3	lS	may	part	sho[lsh]dy	ma y
+14	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+14	IT	f72r1	2	may	notes	1	f72r1.1	107	lS	may	part	ey.sho.oka[lsh]ey.shol.cha	ma y
+14	IT	f72r1	2	may	notes	1	f72r1.6	4	lS	may	part	yta[l.sh]da	ma y
+14	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+14	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+14	IT	f72r2	3	iong	notes	0	f72r2.22	86	lS	may	part	teeey.oka[l.sh]ey.qoteeo	ma y
+14	IT	f72r2	3	iong	notes	0	f72r2.26	4	lS	may	part	ota[lsh]y	ma y
+14	IT	f72r3	4	iollet	notes	0	f72r3.1	213	lS	may	part	eoly.oheo[l.sh]eey.chorai	ma y
+14	IT	f72r3	4	iollet	notes	0	f72r3.14	126	lS	may	part	??or.oteo[l.sh]ol.cheem.o	ma y
+14	IT	f72r3	4	iollet	notes	0	f72r3.14	143	lS	may	part	keody.sheo[l.sh]ey.sheysy.	ma y
+14	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+14	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+14	IT	f72r3	4	iollet	notes	0	f72r3.26	86	lS	may	part	choty.oteo[l.sh]eshdy.chedy	ma y
+14	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+14	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+14	IT	f72v2	6	septebr	notes	0	f72v2.1	42	lS	may	part	ycoyl.ctheo[l.sh]ey.tchols.	ma y
+14	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	s ep t e br
+14	IT	f72v2	6	septebr	notes	0	f72v2.1	154	lS	may	part	ey.ekeolo[l.sh]eeoeky.oe	ma y
+14	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+14	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+14	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+14	IT	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+14	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+14	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+14	IT	f72v1	7	octebre	notes	0	f72v1.1	41	lS	may	part	l.otear.a[lsh]ey.oleeal	ma y
+14	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+14	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+14	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+14	IT	f72v1	7	octebre	notes	0	f72v1.22	45	lS	may	part	.ofalar.a[lsh]dy.chpar.a	ma y
+14	IT	f73r	8	nouebre	notes	0	f73r.5	60	lS	may	part	soteees.a[lsh]ey.ches.al	ma y
+14	IT	f73r	8	nouebre	notes	0	f73r.18	3	lS	may	part	da[lsh]ey	ma y
+14	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+14	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+14	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+14	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+14	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+14	IT	f73v	9	decebre	notes	0	f73v.22	9	lS	may	part	oteotor.a[lsh]y.oteolai	ma y
+14	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+14	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+14	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+14	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+14	ZL	f70v2	0	mars	notes	0	f70v2.1	143	lS	may	part	oteeoal.a[l.sh]eeos.okey	ma y
+14	ZL	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+14	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+14	ZL	f70v1	1	aberil	notes	0	f70v1.9	4	lS	may	part	oko[lsh]y	ma y
+14	ZL	f70v1	1	aberil	notes	0	f70v1.12	29	lS	may	part	eo.okeoda[l.sh]ol.olaiin	ma y
+14	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+14	ZL	f71r	1	aberil	notes	0	f71r.1	121	lS	may	part	al.otol.a[l.sh]ckhy.oteeeo	ma y
+14	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+14	ZL	f71r	1	aberil	notes	0	f71r.12	24	lS	may	part	oteeschey.[lsh]eotey.oka	ma y
+14	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+14	ZL	f71v	2	may	notes	1	f71v.1	83	lS	may	part	y.otcheoda[l.sh]eealody.ch	ma y
+14	ZL	f71v	2	may	notes	1	f71v.12	11	lS	may	part	.oteeos.a[l.sh]eky.okala	ma y
+14	ZL	f71v	2	may	notes	1	f71v.12	96	lS	may	part	ey.otal.a[l.sh]ldy.otaly	ma y
+14	ZL	f71v	2	may	notes	1	f71v.12	109	lS	may	part	otaly.oko[l.sh]eeor	ma y
+14	ZL	f71v	2	may	notes	1	f71v.17	3	lS	may	part	sho[lsh]dy	ma y
+14	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+14	ZL	f72r1	2	may	notes	1	f72r1.1	106	lS	may	part	ey.sho.oka[lsh]ey.shol.cha	ma y
+14	ZL	f72r1	2	may	notes	1	f72r1.6	4	lS	may	part	yta[lsh]dy	ma y
+14	ZL	f72r1	2	may	notes	1	f72r1.11	4	lS	may	part	ocho[l,sh]aram	ma y
+14	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+14	ZL	f72r2	3	iong	notes	0	f72r2.22	87	lS	may	part	teeey.oka[l.sh]ey.qoteeo	ma y
+14	ZL	f72r2	3	iong	notes	0	f72r2.26	4	lS	may	part	ota[lsh]y	ma y
+14	ZL	f72r3	4	iollet	notes	0	f72r3.1	216	lS	may	part	eoly.oheo[l.sh]eey.chorai	ma y
+14	ZL	f72r3	4	iollet	notes	0	f72r3.14	128	lS	may	part	osor.oteo[l.sh]ol.cheeg.o	ma y
+14	ZL	f72r3	4	iollet	notes	0	f72r3.14	146	lS	may	part	eody.ch?eo[l.sh]ey.sheysy.	ma y
+14	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+14	ZL	f72r3	4	iollet	notes	0	f72r3.26	86	lS	may	part	choty.oteo[l.sh]eshdy.chedy	ma y
+14	ZL	f72r3	4	iollet	notes	0	f72r3.26	112	lS	may	part	.eedy.sheo[l.sh]y,ckhol	ma y
+14	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+14	ZL	f72v3	5	augst	notes	0	f72v3.1	109	lS	may	part	teody.oko[lsh]ey.ykeed?	ma y
+14	ZL	f72v2	6	septebr	notes	0	f72v2.1	40	lS	may	part	ychal.ctheo,[l,sh]ey.tchol,s	ma y
+14	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	s ep t e br
+14	ZL	f72v2	6	septebr	notes	0	f72v2.1	140	lS	may	part	ey.okeolo[l.sh]eeoeky.oe	ma y
+14	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+14	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+14	ZL	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+14	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+14	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+14	ZL	f72v1	7	octebre	notes	0	f72v1.1	41	lS	may	part	l.otear.a[lsh]ey.oleeal	ma y
+14	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+14	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+14	ZL	f72v1	7	octebre	notes	0	f72v1.22	44	lS	may	part	.ofalar.a[lsh]dy.chpar,a	ma y
+14	ZL	f73r	8	nouebre	notes	0	f73r.5	60	lS	may	part	soteees,a[lsh]ey.?es.al	ma y
+14	ZL	f73r	8	nouebre	notes	0	f73r.18	3	lS	may	part	da[lsh]ey	ma y
+14	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+14	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+14	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+14	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+14	ZL	f73v	9	decebre	notes	0	f73v.22	9	lS	may	part	oteoto?.a[lsh]y.oteolai	ma y
+14	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+14	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+15	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+15	IT	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+15	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+15	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+15	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+15	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+15	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+15	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+15	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+15	IT	f71v	2	may	notes	1	f71v.6	2	lP	may	part	o[lcph]y	ma y
+15	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+15	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+15	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+15	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+15	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+15	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+15	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+15	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	s ep t e br
+15	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+15	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+15	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+15	IT	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+15	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+15	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+15	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+15	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+15	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+15	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+15	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+15	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+15	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+15	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+15	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+15	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+15	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+15	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+15	ZL	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+15	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+15	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+15	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+15	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+15	ZL	f71v	2	may	notes	1	f71v.6	2	lP	may	part	a[lcph]y	ma y
+15	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+15	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+15	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+15	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+15	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	s ep t e br
+15	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+15	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+15	ZL	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+15	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+15	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+15	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+15	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+15	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+15	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+15	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+15	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+15	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+15	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+16	IT	f70v2	0	mars	notes	1	f70v2.21	37	SC	mars	part	tchy.dair.[shch]ey.daiin.	ma rs
+16	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+16	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+16	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+16	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+16	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	m ay
+16	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+16	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+16	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+16	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+16	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+16	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+16	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	s ep t e br
+16	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+16	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+16	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	m ay
+16	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+16	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+16	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+16	ZL	f70v2	0	mars	notes	1	f70v2.21	41	SC	mars	part	eey.dair.[shch]ey.daiin.	ma rs
+16	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+16	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+16	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+16	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+16	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+16	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	s ep t e br
+16	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+16	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+16	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+16	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+16	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+17	IT	f70v2	0	mars	notes	1	f70v2.21	37	SC	mars	part	tchy.dair.[shch]ey.daiin.	ma rs
+17	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+17	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+17	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+17	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+17	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	ma y
+17	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+17	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+17	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+17	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+17	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+17	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+17	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	s ep t e br
+17	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+17	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+17	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	ma y
+17	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+17	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+17	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+17	ZL	f70v2	0	mars	notes	1	f70v2.21	41	SC	mars	part	eey.dair.[shch]ey.daiin.	ma rs
+17	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+17	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+17	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+17	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+17	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+17	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	s ep t e br
+17	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+17	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+17	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+17	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+17	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+18	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+18	IT	f70v2	0	mars	notes	1	f70v2.1	142	lS	mars	part	eeeo.al.o[l.sh]eeor.okey	ma rs
+18	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+18	IT	f70v1	1	aberil	notes	0	f70v1.9	4	lS	mars	part	oko[lsh]y	ma rs
+18	IT	f70v1	1	aberil	notes	0	f70v1.12	29	lS	mars	part	eo.okeoda[l.sh]ol.olaiin	ma rs
+18	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+18	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+18	IT	f71r	1	aberil	notes	0	f71r.1	121	lS	mars	part	al.otol.a[l.sh]ckhey.oteee	ma rs
+18	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+18	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+18	IT	f71r	1	aberil	notes	0	f71r.12	24	lS	mars	part	oteesaey.[lsh]eotey.oka	ma rs
+18	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+18	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+18	IT	f71v	2	may	notes	0	f71v.1	83	lS	mars	part	?.???eoda[l.sh]eeolody.a	ma rs
+18	IT	f71v	2	may	notes	1	f71v.6	2	lP	may	part	o[lcph]y	ma y
+18	IT	f71v	2	may	notes	0	f71v.12	11	lS	mars	part	.oteeos.a[l.sh]sky.okala	ma rs
+18	IT	f71v	2	may	notes	0	f71v.12	96	lS	mars	part	ey.otal.a[l.sh]ldy.otaly	ma rs
+18	IT	f71v	2	may	notes	0	f71v.12	109	lS	mars	part	otaly.oko[l.sh]eeor	ma rs
+18	IT	f71v	2	may	notes	0	f71v.17	3	lS	mars	part	sho[lsh]dy	ma rs
+18	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+18	IT	f72r1	2	may	notes	0	f72r1.1	107	lS	mars	part	ey.sho.oka[lsh]ey.shol.cha	ma rs
+18	IT	f72r1	2	may	notes	0	f72r1.6	4	lS	mars	part	yta[l.sh]da	ma rs
+18	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+18	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+18	IT	f72r2	3	iong	notes	0	f72r2.22	86	lS	mars	part	teeey.oka[l.sh]ey.qoteeo	ma rs
+18	IT	f72r2	3	iong	notes	0	f72r2.26	4	lS	mars	part	ota[lsh]y	ma rs
+18	IT	f72r3	4	iollet	notes	0	f72r3.1	213	lS	mars	part	eoly.oheo[l.sh]eey.chorai	ma rs
+18	IT	f72r3	4	iollet	notes	0	f72r3.14	126	lS	mars	part	??or.oteo[l.sh]ol.cheem.o	ma rs
+18	IT	f72r3	4	iollet	notes	0	f72r3.14	143	lS	mars	part	keody.sheo[l.sh]ey.sheysy.	ma rs
+18	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+18	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+18	IT	f72r3	4	iollet	notes	0	f72r3.26	86	lS	mars	part	choty.oteo[l.sh]eshdy.chedy	ma rs
+18	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+18	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+18	IT	f72v2	6	septebr	notes	0	f72v2.1	42	lS	mars	part	ycoyl.ctheo[l.sh]ey.tchols.	ma rs
+18	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	se p t e br
+18	IT	f72v2	6	septebr	notes	0	f72v2.1	154	lS	mars	part	ey.ekeolo[l.sh]eeoeky.oe	ma rs
+18	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+18	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+18	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+18	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+18	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+18	IT	f72v1	7	octebre	notes	0	f72v1.1	41	lS	mars	part	l.otear.a[lsh]ey.oleeal	ma rs
+18	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+18	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+18	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+18	IT	f72v1	7	octebre	notes	0	f72v1.22	45	lS	mars	part	.ofalar.a[lsh]dy.chpar.a	ma rs
+18	IT	f73r	8	nouebre	notes	0	f73r.5	60	lS	mars	part	soteees.a[lsh]ey.ches.al	ma rs
+18	IT	f73r	8	nouebre	notes	0	f73r.18	3	lS	mars	part	da[lsh]ey	ma rs
+18	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+18	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+18	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+18	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+18	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+18	IT	f73v	9	decebre	notes	0	f73v.22	9	lS	mars	part	oteotor.a[lsh]y.oteolai	ma rs
+18	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+18	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+18	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+18	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+18	ZL	f70v2	0	mars	notes	1	f70v2.1	143	lS	mars	part	oteeoal.a[l.sh]eeos.okey	ma rs
+18	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+18	ZL	f70v1	1	aberil	notes	0	f70v1.9	4	lS	mars	part	oko[lsh]y	ma rs
+18	ZL	f70v1	1	aberil	notes	0	f70v1.12	29	lS	mars	part	eo.okeoda[l.sh]ol.olaiin	ma rs
+18	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+18	ZL	f71r	1	aberil	notes	0	f71r.1	121	lS	mars	part	al.otol.a[l.sh]ckhy.oteeeo	ma rs
+18	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+18	ZL	f71r	1	aberil	notes	0	f71r.12	24	lS	mars	part	oteeschey.[lsh]eotey.oka	ma rs
+18	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+18	ZL	f71v	2	may	notes	0	f71v.1	83	lS	mars	part	y.otcheoda[l.sh]eealody.ch	ma rs
+18	ZL	f71v	2	may	notes	1	f71v.6	2	lP	may	part	a[lcph]y	ma y
+18	ZL	f71v	2	may	notes	0	f71v.12	11	lS	mars	part	.oteeos.a[l.sh]eky.okala	ma rs
+18	ZL	f71v	2	may	notes	0	f71v.12	96	lS	mars	part	ey.otal.a[l.sh]ldy.otaly	ma rs
+18	ZL	f71v	2	may	notes	0	f71v.12	109	lS	mars	part	otaly.oko[l.sh]eeor	ma rs
+18	ZL	f71v	2	may	notes	0	f71v.17	3	lS	mars	part	sho[lsh]dy	ma rs
+18	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+18	ZL	f72r1	2	may	notes	0	f72r1.1	106	lS	mars	part	ey.sho.oka[lsh]ey.shol.cha	ma rs
+18	ZL	f72r1	2	may	notes	0	f72r1.6	4	lS	mars	part	yta[lsh]dy	ma rs
+18	ZL	f72r1	2	may	notes	0	f72r1.11	4	lS	mars	part	ocho[l,sh]aram	ma rs
+18	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+18	ZL	f72r2	3	iong	notes	0	f72r2.22	87	lS	mars	part	teeey.oka[l.sh]ey.qoteeo	ma rs
+18	ZL	f72r2	3	iong	notes	0	f72r2.26	4	lS	mars	part	ota[lsh]y	ma rs
+18	ZL	f72r3	4	iollet	notes	0	f72r3.1	216	lS	mars	part	eoly.oheo[l.sh]eey.chorai	ma rs
+18	ZL	f72r3	4	iollet	notes	0	f72r3.14	128	lS	mars	part	osor.oteo[l.sh]ol.cheeg.o	ma rs
+18	ZL	f72r3	4	iollet	notes	0	f72r3.14	146	lS	mars	part	eody.ch?eo[l.sh]ey.sheysy.	ma rs
+18	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+18	ZL	f72r3	4	iollet	notes	0	f72r3.26	86	lS	mars	part	choty.oteo[l.sh]eshdy.chedy	ma rs
+18	ZL	f72r3	4	iollet	notes	0	f72r3.26	112	lS	mars	part	.eedy.sheo[l.sh]y,ckhol	ma rs
+18	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+18	ZL	f72v3	5	augst	notes	0	f72v3.1	109	lS	mars	part	teody.oko[lsh]ey.ykeed?	ma rs
+18	ZL	f72v2	6	septebr	notes	0	f72v2.1	40	lS	mars	part	ychal.ctheo,[l,sh]ey.tchol,s	ma rs
+18	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	se p t e br
+18	ZL	f72v2	6	septebr	notes	0	f72v2.1	140	lS	mars	part	ey.okeolo[l.sh]eeoeky.oe	ma rs
+18	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+18	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+18	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+18	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+18	ZL	f72v1	7	octebre	notes	0	f72v1.1	41	lS	mars	part	l.otear.a[lsh]ey.oleeal	ma rs
+18	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+18	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+18	ZL	f72v1	7	octebre	notes	0	f72v1.22	44	lS	mars	part	.ofalar.a[lsh]dy.chpar,a	ma rs
+18	ZL	f73r	8	nouebre	notes	0	f73r.5	60	lS	mars	part	soteees,a[lsh]ey.?es.al	ma rs
+18	ZL	f73r	8	nouebre	notes	0	f73r.18	3	lS	mars	part	da[lsh]ey	ma rs
+18	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+18	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+18	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+18	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+18	ZL	f73v	9	decebre	notes	0	f73v.22	9	lS	mars	part	oteoto?.a[lsh]y.oteolai	ma rs
+18	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+18	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+19	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+19	IT	f70v2	0	mars	notes	0	f70v2.1	142	lS	may	part	eeeo.al.o[l.sh]eeor.okey	ma y
+19	IT	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+19	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+19	IT	f70v1	1	aberil	notes	0	f70v1.9	4	lS	may	part	oko[lsh]y	ma y
+19	IT	f70v1	1	aberil	notes	0	f70v1.12	29	lS	may	part	eo.okeoda[l.sh]ol.olaiin	ma y
+19	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+19	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+19	IT	f71r	1	aberil	notes	0	f71r.1	121	lS	may	part	al.otol.a[l.sh]ckhey.oteee	ma y
+19	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+19	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+19	IT	f71r	1	aberil	notes	0	f71r.12	24	lS	may	part	oteesaey.[lsh]eotey.oka	ma y
+19	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+19	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+19	IT	f71v	2	may	notes	1	f71v.1	83	lS	may	part	?.???eoda[l.sh]eeolody.a	ma y
+19	IT	f71v	2	may	notes	1	f71v.12	11	lS	may	part	.oteeos.a[l.sh]sky.okala	ma y
+19	IT	f71v	2	may	notes	1	f71v.12	96	lS	may	part	ey.otal.a[l.sh]ldy.otaly	ma y
+19	IT	f71v	2	may	notes	1	f71v.12	109	lS	may	part	otaly.oko[l.sh]eeor	ma y
+19	IT	f71v	2	may	notes	1	f71v.17	3	lS	may	part	sho[lsh]dy	ma y
+19	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+19	IT	f72r1	2	may	notes	1	f72r1.1	107	lS	may	part	ey.sho.oka[lsh]ey.shol.cha	ma y
+19	IT	f72r1	2	may	notes	1	f72r1.6	4	lS	may	part	yta[l.sh]da	ma y
+19	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+19	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+19	IT	f72r2	3	iong	notes	0	f72r2.22	86	lS	may	part	teeey.oka[l.sh]ey.qoteeo	ma y
+19	IT	f72r2	3	iong	notes	0	f72r2.26	4	lS	may	part	ota[lsh]y	ma y
+19	IT	f72r3	4	iollet	notes	0	f72r3.1	213	lS	may	part	eoly.oheo[l.sh]eey.chorai	ma y
+19	IT	f72r3	4	iollet	notes	0	f72r3.14	126	lS	may	part	??or.oteo[l.sh]ol.cheem.o	ma y
+19	IT	f72r3	4	iollet	notes	0	f72r3.14	143	lS	may	part	keody.sheo[l.sh]ey.sheysy.	ma y
+19	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+19	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+19	IT	f72r3	4	iollet	notes	0	f72r3.26	86	lS	may	part	choty.oteo[l.sh]eshdy.chedy	ma y
+19	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+19	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+19	IT	f72v2	6	septebr	notes	0	f72v2.1	42	lS	may	part	ycoyl.ctheo[l.sh]ey.tchols.	ma y
+19	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	se p t e br
+19	IT	f72v2	6	septebr	notes	0	f72v2.1	154	lS	may	part	ey.ekeolo[l.sh]eeoeky.oe	ma y
+19	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+19	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+19	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+19	IT	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+19	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+19	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+19	IT	f72v1	7	octebre	notes	0	f72v1.1	41	lS	may	part	l.otear.a[lsh]ey.oleeal	ma y
+19	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+19	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+19	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+19	IT	f72v1	7	octebre	notes	0	f72v1.22	45	lS	may	part	.ofalar.a[lsh]dy.chpar.a	ma y
+19	IT	f73r	8	nouebre	notes	0	f73r.5	60	lS	may	part	soteees.a[lsh]ey.ches.al	ma y
+19	IT	f73r	8	nouebre	notes	0	f73r.18	3	lS	may	part	da[lsh]ey	ma y
+19	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+19	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+19	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+19	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+19	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+19	IT	f73v	9	decebre	notes	0	f73v.22	9	lS	may	part	oteotor.a[lsh]y.oteolai	ma y
+19	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+19	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+19	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+19	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+19	ZL	f70v2	0	mars	notes	0	f70v2.1	143	lS	may	part	oteeoal.a[l.sh]eeos.okey	ma y
+19	ZL	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+19	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+19	ZL	f70v1	1	aberil	notes	0	f70v1.9	4	lS	may	part	oko[lsh]y	ma y
+19	ZL	f70v1	1	aberil	notes	0	f70v1.12	29	lS	may	part	eo.okeoda[l.sh]ol.olaiin	ma y
+19	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+19	ZL	f71r	1	aberil	notes	0	f71r.1	121	lS	may	part	al.otol.a[l.sh]ckhy.oteeeo	ma y
+19	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+19	ZL	f71r	1	aberil	notes	0	f71r.12	24	lS	may	part	oteeschey.[lsh]eotey.oka	ma y
+19	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+19	ZL	f71v	2	may	notes	1	f71v.1	83	lS	may	part	y.otcheoda[l.sh]eealody.ch	ma y
+19	ZL	f71v	2	may	notes	1	f71v.12	11	lS	may	part	.oteeos.a[l.sh]eky.okala	ma y
+19	ZL	f71v	2	may	notes	1	f71v.12	96	lS	may	part	ey.otal.a[l.sh]ldy.otaly	ma y
+19	ZL	f71v	2	may	notes	1	f71v.12	109	lS	may	part	otaly.oko[l.sh]eeor	ma y
+19	ZL	f71v	2	may	notes	1	f71v.17	3	lS	may	part	sho[lsh]dy	ma y
+19	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+19	ZL	f72r1	2	may	notes	1	f72r1.1	106	lS	may	part	ey.sho.oka[lsh]ey.shol.cha	ma y
+19	ZL	f72r1	2	may	notes	1	f72r1.6	4	lS	may	part	yta[lsh]dy	ma y
+19	ZL	f72r1	2	may	notes	1	f72r1.11	4	lS	may	part	ocho[l,sh]aram	ma y
+19	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+19	ZL	f72r2	3	iong	notes	0	f72r2.22	87	lS	may	part	teeey.oka[l.sh]ey.qoteeo	ma y
+19	ZL	f72r2	3	iong	notes	0	f72r2.26	4	lS	may	part	ota[lsh]y	ma y
+19	ZL	f72r3	4	iollet	notes	0	f72r3.1	216	lS	may	part	eoly.oheo[l.sh]eey.chorai	ma y
+19	ZL	f72r3	4	iollet	notes	0	f72r3.14	128	lS	may	part	osor.oteo[l.sh]ol.cheeg.o	ma y
+19	ZL	f72r3	4	iollet	notes	0	f72r3.14	146	lS	may	part	eody.ch?eo[l.sh]ey.sheysy.	ma y
+19	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+19	ZL	f72r3	4	iollet	notes	0	f72r3.26	86	lS	may	part	choty.oteo[l.sh]eshdy.chedy	ma y
+19	ZL	f72r3	4	iollet	notes	0	f72r3.26	112	lS	may	part	.eedy.sheo[l.sh]y,ckhol	ma y
+19	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+19	ZL	f72v3	5	augst	notes	0	f72v3.1	109	lS	may	part	teody.oko[lsh]ey.ykeed?	ma y
+19	ZL	f72v2	6	septebr	notes	0	f72v2.1	40	lS	may	part	ychal.ctheo,[l,sh]ey.tchol,s	ma y
+19	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	se p t e br
+19	ZL	f72v2	6	septebr	notes	0	f72v2.1	140	lS	may	part	ey.okeolo[l.sh]eeoeky.oe	ma y
+19	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+19	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+19	ZL	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+19	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+19	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+19	ZL	f72v1	7	octebre	notes	0	f72v1.1	41	lS	may	part	l.otear.a[lsh]ey.oleeal	ma y
+19	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+19	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+19	ZL	f72v1	7	octebre	notes	0	f72v1.22	44	lS	may	part	.ofalar.a[lsh]dy.chpar,a	ma y
+19	ZL	f73r	8	nouebre	notes	0	f73r.5	60	lS	may	part	soteees,a[lsh]ey.?es.al	ma y
+19	ZL	f73r	8	nouebre	notes	0	f73r.18	3	lS	may	part	da[lsh]ey	ma y
+19	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+19	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+19	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+19	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+19	ZL	f73v	9	decebre	notes	0	f73v.22	9	lS	may	part	oteoto?.a[lsh]y.oteolai	ma y
+19	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+19	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+20	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+20	IT	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+20	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+20	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+20	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+20	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+20	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+20	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+20	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+20	IT	f71v	2	may	notes	1	f71v.6	2	lP	may	part	o[lcph]y	ma y
+20	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+20	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+20	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+20	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+20	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+20	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+20	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+20	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	se p t e br
+20	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+20	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+20	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+20	IT	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+20	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+20	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+20	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+20	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+20	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+20	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+20	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+20	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+20	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+20	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+20	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+20	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+20	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+20	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+20	ZL	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+20	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+20	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+20	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+20	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+20	ZL	f71v	2	may	notes	1	f71v.6	2	lP	may	part	a[lcph]y	ma y
+20	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+20	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+20	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+20	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+20	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	se p t e br
+20	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+20	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+20	ZL	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+20	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+20	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+20	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+20	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+20	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+20	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+20	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+20	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+20	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+20	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+21	IT	f70v2	0	mars	notes	1	f70v2.21	37	SC	mars	part	tchy.dair.[shch]ey.daiin.	ma rs
+21	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+21	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+21	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+21	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+21	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	m ay
+21	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+21	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+21	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+21	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+21	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+21	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+21	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	se p t e br
+21	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+21	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+21	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	m ay
+21	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+21	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+21	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+21	ZL	f70v2	0	mars	notes	1	f70v2.21	41	SC	mars	part	eey.dair.[shch]ey.daiin.	ma rs
+21	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+21	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+21	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+21	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+21	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+21	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	se p t e br
+21	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+21	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+21	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+21	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+21	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+22	IT	f70v2	0	mars	notes	1	f70v2.21	37	SC	mars	part	tchy.dair.[shch]ey.daiin.	ma rs
+22	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+22	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+22	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+22	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+22	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	ma y
+22	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+22	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+22	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+22	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+22	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+22	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+22	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	se p t e br
+22	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+22	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+22	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	ma y
+22	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+22	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+22	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+22	ZL	f70v2	0	mars	notes	1	f70v2.21	41	SC	mars	part	eey.dair.[shch]ey.daiin.	ma rs
+22	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+22	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+22	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+22	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+22	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+22	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	se p t e br
+22	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+22	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+22	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+22	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+22	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	d ec e br e
+23	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+23	IT	f70v2	0	mars	notes	1	f70v2.1	142	lS	mars	part	eeeo.al.o[l.sh]eeor.okey	ma rs
+23	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+23	IT	f70v1	1	aberil	notes	0	f70v1.9	4	lS	mars	part	oko[lsh]y	ma rs
+23	IT	f70v1	1	aberil	notes	0	f70v1.12	29	lS	mars	part	eo.okeoda[l.sh]ol.olaiin	ma rs
+23	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+23	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+23	IT	f71r	1	aberil	notes	0	f71r.1	121	lS	mars	part	al.otol.a[l.sh]ckhey.oteee	ma rs
+23	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+23	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+23	IT	f71r	1	aberil	notes	0	f71r.12	24	lS	mars	part	oteesaey.[lsh]eotey.oka	ma rs
+23	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+23	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+23	IT	f71v	2	may	notes	0	f71v.1	83	lS	mars	part	?.???eoda[l.sh]eeolody.a	ma rs
+23	IT	f71v	2	may	notes	1	f71v.6	2	lP	may	part	o[lcph]y	ma y
+23	IT	f71v	2	may	notes	0	f71v.12	11	lS	mars	part	.oteeos.a[l.sh]sky.okala	ma rs
+23	IT	f71v	2	may	notes	0	f71v.12	96	lS	mars	part	ey.otal.a[l.sh]ldy.otaly	ma rs
+23	IT	f71v	2	may	notes	0	f71v.12	109	lS	mars	part	otaly.oko[l.sh]eeor	ma rs
+23	IT	f71v	2	may	notes	0	f71v.17	3	lS	mars	part	sho[lsh]dy	ma rs
+23	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+23	IT	f72r1	2	may	notes	0	f72r1.1	107	lS	mars	part	ey.sho.oka[lsh]ey.shol.cha	ma rs
+23	IT	f72r1	2	may	notes	0	f72r1.6	4	lS	mars	part	yta[l.sh]da	ma rs
+23	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+23	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+23	IT	f72r2	3	iong	notes	0	f72r2.22	86	lS	mars	part	teeey.oka[l.sh]ey.qoteeo	ma rs
+23	IT	f72r2	3	iong	notes	0	f72r2.26	4	lS	mars	part	ota[lsh]y	ma rs
+23	IT	f72r3	4	iollet	notes	0	f72r3.1	213	lS	mars	part	eoly.oheo[l.sh]eey.chorai	ma rs
+23	IT	f72r3	4	iollet	notes	0	f72r3.14	126	lS	mars	part	??or.oteo[l.sh]ol.cheem.o	ma rs
+23	IT	f72r3	4	iollet	notes	0	f72r3.14	143	lS	mars	part	keody.sheo[l.sh]ey.sheysy.	ma rs
+23	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+23	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+23	IT	f72r3	4	iollet	notes	0	f72r3.26	86	lS	mars	part	choty.oteo[l.sh]eshdy.chedy	ma rs
+23	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+23	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+23	IT	f72v2	6	septebr	notes	0	f72v2.1	42	lS	mars	part	ycoyl.ctheo[l.sh]ey.tchols.	ma rs
+23	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	se p t e br
+23	IT	f72v2	6	septebr	notes	0	f72v2.1	154	lS	mars	part	ey.ekeolo[l.sh]eeoeky.oe	ma rs
+23	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+23	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+23	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+23	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+23	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+23	IT	f72v1	7	octebre	notes	0	f72v1.1	41	lS	mars	part	l.otear.a[lsh]ey.oleeal	ma rs
+23	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+23	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+23	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+23	IT	f72v1	7	octebre	notes	0	f72v1.22	45	lS	mars	part	.ofalar.a[lsh]dy.chpar.a	ma rs
+23	IT	f73r	8	nouebre	notes	0	f73r.5	60	lS	mars	part	soteees.a[lsh]ey.ches.al	ma rs
+23	IT	f73r	8	nouebre	notes	0	f73r.18	3	lS	mars	part	da[lsh]ey	ma rs
+23	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+23	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+23	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+23	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+23	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+23	IT	f73v	9	decebre	notes	0	f73v.22	9	lS	mars	part	oteotor.a[lsh]y.oteolai	ma rs
+23	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+23	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+23	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+23	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+23	ZL	f70v2	0	mars	notes	1	f70v2.1	143	lS	mars	part	oteeoal.a[l.sh]eeos.okey	ma rs
+23	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+23	ZL	f70v1	1	aberil	notes	0	f70v1.9	4	lS	mars	part	oko[lsh]y	ma rs
+23	ZL	f70v1	1	aberil	notes	0	f70v1.12	29	lS	mars	part	eo.okeoda[l.sh]ol.olaiin	ma rs
+23	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+23	ZL	f71r	1	aberil	notes	0	f71r.1	121	lS	mars	part	al.otol.a[l.sh]ckhy.oteeeo	ma rs
+23	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+23	ZL	f71r	1	aberil	notes	0	f71r.12	24	lS	mars	part	oteeschey.[lsh]eotey.oka	ma rs
+23	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+23	ZL	f71v	2	may	notes	0	f71v.1	83	lS	mars	part	y.otcheoda[l.sh]eealody.ch	ma rs
+23	ZL	f71v	2	may	notes	1	f71v.6	2	lP	may	part	a[lcph]y	ma y
+23	ZL	f71v	2	may	notes	0	f71v.12	11	lS	mars	part	.oteeos.a[l.sh]eky.okala	ma rs
+23	ZL	f71v	2	may	notes	0	f71v.12	96	lS	mars	part	ey.otal.a[l.sh]ldy.otaly	ma rs
+23	ZL	f71v	2	may	notes	0	f71v.12	109	lS	mars	part	otaly.oko[l.sh]eeor	ma rs
+23	ZL	f71v	2	may	notes	0	f71v.17	3	lS	mars	part	sho[lsh]dy	ma rs
+23	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+23	ZL	f72r1	2	may	notes	0	f72r1.1	106	lS	mars	part	ey.sho.oka[lsh]ey.shol.cha	ma rs
+23	ZL	f72r1	2	may	notes	0	f72r1.6	4	lS	mars	part	yta[lsh]dy	ma rs
+23	ZL	f72r1	2	may	notes	0	f72r1.11	4	lS	mars	part	ocho[l,sh]aram	ma rs
+23	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+23	ZL	f72r2	3	iong	notes	0	f72r2.22	87	lS	mars	part	teeey.oka[l.sh]ey.qoteeo	ma rs
+23	ZL	f72r2	3	iong	notes	0	f72r2.26	4	lS	mars	part	ota[lsh]y	ma rs
+23	ZL	f72r3	4	iollet	notes	0	f72r3.1	216	lS	mars	part	eoly.oheo[l.sh]eey.chorai	ma rs
+23	ZL	f72r3	4	iollet	notes	0	f72r3.14	128	lS	mars	part	osor.oteo[l.sh]ol.cheeg.o	ma rs
+23	ZL	f72r3	4	iollet	notes	0	f72r3.14	146	lS	mars	part	eody.ch?eo[l.sh]ey.sheysy.	ma rs
+23	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+23	ZL	f72r3	4	iollet	notes	0	f72r3.26	86	lS	mars	part	choty.oteo[l.sh]eshdy.chedy	ma rs
+23	ZL	f72r3	4	iollet	notes	0	f72r3.26	112	lS	mars	part	.eedy.sheo[l.sh]y,ckhol	ma rs
+23	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+23	ZL	f72v3	5	augst	notes	0	f72v3.1	109	lS	mars	part	teody.oko[lsh]ey.ykeed?	ma rs
+23	ZL	f72v2	6	septebr	notes	0	f72v2.1	40	lS	mars	part	ychal.ctheo,[l,sh]ey.tchol,s	ma rs
+23	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	se p t e br
+23	ZL	f72v2	6	septebr	notes	0	f72v2.1	140	lS	mars	part	ey.okeolo[l.sh]eeoeky.oe	ma rs
+23	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+23	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+23	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+23	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+23	ZL	f72v1	7	octebre	notes	0	f72v1.1	41	lS	mars	part	l.otear.a[lsh]ey.oleeal	ma rs
+23	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+23	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+23	ZL	f72v1	7	octebre	notes	0	f72v1.22	44	lS	mars	part	.ofalar.a[lsh]dy.chpar,a	ma rs
+23	ZL	f73r	8	nouebre	notes	0	f73r.5	60	lS	mars	part	soteees,a[lsh]ey.?es.al	ma rs
+23	ZL	f73r	8	nouebre	notes	0	f73r.18	3	lS	mars	part	da[lsh]ey	ma rs
+23	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+23	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+23	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+23	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+23	ZL	f73v	9	decebre	notes	0	f73v.22	9	lS	mars	part	oteoto?.a[lsh]y.oteolai	ma rs
+23	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+23	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+24	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+24	IT	f70v2	0	mars	notes	0	f70v2.1	142	lS	may	part	eeeo.al.o[l.sh]eeor.okey	ma y
+24	IT	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+24	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+24	IT	f70v1	1	aberil	notes	0	f70v1.9	4	lS	may	part	oko[lsh]y	ma y
+24	IT	f70v1	1	aberil	notes	0	f70v1.12	29	lS	may	part	eo.okeoda[l.sh]ol.olaiin	ma y
+24	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+24	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+24	IT	f71r	1	aberil	notes	0	f71r.1	121	lS	may	part	al.otol.a[l.sh]ckhey.oteee	ma y
+24	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+24	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+24	IT	f71r	1	aberil	notes	0	f71r.12	24	lS	may	part	oteesaey.[lsh]eotey.oka	ma y
+24	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+24	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+24	IT	f71v	2	may	notes	1	f71v.1	83	lS	may	part	?.???eoda[l.sh]eeolody.a	ma y
+24	IT	f71v	2	may	notes	1	f71v.12	11	lS	may	part	.oteeos.a[l.sh]sky.okala	ma y
+24	IT	f71v	2	may	notes	1	f71v.12	96	lS	may	part	ey.otal.a[l.sh]ldy.otaly	ma y
+24	IT	f71v	2	may	notes	1	f71v.12	109	lS	may	part	otaly.oko[l.sh]eeor	ma y
+24	IT	f71v	2	may	notes	1	f71v.17	3	lS	may	part	sho[lsh]dy	ma y
+24	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+24	IT	f72r1	2	may	notes	1	f72r1.1	107	lS	may	part	ey.sho.oka[lsh]ey.shol.cha	ma y
+24	IT	f72r1	2	may	notes	1	f72r1.6	4	lS	may	part	yta[l.sh]da	ma y
+24	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+24	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+24	IT	f72r2	3	iong	notes	0	f72r2.22	86	lS	may	part	teeey.oka[l.sh]ey.qoteeo	ma y
+24	IT	f72r2	3	iong	notes	0	f72r2.26	4	lS	may	part	ota[lsh]y	ma y
+24	IT	f72r3	4	iollet	notes	0	f72r3.1	213	lS	may	part	eoly.oheo[l.sh]eey.chorai	ma y
+24	IT	f72r3	4	iollet	notes	0	f72r3.14	126	lS	may	part	??or.oteo[l.sh]ol.cheem.o	ma y
+24	IT	f72r3	4	iollet	notes	0	f72r3.14	143	lS	may	part	keody.sheo[l.sh]ey.sheysy.	ma y
+24	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+24	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+24	IT	f72r3	4	iollet	notes	0	f72r3.26	86	lS	may	part	choty.oteo[l.sh]eshdy.chedy	ma y
+24	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+24	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+24	IT	f72v2	6	septebr	notes	0	f72v2.1	42	lS	may	part	ycoyl.ctheo[l.sh]ey.tchols.	ma y
+24	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	se p t e br
+24	IT	f72v2	6	septebr	notes	0	f72v2.1	154	lS	may	part	ey.ekeolo[l.sh]eeoeky.oe	ma y
+24	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+24	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+24	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+24	IT	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+24	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+24	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+24	IT	f72v1	7	octebre	notes	0	f72v1.1	41	lS	may	part	l.otear.a[lsh]ey.oleeal	ma y
+24	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+24	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+24	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+24	IT	f72v1	7	octebre	notes	0	f72v1.22	45	lS	may	part	.ofalar.a[lsh]dy.chpar.a	ma y
+24	IT	f73r	8	nouebre	notes	0	f73r.5	60	lS	may	part	soteees.a[lsh]ey.ches.al	ma y
+24	IT	f73r	8	nouebre	notes	0	f73r.18	3	lS	may	part	da[lsh]ey	ma y
+24	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+24	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+24	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+24	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+24	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+24	IT	f73v	9	decebre	notes	0	f73v.22	9	lS	may	part	oteotor.a[lsh]y.oteolai	ma y
+24	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+24	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+24	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+24	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+24	ZL	f70v2	0	mars	notes	0	f70v2.1	143	lS	may	part	oteeoal.a[l.sh]eeos.okey	ma y
+24	ZL	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+24	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+24	ZL	f70v1	1	aberil	notes	0	f70v1.9	4	lS	may	part	oko[lsh]y	ma y
+24	ZL	f70v1	1	aberil	notes	0	f70v1.12	29	lS	may	part	eo.okeoda[l.sh]ol.olaiin	ma y
+24	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+24	ZL	f71r	1	aberil	notes	0	f71r.1	121	lS	may	part	al.otol.a[l.sh]ckhy.oteeeo	ma y
+24	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+24	ZL	f71r	1	aberil	notes	0	f71r.12	24	lS	may	part	oteeschey.[lsh]eotey.oka	ma y
+24	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+24	ZL	f71v	2	may	notes	1	f71v.1	83	lS	may	part	y.otcheoda[l.sh]eealody.ch	ma y
+24	ZL	f71v	2	may	notes	1	f71v.12	11	lS	may	part	.oteeos.a[l.sh]eky.okala	ma y
+24	ZL	f71v	2	may	notes	1	f71v.12	96	lS	may	part	ey.otal.a[l.sh]ldy.otaly	ma y
+24	ZL	f71v	2	may	notes	1	f71v.12	109	lS	may	part	otaly.oko[l.sh]eeor	ma y
+24	ZL	f71v	2	may	notes	1	f71v.17	3	lS	may	part	sho[lsh]dy	ma y
+24	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+24	ZL	f72r1	2	may	notes	1	f72r1.1	106	lS	may	part	ey.sho.oka[lsh]ey.shol.cha	ma y
+24	ZL	f72r1	2	may	notes	1	f72r1.6	4	lS	may	part	yta[lsh]dy	ma y
+24	ZL	f72r1	2	may	notes	1	f72r1.11	4	lS	may	part	ocho[l,sh]aram	ma y
+24	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+24	ZL	f72r2	3	iong	notes	0	f72r2.22	87	lS	may	part	teeey.oka[l.sh]ey.qoteeo	ma y
+24	ZL	f72r2	3	iong	notes	0	f72r2.26	4	lS	may	part	ota[lsh]y	ma y
+24	ZL	f72r3	4	iollet	notes	0	f72r3.1	216	lS	may	part	eoly.oheo[l.sh]eey.chorai	ma y
+24	ZL	f72r3	4	iollet	notes	0	f72r3.14	128	lS	may	part	osor.oteo[l.sh]ol.cheeg.o	ma y
+24	ZL	f72r3	4	iollet	notes	0	f72r3.14	146	lS	may	part	eody.ch?eo[l.sh]ey.sheysy.	ma y
+24	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+24	ZL	f72r3	4	iollet	notes	0	f72r3.26	86	lS	may	part	choty.oteo[l.sh]eshdy.chedy	ma y
+24	ZL	f72r3	4	iollet	notes	0	f72r3.26	112	lS	may	part	.eedy.sheo[l.sh]y,ckhol	ma y
+24	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+24	ZL	f72v3	5	augst	notes	0	f72v3.1	109	lS	may	part	teody.oko[lsh]ey.ykeed?	ma y
+24	ZL	f72v2	6	septebr	notes	0	f72v2.1	40	lS	may	part	ychal.ctheo,[l,sh]ey.tchol,s	ma y
+24	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	se p t e br
+24	ZL	f72v2	6	septebr	notes	0	f72v2.1	140	lS	may	part	ey.okeolo[l.sh]eeoeky.oe	ma y
+24	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+24	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+24	ZL	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+24	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+24	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+24	ZL	f72v1	7	octebre	notes	0	f72v1.1	41	lS	may	part	l.otear.a[lsh]ey.oleeal	ma y
+24	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+24	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+24	ZL	f72v1	7	octebre	notes	0	f72v1.22	44	lS	may	part	.ofalar.a[lsh]dy.chpar,a	ma y
+24	ZL	f73r	8	nouebre	notes	0	f73r.5	60	lS	may	part	soteees,a[lsh]ey.?es.al	ma y
+24	ZL	f73r	8	nouebre	notes	0	f73r.18	3	lS	may	part	da[lsh]ey	ma y
+24	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+24	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+24	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+24	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+24	ZL	f73v	9	decebre	notes	0	f73v.22	9	lS	may	part	oteoto?.a[lsh]y.oteolai	ma y
+24	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+24	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+25	IT	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+25	IT	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+25	IT	f70v1	1	aberil	notes	0	f70v1.1	138	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+25	IT	f71r	1	aberil	notes	0	f71r.1	15	kC	iong	part	y.okody.o[kch]edy.oky.e	io ng
+25	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+25	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+25	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+25	IT	f71r	1	aberil	notes	0	f71r.12	81	kC	iong	part	al.okol.l[kch]ol.daiin.	io ng
+25	IT	f71r	1	aberil	notes	0	f71r.12	105	kC	iong	part	kees.al.o[kch]y.otey.ot	io ng
+25	IT	f71v	2	may	notes	1	f71v.6	2	lP	may	part	o[lcph]y	ma y
+25	IT	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+25	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+25	IT	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]dady	io ng
+25	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+25	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+25	IT	f72v3	5	augst	notes	0	f72v3.1	134	kC	iong	part	olaiin.sho[kch]e??.lol.ch	io ng
+25	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+25	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	se p t e br
+25	IT	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+25	IT	f72v2	6	septebr	notes	0	f72v2.20	39	kC	iong	part	iin.shol.o[kch]es.air.am	io ng
+25	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+25	IT	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+25	IT	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+25	IT	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+25	IT	f72v1	7	octebre	notes	0	f72v1.1	111	kC	iong	part	ty.otey.o[kch]edyly.shda	io ng
+25	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+25	IT	f72v1	7	octebre	notes	0	f72v1.15	2	kC	iong	part	o[kch]edy	io ng
+25	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+25	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+25	IT	f73v	9	decebre	notes	0	f73v.5	94	kC	iong	part	.air.chy.y[kch]s.aly.yke	io ng
+25	IT	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch].ytedar.e	io ng
+25	IT	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+25	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+25	IT	f73v	9	decebre	notes	0	f73v.22	92	kC	iong	part	iin.chey.o[kch]dy.saly.a	io ng
+25	IT	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.oto.lam	io ng
+25	ZL	f70v2	0	mars	notes	0	f70v2.1	2	kC	iong	part	o[kch]eo.dar.ot	io ng
+25	ZL	f70v2	0	mars	notes	1	f70v2.2	6	lg	mars	part	otala[lg]	ma rs
+25	ZL	f70v1	1	aberil	notes	0	f70v1.1	137	kC	iong	part	l.cheody.o[kch]oteees.ot	io ng
+25	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+25	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+25	ZL	f71r	1	aberil	notes	0	f71r.12	83	kC	iong	part	.eeokol.l[kch]ol.daiin.	io ng
+25	ZL	f71v	2	may	notes	1	f71v.6	2	lP	may	part	a[lcph]y	ma y
+25	ZL	f71v	2	may	notes	0	f71v.18	44	kC	iong	part	.okaiin.o[kch]or.dar.ot	io ng
+25	ZL	f72r2	3	iong	notes	1	f72r2.1	2	fC	iong	part	o[fch]damy	io ng
+25	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+25	ZL	f72v3	5	augst	notes	0	f72v3.1	38	kC	iong	part	teos.oteo[kch]d?.oteody	io ng
+25	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	se p t e br
+25	ZL	f72v2	6	septebr	notes	0	f72v2.12	2	fC	iong	part	o[fch]dysd	io ng
+25	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+25	ZL	f72v2	6	septebr	notes	0	f72v2.24	4	lg	mars	part	opa[lg]	ma rs
+25	ZL	f72v2	6	septebr	notes	0	f72v2.29	2	fC	iong	part	o[fch]eay	io ng
+25	ZL	f72v1	7	octebre	notes	0	f72v1.1	29	kC	iong	part	.oteody.o[kch]esal.otea	io ng
+25	ZL	f72v1	7	octebre	notes	0	f72v1.1	110	kC	iong	part	ty.otey.o[kch]edaly.chda	io ng
+25	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+25	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+25	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+25	ZL	f73v	9	decebre	notes	0	f73v.5	124	kC	iong	part	toly.chfai[kch]y.ytedar.	io ng
+25	ZL	f73v	9	decebre	notes	0	f73v.16	2	fC	iong	part	o[fch]eesy	io ng
+25	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+25	ZL	f73v	9	decebre	notes	0	f73v.33	14	kC	iong	part	r.alar.ol[kch]o.otolam.	io ng
+26	IT	f70v2	0	mars	notes	1	f70v2.21	37	SC	mars	part	tchy.dair.[shch]ey.daiin.	ma rs
+26	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+26	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+26	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+26	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+26	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	m ay
+26	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+26	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+26	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+26	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+26	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+26	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+26	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	se p t e br
+26	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+26	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+26	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	m ay
+26	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+26	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+26	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+26	ZL	f70v2	0	mars	notes	1	f70v2.21	41	SC	mars	part	eey.dair.[shch]ey.daiin.	ma rs
+26	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+26	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+26	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+26	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+26	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+26	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	se p t e br
+26	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+26	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+26	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+26	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+26	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+27	IT	f70v2	0	mars	notes	1	f70v2.21	37	SC	mars	part	tchy.dair.[shch]ey.daiin.	ma rs
+27	IT	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+27	IT	f71r	1	aberil	notes	0	f71r.1	139	dyoto	octebre	part	odar.oteo[dy.oto]l.aiin.sho	oc t e br e
+27	IT	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+27	IT	f71r	1	aberil	notes	1	f71r.12	11	soKe	aberil	part	eody.oteo[s.ockhe]y.oteesae	ab e ri l
+27	IT	f71v	2	may	notes	1	f71v.13	4	cf	may	part	ofa[cf]om	ma y
+27	IT	f72r1	2	may	notes	0	f72r1.12	72	dyoto	octebre	part	.oteoteeo[dy.oto]r.chokaiin	oc t e br e
+27	IT	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+27	IT	f72r3	4	iollet	notes	1	f72r3.14	170	keeoy	iollet	part	yoeteey.o[keeoy].chy.okeeo	io l l e t
+27	IT	f72r3	4	iollet	notes	1	f72r3.14	178	keeoy	iollet	part	eeoy.chy.o[keeo.y]koly	io l l e t
+27	IT	f72v3	5	augst	notes	0	f72v3.1	113	kl	iong	part	okol???.y[kl]ede?y.oke	io ng
+27	IT	f72v3	5	augst	notes	1	f72v3.1	196	rTy	augst	part	teiedar.ch[r.cthy].otycheedy	au gs t
+27	IT	f72v2	6	septebr	notes	1	f72v2.1	63	phyot	septebr	part	iin.chekai[phy.ot]eeos.yly.	se p t e br
+27	IT	f72v2	6	septebr	notes	0	f72v2.20	115	dyoto	octebre	part	kaidy.san[dy.oto]l.chskar.a	oc t e br e
+27	IT	f72v1	7	octebre	notes	1	f72v1.1	129	dyoto	octebre	part	y.sar.ote[dy.oto].rar.shedy	oc t e br e
+27	IT	f72v1	7	octebre	notes	0	f72v1.7	2	cf	may	part	o[cf]shy	ma y
+27	IT	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	r.chey.dai[in.qo]iheey.sche	no ue br e
+27	IT	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+27	IT	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e
+27	ZL	f70v2	0	mars	notes	1	f70v2.21	41	SC	mars	part	eey.dair.[shch]ey.daiin.	ma rs
+27	ZL	f71r	1	aberil	notes	0	f71r.1	43	dyoto	octebre	part	eoky.oteo[dy.oto].otol.ote	oc t e br e
+27	ZL	f71r	1	aberil	notes	0	f71r.1	138	dyoto	octebre	part	odar.oteo[dy.oto]l,aiin.sho	oc t e br e
+27	ZL	f71r	1	aberil	notes	0	f71r.3	2	kl	iong	part	o[kl]dam	io ng
+27	ZL	f72r2	3	iong	notes	1	f72r2.2	2	kl	iong	part	o[kl]airdy	io ng
+27	ZL	f72r3	4	iollet	notes	1	f72r3.14	181	keeoy	iollet	part	eeol.chy.o[keeo.y]koly	io l l e t
+27	ZL	f72v2	6	septebr	notes	1	f72v2.1	61	phyot	septebr	part	iin.chekai[phy.ot]eeos,aly.	se p t e br
+27	ZL	f72v2	6	septebr	notes	0	f72v2.20	117	dyoto	octebre	part	kealy.sar[dy.oto]l.chekar.a	oc t e br e
+27	ZL	f72v1	7	octebre	notes	1	f72v1.1	128	dyoto	octebre	part	.s,ar,ote[dy.oto]rar.shedy.	oc t e br e
+27	ZL	f73r	8	nouebre	notes	1	f73r.22	91	inqo	nouebre	part	archey.dai[in.qo]cheey.s,che	no ue br e
+27	ZL	f73v	9	decebre	notes	0	f73v.5	29	inqo	nouebre	part	pchey.opai[in.qo]teedy.dpy	no ue br e
+27	ZL	f73v	9	decebre	notes	1	f73v.22	26	amoto	decebre	part	in.chokeed[am.oto]dy.qoty.sh	de c e br e

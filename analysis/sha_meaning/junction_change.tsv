@@ -1,0 +1,13 @@
+scope	matching	strata	positions	median_o	median_qo	extra	change_span	change_gap	positive	ties	negative	bif_positive	bif_tie	bif_negative
+no77	last	303	1210	36	63	37	25.5	-9	294	0	9	28	0	0
+no77	last_y	224	1004	37.0	64.0	37.25	25.0	-9.25	221	0	3	26	0	0
+no77	exact	30	71	35.0	62.5	34.5	26.5	-7.75	29	0	1	10	0	0
+no77	exact_y	25	60	35	63	33.5	26	-6.5	24	0	1	7	0	0
+all	last	308	1242	36.0	64.0	37.0	25.75	-9.0	299	0	9	28	0	0
+all	last_y	228	1034	37.0	64.5	37.25	25.25	-9.25	225	0	3	26	0	0
+all	exact	31	73	35	62	34.0	26	-9	30	0	1	11	0	0
+all	exact_y	26	62	35.0	62.0	33.25	25.0	-7.75	25	0	1	8	0	0
+noM	last	232	910	35.0	62.0	36.0	27.0	-8.5	226	0	6	23	0	0
+noM	last_y	162	726	36.0	63.5	37.0	27.0	-8.5	161	0	1	21	0	0
+noM	exact	23	57	35	61	34.0	28	-5.5	23	0	0	6	0	0
+noM	exact_y	19	48	35	61	33.5	29.0	-4.5	19	0	0	3	0	0

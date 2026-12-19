@@ -1,0 +1,14 @@
+ZL
+9661 [334, 546, 321, 421]
+[('A', 6), ('B', 1), ('C', 4), ('D', 2), ('E', 15), ('F', 6), ('G', 4), ('H', -2), ('M', 85), ('O', 0), ('Q', 0), ('S', 5), ('T', 86)]
+9406 [295, 502, 285, 391]
+[('A', 6), ('B', 2), ('C', 4), ('D', 4), ('E', 14), ('F', 7), ('G', 4), ('H', -1), ('M', 78), ('O', 0), ('Q', 0), ('S', 5), ('T', 84)]
+[('chedy', 79), ('shedy', 71), ('chol', 70), ('qokain', 51), ('aiin', 48), ('ol', 41), ('daiin', 40), ('qokedy', 35), ('qokeedy', 20), ('qokeey', 19)]
+[{'left_end': 1, 'left': 'dy', 'target_end': 0, 'target': 'qo', 'MT': 788, 'expected': np.float64(456.02), 'outside': 101, 'expected_out': np.float64(66.09)}, {'left_end': 0, 'left': 'sh', 'target_end': 0, 'target': 'qo', 'MT': 339, 'expected': np.float64(197.9), 'outside': 78, 'expected_out': np.float64(43.48)}, {'left_end': 1, 'left': 'ar', 'target_end': 0, 'target': 'a', 'MT': 66, 'expected': np.float64(22.67), 'outside': 30, 'expected_out': np.float64(11.4)}, {'left_end': 1, 'left': 'ey', 'target_end': 0, 'target': 'qo', 'MT': 364, 'expected': np.float64(252.44), 'outside': 55, 'expected_out': np.float64(36.63)}]
+IT
+13965 [468, 755, 474, 592]
+[('A', 8), ('B', 6), ('C', 1), ('D', -6), ('E', 20), ('F', 19), ('G', 9), ('H', 4), ('M', 90), ('O', 1), ('Q', 0), ('S', 4), ('T', 131)]
+13628 [427, 700, 429, 560]
+[('A', 6), ('B', 5), ('C', 2), ('D', -5), ('E', 18), ('F', 13), ('G', 9), ('H', 4), ('M', 85), ('O', 1), ('Q', 0), ('S', 4), ('T', 131)]
+[('aiin', 104), ('chedy', 95), ('shedy', 92), ('daiin', 89), ('ol', 75), ('qokain', 66), ('chol', 57), ('qokedy', 42), ('or', 27), ('qokeedy', 23)]
+[{'left_end': 1, 'left': 'dy', 'target_end': 0, 'target': 'qo', 'MT': 986, 'expected': np.float64(545.48), 'outside': 131, 'expected_out': np.float64(79.77)}, {'left_end': 0, 'left': 'sh', 'target_end': 0, 'target': 'qo', 'MT': 456, 'expected': np.float64(254.49), 'outside': 106, 'expected_out': np.float64(58.02)}, {'left_end': 1, 'left': 'ol', 'target_end': 0, 'target': 'k', 'MT': 88, 'expected': np.float64(22.58), 'outside': 34, 'expected_out': np.float64(28.69)}, {'left_end': 1, 'left': 'ar', 'target_end': 0, 'target': 'a', 'MT': 118, 'expected': np.float64(38.38), 'outside': 39, 'expected_out': np.float64(14.77)}]

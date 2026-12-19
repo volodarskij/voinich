@@ -1,0 +1,9 @@
+reverse	erased	restriction	base5	base5_keody	add_long	add_long_keody	add_short	add_short_keody	both7	both8
+0	-	any	2453	30	306	5	2	1	1	0
+0	-	e_diff	2442	30	305	5	1	1	0	0
+0	-	distinct_signs	757	7	84	1	1	1	0	0
+0	-	distinct_words	2432	30	304	5	1	1	0	0
+1	-	any	699	2	699	2	1	1	1	1
+1	-	e_diff	698	1	698	1	0	0	0	0
+1	-	distinct_signs	177	1	177	1	0	0	0	0
+1	-	distinct_words	698	1	698	1	0	0	0	0

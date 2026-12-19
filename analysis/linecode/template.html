@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Войнич · Код строки</title>
+<style>
+body{margin:3vw auto;max-width:1180px;padding:0 16px;background:#faf8f1;color:#242f37;font:16px/1.5 system-ui}
+h1{font:36px Georgia;margin:12px 0}select,button{padding:7px;border:1px solid #ccc9bc;border-radius:6px;background:white;color:inherit;font:inherit;cursor:pointer}
+nav{display:flex;gap:8px;flex-wrap:wrap}main{overflow:auto;max-height:56vh;border-block:1px solid #aaa}
+.row{display:flex;align-items:center;gap:4px;padding:3px;width:max-content;min-width:99%}
+.row:hover,.active{background:#e5e3d8}.start{border-top:2px solid #aaa;margin-top:8px}
+b{width:36px;color:#686c71;text-align:center}i{font:16px monospace;display:grid;place-items:center;width:25px;height:26px;background:#eeeae0;border-radius:4px}
+.q,.z{color:#17665a;background:#cbe9df}.Q,.u{background:#17665a;color:white}.d{background:#f5dcba;color:#854111}.D{background:#a44c14;color:white}
+footer{padding:12px 0;font:17px/1.7 monospace}small{color:#58635f}p{margin:12px 0}
+</style>
+<h1>Войнич · Код строки</h1>
+<nav><select id="book"><option>ZL</option><option>IT</option></select><select id="page"></select>
+<select id="mode"><option>Код по словам</option><option>Биты QD</option><option>По два бита</option><option>Ошибки прогноза</option><option>Только Q</option><option>Только D</option></select>
+<select id="align"><option>По левому краю</option><option>По правому краю</option><option>Зеркально</option></select></nav>
+<p id="legend"></p>
+<main id="grid"></main>
+<small>Черта отмечает разрыв последовательности. Выберите строку, чтобы увидеть слова.</small>
+<footer id="detail"></footer>
+<script>
+const data=DATA_HERE;
+const [book,page,mode,align]=document.querySelectorAll('select'),grid=document.querySelector('main'),detail=document.querySelector('footer'),legend=document.querySelector('p');
+let selected=45;
+function pages(){
+let old=page.value||'f108r';
+page.replaceChildren(...Object.keys(data).filter(x=>x.startsWith(book.value+' ')).map(x=>new Option(x.split(' ')[1])));
+if(data[book.value+' '+old])page.value=old;
+draw(true)}
+function draw(scroll=false){
+let rows=data[book.value+' '+page.value],m=mode.selectedIndex,a=align.selectedIndex;
+if(!rows.some(r=>r[0]==selected))selected=rows[0][0];
+legend.textContent=['q = o…   ·   Q = qo…   ·   d = a…   ·   D = da…   ·   точка = вне выборки','0 без вставки · 1 с вставкой','00 o… · 01 qo… · 10 a… · 11 da…','1 означает ошибку прогноза при пороге 0,5 · 0 верный выбор','0 o… · 1 qo…','0 a… · 1 da…'][m];
+let codes=rows.map(r=>m<4?r[3+m]:r[3].replace(m==4?/[^qQ]/g:/[^dD]/g,'').replace(/[QD]/g,'1').replace(/[qd]/g,'0'));
+let width=Math.max(...codes.map(x=>x.length));grid.replaceChildren();
+rows.forEach((r,j)=>{
+let div=document.createElement('div');div.className='row'+(r[1]?'':' start')+(selected==r[0]?' active':'');
+div.innerHTML='<b>'+r[0]+'</b>';
+let code=codes[j];if(a==1)code=code.padStart(width);if(a==2)code=[...code].reverse().join('');
+for(let c of code){let el=document.createElement('i');el.textContent=c;el.className=c=='0'?'z':c=='1'?'u':c;if(c==' ')el.style.visibility='hidden';div.append(el)}
+div.onclick=()=>{selected=r[0];draw()};grid.append(div);
+if(selected==r[0])detail.innerHTML='<strong>'+page.value+'.'+r[0]+'</strong>　'+r[2].join(' ')+'<br>Основы　'+r[7].join(' ')+'<br>Код　'+r[3]+'　 Биты　'+r[4]+'　 Пары　'+r[5];
+});
+if(scroll)grid.querySelector('.active').scrollIntoView({block:'nearest'});
+}
+book.onchange=pages;page.onchange=()=>{selected=-1;draw(true)};mode.onchange=align.onchange=()=>draw();pages()
+</script>

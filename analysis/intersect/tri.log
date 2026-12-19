@@ -1,0 +1,20 @@
+{'bank': 'ZL', 'threshold': 1, 'edges': 22438, 'doubles': 105, 'mutual_doubles': 423, 'triangles': 744, 'examples': 'ain air ar | ain air or | ain ar or | air ar or | air ar qokaiin | al ar daiin'}
+{'bank': 'ZL_per_leaf', 'threshold': 1, 'edges': 22438, 'doubles': 105, 'mutual_doubles': 423, 'triangles': 744, 'examples': 'ain air ar | ain air or | ain ar or | air ar or | air ar qokaiin | al ar daiin'}
+{'bank': 'IT', 'threshold': 1, 'edges': 24874, 'doubles': 109, 'mutual_doubles': 485, 'triangles': 965, 'examples': 'ain ar ol | ain ar or | ain ol or | al ar chor | al ar daiin | al ar ol'}
+{'bank': 'IT_per_leaf', 'threshold': 1, 'edges': 24874, 'doubles': 109, 'mutual_doubles': 485, 'triangles': 965, 'examples': 'ain ar ol | ain ar or | ain ol or | al ar chor | al ar daiin | al ar ol'}
+{'bank': 'ZL+', 'threshold': 1, 'edges': 22986, 'doubles': 101, 'mutual_doubles': 381, 'triangles': 611, 'examples': 'al ar daiin | al ar otar | al daiin dar | al otaiin otar | ar cheol chor | ar cheol daiin'}
+{'bank': 'ZL+_per_leaf', 'threshold': 1, 'edges': 22986, 'doubles': 101, 'mutual_doubles': 381, 'triangles': 611, 'examples': 'al ar daiin | al ar otar | al daiin dar | al otaiin otar | ar cheol chor | ar cheol daiin'}
+{'bank': 'Latin', 'threshold': 1, 'edges': 277722, 'doubles': 36, 'mutual_doubles': 9, 'triangles': 1, 'examples': 'cinis est idem'}
+{'bank': 'Dante', 'threshold': 1, 'edges': 62834, 'doubles': 43, 'mutual_doubles': 42, 'triangles': 41, 'examples': 'altro che e | ben che di | ben che e | ben che fa | ben che la | ben che si'}
+{'bank': 'Vulgata', 'threshold': 1, 'edges': 63991, 'doubles': 69, 'mutual_doubles': 20, 'triangles': 5, 'examples': 'abraham deus domini | deus dominus ego | est me non | est non tibi | me non uos'}
+{'bank': 'Hebrew', 'threshold': 1, 'edges': 199414, 'doubles': 203, 'mutual_doubles': 153, 'triangles': 79, 'examples': 'אברהמ אל בני | אברהמ בני על | אברהמ בני שמ | אברהמ על שמ | אבשלומ אל בני | איש אל טוב'}
+{'bank': 'CoReMA', 'threshold': 1, 'edges': 180160, 'doubles': 185, 'mutual_doubles': 1357, 'triangles': 6348, 'examples': 'ab also auch | ab also dan | ab also dann | ab also dar | ab also darnach | ab also das'}
+{'bank': 'english', 'threshold': 1, 'edges': 50899, 'doubles': 40, 'mutual_doubles': 121, 'triangles': 271, 'examples': 'and come he | and come i | and come it | and come to | and come you | and do he'}
+{'bank': 'french', 'threshold': 1, 'edges': 62443, 'doubles': 43, 'mutual_doubles': 47, 'triangles': 19, 'examples': 'cela de lui | cela de vous | de faire vous | de il lui | de il monsieur | de il tous'}
+{'bank': 'german', 'threshold': 1, 'edges': 23931, 'doubles': 40, 'mutual_doubles': 5, 'triangles': 0, 'examples': ''}
+{'bank': 'spanish', 'threshold': 1, 'edges': 154419, 'doubles': 85, 'mutual_doubles': 27, 'triangles': 13, 'examples': 'aquí no sancho | estaban no todos | estaban no ya | estaban no él | estaban ya él | no quiero sancho'}
+{'bank': 'finnish', 'threshold': 1, 'edges': 52416, 'doubles': 91, 'mutual_doubles': 0, 'triangles': 0, 'examples': ''}
+{'bank': 'portuguese', 'threshold': 1, 'edges': 40213, 'doubles': 14, 'mutual_doubles': 3, 'triangles': 0, 'examples': ''}
+{'bank': 'polish', 'threshold': 1, 'edges': 29339, 'doubles': 20, 'mutual_doubles': 5, 'triangles': 0, 'examples': ''}
+{'bank': 'swedish', 'threshold': 1, 'edges': 30920, 'doubles': 26, 'mutual_doubles': 19, 'triangles': 9, 'examples': 'carlsson det ja | carlsson det och | carlsson det var | carlsson drog och | carlsson och var | det du ja'}
+{'bank': 'pooled', 'threshold': 1, 'edges': 1218416, 'doubles': 876, 'mutual_doubles': 2681, 'triangles': 9977, 'examples': 'a altisidora de | a altisidora es | a altisidora la | a altisidora viva | a and do | a and in'}

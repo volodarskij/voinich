@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Войнич · Две буквы на семнадцати страницах</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1f3633;--green:#164d44;--line:#c8d1c9;--cream:#f6f5ef;--pale:#e3eee8;--rust:#8b4526;--gap:5px;--label:98px}
+body{margin:0;color:var(--ink);background:var(--cream);font:16px/1.49 system-ui,sans-serif}
+main{width:min(1122px,95vw);margin:0 auto 4rem}button,textarea{font:inherit;color:inherit}button{background:white;border:1px solid #aebfb7;min-height:40px;padding:.44rem .87rem;border-radius:6px;cursor:pointer;font-weight:600}
+button[aria-pressed=true],button.strong{background:var(--green);color:white;border-color:var(--green)}
+button:focus-visible,summary:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #bf6d30;outline-offset:2px}
+button:hover{border-color:var(--green);box-shadow:0 1px 5px #16372c36}
+.kicker,.stamp{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:650;line-height:1.55}.kicker{padding-top:28px;display:flex;justify-content:space-between;border-top:5px solid var(--green)}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.02em;line-height:1.13;font-weight:normal;margin:.5em 0 .35em}h1{font-size:clamp(29px,4.2vw,50px)}h2{font-size:29px}
+p{margin:.5em 0}b{color:#154c40}header p{max-width:860px}a{color:var(--green);text-underline-offset:.2em}
+.hint{font-size:14px;color:#42554f}.guide{max-width:845px;border-left:3px solid #b46a42;padding-left:13px;margin:12px 0}
+details{margin:.95em 0;max-width:925px}summary{cursor:pointer;font-weight:650;color:var(--green);text-decoration:underline;text-underline-offset:.25em}
+nav,.tabs,.btns,.dlghead,.lower{display:flex;align-items:center;gap:6px;flex-wrap:wrap}nav,.lower{justify-content:space-between;gap:8px}nav{margin:0;padding:9px 0 7px}.tabs button,.btns button{font-size:14px}#count{min-width:76px;text-align:right;font-size:14px;color:#3e534c;font-weight:600;padding:0 4px}
+.pin{background:var(--cream);position:sticky;z-index:5;top:0;padding-bottom:5px;border-bottom:1px solid #91aca2;box-shadow:0 5px 5px -5px #18312a55}
+.grid{display:grid;grid-template-columns:var(--label) repeat(6,minmax(0,1fr));align-items:center;gap:var(--gap);padding:5px 7px}
+.grid.ns{grid-template-columns:var(--label) repeat(2,minmax(0,1fr));max-width:580px;margin-right:auto}
+.grid.ks{grid-template-columns:var(--label) repeat(4,minmax(0,1fr));max-width:940px}
+#headings{font:600 14px/1.4 ui-monospace,monospace;text-align:center;padding-block:0;color:#51655c}
+#anchor{background:#d9e7dc;border-radius:5px;margin-top:3px}
+#rows article{border-bottom:1px solid var(--line);padding:4px 0}
+#rows article.selected{background:#f3e5d2;box-shadow:inset 4px 0 #af5b2c}
+article .pick,.tag{font-size:20px;text-align:center;font-weight:650;font-family:Georgia,serif}
+article .pick{width:100%;padding:5px 0;border-radius:5px}.pick small,.tag small{font:600 12px/1.35 system-ui,sans-serif;display:block}
+article .pick[aria-pressed=true]{background:#874326;border:1px solid #874326}
+.imgbtn,.cell{display:block;position:relative;max-width:100%;width:100%;padding:0;border:0;border-radius:3px;min-height:0;overflow:hidden;background:#e6d7bd}
+.imgbtn img,.cell img{display:block;width:100%;height:auto}.imgbtn:hover{box-shadow:0 0 0 2px var(--green);cursor:zoom-in}
+.imgbtn::before,.cell::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);border-top:5px solid #1e473d;border-inline:4px solid transparent}
+.meta{padding:5px 9px;margin:0;font-size:14px;display:flex;flex-wrap:wrap;gap:5px 14px;align-items:baseline;color:#34534b}.meta a{font-size:13px;font-variant-numeric:tabular-nums}.meta small{font-size:13px}
+#notes{width:100%;min-height:72px;resize:vertical;border-radius:5px;border:1px solid #9db1a9;padding:.6rem;line-height:1.4}
+.report{padding:15px 20px;background:white;border-radius:8px;border:1px solid #d5dad3;margin-top:20px}label{display:block;margin-bottom:6px;font-weight:600}
+#status{color:var(--rust);line-height:1.35;font-size:14px;font-weight:600}#status:not(:empty){padding:6px 0}
+#result{color:var(--ink);background:#e2ece4;border-radius:6px;padding:8px 12px;margin:14px 0;font-size:15px}
+footer{margin-top:22px;border-top:1px solid var(--line);padding:12px 0;font-size:14px;color:#42554f}
+dialog{background:var(--cream);color:inherit;border:0;border-radius:9px;width:min(760px,94vw);padding:15px 18px;max-height:93dvh}
+dialog::backdrop{background:#102b27bf}.dlghead{justify-content:space-between}.dual{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}.dual h2{overflow-wrap:anywhere;margin:.2em 0 .4em;font-size:24px}.dual .hint{overflow-wrap:anywhere}.pill{font-weight:600;color:var(--green);font-size:16px}
+#backToStart{font-size:14px}
+@media(min-width:881px){.grid.ns img,.grid.ks img{max-height:166px;object-fit:contain}}
+@media(max-width:880px){:root{--label:72px;--gap:4px}.grid{padding:5px}.tabs button,.btns button,nav button{font-size:13px;padding:6px 9px}#headings{font-size:12px}.kicker{padding-top:16px}.pick small,.tag small{font-size:11px}}
+@media(max-width:620px){:root{--label:48px;--gap:3px}body{font-size:15px}.grid{padding:4px}.kicker{font-size:10px}.stamp{font-size:11px}nav{gap:4px;justify-content:flex-start;padding:5px 0}.btns,.tabs{gap:4px}nav button{min-height:36px}#count{min-width:51px;font-size:12px;text-align:left}.tabs button,.btns button{padding:6px 8px}button#only{font-size:12px}.tag small,.pick small{font-size:10px}.grid.full{grid-template-columns:var(--label) repeat(3,minmax(0,1fr))}.grid.full>:first-child{grid-row:span 2}.grid.full img{max-height:19vw;object-fit:contain}#headings.full{display:none}.report{padding:12px}.dual{gap:6px}.dual h2{font-size:18px}dialog{padding:10px}.grid.ns img{max-height:26vw;object-fit:contain}#rows article{padding:2px 0}.grid.ns,.grid.ks{width:100%}.meta{font-size:13px}.meta small{font-size:12px}#key{display:none}}
+@media(max-height:500px){.pin{position:static}}
+[hidden]{display:none!important}
+</style></head>
+<body><main id="top">
+<header>
+<div class="kicker"><span>Йель · MS 408</span><span>17 страниц · 102 фрагмента</span></div>
+<h1>Чья рука ближе к f65v?</h1>
+<p>В строке <b>X</b> находятся две конечные <b>n</b> после <b>i</b> и четыре <b>k</b> между <b>o</b> и <b>e</b>. Под ними образцы с 16 других страниц. Маленький треугольник указывает на середину рамки нужной буквы.</p>
+<p class="guide">Отметьте до трёх похожих строк кнопками A–P. Нажмите на букву для сравнения с X крупным планом. Удобно сначала посмотреть на вынос верхней дуги <b>n</b>, затем на петлю, перекладину и ножки <b>k</b>.</p>
+<details><summary>Как выбраны образцы и что означает сходство</summary>
+<p>Буквы обозначены по транскрипции EVA. Среди 183 кандидатов за пределами исходного бифолия взяты по четыре страницы с каждой из четырёх меток почерка в выборке, прошедшие порог в две подходящие n и четыре k. Внутри каждой группы выбраны ближайшие к f65v по исходному сравнению семи типов знаков. Подбор уже зависит от форм k. Это набор для внимательного сопоставления, оценивать по нему доли писцов в книге нельзя.</p>
+<p>На каждой странице взяты первая и последняя подходящие n. Для k взяты первая и последняя и две ближайшие к трети и двум третям списка в порядке разметки. Столбцы показывают положение в выборке. Совпадение целого слова не требовалось. Буква n в исходную оценку семи типов не входила.</p>
+<p>Снимки из цифровой библиотеки Йеля показаны в одинаковых рамках по 164 × 128 пикселей. Центр задан разметкой Voynich Explorer. Возможны небольшие смещения. Ширина пера, масштаб съёмки и материал листа могли меняться. Звёздочка у чтения в ключе означает, что оно нашлось в нужной строке только в одной из двух транскрипций. При увеличении указано, в какой. Сверка целого слова в строке не проверяет каждый штрих выбранной буквы. Рука в ключе означает опубликованную атрибуцию целой страницы. Решать вопрос об авторстве содержания по этой таблице нельзя.</p>
+</details>
+</header>
+<div id="controls" class="pin">
+<nav aria-label="Сравнение">
+<div class="tabs"><button data-mode="full" aria-pressed="true">Все буквы</button><button data-mode="ns">Только n</button><button data-mode="ks">Только k</button></div>
+<div class="btns"><span id="count"></span><button id="only" aria-pressed="false">Выбранные</button><button id="key" class="strong">Открыть ключ</button></div>
+</nav>
+<div id="status" role="status"></div><div id="headings"></div><div id="anchor"></div>
+</div>
+<div id="rows"></div>
+<section class="report">
+<label for="notes">Какие детали показались важными?</label>
+<textarea id="notes" placeholder="Сравните форму и положение частей букв."></textarea>
+<div class="lower"><div class="btns"><button id="reveal" class="strong">Открыть ключ</button><button id="download">Сохранить заметки</button><button id="reset">Снять отметки</button></div><a id="backToStart" href="#controls">К образцам ↑</a></div>
+<div id="result" hidden aria-live="polite"></div>
+<p class="hint">Файл работает без сети. При сохранении создаётся текстовый файл на вашем устройстве. После закрытия вкладки отметки и записи исчезнут.</p>
+</section>
+<footer>Beinecke Rare Book and Manuscript Library, Yale University, MS 408 · <a href="https://collections.library.yale.edu/catalog/2002046" target="_blank" rel="noopener">Оригинал</a> · <a href="https://ceur-ws.org/Vol-3313/keynote2.pdf#page=6" target="_blank" rel="noopener">Атрибуция по Дэвис</a><p>Координаты взяты из <a href="https://simoneresearch.com/research/voynich/explorer/data/" target="_blank" rel="noopener">Voynich Explorer</a>, данные v1, разложение v1.3.1, Simone Systems Research и Ryan Allen, <a href="https://ryanallen.com/voynich/glyph-map.html" target="_blank" rel="noopener">ryanallen.com/voynich</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. По ним отобраны фрагменты и рассчитаны границы показа. Ссылки на снимки в ключе требуют сети.</p></footer>
+</main>
+<dialog id="zoom"><div class="dlghead"><div class="pill" id="ztitle"></div><button id="close">Закрыть ×</button></div><div class="dual" id="dual"></div><div class="lower"><button id="prev">← Назад</button><button id="zpick">Отметить</button><button id="next">Вперёд →</button></div><p class="hint">Стрелки влево и вправо меняют столбец, вверх и вниз меняют образец. Esc закрывает просмотр.</p></dialog>
+<script>
+'use strict';
+const data=/*ITEMS*/[];
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const rows=Object.fromEntries(Array.from('XABCDEFGHIJKLMNOP',p=>[p,data.filter(r=>r.panel===p)]));
+const keys=Object.keys(rows).slice(1),checked=new Set();
+let mode=window.innerWidth<621?'ns':'full', open=false, pickedOnly=false, viewed=false, zrow='A', zi=0;
+function cols(){return mode==='full'?[0,1,2,3,4,5]:mode==='ns'?[0,1]:[2,3,4,5]}
+function safe(a){return String(a).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')}
+function colName(i){return i<2?'n · '+(i+1):'k · '+(i-1)}
+function label(p){const a=rows[p][0];return open?p+' · '+a.p+' · рука '+a.hand:p}
+function chip(p){return p==='X'?'<div class="tag">X<small>f65v'+(open?' · 3':'')+'</small></div>':'<button class="pick" data-p="'+p+'" aria-label="Отметить образец '+p+'" aria-pressed="'+checked.has(p)+'">'+p+'<small>'+(checked.has(p)?'✓':'+')+'</small></button>'}
+function cells(p){
+ return cols().map(i=>{
+  const a=rows[p][i], desc='Образец '+p+', '+colName(i);
+  return '<button class="imgbtn" data-i="'+i+'" data-panel="'+p+'" aria-label="Увеличить. '+desc+'"><img src="'+a.img+'" width="164" height="128" alt="'+desc+'"></button>';
+ }).join('')
+}
+function seen(r){return (r.ZL?'ZL':'')+(r.ZL&&r.IT?' и ':'')+(r.IT?'IT':'')||'нет совпадения'}
+function meta(p){
+ const a=rows[p][0];
+ let links=cols().map(i=>{const r=rows[p][i];return '<a target="_blank" rel="noopener" title="'+safe(r.word)+' · '+seen(r)+'" href="'+r.url+'">'+safe(r.reading)+(r.ZL&&r.IT?'':'*')+' · '+safe(r.word.split('.')[1])+'</a>'}).join('');
+ return '<div class="meta"><b>'+p+' · '+a.p+' · рука '+a.hand+'</b><small>'+a.sheet+' · место '+a.rank+' из 183</small>'+links+'</div>';
+}
+function msg(s=''){$('#status').textContent=s}
+function visible(){return keys.filter(p=>!pickedOnly||checked.has(p))}
+function draw(){
+ if(!checked.size)pickedOnly=false;
+ $$('button[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+ $('#count').textContent=checked.size+' из 3';
+ $('#only').setAttribute('aria-pressed',String(pickedOnly));
+ $('#only').textContent=pickedOnly?'Все строки':'Выбранные';
+ for(const id of ['#key','#reveal'])$(id).textContent=open?'Скрыть ключ':'Открыть ключ';
+ const hd=$('#headings'),a=$('#anchor');
+ a.className=hd.className='grid '+mode;
+ hd.innerHTML='<span></span>'+cols().map(i=>'<span>'+colName(i)+'</span>').join('');
+ a.innerHTML=chip('X')+cells('X');
+ $('#rows').innerHTML=visible().map(p=>'<article id="line'+p+'" class="'+(checked.has(p)?'selected':'')+'"><div class="grid '+mode+'">'+chip(p)+cells(p)+'</div>'+(open?meta(p):'')+'</article>').join('');
+ $('#result').hidden=!open;
+ $('#result').textContent=(checked.size?'Выбраны '+Array.from(checked).map(label).join(', ')+'. ':'')+'У X в каталоге рука 3. Место указано по исходному сравнению семи типов знаков. Числа около слов обозначают строки рукописи. Звёздочка указывает на расхождение чтений. На X первое k находится в группе, которую Такахаси читает qokesd, а в ZL помечена неопределённость.';
+}
+function toggle(p){
+ if(checked.has(p))checked.delete(p);
+ else if(checked.size>=3){msg('Уже отмечены три строки. Снимите одну отметку, чтобы добавить другую.');return false}
+ else checked.add(p);
+ msg();draw();return true
+}
+function start(){if($('#controls').getBoundingClientRect().top<=1||window.scrollY>100)$('#controls').scrollIntoView()}
+function zoom(){
+ $('#ztitle').textContent='Столбец '+colName(zi);
+ $('#dual').innerHTML=['X',zrow].map(p=>{
+ const a=rows[p][zi];
+ return '<div><h2>'+label(p)+'</h2><div class="cell"><img width="164" height="128" alt="'+p+' '+colName(zi)+'" src="'+a.img+'"></div>'+(open?'<p class="hint"><a href="'+a.url+'" rel="noopener" target="_blank">'+safe(a.word)+'</a> · '+safe(a.reading)+'<br>В этой строке — '+seen(a)+'</p>':'')+'</div>';
+ }).join('');
+ const b=$('#zpick');b.textContent=(checked.has(zrow)?'Снять ':'Отметить ')+zrow;
+ b.setAttribute('aria-pressed',String(checked.has(zrow)));
+}
+function delta(step){const c=cols();zi=c[(c.indexOf(zi)+step+c.length)%c.length];zoom()}
+function cycle(step){const list=visible();zrow=list[(list.indexOf(zrow)+step+list.length)%list.length];zoom()}
+$('#next').onclick=()=>delta(1);$('#prev').onclick=()=>delta(-1);
+$('#close').onclick=()=>$('#zoom').close();
+$('#zpick').onclick=()=>{if(toggle(zrow)){if(!visible().includes(zrow))zrow=visible()[0];zoom()}else $('#zpick').textContent='Уже выбрано 3'};
+$('#zoom').addEventListener('keydown',e=>{const a={ArrowLeft:()=>delta(-1),ArrowRight:()=>delta(1),ArrowDown:()=>cycle(1),ArrowUp:()=>cycle(-1)}[e.key];if(a){e.preventDefault();a()}});
+$('#zoom').addEventListener('click',e=>{if(e.target!==$('#zoom'))return;const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(!b)return;
+ if(b.dataset.mode){mode=b.dataset.mode;msg();draw();return}
+ if(b.dataset.p){const p=b.dataset.p;toggle(p);$('#line'+p+' .pick')?.focus({preventScroll:true});return}
+ if(b.dataset.panel){
+  zrow=b.dataset.panel==='X'?visible()[0]:b.dataset.panel;
+  zi=Number(b.dataset.i);zoom();$('#zoom').showModal();return
+ }
+ if(b.id==='key'||b.id==='reveal'){open=!open;viewed=viewed||open;msg();draw();if(b.id==='key'||!open)start();else $('#result').scrollIntoView({block:'nearest'});return}
+ if(b.id==='only'){if(!checked.size){msg('Сначала отметьте одну, две или три строки кнопками A–P.');return}pickedOnly=!pickedOnly;msg();draw();start()}
+ if(b.id==='reset'){checked.clear();msg();draw()}
+ if(b.id==='download'){
+   const t=['MS 408 · f65v · сравнение образцов','Ключ открывался — '+(viewed?'да':'нет'),'Отмеченные строки — '+(Array.from(checked).map(label).join(', ')||'нет'),'Режим — '+({ns:'n',ks:'k',full:'все буквы'})[mode],'', $('#notes').value].join('\n');
+   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',t],{type:'text/plain;charset=utf-8'}));a.download='Войнич_f65v_наблюдения.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+ }
+});
+draw()
+</script></body></html>

@@ -1,0 +1,9 @@
+Explicit paths and one EM step agree
+ZL T probabilities, loss, grid and six seeded samples agree (refit after target mutation)
+ZL MA probabilities, loss, grid and six seeded samples agree (refit after target mutation)
+ZL GFDON probabilities, loss, grid and six seeded samples agree (refit after target mutation)
+ZL CEBHSQIJ probabilities, loss, grid and six seeded samples agree (refit after target mutation)
+IT T probabilities, loss, grid and six seeded samples agree (refit after target mutation)
+IT MA probabilities, loss, grid and six seeded samples agree (refit after target mutation)
+IT GFDON probabilities, loss, grid and six seeded samples agree (refit after target mutation)
+IT CEBHSQIJ probabilities, loss, grid and six seeded samples agree (refit after target mutation)

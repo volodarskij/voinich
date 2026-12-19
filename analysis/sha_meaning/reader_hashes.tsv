@@ -1,0 +1,13 @@
+sample	line	start	size	reading	hashed_utf8	sha256
+near	f84r.15	3	5	eva	shedy qokedy qokeedy qokedy chedy	f10fe1d9515cf174ee45a5f9af02237e4b8839b3fc56be452cb097a1489469ca
+near	f84r.15	3	5	collapse	shedy qokedy qokedy qokedy chedy	08f3a659237e473af6396363066d830b339571a7bfb2b9e93ca1d84928705e40
+near	f84r.15	3	5	gc	5c89 4ohc79 4ohC79 4oh,c79 1c79	07e5461b59d1d0c14b57501cef470cc5271bdd37ce97993bea5ede2b9eaf5f4f
+near	f84r.22	5	5	eva	shedy qokedy qokeedy qokeedy chedy	0c17f8830a5207d4c44b908696dfa6e2a0a70212717a808956ff99b875bcc083
+near	f84r.22	5	5	collapse	shedy qokedy qokedy qokedy chedy	08f3a659237e473af6396363066d830b339571a7bfb2b9e93ca1d84928705e40
+near	f84r.22	5	5	gc	5c89 4ohc79 4ohcc89 4ohcc89 1c79	b954dcbe7ea96431a76d7be1d2b111964cc0c6f209a6d18e3f1613bd2ee75b7e
+exact	f75v.47	5	4	eva	ol shedy qokedy qokeedy	cba38df2dc7c7a83f4ba2c3956c4229e5e9d25eb01d84e7588e879422e32d0f3
+exact	f75v.47	5	4	collapse	ol shedy qokedy qokedy	35a3cfaad9f2d5186e29dd43ed0c3781f06e394074c13067d23f09de26ee2dbc
+exact	f75v.47	5	4	gc	oe 2c89 4ohc89 4ohC89	5e263a98b0ea45c50a65fb53d50c627305691db44319c1fd2c1fd3458223c9d9
+exact	f84r.22	4	4	eva	ol shedy qokedy qokeedy	cba38df2dc7c7a83f4ba2c3956c4229e5e9d25eb01d84e7588e879422e32d0f3
+exact	f84r.22	4	4	collapse	ol shedy qokedy qokedy	35a3cfaad9f2d5186e29dd43ed0c3781f06e394074c13067d23f09de26ee2dbc
+exact	f84r.22	4	4	gc	oe 5c89 4ohc79 4ohcc89	c3e2bceb73dbb06568520be562dec26c9149b95e80876a9fd362e3c9df9344b9

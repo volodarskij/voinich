@@ -1,0 +1,51 @@
+wide [('f8v.12.w6', 5.35714, 'shear', 'chchotaiin', 1.177, 0.719), ('f31r.14.w5', 4.0, 'daiin', 'okeedy', 0.373, 1.1), ('f41v.6.w4', 11.80488, 'cheos', 'yteedy', -13.256, 0.803), ('f47v.6.w4', 9.52, 'saiin', 'dochod', 0.22, -0.082), ('f68r1.1.w3', 4.09091, 'chteey', 'choteey', 0.167, 0.099), ('f84r.13.w6', 4.32258, 'dytedy', 'okeedy', 1.412, 1.731), ('f89r2.13.w5', 12.5, 'okey', 'okeeol', 0.307, 0.29), ('f89v1.5.w8', 7.21739, 'qopol', 'oldaiin', 0.91, 0.65), ('f89v1.16.w5', 4.09091, 'okaldy', 'okal', 0.394, 0.467), ('f99r.15.w3', 7.54167, 'oteody', 'daiin', 0.618, 0.277), ('f107r.32.w10', 6.95833, 'qocthy', 'rolky', 1.917, 0.656), ('f107r.33.w11', 4.91304, 'lkar', 'okal', 1.199, 0.402), ('f107v.32.w2', 4.89362, 'tay', 'oaiin', 0.948, 0.205)]
+offset >2h [('f26v.7.w9', 2.301), ('f30r.13.w2', 2.833), ('f31v.4.w2', 2.938), ('f33v.6.w8', 2.289), ('f41v.6.w4', 13.256), ('f44v.13.w3', 2.056), ('f9v.1.w8', 2.31)]
+same alignment 2 46
+score (15, 0.03125, 'A=0 B=3 C=-1 D=3 E=0 F=3 G=5 M=0 O=2 Q=1 S=-1')
+mean width 2.514, px 61.80 letters [('a', 2), ('c', 9), ('d', 10), ('o', 10), ('q', 1), ('r', 1), ('s', 9), ('y', 4)] qo 1 value 22
+mean width 2.432, px 58.54 letters [('c', 15), ('d', 5), ('e', 1), ('k', 2), ('l', 1), ('o', 13), ('q', 2), ('r', 1), ('s', 4), ('y', 2)] qo 2 value 7
+Y/d/s (12, 0.03125) lower-qo (1, 0.5) lower-k/t (2, 0.5)
+same alignment DB 2 38
+score (15, 0.03125, 'B=3 D=3 E=0 F=3 G=5 O=2 S=-1')
+mean width 2.292, px 56.45 letters [('a', 2), ('c', 8), ('d', 9), ('o', 7), ('q', 1), ('r', 1), ('s', 6), ('y', 4)] qo 1 value 18
+mean width 2.177, px 52.13 letters [('c', 12), ('d', 3), ('e', 1), ('k', 2), ('l', 1), ('o', 13), ('q', 2), ('s', 2), ('y', 2)] qo 2 value 3
+Y/d/s (12, 0.03125) lower-qo (1, 0.5) lower-k/t (2, 0.5)
+same alignment 1.5 38
+score (13, 0.046875, 'A=0 B=2 C=-1 D=3 E=0 F=4 G=4 M=0 O=2 S=-1')
+mean width 2.414, px 59.87 letters [('a', 2), ('c', 9), ('d', 9), ('o', 7), ('q', 1), ('r', 1), ('s', 5), ('y', 4)] qo 1 value 17
+mean width 2.361, px 57.63 letters [('c', 13), ('d', 4), ('e', 1), ('k', 2), ('l', 1), ('o', 10), ('q', 2), ('r', 1), ('s', 3), ('y', 1)] qo 2 value 4
+Y/d/s (10, 0.046875) lower-qo (1, 0.5) lower-k/t (2, 0.5)
+same alignment DB 1.5 32
+score (14, 0.03125, 'B=2 D=3 E=0 F=4 G=4 O=2 S=-1')
+mean width 2.149, px 53.03 letters [('a', 2), ('c', 8), ('d', 8), ('o', 4), ('q', 1), ('r', 1), ('s', 4), ('y', 4)] qo 1 value 15
+mean width 2.054, px 49.53 letters [('c', 11), ('d', 3), ('e', 1), ('k', 2), ('l', 1), ('o', 10), ('q', 2), ('s', 1), ('y', 1)] qo 2 value 1
+Y/d/s (11, 0.03125) lower-qo (1, 0.5) lower-k/t (2, 0.5)
+broad alignment 2 76
+score (19, 0.054688, 'A=3 B=1 C=-1 D=5 E=0 F=7 G=5 M=1 O=1 Q=1 S=-4')
+mean width 2.852, px 71.47 letters [('a', 4), ('c', 15), ('d', 15), ('o', 17), ('q', 1), ('r', 1), ('s', 14), ('y', 9)] qo 1 value 37
+mean width 2.693, px 64.93 letters [('c', 25), ('d', 10), ('e', 1), ('k', 2), ('o', 21), ('q', 3), ('r', 1), ('s', 7), ('y', 6)] qo 3 value 18
+Y/d/s (15, 0.053711) lower-qo (2, 0.375) lower-k/t (2, 0.5)
+broad alignment DB 2 62
+score (19, 0.046875, 'A=1 B=2 C=0 D=5 E=0 F=7 G=5 O=1 Q=0 S=-2')
+mean width 2.644, px 66.10 letters [('a', 3), ('c', 13), ('d', 15), ('o', 12), ('q', 1), ('r', 1), ('s', 9), ('y', 8)] qo 1 value 31
+mean width 2.474, px 59.29 letters [('c', 20), ('d', 6), ('e', 1), ('k', 2), ('o', 18), ('q', 3), ('r', 1), ('s', 6), ('y', 5)] qo 3 value 12
+Y/d/s (15, 0.03125) lower-qo (2, 0.375) lower-k/t (2, 0.5)
+broad alignment 1.5 67
+score (18, 0.074219, 'A=3 B=1 C=-1 D=5 E=0 F=8 G=4 O=1 Q=1 S=-4')
+mean width 2.840, px 71.42 letters [('a', 3), ('c', 14), ('d', 15), ('o', 13), ('q', 1), ('r', 1), ('s', 11), ('y', 9)] qo 1 value 34
+mean width 2.688, px 65.57 letters [('c', 21), ('d', 10), ('e', 1), ('k', 2), ('o', 18), ('q', 3), ('r', 1), ('s', 6), ('y', 5)] qo 3 value 16
+Y/d/s (14, 0.082031) lower-qo (2, 0.375) lower-k/t (2, 0.5)
+broad alignment DB 1.5 56
+score (19, 0.046875, 'A=1 B=2 C=0 D=5 E=0 F=8 G=4 O=1 Q=0 S=-2')
+mean width 2.613, px 65.52 letters [('a', 3), ('c', 12), ('d', 15), ('o', 9), ('q', 1), ('r', 1), ('s', 7), ('y', 8)] qo 1 value 29
+mean width 2.456, px 59.41 letters [('c', 18), ('d', 6), ('e', 1), ('k', 2), ('o', 16), ('q', 3), ('r', 1), ('s', 5), ('y', 4)] qo 3 value 10
+Y/d/s (15, 0.03125) lower-qo (2, 0.375) lower-k/t (2, 0.5)
+f89r2.13.w5 okey . okeeol 12.5 okeeol
+f89v1.5.w8 qopol . oldaiin 7.21739 oldaiin
+f99r.15.w3 oteody . daiin 7.54167 daiin
+f99v.10.w7 s <-> ok 3.57692 ok
+f99v.11.w6 okoldy <-> qkholdy 6.94118 qkholdy
+f99v.12.w7 oty <-> otockey 7.01818 otockey
+f107r.32.w10 qocthy . rolky 6.95833 ralky
+f107r.33.w11 lkar . okal 4.91304 okal
+f107v.32.w2 tay . oaiin 4.89362 oaiin

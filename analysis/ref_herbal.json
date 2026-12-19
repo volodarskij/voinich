@@ -1,0 +1,919 @@
+[
+{
+"name": "plantago",
+"flower_color": "green",
+"flower_shape": "cluster",
+"leaf_shape": "simple_broad",
+"root_type": "fibrous"
+},
+{
+"name": "quinquefolium",
+"flower_color": "yellow",
+"flower_shape": "star",
+"leaf_shape": "palmate_lobed",
+"root_type": "tendril_thin"
+},
+{
+"name": "verbenaca",
+"flower_color": "red",
+"flower_shape": "small_buds",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "simfoniaca",
+"flower_color": "yellow",
+"flower_shape": "bell",
+"leaf_shape": "palmate_lobed",
+"root_type": "taproot"
+},
+{
+"name": "viperina",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "veneria",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "pedeleonis",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "palmate_lobed",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "scelerata",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "palmate_lobed",
+"root_type": "fibrous"
+},
+{
+"name": "botracion",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "palmate_lobed",
+"root_type": "fibrous"
+},
+{
+"name": "artemisia_mono",
+"flower_color": "tan_brown",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "artemisia_tagantes",
+"flower_color": "tan_brown",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "artemisia_lepto",
+"flower_color": "tan_brown",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "lapatium",
+"flower_color": "red",
+"flower_shape": "cluster",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "dracontea",
+"flower_color": "red",
+"flower_shape": "bell",
+"leaf_shape": "palmate_lobed",
+"root_type": "tuber"
+},
+{
+"name": "priapiscus",
+"flower_color": "red",
+"flower_shape": "bell",
+"leaf_shape": "crescent",
+"root_type": "tuber"
+},
+{
+"name": "gentiana",
+"flower_color": "yellow",
+"flower_shape": "star",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "orbicularis",
+"flower_color": "red",
+"flower_shape": "bell",
+"leaf_shape": "simple_broad",
+"root_type": "bulb"
+},
+{
+"name": "proserpinaca",
+"flower_color": "white",
+"flower_shape": "small_buds",
+"leaf_shape": "divided_fine",
+"root_type": "tendril_thin"
+},
+{
+"name": "aristolochia",
+"flower_color": "tan_brown",
+"flower_shape": "bell",
+"leaf_shape": "simple_broad",
+"root_type": "tuber"
+},
+{
+"name": "nasturcium",
+"flower_color": "white",
+"flower_shape": "small_buds",
+"leaf_shape": "pinnate",
+"root_type": "fibrous"
+},
+{
+"name": "hieribulbum",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": "bulb"
+},
+{
+"name": "apollinaris",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "camemelon",
+"flower_color": "white",
+"flower_shape": "star",
+"leaf_shape": "divided_fine",
+"root_type": "fibrous"
+},
+{
+"name": "camedris",
+"flower_color": "red",
+"flower_shape": "small_buds",
+"leaf_shape": "serrated",
+"root_type": "taproot"
+},
+{
+"name": "camellea",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "camepitis",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "linear",
+"root_type": "taproot"
+},
+{
+"name": "camedafne",
+"flower_color": "green",
+"flower_shape": "bell",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "ostriago",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "brittanica",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "lactuca_silv",
+"flower_color": "yellow",
+"flower_shape": "cluster",
+"leaf_shape": "serrated",
+"root_type": "taproot"
+},
+{
+"name": "argimonia",
+"flower_color": "yellow",
+"flower_shape": "cluster",
+"leaf_shape": "pinnate",
+"root_type": "taproot"
+},
+{
+"name": "asfodilus",
+"flower_color": "white",
+"flower_shape": "star",
+"leaf_shape": "linear",
+"root_type": "tuber"
+},
+{
+"name": "lapatium_acutum",
+"flower_color": "green",
+"flower_shape": "cluster",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "centauria_maior",
+"flower_color": "red",
+"flower_shape": "spiky_thistle",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "centauria_minor",
+"flower_color": "red",
+"flower_shape": "star",
+"leaf_shape": "simple_broad",
+"root_type": "tendril_thin"
+},
+{
+"name": "personacia",
+"flower_color": "red",
+"flower_shape": "spiky_thistle",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "fraga",
+"flower_color": "white",
+"flower_shape": "star",
+"leaf_shape": "palmate_lobed",
+"root_type": "fibrous"
+},
+{
+"name": "ibiscum",
+"flower_color": "red",
+"flower_shape": "round_head",
+"leaf_shape": "palmate_lobed",
+"root_type": "taproot"
+},
+{
+"name": "equiseta",
+"flower_color": "none",
+"flower_shape": "none",
+"leaf_shape": "whorled",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "malva_erratica",
+"flower_color": "red",
+"flower_shape": "round_head",
+"leaf_shape": "palmate_lobed",
+"root_type": "taproot"
+},
+{
+"name": "bovis_lingua",
+"flower_color": "blue",
+"flower_shape": "small_buds",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "scilla",
+"flower_color": "white",
+"flower_shape": "star",
+"leaf_shape": "linear",
+"root_type": "bulb"
+},
+{
+"name": "cotuledon",
+"flower_color": "green",
+"flower_shape": "bell",
+"leaf_shape": "simple_broad",
+"root_type": "tuber"
+},
+{
+"name": "gallicrus",
+"flower_color": "none",
+"flower_shape": "cluster",
+"leaf_shape": "linear",
+"root_type": "fibrous"
+},
+{
+"name": "marubium",
+"flower_color": "white",
+"flower_shape": "whorled",
+"leaf_shape": "serrated",
+"root_type": "fibrous"
+},
+{
+"name": "xifion",
+"flower_color": "red",
+"flower_shape": "bell",
+"leaf_shape": "linear",
+"root_type": "tuber"
+},
+{
+"name": "callitricum",
+"flower_color": "none",
+"flower_shape": "none",
+"leaf_shape": "divided_fine",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "molu",
+"flower_color": "yellow",
+"flower_shape": "star",
+"leaf_shape": "linear",
+"root_type": "bulb"
+},
+{
+"name": "heliotropia",
+"flower_color": "white",
+"flower_shape": "small_buds",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "grias",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "politricum",
+"flower_color": "none",
+"flower_shape": "none",
+"leaf_shape": "divided_fine",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "astula_regia",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "papaver_silv",
+"flower_color": "red",
+"flower_shape": "round_head",
+"leaf_shape": "palmate_lobed",
+"root_type": "taproot"
+},
+{
+"name": "oenante",
+"flower_color": "white",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "tuber"
+},
+{
+"name": "narcissus",
+"flower_color": "white",
+"flower_shape": "bell",
+"leaf_shape": "linear",
+"root_type": "bulb"
+},
+{
+"name": "splenion",
+"flower_color": "none",
+"flower_shape": "none",
+"leaf_shape": "pinnate",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "polion",
+"flower_color": "white",
+"flower_shape": "small_buds",
+"leaf_shape": "linear",
+"root_type": "taproot"
+},
+{
+"name": "victoriola",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": "linear",
+"root_type": "tuber"
+},
+{
+"name": "confirma",
+"flower_color": "red",
+"flower_shape": "bell",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "asterion",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "leporis_pes",
+"flower_color": "red",
+"flower_shape": "round_head",
+"leaf_shape": "palmate_lobed",
+"root_type": "tendril_thin"
+},
+{
+"name": "diptamnum",
+"flower_color": "red",
+"flower_shape": "small_buds",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "solago_maior",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "solago_minor",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "peonia",
+"flower_color": "red",
+"flower_shape": "round_head",
+"leaf_shape": "divided_fine",
+"root_type": "tuber"
+},
+{
+"name": "peristereon",
+"flower_color": "red",
+"flower_shape": "small_buds",
+"leaf_shape": "divided_fine",
+"root_type": "tendril_thin"
+},
+{
+"name": "brionia",
+"flower_color": "green",
+"flower_shape": "small_buds",
+"leaf_shape": "palmate_lobed",
+"root_type": "tuber"
+},
+{
+"name": "nimfea",
+"flower_color": "white",
+"flower_shape": "round_head",
+"leaf_shape": "simple_broad",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "crision",
+"flower_color": "red",
+"flower_shape": "spiky_thistle",
+"leaf_shape": "serrated",
+"root_type": "taproot"
+},
+{
+"name": "isatis",
+"flower_color": "yellow",
+"flower_shape": "cluster",
+"leaf_shape": "crescent",
+"root_type": "taproot"
+},
+{
+"name": "scordeon",
+"flower_color": "red",
+"flower_shape": "small_buds",
+"leaf_shape": "serrated",
+"root_type": "fibrous"
+},
+{
+"name": "verbascum",
+"flower_color": "yellow",
+"flower_shape": "cluster",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "heraclea",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "celidonia",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "palmate_lobed",
+"root_type": "taproot"
+},
+{
+"name": "solata",
+"flower_color": "white",
+"flower_shape": "small_buds",
+"leaf_shape": "simple_broad",
+"root_type": "fibrous"
+},
+{
+"name": "senecion",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "serrated",
+"root_type": "fibrous"
+},
+{
+"name": "filix",
+"flower_color": "none",
+"flower_shape": "none",
+"leaf_shape": "pinnate",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "gramen",
+"flower_color": "none",
+"flower_shape": "cluster",
+"leaf_shape": "linear",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "gladiolum",
+"flower_color": "blue",
+"flower_shape": "bell",
+"leaf_shape": "linear",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "rosmarinum",
+"flower_color": "blue",
+"flower_shape": "small_buds",
+"leaf_shape": "linear",
+"root_type": "taproot"
+},
+{
+"name": "pastinaca_silv",
+"flower_color": "white",
+"flower_shape": "cluster",
+"leaf_shape": "pinnate",
+"root_type": "taproot"
+},
+{
+"name": "perdicalis",
+"flower_color": "green",
+"flower_shape": "small_buds",
+"leaf_shape": "simple_broad",
+"root_type": "fibrous"
+},
+{
+"name": "mercurialis",
+"flower_color": "green",
+"flower_shape": "small_buds",
+"leaf_shape": "serrated",
+"root_type": "fibrous"
+},
+{
+"name": "radiolum",
+"flower_color": "none",
+"flower_shape": "none",
+"leaf_shape": "pinnate",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "sparagus",
+"flower_color": "green",
+"flower_shape": "bell",
+"leaf_shape": "linear",
+"root_type": "fibrous"
+},
+{
+"name": "sabina",
+"flower_color": "none",
+"flower_shape": "none",
+"leaf_shape": "whorled",
+"root_type": "taproot"
+},
+{
+"name": "canis_cerebrum",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "rubus",
+"flower_color": "white",
+"flower_shape": "small_buds",
+"leaf_shape": "serrated",
+"root_type": "taproot"
+},
+{
+"name": "millefolium",
+"flower_color": "white",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "ruta_hortensis",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "mentastrum",
+"flower_color": "red",
+"flower_shape": "cluster",
+"leaf_shape": "simple_broad",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "ebulum",
+"flower_color": "white",
+"flower_shape": "cluster",
+"leaf_shape": "pinnate",
+"root_type": "fibrous"
+},
+{
+"name": "puleium",
+"flower_color": "red",
+"flower_shape": "whorled",
+"leaf_shape": "simple_broad",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "nepeta_montana",
+"flower_color": "red",
+"flower_shape": "small_buds",
+"leaf_shape": "serrated",
+"root_type": "fibrous"
+},
+{
+"name": "peucedanum",
+"flower_color": "yellow",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "innula",
+"flower_color": "yellow",
+"flower_shape": "spiky_thistle",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "lingua_canis",
+"flower_color": "red",
+"flower_shape": "small_buds",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "saxifraga",
+"flower_color": "white",
+"flower_shape": "small_buds",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "hedera_nigra",
+"flower_color": "green",
+"flower_shape": "cluster",
+"leaf_shape": "palmate_lobed",
+"root_type": "tendril_thin"
+},
+{
+"name": "serpullum",
+"flower_color": "red",
+"flower_shape": "small_buds",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "absintium",
+"flower_color": "yellow",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "salvia",
+"flower_color": "blue",
+"flower_shape": "small_buds",
+"leaf_shape": "serrated",
+"root_type": "taproot"
+},
+{
+"name": "coriandrum",
+"flower_color": "white",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "portulaca",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "cerefolium",
+"flower_color": "white",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "fibrous"
+},
+{
+"name": "sisimbrium",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "olisatrum",
+"flower_color": "yellow",
+"flower_shape": "cluster",
+"leaf_shape": "palmate_lobed",
+"root_type": "taproot"
+},
+{
+"name": "lilium",
+"flower_color": "white",
+"flower_shape": "bell",
+"leaf_shape": "linear",
+"root_type": "bulb"
+},
+{
+"name": "titimallus",
+"flower_color": "yellow",
+"flower_shape": "none",
+"leaf_shape": "linear",
+"root_type": "taproot"
+},
+{
+"name": "cardus_silv",
+"flower_color": "red",
+"flower_shape": "spiky_thistle",
+"leaf_shape": "serrated",
+"root_type": "taproot"
+},
+{
+"name": "lupinum",
+"flower_color": "blue",
+"flower_shape": "cluster",
+"leaf_shape": "palmate_lobed",
+"root_type": "taproot"
+},
+{
+"name": "latirida",
+"flower_color": "green",
+"flower_shape": "small_buds",
+"leaf_shape": "crescent",
+"root_type": "taproot"
+},
+{
+"name": "lactuca_leporina",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "serrated",
+"root_type": "fibrous"
+},
+{
+"name": "cucumis_silv",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "palmate_lobed",
+"root_type": "taproot"
+},
+{
+"name": "cannabis_silv",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": "palmate_lobed",
+"root_type": null
+},
+{
+"name": "ruta_silvatica",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "septefolium",
+"flower_color": "yellow",
+"flower_shape": "star",
+"leaf_shape": "palmate_lobed",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "ocimum",
+"flower_color": "white",
+"flower_shape": "small_buds",
+"leaf_shape": "simple_broad",
+"root_type": "fibrous"
+},
+{
+"name": "apium",
+"flower_color": "white",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "hedera_criso",
+"flower_color": "green",
+"flower_shape": "cluster",
+"leaf_shape": "palmate_lobed",
+"root_type": "tendril_thin"
+},
+{
+"name": "menta",
+"flower_color": "red",
+"flower_shape": "small_buds",
+"leaf_shape": "simple_broad",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "anetum",
+"flower_color": "yellow",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "origanus",
+"flower_color": "red",
+"flower_shape": "cluster",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "sempervivum",
+"flower_color": "red",
+"flower_shape": "star",
+"leaf_shape": "simple_broad",
+"root_type": "fibrous"
+},
+{
+"name": "feniculum",
+"flower_color": "yellow",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "erifion",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "simfitum_album",
+"flower_color": "white",
+"flower_shape": "small_buds",
+"leaf_shape": "simple_broad",
+"root_type": "taproot"
+},
+{
+"name": "petroselinum",
+"flower_color": "yellow",
+"flower_shape": "cluster",
+"leaf_shape": "divided_fine",
+"root_type": "taproot"
+},
+{
+"name": "brassica_silv",
+"flower_color": "yellow",
+"flower_shape": "small_buds",
+"leaf_shape": "serrated",
+"root_type": "taproot"
+},
+{
+"name": "basilisca",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": "tuber"
+},
+{
+"name": "mandragora",
+"flower_color": "green",
+"flower_shape": "bell",
+"leaf_shape": "simple_broad",
+"root_type": "forked"
+}
+]

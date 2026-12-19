@@ -1,0 +1,241 @@
+ed	read	variant	reset	pos	start	token	rows	result	n	examples
+ZL	margin	cth	word	1	3	fachys	obikp	rpium	0	
+ZL	margin	cth	word	2	3	ykal	k?bl	n?bx	0	
+ZL	margin	cth	word	3	3	ar	bc	eq	0	
+ZL	margin	cth	word	4	3	ataiin	bxb?f	elb?c	0	
+ZL	margin	cth	word	5	3	shol	?el	?sl	0	
+ZL	margin	cth	word	6	3	shory	?eck	?scu	0	
+ZL	margin	cth	word	7	3	cthres	?c?p	?q?b	0	
+ZL	margin	cth	word	8	3	y	k	n	1	n
+ZL	margin	cth	word	9	3	kor	?ec	?sc	0	
+ZL	margin	cth	word	10	3	sholdy	?elak	?sllg	0	
+ZL	margin	cth	line	1	3	fachys	obikp	rpium	0	
+ZL	margin	cth	line	2	7	ykal	k?bl	r?fb	0	
+ZL	margin	cth	line	3	1	ar	bc	co	1	co
+ZL	margin	cth	line	4	21	ataiin	bxb?f	zfu?x	0	
+ZL	margin	cth	line	5	2	shol	?el	?rk	0	
+ZL	margin	cth	line	6	9	shory	?eck	?aic	0	
+ZL	margin	cth	line	7	3	cthres	?c?p	?q?b	0	
+ZL	margin	cth	line	8	20	y	k	g	1	g
+ZL	margin	cth	line	9	7	kor	?ec	?yg	0	
+ZL	margin	cth	line	10	14	sholdy	?elak	?fyys	0	
+ZL	margin	oto	word	1	3	fachys	obikp	rpium	0	
+ZL	margin	oto	word	2	3	ykal	k?bl	n?bx	0	
+ZL	margin	oto	word	3	3	ar	bc	eq	0	
+ZL	margin	oto	word	4	3	ataiin	bxb?f	elb?c	0	
+ZL	margin	oto	word	5	3	shol	?el	?sl	0	
+ZL	margin	oto	word	6	3	shory	?eck	?scu	0	
+ZL	margin	oto	word	7	3	otores	exec?p	hlen?y	0	
+ZL	margin	oto	word	8	3	y	k	n	1	n
+ZL	margin	oto	word	9	3	kor	?ec	?sc	0	
+ZL	margin	oto	word	10	3	sholdy	?elak	?sllg	0	
+ZL	margin	oto	line	1	3	fachys	obikp	rpium	0	
+ZL	margin	oto	line	2	7	ykal	k?bl	r?fb	0	
+ZL	margin	oto	line	3	1	ar	bc	co	1	co
+ZL	margin	oto	line	4	21	ataiin	bxb?f	zfu?x	0	
+ZL	margin	oto	line	5	2	shol	?el	?rk	0	
+ZL	margin	oto	line	6	9	shory	?eck	?aic	0	
+ZL	margin	oto	line	7	3	otores	exec?p	hlen?y	0	
+ZL	margin	oto	line	8	17	y	k	d	1	d
+ZL	margin	oto	line	9	4	kor	?ec	?td	0	
+ZL	margin	oto	line	10	11	sholdy	?elak	?cttp	0	
+ZL	apium	cth	word	1	3	fachys	xbikp	apium	1	apium
+ZL	apium	cth	word	2	3	ykal	k?bl	n?bx	0	
+ZL	apium	cth	word	3	3	ar	bc	eq	0	
+ZL	apium	cth	word	4	3	ataiin	bxb?f	elb?c	0	
+ZL	apium	cth	word	5	3	shol	?el	?sl	0	
+ZL	apium	cth	word	6	3	shory	?eck	?scu	0	
+ZL	apium	cth	word	7	3	cthres	?c?p	?q?b	0	
+ZL	apium	cth	word	8	3	y	k	n	1	n
+ZL	apium	cth	word	9	3	kor	?ec	?sc	0	
+ZL	apium	cth	word	10	3	sholdy	?elak	?sllg	0	
+ZL	apium	cth	line	1	3	fachys	xbikp	apium	1	apium
+ZL	apium	cth	line	2	7	ykal	k?bl	r?fb	0	
+ZL	apium	cth	line	3	1	ar	bc	co	1	co
+ZL	apium	cth	line	4	21	ataiin	bxb?f	zfu?x	0	
+ZL	apium	cth	line	5	2	shol	?el	?rk	0	
+ZL	apium	cth	line	6	9	shory	?eck	?aic	0	
+ZL	apium	cth	line	7	3	cthres	?c?p	?q?b	0	
+ZL	apium	cth	line	8	20	y	k	g	1	g
+ZL	apium	cth	line	9	7	kor	?ec	?yg	0	
+ZL	apium	cth	line	10	14	sholdy	?elak	?fyys	0	
+ZL	apium	oto	word	1	3	fachys	xbikp	apium	1	apium
+ZL	apium	oto	word	2	3	ykal	k?bl	n?bx	0	
+ZL	apium	oto	word	3	3	ar	bc	eq	0	
+ZL	apium	oto	word	4	3	ataiin	bxb?f	elb?c	0	
+ZL	apium	oto	word	5	3	shol	?el	?sl	0	
+ZL	apium	oto	word	6	3	shory	?eck	?scu	0	
+ZL	apium	oto	word	7	3	otores	exec?p	hlen?y	0	
+ZL	apium	oto	word	8	3	y	k	n	1	n
+ZL	apium	oto	word	9	3	kor	?ec	?sc	0	
+ZL	apium	oto	word	10	3	sholdy	?elak	?sllg	0	
+ZL	apium	oto	line	1	3	fachys	xbikp	apium	1	apium
+ZL	apium	oto	line	2	7	ykal	k?bl	r?fb	0	
+ZL	apium	oto	line	3	1	ar	bc	co	1	co
+ZL	apium	oto	line	4	21	ataiin	bxb?f	zfu?x	0	
+ZL	apium	oto	line	5	2	shol	?el	?rk	0	
+ZL	apium	oto	line	6	9	shory	?eck	?aic	0	
+ZL	apium	oto	line	7	3	otores	exec?p	hlen?y	0	
+ZL	apium	oto	line	8	17	y	k	d	1	d
+ZL	apium	oto	line	9	4	kor	?ec	?td	0	
+ZL	apium	oto	line	10	11	sholdy	?elak	?cttp	0	
+ZL	opium	cth	word	1	3	fachys	lbikp	opium	1	opium
+ZL	opium	cth	word	2	3	ykal	k?bl	n?bx	0	
+ZL	opium	cth	word	3	3	ar	bc	eq	0	
+ZL	opium	cth	word	4	3	ataiin	bxb?f	elb?c	0	
+ZL	opium	cth	word	5	3	shol	?el	?sl	0	
+ZL	opium	cth	word	6	3	shory	?eck	?scu	0	
+ZL	opium	cth	word	7	3	cthres	?c?p	?q?b	0	
+ZL	opium	cth	word	8	3	y	k	n	1	n
+ZL	opium	cth	word	9	3	kor	?ec	?sc	0	
+ZL	opium	cth	word	10	3	sholdy	?elak	?sllg	0	
+ZL	opium	cth	line	1	3	fachys	lbikp	opium	1	opium
+ZL	opium	cth	line	2	7	ykal	k?bl	r?fb	0	
+ZL	opium	cth	line	3	1	ar	bc	co	1	co
+ZL	opium	cth	line	4	21	ataiin	bxb?f	zfu?x	0	
+ZL	opium	cth	line	5	2	shol	?el	?rk	0	
+ZL	opium	cth	line	6	9	shory	?eck	?aic	0	
+ZL	opium	cth	line	7	3	cthres	?c?p	?q?b	0	
+ZL	opium	cth	line	8	20	y	k	g	1	g
+ZL	opium	cth	line	9	7	kor	?ec	?yg	0	
+ZL	opium	cth	line	10	14	sholdy	?elak	?fyys	0	
+ZL	opium	oto	word	1	3	fachys	lbikp	opium	1	opium
+ZL	opium	oto	word	2	3	ykal	k?bl	n?bx	0	
+ZL	opium	oto	word	3	3	ar	bc	eq	0	
+ZL	opium	oto	word	4	3	ataiin	bxb?f	elb?c	0	
+ZL	opium	oto	word	5	3	shol	?el	?sl	0	
+ZL	opium	oto	word	6	3	shory	?eck	?scu	0	
+ZL	opium	oto	word	7	3	otores	exec?p	hlen?y	0	
+ZL	opium	oto	word	8	3	y	k	n	1	n
+ZL	opium	oto	word	9	3	kor	?ec	?sc	0	
+ZL	opium	oto	word	10	3	sholdy	?elak	?sllg	0	
+ZL	opium	oto	line	1	3	fachys	lbikp	opium	1	opium
+ZL	opium	oto	line	2	7	ykal	k?bl	r?fb	0	
+ZL	opium	oto	line	3	1	ar	bc	co	1	co
+ZL	opium	oto	line	4	21	ataiin	bxb?f	zfu?x	0	
+ZL	opium	oto	line	5	2	shol	?el	?rk	0	
+ZL	opium	oto	line	6	9	shory	?eck	?aic	0	
+ZL	opium	oto	line	7	3	otores	exec?p	hlen?y	0	
+ZL	opium	oto	line	8	17	y	k	d	1	d
+ZL	opium	oto	line	9	4	kor	?ec	?td	0	
+ZL	opium	oto	line	10	11	sholdy	?elak	?cttp	0	
+ZL	open	cth	word	1	3	fachys	?bikp	?pium	2	apium opium
+ZL	open	cth	word	2	3	ykal	k?bl	n?bx	0	
+ZL	open	cth	word	3	3	ar	bc	eq	0	
+ZL	open	cth	word	4	3	ataiin	bxb?f	elb?c	0	
+ZL	open	cth	word	5	3	shol	?el	?sl	0	
+ZL	open	cth	word	6	3	shory	?eck	?scu	0	
+ZL	open	cth	word	7	3	cthres	?c?p	?q?b	0	
+ZL	open	cth	word	8	3	y	k	n	1	n
+ZL	open	cth	word	9	3	kor	?ec	?sc	0	
+ZL	open	cth	word	10	3	sholdy	?elak	?sllg	0	
+ZL	open	cth	line	1	3	fachys	?bikp	?pium	2	apium opium
+ZL	open	cth	line	2	7	ykal	k?bl	r?fb	0	
+ZL	open	cth	line	3	1	ar	bc	co	1	co
+ZL	open	cth	line	4	21	ataiin	bxb?f	zfu?x	0	
+ZL	open	cth	line	5	2	shol	?el	?rk	0	
+ZL	open	cth	line	6	9	shory	?eck	?aic	0	
+ZL	open	cth	line	7	3	cthres	?c?p	?q?b	0	
+ZL	open	cth	line	8	20	y	k	g	1	g
+ZL	open	cth	line	9	7	kor	?ec	?yg	0	
+ZL	open	cth	line	10	14	sholdy	?elak	?fyys	0	
+ZL	open	oto	word	1	3	fachys	?bikp	?pium	2	apium opium
+ZL	open	oto	word	2	3	ykal	k?bl	n?bx	0	
+ZL	open	oto	word	3	3	ar	bc	eq	0	
+ZL	open	oto	word	4	3	ataiin	bxb?f	elb?c	0	
+ZL	open	oto	word	5	3	shol	?el	?sl	0	
+ZL	open	oto	word	6	3	shory	?eck	?scu	0	
+ZL	open	oto	word	7	3	otores	exec?p	hlen?y	0	
+ZL	open	oto	word	8	3	y	k	n	1	n
+ZL	open	oto	word	9	3	kor	?ec	?sc	0	
+ZL	open	oto	word	10	3	sholdy	?elak	?sllg	0	
+ZL	open	oto	line	1	3	fachys	?bikp	?pium	2	apium opium
+ZL	open	oto	line	2	7	ykal	k?bl	r?fb	0	
+ZL	open	oto	line	3	1	ar	bc	co	1	co
+ZL	open	oto	line	4	21	ataiin	bxb?f	zfu?x	0	
+ZL	open	oto	line	5	2	shol	?el	?rk	0	
+ZL	open	oto	line	6	9	shory	?eck	?aic	0	
+ZL	open	oto	line	7	3	otores	exec?p	hlen?y	0	
+ZL	open	oto	line	8	17	y	k	d	1	d
+ZL	open	oto	line	9	4	kor	?ec	?td	0	
+ZL	open	oto	line	10	11	sholdy	?elak	?cttp	0	
+IT	margin	cth	word	1	3	fachys	obikp	rpium	0	
+IT	margin	cth	word	2	3	ykal	k?bl	n?bx	0	
+IT	margin	cth	word	3	3	ar	bc	eq	0	
+IT	margin	cth	word	4	3	ataiin	bxb?f	elb?c	0	
+IT	margin	cth	word	5	3	shol	?el	?sl	0	
+IT	margin	cth	word	6	3	shory	?eck	?scu	0	
+IT	margin	cth	word	7	3	cthres	?c?p	?q?b	0	
+IT	margin	cth	word	8	3	y	k	n	1	n
+IT	margin	cth	word	9	3	kor	?ec	?sc	0	
+IT	margin	cth	word	10	3	sholdy	?elak	?sllg	0	
+IT	margin	cth	line	1	3	fachys	obikp	rpium	0	
+IT	margin	cth	line	2	7	ykal	k?bl	r?fb	0	
+IT	margin	cth	line	3	1	ar	bc	co	1	co
+IT	margin	cth	line	4	21	ataiin	bxb?f	zfu?x	0	
+IT	margin	cth	line	5	2	shol	?el	?rk	0	
+IT	margin	cth	line	6	9	shory	?eck	?aic	0	
+IT	margin	cth	line	7	3	cthres	?c?p	?q?b	0	
+IT	margin	cth	line	8	20	y	k	g	1	g
+IT	margin	cth	line	9	7	kor	?ec	?yg	0	
+IT	margin	cth	line	10	14	sholdy	?elak	?fyys	0	
+IT	apium	cth	word	1	3	fachys	xbikp	apium	1	apium
+IT	apium	cth	word	2	3	ykal	k?bl	n?bx	0	
+IT	apium	cth	word	3	3	ar	bc	eq	0	
+IT	apium	cth	word	4	3	ataiin	bxb?f	elb?c	0	
+IT	apium	cth	word	5	3	shol	?el	?sl	0	
+IT	apium	cth	word	6	3	shory	?eck	?scu	0	
+IT	apium	cth	word	7	3	cthres	?c?p	?q?b	0	
+IT	apium	cth	word	8	3	y	k	n	1	n
+IT	apium	cth	word	9	3	kor	?ec	?sc	0	
+IT	apium	cth	word	10	3	sholdy	?elak	?sllg	0	
+IT	apium	cth	line	1	3	fachys	xbikp	apium	1	apium
+IT	apium	cth	line	2	7	ykal	k?bl	r?fb	0	
+IT	apium	cth	line	3	1	ar	bc	co	1	co
+IT	apium	cth	line	4	21	ataiin	bxb?f	zfu?x	0	
+IT	apium	cth	line	5	2	shol	?el	?rk	0	
+IT	apium	cth	line	6	9	shory	?eck	?aic	0	
+IT	apium	cth	line	7	3	cthres	?c?p	?q?b	0	
+IT	apium	cth	line	8	20	y	k	g	1	g
+IT	apium	cth	line	9	7	kor	?ec	?yg	0	
+IT	apium	cth	line	10	14	sholdy	?elak	?fyys	0	
+IT	opium	cth	word	1	3	fachys	lbikp	opium	1	opium
+IT	opium	cth	word	2	3	ykal	k?bl	n?bx	0	
+IT	opium	cth	word	3	3	ar	bc	eq	0	
+IT	opium	cth	word	4	3	ataiin	bxb?f	elb?c	0	
+IT	opium	cth	word	5	3	shol	?el	?sl	0	
+IT	opium	cth	word	6	3	shory	?eck	?scu	0	
+IT	opium	cth	word	7	3	cthres	?c?p	?q?b	0	
+IT	opium	cth	word	8	3	y	k	n	1	n
+IT	opium	cth	word	9	3	kor	?ec	?sc	0	
+IT	opium	cth	word	10	3	sholdy	?elak	?sllg	0	
+IT	opium	cth	line	1	3	fachys	lbikp	opium	1	opium
+IT	opium	cth	line	2	7	ykal	k?bl	r?fb	0	
+IT	opium	cth	line	3	1	ar	bc	co	1	co
+IT	opium	cth	line	4	21	ataiin	bxb?f	zfu?x	0	
+IT	opium	cth	line	5	2	shol	?el	?rk	0	
+IT	opium	cth	line	6	9	shory	?eck	?aic	0	
+IT	opium	cth	line	7	3	cthres	?c?p	?q?b	0	
+IT	opium	cth	line	8	20	y	k	g	1	g
+IT	opium	cth	line	9	7	kor	?ec	?yg	0	
+IT	opium	cth	line	10	14	sholdy	?elak	?fyys	0	
+IT	open	cth	word	1	3	fachys	?bikp	?pium	2	apium opium
+IT	open	cth	word	2	3	ykal	k?bl	n?bx	0	
+IT	open	cth	word	3	3	ar	bc	eq	0	
+IT	open	cth	word	4	3	ataiin	bxb?f	elb?c	0	
+IT	open	cth	word	5	3	shol	?el	?sl	0	
+IT	open	cth	word	6	3	shory	?eck	?scu	0	
+IT	open	cth	word	7	3	cthres	?c?p	?q?b	0	
+IT	open	cth	word	8	3	y	k	n	1	n
+IT	open	cth	word	9	3	kor	?ec	?sc	0	
+IT	open	cth	word	10	3	sholdy	?elak	?sllg	0	
+IT	open	cth	line	1	3	fachys	?bikp	?pium	2	apium opium
+IT	open	cth	line	2	7	ykal	k?bl	r?fb	0	
+IT	open	cth	line	3	1	ar	bc	co	1	co
+IT	open	cth	line	4	21	ataiin	bxb?f	zfu?x	0	
+IT	open	cth	line	5	2	shol	?el	?rk	0	
+IT	open	cth	line	6	9	shory	?eck	?aic	0	
+IT	open	cth	line	7	3	cthres	?c?p	?q?b	0	
+IT	open	cth	line	8	20	y	k	g	1	g
+IT	open	cth	line	9	7	kor	?ec	?yg	0	
+IT	open	cth	line	10	14	sholdy	?elak	?fyys	0	

@@ -1,0 +1,4959 @@
+line	p	q	ill	hand	kind	lang	x	m	y
+f1r.1	f1r	A	T	1	P	A	y	k	al
+f1r.3	f1r	A	T	1	P	A	y	k	aiin
+f1r.4	f1r	A	T	1	P	A		d	aiin
+f1r.4	f1r	A	T	1	P	A	o	k	aiin
+f1r.7	f1r	A	T	1	P	A	o	d	ar
+f1r.7	f1r	A	T	1	P	A	oy	d	ar
+f1r.8	f1r	A	T	1	P	A		d	ain
+f1r.9	f1r	A	T	1	P	A		d	aiin
+f1r.11	f1r	A	T	1	P	A	y	d	ain
+f1r.11	f1r	A	T	1	P	A	cpho	d	al
+f1r.12	f1r	A	T	1	P	A	sho	d	ain
+f1r.12	f1r	A	T	1	P	A		d	aiin
+f1r.13	f1r	A	T	1	P	A	ko	d	aiin
+f1r.13	f1r	A	T	1	P	A	ol	d	ain
+f1r.14	f1r	A	T	1	P	A		d	ain
+f1r.14	f1r	A	T	1	P	A	o	d	aiin
+f1r.14	f1r	A	T	1	P	A	cho	d	ain
+f1r.15	f1r	A	T	1	P	A		d	aiin
+f1r.16	f1r	A	T	1	P	A	cho	d	aiin
+f1r.17	f1r	A	T	1	P	A	che	k	ain
+f1r.18	f1r	A	T	1	P	A		d	ar
+f1r.18	f1r	A	T	1	P	A		d	ain
+f1r.20	f1r	A	T	1	P	A		d	ain
+f1r.22	f1r	A	T	1	P	A		d	ar
+f1r.23	f1r	A	T	1	P	A		d	ain
+f1r.23	f1r	A	T	1	P	A		d	ar
+f1r.23	f1r	A	T	1	P	A		k	aiin
+f1r.23	f1r	A	T	1	P	A		d	ar
+f1r.24	f1r	A	T	1	P	A		k	aiin
+f1r.24	f1r	A	T	1	P	A		d	aiin
+f1r.24	f1r	A	T	1	P	A		d	aiin
+f1r.24	f1r	A	T	1	P	A	cthol	d	ar
+f1r.25	f1r	A	T	1	P	A		d	aiin
+f1r.25	f1r	A	T	1	P	A	ko	k	aiin
+f1r.25	f1r	A	T	1	P	A		d	al
+f1r.26	f1r	A	T	1	P	A		d	al
+f1v.1	f1v	A	H	1	P	A	chy	d	aiin
+f1v.2	f1v	A	H	1	P	A	oko	d	ar
+f1v.3	f1v	A	H	1	P	A		d	al
+f1v.5	f1v	A	H	1	P	A		d	ar
+f1v.6	f1v	A	H	1	P	A	o	k	al
+f1v.8	f1v	A	H	1	P	A		d	aiin
+f1v.9	f1v	A	H	1	P	A		d	ar
+f1v.9	f1v	A	H	1	P	A		d	ar
+f1v.10	f1v	A	H	1	P	A		d	al
+f1v.10	f1v	A	H	1	P	A	cho	d	ar
+f2r.1	f2r	A	H	1	P	A		d	aiin
+f2r.2	f2r	A	H	1	P	A	ch	k	ar
+f2r.4	f2r	A	H	1	P	A	cho	k	aiin
+f2r.5	f2r	A	H	1	P	A	sho	d	aiin
+f2r.6	f2r	A	H	1	P	A		d	ain
+f2r.8	f2r	A	H	1	P	A	ky	d	ain
+f2r.9	f2r	A	H	1	P	A		d	ain
+f2r.10	f2r	A	H	1	P	A		d	aiin
+f2r.11	f2r	A	H	1	P	A		d	al
+f2r.13	f2r	A	H	1	P	A		d	aiin
+f2v.1	f2v	A	H	1	P	A	o	d	ain
+f2v.2	f2v	A	H	1	P	A		d	aiin
+f2v.3	f2v	A	H	1	P	A	cho	d	ain
+f2v.3	f2v	A	H	1	P	A		d	aiin
+f2v.4	f2v	A	H	1	P	A	cho	d	aiin
+f2v.5	f2v	A	H	1	P	A		d	aiin
+f2v.6	f2v	A	H	1	P	A		d	aiin
+f2v.7	f2v	A	H	1	P	A		d	aiin
+f3r.3	f3r	A	H	1	P	A		d	aiin
+f3r.7	f3r	A	H	1	P	A	qo	d	aiin
+f3r.10	f3r	A	H	1	P	A	y	d	ar
+f3r.12	f3r	A	H	1	P	A	oka	d	aiin
+f3r.16	f3r	A	H	1	P	A		d	aiin
+f3r.17	f3r	A	H	1	P	A	qokeeo	d	al
+f3r.18	f3r	A	H	1	P	A	sho	d	aiin
+f3r.20	f3r	A	H	1	P	A	o	d	aiin
+f3v.2	f3v	A	H	1	P	A		d	ar
+f3v.4	f3v	A	H	1	P	A	qo	d	ar
+f3v.4	f3v	A	H	1	P	A	o	k	al
+f3v.10	f3v	A	H	1	P	A		d	aiin
+f3v.11	f3v	A	H	1	P	A	cho	d	aiin
+f3v.13	f3v	A	H	1	P	A	sh	k	aiin
+f3v.14	f3v	A	H	1	P	A		d	ain
+f4r.3	f4r	A	H	1	P	A		d	aiin
+f4r.4	f4r	A	H	1	P	A		d	aiin
+f4r.4	f4r	A	H	1	P	A	o	k	aiin
+f4r.5	f4r	A	H	1	P	A	py	d	aiin
+f4r.7	f4r	A	H	1	P	A		d	aiin
+f4r.9	f4r	A	H	1	P	A		d	aiin
+f4r.10	f4r	A	H	1	P	A	o	d	al
+f4r.13	f4r	A	H	1	P	A		d	aiin
+f4v.3	f4v	A	H	1	P	A		d	aiin
+f4v.3	f4v	A	H	1	P	A	qo	d	aiin
+f4v.4	f4v	A	H	1	P	A		d	aiin
+f4v.5	f4v	A	H	1	P	A	cho	d	ain
+f4v.9	f4v	A	H	1	P	A		d	aiin
+f4v.11	f4v	A	H	1	P	A		d	aiin
+f4v.13	f4v	A	H	1	P	A	sho	d	aiin
+f5r.2	f5r	A	H	1	P	A	qo	k	aiin
+f5r.3	f5r	A	H	1	P	A		d	aiin
+f5r.5	f5r	A	H	1	P	A		d	aiin
+f5r.5	f5r	A	H	1	P	A	sho	d	aiin
+f5v.1	f5v	A	H	1	P	A	cho	d	aiin
+f5v.1	f5v	A	H	1	P	A		d	aiin
+f5v.2	f5v	A	H	1	P	A		d	ain
+f5v.3	f5v	A	H	1	P	A		d	aiin
+f5v.3	f5v	A	H	1	P	A		d	aiin
+f5v.3	f5v	A	H	1	P	A		d	aiin
+f5v.4	f5v	A	H	1	P	A		d	aiin
+f5v.5	f5v	A	H	1	P	A		d	aiin
+f5v.5	f5v	A	H	1	P	A		d	al
+f6r.2	f6r	A	H	1	P	A		d	aiin
+f6r.2	f6r	A	H	1	P	A		k	ar
+f6r.4	f6r	A	H	1	P	A		d	ar
+f6r.6	f6r	A	H	1	P	A		d	aiin
+f6r.6	f6r	A	H	1	P	A	y	d	aiin
+f6r.7	f6r	A	H	1	P	A		d	aiin
+f6r.7	f6r	A	H	1	P	A	qo	d	aiin
+f6r.7	f6r	A	H	1	P	A	o	k	aiin
+f6r.9	f6r	A	H	1	P	A		d	ar
+f6r.9	f6r	A	H	1	P	A	skaiio	d	ar
+f6r.11	f6r	A	H	1	P	A	cho	k	aiin
+f6v.7	f6v	A	H	1	P	A		d	aiin
+f6v.9	f6v	A	H	1	P	A		d	al
+f6v.13	f6v	A	H	1	P	A	yo	d	aiin
+f6v.20	f6v	A	H	1	P	A	chol	d	ar
+f6v.20	f6v	A	H	1	P	A		d	aiin
+f7r.1	f7r	A	H	1	P	A	fcho	d	aiin
+f7r.3	f7r	A	H	1	P	A	cheo	d	aiin
+f7r.4	f7r	A	H	1	P	A		d	aiin
+f7r.4	f7r	A	H	1	P	A	o	d	aiin
+f7r.7	f7r	A	H	1	P	A		d	ain
+f7r.8	f7r	A	H	1	P	A		d	ain
+f7r.10	f7r	A	H	1	P	A		d	aiin
+f7v.1	f7v	A	H	1	P	A		d	aiin
+f7v.2	f7v	A	H	1	P	A		d	aiin
+f7v.2	f7v	A	H	1	P	A		d	aiin
+f7v.4	f7v	A	H	1	P	A		d	ain
+f7v.5	f7v	A	H	1	P	A	dcho	d	aiin
+f7v.6	f7v	A	H	1	P	A	sheo	d	aiin
+f7v.6	f7v	A	H	1	P	A		d	aiin
+f7v.7	f7v	A	H	1	P	A	o	d	aiin
+f7v.8	f7v	A	H	1	P	A		d	aiin
+f7v.9	f7v	A	H	1	P	A		d	aiin
+f8r.1	f8r	A	H	1	P	A	cfho	d	ar
+f8r.2	f8r	A	H	1	P	A		d	ain
+f8r.3	f8r	A	H	1	P	A	cho	d	ar
+f8r.3	f8r	A	H	1	P	A	cho	d	aiin
+f8r.7	f8r	A	H	1	P	A		d	ain
+f8r.9	f8r	A	H	1	P	A	shol	d	aiin
+f8r.10	f8r	A	H	1	P	A		d	aiin
+f8r.11	f8r	A	H	1	P	A	cheo	d	aiin
+f8r.11	f8r	A	H	1	P	A		d	aiin
+f8r.12	f8r	A	H	1	P	A	cho	d	aiin
+f8r.15	f8r	A	H	1	P	A	cto	d	aiin
+f8r.16	f8r	A	H	1	P	A		d	ar
+f8r.17	f8r	A	H	1	P	A	qo	k	ar
+f8r.18	f8r	A	H	1	P	A	o	k	ar
+f8r.18	f8r	A	H	1	P	A		d	aiin
+f8r.19	f8r	A	H	1	P	A		d	ar
+f8r.19	f8r	A	H	1	P	A		k	aiin
+f8r.19	f8r	A	H	1	P	A		k	aiin
+f8r.20	f8r	A	H	1	P	A		k	al
+f8v.1	f8v	A	H	1	P	A	opy	d	aiin
+f8v.4	f8v	A	H	1	P	A		d	aiin
+f8v.5	f8v	A	H	1	P	A		d	ar
+f8v.5	f8v	A	H	1	P	A		d	ar
+f8v.6	f8v	A	H	1	P	A		d	aiin
+f8v.6	f8v	A	H	1	P	A		k	aiin
+f8v.6	f8v	A	H	1	P	A		d	ain
+f8v.7	f8v	A	H	1	P	A		d	ar
+f8v.8	f8v	A	H	1	P	A		d	ain
+f8v.12	f8v	A	H	1	P	A		d	al
+f8v.12	f8v	A	H	1	P	A		d	aiin
+f8v.13	f8v	A	H	1	P	A	cho	k	ain
+f8v.14	f8v	A	H	1	P	A	lo	k	aiin
+f8v.17	f8v	A	H	1	P	A		d	ain
+f8v.17	f8v	A	H	1	P	A		d	aiin
+f9r.1	f9r	B	H	1	P	A	o	d	aiin
+f9r.5	f9r	B	H	1	P	A		d	aiin
+f9r.6	f9r	B	H	1	P	A	shy	d	al
+f9r.7	f9r	B	H	1	P	A	cho	d	ar
+f9r.8	f9r	B	H	1	P	A	o	k	ain
+f9r.8	f9r	B	H	1	P	A		d	al
+f9r.9	f9r	B	H	1	P	A		d	aiin
+f9v.1	f9v	B	H	1	P	A		d	aiin
+f9v.1	f9v	B	H	1	P	A		d	aiin
+f9v.2	f9v	B	H	1	P	A	ch	k	aiin
+f9v.2	f9v	B	H	1	P	A	qo	k	aiin
+f9v.3	f9v	B	H	1	P	A	y	k	aiin
+f9v.3	f9v	B	H	1	P	A		d	aiin
+f9v.3	f9v	B	H	1	P	A		d	aiin
+f9v.4	f9v	B	H	1	P	A		k	aiin
+f9v.7	f9v	B	H	1	P	A		d	aiin
+f9v.8	f9v	B	H	1	P	A		d	aiin
+f9v.9	f9v	B	H	1	P	A		d	aiin
+f9v.11	f9v	B	H	1	P	A		k	aiin
+f9v.12	f9v	B	H	1	P	A	ch	k	aiin
+f10r.2	f10r	B	H	1	P	A		d	aiin
+f10r.3	f10r	B	H	1	P	A		d	aiin
+f10r.7	f10r	B	H	1	P	A		d	aiin
+f10r.7	f10r	B	H	1	P	A		d	ain
+f10r.8	f10r	B	H	1	P	A		d	aiin
+f10r.8	f10r	B	H	1	P	A		d	ar
+f10r.9	f10r	B	H	1	P	A	cho	d	aiin
+f10r.12	f10r	B	H	1	P	A		d	aiin
+f10v.1	f10v	B	H	1	P	A		d	aiin
+f10v.1	f10v	B	H	1	P	A		d	aiin
+f10v.2	f10v	B	H	1	P	A		d	ain
+f10v.2	f10v	B	H	1	P	A		d	aiin
+f10v.2	f10v	B	H	1	P	A	cho	d	aiin
+f10v.2	f10v	B	H	1	P	A		d	aiin
+f10v.4	f10v	B	H	1	P	A		d	aiin
+f10v.4	f10v	B	H	1	P	A		d	ain
+f10v.5	f10v	B	H	1	P	A		d	aiin
+f10v.5	f10v	B	H	1	P	A		d	aiin
+f10v.7	f10v	B	H	1	P	A		d	aiin
+f10v.7	f10v	B	H	1	P	A		d	ain
+f11r.1	f11r	B	H	1	P	A	shfy	d	aiin
+f11r.2	f11r	B	H	1	P	A		d	aiin
+f11r.2	f11r	B	H	1	P	A		d	aiin
+f11r.3	f11r	B	H	1	P	A		d	ain
+f11r.3	f11r	B	H	1	P	A		d	aiin
+f11r.4	f11r	B	H	1	P	A		d	aiin
+f11r.5	f11r	B	H	1	P	A		d	aiin
+f11r.5	f11r	B	H	1	P	A		d	aiin
+f11r.6	f11r	B	H	1	P	A		d	aiin
+f11v.2	f11v	B	H	1	P	A		d	aiin
+f11v.2	f11v	B	H	1	P	A		d	ain
+f13r.2	f13r	B	H	1	P	A	y	d	al
+f13r.2	f13r	B	H	1	P	A		d	aiin
+f13r.3	f13r	B	H	1	P	A		d	ar
+f13r.6	f13r	B	H	1	P	A		d	aiin
+f13r.8	f13r	B	H	1	P	A		d	aiin
+f13v.2	f13v	B	H	1	P	A	cho	d	al
+f13v.5	f13v	B	H	1	P	A		d	aiin
+f13v.6	f13v	B	H	1	P	A	fol	d	aiin
+f13v.7	f13v	B	H	1	P	A		d	ain
+f13v.7	f13v	B	H	1	P	A	o	k	al
+f13v.8	f13v	B	H	1	P	A		d	aiin
+f13v.8	f13v	B	H	1	P	A		d	ain
+f13v.10	f13v	B	H	1	P	A		d	al
+f14r.1	f14r	B	H	1	P	A		d	aiin
+f14r.1	f14r	B	H	1	P	A		d	aiin
+f14r.1	f14r	B	H	1	P	A		d	ain
+f14r.3	f14r	B	H	1	P	A	y	d	aiin
+f14r.3	f14r	B	H	1	P	A		d	aiin
+f14r.4	f14r	B	H	1	P	A		d	aiin
+f14r.5	f14r	B	H	1	P	A		d	ar
+f14r.7	f14r	B	H	1	P	A		d	ain
+f14r.8	f14r	B	H	1	P	A	y	k	aiin
+f14r.11	f14r	B	H	1	P	A		d	ar
+f14r.13	f14r	B	H	1	P	A	so	d	aiin
+f14v.1	f14v	B	H	1	P	A	yfo	d	ain
+f14v.1	f14v	B	H	1	P	A		d	aiin
+f14v.1	f14v	B	H	1	P	A	y	d	ain
+f14v.2	f14v	B	H	1	P	A		d	aiin
+f14v.3	f14v	B	H	1	P	A		d	aiin
+f14v.3	f14v	B	H	1	P	A	y	k	aiin
+f14v.5	f14v	B	H	1	P	A		d	aiin
+f14v.5	f14v	B	H	1	P	A		d	aiin
+f14v.8	f14v	B	H	1	P	A		d	aiin
+f14v.8	f14v	B	H	1	P	A		d	aiin
+f15r.1	f15r	B	H	1	P	A		d	aiin
+f15r.3	f15r	B	H	1	P	A	qo	k	aiin
+f15r.3	f15r	B	H	1	P	A		d	aiin
+f15r.4	f15r	B	H	1	P	A	cho	d	aiin
+f15r.5	f15r	B	H	1	P	A		d	aiin
+f15r.6	f15r	B	H	1	P	A		k	aiin
+f15r.7	f15r	B	H	1	P	A		d	aiin
+f15r.7	f15r	B	H	1	P	A	sh	k	aiin
+f15r.8	f15r	B	H	1	P	A		k	aiin
+f15r.8	f15r	B	H	1	P	A		d	ain
+f15r.9	f15r	B	H	1	P	A	qo	k	aiin
+f15r.9	f15r	B	H	1	P	A	o	d	aiin
+f15r.11	f15r	B	H	1	P	A	o	k	aiin
+f15r.13	f15r	B	H	1	P	A		d	ain
+f15r.14	f15r	B	H	1	P	A		d	aiin
+f15v.2	f15v	B	H	1	P	A		d	ar
+f15v.3	f15v	B	H	1	P	A		d	aiin
+f15v.3	f15v	B	H	1	P	A	o	k	aiin
+f15v.6	f15v	B	H	1	P	A		k	aiin
+f15v.8	f15v	B	H	1	P	A		d	aiin
+f15v.10	f15v	B	H	1	P	A	qo	k	aiin
+f15v.11	f15v	B	H	1	P	A		d	aiin
+f15v.12	f15v	B	H	1	P	A		d	aiin
+f16r.1	f16r	B	H	1	P	A	sy	k	aiin
+f16r.1	f16r	B	H	1	P	A		d	aiin
+f16r.7	f16r	B	H	1	P	A		d	aiin
+f16r.8	f16r	B	H	1	P	A	y	d	ain
+f16r.8	f16r	B	H	1	P	A		d	aiin
+f16r.10	f16r	B	H	1	P	A		d	al
+f16r.10	f16r	B	H	1	P	A	o	k	al
+f16v.4	f16v	B	H	1	P	A		d	al
+f16v.6	f16v	B	H	1	P	A	ch	k	ar
+f16v.8	f16v	B	H	1	P	A		d	aiin
+f16v.8	f16v	B	H	1	P	A		d	aiin
+f16v.9	f16v	B	H	1	P	A	o	k	aiin
+f16v.9	f16v	B	H	1	P	A	o	k	aiin
+f16v.12	f16v	B	H	1	P	A		d	aiin
+f16v.13	f16v	B	H	1	P	A	so	k	ar
+f17r.1	f17r	C	H	1	P	A	y	d	ar
+f17r.2	f17r	C	H	1	P	A	qo	d	ar
+f17r.10	f17r	C	H	1	P	A		d	ar
+f17r.11	f17r	C	H	1	P	A	o	k	aiin
+f17v.1	f17v	C	H	1	P	A	opy	d	aiin
+f17v.1	f17v	C	H	1	P	A	o	d	al
+f17v.2	f17v	C	H	1	P	A	ctho	d	al
+f17v.2	f17v	C	H	1	P	A	o	d	aiin
+f17v.2	f17v	C	H	1	P	A	o	k	al
+f17v.3	f17v	C	H	1	P	A	o	d	aiin
+f17v.3	f17v	C	H	1	P	A	o	k	al
+f17v.3	f17v	C	H	1	P	A	ol	d	aiin
+f17v.5	f17v	C	H	1	P	A		d	ar
+f17v.6	f17v	C	H	1	P	A	o	k	aiin
+f17v.8	f17v	C	H	1	P	A	chol	d	aiin
+f17v.10	f17v	C	H	1	P	A	o	k	ar
+f17v.14	f17v	C	H	1	P	A	cho	d	aiin
+f17v.19	f17v	C	H	1	P	A		d	ain
+f17v.20	f17v	C	H	1	P	A	o	d	aiin
+f17v.21	f17v	C	H	1	P	A		d	aiin
+f17v.22	f17v	C	H	1	P	A		d	ar
+f18r.1	f18r	C	H	1	P	A		d	ar
+f18r.1	f18r	C	H	1	P	A		d	al
+f18r.2	f18r	C	H	1	P	A		d	aiin
+f18r.2	f18r	C	H	1	P	A		d	ain
+f18r.4	f18r	C	H	1	P	A	o	k	ain
+f18r.6	f18r	C	H	1	P	A		d	ar
+f18r.6	f18r	C	H	1	P	A		d	ar
+f18r.6	f18r	C	H	1	P	A		d	al
+f18r.7	f18r	C	H	1	P	A	dol	d	aiin
+f18r.8	f18r	C	H	1	P	A	o	k	al
+f18r.10	f18r	C	H	1	P	A		d	ar
+f18r.10	f18r	C	H	1	P	A	y	d	aiin
+f18r.12	f18r	C	H	1	P	A		d	aiin
+f18r.13	f18r	C	H	1	P	A	o	k	al
+f18r.13	f18r	C	H	1	P	A		d	ar
+f18v.1	f18v	C	H	1	P	A	otch	d	al
+f18v.4	f18v	C	H	1	P	A		d	ar
+f18v.6	f18v	C	H	1	P	A	y	k	ar
+f18v.7	f18v	C	H	1	P	A		d	aiin
+f18v.7	f18v	C	H	1	P	A		d	ar
+f19r.1	f19r	C	H	1	P	A		d	aiin
+f19r.2	f19r	C	H	1	P	A		d	aiin
+f19r.3	f19r	C	H	1	P	A	t	d	aiin
+f19r.4	f19r	C	H	1	P	A		d	aiin
+f19r.5	f19r	C	H	1	P	A		d	aiin
+f19r.6	f19r	C	H	1	P	A		d	aiin
+f19r.6	f19r	C	H	1	P	A		d	aiin
+f19r.7	f19r	C	H	1	P	A		d	ar
+f19r.8	f19r	C	H	1	P	A		d	al
+f19r.9	f19r	C	H	1	P	A	sh	d	aiin
+f19r.10	f19r	C	H	1	P	A		d	aiin
+f19r.12	f19r	C	H	1	P	A		d	aiin
+f19v.3	f19v	C	H	1	P	A		d	aiin
+f19v.4	f19v	C	H	1	P	A		d	aiin
+f19v.4	f19v	C	H	1	P	A		d	aiin
+f19v.5	f19v	C	H	1	P	A		d	aiin
+f19v.10	f19v	C	H	1	P	A		d	aiin
+f19v.10	f19v	C	H	1	P	A		d	aiin
+f19v.11	f19v	C	H	1	P	A		d	aiin
+f19v.12	f19v	C	H	1	P	A		d	aiin
+f20r.3	f20r	C	H	1	P	A	cho	d	aiin
+f20r.3	f20r	C	H	1	P	A	tcheo	d	al
+f20r.6	f20r	C	H	1	P	A		d	aiin
+f20r.6	f20r	C	H	1	P	A		d	aiin
+f20r.7	f20r	C	H	1	P	A		d	aiin
+f20r.8	f20r	C	H	1	P	A	scho	d	ain
+f20r.10	f20r	C	H	1	P	A	pcho	d	aiin
+f20r.12	f20r	C	H	1	P	A		d	aiin
+f20r.12	f20r	C	H	1	P	A		d	ar
+f20v.2	f20v	C	H	1	P	A	cho	d	aiin
+f20v.4	f20v	C	H	1	P	A		d	aiin
+f20v.7	f20v	C	H	1	P	A		d	aiin
+f20v.8	f20v	C	H	1	P	A		d	aiin
+f20v.10	f20v	C	H	1	P	A	sho	k	aiin
+f20v.10	f20v	C	H	1	P	A		d	aiin
+f21r.2	f21r	C	H	1	P	A		d	aiin
+f21r.4	f21r	C	H	1	P	A		d	aiin
+f21r.5	f21r	C	H	1	P	A		d	aiin
+f21r.8	f21r	C	H	1	P	A	ctho	d	aiin
+f21r.9	f21r	C	H	1	P	A	o	k	aiin
+f21r.9	f21r	C	H	1	P	A	ch	k	aiin
+f21r.12	f21r	C	H	1	P	A		d	aiin
+f21r.12	f21r	C	H	1	P	A	ch	k	aiin
+f21v.1	f21v	C	H	1	P	A	o	d	aiin
+f21v.2	f21v	C	H	1	P	A		d	aiin
+f21v.3	f21v	C	H	1	P	A		d	aiin
+f21v.3	f21v	C	H	1	P	A		d	al
+f21v.4	f21v	C	H	1	P	A	cho	d	aiin
+f21v.4	f21v	C	H	1	P	A		d	aiin
+f21v.4	f21v	C	H	1	P	A		d	aiin
+f21v.5	f21v	C	H	1	P	A		d	aiin
+f21v.6	f21v	C	H	1	P	A	to	d	aiin
+f21v.6	f21v	C	H	1	P	A		d	aiin
+f22r.1	f22r	C	H	1	P	A		d	aiin
+f22r.2	f22r	C	H	1	P	A		d	aiin
+f22r.2	f22r	C	H	1	P	A	o	k	aiin
+f22r.2	f22r	C	H	1	P	A		d	ain
+f22r.3	f22r	C	H	1	P	A	dy	k	aiin
+f22r.3	f22r	C	H	1	P	A		d	aiin
+f22r.3	f22r	C	H	1	P	A		d	ar
+f22r.4	f22r	C	H	1	P	A		d	aiin
+f22r.4	f22r	C	H	1	P	A		d	aiin
+f22r.5	f22r	C	H	1	P	A	ol 	d	aiin
+f22r.5	f22r	C	H	1	P	A		d	ar
+f22r.5	f22r	C	H	1	P	A		d	aiin
+f22r.8	f22r	C	H	1	P	A		d	aiin
+f22r.9	f22r	C	H	1	P	A	o	d	aiin
+f22r.9	f22r	C	H	1	P	A		d	ain
+f22r.10	f22r	C	H	1	P	A		d	aiin
+f22r.11	f22r	C	H	1	P	A		d	aiin
+f22r.12	f22r	C	H	1	P	A		d	aiin
+f22r.12	f22r	C	H	1	P	A	y	d	aiin
+f22r.13	f22r	C	H	1	P	A		d	ain
+f22r.13	f22r	C	H	1	P	A	o	k	ain
+f22v.2	f22v	C	H	1	P	A		d	aiin
+f22v.2	f22v	C	H	1	P	A		k	aiin
+f22v.4	f22v	C	H	1	P	A	o	d	aiin
+f22v.5	f22v	C	H	1	P	A		d	aiin
+f22v.8	f22v	C	H	1	P	A		d	aiin
+f22v.9	f22v	C	H	1	P	A		d	aiin
+f22v.10	f22v	C	H	1	P	A		d	aiin
+f22v.11	f22v	C	H	1	P	A	so	k	aiin
+f22v.12	f22v	C	H	1	P	A		d	aiin
+f22v.14	f22v	C	H	1	P	A		d	aiin
+f23r.1	f23r	C	H	1	P	A		d	aiin
+f23r.1	f23r	C	H	1	P	A		d	al
+f23r.2	f23r	C	H	1	P	A		d	aiin
+f23r.2	f23r	C	H	1	P	A		d	ain
+f23r.2	f23r	C	H	1	P	A		d	aiin
+f23r.2	f23r	C	H	1	P	A		d	ain
+f23r.3	f23r	C	H	1	P	A		k	aiin
+f23r.3	f23r	C	H	1	P	A		d	aiin
+f23r.4	f23r	C	H	1	P	A		d	ain
+f23r.5	f23r	C	H	1	P	A		d	ain
+f23r.6	f23r	C	H	1	P	A	qo	k	aiin
+f23r.6	f23r	C	H	1	P	A		d	ar
+f23r.6	f23r	C	H	1	P	A	daii	d	al
+f23r.7	f23r	C	H	1	P	A	o	k	ar
+f23r.7	f23r	C	H	1	P	A		d	ar
+f23r.7	f23r	C	H	1	P	A	ol 	d	aiin
+f23r.8	f23r	C	H	1	P	A	qo	k	aiin
+f23r.8	f23r	C	H	1	P	A		d	al
+f23r.9	f23r	C	H	1	P	A		d	al
+f23r.9	f23r	C	H	1	P	A		d	aiin
+f23r.9	f23r	C	H	1	P	A		d	al
+f23r.10	f23r	C	H	1	P	A	o	k	aiin
+f23r.10	f23r	C	H	1	P	A	o	d	al
+f23r.10	f23r	C	H	1	P	A		d	ar
+f23r.10	f23r	C	H	1	P	A	y	k	ain
+f23v.3	f23v	C	H	1	P	A	o	k	aiin
+f23v.3	f23v	C	H	1	P	A		d	aiin
+f23v.3	f23v	C	H	1	P	A		d	aiin
+f23v.4	f23v	C	H	1	P	A	ol 	d	al
+f23v.6	f23v	C	H	1	P	A		d	aiin
+f23v.7	f23v	C	H	1	P	A		d	aiin
+f23v.7	f23v	C	H	1	P	A		d	aiin
+f23v.8	f23v	C	H	1	P	A	qo	k	aiin
+f23v.8	f23v	C	H	1	P	A		d	ain
+f23v.8	f23v	C	H	1	P	A	o	k	al
+f23v.9	f23v	C	H	1	P	A		d	al
+f23v.9	f23v	C	H	1	P	A		d	ar
+f23v.9	f23v	C	H	1	P	A	ol	d	ar
+f23v.11	f23v	C	H	1	P	A	o	k	aiin
+f24r.1	f24r	C	H	1	P	A		d	aiin
+f24r.2	f24r	C	H	1	P	A	o	d	aiin
+f24r.5	f24r	C	H	1	P	A	qo	d	ar
+f24r.8	f24r	C	H	1	P	A		d	aiin
+f24r.9	f24r	C	H	1	P	A	o	d	aiin
+f24r.9	f24r	C	H	1	P	A		d	al
+f24r.11	f24r	C	H	1	P	A	qo	k	ain
+f24r.15	f24r	C	H	1	P	A	ol 	d	al
+f24r.16	f24r	C	H	1	P	A		d	al
+f24r.16	f24r	C	H	1	P	A		d	al
+f24r.18	f24r	C	H	1	P	A		d	aiin
+f24v.1	f24v	C	H	1	P	A	tcho	d	ar
+f24v.4	f24v	C	H	1	P	A	y	d	al
+f24v.4	f24v	C	H	1	P	A	o	k	aiin
+f24v.4	f24v	C	H	1	P	A	o	d	aiin
+f24v.7	f24v	C	H	1	P	A		d	ar
+f24v.11	f24v	C	H	1	P	A	y	d	aiin
+f24v.11	f24v	C	H	1	P	A	oko	d	aiin
+f24v.13	f24v	C	H	1	P	A	otolo	d	al
+f25r.1	f25r	D	H	1	P	A		d	aiin
+f25r.1	f25r	D	H	1	P	A		d	aiin
+f25r.2	f25r	D	H	1	P	A	ch	k	ain
+f25r.3	f25r	D	H	1	P	A		d	aiin
+f25r.5	f25r	D	H	1	P	A		d	aiin
+f25r.5	f25r	D	H	1	P	A		d	aiin
+f25r.6	f25r	D	H	1	P	A	o	k	al
+f25v.1	f25v	D	H	1	P	A		d	aiin
+f25v.2	f25v	D	H	1	P	A		d	aiin
+f25v.2	f25v	D	H	1	P	A		d	aiin
+f25v.2	f25v	D	H	1	P	A		d	aiin
+f25v.3	f25v	D	H	1	P	A		d	aiin
+f25v.3	f25v	D	H	1	P	A		d	aiin
+f25v.4	f25v	D	H	1	P	A	qo	k	aiin
+f25v.4	f25v	D	H	1	P	A		d	aiin
+f25v.4	f25v	D	H	1	P	A		d	aiin
+f25v.5	f25v	D	H	1	P	A		d	ar
+f25v.5	f25v	D	H	1	P	A		d	aiin
+f25v.5	f25v	D	H	1	P	A		d	aiin
+f25v.7	f25v	D	H	1	P	A		d	aiin
+f26r.3	f26r	D	H	2	P	B		d	al
+f26r.4	f26r	D	H	2	P	B		d	aiin
+f26r.5	f26r	D	H	2	P	B		d	aiin
+f26r.7	f26r	D	H	2	P	B		d	ar
+f26r.8	f26r	D	H	2	P	B		d	aiin
+f26r.8	f26r	D	H	2	P	B	qotee	d	ar
+f26v.1	f26v	D	H	2	P	B	pche	d	ar
+f26v.3	f26v	D	H	2	P	B	pch	d	ar
+f26v.3	f26v	D	H	2	P	B		d	ar
+f26v.3	f26v	D	H	2	P	B	o	d	ar
+f26v.4	f26v	D	H	2	P	B	che	k	aiin
+f26v.6	f26v	D	H	2	P	B		d	ar
+f26v.6	f26v	D	H	2	P	B		d	ar
+f26v.7	f26v	D	H	2	P	B		d	ar
+f27r.2	f27r	D	H	1	P	A		d	ain
+f27r.2	f27r	D	H	1	P	A		d	ar
+f27r.3	f27r	D	H	1	P	A		d	aiin
+f27r.5	f27r	D	H	1	P	A		d	aiin
+f27r.8	f27r	D	H	1	P	A		d	ain
+f27r.8	f27r	D	H	1	P	A		d	al
+f27r.12	f27r	D	H	1	P	A		d	ain
+f27v.2	f27v	D	H	1	P	A	ch	k	ar
+f27v.5	f27v	D	H	1	P	A		d	ar
+f28r.1	f28r	D	H	1	P	A	pcho	d	ar
+f28r.1	f28r	D	H	1	P	A		d	aiin
+f28r.3	f28r	D	H	1	P	A	tcho	d	ar
+f28r.5	f28r	D	H	1	P	A	cho	d	aiin
+f28r.6	f28r	D	H	1	P	A	qo	d	aiin
+f28r.6	f28r	D	H	1	P	A		d	aiin
+f28r.7	f28r	D	H	1	P	A		d	ar
+f28r.8	f28r	D	H	1	P	A		d	aiin
+f28r.8	f28r	D	H	1	P	A		d	aiin
+f28v.4	f28v	D	H	1	P	A		d	aiin
+f28v.5	f28v	D	H	1	P	A		d	aiin
+f28v.5	f28v	D	H	1	P	A	ch	k	aiin
+f28v.7	f28v	D	H	1	P	A		d	aiin
+f28v.8	f28v	D	H	1	P	A	o	k	ain
+f28v.8	f28v	D	H	1	P	A		d	ain
+f28v.8	f28v	D	H	1	P	A		d	aiin
+f28v.9	f28v	D	H	1	P	A		d	ar
+f29r.6	f29r	D	H	1	P	A		d	aiin
+f29r.7	f29r	D	H	1	P	A	qo	k	aiin
+f29r.7	f29r	D	H	1	P	A		k	aiin
+f29r.8	f29r	D	H	1	P	A		d	aiin
+f29v.1	f29v	D	H	1	P	A		d	aiin
+f29v.3	f29v	D	H	1	P	A	o	d	aiin
+f29v.4	f29v	D	H	1	P	A	o	k	aiin
+f29v.4	f29v	D	H	1	P	A	o	k	aiin
+f29v.6	f29v	D	H	1	P	A		d	ar
+f29v.7	f29v	D	H	1	P	A		d	aiin
+f29v.7	f29v	D	H	1	P	A	y	k	aiin
+f29v.8	f29v	D	H	1	P	A		d	ain
+f29v.9	f29v	D	H	1	P	A	y	d	aiin
+f29v.10	f29v	D	H	1	P	A	o	k	aiin
+f29v.10	f29v	D	H	1	P	A	chy	k	ar
+f29v.11	f29v	D	H	1	P	A		d	aiin
+f29v.11	f29v	D	H	1	P	A		d	ar
+f30r.3	f30r	D	H	1	P	A	cho	d	aiin
+f30r.5	f30r	D	H	1	P	A	cheol	d	ain
+f30r.11	f30r	D	H	1	P	A		d	aiin
+f30r.12	f30r	D	H	1	P	A		d	aiin
+f30r.12	f30r	D	H	1	P	A		d	ar
+f30r.12	f30r	D	H	1	P	A	ych	d	ain
+f30r.13	f30r	D	H	1	P	A	cho	d	aiin
+f30v.2	f30v	D	H	1	P	A		d	aiin
+f30v.3	f30v	D	H	1	P	A		d	aiin
+f30v.3	f30v	D	H	1	P	A		d	aiin
+f30v.3	f30v	D	H	1	P	A		d	al
+f30v.4	f30v	D	H	1	P	A		d	aiin
+f30v.4	f30v	D	H	1	P	A		d	aiin
+f30v.5	f30v	D	H	1	P	A		d	ain
+f30v.10	f30v	D	H	1	P	A		d	aiin
+f30v.11	f30v	D	H	1	P	A		d	aiin
+f31r.2	f31r	D	H	2	P	B		d	aiin
+f31r.3	f31r	D	H	2	P	B		d	aiin
+f31r.4	f31r	D	H	2	P	B		d	ar
+f31r.5	f31r	D	H	2	P	B		d	aiin
+f31r.6	f31r	D	H	2	P	B		d	al
+f31r.7	f31r	D	H	2	P	B	ykee	d	ar
+f31r.10	f31r	D	H	2	P	B		d	ar
+f31r.11	f31r	D	H	2	P	B		d	al
+f31r.12	f31r	D	H	2	P	B	che	d	aiin
+f31r.12	f31r	D	H	2	P	B		d	ar
+f31r.14	f31r	D	H	2	P	B		d	aiin
+f31v.2	f31v	D	H	2	P	B		d	aiin
+f31v.3	f31v	D	H	2	P	B		d	aiin
+f31v.3	f31v	D	H	2	P	B	she	d	al
+f31v.4	f31v	D	H	2	P	B	che	d	ar
+f31v.6	f31v	D	H	2	P	B	che	d	al
+f31v.7	f31v	D	H	2	P	B	o	k	al
+f31v.7	f31v	D	H	2	P	B	cheo	k	ar
+f31v.8	f31v	D	H	2	P	B	y	k	aiin
+f31v.9	f31v	D	H	2	P	B	ch	k	aiin
+f31v.10	f31v	D	H	2	P	B		d	ar
+f31v.10	f31v	D	H	2	P	B		k	ar
+f32r.1	f32r	D	H	1	P	A		d	ain
+f32r.2	f32r	D	H	1	P	A		d	al
+f32r.2	f32r	D	H	1	P	A	dsho	d	ar
+f32r.3	f32r	D	H	1	P	A	dcheo	d	ain
+f32r.3	f32r	D	H	1	P	A		d	aiin
+f32r.4	f32r	D	H	1	P	A		d	ain
+f32r.4	f32r	D	H	1	P	A		d	aiin
+f32r.4	f32r	D	H	1	P	A	chod	d	al
+f32r.5	f32r	D	H	1	P	A		d	aiin
+f32r.8	f32r	D	H	1	P	A		d	aiin
+f32r.10	f32r	D	H	1	P	A		d	aiin
+f32r.12	f32r	D	H	1	P	A	sho	d	aiin
+f32r.13	f32r	D	H	1	P	A		d	ain
+f32r.13	f32r	D	H	1	P	A		d	aiin
+f32r.14	f32r	D	H	1	P	A		d	aiin
+f32v.1	f32v	D	H	1	P	A	kcheo	d	aiin
+f32v.2	f32v	D	H	1	P	A		d	aiin
+f32v.2	f32v	D	H	1	P	A	o	d	ar
+f32v.2	f32v	D	H	1	P	A		d	aiin
+f32v.2	f32v	D	H	1	P	A		d	ain
+f32v.3	f32v	D	H	1	P	A		d	aiin
+f32v.3	f32v	D	H	1	P	A		d	ain
+f32v.3	f32v	D	H	1	P	A		d	aiin
+f32v.4	f32v	D	H	1	P	A		d	aiin
+f32v.5	f32v	D	H	1	P	A		d	aiin
+f32v.5	f32v	D	H	1	P	A		k	aiin
+f32v.5	f32v	D	H	1	P	A		d	ain
+f32v.7	f32v	D	H	1	P	A		d	ain
+f32v.8	f32v	D	H	1	P	A		d	aiin
+f32v.8	f32v	D	H	1	P	A		d	aiin
+f32v.8	f32v	D	H	1	P	A		d	aiin
+f32v.9	f32v	D	H	1	P	A		d	aiin
+f32v.9	f32v	D	H	1	P	A		d	aiin
+f32v.10	f32v	D	H	1	P	A		d	aiin
+f33r.1	f33r	E	H	2	P	B	tsh	d	ar
+f33r.1	f33r	E	H	2	P	B		d	aiin
+f33r.2	f33r	E	H	2	P	B	qo	k	ar
+f33r.2	f33r	E	H	2	P	B	ol	d	ar
+f33r.3	f33r	E	H	2	P	B	ch	d	al
+f33r.3	f33r	E	H	2	P	B	chech	d	aiin
+f33r.4	f33r	E	H	2	P	B	o	k	aiin
+f33r.4	f33r	E	H	2	P	B		d	ar
+f33r.5	f33r	E	H	2	P	B	o	k	al
+f33r.5	f33r	E	H	2	P	B	ch	d	al
+f33r.5	f33r	E	H	2	P	B	she	k	al
+f33r.5	f33r	E	H	2	P	B	qo	k	ar
+f33r.6	f33r	E	H	2	P	B	che	k	ar
+f33r.6	f33r	E	H	2	P	B	o	k	aiin
+f33r.6	f33r	E	H	2	P	B	o	k	aiin
+f33r.6	f33r	E	H	2	P	B		d	aiin
+f33r.6	f33r	E	H	2	P	B	o	k	al
+f33r.7	f33r	E	H	2	P	B		d	ar
+f33r.7	f33r	E	H	2	P	B	chee	k	aiin
+f33r.7	f33r	E	H	2	P	B	o	k	ain
+f33v.1	f33v	E	H	2	P	B		d	aiin
+f33v.1	f33v	E	H	2	P	B	y	d	ain
+f33v.2	f33v	E	H	2	P	B		d	ain
+f33v.3	f33v	E	H	2	P	B		d	ar
+f33v.3	f33v	E	H	2	P	B	o	k	ar
+f33v.4	f33v	E	H	2	P	B	to	k	ar
+f33v.4	f33v	E	H	2	P	B		d	al
+f33v.4	f33v	E	H	2	P	B	qo	k	ar
+f33v.4	f33v	E	H	2	P	B		d	ain
+f33v.5	f33v	E	H	2	P	B	o	k	aiin
+f33v.5	f33v	E	H	2	P	B	y	k	ar
+f33v.6	f33v	E	H	2	P	B		d	ar
+f33v.6	f33v	E	H	2	P	B	o	k	ar
+f33v.6	f33v	E	H	2	P	B	o	k	ar
+f33v.7	f33v	E	H	2	P	B		d	aiin
+f33v.8	f33v	E	H	2	P	B		d	ar
+f33v.8	f33v	E	H	2	P	B	o	k	ar
+f33v.8	f33v	E	H	2	P	B		d	aiin
+f33v.8	f33v	E	H	2	P	B		d	ar
+f33v.9	f33v	E	H	2	P	B	o	k	ain
+f33v.9	f33v	E	H	2	P	B		d	al
+f33v.10	f33v	E	H	2	P	B	lo	d	aiin
+f34r.1	f34r	E	H	2	P	B		d	ar
+f34r.2	f34r	E	H	2	P	B	ch	d	ain
+f34r.3	f34r	E	H	2	P	B		d	ar
+f34r.4	f34r	E	H	2	P	B		d	aiin
+f34r.5	f34r	E	H	2	P	B	o	k	aiin
+f34r.6	f34r	E	H	2	P	B		d	aiin
+f34r.7	f34r	E	H	2	P	B		d	al
+f34r.8	f34r	E	H	2	P	B	cho	d	ar
+f34r.9	f34r	E	H	2	P	B	o	k	aiin
+f34r.11	f34r	E	H	2	P	B	kal	d	aiin
+f34r.12	f34r	E	H	2	P	B	qo	k	ar
+f34r.12	f34r	E	H	2	P	B	ch	d	al
+f34r.12	f34r	E	H	2	P	B	qo	k	ar
+f34r.12	f34r	E	H	2	P	B		d	aiin
+f34r.14	f34r	E	H	2	P	B		k	ar
+f34r.14	f34r	E	H	2	P	B	qo	k	al
+f34r.15	f34r	E	H	2	P	B	che	k	ar
+f34v.2	f34v	E	H	2	P	B	ch	d	aiin
+f34v.2	f34v	E	H	2	P	B	y	k	ar
+f34v.3	f34v	E	H	2	P	B	ch	d	al
+f34v.4	f34v	E	H	2	P	B	tch	d	aiin
+f34v.4	f34v	E	H	2	P	B	che	k	al
+f34v.4	f34v	E	H	2	P	B	qoke	d	ar
+f34v.4	f34v	E	H	2	P	B	ch	d	aiin
+f34v.4	f34v	E	H	2	P	B	ol	d	ar
+f34v.4	f34v	E	H	2	P	B	qol	d	ar
+f34v.4	f34v	E	H	2	P	B		d	aiin
+f34v.5	f34v	E	H	2	P	B	qo	k	ar
+f34v.6	f34v	E	H	2	P	B	pche	d	ar
+f34v.6	f34v	E	H	2	P	B	ypch	d	aiin
+f34v.6	f34v	E	H	2	P	B	che	d	ain
+f34v.7	f34v	E	H	2	P	B	olch	d	aiin
+f34v.7	f34v	E	H	2	P	B	ch	k	ain
+f34v.8	f34v	E	H	2	P	B	olch	d	aiin
+f34v.8	f34v	E	H	2	P	B	ol	d	ar
+f34v.8	f34v	E	H	2	P	B	ch	d	ar
+f34v.9	f34v	E	H	2	P	B		k	al
+f34v.9	f34v	E	H	2	P	B	ol	d	aiin
+f34v.10	f34v	E	H	2	P	B		d	aiin
+f34v.10	f34v	E	H	2	P	B		k	ain
+f34v.11	f34v	E	H	2	P	B	o	k	al
+f35r.2	f35r	E	H	1	P	A	cho	k	aiin
+f35r.2	f35r	E	H	1	P	A		d	aiin
+f35r.4	f35r	E	H	1	P	A		d	aiin
+f35r.5	f35r	E	H	1	P	A		d	aiin
+f35r.5	f35r	E	H	1	P	A		d	ain
+f35r.6	f35r	E	H	1	P	A		d	aiin
+f35r.8	f35r	E	H	1	P	A		k	aiin
+f35r.8	f35r	E	H	1	P	A		d	aiin
+f35r.10	f35r	E	H	1	P	A		d	aiin
+f35r.11	f35r	E	H	1	P	A		d	al
+f35r.14	f35r	E	H	1	P	A		d	aiin
+f35r.15	f35r	E	H	1	P	A		d	aiin
+f35v.3	f35v	E	H	1	P	A		d	aiin
+f35v.7	f35v	E	H	1	P	A		d	aiin
+f35v.11	f35v	E	H	1	P	A	cho	d	aiin
+f35v.12	f35v	E	H	1	P	A		d	al
+f35v.14	f35v	E	H	1	P	A		d	ain
+f35v.16	f35v	E	H	1	P	A	y	d	aiin
+f35v.17	f35v	E	H	1	P	A		d	aiin
+f35v.17	f35v	E	H	1	P	A		d	ain
+f35v.18	f35v	E	H	1	P	A		d	aiin
+f35v.19	f35v	E	H	1	P	A		d	aiin
+f35v.20	f35v	E	H	1	P	A	so	d	aiin
+f36r.3	f36r	E	H	1	P	A		d	aiin
+f36r.4	f36r	E	H	1	P	A		d	ar
+f36r.5	f36r	E	H	1	P	A		d	aiin
+f36r.6	f36r	E	H	1	P	A	o	k	aiin
+f36r.6	f36r	E	H	1	P	A		d	ain
+f36r.9	f36r	E	H	1	P	A		d	aiin
+f36v.1	f36v	E	H	1	P	A		d	aiin
+f36v.2	f36v	E	H	1	P	A		d	aiin
+f36v.4	f36v	E	H	1	P	A		d	aiin
+f37r.1	f37r	E	H	1	P	A		d	aiin
+f37r.2	f37r	E	H	1	P	A	o	k	aiin
+f37r.2	f37r	E	H	1	P	A	qo	k	aiin
+f37r.3	f37r	E	H	1	P	A	qo	k	aiin
+f37r.4	f37r	E	H	1	P	A		d	aiin
+f37r.4	f37r	E	H	1	P	A	cfhol	d	ar
+f37r.4	f37r	E	H	1	P	A		d	aiin
+f37r.6	f37r	E	H	1	P	A		d	aiin
+f37r.7	f37r	E	H	1	P	A		d	aiin
+f37r.8	f37r	E	H	1	P	A	qo	k	aiin
+f37r.8	f37r	E	H	1	P	A		d	ar
+f37r.9	f37r	E	H	1	P	A	y	k	aiin
+f37r.9	f37r	E	H	1	P	A	lol	d	aiin
+f37r.10	f37r	E	H	1	P	A		d	aiin
+f37r.11	f37r	E	H	1	P	A		d	aiin
+f37r.11	f37r	E	H	1	P	A		d	ain
+f37r.11	f37r	E	H	1	P	A		d	aiin
+f37v.1	f37v	E	H	1	P	A	chop	d	ain
+f37v.2	f37v	E	H	1	P	A		d	aiin
+f37v.3	f37v	E	H	1	P	A		d	aiin
+f37v.4	f37v	E	H	1	P	A		d	aiin
+f37v.5	f37v	E	H	1	P	A		d	ain
+f37v.7	f37v	E	H	1	P	A		d	aiin
+f37v.8	f37v	E	H	1	P	A		d	aiin
+f37v.9	f37v	E	H	1	P	A		d	aiin
+f37v.11	f37v	E	H	1	P	A		d	aiin
+f37v.14	f37v	E	H	1	P	A	to	d	ain
+f37v.15	f37v	E	H	1	P	A		d	aiin
+f37v.15	f37v	E	H	1	P	A		d	ain
+f37v.16	f37v	E	H	1	P	A		d	aiin
+f37v.18	f37v	E	H	1	P	A		d	aiin
+f37v.19	f37v	E	H	1	P	A		d	aiin
+f37v.19	f37v	E	H	1	P	A	q	k	aiin
+f37v.19	f37v	E	H	1	P	A		d	aiin
+f37v.20	f37v	E	H	1	P	A		d	aiin
+f37v.21	f37v	E	H	1	P	A		d	aiin
+f37v.23	f37v	E	H	1	P	A		d	aiin
+f38r.3	f38r	E	H	1	P	A	o	k	aiin
+f38r.4	f38r	E	H	1	P	A	o	d	aiin
+f38r.5	f38r	E	H	1	P	A		k	ain
+f38r.5	f38r	E	H	1	P	A		d	ain
+f38r.6	f38r	E	H	1	P	A		d	aiin
+f38r.6	f38r	E	H	1	P	A		d	aiin
+f38v.3	f38v	E	H	1	P	A		d	aiin
+f38v.3	f38v	E	H	1	P	A		d	aiin
+f38v.3	f38v	E	H	1	P	A		d	aiin
+f38v.5	f38v	E	H	1	P	A		d	aiin
+f38v.6	f38v	E	H	1	P	A		d	aiin
+f38v.6	f38v	E	H	1	P	A		d	ain
+f38v.6	f38v	E	H	1	P	A		d	ain
+f38v.7	f38v	E	H	1	P	A		d	aiin
+f38v.7	f38v	E	H	1	P	A		d	ain
+f38v.7	f38v	E	H	1	P	A		d	aiin
+f38v.7	f38v	E	H	1	P	A		d	ain
+f38v.8	f38v	E	H	1	P	A	cho	k	aiin
+f39r.1	f39r	E	H	2	P	B	ch	d	ain
+f39r.3	f39r	E	H	2	P	B	che	k	aiin
+f39r.3	f39r	E	H	2	P	B	qokee	d	ar
+f39r.3	f39r	E	H	2	P	B		d	ar
+f39r.5	f39r	E	H	2	P	B	y	k	aiin
+f39r.6	f39r	E	H	2	P	B	pch	d	aiin
+f39r.6	f39r	E	H	2	P	B	opche	k	aiin
+f39r.7	f39r	E	H	2	P	B	dch	d	ar
+f39r.7	f39r	E	H	2	P	B	qoke	d	ar
+f39r.7	f39r	E	H	2	P	B		d	ar
+f39r.8	f39r	E	H	2	P	B	qo	k	aiin
+f39r.9	f39r	E	H	2	P	B	o	d	al
+f39r.9	f39r	E	H	2	P	B	qo	k	aiin
+f39r.9	f39r	E	H	2	P	B	sh	d	aiin
+f39r.10	f39r	E	H	2	P	B	pch	d	ar
+f39r.11	f39r	E	H	2	P	B	y	k	al
+f39r.11	f39r	E	H	2	P	B	ol	k	aiin
+f39r.11	f39r	E	H	2	P	B	qokal	d	ar
+f39r.11	f39r	E	H	2	P	B		d	ar
+f39r.12	f39r	E	H	2	P	B		d	al
+f39r.13	f39r	E	H	2	P	B	ch	d	ar
+f39r.13	f39r	E	H	2	P	B	qo	k	aiin
+f39r.13	f39r	E	H	2	P	B		k	ar
+f39r.14	f39r	E	H	2	P	B		d	aiin
+f39r.14	f39r	E	H	2	P	B	ol 	d	aiin
+f39r.14	f39r	E	H	2	P	B		d	aiin
+f39r.15	f39r	E	H	2	P	B	qol	k	ain
+f39r.15	f39r	E	H	2	P	B		d	aiin
+f39r.15	f39r	E	H	2	P	B		d	ar
+f39v.1	f39v	E	H	2	P	B	fdy	k	ain
+f39v.1	f39v	E	H	2	P	B		k	ar
+f39v.2	f39v	E	H	2	P	B		k	ar
+f39v.2	f39v	E	H	2	P	B		d	ar
+f39v.2	f39v	E	H	2	P	B	y	k	ar
+f39v.2	f39v	E	H	2	P	B	olke	d	aiin
+f39v.3	f39v	E	H	2	P	B		d	aiin
+f39v.3	f39v	E	H	2	P	B	o	k	ain
+f39v.3	f39v	E	H	2	P	B	qo	k	aiin
+f39v.3	f39v	E	H	2	P	B	yto	d	aiin
+f39v.4	f39v	E	H	2	P	B	cho	d	al
+f39v.4	f39v	E	H	2	P	B		d	al
+f39v.5	f39v	E	H	2	P	B		k	ain
+f39v.5	f39v	E	H	2	P	B	o	k	aiin
+f39v.7	f39v	E	H	2	P	B	qo	k	ar
+f39v.7	f39v	E	H	2	P	B	o	k	ar
+f39v.8	f39v	E	H	2	P	B	oe	k	ar
+f39v.8	f39v	E	H	2	P	B	ol	k	aiin
+f39v.8	f39v	E	H	2	P	B		d	ar
+f39v.8	f39v	E	H	2	P	B		d	ar
+f39v.9	f39v	E	H	2	P	B		d	al
+f39v.9	f39v	E	H	2	P	B	o	k	al
+f39v.10	f39v	E	H	2	P	B		d	ar
+f39v.10	f39v	E	H	2	P	B	y	k	ar
+f39v.10	f39v	E	H	2	P	B	qo	k	ain
+f39v.12	f39v	E	H	2	P	B	o	k	ar
+f39v.12	f39v	E	H	2	P	B	o	k	ar
+f39v.12	f39v	E	H	2	P	B	cheo	d	al
+f39v.13	f39v	E	H	2	P	B		d	ain
+f39v.13	f39v	E	H	2	P	B	o	k	aiin
+f39v.14	f39v	E	H	2	P	B	o	k	aiin
+f40r.1	f40r	E	H	2	P	B	eo	d	ar
+f40r.1	f40r	E	H	2	P	B	o	k	al
+f40r.1	f40r	E	H	2	P	B	or	d	aiin
+f40r.2	f40r	E	H	2	P	B	qo	k	ar
+f40r.2	f40r	E	H	2	P	B	o	k	ar
+f40r.2	f40r	E	H	2	P	B		d	ar
+f40r.2	f40r	E	H	2	P	B		k	aiin
+f40r.2	f40r	E	H	2	P	B	o	k	ar
+f40r.3	f40r	E	H	2	P	B	qo	k	al
+f40r.3	f40r	E	H	2	P	B	qo	k	ar
+f40r.4	f40r	E	H	2	P	B		d	ar
+f40r.4	f40r	E	H	2	P	B	o	k	aiin
+f40r.4	f40r	E	H	2	P	B	o	k	ar
+f40r.5	f40r	E	H	2	P	B	lo	k	ar
+f40r.5	f40r	E	H	2	P	B	qo	k	ar
+f40r.5	f40r	E	H	2	P	B	o	k	ar
+f40r.6	f40r	E	H	2	P	B		k	ar
+f40r.7	f40r	E	H	2	P	B	che	k	aiin
+f40r.8	f40r	E	H	2	P	B		d	ar
+f40r.8	f40r	E	H	2	P	B		d	aiin
+f40r.9	f40r	E	H	2	P	B		d	ain
+f40r.9	f40r	E	H	2	P	B	o	k	aiin
+f40r.9	f40r	E	H	2	P	B	o	k	aiin
+f40r.9	f40r	E	H	2	P	B	o	k	aiin
+f40r.11	f40r	E	H	2	P	B	y	k	aiin
+f40r.11	f40r	E	H	2	P	B		d	al
+f40v.1	f40v	E	H	2	P	B	pche	d	ain
+f40v.2	f40v	E	H	2	P	B	to	d	ar
+f40v.2	f40v	E	H	2	P	B	qo	k	aiin
+f40v.3	f40v	E	H	2	P	B	o	k	aiin
+f40v.4	f40v	E	H	2	P	B	o	k	aiin
+f40v.5	f40v	E	H	2	P	B	o	k	ar
+f40v.6	f40v	E	H	2	P	B	qoee	d	aiin
+f40v.6	f40v	E	H	2	P	B		d	aiin
+f40v.8	f40v	E	H	2	P	B	cho	d	aiin
+f40v.8	f40v	E	H	2	P	B	o	k	al
+f40v.10	f40v	E	H	2	P	B	tch	k	aiin
+f40v.10	f40v	E	H	2	P	B	qo	k	aiin
+f40v.12	f40v	E	H	2	P	B		d	aiin
+f40v.12	f40v	E	H	2	P	B	o	k	aiin
+f40v.13	f40v	E	H	2	P	B		d	aiin
+f40v.14	f40v	E	H	2	P	B	o	k	ar
+f40v.15	f40v	E	H	2	P	B		k	aiin
+f40v.16	f40v	E	H	2	P	B	o	k	ar
+f40v.17	f40v	E	H	2	P	B	qo	k	aiin
+f40v.17	f40v	E	H	2	P	B	qo	k	ar
+f40v.18	f40v	E	H	2	P	B	o	k	al
+f41r.8	f41r	F	H	5	P	B	qo	k	al
+f41r.8	f41r	F	H	5	P	B	qo	d	ar
+f41r.9	f41r	F	H	5	P	B		d	aiin
+f41v.2	f41v	F	H	5	P	B		d	ar
+f41v.3	f41v	F	H	5	P	B		d	aiin
+f41v.5	f41v	F	H	5	P	B		d	aiin
+f41v.5	f41v	F	H	5	P	B	oteo	d	ar
+f41v.6	f41v	F	H	5	P	B	ta	d	aiin
+f41v.6	f41v	F	H	5	P	B	o	k	al
+f41v.6	f41v	F	H	5	P	B	qo	k	al
+f41v.7	f41v	F	H	5	P	B	ch	d	al
+f41v.8	f41v	F	H	5	P	B		d	aiin
+f42r.2	f42r	F	H	1	P	A	sol	k	aiin
+f42r.3	f42r	F	H	1	P	A		d	al
+f42r.4	f42r	F	H	1	P	A		d	ar
+f42r.5	f42r	F	H	1	P	A	qo	k	ar
+f42r.10	f42r	F	H	1	P	A		d	ain
+f42r.11	f42r	F	H	1	P	A		d	aiin
+f42r.11	f42r	F	H	1	P	A		d	ar
+f42r.12	f42r	F	H	1	P	A	cho	k	aiin
+f42r.12	f42r	F	H	1	P	A		d	ain
+f42r.12	f42r	F	H	1	P	A		d	al
+f42r.13	f42r	F	H	1	P	A		d	aiin
+f42r.13	f42r	F	H	1	P	A		d	ain
+f42r.14	f42r	F	H	1	P	A	ch	d	ain
+f42r.14	f42r	F	H	1	P	A	cho	d	aiin
+f42r.14	f42r	F	H	1	P	A		d	aiin
+f42r.16	f42r	F	H	1	P	A	py	d	aiin
+f42r.17	f42r	F	H	1	P	A		d	aiin
+f42r.17	f42r	F	H	1	P	A	ch	k	aiin
+f42r.19	f42r	F	H	1	P	A		d	aiin
+f42v.1	f42v	F	H	1	P	A		d	ain
+f42v.2	f42v	F	H	1	P	A		d	ain
+f42v.2	f42v	F	H	1	P	A		d	aiin
+f42v.8	f42v	F	H	1	P	A	so	d	al
+f42v.13	f42v	F	H	1	P	A		d	aiin
+f42v.13	f42v	F	H	1	P	A		d	aiin
+f43r.1	f43r	F	H	2	P	B	taro	d	aiin
+f43r.1	f43r	F	H	2	P	B		d	ar
+f43r.2	f43r	F	H	2	P	B		d	ar
+f43r.2	f43r	F	H	2	P	B		d	aiin
+f43r.3	f43r	F	H	2	P	B		k	aiin
+f43r.3	f43r	F	H	2	P	B		d	ar
+f43r.4	f43r	F	H	2	P	B		k	ar
+f43r.5	f43r	F	H	2	P	B	y	k	ar
+f43r.5	f43r	F	H	2	P	B		d	ar
+f43r.7	f43r	F	H	2	P	B	ke	d	ar
+f43r.8	f43r	F	H	2	P	B		d	ain
+f43r.9	f43r	F	H	2	P	B	o	d	ain
+f43r.10	f43r	F	H	2	P	B	psh	d	ar
+f43r.10	f43r	F	H	2	P	B		d	aiin
+f43r.13	f43r	F	H	2	P	B		d	aiin
+f43r.14	f43r	F	H	2	P	B	o	d	ain
+f43v.2	f43v	F	H	2	P	B		d	ar
+f43v.2	f43v	F	H	2	P	B	o	k	ar
+f43v.3	f43v	F	H	2	P	B	y	k	aiin
+f43v.4	f43v	F	H	2	P	B	qo	k	ar
+f43v.6	f43v	F	H	2	P	B	oke	d	al
+f43v.8	f43v	F	H	2	P	B		d	aiin
+f43v.8	f43v	F	H	2	P	B	y	k	ar
+f43v.10	f43v	F	H	2	P	B	al	d	ar
+f43v.10	f43v	F	H	2	P	B	dal	d	ar
+f43v.12	f43v	F	H	2	P	B		d	ar
+f43v.12	f43v	F	H	2	P	B	o	d	ain
+f43v.13	f43v	F	H	2	P	B	oke	d	ar
+f43v.14	f43v	F	H	2	P	B	dykee	d	ain
+f43v.14	f43v	F	H	2	P	B	che	d	al
+f44r.3	f44r	F	H	1	P	A		d	aiin
+f44r.3	f44r	F	H	1	P	A	ototay	k	al
+f44r.5	f44r	F	H	1	P	A		d	aiin
+f44r.6	f44r	F	H	1	P	A		d	ar
+f44v.2	f44v	F	H	1	P	A		d	aiin
+f44v.3	f44v	F	H	1	P	A		d	aiin
+f44v.8	f44v	F	H	1	P	A	o	d	aiin
+f44v.10	f44v	F	H	1	P	A		k	al
+f44v.11	f44v	F	H	1	P	A	o	k	al
+f44v.11	f44v	F	H	1	P	A	o	k	aiin
+f45r.1	f45r	F	H	1	P	A	pyky	d	al
+f45r.2	f45r	F	H	1	P	A	qo	k	aiin
+f45r.2	f45r	F	H	1	P	A	y	k	aiin
+f45r.2	f45r	F	H	1	P	A		d	ar
+f45r.3	f45r	F	H	1	P	A		d	aiin
+f45r.4	f45r	F	H	1	P	A		k	aiin
+f45r.5	f45r	F	H	1	P	A		d	aiin
+f45r.6	f45r	F	H	1	P	A		d	aiin
+f45r.6	f45r	F	H	1	P	A		d	al
+f45r.7	f45r	F	H	1	P	A		k	ar
+f45r.7	f45r	F	H	1	P	A		d	ar
+f45r.8	f45r	F	H	1	P	A	qo	d	aiin
+f45r.8	f45r	F	H	1	P	A		d	ain
+f45r.8	f45r	F	H	1	P	A	oty	d	al
+f45r.8	f45r	F	H	1	P	A		d	aiin
+f45r.9	f45r	F	H	1	P	A		d	ain
+f45r.10	f45r	F	H	1	P	A	o	k	aiin
+f45r.10	f45r	F	H	1	P	A		d	al
+f45r.11	f45r	F	H	1	P	A	o	k	aiin
+f45r.11	f45r	F	H	1	P	A	dal	d	aiin
+f45v.2	f45v	F	H	1	P	A		d	aiin
+f45v.3	f45v	F	H	1	P	A	y	k	ar
+f45v.4	f45v	F	H	1	P	A		d	ain
+f45v.5	f45v	F	H	1	P	A		d	ar
+f45v.8	f45v	F	H	1	P	A	o	d	al
+f46r.1	f46r	F	H	2	P	B		d	aiin
+f46r.2	f46r	F	H	2	P	B	so	d	aiin
+f46r.2	f46r	F	H	2	P	B		d	aiin
+f46r.3	f46r	F	H	2	P	B		d	aiin
+f46r.3	f46r	F	H	2	P	B	y	k	al
+f46r.3	f46r	F	H	2	P	B		d	aiin
+f46r.3	f46r	F	H	2	P	B	y	k	ar
+f46r.3	f46r	F	H	2	P	B		d	aiin
+f46r.4	f46r	F	H	2	P	B	tshe	d	ar
+f46r.4	f46r	F	H	2	P	B	che	k	al
+f46r.7	f46r	F	H	2	P	B	qo	k	aiin
+f46r.7	f46r	F	H	2	P	B	qo	k	ar
+f46r.10	f46r	F	H	2	P	B	ch	k	al
+f46r.11	f46r	F	H	2	P	B		d	aiin
+f46r.12	f46r	F	H	2	P	B		d	aiin
+f46r.12	f46r	F	H	2	P	B		k	ar
+f46r.13	f46r	F	H	2	P	B	a	k	aiin
+f46r.13	f46r	F	H	2	P	B		d	ar
+f46r.14	f46r	F	H	2	P	B	otcheal	k	ar
+f46r.14	f46r	F	H	2	P	B	qo	k	ar
+f46r.14	f46r	F	H	2	P	B	o	k	al
+f46r.15	f46r	F	H	2	P	B	qo	k	ar
+f46r.15	f46r	F	H	2	P	B		k	al
+f46v.1	f46v	F	H	2	P	B		d	aiin
+f46v.2	f46v	F	H	2	P	B		d	aiin
+f46v.2	f46v	F	H	2	P	B		d	aiin
+f46v.3	f46v	F	H	2	P	B	qo	k	ar
+f46v.4	f46v	F	H	2	P	B	y	d	aiin
+f46v.4	f46v	F	H	2	P	B	ch	d	al
+f46v.4	f46v	F	H	2	P	B		d	aiin
+f46v.5	f46v	F	H	2	P	B	lo	d	aiin
+f46v.5	f46v	F	H	2	P	B		d	aiin
+f47r.1	f47r	F	H	1	P	A		d	aiin
+f47r.3	f47r	F	H	1	P	A		d	ain
+f47r.3	f47r	F	H	1	P	A	o	k	aiin
+f47r.4	f47r	F	H	1	P	A	cho	k	ain
+f47r.4	f47r	F	H	1	P	A		d	aiin
+f47r.4	f47r	F	H	1	P	A	kch	d	al
+f47r.5	f47r	F	H	1	P	A		d	ain
+f47r.9	f47r	F	H	1	P	A	o	k	al
+f47r.9	f47r	F	H	1	P	A		d	aiin
+f47r.10	f47r	F	H	1	P	A		d	ain
+f47r.11	f47r	F	H	1	P	A		d	aiin
+f47v.3	f47v	F	H	1	P	A		d	aiin
+f47v.7	f47v	F	H	1	P	A	pcho	d	aiin
+f47v.8	f47v	F	H	1	P	A		d	aiin
+f47v.9	f47v	F	H	1	P	A		d	ain
+f47v.10	f47v	F	H	1	P	A		d	ar
+f47v.11	f47v	F	H	1	P	A		d	aiin
+f47v.12	f47v	F	H	1	P	A		d	aiin
+f47v.13	f47v	F	H	1	P	A		d	aiin
+f48r.1	f48r	F	H	5	P	B	psh	d	aiin
+f48r.1	f48r	F	H	5	P	B		d	al
+f48r.1	f48r	F	H	5	P	B	sheo	d	aiin
+f48r.2	f48r	F	H	5	P	B		d	aiin
+f48r.2	f48r	F	H	5	P	B	te	d	ain
+f48r.2	f48r	F	H	5	P	B	o	k	ain
+f48r.3	f48r	F	H	5	P	B	oteo	d	aiin
+f48r.3	f48r	F	H	5	P	B	o	d	al
+f48r.4	f48r	F	H	5	P	B		d	ain
+f48r.5	f48r	F	H	5	P	B	qoe	k	aiin
+f48r.5	f48r	F	H	5	P	B	chol	k	ar
+f48v.2	f48v	F	H	5	P	B	o	k	ain
+f48v.5	f48v	F	H	5	P	B	qo	k	ar
+f48v.5	f48v	F	H	5	P	B		d	ain
+f48v.5	f48v	F	H	5	P	B	tol	k	ain
+f48v.6	f48v	F	H	5	P	B	qo	k	ain
+f48v.6	f48v	F	H	5	P	B	o	k	ar
+f48v.7	f48v	F	H	5	P	B	pche	d	ar
+f48v.7	f48v	F	H	5	P	B	fcheo	d	al
+f48v.8	f48v	F	H	5	P	B	to	k	ar
+f48v.9	f48v	F	H	5	P	B	o	k	al
+f48v.10	f48v	F	H	5	P	B	ytche	d	al
+f48v.10	f48v	F	H	5	P	B	o	k	ar
+f48v.11	f48v	F	H	5	P	B	ykee	d	al
+f48v.11	f48v	F	H	5	P	B	y	k	al
+f49r.2	f49r	G	H	1	P	A		d	aiin
+f49r.3	f49r	G	H	1	P	A		d	aiin
+f49r.4	f49r	G	H	1	P	A	qo	d	ain
+f49r.4	f49r	G	H	1	P	A	do	d	ar
+f49r.6	f49r	G	H	1	P	A	chol	d	aiin
+f49r.12	f49r	G	H	1	P	A	po	d	aiin
+f49r.12	f49r	G	H	1	P	A		d	aiin
+f49r.13	f49r	G	H	1	P	A		d	aiin
+f49r.14	f49r	G	H	1	P	A		d	aiin
+f49r.15	f49r	G	H	1	P	A	dcho	d	aiin
+f49v.10	f49v	G	H	1	P	A	sho	d	aiin
+f49v.14	f49v	G	H	1	P	A	cho	d	aiin
+f49v.16	f49v	G	H	1	P	A		d	aiin
+f49v.20	f49v	G	H	1	P	A		d	aiin
+f49v.20	f49v	G	H	1	P	A		d	ar
+f49v.22	f49v	G	H	1	P	A		d	aiin
+f49v.24	f49v	G	H	1	P	A		d	aiin
+f49v.24	f49v	G	H	1	P	A		d	ain
+f49v.26	f49v	G	H	1	P	A		d	aiin
+f49v.28	f49v	G	H	1	P	A	opcheo	d	al
+f49v.30	f49v	G	H	1	P	A	chokcho	d	aiin
+f49v.32	f49v	G	H	1	P	A	otcho	d	ar
+f49v.38	f49v	G	H	1	P	A		d	aiin
+f49v.38	f49v	G	H	1	P	A		d	aiin
+f49v.40	f49v	G	H	1	P	A		d	aiin
+f49v.42	f49v	G	H	1	P	A		d	ain
+f49v.44	f49v	G	H	1	P	A	cho	k	aiin
+f49v.44	f49v	G	H	1	P	A		d	aiin
+f49v.48	f49v	G	H	1	P	A		d	al
+f49v.52	f49v	G	H	1	P	A		d	aiin
+f50r.2	f50r	G	H	2	P	B		k	ar
+f50r.2	f50r	G	H	2	P	B	o	k	ar
+f50r.3	f50r	G	H	2	P	B		k	ar
+f50r.3	f50r	G	H	2	P	B	ch	k	aiin
+f50r.4	f50r	G	H	2	P	B	qo	k	aiin
+f50r.4	f50r	G	H	2	P	B	keo	d	aiin
+f50r.5	f50r	G	H	2	P	B	o	k	ar
+f50r.5	f50r	G	H	2	P	B		k	ar
+f50r.5	f50r	G	H	2	P	B	o	k	ain
+f50r.6	f50r	G	H	2	P	B	y	k	ain
+f50r.6	f50r	G	H	2	P	B	o	k	al
+f50r.6	f50r	G	H	2	P	B		d	aiin
+f50r.7	f50r	G	H	2	P	B		k	aiin
+f50r.8	f50r	G	H	2	P	B	y	k	aiin
+f50r.8	f50r	G	H	2	P	B	shee	k	ar
+f50r.8	f50r	G	H	2	P	B		d	ar
+f50r.8	f50r	G	H	2	P	B		k	ar
+f50r.8	f50r	G	H	2	P	B	she	d	ain
+f50r.8	f50r	G	H	2	P	B	orol	k	ain
+f50r.9	f50r	G	H	2	P	B		k	aiin
+f50r.9	f50r	G	H	2	P	B	qo	k	ain
+f50r.10	f50r	G	H	2	P	B	sol	k	aiin
+f50v.1	f50v	G	H	2	P	B	l	d	ar
+f50v.2	f50v	G	H	2	P	B	tcho	d	ain
+f50v.2	f50v	G	H	2	P	B	o	k	aiin
+f50v.2	f50v	G	H	2	P	B	o	k	ain
+f50v.3	f50v	G	H	2	P	B	o	k	ain
+f50v.3	f50v	G	H	2	P	B	o	k	al
+f50v.4	f50v	G	H	2	P	B		d	ar
+f50v.5	f50v	G	H	2	P	B	qe	k	aiin
+f50v.5	f50v	G	H	2	P	B	qo	d	aiin
+f50v.6	f50v	G	H	2	P	B		d	aiin
+f50v.6	f50v	G	H	2	P	B	o	k	al
+f50v.6	f50v	G	H	2	P	B	o	k	ar
+f50v.7	f50v	G	H	2	P	B	te	d	aiin
+f50v.7	f50v	G	H	2	P	B	o	d	aiin
+f50v.7	f50v	G	H	2	P	B	o	k	aiin
+f50v.7	f50v	G	H	2	P	B		d	aiin
+f50v.8	f50v	G	H	2	P	B	y	k	ar
+f50v.8	f50v	G	H	2	P	B		k	ar
+f50v.8	f50v	G	H	2	P	B	ol	k	aiin
+f50v.8	f50v	G	H	2	P	B	o	k	ain
+f50v.9	f50v	G	H	2	P	B	o	k	aiin
+f50v.10	f50v	G	H	2	P	B	o	k	aiin
+f50v.11	f50v	G	H	2	P	B		k	ar
+f51r.2	f51r	G	H	1	P	A	dcheo	d	aiin
+f51r.4	f51r	G	H	1	P	A		d	aiin
+f51r.5	f51r	G	H	1	P	A	qo	d	aiin
+f51r.6	f51r	G	H	1	P	A		d	aiin
+f51r.6	f51r	G	H	1	P	A	cho	k	aiin
+f51r.6	f51r	G	H	1	P	A	ykcho	d	aiin
+f51r.8	f51r	G	H	1	P	A	o	d	aiin
+f51r.9	f51r	G	H	1	P	A		d	aiin
+f51r.9	f51r	G	H	1	P	A	qcho	d	al
+f51r.9	f51r	G	H	1	P	A		d	al
+f51r.11	f51r	G	H	1	P	A	tcho	d	aiin
+f51r.12	f51r	G	H	1	P	A	pcho	d	al
+f51r.13	f51r	G	H	1	P	A		d	aiin
+f51r.14	f51r	G	H	1	P	A	qo	d	aiin
+f51r.14	f51r	G	H	1	P	A	kaiii	d	al
+f51r.14	f51r	G	H	1	P	A	cpho	d	al
+f51v.1	f51v	G	H	1	P	A	qoko	d	ar
+f51v.1	f51v	G	H	1	P	A	sho	d	aiin
+f51v.2	f51v	G	H	1	P	A	dy	k	aiin
+f51v.2	f51v	G	H	1	P	A		d	aiin
+f51v.4	f51v	G	H	1	P	A	qo	d	al
+f51v.4	f51v	G	H	1	P	A	cheo	d	ar
+f51v.4	f51v	G	H	1	P	A		d	aiin
+f51v.5	f51v	G	H	1	P	A	to	d	aiin
+f51v.5	f51v	G	H	1	P	A		d	ar
+f51v.6	f51v	G	H	1	P	A		d	aiin
+f51v.7	f51v	G	H	1	P	A	cho	d	aiin
+f51v.8	f51v	G	H	1	P	A	qo	k	al
+f51v.8	f51v	G	H	1	P	A	qo	d	aiin
+f51v.9	f51v	G	H	1	P	A		d	aiin
+f51v.12	f51v	G	H	1	P	A		d	aiin
+f51v.13	f51v	G	H	1	P	A		d	aiin
+f51v.13	f51v	G	H	1	P	A	cheo	d	ain
+f52r.1	f52r	G	H	1	P	A		d	aiin
+f52r.1	f52r	G	H	1	P	A		d	ar
+f52r.2	f52r	G	H	1	P	A	kol	d	al
+f52r.4	f52r	G	H	1	P	A		d	ar
+f52r.6	f52r	G	H	1	P	A		d	aiin
+f52r.6	f52r	G	H	1	P	A	she	d	aiin
+f52r.6	f52r	G	H	1	P	A	qo	d	al
+f52r.8	f52r	G	H	1	P	A		d	aiin
+f52v.5	f52v	G	H	1	P	A	cpheo	d	ar
+f52v.6	f52v	G	H	1	P	A	qoto	d	aiin
+f52v.8	f52v	G	H	1	P	A	ko	d	aiin
+f52v.9	f52v	G	H	1	P	A		d	aiin
+f52v.9	f52v	G	H	1	P	A		d	aiin
+f52v.11	f52v	G	H	1	P	A		d	aiin
+f52v.11	f52v	G	H	1	P	A	qo	d	aiin
+f52v.12	f52v	G	H	1	P	A	qoe	k	ar
+f52v.14	f52v	G	H	1	P	A	o	d	ar
+f53r.2	f53r	G	H	1	P	A		d	ain
+f53r.4	f53r	G	H	1	P	A	ytcho	d	aiin
+f53r.6	f53r	G	H	1	P	A	ykeo	d	ar
+f53r.6	f53r	G	H	1	P	A		d	al
+f53r.7	f53r	G	H	1	P	A	so	d	ar
+f53r.8	f53r	G	H	1	P	A		d	ar
+f53v.1	f53v	G	H	1	P	A		d	aiin
+f53v.2	f53v	G	H	1	P	A		d	aiin
+f53v.3	f53v	G	H	1	P	A	y	d	aiin
+f53v.4	f53v	G	H	1	P	A		d	ain
+f53v.5	f53v	G	H	1	P	A		d	aiin
+f53v.7	f53v	G	H	1	P	A	to	d	aiin
+f53v.7	f53v	G	H	1	P	A	sho	d	aiin
+f53v.7	f53v	G	H	1	P	A	o	d	aiin
+f53v.9	f53v	G	H	1	P	A	qo	d	al
+f53v.9	f53v	G	H	1	P	A	sho	d	aiin
+f53v.10	f53v	G	H	1	P	A	qo	d	al
+f53v.10	f53v	G	H	1	P	A	sho	d	aiin
+f53v.11	f53v	G	H	1	P	A	chko	d	al
+f53v.13	f53v	G	H	1	P	A	yckho	d	aiin
+f54r.1	f54r	G	H	1	P	A	po	d	aiin
+f54r.1	f54r	G	H	1	P	A	sho	d	al
+f54r.2	f54r	G	H	1	P	A	yto	d	aiin
+f54r.2	f54r	G	H	1	P	A	qockho	d	al
+f54r.5	f54r	G	H	1	P	A	okeo	d	ain
+f54r.8	f54r	G	H	1	P	A		d	ar
+f54r.8	f54r	G	H	1	P	A	shee	k	al
+f54r.9	f54r	G	H	1	P	A		d	aiin
+f54r.11	f54r	G	H	1	P	A		d	aiin
+f54r.12	f54r	G	H	1	P	A	sho	d	al
+f54v.1	f54v	G	H	1	P	A	pcheo	d	ar
+f54v.1	f54v	G	H	1	P	A		d	ar
+f54v.2	f54v	G	H	1	P	A	qo	d	aiin
+f54v.3	f54v	G	H	1	P	A	y	k	ar
+f54v.4	f54v	G	H	1	P	A		d	ar
+f54v.4	f54v	G	H	1	P	A	o	k	aiin
+f54v.5	f54v	G	H	1	P	A	qo	k	ar
+f54v.6	f54v	G	H	1	P	A	qo	d	aiin
+f54v.7	f54v	G	H	1	P	A		d	aiin
+f54v.8	f54v	G	H	1	P	A	qo	k	aiin
+f54v.8	f54v	G	H	1	P	A	o	k	al
+f54v.9	f54v	G	H	1	P	A	y	d	aiin
+f54v.9	f54v	G	H	1	P	A	qo	d	al
+f54v.9	f54v	G	H	1	P	A	o	k	al
+f54v.10	f54v	G	H	1	P	A	c	k	aiin
+f54v.10	f54v	G	H	1	P	A	qo	k	al
+f54v.10	f54v	G	H	1	P	A		d	al
+f54v.13	f54v	G	H	1	P	A	o	k	al
+f54v.16	f54v	G	H	1	P	A		d	aiin
+f54v.16	f54v	G	H	1	P	A	ol	d	aiin
+f55r.1	f55r	G	H	2	P	B	po	d	aiin
+f55r.1	f55r	G	H	2	P	B	o	k	ar
+f55r.2	f55r	G	H	2	P	B	qo	k	ar
+f55r.2	f55r	G	H	2	P	B	o	k	ar
+f55r.2	f55r	G	H	2	P	B	y	k	ar
+f55r.3	f55r	G	H	2	P	B	o	k	ar
+f55r.3	f55r	G	H	2	P	B	qo	k	ar
+f55r.3	f55r	G	H	2	P	B	o	k	aiin
+f55r.4	f55r	G	H	2	P	B		d	aiin
+f55r.4	f55r	G	H	2	P	B		k	aiin
+f55r.4	f55r	G	H	2	P	B	y	k	ar
+f55r.4	f55r	G	H	2	P	B	o	d	aiin
+f55r.5	f55r	G	H	2	P	B	o	k	al
+f55r.6	f55r	G	H	2	P	B		d	aiin
+f55r.7	f55r	G	H	2	P	B	tche	d	ar
+f55r.9	f55r	G	H	2	P	B		d	ain
+f55r.9	f55r	G	H	2	P	B		d	ar
+f55r.9	f55r	G	H	2	P	B		d	al
+f55r.9	f55r	G	H	2	P	B		d	ar
+f55r.9	f55r	G	H	2	P	B		k	aiin
+f55r.10	f55r	G	H	2	P	B	o	k	al
+f55r.10	f55r	G	H	2	P	B	qo	k	ar
+f55r.10	f55r	G	H	2	P	B	o	d	aiin
+f55r.11	f55r	G	H	2	P	B	qo	k	al
+f55r.11	f55r	G	H	2	P	B		d	al
+f55r.12	f55r	G	H	2	P	B		d	aiin
+f55r.12	f55r	G	H	2	P	B	o	k	aiin
+f55r.12	f55r	G	H	2	P	B	qo	k	aiin
+f55r.12	f55r	G	H	2	P	B	o	k	ain
+f55r.13	f55r	G	H	2	P	B	lch	d	al
+f55r.13	f55r	G	H	2	P	B		d	aiin
+f55v.1	f55v	G	H	2	P	B	oe	d	ain
+f55v.1	f55v	G	H	2	P	B	otol	d	aiin
+f55v.3	f55v	G	H	2	P	B	ol 	k	ar
+f55v.4	f55v	G	H	2	P	B	o	k	ar
+f55v.4	f55v	G	H	2	P	B	qo	k	ain
+f55v.5	f55v	G	H	2	P	B	qo	k	aiin
+f55v.5	f55v	G	H	2	P	B	y	k	ain
+f55v.5	f55v	G	H	2	P	B		d	aiin
+f55v.6	f55v	G	H	2	P	B	y	k	aiin
+f55v.6	f55v	G	H	2	P	B		d	aiin
+f55v.8	f55v	G	H	2	P	B	qo	k	aiin
+f55v.8	f55v	G	H	2	P	B	o	k	ar
+f55v.8	f55v	G	H	2	P	B	o	k	ar
+f55v.9	f55v	G	H	2	P	B	o	k	al
+f55v.9	f55v	G	H	2	P	B	o	k	aiin
+f55v.9	f55v	G	H	2	P	B	y	k	ain
+f55v.10	f55v	G	H	2	P	B	o	k	aiin
+f55v.10	f55v	G	H	2	P	B		k	al
+f55v.10	f55v	G	H	2	P	B	y	k	ar
+f55v.11	f55v	G	H	2	P	B	y	k	aiin
+f55v.11	f55v	G	H	2	P	B	o	k	al
+f55v.12	f55v	G	H	2	P	B		d	aiin
+f55v.12	f55v	G	H	2	P	B		d	aiin
+f56r.2	f56r	G	H	1	P	A	sho	k	aiin
+f56r.4	f56r	G	H	1	P	A	o	k	ar
+f56r.5	f56r	G	H	1	P	A		d	aiin
+f56r.6	f56r	G	H	1	P	A		d	aiin
+f56r.7	f56r	G	H	1	P	A		d	al
+f56r.10	f56r	G	H	1	P	A	o	k	aiin
+f56r.11	f56r	G	H	1	P	A		d	aiin
+f56r.19	f56r	G	H	1	P	A		d	aiin
+f56v.2	f56v	G	H	1	P	A		d	aiin
+f56v.3	f56v	G	H	1	P	A		d	aiin
+f56v.3	f56v	G	H	1	P	A		d	al
+f56v.4	f56v	G	H	1	P	A		d	aiin
+f56v.4	f56v	G	H	1	P	A		d	ain
+f56v.9	f56v	G	H	1	P	A		k	aiin
+f56v.13	f56v	G	H	1	P	A		d	aiin
+f56v.15	f56v	G	H	1	P	A		d	aiin
+f56v.16	f56v	G	H	1	P	A		d	aiin
+f57r.1	f57r	H	H	5	P	B	o	d	ain
+f57r.2	f57r	H	H	5	P	B	o	d	aiin
+f57r.5	f57r	H	H	5	P	B		d	aiin
+f57r.6	f57r	H	H	5	P	B	tcheo	d	al
+f57r.6	f57r	H	H	5	P	B	ke	d	aiin
+f57r.8	f57r	H	H	5	P	B		d	al
+f57r.9	f57r	H	H	5	P	B		d	aiin
+f57r.10	f57r	H	H	5	P	B	she	d	aiin
+f58r.1	f58r	H	S	3	P	A		d	al
+f58r.2	f58r	H	S	3	P	A	dsho	d	al
+f58r.2	f58r	H	S	3	P	A	olcho	k	al
+f58r.4	f58r	H	S	3	P	A		d	al
+f58r.7	f58r	H	S	3	P	A		d	al
+f58r.8	f58r	H	S	3	P	A		k	al
+f58r.9	f58r	H	S	3	P	A	yteo	d	aiin
+f58r.9	f58r	H	S	3	P	A		d	aiin
+f58r.10	f58r	H	S	3	P	A	qo	k	aiin
+f58r.12	f58r	H	S	3	P	A	chol	d	al
+f58r.12	f58r	H	S	3	P	A		d	al
+f58r.14	f58r	H	S	3	P	A	che	k	aiin
+f58r.14	f58r	H	S	3	P	A	y	k	al
+f58r.17	f58r	H	S	3	P	A		d	aiin
+f58r.17	f58r	H	S	3	P	A	y	k	al
+f58r.17	f58r	H	S	3	P	A		d	al
+f58r.18	f58r	H	S	3	P	A	o	d	aiin
+f58r.18	f58r	H	S	3	P	A	o	k	al
+f58r.19	f58r	H	S	3	P	A	to	d	al
+f58r.19	f58r	H	S	3	P	A		d	al
+f58r.21	f58r	H	S	3	P	A		d	aiin
+f58r.22	f58r	H	S	3	P	A		d	al
+f58r.24	f58r	H	S	3	P	A	cheoe	k	ar
+f58r.25	f58r	H	S	3	P	A	al	k	ar
+f58r.25	f58r	H	S	3	P	A	al	d	ar
+f58r.26	f58r	H	S	3	P	A	ofa	d	ain
+f58r.26	f58r	H	S	3	P	A	opy	d	aiin
+f58r.28	f58r	H	S	3	P	A	sho	k	ar
+f58r.31	f58r	H	S	3	P	A	o	k	al
+f58r.31	f58r	H	S	3	P	A	e	k	ar
+f58r.31	f58r	H	S	3	P	A	qo	k	al
+f58r.32	f58r	H	S	3	P	A	qo	k	aiin
+f58r.32	f58r	H	S	3	P	A		d	ar
+f58r.33	f58r	H	S	3	P	A	qo	k	ar
+f58r.36	f58r	H	S	3	P	A	s	k	aiin
+f58r.36	f58r	H	S	3	P	A	sho	k	al
+f58r.36	f58r	H	S	3	P	A	shoe	k	ar
+f58r.37	f58r	H	S	3	P	A	ch	k	aiin
+f58r.38	f58r	H	S	3	P	A	y	k	ar
+f58r.38	f58r	H	S	3	P	A	o	k	aiin
+f58r.38	f58r	H	S	3	P	A	ytol	k	al
+f58r.39	f58r	H	S	3	P	A	o	k	ar
+f58r.40	f58r	H	S	3	P	A		k	ar
+f58r.41	f58r	H	S	3	P	A	cho	k	al
+f58r.41	f58r	H	S	3	P	A		d	al
+f58r.41	f58r	H	S	3	P	A	o	k	al
+f58v.1	f58v	H	S	3	P	A	opal	d	aiin
+f58v.3	f58v	H	S	3	P	A	to	d	al
+f58v.4	f58v	H	S	3	P	A	qo	k	al
+f58v.4	f58v	H	S	3	P	A	qo	k	aiin
+f58v.4	f58v	H	S	3	P	A	o	k	ar
+f58v.4	f58v	H	S	3	P	A	o	k	al
+f58v.5	f58v	H	S	3	P	A	o	k	al
+f58v.6	f58v	H	S	3	P	A		d	aiin
+f58v.6	f58v	H	S	3	P	A		d	al
+f58v.6	f58v	H	S	3	P	A	y	k	aiin
+f58v.7	f58v	H	S	3	P	A		d	aiin
+f58v.7	f58v	H	S	3	P	A	qo	k	ar
+f58v.8	f58v	H	S	3	P	A	y	k	aiin
+f58v.9	f58v	H	S	3	P	A	qo	k	aiin
+f58v.10	f58v	H	S	3	P	A	qo	k	aiin
+f58v.10	f58v	H	S	3	P	A	o	k	al
+f58v.11	f58v	H	S	3	P	A	y	k	aiin
+f58v.11	f58v	H	S	3	P	A	cho	d	aiin
+f58v.12	f58v	H	S	3	P	A	che	d	al
+f58v.13	f58v	H	S	3	P	A	o	k	al
+f58v.13	f58v	H	S	3	P	A		k	ar
+f58v.15	f58v	H	S	3	P	A	o	k	al
+f58v.15	f58v	H	S	3	P	A	o	k	al
+f58v.16	f58v	H	S	3	P	A	qo	k	al
+f58v.16	f58v	H	S	3	P	A	tal	d	ar
+f58v.17	f58v	H	S	3	P	A		d	aiin
+f58v.17	f58v	H	S	3	P	A		d	al
+f58v.18	f58v	H	S	3	P	A		d	ar
+f58v.19	f58v	H	S	3	P	A	o	k	ain
+f58v.19	f58v	H	S	3	P	A	cho	k	al
+f58v.19	f58v	H	S	3	P	A		d	ar
+f58v.20	f58v	H	S	3	P	A	o	k	al
+f58v.21	f58v	H	S	3	P	A	o	d	aiin
+f58v.21	f58v	H	S	3	P	A	qo	k	al
+f58v.23	f58v	H	S	3	P	A	qo	k	ar
+f58v.23	f58v	H	S	3	P	A	al	d	aiin
+f58v.23	f58v	H	S	3	P	A		d	al
+f58v.24	f58v	H	S	3	P	A	qo	k	al
+f58v.24	f58v	H	S	3	P	A		d	aiin
+f58v.24	f58v	H	S	3	P	A	qo	k	al
+f58v.25	f58v	H	S	3	P	A	y	k	al
+f58v.26	f58v	H	S	3	P	A	qo	k	al
+f58v.26	f58v	H	S	3	P	A	o	k	al
+f58v.26	f58v	H	S	3	P	A	she	k	ar
+f58v.27	f58v	H	S	3	P	A	qo	k	ar
+f58v.27	f58v	H	S	3	P	A	o	d	aiin
+f58v.27	f58v	H	S	3	P	A	qo	k	ar
+f58v.28	f58v	H	S	3	P	A	o	k	al
+f58v.30	f58v	H	S	3	P	A		d	aiin
+f58v.30	f58v	H	S	3	P	A	qo	k	al
+f58v.30	f58v	H	S	3	P	A	o	k	ain
+f58v.30	f58v	H	S	3	P	A	o	k	ar
+f58v.31	f58v	H	S	3	P	A		k	ar
+f58v.31	f58v	H	S	3	P	A	o	k	al
+f58v.31	f58v	H	S	3	P	A	qo	k	al
+f58v.31	f58v	H	S	3	P	A	qo	k	ain
+f58v.32	f58v	H	S	3	P	A	qo	k	ar
+f58v.32	f58v	H	S	3	P	A	y	k	ar
+f58v.34	f58v	H	S	3	P	A		d	ar
+f58v.35	f58v	H	S	3	P	A		d	aiin
+f58v.35	f58v	H	S	3	P	A	o	k	ain
+f58v.36	f58v	H	S	3	P	A	qo	k	al
+f58v.36	f58v	H	S	3	P	A	o	k	al
+f58v.37	f58v	H	S	3	P	A	o	k	ar
+f58v.38	f58v	H	S	3	P	A	qo	k	ar
+f58v.38	f58v	H	S	3	P	A	o	k	al
+f58v.39	f58v	H	S	3	P	A	qo	k	ain
+f66r.13	f66r	H	T	5	L	B	qo	k	al
+f66r.50	f66r	H	T	5	P	B	p	d	aiin
+f66r.51	f66r	H	T	5	P	B	qokee	d	ar
+f66r.51	f66r	H	T	5	P	B	o	k	al
+f66r.51	f66r	H	T	5	P	B	qo	k	al
+f66r.53	f66r	H	T	5	P	B	qote	d	al
+f66r.53	f66r	H	T	5	P	B		d	ar
+f66r.54	f66r	H	T	5	P	B	qo	k	ar
+f66r.56	f66r	H	T	5	P	B	o	k	aiin
+f66r.56	f66r	H	T	5	P	B	sheo	d	aiin
+f66r.58	f66r	H	T	5	P	B		d	ar
+f66r.60	f66r	H	T	5	P	B	sheo	d	al
+f66r.61	f66r	H	T	5	P	B		d	aiin
+f66r.61	f66r	H	T	5	P	B		d	al
+f66r.61	f66r	H	T	5	P	B	l	k	ar
+f66r.62	f66r	H	T	5	P	B	a	k	ar
+f66r.62	f66r	H	T	5	P	B		d	aiin
+f66r.63	f66r	H	T	5	P	B	sholfor	d	aiin
+f66r.63	f66r	H	T	5	P	B		d	ar
+f66r.65	f66r	H	T	5	P	B	o	k	ar
+f66r.65	f66r	H	T	5	P	B	fch	d	ar
+f66r.66	f66r	H	T	5	P	B		d	al
+f66r.68	f66r	H	T	5	P	B	ol 	d	aiin
+f66r.68	f66r	H	T	5	P	B		d	aiin
+f66r.68	f66r	H	T	5	P	B		d	al
+f66r.71	f66r	H	T	5	P	B		k	al
+f66r.71	f66r	H	T	5	P	B		d	al
+f66r.74	f66r	H	T	5	P	B	y	d	aiin
+f66r.74	f66r	H	T	5	P	B		d	aiin
+f66r.76	f66r	H	T	5	P	B		d	aiin
+f66r.77	f66r	H	T	5	P	B	qo	k	al
+f66r.78	f66r	H	T	5	P	B	lo	d	aiin
+f66r.79	f66r	H	T	5	P	B	l	d	aiin
+f66r.80	f66r	H	T	5	P	B		d	aiin
+f66r.80	f66r	H	T	5	P	B	d	k	ar
+f66r.82	f66r	H	T	5	L	B		d	aiin
+f66v.1	f66v	H	H	5	P	B		d	al
+f66v.2	f66v	H	H	5	P	B	teo	d	al
+f66v.3	f66v	H	H	5	P	B		d	ar
+f66v.4	f66v	H	H	5	P	B		d	aiin
+f66v.4	f66v	H	H	5	P	B		d	al
+f66v.4	f66v	H	H	5	P	B		d	al
+f66v.4	f66v	H	H	5	P	B	che	k	al
+f66v.4	f66v	H	H	5	P	B		d	al
+f66v.5	f66v	H	H	5	P	B	cho	k	al
+f66v.5	f66v	H	H	5	P	B		d	al
+f66v.9	f66v	H	H	5	P	B	chpa	d	ar
+f66v.10	f66v	H	H	5	P	B	o	k	aiin
+f66v.10	f66v	H	H	5	P	B	kal	d	aiin
+f66v.10	f66v	H	H	5	P	B	do	k	al
+f66v.12	f66v	H	H	5	P	B	qe	k	ar
+f66v.12	f66v	H	H	5	P	B		d	al
+f66v.12	f66v	H	H	5	P	B	che	k	al
+f66v.12	f66v	H	H	5	P	B		k	al
+f66v.12	f66v	H	H	5	P	B		k	al
+f66v.12	f66v	H	H	5	P	B		d	ar
+f66v.13	f66v	H	H	5	P	B		d	aiin
+f66v.13	f66v	H	H	5	P	B	dal	k	al
+f66v.13	f66v	H	H	5	P	B	yke	d	aiin
+f66v.13	f66v	H	H	5	P	B	she	d	ar
+f75r.1	f75r	M	B	2	P	B	qo	k	ar
+f75r.2	f75r	M	B	2	P	B		d	ain
+f75r.2	f75r	M	B	2	P	B	chedy	k	ar
+f75r.3	f75r	M	B	2	P	B	qo	k	ain
+f75r.3	f75r	M	B	2	P	B		k	ain
+f75r.3	f75r	M	B	2	P	B	ol	k	ar
+f75r.4	f75r	M	B	2	P	B		k	al
+f75r.5	f75r	M	B	2	P	B		k	ar
+f75r.6	f75r	M	B	2	P	B		d	ar
+f75r.6	f75r	M	B	2	P	B	qo	k	ain
+f75r.7	f75r	M	B	2	P	B	qo	k	ar
+f75r.8	f75r	M	B	2	P	B	qo	k	ain
+f75r.9	f75r	M	B	2	P	B	qo	k	ar
+f75r.10	f75r	M	B	2	P	B	qo	k	ain
+f75r.11	f75r	M	B	2	P	B	qo	k	al
+f75r.11	f75r	M	B	2	P	B	o	k	ar
+f75r.12	f75r	M	B	2	P	B	qo	k	al
+f75r.13	f75r	M	B	2	P	B	qo	k	ain
+f75r.14	f75r	M	B	2	P	B	qo	k	ain
+f75r.14	f75r	M	B	2	P	B	qo	k	ain
+f75r.14	f75r	M	B	2	P	B	qo	k	ain
+f75r.15	f75r	M	B	2	P	B	qo	k	ain
+f75r.16	f75r	M	B	2	P	B	qo	k	ar
+f75r.16	f75r	M	B	2	P	B	sho	k	ain
+f75r.16	f75r	M	B	2	P	B	qo	k	ain
+f75r.17	f75r	M	B	2	P	B	pche	d	ar
+f75r.17	f75r	M	B	2	P	B		d	al
+f75r.19	f75r	M	B	2	P	B	qo	k	ain
+f75r.20	f75r	M	B	2	P	B	y	d	ain
+f75r.20	f75r	M	B	2	P	B	qo	k	ain
+f75r.21	f75r	M	B	2	P	B	oqo	k	ain
+f75r.22	f75r	M	B	2	P	B	o	d	ar
+f75r.22	f75r	M	B	2	P	B	qo	k	ain
+f75r.22	f75r	M	B	2	P	B		k	ar
+f75r.23	f75r	M	B	2	P	B	qo	k	al
+f75r.24	f75r	M	B	2	P	B	qo	k	ain
+f75r.26	f75r	M	B	2	P	B		d	ain
+f75r.26	f75r	M	B	2	P	B		d	ain
+f75r.26	f75r	M	B	2	P	B		d	ar
+f75r.27	f75r	M	B	2	P	B		d	ar
+f75r.29	f75r	M	B	2	P	B		d	ain
+f75r.29	f75r	M	B	2	P	B	ch	k	al
+f75r.29	f75r	M	B	2	P	B	l	k	aiin
+f75r.29	f75r	M	B	2	P	B		d	ain
+f75r.30	f75r	M	B	2	P	B		d	ain
+f75r.30	f75r	M	B	2	P	B	qo	k	ain
+f75r.30	f75r	M	B	2	P	B	qo	k	al
+f75r.30	f75r	M	B	2	P	B		d	ain
+f75r.30	f75r	M	B	2	P	B	o	k	ar
+f75r.31	f75r	M	B	2	P	B	qo	k	ar
+f75r.32	f75r	M	B	2	P	B		d	al
+f75r.32	f75r	M	B	2	P	B	qo	k	ain
+f75r.32	f75r	M	B	2	P	B		d	ar
+f75r.33	f75r	M	B	2	P	B	qo	k	ain
+f75r.34	f75r	M	B	2	P	B	o	k	al
+f75r.34	f75r	M	B	2	P	B		d	ar
+f75r.34	f75r	M	B	2	P	B	o	k	ar
+f75r.34	f75r	M	B	2	P	B	ol 	k	ain
+f75r.35	f75r	M	B	2	P	B	qo	k	ain
+f75r.35	f75r	M	B	2	P	B	qo	k	ain
+f75r.35	f75r	M	B	2	P	B		d	ar
+f75r.35	f75r	M	B	2	P	B		d	ar
+f75r.36	f75r	M	B	2	P	B	o	k	ar
+f75r.40	f75r	M	B	2	P	B		d	ar
+f75r.40	f75r	M	B	2	P	B	qo	k	ain
+f75r.40	f75r	M	B	2	P	B		d	al
+f75r.43	f75r	M	B	2	P	B	che	k	ar
+f75r.43	f75r	M	B	2	P	B	qo	k	ain
+f75r.43	f75r	M	B	2	P	B	ch	k	ar
+f75r.44	f75r	M	B	2	P	B		d	ar
+f75r.45	f75r	M	B	2	P	B	o	k	aiin
+f75r.46	f75r	M	B	2	P	B		d	ain
+f75v.1	f75v	M	B	2	P	B	pche	d	ar
+f75v.1	f75v	M	B	2	P	B		d	ain
+f75v.3	f75v	M	B	2	P	B	qo	k	ain
+f75v.3	f75v	M	B	2	P	B	o	k	al
+f75v.3	f75v	M	B	2	P	B		d	al
+f75v.3	f75v	M	B	2	P	B		d	aiin
+f75v.3	f75v	M	B	2	P	B	l	k	ar
+f75v.5	f75v	M	B	2	P	B		k	ain
+f75v.5	f75v	M	B	2	P	B	qo	k	ain
+f75v.7	f75v	M	B	2	P	B	qo	k	al
+f75v.7	f75v	M	B	2	P	B		d	al
+f75v.10	f75v	M	B	2	P	B		d	ar
+f75v.10	f75v	M	B	2	P	B		d	ar
+f75v.12	f75v	M	B	2	P	B	qo	k	al
+f75v.12	f75v	M	B	2	P	B		d	ar
+f75v.13	f75v	M	B	2	P	B	qo	k	al
+f75v.13	f75v	M	B	2	P	B		d	ain
+f75v.15	f75v	M	B	2	P	B	qo	k	ar
+f75v.15	f75v	M	B	2	P	B	qo	k	ain
+f75v.16	f75v	M	B	2	P	B	qo	k	ain
+f75v.17	f75v	M	B	2	P	B	y	k	ain
+f75v.17	f75v	M	B	2	P	B	qo	k	ain
+f75v.20	f75v	M	B	2	L	B	do	k	al
+f75v.23	f75v	M	B	2	L	B		d	al
+f75v.24	f75v	M	B	2	L	B	dal	k	ar
+f75v.25	f75v	M	B	2	L	B	qo	k	al
+f75v.31	f75v	M	B	2	L	B		d	al
+f75v.34	f75v	M	B	2	L	B	r	k	al
+f75v.38	f75v	M	B	2	P	B	qo	k	al
+f75v.38	f75v	M	B	2	P	B		d	ar
+f75v.38	f75v	M	B	2	P	B	o	k	ain
+f75v.38	f75v	M	B	2	P	B	o	k	ar
+f75v.39	f75v	M	B	2	P	B	ol	k	ain
+f75v.39	f75v	M	B	2	P	B	qo	k	al
+f75v.39	f75v	M	B	2	P	B	qo	k	ar
+f75v.40	f75v	M	B	2	P	B	qo	k	ain
+f75v.40	f75v	M	B	2	P	B		d	al
+f75v.40	f75v	M	B	2	P	B	qo	k	ain
+f75v.41	f75v	M	B	2	P	B	qo	k	ain
+f75v.42	f75v	M	B	2	P	B	qo	k	ain
+f75v.42	f75v	M	B	2	P	B	o	k	aiin
+f75v.43	f75v	M	B	2	P	B	po	k	ain
+f75v.44	f75v	M	B	2	P	B	qo	k	ain
+f75v.45	f75v	M	B	2	P	B	qo	k	ar
+f75v.46	f75v	M	B	2	P	B	qo	k	ain
+f75v.46	f75v	M	B	2	P	B		d	al
+f75v.47	f75v	M	B	2	P	B	qo	k	ain
+f75v.47	f75v	M	B	2	P	B	qo	k	ain
+f75v.47	f75v	M	B	2	P	B		d	ar
+f75v.48	f75v	M	B	2	P	B	qo	k	ar
+f75v.48	f75v	M	B	2	P	B		d	al
+f75v.48	f75v	M	B	2	P	B		d	aiin
+f75v.49	f75v	M	B	2	P	B	o	k	ain
+f76r.2	f76r	M	T	2	P	B		d	ain
+f76r.2	f76r	M	T	2	P	B	o	k	ain
+f76r.5	f76r	M	T	2	P	B	qo	k	al
+f76r.6	f76r	M	T	2	P	B	che	d	ain
+f76r.6	f76r	M	T	2	P	B		d	ar
+f76r.8	f76r	M	T	2	P	B	okee	d	al
+f76r.8	f76r	M	T	2	P	B		d	ar
+f76r.8	f76r	M	T	2	P	B	che	k	ain
+f76r.9	f76r	M	T	2	P	B	l	k	ar
+f76r.9	f76r	M	T	2	P	B	l	k	ain
+f76r.9	f76r	M	T	2	P	B		d	ar
+f76r.11	f76r	M	T	2	P	B	che	k	ain
+f76r.11	f76r	M	T	2	P	B		d	ain
+f76r.12	f76r	M	T	2	P	B		d	ain
+f76r.13	f76r	M	T	2	P	B	o	k	al
+f76r.13	f76r	M	T	2	P	B	o	k	aiin
+f76r.13	f76r	M	T	2	P	B		d	al
+f76r.13	f76r	M	T	2	P	B		k	al
+f76r.16	f76r	M	T	2	P	B		k	ain
+f76r.17	f76r	M	T	2	P	B	l	k	ain
+f76r.17	f76r	M	T	2	P	B	o	k	ain
+f76r.19	f76r	M	T	2	P	B	qo	k	ar
+f76r.20	f76r	M	T	2	P	B	o	k	ar
+f76r.21	f76r	M	T	2	P	B		d	ar
+f76r.23	f76r	M	T	2	P	B	qo	k	ain
+f76r.24	f76r	M	T	2	P	B		d	ain
+f76r.26	f76r	M	T	2	P	B	she	d	al
+f76r.26	f76r	M	T	2	P	B	qo	k	aiin
+f76r.26	f76r	M	T	2	P	B	o	k	ain
+f76r.28	f76r	M	T	2	P	B	cho	d	aiin
+f76r.28	f76r	M	T	2	P	B	qo	k	aiin
+f76r.28	f76r	M	T	2	P	B		d	al
+f76r.28	f76r	M	T	2	P	B		d	al
+f76r.29	f76r	M	T	2	P	B	qo	k	ar
+f76r.29	f76r	M	T	2	P	B	qo	k	ar
+f76r.29	f76r	M	T	2	P	B	qo	k	ain
+f76r.29	f76r	M	T	2	P	B		d	ar
+f76r.29	f76r	M	T	2	P	B	o	k	ar
+f76r.29	f76r	M	T	2	P	B	o	k	ain
+f76r.30	f76r	M	T	2	P	B	qo	k	ain
+f76r.32	f76r	M	T	2	P	B	o	k	aiin
+f76r.32	f76r	M	T	2	P	B		d	ain
+f76r.32	f76r	M	T	2	P	B	qo	k	aiin
+f76r.33	f76r	M	T	2	P	B		k	al
+f76r.33	f76r	M	T	2	P	B		d	ar
+f76r.34	f76r	M	T	2	P	B	qool	k	al
+f76r.35	f76r	M	T	2	P	B	qo	k	al
+f76r.38	f76r	M	T	2	P	B	qo	k	al
+f76r.40	f76r	M	T	2	P	B		d	ain
+f76r.40	f76r	M	T	2	P	B	qoke	d	ar
+f76r.41	f76r	M	T	2	P	B	qo	k	al
+f76r.41	f76r	M	T	2	P	B		d	ain
+f76r.42	f76r	M	T	2	P	B		d	ain
+f76r.42	f76r	M	T	2	P	B		d	aiin
+f76r.43	f76r	M	T	2	P	B	qo	k	ar
+f76r.44	f76r	M	T	2	P	B	y	k	ar
+f76r.44	f76r	M	T	2	P	B	l	k	aiin
+f76r.44	f76r	M	T	2	P	B	o	k	ar
+f76r.45	f76r	M	T	2	P	B	o	k	ain
+f76r.45	f76r	M	T	2	P	B	qo	k	aiin
+f76r.46	f76r	M	T	2	P	B		d	ain
+f76r.46	f76r	M	T	2	P	B	o	k	ar
+f76r.47	f76r	M	T	2	P	B		d	ain
+f76r.47	f76r	M	T	2	P	B	olch	d	ar
+f76r.48	f76r	M	T	2	P	B	o	k	ain
+f76r.48	f76r	M	T	2	P	B	qo	k	al
+f76r.49	f76r	M	T	2	P	B		k	ar
+f76r.49	f76r	M	T	2	P	B	l	k	ar
+f76r.50	f76r	M	T	2	P	B	qo	k	aiin
+f76r.51	f76r	M	T	2	P	B		d	ar
+f76r.52	f76r	M	T	2	P	B	o	k	ar
+f76r.53	f76r	M	T	2	P	B	o	k	al
+f76r.54	f76r	M	T	2	P	B		d	al
+f76r.54	f76r	M	T	2	P	B	oke	d	al
+f76r.55	f76r	M	T	2	P	B	l	d	aiin
+f76r.56	f76r	M	T	2	P	B	qo	k	aiin
+f76v.1	f76v	M	B	2	P	B	qofch	d	al
+f76v.3	f76v	M	B	2	P	B	che	d	aiin
+f76v.3	f76v	M	B	2	P	B	o	k	al
+f76v.4	f76v	M	B	2	P	B		d	aiin
+f76v.5	f76v	M	B	2	P	B	o	k	ain
+f76v.7	f76v	M	B	2	P	B	o	k	aiin
+f76v.7	f76v	M	B	2	P	B	oke	d	ar
+f76v.10	f76v	M	B	2	P	B	she	d	al
+f76v.10	f76v	M	B	2	P	B		d	aiin
+f76v.11	f76v	M	B	2	P	B		d	aiin
+f76v.15	f76v	M	B	2	P	B	che	d	al
+f76v.16	f76v	M	B	2	P	B	polsh	d	al
+f76v.16	f76v	M	B	2	P	B	opshe	d	al
+f76v.16	f76v	M	B	2	P	B	fsche	d	al
+f76v.17	f76v	M	B	2	P	B	sho	k	aiin
+f76v.18	f76v	M	B	2	P	B		d	aiin
+f76v.21	f76v	M	B	2	P	B	ch	d	ar
+f76v.24	f76v	M	B	2	P	B		d	al
+f76v.25	f76v	M	B	2	P	B		d	al
+f76v.26	f76v	M	B	2	P	B	qo	k	aiin
+f76v.26	f76v	M	B	2	P	B		d	aiin
+f76v.27	f76v	M	B	2	P	B		d	aiin
+f76v.29	f76v	M	B	2	P	B	o	k	aiin
+f76v.30	f76v	M	B	2	P	B	ch	k	aiin
+f76v.31	f76v	M	B	2	P	B	o	k	aiin
+f76v.32	f76v	M	B	2	P	B	qo	k	aiin
+f76v.34	f76v	M	B	2	P	B	sa	k	aiin
+f76v.36	f76v	M	B	2	P	B		d	aiin
+f76v.38	f76v	M	B	2	P	B	qo	k	ain
+f76v.39	f76v	M	B	2	P	B	qo	k	aiin
+f76v.40	f76v	M	B	2	P	B		d	aiin
+f76v.40	f76v	M	B	2	P	B	qo	k	aiin
+f77r.1	f77r	M	B	2	L	B	darch	d	ar
+f77r.10	f77r	M	B	2	P	B	qo	k	ain
+f77r.11	f77r	M	B	2	P	B	qo	k	aiin
+f77r.12	f77r	M	B	2	P	B	che	d	aiin
+f77r.12	f77r	M	B	2	P	B	she	d	aiin
+f77r.14	f77r	M	B	2	P	B	qo	k	aiin
+f77r.15	f77r	M	B	2	P	B	qo	k	aiin
+f77r.16	f77r	M	B	2	P	B	qo	k	aiin
+f77r.18	f77r	M	B	2	P	B		d	aiin
+f77r.19	f77r	M	B	2	P	B	qo	k	ar
+f77r.20	f77r	M	B	2	P	B	qo	k	ain
+f77r.21	f77r	M	B	2	P	B	che	d	aiin
+f77r.22	f77r	M	B	2	P	B	che	d	aiin
+f77r.23	f77r	M	B	2	P	B	qo	k	aiin
+f77r.24	f77r	M	B	2	P	B		d	aiin
+f77r.25	f77r	M	B	2	P	B	qo	k	ar
+f77r.25	f77r	M	B	2	P	B	qo	k	al
+f77r.25	f77r	M	B	2	P	B	she	d	ar
+f77r.25	f77r	M	B	2	P	B		d	al
+f77r.26	f77r	M	B	2	P	B	qo	k	aiin
+f77r.27	f77r	M	B	2	P	B	qo	k	ain
+f77r.27	f77r	M	B	2	P	B	o	k	aiin
+f77r.28	f77r	M	B	2	P	B	qo	k	ain
+f77r.30	f77r	M	B	2	P	B	qo	k	aiin
+f77r.30	f77r	M	B	2	P	B	qol	k	ain
+f77r.31	f77r	M	B	2	P	B	qo	k	ain
+f77r.33	f77r	M	B	2	P	B		d	aiin
+f77r.34	f77r	M	B	2	P	B	qo	k	aiin
+f77r.34	f77r	M	B	2	P	B	qo	k	aiin
+f77r.34	f77r	M	B	2	P	B	qo	k	aiin
+f77r.35	f77r	M	B	2	P	B	o	k	aiin
+f77r.35	f77r	M	B	2	P	B	qo	k	ain
+f77r.35	f77r	M	B	2	P	B	qo	k	aiin
+f77r.35	f77r	M	B	2	P	B	che	d	aiin
+f77r.37	f77r	M	B	2	P	B	qo	k	ain
+f77r.38	f77r	M	B	2	P	B	qo	k	aiin
+f77r.39	f77r	M	B	2	P	B	qy	k	aiin
+f77r.40	f77r	M	B	2	P	B	o	k	aiin
+f77r.41	f77r	M	B	2	P	B		d	aiin
+f77r.45	f77r	M	B	2	P	B	qo	k	aiin
+f77r.45	f77r	M	B	2	P	B		d	al
+f77r.46	f77r	M	B	2	P	B		d	aiin
+f77r.46	f77r	M	B	2	P	B		d	aiin
+f77r.47	f77r	M	B	2	P	B		d	al
+f77r.48	f77r	M	B	2	P	B	so	d	ar
+f77v.1	f77v	M	B	2	L	B	o	k	ain
+f77v.1	f77v	M	B	2	L	B		k	al
+f77v.3	f77v	M	B	2	L	B	olkee	d	al
+f77v.6	f77v	M	B	2	P	B	o	d	al
+f77v.6	f77v	M	B	2	P	B		d	ar
+f77v.6	f77v	M	B	2	P	B		d	al
+f77v.7	f77v	M	B	2	P	B	sh	d	al
+f77v.10	f77v	M	B	2	P	B	tche	d	ar
+f77v.10	f77v	M	B	2	P	B	qo	k	al
+f77v.11	f77v	M	B	2	P	B	dshee	d	al
+f77v.11	f77v	M	B	2	P	B	qo	k	al
+f77v.11	f77v	M	B	2	P	B		d	al
+f77v.11	f77v	M	B	2	P	B		d	al
+f77v.12	f77v	M	B	2	P	B	she	d	al
+f77v.12	f77v	M	B	2	P	B	o	k	al
+f77v.12	f77v	M	B	2	P	B	qo	k	al
+f77v.13	f77v	M	B	2	P	B		d	ar
+f77v.13	f77v	M	B	2	P	B	qo	k	al
+f77v.13	f77v	M	B	2	P	B		d	al
+f77v.14	f77v	M	B	2	P	B	darchee	d	al
+f77v.15	f77v	M	B	2	P	B		k	aiin
+f77v.16	f77v	M	B	2	P	B	te	d	al
+f77v.16	f77v	M	B	2	P	B		d	aiin
+f77v.16	f77v	M	B	2	P	B	o	k	aiin
+f77v.16	f77v	M	B	2	P	B	qo	k	ain
+f77v.17	f77v	M	B	2	P	B		d	aiin
+f77v.18	f77v	M	B	2	P	B	qo	k	aiin
+f77v.18	f77v	M	B	2	P	B	qo	k	al
+f77v.18	f77v	M	B	2	P	B		d	al
+f77v.19	f77v	M	B	2	P	B	qo	k	aiin
+f77v.20	f77v	M	B	2	P	B		d	aiin
+f77v.20	f77v	M	B	2	P	B	qo	k	al
+f77v.21	f77v	M	B	2	P	B	qo	k	al
+f77v.22	f77v	M	B	2	P	B	oqo	k	ain
+f77v.22	f77v	M	B	2	P	B	ol	k	aiin
+f77v.22	f77v	M	B	2	P	B	qo	k	al
+f77v.22	f77v	M	B	2	P	B		d	ar
+f77v.23	f77v	M	B	2	P	B	qo	k	al
+f77v.23	f77v	M	B	2	P	B	ol 	d	al
+f77v.24	f77v	M	B	2	P	B		d	aiin
+f77v.24	f77v	M	B	2	P	B		d	aiin
+f77v.25	f77v	M	B	2	P	B	qo	k	aiin
+f77v.25	f77v	M	B	2	P	B		d	al
+f77v.27	f77v	M	B	2	P	B	qo	k	ain
+f77v.27	f77v	M	B	2	P	B	che	d	al
+f77v.27	f77v	M	B	2	P	B	qo	k	ain
+f77v.29	f77v	M	B	2	P	B		d	al
+f77v.30	f77v	M	B	2	P	B	qo	k	aiin
+f77v.30	f77v	M	B	2	P	B		d	al
+f77v.30	f77v	M	B	2	P	B		d	aiin
+f77v.31	f77v	M	B	2	P	B	qo	k	aiin
+f77v.32	f77v	M	B	2	P	B	qo	k	aiin
+f77v.32	f77v	M	B	2	P	B	qo	k	al
+f77v.33	f77v	M	B	2	P	B	qo	k	aiin
+f77v.33	f77v	M	B	2	P	B	qo	k	al
+f77v.33	f77v	M	B	2	P	B		d	ar
+f77v.33	f77v	M	B	2	P	B		d	al
+f77v.35	f77v	M	B	2	P	B	qo	k	ain
+f77v.35	f77v	M	B	2	P	B	qo	k	ain
+f77v.35	f77v	M	B	2	P	B	qo	k	al
+f77v.36	f77v	M	B	2	P	B	qo	k	al
+f77v.37	f77v	M	B	2	P	B	qo	k	ain
+f77v.37	f77v	M	B	2	P	B		d	aiin
+f77v.38	f77v	M	B	2	P	B	tol	d	al
+f77v.38	f77v	M	B	2	P	B	qo	k	ain
+f77v.39	f77v	M	B	2	P	B	qo	k	al
+f77v.39	f77v	M	B	2	P	B	qo	k	al
+f77v.39	f77v	M	B	2	P	B		d	ar
+f77v.40	f77v	M	B	2	P	B	qo	k	aiin
+f77v.41	f77v	M	B	2	P	B	l	k	aiin
+f77v.41	f77v	M	B	2	P	B	qo	k	al
+f77v.41	f77v	M	B	2	P	B		d	ar
+f77v.41	f77v	M	B	2	P	B	ch	d	ain
+f77v.42	f77v	M	B	2	P	B	qo	k	al
+f77v.42	f77v	M	B	2	P	B	cheol	k	aiin
+f78r.5	f78r	M	B	2	P	B	qo	k	ain
+f78r.6	f78r	M	B	2	P	B	qoke	d	ar
+f78r.7	f78r	M	B	2	P	B	qo	k	al
+f78r.7	f78r	M	B	2	P	B		d	al
+f78r.8	f78r	M	B	2	P	B	o	k	ar
+f78r.9	f78r	M	B	2	P	B	qo	k	ain
+f78r.13	f78r	M	B	2	P	B	qo	k	ain
+f78r.15	f78r	M	B	2	P	B		d	al
+f78r.15	f78r	M	B	2	P	B	ol	k	ain
+f78r.16	f78r	M	B	2	P	B	o	k	ain
+f78r.17	f78r	M	B	2	P	B		k	ar
+f78r.18	f78r	M	B	2	P	B	qo	k	ain
+f78r.18	f78r	M	B	2	P	B		d	ar
+f78r.18	f78r	M	B	2	P	B	o	k	ain
+f78r.19	f78r	M	B	2	P	B	qo	k	ain
+f78r.21	f78r	M	B	2	P	B	qo	k	ain
+f78r.22	f78r	M	B	2	P	B	qo	k	ain
+f78r.22	f78r	M	B	2	P	B		d	aiin
+f78r.26	f78r	M	B	2	P	B	qee	d	ar
+f78r.27	f78r	M	B	2	P	B		d	aiin
+f78r.29	f78r	M	B	2	P	B		d	ain
+f78r.29	f78r	M	B	2	P	B		d	ain
+f78r.30	f78r	M	B	2	P	B		d	aiin
+f78r.30	f78r	M	B	2	P	B	ol	k	ain
+f78r.30	f78r	M	B	2	P	B		d	al
+f78r.30	f78r	M	B	2	P	B	olol	d	al
+f78r.32	f78r	M	B	2	P	B	qo	k	ain
+f78r.32	f78r	M	B	2	P	B	l	k	ain
+f78r.33	f78r	M	B	2	P	B		d	aiin
+f78r.33	f78r	M	B	2	P	B	o	k	al
+f78r.34	f78r	M	B	2	P	B		d	ar
+f78r.34	f78r	M	B	2	P	B	o	k	aiin
+f78r.35	f78r	M	B	2	P	B	qo	k	ain
+f78r.35	f78r	M	B	2	P	B		d	aiin
+f78r.35	f78r	M	B	2	P	B		d	aiin
+f78r.39	f78r	M	B	2	P	B	qo	k	aiin
+f78r.40	f78r	M	B	2	P	B	qo	k	aiin
+f78r.41	f78r	M	B	2	P	B	y	k	ain
+f78r.41	f78r	M	B	2	P	B	ch	d	ar
+f78r.41	f78r	M	B	2	P	B	qo	k	ain
+f78r.42	f78r	M	B	2	P	B		d	ain
+f78r.43	f78r	M	B	2	P	B	qo	k	aiin
+f78r.44	f78r	M	B	2	L	B		d	ar
+f78v.2	f78v	M	B	2	P	B		d	al
+f78v.2	f78v	M	B	2	P	B		d	al
+f78v.2	f78v	M	B	2	P	B		d	al
+f78v.4	f78v	M	B	2	P	B	olkedy	k	ain
+f78v.5	f78v	M	B	2	P	B	ol	k	ain
+f78v.5	f78v	M	B	2	P	B		d	ar
+f78v.5	f78v	M	B	2	P	B	o	k	al
+f78v.5	f78v	M	B	2	P	B		d	al
+f78v.6	f78v	M	B	2	P	B	qo	k	ain
+f78v.8	f78v	M	B	2	P	B	qo	k	ain
+f78v.8	f78v	M	B	2	P	B		d	ar
+f78v.8	f78v	M	B	2	P	B		d	ain
+f78v.11	f78v	M	B	2	P	B	y	k	al
+f78v.11	f78v	M	B	2	P	B	qo	k	ain
+f78v.11	f78v	M	B	2	P	B		d	aiin
+f78v.12	f78v	M	B	2	P	B	qo	k	aiin
+f78v.12	f78v	M	B	2	P	B	qo	k	al
+f78v.14	f78v	M	B	2	P	B	qo	k	ain
+f78v.14	f78v	M	B	2	P	B		d	al
+f78v.16	f78v	M	B	2	P	B		d	aiin
+f78v.17	f78v	M	B	2	P	B	ol	k	al
+f78v.18	f78v	M	B	2	P	B		d	al
+f78v.19	f78v	M	B	2	P	B	che	d	ar
+f78v.20	f78v	M	B	2	P	B	qo	k	ain
+f78v.21	f78v	M	B	2	P	B	qo	k	ar
+f78v.22	f78v	M	B	2	P	B	o	k	al
+f78v.26	f78v	M	B	2	P	B	qo	k	aiin
+f78v.27	f78v	M	B	2	P	B		k	ar
+f78v.27	f78v	M	B	2	P	B	ol	k	aiin
+f78v.28	f78v	M	B	2	P	B	ol	k	ain
+f78v.28	f78v	M	B	2	P	B	o	k	ar
+f78v.30	f78v	M	B	2	P	B	o	k	al
+f78v.30	f78v	M	B	2	P	B	qo	k	ar
+f78v.31	f78v	M	B	2	P	B	shol	k	al
+f78v.32	f78v	M	B	2	P	B	qo	k	ar
+f79r.4	f79r	M	B	2	P	B		d	ar
+f79r.5	f79r	M	B	2	P	B	qo	k	al
+f79r.6	f79r	M	B	2	P	B	o	k	ar
+f79r.7	f79r	M	B	2	P	B	qo	k	ar
+f79r.7	f79r	M	B	2	P	B	qo	k	ain
+f79r.7	f79r	M	B	2	P	B	qo	k	ar
+f79r.8	f79r	M	B	2	P	B	qo	k	al
+f79r.8	f79r	M	B	2	P	B	qo	k	al
+f79r.9	f79r	M	B	2	P	B	qo	k	ar
+f79r.9	f79r	M	B	2	P	B	qo	k	al
+f79r.10	f79r	M	B	2	P	B	qo	k	ain
+f79r.12	f79r	M	B	2	P	B	l	d	ain
+f79r.14	f79r	M	B	2	P	B	qo	k	ain
+f79r.14	f79r	M	B	2	P	B		d	ain
+f79r.15	f79r	M	B	2	P	B	qo	k	al
+f79r.16	f79r	M	B	2	P	B	qo	k	ain
+f79r.17	f79r	M	B	2	P	B	qo	k	aiin
+f79r.18	f79r	M	B	2	P	B	qo	k	aiin
+f79r.18	f79r	M	B	2	P	B	qo	k	ain
+f79r.19	f79r	M	B	2	P	B	qo	k	ain
+f79r.20	f79r	M	B	2	P	B	che	d	ar
+f79r.22	f79r	M	B	2	P	B		d	al
+f79r.23	f79r	M	B	2	P	B	l	k	ain
+f79r.24	f79r	M	B	2	P	B	o	k	ain
+f79r.25	f79r	M	B	2	P	B	qo	k	ar
+f79r.27	f79r	M	B	2	P	B	ol	k	aiin
+f79r.28	f79r	M	B	2	P	B	qo	k	ain
+f79r.28	f79r	M	B	2	P	B		d	ain
+f79r.29	f79r	M	B	2	P	B	qo	k	al
+f79r.32	f79r	M	B	2	P	B	o	k	aiin
+f79r.32	f79r	M	B	2	P	B		d	aiin
+f79r.33	f79r	M	B	2	P	B		d	aiin
+f79r.37	f79r	M	B	2	P	B		d	ain
+f79r.39	f79r	M	B	2	P	B	ol	k	al
+f79r.40	f79r	M	B	2	P	B	o	k	aiin
+f79r.41	f79r	M	B	2	P	B	qo	k	ain
+f79r.41	f79r	M	B	2	P	B	ch	k	ain
+f79r.42	f79r	M	B	2	P	B	o	k	ain
+f79r.43	f79r	M	B	2	P	B	qo	k	ain
+f79r.43	f79r	M	B	2	P	B		d	aiin
+f79r.44	f79r	M	B	2	P	B		d	ar
+f79v.2	f79v	M	B	2	P	B	qo	k	ain
+f79v.3	f79v	M	B	2	P	B	qo	k	ain
+f79v.6	f79v	M	B	2	P	B	qo	k	ain
+f79v.6	f79v	M	B	2	P	B		d	ar
+f79v.7	f79v	M	B	2	P	B	qo	k	ain
+f79v.10	f79v	M	B	2	P	B	qo	k	aiin
+f79v.11	f79v	M	B	2	P	B	qo	k	ain
+f79v.13	f79v	M	B	2	P	B		d	ain
+f79v.13	f79v	M	B	2	P	B	qo	k	ain
+f79v.15	f79v	M	B	2	P	B	qo	k	ain
+f79v.15	f79v	M	B	2	P	B	cheo	k	ain
+f79v.15	f79v	M	B	2	P	B	qo	k	ain
+f79v.16	f79v	M	B	2	P	B	o	k	aiin
+f79v.17	f79v	M	B	2	P	B	ol 	d	ar
+f79v.17	f79v	M	B	2	P	B	qo	k	aiin
+f79v.18	f79v	M	B	2	P	B	qo	k	ain
+f79v.19	f79v	M	B	2	P	B		d	ar
+f79v.19	f79v	M	B	2	P	B	ol	k	ain
+f79v.20	f79v	M	B	2	P	B	o	k	ain
+f79v.21	f79v	M	B	2	P	B	qo	k	al
+f79v.21	f79v	M	B	2	P	B		d	ain
+f79v.23	f79v	M	B	2	P	B	o	k	ar
+f79v.23	f79v	M	B	2	P	B	o	k	aiin
+f79v.25	f79v	M	B	2	P	B	ol	k	ain
+f79v.26	f79v	M	B	2	P	B	o	k	aiin
+f79v.26	f79v	M	B	2	P	B	dy	k	aiin
+f79v.27	f79v	M	B	2	P	B		k	ar
+f79v.27	f79v	M	B	2	P	B	a	k	ain
+f79v.28	f79v	M	B	2	P	B	qo	k	ain
+f79v.29	f79v	M	B	2	P	B		d	ain
+f79v.29	f79v	M	B	2	P	B		d	ain
+f79v.30	f79v	M	B	2	P	B	qo	k	ain
+f79v.30	f79v	M	B	2	P	B	o	k	ar
+f79v.30	f79v	M	B	2	P	B	s	k	ain
+f79v.31	f79v	M	B	2	P	B	qo	k	ar
+f79v.33	f79v	M	B	2	P	B	o	k	ar
+f79v.35	f79v	M	B	2	P	B		k	ain
+f79v.35	f79v	M	B	2	P	B		d	ain
+f79v.37	f79v	M	B	2	P	B		k	ain
+f79v.37	f79v	M	B	2	P	B	qo	k	al
+f79v.38	f79v	M	B	2	P	B	o	k	ain
+f79v.40	f79v	M	B	2	P	B	o	k	ain
+f79v.40	f79v	M	B	2	P	B	qo	k	ar
+f79v.41	f79v	M	B	2	P	B	o	k	ain
+f79v.42	f79v	M	B	2	P	B	qo	k	ain
+f80r.9	f80r	M	B	2	L	B	o	k	ar
+f80r.12	f80r	M	B	2	P	B	qo	k	ain
+f80r.12	f80r	M	B	2	P	B	qo	k	ain
+f80r.12	f80r	M	B	2	P	B	o	k	al
+f80r.13	f80r	M	B	2	P	B	qo	k	al
+f80r.13	f80r	M	B	2	P	B	qo	k	al
+f80r.13	f80r	M	B	2	P	B	qo	k	aiin
+f80r.13	f80r	M	B	2	P	B	qo	k	ar
+f80r.13	f80r	M	B	2	P	B	qo	k	ain
+f80r.14	f80r	M	B	2	P	B	sol	k	ain
+f80r.14	f80r	M	B	2	P	B	qo	k	ain
+f80r.15	f80r	M	B	2	P	B	qo	k	ain
+f80r.16	f80r	M	B	2	P	B	qo	k	ar
+f80r.16	f80r	M	B	2	P	B	qo	k	ain
+f80r.16	f80r	M	B	2	P	B	ch	k	ain
+f80r.17	f80r	M	B	2	P	B	qo	k	ar
+f80r.17	f80r	M	B	2	P	B	ol	k	ar
+f80r.17	f80r	M	B	2	P	B	o	k	ain
+f80r.17	f80r	M	B	2	P	B	qo	k	al
+f80r.18	f80r	M	B	2	P	B	qo	k	ain
+f80r.18	f80r	M	B	2	P	B	qo	k	ar
+f80r.18	f80r	M	B	2	P	B	qo	k	ain
+f80r.19	f80r	M	B	2	P	B	qo	k	al
+f80r.19	f80r	M	B	2	P	B	qo	k	ain
+f80r.19	f80r	M	B	2	P	B	o	k	ain
+f80r.20	f80r	M	B	2	P	B	qo	k	ain
+f80r.22	f80r	M	B	2	P	B	qo	k	al
+f80r.22	f80r	M	B	2	P	B	ol	k	ain
+f80r.23	f80r	M	B	2	P	B		k	aiin
+f80r.24	f80r	M	B	2	P	B	ol 	d	ain
+f80r.25	f80r	M	B	2	P	B		d	ar
+f80r.25	f80r	M	B	2	P	B	o	k	ain
+f80r.26	f80r	M	B	2	P	B		d	ar
+f80r.26	f80r	M	B	2	P	B	qo	k	aiin
+f80r.27	f80r	M	B	2	P	B	ol	k	aiin
+f80r.27	f80r	M	B	2	P	B	ol	k	ain
+f80r.28	f80r	M	B	2	P	B	pcheol	k	al
+f80r.28	f80r	M	B	2	P	B		d	al
+f80r.28	f80r	M	B	2	P	B	qo	k	al
+f80r.29	f80r	M	B	2	P	B	qo	k	ain
+f80r.29	f80r	M	B	2	P	B	qo	k	al
+f80r.29	f80r	M	B	2	P	B		d	ar
+f80r.30	f80r	M	B	2	P	B	qo	k	al
+f80r.30	f80r	M	B	2	P	B	qo	k	ain
+f80r.30	f80r	M	B	2	P	B	o	k	aiin
+f80r.31	f80r	M	B	2	P	B	qo	k	al
+f80r.32	f80r	M	B	2	P	B	chey	k	ain
+f80r.32	f80r	M	B	2	P	B	qo	k	ain
+f80r.32	f80r	M	B	2	P	B	o	k	ain
+f80r.33	f80r	M	B	2	P	B	l	k	ar
+f80r.33	f80r	M	B	2	P	B	o	k	ain
+f80r.34	f80r	M	B	2	P	B	qo	k	ar
+f80r.35	f80r	M	B	2	P	B	qo	k	ain
+f80r.35	f80r	M	B	2	P	B	qo	k	ain
+f80r.36	f80r	M	B	2	P	B	qo	k	ain
+f80r.36	f80r	M	B	2	P	B	she	k	aiin
+f80r.36	f80r	M	B	2	P	B	qo	k	ain
+f80r.37	f80r	M	B	2	P	B	qo	k	aiin
+f80r.38	f80r	M	B	2	P	B	qo	k	ain
+f80r.38	f80r	M	B	2	P	B	qo	k	ain
+f80r.41	f80r	M	B	2	P	B	tol	k	ain
+f80r.41	f80r	M	B	2	P	B	qo	k	ar
+f80r.42	f80r	M	B	2	P	B	qo	k	ain
+f80r.42	f80r	M	B	2	P	B	qo	k	ain
+f80r.42	f80r	M	B	2	P	B	qo	k	ain
+f80r.43	f80r	M	B	2	P	B	qo	k	ar
+f80r.43	f80r	M	B	2	P	B	o	k	ain
+f80r.44	f80r	M	B	2	P	B	qo	k	ain
+f80r.44	f80r	M	B	2	P	B	qokol	k	ain
+f80r.44	f80r	M	B	2	P	B	qo	k	ain
+f80r.45	f80r	M	B	2	P	B	o	k	ain
+f80r.46	f80r	M	B	2	P	B	qo	k	ain
+f80r.46	f80r	M	B	2	P	B	ol	k	ain
+f80r.46	f80r	M	B	2	P	B	qo	k	ain
+f80r.47	f80r	M	B	2	P	B	o	k	ain
+f80r.47	f80r	M	B	2	P	B	o	k	aiin
+f80r.47	f80r	M	B	2	P	B		k	aiin
+f80r.47	f80r	M	B	2	P	B	qo	k	al
+f80r.48	f80r	M	B	2	P	B	qo	k	aiin
+f80r.49	f80r	M	B	2	P	B	o	k	aiin
+f80r.50	f80r	M	B	2	P	B	l	k	aiin
+f80r.51	f80r	M	B	2	P	B		d	aiin
+f80r.51	f80r	M	B	2	P	B	l	k	ain
+f80r.52	f80r	M	B	2	P	B	l	k	aiin
+f80r.52	f80r	M	B	2	P	B		d	aiin
+f80r.52	f80r	M	B	2	P	B		k	ain
+f80r.53	f80r	M	B	2	P	B	qo	k	al
+f80v.2	f80v	M	B	2	P	B	ol	k	ain
+f80v.2	f80v	M	B	2	P	B		d	aiin
+f80v.3	f80v	M	B	2	P	B	qo	k	aiin
+f80v.4	f80v	M	B	2	P	B	qo	k	ar
+f80v.4	f80v	M	B	2	P	B	qo	k	ain
+f80v.5	f80v	M	B	2	P	B	qo	k	aiin
+f80v.6	f80v	M	B	2	P	B		k	ain
+f80v.6	f80v	M	B	2	P	B	qo	k	aiin
+f80v.8	f80v	M	B	2	P	B	qo	k	aiin
+f80v.8	f80v	M	B	2	P	B	qo	k	ain
+f80v.9	f80v	M	B	2	P	B	tal	d	ain
+f80v.9	f80v	M	B	2	P	B	qo	k	al
+f80v.9	f80v	M	B	2	P	B	qo	k	al
+f80v.10	f80v	M	B	2	P	B	qo	k	aiin
+f80v.10	f80v	M	B	2	P	B	qo	k	al
+f80v.11	f80v	M	B	2	P	B	qo	k	ar
+f80v.12	f80v	M	B	2	P	B		k	ain
+f80v.12	f80v	M	B	2	P	B	qo	k	ain
+f80v.12	f80v	M	B	2	P	B	ol	k	ain
+f80v.14	f80v	M	B	2	P	B	qo	k	ain
+f80v.15	f80v	M	B	2	P	B		d	ain
+f80v.15	f80v	M	B	2	P	B	ol 	d	al
+f80v.16	f80v	M	B	2	P	B	qo	k	ain
+f80v.17	f80v	M	B	2	P	B	qo	k	aiin
+f80v.17	f80v	M	B	2	P	B	qo	k	al
+f80v.17	f80v	M	B	2	P	B	qotlol	k	al
+f80v.18	f80v	M	B	2	P	B	o	k	aiin
+f80v.18	f80v	M	B	2	P	B	o	k	ain
+f80v.20	f80v	M	B	2	P	B		d	aiin
+f80v.20	f80v	M	B	2	P	B	qo	k	aiin
+f80v.20	f80v	M	B	2	P	B	o	k	aiin
+f80v.21	f80v	M	B	2	P	B		k	ain
+f80v.21	f80v	M	B	2	P	B	o	k	al
+f80v.21	f80v	M	B	2	P	B	qo	k	al
+f80v.21	f80v	M	B	2	P	B	o	k	al
+f80v.22	f80v	M	B	2	P	B	qo	k	al
+f80v.22	f80v	M	B	2	P	B		d	al
+f80v.24	f80v	M	B	2	P	B		d	aiin
+f80v.25	f80v	M	B	2	P	B	qo	k	ain
+f80v.27	f80v	M	B	2	P	B		k	ain
+f80v.27	f80v	M	B	2	P	B	ol	k	ar
+f80v.27	f80v	M	B	2	P	B	qo	k	ain
+f80v.27	f80v	M	B	2	P	B		d	al
+f80v.27	f80v	M	B	2	P	B	o	k	ain
+f80v.28	f80v	M	B	2	P	B	qo	k	ain
+f80v.28	f80v	M	B	2	P	B	qo	k	ain
+f80v.28	f80v	M	B	2	P	B	ol 	k	aiin
+f80v.29	f80v	M	B	2	P	B	qo	k	ain
+f80v.29	f80v	M	B	2	P	B	ol	k	ain
+f80v.29	f80v	M	B	2	P	B	ol	k	ain
+f80v.30	f80v	M	B	2	P	B	ol	k	ain
+f80v.30	f80v	M	B	2	P	B	qo	k	aiin
+f80v.30	f80v	M	B	2	P	B	o	k	ain
+f80v.30	f80v	M	B	2	P	B	o	k	ar
+f80v.31	f80v	M	B	2	P	B	ol	k	ain
+f80v.31	f80v	M	B	2	P	B	qo	k	ain
+f80v.31	f80v	M	B	2	P	B	qo	k	ain
+f80v.32	f80v	M	B	2	P	B	ol	k	ain
+f80v.32	f80v	M	B	2	P	B	qol	k	ain
+f80v.33	f80v	M	B	2	P	B	ol	k	ain
+f80v.34	f80v	M	B	2	P	B	ol	k	ain
+f80v.35	f80v	M	B	2	P	B	ol	k	ar
+f80v.35	f80v	M	B	2	P	B		k	ain
+f80v.35	f80v	M	B	2	P	B	ol 	k	ain
+f80v.36	f80v	M	B	2	P	B	o	k	ain
+f80v.39	f80v	M	B	2	P	B	qo	k	ain
+f80v.40	f80v	M	B	2	P	B	qo	k	ain
+f80v.41	f80v	M	B	2	P	B	qo	k	ain
+f80v.41	f80v	M	B	2	P	B	qo	k	al
+f80v.42	f80v	M	B	2	P	B	ol	k	al
+f80v.42	f80v	M	B	2	P	B		d	ar
+f80v.43	f80v	M	B	2	P	B	sh	k	ain
+f80v.43	f80v	M	B	2	P	B	sho	k	al
+f80v.44	f80v	M	B	2	P	B	qo	k	al
+f81r.3	f81r	M	B	2	P	B	ol	k	al
+f81r.3	f81r	M	B	2	P	B	o	k	ar
+f81r.4	f81r	M	B	2	P	B	qo	k	ain
+f81r.7	f81r	M	B	2	P	B	o	k	ain
+f81r.7	f81r	M	B	2	P	B	o	k	ain
+f81r.10	f81r	M	B	2	P	B		d	ain
+f81r.17	f81r	M	B	2	P	B	oche	d	ar
+f81r.20	f81r	M	B	2	P	B	o	d	aiin
+f81r.21	f81r	M	B	2	P	B	qo	k	al
+f81r.22	f81r	M	B	2	P	B	ol 	d	aiin
+f81r.22	f81r	M	B	2	P	B	che	d	ar
+f81r.23	f81r	M	B	2	P	B	o	k	ain
+f81r.24	f81r	M	B	2	P	B	qotal	d	ar
+f81r.25	f81r	M	B	2	P	B	o	k	al
+f81r.28	f81r	M	B	2	P	B	qo	k	ar
+f81r.29	f81r	M	B	2	P	B	ol	k	aiin
+f81r.30	f81r	M	B	2	P	B	ol	k	ar
+f81r.30	f81r	M	B	2	P	B	ol 	k	aiin
+f81v.1	f81v	M	B	2	P	B	she	k	al
+f81v.1	f81v	M	B	2	P	B		d	al
+f81v.1	f81v	M	B	2	P	B		d	ar
+f81v.1	f81v	M	B	2	P	B		d	ain
+f81v.2	f81v	M	B	2	P	B	o	k	aiin
+f81v.2	f81v	M	B	2	P	B	o	k	al
+f81v.2	f81v	M	B	2	P	B	ol 	k	ain
+f81v.2	f81v	M	B	2	P	B	ol	k	ain
+f81v.3	f81v	M	B	2	P	B		d	aiin
+f81v.3	f81v	M	B	2	P	B	dy	k	ain
+f81v.4	f81v	M	B	2	P	B	qo	k	aiin
+f81v.4	f81v	M	B	2	P	B	o	k	ain
+f81v.4	f81v	M	B	2	P	B	ol 	k	aiin
+f81v.4	f81v	M	B	2	P	B		d	ain
+f81v.4	f81v	M	B	2	P	B		d	aiin
+f81v.5	f81v	M	B	2	P	B	o	k	aiin
+f81v.5	f81v	M	B	2	P	B		d	aiin
+f81v.5	f81v	M	B	2	P	B		k	ar
+f81v.5	f81v	M	B	2	P	B		d	aiin
+f81v.5	f81v	M	B	2	P	B	o	k	ar
+f81v.6	f81v	M	B	2	P	B	qo	k	ain
+f81v.6	f81v	M	B	2	P	B	o	k	aiin
+f81v.6	f81v	M	B	2	P	B	o	k	ain
+f81v.7	f81v	M	B	2	P	B		d	aiin
+f81v.7	f81v	M	B	2	P	B	qokee	d	al
+f81v.7	f81v	M	B	2	P	B		d	aiin
+f81v.8	f81v	M	B	2	P	B		d	aiin
+f81v.8	f81v	M	B	2	P	B	d	k	ain
+f81v.9	f81v	M	B	2	P	B		k	aiin
+f81v.9	f81v	M	B	2	P	B		d	aiin
+f81v.13	f81v	M	B	2	P	B		d	ar
+f81v.13	f81v	M	B	2	P	B	o	k	al
+f81v.14	f81v	M	B	2	P	B		d	aiin
+f81v.15	f81v	M	B	2	P	B	qo	k	al
+f81v.16	f81v	M	B	2	P	B		d	ar
+f81v.17	f81v	M	B	2	P	B	qo	k	ain
+f81v.19	f81v	M	B	2	P	B	qo	k	ar
+f81v.19	f81v	M	B	2	P	B	qo	k	ar
+f81v.19	f81v	M	B	2	P	B	qo	k	al
+f81v.20	f81v	M	B	2	P	B	che	k	al
+f81v.21	f81v	M	B	2	P	B	lche	d	al
+f81v.22	f81v	M	B	2	P	B	qo	k	al
+f81v.22	f81v	M	B	2	P	B		d	al
+f81v.23	f81v	M	B	2	P	B	y	k	aiin
+f81v.23	f81v	M	B	2	P	B	ol	k	ain
+f81v.24	f81v	M	B	2	P	B	qo	k	al
+f81v.26	f81v	M	B	2	P	B		d	al
+f81v.28	f81v	M	B	2	L	B	ol	k	al
+f82r.1	f82r	M	B	2	P	B		d	aiin
+f82r.1	f82r	M	B	2	P	B		d	aiin
+f82r.2	f82r	M	B	2	P	B	qo	k	ain
+f82r.2	f82r	M	B	2	P	B	qo	k	al
+f82r.3	f82r	M	B	2	P	B	sol	k	aiin
+f82r.3	f82r	M	B	2	P	B	qo	k	aiin
+f82r.4	f82r	M	B	2	P	B	qo	k	aiin
+f82r.4	f82r	M	B	2	P	B	qo	k	al
+f82r.5	f82r	M	B	2	P	B	qo	k	al
+f82r.5	f82r	M	B	2	P	B	qo	k	al
+f82r.6	f82r	M	B	2	P	B	she	d	aiin
+f82r.6	f82r	M	B	2	P	B	o	k	al
+f82r.7	f82r	M	B	2	P	B	qo	k	ar
+f82r.9	f82r	M	B	2	P	B	qo	k	aiin
+f82r.9	f82r	M	B	2	P	B	qo	k	aiin
+f82r.12	f82r	M	B	2	P	B		d	ar
+f82r.12	f82r	M	B	2	P	B	o	k	al
+f82r.13	f82r	M	B	2	P	B	che	d	ar
+f82r.14	f82r	M	B	2	P	B	qo	k	al
+f82r.14	f82r	M	B	2	P	B	qo	k	ain
+f82r.14	f82r	M	B	2	P	B	qo	k	aiin
+f82r.15	f82r	M	B	2	P	B	qo	k	aiin
+f82r.15	f82r	M	B	2	P	B		d	aiin
+f82r.18	f82r	M	B	2	P	B		d	al
+f82r.18	f82r	M	B	2	P	B	che	d	ar
+f82r.20	f82r	M	B	2	P	B	l	k	aiin
+f82r.21	f82r	M	B	2	P	B		d	aiin
+f82r.21	f82r	M	B	2	P	B		d	aiin
+f82r.21	f82r	M	B	2	P	B		d	al
+f82r.22	f82r	M	B	2	P	B	qo	k	aiin
+f82r.22	f82r	M	B	2	P	B	qo	k	aiin
+f82r.23	f82r	M	B	2	P	B		d	aiin
+f82r.26	f82r	M	B	2	P	B	lche	d	ar
+f82r.26	f82r	M	B	2	P	B	qo	k	aiin
+f82r.28	f82r	M	B	2	P	B	qo	k	aiin
+f82r.31	f82r	M	B	2	P	B	qo	k	ain
+f82r.32	f82r	M	B	2	P	B	she	d	aiin
+f82r.36	f82r	M	B	2	L	B	o	k	al
+f82v.4	f82v	M	B	2	L	B	ote	d	al
+f82v.5	f82v	M	B	2	P	B	qoke	d	al
+f82v.5	f82v	M	B	2	P	B	ot	d	al
+f82v.5	f82v	M	B	2	P	B		d	al
+f82v.7	f82v	M	B	2	P	B	qo	k	al
+f82v.8	f82v	M	B	2	P	B	qo	k	ain
+f82v.9	f82v	M	B	2	P	B	qo	k	al
+f82v.10	f82v	M	B	2	P	B	qo	k	al
+f82v.10	f82v	M	B	2	P	B	qo	k	al
+f82v.11	f82v	M	B	2	P	B		d	ar
+f82v.11	f82v	M	B	2	P	B	qo	k	al
+f82v.11	f82v	M	B	2	P	B		d	al
+f82v.12	f82v	M	B	2	P	B		d	al
+f82v.12	f82v	M	B	2	P	B		d	ar
+f82v.12	f82v	M	B	2	P	B	qo	k	ar
+f82v.13	f82v	M	B	2	P	B	qo	k	ar
+f82v.13	f82v	M	B	2	P	B	qo	k	ain
+f82v.13	f82v	M	B	2	P	B	chol	k	aiin
+f82v.15	f82v	M	B	2	P	B	qo	k	al
+f82v.15	f82v	M	B	2	P	B	qo	k	ain
+f82v.15	f82v	M	B	2	P	B		d	al
+f82v.16	f82v	M	B	2	P	B	qo	k	ain
+f82v.16	f82v	M	B	2	P	B	o	k	al
+f82v.18	f82v	M	B	2	P	B	qo	k	ar
+f82v.18	f82v	M	B	2	P	B	qo	k	al
+f82v.20	f82v	M	B	2	P	B	rshee	d	ar
+f82v.21	f82v	M	B	2	P	B		d	ain
+f82v.21	f82v	M	B	2	P	B	o	k	aiin
+f82v.21	f82v	M	B	2	P	B	o	k	ain
+f82v.21	f82v	M	B	2	P	B	ol	k	ain
+f82v.21	f82v	M	B	2	P	B	o	k	ar
+f82v.22	f82v	M	B	2	P	B	qo	k	ain
+f82v.22	f82v	M	B	2	P	B	qo	k	ain
+f82v.24	f82v	M	B	2	P	B	qo	k	aiin
+f82v.24	f82v	M	B	2	P	B	qo	k	al
+f82v.25	f82v	M	B	2	P	B	qo	k	al
+f82v.26	f82v	M	B	2	P	B	qo	k	al
+f82v.26	f82v	M	B	2	P	B	qo	k	aiin
+f82v.27	f82v	M	B	2	P	B	qo	k	ain
+f82v.27	f82v	M	B	2	P	B	ol	k	aiin
+f82v.28	f82v	M	B	2	P	B	qo	k	ar
+f82v.28	f82v	M	B	2	P	B	qo	k	ain
+f82v.29	f82v	M	B	2	P	B		d	aiin
+f82v.29	f82v	M	B	2	P	B	qo	k	aiin
+f82v.30	f82v	M	B	2	P	B	qo	k	ain
+f82v.30	f82v	M	B	2	P	B	qo	k	aiin
+f82v.30	f82v	M	B	2	P	B	ain	d	ar
+f82v.31	f82v	M	B	2	P	B	qol	k	ain
+f82v.31	f82v	M	B	2	P	B	qo	k	al
+f82v.32	f82v	M	B	2	P	B	qo	k	ain
+f82v.33	f82v	M	B	2	P	B	ol	k	ain
+f82v.34	f82v	M	B	2	P	B	qo	k	ain
+f82v.34	f82v	M	B	2	P	B	o	k	ain
+f82v.34	f82v	M	B	2	P	B	ol	k	ain
+f82v.35	f82v	M	B	2	P	B	qo	k	ain
+f82v.35	f82v	M	B	2	P	B	qo	k	al
+f82v.36	f82v	M	B	2	P	B	qo	k	ar
+f82v.36	f82v	M	B	2	P	B	qo	k	aiin
+f82v.37	f82v	M	B	2	P	B	ol	k	ain
+f82v.38	f82v	M	B	2	P	B	qo	k	aiin
+f82v.41	f82v	M	B	2	L	B	o	k	ain
+f83r.1	f83r	M	B	2	P	B	pche	d	ar
+f83r.2	f83r	M	B	2	P	B	qo	k	aiin
+f83r.3	f83r	M	B	2	P	B		d	aiin
+f83r.3	f83r	M	B	2	P	B	qo	k	aiin
+f83r.3	f83r	M	B	2	P	B		d	ar
+f83r.4	f83r	M	B	2	P	B		d	aiin
+f83r.4	f83r	M	B	2	P	B	qe	k	aiin
+f83r.6	f83r	M	B	2	P	B	qo	k	al
+f83r.6	f83r	M	B	2	P	B	qo	k	aiin
+f83r.8	f83r	M	B	2	P	B	pche	d	al
+f83r.10	f83r	M	B	2	P	B	s	k	al
+f83r.10	f83r	M	B	2	P	B		d	ain
+f83r.11	f83r	M	B	2	P	B	qo	k	aiin
+f83r.11	f83r	M	B	2	P	B	ch	k	ain
+f83r.12	f83r	M	B	2	P	B	c	k	al
+f83r.12	f83r	M	B	2	P	B	qo	k	al
+f83r.13	f83r	M	B	2	P	B	l	d	ar
+f83r.14	f83r	M	B	2	P	B		d	al
+f83r.14	f83r	M	B	2	P	B	qo	k	aiin
+f83r.14	f83r	M	B	2	P	B		d	al
+f83r.15	f83r	M	B	2	P	B	she	d	al
+f83r.16	f83r	M	B	2	P	B	chee	d	ar
+f83r.16	f83r	M	B	2	P	B	chl	d	aiin
+f83r.16	f83r	M	B	2	P	B	qo	k	ain
+f83r.19	f83r	M	B	2	P	B	she	d	aiin
+f83r.19	f83r	M	B	2	P	B		d	al
+f83r.22	f83r	M	B	2	P	B	che	d	ain
+f83r.22	f83r	M	B	2	P	B	qote	d	aiin
+f83r.23	f83r	M	B	2	P	B	qo	k	al
+f83r.50	f83r	M	B	2	L	B	sasol	d	al
+f83v.2	f83v	M	B	2	P	B	qote	d	ar
+f83v.2	f83v	M	B	2	P	B		d	ar
+f83v.3	f83v	M	B	2	P	B		d	al
+f83v.3	f83v	M	B	2	P	B	qo	k	aiin
+f83v.4	f83v	M	B	2	P	B		d	ain
+f83v.4	f83v	M	B	2	P	B	qoke	d	ar
+f83v.5	f83v	M	B	2	P	B	qo	k	al
+f83v.5	f83v	M	B	2	P	B		d	aiin
+f83v.5	f83v	M	B	2	P	B	o	k	aiin
+f83v.6	f83v	M	B	2	P	B	qo	k	al
+f83v.7	f83v	M	B	2	P	B	qo	k	al
+f83v.7	f83v	M	B	2	P	B	qo	k	al
+f83v.8	f83v	M	B	2	P	B	qo	k	aiin
+f83v.8	f83v	M	B	2	P	B	o	k	aiin
+f83v.11	f83v	M	B	2	P	B	pche	d	ar
+f83v.11	f83v	M	B	2	P	B	she	d	al
+f83v.11	f83v	M	B	2	P	B	qo	k	ar
+f83v.11	f83v	M	B	2	P	B	she	d	al
+f83v.12	f83v	M	B	2	P	B		d	aiin
+f83v.12	f83v	M	B	2	P	B	ll	d	ar
+f83v.12	f83v	M	B	2	P	B	ol	k	ar
+f83v.12	f83v	M	B	2	P	B	qo	k	ain
+f83v.13	f83v	M	B	2	P	B	qo	k	al
+f83v.13	f83v	M	B	2	P	B		d	aiin
+f83v.15	f83v	M	B	2	P	B	qo	k	aiin
+f83v.15	f83v	M	B	2	P	B		d	al
+f83v.15	f83v	M	B	2	P	B	qo	k	al
+f83v.16	f83v	M	B	2	P	B		d	aiin
+f83v.16	f83v	M	B	2	P	B	qo	k	al
+f83v.16	f83v	M	B	2	P	B	qo	k	aiin
+f83v.17	f83v	M	B	2	P	B	qo	k	ain
+f83v.17	f83v	M	B	2	P	B	qo	k	aiin
+f83v.17	f83v	M	B	2	P	B	qo	k	al
+f83v.18	f83v	M	B	2	P	B	o	k	aiin
+f83v.19	f83v	M	B	2	P	B	qo	k	al
+f83v.19	f83v	M	B	2	P	B	o	k	aiin
+f83v.19	f83v	M	B	2	P	B		d	al
+f83v.21	f83v	M	B	2	P	B	qo	k	aiin
+f83v.21	f83v	M	B	2	P	B	sheol	k	ain
+f83v.22	f83v	M	B	2	P	B	qo	k	ar
+f83v.22	f83v	M	B	2	P	B	cheol	k	ain
+f83v.22	f83v	M	B	2	P	B	qo	k	al
+f83v.23	f83v	M	B	2	P	B	qo	k	aiin
+f83v.24	f83v	M	B	2	P	B	qo	k	ain
+f83v.25	f83v	M	B	2	P	B		d	al
+f83v.26	f83v	M	B	2	P	B	qo	k	ar
+f83v.26	f83v	M	B	2	P	B	qo	k	ain
+f83v.27	f83v	M	B	2	P	B	qo	k	aiin
+f83v.28	f83v	M	B	2	P	B	qo	k	ain
+f83v.29	f83v	M	B	2	P	B	she	d	al
+f83v.30	f83v	M	B	2	P	B	qo	k	aiin
+f83v.30	f83v	M	B	2	P	B	qo	k	al
+f83v.31	f83v	M	B	2	P	B	qo	k	al
+f83v.32	f83v	M	B	2	P	B	qo	k	al
+f83v.35	f83v	M	B	2	L	B	o	k	aiin
+f84r.2	f84r	M	B	2	L	B	she	k	ar
+f84r.14	f84r	M	B	2	P	B		d	al
+f84r.15	f84r	M	B	2	P	B		d	ar
+f84r.15	f84r	M	B	2	P	B	o	k	ain
+f84r.15	f84r	M	B	2	P	B		d	ar
+f84r.16	f84r	M	B	2	P	B	qo	k	al
+f84r.18	f84r	M	B	2	P	B		d	al
+f84r.19	f84r	M	B	2	P	B	yqo	k	ain
+f84r.19	f84r	M	B	2	P	B	qo	k	ain
+f84r.20	f84r	M	B	2	P	B		d	aiin
+f84r.20	f84r	M	B	2	P	B	qo	k	aiin
+f84r.20	f84r	M	B	2	P	B		d	ar
+f84r.21	f84r	M	B	2	P	B	qo	k	aiin
+f84r.21	f84r	M	B	2	P	B	o	k	al
+f84r.21	f84r	M	B	2	P	B	o	k	al
+f84r.22	f84r	M	B	2	P	B	qo	k	al
+f84r.22	f84r	M	B	2	P	B		d	ar
+f84r.23	f84r	M	B	2	P	B		d	ar
+f84r.23	f84r	M	B	2	P	B	ol 	d	ain
+f84r.24	f84r	M	B	2	P	B	o	k	al
+f84r.24	f84r	M	B	2	P	B	qo	k	ar
+f84r.24	f84r	M	B	2	P	B	qo	k	aiin
+f84r.26	f84r	M	B	2	P	B		d	ar
+f84r.27	f84r	M	B	2	P	B		d	ar
+f84r.27	f84r	M	B	2	P	B	opal	k	aiin
+f84r.28	f84r	M	B	2	P	B	o	k	ain
+f84r.29	f84r	M	B	2	P	B		d	ar
+f84r.31	f84r	M	B	2	P	B	ykch	d	ar
+f84r.31	f84r	M	B	2	P	B	qo	k	al
+f84r.31	f84r	M	B	2	P	B		d	aiin
+f84r.31	f84r	M	B	2	P	B		d	aiin
+f84r.32	f84r	M	B	2	P	B		d	ar
+f84r.32	f84r	M	B	2	P	B		d	ar
+f84r.33	f84r	M	B	2	P	B	y	k	ain
+f84r.33	f84r	M	B	2	P	B	oke	d	ar
+f84r.34	f84r	M	B	2	P	B	ote	d	aiin
+f84r.34	f84r	M	B	2	P	B		d	aiin
+f84r.35	f84r	M	B	2	P	B	qo	k	al
+f84r.35	f84r	M	B	2	P	B		d	aiin
+f84r.35	f84r	M	B	2	P	B		d	ain
+f84r.36	f84r	M	B	2	P	B		d	ar
+f84r.36	f84r	M	B	2	P	B		d	ain
+f84r.36	f84r	M	B	2	P	B	y	k	ar
+f84r.36	f84r	M	B	2	P	B	oke	d	ar
+f84v.3	f84v	M	B	2	P	B	ote	d	ar
+f84v.4	f84v	M	B	2	P	B		d	aiin
+f84v.11	f84v	M	B	2	P	B		d	aiin
+f84v.11	f84v	M	B	2	P	B		d	ain
+f84v.11	f84v	M	B	2	P	B		d	aiin
+f84v.14	f84v	M	B	2	P	B		d	al
+f84v.14	f84v	M	B	2	P	B		d	ar
+f84v.15	f84v	M	B	2	P	B		d	aiin
+f84v.15	f84v	M	B	2	P	B	o	k	al
+f84v.17	f84v	M	B	2	P	B		d	aiin
+f84v.18	f84v	M	B	2	P	B	qo	k	ain
+f84v.19	f84v	M	B	2	P	B	olo	k	ar
+f84v.19	f84v	M	B	2	P	B	qo	k	ar
+f84v.19	f84v	M	B	2	P	B	o	k	ar
+f84v.22	f84v	M	B	2	P	B	o	k	ain
+f84v.23	f84v	M	B	2	P	B	ol	k	aiin
+f84v.24	f84v	M	B	2	P	B	ol	k	ain
+f84v.25	f84v	M	B	2	P	B	qo	k	ain
+f84v.25	f84v	M	B	2	P	B	o	k	ain
+f84v.25	f84v	M	B	2	P	B	o	k	al
+f84v.26	f84v	M	B	2	P	B	qo	k	ar
+f84v.27	f84v	M	B	2	P	B	ol	k	al
+f84v.28	f84v	M	B	2	P	B		d	al
+f84v.28	f84v	M	B	2	P	B		d	ain
+f84v.28	f84v	M	B	2	P	B		d	aiin
+f84v.29	f84v	M	B	2	P	B		d	aiin
+f84v.31	f84v	M	B	2	P	B		d	aiin
+f84v.32	f84v	M	B	2	P	B		k	al
+f84v.33	f84v	M	B	2	P	B		d	ar
+f84v.34	f84v	M	B	2	P	B	qo	k	ain
+f84v.35	f84v	M	B	2	P	B	o	k	ain
+f84v.36	f84v	M	B	2	P	B	l	k	ain
+f84v.37	f84v	M	B	2	P	B	qo	k	aiin
+f84v.37	f84v	M	B	2	P	B		d	ain
+f84v.37	f84v	M	B	2	P	B		d	aiin
+f84v.37	f84v	M	B	2	P	B	o	k	aiin
+f84v.37	f84v	M	B	2	P	B	qo	k	al
+f84v.40	f84v	M	B	2	P	B	ytee	d	ar
+f84v.40	f84v	M	B	2	P	B		d	aiin
+f84v.40	f84v	M	B	2	P	B	y	k	aiin
+f85r1.4	f85r1	N	T	2	P	B	odee	d	aiin
+f85r1.4	f85r1	N	T	2	P	B		d	aiin
+f85r1.5	f85r1	N	T	2	P	B	qo	d	aiin
+f85r1.7	f85r1	N	T	2	P	B	kch	d	ar
+f85r1.8	f85r1	N	T	2	P	B		d	aiin
+f85r1.8	f85r1	N	T	2	P	B	qo	d	al
+f85r1.8	f85r1	N	T	2	P	B		d	aiin
+f85r1.8	f85r1	N	T	2	P	B		d	al
+f85r1.8	f85r1	N	T	2	P	B	sh	d	ar
+f85r1.9	f85r1	N	T	2	P	B	she	d	ar
+f85r1.11	f85r1	N	T	2	P	B	p	d	ar
+f85r1.11	f85r1	N	T	2	P	B		d	al
+f85r1.11	f85r1	N	T	2	P	B	ch	d	al
+f85r1.12	f85r1	N	T	2	P	B	t	d	ain
+f85r1.12	f85r1	N	T	2	P	B		d	ar
+f85r1.12	f85r1	N	T	2	P	B	she	d	aiin
+f85r1.12	f85r1	N	T	2	P	B		d	aiin
+f85r1.13	f85r1	N	T	2	P	B	rsheo	d	ar
+f85r1.13	f85r1	N	T	2	P	B		k	ar
+f85r1.13	f85r1	N	T	2	P	B	o	k	aiin
+f85r1.14	f85r1	N	T	2	P	B		d	ar
+f85r1.15	f85r1	N	T	2	P	B	qokeeo	d	aiin
+f85r1.15	f85r1	N	T	2	P	B	o	k	aiin
+f85r1.15	f85r1	N	T	2	P	B	o	k	al
+f85r1.15	f85r1	N	T	2	P	B	cheo	k	aiin
+f85r1.15	f85r1	N	T	2	P	B		d	al
+f85r1.16	f85r1	N	T	2	P	B	qo	k	ar
+f85r1.16	f85r1	N	T	2	P	B	o	k	ar
+f85r1.17	f85r1	N	T	2	P	B	olke	d	aiin
+f85r1.18	f85r1	N	T	2	P	B	qo	d	aiin
+f85r1.21	f85r1	N	T	2	P	B	o	k	aiin
+f85r1.23	f85r1	N	T	2	P	B	pch	d	aiin
+f85r1.23	f85r1	N	T	2	P	B	sho	d	aiin
+f85r1.24	f85r1	N	T	2	P	B		d	ain
+f85r1.24	f85r1	N	T	2	P	B	qo	k	ar
+f85r1.24	f85r1	N	T	2	P	B	o	k	ar
+f85r1.25	f85r1	N	T	2	P	B	qo	k	aiin
+f85r1.26	f85r1	N	T	2	P	B	shsh	d	ar
+f85r1.26	f85r1	N	T	2	P	B		d	ar
+f85r1.26	f85r1	N	T	2	P	B		d	ar
+f85r1.26	f85r1	N	T	2	P	B		d	aiin
+f85r1.27	f85r1	N	T	2	P	B	qo	k	al
+f85r1.28	f85r1	N	T	2	P	B	kche	d	ar
+f85r1.28	f85r1	N	T	2	P	B		d	al
+f85r1.29	f85r1	N	T	2	P	B	o	k	ar
+f85r1.31	f85r1	N	T	2	P	B	po	d	aiin
+f85r1.31	f85r1	N	T	2	P	B	sh	d	ar
+f85r1.31	f85r1	N	T	2	P	B	ypch	d	ar
+f85r1.31	f85r1	N	T	2	P	B		d	ar
+f85r1.31	f85r1	N	T	2	P	B		d	ar
+f85r1.31	f85r1	N	T	2	P	B	dch	d	al
+f85r1.32	f85r1	N	T	2	P	B	eeo	d	aiin
+f85r1.34	f85r1	N	T	2	P	B	qo	k	ar
+f86v4.5	f86v4	N	C	2	P	B	pcheo	d	ar
+f86v4.5	f86v4	N	C	2	P	B		d	ar
+f86v4.8	f86v4	N	C	2	P	B		d	aiin
+f86v4.8	f86v4	N	C	2	P	B	o	k	al
+f86v4.8	f86v4	N	C	2	P	B		d	aiin
+f86v6.1	f86v6	N	T	2	P	B	pcheypch	d	ar
+f86v6.1	f86v6	N	T	2	P	B	qotch	d	aiin
+f86v6.3	f86v6	N	T	2	P	B	ch	d	al
+f86v6.3	f86v6	N	T	2	P	B	ch	d	al
+f86v6.3	f86v6	N	T	2	P	B	o	k	ar
+f86v6.4	f86v6	N	T	2	P	B	sh	d	al
+f86v6.4	f86v6	N	T	2	P	B	ch	d	ar
+f86v6.4	f86v6	N	T	2	P	B	ol	k	ar
+f86v6.5	f86v6	N	T	2	P	B	ol	k	ar
+f86v6.5	f86v6	N	T	2	P	B		d	aiin
+f86v6.5	f86v6	N	T	2	P	B	qo	k	ar
+f86v6.6	f86v6	N	T	2	P	B		d	aiin
+f86v6.6	f86v6	N	T	2	P	B	o	d	aiin
+f86v6.6	f86v6	N	T	2	P	B	qo	k	ar
+f86v6.7	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.7	f86v6	N	T	2	P	B	ol	k	al
+f86v6.7	f86v6	N	T	2	P	B	qo	k	al
+f86v6.8	f86v6	N	T	2	P	B	y	k	aiin
+f86v6.8	f86v6	N	T	2	P	B	o	d	aiin
+f86v6.8	f86v6	N	T	2	P	B	ch	d	al
+f86v6.8	f86v6	N	T	2	P	B		d	ar
+f86v6.9	f86v6	N	T	2	P	B	y	k	aiin
+f86v6.9	f86v6	N	T	2	P	B		d	ar
+f86v6.10	f86v6	N	T	2	P	B	y	k	aiin
+f86v6.10	f86v6	N	T	2	P	B	ol	k	aiin
+f86v6.10	f86v6	N	T	2	P	B	qo	d	ar
+f86v6.11	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.12	f86v6	N	T	2	P	B	qo	k	al
+f86v6.13	f86v6	N	T	2	P	B	cphol	k	aiin
+f86v6.14	f86v6	N	T	2	P	B	chol	k	aiin
+f86v6.14	f86v6	N	T	2	P	B	o	k	al
+f86v6.14	f86v6	N	T	2	P	B	o	k	ar
+f86v6.14	f86v6	N	T	2	P	B		d	ar
+f86v6.15	f86v6	N	T	2	P	B	qo	k	ain
+f86v6.15	f86v6	N	T	2	P	B	ol 	k	aiin
+f86v6.16	f86v6	N	T	2	P	B	o	k	aiin
+f86v6.16	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.16	f86v6	N	T	2	P	B	qo	k	ar
+f86v6.16	f86v6	N	T	2	P	B	qo	k	ain
+f86v6.16	f86v6	N	T	2	P	B	o	k	aiin
+f86v6.17	f86v6	N	T	2	P	B		d	ar
+f86v6.17	f86v6	N	T	2	P	B	al	k	ar
+f86v6.18	f86v6	N	T	2	P	B		d	ar
+f86v6.18	f86v6	N	T	2	P	B	l	k	ar
+f86v6.19	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.19	f86v6	N	T	2	P	B	chol	k	ar
+f86v6.20	f86v6	N	T	2	P	B	po	d	aiin
+f86v6.20	f86v6	N	T	2	P	B	op	d	aiin
+f86v6.21	f86v6	N	T	2	P	B		d	aiin
+f86v6.21	f86v6	N	T	2	P	B	otyteeo	d	aiin
+f86v6.22	f86v6	N	T	2	P	B		k	ain
+f86v6.23	f86v6	N	T	2	P	B	qo	k	ar
+f86v6.23	f86v6	N	T	2	P	B	qo	k	ar
+f86v6.23	f86v6	N	T	2	P	B		d	ar
+f86v6.23	f86v6	N	T	2	P	B	y	k	ar
+f86v6.23	f86v6	N	T	2	P	B	keo	d	ar
+f86v6.24	f86v6	N	T	2	P	B		d	al
+f86v6.24	f86v6	N	T	2	P	B		d	al
+f86v6.24	f86v6	N	T	2	P	B	qo	k	ar
+f86v6.25	f86v6	N	T	2	P	B	qo	k	ar
+f86v6.25	f86v6	N	T	2	P	B	ol	k	ar
+f86v6.25	f86v6	N	T	2	P	B	qo	d	ar
+f86v6.25	f86v6	N	T	2	P	B	y	k	aiin
+f86v6.25	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.26	f86v6	N	T	2	P	B	she	k	aiin
+f86v6.26	f86v6	N	T	2	P	B	olteedy	d	ar
+f86v6.27	f86v6	N	T	2	P	B	l	k	ar
+f86v6.27	f86v6	N	T	2	P	B		d	al
+f86v6.27	f86v6	N	T	2	P	B	sh	d	ar
+f86v6.28	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.28	f86v6	N	T	2	P	B	qo	k	ar
+f86v6.28	f86v6	N	T	2	P	B	o	k	ar
+f86v6.28	f86v6	N	T	2	P	B		d	ar
+f86v6.29	f86v6	N	T	2	P	B	y	k	aiin
+f86v6.29	f86v6	N	T	2	P	B		d	al
+f86v6.29	f86v6	N	T	2	P	B	sh	d	aiin
+f86v6.30	f86v6	N	T	2	P	B	qopy	d	aiin
+f86v6.31	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.31	f86v6	N	T	2	P	B	ol	k	ar
+f86v6.31	f86v6	N	T	2	P	B	o	k	ar
+f86v6.31	f86v6	N	T	2	P	B		d	ar
+f86v6.32	f86v6	N	T	2	P	B	qo	k	ar
+f86v6.32	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.33	f86v6	N	T	2	P	B		d	ar
+f86v6.33	f86v6	N	T	2	P	B	ol	k	aiin
+f86v6.35	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.35	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.35	f86v6	N	T	2	P	B	o	k	ar
+f86v6.36	f86v6	N	T	2	P	B		d	aiin
+f86v6.36	f86v6	N	T	2	P	B	qo	k	ar
+f86v6.36	f86v6	N	T	2	P	B	l	k	aiin
+f86v6.36	f86v6	N	T	2	P	B	ol	k	aiin
+f86v6.37	f86v6	N	T	2	P	B	qo	k	al
+f86v6.37	f86v6	N	T	2	P	B	ol 	k	aiin
+f86v6.38	f86v6	N	T	2	P	B		k	al
+f86v6.38	f86v6	N	T	2	P	B	l	k	aiin
+f86v6.39	f86v6	N	T	2	P	B		d	ar
+f86v6.39	f86v6	N	T	2	P	B	qo	k	ain
+f86v6.39	f86v6	N	T	2	P	B		d	al
+f86v6.40	f86v6	N	T	2	P	B		d	aiin
+f86v6.40	f86v6	N	T	2	P	B		k	ar
+f86v6.40	f86v6	N	T	2	P	B	ol 	k	ar
+f86v6.41	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.42	f86v6	N	T	2	P	B	qo	k	ain
+f86v6.42	f86v6	N	T	2	P	B	l	k	ar
+f86v6.42	f86v6	N	T	2	P	B	qo	k	ain
+f86v6.43	f86v6	N	T	2	P	B	qo	k	aiin
+f86v6.43	f86v6	N	T	2	P	B	cho	k	ain
+f86v6.43	f86v6	N	T	2	P	B	o	k	aiin
+f86v6.44	f86v6	N	T	2	P	B	cho	k	aiin
+f86v6.44	f86v6	N	T	2	P	B		k	aiin
+f86v5.1	f86v5	N	T	2	P	B	psh	d	al
+f86v5.2	f86v5	N	T	2	P	B	qo	k	ar
+f86v5.2	f86v5	N	T	2	P	B	qo	k	ar
+f86v5.3	f86v5	N	T	2	P	B	qo	k	ar
+f86v5.3	f86v5	N	T	2	P	B	sheo	k	aiin
+f86v5.4	f86v5	N	T	2	P	B		d	ar
+f86v5.4	f86v5	N	T	2	P	B	ol	k	ar
+f86v5.5	f86v5	N	T	2	P	B		d	aiin
+f86v5.5	f86v5	N	T	2	P	B		d	al
+f86v5.7	f86v5	N	T	2	P	B	p	d	aiin
+f86v5.7	f86v5	N	T	2	P	B	sh	d	ar
+f86v5.9	f86v5	N	T	2	P	B	y	k	ain
+f86v5.9	f86v5	N	T	2	P	B	y	k	aiin
+f86v5.10	f86v5	N	T	2	P	B	y	k	ar
+f86v5.10	f86v5	N	T	2	P	B	ol	k	al
+f86v5.10	f86v5	N	T	2	P	B		k	ar
+f86v5.10	f86v5	N	T	2	P	B	qo	k	ar
+f86v5.10	f86v5	N	T	2	P	B	y	k	aiin
+f86v5.11	f86v5	N	T	2	P	B	o	k	ar
+f86v5.11	f86v5	N	T	2	P	B		k	aiin
+f86v5.13	f86v5	N	T	2	P	B		d	aiin
+f86v5.14	f86v5	N	T	2	P	B	y	k	ar
+f86v5.15	f86v5	N	T	2	P	B	y	k	ar
+f86v5.15	f86v5	N	T	2	P	B	o	k	ar
+f86v5.15	f86v5	N	T	2	P	B	qo	k	aiin
+f86v5.15	f86v5	N	T	2	P	B	y	k	ar
+f86v5.16	f86v5	N	T	2	P	B		d	aiin
+f86v5.16	f86v5	N	T	2	P	B	ykal	k	ain
+f86v5.16	f86v5	N	T	2	P	B	y	k	ar
+f86v5.16	f86v5	N	T	2	P	B		k	aiin
+f86v5.17	f86v5	N	T	2	P	B	y	k	aiin
+f86v5.18	f86v5	N	T	2	P	B	pol	d	aiin
+f86v5.18	f86v5	N	T	2	P	B	l	k	aiin
+f86v5.18	f86v5	N	T	2	P	B		d	aiin
+f86v5.19	f86v5	N	T	2	P	B	ycheeyty	d	aiin
+f86v5.20	f86v5	N	T	2	P	B	y	k	aiin
+f86v5.21	f86v5	N	T	2	P	B	o	k	aiin
+f86v5.22	f86v5	N	T	2	P	B	y	k	aiin
+f86v5.22	f86v5	N	T	2	P	B	y	k	al
+f86v5.22	f86v5	N	T	2	P	B	teod	k	aiin
+f86v5.22	f86v5	N	T	2	P	B	oto	d	aiin
+f86v5.22	f86v5	N	T	2	P	B	o	k	ain
+f86v5.23	f86v5	N	T	2	P	B	y	k	aiin
+f86v5.23	f86v5	N	T	2	P	B	cho	k	ar
+f86v5.23	f86v5	N	T	2	P	B	qo	k	ar
+f86v5.24	f86v5	N	T	2	P	B	y	k	ain
+f86v5.24	f86v5	N	T	2	P	B	o	k	al
+f86v5.24	f86v5	N	T	2	P	B	ol	k	ar
+f86v5.25	f86v5	N	T	2	P	B		k	ain
+f86v5.26	f86v5	N	T	2	P	B		d	ar
+f86v5.27	f86v5	N	T	2	P	B	pchy	k	ar
+f86v5.27	f86v5	N	T	2	P	B	o	d	ar
+f86v5.28	f86v5	N	T	2	P	B	o	d	aiin
+f86v5.28	f86v5	N	T	2	P	B		k	ar
+f86v5.28	f86v5	N	T	2	P	B	yt	d	ar
+f86v5.29	f86v5	N	T	2	P	B	qo	k	ar
+f86v5.29	f86v5	N	T	2	P	B	qo	k	al
+f86v5.30	f86v5	N	T	2	P	B	o	d	aiin
+f86v5.30	f86v5	N	T	2	P	B	cho	d	aiin
+f86v5.31	f86v5	N	T	2	P	B		k	aiin
+f86v5.31	f86v5	N	T	2	P	B	qo	d	aiin
+f86v5.33	f86v5	N	T	2	P	B	ol 	k	aiin
+f86v5.33	f86v5	N	T	2	P	B	ol 	k	ain
+f86v5.33	f86v5	N	T	2	P	B		d	aiin
+f86v5.38	f86v5	N	T	2	P	B	o	d	aiin
+f86v5.38	f86v5	N	T	2	P	B	y	k	ar
+f86v3.16	f86v3	N	C	2	P	B	cheo	d	ain
+f86v3.17	f86v3	N	C	2	P	B		d	al
+f86v3.17	f86v3	N	C	2	P	B	o	d	aiin
+f86v3.18	f86v3	N	C	2	P	B	pche	d	aiin
+f86v3.19	f86v3	N	C	2	P	B		d	ar
+f86v3.20	f86v3	N	C	2	P	B		d	ar
+f86v3.20	f86v3	N	C	2	P	B	l	k	ar
+f86v3.22	f86v3	N	C	2	P	B		d	ar
+f87r.1	f87r	O	H	1	P	A	oteo	d	al
+f87r.2	f87r	O	H	1	P	A	ctho	d	al
+f87r.4	f87r	O	H	1	P	A	o	d	ar
+f87r.5	f87r	O	H	1	P	A		d	aiin
+f87r.5	f87r	O	H	1	P	A		d	ar
+f87r.6	f87r	O	H	1	P	A	keo	d	aiin
+f87r.7	f87r	O	H	1	P	A	teeo	d	al
+f87r.10	f87r	O	H	1	P	A	cheo	d	al
+f87r.11	f87r	O	H	1	P	A		d	al
+f87r.11	f87r	O	H	1	P	A	sal	d	al
+f87r.12	f87r	O	H	1	P	A	teo	d	ar
+f87r.13	f87r	O	H	1	P	A		d	aiin
+f87r.14	f87r	O	H	1	P	A		d	aiin
+f87r.15	f87r	O	H	1	P	A	l	d	aiin
+f87v.1	f87v	O	H	1	P	A		d	aiin
+f87v.1	f87v	O	H	1	P	A	cpheo	d	ar
+f87v.1	f87v	O	H	1	P	A	ol	d	ar
+f87v.8	f87v	O	H	1	P	A	yteo	d	aiin
+f87v.11	f87v	O	H	1	P	A	o	d	al
+f87v.12	f87v	O	H	1	P	A		d	ain
+f87v.13	f87v	O	H	1	P	A	y	k	aiin
+f88r.4	f88r	O	P	1	L	A	ol	d	ar
+f88r.7	f88r	O	P	1	P	A		d	al
+f88r.8	f88r	O	P	1	P	A		d	aiin
+f88r.9	f88r	O	P	1	P	A		d	ar
+f88r.19	f88r	O	P	1	P	A		d	aiin
+f88r.22	f88r	O	P	1	P	A	o	k	aiin
+f88r.23	f88r	O	P	1	L	A	ofysky	d	al
+f88r.27	f88r	O	P	1	P	A	ol	d	al
+f88r.28	f88r	O	P	1	P	A	y	k	ar
+f88r.29	f88r	O	P	1	P	A		d	al
+f88r.31	f88r	O	P	1	P	A		d	ar
+f88v.6	f88v	O	P	1	P	A	teo	d	al
+f88v.6	f88v	O	P	1	P	A	cheo	k	al
+f88v.6	f88v	O	P	1	P	A	sal	d	aiin
+f88v.7	f88v	O	P	1	P	A		d	aiin
+f88v.10	f88v	O	P	1	P	A		d	ar
+f88v.14	f88v	O	P	1	L	A	o	k	aiin
+f88v.15	f88v	O	P	1	P	A	ol	d	aiin
+f88v.16	f88v	O	P	1	P	A		d	al
+f88v.19	f88v	O	P	1	P	A	o	d	aiin
+f88v.22	f88v	O	P	1	P	A	dairo	d	ain
+f88v.22	f88v	O	P	1	P	A	ykeo	d	ain
+f88v.22	f88v	O	P	1	P	A		d	ain
+f88v.23	f88v	O	P	1	P	A	keeo	d	aiin
+f88v.23	f88v	O	P	1	P	A		d	aiin
+f88v.23	f88v	O	P	1	P	A	cho	k	ar
+f88v.24	f88v	O	P	1	P	A		d	aiin
+f88v.24	f88v	O	P	1	P	A		d	aiin
+f88v.25	f88v	O	P	1	P	A		d	ain
+f88v.27	f88v	O	P	1	L	A	daram	d	al
+f89r1.5	f89r1	O	P	1	L	A	ararcho	d	aiin
+f89r1.6	f89r1	O	P	1	P	A		d	ar
+f89r1.6	f89r1	O	P	1	P	A	ol	d	ain
+f89r1.7	f89r1	O	P	1	P	A		d	al
+f89r1.7	f89r1	O	P	1	P	A	dal	d	aiin
+f89r1.7	f89r1	O	P	1	P	A	cho	d	aiin
+f89r1.7	f89r1	O	P	1	P	A		d	al
+f89r1.8	f89r1	O	P	1	P	A	qo	d	aiin
+f89r1.8	f89r1	O	P	1	P	A		d	aiin
+f89r1.9	f89r1	O	P	1	P	A		d	aiin
+f89r1.9	f89r1	O	P	1	P	A		d	aiin
+f89r1.9	f89r1	O	P	1	P	A	qo	k	ain
+f89r1.10	f89r1	O	P	1	P	A	t	d	ain
+f89r1.10	f89r1	O	P	1	P	A	qo	k	ar
+f89r1.10	f89r1	O	P	1	P	A		d	al
+f89r1.10	f89r1	O	P	1	P	A		d	aiin
+f89r1.14	f89r1	O	P	1	L	A	o	k	aiin
+f89r1.15	f89r1	O	P	1	P	A		d	al
+f89r1.16	f89r1	O	P	1	P	A		d	aiin
+f89r1.17	f89r1	O	P	1	P	A		d	aiin
+f89r1.17	f89r1	O	P	1	P	A		d	aiin
+f89r1.18	f89r1	O	P	1	P	A		d	al
+f89r1.18	f89r1	O	P	1	P	A	dal	d	al
+f89r1.20	f89r1	O	P	1	P	A	l	d	ain
+f89r1.20	f89r1	O	P	1	P	A		d	al
+f89r1.21	f89r1	O	P	1	P	A		d	al
+f89r1.22	f89r1	O	P	1	P	A		d	al
+f89r1.23	f89r1	O	P	1	P	A		d	ain
+f89r1.23	f89r1	O	P	1	P	A	cheo	d	ain
+f89r1.23	f89r1	O	P	1	P	A		d	aiin
+f89r1.23	f89r1	O	P	1	P	A	cho	d	aiin
+f89r2.6	f89r2	O	P	1	P	A	cheo	d	al
+f89r2.6	f89r2	O	P	1	P	A		d	al
+f89r2.7	f89r2	O	P	1	P	A	cheo	d	al
+f89r2.7	f89r2	O	P	1	P	A		d	aiin
+f89r2.7	f89r2	O	P	1	P	A	che	d	ain
+f89r2.7	f89r2	O	P	1	P	A		d	aiin
+f89r2.8	f89r2	O	P	1	P	A		d	aiin
+f89r2.8	f89r2	O	P	1	P	A		d	aiin
+f89r2.8	f89r2	O	P	1	P	A		d	aiin
+f89r2.12	f89r2	O	P	1	P	A	ol	d	aiin
+f89r2.12	f89r2	O	P	1	P	A	ol	d	aiin
+f89r2.12	f89r2	O	P	1	P	A		d	ar
+f89r2.13	f89r2	O	P	1	P	A		d	aiin
+f89r2.13	f89r2	O	P	1	P	A		d	aiin
+f89r2.14	f89r2	O	P	1	P	A	y	d	aiin
+f89r2.14	f89r2	O	P	1	P	A		d	al
+f89r2.15	f89r2	O	P	1	P	A		d	aiin
+f89r2.17	f89r2	O	P	1	L	A	so	d	ar
+f89r2.22	f89r2	O	P	1	P	A	qo	k	al
+f89r2.22	f89r2	O	P	1	P	A	sheo	d	al
+f89r2.23	f89r2	O	P	1	P	A		d	aiin
+f89r2.23	f89r2	O	P	1	P	A		d	aiin
+f89r2.23	f89r2	O	P	1	P	A		d	al
+f89r2.23	f89r2	O	P	1	P	A		d	aiin
+f89r2.24	f89r2	O	P	1	P	A		d	aiin
+f89r2.25	f89r2	O	P	1	P	A		d	aiin
+f89r2.25	f89r2	O	P	1	P	A		d	al
+f89r2.26	f89r2	O	P	1	P	A		d	aiin
+f89r2.26	f89r2	O	P	1	P	A		d	aiin
+f89r2.27	f89r2	O	P	1	P	A		d	aiin
+f89r2.28	f89r2	O	P	1	P	A	ol 	d	aiin
+f89r2.28	f89r2	O	P	1	P	A	ch	k	aiin
+f89r2.28	f89r2	O	P	1	P	A		d	aiin
+f89r2.28	f89r2	O	P	1	P	A	o	k	ar
+f89r2.29	f89r2	O	P	1	L	A	o	k	ain
+f89r2.31	f89r2	O	P	1	L	A	ofa	k	al
+f89v2.7	f89v2	O	P	1	P	A	chto	d	aiin
+f89v2.7	f89v2	O	P	1	P	A	qop	d	al
+f89v2.8	f89v2	O	P	1	P	A		d	ain
+f89v2.8	f89v2	O	P	1	P	A	o	k	ar
+f89v2.8	f89v2	O	P	1	P	A		d	ain
+f89v2.8	f89v2	O	P	1	P	A		d	ar
+f89v2.9	f89v2	O	P	1	P	A		d	aiin
+f89v2.9	f89v2	O	P	1	P	A		d	al
+f89v2.10	f89v2	O	P	1	P	A		d	aiin
+f89v2.15	f89v2	O	P	1	P	A	yto	d	aiin
+f89v2.16	f89v2	O	P	1	P	A		d	ar
+f89v2.16	f89v2	O	P	1	P	A		d	ar
+f89v2.16	f89v2	O	P	1	P	A	o	k	al
+f89v2.16	f89v2	O	P	1	P	A		d	al
+f89v2.16	f89v2	O	P	1	P	A		d	ar
+f89v2.17	f89v2	O	P	1	P	A	opo	d	aiin
+f89v2.18	f89v2	O	P	1	P	A		d	aiin
+f89v2.18	f89v2	O	P	1	P	A		d	ar
+f89v2.18	f89v2	O	P	1	P	A	o	k	ar
+f89v2.19	f89v2	O	P	1	P	A		d	aiin
+f89v2.19	f89v2	O	P	1	P	A	dal	d	aiin
+f89v2.20	f89v2	O	P	1	P	A	o	k	aiin
+f89v2.20	f89v2	O	P	1	P	A		d	aiin
+f89v2.21	f89v2	O	P	1	P	A		d	ar
+f89v2.21	f89v2	O	P	1	P	A	qo	k	al
+f89v2.21	f89v2	O	P	1	P	A		d	aiin
+f89v2.21	f89v2	O	P	1	P	A	o	d	aiin
+f89v2.21	f89v2	O	P	1	P	A		d	aiin
+f89v2.22	f89v2	O	P	1	P	A		d	aiin
+f89v2.22	f89v2	O	P	1	P	A		d	aiin
+f89v1.5	f89v1	O	P	1	P	A	kol	d	al
+f89v1.5	f89v1	O	P	1	P	A		d	aiin
+f89v1.5	f89v1	O	P	1	P	A	ol	d	aiin
+f89v1.6	f89v1	O	P	1	P	A		d	ain
+f89v1.7	f89v1	O	P	1	P	A		d	aiin
+f89v1.8	f89v1	O	P	1	P	A		d	aiin
+f89v1.8	f89v1	O	P	1	P	A	otaro	k	ar
+f89v1.9	f89v1	O	P	1	P	A	che	k	aiin
+f89v1.10	f89v1	O	P	1	P	A		d	aiin
+f89v1.10	f89v1	O	P	1	P	A	che	k	al
+f89v1.11	f89v1	O	P	1	P	A	osheo	k	aiin
+f89v1.11	f89v1	O	P	1	P	A	sho	d	ain
+f89v1.11	f89v1	O	P	1	P	A	qo	k	ar
+f89v1.11	f89v1	O	P	1	P	A	che	k	al
+f89v1.11	f89v1	O	P	1	P	A		d	aiin
+f89v1.11	f89v1	O	P	1	P	A		d	ar
+f89v1.12	f89v1	O	P	1	P	A	qo	k	ar
+f89v1.12	f89v1	O	P	1	P	A	o	d	aiin
+f89v1.14	f89v1	O	P	1	P	A	o	d	al
+f89v1.14	f89v1	O	P	1	P	A		d	al
+f89v1.15	f89v1	O	P	1	P	A		d	aiin
+f89v1.15	f89v1	O	P	1	P	A		d	aiin
+f89v1.16	f89v1	O	P	1	P	A	qo	k	aiin
+f89v1.16	f89v1	O	P	1	P	A	o	k	al
+f89v1.16	f89v1	O	P	1	P	A		d	al
+f89v1.16	f89v1	O	P	1	P	A	cho	d	ar
+f89v1.16	f89v1	O	P	1	P	A	o	k	aiin
+f89v1.18	f89v1	O	P	1	P	A		d	al
+f89v1.18	f89v1	O	P	1	P	A	cho	k	aiin
+f89v1.20	f89v1	O	P	1	P	A		d	aiin
+f89v1.20	f89v1	O	P	1	P	A	o	k	al
+f89v1.24	f89v1	O	P	1	L	A	opal	d	aiin
+f90r1.3	f90r1	O	H	1	P	A	o	k	ar
+f90r1.4	f90r1	O	H	1	P	A	cho	d	aiin
+f90r1.6	f90r1	O	H	1	P	A	shory	d	ar
+f90r1.7	f90r1	O	H	1	P	A		d	ar
+f90r1.8	f90r1	O	H	1	P	A	qo	d	ar
+f90r1.8	f90r1	O	H	1	P	A	qo	d	ar
+f90r2.3	f90r2	O	H	1	P	A	o	k	al
+f90r2.5	f90r2	O	H	1	P	A	o	k	aiin
+f90r2.5	f90r2	O	H	1	P	A	ro	d	aiin
+f90r2.6	f90r2	O	H	1	P	A		d	aiin
+f90r2.6	f90r2	O	H	1	P	A		d	aiin
+f90v2.1	f90v2	O	H	1	P	A	ofche	d	al
+f90v2.1	f90v2	O	H	1	P	A	sho	d	aiin
+f90v2.5	f90v2	O	H	1	P	A	qo	d	ar
+f90v2.6	f90v2	O	H	1	P	A		d	ar
+f90v2.7	f90v2	O	H	1	P	A	cho	d	ar
+f90v2.8	f90v2	O	H	1	P	A		d	aiin
+f90v1.1	f90v1	O	H	1	P	A	cho	d	ar
+f90v1.2	f90v1	O	H	1	P	A	qo	d	aiin
+f90v1.3	f90v1	O	H	1	P	A		d	aiin
+f90v1.6	f90v1	O	H	1	P	A	ol 	k	aiin
+f90v1.7	f90v1	O	H	1	P	A	ksheo	d	al
+f90v1.8	f90v1	O	H	1	P	A		d	aiin
+f90v1.9	f90v1	O	H	1	P	A	okeeo	d	aiin
+f90v1.11	f90v1	O	H	1	P	A		d	aiin
+f93r.1	f93r	Q	H	1	P	A	qoto	d	ain
+f93r.2	f93r	Q	H	1	P	A	ctho	d	ar
+f93r.2	f93r	Q	H	1	P	A	oteo	d	al
+f93r.3	f93r	Q	H	1	P	A		d	al
+f93r.3	f93r	Q	H	1	P	A		d	al
+f93r.4	f93r	Q	H	1	P	A	qokcho	d	al
+f93r.5	f93r	Q	H	1	P	A	oto	d	ar
+f93r.5	f93r	Q	H	1	P	A	cho	d	ain
+f93r.7	f93r	Q	H	1	P	A	cheo	d	aiin
+f93r.8	f93r	Q	H	1	P	A	cho	d	aiin
+f93r.8	f93r	Q	H	1	P	A	o	d	ar
+f93r.13	f93r	Q	H	1	P	A	sho	d	aiin
+f93r.15	f93r	Q	H	1	P	A	sho	d	al
+f93r.18	f93r	Q	H	1	P	A	sho	d	aiin
+f93r.21	f93r	Q	H	1	P	A		d	aiin
+f93r.22	f93r	Q	H	1	P	A	cha	k	al
+f93r.22	f93r	Q	H	1	P	A		d	aiin
+f93r.26	f93r	Q	H	1	P	A	ocheo	d	aiin
+f93r.28	f93r	Q	H	1	P	A	cho	d	aiin
+f93r.29	f93r	Q	H	1	P	A		d	ain
+f93r.30	f93r	Q	H	1	P	A	sho	d	aiin
+f93r.32	f93r	Q	H	1	P	A	cho	k	al
+f93v.1	f93v	Q	H	1	P	A	otch	d	al
+f93v.1	f93v	Q	H	1	P	A	sho	d	aiin
+f93v.2	f93v	Q	H	1	P	A		d	aiin
+f93v.2	f93v	Q	H	1	P	A		d	ar
+f93v.3	f93v	Q	H	1	P	A	cheo	d	aiin
+f93v.3	f93v	Q	H	1	P	A		d	aiin
+f93v.4	f93v	Q	H	1	P	A		d	ar
+f93v.6	f93v	Q	H	1	P	A		d	ar
+f93v.7	f93v	Q	H	1	P	A	tcho	d	aiin
+f93v.7	f93v	Q	H	1	P	A	sho	d	ain
+f93v.9	f93v	Q	H	1	P	A	cheo	d	ar
+f93v.9	f93v	Q	H	1	P	A		d	ar
+f94r.1	f94r	Q	H	3	P	B	che	d	aiin
+f94r.1	f94r	Q	H	3	P	B	qopche	d	al
+f94r.1	f94r	Q	H	3	P	B	keo	d	aiin
+f94r.2	f94r	Q	H	3	P	B	o	k	aiin
+f94r.2	f94r	Q	H	3	P	B	o	k	al
+f94r.2	f94r	Q	H	3	P	B	o	k	ar
+f94r.3	f94r	Q	H	3	P	B	to	d	al
+f94r.3	f94r	Q	H	3	P	B	qo	k	al
+f94r.4	f94r	Q	H	3	P	B	che	d	aiin
+f94r.4	f94r	Q	H	3	P	B		k	ar
+f94r.5	f94r	Q	H	3	P	B		d	aiin
+f94r.5	f94r	Q	H	3	P	B	che	k	ar
+f94r.5	f94r	Q	H	3	P	B	ol	k	aiin
+f94r.5	f94r	Q	H	3	P	B	y	k	aiin
+f94r.5	f94r	Q	H	3	P	B		d	ar
+f94r.6	f94r	Q	H	3	P	B		d	al
+f94r.7	f94r	Q	H	3	P	B	pche	d	ar
+f94r.7	f94r	Q	H	3	P	B	ol	k	ain
+f94r.8	f94r	Q	H	3	P	B	qo	k	aiin
+f94r.8	f94r	Q	H	3	P	B	y	k	al
+f94v.1	f94v	Q	H	3	P	B	che	d	ar
+f94v.1	f94v	Q	H	3	P	B	o	k	al
+f94v.1	f94v	Q	H	3	P	B		d	ar
+f94v.2	f94v	Q	H	3	P	B	tee	d	al
+f94v.3	f94v	Q	H	3	P	B	ch	d	aiin
+f94v.3	f94v	Q	H	3	P	B	s	d	al
+f94v.5	f94v	Q	H	3	P	B	te	d	ain
+f94v.7	f94v	Q	H	3	P	B	qo	k	aiin
+f94v.8	f94v	Q	H	3	P	B	pche	d	aiin
+f94v.8	f94v	Q	H	3	P	B		d	aiin
+f94v.10	f94v	Q	H	3	P	B	qo	d	ar
+f94v.10	f94v	Q	H	3	P	B		d	ar
+f94v.11	f94v	Q	H	3	P	B	to	d	aiin
+f94v.11	f94v	Q	H	3	P	B	qo	k	ar
+f94v.12	f94v	Q	H	3	P	B		d	aiin
+f94v.12	f94v	Q	H	3	P	B	o	k	aiin
+f95r1.1	f95r1	Q	H	3	P	B	ol	d	aiin
+f95r1.1	f95r1	Q	H	3	P	B	qo	k	aiin
+f95r1.1	f95r1	Q	H	3	P	B	o	d	ain
+f95r1.2	f95r1	Q	H	3	P	B	qo	k	aiin
+f95r1.2	f95r1	Q	H	3	P	B	qo	k	aiin
+f95r1.3	f95r1	Q	H	3	P	B	teo	d	aiin
+f95r1.3	f95r1	Q	H	3	P	B	che	k	aiin
+f95r1.3	f95r1	Q	H	3	P	B	che	k	aiin
+f95r1.4	f95r1	Q	H	3	P	B	ol	k	ain
+f95r1.4	f95r1	Q	H	3	P	B		k	ain
+f95r1.4	f95r1	Q	H	3	P	B	qo	k	aiin
+f95r1.4	f95r1	Q	H	3	P	B		k	aiin
+f95r1.5	f95r1	Q	H	3	P	B	to	d	aiin
+f95r1.6	f95r1	Q	H	3	P	B	qo	k	ar
+f95r1.7	f95r1	Q	H	3	P	B	che	k	ar
+f95r1.7	f95r1	Q	H	3	P	B	ch	d	ain
+f95r1.7	f95r1	Q	H	3	P	B	ch	d	aiin
+f95r1.7	f95r1	Q	H	3	P	B	o	k	ar
+f95r1.8	f95r1	Q	H	3	P	B	ch	d	aiin
+f95r1.8	f95r1	Q	H	3	P	B	chol	k	aiin
+f95r1.10	f95r1	Q	H	3	P	B		d	aiin
+f95r1.10	f95r1	Q	H	3	P	B	o	k	aiin
+f95r1.10	f95r1	Q	H	3	P	B		d	aiin
+f95r1.11	f95r1	Q	H	3	P	B	y	k	aiin
+f95r1.11	f95r1	Q	H	3	P	B	che	k	ain
+f95r1.11	f95r1	Q	H	3	P	B	ol 	d	ar
+f95r1.11	f95r1	Q	H	3	P	B	y	k	ar
+f95r1.11	f95r1	Q	H	3	P	B	l	d	ar
+f95r1.11	f95r1	Q	H	3	P	B	che	k	al
+f95r2.1	f95r2	Q	H	3	P	B	qo	d	aiin
+f95r2.2	f95r2	Q	H	3	P	B		d	aiin
+f95r2.2	f95r2	Q	H	3	P	B	ch	k	ain
+f95r2.2	f95r2	Q	H	3	P	B		k	ar
+f95r2.3	f95r2	Q	H	3	P	B	to	d	aiin
+f95r2.3	f95r2	Q	H	3	P	B	ch	k	ar
+f95r2.3	f95r2	Q	H	3	P	B	o	k	ain
+f95r2.4	f95r2	Q	H	3	P	B		d	aiin
+f95r2.4	f95r2	Q	H	3	P	B	o	k	ain
+f95r2.5	f95r2	Q	H	3	P	B	qo	k	al
+f95r2.5	f95r2	Q	H	3	P	B	o	k	al
+f95r2.6	f95r2	Q	H	3	P	B	qo	k	ar
+f95r2.6	f95r2	Q	H	3	P	B	o	k	ar
+f95r2.6	f95r2	Q	H	3	P	B	qo	k	ar
+f95r2.7	f95r2	Q	H	3	P	B	qo	k	al
+f95r2.8	f95r2	Q	H	3	P	B	tedy	k	aiin
+f95r2.8	f95r2	Q	H	3	P	B	o	k	al
+f95r2.9	f95r2	Q	H	3	P	B	o	k	ar
+f95r2.9	f95r2	Q	H	3	P	B	o	k	ar
+f95r2.9	f95r2	Q	H	3	P	B	ch	d	aiin
+f95v2.1	f95v2	Q	H	3	P	B	po	d	ar
+f95v2.1	f95v2	Q	H	3	P	B	qote	d	aiin
+f95v2.3	f95v2	Q	H	3	P	B	o	k	ar
+f95v2.3	f95v2	Q	H	3	P	B	o	k	al
+f95v2.4	f95v2	Q	H	3	P	B		d	aiin
+f95v2.4	f95v2	Q	H	3	P	B	ol	k	ain
+f95v2.4	f95v2	Q	H	3	P	B		d	ain
+f95v2.4	f95v2	Q	H	3	P	B	al	k	ain
+f95v2.5	f95v2	Q	H	3	P	B	o	k	ar
+f95v2.5	f95v2	Q	H	3	P	B	ol	k	aiin
+f95v2.5	f95v2	Q	H	3	P	B	o	k	aiin
+f95v2.6	f95v2	Q	H	3	P	B		d	ain
+f95v2.6	f95v2	Q	H	3	P	B	she	d	ain
+f95v2.6	f95v2	Q	H	3	P	B	o	k	ain
+f95v2.7	f95v2	Q	H	3	P	B		d	ar
+f95v2.7	f95v2	Q	H	3	P	B	chdy	k	ain
+f95v1.1	f95v1	Q	H	3	P	B	qofch	d	aiin
+f95v1.1	f95v1	Q	H	3	P	B	o	k	ain
+f95v1.2	f95v1	Q	H	3	P	B	qo	k	ain
+f95v1.2	f95v1	Q	H	3	P	B	qo	k	ar
+f95v1.3	f95v1	Q	H	3	P	B	qo	k	aiin
+f95v1.3	f95v1	Q	H	3	P	B	o	k	ain
+f95v1.3	f95v1	Q	H	3	P	B		d	ain
+f95v1.4	f95v1	Q	H	3	P	B	qo	k	al
+f95v1.5	f95v1	Q	H	3	P	B	o	d	aiin
+f95v1.6	f95v1	Q	H	3	P	B	tsh	d	al
+f95v1.6	f95v1	Q	H	3	P	B	she	d	ar
+f95v1.7	f95v1	Q	H	3	P	B		k	ain
+f95v1.7	f95v1	Q	H	3	P	B	qo	k	ar
+f95v1.7	f95v1	Q	H	3	P	B	ol	k	ar
+f95v1.7	f95v1	Q	H	3	P	B	dol	k	ain
+f95v1.8	f95v1	Q	H	3	P	B	qo	d	aiin
+f95v1.8	f95v1	Q	H	3	P	B	fcho	d	aiin
+f95v1.8	f95v1	Q	H	3	P	B		d	ar
+f95v1.10	f95v1	Q	H	3	P	B	che	d	ain
+f95v1.10	f95v1	Q	H	3	P	B	che	d	aiin
+f95v1.10	f95v1	Q	H	3	P	B		d	aiin
+f95v1.11	f95v1	Q	H	3	P	B	pshe	d	ar
+f95v1.11	f95v1	Q	H	3	P	B	she	k	aiin
+f95v1.11	f95v1	Q	H	3	P	B	qo	k	ain
+f95v1.12	f95v1	Q	H	3	P	B	tch	d	aiin
+f95v1.12	f95v1	Q	H	3	P	B		d	al
+f95v1.13	f95v1	Q	H	3	P	B	qo	d	ain
+f95v1.13	f95v1	Q	H	3	P	B	o	k	aiin
+f96r.1	f96r	Q	H	1	P	A	cho	d	ar
+f96r.3	f96r	Q	H	1	P	A	cthho	d	al
+f96r.5	f96r	Q	H	1	P	A		d	aiin
+f96r.5	f96r	Q	H	1	P	A	cho	d	aiin
+f96r.8	f96r	Q	H	1	P	A		d	aiin
+f96r.9	f96r	Q	H	1	P	A	to	d	ar
+f96r.12	f96r	Q	H	1	P	A	cheo	d	aiin
+f96v.1	f96v	Q	H	1	P	A	o	d	ar
+f96v.3	f96v	Q	H	1	P	A		d	aiin
+f96v.6	f96v	Q	H	1	P	A	teo	d	ar
+f96v.7	f96v	Q	H	1	P	A	sheo	d	al
+f96v.12	f96v	Q	H	1	P	A		d	ain
+f99r.2	f99r	S	P	1	L	A	o	k	ar
+f99r.15	f99r	S	P	1	P	A		d	aiin
+f99r.15	f99r	S	P	1	P	A		d	al
+f99r.18	f99r	S	P	1	P	A		d	aiin
+f99r.18	f99r	S	P	1	P	A		d	aiin
+f99r.28	f99r	S	P	1	P	A	ko	d	aiin
+f99r.28	f99r	S	P	1	P	A		d	ar
+f99r.30	f99r	S	P	1	P	A	qo	k	al
+f99r.31	f99r	S	P	1	P	A		d	aiin
+f99r.35	f99r	S	P	1	L	A		d	ar
+f99r.42	f99r	S	P	1	P	A		d	aiin
+f99r.43	f99r	S	P	1	P	A		d	aiin
+f99r.48	f99r	S	P	1	P	A	cheo	d	al
+f99r.49	f99r	S	P	1	P	A		d	aiin
+f99r.51	f99r	S	P	1	P	A		d	aiin
+f99v.5	f99v	S	P	1	L	A		d	ar
+f99v.10	f99v	S	P	1	P	A		d	ain
+f99v.11	f99v	S	P	1	P	A		d	aiin
+f99v.12	f99v	S	P	1	P	A		d	aiin
+f99v.22	f99v	S	P	1	P	A	qo	k	aiin
+f99v.24	f99v	S	P	1	P	A	okeo	d	al
+f99v.33	f99v	S	P	1	P	A	o	k	al
+f99v.33	f99v	S	P	1	P	A	o	k	aiin
+f99v.37	f99v	S	P	1	P	A		d	aiin
+f99v.39	f99v	S	P	1	P	A		d	ar
+f99v.40	f99v	S	P	1	P	A	o	d	aiin
+f99v.41	f99v	S	P	1	P	A	aii	d	al
+f99v.42	f99v	S	P	1	P	A	o	k	al
+f100r.13	f100r	S	P	1	P	A	ykeeo	d	ain
+f100r.13	f100r	S	P	1	P	A		d	aiin
+f100r.22	f100r	S	P	1	P	A	chol	d	aiin
+f100r.25	f100r	S	P	1	P	A		d	aiin
+f100v.14	f100v	S	P	1	P	A		d	aiin
+f100v.21	f100v	S	P	1	P	A	o	k	ar
+f100v.22	f100v	S	P	1	P	A		d	aiin
+f101r.1	f101r	S	P	1	P	A		d	al
+f101r.2	f101r	S	P	1	P	A		k	ar
+f101r.2	f101r	S	P	1	P	A		d	aiin
+f101r.3	f101r	S	P	1	P	A	ol 	d	ar
+f101r.4	f101r	S	P	1	P	A		d	aiin
+f101r.4	f101r	S	P	1	P	A		d	aiin
+f101r.5	f101r	S	P	1	P	A		d	aiin
+f101r.6	f101r	S	P	1	P	A	cho	d	aiin
+f101r.7	f101r	S	P	1	P	A		d	aiin
+f101r.8	f101r	S	P	1	P	A		d	aiin
+f101r.8	f101r	S	P	1	P	A		d	aiin
+f101r.8	f101r	S	P	1	P	A	y	d	ar
+f101r.8	f101r	S	P	1	P	A		d	aiin
+f101r.8	f101r	S	P	1	P	A		d	aiin
+f101r.8	f101r	S	P	1	P	A		d	aiin
+f101r.9	f101r	S	P	1	P	A		d	aiin
+f101r.9	f101r	S	P	1	P	A		d	ar
+f101r.9	f101r	S	P	1	P	A	qo	d	ar
+f101r.9	f101r	S	P	1	P	A		d	aiin
+f101r.9	f101r	S	P	1	P	A		d	ar
+f101v.19	f101v	S	P	1	P	A	orolo	d	ain
+f101v.20	f101v	S	P	1	P	A	cho	d	aiin
+f101v.20	f101v	S	P	1	P	A		d	ar
+f101v.21	f101v	S	P	1	P	A		d	ain
+f101v.21	f101v	S	P	1	P	A	cheo	k	al
+f101v.21	f101v	S	P	1	P	A		d	ain
+f101v.22	f101v	S	P	1	P	A		d	ain
+f101v.22	f101v	S	P	1	P	A	o	d	aiin
+f101v.23	f101v	S	P	1	P	A		d	aiin
+f101v.23	f101v	S	P	1	P	A		d	aiin
+f101v.23	f101v	S	P	1	P	A		d	aiin
+f101v.23	f101v	S	P	1	P	A	ol	d	aiin
+f101v.23	f101v	S	P	1	P	A		d	ar
+f101v.25	f101v	S	P	1	P	A		d	aiin
+f101v.25	f101v	S	P	1	P	A		d	aiin
+f101v.25	f101v	S	P	1	P	A		d	aiin
+f101v.26	f101v	S	P	1	P	A	qo	k	ar
+f101v.27	f101v	S	P	1	P	A		d	al
+f101v.27	f101v	S	P	1	P	A	qo	d	aiin
+f101v.27	f101v	S	P	1	P	A		d	aiin
+f102r1.3	f102r1	S	P	1	P	A	cpheo	d	ar
+f102r1.3	f102r1	S	P	1	P	A	shol	d	aiin
+f102r1.5	f102r1	S	P	1	P	A		d	ain
+f102r1.6	f102r1	S	P	1	P	A		d	aiin
+f102r1.6	f102r1	S	P	1	P	A	oko	d	aiin
+f102r1.8	f102r1	S	P	1	P	A	psho	d	aiin
+f102r1.8	f102r1	S	P	1	P	A		d	aiin
+f102r1.9	f102r1	S	P	1	P	A		d	aiin
+f102r1.9	f102r1	S	P	1	P	A	lshodykeo	d	al
+f102r1.10	f102r1	S	P	1	P	A	doleo	d	aiin
+f102r1.10	f102r1	S	P	1	P	A		d	al
+f102r1.15	f102r1	S	P	1	P	A		d	aiin
+f102r1.17	f102r1	S	P	1	P	A	y	d	ar
+f102r1.17	f102r1	S	P	1	P	A	ol	d	aiin
+f102r2.4	f102r2	S	P	1	P	A		d	aiin
+f102r2.6	f102r2	S	P	1	P	A		d	aiin
+f102r2.8	f102r2	S	P	1	P	A	o	d	ain
+f102r2.18	f102r2	S	P	1	P	A		d	aiin
+f102v2.15	f102v2	S	P	1	L	A	olro	d	ar
+f102v2.22	f102v2	S	P	1	P	A		d	ain
+f102v2.32	f102v2	S	P	1	P	A		d	ar
+f102v2.32	f102v2	S	P	1	P	A	ol 	d	aiin
+f102v2.35	f102v2	S	P	1	P	A		d	aiin
+f102v2.38	f102v2	S	P	1	P	A		d	ar
+f102v1.9	f102v1	S	P	1	P	A		d	ar
+f102v1.10	f102v1	S	P	1	P	A	y	d	aiin
+f102v1.11	f102v1	S	P	1	P	A		d	aiin
+f102v1.12	f102v1	S	P	1	P	A	pcho	d	aiin
+f102v1.13	f102v1	S	P	1	P	A	ol 	d	aiin
+f102v1.13	f102v1	S	P	1	P	A		d	aiin
+f102v1.13	f102v1	S	P	1	P	A	qo	k	ar
+f102v1.21	f102v1	S	P	1	P	A	cheo	d	aiin
+f102v1.22	f102v1	S	P	1	P	A	cho	d	aiin
+f102v1.23	f102v1	S	P	1	P	A	o	d	ain
+f103r.1	f103r	T	S	3	P	B	pche	d	al
+f103r.1	f103r	T	S	3	P	B	ysh	d	al
+f103r.1	f103r	T	S	3	P	B		d	ain
+f103r.1	f103r	T	S	3	P	B	o	k	al
+f103r.2	f103r	T	S	3	P	B		d	ain
+f103r.3	f103r	T	S	3	P	B	ysh	d	ain
+f103r.3	f103r	T	S	3	P	B	eeo	k	al
+f103r.3	f103r	T	S	3	P	B	o	k	aiin
+f103r.3	f103r	T	S	3	P	B		k	ar
+f103r.4	f103r	T	S	3	P	B	ch	d	ar
+f103r.5	f103r	T	S	3	P	B	oke	d	ar
+f103r.5	f103r	T	S	3	P	B	l	k	ar
+f103r.5	f103r	T	S	3	P	B	r	k	ar
+f103r.6	f103r	T	S	3	P	B		d	ain
+f103r.9	f103r	T	S	3	P	B	l	k	aiin
+f103r.10	f103r	T	S	3	P	B		d	aiin
+f103r.11	f103r	T	S	3	P	B		d	ar
+f103r.11	f103r	T	S	3	P	B	o	k	ain
+f103r.13	f103r	T	S	3	P	B	po	d	ar
+f103r.13	f103r	T	S	3	P	B	qo	k	ar
+f103r.13	f103r	T	S	3	P	B	qo	k	ain
+f103r.13	f103r	T	S	3	P	B		d	al
+f103r.14	f103r	T	S	3	P	B	o	k	ain
+f103r.14	f103r	T	S	3	P	B	she	k	ain
+f103r.14	f103r	T	S	3	P	B	ee	k	ain
+f103r.15	f103r	T	S	3	P	B	sh	k	aiin
+f103r.16	f103r	T	S	3	P	B	shol	k	ar
+f103r.16	f103r	T	S	3	P	B	sh	d	aiin
+f103r.17	f103r	T	S	3	P	B	qo	k	al
+f103r.18	f103r	T	S	3	P	B	o	k	ain
+f103r.18	f103r	T	S	3	P	B	o	k	ain
+f103r.18	f103r	T	S	3	P	B	qo	k	ain
+f103r.19	f103r	T	S	3	P	B	o	k	aiin
+f103r.19	f103r	T	S	3	P	B	qo	k	aiin
+f103r.19	f103r	T	S	3	P	B	qo	k	ain
+f103r.19	f103r	T	S	3	P	B	l	k	ar
+f103r.20	f103r	T	S	3	P	B	qo	k	aiin
+f103r.20	f103r	T	S	3	P	B	qo	k	aiin
+f103r.21	f103r	T	S	3	P	B	dal	k	ar
+f103r.21	f103r	T	S	3	P	B	qo	k	al
+f103r.22	f103r	T	S	3	P	B	o	k	ain
+f103r.22	f103r	T	S	3	P	B	sh	d	al
+f103r.23	f103r	T	S	3	P	B		d	aiin
+f103r.24	f103r	T	S	3	P	B	qo	k	al
+f103r.24	f103r	T	S	3	P	B		d	ain
+f103r.25	f103r	T	S	3	P	B		d	ar
+f103r.25	f103r	T	S	3	P	B	qo	k	ain
+f103r.25	f103r	T	S	3	P	B		k	ain
+f103r.25	f103r	T	S	3	P	B	che	d	al
+f103r.25	f103r	T	S	3	P	B	qoo	d	ain
+f103r.25	f103r	T	S	3	P	B	o	k	ain
+f103r.26	f103r	T	S	3	P	B	olchee	d	ar
+f103r.28	f103r	T	S	3	P	B	dal	k	ain
+f103r.28	f103r	T	S	3	P	B	o	k	aiin
+f103r.30	f103r	T	S	3	P	B	o	k	aiin
+f103r.31	f103r	T	S	3	P	B		k	aiin
+f103r.31	f103r	T	S	3	P	B	o	k	aiin
+f103r.31	f103r	T	S	3	P	B	qo	k	al
+f103r.31	f103r	T	S	3	P	B	sh	d	ar
+f103r.31	f103r	T	S	3	P	B	o	k	aiin
+f103r.32	f103r	T	S	3	P	B	qo	k	al
+f103r.33	f103r	T	S	3	P	B	qo	k	al
+f103r.35	f103r	T	S	3	P	B		k	ain
+f103r.35	f103r	T	S	3	P	B	she	d	ain
+f103r.38	f103r	T	S	3	P	B	qo	k	ain
+f103r.38	f103r	T	S	3	P	B	lo	k	ain
+f103r.41	f103r	T	S	3	P	B	qo	k	al
+f103r.41	f103r	T	S	3	P	B		d	al
+f103r.43	f103r	T	S	3	P	B	qo	k	al
+f103r.43	f103r	T	S	3	P	B	qo	k	aiin
+f103r.45	f103r	T	S	3	P	B	she	d	ar
+f103r.50	f103r	T	S	3	P	B	qo	k	ain
+f103r.52	f103r	T	S	3	P	B	pche	d	al
+f103r.52	f103r	T	S	3	P	B	l	k	aiin
+f103r.53	f103r	T	S	3	P	B	qo	k	aiin
+f103v.1	f103v	T	S	3	P	B		d	ar
+f103v.1	f103v	T	S	3	P	B		d	aiin
+f103v.1	f103v	T	S	3	P	B		d	al
+f103v.2	f103v	T	S	3	P	B		d	aiin
+f103v.2	f103v	T	S	3	P	B	qo	k	al
+f103v.3	f103v	T	S	3	P	B		d	ar
+f103v.3	f103v	T	S	3	P	B	qo	k	ain
+f103v.5	f103v	T	S	3	P	B	qo	k	aiin
+f103v.5	f103v	T	S	3	P	B	qo	k	aiin
+f103v.6	f103v	T	S	3	P	B		d	ain
+f103v.6	f103v	T	S	3	P	B	qo	k	aiin
+f103v.7	f103v	T	S	3	P	B		d	aiin
+f103v.7	f103v	T	S	3	P	B	o	k	aiin
+f103v.7	f103v	T	S	3	P	B	qo	k	aiin
+f103v.9	f103v	T	S	3	P	B	o	k	aiin
+f103v.9	f103v	T	S	3	P	B	l	k	ar
+f103v.11	f103v	T	S	3	P	B	qo	k	al
+f103v.13	f103v	T	S	3	P	B		d	ain
+f103v.14	f103v	T	S	3	P	B	qo	k	ain
+f103v.15	f103v	T	S	3	P	B	tche	d	al
+f103v.16	f103v	T	S	3	P	B		d	aiin
+f103v.17	f103v	T	S	3	P	B	qo	k	al
+f103v.18	f103v	T	S	3	P	B	qokee	d	al
+f103v.19	f103v	T	S	3	P	B		d	aiin
+f103v.19	f103v	T	S	3	P	B	chal	k	ar
+f103v.20	f103v	T	S	3	P	B	o	k	aiin
+f103v.20	f103v	T	S	3	P	B	o	k	ain
+f103v.21	f103v	T	S	3	P	B	to	k	ain
+f103v.22	f103v	T	S	3	P	B	qo	k	ain
+f103v.24	f103v	T	S	3	P	B		k	ain
+f103v.28	f103v	T	S	3	P	B		d	aiin
+f103v.28	f103v	T	S	3	P	B	o	k	ain
+f103v.30	f103v	T	S	3	P	B	o	k	ain
+f103v.31	f103v	T	S	3	P	B		d	aiin
+f103v.32	f103v	T	S	3	P	B	cho	k	aiin
+f103v.33	f103v	T	S	3	P	B	qo	k	ain
+f103v.33	f103v	T	S	3	P	B	o	k	aiin
+f103v.34	f103v	T	S	3	P	B		d	aiin
+f103v.34	f103v	T	S	3	P	B	qo	k	aiin
+f103v.37	f103v	T	S	3	P	B	qo	k	ain
+f103v.37	f103v	T	S	3	P	B	chety	d	ar
+f103v.39	f103v	T	S	3	P	B	okee	d	ar
+f103v.40	f103v	T	S	3	P	B	qo	k	aiin
+f103v.41	f103v	T	S	3	P	B		d	aiin
+f103v.42	f103v	T	S	3	P	B	shey	k	ain
+f103v.43	f103v	T	S	3	P	B	qo	k	aiin
+f103v.44	f103v	T	S	3	P	B	q	k	ain
+f103v.45	f103v	T	S	3	P	B	l	k	ain
+f103v.46	f103v	T	S	3	P	B	qo	k	ain
+f104r.1	f104r	T	S	3	P	B	pch	d	ar
+f104r.1	f104r	T	S	3	P	B	she	d	aiin
+f104r.2	f104r	T	S	3	P	B	chee	d	aiin
+f104r.2	f104r	T	S	3	P	B	cheo	d	ar
+f104r.3	f104r	T	S	3	P	B	y	k	ar
+f104r.3	f104r	T	S	3	P	B	o	k	al
+f104r.4	f104r	T	S	3	P	B	che	d	al
+f104r.4	f104r	T	S	3	P	B	qo	d	aiin
+f104r.4	f104r	T	S	3	P	B	qo	d	aiin
+f104r.5	f104r	T	S	3	P	B	kch	d	al
+f104r.6	f104r	T	S	3	P	B	l	k	ar
+f104r.6	f104r	T	S	3	P	B		d	ain
+f104r.7	f104r	T	S	3	P	B	o	d	aiin
+f104r.7	f104r	T	S	3	P	B	qo	d	ain
+f104r.7	f104r	T	S	3	P	B	qo	d	ain
+f104r.7	f104r	T	S	3	P	B	o	k	ar
+f104r.8	f104r	T	S	3	P	B	qo	k	aiin
+f104r.8	f104r	T	S	3	P	B	che	d	al
+f104r.8	f104r	T	S	3	P	B	qo	k	ar
+f104r.8	f104r	T	S	3	P	B	o	d	ar
+f104r.8	f104r	T	S	3	P	B	qo	k	al
+f104r.8	f104r	T	S	3	P	B	o	k	ar
+f104r.10	f104r	T	S	3	P	B	che	d	al
+f104r.11	f104r	T	S	3	P	B	sho	d	ar
+f104r.11	f104r	T	S	3	P	B	o	k	ar
+f104r.13	f104r	T	S	3	P	B	qo	d	ain
+f104r.13	f104r	T	S	3	P	B	cho	k	ar
+f104r.13	f104r	T	S	3	P	B	l	k	ain
+f104r.13	f104r	T	S	3	P	B	o	k	ar
+f104r.14	f104r	T	S	3	P	B		d	aiin
+f104r.15	f104r	T	S	3	P	B	cho	d	aiin
+f104r.15	f104r	T	S	3	P	B	o	k	ar
+f104r.15	f104r	T	S	3	P	B	o	k	al
+f104r.15	f104r	T	S	3	P	B		k	aiin
+f104r.15	f104r	T	S	3	P	B	cheo	d	aiin
+f104r.17	f104r	T	S	3	P	B	qo	k	ar
+f104r.17	f104r	T	S	3	P	B	o	k	ar
+f104r.18	f104r	T	S	3	P	B	qo	k	ain
+f104r.19	f104r	T	S	3	P	B	ch	d	ar
+f104r.20	f104r	T	S	3	P	B	qo	k	aiin
+f104r.21	f104r	T	S	3	P	B	qo	k	aiin
+f104r.22	f104r	T	S	3	P	B	tshe	d	ar
+f104r.23	f104r	T	S	3	P	B	okee	d	al
+f104r.23	f104r	T	S	3	P	B	l	k	ain
+f104r.23	f104r	T	S	3	P	B		k	ar
+f104r.24	f104r	T	S	3	P	B		d	aiin
+f104r.24	f104r	T	S	3	P	B	olkeeo	d	al
+f104r.24	f104r	T	S	3	P	B	l	k	aiin
+f104r.25	f104r	T	S	3	P	B	qo	d	aiin
+f104r.26	f104r	T	S	3	P	B		k	ar
+f104r.27	f104r	T	S	3	P	B	pche	d	ar
+f104r.27	f104r	T	S	3	P	B	qo	k	aiin
+f104r.27	f104r	T	S	3	P	B		d	aiin
+f104r.28	f104r	T	S	3	P	B	che	d	ar
+f104r.29	f104r	T	S	3	P	B	ysheo	d	aiin
+f104r.29	f104r	T	S	3	P	B	chee	d	ar
+f104r.30	f104r	T	S	3	P	B		d	ain
+f104r.30	f104r	T	S	3	P	B	lkeo	d	aiin
+f104r.31	f104r	T	S	3	P	B	qo	k	aiin
+f104r.31	f104r	T	S	3	P	B	che	d	ar
+f104r.32	f104r	T	S	3	P	B		k	aiin
+f104r.32	f104r	T	S	3	P	B	l	k	aiin
+f104r.32	f104r	T	S	3	P	B	cheo	d	ain
+f104r.32	f104r	T	S	3	P	B	qo	k	ar
+f104r.33	f104r	T	S	3	P	B	okch	d	al
+f104r.33	f104r	T	S	3	P	B	qo	k	al
+f104r.33	f104r	T	S	3	P	B	l	k	aiin
+f104r.34	f104r	T	S	3	P	B	qo	k	al
+f104r.34	f104r	T	S	3	P	B	qo	k	aiin
+f104r.34	f104r	T	S	3	P	B	qo	k	al
+f104r.35	f104r	T	S	3	P	B	che	d	aiin
+f104r.35	f104r	T	S	3	P	B	qo	d	al
+f104r.36	f104r	T	S	3	P	B		k	aiin
+f104r.36	f104r	T	S	3	P	B	o	k	ar
+f104r.37	f104r	T	S	3	P	B	o	k	aiin
+f104r.37	f104r	T	S	3	P	B	cheo	d	al
+f104r.37	f104r	T	S	3	P	B	o	k	ar
+f104r.37	f104r	T	S	3	P	B	o	k	ar
+f104r.37	f104r	T	S	3	P	B	qo	k	aiin
+f104r.37	f104r	T	S	3	P	B	o	k	al
+f104r.38	f104r	T	S	3	P	B	o	k	aiin
+f104r.40	f104r	T	S	3	P	B	ol	k	aiin
+f104r.41	f104r	T	S	3	P	B	l	k	aiin
+f104r.41	f104r	T	S	3	P	B	qo	k	ain
+f104r.41	f104r	T	S	3	P	B		d	ar
+f104r.42	f104r	T	S	3	P	B	chol	k	ar
+f104r.43	f104r	T	S	3	P	B	qo	k	aiin
+f104r.43	f104r	T	S	3	P	B	qo	k	ain
+f104r.43	f104r	T	S	3	P	B		d	al
+f104r.44	f104r	T	S	3	P	B	qoee	d	aiin
+f104r.44	f104r	T	S	3	P	B	qo	k	aiin
+f104r.45	f104r	T	S	3	P	B		d	aiin
+f104r.45	f104r	T	S	3	P	B	qo	k	aiin
+f104v.1	f104v	T	S	3	P	B	cheo	d	aiin
+f104v.1	f104v	T	S	3	P	B	chee	k	ain
+f104v.2	f104v	T	S	3	P	B	yche	d	aiin
+f104v.2	f104v	T	S	3	P	B	y	d	aiin
+f104v.3	f104v	T	S	3	P	B	o	d	aiin
+f104v.3	f104v	T	S	3	P	B	oee	d	aiin
+f104v.4	f104v	T	S	3	P	B	che	d	aiin
+f104v.4	f104v	T	S	3	P	B	cho	k	ar
+f104v.5	f104v	T	S	3	P	B	oeeo	d	ain
+f104v.5	f104v	T	S	3	P	B	che	d	al
+f104v.6	f104v	T	S	3	P	B	qo	k	ain
+f104v.9	f104v	T	S	3	P	B	qo	k	aiin
+f104v.9	f104v	T	S	3	P	B	che	d	aiin
+f104v.9	f104v	T	S	3	P	B		d	al
+f104v.10	f104v	T	S	3	P	B	qo	k	aiin
+f104v.10	f104v	T	S	3	P	B	o	k	ain
+f104v.11	f104v	T	S	3	P	B		d	aiin
+f104v.13	f104v	T	S	3	P	B	che	d	ar
+f104v.13	f104v	T	S	3	P	B	l	k	aiin
+f104v.16	f104v	T	S	3	P	B	dch	d	ar
+f104v.16	f104v	T	S	3	P	B	qo	k	ain
+f104v.18	f104v	T	S	3	P	B	qo	k	aiin
+f104v.18	f104v	T	S	3	P	B	l	k	ar
+f104v.19	f104v	T	S	3	P	B	che	k	al
+f104v.20	f104v	T	S	3	P	B	ch	d	ar
+f104v.21	f104v	T	S	3	P	B	qo	k	aiin
+f104v.21	f104v	T	S	3	P	B	cho	d	ain
+f104v.23	f104v	T	S	3	P	B	qo	d	aiin
+f104v.23	f104v	T	S	3	P	B	cho	d	aiin
+f104v.24	f104v	T	S	3	P	B	y	k	aiin
+f104v.24	f104v	T	S	3	P	B	che	d	aiin
+f104v.24	f104v	T	S	3	P	B	qo	k	ar
+f104v.25	f104v	T	S	3	P	B	qoke	d	aiin
+f104v.25	f104v	T	S	3	P	B		d	aiin
+f104v.26	f104v	T	S	3	P	B	qo	d	aiin
+f104v.26	f104v	T	S	3	P	B	cho	d	ar
+f104v.28	f104v	T	S	3	P	B		d	aiin
+f104v.28	f104v	T	S	3	P	B	qo	d	aiin
+f104v.29	f104v	T	S	3	P	B	sho	d	aiin
+f104v.29	f104v	T	S	3	P	B		k	aiin
+f104v.30	f104v	T	S	3	P	B		k	aiin
+f104v.33	f104v	T	S	3	P	B		k	aiin
+f104v.33	f104v	T	S	3	P	B	qo	k	aiin
+f104v.33	f104v	T	S	3	P	B	o	d	ar
+f104v.33	f104v	T	S	3	P	B	che	d	ain
+f104v.34	f104v	T	S	3	P	B	o	k	aiin
+f104v.34	f104v	T	S	3	P	B	cho	k	ain
+f104v.34	f104v	T	S	3	P	B	o	k	ain
+f104v.35	f104v	T	S	3	P	B	psheo	d	ar
+f104v.35	f104v	T	S	3	P	B	qotche	d	ar
+f104v.36	f104v	T	S	3	P	B	qokcheo	d	aiin
+f104v.37	f104v	T	S	3	P	B	yte	d	ar
+f104v.38	f104v	T	S	3	P	B	qo	k	ain
+f104v.38	f104v	T	S	3	P	B	che	d	ain
+f104v.39	f104v	T	S	3	P	B		k	ain
+f104v.39	f104v	T	S	3	P	B		k	ar
+f104v.40	f104v	T	S	3	P	B	o	d	ain
+f104v.42	f104v	T	S	3	P	B		d	ar
+f104v.43	f104v	T	S	3	P	B	o	k	ain
+f104v.44	f104v	T	S	3	P	B		d	aiin
+f105r.1	f105r	T	S	3	P	B		d	ar
+f105r.2	f105r	T	S	3	P	B	o	d	ar
+f105r.4	f105r	T	S	3	P	B	y	k	aiin
+f105r.4	f105r	T	S	3	P	B	o	d	aiin
+f105r.4	f105r	T	S	3	P	B	o	k	ar
+f105r.4	f105r	T	S	3	P	B	eeeo	d	aiin
+f105r.5	f105r	T	S	3	P	B		d	aiin
+f105r.8	f105r	T	S	3	P	B	qo	k	aiin
+f105r.11	f105r	T	S	3	P	B	p	d	ar
+f105r.13	f105r	T	S	3	P	B		d	al
+f105r.15	f105r	T	S	3	P	B	l	k	aiin
+f105r.15	f105r	T	S	3	P	B		d	aiin
+f105r.16	f105r	T	S	3	P	B	o	d	al
+f105r.17	f105r	T	S	3	P	B		d	aiin
+f105r.18	f105r	T	S	3	P	B		d	aiin
+f105r.18	f105r	T	S	3	P	B	ch	d	aiin
+f105r.19	f105r	T	S	3	P	B	o	d	aiin
+f105r.20	f105r	T	S	3	P	B	ol	k	aiin
+f105r.20	f105r	T	S	3	P	B	o	d	ar
+f105r.20	f105r	T	S	3	P	B	tee	d	ar
+f105r.21	f105r	T	S	3	P	B	qoke	d	al
+f105r.21	f105r	T	S	3	P	B	o	k	aiin
+f105r.22	f105r	T	S	3	P	B	yl	k	aiin
+f105r.24	f105r	T	S	3	P	B		d	al
+f105r.24	f105r	T	S	3	P	B		d	aiin
+f105r.26	f105r	T	S	3	P	B	p	d	al
+f105r.28	f105r	T	S	3	P	B	o	d	aiin
+f105r.29	f105r	T	S	3	P	B	o	d	aiin
+f105r.30	f105r	T	S	3	P	B	olee	d	ar
+f105r.30	f105r	T	S	3	P	B		d	ar
+f105r.31	f105r	T	S	3	P	B	o	k	al
+f105r.31	f105r	T	S	3	P	B	l	k	ar
+f105r.31	f105r	T	S	3	P	B	qo	k	aiin
+f105r.32	f105r	T	S	3	P	B		d	aiin
+f105r.32	f105r	T	S	3	P	B		d	ar
+f105r.33	f105r	T	S	3	P	B	o	k	al
+f105r.33	f105r	T	S	3	P	B	qo	k	aiin
+f105r.34	f105r	T	S	3	P	B		k	ar
+f105r.34	f105r	T	S	3	P	B	o	d	aiin
+f105r.35	f105r	T	S	3	P	B		d	ar
+f105r.35	f105r	T	S	3	P	B		k	al
+f105r.35	f105r	T	S	3	P	B	qo	k	al
+f105r.36	f105r	T	S	3	P	B	ote	d	aiin
+f105r.36	f105r	T	S	3	P	B	oteo	d	ar
+f105v.1	f105v	T	S	3	P	B	y	k	aiin
+f105v.1	f105v	T	S	3	P	B	opche	d	aiin
+f105v.2	f105v	T	S	3	P	B	qo	d	aiin
+f105v.2	f105v	T	S	3	P	B	ch	k	ar
+f105v.3	f105v	T	S	3	P	B	qoe	d	aiin
+f105v.4	f105v	T	S	3	P	B	che	d	aiin
+f105v.5	f105v	T	S	3	P	B	pche	d	al
+f105v.5	f105v	T	S	3	P	B		d	aiin
+f105v.5	f105v	T	S	3	P	B		d	aiin
+f105v.5	f105v	T	S	3	P	B	opche	d	aiin
+f105v.6	f105v	T	S	3	P	B		d	ar
+f105v.6	f105v	T	S	3	P	B		d	ar
+f105v.6	f105v	T	S	3	P	B	y	k	aiin
+f105v.7	f105v	T	S	3	P	B	l	k	aiin
+f105v.7	f105v	T	S	3	P	B	ol	k	aiin
+f105v.8	f105v	T	S	3	P	B	fo	d	al
+f105v.8	f105v	T	S	3	P	B	ke	d	ar
+f105v.8	f105v	T	S	3	P	B	pch	d	ar
+f105v.8	f105v	T	S	3	P	B	o	d	ar
+f105v.9	f105v	T	S	3	P	B		d	aiin
+f105v.9	f105v	T	S	3	P	B		d	aiin
+f105v.10	f105v	T	S	3	P	B		d	al
+f105v.10	f105v	T	S	3	P	B		k	aiin
+f105v.10	f105v	T	S	3	P	B	o	d	ar
+f105v.11	f105v	T	S	3	P	B	o	k	aiin
+f105v.13	f105v	T	S	3	P	B	lkch	d	al
+f105v.14	f105v	T	S	3	P	B	pche	d	aiin
+f105v.14	f105v	T	S	3	P	B	o	d	ar
+f105v.15	f105v	T	S	3	P	B		k	ar
+f105v.15	f105v	T	S	3	P	B		d	ar
+f105v.15	f105v	T	S	3	P	B		d	aiin
+f105v.16	f105v	T	S	3	P	B		d	aiin
+f105v.16	f105v	T	S	3	P	B		d	al
+f105v.16	f105v	T	S	3	P	B	o	k	al
+f105v.16	f105v	T	S	3	P	B	cho	d	aiin
+f105v.17	f105v	T	S	3	P	B	ol	k	aiin
+f105v.18	f105v	T	S	3	P	B	che	d	aiin
+f105v.18	f105v	T	S	3	P	B	o	k	aiin
+f105v.18	f105v	T	S	3	P	B	chol	k	al
+f105v.18	f105v	T	S	3	P	B	qol	k	aiin
+f105v.20	f105v	T	S	3	P	B	che	d	ain
+f105v.21	f105v	T	S	3	P	B	qo	k	aiin
+f105v.21	f105v	T	S	3	P	B		d	aiin
+f105v.22	f105v	T	S	3	P	B		d	aiin
+f105v.22	f105v	T	S	3	P	B	cheo	d	aiin
+f105v.22	f105v	T	S	3	P	B	che	d	al
+f105v.22	f105v	T	S	3	P	B	o	k	aiin
+f105v.23	f105v	T	S	3	P	B	tchol	k	aiin
+f105v.23	f105v	T	S	3	P	B	o	d	al
+f105v.23	f105v	T	S	3	P	B	qop	d	aiin
+f105v.24	f105v	T	S	3	P	B	o	k	aiin
+f105v.24	f105v	T	S	3	P	B		d	aiin
+f105v.26	f105v	T	S	3	P	B	al	k	aiin
+f105v.26	f105v	T	S	3	P	B	al	k	aiin
+f105v.27	f105v	T	S	3	P	B		d	aiin
+f105v.29	f105v	T	S	3	P	B	oal	d	ar
+f105v.29	f105v	T	S	3	P	B		d	aiin
+f105v.30	f105v	T	S	3	P	B		k	aiin
+f105v.31	f105v	T	S	3	P	B		d	aiin
+f105v.32	f105v	T	S	3	P	B	keeo	d	aiin
+f105v.32	f105v	T	S	3	P	B	qo	k	aiin
+f105v.33	f105v	T	S	3	P	B	qo	k	aiin
+f105v.33	f105v	T	S	3	P	B		d	ar
+f105v.34	f105v	T	S	3	P	B		d	aiin
+f105v.34	f105v	T	S	3	P	B	o	k	aiin
+f105v.34	f105v	T	S	3	P	B	che	d	aiin
+f105v.34	f105v	T	S	3	P	B	ol	k	al
+f105v.34	f105v	T	S	3	P	B	lkl	d	ain
+f105v.35	f105v	T	S	3	P	B	o	d	aiin
+f105v.36	f105v	T	S	3	P	B	ch	d	al
+f105v.36	f105v	T	S	3	P	B	ch	d	aiin
+f105v.37	f105v	T	S	3	P	B	l	k	aiin
+f105v.37	f105v	T	S	3	P	B	o	k	aiin
+f106r.1	f106r	T	S	3	P	B	psh	d	ar
+f106r.5	f106r	T	S	3	P	B	o	k	aiin
+f106r.8	f106r	T	S	3	P	B	ol 	k	aiin
+f106r.9	f106r	T	S	3	P	B	qo	k	ain
+f106r.9	f106r	T	S	3	P	B	qo	k	ar
+f106r.10	f106r	T	S	3	P	B	qo	k	ain
+f106r.11	f106r	T	S	3	P	B	cho	k	ar
+f106r.13	f106r	T	S	3	P	B	sheo	k	aiin
+f106r.14	f106r	T	S	3	P	B	o	k	aiin
+f106r.16	f106r	T	S	3	P	B	o	k	ain
+f106r.16	f106r	T	S	3	P	B		d	aiin
+f106r.16	f106r	T	S	3	P	B	che	d	ar
+f106r.17	f106r	T	S	3	P	B	qoke	d	ain
+f106r.17	f106r	T	S	3	P	B	aiincho	d	ar
+f106r.18	f106r	T	S	3	P	B	lkee	d	ar
+f106r.19	f106r	T	S	3	P	B	qo	k	aiin
+f106r.19	f106r	T	S	3	P	B	o	k	ain
+f106r.20	f106r	T	S	3	P	B	qo	k	aiin
+f106r.20	f106r	T	S	3	P	B	cheo	d	al
+f106r.20	f106r	T	S	3	P	B	qo	k	aiin
+f106r.21	f106r	T	S	3	P	B	o	k	ain
+f106r.22	f106r	T	S	3	P	B	o	d	ain
+f106r.23	f106r	T	S	3	P	B		d	ar
+f106r.24	f106r	T	S	3	P	B	otcho	d	ar
+f106r.24	f106r	T	S	3	P	B	che	d	ar
+f106r.25	f106r	T	S	3	P	B	qo	k	aiin
+f106r.25	f106r	T	S	3	P	B	o	k	ain
+f106r.25	f106r	T	S	3	P	B	qo	k	ain
+f106r.27	f106r	T	S	3	P	B	qo	k	aiin
+f106r.28	f106r	T	S	3	P	B	o	k	aiin
+f106r.28	f106r	T	S	3	P	B	qo	k	aiin
+f106r.28	f106r	T	S	3	P	B	cho	k	aiin
+f106r.29	f106r	T	S	3	P	B	o	k	al
+f106r.29	f106r	T	S	3	P	B	o	k	ain
+f106r.29	f106r	T	S	3	P	B	qo	k	ain
+f106r.29	f106r	T	S	3	P	B	o	k	aiin
+f106r.30	f106r	T	S	3	P	B	l	k	aiin
+f106r.30	f106r	T	S	3	P	B		k	ain
+f106r.31	f106r	T	S	3	P	B	ch	k	ar
+f106r.32	f106r	T	S	3	P	B	qo	k	ain
+f106r.33	f106r	T	S	3	P	B	cho	k	aiin
+f106r.33	f106r	T	S	3	P	B	qo	k	aiin
+f106r.35	f106r	T	S	3	P	B	o	k	aiin
+f106r.35	f106r	T	S	3	P	B	l	k	ar
+f106r.36	f106r	T	S	3	P	B		d	ar
+f106r.36	f106r	T	S	3	P	B	sheo	d	al
+f106r.37	f106r	T	S	3	P	B	tcho	d	aiin
+f106r.38	f106r	T	S	3	P	B	psho	d	aiin
+f106r.40	f106r	T	S	3	P	B	l	k	aiin
+f106r.40	f106r	T	S	3	P	B	qo	k	al
+f106r.40	f106r	T	S	3	P	B	o	k	aiin
+f106r.42	f106r	T	S	3	P	B	pcheo	d	ar
+f106r.43	f106r	T	S	3	P	B		d	aiin
+f106r.43	f106r	T	S	3	P	B	qo	k	ain
+f106r.43	f106r	T	S	3	P	B	o	k	ar
+f106r.43	f106r	T	S	3	P	B	che	k	al
+f106r.45	f106r	T	S	3	P	B	shee	d	al
+f106r.45	f106r	T	S	3	P	B	o	k	ain
+f106r.45	f106r	T	S	3	P	B	o	k	ain
+f106r.45	f106r	T	S	3	P	B		k	aiin
+f106r.45	f106r	T	S	3	P	B	o	k	al
+f106r.46	f106r	T	S	3	P	B	sotch	d	aiin
+f106r.46	f106r	T	S	3	P	B	sho	d	aiin
+f106r.46	f106r	T	S	3	P	B	qo	k	aiin
+f106r.46	f106r	T	S	3	P	B	y	k	ar
+f106r.46	f106r	T	S	3	P	B	qo	k	ain
+f106r.47	f106r	T	S	3	P	B	o	k	ain
+f106r.47	f106r	T	S	3	P	B	qo	k	ain
+f106v.1	f106v	T	S	3	P	B	oteo	d	aiin
+f106v.1	f106v	T	S	3	P	B		k	ar
+f106v.1	f106v	T	S	3	P	B		k	ar
+f106v.2	f106v	T	S	3	P	B		d	aiin
+f106v.2	f106v	T	S	3	P	B	sheeo	d	ar
+f106v.2	f106v	T	S	3	P	B	qo	k	ar
+f106v.3	f106v	T	S	3	P	B	yshe	d	aiin
+f106v.4	f106v	T	S	3	P	B	o	k	ain
+f106v.4	f106v	T	S	3	P	B	ch	d	al
+f106v.5	f106v	T	S	3	P	B	qo	k	ain
+f106v.6	f106v	T	S	3	P	B		d	aiin
+f106v.6	f106v	T	S	3	P	B	ol	k	aiin
+f106v.6	f106v	T	S	3	P	B	sh	k	ar
+f106v.6	f106v	T	S	3	P	B	qo	k	ain
+f106v.7	f106v	T	S	3	P	B		k	ain
+f106v.7	f106v	T	S	3	P	B	sho	k	aiin
+f106v.7	f106v	T	S	3	P	B	cho	d	ar
+f106v.7	f106v	T	S	3	P	B		d	al
+f106v.7	f106v	T	S	3	P	B		d	ar
+f106v.9	f106v	T	S	3	P	B	tsho	d	aiin
+f106v.9	f106v	T	S	3	P	B	orain	k	ar
+f106v.10	f106v	T	S	3	P	B	qo	d	aiin
+f106v.11	f106v	T	S	3	P	B		k	aiin
+f106v.12	f106v	T	S	3	P	B	cho	d	ain
+f106v.12	f106v	T	S	3	P	B	qo	k	aiin
+f106v.12	f106v	T	S	3	P	B	cho	k	aiin
+f106v.12	f106v	T	S	3	P	B	qo	k	al
+f106v.13	f106v	T	S	3	P	B	y	k	aiin
+f106v.16	f106v	T	S	3	P	B	cho	d	al
+f106v.17	f106v	T	S	3	P	B	o	k	ain
+f106v.17	f106v	T	S	3	P	B	qo	d	aiin
+f106v.17	f106v	T	S	3	P	B	cho	d	al
+f106v.18	f106v	T	S	3	P	B	sh	d	ar
+f106v.20	f106v	T	S	3	P	B	sho	k	ar
+f106v.21	f106v	T	S	3	P	B	l	k	aiin
+f106v.21	f106v	T	S	3	P	B	lch	d	aiin
+f106v.21	f106v	T	S	3	P	B	o	k	al
+f106v.22	f106v	T	S	3	P	B	qo	k	aiin
+f106v.22	f106v	T	S	3	P	B	qo	k	ar
+f106v.23	f106v	T	S	3	P	B	o	k	al
+f106v.23	f106v	T	S	3	P	B	qo	k	ain
+f106v.24	f106v	T	S	3	P	B	ch	d	aiin
+f106v.24	f106v	T	S	3	P	B	ch	d	al
+f106v.26	f106v	T	S	3	P	B	ksh	d	ain
+f106v.26	f106v	T	S	3	P	B	o	k	al
+f106v.27	f106v	T	S	3	P	B	o	d	aiin
+f106v.28	f106v	T	S	3	P	B	qo	k	ar
+f106v.32	f106v	T	S	3	P	B	ypo	d	aiin
+f106v.34	f106v	T	S	3	P	B	pcho	d	aiin
+f106v.34	f106v	T	S	3	P	B	o	d	al
+f106v.35	f106v	T	S	3	P	B	o	k	aiin
+f106v.36	f106v	T	S	3	P	B	qo	k	aiin
+f106v.36	f106v	T	S	3	P	B	chol	k	aiin
+f106v.37	f106v	T	S	3	P	B	kcheo	d	ar
+f106v.37	f106v	T	S	3	P	B	qo	d	aiin
+f106v.37	f106v	T	S	3	P	B	ote	d	ar
+f106v.38	f106v	T	S	3	P	B	qokee	d	al
+f106v.39	f106v	T	S	3	P	B	qo	k	aiin
+f106v.39	f106v	T	S	3	P	B		k	ar
+f106v.40	f106v	T	S	3	P	B	tcheo	d	ar
+f106v.41	f106v	T	S	3	P	B		k	aiin
+f106v.41	f106v	T	S	3	P	B	o	k	aiin
+f106v.42	f106v	T	S	3	P	B	oke	d	aiin
+f106v.42	f106v	T	S	3	P	B	o	d	aiin
+f106v.43	f106v	T	S	3	P	B	qo	k	aiin
+f106v.43	f106v	T	S	3	P	B	d	k	aiin
+f106v.44	f106v	T	S	3	P	B	o	k	al
+f106v.44	f106v	T	S	3	P	B	che	d	ar
+f106v.45	f106v	T	S	3	P	B	cheo	d	ain
+f106v.46	f106v	T	S	3	P	B	o	k	ain
+f106v.46	f106v	T	S	3	P	B	cheo	k	aiin
+f106v.46	f106v	T	S	3	P	B	ch	k	aiin
+f107r.1	f107r	T	S	3	P	B	okeeso	d	ar
+f107r.3	f107r	T	S	3	P	B	y	k	ain
+f107r.4	f107r	T	S	3	P	B	che	d	ain
+f107r.4	f107r	T	S	3	P	B	qo	k	ar
+f107r.5	f107r	T	S	3	P	B	qo	k	ain
+f107r.6	f107r	T	S	3	P	B	che	d	aiin
+f107r.7	f107r	T	S	3	P	B	o	k	aiin
+f107r.8	f107r	T	S	3	P	B	l	k	aiin
+f107r.8	f107r	T	S	3	P	B	qo	k	aiin
+f107r.8	f107r	T	S	3	P	B	qo	k	ar
+f107r.9	f107r	T	S	3	P	B	o	k	aiin
+f107r.9	f107r	T	S	3	P	B		k	ain
+f107r.9	f107r	T	S	3	P	B		k	ain
+f107r.10	f107r	T	S	3	P	B	qo	k	al
+f107r.10	f107r	T	S	3	P	B	chee	d	aiin
+f107r.11	f107r	T	S	3	P	B	qo	k	aiin
+f107r.11	f107r	T	S	3	P	B	o	k	aiin
+f107r.11	f107r	T	S	3	P	B	o	k	ar
+f107r.11	f107r	T	S	3	P	B	o	k	aiin
+f107r.13	f107r	T	S	3	P	B	qo	k	aiin
+f107r.13	f107r	T	S	3	P	B	pshe	d	aiin
+f107r.13	f107r	T	S	3	P	B	oto	d	al
+f107r.14	f107r	T	S	3	P	B	qo	k	aiin
+f107r.18	f107r	T	S	3	P	B	opol	k	aiin
+f107r.19	f107r	T	S	3	P	B	cheo	d	aiin
+f107r.21	f107r	T	S	3	P	B	o	k	ain
+f107r.21	f107r	T	S	3	P	B	o	k	aiin
+f107r.21	f107r	T	S	3	P	B	l	k	aiin
+f107r.21	f107r	T	S	3	P	B	l	k	aiin
+f107r.22	f107r	T	S	3	P	B		d	aiin
+f107r.22	f107r	T	S	3	P	B	qo	k	al
+f107r.23	f107r	T	S	3	P	B	cho	d	aiin
+f107r.23	f107r	T	S	3	P	B	cho	d	aiin
+f107r.24	f107r	T	S	3	P	B	l	k	ain
+f107r.24	f107r	T	S	3	P	B		d	ar
+f107r.25	f107r	T	S	3	P	B		k	al
+f107r.25	f107r	T	S	3	P	B	qo	k	aiin
+f107r.25	f107r	T	S	3	P	B	qo	k	al
+f107r.26	f107r	T	S	3	P	B		k	aiin
+f107r.26	f107r	T	S	3	P	B	o	k	al
+f107r.27	f107r	T	S	3	P	B	py	d	ar
+f107r.27	f107r	T	S	3	P	B	ch	k	aiin
+f107r.28	f107r	T	S	3	P	B		k	ar
+f107r.28	f107r	T	S	3	P	B	l	k	aiin
+f107r.28	f107r	T	S	3	P	B	y	k	aiin
+f107r.28	f107r	T	S	3	P	B	ykal	k	al
+f107r.30	f107r	T	S	3	P	B	shal	k	aiin
+f107r.30	f107r	T	S	3	P	B	qo	k	aiin
+f107r.31	f107r	T	S	3	P	B		d	aiin
+f107r.31	f107r	T	S	3	P	B	o	k	aiin
+f107r.31	f107r	T	S	3	P	B	shey	k	al
+f107r.31	f107r	T	S	3	P	B		k	al
+f107r.32	f107r	T	S	3	P	B	qo	k	aiin
+f107r.32	f107r	T	S	3	P	B	o	k	al
+f107r.33	f107r	T	S	3	P	B	che	k	ain
+f107r.33	f107r	T	S	3	P	B		k	aiin
+f107r.33	f107r	T	S	3	P	B	l	k	ar
+f107r.33	f107r	T	S	3	P	B	o	k	al
+f107r.34	f107r	T	S	3	P	B		d	ar
+f107r.34	f107r	T	S	3	P	B	o	k	aiin
+f107r.35	f107r	T	S	3	P	B		d	aiin
+f107r.35	f107r	T	S	3	P	B	l	k	aiin
+f107r.36	f107r	T	S	3	P	B		d	ar
+f107r.36	f107r	T	S	3	P	B		d	al
+f107r.36	f107r	T	S	3	P	B	l	k	aiin
+f107r.36	f107r	T	S	3	P	B	l	k	ar
+f107r.37	f107r	T	S	3	P	B	ychkl	k	aiin
+f107r.37	f107r	T	S	3	P	B	ol	k	ain
+f107r.38	f107r	T	S	3	P	B	otlch	d	ain
+f107r.39	f107r	T	S	3	P	B	kche	k	ain
+f107r.39	f107r	T	S	3	P	B	l	k	ain
+f107r.40	f107r	T	S	3	P	B	lol	k	aiin
+f107r.40	f107r	T	S	3	P	B	qo	k	aiin
+f107r.40	f107r	T	S	3	P	B	o	k	aiin
+f107r.40	f107r	T	S	3	P	B	ol	k	ar
+f107r.40	f107r	T	S	3	P	B	o	k	al
+f107r.40	f107r	T	S	3	P	B	o	k	al
+f107r.41	f107r	T	S	3	P	B	qo	k	aiin
+f107r.41	f107r	T	S	3	P	B	qo	k	al
+f107r.43	f107r	T	S	3	P	B		d	aiin
+f107r.43	f107r	T	S	3	P	B	chy	k	aiin
+f107r.44	f107r	T	S	3	P	B	ycheo	d	ain
+f107r.44	f107r	T	S	3	P	B	qo	k	aiin
+f107r.45	f107r	T	S	3	P	B		k	aiin
+f107r.46	f107r	T	S	3	P	B	qo	d	aiin
+f107r.46	f107r	T	S	3	P	B	qo	k	aiin
+f107r.46	f107r	T	S	3	P	B	qo	k	aiin
+f107r.46	f107r	T	S	3	P	B	al	k	al
+f107r.47	f107r	T	S	3	P	B	o	k	ain
+f107r.48	f107r	T	S	3	P	B	ch	k	al
+f107r.48	f107r	T	S	3	P	B	kal	k	al
+f107r.49	f107r	T	S	3	P	B	ch	k	ain
+f107r.49	f107r	T	S	3	P	B	l	k	aiin
+f107v.1	f107v	T	S	3	P	B	l	k	aiin
+f107v.1	f107v	T	S	3	P	B	l	k	al
+f107v.2	f107v	T	S	3	P	B		d	aiin
+f107v.2	f107v	T	S	3	P	B	ol 	d	aiin
+f107v.2	f107v	T	S	3	P	B	ch	k	al
+f107v.2	f107v	T	S	3	P	B	al	k	ain
+f107v.3	f107v	T	S	3	P	B	qo	k	aiin
+f107v.3	f107v	T	S	3	P	B		k	al
+f107v.3	f107v	T	S	3	P	B	qo	k	ar
+f107v.3	f107v	T	S	3	P	B	l	k	aiin
+f107v.4	f107v	T	S	3	P	B		d	ain
+f107v.4	f107v	T	S	3	P	B	qo	k	ain
+f107v.4	f107v	T	S	3	P	B	al	k	aiin
+f107v.5	f107v	T	S	3	P	B	te	d	aiin
+f107v.6	f107v	T	S	3	P	B	o	k	aiin
+f107v.6	f107v	T	S	3	P	B	l	k	al
+f107v.7	f107v	T	S	3	P	B	qo	k	ain
+f107v.8	f107v	T	S	3	P	B	polcheol	k	ain
+f107v.8	f107v	T	S	3	P	B	qo	k	aiin
+f107v.9	f107v	T	S	3	P	B	qo	k	ain
+f107v.9	f107v	T	S	3	P	B	qo	k	aiin
+f107v.9	f107v	T	S	3	P	B	l	k	aiin
+f107v.9	f107v	T	S	3	P	B	l	k	al
+f107v.10	f107v	T	S	3	P	B	sho	d	aiin
+f107v.10	f107v	T	S	3	P	B	qo	k	aiin
+f107v.11	f107v	T	S	3	P	B	o	k	al
+f107v.12	f107v	T	S	3	P	B		k	aiin
+f107v.12	f107v	T	S	3	P	B	ol	k	al
+f107v.12	f107v	T	S	3	P	B	o	d	ar
+f107v.12	f107v	T	S	3	P	B	qo	k	aiin
+f107v.13	f107v	T	S	3	P	B	qo	k	ain
+f107v.13	f107v	T	S	3	P	B	qo	k	aiin
+f107v.13	f107v	T	S	3	P	B	qo	k	aiin
+f107v.14	f107v	T	S	3	P	B		d	aiin
+f107v.14	f107v	T	S	3	P	B	o	k	aiin
+f107v.14	f107v	T	S	3	P	B	qo	k	ar
+f107v.14	f107v	T	S	3	P	B	qo	k	al
+f107v.14	f107v	T	S	3	P	B	qo	k	al
+f107v.14	f107v	T	S	3	P	B	qo	k	ain
+f107v.14	f107v	T	S	3	P	B	dl	k	al
+f107v.15	f107v	T	S	3	P	B	qo	k	al
+f107v.15	f107v	T	S	3	P	B	l	k	aiin
+f107v.15	f107v	T	S	3	P	B	o	k	ain
+f107v.15	f107v	T	S	3	P	B	ch	k	al
+f107v.16	f107v	T	S	3	P	B	o	k	al
+f107v.16	f107v	T	S	3	P	B	o	k	al
+f107v.16	f107v	T	S	3	P	B	l	k	ar
+f107v.17	f107v	T	S	3	P	B	o	k	aiin
+f107v.17	f107v	T	S	3	P	B	o	k	al
+f107v.17	f107v	T	S	3	P	B	qo	k	ar
+f107v.18	f107v	T	S	3	P	B	qo	k	ain
+f107v.18	f107v	T	S	3	P	B	o	k	aiin
+f107v.18	f107v	T	S	3	P	B	al	k	aiin
+f107v.18	f107v	T	S	3	P	B		d	al
+f107v.19	f107v	T	S	3	P	B	o	k	aiin
+f107v.19	f107v	T	S	3	P	B	ch	k	ain
+f107v.19	f107v	T	S	3	P	B	o	k	aiin
+f107v.20	f107v	T	S	3	P	B	kal	k	al
+f107v.20	f107v	T	S	3	P	B	o	k	aiin
+f107v.20	f107v	T	S	3	P	B	pchol	k	al
+f107v.21	f107v	T	S	3	P	B	ol 	k	aiin
+f107v.21	f107v	T	S	3	P	B		k	aiin
+f107v.21	f107v	T	S	3	P	B	o	k	al
+f107v.22	f107v	T	S	3	P	B		d	ar
+f107v.22	f107v	T	S	3	P	B	ol	k	al
+f107v.22	f107v	T	S	3	P	B	ch	d	ar
+f107v.23	f107v	T	S	3	P	B	opal	k	ar
+f107v.24	f107v	T	S	3	P	B		d	ain
+f107v.24	f107v	T	S	3	P	B	ol	k	ain
+f107v.24	f107v	T	S	3	P	B	l	k	aiin
+f107v.25	f107v	T	S	3	P	B	kaol	k	ar
+f107v.25	f107v	T	S	3	P	B	kol	k	ar
+f107v.26	f107v	T	S	3	P	B	qo	k	ain
+f107v.26	f107v	T	S	3	P	B	qo	k	ain
+f107v.26	f107v	T	S	3	P	B	o	k	aiin
+f107v.27	f107v	T	S	3	P	B		d	al
+f107v.27	f107v	T	S	3	P	B	o	k	ain
+f107v.30	f107v	T	S	3	P	B	o	k	ain
+f107v.30	f107v	T	S	3	P	B	o	k	aiin
+f107v.30	f107v	T	S	3	P	B	l	k	aiin
+f107v.30	f107v	T	S	3	P	B	qo	k	aiin
+f107v.31	f107v	T	S	3	P	B	l	k	aiin
+f107v.32	f107v	T	S	3	P	B	o	k	aiin
+f107v.32	f107v	T	S	3	P	B	qo	k	aiin
+f107v.33	f107v	T	S	3	P	B	qo	d	aiin
+f107v.33	f107v	T	S	3	P	B	o	d	ain
+f107v.33	f107v	T	S	3	P	B	o	k	ain
+f107v.33	f107v	T	S	3	P	B		k	aiin
+f107v.35	f107v	T	S	3	P	B	l	k	ar
+f107v.35	f107v	T	S	3	P	B	qo	k	aiin
+f107v.36	f107v	T	S	3	P	B	qo	k	aiin
+f107v.36	f107v	T	S	3	P	B	o	k	ar
+f107v.36	f107v	T	S	3	P	B	ol	k	ain
+f107v.36	f107v	T	S	3	P	B	o	d	ain
+f107v.37	f107v	T	S	3	P	B		k	al
+f107v.37	f107v	T	S	3	P	B	o	k	aiin
+f107v.38	f107v	T	S	3	P	B		d	ain
+f107v.38	f107v	T	S	3	P	B	qo	k	aiin
+f107v.38	f107v	T	S	3	P	B	l	k	ain
+f107v.39	f107v	T	S	3	P	B	o	k	ain
+f107v.39	f107v	T	S	3	P	B	ol	k	aiin
+f107v.39	f107v	T	S	3	P	B	o	d	aiin
+f107v.39	f107v	T	S	3	P	B	o	k	aiin
+f107v.41	f107v	T	S	3	P	B	po	k	ar
+f107v.41	f107v	T	S	3	P	B	l	k	ain
+f107v.42	f107v	T	S	3	P	B	qo	k	ain
+f107v.45	f107v	T	S	3	P	B	o	k	ain
+f107v.45	f107v	T	S	3	P	B		d	al
+f107v.45	f107v	T	S	3	P	B	keee	d	al
+f107v.45	f107v	T	S	3	P	B	l	k	ar
+f107v.46	f107v	T	S	3	P	B	qokeeyl	k	ain
+f107v.47	f107v	T	S	3	P	B		d	aiin
+f107v.47	f107v	T	S	3	P	B	o	d	ain
+f108r.3	f108r	T	S	3	P	B	lke	d	al
+f108r.3	f108r	T	S	3	P	B	oke	d	al
+f108r.3	f108r	T	S	3	P	B	choke	d	al
+f108r.4	f108r	T	S	3	P	B	yche	d	aiin
+f108r.6	f108r	T	S	3	P	B	ch	d	ar
+f108r.7	f108r	T	S	3	P	B	o	k	ar
+f108r.7	f108r	T	S	3	P	B	o	k	ar
+f108r.7	f108r	T	S	3	P	B	ch	k	aiin
+f108r.8	f108r	T	S	3	P	B	shokee	d	ar
+f108r.8	f108r	T	S	3	P	B	ke	d	al
+f108r.8	f108r	T	S	3	P	B	qo	k	ar
+f108r.9	f108r	T	S	3	P	B	che	d	ain
+f108r.9	f108r	T	S	3	P	B	qo	k	ar
+f108r.10	f108r	T	S	3	P	B	che	k	ar
+f108r.10	f108r	T	S	3	P	B	qokeeo	d	aiin
+f108r.11	f108r	T	S	3	P	B	o	k	aiin
+f108r.11	f108r	T	S	3	P	B		d	ain
+f108r.12	f108r	T	S	3	P	B		d	ain
+f108r.12	f108r	T	S	3	P	B	qo	k	aiin
+f108r.12	f108r	T	S	3	P	B	o	k	aiin
+f108r.12	f108r	T	S	3	P	B	o	k	al
+f108r.12	f108r	T	S	3	P	B		k	ain
+f108r.13	f108r	T	S	3	P	B	o	d	aiin
+f108r.14	f108r	T	S	3	P	B	qo	k	ar
+f108r.14	f108r	T	S	3	P	B	qo	k	al
+f108r.14	f108r	T	S	3	P	B	qo	k	aiin
+f108r.15	f108r	T	S	3	P	B	o	k	ain
+f108r.16	f108r	T	S	3	P	B	ol	k	aiin
+f108r.16	f108r	T	S	3	P	B		d	aiin
+f108r.16	f108r	T	S	3	P	B		d	al
+f108r.16	f108r	T	S	3	P	B		d	aiin
+f108r.17	f108r	T	S	3	P	B	oke	d	aiin
+f108r.17	f108r	T	S	3	P	B	o	k	ain
+f108r.18	f108r	T	S	3	P	B	l	k	al
+f108r.18	f108r	T	S	3	P	B		d	aiin
+f108r.19	f108r	T	S	3	P	B	okee	d	ar
+f108r.20	f108r	T	S	3	P	B		d	ain
+f108r.20	f108r	T	S	3	P	B	dal	k	ar
+f108r.21	f108r	T	S	3	P	B	sho	k	al
+f108r.22	f108r	T	S	3	P	B		d	al
+f108r.22	f108r	T	S	3	P	B	qo	k	aiin
+f108r.23	f108r	T	S	3	P	B	o	k	ain
+f108r.24	f108r	T	S	3	P	B	qo	k	al
+f108r.24	f108r	T	S	3	P	B	o	k	al
+f108r.24	f108r	T	S	3	P	B	ch	d	ar
+f108r.26	f108r	T	S	3	P	B	o	k	al
+f108r.26	f108r	T	S	3	P	B	ote	d	ar
+f108r.27	f108r	T	S	3	P	B	yche	d	ain
+f108r.27	f108r	T	S	3	P	B	ch	d	al
+f108r.28	f108r	T	S	3	P	B	o	k	aiin
+f108r.30	f108r	T	S	3	P	B	che	d	al
+f108r.31	f108r	T	S	3	P	B	qo	k	al
+f108r.32	f108r	T	S	3	P	B	yke	d	ar
+f108r.32	f108r	T	S	3	P	B	alo	d	ar
+f108r.33	f108r	T	S	3	P	B	o	k	ar
+f108r.34	f108r	T	S	3	P	B	o	k	ain
+f108r.35	f108r	T	S	3	P	B	ch	d	ar
+f108r.36	f108r	T	S	3	P	B	chee	d	ar
+f108r.36	f108r	T	S	3	P	B	che	d	al
+f108r.39	f108r	T	S	3	P	B	lch	d	ain
+f108r.39	f108r	T	S	3	P	B	qo	k	ar
+f108r.41	f108r	T	S	3	P	B	shee	d	ain
+f108r.41	f108r	T	S	3	P	B		d	aiin
+f108r.41	f108r	T	S	3	P	B	kee	d	al
+f108r.42	f108r	T	S	3	P	B	che	d	al
+f108r.42	f108r	T	S	3	P	B	okee	d	ain
+f108r.43	f108r	T	S	3	P	B	che	d	ar
+f108r.44	f108r	T	S	3	P	B	o	k	ar
+f108r.45	f108r	T	S	3	P	B		d	ain
+f108r.45	f108r	T	S	3	P	B		d	al
+f108r.46	f108r	T	S	3	P	B	qo	k	aiin
+f108r.46	f108r	T	S	3	P	B	cheo	d	ar
+f108r.47	f108r	T	S	3	P	B		d	ain
+f108r.48	f108r	T	S	3	P	B		d	ain
+f108r.50	f108r	T	S	3	P	B	l	k	aiin
+f108r.50	f108r	T	S	3	P	B	ch	d	ar
+f108v.1	f108v	T	S	3	P	B	pche	d	al
+f108v.1	f108v	T	S	3	P	B	qokee	d	ar
+f108v.1	f108v	T	S	3	P	B	ote	d	ar
+f108v.2	f108v	T	S	3	P	B		d	aiin
+f108v.2	f108v	T	S	3	P	B	o	k	ain
+f108v.2	f108v	T	S	3	P	B	qokee	d	ar
+f108v.3	f108v	T	S	3	P	B	sshee	d	al
+f108v.3	f108v	T	S	3	P	B	ote	d	ain
+f108v.5	f108v	T	S	3	P	B	oke	d	ain
+f108v.5	f108v	T	S	3	P	B	o	k	al
+f108v.5	f108v	T	S	3	P	B	qo	k	ar
+f108v.5	f108v	T	S	3	P	B	qo	k	al
+f108v.6	f108v	T	S	3	P	B	oeee	d	ain
+f108v.6	f108v	T	S	3	P	B	qo	k	ar
+f108v.7	f108v	T	S	3	P	B	pche	d	aiin
+f108v.7	f108v	T	S	3	P	B	ote	d	al
+f108v.7	f108v	T	S	3	P	B	oke	d	ar
+f108v.8	f108v	T	S	3	P	B	che	d	al
+f108v.8	f108v	T	S	3	P	B	o	k	ar
+f108v.8	f108v	T	S	3	P	B	qotee	d	ar
+f108v.9	f108v	T	S	3	P	B		d	ar
+f108v.9	f108v	T	S	3	P	B	okal	d	ain
+f108v.10	f108v	T	S	3	P	B	lee	d	aiin
+f108v.10	f108v	T	S	3	P	B	o	k	ar
+f108v.11	f108v	T	S	3	P	B	l	k	ain
+f108v.13	f108v	T	S	3	P	B		d	aiin
+f108v.13	f108v	T	S	3	P	B	oke	d	ain
+f108v.16	f108v	T	S	3	P	B	qo	k	ain
+f108v.17	f108v	T	S	3	P	B	ke	d	ar
+f108v.20	f108v	T	S	3	P	B	polkee	d	al
+f108v.20	f108v	T	S	3	P	B	lote	d	aiin
+f108v.20	f108v	T	S	3	P	B	opche	d	aiin
+f108v.21	f108v	T	S	3	P	B		d	aiin
+f108v.21	f108v	T	S	3	P	B	che	d	ar
+f108v.21	f108v	T	S	3	P	B	otee	d	ain
+f108v.22	f108v	T	S	3	P	B		d	aiin
+f108v.22	f108v	T	S	3	P	B		d	ain
+f108v.22	f108v	T	S	3	P	B	l	k	ain
+f108v.23	f108v	T	S	3	P	B		d	aiin
+f108v.24	f108v	T	S	3	P	B		d	aiin
+f108v.24	f108v	T	S	3	P	B	o	d	ar
+f108v.24	f108v	T	S	3	P	B		d	aiin
+f108v.24	f108v	T	S	3	P	B	okee	d	aiin
+f108v.25	f108v	T	S	3	P	B		k	aiin
+f108v.25	f108v	T	S	3	P	B	o	k	aiin
+f108v.26	f108v	T	S	3	P	B	l	k	ar
+f108v.26	f108v	T	S	3	P	B	o	k	al
+f108v.27	f108v	T	S	3	P	B	o	k	ar
+f108v.27	f108v	T	S	3	P	B	o	k	aiin
+f108v.27	f108v	T	S	3	P	B	y	k	ar
+f108v.29	f108v	T	S	3	P	B		d	ar
+f108v.30	f108v	T	S	3	P	B	polshe	d	aiin
+f108v.30	f108v	T	S	3	P	B		d	ar
+f108v.31	f108v	T	S	3	P	B	qoke	d	ain
+f108v.32	f108v	T	S	3	P	B		d	ain
+f108v.32	f108v	T	S	3	P	B	she	d	ain
+f108v.32	f108v	T	S	3	P	B	qoke	d	ar
+f108v.32	f108v	T	S	3	P	B	che	d	ar
+f108v.33	f108v	T	S	3	P	B	qokee	d	ar
+f108v.35	f108v	T	S	3	P	B		d	aiin
+f108v.36	f108v	T	S	3	P	B		d	aiin
+f108v.36	f108v	T	S	3	P	B	qo	k	ain
+f108v.36	f108v	T	S	3	P	B		d	ain
+f108v.37	f108v	T	S	3	P	B	l	k	ain
+f108v.37	f108v	T	S	3	P	B	qo	k	ain
+f108v.39	f108v	T	S	3	P	B	lke	d	ain
+f108v.39	f108v	T	S	3	P	B	che	d	aiin
+f108v.40	f108v	T	S	3	P	B		d	aiin
+f108v.41	f108v	T	S	3	P	B	lshee	d	ain
+f108v.41	f108v	T	S	3	P	B		k	ar
+f108v.43	f108v	T	S	3	P	B	sho	d	ain
+f108v.45	f108v	T	S	3	P	B	che	d	ar
+f108v.46	f108v	T	S	3	P	B	q	k	ain
+f108v.47	f108v	T	S	3	P	B	she	d	ain
+f108v.47	f108v	T	S	3	P	B	okee	d	al
+f108v.48	f108v	T	S	3	P	B	qokee	d	ar
+f108v.49	f108v	T	S	3	P	B	o	k	ain
+f108v.49	f108v	T	S	3	P	B	l	k	aiin
+f108v.49	f108v	T	S	3	P	B	qo	k	al
+f108v.50	f108v	T	S	3	P	B	tee	d	ar
+f108v.51	f108v	T	S	3	P	B	ssheo	d	ain
+f108v.52	f108v	T	S	3	P	B		d	aiin
+f111r.1	f111r	T	S	3	P	B	kcholch	d	ar
+f111r.2	f111r	T	S	3	P	B		d	aiin
+f111r.4	f111r	T	S	3	P	B		d	aiin
+f111r.4	f111r	T	S	3	P	B	oke	d	al
+f111r.6	f111r	T	S	3	P	B		d	ain
+f111r.8	f111r	T	S	3	P	B		d	aiin
+f111r.8	f111r	T	S	3	P	B	che	d	ain
+f111r.8	f111r	T	S	3	P	B		d	aiin
+f111r.9	f111r	T	S	3	P	B	ycheeo	d	ain
+f111r.9	f111r	T	S	3	P	B	o	k	ain
+f111r.9	f111r	T	S	3	P	B		d	al
+f111r.10	f111r	T	S	3	P	B	ykee	d	aiin
+f111r.10	f111r	T	S	3	P	B	she	k	ain
+f111r.11	f111r	T	S	3	P	B	otee	d	aiin
+f111r.11	f111r	T	S	3	P	B	sh	k	aiin
+f111r.11	f111r	T	S	3	P	B		d	aiin
+f111r.13	f111r	T	S	3	P	B		d	ain
+f111r.13	f111r	T	S	3	P	B	cheo	d	aiin
+f111r.14	f111r	T	S	3	P	B	dche	d	ar
+f111r.15	f111r	T	S	3	P	B	sheeo	d	ar
+f111r.15	f111r	T	S	3	P	B		d	aiin
+f111r.15	f111r	T	S	3	P	B	ote	d	ar
+f111r.16	f111r	T	S	3	P	B	okeo	d	ain
+f111r.17	f111r	T	S	3	P	B		k	al
+f111r.18	f111r	T	S	3	P	B		d	aiin
+f111r.19	f111r	T	S	3	P	B	qokeeo	d	ar
+f111r.21	f111r	T	S	3	P	B		d	aiin
+f111r.21	f111r	T	S	3	P	B	o	k	ar
+f111r.21	f111r	T	S	3	P	B		d	ain
+f111r.22	f111r	T	S	3	P	B		d	al
+f111r.23	f111r	T	S	3	P	B	o	k	ain
+f111r.23	f111r	T	S	3	P	B	she	k	al
+f111r.24	f111r	T	S	3	P	B	oteo	d	ain
+f111r.25	f111r	T	S	3	P	B	che	d	ar
+f111r.25	f111r	T	S	3	P	B	o	d	aiin
+f111r.26	f111r	T	S	3	P	B	oteo	d	aiin
+f111r.26	f111r	T	S	3	P	B	ote	d	ar
+f111r.26	f111r	T	S	3	P	B	she	d	ain
+f111r.26	f111r	T	S	3	P	B	qotee	d	aiin
+f111r.27	f111r	T	S	3	P	B		d	ar
+f111r.27	f111r	T	S	3	P	B		d	aiin
+f111r.27	f111r	T	S	3	P	B	che	d	ar
+f111r.27	f111r	T	S	3	P	B	chedytee	d	ain
+f111r.27	f111r	T	S	3	P	B	ol	k	al
+f111r.28	f111r	T	S	3	P	B	sheo	k	ar
+f111r.28	f111r	T	S	3	P	B		d	ain
+f111r.30	f111r	T	S	3	P	B	l	k	ar
+f111r.31	f111r	T	S	3	P	B	she	d	ain
+f111r.31	f111r	T	S	3	P	B	ch	k	al
+f111r.33	f111r	T	S	3	P	B	ch	k	al
+f111r.33	f111r	T	S	3	P	B	keeo	d	al
+f111r.34	f111r	T	S	3	P	B	qo	k	ain
+f111r.34	f111r	T	S	3	P	B	tee	d	ar
+f111r.36	f111r	T	S	3	P	B	she	d	al
+f111r.36	f111r	T	S	3	P	B	opche	d	al
+f111r.37	f111r	T	S	3	P	B		d	ain
+f111r.37	f111r	T	S	3	P	B		k	ain
+f111r.38	f111r	T	S	3	P	B		d	aiin
+f111r.38	f111r	T	S	3	P	B	che	d	ain
+f111r.39	f111r	T	S	3	P	B	o	k	ain
+f111r.40	f111r	T	S	3	P	B	oke	d	ain
+f111r.41	f111r	T	S	3	P	B		d	aiin
+f111r.42	f111r	T	S	3	P	B	chedyteo	k	ain
+f111r.43	f111r	T	S	3	P	B	lke	d	ar
+f111r.44	f111r	T	S	3	P	B	pche	d	ar
+f111r.44	f111r	T	S	3	P	B	lkee	d	ain
+f111r.44	f111r	T	S	3	P	B	teolke	d	ain
+f111r.46	f111r	T	S	3	P	B	l	k	ar
+f111r.48	f111r	T	S	3	P	B	te	d	ain
+f111r.49	f111r	T	S	3	P	B	qo	k	aiin
+f111r.50	f111r	T	S	3	P	B	chee	k	ain
+f111r.50	f111r	T	S	3	P	B	qokeeo	k	ain
+f111r.50	f111r	T	S	3	P	B	qo	k	ain
+f111r.50	f111r	T	S	3	P	B	l	k	al
+f111r.51	f111r	T	S	3	P	B		k	ar
+f111r.51	f111r	T	S	3	P	B	qo	k	al
+f111r.52	f111r	T	S	3	P	B	qo	k	aiin
+f111r.53	f111r	T	S	3	P	B		k	ain
+f111r.53	f111r	T	S	3	P	B	qo	k	aiin
+f111r.53	f111r	T	S	3	P	B	chcthy	d	ain
+f111r.54	f111r	T	S	3	P	B	qo	k	al
+f111r.54	f111r	T	S	3	P	B	o	k	al
+f111v.1	f111v	T	S	3	P	B	qo	k	al
+f111v.1	f111v	T	S	3	P	B	al	k	ain
+f111v.1	f111v	T	S	3	P	B	sheo	k	ain
+f111v.3	f111v	T	S	3	P	B		d	ain
+f111v.3	f111v	T	S	3	P	B	she	d	al
+f111v.3	f111v	T	S	3	P	B		d	ain
+f111v.4	f111v	T	S	3	P	B		d	aiin
+f111v.4	f111v	T	S	3	P	B	qoke	d	ar
+f111v.5	f111v	T	S	3	P	B	qote	d	al
+f111v.6	f111v	T	S	3	P	B		k	aiin
+f111v.6	f111v	T	S	3	P	B	otee	d	aiin
+f111v.7	f111v	T	S	3	P	B	qo	k	aiin
+f111v.7	f111v	T	S	3	P	B		k	ain
+f111v.7	f111v	T	S	3	P	B		k	ain
+f111v.7	f111v	T	S	3	P	B	che	d	ain
+f111v.8	f111v	T	S	3	P	B	o	k	ain
+f111v.8	f111v	T	S	3	P	B	qo	k	ain
+f111v.8	f111v	T	S	3	P	B	che	d	ar
+f111v.9	f111v	T	S	3	P	B	she	d	al
+f111v.9	f111v	T	S	3	P	B	qo	k	ain
+f111v.10	f111v	T	S	3	P	B	qo	k	ain
+f111v.11	f111v	T	S	3	P	B	qo	k	ain
+f111v.11	f111v	T	S	3	P	B	ched	k	ain
+f111v.12	f111v	T	S	3	P	B	qo	k	aiin
+f111v.13	f111v	T	S	3	P	B	o	k	aiin
+f111v.13	f111v	T	S	3	P	B	o	k	aiin
+f111v.13	f111v	T	S	3	P	B	lch	d	al
+f111v.14	f111v	T	S	3	P	B	qo	k	ain
+f111v.14	f111v	T	S	3	P	B	l	k	ain
+f111v.15	f111v	T	S	3	P	B	qo	k	aiin
+f111v.15	f111v	T	S	3	P	B		k	ain
+f111v.15	f111v	T	S	3	P	B	qo	k	ain
+f111v.16	f111v	T	S	3	P	B	qo	k	ain
+f111v.16	f111v	T	S	3	P	B	qo	k	ain
+f111v.16	f111v	T	S	3	P	B	o	k	ar
+f111v.17	f111v	T	S	3	P	B	sol	k	ain
+f111v.17	f111v	T	S	3	P	B	o	k	aiin
+f111v.17	f111v	T	S	3	P	B	qo	k	ain
+f111v.17	f111v	T	S	3	P	B	ch	k	al
+f111v.18	f111v	T	S	3	P	B	qoee	d	aiin
+f111v.18	f111v	T	S	3	P	B	o	k	ain
+f111v.18	f111v	T	S	3	P	B		k	aiin
+f111v.18	f111v	T	S	3	P	B	al	k	ain
+f111v.18	f111v	T	S	3	P	B	ol 	d	ain
+f111v.19	f111v	T	S	3	P	B	qo	k	aiin
+f111v.19	f111v	T	S	3	P	B	qo	k	ain
+f111v.19	f111v	T	S	3	P	B	qo	k	ain
+f111v.19	f111v	T	S	3	P	B	qo	k	aiin
+f111v.20	f111v	T	S	3	P	B	qo	k	al
+f111v.21	f111v	T	S	3	P	B	l	k	ain
+f111v.21	f111v	T	S	3	P	B	cheo	k	ain
+f111v.21	f111v	T	S	3	P	B	qo	k	ain
+f111v.22	f111v	T	S	3	P	B	qo	k	ain
+f111v.22	f111v	T	S	3	P	B	o	k	ain
+f111v.23	f111v	T	S	3	P	B	qo	k	aiin
+f111v.23	f111v	T	S	3	P	B	qo	k	ar
+f111v.23	f111v	T	S	3	P	B	chal	k	ain
+f111v.23	f111v	T	S	3	P	B	o	k	aiin
+f111v.23	f111v	T	S	3	P	B	qo	k	ain
+f111v.23	f111v	T	S	3	P	B		d	aiin
+f111v.24	f111v	T	S	3	P	B	cheo	d	ain
+f111v.24	f111v	T	S	3	P	B	qo	k	ar
+f111v.24	f111v	T	S	3	P	B	l	k	ain
+f111v.24	f111v	T	S	3	P	B	qo	k	ar
+f111v.25	f111v	T	S	3	P	B	alche	d	ar
+f111v.25	f111v	T	S	3	P	B	shy	k	aiin
+f111v.26	f111v	T	S	3	P	B	qo	k	ain
+f111v.26	f111v	T	S	3	P	B		k	al
+f111v.26	f111v	T	S	3	P	B	alpch	d	ar
+f111v.27	f111v	T	S	3	P	B	al	k	ar
+f111v.27	f111v	T	S	3	P	B	l	d	ar
+f111v.28	f111v	T	S	3	P	B	o	k	ain
+f111v.28	f111v	T	S	3	P	B	l	k	ain
+f111v.29	f111v	T	S	3	P	B	qo	k	ain
+f111v.30	f111v	T	S	3	P	B	sho	k	ar
+f111v.30	f111v	T	S	3	P	B	okeo	k	ain
+f111v.30	f111v	T	S	3	P	B	shee	k	ain
+f111v.30	f111v	T	S	3	P	B	qo	k	ain
+f111v.30	f111v	T	S	3	P	B	l	k	ain
+f111v.31	f111v	T	S	3	P	B	che	k	ain
+f111v.31	f111v	T	S	3	P	B	qo	k	ain
+f111v.31	f111v	T	S	3	P	B	l	k	ain
+f111v.32	f111v	T	S	3	P	B	ch	k	ar
+f111v.32	f111v	T	S	3	P	B	al	k	ar
+f111v.32	f111v	T	S	3	P	B	o	k	ain
+f111v.34	f111v	T	S	3	P	B	o	k	ar
+f111v.34	f111v	T	S	3	P	B	qo	k	ain
+f111v.35	f111v	T	S	3	P	B	o	k	aiin
+f111v.35	f111v	T	S	3	P	B	l	k	ain
+f111v.35	f111v	T	S	3	P	B	lshe	k	ain
+f111v.35	f111v	T	S	3	P	B	l	k	ain
+f111v.36	f111v	T	S	3	P	B	o	k	aiin
+f111v.36	f111v	T	S	3	P	B	qo	k	ar
+f111v.37	f111v	T	S	3	P	B	y	k	ain
+f111v.37	f111v	T	S	3	P	B	qo	k	ain
+f111v.39	f111v	T	S	3	P	B	qo	k	al
+f111v.39	f111v	T	S	3	P	B	qo	k	ain
+f111v.39	f111v	T	S	3	P	B	qo	k	ain
+f111v.40	f111v	T	S	3	P	B	l	k	ain
+f111v.40	f111v	T	S	3	P	B	cho	k	ain
+f111v.42	f111v	T	S	3	P	B	o	k	ain
+f111v.43	f111v	T	S	3	P	B		d	aiin
+f111v.43	f111v	T	S	3	P	B	shee	k	ar
+f111v.43	f111v	T	S	3	P	B	o	k	aiin
+f111v.44	f111v	T	S	3	P	B		d	ain
+f111v.44	f111v	T	S	3	P	B	teeo	d	ain
+f111v.45	f111v	T	S	3	P	B	o	k	ain
+f111v.45	f111v	T	S	3	P	B	pche	d	ain
+f111v.47	f111v	T	S	3	P	B	che	k	ain
+f111v.48	f111v	T	S	3	P	B	qe	k	al
+f111v.48	f111v	T	S	3	P	B	chey	k	aiin
+f111v.48	f111v	T	S	3	P	B	s	k	aiin
+f111v.48	f111v	T	S	3	P	B	opch	d	al
+f111v.49	f111v	T	S	3	P	B	ch	k	ain
+f111v.49	f111v	T	S	3	P	B	qo	k	ain
+f111v.49	f111v	T	S	3	P	B	o	k	ain
+f111v.49	f111v	T	S	3	P	B	qo	k	ain
+f111v.50	f111v	T	S	3	P	B	o	k	ain
+f111v.50	f111v	T	S	3	P	B	o	k	ain
+f111v.51	f111v	T	S	3	P	B	o	k	ain
+f111v.51	f111v	T	S	3	P	B	o	k	al
+f112r.1	f112r	T	S	3	P	B	otee	d	al
+f112r.2	f112r	T	S	3	P	B	qol	k	aiin
+f112r.3	f112r	T	S	3	P	B	che	d	ar
+f112r.4	f112r	T	S	3	P	B	cho	k	ain
+f112r.6	f112r	T	S	3	P	B	che	d	al
+f112r.9	f112r	T	S	3	P	B	qo	k	ar
+f112r.10	f112r	T	S	3	P	B	qo	d	ain
+f112r.16	f112r	T	S	3	P	B	qoke	d	ain
+f112r.18	f112r	T	S	3	P	B	o	k	al
+f112r.20	f112r	T	S	3	P	B		d	al
+f112r.25	f112r	T	S	3	P	B	te	d	ain
+f112r.28	f112r	T	S	3	P	B	qo	k	ain
+f112r.29	f112r	T	S	3	P	B	o	k	aiin
+f112r.31	f112r	T	S	3	P	B	o	k	aiin
+f112r.33	f112r	T	S	3	P	B	sh	d	al
+f112r.34	f112r	T	S	3	P	B	sh	d	ar
+f112r.34	f112r	T	S	3	P	B	qo	k	ar
+f112r.37	f112r	T	S	3	P	B	o	k	aiin
+f112r.37	f112r	T	S	3	P	B	kee	d	ar
+f112r.38	f112r	T	S	3	P	B	o	k	al
+f112r.39	f112r	T	S	3	P	B	yteo	k	ar
+f112r.40	f112r	T	S	3	P	B	o	k	al
+f112r.40	f112r	T	S	3	P	B	o	k	ar
+f112r.40	f112r	T	S	3	P	B	qo	k	al
+f112r.42	f112r	T	S	3	P	B	qo	k	aiin
+f112r.43	f112r	T	S	3	P	B	o	k	ar
+f112r.45	f112r	T	S	3	P	B	sh	k	ar
+f112v.2	f112v	T	S	3	P	B	o	k	ain
+f112v.2	f112v	T	S	3	P	B	qo	k	al
+f112v.5	f112v	T	S	3	P	B		d	aiin
+f112v.5	f112v	T	S	3	P	B	o	k	aiin
+f112v.7	f112v	T	S	3	P	B	opch	d	ar
+f112v.8	f112v	T	S	3	P	B	o	k	ar
+f112v.8	f112v	T	S	3	P	B	o	k	al
+f112v.8	f112v	T	S	3	P	B	o	k	ar
+f112v.9	f112v	T	S	3	P	B	o	k	aiin
+f112v.9	f112v	T	S	3	P	B	chee	k	ain
+f112v.10	f112v	T	S	3	P	B		d	ain
+f112v.12	f112v	T	S	3	P	B		d	aiin
+f112v.12	f112v	T	S	3	P	B	olkee	d	ain
+f112v.13	f112v	T	S	3	P	B		d	aiin
+f112v.13	f112v	T	S	3	P	B	che	d	al
+f112v.13	f112v	T	S	3	P	B	qo	k	aiin
+f112v.14	f112v	T	S	3	P	B	ykee	d	ain
+f112v.14	f112v	T	S	3	P	B	che	d	aiin
+f112v.15	f112v	T	S	3	P	B	pcho	d	ain
+f112v.15	f112v	T	S	3	P	B	qo	k	ain
+f112v.15	f112v	T	S	3	P	B	qoke	d	ar
+f112v.17	f112v	T	S	3	P	B		d	aiin
+f112v.17	f112v	T	S	3	P	B	ch	d	aiin
+f112v.17	f112v	T	S	3	P	B	qo	k	ain
+f112v.17	f112v	T	S	3	P	B	otal	d	al
+f112v.21	f112v	T	S	3	P	B	che	k	ain
+f112v.21	f112v	T	S	3	P	B	qo	k	aiin
+f112v.21	f112v	T	S	3	P	B		k	ain
+f112v.23	f112v	T	S	3	P	B	che	d	ain
+f112v.23	f112v	T	S	3	P	B	chee	d	aiin
+f112v.24	f112v	T	S	3	P	B	o	k	ain
+f112v.24	f112v	T	S	3	P	B	chee	d	aiin
+f112v.25	f112v	T	S	3	P	B	pch	d	aiin
+f112v.26	f112v	T	S	3	P	B	yche	d	al
+f112v.27	f112v	T	S	3	P	B	pcho	d	ain
+f112v.27	f112v	T	S	3	P	B	oke	d	al
+f112v.28	f112v	T	S	3	P	B	kee	d	al
+f112v.29	f112v	T	S	3	P	B	qoee	k	ain
+f112v.29	f112v	T	S	3	P	B	ol 	k	ain
+f112v.29	f112v	T	S	3	P	B	che	d	al
+f112v.30	f112v	T	S	3	P	B	shee	d	ar
+f112v.32	f112v	T	S	3	P	B	ote	d	ar
+f112v.32	f112v	T	S	3	P	B		k	ar
+f112v.33	f112v	T	S	3	P	B	che	d	aiin
+f112v.34	f112v	T	S	3	P	B	che	d	aiin
+f112v.34	f112v	T	S	3	P	B	ch	k	aiin
+f112v.35	f112v	T	S	3	P	B	she	d	ain
+f112v.35	f112v	T	S	3	P	B	qo	k	aiin
+f112v.37	f112v	T	S	3	P	B	tee	d	al
+f112v.37	f112v	T	S	3	P	B	qoke	d	aiin
+f112v.37	f112v	T	S	3	P	B	qo	k	aiin
+f112v.38	f112v	T	S	3	P	B	che	d	ar
+f112v.38	f112v	T	S	3	P	B	l	k	ain
+f112v.38	f112v	T	S	3	P	B		d	ain
+f112v.39	f112v	T	S	3	P	B	o	k	aiin
+f112v.40	f112v	T	S	3	P	B		d	aiin
+f112v.40	f112v	T	S	3	P	B	o	k	ain
+f112v.40	f112v	T	S	3	P	B		d	aiin
+f112v.42	f112v	T	S	3	P	B	kee	d	ain
+f112v.43	f112v	T	S	3	P	B		k	ar
+f112v.44	f112v	T	S	3	P	B	o	k	al
+f112v.44	f112v	T	S	3	P	B	ote	d	ar
+f112v.46	f112v	T	S	3	P	B	cho	k	ain
+f112v.46	f112v	T	S	3	P	B		k	ain
+f112v.46	f112v	T	S	3	P	B	ch	d	al
+f112v.46	f112v	T	S	3	P	B	o	k	aiin
+f112v.47	f112v	T	S	3	P	B	ol	k	aiin
+f113r.1	f113r	T	S	3	P	B	qopche	d	aiin
+f113r.1	f113r	T	S	3	P	B	cho	d	ain
+f113r.2	f113r	T	S	3	P	B		d	ar
+f113r.4	f113r	T	S	3	P	B	l	k	ar
+f113r.5	f113r	T	S	3	P	B	qo	k	aiin
+f113r.5	f113r	T	S	3	P	B	che	k	al
+f113r.6	f113r	T	S	3	P	B		k	aiin
+f113r.7	f113r	T	S	3	P	B	so	k	al
+f113r.7	f113r	T	S	3	P	B	ol	k	ain
+f113r.8	f113r	T	S	3	P	B	qo	k	ar
+f113r.9	f113r	T	S	3	P	B	qo	k	aiin
+f113r.9	f113r	T	S	3	P	B	o	k	aiin
+f113r.9	f113r	T	S	3	P	B	cheo	d	aiin
+f113r.10	f113r	T	S	3	P	B	sheo	d	aiin
+f113r.11	f113r	T	S	3	P	B		d	aiin
+f113r.11	f113r	T	S	3	P	B		k	al
+f113r.12	f113r	T	S	3	P	B	cho	d	aiin
+f113r.14	f113r	T	S	3	P	B	okch	d	ar
+f113r.17	f113r	T	S	3	P	B	che	d	aiin
+f113r.17	f113r	T	S	3	P	B	cho	k	ain
+f113r.17	f113r	T	S	3	P	B	cho	k	ar
+f113r.18	f113r	T	S	3	P	B	ol	k	aiin
+f113r.18	f113r	T	S	3	P	B	ch	k	aiin
+f113r.20	f113r	T	S	3	P	B	qo	k	ar
+f113r.20	f113r	T	S	3	P	B	ch	d	ain
+f113r.22	f113r	T	S	3	P	B	sheeo	d	aiin
+f113r.22	f113r	T	S	3	P	B	ch	k	aiin
+f113r.22	f113r	T	S	3	P	B	qo	k	aiin
+f113r.23	f113r	T	S	3	P	B	qo	k	aiin
+f113r.23	f113r	T	S	3	P	B	qo	k	al
+f113r.23	f113r	T	S	3	P	B	l	k	aiin
+f113r.25	f113r	T	S	3	P	B	kch	d	aiin
+f113r.28	f113r	T	S	3	P	B		d	aiin
+f113r.28	f113r	T	S	3	P	B	lchol	k	aiin
+f113r.29	f113r	T	S	3	P	B	o	k	aiin
+f113r.31	f113r	T	S	3	P	B	o	k	aiin
+f113r.31	f113r	T	S	3	P	B	o	k	ain
+f113r.31	f113r	T	S	3	P	B	cho	k	ain
+f113r.32	f113r	T	S	3	P	B	sho	d	aiin
+f113r.32	f113r	T	S	3	P	B	sh	k	aiin
+f113r.32	f113r	T	S	3	P	B	o	k	aiin
+f113r.32	f113r	T	S	3	P	B	o	k	aiin
+f113r.33	f113r	T	S	3	P	B	o	k	ain
+f113r.34	f113r	T	S	3	P	B	lsh	d	aiin
+f113r.35	f113r	T	S	3	P	B	o	k	ar
+f113r.36	f113r	T	S	3	P	B	she	d	ain
+f113r.37	f113r	T	S	3	P	B	qo	k	aiin
+f113r.37	f113r	T	S	3	P	B	she	d	ar
+f113r.38	f113r	T	S	3	P	B		d	aiin
+f113r.38	f113r	T	S	3	P	B		d	aiin
+f113r.39	f113r	T	S	3	P	B	kcheo	d	aiin
+f113r.41	f113r	T	S	3	P	B	o	k	aiin
+f113r.41	f113r	T	S	3	P	B	o	k	ain
+f113r.42	f113r	T	S	3	P	B	pcheo	d	aiin
+f113r.42	f113r	T	S	3	P	B	al	k	ar
+f113r.43	f113r	T	S	3	P	B	l	k	ar
+f113r.43	f113r	T	S	3	P	B	l	k	ar
+f113r.44	f113r	T	S	3	P	B	l	k	aiin
+f113r.46	f113r	T	S	3	P	B	l	k	aiin
+f113r.46	f113r	T	S	3	P	B	ch	k	al
+f113r.46	f113r	T	S	3	P	B		k	ar
+f113r.47	f113r	T	S	3	P	B	qo	k	aiin
+f113r.47	f113r	T	S	3	P	B	che	d	al
+f113r.47	f113r	T	S	3	P	B	o	k	ain
+f113r.47	f113r	T	S	3	P	B	qo	k	aiin
+f113r.48	f113r	T	S	3	P	B	qo	k	aiin
+f113r.48	f113r	T	S	3	P	B		k	aiin
+f113r.50	f113r	T	S	3	P	B	l	k	aiin
+f113r.50	f113r	T	S	3	P	B	o	k	aiin
+f113r.51	f113r	T	S	3	P	B	qo	k	aiin
+f113r.51	f113r	T	S	3	P	B	ol	k	al
+f113r.51	f113r	T	S	3	P	B	o	k	aiin
+f113v.1	f113v	T	S	3	P	B	l	k	ar
+f113v.2	f113v	T	S	3	P	B	o	k	al
+f113v.3	f113v	T	S	3	P	B	okeeo	d	ar
+f113v.3	f113v	T	S	3	P	B	qo	k	ain
+f113v.4	f113v	T	S	3	P	B	keeo	d	ar
+f113v.5	f113v	T	S	3	P	B	oto	d	aiin
+f113v.5	f113v	T	S	3	P	B	ote	d	ar
+f113v.8	f113v	T	S	3	P	B	o	d	al
+f113v.9	f113v	T	S	3	P	B	o	k	aiin
+f113v.9	f113v	T	S	3	P	B	cho	k	aiin
+f113v.9	f113v	T	S	3	P	B	chol	k	aiin
+f113v.10	f113v	T	S	3	P	B		d	al
+f113v.11	f113v	T	S	3	P	B	o	k	ar
+f113v.11	f113v	T	S	3	P	B	lke	d	al
+f113v.13	f113v	T	S	3	P	B	qotee	d	ar
+f113v.14	f113v	T	S	3	P	B		d	ar
+f113v.14	f113v	T	S	3	P	B	qo	k	aiin
+f113v.14	f113v	T	S	3	P	B	o	k	al
+f113v.14	f113v	T	S	3	P	B		k	aiin
+f113v.15	f113v	T	S	3	P	B	otchee	d	aiin
+f113v.16	f113v	T	S	3	P	B		d	aiin
+f113v.16	f113v	T	S	3	P	B	l	k	aiin
+f113v.16	f113v	T	S	3	P	B	ch	d	ain
+f113v.16	f113v	T	S	3	P	B	qo	k	ain
+f113v.16	f113v	T	S	3	P	B	qo	k	ar
+f113v.17	f113v	T	S	3	P	B	ol	k	ar
+f113v.17	f113v	T	S	3	P	B	o	k	aiin
+f113v.18	f113v	T	S	3	P	B	pych	d	ar
+f113v.19	f113v	T	S	3	P	B		d	aiin
+f113v.19	f113v	T	S	3	P	B	qo	k	ar
+f113v.19	f113v	T	S	3	P	B	o	k	aiin
+f113v.19	f113v	T	S	3	P	B	qo	k	aiin
+f113v.19	f113v	T	S	3	P	B	o	k	ar
+f113v.19	f113v	T	S	3	P	B	o	k	al
+f113v.20	f113v	T	S	3	P	B	l	k	aiin
+f113v.21	f113v	T	S	3	P	B		k	aiin
+f113v.21	f113v	T	S	3	P	B	o	k	ar
+f113v.22	f113v	T	S	3	P	B	o	k	aiin
+f113v.22	f113v	T	S	3	P	B	o	k	aiin
+f113v.22	f113v	T	S	3	P	B	o	k	aiin
+f113v.22	f113v	T	S	3	P	B	o	k	aiin
+f113v.22	f113v	T	S	3	P	B	o	k	aiin
+f113v.23	f113v	T	S	3	P	B	y	k	aiin
+f113v.23	f113v	T	S	3	P	B		k	ar
+f113v.23	f113v	T	S	3	P	B	o	k	ain
+f113v.23	f113v	T	S	3	P	B	qo	k	aiin
+f113v.23	f113v	T	S	3	P	B	o	k	ar
+f113v.28	f113v	T	S	3	P	B		k	aiin
+f113v.29	f113v	T	S	3	P	B	o	k	aiin
+f113v.29	f113v	T	S	3	P	B	o	k	aiin
+f113v.31	f113v	T	S	3	P	B	o	k	aiin
+f113v.32	f113v	T	S	3	P	B	qo	k	ain
+f113v.32	f113v	T	S	3	P	B	o	k	ar
+f113v.33	f113v	T	S	3	P	B	qo	k	aiin
+f113v.33	f113v	T	S	3	P	B	o	k	al
+f113v.33	f113v	T	S	3	P	B	qo	k	aiin
+f113v.34	f113v	T	S	3	P	B		d	aiin
+f113v.34	f113v	T	S	3	P	B	qo	k	ain
+f113v.34	f113v	T	S	3	P	B	qo	k	aiin
+f113v.35	f113v	T	S	3	P	B	qo	k	aiin
+f113v.36	f113v	T	S	3	P	B	ol	k	aiin
+f113v.36	f113v	T	S	3	P	B	o	k	ar
+f113v.37	f113v	T	S	3	P	B		d	aiin
+f113v.39	f113v	T	S	3	P	B	qo	k	ain
+f113v.40	f113v	T	S	3	P	B	al	k	ain
+f113v.41	f113v	T	S	3	P	B	o	k	ain
+f113v.42	f113v	T	S	3	P	B		d	ar
+f113v.43	f113v	T	S	3	P	B	ch	k	ain
+f113v.44	f113v	T	S	3	P	B		d	aiin
+f113v.44	f113v	T	S	3	P	B	o	k	ar
+f113v.46	f113v	T	S	3	P	B	l	k	aiin
+f113v.47	f113v	T	S	3	P	B	l	k	aiin
+f113v.47	f113v	T	S	3	P	B	a	k	al
+f113v.48	f113v	T	S	3	P	B	qo	k	aiin
+f113v.48	f113v	T	S	3	P	B		k	ain
+f113v.48	f113v	T	S	3	P	B	l	k	aiin
+f113v.48	f113v	T	S	3	P	B	o	k	al
+f113v.49	f113v	T	S	3	P	B	cheo	k	ain
+f114r.2	f114r	T	S	3	P	B	dee	d	ar
+f114r.4	f114r	T	S	3	P	B	opche	d	aiin
+f114r.4	f114r	T	S	3	P	B	cheo	k	aiin
+f114r.4	f114r	T	S	3	P	B	oche	d	al
+f114r.5	f114r	T	S	3	P	B	qo	k	aiin
+f114r.5	f114r	T	S	3	P	B		d	aiin
+f114r.5	f114r	T	S	3	P	B		k	aiin
+f114r.6	f114r	T	S	3	P	B		d	aiin
+f114r.6	f114r	T	S	3	P	B	ch	d	aiin
+f114r.6	f114r	T	S	3	P	B	y	k	ar
+f114r.7	f114r	T	S	3	P	B	qo	d	aiin
+f114r.7	f114r	T	S	3	P	B	okche	d	aiin
+f114r.8	f114r	T	S	3	P	B	qokee	d	aiin
+f114r.9	f114r	T	S	3	P	B	qo	d	aiin
+f114r.9	f114r	T	S	3	P	B		d	aiin
+f114r.9	f114r	T	S	3	P	B		k	al
+f114r.9	f114r	T	S	3	P	B		d	aiin
+f114r.9	f114r	T	S	3	P	B		d	ar
+f114r.10	f114r	T	S	3	P	B	chdo	d	aiin
+f114r.10	f114r	T	S	3	P	B	ch	d	aiin
+f114r.11	f114r	T	S	3	P	B	qoe	d	aiin
+f114r.12	f114r	T	S	3	P	B	o	k	aiin
+f114r.13	f114r	T	S	3	P	B		d	aiin
+f114r.14	f114r	T	S	3	P	B	qop	d	ain
+f114r.14	f114r	T	S	3	P	B	op	d	aiin
+f114r.15	f114r	T	S	3	P	B	cho	d	ar
+f114r.15	f114r	T	S	3	P	B		d	al
+f114r.15	f114r	T	S	3	P	B	qo	k	aiin
+f114r.16	f114r	T	S	3	P	B	che	k	ar
+f114r.17	f114r	T	S	3	P	B	qokee	d	ain
+f114r.17	f114r	T	S	3	P	B	qokeeo	d	aiin
+f114r.17	f114r	T	S	3	P	B		d	aiin
+f114r.17	f114r	T	S	3	P	B	a	k	aiin
+f114r.18	f114r	T	S	3	P	B	o	k	ar
+f114r.18	f114r	T	S	3	P	B	qo	d	aiin
+f114r.18	f114r	T	S	3	P	B	dail	d	ain
+f114r.19	f114r	T	S	3	P	B	she	d	ar
+f114r.19	f114r	T	S	3	P	B		d	aiin
+f114r.19	f114r	T	S	3	P	B	ofche	d	aiin
+f114r.19	f114r	T	S	3	P	B	cho	d	aiin
+f114r.19	f114r	T	S	3	P	B		d	ar
+f114r.20	f114r	T	S	3	P	B	che	d	aiin
+f114r.20	f114r	T	S	3	P	B	che	d	aiin
+f114r.22	f114r	T	S	3	P	B	sho	d	aiin
+f114r.22	f114r	T	S	3	P	B	p	d	aiin
+f114r.23	f114r	T	S	3	P	B	qoke	d	aiin
+f114r.24	f114r	T	S	3	P	B	tche	d	aiin
+f114r.24	f114r	T	S	3	P	B	ol	d	al
+f114r.25	f114r	T	S	3	P	B	qoko	d	aiin
+f114r.26	f114r	T	S	3	P	B	ycheeo	d	aiin
+f114r.26	f114r	T	S	3	P	B	qo	k	aiin
+f114r.26	f114r	T	S	3	P	B	cho	d	aiin
+f114r.26	f114r	T	S	3	P	B	o	k	ar
+f114r.26	f114r	T	S	3	P	B	ol	k	aiin
+f114r.26	f114r	T	S	3	P	B	o	k	aiin
+f114r.27	f114r	T	S	3	P	B		d	aiin
+f114r.27	f114r	T	S	3	P	B	qo	d	aiin
+f114r.27	f114r	T	S	3	P	B	cho	d	al
+f114r.28	f114r	T	S	3	P	B	ol	k	aiin
+f114r.28	f114r	T	S	3	P	B	op	d	aiin
+f114r.30	f114r	T	S	3	P	B	che	d	ar
+f114r.30	f114r	T	S	3	P	B	oee	d	aiin
+f114r.31	f114r	T	S	3	P	B	chee	d	ain
+f114r.31	f114r	T	S	3	P	B	o	k	aiin
+f114r.31	f114r	T	S	3	P	B	qokee	d	ain
+f114r.32	f114r	T	S	3	P	B	tcheo	d	aiin
+f114r.32	f114r	T	S	3	P	B	qo	k	aiin
+f114r.32	f114r	T	S	3	P	B	otal	k	ain
+f114r.32	f114r	T	S	3	P	B	otche	d	ain
+f114r.33	f114r	T	S	3	P	B		d	aiin
+f114r.33	f114r	T	S	3	P	B	o	d	aiin
+f114r.33	f114r	T	S	3	P	B	che	d	al
+f114r.33	f114r	T	S	3	P	B		d	al
+f114r.35	f114r	T	S	3	P	B	kch	d	ar
+f114r.35	f114r	T	S	3	P	B		k	ar
+f114r.36	f114r	T	S	3	P	B	yche	d	ar
+f114r.36	f114r	T	S	3	P	B	ykeo	d	aiin
+f114r.36	f114r	T	S	3	P	B	qoee	d	aiin
+f114r.36	f114r	T	S	3	P	B	qo	k	al
+f114r.36	f114r	T	S	3	P	B	qo	k	ar
+f114r.37	f114r	T	S	3	P	B	o	d	ar
+f114r.37	f114r	T	S	3	P	B	o	k	aiin
+f114r.37	f114r	T	S	3	P	B	ol 	k	aiin
+f114r.39	f114r	T	S	3	P	B	to	d	aiin
+f114r.39	f114r	T	S	3	P	B	cheoltche	d	aiin
+f114r.39	f114r	T	S	3	P	B		d	aiin
+f114r.39	f114r	T	S	3	P	B	o	k	ar
+f114r.39	f114r	T	S	3	P	B	qoee	d	ain
+f114r.40	f114r	T	S	3	P	B	qoe	d	aiin
+f114r.41	f114r	T	S	3	P	B		d	aiin
+f114r.41	f114r	T	S	3	P	B	qo	k	aiin
+f114r.42	f114r	T	S	3	P	B	qo	d	aiin
+f114r.43	f114r	T	S	3	P	B	qoo	d	aiin
+f114r.43	f114r	T	S	3	P	B	che	d	al
+f114r.43	f114r	T	S	3	P	B		d	ain
+f114r.44	f114r	T	S	3	P	B	y	d	aiin
+f114r.44	f114r	T	S	3	P	B	o	k	ain
+f114r.45	f114r	T	S	3	P	B		d	ain
+f114r.45	f114r	T	S	3	P	B	cho	d	aiin
+f114r.45	f114r	T	S	3	P	B	ch	d	ar
+f114v.1	f114v	T	S	3	P	B		d	ar
+f114v.1	f114v	T	S	3	P	B	che	d	ain
+f114v.1	f114v	T	S	3	P	B	qote	d	ar
+f114v.1	f114v	T	S	3	P	B		d	aiin
+f114v.2	f114v	T	S	3	P	B	dshe	d	al
+f114v.2	f114v	T	S	3	P	B	che	d	al
+f114v.2	f114v	T	S	3	P	B	che	d	ain
+f114v.3	f114v	T	S	3	P	B	o	d	ain
+f114v.3	f114v	T	S	3	P	B	lch	d	aiin
+f114v.3	f114v	T	S	3	P	B		d	al
+f114v.4	f114v	T	S	3	P	B	che	d	ar
+f114v.4	f114v	T	S	3	P	B		d	aiin
+f114v.4	f114v	T	S	3	P	B	che	d	aiin
+f114v.5	f114v	T	S	3	P	B	chee	d	ain
+f114v.6	f114v	T	S	3	P	B	che	d	ar
+f114v.7	f114v	T	S	3	P	B	chee	d	ar
+f114v.7	f114v	T	S	3	P	B	che	d	aiin
+f114v.8	f114v	T	S	3	P	B	qoke	d	ain
+f114v.8	f114v	T	S	3	P	B	ch	d	aiin
+f114v.8	f114v	T	S	3	P	B	che	d	ain
+f114v.9	f114v	T	S	3	P	B	s	k	aiin
+f114v.10	f114v	T	S	3	P	B	che	d	aiin
+f114v.10	f114v	T	S	3	P	B	olche	d	aiin
+f114v.10	f114v	T	S	3	P	B	che	d	ain
+f114v.10	f114v	T	S	3	P	B		d	ain
+f114v.11	f114v	T	S	3	P	B	te	d	aiin
+f114v.11	f114v	T	S	3	P	B	she	d	ain
+f114v.12	f114v	T	S	3	P	B	che	d	al
+f114v.12	f114v	T	S	3	P	B		d	aiin
+f114v.12	f114v	T	S	3	P	B		d	ain
+f114v.12	f114v	T	S	3	P	B		d	ar
+f114v.14	f114v	T	S	3	P	B	tsheo	d	ar
+f114v.15	f114v	T	S	3	P	B	oche	d	ain
+f114v.15	f114v	T	S	3	P	B	o	k	al
+f114v.16	f114v	T	S	3	P	B	che	d	ar
+f114v.16	f114v	T	S	3	P	B	ch	d	aiin
+f114v.16	f114v	T	S	3	P	B	ch	d	al
+f114v.16	f114v	T	S	3	P	B	qo	k	aiin
+f114v.20	f114v	T	S	3	P	B	tshe	d	ain
+f114v.20	f114v	T	S	3	P	B		d	aiin
+f114v.20	f114v	T	S	3	P	B	qofch	d	ar
+f114v.21	f114v	T	S	3	P	B	ch	d	aiin
+f114v.21	f114v	T	S	3	P	B	otcheo	d	aiin
+f114v.21	f114v	T	S	3	P	B	ote	d	al
+f114v.21	f114v	T	S	3	P	B		d	ain
+f114v.22	f114v	T	S	3	P	B	yche	d	ar
+f114v.22	f114v	T	S	3	P	B	qo	k	aiin
+f114v.23	f114v	T	S	3	P	B	o	k	aiin
+f114v.23	f114v	T	S	3	P	B	qotch	d	ar
+f114v.24	f114v	T	S	3	P	B	ol	k	aiin
+f114v.25	f114v	T	S	3	P	B	al	k	ain
+f114v.26	f114v	T	S	3	P	B	pcheo	d	al
+f114v.26	f114v	T	S	3	P	B	pch	d	al
+f114v.27	f114v	T	S	3	P	B	cho	k	aiin
+f114v.27	f114v	T	S	3	P	B	qo	k	aiin
+f114v.31	f114v	T	S	3	P	B	o	k	aiin
+f114v.32	f114v	T	S	3	P	B	sheeo	d	ain
+f114v.33	f114v	T	S	3	P	B		k	aiin
+f114v.34	f114v	T	S	3	P	B	qote	d	al
+f114v.35	f114v	T	S	3	P	B	qo	k	aiin
+f114v.35	f114v	T	S	3	P	B	cho	d	aiin
+f114v.36	f114v	T	S	3	P	B	oi	d	al
+f114v.36	f114v	T	S	3	P	B		k	al
+f114v.37	f114v	T	S	3	P	B	qo	k	ar
+f114v.37	f114v	T	S	3	P	B		k	aiin
+f114v.38	f114v	T	S	3	P	B	oke	d	aiin
+f114v.38	f114v	T	S	3	P	B	o	k	al
+f114v.39	f114v	T	S	3	P	B		d	aiin
+f114v.39	f114v	T	S	3	P	B	o	k	aiin
+f114v.39	f114v	T	S	3	P	B	o	d	aiin
+f114v.40	f114v	T	S	3	P	B		d	aiin
+f114v.41	f114v	T	S	3	P	B	qo	k	aiin
+f114v.41	f114v	T	S	3	P	B		k	ain
+f115r.1	f115r	T	S	-	P	B	qoche	d	ain
+f115r.4	f115r	T	S	-	P	B	dche	d	ain
+f115r.4	f115r	T	S	-	P	B	orche	d	ar
+f115r.5	f115r	T	S	-	P	B	che	d	ar
+f115r.5	f115r	T	S	-	P	B	qo	d	ain
+f115r.5	f115r	T	S	-	P	B	lche	d	ar
+f115r.6	f115r	T	S	-	P	B	qo	k	ar
+f115r.6	f115r	T	S	-	P	B	che	d	ar
+f115r.7	f115r	T	S	-	P	B		d	ar
+f115r.7	f115r	T	S	-	P	B	che	d	ar
+f115r.8	f115r	T	S	-	P	B	che	d	ar
+f115r.8	f115r	T	S	-	P	B	qo	k	ain
+f115r.8	f115r	T	S	-	P	B		d	ar
+f115r.9	f115r	T	S	-	P	B	dche	d	aiin
+f115r.10	f115r	T	S	-	P	B	che	d	aiin
+f115r.11	f115r	T	S	-	P	B		d	aiin
+f115r.11	f115r	T	S	-	P	B	ch	k	ain
+f115r.12	f115r	T	S	-	P	B	qokee	d	aiin
+f115r.12	f115r	T	S	-	P	B	qo	d	aiin
+f115r.14	f115r	T	S	-	P	B	l	k	ain
+f115r.14	f115r	T	S	-	P	B	lo	d	ar
+f115r.14	f115r	T	S	-	P	B		k	aiin
+f115r.15	f115r	T	S	-	P	B	lkeo	d	ain
+f115r.15	f115r	T	S	-	P	B	qo	k	ar
+f115r.15	f115r	T	S	-	P	B	l	k	ar
+f115r.16	f115r	T	S	-	P	B		d	ar
+f115r.16	f115r	T	S	-	P	B	cho	d	ar
+f115r.17	f115r	T	S	-	P	B		d	aiin
+f115r.17	f115r	T	S	-	P	B		d	aiin
+f115r.17	f115r	T	S	-	P	B	okee	d	ain
+f115r.19	f115r	T	S	-	P	B	pcheo	d	ain
+f115r.21	f115r	T	S	-	P	B	ro	d	aiin
+f115r.22	f115r	T	S	-	P	B		d	ar
+f115r.22	f115r	T	S	-	P	B	okch	d	ar
+f115r.25	f115r	T	S	-	P	B	cheo	d	ain
+f115r.26	f115r	T	S	-	P	B		d	al
+f115r.27	f115r	T	S	-	P	B	qo	k	aiin
+f115r.29	f115r	T	S	-	P	B	chee	d	ar
+f115r.29	f115r	T	S	-	P	B	pcho	d	ar
+f115r.30	f115r	T	S	-	P	B	dsheo	d	ar
+f115r.31	f115r	T	S	-	P	B	y	k	aiin
+f115r.31	f115r	T	S	-	P	B		d	aiin
+f115r.32	f115r	T	S	-	P	B	o	k	aiin
+f115r.35	f115r	T	S	-	P	B	o	d	aiin
+f115r.36	f115r	T	S	-	P	B		d	aiin
+f115r.36	f115r	T	S	-	P	B	qo	d	ain
+f115r.36	f115r	T	S	-	P	B		d	ar
+f115r.38	f115r	T	S	-	P	B		d	aiin
+f115r.39	f115r	T	S	-	P	B	qo	d	ain
+f115r.40	f115r	T	S	-	P	B	qo	k	ar
+f115r.40	f115r	T	S	-	P	B	opch	d	ain
+f115r.41	f115r	T	S	-	P	B		d	ar
+f115r.42	f115r	T	S	-	P	B	ch	k	ar
+f115r.42	f115r	T	S	-	P	B	qo	k	ain
+f115r.42	f115r	T	S	-	P	B	qo	k	ain
+f115r.43	f115r	T	S	-	P	B		d	ain
+f115r.44	f115r	T	S	-	P	B	she	d	ar
+f115r.44	f115r	T	S	-	P	B	qo	k	ain
+f115v.1	f115v	T	S	3	P	B	qot	d	ain
+f115v.2	f115v	T	S	3	P	B	qo	k	ar
+f115v.2	f115v	T	S	3	P	B	cho	d	aiin
+f115v.2	f115v	T	S	3	P	B	ch	d	ar
+f115v.3	f115v	T	S	3	P	B	lke	d	ain
+f115v.4	f115v	T	S	3	P	B	ykcheo	d	ain
+f115v.6	f115v	T	S	3	P	B	o	d	aiin
+f115v.6	f115v	T	S	3	P	B	qokch	d	ain
+f115v.6	f115v	T	S	3	P	B	sol	k	aiin
+f115v.8	f115v	T	S	3	P	B	o	k	ar
+f115v.9	f115v	T	S	3	P	B	ch	d	aiin
+f115v.10	f115v	T	S	3	P	B	o	k	aiin
+f115v.11	f115v	T	S	3	P	B	cho	d	aiin
+f115v.14	f115v	T	S	3	P	B		k	aiin
+f115v.14	f115v	T	S	3	P	B	l	d	aiin
+f115v.15	f115v	T	S	3	P	B	qo	k	ain
+f115v.15	f115v	T	S	3	P	B	ch	d	ain
+f115v.16	f115v	T	S	3	P	B		d	ain
+f115v.16	f115v	T	S	3	P	B		k	ar
+f115v.16	f115v	T	S	3	P	B	qo	k	ar
+f115v.18	f115v	T	S	3	P	B	pcho	d	ain
+f115v.18	f115v	T	S	3	P	B	lpch	d	ain
+f115v.19	f115v	T	S	3	P	B		d	ain
+f115v.22	f115v	T	S	3	P	B	she	d	ain
+f115v.22	f115v	T	S	3	P	B	cho	d	ain
+f115v.22	f115v	T	S	3	P	B	ote	d	ain
+f115v.25	f115v	T	S	3	P	B	cheo	d	ain
+f115v.26	f115v	T	S	3	P	B	qo	k	ar
+f115v.27	f115v	T	S	3	P	B	l	k	ain
+f115v.27	f115v	T	S	3	P	B	ch	k	al
+f115v.30	f115v	T	S	3	P	B	ychee	d	aiin
+f115v.30	f115v	T	S	3	P	B	rche	d	ar
+f115v.30	f115v	T	S	3	P	B	otee	d	al
+f115v.31	f115v	T	S	3	P	B	ro	d	aiin
+f115v.32	f115v	T	S	3	P	B	o	k	ar
+f115v.32	f115v	T	S	3	P	B	che	d	ar
+f115v.32	f115v	T	S	3	P	B	teeo	d	aiin
+f115v.33	f115v	T	S	3	P	B	yche	d	al
+f115v.33	f115v	T	S	3	P	B	ch	d	al
+f115v.34	f115v	T	S	3	P	B	l	d	ar
+f115v.34	f115v	T	S	3	P	B	sh	d	ar
+f115v.34	f115v	T	S	3	P	B	qo	k	ar
+f115v.35	f115v	T	S	3	P	B	l	k	ain
+f115v.38	f115v	T	S	3	P	B	ch	k	ain
+f115v.39	f115v	T	S	3	P	B	qo	k	ain
+f115v.39	f115v	T	S	3	P	B	l	k	aiin
+f115v.39	f115v	T	S	3	P	B	l	k	ain
+f115v.40	f115v	T	S	3	P	B		k	aiin
+f115v.40	f115v	T	S	3	P	B	she	d	ain
+f115v.42	f115v	T	S	3	P	B	l	k	ar
+f115v.43	f115v	T	S	3	P	B	qotch	d	al
+f115v.43	f115v	T	S	3	P	B	qo	k	ar
+f115v.43	f115v	T	S	3	P	B	qo	k	aiin
+f115v.45	f115v	T	S	3	P	B	che	d	aiin
+f115v.45	f115v	T	S	3	P	B	qo	k	aiin
+f116r.1	f116r	T	S	3	P	B	qo	k	ain
+f116r.2	f116r	T	S	3	P	B	o	k	ain
+f116r.3	f116r	T	S	3	P	B		d	ain
+f116r.4	f116r	T	S	3	P	B	pa	d	ar
+f116r.5	f116r	T	S	3	P	B		d	ain
+f116r.5	f116r	T	S	3	P	B	l	k	ain
+f116r.7	f116r	T	S	3	P	B	qo	k	ain
+f116r.7	f116r	T	S	3	P	B	to	k	ain
+f116r.8	f116r	T	S	3	P	B		d	ar
+f116r.8	f116r	T	S	3	P	B	qo	k	ain
+f116r.8	f116r	T	S	3	P	B	otee	d	ar
+f116r.9	f116r	T	S	3	P	B	qo	k	ain
+f116r.9	f116r	T	S	3	P	B	okeeyl	k	aiin
+f116r.10	f116r	T	S	3	P	B		d	ar
+f116r.11	f116r	T	S	3	P	B	ol	k	ain
+f116r.12	f116r	T	S	3	P	B	o	k	ain
+f116r.12	f116r	T	S	3	P	B		d	ain
+f116r.13	f116r	T	S	3	P	B	qo	k	ain
+f116r.15	f116r	T	S	3	P	B	ote	d	al
+f116r.15	f116r	T	S	3	P	B		d	aiin
+f116r.15	f116r	T	S	3	P	B		d	ar
+f116r.16	f116r	T	S	3	P	B		d	ar
+f116r.16	f116r	T	S	3	P	B		d	ain
+f116r.17	f116r	T	S	3	P	B		d	ain
+f116r.19	f116r	T	S	3	P	B		d	ain
+f116r.20	f116r	T	S	3	P	B		k	al
+f116r.20	f116r	T	S	3	P	B	o	k	ain
+f116r.21	f116r	T	S	3	P	B	qo	k	ain
+f116r.21	f116r	T	S	3	P	B	o	k	ain
+f116r.22	f116r	T	S	3	P	B	qo	k	ain
+f116r.22	f116r	T	S	3	P	B		d	ar
+f116r.23	f116r	T	S	3	P	B		d	ain
+f116r.23	f116r	T	S	3	P	B	l	k	ar
+f116r.23	f116r	T	S	3	P	B	qo	k	al
+f116r.24	f116r	T	S	3	P	B	o	k	ain
+f116r.25	f116r	T	S	3	P	B	qo	k	ain
+f116r.26	f116r	T	S	3	P	B	qo	k	aiin
+f116r.27	f116r	T	S	3	P	B		d	aiin
+f116r.27	f116r	T	S	3	P	B	l	k	ain
+f116r.29	f116r	T	S	3	P	B	l	k	ain
+f116r.30	f116r	T	S	3	P	B	qo	k	ain
+f116r.30	f116r	T	S	3	P	B	o	k	ar
+f116r.33	f116r	T	S	3	P	B	qo	k	ain
+f116r.34	f116r	T	S	3	P	B	qo	k	ain
+f116r.34	f116r	T	S	3	P	B	o	k	ain
+f116r.34	f116r	T	S	3	P	B	o	k	aiin
+f116r.35	f116r	T	S	3	P	B	qo	k	ain
+f116r.36	f116r	T	S	3	P	B	l	k	ain
+f116r.36	f116r	T	S	3	P	B		d	ain
+f116r.38	f116r	T	S	3	P	B		d	aiin
+f116r.38	f116r	T	S	3	P	B	qo	k	aiin
+f116r.38	f116r	T	S	3	P	B	ch	k	ar
+f116r.38	f116r	T	S	3	P	B	o	k	aiin
+f116r.39	f116r	T	S	3	P	B	qo	k	ain
+f116r.39	f116r	T	S	3	P	B	qo	k	ain
+f116r.40	f116r	T	S	3	P	B	qo	k	ain
+f116r.41	f116r	T	S	3	P	B	o	k	ain
+f116r.42	f116r	T	S	3	P	B	qo	k	ain
+f116r.42	f116r	T	S	3	P	B	qo	k	ain
+f116r.42	f116r	T	S	3	P	B	she	k	ain
+f116r.42	f116r	T	S	3	P	B	sh	k	ain
+f116r.43	f116r	T	S	3	P	B	y	d	ar
+f116r.44	f116r	T	S	3	P	B	qo	k	ain
+f116r.45	f116r	T	S	3	P	B	o	d	ain
+f116r.46	f116r	T	S	3	P	B	oqo	k	aiin
+f116r.46	f116r	T	S	3	P	B	qo	k	ar
+f116r.46	f116r	T	S	3	P	B	oo	k	ar
+f116r.47	f116r	T	S	3	P	B	o	k	al
+f116r.48	f116r	T	S	3	P	B	sy	k	ar
+f116r.48	f116r	T	S	3	P	B	qo	k	ar
+f116r.48	f116r	T	S	3	P	B		d	ain
+f116r.50	f116r	T	S	3	P	B	so	d	al

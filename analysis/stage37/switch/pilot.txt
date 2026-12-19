@@ -1,0 +1,54 @@
+pilot 31 215 known [193. 106.]
+case, supply upper point, projected rejection under pilot DGP
+KT 0.116 1.0
+ADD 0.414 0.287
+VARIABLE 0.445 0.028
+o 0.083 1.0
+e 0.066 1.0
+a 0.066 1.0
+y 0.281 0.998
+d 0.295 0.999
+i 0.066 1.0
+k 0.081 1.0
+l 0.089 1.0
+r 0.069 1.0
+t 0.129 1.0
+n 0.066 1.0
+q 0.107 1.0
+s 0.14 1.0
+h 0.066 1.0
+c 0.067 1.0
+m 0.066 1.0
+g 0.066 1.0
+ch 0.091 1.0
+sh 0.12 1.0
+qo 0.068 1.0
+reject every single donor 0.9974
+k,t counts at start vs ordinary
+65 13.290728715728715
+inner rates unweighted by length, valid words
+True p 27.6 17.3
+True f 10.3 7.4
+True k 35.0 8.3
+True t 22.8 8.6
+True ch 120.2 1.1
+True sh 115.3 0.0
+True l 43.9 3.6
+False p 0.7 0.5
+False f 1.0 1.0
+False k 36.2 9.0
+False t 18.9 3.5
+False ch 208.1 0.4
+False sh 71.5 0.0
+False l 54.7 12.6
+P-fixed, f-free: point, projected rejection under pilot DGP 0.3798712555788028 0.7682
+control: model, actual convertible, reject H0 >=.5, expected .5 calibration; .2 power
+KT 1 0.0
+KT 0.5 0.004
+KT 0.2 1.0
+d 1 0.0
+d 0.5 0.007
+d 0.2 1.0
+ADD 1 0.0
+ADD 0.5 0.0048
+ADD 0.2 1.0

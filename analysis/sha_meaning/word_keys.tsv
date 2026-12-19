@@ -1,0 +1,7 @@
+unit	direction	kind	total	pairs	core3	triples	alt5	DDCCD	fives	both5_pairs	fours_no_gap	fours	all_except_CCCC	all
+word	1	five	1148	0	0	0	0	0	0	0	0	0	0	0
+word	1	CD_only	8	0	0	0	8	0	0	0	0	0	0	0
+word	1	any	1323	1	1	0	9	0	0	0	0	0	0	0
+word	-1	five	1175	0	0	0	0	0	0	0	0	0	0	0
+word	-1	CD_only	8	0	0	0	8	0	0	0	0	0	0	0
+word	-1	any	1328	1	1	0	9	1	0	0	0	0	0	0

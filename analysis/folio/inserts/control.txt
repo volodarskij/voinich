@@ -1,0 +1,24 @@
+ZL [('polchedy', 7), ('polshy', 3), ('polchdy', 2), ('polched', 2), ('folchol', 1), ('polshdal', 1), ('polshey', 1), ('polchy', 1)]
+counts 191 Counter({(False, False): 108, (False, True): 34, (True, True): 33, (True, False): 16})
+[] 191 33 17.19 5e-05
+['initial'] 191 33 24.76 0.0014
+['q', 'initial', 'first'] 115 31 28.29 0.12065
+['page', 'initial', 'first'] 7 3 2.17 0.5017
+counts 156 Counter({(False, False): 87, (False, True): 30, (True, True): 23, (True, False): 16})
+[] 156 23 13.25 0.0002
+['initial'] 156 23 18.62 0.0813
+IT [('polchedy', 6), ('polshy', 3), ('polchey', 2), ('polchdy', 2), ('polched', 2), ('folchol', 1), ('polshdal', 1), ('polchy', 1)]
+counts 175 Counter({(False, False): 101, (True, True): 30, (False, True): 28, (True, False): 16})
+[] 175 30 15.25 5e-05
+['initial'] 175 30 23.14 0.00655
+['q', 'initial', 'first'] 106 28 26.62 0.5444
+['page', 'initial', 'first'] 3 1 0.67 1.0
+counts 143 Counter({(False, False): 82, (False, True): 25, (True, True): 20, (True, False): 16})
+[] 143 20 11.33 0.00055
+['initial'] 143 20 16.88 0.17775
+ZL unique 365 277.9809961992398 0.0006
+ZL context 642 493.0346069213843 0.0002
+ZL unique_context 346 248.15903180636127 0.0002
+IT unique 293 227.03360672134426 0.0014
+IT context 519 407.2064412882577 0.0004
+IT unique_context 268 197.38447689537907 0.0004

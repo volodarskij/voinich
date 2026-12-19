@@ -1,0 +1,10 @@
+mode	level	n	pages	neither	new_only	old_only	both
+narrow	all	128	32	99	13	10	6
+narrow	light	33	23	12	7	10	4
+narrow	dense	95	31	87	6	0	2
+large	all	128	32	87	25	3	13
+large	light	33	23	8	11	3	11
+large	dense	95	31	79	14	0	2
+base	all	128	32	77	35	1	15
+base	light	33	23	6	13	1	13
+base	dense	95	31	71	22	0	2

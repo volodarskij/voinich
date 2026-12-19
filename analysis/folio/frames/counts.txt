@@ -1,0 +1,4 @@
+ZL Counter({1: 19923, 2: 15141, 3: 11264, 4: 8141, 5: 5698})
+47812 3580 Counter({1: 941, 2: 617, 3: 390, 4: 261, 5: 134}) Counter({'length': 17634, 'several_slots': 3058, 'other': 2528, 'insert_word': 84, 'substitute': 42, 'insert_sign': 38, 'single_slot': 31, 'ch|sh': 11, 'ai*n': 7, 'e+': 7, 'k|t': 6, 'q': 5})
+IT Counter({1: 24153, 2: 19940, 3: 16078, 4: 12651, 5: 9676})
+64403 5024 Counter({1: 1143, 2: 868, 3: 582, 4: 438, 5: 273}) Counter({'length': 29550, 'several_slots': 5160, 'other': 3405, 'insert_word': 129, 'insert_sign': 62, 'substitute': 58, 'single_slot': 51, 'ai*n': 21, 'ch|sh': 18, 'e+': 8, 'q': 7, 'k|t': 2})

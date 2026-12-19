@@ -1,0 +1,68 @@
+X01 0 10 s1-10 5.3
+X01 0 20 s1-20 11.0
+X01 1 10 s2-10 5.6
+X01 channels 3138 bytes 31738819 seconds 18.1
+X02 0 10 s1-10 6.0
+X02 0 20 s1-20 12.6
+X02 1 10 s2-10 6.8
+X02 channels 3330 bytes 32017656 seconds 20.3
+X03 0 10 s1-10 6.6
+X03 0 20 s1-20 18.5
+X03 1 10 s2-10 8.8
+X03 channels 3356 bytes 32066026 seconds 29.2
+X04 0 10 s1-10 8.8
+X04 0 20 s1-20 16.6
+X04 1 10 s2-10 6.5
+X04 channels 3203 bytes 33751665 seconds 24.5
+X05 0 10 s1-10 7.8
+X05 0 20 s1-20 15.7
+X05 1 10 s2-10 7.4
+X05 channels 3196 bytes 32830854 seconds 24.0
+X06 0 10 s1-10 6.2
+X06 0 20 s1-20 13.5
+X06 1 10 s2-10 7.6
+X06 channels 3140 bytes 31844830 seconds 22.1
+X07 0 10 s1-10 7.5
+X07 0 20 s1-20 15.2
+X07 1 10 s2-10 8.0
+X07 channels 3169 bytes 32858842 seconds 24.1
+X08 0 10 s1-10 6.0
+X08 0 20 s1-20 13.4
+X08 1 10 s2-10 9.9
+X08 channels 3235 bytes 33957880 seconds 24.3
+ZL 0 10 f5v 3.5
+ZL 0 20 f18v 6.0
+ZL 0 30 f23v 8.8
+ZL 0 40 f36v 11.3
+ZL 0 50 f49v 14.9
+ZL 0 60 f54v 17.2
+ZL 0 70 f77v 26.5
+ZL 0 80 f82v 37.5
+ZL 1 10 f14v 2.3
+ZL 1 20 f27v 4.3
+ZL 1 30 f32v 6.5
+ZL 1 40 f45v 11.1
+ZL 1 50 f65v 16.4
+ZL 1 60 f69r 19.1
+ZL 1 70 f88r 26.1
+ZL 1 80 f93r 29.9
+ZL 1 90 f99r 33.0
+ZL channels 4137 bytes 139304718 seconds 82.3
+mix 0 10 f5v 2.5
+mix 0 20 f18v 5.1
+mix 0 30 f23v 7.7
+mix 0 40 f36v 10.7
+mix 0 50 f49v 15.4
+mix 0 60 f54v 18.6
+mix 0 70 f77v 31.7
+mix 0 80 f82v 46.8
+mix 1 10 f14v 2.6
+mix 1 20 f27v 5.2
+mix 1 30 f32v 8.2
+mix 1 40 f45v 13.3
+mix 1 50 f65v 20.7
+mix 1 60 f69r 23.8
+mix 1 70 f88r 31.7
+mix 1 80 f93r 35.7
+mix 1 90 f99r 39.7
+mix channels 4134 bytes 139867412 seconds 100.2

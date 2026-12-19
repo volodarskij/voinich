@@ -1,0 +1,9 @@
+Ros C 9 0 0.1631 1.0 []
+Ros all 23 1 0.6631 0.5768025078369905 [('fRos.107', 'oporam')]
+Ros L 14 1 0.5 0.5 [('fRos.107', 'oporam')]
+False after 13 17 0.5735 0.1575
+False box 13 17 0.5445 0.2708
+False before 18 24 0.4871 0.5839
+True after 18 24 0.6586 0.0054
+True box 18 24 0.643 0.0104
+True before 18 24 0.4743 0.6659

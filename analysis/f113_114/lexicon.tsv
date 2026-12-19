@@ -1,0 +1,13 @@
+book	region	words	chars	startsDA	startsA	innerDA	daiin	aiin	longerDaiin
+ZL	113v	492	2490	11	64	10	5	13	2
+ZL	114r	439	2403	34	37	75	11	10	37
+ZL	upper	209	1178	23	7	37	7	3	18
+ZL	lower	230	1225	11	30	38	4	7	19
+ZL	middle	164	842	6	29	27	2	7	12
+ZL	end	66	383	5	1	11	2	0	7
+IT	113v	480	2544	10	62	12	4	11	4
+IT	114r	442	2481	36	33	78	11	9	37
+IT	upper	209	1206	24	6	39	7	2	18
+IT	lower	233	1275	12	27	39	4	7	19
+IT	middle	164	869	7	26	27	2	7	12
+IT	end	69	406	5	1	12	2	0	7

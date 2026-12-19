@@ -1,0 +1,1213 @@
+book	side	Q	L	H	I	family	N	k0	k1	k2	k3	first_examples
+ZL	f1r	A	A	1	T	d	13	1	5	7	0	f1r.2/11=dan f1r.4/6=daiin f1r.8/8=dain f1r.9/1=daiin f1r.12/8=daiin
+ZL	f1r	A	A	1	T	ending_not_d	20	2	3	15	0	f1r.1/4=ataiin f1r.2/6=chtaiin f1r.3/4=ykaiin f1r.3/8=daraiin f1r.4/7=okaiin
+ZL	f1r	A	A	1	T	qok	0	0	0	0	0	
+ZL	f1v	A	A	1	H	d	1	0	0	1	0	f1v.8/10=daiin
+ZL	f1v	A	A	1	H	ending_not_d	1	0	0	1	0	f1v.5/8=otoaiin
+ZL	f1v	A	A	1	H	qok	0	0	0	0	0	
+ZL	f2r	A	A	1	H	d	9	4	2	3	0	f2r.1/3=daiin f2r.5/5=dan f2r.5/7=dan f2r.6/2=dain f2r.7/5=dan
+ZL	f2r	A	A	1	H	ending_not_d	15	3	1	11	0	f2r.1/5=ypchaiin f2r.3/1=qotaiin f2r.3/7=chaiin f2r.4/6=chokaiin f2r.5/6=ytchaiin
+ZL	f2r	A	A	1	H	qok	0	0	0	0	0	
+ZL	f2v	A	A	1	H	d	6	0	0	5	1	f2v.2/9=daiin f2v.3/8=daiin f2v.5/3=daiiin f2v.5/9=daiin f2v.6/8=daiin
+ZL	f2v	A	A	1	H	ending_not_d	3	1	0	2	0	f2v.1/4=otaiin f2v.6/11=chan f2v.7/7=cheaiin
+ZL	f2v	A	A	1	H	qok	0	0	0	0	0	
+ZL	f3r	A	A	1	H	d	2	0	0	2	0	f3r.3/4=daiin f3r.16/8=daiin
+ZL	f3r	A	A	1	H	ending_not_d	3	0	0	3	0	f3r.6/1=ychtaiin f3r.19/7=qosaiin f3r.20/6=aiin
+ZL	f3r	A	A	1	H	qok	0	0	0	0	0	
+ZL	f3v	A	A	1	H	d	2	0	1	1	0	f3v.10/2=daiin f3v.14/1=dain
+ZL	f3v	A	A	1	H	ending_not_d	3	0	0	3	0	f3v.1/1=koaiin f3v.1/6=ykoaiin f3v.13/2=shkaiin
+ZL	f3v	A	A	1	H	qok	0	0	0	0	0	
+ZL	f4r	A	A	1	H	d	5	0	0	5	0	f4r.3/6=daiin f4r.4/4=daiin f4r.7/3=daiin f4r.9/1=daiin f4r.13/1=daiin
+ZL	f4r	A	A	1	H	ending_not_d	11	0	1	10	0	f4r.2/6=chaiin f4r.2/8=choraiin f4r.3/4=chaiin f4r.3/5=qotaiin f4r.3/7=shain
+ZL	f4r	A	A	1	H	qok	0	0	0	0	0	
+ZL	f4v	A	A	1	H	d	4	0	0	4	0	f4v.3/5=daiin f4v.4/4=daiin f4v.9/6=daiin f4v.11/6=daiin
+ZL	f4v	A	A	1	H	ending_not_d	5	0	0	5	0	f4v.3/3=chaiin f4v.3/4=shaiin f4v.4/6=choaiin f4v.10/1=otaiin f4v.11/4=shtaiin
+ZL	f4v	A	A	1	H	qok	0	0	0	0	0	
+ZL	f5r	A	A	1	H	d	2	0	0	2	0	f5r.3/4=daiin f5r.5/7=daiin
+ZL	f5r	A	A	1	H	ending_not_d	7	2	1	4	0	f5r.1/4=oaiin f5r.2/3=qokaiin f5r.3/1=qoaiin f5r.3/2=otan f5r.4/1=otain
+ZL	f5r	A	A	1	H	qok	1	0	0	1	0	f5r.2/3=qokaiin
+ZL	f5v	A	A	1	H	d	7	0	1	6	0	f5v.1/10=daiin f5v.2/5=dain f5v.3/3=daiin f5v.3/4=daiin f5v.3/6=daiin
+ZL	f5v	A	A	1	H	ending_not_d	3	0	0	3	0	f5v.2/4=otaiin f5v.4/10=taiin f5v.5/8=chotaiin
+ZL	f5v	A	A	1	H	qok	0	0	0	0	0	
+ZL	f6r	A	A	1	H	d	3	0	0	3	0	f6r.2/1=daiin f6r.6/3=daiin f6r.7/1=daiin
+ZL	f6r	A	A	1	H	ending_not_d	8	0	0	8	0	f6r.3/7=ytaiin f6r.5/5=cthaiin f6r.6/6=cthaiin f6r.7/6=okaiin f6r.8/5=ckhaiin
+ZL	f6r	A	A	1	H	qok	0	0	0	0	0	
+ZL	f6v	A	A	1	H	d	2	0	0	2	0	f6v.7/3=daiin f6v.20/4=daiin
+ZL	f6v	A	A	1	H	ending_not_d	2	0	1	1	0	f6v.2/9=chaiin f6v.15/6=ain
+ZL	f6v	A	A	1	H	qok	0	0	0	0	0	
+ZL	f7r	A	A	1	H	d	4	0	2	2	0	f7r.4/4=daiin f7r.7/5=dain f7r.8/8=dain f7r.10/4=daiin
+ZL	f7r	A	A	1	H	ending_not_d	3	0	1	2	0	f7r.5/2=otaiin f7r.6/6=choaiin f7r.10/2=chain
+ZL	f7r	A	A	1	H	qok	0	0	0	0	0	
+ZL	f7v	A	A	1	H	d	7	0	1	6	0	f7v.1/7=daiin f7v.2/3=daiin f7v.2/6=daiin f7v.4/4=dain f7v.6/5=daiin
+ZL	f7v	A	A	1	H	ending_not_d	1	0	0	1	0	f7v.7/8=aiin
+ZL	f7v	A	A	1	H	qok	0	0	0	0	0	
+ZL	f8r	A	A	1	H	d	5	0	2	3	0	f8r.2/8=dain f8r.7/4=dain f8r.10/1=daiin f8r.11/3=daiin f8r.18/5=daiin
+ZL	f8r	A	A	1	H	ending_not_d	12	2	1	9	0	f8r.5/9=ckooaiin f8r.5/11=taiin f8r.7/2=kchoan f8r.16/5=scheaiin f8r.17/5=aiin
+ZL	f8r	A	A	1	H	qok	0	0	0	0	0	
+ZL	f8v	A	A	1	H	d	7	0	3	4	0	f8v.4/7=daiin f8v.6/1=daiin f8v.6/6=dain f8v.8/6=dain f8v.12/8=daiin
+ZL	f8v	A	A	1	H	ending_not_d	20	3	4	13	0	f8v.1/7=opcheaiin f8v.1/9=saiin f8v.2/4=sheaiin f8v.2/7=otaiin f8v.3/7=chaiin
+ZL	f8v	A	A	1	H	qok	0	0	0	0	0	
+ZL	f9r	B	A	1	H	d	2	0	0	2	0	f9r.5/1=daiin f9r.9/7=daiin
+ZL	f9r	B	A	1	H	ending_not_d	10	0	2	8	0	f9r.2/3=ytaiin f9r.2/9=chaiin f9r.3/4=otaiin f9r.4/5=shaiin f9r.6/1=pshoain
+ZL	f9r	B	A	1	H	qok	0	0	0	0	0	
+ZL	f9v	B	A	1	H	d	8	0	0	7	1	f9v.1/5=daiin f9v.1/10=daiin f9v.3/4=daiin f9v.3/9=daiin f9v.5/9=daiiin
+ZL	f9v	B	A	1	H	ending_not_d	8	0	0	8	0	f9v.2/2=qoaiin f9v.2/3=chkaiin f9v.2/10=qokaiin f9v.3/3=ykaiin f9v.3/6=otaiin
+ZL	f9v	B	A	1	H	qok	1	0	0	1	0	f9v.2/10=qokaiin
+ZL	f10r	B	A	1	H	d	6	0	1	5	0	f10r.2/9=daiin f10r.3/4=daiin f10r.7/6=daiin f10r.7/8=dain f10r.8/7=daiin
+ZL	f10r	B	A	1	H	ending_not_d	7	0	1	5	1	f10r.4/2=chaiin f10r.4/7=aiin f10r.6/4=cthaiin f10r.6/8=taiin f10r.7/4=kchaiin
+ZL	f10r	B	A	1	H	qok	0	0	0	0	0	
+ZL	f10v	B	A	1	H	d	11	0	3	8	0	f10v.1/2=daiin f10v.1/6=daiin f10v.2/1=dain f10v.2/2=daiin f10v.2/9=daiin
+ZL	f10v	B	A	1	H	ending_not_d	4	1	1	2	0	f10v.1/1=paiin f10v.1/9=sain f10v.6/8=aiin f10v.7/8=chckhan
+ZL	f10v	B	A	1	H	qok	0	0	0	0	0	
+ZL	f11r	B	A	1	H	d	8	0	1	7	0	f11r.2/5=daiin f11r.2/9=daiin f11r.3/7=dain f11r.3/9=daiin f11r.4/5=daiin
+ZL	f11r	B	A	1	H	ending_not_d	2	0	0	2	0	f11r.3/8=chaiin f11r.6/6=chaiin
+ZL	f11r	B	A	1	H	qok	0	0	0	0	0	
+ZL	f11v	B	A	1	H	d	3	1	1	1	0	f11v.1/7=dan f11v.2/5=daiin f11v.2/8=dain
+ZL	f11v	B	A	1	H	ending_not_d	0	0	0	0	0	
+ZL	f11v	B	A	1	H	qok	0	0	0	0	0	
+ZL	f13r	B	A	1	H	d	3	0	0	3	0	f13r.2/9=daiin f13r.6/3=daiin f13r.8/7=daiin
+ZL	f13r	B	A	1	H	ending_not_d	2	0	0	2	0	f13r.3/4=shaiin f13r.7/9=doaiin
+ZL	f13r	B	A	1	H	qok	0	0	0	0	0	
+ZL	f13v	B	A	1	H	d	4	0	2	2	0	f13v.5/2=daiin f13v.7/1=dain f13v.8/2=daiin f13v.8/4=dain
+ZL	f13v	B	A	1	H	ending_not_d	1	0	0	1	0	f13v.8/11=taiin
+ZL	f13v	B	A	1	H	qok	0	0	0	0	0	
+ZL	f14r	B	A	1	H	d	6	0	2	4	0	f14r.1/2=daiin f14r.1/5=daiin f14r.1/6=dain f14r.3/4=daiin f14r.4/4=daiin
+ZL	f14r	B	A	1	H	ending_not_d	1	0	0	1	0	f14r.8/5=ykaiin
+ZL	f14r	B	A	1	H	qok	0	0	0	0	0	
+ZL	f14v	B	A	1	H	d	7	0	0	7	0	f14v.1/6=daiin f14v.2/10=daiin f14v.3/3=daiin f14v.5/2=daiin f14v.5/6=daiin
+ZL	f14v	B	A	1	H	ending_not_d	1	0	0	1	0	f14v.3/6=ykaiin
+ZL	f14v	B	A	1	H	qok	0	0	0	0	0	
+ZL	f15r	B	A	1	H	d	7	0	2	5	0	f15r.1/7=daiin f15r.3/4=daiin f15r.5/5=daiin f15r.7/1=daiin f15r.8/5=dain
+ZL	f15r	B	A	1	H	ending_not_d	16	1	2	12	1	f15r.3/1=qokaiin f15r.4/1=scheaiin f15r.4/5=ckhaiin f15r.6/3=kaiin f15r.6/5=saiin
+ZL	f15r	B	A	1	H	qok	2	0	0	2	0	f15r.3/1=qokaiin f15r.9/2=qokaiin
+ZL	f15v	B	A	1	H	d	4	0	0	4	0	f15v.3/2=daiin f15v.8/7=daiin f15v.11/5=daiin f15v.12/1=daiin
+ZL	f15v	B	A	1	H	ending_not_d	7	2	0	5	0	f15v.1/4=dtchan f15v.2/5=aiin f15v.3/5=okaiin f15v.6/3=kaiin f15v.6/6=aiin
+ZL	f15v	B	A	1	H	qok	1	0	0	1	0	f15v.10/5=qokaiin
+ZL	f16r	B	A	1	H	d	3	0	0	3	0	f16r.1/7=daiin f16r.7/1=daiin f16r.8/6=daiin
+ZL	f16r	B	A	1	H	ending_not_d	7	0	0	7	0	f16r.1/3=sykaiin f16r.6/1=oshaiin f16r.6/5=aiin f16r.6/7=toaiin f16r.7/6=aiin
+ZL	f16r	B	A	1	H	qok	0	0	0	0	0	
+ZL	f16v	B	A	1	H	d	4	1	0	3	0	f16v.5/6=dan f16v.8/1=daiin f16v.8/4=daiin f16v.12/1=daiin
+ZL	f16v	B	A	1	H	ending_not_d	5	0	1	4	0	f16v.9/2=okaiin f16v.9/3=okaiin f16v.10/6=otain f16v.11/1=okytaiin f16v.11/3=saiin
+ZL	f16v	B	A	1	H	qok	0	0	0	0	0	
+ZL	f17r	C	A	1	H	d	1	0	0	0	1	f17r.11/5=daiiin
+ZL	f17r	C	A	1	H	ending_not_d	2	0	0	2	0	f17r.4/5=olaiin f17r.11/3=okaiin
+ZL	f17r	C	A	1	H	qok	0	0	0	0	0	
+ZL	f17v	C	A	1	H	d	2	0	1	1	0	f17v.19/1=dain f17v.21/7=daiin
+ZL	f17v	C	A	1	H	ending_not_d	8	0	1	7	0	f17v.6/3=okaiin f17v.6/5=otaiin f17v.7/7=aiin f17v.9/4=choltaiin f17v.12/3=keaiin
+ZL	f17v	C	A	1	H	qok	0	0	0	0	0	
+ZL	f18r	C	A	1	H	d	3	0	1	2	0	f18r.2/5=daiin f18r.2/8=dain f18r.12/3=daiin
+ZL	f18r	C	A	1	H	ending_not_d	5	0	1	4	0	f18r.4/5=okain f18r.5/3=cthaiin f18r.7/2=shaiin f18r.11/1=sotchaiin f18r.13/2=shaiin
+ZL	f18r	C	A	1	H	qok	0	0	0	0	0	
+ZL	f18v	C	A	1	H	d	1	0	0	1	0	f18v.7/5=daiin
+ZL	f18v	C	A	1	H	ending_not_d	1	0	0	1	0	f18v.2/3=oaiin
+ZL	f18v	C	A	1	H	qok	0	0	0	0	0	
+ZL	f19r	C	A	1	H	d	8	0	0	8	0	f19r.1/8=daiin f19r.2/8=daiin f19r.4/2=daiin f19r.5/4=daiin f19r.6/3=daiin
+ZL	f19r	C	A	1	H	ending_not_d	1	1	0	0	0	f19r.7/6=chan
+ZL	f19r	C	A	1	H	qok	0	0	0	0	0	
+ZL	f19v	C	A	1	H	d	9	0	0	8	1	f19v.3/3=daiin f19v.3/6=daiiin f19v.4/4=daiin f19v.4/5=daiin f19v.5/3=daiin
+ZL	f19v	C	A	1	H	ending_not_d	5	1	0	4	0	f19v.1/1=pochaiin f19v.7/3=chaiin f19v.10/6=okchan f19v.12/5=otaiin f19v.13/7=ytaiin
+ZL	f19v	C	A	1	H	qok	0	0	0	0	0	
+ZL	f20r	C	A	1	H	d	4	0	0	4	0	f20r.6/5=daiin f20r.6/8=daiin f20r.7/3=daiin f20r.12/7=daiin
+ZL	f20r	C	A	1	H	ending_not_d	7	0	0	7	0	f20r.1/7=chaiin f20r.5/2=chokoaiin f20r.5/6=shosaiin f20r.7/8=otaiin f20r.10/1=ochoaiin
+ZL	f20r	C	A	1	H	qok	0	0	0	0	0	
+ZL	f20v	C	A	1	H	d	4	0	0	4	0	f20v.4/5=daiin f20v.7/4=daiin f20v.8/6=daiin f20v.10/4=daiin
+ZL	f20v	C	A	1	H	ending_not_d	4	0	1	3	0	f20v.4/3=aiin f20v.7/8=soaiin f20v.8/1=shain f20v.10/1=shokaiin
+ZL	f20v	C	A	1	H	qok	0	0	0	0	0	
+ZL	f21r	C	A	1	H	d	4	0	0	4	0	f21r.2/9=daiin f21r.4/2=daiin f21r.5/2=daiin f21r.12/7=daiin
+ZL	f21r	C	A	1	H	ending_not_d	12	1	1	10	0	f21r.1/8=otaiin f21r.1/9=chan f21r.2/1=saiin f21r.2/4=sheaiin f21r.4/3=cthain
+ZL	f21r	C	A	1	H	qok	0	0	0	0	0	
+ZL	f21v	C	A	1	H	d	6	0	0	6	0	f21v.2/8=daiin f21v.3/8=daiin f21v.4/5=daiin f21v.4/6=daiin f21v.5/7=daiin
+ZL	f21v	C	A	1	H	ending_not_d	3	0	0	3	0	f21v.7/5=chaiin f21v.7/8=sheaiin f21v.8/3=kchochaiin
+ZL	f21v	C	A	1	H	qok	0	0	0	0	0	
+ZL	f22r	C	A	1	H	d	14	0	3	11	0	f22r.1/8=daiin f22r.2/7=daiin f22r.2/10=dain f22r.3/5=daiin f22r.4/3=daiin
+ZL	f22r	C	A	1	H	ending_not_d	8	0	2	6	0	f22r.2/8=okaiin f22r.3/2=dykaiin f22r.3/9=shain f22r.4/1=pchaiin f22r.7/6=ytaiin
+ZL	f22r	C	A	1	H	qok	0	0	0	0	0	
+ZL	f22v	C	A	1	H	d	7	0	0	7	0	f22v.2/1=daiin f22v.5/4=daiin f22v.8/4=daiin f22v.9/6=daiin f22v.10/2=daiin
+ZL	f22v	C	A	1	H	ending_not_d	8	0	1	7	0	f22v.2/3=kaiin f22v.4/1=otchaiin f22v.4/4=saiin f22v.4/6=ytaiin f22v.6/4=otaiin
+ZL	f22v	C	A	1	H	qok	0	0	0	0	0	
+ZL	f23r	C	A	1	H	d	10	0	4	6	0	f23r.1/10=daiin f23r.2/4=daiin f23r.2/6=dain f23r.2/9=daiin f23r.2/12=dain
+ZL	f23r	C	A	1	H	ending_not_d	9	0	2	7	0	f23r.1/7=opyaiin f23r.3/4=kaiin f23r.6/4=qokaiin f23r.7/3=shaiin f23r.8/4=qokaiin
+ZL	f23r	C	A	1	H	qok	2	0	0	2	0	f23r.6/4=qokaiin f23r.8/4=qokaiin
+ZL	f23v	C	A	1	H	d	6	0	1	5	0	f23v.3/7=daiin f23v.3/9=daiin f23v.6/5=daiin f23v.7/6=daiin f23v.7/8=daiin
+ZL	f23v	C	A	1	H	ending_not_d	3	0	0	3	0	f23v.3/2=okaiin f23v.8/1=qokaiin f23v.11/2=okaiin
+ZL	f23v	C	A	1	H	qok	1	0	0	1	0	f23v.8/1=qokaiin
+ZL	f24r	C	A	1	H	d	3	0	0	3	0	f24r.1/8=daiin f24r.8/5=daiin f24r.18/3=daiin
+ZL	f24r	C	A	1	H	ending_not_d	3	0	1	2	0	f24r.2/1=qotaiin f24r.10/6=chotaiin f24r.11/5=qokain
+ZL	f24r	C	A	1	H	qok	1	0	1	0	0	f24r.11/5=qokain
+ZL	f24v	C	A	1	H	d	0	0	0	0	0	
+ZL	f24v	C	A	1	H	ending_not_d	4	0	1	3	0	f24v.1/7=ocphoraiin f24v.4/4=okaiin f24v.5/2=oraiin f24v.8/4=sain
+ZL	f24v	C	A	1	H	qok	0	0	0	0	0	
+ZL	f25r	D	A	1	H	d	6	1	0	5	0	f25r.1/3=daiin f25r.1/6=daiin f25r.3/7=daiin f25r.3/9=dan f25r.5/4=daiin
+ZL	f25r	D	A	1	H	ending_not_d	12	1	7	4	0	f25r.2/9=chkain f25r.3/6=chain f25r.3/8=chain f25r.4/6=chan f25r.4/7=chaiin
+ZL	f25r	D	A	1	H	qok	0	0	0	0	0	
+ZL	f25v	D	A	1	H	d	11	0	0	11	0	f25v.1/5=daiin f25v.2/4=daiin f25v.2/7=daiin f25v.2/9=daiin f25v.3/4=daiin
+ZL	f25v	D	A	1	H	ending_not_d	5	0	1	4	0	f25v.1/1=poeeaiin f25v.2/6=okeeaiin f25v.4/1=qokaiin f25v.6/8=chain f25v.7/6=orchaiin
+ZL	f25v	D	A	1	H	qok	1	0	0	1	0	f25v.4/1=qokaiin
+ZL	f26r	D	B	2	H	d	3	0	0	3	0	f26r.4/7=daiin f26r.5/7=daiin f26r.8/1=daiin
+ZL	f26r	D	B	2	H	ending_not_d	6	0	1	5	0	f26r.1/7=ain f26r.3/1=oaiin f26r.3/11=aiin f26r.5/1=saiin f26r.7/7=aiin
+ZL	f26r	D	B	2	H	qok	0	0	0	0	0	
+ZL	f26v	D	B	2	H	d	1	0	0	0	1	f26v.1/3=daiiin
+ZL	f26v	D	B	2	H	ending_not_d	4	0	0	4	0	f26v.4/8=oraiin f26v.4/10=chekaiin f26v.8/4=ysaiin f26v.8/8=aiin
+ZL	f26v	D	B	2	H	qok	0	0	0	0	0	
+ZL	f27r	D	A	1	H	d	7	1	3	2	1	f27r.2/4=dain f27r.3/8=daiin f27r.5/7=daiin f27r.8/8=dain f27r.11/2=daiiin
+ZL	f27r	D	A	1	H	ending_not_d	3	0	1	2	0	f27r.1/4=chforaiin f27r.2/2=coain f27r.6/5=cholohaiin
+ZL	f27r	D	A	1	H	qok	0	0	0	0	0	
+ZL	f28r	D	A	1	H	d	4	0	0	4	0	f28r.1/5=daiin f28r.6/4=daiin f28r.8/2=daiin f28r.8/5=daiin
+ZL	f28r	D	A	1	H	ending_not_d	3	0	0	3	0	f28r.3/1=qotchaiin f28r.8/8=otaiin f28r.9/4=deaiin
+ZL	f28r	D	A	1	H	qok	0	0	0	0	0	
+ZL	f28v	D	A	1	H	d	6	0	1	4	1	f28v.4/9=daiin f28v.5/3=daiin f28v.5/8=daiiin f28v.7/5=daiin f28v.8/5=dain
+ZL	f28v	D	A	1	H	ending_not_d	4	1	2	1	0	f28v.5/4=chkaiin f28v.8/1=okain f28v.8/2=chan f28v.8/3=chain
+ZL	f28v	D	A	1	H	qok	0	0	0	0	0	
+ZL	f29r	D	A	1	H	d	2	0	0	2	0	f29r.6/5=daiin f29r.8/7=daiin
+ZL	f29r	D	A	1	H	ending_not_d	6	0	0	5	1	f29r.1/1=posaiin f29r.1/3=aiin f29r.3/3=kchaiin f29r.6/6=qokaiiin f29r.7/4=qokaiin
+ZL	f29r	D	A	1	H	qok	2	0	0	1	1	f29r.6/6=qokaiiin f29r.7/4=qokaiin
+ZL	f29v	D	A	1	H	d	4	0	1	3	0	f29v.1/11=daiin f29v.7/3=daiin f29v.8/4=dain f29v.11/1=daiin
+ZL	f29v	D	A	1	H	ending_not_d	11	1	1	9	0	f29v.2/1=qotcheaiin f29v.3/7=taiin f29v.4/3=okaiin f29v.4/9=okaiin f29v.5/2=chain
+ZL	f29v	D	A	1	H	qok	0	0	0	0	0	
+ZL	f30r	D	A	1	H	d	2	0	0	2	0	f30r.11/9=daiin f30r.12/4=daiin
+ZL	f30r	D	A	1	H	ending_not_d	10	2	3	5	0	f30r.3/6=sain f30r.3/7=chorain f30r.4/6=chan f30r.4/8=chaiin f30r.6/6=raiin
+ZL	f30r	D	A	1	H	qok	0	0	0	0	0	
+ZL	f30v	D	A	1	H	d	8	0	1	7	0	f30v.2/9=daiin f30v.3/2=daiin f30v.3/5=daiin f30v.4/2=daiin f30v.4/6=daiin
+ZL	f30v	D	A	1	H	ending_not_d	3	0	0	3	0	f30v.1/2=shosaiin f30v.1/7=sheaiin f30v.8/3=cphoaiin
+ZL	f30v	D	A	1	H	qok	0	0	0	0	0	
+ZL	f31r	D	B	2	H	d	4	0	0	4	0	f31r.2/2=daiin f31r.3/3=daiin f31r.5/1=daiin f31r.14/4=daiin
+ZL	f31r	D	B	2	H	ending_not_d	7	0	0	6	1	f31r.1/5=aiin f31r.2/6=aiin f31r.3/8=aiin f31r.6/7=aiin f31r.7/2=saiin
+ZL	f31r	D	B	2	H	qok	0	0	0	0	0	
+ZL	f31v	D	B	2	H	d	2	0	0	2	0	f31v.2/8=daiin f31v.3/2=daiin
+ZL	f31v	D	B	2	H	ending_not_d	9	0	1	8	0	f31v.5/4=aiin f31v.6/8=alaiin f31v.8/1=ykaiin f31v.9/4=aiin f31v.9/6=chkaiin
+ZL	f31v	D	B	2	H	qok	0	0	0	0	0	
+ZL	f32r	D	A	1	H	d	11	1	3	7	0	f32r.1/4=dain f32r.3/7=daiin f32r.4/4=dain f32r.4/5=daiin f32r.5/3=daiin
+ZL	f32r	D	A	1	H	ending_not_d	1	0	0	1	0	f32r.1/1=fchaiin
+ZL	f32r	D	A	1	H	qok	0	0	0	0	0	
+ZL	f32v	D	A	1	H	d	16	0	4	12	0	f32v.2/1=daiin f32v.2/4=daiin f32v.2/9=dain f32v.3/2=daiin f32v.3/5=dain
+ZL	f32v	D	A	1	H	ending_not_d	8	2	0	6	0	f32v.1/4=qotaiin f32v.4/5=chaiin f32v.5/6=kaiin f32v.6/2=kchan f32v.7/4=sheaiin
+ZL	f32v	D	A	1	H	qok	0	0	0	0	0	
+ZL	f33r	E	B	2	H	d	2	0	0	2	0	f33r.1/9=daiin f33r.6/8=daiin
+ZL	f33r	E	B	2	H	ending_not_d	15	0	1	13	1	f33r.3/1=laiin f33r.4/1=taiin f33r.4/5=aiiin f33r.4/6=saiin f33r.4/7=okaiin
+ZL	f33r	E	B	2	H	qok	0	0	0	0	0	
+ZL	f33v	E	B	2	H	d	5	0	2	3	0	f33v.1/3=daiin f33v.2/6=dain f33v.4/10=dain f33v.7/5=daiin f33v.8/9=daiin
+ZL	f33v	E	B	2	H	ending_not_d	8	0	2	6	0	f33v.1/9=aiin f33v.5/3=okaiin f33v.6/3=olaiin f33v.7/8=orain f33v.8/13=aiin
+ZL	f33v	E	B	2	H	qok	0	0	0	0	0	
+ZL	f34r	E	B	2	H	d	3	0	0	3	0	f34r.4/2=daiin f34r.6/6=daiin f34r.12/12=daiin
+ZL	f34r	E	B	2	H	ending_not_d	6	0	0	5	1	f34r.4/4=aiin f34r.5/11=okaiin f34r.9/9=okaiin f34r.11/9=aiin f34r.12/2=aiin
+ZL	f34r	E	B	2	H	qok	0	0	0	0	0	
+ZL	f34v	E	B	2	H	d	2	0	0	2	0	f34v.4/9=daiin f34v.10/1=daiin
+ZL	f34v	E	B	2	H	ending_not_d	7	0	3	4	0	f34v.1/10=spaiin f34v.2/10=aiin f34v.7/12=chkain f34v.7/13=otain f34v.8/4=choraiin
+ZL	f34v	E	B	2	H	qok	0	0	0	0	0	
+ZL	f35r	E	A	1	H	d	9	0	1	8	0	f35r.2/5=daiin f35r.4/6=daiin f35r.5/5=daiin f35r.5/6=dain f35r.6/4=daiin
+ZL	f35r	E	A	1	H	ending_not_d	24	1	1	22	0	f35r.2/1=qokeeaiin f35r.2/2=chokaiin f35r.3/1=dchaiin f35r.3/4=taiin f35r.6/1=schaiin
+ZL	f35r	E	A	1	H	qok	0	0	0	0	0	
+ZL	f35v	E	A	1	H	d	8	1	2	5	0	f35v.3/4=daiin f35v.7/7=daiin f35v.14/4=dain f35v.17/1=daiin f35v.17/2=dain
+ZL	f35v	E	A	1	H	ending_not_d	10	0	1	9	0	f35v.1/3=roaiin f35v.6/4=chcthaiin f35v.8/1=oaiin f35v.9/1=qokchaiin f35v.11/1=qotcheeaiin
+ZL	f35v	E	A	1	H	qok	0	0	0	0	0	
+ZL	f36r	E	A	1	H	d	5	1	1	3	0	f36r.3/3=daiin f36r.5/1=daiin f36r.6/6=dain f36r.6/8=dan f36r.9/2=daiin
+ZL	f36r	E	A	1	H	ending_not_d	9	1	2	5	1	f36r.1/2=qorain f36r.1/6=shaiin f36r.2/3=ytaiin f36r.2/4=qotaiin f36r.3/5=dolsain
+ZL	f36r	E	A	1	H	qok	0	0	0	0	0	
+ZL	f36v	E	A	1	H	d	3	0	0	3	0	f36v.1/9=daiin f36v.2/3=daiin f36v.4/6=daiin
+ZL	f36v	E	A	1	H	ending_not_d	5	0	0	5	0	f36v.1/4=shoaiin f36v.1/7=otaiin f36v.2/4=otaiin f36v.3/4=otaiin f36v.3/7=otchaiin
+ZL	f36v	E	A	1	H	qok	0	0	0	0	0	
+ZL	f37r	E	A	1	H	d	9	0	1	8	0	f37r.1/7=daiin f37r.4/2=daiin f37r.4/5=daiin f37r.6/6=daiin f37r.7/5=daiin
+ZL	f37r	E	A	1	H	ending_not_d	7	0	0	7	0	f37r.1/2=shaiin f37r.2/3=okaiin f37r.2/7=qokaiin f37r.2/9=ytaiin f37r.3/3=qokaiin
+ZL	f37r	E	A	1	H	qok	3	0	0	3	0	f37r.2/7=qokaiin f37r.3/3=qokaiin f37r.8/3=qokaiin
+ZL	f37v	E	A	1	H	d	18	0	2	15	1	f37v.2/5=daiin f37v.3/4=daiin f37v.4/4=daiin f37v.5/4=dain f37v.7/2=daiin
+ZL	f37v	E	A	1	H	ending_not_d	5	0	0	5	0	f37v.6/3=saiin f37v.12/3=sheaiin f37v.14/2=cphaiin f37v.16/3=chotaiin f37v.19/2=qkaiin
+ZL	f37v	E	A	1	H	qok	0	0	0	0	0	
+ZL	f38r	E	A	1	H	d	3	0	1	2	0	f38r.5/7=dain f38r.6/4=daiin f38r.6/7=daiin
+ZL	f38r	E	A	1	H	ending_not_d	6	0	1	5	0	f38r.2/4=otaiin f38r.2/5=otaiin f38r.3/2=okaiin f38r.3/3=otaiin f38r.4/9=aiin
+ZL	f38r	E	A	1	H	qok	0	0	0	0	0	
+ZL	f38v	E	A	1	H	d	12	0	4	7	1	f38v.3/3=daiin f38v.3/6=daiin f38v.3/8=daiin f38v.5/2=daiin f38v.6/5=daiin
+ZL	f38v	E	A	1	H	ending_not_d	6	0	0	5	1	f38v.1/9=aiin f38v.2/9=okeaiin f38v.4/3=aiin f38v.4/8=aiiin f38v.8/2=aiin
+ZL	f38v	E	A	1	H	qok	0	0	0	0	0	
+ZL	f39r	E	B	2	H	d	4	0	0	4	0	f39r.14/1=daiin f39r.14/5=daiin f39r.14/8=daiin f39r.15/4=daiin
+ZL	f39r	E	B	2	H	ending_not_d	22	0	3	18	1	f39r.1/8=orain f39r.1/9=cheepaiin f39r.2/5=qolain f39r.3/2=chekaiin f39r.4/3=olaiin
+ZL	f39r	E	B	2	H	qok	3	0	0	3	0	f39r.8/3=qokaiin f39r.9/4=qokaiin f39r.13/4=qokaiin
+ZL	f39v	E	B	2	H	d	3	0	1	1	1	f39v.3/1=daiin f39v.13/1=dain f39v.13/7=daiiin
+ZL	f39v	E	B	2	H	ending_not_d	23	0	6	16	1	f39v.1/3=fdykain f39v.1/6=sheykaiiin f39v.1/10=aiin f39v.3/3=okain f39v.3/6=saiin
+ZL	f39v	E	B	2	H	qok	2	0	1	1	0	f39v.3/9=qokaiin f39v.10/8=qokain
+ZL	f40r	E	B	2	H	d	2	0	1	1	0	f40r.8/10=daiin f40r.9/5=dain
+ZL	f40r	E	B	2	H	ending_not_d	14	0	1	13	0	f40r.2/6=kaiin f40r.4/2=aiin f40r.4/6=okaiin f40r.6/12=oraiin f40r.7/1=yaiin
+ZL	f40r	E	B	2	H	qok	0	0	0	0	0	
+ZL	f40v	E	B	2	H	d	3	0	0	3	0	f40v.6/4=daiin f40v.12/2=daiin f40v.13/6=daiin
+ZL	f40v	E	B	2	H	ending_not_d	18	0	3	14	1	f40v.1/2=chefaiin f40v.2/2=qokaiin f40v.3/3=ain f40v.3/4=okaiin f40v.4/1=taraiin
+ZL	f40v	E	B	2	H	qok	3	0	0	3	0	f40v.2/2=qokaiin f40v.10/3=qokaiin f40v.17/3=qokaiin
+ZL	f41r	F	B	5	H	d	1	0	0	1	0	f41r.9/7=daiin
+ZL	f41r	F	B	5	H	ending_not_d	1	0	1	0	0	f41r.5/8=dalain
+ZL	f41r	F	B	5	H	qok	0	0	0	0	0	
+ZL	f41v	F	B	5	H	d	3	0	0	3	0	f41v.3/8=daiin f41v.5/3=daiin f41v.8/1=daiin
+ZL	f41v	F	B	5	H	ending_not_d	3	0	1	2	0	f41v.3/4=aiin f41v.5/9=orain f41v.7/7=aiin
+ZL	f41v	F	B	5	H	qok	0	0	0	0	0	
+ZL	f42r	F	A	1	H	d	8	0	3	5	0	f42r.10/9=dain f42r.11/4=daiin f42r.12/7=dain f42r.13/6=daiin f42r.13/7=dain
+ZL	f42r	F	A	1	H	ending_not_d	16	1	2	13	0	f42r.1/2=ofaiin f42r.2/1=solkaiin f42r.2/4=otshaiin f42r.3/4=chain f42r.4/5=cthaiin
+ZL	f42r	F	A	1	H	qok	0	0	0	0	0	
+ZL	f42v	F	A	1	H	d	6	1	2	3	0	f42v.1/9=dain f42v.2/7=dan f42v.2/8=dain f42v.2/10=daiin f42v.13/6=daiin
+ZL	f42v	F	A	1	H	ending_not_d	11	1	0	10	0	f42v.1/5=taiin f42v.5/4=chetan f42v.5/8=chetaiin f42v.6/4=saiin f42v.8/2=saiin
+ZL	f42v	F	A	1	H	qok	0	0	0	0	0	
+ZL	f43r	F	B	2	H	d	4	0	1	3	0	f43r.2/11=daiin f43r.8/8=dain f43r.10/8=daiin f43r.13/6=daiin
+ZL	f43r	F	B	2	H	ending_not_d	6	0	1	5	0	f43r.1/9=aiin f43r.3/9=kaiin f43r.3/13=aiin f43r.5/10=otain f43r.12/14=saiin
+ZL	f43r	F	B	2	H	qok	0	0	0	0	0	
+ZL	f43v	F	B	2	H	d	1	0	0	1	0	f43v.8/6=daiin
+ZL	f43v	F	B	2	H	ending_not_d	10	0	2	8	0	f43v.1/9=araiin f43v.3/9=ykaiin f43v.4/4=ain f43v.6/9=dalorain f43v.7/9=ytaiin
+ZL	f43v	F	B	2	H	qok	0	0	0	0	0	
+ZL	f44r	F	A	1	H	d	2	0	0	2	0	f44r.3/5=daiin f44r.5/8=daiin
+ZL	f44r	F	A	1	H	ending_not_d	1	0	0	1	0	f44r.1/6=otoloaiin
+ZL	f44r	F	A	1	H	qok	0	0	0	0	0	
+ZL	f44v	F	A	1	H	d	2	0	0	2	0	f44v.2/6=daiin f44v.3/5=daiin
+ZL	f44v	F	A	1	H	ending_not_d	13	0	4	9	0	f44v.2/3=qokchain f44v.4/2=shaiin f44v.5/1=oain f44v.5/4=cphaiin f44v.5/9=cthain
+ZL	f44v	F	A	1	H	qok	0	0	0	0	0	
+ZL	f45r	F	A	1	H	d	6	0	2	4	0	f45r.3/4=daiin f45r.5/10=daiin f45r.6/3=daiin f45r.8/5=dain f45r.8/8=daiin
+ZL	f45r	F	A	1	H	ending_not_d	9	0	1	8	0	f45r.2/5=qokaiin f45r.2/8=ykaiin f45r.3/5=qoaiin f45r.3/7=chaiin f45r.4/3=kaiin
+ZL	f45r	F	A	1	H	qok	1	0	0	1	0	f45r.2/5=qokaiin
+ZL	f45v	F	A	1	H	d	2	0	1	1	0	f45v.2/3=daiin f45v.4/3=dain
+ZL	f45v	F	A	1	H	ending_not_d	2	0	0	2	0	f45v.1/9=opchaiin f45v.6/2=aiin
+ZL	f45v	F	A	1	H	qok	0	0	0	0	0	
+ZL	f46r	F	B	2	H	d	7	0	0	7	0	f46r.1/10=daiin f46r.2/7=daiin f46r.3/1=daiin f46r.3/5=daiin f46r.3/13=daiin
+ZL	f46r	F	B	2	H	ending_not_d	7	0	1	6	0	f46r.2/12=aiin f46r.3/10=aiin f46r.6/9=aiin f46r.7/3=qokaiin f46r.12/6=aiin
+ZL	f46r	F	B	2	H	qok	1	0	0	1	0	f46r.7/3=qokaiin
+ZL	f46v	F	B	2	H	d	5	0	0	5	0	f46v.1/12=daiin f46v.2/5=daiin f46v.2/14=daiin f46v.4/10=daiin f46v.5/7=daiin
+ZL	f46v	F	B	2	H	ending_not_d	2	0	0	2	0	f46v.2/2=aiin f46v.6/4=olaiin
+ZL	f46v	F	B	2	H	qok	0	0	0	0	0	
+ZL	f47r	F	A	1	H	d	7	0	3	4	0	f47r.1/5=daiin f47r.3/7=dain f47r.4/5=daiin f47r.5/1=dain f47r.9/6=daiin
+ZL	f47r	F	A	1	H	ending_not_d	8	0	1	7	0	f47r.1/3=sheaiin f47r.2/6=aiin f47r.3/4=chaiin f47r.3/8=okaiin f47r.4/3=chokain
+ZL	f47r	F	A	1	H	qok	0	0	0	0	0	
+ZL	f47v	F	A	1	H	d	6	0	1	5	0	f47v.3/7=daiin f47v.8/1=daiin f47v.9/5=dain f47v.11/8=daiin f47v.12/8=daiin
+ZL	f47v	F	A	1	H	ending_not_d	2	0	0	2	0	f47v.6/3=saiin f47v.13/4=chaiin
+ZL	f47v	F	A	1	H	qok	0	0	0	0	0	
+ZL	f48r	F	B	5	H	d	2	0	1	1	0	f48r.2/1=daiin f48r.4/2=dain
+ZL	f48r	F	B	5	H	ending_not_d	6	0	1	5	0	f48r.1/9=olaiin f48r.2/6=chtaiin f48r.2/9=okain f48r.4/3=otaiin f48r.5/6=qoekaiin
+ZL	f48r	F	B	5	H	qok	0	0	0	0	0	
+ZL	f48v	F	B	5	H	d	1	0	1	0	0	f48v.5/8=dain
+ZL	f48v	F	B	5	H	ending_not_d	7	0	4	3	0	f48v.1/5=aiin f48v.2/8=okain f48v.3/10=aiin f48v.5/3=taiin f48v.5/9=tolkain
+ZL	f48v	F	B	5	H	qok	1	0	1	0	0	f48v.6/2=qokain
+ZL	f49r	G	A	1	H	d	5	0	0	5	0	f49r.2/8=daiin f49r.3/4=daiin f49r.12/4=daiin f49r.13/5=daiin f49r.14/6=daiin
+ZL	f49r	G	A	1	H	ending_not_d	3	2	0	1	0	f49r.3/6=cheoraiin f49r.5/5=qotan f49r.19/6=chokan
+ZL	f49r	G	A	1	H	qok	0	0	0	0	0	
+ZL	f49v	G	A	1	H	d	13	1	2	10	0	f49v.14/3=dan f49v.16/3=daiin f49v.20/2=daiin f49v.22/3=daiin f49v.24/3=daiin
+ZL	f49v	G	A	1	H	ending_not_d	9	1	1	7	0	f49v.34/2=oaiin f49v.40/1=oaiin f49v.40/5=chaiin f49v.42/1=qokeaiin f49v.44/1=chokaiin
+ZL	f49v	G	A	1	H	qok	0	0	0	0	0	
+ZL	f50r	G	B	2	H	d	2	0	0	1	1	f50r.2/9=daiiin f50r.6/9=daiin
+ZL	f50r	G	B	2	H	ending_not_d	13	0	5	8	0	f50r.1/8=laiin f50r.3/9=chkaiin f50r.4/5=qokaiin f50r.5/11=okain f50r.6/1=ykain
+ZL	f50r	G	B	2	H	qok	2	0	1	1	0	f50r.4/5=qokaiin f50r.9/5=qokain
+ZL	f50v	G	B	2	H	d	2	0	0	2	0	f50v.6/1=daiin f50v.7/6=daiin
+ZL	f50v	G	B	2	H	ending_not_d	14	0	5	9	0	f50v.2/3=okaiin f50v.2/10=okain f50v.3/8=okain f50v.4/2=qoain f50v.4/3=olaiin
+ZL	f50v	G	B	2	H	qok	0	0	0	0	0	
+ZL	f51r	G	A	1	H	d	4	0	0	4	0	f51r.4/1=daiin f51r.6/2=daiin f51r.9/2=daiin f51r.13/6=daiin
+ZL	f51r	G	A	1	H	ending_not_d	3	0	0	3	0	f51r.5/5=taiin f51r.6/3=chokaiin f51r.13/1=oaiin
+ZL	f51r	G	A	1	H	qok	0	0	0	0	0	
+ZL	f51v	G	A	1	H	d	6	0	0	6	0	f51v.2/7=daiin f51v.4/8=daiin f51v.6/8=daiin f51v.9/1=daiin f51v.12/2=daiin
+ZL	f51v	G	A	1	H	ending_not_d	7	0	1	6	0	f51v.1/6=saiin f51v.2/4=dykaiin f51v.3/7=saiin f51v.4/1=otaiin f51v.5/7=otaiin
+ZL	f51v	G	A	1	H	qok	0	0	0	0	0	
+ZL	f52r	G	A	1	H	d	3	0	0	3	0	f52r.1/6=daiin f52r.6/1=daiin f52r.8/9=daiin
+ZL	f52r	G	A	1	H	ending_not_d	0	0	0	0	0	
+ZL	f52r	G	A	1	H	qok	0	0	0	0	0	
+ZL	f52v	G	A	1	H	d	3	0	0	3	0	f52v.9/1=daiin f52v.9/5=daiin f52v.11/1=daiin
+ZL	f52v	G	A	1	H	ending_not_d	4	0	0	2	2	f52v.1/3=cphaiiin f52v.7/4=aiin f52v.10/6=aiin f52v.13/2=okaiiin
+ZL	f52v	G	A	1	H	qok	0	0	0	0	0	
+ZL	f53r	G	A	1	H	d	1	0	1	0	0	f53r.2/2=dain
+ZL	f53r	G	A	1	H	ending_not_d	2	1	1	0	0	f53r.3/3=chokan f53r.6/5=chain
+ZL	f53r	G	A	1	H	qok	0	0	0	0	0	
+ZL	f53v	G	A	1	H	d	5	0	1	3	1	f53v.1/6=daiin f53v.2/2=daiin f53v.4/2=daiiin f53v.4/6=dain f53v.5/4=daiin
+ZL	f53v	G	A	1	H	ending_not_d	0	0	0	0	0	
+ZL	f53v	G	A	1	H	qok	0	0	0	0	0	
+ZL	f54r	G	A	1	H	d	2	0	0	2	0	f54r.9/12=daiin f54r.11/1=daiin
+ZL	f54r	G	A	1	H	ending_not_d	3	0	0	3	0	f54r.8/7=aiin f54r.9/1=oaiin f54r.12/4=aiin
+ZL	f54r	G	A	1	H	qok	0	0	0	0	0	
+ZL	f54v	G	A	1	H	d	2	0	0	2	0	f54v.7/1=daiin f54v.16/1=daiin
+ZL	f54v	G	A	1	H	ending_not_d	9	0	2	7	0	f54v.1/7=cpheeain f54v.2/1=dcheain f54v.2/2=cphaiin f54v.4/5=okaiin f54v.5/2=ytaiin
+ZL	f54v	G	A	1	H	qok	1	0	0	1	0	f54v.8/4=qokaiin
+ZL	f55r	G	B	2	H	d	5	0	1	4	0	f55r.4/1=daiin f55r.6/2=daiin f55r.9/1=dain f55r.12/5=daiin f55r.13/3=daiin
+ZL	f55r	G	B	2	H	ending_not_d	12	0	3	9	0	f55r.2/3=aiin f55r.3/8=okaiin f55r.3/11=aiin f55r.4/6=kaiin f55r.4/10=chdolaiin
+ZL	f55r	G	B	2	H	qok	1	0	0	1	0	f55r.12/8=qokaiin
+ZL	f55v	G	B	2	H	d	4	0	0	4	0	f55v.5/6=daiin f55v.6/2=daiin f55v.12/1=daiin f55v.12/8=daiin
+ZL	f55v	G	B	2	H	ending_not_d	22	1	6	15	0	f55v.2/4=qoaiin f55v.3/3=ain f55v.3/8=aiin f55v.4/7=qokain f55v.5/1=qokaiin
+ZL	f55v	G	B	2	H	qok	3	0	1	2	0	f55v.4/7=qokain f55v.5/1=qokaiin f55v.8/3=qokaiin
+ZL	f56r	G	A	1	H	d	4	0	0	4	0	f56r.5/4=daiin f56r.6/5=daiin f56r.11/3=daiin f56r.19/3=daiin
+ZL	f56r	G	A	1	H	ending_not_d	3	0	0	3	0	f56r.2/7=shokaiin f56r.10/9=okaiin f56r.17/5=aiin
+ZL	f56r	G	A	1	H	qok	0	0	0	0	0	
+ZL	f56v	G	A	1	H	d	7	0	1	6	0	f56v.2/4=daiin f56v.3/5=daiin f56v.4/4=daiin f56v.4/8=dain f56v.13/6=daiin
+ZL	f56v	G	A	1	H	ending_not_d	6	0	2	4	0	f56v.5/5=aiin f56v.9/4=kaiin f56v.11/5=tchain f56v.12/4=kcheeytain f56v.13/2=aiin
+ZL	f56v	G	A	1	H	qok	0	0	0	0	0	
+ZL	f57r	H	B	5	H	d	2	0	0	2	0	f57r.5/2=daiin f57r.9/8=daiin
+ZL	f57r	H	B	5	H	ending_not_d	0	0	0	0	0	
+ZL	f57r	H	B	5	H	qok	0	0	0	0	0	
+ZL	f58r	H	A	3	S	d	3	0	0	3	0	f58r.9/8=daiin f58r.17/3=daiin f58r.21/6=daiin
+ZL	f58r	H	A	3	S	ending_not_d	22	0	1	21	0	f58r.4/3=aiin f58r.6/2=otaiin f58r.7/1=saiin f58r.9/1=sholaiin f58r.9/5=aiin
+ZL	f58r	H	A	3	S	qok	2	0	0	2	0	f58r.10/10=qokaiin f58r.32/2=qokaiin
+ZL	f58v	H	A	3	S	d	6	0	0	6	0	f58v.6/5=daiin f58v.7/2=daiin f58v.17/1=daiin f58v.24/2=daiin f58v.30/1=daiin
+ZL	f58v	H	A	3	S	ending_not_d	34	0	13	21	0	f58v.1/3=opaiin f58v.1/4=opaiin f58v.2/8=aiin f58v.3/2=qotain f58v.4/2=aiin
+ZL	f58v	H	A	3	S	qok	5	0	2	3	0	f58v.4/8=qokaiin f58v.9/5=qokaiin f58v.10/7=qokaiin f58v.31/8=qokain f58v.39/2=qokain
+ZL	f65v	H	-	3	H	d	1	0	0	1	0	f65v.2/1=daiin
+ZL	f65v	H	-	3	H	ending_not_d	1	0	1	0	0	f65v.1/4=dchepain
+ZL	f65v	H	-	3	H	qok	0	0	0	0	0	
+ZL	f66r	H	B	5	T	d	7	0	0	7	0	f66r.61/5=daiin f66r.62/9=daiin f66r.68/3=daiin f66r.68/4=daiin f66r.74/8=daiin
+ZL	f66r	H	B	5	T	ending_not_d	5	0	0	5	0	f66r.55/8=rotaiin f66r.56/2=okaiin f66r.57/6=qopaiin f66r.78/2=aiin f66r.80/4=raiin
+ZL	f66r	H	B	5	T	qok	0	0	0	0	0	
+ZL	f66v	H	B	5	H	d	2	0	0	2	0	f66v.4/2=daiin f66v.13/3=daiin
+ZL	f66v	H	B	5	H	ending_not_d	4	0	0	4	0	f66v.10/5=okaiin f66v.11/2=aiin f66v.11/4=saiin f66v.11/6=otaiin
+ZL	f66v	H	B	5	H	qok	0	0	0	0	0	
+ZL	f67r1	I	-	4	A	d	0	0	0	0	0	
+ZL	f67r1	I	-	4	A	ending_not_d	5	0	0	5	0	f67r1.1/4=osaiin f67r1.1/7=epaiin f67r1.1/9=aiin f67r1.3/6=aiin f67r1.3/11=dalaiin
+ZL	f67r1	I	-	4	A	qok	0	0	0	0	0	
+ZL	f67r2	I	-	4	A	d	0	0	0	0	0	
+ZL	f67r2	I	-	4	A	ending_not_d	4	0	0	4	0	f67r2.72/8=ykoaiin f67r2.73/8=oaiin f67r2.74/7=aiin f67r2.74/9=qokoaiin
+ZL	f67r2	I	-	4	A	qok	0	0	0	0	0	
+ZL	f68r1	I	-	4	A	d	0	0	0	0	0	
+ZL	f68r1	I	-	4	A	ending_not_d	1	0	0	0	1	f68r1.4/2=okaiiin
+ZL	f68r1	I	-	4	A	qok	0	0	0	0	0	
+ZL	f68r2	I	-	4	A	d	0	0	0	0	0	
+ZL	f68r2	I	-	4	A	ending_not_d	1	0	1	0	0	f68r2.5/3=sain
+ZL	f68r2	I	-	4	A	qok	0	0	0	0	0	
+ZL	f68v3	I	-	4	C	d	2	0	0	2	0	f68v3.2/9=daiin f68v3.3/6=daiin
+ZL	f68v3	I	-	4	C	ending_not_d	1	0	0	0	1	f68v3.3/8=aiiin
+ZL	f68v3	I	-	4	C	qok	0	0	0	0	0	
+ZL	f68v2	I	-	4	A	d	0	0	0	0	0	
+ZL	f68v2	I	-	4	A	ending_not_d	1	0	0	1	0	f68v2.2/1=dchaiin
+ZL	f68v2	I	-	4	A	qok	0	0	0	0	0	
+ZL	f69r	J	-	4	C	d	1	0	0	1	0	f69r.2/1=daiin
+ZL	f69r	J	-	4	C	ending_not_d	5	0	0	5	0	f69r.1/3=opaiin f69r.2/3=okaiin f69r.3/2=aiin f69r.4/1=ycheoraiin f69r.4/3=otaiin
+ZL	f69r	J	-	4	C	qok	0	0	0	0	0	
+ZL	f75r	M	B	2	B	d	8	0	8	0	0	f75r.2/1=dain f75r.26/1=dain f75r.26/4=dain f75r.29/1=dain f75r.29/8=dain
+ZL	f75r	M	B	2	B	ending_not_d	40	2	34	4	0	f75r.3/1=qokain f75r.3/5=kain f75r.3/7=ltain f75r.5/6=ain f75r.6/5=qokain
+ZL	f75r	M	B	2	B	qok	22	1	21	0	0	f75r.3/1=qokain f75r.6/5=qokain f75r.8/5=qokain f75r.9/5=qokan f75r.10/5=qokain
+ZL	f75v	M	B	2	B	d	4	0	2	2	0	f75v.1/6=dain f75v.3/7=daiin f75v.13/4=dain f75v.48/12=daiin
+ZL	f75v	M	B	2	B	ending_not_d	25	0	22	3	0	f75v.3/3=qokain f75v.5/3=kain f75v.5/5=qokain f75v.13/1=ocheain f75v.15/3=olain
+ZL	f75v	M	B	2	B	qok	13	0	13	0	0	f75v.3/3=qokain f75v.5/5=qokain f75v.15/9=qokain f75v.16/4=qokain f75v.17/4=qokain
+ZL	f76r	M	B	2	T	d	11	0	10	1	0	f76r.2/5=dain f76r.11/9=dain f76r.12/8=dain f76r.24/6=dain f76r.32/5=dain
+ZL	f76r	M	B	2	T	ending_not_d	69	1	42	25	1	f76r.1/10=sain f76r.2/6=okain f76r.2/10=ain f76r.8/1=qoaiin f76r.8/11=aiin
+ZL	f76r	M	B	2	T	qok	9	0	3	6	0	f76r.23/5=qokain f76r.26/8=qokaiin f76r.28/7=qokaiin f76r.29/6=qokain f76r.30/9=qokain
+ZL	f76v	M	B	2	B	d	8	0	0	8	0	f76v.4/4=daiin f76v.10/9=daiin f76v.11/3=daiin f76v.18/8=daiin f76v.26/4=daiin
+ZL	f76v	M	B	2	B	ending_not_d	40	3	8	26	3	f76v.5/2=otain f76v.5/3=okain f76v.6/7=aiin f76v.7/3=okaiin f76v.13/1=saiin
+ZL	f76v	M	B	2	B	qok	5	0	1	4	0	f76v.26/2=qokaiin f76v.32/5=qokaiin f76v.38/7=qokain f76v.39/3=qokaiin f76v.40/7=qokaiin
+ZL	f77r	M	B	2	B	d	7	0	0	6	1	f77r.18/1=daiin f77r.24/1=daiin f77r.33/1=daiin f77r.40/1=daiiin f77r.41/1=daiin
+ZL	f77r	M	B	2	B	ending_not_d	48	0	16	32	0	f77r.10/4=qotaiin f77r.10/8=qokain f77r.11/2=qokaiin f77r.14/2=sain f77r.14/5=qokaiin
+ZL	f77r	M	B	2	B	qok	20	0	7	13	0	f77r.10/8=qokain f77r.11/2=qokaiin f77r.14/5=qokaiin f77r.15/5=qokaiin f77r.16/4=qokaiin
+ZL	f77v	M	B	2	B	d	7	0	0	7	0	f77v.16/2=daiin f77v.17/6=daiin f77v.20/1=daiin f77v.24/1=daiin f77v.24/4=daiin
+ZL	f77v	M	B	2	B	ending_not_d	32	0	11	19	2	f77v.8/7=taiiin f77v.10/2=alain f77v.15/2=kaiin f77v.16/3=okaiin f77v.16/6=qokain
+ZL	f77v	M	B	2	B	qok	15	0	7	8	0	f77v.16/6=qokain f77v.18/1=qokaiin f77v.19/3=qokaiin f77v.25/4=qokaiin f77v.27/2=qokain
+ZL	f78r	M	B	2	B	d	9	0	3	6	0	f78r.22/3=daiin f78r.27/1=daiin f78r.29/5=dain f78r.29/9=dain f78r.30/3=daiin
+ZL	f78r	M	B	2	B	ending_not_d	35	1	21	13	0	f78r.5/6=qokain f78r.9/5=qokain f78r.13/4=qokain f78r.14/8=qokan f78r.15/8=olkain
+ZL	f78r	M	B	2	B	qok	14	1	10	3	0	f78r.5/6=qokain f78r.9/5=qokain f78r.13/4=qokain f78r.14/8=qokan f78r.18/4=qokain
+ZL	f78v	M	B	2	B	d	3	0	1	2	0	f78v.8/9=dain f78v.11/10=daiin f78v.16/9=daiin
+ZL	f78v	M	B	2	B	ending_not_d	21	0	13	7	1	f78v.4/9=olkedykain f78v.5/3=olkain f78v.6/7=qokain f78v.8/3=qokain f78v.11/8=qokain
+ZL	f78v	M	B	2	B	qok	7	0	5	2	0	f78v.6/7=qokain f78v.8/3=qokain f78v.11/8=qokain f78v.12/3=qokaiin f78v.14/7=qokain
+ZL	f79r	M	B	2	B	d	6	0	3	3	0	f79r.14/8=dain f79r.28/5=dain f79r.32/8=daiin f79r.33/1=daiin f79r.37/8=dain
+ZL	f79r	M	B	2	B	ending_not_d	40	1	24	15	0	f79r.1/1=torain f79r.6/6=sain f79r.7/7=qokain f79r.9/1=saiin f79r.10/2=qokain
+ZL	f79r	M	B	2	B	qok	11	0	9	2	0	f79r.7/7=qokain f79r.10/2=qokain f79r.14/2=qokain f79r.16/7=qokain f79r.17/1=qokaiin
+ZL	f79v	M	B	2	B	d	5	0	5	0	0	f79v.13/1=dain f79v.21/7=dain f79v.29/1=dain f79v.29/8=dain f79v.35/7=dain
+ZL	f79v	M	B	2	B	ending_not_d	51	1	37	13	0	f79v.2/5=qokain f79v.3/3=qokain f79v.4/3=qotain f79v.5/4=saiin f79v.6/3=ain
+ZL	f79v	M	B	2	B	qok	15	1	12	2	0	f79v.2/5=qokain f79v.3/3=qokain f79v.6/5=qokain f79v.7/6=qokain f79v.10/4=qokaiin
+ZL	f80r	M	B	2	B	d	3	0	1	2	0	f80r.24/6=dain f80r.51/6=daiin f80r.52/10=daiin
+ZL	f80r	M	B	2	B	ending_not_d	77	1	55	19	2	f80r.12/4=qokain f80r.12/5=qotain f80r.12/7=qokain f80r.12/9=qotain f80r.13/7=qokaiin
+ZL	f80r	M	B	2	B	qok	31	1	26	4	0	f80r.12/4=qokain f80r.12/7=qokain f80r.13/7=qokaiin f80r.13/9=qokain f80r.14/5=qokain
+ZL	f80v	M	B	2	B	d	4	0	1	3	0	f80v.2/7=daiin f80v.15/10=dain f80v.20/4=daiin f80v.24/10=daiin
+ZL	f80v	M	B	2	B	ending_not_d	60	0	41	19	0	f80v.2/3=olkain f80v.3/3=qokaiin f80v.3/5=otaiin f80v.4/3=qokain f80v.5/5=qokaiin
+ZL	f80v	M	B	2	B	qok	23	0	15	8	0	f80v.3/3=qokaiin f80v.4/3=qokain f80v.5/5=qokaiin f80v.6/6=qokaiin f80v.8/2=qokaiin
+ZL	f81r	M	B	2	B	d	2	0	1	1	0	f81r.10/2=dain f81r.22/5=daiin
+ZL	f81r	M	B	2	B	ending_not_d	15	0	10	4	1	f81r.4/2=qokain f81r.5/6=olaiin f81r.5/9=ain f81r.7/2=okain f81r.7/5=okain
+ZL	f81r	M	B	2	B	qok	1	0	1	0	0	f81r.4/2=qokain
+ZL	f81v	M	B	2	B	d	11	0	2	9	0	f81v.1/10=dain f81v.3/2=daiin f81v.4/7=dain f81v.4/9=daiin f81v.5/2=daiin
+ZL	f81v	M	B	2	B	ending_not_d	20	0	11	9	0	f81v.2/2=okaiin f81v.2/7=kain f81v.2/8=olkain f81v.3/1=saiin f81v.3/5=dykain
+ZL	f81v	M	B	2	B	qok	3	0	2	1	0	f81v.4/1=qokaiin f81v.6/1=qokain f81v.17/6=qokain
+ZL	f82r	M	B	2	B	d	6	0	0	6	0	f82r.1/3=daiin f82r.1/7=daiin f82r.15/8=daiin f82r.21/1=daiin f82r.21/5=daiin
+ZL	f82r	M	B	2	B	ending_not_d	28	0	6	22	0	f82r.2/3=qokain f82r.3/4=solkaiin f82r.3/6=qokaiin f82r.4/1=qokaiin f82r.6/8=qotaiin
+ZL	f82r	M	B	2	B	qok	13	0	3	10	0	f82r.2/3=qokain f82r.3/6=qokaiin f82r.4/1=qokaiin f82r.9/2=qokaiin f82r.9/6=qokaiin
+ZL	f82v	M	B	2	B	d	2	0	1	1	0	f82v.21/1=dain f82v.29/1=daiin
+ZL	f82v	M	B	2	B	ending_not_d	41	0	26	15	0	f82v.8/1=qokain f82v.13/5=qokain f82v.13/6=cholkaiin f82v.14/7=ain f82v.15/4=qokain
+ZL	f82v	M	B	2	B	qok	18	0	12	6	0	f82v.8/1=qokain f82v.13/5=qokain f82v.15/4=qokain f82v.16/7=qokain f82v.22/1=qokain
+ZL	f83r	M	B	2	B	d	3	0	1	2	0	f83r.3/5=daiin f83r.4/5=daiin f83r.10/7=dain
+ZL	f83r	M	B	2	B	ending_not_d	17	0	3	14	0	f83r.2/3=qokaiin f83r.3/8=qokaiin f83r.4/8=qekaiin f83r.5/2=qotaiin f83r.6/5=qokaiin
+ZL	f83r	M	B	2	B	qok	6	0	1	5	0	f83r.2/3=qokaiin f83r.3/8=qokaiin f83r.6/5=qokaiin f83r.11/3=qokaiin f83r.14/7=qokaiin
+ZL	f83v	M	B	2	B	d	5	0	1	4	0	f83v.4/1=dain f83v.5/6=daiin f83v.12/1=daiin f83v.13/9=daiin f83v.16/1=daiin
+ZL	f83v	M	B	2	B	ending_not_d	27	0	10	16	1	f83v.3/1=qotain f83v.3/7=qokaiin f83v.5/3=qotain f83v.5/7=otaiin f83v.5/10=okaiin
+ZL	f83v	M	B	2	B	qok	14	0	5	9	0	f83v.3/7=qokaiin f83v.8/2=qokaiin f83v.12/10=qokain f83v.15/1=qokaiin f83v.16/7=qokaiin
+ZL	f84r	M	B	2	B	d	8	0	3	5	0	f84r.20/5=daiin f84r.23/12=dain f84r.31/6=daiin f84r.31/12=daiin f84r.34/9=daiin
+ZL	f84r	M	B	2	B	ending_not_d	16	0	7	7	2	f84r.15/8=okain f84r.19/3=yqokain f84r.19/6=qokain f84r.20/7=qokaiin f84r.21/1=qokaiin
+ZL	f84r	M	B	2	B	qok	4	0	1	3	0	f84r.19/6=qokain f84r.20/7=qokaiin f84r.21/1=qokaiin f84r.24/12=qokaiin
+ZL	f84v	M	B	2	B	d	13	0	3	10	0	f84v.4/6=daiin f84v.11/5=daiin f84v.11/7=dain f84v.11/9=daiin f84v.15/4=daiin
+ZL	f84v	M	B	2	B	ending_not_d	19	0	11	8	0	f84v.4/4=chetain f84v.9/4=saiin f84v.14/13=sain f84v.18/9=qokain f84v.21/9=aiin
+ZL	f84v	M	B	2	B	qok	4	0	3	1	0	f84v.18/9=qokain f84v.25/1=qokain f84v.34/1=qokain f84v.37/2=qokaiin
+ZL	f85r1	N	B	2	T	d	6	0	1	5	0	f85r1.4/3=daiin f85r1.8/1=daiin f85r1.8/8=daiin f85r1.12/9=daiin f85r1.24/3=dain
+ZL	f85r1	N	B	2	T	ending_not_d	26	0	0	25	1	f85r1.2/7=aiin f85r1.3/10=saiin f85r1.5/5=oraiin f85r1.6/1=roraiin f85r1.7/2=oraiin
+ZL	f85r1	N	B	2	T	qok	1	0	0	1	0	f85r1.25/4=qokaiin
+ZL	f86v4	N	B	2	C	d	2	0	0	2	0	f86v4.8/1=daiin f86v4.8/11=daiin
+ZL	f86v4	N	B	2	C	ending_not_d	4	0	1	3	0	f86v4.6/7=aiin f86v4.7/5=aiin f86v4.7/11=qoain f86v4.8/7=aiin
+ZL	f86v4	N	B	2	C	qok	0	0	0	0	0	
+ZL	f86v6	N	B	2	T	d	5	0	0	5	0	f86v6.5/5=daiin f86v6.6/1=daiin f86v6.21/3=daiin f86v6.36/2=daiin f86v6.40/1=daiin
+ZL	f86v6	N	B	2	T	ending_not_d	83	1	12	63	7	f86v6.1/4=aiin f86v6.3/12=otaiin f86v6.4/5=aiin f86v6.6/8=qotain f86v6.7/1=qokaiin
+ZL	f86v6	N	B	2	T	qok	17	0	5	12	0	f86v6.7/1=qokaiin f86v6.11/1=qokaiin f86v6.15/6=qokain f86v6.16/3=qokaiin f86v6.16/9=qokain
+ZL	f86v5	N	B	2	T	d	5	0	0	5	0	f86v5.5/1=daiin f86v5.13/1=daiin f86v5.16/3=daiin f86v5.18/11=daiin f86v5.33/9=daiin
+ZL	f86v5	N	B	2	T	ending_not_d	69	0	12	52	5	f86v5.1/10=raiin f86v5.1/12=aiin f86v5.3/5=sheokaiin f86v5.3/8=otaiin f86v5.3/9=otain
+ZL	f86v5	N	B	2	T	qok	1	0	0	1	0	f86v5.15/8=qokaiin
+ZL	f86v3	N	B	2	C	d	0	0	0	0	0	
+ZL	f86v3	N	B	2	C	ending_not_d	2	0	1	1	0	f86v3.15/4=saiin f86v3.19/2=otain
+ZL	f86v3	N	B	2	C	qok	0	0	0	0	0	
+ZL	f87r	O	A	1	H	d	3	0	0	3	0	f87r.5/1=daiin f87r.13/7=daiin f87r.14/1=daiin
+ZL	f87r	O	A	1	H	ending_not_d	7	0	0	7	0	f87r.1/5=saiin f87r.1/7=saiin f87r.4/1=soraiin f87r.6/8=soraiin f87r.8/2=ysaiin
+ZL	f87r	O	A	1	H	qok	0	0	0	0	0	
+ZL	f87v	O	A	1	H	d	2	0	1	1	0	f87v.1/2=daiin f87v.12/8=dain
+ZL	f87v	O	A	1	H	ending_not_d	4	1	1	2	0	f87v.13/4=ykaiin f87v.14/1=san f87v.14/6=ain f87v.16/1=saiin
+ZL	f87v	O	A	1	H	qok	0	0	0	0	0	
+ZL	f88r	O	A	1	P	d	2	0	0	2	0	f88r.8/7=daiin f88r.19/3=daiin
+ZL	f88r	O	A	1	P	ending_not_d	7	0	1	6	0	f88r.8/10=aiin f88r.9/1=oain f88r.10/3=saiin f88r.20/6=aiin f88r.20/9=aiin
+ZL	f88r	O	A	1	P	qok	0	0	0	0	0	
+ZL	f88v	O	A	1	P	d	6	0	2	4	0	f88v.7/8=daiin f88v.22/3=dain f88v.23/5=daiin f88v.24/1=daiin f88v.24/4=daiin
+ZL	f88v	O	A	1	P	ending_not_d	10	0	2	8	0	f88v.6/6=aiin f88v.8/1=qoaiin f88v.9/5=aiin f88v.15/6=yfolaiin f88v.15/7=oraiin
+ZL	f88v	O	A	1	P	qok	0	0	0	0	0	
+ZL	f89r1	O	A	1	P	d	9	0	1	8	0	f89r1.8/7=daiin f89r1.9/4=daiin f89r1.9/6=daiin f89r1.10/10=daiin f89r1.16/5=daiin
+ZL	f89r1	O	A	1	P	ending_not_d	6	0	1	5	0	f89r1.9/8=qokain f89r1.15/5=saiin f89r1.16/10=aiin f89r1.17/1=qeaiin f89r1.21/1=taiin
+ZL	f89r1	O	A	1	P	qok	1	0	1	0	0	f89r1.9/8=qokain
+ZL	f89r2	O	A	1	P	d	19	0	0	18	1	f89r2.7/4=daiin f89r2.7/8=daiin f89r2.8/2=daiin f89r2.8/3=daiin f89r2.8/10=daiin
+ZL	f89r2	O	A	1	P	ending_not_d	11	0	3	8	0	f89r2.7/2=aiin f89r2.8/9=sain f89r2.15/4=saiin f89r2.15/10=saiin f89r2.24/13=saiin
+ZL	f89r2	O	A	1	P	qok	0	0	0	0	0	
+ZL	f89v2	O	A	1	P	d	11	0	2	9	0	f89v2.8/1=dain f89v2.8/12=dain f89v2.9/4=daiin f89v2.10/11=daiin f89v2.18/4=daiin
+ZL	f89v2	O	A	1	P	ending_not_d	11	0	2	9	0	f89v2.7/4=aiin f89v2.7/13=ofaiin f89v2.8/8=aiin f89v2.8/10=otaiin f89v2.9/15=qoaiin
+ZL	f89v2	O	A	1	P	qok	0	0	0	0	0	
+ZL	f89v1	O	A	1	P	d	9	0	1	8	0	f89v1.5/6=daiin f89v1.6/7=dain f89v1.7/2=daiin f89v1.8/7=daiin f89v1.10/6=daiin
+ZL	f89v1	O	A	1	P	ending_not_d	10	0	2	8	0	f89v1.9/4=chekaiin f89v1.9/6=aiin f89v1.11/1=osheokaiin f89v1.11/3=ain f89v1.11/7=ain
+ZL	f89v1	O	A	1	P	qok	1	0	0	1	0	f89v1.16/1=qokaiin
+ZL	f90r1	O	A	1	H	d	0	0	0	0	0	
+ZL	f90r1	O	A	1	H	ending_not_d	0	0	0	0	0	
+ZL	f90r1	O	A	1	H	qok	0	0	0	0	0	
+ZL	f90r2	O	A	1	H	d	2	0	0	2	0	f90r2.6/1=daiin f90r2.6/4=daiin
+ZL	f90r2	O	A	1	H	ending_not_d	4	0	0	4	0	f90r2.2/1=saiin f90r2.2/3=saiin f90r2.3/7=saiin f90r2.5/4=okaiin
+ZL	f90r2	O	A	1	H	qok	0	0	0	0	0	
+ZL	f90v2	O	A	1	H	d	1	0	0	1	0	f90v2.8/5=daiin
+ZL	f90v2	O	A	1	H	ending_not_d	3	0	0	3	0	f90v2.1/3=opolraiin f90v2.3/1=saiin f90v2.4/3=saiin
+ZL	f90v2	O	A	1	H	qok	0	0	0	0	0	
+ZL	f90v1	O	A	1	H	d	3	0	0	3	0	f90v1.3/1=daiin f90v1.8/1=daiin f90v1.11/5=daiin
+ZL	f90v1	O	A	1	H	ending_not_d	4	0	0	3	1	f90v1.2/6=oraiin f90v1.6/5=kaiin f90v1.9/9=aiin f90v1.10/9=aiiin
+ZL	f90v1	O	A	1	H	qok	0	0	0	0	0	
+ZL	f93r	Q	A	1	H	d	3	0	1	2	0	f93r.21/3=daiin f93r.22/4=daiin f93r.29/1=dain
+ZL	f93r	Q	A	1	H	ending_not_d	2	0	1	1	0	f93r.23/1=oain f93r.25/1=ysaiin
+ZL	f93r	Q	A	1	H	qok	0	0	0	0	0	
+ZL	f93v	Q	A	1	H	d	2	0	0	2	0	f93v.2/7=daiin f93v.3/7=daiin
+ZL	f93v	Q	A	1	H	ending_not_d	0	0	0	0	0	
+ZL	f93v	Q	A	1	H	qok	0	0	0	0	0	
+ZL	f94r	Q	B	3	H	d	1	0	0	1	0	f94r.5/1=daiin
+ZL	f94r	Q	B	3	H	ending_not_d	12	0	3	9	0	f94r.1/7=otalaiin f94r.2/3=okaiin f94r.2/11=olaiin f94r.5/3=olkaiin f94r.5/5=ykaiin
+ZL	f94r	Q	B	3	H	qok	1	0	0	1	0	f94r.8/2=qokaiin
+ZL	f94v	Q	B	3	H	d	2	0	0	2	0	f94v.8/3=daiin f94v.12/1=daiin
+ZL	f94v	Q	B	3	H	ending_not_d	8	0	2	6	0	f94v.2/8=qotarain f94v.7/3=qokaiin f94v.9/5=otaiin f94v.9/10=aiin f94v.10/4=okchaiin
+ZL	f94v	Q	B	3	H	qok	1	0	0	1	0	f94v.7/3=qokaiin
+ZL	f95r1	Q	B	3	H	d	3	1	0	2	0	f95r1.2/12=dan f95r1.10/1=daiin f95r1.10/5=daiin
+ZL	f95r1	Q	B	3	H	ending_not_d	18	0	4	14	0	f95r1.1/3=ofaiin f95r1.1/7=qokaiin f95r1.2/4=qokaiin f95r1.2/6=qokaiin f95r1.3/5=chekaiin
+ZL	f95r1	Q	B	3	H	qok	4	0	0	4	0	f95r1.1/7=qokaiin f95r1.2/4=qokaiin f95r1.2/6=qokaiin f95r1.4/8=qokaiin
+ZL	f95r2	Q	B	3	H	d	2	0	0	2	0	f95r2.2/1=daiin f95r2.4/1=daiin
+ZL	f95r2	Q	B	3	H	ending_not_d	7	0	4	3	0	f95r2.1/7=daraiin f95r2.2/3=chkain f95r2.2/6=otain f95r2.3/7=otaiin f95r2.3/9=okain
+ZL	f95r2	Q	B	3	H	qok	0	0	0	0	0	
+ZL	f95v2	Q	B	3	H	d	3	0	2	1	0	f95v2.4/1=daiin f95v2.4/6=dain f95v2.6/1=dain
+ZL	f95v2	Q	B	3	H	ending_not_d	18	1	8	9	0	f95v2.1/4=qofaiin f95v2.1/9=olsain f95v2.2/9=qotaiin f95v2.3/1=archytaiin f95v2.3/5=aiin
+ZL	f95v2	Q	B	3	H	qok	1	1	0	0	0	f95v2.4/3=qokan
+ZL	f95v1	Q	B	3	H	d	2	0	1	1	0	f95v1.3/10=dain f95v1.10/8=daiin
+ZL	f95v1	Q	B	3	H	ending_not_d	17	0	9	8	0	f95v1.1/7=okain f95v1.2/4=qokain f95v1.3/2=qokaiin f95v1.3/5=okain f95v1.7/2=kain
+ZL	f95v1	Q	B	3	H	qok	3	0	2	1	0	f95v1.2/4=qokain f95v1.3/2=qokaiin f95v1.11/10=qokain
+ZL	f96r	Q	A	1	H	d	2	0	0	2	0	f96r.5/1=daiin f96r.8/6=daiin
+ZL	f96r	Q	A	1	H	ending_not_d	2	0	0	2	0	f96r.3/1=toaiin f96r.11/6=aiin
+ZL	f96r	Q	A	1	H	qok	0	0	0	0	0	
+ZL	f96v	Q	A	1	H	d	2	0	1	1	0	f96v.3/7=daiin f96v.12/3=dain
+ZL	f96v	Q	A	1	H	ending_not_d	1	0	0	1	0	f96v.9/3=cheoraiin
+ZL	f96v	Q	A	1	H	qok	0	0	0	0	0	
+ZL	f99r	S	A	1	P	d	8	0	0	8	0	f99r.15/3=daiin f99r.18/7=daiin f99r.18/9=daiin f99r.31/5=daiin f99r.42/9=daiin
+ZL	f99r	S	A	1	P	ending_not_d	5	0	0	5	0	f99r.15/8=olaiin f99r.17/7=oraiin f99r.43/10=aiin f99r.49/8=aiin f99r.51/1=yshaiin
+ZL	f99r	S	A	1	P	qok	0	0	0	0	0	
+ZL	f99v	S	A	1	P	d	4	0	1	3	0	f99v.10/10=dain f99v.11/8=daiin f99v.12/5=daiin f99v.37/5=daiin
+ZL	f99v	S	A	1	P	ending_not_d	13	0	0	12	1	f99v.12/10=aiin f99v.13/1=okoraiin f99v.21/5=eosaiin f99v.21/6=otoraiin f99v.21/9=aiiin
+ZL	f99v	S	A	1	P	qok	1	0	0	1	0	f99v.22/12=qokaiin
+ZL	f100r	S	A	1	P	d	2	0	0	2	0	f100r.13/7=daiin f100r.25/4=daiin
+ZL	f100r	S	A	1	P	ending_not_d	3	0	0	3	0	f100r.14/8=raiin f100r.24/10=raiin f100r.26/1=yaiin
+ZL	f100r	S	A	1	P	qok	0	0	0	0	0	
+ZL	f100v	S	A	1	P	d	2	0	0	2	0	f100v.14/8=daiin f100v.22/1=daiin
+ZL	f100v	S	A	1	P	ending_not_d	1	0	1	0	0	f100v.19/1=sain
+ZL	f100v	S	A	1	P	qok	0	0	0	0	0	
+ZL	f101r	S	A	1	P	d	12	0	0	12	0	f101r.2/25=daiin f101r.4/4=daiin f101r.4/10=daiin f101r.5/1=daiin f101r.7/4=daiin
+ZL	f101r	S	A	1	P	ending_not_d	11	0	0	11	0	f101r.1/12=aiin f101r.5/6=aiin f101r.5/16=aiin f101r.5/19=aiin f101r.5/25=chosaiin
+ZL	f101r	S	A	1	P	qok	0	0	0	0	0	
+ZL	f101v	S	A	1	P	d	11	0	3	7	1	f101v.21/3=dain f101v.21/11=dain f101v.22/10=dain f101v.23/4=daiin f101v.23/8=daiin
+ZL	f101v	S	A	1	P	ending_not_d	10	0	0	10	0	f101v.19/20=okoraiin f101v.20/2=aiin f101v.20/9=aiin f101v.21/7=oraiin f101v.22/7=aiin
+ZL	f101v	S	A	1	P	qok	0	0	0	0	0	
+ZL	f102r1	S	A	1	P	d	5	0	1	4	0	f102r1.5/10=dain f102r1.6/1=daiin f102r1.8/5=daiin f102r1.9/1=daiin f102r1.15/3=daiin
+ZL	f102r1	S	A	1	P	ending_not_d	7	0	2	4	1	f102r1.3/1=polaiin f102r1.4/5=daraiiin f102r1.4/7=qokcheololain f102r1.5/4=olaiin f102r1.5/5=orain
+ZL	f102r1	S	A	1	P	qok	0	0	0	0	0	
+ZL	f102r2	S	A	1	P	d	3	0	0	3	0	f102r2.4/1=daiin f102r2.6/1=daiin f102r2.18/9=daiin
+ZL	f102r2	S	A	1	P	ending_not_d	6	0	0	6	0	f102r2.2/6=aiin f102r2.3/2=olaiin f102r2.3/5=olaiin f102r2.8/2=olaiin f102r2.10/7=doaiin
+ZL	f102r2	S	A	1	P	qok	0	0	0	0	0	
+ZL	f102v2	S	A	1	P	d	3	0	1	2	0	f102v2.22/1=dain f102v2.32/11=daiin f102v2.35/10=daiin
+ZL	f102v2	S	A	1	P	ending_not_d	8	0	2	5	1	f102v2.19/13=ain f102v2.21/13=saiin f102v2.22/3=aiin f102v2.30/8=opaiin f102v2.33/9=aiiin
+ZL	f102v2	S	A	1	P	qok	0	0	0	0	0	
+ZL	f102v1	S	A	1	P	d	3	0	0	3	0	f102v1.11/8=daiin f102v1.13/3=daiin f102v1.13/6=daiin
+ZL	f102v1	S	A	1	P	ending_not_d	5	0	0	5	0	f102v1.7/1=poaiin f102v1.8/7=aiin f102v1.10/4=choraiin f102v1.13/8=oaiin f102v1.24/1=ysaiin
+ZL	f102v1	S	A	1	P	qok	0	0	0	0	0	
+ZL	f103r	T	B	3	S	d	6	0	4	2	0	f103r.1/10=dain f103r.2/1=dain f103r.6/2=dain f103r.10/1=daiin f103r.23/1=daiin
+ZL	f103r	T	B	3	S	ending_not_d	63	1	34	28	0	f103r.2/13=ain f103r.3/9=okaiin f103r.6/13=san f103r.7/1=saiin f103r.8/5=rain
+ZL	f103r	T	B	3	S	qok	11	0	6	5	0	f103r.13/7=qokain f103r.18/7=qokain f103r.19/5=qokaiin f103r.19/7=qokain f103r.20/3=qokaiin
+ZL	f103v	T	B	3	S	d	11	0	2	9	0	f103v.1/8=daiin f103v.2/1=daiin f103v.6/1=dain f103v.7/1=daiin f103v.13/1=dain
+ZL	f103v	T	B	3	S	ending_not_d	61	4	33	23	1	f103v.2/10=qotain f103v.3/12=qokain f103v.5/5=qokaiin f103v.5/9=qokaiin f103v.6/9=qokaiin
+ZL	f103v	T	B	3	S	qok	14	1	6	7	0	f103v.3/12=qokain f103v.5/5=qokaiin f103v.5/9=qokaiin f103v.6/9=qokaiin f103v.7/10=qokaiin
+ZL	f104r	T	B	3	S	d	6	0	2	4	0	f104r.6/6=dain f104r.14/1=daiin f104r.24/1=daiin f104r.27/8=daiin f104r.30/4=dain
+ZL	f104r	T	B	3	S	ending_not_d	60	1	11	47	1	f104r.1/10=sain f104r.2/3=aiin f104r.2/8=aiin f104r.2/12=aiin f104r.5/2=qotaiin
+ZL	f104r	T	B	3	S	qok	13	0	3	10	0	f104r.8/5=qokaiin f104r.18/2=qokain f104r.20/4=qokaiin f104r.21/2=qokaiin f104r.27/2=qokaiin
+ZL	f104v	T	B	3	S	d	5	0	0	4	1	f104v.11/9=daiin f104v.24/4=daiiin f104v.25/7=daiin f104v.28/6=daiin f104v.44/1=daiin
+ZL	f104v	T	B	3	S	ending_not_d	56	0	18	37	1	f104v.1/11=cheekain f104v.2/4=otaiin f104v.3/3=qotaiin f104v.6/9=qokain f104v.7/7=ain
+ZL	f104v	T	B	3	S	qok	9	0	3	5	1	f104v.6/9=qokain f104v.9/5=qokaiin f104v.10/3=qokaiin f104v.16/11=qokain f104v.18/2=qokaiiin
+ZL	f105r	T	B	3	S	d	6	0	0	6	0	f105r.5/1=daiin f105r.15/11=daiin f105r.17/9=daiin f105r.18/3=daiin f105r.24/12=daiin
+ZL	f105r	T	B	3	S	ending_not_d	33	0	1	28	4	f105r.1/5=qopaiin f105r.1/8=aiin f105r.2/4=raiin f105r.4/1=ykaiin f105r.6/7=aiin
+ZL	f105r	T	B	3	S	qok	3	0	0	3	0	f105r.8/5=qokaiin f105r.31/11=qokaiin f105r.33/9=qokaiin
+ZL	f105v	T	B	3	S	d	13	0	0	13	0	f105v.5/3=daiin f105v.5/5=daiin f105v.9/4=daiin f105v.9/9=daiin f105v.15/11=daiin
+ZL	f105v	T	B	3	S	ending_not_d	62	0	2	57	3	f105v.1/4=ykaiin f105v.2/8=otaiin f105v.3/11=qotaiin f105v.6/5=aiin f105v.6/12=ykaiin
+ZL	f105v	T	B	3	S	qok	3	0	0	3	0	f105v.21/4=qokaiin f105v.32/7=qokaiin f105v.33/9=qokaiin
+ZL	f106r	T	B	3	S	d	2	0	0	2	0	f106r.16/8=daiin f106r.43/3=daiin
+ZL	f106r	T	B	3	S	ending_not_d	75	0	19	55	1	f106r.5/2=aiin f106r.5/4=okaiin f106r.6/7=raiin f106r.8/4=kaiin f106r.9/3=qokain
+ZL	f106r	T	B	3	S	qok	16	0	8	8	0	f106r.9/3=qokain f106r.10/3=qokain f106r.19/4=qokaiin f106r.20/3=qokaiin f106r.20/10=qokaiin
+ZL	f106v	T	B	3	S	d	2	0	0	2	0	f106v.2/1=daiin f106v.6/1=daiin
+ZL	f106v	T	B	3	S	ending_not_d	71	0	18	52	1	f106v.1/9=aiin f106v.2/5=chtain f106v.2/12=keorain f106v.3/8=ytain f106v.4/3=aiin
+ZL	f106v	T	B	3	S	qok	8	0	3	5	0	f106v.5/3=qokain f106v.6/9=qokain f106v.12/5=qokaiin f106v.22/3=qokaiin f106v.23/13=qokain
+ZL	f107r	T	B	3	S	d	4	0	0	4	0	f107r.22/4=daiin f107r.31/1=daiin f107r.35/1=daiin f107r.43/3=daiin
+ZL	f107r	T	B	3	S	ending_not_d	106	1	27	74	4	f107r.1/9=otaiin f107r.2/3=aiin f107r.2/7=aiin f107r.2/10=qotain f107r.3/5=qotain
+ZL	f107r	T	B	3	S	qok	13	0	1	12	0	f107r.5/9=qokain f107r.8/7=qokaiin f107r.11/3=qokaiin f107r.13/4=qokaiin f107r.14/9=qokaiin
+ZL	f107v	T	B	3	S	d	7	0	3	4	0	f107v.2/1=daiin f107v.2/4=daiin f107v.4/1=dain f107v.14/1=daiin f107v.24/1=dain
+ZL	f107v	T	B	3	S	ending_not_d	112	0	37	74	1	f107v.1/4=lkaiin f107v.2/10=aiin f107v.2/12=alkain f107v.3/1=sain f107v.3/2=ain
+ZL	f107v	T	B	3	S	qok	21	0	9	12	0	f107v.3/4=qokaiin f107v.4/4=qokain f107v.7/4=qokain f107v.8/5=qokaiin f107v.9/4=qokain
+ZL	f108r	T	B	3	S	d	10	0	6	4	0	f108r.11/9=dain f108r.12/3=dain f108r.16/4=daiin f108r.16/6=daiin f108r.18/3=daiin
+ZL	f108r	T	B	3	S	ending_not_d	42	1	11	30	0	f108r.2/7=otaiin f108r.6/12=aiin f108r.7/10=chkaiin f108r.8/10=qaiin f108r.9/6=raraiin
+ZL	f108r	T	B	3	S	qok	4	0	0	4	0	f108r.12/6=qokaiin f108r.14/10=qokaiin f108r.22/4=qokaiin f108r.46/7=qokaiin
+ZL	f108v	T	B	3	S	d	14	0	3	11	0	f108v.2/1=daiin f108v.13/1=daiin f108v.21/1=daiin f108v.22/1=daiin f108v.22/4=dain
+ZL	f108v	T	B	3	S	ending_not_d	56	1	23	32	0	f108v.1/7=aiin f108v.2/5=okain f108v.2/10=araiin f108v.4/6=arain f108v.5/1=polaiin
+ZL	f108v	T	B	3	S	qok	3	0	3	0	0	f108v.16/10=qokain f108v.36/4=qokain f108v.37/10=qokain
+ZL	f111r	T	B	3	S	d	16	0	5	11	0	f111r.2/1=daiin f111r.4/4=daiin f111r.6/1=dain f111r.8/1=daiin f111r.8/4=daiin
+ZL	f111r	T	B	3	S	ending_not_d	56	0	28	27	1	f111r.4/1=saiin f111r.5/1=saiin f111r.5/7=otain f111r.7/9=raiin f111r.7/12=aiin
+ZL	f111r	T	B	3	S	qok	5	0	2	3	0	f111r.34/8=qokain f111r.49/10=qokaiin f111r.50/9=qokain f111r.52/4=qokaiin f111r.53/8=qokaiin
+ZL	f111v	T	B	3	S	d	7	0	4	3	0	f111v.3/1=dain f111v.3/8=dain f111v.4/1=daiin f111v.18/14=dain f111v.23/10=daiin
+ZL	f111v	T	B	3	S	ending_not_d	143	6	103	34	0	f111v.1/5=alkain f111v.1/6=sheokain f111v.3/11=qotain f111v.5/3=aiin f111v.6/9=kaiin
+ZL	f111v	T	B	3	S	qok	31	1	24	6	0	f111v.7/2=qokaiin f111v.8/10=qokain f111v.9/11=qokain f111v.10/9=qokain f111v.11/8=qokain
+ZL	f112r	T	B	3	S	d	0	0	0	0	0	
+ZL	f112r	T	B	3	S	ending_not_d	46	0	15	30	1	f112r.1/7=aiin f112r.2/1=saiin f112r.2/3=qolkaiin f112r.2/6=olaiin f112r.3/6=otaiin
+ZL	f112r	T	B	3	S	qok	2	0	1	1	0	f112r.28/4=qokain f112r.42/4=qokaiin
+ZL	f112v	T	B	3	S	d	8	0	2	6	0	f112v.5/4=daiin f112v.10/1=dain f112v.12/1=daiin f112v.13/5=daiin f112v.17/1=daiin
+ZL	f112v	T	B	3	S	ending_not_d	69	0	23	41	5	f112v.2/5=okain f112v.2/9=oraiin f112v.3/6=aiiin f112v.5/1=sain f112v.5/2=aiiin
+ZL	f112v	T	B	3	S	qok	6	0	2	4	0	f112v.13/8=qokaiin f112v.15/5=qokain f112v.17/8=qokain f112v.21/7=qokaiin f112v.35/3=qokaiin
+ZL	f113r	T	B	3	S	d	4	0	0	4	0	f113r.11/1=daiin f113r.28/6=daiin f113r.38/1=daiin f113r.38/4=daiin
+ZL	f113r	T	B	3	S	ending_not_d	81	0	16	62	3	f113r.3/4=aiin f113r.4/3=shoaiin f113r.5/2=osaiin f113r.5/4=qokaiin f113r.5/8=aiin
+ZL	f113r	T	B	3	S	qok	9	0	0	9	0	f113r.5/4=qokaiin f113r.9/4=qokaiin f113r.22/6=qokaiin f113r.23/2=qokaiin f113r.37/2=qokaiin
+ZL	f113v	T	B	3	S	d	6	0	0	5	1	f113v.16/1=daiin f113v.19/1=daiin f113v.31/1=daiiin f113v.34/1=daiin f113v.37/8=daiin
+ZL	f113v	T	B	3	S	ending_not_d	94	0	19	72	3	f113v.2/2=ain f113v.2/6=otaiin f113v.2/13=aiin f113v.3/2=aiin f113v.3/5=qokain
+ZL	f113v	T	B	3	S	qok	13	0	5	8	0	f113v.3/5=qokain f113v.14/9=qokaiin f113v.16/7=qokain f113v.19/5=qokaiin f113v.23/5=qokaiin
+ZL	f114r	T	B	3	S	d	14	0	2	11	1	f114r.5/5=daiin f114r.6/5=daiin f114r.9/3=daiin f114r.9/10=daiin f114r.13/2=daiin
+ZL	f114r	T	B	3	S	ending_not_d	52	0	12	39	1	f114r.1/4=ytaiin f114r.2/8=aiin f114r.4/7=cheokaiin f114r.5/3=qokaiin f114r.5/11=kaiin
+ZL	f114r	T	B	3	S	qok	5	0	0	5	0	f114r.5/3=qokaiin f114r.15/12=qokaiin f114r.26/3=qokaiin f114r.32/3=qokaiin f114r.41/7=qokaiin
+ZL	f114v	T	B	3	S	d	9	0	3	6	0	f114v.1/10=daiin f114v.4/8=daiin f114v.10/6=dain f114v.12/5=daiin f114v.12/9=dain
+ZL	f114v	T	B	3	S	ending_not_d	56	0	8	48	0	f114v.2/6=otain f114v.3/4=qotain f114v.6/5=qotaiin f114v.7/2=otaiin f114v.7/6=aiin
+ZL	f114v	T	B	3	S	qok	5	0	0	5	0	f114v.16/9=qokaiin f114v.22/3=qokaiin f114v.27/9=qokaiin f114v.35/4=qokaiin f114v.41/5=qokaiin
+ZL	f115r	T	B	-	S	d	7	0	1	6	0	f115r.11/1=daiin f115r.17/4=daiin f115r.17/5=daiin f115r.31/6=daiin f115r.36/1=daiin
+ZL	f115r	T	B	-	S	ending_not_d	36	1	10	24	1	f115r.6/6=okeeeosaiin f115r.7/7=otain f115r.8/7=aiin f115r.8/8=qokain f115r.11/8=rain
+ZL	f115r	T	B	-	S	qok	5	0	4	1	0	f115r.8/8=qokain f115r.27/8=qokaiin f115r.42/7=qokain f115r.42/8=qokain f115r.44/6=qokain
+ZL	f115v	T	B	3	S	d	2	0	2	0	0	f115v.16/1=dain f115v.19/8=dain
+ZL	f115v	T	B	3	S	ending_not_d	38	0	18	19	1	f115v.1/4=ytain f115v.1/7=opolaiin f115v.1/10=raiin f115v.3/5=otaiin f115v.6/5=qotain
+ZL	f115v	T	B	3	S	qok	4	0	2	2	0	f115v.15/4=qokain f115v.39/5=qokain f115v.43/7=qokaiin f115v.45/4=qokaiin
+ZL	f116r	T	B	3	S	d	12	0	9	3	0	f116r.3/1=dain f116r.5/1=dain f116r.12/5=dain f116r.15/6=daiin f116r.16/9=dain
+ZL	f116r	T	B	3	S	ending_not_d	103	7	75	20	1	f116r.1/3=qokain f116r.1/7=ain f116r.2/1=shain f116r.2/3=ain f116r.2/9=aiiin
+ZL	f116r	T	B	3	S	qok	21	1	18	2	0	f116r.1/3=qokain f116r.7/5=qokain f116r.8/5=qokain f116r.9/4=qokain f116r.13/9=qokain
+IT	f1r	A	A	1	T	d	14	2	5	7	0	f1r.2/11=dan f1r.4/6=daiin f1r.8/7=dain f1r.9/1=daiin f1r.12/8=daiin
+IT	f1r	A	A	1	T	ending_not_d	21	2	4	15	0	f1r.1/4=ataiin f1r.2/6=chtaiin f1r.3/4=ykaiin f1r.3/8=daraiin f1r.4/7=otaiin
+IT	f1r	A	A	1	T	qok	0	0	0	0	0	
+IT	f1v	A	A	1	H	d	1	0	0	1	0	f1v.8/11=daiin
+IT	f1v	A	A	1	H	ending_not_d	1	0	0	1	0	f1v.5/8=otoaiin
+IT	f1v	A	A	1	H	qok	0	0	0	0	0	
+IT	f2r	A	A	1	H	d	8	4	1	3	0	f2r.1/3=daiin f2r.5/5=dan f2r.5/7=dan f2r.7/5=dan f2r.9/9=dain
+IT	f2r	A	A	1	H	ending_not_d	16	3	1	12	0	f2r.1/5=ypchaiin f2r.3/1=qotaiin f2r.3/7=chaiin f2r.4/6=chokaiin f2r.5/6=ytchaiin
+IT	f2r	A	A	1	H	qok	0	0	0	0	0	
+IT	f2v	A	A	1	H	d	7	0	1	5	1	f2v.1/6=dain f2v.2/9=daiin f2v.3/8=daiin f2v.5/3=daiiin f2v.5/9=daiin
+IT	f2v	A	A	1	H	ending_not_d	3	1	0	2	0	f2v.1/4=otaiin f2v.6/10=chan f2v.7/7=cheaiin
+IT	f2v	A	A	1	H	qok	0	0	0	0	0	
+IT	f3r	A	A	1	H	d	2	0	0	2	0	f3r.3/4=daiin f3r.16/8=daiin
+IT	f3r	A	A	1	H	ending_not_d	3	0	0	3	0	f3r.6/1=ychtaiin f3r.19/7=qosaiin f3r.20/6=aiin
+IT	f3r	A	A	1	H	qok	0	0	0	0	0	
+IT	f3v	A	A	1	H	d	2	0	1	1	0	f3v.10/2=daiin f3v.14/1=dain
+IT	f3v	A	A	1	H	ending_not_d	3	0	0	3	0	f3v.1/1=koaiin f3v.1/6=ykoaiin f3v.13/2=shkaiin
+IT	f3v	A	A	1	H	qok	0	0	0	0	0	
+IT	f4r	A	A	1	H	d	5	0	0	5	0	f4r.3/6=daiin f4r.4/4=daiin f4r.7/3=daiin f4r.9/1=daiin f4r.13/1=daiin
+IT	f4r	A	A	1	H	ending_not_d	11	0	1	10	0	f4r.2/6=chaiin f4r.2/8=choraiin f4r.3/4=chaiin f4r.3/5=qotaiin f4r.3/7=shain
+IT	f4r	A	A	1	H	qok	0	0	0	0	0	
+IT	f4v	A	A	1	H	d	4	0	0	4	0	f4v.3/5=daiin f4v.4/4=daiin f4v.9/5=daiin f4v.11/6=daiin
+IT	f4v	A	A	1	H	ending_not_d	5	0	0	5	0	f4v.3/3=chaiin f4v.3/4=shaiin f4v.4/6=choaiin f4v.10/1=otaiin f4v.11/4=shtaiin
+IT	f4v	A	A	1	H	qok	0	0	0	0	0	
+IT	f5r	A	A	1	H	d	2	0	0	2	0	f5r.3/4=daiin f5r.5/7=daiin
+IT	f5r	A	A	1	H	ending_not_d	7	2	1	4	0	f5r.1/4=oaiin f5r.2/3=qokaiin f5r.3/1=qoaiin f5r.3/2=otan f5r.4/1=otain
+IT	f5r	A	A	1	H	qok	1	0	0	1	0	f5r.2/3=qokaiin
+IT	f5v	A	A	1	H	d	6	0	1	5	0	f5v.1/8=daiin f5v.2/5=dain f5v.3/3=daiin f5v.3/4=daiin f5v.4/6=daiin
+IT	f5v	A	A	1	H	ending_not_d	3	0	0	3	0	f5v.2/4=otaiin f5v.4/9=taiin f5v.5/8=chotaiin
+IT	f5v	A	A	1	H	qok	0	0	0	0	0	
+IT	f6r	A	A	1	H	d	3	0	0	3	0	f6r.2/1=daiin f6r.6/3=daiin f6r.7/1=daiin
+IT	f6r	A	A	1	H	ending_not_d	8	0	0	8	0	f6r.3/7=ytaiin f6r.5/5=cthaiin f6r.6/6=cthaiin f6r.7/6=okaiin f6r.8/5=ckhaiin
+IT	f6r	A	A	1	H	qok	0	0	0	0	0	
+IT	f6v	A	A	1	H	d	2	0	0	2	0	f6v.7/3=daiin f6v.20/4=daiin
+IT	f6v	A	A	1	H	ending_not_d	2	0	1	1	0	f6v.2/9=chaiin f6v.15/5=sain
+IT	f6v	A	A	1	H	qok	0	0	0	0	0	
+IT	f7r	A	A	1	H	d	4	0	2	2	0	f7r.4/4=daiin f7r.7/5=dain f7r.8/8=dain f7r.10/3=daiin
+IT	f7r	A	A	1	H	ending_not_d	3	0	1	2	0	f7r.5/2=otaiin f7r.6/5=choaiin f7r.10/1=schain
+IT	f7r	A	A	1	H	qok	0	0	0	0	0	
+IT	f7v	A	A	1	H	d	6	0	1	5	0	f7v.1/7=daiin f7v.2/3=daiin f7v.2/6=daiin f7v.4/4=dain f7v.8/7=daiin
+IT	f7v	A	A	1	H	ending_not_d	1	0	0	1	0	f7v.7/9=aiin
+IT	f7v	A	A	1	H	qok	0	0	0	0	0	
+IT	f8r	A	A	1	H	d	6	0	2	4	0	f8r.2/8=dain f8r.7/4=dain f8r.9/8=daiin f8r.10/1=daiin f8r.11/3=daiin
+IT	f8r	A	A	1	H	ending_not_d	12	2	1	9	0	f8r.5/9=ckooaiin f8r.5/11=taiin f8r.7/2=kchoan f8r.16/5=scheaiin f8r.17/5=aiin
+IT	f8r	A	A	1	H	qok	0	0	0	0	0	
+IT	f8v	A	A	1	H	d	7	0	3	4	0	f8v.4/7=daiin f8v.6/1=daiin f8v.6/6=dain f8v.8/7=dain f8v.12/8=daiin
+IT	f8v	A	A	1	H	ending_not_d	19	2	4	13	0	f8v.1/7=opcheaiin f8v.1/9=saiin f8v.2/4=sheaiin f8v.2/7=otaiin f8v.3/7=chaiin
+IT	f8v	A	A	1	H	qok	0	0	0	0	0	
+IT	f9r	B	A	1	H	d	2	0	0	2	0	f9r.5/1=daiin f9r.9/7=daiin
+IT	f9r	B	A	1	H	ending_not_d	10	0	2	8	0	f9r.2/3=ytaiin f9r.2/9=chaiin f9r.3/4=otaiin f9r.4/5=shaiin f9r.6/1=pshoain
+IT	f9r	B	A	1	H	qok	0	0	0	0	0	
+IT	f9v	B	A	1	H	d	9	0	1	7	1	f9v.1/5=daiin f9v.1/10=daiin f9v.3/4=daiin f9v.3/9=daiin f9v.5/9=daiiin
+IT	f9v	B	A	1	H	ending_not_d	8	0	0	8	0	f9v.2/2=qoaiin f9v.2/3=chkaiin f9v.2/10=qokaiin f9v.3/3=ykaiin f9v.3/6=otaiin
+IT	f9v	B	A	1	H	qok	1	0	0	1	0	f9v.2/10=qokaiin
+IT	f10r	B	A	1	H	d	6	0	1	5	0	f10r.2/9=daiin f10r.3/3=daiin f10r.7/5=daiin f10r.7/7=dain f10r.8/7=daiin
+IT	f10r	B	A	1	H	ending_not_d	7	0	1	5	1	f10r.4/2=chaiin f10r.4/7=aiin f10r.6/4=cthaiin f10r.6/8=taiin f10r.7/3=ykchaiin
+IT	f10r	B	A	1	H	qok	0	0	0	0	0	
+IT	f10v	B	A	1	H	d	11	0	3	8	0	f10v.1/2=daiin f10v.1/6=daiin f10v.2/1=dain f10v.2/2=daiin f10v.2/9=daiin
+IT	f10v	B	A	1	H	ending_not_d	4	1	1	2	0	f10v.1/1=paiin f10v.1/9=sain f10v.6/7=choraiin f10v.7/7=chckhan
+IT	f10v	B	A	1	H	qok	0	0	0	0	0	
+IT	f11r	B	A	1	H	d	8	0	1	7	0	f11r.2/5=daiin f11r.2/9=daiin f11r.3/7=dain f11r.3/9=daiin f11r.4/5=daiin
+IT	f11r	B	A	1	H	ending_not_d	2	0	0	2	0	f11r.3/8=chaiin f11r.6/5=chaiin
+IT	f11r	B	A	1	H	qok	0	0	0	0	0	
+IT	f11v	B	A	1	H	d	3	1	1	1	0	f11v.1/7=dan f11v.2/5=daiin f11v.2/8=dain
+IT	f11v	B	A	1	H	ending_not_d	1	1	0	0	0	f11v.4/8=tan
+IT	f11v	B	A	1	H	qok	0	0	0	0	0	
+IT	f13r	B	A	1	H	d	3	0	0	3	0	f13r.2/9=daiin f13r.6/3=daiin f13r.8/7=daiin
+IT	f13r	B	A	1	H	ending_not_d	2	0	0	2	0	f13r.3/4=shaiin f13r.7/9=doaiin
+IT	f13r	B	A	1	H	qok	0	0	0	0	0	
+IT	f13v	B	A	1	H	d	5	0	2	3	0	f13v.5/2=daiin f13v.7/1=dain f13v.7/7=daiin f13v.8/2=daiin f13v.8/4=dain
+IT	f13v	B	A	1	H	ending_not_d	2	0	0	2	0	f13v.4/4=oaiin f13v.8/9=ytaiin
+IT	f13v	B	A	1	H	qok	0	0	0	0	0	
+IT	f14r	B	A	1	H	d	5	0	2	3	0	f14r.1/4=daiin f14r.1/5=dain f14r.3/4=daiin f14r.4/4=daiin f14r.7/2=dain
+IT	f14r	B	A	1	H	ending_not_d	1	0	0	1	0	f14r.8/5=ykaiin
+IT	f14r	B	A	1	H	qok	0	0	0	0	0	
+IT	f14v	B	A	1	H	d	7	0	0	7	0	f14v.1/6=daiin f14v.2/10=daiin f14v.3/3=daiin f14v.5/2=daiin f14v.5/6=daiin
+IT	f14v	B	A	1	H	ending_not_d	1	0	0	1	0	f14v.3/5=ykykaiin
+IT	f14v	B	A	1	H	qok	0	0	0	0	0	
+IT	f15r	B	A	1	H	d	7	0	2	5	0	f15r.1/7=daiin f15r.3/4=daiin f15r.5/5=daiin f15r.7/1=daiin f15r.8/5=dain
+IT	f15r	B	A	1	H	ending_not_d	16	1	2	12	1	f15r.3/1=qokaiin f15r.4/1=scheaiin f15r.4/5=ckhaiin f15r.6/2=kokaiin f15r.6/4=saiin
+IT	f15r	B	A	1	H	qok	2	0	0	2	0	f15r.3/1=qokaiin f15r.9/2=qokaiin
+IT	f15v	B	A	1	H	d	4	0	0	4	0	f15v.3/2=daiin f15v.8/7=daiin f15v.11/4=daiin f15v.12/1=daiin
+IT	f15v	B	A	1	H	ending_not_d	8	2	1	5	0	f15v.1/4=dtchan f15v.2/5=aiin f15v.2/7=kain f15v.3/5=okaiin f15v.6/3=kaiin
+IT	f15v	B	A	1	H	qok	1	0	0	1	0	f15v.10/5=qokaiin
+IT	f16r	B	A	1	H	d	3	0	0	3	0	f16r.1/7=daiin f16r.7/1=daiin f16r.8/6=daiin
+IT	f16r	B	A	1	H	ending_not_d	7	0	0	7	0	f16r.1/3=sykaiin f16r.6/1=oshaiin f16r.6/5=aiin f16r.6/6=dtoaiin f16r.7/5=saiin
+IT	f16r	B	A	1	H	qok	0	0	0	0	0	
+IT	f16v	B	A	1	H	d	4	1	0	3	0	f16v.5/6=dan f16v.8/1=daiin f16v.8/4=daiin f16v.12/1=daiin
+IT	f16v	B	A	1	H	ending_not_d	6	0	1	5	0	f16v.1/1=pchraiin f16v.9/2=okaiin f16v.9/3=okaiin f16v.10/5=otain f16v.11/1=okytaiin
+IT	f16v	B	A	1	H	qok	0	0	0	0	0	
+IT	f17r	C	A	1	H	d	1	0	0	0	1	f17r.11/5=daiiin
+IT	f17r	C	A	1	H	ending_not_d	2	0	0	2	0	f17r.4/5=olaiin f17r.11/3=okaiin
+IT	f17r	C	A	1	H	qok	0	0	0	0	0	
+IT	f17v	C	A	1	H	d	2	0	1	1	0	f17v.19/1=dain f17v.21/7=daiin
+IT	f17v	C	A	1	H	ending_not_d	8	0	1	7	0	f17v.6/3=okaiin f17v.6/5=otaiin f17v.7/7=aiin f17v.9/4=choltaiin f17v.12/3=koaiin
+IT	f17v	C	A	1	H	qok	0	0	0	0	0	
+IT	f18r	C	A	1	H	d	2	0	0	2	0	f18r.2/5=daiin f18r.12/3=daiin
+IT	f18r	C	A	1	H	ending_not_d	5	0	1	4	0	f18r.4/5=okain f18r.5/3=cthaiin f18r.7/2=shaiin f18r.11/1=sotchaiin f18r.13/2=shaiin
+IT	f18r	C	A	1	H	qok	0	0	0	0	0	
+IT	f18v	C	A	1	H	d	1	0	0	1	0	f18v.7/5=daiin
+IT	f18v	C	A	1	H	ending_not_d	1	0	0	1	0	f18v.2/3=oaiin
+IT	f18v	C	A	1	H	qok	0	0	0	0	0	
+IT	f19r	C	A	1	H	d	8	0	0	8	0	f19r.1/8=daiin f19r.2/8=daiin f19r.4/2=daiin f19r.5/4=daiin f19r.6/4=daiin
+IT	f19r	C	A	1	H	ending_not_d	1	1	0	0	0	f19r.7/5=chan
+IT	f19r	C	A	1	H	qok	0	0	0	0	0	
+IT	f19v	C	A	1	H	d	9	0	0	9	0	f19v.3/3=daiin f19v.3/6=daiin f19v.4/4=daiin f19v.4/5=daiin f19v.5/3=daiin
+IT	f19v	C	A	1	H	ending_not_d	5	1	0	4	0	f19v.1/1=pochaiin f19v.7/3=chaiin f19v.10/6=okchan f19v.12/5=otaiin f19v.13/7=ytaiin
+IT	f19v	C	A	1	H	qok	0	0	0	0	0	
+IT	f20r	C	A	1	H	d	4	0	0	4	0	f20r.6/5=daiin f20r.6/8=daiin f20r.7/2=daiin f20r.12/7=daiin
+IT	f20r	C	A	1	H	ending_not_d	6	0	0	6	0	f20r.5/2=chokoaiin f20r.5/6=shosaiin f20r.7/7=otaiin f20r.10/1=ochoaiin f20r.11/5=dchaiin
+IT	f20r	C	A	1	H	qok	0	0	0	0	0	
+IT	f20v	C	A	1	H	d	4	0	0	4	0	f20v.4/5=daiin f20v.7/4=daiin f20v.8/6=daiin f20v.10/4=daiin
+IT	f20v	C	A	1	H	ending_not_d	6	0	1	5	0	f20v.2/2=ykaiin f20v.4/3=aiin f20v.6/8=cthaiin f20v.7/8=soaiin f20v.8/1=shain
+IT	f20v	C	A	1	H	qok	0	0	0	0	0	
+IT	f21r	C	A	1	H	d	4	0	0	4	0	f21r.2/9=daiin f21r.4/2=daiin f21r.5/2=daiin f21r.12/7=daiin
+IT	f21r	C	A	1	H	ending_not_d	12	1	1	10	0	f21r.1/6=otaiin f21r.1/7=chan f21r.2/1=saiin f21r.2/4=sheaiin f21r.4/3=cthain
+IT	f21r	C	A	1	H	qok	0	0	0	0	0	
+IT	f21v	C	A	1	H	d	6	0	0	6	0	f21v.2/8=daiin f21v.3/8=daiin f21v.4/5=daiin f21v.4/6=daiin f21v.5/7=daiin
+IT	f21v	C	A	1	H	ending_not_d	3	0	0	3	0	f21v.7/3=cholchaiin f21v.7/6=sheaiin f21v.8/3=kchochaiin
+IT	f21v	C	A	1	H	qok	0	0	0	0	0	
+IT	f22r	C	A	1	H	d	13	0	2	11	0	f22r.1/8=daiin f22r.2/7=daiin f22r.2/10=dain f22r.3/4=daiin f22r.4/3=daiin
+IT	f22r	C	A	1	H	ending_not_d	8	0	2	6	0	f22r.2/8=otaiin f22r.3/2=dykaiin f22r.3/8=shain f22r.4/1=pchaiin f22r.7/6=ytaiin
+IT	f22r	C	A	1	H	qok	0	0	0	0	0	
+IT	f22v	C	A	1	H	d	7	0	0	7	0	f22v.2/1=daiin f22v.5/3=daiin f22v.8/4=daiin f22v.9/6=daiin f22v.10/2=daiin
+IT	f22v	C	A	1	H	ending_not_d	8	0	1	7	0	f22v.2/2=ykaiin f22v.4/1=otchaiin f22v.4/4=saiin f22v.4/6=ytaiin f22v.6/4=otaiin
+IT	f22v	C	A	1	H	qok	0	0	0	0	0	
+IT	f23r	C	A	1	H	d	8	0	2	6	0	f23r.1/10=daiin f23r.2/4=daiin f23r.2/8=daiin f23r.3/4=daiin f23r.4/7=dain
+IT	f23r	C	A	1	H	ending_not_d	8	0	1	7	0	f23r.1/7=opyaiin f23r.3/3=ykaiin f23r.6/3=qokaiin f23r.7/3=shaiin f23r.8/4=qokaiin
+IT	f23r	C	A	1	H	qok	2	0	0	2	0	f23r.6/3=qokaiin f23r.8/4=qokaiin
+IT	f23v	C	A	1	H	d	5	0	1	4	0	f23v.3/7=daiin f23v.6/5=daiin f23v.7/6=daiin f23v.7/8=daiin f23v.8/2=dain
+IT	f23v	C	A	1	H	ending_not_d	3	0	0	3	0	f23v.3/2=okaiin f23v.8/1=qokaiin f23v.11/2=okaiin
+IT	f23v	C	A	1	H	qok	1	0	0	1	0	f23v.8/1=qokaiin
+IT	f24r	C	A	1	H	d	3	0	0	3	0	f24r.1/6=daiin f24r.8/5=daiin f24r.18/4=daiin
+IT	f24r	C	A	1	H	ending_not_d	3	0	1	2	0	f24r.2/1=qotaiin f24r.10/6=chotaiin f24r.11/5=qokain
+IT	f24r	C	A	1	H	qok	1	0	1	0	0	f24r.11/5=qokain
+IT	f24v	C	A	1	H	d	0	0	0	0	0	
+IT	f24v	C	A	1	H	ending_not_d	4	0	1	3	0	f24v.1/7=ocphoraiin f24v.4/4=okaiin f24v.5/2=oraiin f24v.8/4=sain
+IT	f24v	C	A	1	H	qok	0	0	0	0	0	
+IT	f25r	D	A	1	H	d	5	0	0	5	0	f25r.1/3=daiin f25r.1/6=daiin f25r.3/7=daiin f25r.5/4=daiin f25r.5/5=daiin
+IT	f25r	D	A	1	H	ending_not_d	12	1	7	4	0	f25r.2/10=chkain f25r.3/6=chain f25r.3/8=chain f25r.4/6=chan f25r.4/7=chaiin
+IT	f25r	D	A	1	H	qok	0	0	0	0	0	
+IT	f25v	D	A	1	H	d	11	0	0	11	0	f25v.1/4=daiin f25v.2/4=daiin f25v.2/7=daiin f25v.2/9=daiin f25v.3/4=daiin
+IT	f25v	D	A	1	H	ending_not_d	5	0	1	4	0	f25v.1/1=poeeaiin f25v.2/6=okeeaiin f25v.4/1=qokaiin f25v.6/7=chain f25v.7/6=orchaiin
+IT	f25v	D	A	1	H	qok	1	0	0	1	0	f25v.4/1=qokaiin
+IT	f26r	D	B	2	H	d	3	0	0	3	0	f26r.4/7=daiin f26r.5/6=daiin f26r.8/1=daiin
+IT	f26r	D	B	2	H	ending_not_d	6	0	1	5	0	f26r.1/7=ain f26r.3/1=oaiin f26r.3/10=saiin f26r.5/1=haiin f26r.7/7=aiin
+IT	f26r	D	B	2	H	qok	0	0	0	0	0	
+IT	f26v	D	B	2	H	d	0	0	0	0	0	
+IT	f26v	D	B	2	H	ending_not_d	4	0	0	4	0	f26v.4/8=oraiin f26v.4/10=chekaiin f26v.8/4=ysaiin f26v.8/7=saiin
+IT	f26v	D	B	2	H	qok	0	0	0	0	0	
+IT	f27r	D	A	1	H	d	7	1	3	2	1	f27r.2/4=dain f27r.3/8=daiin f27r.5/6=daiin f27r.8/6=dain f27r.11/2=daiiin
+IT	f27r	D	A	1	H	ending_not_d	3	0	1	2	0	f27r.1/4=chforaiin f27r.2/2=coain f27r.6/5=chaiin
+IT	f27r	D	A	1	H	qok	0	0	0	0	0	
+IT	f28r	D	A	1	H	d	4	0	0	4	0	f28r.1/5=daiin f28r.6/4=daiin f28r.8/2=daiin f28r.8/5=daiin
+IT	f28r	D	A	1	H	ending_not_d	3	0	0	3	0	f28r.3/1=qotchaiin f28r.8/8=otaiin f28r.9/4=deaiin
+IT	f28r	D	A	1	H	qok	0	0	0	0	0	
+IT	f28v	D	A	1	H	d	6	0	1	4	1	f28v.4/9=daiin f28v.5/3=daiin f28v.5/8=daiiin f28v.7/5=daiin f28v.8/5=dain
+IT	f28v	D	A	1	H	ending_not_d	4	1	2	1	0	f28v.5/4=chkaiin f28v.8/1=okain f28v.8/2=chan f28v.8/3=chain
+IT	f28v	D	A	1	H	qok	0	0	0	0	0	
+IT	f29r	D	A	1	H	d	2	0	0	2	0	f29r.6/5=daiin f29r.8/8=daiin
+IT	f29r	D	A	1	H	ending_not_d	6	0	0	5	1	f29r.1/1=poraiin f29r.1/3=aiin f29r.3/3=kchaiin f29r.6/6=qokaiiin f29r.7/4=qokaiin
+IT	f29r	D	A	1	H	qok	2	0	0	1	1	f29r.6/6=qokaiiin f29r.7/4=qokaiin
+IT	f29v	D	A	1	H	d	4	0	1	3	0	f29v.1/11=daiin f29v.7/3=daiin f29v.8/5=dain f29v.11/1=daiin
+IT	f29v	D	A	1	H	ending_not_d	11	1	1	9	0	f29v.2/1=qotcheaiin f29v.3/7=taiin f29v.4/3=okaiin f29v.4/9=okaiin f29v.5/2=chain
+IT	f29v	D	A	1	H	qok	0	0	0	0	0	
+IT	f30r	D	A	1	H	d	2	0	0	2	0	f30r.11/9=daiin f30r.12/4=daiin
+IT	f30r	D	A	1	H	ending_not_d	10	2	2	6	0	f30r.3/5=saiin f30r.3/6=chorain f30r.4/5=chan f30r.4/6=qotchaiin f30r.6/6=raiin
+IT	f30r	D	A	1	H	qok	0	0	0	0	0	
+IT	f30v	D	A	1	H	d	8	0	1	7	0	f30v.2/9=daiin f30v.3/2=daiin f30v.3/5=daiin f30v.4/2=daiin f30v.4/6=daiin
+IT	f30v	D	A	1	H	ending_not_d	4	0	1	3	0	f30v.1/1=cthscthain f30v.1/2=shosaiin f30v.1/7=sheaiin f30v.8/3=cphoaiin
+IT	f30v	D	A	1	H	qok	0	0	0	0	0	
+IT	f31r	D	B	2	H	d	4	0	0	4	0	f31r.2/2=daiin f31r.3/3=daiin f31r.5/1=daiin f31r.14/4=daiin
+IT	f31r	D	B	2	H	ending_not_d	7	0	0	7	0	f31r.1/4=aiin f31r.2/6=aiin f31r.3/7=saiin f31r.6/7=aiin f31r.7/2=saiin
+IT	f31r	D	B	2	H	qok	0	0	0	0	0	
+IT	f31v	D	B	2	H	d	2	0	0	2	0	f31v.2/7=daiin f31v.3/2=daiin
+IT	f31v	D	B	2	H	ending_not_d	9	0	1	8	0	f31v.5/4=aiin f31v.6/8=alaiin f31v.8/2=aiin f31v.9/4=aiin f31v.9/6=chkaiin
+IT	f31v	D	B	2	H	qok	0	0	0	0	0	
+IT	f32r	D	A	1	H	d	11	1	3	7	0	f32r.1/4=dain f32r.3/7=daiin f32r.4/4=dain f32r.4/5=daiin f32r.5/3=daiin
+IT	f32r	D	A	1	H	ending_not_d	0	0	0	0	0	
+IT	f32r	D	A	1	H	qok	0	0	0	0	0	
+IT	f32v	D	A	1	H	d	16	0	4	12	0	f32v.2/1=daiin f32v.2/4=daiin f32v.2/8=dain f32v.3/2=daiin f32v.3/5=dain
+IT	f32v	D	A	1	H	ending_not_d	7	1	0	6	0	f32v.1/4=qotaiin f32v.4/5=chaiin f32v.5/6=kaiin f32v.6/1=okchan f32v.7/4=sheaiin
+IT	f32v	D	A	1	H	qok	0	0	0	0	0	
+IT	f33r	E	B	2	H	d	2	0	0	2	0	f33r.1/9=daiin f33r.6/7=daiin
+IT	f33r	E	B	2	H	ending_not_d	14	0	1	12	1	f33r.4/1=taiin f33r.4/4=alaiiin f33r.4/5=saiin f33r.4/6=okaiin f33r.4/11=aiin
+IT	f33r	E	B	2	H	qok	0	0	0	0	0	
+IT	f33v	E	B	2	H	d	5	0	2	3	0	f33v.1/3=daiin f33v.2/6=dain f33v.4/10=dain f33v.7/5=daiin f33v.8/8=daiin
+IT	f33v	E	B	2	H	ending_not_d	8	0	2	6	0	f33v.1/9=aiin f33v.5/3=okaiin f33v.6/3=olaiin f33v.7/8=orain f33v.8/12=aiin
+IT	f33v	E	B	2	H	qok	0	0	0	0	0	
+IT	f34r	E	B	2	H	d	3	0	0	3	0	f34r.4/2=daiin f34r.6/6=daiin f34r.12/12=daiin
+IT	f34r	E	B	2	H	ending_not_d	6	0	0	5	1	f34r.4/4=aiin f34r.5/10=okaiin f34r.9/8=okaiin f34r.11/8=saiin f34r.12/2=aiin
+IT	f34r	E	B	2	H	qok	0	0	0	0	0	
+IT	f34v	E	B	2	H	d	2	0	0	2	0	f34v.4/9=daiin f34v.10/1=daiin
+IT	f34v	E	B	2	H	ending_not_d	7	0	3	4	0	f34v.1/10=spaiin f34v.2/10=aiin f34v.7/11=chkain f34v.7/12=otain f34v.8/4=choraiin
+IT	f34v	E	B	2	H	qok	0	0	0	0	0	
+IT	f35r	E	A	1	H	d	8	0	0	8	0	f35r.2/4=daiin f35r.4/5=daiin f35r.5/5=daiin f35r.6/4=daiin f35r.8/4=daiin
+IT	f35r	E	A	1	H	ending_not_d	25	1	1	23	0	f35r.2/1=qokeeaiin f35r.2/2=chokaiin f35r.3/1=dchaiin f35r.3/4=taiin f35r.6/1=schaiin
+IT	f35r	E	A	1	H	qok	0	0	0	0	0	
+IT	f35v	E	A	1	H	d	11	1	2	8	0	f35v.3/4=daiin f35v.7/6=daiin f35v.12/2=daiin f35v.12/3=daiin f35v.14/4=dain
+IT	f35v	E	A	1	H	ending_not_d	8	1	1	6	0	f35v.1/4=roaiin f35v.6/3=chkcheean f35v.6/4=chcthaiin f35v.8/1=oaiin f35v.9/1=qokchaiin
+IT	f35v	E	A	1	H	qok	0	0	0	0	0	
+IT	f36r	E	A	1	H	d	5	1	1	3	0	f36r.3/3=daiin f36r.5/1=daiin f36r.6/5=dain f36r.6/7=dan f36r.9/2=daiin
+IT	f36r	E	A	1	H	ending_not_d	10	1	2	6	1	f36r.1/2=qorain f36r.1/6=shaiin f36r.2/3=ytaiin f36r.2/4=qotaiin f36r.3/4=gaiin
+IT	f36r	E	A	1	H	qok	0	0	0	0	0	
+IT	f36v	E	A	1	H	d	3	0	0	3	0	f36v.1/8=daiin f36v.2/3=daiin f36v.4/5=daiin
+IT	f36v	E	A	1	H	ending_not_d	5	0	0	5	0	f36v.1/3=shoaiin f36v.1/6=otaiin f36v.2/4=otaiin f36v.3/4=otaiin f36v.3/7=otchaiin
+IT	f36v	E	A	1	H	qok	0	0	0	0	0	
+IT	f37r	E	A	1	H	d	9	0	1	8	0	f37r.1/7=daiin f37r.4/2=daiin f37r.4/6=daiin f37r.6/6=daiin f37r.7/5=daiin
+IT	f37r	E	A	1	H	ending_not_d	7	0	0	7	0	f37r.1/2=shaiin f37r.2/3=okaiin f37r.2/6=qokaiin f37r.2/8=ytaiin f37r.3/2=qokaiin
+IT	f37r	E	A	1	H	qok	3	0	0	3	0	f37r.2/6=qokaiin f37r.3/2=qokaiin f37r.8/3=qokaiin
+IT	f37v	E	A	1	H	d	19	0	2	16	1	f37v.2/6=daiin f37v.3/4=daiin f37v.4/4=daiin f37v.5/4=dain f37v.7/2=daiin
+IT	f37v	E	A	1	H	ending_not_d	4	0	0	4	0	f37v.6/3=saiin f37v.12/3=sheaiin f37v.14/2=cphaiin f37v.16/3=chotaiin
+IT	f37v	E	A	1	H	qok	0	0	0	0	0	
+IT	f38r	E	A	1	H	d	4	0	1	3	0	f38r.4/8=daiin f38r.5/6=dain f38r.6/4=daiin f38r.6/7=daiin
+IT	f38r	E	A	1	H	ending_not_d	5	0	1	4	0	f38r.2/4=otaiin f38r.2/5=otaiin f38r.3/2=okaiin f38r.3/3=otaiin f38r.5/3=kain
+IT	f38r	E	A	1	H	qok	0	0	0	0	0	
+IT	f38v	E	A	1	H	d	12	0	3	8	1	f38v.3/3=daiin f38v.3/6=daiin f38v.3/8=daiin f38v.4/2=daiin f38v.5/2=daiin
+IT	f38v	E	A	1	H	ending_not_d	5	0	0	4	1	f38v.1/9=aiin f38v.2/9=okeaiin f38v.4/7=aiiin f38v.8/2=aiin f38v.8/5=chokaiin
+IT	f38v	E	A	1	H	qok	0	0	0	0	0	
+IT	f39r	E	B	2	H	d	4	0	0	4	0	f39r.14/1=daiin f39r.14/5=daiin f39r.14/8=daiin f39r.15/3=daiin
+IT	f39r	E	B	2	H	ending_not_d	22	0	3	19	0	f39r.1/8=orain f39r.1/9=cheepaiin f39r.2/5=qolain f39r.3/2=chekaiin f39r.4/3=olaiin
+IT	f39r	E	B	2	H	qok	3	0	0	3	0	f39r.8/3=qokaiin f39r.9/4=qokaiin f39r.13/4=qokaiin
+IT	f39v	E	B	2	H	d	2	0	1	1	0	f39v.3/1=daiin f39v.13/1=dain
+IT	f39v	E	B	2	H	ending_not_d	23	0	6	16	1	f39v.1/3=fdykain f39v.1/6=sheykaiiin f39v.1/10=aiin f39v.3/3=okain f39v.3/5=saiin
+IT	f39v	E	B	2	H	qok	2	0	1	1	0	f39v.3/8=qokaiin f39v.10/8=qokain
+IT	f40r	E	B	2	H	d	2	0	1	1	0	f40r.8/9=daiin f40r.9/5=dain
+IT	f40r	E	B	2	H	ending_not_d	14	0	1	13	0	f40r.2/6=kaiin f40r.4/2=aiin f40r.4/6=okaiin f40r.6/10=oraiin f40r.7/1=yaiin
+IT	f40r	E	B	2	H	qok	0	0	0	0	0	
+IT	f40v	E	B	2	H	d	3	0	0	3	0	f40v.6/5=daiin f40v.12/2=daiin f40v.13/6=daiin
+IT	f40v	E	B	2	H	ending_not_d	19	0	3	15	1	f40v.1/2=chefaiin f40v.2/2=qokaiin f40v.3/3=ain f40v.3/4=okaiin f40v.4/1=taraiin
+IT	f40v	E	B	2	H	qok	3	0	0	3	0	f40v.2/2=qokaiin f40v.10/3=qokaiin f40v.17/3=qokaiin
+IT	f41r	F	B	5	H	d	1	0	0	1	0	f41r.9/7=daiin
+IT	f41r	F	B	5	H	ending_not_d	1	0	1	0	0	f41r.5/8=dalain
+IT	f41r	F	B	5	H	qok	0	0	0	0	0	
+IT	f41v	F	B	5	H	d	3	0	0	3	0	f41v.3/8=daiin f41v.5/3=daiin f41v.8/1=daiin
+IT	f41v	F	B	5	H	ending_not_d	4	0	1	3	0	f41v.3/4=aiin f41v.5/7=aiin f41v.5/11=orain f41v.7/7=aiin
+IT	f41v	F	B	5	H	qok	0	0	0	0	0	
+IT	f42r	F	A	1	H	d	8	0	3	5	0	f42r.10/9=dain f42r.11/4=daiin f42r.12/7=dain f42r.13/6=daiin f42r.13/7=dain
+IT	f42r	F	A	1	H	ending_not_d	16	1	2	13	0	f42r.1/2=ofaiin f42r.2/2=kaiin f42r.2/5=otshaiin f42r.3/4=chain f42r.4/5=cthaiin
+IT	f42r	F	A	1	H	qok	0	0	0	0	0	
+IT	f42v	F	A	1	H	d	6	1	2	3	0	f42v.1/9=dain f42v.2/7=dan f42v.2/8=dain f42v.2/10=daiin f42v.13/6=daiin
+IT	f42v	F	A	1	H	ending_not_d	11	1	0	10	0	f42v.1/5=taiin f42v.5/3=chetan f42v.5/7=chetaiin f42v.6/4=saiin f42v.8/2=saiin
+IT	f42v	F	A	1	H	qok	0	0	0	0	0	
+IT	f43r	F	B	2	H	d	4	0	1	3	0	f43r.2/11=daiin f43r.8/8=dain f43r.10/8=daiin f43r.13/6=daiin
+IT	f43r	F	B	2	H	ending_not_d	7	0	1	6	0	f43r.1/9=aiin f43r.3/9=kaiin f43r.3/13=aiin f43r.5/10=otain f43r.8/11=otaiin
+IT	f43r	F	B	2	H	qok	0	0	0	0	0	
+IT	f43v	F	B	2	H	d	1	0	0	1	0	f43v.8/6=daiin
+IT	f43v	F	B	2	H	ending_not_d	10	0	1	9	0	f43v.1/9=raraiin f43v.3/9=ykaiin f43v.4/4=aiin f43v.6/9=dalorain f43v.7/9=ytaiin
+IT	f43v	F	B	2	H	qok	0	0	0	0	0	
+IT	f44r	F	A	1	H	d	2	0	0	2	0	f44r.3/5=daiin f44r.5/8=daiin
+IT	f44r	F	A	1	H	ending_not_d	1	0	0	1	0	f44r.1/6=otoloaiin
+IT	f44r	F	A	1	H	qok	0	0	0	0	0	
+IT	f44v	F	A	1	H	d	2	0	0	2	0	f44v.2/6=daiin f44v.3/5=daiin
+IT	f44v	F	A	1	H	ending_not_d	13	0	4	9	0	f44v.2/3=qokchain f44v.4/2=shaiin f44v.5/1=oain f44v.5/4=cphaiin f44v.5/9=cthain
+IT	f44v	F	A	1	H	qok	0	0	0	0	0	
+IT	f45r	F	A	1	H	d	5	0	2	3	0	f45r.3/4=daiin f45r.6/3=daiin f45r.8/5=dain f45r.8/8=daiin f45r.9/4=dain
+IT	f45r	F	A	1	H	ending_not_d	9	0	1	8	0	f45r.2/5=qokaiin f45r.2/8=ykaiin f45r.3/5=qoaiin f45r.3/7=chaiin f45r.4/2=kaiin
+IT	f45r	F	A	1	H	qok	1	0	0	1	0	f45r.2/5=qokaiin
+IT	f45v	F	A	1	H	d	2	0	1	1	0	f45v.2/3=daiin f45v.4/3=dain
+IT	f45v	F	A	1	H	ending_not_d	2	0	0	2	0	f45v.1/9=opchaiin f45v.6/2=aiin
+IT	f45v	F	A	1	H	qok	0	0	0	0	0	
+IT	f46r	F	B	2	H	d	6	0	0	6	0	f46r.1/10=daiin f46r.2/6=daiin f46r.3/1=daiin f46r.3/5=daiin f46r.3/13=daiin
+IT	f46r	F	B	2	H	ending_not_d	8	0	1	7	0	f46r.1/7=osaiin f46r.2/10=aiin f46r.3/10=aiin f46r.6/9=aiin f46r.7/3=qokaiin
+IT	f46r	F	B	2	H	qok	1	0	0	1	0	f46r.7/3=qokaiin
+IT	f46v	F	B	2	H	d	5	0	0	5	0	f46v.1/12=daiin f46v.2/5=daiin f46v.2/14=daiin f46v.4/10=daiin f46v.5/7=daiin
+IT	f46v	F	B	2	H	ending_not_d	2	0	0	2	0	f46v.2/2=aiin f46v.6/4=olaiin
+IT	f46v	F	B	2	H	qok	0	0	0	0	0	
+IT	f47r	F	A	1	H	d	8	0	3	5	0	f47r.1/5=daiin f47r.3/7=dain f47r.4/5=daiin f47r.5/1=dain f47r.9/6=daiin
+IT	f47r	F	A	1	H	ending_not_d	8	0	1	7	0	f47r.1/3=sheaiin f47r.2/6=aiin f47r.3/4=chaiin f47r.3/8=okaiin f47r.4/3=chokain
+IT	f47r	F	A	1	H	qok	0	0	0	0	0	
+IT	f47v	F	A	1	H	d	6	0	1	5	0	f47v.3/7=daiin f47v.8/1=daiin f47v.9/5=dain f47v.11/8=daiin f47v.12/8=daiin
+IT	f47v	F	A	1	H	ending_not_d	2	0	0	2	0	f47v.6/3=saiin f47v.13/4=chaiin
+IT	f47v	F	A	1	H	qok	0	0	0	0	0	
+IT	f48r	F	B	5	H	d	2	0	1	1	0	f48r.2/1=daiin f48r.4/2=dain
+IT	f48r	F	B	5	H	ending_not_d	6	0	1	5	0	f48r.1/9=olaiin f48r.2/6=chtaiin f48r.2/9=okain f48r.4/3=otaiin f48r.5/6=qoekaiin
+IT	f48r	F	B	5	H	qok	0	0	0	0	0	
+IT	f48v	F	B	5	H	d	1	0	1	0	0	f48v.5/8=dain
+IT	f48v	F	B	5	H	ending_not_d	7	0	4	3	0	f48v.1/5=aiin f48v.2/8=okain f48v.3/10=aiin f48v.5/3=taiin f48v.5/9=tolkain
+IT	f48v	F	B	5	H	qok	1	0	1	0	0	f48v.6/2=qokain
+IT	f49r	G	A	1	H	d	7	0	0	7	0	f49r.2/8=daiin f49r.3/4=daiin f49r.6/5=daiin f49r.12/4=daiin f49r.13/5=daiin
+IT	f49r	G	A	1	H	ending_not_d	3	2	0	1	0	f49r.3/7=raiin f49r.5/5=qotan f49r.19/6=chokan
+IT	f49r	G	A	1	H	qok	0	0	0	0	0	
+IT	f49v	G	A	1	H	d	11	1	2	8	0	f49v.14/3=dan f49v.16/3=daiin f49v.22/3=daiin f49v.24/3=daiin f49v.24/4=dain
+IT	f49v	G	A	1	H	ending_not_d	9	1	1	7	0	f49v.34/2=oaiin f49v.38/7=aiin f49v.40/1=oaiin f49v.40/5=chaiin f49v.42/1=qokeaiin
+IT	f49v	G	A	1	H	qok	0	0	0	0	0	
+IT	f50r	G	B	2	H	d	2	0	0	1	1	f50r.2/9=daiiin f50r.6/8=daiin
+IT	f50r	G	B	2	H	ending_not_d	14	0	6	8	0	f50r.1/7=olaiin f50r.3/9=chkaiin f50r.4/5=qokaiin f50r.5/11=okain f50r.6/1=ykain
+IT	f50r	G	B	2	H	qok	2	0	1	1	0	f50r.4/5=qokaiin f50r.9/5=qokain
+IT	f50v	G	B	2	H	d	2	0	0	2	0	f50v.6/1=daiin f50v.7/6=daiin
+IT	f50v	G	B	2	H	ending_not_d	14	0	5	9	0	f50v.2/3=okaiin f50v.2/10=okain f50v.3/8=okain f50v.4/2=qoain f50v.4/3=olaiin
+IT	f50v	G	B	2	H	qok	0	0	0	0	0	
+IT	f51r	G	A	1	H	d	3	0	0	3	0	f51r.4/1=daiin f51r.6/4=daiin f51r.9/2=daiin
+IT	f51r	G	A	1	H	ending_not_d	3	0	0	3	0	f51r.5/5=taiin f51r.6/2=chokaiin f51r.13/1=oaiin
+IT	f51r	G	A	1	H	qok	0	0	0	0	0	
+IT	f51v	G	A	1	H	d	6	0	0	6	0	f51v.2/7=daiin f51v.4/7=daiin f51v.6/8=daiin f51v.9/1=daiin f51v.12/2=daiin
+IT	f51v	G	A	1	H	ending_not_d	6	0	1	5	0	f51v.2/4=dykaiin f51v.3/7=saiin f51v.4/1=otaiin f51v.5/7=otaiin f51v.6/5=qotaiin
+IT	f51v	G	A	1	H	qok	0	0	0	0	0	
+IT	f52r	G	A	1	H	d	2	0	0	2	0	f52r.6/1=daiin f52r.8/8=daiin
+IT	f52r	G	A	1	H	ending_not_d	0	0	0	0	0	
+IT	f52r	G	A	1	H	qok	0	0	0	0	0	
+IT	f52v	G	A	1	H	d	3	0	0	3	0	f52v.9/1=daiin f52v.9/5=daiin f52v.11/1=daiin
+IT	f52v	G	A	1	H	ending_not_d	4	0	0	4	0	f52v.1/3=cphaiin f52v.7/4=aiin f52v.10/5=aiin f52v.13/2=okaiin
+IT	f52v	G	A	1	H	qok	0	0	0	0	0	
+IT	f53r	G	A	1	H	d	1	0	1	0	0	f53r.2/2=dain
+IT	f53r	G	A	1	H	ending_not_d	2	1	1	0	0	f53r.3/2=chokan f53r.6/5=chain
+IT	f53r	G	A	1	H	qok	0	0	0	0	0	
+IT	f53v	G	A	1	H	d	6	0	0	6	0	f53v.1/6=daiin f53v.2/2=daiin f53v.4/2=daiin f53v.4/5=daiin f53v.4/6=daiin
+IT	f53v	G	A	1	H	ending_not_d	0	0	0	0	0	
+IT	f53v	G	A	1	H	qok	0	0	0	0	0	
+IT	f54r	G	A	1	H	d	2	0	0	2	0	f54r.9/13=daiin f54r.11/1=daiin
+IT	f54r	G	A	1	H	ending_not_d	3	0	0	3	0	f54r.8/7=aiin f54r.9/2=aiin f54r.12/4=aiin
+IT	f54r	G	A	1	H	qok	0	0	0	0	0	
+IT	f54v	G	A	1	H	d	2	0	0	2	0	f54v.7/1=daiin f54v.16/1=daiin
+IT	f54v	G	A	1	H	ending_not_d	9	0	1	8	0	f54v.1/7=cpheeaiin f54v.2/1=dcheaiin f54v.2/2=cphain f54v.4/5=okaiin f54v.5/2=ytaiin
+IT	f54v	G	A	1	H	qok	1	0	0	1	0	f54v.8/3=qokaiin
+IT	f55r	G	B	2	H	d	5	0	1	4	0	f55r.4/1=daiin f55r.6/2=daiin f55r.9/1=dain f55r.12/5=daiin f55r.13/3=daiin
+IT	f55r	G	B	2	H	ending_not_d	14	0	3	11	0	f55r.1/6=chcpaiin f55r.2/3=aiin f55r.3/8=okaiin f55r.3/10=saiin f55r.4/6=kaiin
+IT	f55r	G	B	2	H	qok	1	0	0	1	0	f55r.12/8=qokaiin
+IT	f55v	G	B	2	H	d	7	0	0	7	0	f55v.1/5=daiin f55v.5/6=daiin f55v.6/2=daiin f55v.6/5=daiin f55v.7/2=daiin
+IT	f55v	G	B	2	H	ending_not_d	22	2	3	17	0	f55v.2/4=qoaiin f55v.2/6=ykeesan f55v.3/3=aiin f55v.3/8=aiin f55v.4/7=qokaiin
+IT	f55v	G	B	2	H	qok	3	0	0	3	0	f55v.4/7=qokaiin f55v.5/1=qokaiin f55v.8/3=qokaiin
+IT	f56r	G	A	1	H	d	5	0	0	5	0	f56r.5/4=daiin f56r.6/5=daiin f56r.11/3=daiin f56r.17/4=daiin f56r.19/3=daiin
+IT	f56r	G	A	1	H	ending_not_d	2	0	0	2	0	f56r.2/9=kaiin f56r.10/6=okaiin
+IT	f56r	G	A	1	H	qok	0	0	0	0	0	
+IT	f56v	G	A	1	H	d	7	0	1	6	0	f56v.2/4=daiin f56v.3/5=daiin f56v.4/3=daiin f56v.4/6=dain f56v.13/6=daiin
+IT	f56v	G	A	1	H	ending_not_d	6	0	2	4	0	f56v.5/4=saiin f56v.9/4=kaiin f56v.11/5=tchain f56v.12/5=tain f56v.13/2=aiin
+IT	f56v	G	A	1	H	qok	0	0	0	0	0	
+IT	f57r	H	B	5	H	d	2	0	0	2	0	f57r.5/2=daiin f57r.9/8=daiin
+IT	f57r	H	B	5	H	ending_not_d	0	0	0	0	0	
+IT	f57r	H	B	5	H	qok	0	0	0	0	0	
+IT	f58r	H	A	3	S	d	3	0	0	3	0	f58r.9/8=daiin f58r.17/3=daiin f58r.21/6=daiin
+IT	f58r	H	A	3	S	ending_not_d	22	0	1	21	0	f58r.4/3=aiin f58r.6/2=otaiin f58r.7/1=saiin f58r.9/1=sholaiin f58r.9/5=aiin
+IT	f58r	H	A	3	S	qok	2	0	0	2	0	f58r.10/10=qokaiin f58r.32/2=qokaiin
+IT	f58v	H	A	3	S	d	6	0	0	6	0	f58v.6/5=daiin f58v.7/2=daiin f58v.17/1=daiin f58v.24/2=daiin f58v.30/1=daiin
+IT	f58v	H	A	3	S	ending_not_d	35	0	11	24	0	f58v.1/3=opaiin f58v.1/4=opaiin f58v.2/3=sheaiin f58v.2/7=saiin f58v.3/2=qotain
+IT	f58v	H	A	3	S	qok	5	0	2	3	0	f58v.4/7=qokaiin f58v.9/5=qokaiin f58v.10/7=qokaiin f58v.31/8=qokain f58v.39/2=qokain
+IT	f65v	H	-	3	H	d	1	0	0	1	0	f65v.2/1=daiin
+IT	f65v	H	-	3	H	ending_not_d	1	0	1	0	0	f65v.1/4=dchepain
+IT	f65v	H	-	3	H	qok	0	0	0	0	0	
+IT	f66r	H	B	5	T	d	7	0	0	7	0	f66r.61/5=daiin f66r.62/8=daiin f66r.68/3=daiin f66r.68/4=daiin f66r.74/8=daiin
+IT	f66r	H	B	5	T	ending_not_d	5	0	0	5	0	f66r.55/8=rotaiin f66r.56/2=okaiin f66r.57/6=qopaiin f66r.78/2=aiin f66r.80/4=raiin
+IT	f66r	H	B	5	T	qok	0	0	0	0	0	
+IT	f66v	H	B	5	H	d	3	0	0	3	0	f66v.4/2=daiin f66v.10/7=daiin f66v.13/3=daiin
+IT	f66v	H	B	5	H	ending_not_d	4	0	0	4	0	f66v.10/4=okaiin f66v.11/2=aiin f66v.11/5=aiin f66v.11/7=otaiin
+IT	f66v	H	B	5	H	qok	0	0	0	0	0	
+IT	f67r1	I	-	4	A	d	0	0	0	0	0	
+IT	f67r1	I	-	4	A	ending_not_d	5	0	0	5	0	f67r1.1/4=osaiin f67r1.1/7=epaiin f67r1.1/8=oaiin f67r1.3/6=aiin f67r1.3/10=dalaiin
+IT	f67r1	I	-	4	A	qok	0	0	0	0	0	
+IT	f67r2	I	-	4	A	d	0	0	0	0	0	
+IT	f67r2	I	-	4	A	ending_not_d	4	0	0	4	0	f67r2.72/8=ykoaiin f67r2.73/7=oaiin f67r2.74/7=aiin f67r2.74/9=qokoaiin
+IT	f67r2	I	-	4	A	qok	0	0	0	0	0	
+IT	f68r1	I	-	4	A	d	0	0	0	0	0	
+IT	f68r1	I	-	4	A	ending_not_d	1	0	0	1	0	f68r1.4/2=okaiin
+IT	f68r1	I	-	4	A	qok	0	0	0	0	0	
+IT	f68r2	I	-	4	A	d	0	0	0	0	0	
+IT	f68r2	I	-	4	A	ending_not_d	1	0	1	0	0	f68r2.5/3=sain
+IT	f68r2	I	-	4	A	qok	0	0	0	0	0	
+IT	f68v3	I	-	4	C	d	2	0	0	2	0	f68v3.2/8=daiin f68v3.3/6=daiin
+IT	f68v3	I	-	4	C	ending_not_d	1	0	0	1	0	f68v3.3/7=dasaiin
+IT	f68v3	I	-	4	C	qok	0	0	0	0	0	
+IT	f68v2	I	-	4	A	d	0	0	0	0	0	
+IT	f68v2	I	-	4	A	ending_not_d	1	0	0	1	0	f68v2.2/1=dchaiin
+IT	f68v2	I	-	4	A	qok	0	0	0	0	0	
+IT	f69r	J	-	4	C	d	1	0	0	1	0	f69r.2/1=daiin
+IT	f69r	J	-	4	C	ending_not_d	5	0	0	5	0	f69r.1/3=opaiin f69r.2/3=okaiin f69r.3/1=sheosaiin f69r.4/2=raiin f69r.4/4=otaiin
+IT	f69r	J	-	4	C	qok	0	0	0	0	0	
+IT	f75r	M	B	2	B	d	7	0	7	0	0	f75r.2/1=dain f75r.26/1=dain f75r.26/4=dain f75r.29/1=dain f75r.29/8=dain
+IT	f75r	M	B	2	B	ending_not_d	41	2	34	5	0	f75r.3/1=qokain f75r.3/5=kain f75r.3/7=ltain f75r.5/6=ain f75r.6/6=qokain
+IT	f75r	M	B	2	B	qok	23	1	22	0	0	f75r.3/1=qokain f75r.6/6=qokain f75r.8/5=qokain f75r.9/5=qokan f75r.10/5=qokain
+IT	f75v	M	B	2	B	d	4	0	2	2	0	f75v.1/6=dain f75v.3/7=daiin f75v.13/4=dain f75v.48/12=daiin
+IT	f75v	M	B	2	B	ending_not_d	24	0	21	3	0	f75v.3/3=qokain f75v.5/3=kain f75v.5/5=qokain f75v.13/1=ocheain f75v.15/9=qokain
+IT	f75v	M	B	2	B	qok	13	0	13	0	0	f75v.3/3=qokain f75v.5/5=qokain f75v.15/9=qokain f75v.16/4=qokain f75v.17/3=qokain
+IT	f76r	M	B	2	T	d	10	0	9	1	0	f76r.2/5=dain f76r.11/9=dain f76r.12/9=dain f76r.24/6=dain f76r.32/4=dain
+IT	f76r	M	B	2	T	ending_not_d	69	1	44	23	1	f76r.1/10=sain f76r.2/6=okain f76r.2/10=ain f76r.8/1=qoaiin f76r.8/12=chekain
+IT	f76r	M	B	2	T	qok	9	0	3	6	0	f76r.23/5=qokain f76r.26/8=qokaiin f76r.28/7=qokaiin f76r.29/6=qokain f76r.30/9=qokain
+IT	f76v	M	B	2	B	d	8	0	0	8	0	f76v.4/4=daiin f76v.10/9=daiin f76v.11/3=daiin f76v.18/8=daiin f76v.26/4=daiin
+IT	f76v	M	B	2	B	ending_not_d	41	3	8	26	4	f76v.5/2=otain f76v.5/3=okain f76v.6/7=aiin f76v.7/3=okaiin f76v.13/1=saiin
+IT	f76v	M	B	2	B	qok	5	0	1	4	0	f76v.26/2=qokaiin f76v.32/5=qokaiin f76v.38/6=qokain f76v.39/3=qokaiin f76v.40/7=qokaiin
+IT	f77r	M	B	2	B	d	7	0	0	6	1	f77r.18/1=daiin f77r.24/1=daiin f77r.33/1=daiin f77r.40/1=daiiin f77r.41/1=daiin
+IT	f77r	M	B	2	B	ending_not_d	50	0	16	34	0	f77r.10/5=qotaiin f77r.10/9=qokain f77r.11/2=qokaiin f77r.14/2=sain f77r.14/5=qokaiin
+IT	f77r	M	B	2	B	qok	20	0	7	13	0	f77r.10/9=qokain f77r.11/2=qokaiin f77r.14/5=qokaiin f77r.15/5=qokaiin f77r.16/4=qokaiin
+IT	f77v	M	B	2	B	d	7	0	0	7	0	f77v.16/2=daiin f77v.17/6=daiin f77v.20/1=daiin f77v.24/1=daiin f77v.24/4=daiin
+IT	f77v	M	B	2	B	ending_not_d	33	0	11	20	2	f77v.8/7=taiiin f77v.10/2=olain f77v.15/2=kaiin f77v.16/3=okaiin f77v.16/6=qokain
+IT	f77v	M	B	2	B	qok	14	0	6	8	0	f77v.16/6=qokain f77v.18/1=qokaiin f77v.19/3=qokaiin f77v.25/4=qokaiin f77v.27/2=qokain
+IT	f78r	M	B	2	B	d	9	0	3	6	0	f78r.22/3=daiin f78r.27/1=daiin f78r.29/6=dain f78r.29/10=dain f78r.30/3=daiin
+IT	f78r	M	B	2	B	ending_not_d	35	1	21	13	0	f78r.5/6=qokain f78r.9/5=qokain f78r.13/4=qokain f78r.14/8=qokan f78r.15/8=olkain
+IT	f78r	M	B	2	B	qok	14	1	10	3	0	f78r.5/6=qokain f78r.9/5=qokain f78r.13/4=qokain f78r.14/8=qokan f78r.18/3=qokain
+IT	f78v	M	B	2	B	d	3	0	1	2	0	f78v.8/9=dain f78v.11/10=daiin f78v.16/8=daiin
+IT	f78v	M	B	2	B	ending_not_d	21	0	13	7	1	f78v.4/9=kain f78v.5/3=olkain f78v.6/7=qokain f78v.8/3=qokain f78v.11/8=qokain
+IT	f78v	M	B	2	B	qok	7	0	5	2	0	f78v.6/7=qokain f78v.8/3=qokain f78v.11/8=qokain f78v.12/3=qokaiin f78v.14/7=qokain
+IT	f79r	M	B	2	B	d	5	0	2	3	0	f79r.14/8=dain f79r.32/8=daiin f79r.33/1=daiin f79r.37/9=dain f79r.43/6=daiin
+IT	f79r	M	B	2	B	ending_not_d	42	1	25	16	0	f79r.1/1=torain f79r.6/6=sain f79r.7/7=qokain f79r.9/1=saiin f79r.10/2=qokain
+IT	f79r	M	B	2	B	qok	12	0	9	3	0	f79r.7/7=qokain f79r.10/2=qokain f79r.14/2=qokain f79r.16/7=qokain f79r.17/1=qokaiin
+IT	f79v	M	B	2	B	d	5	0	5	0	0	f79v.13/1=dain f79v.21/7=dain f79v.29/1=dain f79v.29/9=dain f79v.35/7=dain
+IT	f79v	M	B	2	B	ending_not_d	51	1	36	14	0	f79v.2/5=qokain f79v.3/4=qokain f79v.4/3=qotain f79v.5/4=saiin f79v.6/3=ain
+IT	f79v	M	B	2	B	qok	15	1	12	2	0	f79v.2/5=qokain f79v.3/4=qokain f79v.6/5=qokain f79v.7/6=qokain f79v.10/4=qokaiin
+IT	f80r	M	B	2	B	d	3	0	1	2	0	f80r.24/6=dain f80r.30/8=daiin f80r.51/6=daiin
+IT	f80r	M	B	2	B	ending_not_d	79	1	58	18	2	f80r.11/3=qopolkain f80r.12/3=qokain f80r.12/4=qotain f80r.12/6=qokain f80r.12/8=qotain
+IT	f80r	M	B	2	B	qok	31	1	26	4	0	f80r.12/3=qokain f80r.12/6=qokain f80r.13/7=qokain f80r.13/9=qokain f80r.14/5=qokain
+IT	f80v	M	B	2	B	d	4	0	1	3	0	f80v.2/7=daiin f80v.15/9=dain f80v.20/5=daiin f80v.24/10=daiin
+IT	f80v	M	B	2	B	ending_not_d	61	0	41	20	0	f80v.2/3=olkain f80v.3/3=qokaiin f80v.3/5=otaiin f80v.4/3=qokain f80v.5/5=qokaiin
+IT	f80v	M	B	2	B	qok	23	0	14	9	0	f80v.3/3=qokaiin f80v.4/3=qokain f80v.5/5=qokaiin f80v.6/6=qokaiin f80v.8/2=qokaiin
+IT	f81r	M	B	2	B	d	2	0	1	1	0	f81r.10/2=dain f81r.22/5=daiin
+IT	f81r	M	B	2	B	ending_not_d	15	0	10	4	1	f81r.4/2=qokain f81r.5/7=aiin f81r.5/9=orain f81r.7/2=okain f81r.7/5=okain
+IT	f81r	M	B	2	B	qok	1	0	1	0	0	f81r.4/2=qokain
+IT	f81v	M	B	2	B	d	11	0	2	9	0	f81v.1/10=dain f81v.3/2=daiin f81v.4/7=dain f81v.4/9=daiin f81v.5/2=daiin
+IT	f81v	M	B	2	B	ending_not_d	20	0	11	9	0	f81v.2/2=okaiin f81v.2/7=kain f81v.2/8=olkain f81v.3/1=saiin f81v.3/5=dykain
+IT	f81v	M	B	2	B	qok	3	0	2	1	0	f81v.4/1=qokaiin f81v.6/1=qokain f81v.17/6=qokain
+IT	f82r	M	B	2	B	d	7	0	0	7	0	f82r.1/3=daiin f82r.1/7=daiin f82r.15/8=daiin f82r.21/1=daiin f82r.21/5=daiin
+IT	f82r	M	B	2	B	ending_not_d	27	0	7	20	0	f82r.2/3=qokain f82r.3/4=solkaiin f82r.3/6=qokaiin f82r.4/1=qokaiin f82r.6/8=qotaiin
+IT	f82r	M	B	2	B	qok	13	0	3	10	0	f82r.2/3=qokain f82r.3/6=qokaiin f82r.4/1=qokaiin f82r.9/3=qokaiin f82r.9/7=qokaiin
+IT	f82v	M	B	2	B	d	2	0	1	1	0	f82v.21/1=dain f82v.29/1=daiin
+IT	f82v	M	B	2	B	ending_not_d	41	0	27	14	0	f82v.8/1=qokain f82v.13/5=qokain f82v.13/6=cholkaiin f82v.14/6=sain f82v.15/4=qokain
+IT	f82v	M	B	2	B	qok	18	0	13	5	0	f82v.8/1=qokain f82v.13/5=qokain f82v.15/4=qokain f82v.16/7=qokain f82v.22/1=qokain
+IT	f83r	M	B	2	B	d	3	0	1	2	0	f83r.3/5=daiin f83r.4/5=daiin f83r.10/7=dain
+IT	f83r	M	B	2	B	ending_not_d	17	0	3	14	0	f83r.2/3=qokaiin f83r.3/8=qokaiin f83r.4/8=qekaiin f83r.5/2=qotaiin f83r.6/5=qokaiin
+IT	f83r	M	B	2	B	qok	6	0	1	5	0	f83r.2/3=qokaiin f83r.3/8=qokaiin f83r.6/5=qokaiin f83r.11/3=qokaiin f83r.14/7=qokaiin
+IT	f83v	M	B	2	B	d	4	0	1	3	0	f83v.4/1=dain f83v.12/1=daiin f83v.13/9=daiin f83v.16/1=daiin
+IT	f83v	M	B	2	B	ending_not_d	27	0	9	17	1	f83v.3/1=qotain f83v.3/7=qokaiin f83v.5/3=qotain f83v.5/7=otaiin f83v.5/10=okaiin
+IT	f83v	M	B	2	B	qok	12	0	4	8	0	f83v.3/7=qokaiin f83v.8/2=qokaiin f83v.12/10=qokain f83v.16/7=qokaiin f83v.17/3=qokaiin
+IT	f84r	M	B	2	B	d	8	0	2	6	0	f84r.20/6=daiin f84r.23/12=daiin f84r.31/6=daiin f84r.31/12=daiin f84r.34/11=daiin
+IT	f84r	M	B	2	B	ending_not_d	16	0	7	7	2	f84r.15/8=okain f84r.19/3=yqokain f84r.19/6=qokain f84r.20/8=qokaiin f84r.21/1=qokaiin
+IT	f84r	M	B	2	B	qok	4	0	1	3	0	f84r.19/6=qokain f84r.20/8=qokaiin f84r.21/1=qokaiin f84r.24/12=qokaiin
+IT	f84v	M	B	2	B	d	13	0	3	10	0	f84v.4/6=daiin f84v.11/5=daiin f84v.11/7=dain f84v.11/9=daiin f84v.15/3=daiin
+IT	f84v	M	B	2	B	ending_not_d	18	0	8	10	0	f84v.4/4=chetain f84v.9/4=saiin f84v.14/13=sain f84v.18/9=qokain f84v.21/8=saiin
+IT	f84v	M	B	2	B	qok	4	0	2	2	0	f84v.18/9=qokain f84v.25/1=qokaiin f84v.34/1=qokain f84v.37/2=qokaiin
+IT	f85r1	N	B	2	T	d	6	0	1	5	0	f85r1.4/3=daiin f85r1.8/1=daiin f85r1.8/8=daiin f85r1.12/9=daiin f85r1.21/1=daiin
+IT	f85r1	N	B	2	T	ending_not_d	28	0	3	24	1	f85r1.2/6=oraiin f85r1.3/10=saiin f85r1.5/5=oraiin f85r1.6/1=rorain f85r1.7/2=oraiin
+IT	f85r1	N	B	2	T	qok	1	0	0	1	0	f85r1.25/4=qokaiin
+IT	f86v4	N	B	2	C	d	2	0	1	1	0	f86v4.8/1=dain f86v4.8/11=daiin
+IT	f86v4	N	B	2	C	ending_not_d	4	0	0	4	0	f86v4.6/7=aiin f86v4.7/4=aiin f86v4.7/10=qoaiin f86v4.8/7=aiin
+IT	f86v4	N	B	2	C	qok	0	0	0	0	0	
+IT	f86v6	N	B	2	T	d	5	0	0	5	0	f86v6.5/5=daiin f86v6.6/1=daiin f86v6.21/3=daiin f86v6.36/2=daiin f86v6.40/1=daiin
+IT	f86v6	N	B	2	T	ending_not_d	84	1	16	60	7	f86v6.1/6=aiin f86v6.3/12=otaiin f86v6.4/5=aiin f86v6.6/7=qotain f86v6.7/1=qokaiin
+IT	f86v6	N	B	2	T	qok	17	0	5	12	0	f86v6.7/1=qokaiin f86v6.11/1=qokaiin f86v6.15/6=qokain f86v6.16/3=qokaiin f86v6.16/9=qokain
+IT	f86v5	N	B	2	T	d	5	0	0	5	0	f86v5.5/1=daiin f86v5.13/1=daiin f86v5.16/3=daiin f86v5.18/11=daiin f86v5.33/9=daiin
+IT	f86v5	N	B	2	T	ending_not_d	71	1	13	53	4	f86v5.1/9=oraiin f86v5.1/11=aiin f86v5.3/5=sheokaiin f86v5.3/8=otaiin f86v5.3/9=otain
+IT	f86v5	N	B	2	T	qok	1	0	0	1	0	f86v5.15/8=qokaiin
+IT	f86v3	N	B	2	C	d	0	0	0	0	0	
+IT	f86v3	N	B	2	C	ending_not_d	3	0	1	2	0	f86v3.15/4=saiin f86v3.19/2=otain f86v3.19/10=aiin
+IT	f86v3	N	B	2	C	qok	0	0	0	0	0	
+IT	f87r	O	A	1	H	d	4	0	0	4	0	f87r.5/1=daiin f87r.13/6=daiin f87r.14/1=daiin f87r.15/7=daiin
+IT	f87r	O	A	1	H	ending_not_d	7	0	0	7	0	f87r.1/3=ypchocpheosaiin f87r.1/5=saiin f87r.4/1=soraiin f87r.6/8=soraiin f87r.8/3=ysaiin
+IT	f87r	O	A	1	H	qok	0	0	0	0	0	
+IT	f87v	O	A	1	H	d	2	0	1	1	0	f87v.1/2=daiin f87v.12/8=dain
+IT	f87v	O	A	1	H	ending_not_d	4	1	0	3	0	f87v.13/4=ykaiin f87v.14/1=san f87v.14/6=aiin f87v.16/1=saiin
+IT	f87v	O	A	1	H	qok	0	0	0	0	0	
+IT	f88r	O	A	1	P	d	2	0	0	2	0	f88r.8/7=daiin f88r.19/3=daiin
+IT	f88r	O	A	1	P	ending_not_d	7	0	1	6	0	f88r.8/9=raiin f88r.9/1=oain f88r.10/3=saiin f88r.20/5=saiin f88r.20/8=aiin
+IT	f88r	O	A	1	P	qok	0	0	0	0	0	
+IT	f88v	O	A	1	P	d	9	0	3	6	0	f88v.7/8=daiin f88v.15/5=daiin f88v.20/2=daiin f88v.22/2=dain f88v.22/4=dain
+IT	f88v	O	A	1	P	ending_not_d	10	0	2	8	0	f88v.6/6=aiin f88v.8/1=qoaiin f88v.9/4=aiin f88v.15/7=yfolaiin f88v.15/8=oraiin
+IT	f88v	O	A	1	P	qok	0	0	0	0	0	
+IT	f89r1	O	A	1	P	d	9	0	1	8	0	f89r1.8/7=daiin f89r1.9/3=daiin f89r1.9/5=daiin f89r1.10/10=daiin f89r1.16/5=daiin
+IT	f89r1	O	A	1	P	ending_not_d	6	0	1	5	0	f89r1.9/7=qokain f89r1.15/5=saiin f89r1.16/11=aiin f89r1.17/1=qeaiin f89r1.21/1=taiin
+IT	f89r1	O	A	1	P	qok	1	0	1	0	0	f89r1.9/7=qokain
+IT	f89r2	O	A	1	P	d	20	0	0	19	1	f89r2.7/4=daiin f89r2.7/8=daiin f89r2.8/2=daiin f89r2.8/3=daiin f89r2.8/4=daiin
+IT	f89r2	O	A	1	P	ending_not_d	11	0	3	8	0	f89r2.7/2=aiin f89r2.8/11=ain f89r2.15/4=saiin f89r2.15/10=saiin f89r2.24/13=saiin
+IT	f89r2	O	A	1	P	qok	0	0	0	0	0	
+IT	f89v2	O	A	1	P	d	9	0	2	7	0	f89v2.8/1=daiin f89v2.8/12=dain f89v2.9/4=daiin f89v2.10/10=daiin f89v2.18/4=daiin
+IT	f89v2	O	A	1	P	ending_not_d	11	0	2	9	0	f89v2.7/4=aiin f89v2.7/13=ofaiin f89v2.8/8=aiin f89v2.8/10=otaiin f89v2.9/14=qoaiin
+IT	f89v2	O	A	1	P	qok	0	0	0	0	0	
+IT	f89v1	O	A	1	P	d	11	1	1	9	0	f89v1.5/6=daiin f89v1.6/7=dain f89v1.7/2=daiin f89v1.8/7=daiin f89v1.9/10=dan
+IT	f89v1	O	A	1	P	ending_not_d	10	0	2	8	0	f89v1.9/4=chekaiin f89v1.9/6=aiin f89v1.11/1=osheokaiin f89v1.11/2=sain f89v1.11/6=ain
+IT	f89v1	O	A	1	P	qok	1	0	0	1	0	f89v1.16/1=qokaiin
+IT	f90r1	O	A	1	H	d	0	0	0	0	0	
+IT	f90r1	O	A	1	H	ending_not_d	0	0	0	0	0	
+IT	f90r1	O	A	1	H	qok	0	0	0	0	0	
+IT	f90r2	O	A	1	H	d	3	0	0	3	0	f90r2.5/9=daiin f90r2.6/1=daiin f90r2.6/4=daiin
+IT	f90r2	O	A	1	H	ending_not_d	5	0	1	4	0	f90r2.2/1=saiin f90r2.2/3=saiin f90r2.3/7=saiin f90r2.4/3=ain f90r2.5/4=okaiin
+IT	f90r2	O	A	1	H	qok	0	0	0	0	0	
+IT	f90v2	O	A	1	H	d	1	0	1	0	0	f90v2.8/5=dain
+IT	f90v2	O	A	1	H	ending_not_d	3	0	0	3	0	f90v2.1/4=raiin f90v2.3/1=saiin f90v2.4/3=saiin
+IT	f90v2	O	A	1	H	qok	0	0	0	0	0	
+IT	f90v1	O	A	1	H	d	2	0	0	2	0	f90v1.8/1=daiin f90v1.11/5=daiin
+IT	f90v1	O	A	1	H	ending_not_d	4	0	0	3	1	f90v1.2/7=aiin f90v1.6/4=kaiin f90v1.9/10=aiin f90v1.10/9=aiiin
+IT	f90v1	O	A	1	H	qok	0	0	0	0	0	
+IT	f93r	Q	A	1	H	d	4	0	1	3	0	f93r.21/3=daiin f93r.22/4=daiin f93r.28/4=daiin f93r.29/1=dain
+IT	f93r	Q	A	1	H	ending_not_d	2	0	1	1	0	f93r.23/1=oain f93r.25/1=ysaiin
+IT	f93r	Q	A	1	H	qok	0	0	0	0	0	
+IT	f93v	Q	A	1	H	d	2	0	0	2	0	f93v.2/7=daiin f93v.3/7=daiin
+IT	f93v	Q	A	1	H	ending_not_d	0	0	0	0	0	
+IT	f93v	Q	A	1	H	qok	0	0	0	0	0	
+IT	f94r	Q	B	3	H	d	2	0	0	2	0	f94r.1/7=daiin f94r.5/1=daiin
+IT	f94r	Q	B	3	H	ending_not_d	13	0	3	10	0	f94r.1/8=otalaiin f94r.2/3=okaiin f94r.2/11=olaiin f94r.4/7=aiin f94r.5/3=olkaiin
+IT	f94r	Q	B	3	H	qok	1	0	0	1	0	f94r.8/2=qokaiin
+IT	f94v	Q	B	3	H	d	2	0	0	2	0	f94v.8/3=daiin f94v.12/1=daiin
+IT	f94v	Q	B	3	H	ending_not_d	8	0	1	7	0	f94v.2/9=ain f94v.7/3=qokaiin f94v.9/5=otaiin f94v.9/10=aiin f94v.10/4=okchaiin
+IT	f94v	Q	B	3	H	qok	1	0	0	1	0	f94v.7/3=qokaiin
+IT	f95r1	Q	B	3	H	d	3	1	0	2	0	f95r1.2/12=dan f95r1.10/1=daiin f95r1.10/5=daiin
+IT	f95r1	Q	B	3	H	ending_not_d	19	0	4	15	0	f95r1.1/3=ofaiin f95r1.1/7=qokaiin f95r1.2/4=qokaiin f95r1.2/6=qokaiin f95r1.3/5=chekaiin
+IT	f95r1	Q	B	3	H	qok	4	0	0	4	0	f95r1.1/7=qokaiin f95r1.2/4=qokaiin f95r1.2/6=qokaiin f95r1.4/8=qokaiin
+IT	f95r2	Q	B	3	H	d	2	0	0	2	0	f95r2.2/1=daiin f95r2.4/1=daiin
+IT	f95r2	Q	B	3	H	ending_not_d	7	0	4	3	0	f95r2.1/7=daraiin f95r2.2/3=chkain f95r2.2/6=otain f95r2.3/7=otaiin f95r2.3/9=okain
+IT	f95r2	Q	B	3	H	qok	0	0	0	0	0	
+IT	f95v2	Q	B	3	H	d	3	0	2	1	0	f95v2.4/1=daiin f95v2.4/6=dain f95v2.6/1=dain
+IT	f95v2	Q	B	3	H	ending_not_d	19	1	9	9	0	f95v2.1/4=qofaiin f95v2.1/9=olsain f95v2.2/10=qotaiin f95v2.3/2=taiin f95v2.3/3=shekain
+IT	f95v2	Q	B	3	H	qok	1	1	0	0	0	f95v2.4/3=qokan
+IT	f95v1	Q	B	3	H	d	2	0	1	1	0	f95v1.3/10=dain f95v1.10/7=daiin
+IT	f95v1	Q	B	3	H	ending_not_d	18	0	11	7	0	f95v1.1/2=cthoepain f95v1.1/7=okain f95v1.2/4=qokain f95v1.3/2=qokaiin f95v1.3/4=okain
+IT	f95v1	Q	B	3	H	qok	3	0	2	1	0	f95v1.2/4=qokain f95v1.3/2=qokaiin f95v1.11/10=qokain
+IT	f96r	Q	A	1	H	d	2	0	0	2	0	f96r.5/1=daiin f96r.8/6=daiin
+IT	f96r	Q	A	1	H	ending_not_d	2	0	0	2	0	f96r.3/1=toaiin f96r.11/6=aiin
+IT	f96r	Q	A	1	H	qok	0	0	0	0	0	
+IT	f96v	Q	A	1	H	d	3	0	1	2	0	f96v.3/7=daiin f96v.8/3=daiin f96v.12/3=dain
+IT	f96v	Q	A	1	H	ending_not_d	1	0	0	1	0	f96v.9/4=aiin
+IT	f96v	Q	A	1	H	qok	0	0	0	0	0	
+IT	f99r	S	A	1	P	d	8	0	0	8	0	f99r.15/3=daiin f99r.18/7=daiin f99r.18/9=daiin f99r.31/5=daiin f99r.42/9=daiin
+IT	f99r	S	A	1	P	ending_not_d	5	0	1	4	0	f99r.15/8=olaiin f99r.17/7=oraiin f99r.43/10=aiin f99r.49/7=aiin f99r.51/1=yshain
+IT	f99r	S	A	1	P	qok	0	0	0	0	0	
+IT	f99v	S	A	1	P	d	4	0	1	3	0	f99v.10/10=dain f99v.11/8=daiin f99v.12/5=daiin f99v.37/5=daiin
+IT	f99v	S	A	1	P	ending_not_d	14	0	0	13	1	f99v.12/9=chosaiin f99v.13/1=okoraiin f99v.21/5=eosaiin f99v.21/6=otoraiin f99v.21/9=aiiin
+IT	f99v	S	A	1	P	qok	1	0	0	1	0	f99v.22/10=qokaiin
+IT	f100r	S	A	1	P	d	4	0	0	4	0	f100r.13/7=daiin f100r.13/8=daiin f100r.22/3=daiin f100r.25/4=daiin
+IT	f100r	S	A	1	P	ending_not_d	4	1	0	3	0	f100r.14/8=raiin f100r.15/7=dorean f100r.24/10=raiin f100r.26/1=yaiin
+IT	f100r	S	A	1	P	qok	0	0	0	0	0	
+IT	f100v	S	A	1	P	d	3	1	0	2	0	f100v.14/8=daiin f100v.19/8=dan f100v.22/1=daiin
+IT	f100v	S	A	1	P	ending_not_d	1	0	1	0	0	f100v.19/1=sain
+IT	f100v	S	A	1	P	qok	0	0	0	0	0	
+IT	f101r	S	A	1	P	d	12	0	0	12	0	f101r.2/23=daiin f101r.4/4=daiin f101r.4/10=daiin f101r.5/1=daiin f101r.7/4=daiin
+IT	f101r	S	A	1	P	ending_not_d	13	0	2	11	0	f101r.1/11=sain f101r.2/21=aiin f101r.5/6=aiin f101r.5/17=aiin f101r.5/19=oraiin
+IT	f101r	S	A	1	P	qok	0	0	0	0	0	
+IT	f101v	S	A	1	P	d	11	0	3	7	1	f101v.21/3=dain f101v.21/11=dain f101v.22/10=dain f101v.23/4=daiin f101v.23/8=daiin
+IT	f101v	S	A	1	P	ending_not_d	9	0	0	9	0	f101v.19/18=okoraiin f101v.20/2=aiin f101v.20/9=aiin f101v.21/7=oraiin f101v.22/7=aiin
+IT	f101v	S	A	1	P	qok	0	0	0	0	0	
+IT	f102r1	S	A	1	P	d	5	0	1	4	0	f102r1.5/10=dain f102r1.6/1=daiin f102r1.8/5=daiin f102r1.9/1=daiin f102r1.15/3=daiin
+IT	f102r1	S	A	1	P	ending_not_d	7	0	2	4	1	f102r1.3/1=polaiin f102r1.4/5=daraiiin f102r1.4/8=lolain f102r1.5/4=olaiin f102r1.5/5=orain
+IT	f102r1	S	A	1	P	qok	0	0	0	0	0	
+IT	f102r2	S	A	1	P	d	3	0	0	3	0	f102r2.4/1=daiin f102r2.6/1=daiin f102r2.18/9=daiin
+IT	f102r2	S	A	1	P	ending_not_d	5	0	0	5	0	f102r2.2/6=aiin f102r2.3/2=olaiin f102r2.3/5=olaiin f102r2.8/2=olaiin f102r2.10/7=doaiin
+IT	f102r2	S	A	1	P	qok	0	0	0	0	0	
+IT	f102v2	S	A	1	P	d	2	0	1	1	0	f102v2.32/11=daiin f102v2.35/10=dain
+IT	f102v2	S	A	1	P	ending_not_d	8	0	2	5	1	f102v2.19/9=ain f102v2.21/12=saiin f102v2.30/8=opaiin f102v2.33/8=aiiin f102v2.33/11=aiin
+IT	f102v2	S	A	1	P	qok	0	0	0	0	0	
+IT	f102v1	S	A	1	P	d	3	0	0	3	0	f102v1.11/8=daiin f102v1.13/3=daiin f102v1.13/6=daiin
+IT	f102v1	S	A	1	P	ending_not_d	5	0	0	5	0	f102v1.7/1=poaiin f102v1.8/6=osaiin f102v1.10/4=choraiin f102v1.13/8=oaiin f102v1.24/1=ysaiin
+IT	f102v1	S	A	1	P	qok	0	0	0	0	0	
+IT	f103r	T	B	3	S	d	6	0	4	2	0	f103r.1/10=dain f103r.2/1=dain f103r.6/2=dain f103r.10/1=daiin f103r.23/1=daiin
+IT	f103r	T	B	3	S	ending_not_d	65	2	39	24	0	f103r.2/13=ain f103r.3/9=okain f103r.5/11=otan f103r.6/11=san f103r.7/1=sain
+IT	f103r	T	B	3	S	qok	11	0	7	4	0	f103r.13/7=qokain f103r.18/8=qokain f103r.19/5=qokaiin f103r.19/7=qokain f103r.20/3=qokaiin
+IT	f103v	T	B	3	S	d	9	0	1	8	0	f103v.1/8=daiin f103v.2/1=daiin f103v.7/1=daiin f103v.13/1=dain f103v.19/1=daiin
+IT	f103v	T	B	3	S	ending_not_d	61	4	37	19	1	f103v.2/10=qotain f103v.3/12=qokain f103v.5/5=qokaiin f103v.5/9=qokain f103v.6/9=qokaiin
+IT	f103v	T	B	3	S	qok	14	1	8	5	0	f103v.3/12=qokain f103v.5/5=qokaiin f103v.5/9=qokain f103v.6/9=qokaiin f103v.7/10=qokaiin
+IT	f104r	T	B	3	S	d	7	0	2	5	0	f104r.6/5=dain f104r.14/1=daiin f104r.24/1=daiin f104r.27/8=daiin f104r.29/2=daiin
+IT	f104r	T	B	3	S	ending_not_d	59	1	12	44	2	f104r.1/11=sain f104r.2/2=aiin f104r.2/6=saiin f104r.2/9=osaiiin f104r.5/2=qotaiin
+IT	f104r	T	B	3	S	qok	12	0	3	9	0	f104r.8/4=qokaiin f104r.18/2=qokain f104r.20/4=qokaiin f104r.21/2=qokaiin f104r.27/2=qokaiin
+IT	f104v	T	B	3	S	d	5	0	0	4	1	f104v.11/9=daiin f104v.24/4=daiiin f104v.25/6=daiin f104v.28/6=daiin f104v.44/1=daiin
+IT	f104v	T	B	3	S	ending_not_d	56	0	18	37	1	f104v.1/11=cheekain f104v.2/4=otaiin f104v.3/3=qotaiin f104v.6/9=qokain f104v.7/6=cheoain
+IT	f104v	T	B	3	S	qok	9	0	3	5	1	f104v.6/9=qokain f104v.9/5=qokaiin f104v.10/3=qokaiin f104v.16/11=qokain f104v.18/2=qokaiiin
+IT	f105r	T	B	3	S	d	5	0	0	5	0	f105r.15/11=daiin f105r.17/9=daiin f105r.18/3=daiin f105r.24/12=daiin f105r.32/3=daiin
+IT	f105r	T	B	3	S	ending_not_d	35	0	1	30	4	f105r.1/1=paiin f105r.1/5=qopaiin f105r.1/10=kaiin f105r.2/4=raiin f105r.4/1=ykaiin
+IT	f105r	T	B	3	S	qok	3	0	0	3	0	f105r.8/5=qokaiin f105r.31/11=qokaiin f105r.33/7=qokaiin
+IT	f105v	T	B	3	S	d	14	0	1	13	0	f105v.5/3=daiin f105v.5/5=daiin f105v.9/4=daiin f105v.9/9=daiin f105v.15/10=daiin
+IT	f105v	T	B	3	S	ending_not_d	63	0	2	58	3	f105v.1/4=ykaiin f105v.2/8=otaiin f105v.3/11=qotaiin f105v.6/5=aiin f105v.6/12=ytaiin
+IT	f105v	T	B	3	S	qok	3	0	0	3	0	f105v.21/4=qokaiin f105v.32/8=qokaiin f105v.33/8=qokaiin
+IT	f106r	T	B	3	S	d	3	0	0	3	0	f106r.13/11=daiin f106r.16/8=daiin f106r.43/3=daiin
+IT	f106r	T	B	3	S	ending_not_d	73	0	19	53	1	f106r.5/2=aiin f106r.5/4=okaiin f106r.6/6=raiin f106r.8/3=olkaiin f106r.9/3=qokain
+IT	f106r	T	B	3	S	qok	15	0	7	8	0	f106r.9/3=qokain f106r.10/3=qokain f106r.19/4=qokaiin f106r.20/3=qokaiin f106r.20/10=qokaiin
+IT	f106v	T	B	3	S	d	3	0	0	3	0	f106v.1/5=daiin f106v.2/1=daiin f106v.6/1=daiin
+IT	f106v	T	B	3	S	ending_not_d	73	0	21	51	1	f106v.1/2=loain f106v.1/10=aiin f106v.2/4=ychtain f106v.2/12=ain f106v.3/7=ytain
+IT	f106v	T	B	3	S	qok	8	0	3	5	0	f106v.5/3=qokain f106v.6/9=qokain f106v.12/6=qokaiin f106v.22/3=qokaiin f106v.23/11=qokain
+IT	f107r	T	B	3	S	d	5	0	0	5	0	f107r.6/4=daiin f107r.22/4=daiin f107r.31/1=daiin f107r.35/1=daiin f107r.43/3=daiin
+IT	f107r	T	B	3	S	ending_not_d	109	1	27	77	4	f107r.1/9=otaiin f107r.2/3=aiin f107r.2/7=aiin f107r.2/10=qotain f107r.3/5=qotain
+IT	f107r	T	B	3	S	qok	13	0	2	11	0	f107r.5/9=qokain f107r.8/7=qokaiin f107r.11/3=qokaiin f107r.13/4=qokaiin f107r.14/11=qokaiin
+IT	f107v	T	B	3	S	d	7	0	3	4	0	f107v.2/1=daiin f107v.2/4=daiin f107v.4/1=dain f107v.14/1=daiin f107v.24/1=dain
+IT	f107v	T	B	3	S	ending_not_d	114	0	37	76	1	f107v.1/4=lkaiin f107v.2/10=aiin f107v.2/12=alkain f107v.3/1=sain f107v.3/2=ain
+IT	f107v	T	B	3	S	qok	21	0	9	12	0	f107v.3/4=qokaiin f107v.4/4=qokain f107v.7/4=qokain f107v.8/5=qokaiin f107v.9/4=qokain
+IT	f108r	T	B	3	S	d	11	0	6	5	0	f108r.10/9=daiin f108r.11/9=dain f108r.12/3=dain f108r.16/4=daiin f108r.16/6=daiin
+IT	f108r	T	B	3	S	ending_not_d	42	1	11	30	0	f108r.2/7=otaiin f108r.6/12=aiin f108r.7/10=chkaiin f108r.8/10=qaiin f108r.9/6=raraiin
+IT	f108r	T	B	3	S	qok	4	0	0	4	0	f108r.12/6=qokaiin f108r.14/10=qokaiin f108r.22/4=qokaiin f108r.46/6=qokaiin
+IT	f108v	T	B	3	S	d	14	0	3	11	0	f108v.2/1=daiin f108v.13/1=daiin f108v.21/1=daiin f108v.22/1=daiin f108v.22/4=dain
+IT	f108v	T	B	3	S	ending_not_d	58	1	23	34	0	f108v.1/7=aiin f108v.2/5=okain f108v.2/10=araiin f108v.4/6=arain f108v.5/1=polaiin
+IT	f108v	T	B	3	S	qok	3	0	3	0	0	f108v.16/10=qokain f108v.36/4=qokain f108v.37/10=qokain
+IT	f111r	T	B	3	S	d	18	0	7	11	0	f111r.4/4=daiin f111r.6/1=dain f111r.8/1=daiin f111r.8/4=daiin f111r.11/11=daiin
+IT	f111r	T	B	3	S	ending_not_d	58	0	30	27	1	f111r.4/1=saiin f111r.5/1=saiin f111r.5/7=otain f111r.7/9=raiin f111r.7/12=aiin
+IT	f111r	T	B	3	S	qok	5	0	2	3	0	f111r.34/8=qokain f111r.49/10=qokaiin f111r.50/8=qokain f111r.52/4=qokaiin f111r.53/9=qokaiin
+IT	f111v	T	B	3	S	d	7	0	4	3	0	f111v.3/1=dain f111v.3/8=dain f111v.4/1=daiin f111v.18/14=dain f111v.23/10=daiin
+IT	f111v	T	B	3	S	ending_not_d	146	6	105	35	0	f111v.1/5=alkain f111v.1/6=sheokain f111v.3/11=qotain f111v.5/3=aiin f111v.6/8=lkaiin
+IT	f111v	T	B	3	S	qok	31	1	24	6	0	f111v.7/2=qokaiin f111v.8/9=qokain f111v.9/10=qokain f111v.10/9=qokain f111v.11/7=qokain
+IT	f112r	T	B	3	S	d	0	0	0	0	0	
+IT	f112r	T	B	3	S	ending_not_d	47	1	15	30	1	f112r.1/8=aiin f112r.2/1=saiin f112r.2/3=qolkaiin f112r.2/6=olaiin f112r.3/6=otaiin
+IT	f112r	T	B	3	S	qok	2	0	1	1	0	f112r.28/4=qokain f112r.42/3=qokaiin
+IT	f112v	T	B	3	S	d	8	0	2	6	0	f112v.5/4=daiin f112v.10/1=dain f112v.12/1=daiin f112v.13/5=daiin f112v.17/1=daiin
+IT	f112v	T	B	3	S	ending_not_d	72	0	25	41	6	f112v.2/5=okain f112v.2/9=oraiin f112v.3/6=aiiin f112v.5/1=sain f112v.5/2=aiiin
+IT	f112v	T	B	3	S	qok	6	0	2	4	0	f112v.13/8=qokaiin f112v.15/5=qokain f112v.17/7=qokain f112v.21/7=qokaiin f112v.35/3=qokaiin
+IT	f113r	T	B	3	S	d	5	0	0	5	0	f113r.9/8=daiin f113r.11/1=daiin f113r.28/6=daiin f113r.38/1=daiin f113r.38/4=daiin
+IT	f113r	T	B	3	S	ending_not_d	83	0	17	63	3	f113r.3/4=aiin f113r.4/3=shoaiin f113r.5/2=osaiin f113r.5/4=qokaiin f113r.5/7=shosaiin
+IT	f113r	T	B	3	S	qok	9	0	0	9	0	f113r.5/4=qokaiin f113r.9/4=qokaiin f113r.22/6=qokaiin f113r.23/2=qokaiin f113r.37/2=qokaiin
+IT	f113v	T	B	3	S	d	5	0	0	4	1	f113v.16/1=daiin f113v.19/1=daiin f113v.31/1=daiiin f113v.34/1=daiin f113v.44/1=daiin
+IT	f113v	T	B	3	S	ending_not_d	96	0	19	74	3	f113v.2/2=ain f113v.2/6=otaiin f113v.2/12=araiin f113v.3/2=aiin f113v.3/5=qokain
+IT	f113v	T	B	3	S	qok	13	0	5	8	0	f113v.3/5=qokain f113v.14/9=qokaiin f113v.16/6=qokain f113v.19/5=qokaiin f113v.23/5=qokaiin
+IT	f114r	T	B	3	S	d	15	0	2	11	2	f114r.5/5=daiin f114r.6/3=daiiin f114r.6/5=daiin f114r.9/3=daiin f114r.9/10=daiin
+IT	f114r	T	B	3	S	ending_not_d	54	0	14	40	0	f114r.1/4=ytaiin f114r.1/8=opaiin f114r.2/6=raiin f114r.4/7=cheokaiin f114r.5/1=laiin
+IT	f114r	T	B	3	S	qok	5	0	0	5	0	f114r.5/3=qokaiin f114r.15/12=qokaiin f114r.26/3=qokaiin f114r.32/3=qokaiin f114r.41/7=qokaiin
+IT	f114v	T	B	3	S	d	9	0	3	6	0	f114v.1/10=daiin f114v.4/8=daiin f114v.10/6=dain f114v.12/5=daiin f114v.12/9=dain
+IT	f114v	T	B	3	S	ending_not_d	57	0	9	48	0	f114v.2/6=otain f114v.3/4=qotain f114v.6/5=qotaiin f114v.7/2=otaiin f114v.7/6=aiin
+IT	f114v	T	B	3	S	qok	5	0	0	5	0	f114v.16/9=qokaiin f114v.22/3=qokaiin f114v.27/7=qokaiin f114v.35/4=qokaiin f114v.41/5=qokaiin
+IT	f115r	T	B	-	S	d	7	0	2	5	0	f115r.11/1=daiin f115r.17/4=daiin f115r.17/5=daiin f115r.31/6=daiin f115r.36/1=dain
+IT	f115r	T	B	-	S	ending_not_d	39	1	12	24	2	f115r.6/5=okeeeosaiin f115r.7/6=otain f115r.8/6=aiin f115r.8/7=qokain f115r.11/5=qokaiin
+IT	f115r	T	B	-	S	qok	6	0	5	1	0	f115r.8/7=qokain f115r.11/5=qokaiin f115r.27/8=qokain f115r.42/7=qokain f115r.42/8=qokain
+IT	f115v	T	B	3	S	d	2	0	2	0	0	f115v.16/1=dain f115v.19/8=dain
+IT	f115v	T	B	3	S	ending_not_d	38	0	20	17	1	f115v.1/4=ytain f115v.6/5=qotain f115v.6/9=solkaiin f115v.9/3=chotain f115v.9/7=qotain
+IT	f115v	T	B	3	S	qok	4	0	2	2	0	f115v.15/4=qokain f115v.39/5=qokain f115v.43/8=qokaiin f115v.45/3=qokaiin
+IT	f116r	T	B	3	S	d	14	0	11	3	0	f116r.3/1=dain f116r.5/1=dain f116r.12/6=dain f116r.12/12=dain f116r.15/6=daiin
+IT	f116r	T	B	3	S	ending_not_d	102	7	81	13	1	f116r.1/3=qokain f116r.1/7=ain f116r.2/1=oain f116r.2/3=ain f116r.2/9=aiiin
+IT	f116r	T	B	3	S	qok	21	1	19	1	0	f116r.1/3=qokain f116r.7/6=qokain f116r.8/5=qokain f116r.9/4=qokain f116r.13/9=qokain

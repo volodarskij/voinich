@@ -1,0 +1,11 @@
+trim_o	n	measure	observed	published_null_replayed	at_least_1000
+1	266	both	31	15.523	1
+1	266	prefix_only	220	149.208	0
+1	266	suffix_only	235	206.223	32
+1	266	one	455	355.431	0
+1	266	total	2964	2965.22	490
+0	297	both	61	44.134	5
+0	297	prefix_only	625	488.552	0
+0	297	suffix_only	262	223.576	7
+0	297	one	887	712.128	0
+0	297	total	3707	3697.134	356

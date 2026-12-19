@@ -1,0 +1,11 @@
+400 brute force comparisons plus 3 planted tests passed
+open56 9078 blocks 1 max 5 normal / with empty / twice (each direction) [(36, 31), (36, 34), (18, 20)]
+open56-raw 9078 blocks 1 max 5 normal / with empty / twice (each direction) [(36, 31), (36, 34), (18, 20)]
+ZL 23975 blocks 2 max 5 normal / with empty / twice (each direction) [(43, 32), (43, 49), (20, 21)]
+IT 24263 blocks 2 max 5 normal / with empty / twice (each direction) [(41, 29), (41, 44), (20, 22)]
+Latin 369381 blocks 40 max 5 normal / with empty / twice (each direction) [(13, 6), (13, 7), (4, 4)]
+Vulgate 100576 blocks 11 max 5 normal / with empty / twice (each direction) [(12, 9), (12, 9), (8, 7)]
+Italian 101634 blocks 11 max 5 normal / with empty / twice (each direction) [(5, 5), (13, 5), (4, 4)]
+Hebrew 308657 blocks 34 max 5 normal / with empty / twice (each direction) [(7, 10), (9, 16), (4, 4)]
+CoReMA-full 459620 blocks 50 max 5 normal / with empty / twice (each direction) [(6, 5), (9, 5), (3, 4)]
+CoReMA-short 459620 blocks 50 max 5 normal / with empty / twice (each direction) [(7, 5), (11, 5), (4, 4)]

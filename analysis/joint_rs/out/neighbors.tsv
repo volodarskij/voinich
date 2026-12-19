@@ -1,0 +1,10 @@
+mod	model	fits	above4	full	passed
+26	step	3	3	1	0
+26	swap	0	0	0	0
+26	free	28	28	21	0
+23	step	2	2	0	0
+23	swap	0	0	0	0
+23	free	22	22	15	0
+22	step	0	0	0	0
+22	swap	0	0	0	0
+22	free	3	3	3	0

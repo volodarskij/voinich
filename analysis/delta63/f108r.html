@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>29 букв на f108r · Проверка чтения рукописи Войнича</title>
+<style>
+:root{--ink:#1c302c;--soft:#59675f;--green:#006554;--deep:#06483c;--red:#a8391b;--line:#d3d9d2;--paper:#fbfaf5;--white:#fffefa;--bright:#e3f0e8;--rust:#ffe5d9;--mono:'Liberation Mono',Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 Arial,sans-serif}
+main{width:min(calc(100% - 60px),1130px);margin:0 auto;padding:24px 0 42px}
+h1,h2,.num{font-family:Georgia,'Times New Roman',serif;font-weight:normal;line-height:1.13}
+h1{font-size:clamp(36px,4.35vw,58px);letter-spacing:-.032em;margin:19px 0 8px}h2{font-size:clamp(25px,2.4vw,32px);letter-spacing:-.015em;margin:0 0 10px}
+p{margin:8px 0 12px;max-width:85ch}a{color:var(--deep);text-decoration-color:#8ca59c;text-underline-offset:3px}
+nav,.heading,.bar,.tools,.legend,.settings,.setting,.sources{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+nav,.heading,.bar{justify-content:space-between}nav{border-bottom:1px solid #aeb8ac;padding-bottom:12px}
+nav span,.caps{font-size:12px;line-height:1.4;letter-spacing:.13em;text-transform:uppercase;font-weight:bold;color:var(--deep)}
+nav a,figcaption,.mini,footer{font-size:14px;color:var(--soft)}nav a,.mini a{color:var(--green)}
+.intro{font-size:18px;line-height:1.43;margin-bottom:19px}
+button,select{font:inherit;cursor:pointer;color:var(--ink)}button,select,.setting{border:1px solid #b9c9bf;background:var(--white);border-radius:5px;padding:7px 12px}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #bb7600;outline-offset:3px}
+.setting{font-size:14px;cursor:pointer;gap:6px;padding:6px 9px}.setting input{accent-color:var(--green);width:16px;height:16px;margin:0}
+.btns{display:inline-flex;gap:0}.btns button{border-radius:0;font-size:14px;padding:7px 13px}.btns button+button{border-left:0}.btns button:first-child{border-radius:5px 0 0 5px}.btns button:last-child{border-radius:0 5px 5px 0}
+button[aria-pressed=true]{color:white;background:var(--deep);border-color:var(--deep)}
+figure{margin:0}svg{display:block;width:100%;height:auto}.scan{border-radius:5px;overflow:hidden;background:#e6dbc5}
+figcaption{display:flex;gap:10px 24px;flex-wrap:wrap;justify-content:space-between;margin-top:8px;line-height:1.35}
+.content{padding-top:19px;margin:17px 0 0;border-top:1px solid var(--line)}
+.reading{display:grid;grid-template-columns:1fr minmax(185px,24%);gap:12px 32px;align-items:start;margin:15px 0}
+.summary{display:grid;grid-template-columns:min-content auto;gap:13px;align-items:center;margin-bottom:8px}
+.num{font-size:54px;color:var(--deep);font-variant-numeric:lining-nums tabular-nums}
+#verdict{max-width:64ch;line-height:1.4}
+.zoom{padding-top:6px}.zoom svg{background:#e2d7bf;border-radius:4px}#location{font-size:14px;line-height:1.42;margin-top:6px}
+#display{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:start;padding:5px 0 10px}
+.bundle{display:flex;gap:1px;border-bottom:1px solid #b6c1b6}.unit{border-radius:3px;padding:3px 0;background:none;color:var(--soft);border:0;width:1.13em;font:clamp(16px,1.8vw,22px)/1.4 var(--mono);position:relative}
+.unit b,.unit span,.unit i{display:block;font-weight:normal;font-style:normal}.unit b{color:var(--green);font-weight:bold}.unit i{color:#4b5047;border-top:1px solid #dfe1d5}
+.unit.err{background:var(--rust)}.unit.err b,.bad,td strong.bad{color:var(--red)}.unit.later{background:#edeee8}.unit.later b{font-weight:normal;color:var(--soft)}
+.unit.sel{outline:2px solid #995327;outline-offset:0;z-index:1}.unit:hover{outline:2px solid #597c6c;outline-offset:0;z-index:2}
+.settings{gap:7px;margin:9px 0}.tools{font-size:14px;gap:8px}.tools label{display:flex;align-items:center;gap:7px}.tools select{max-width:100%;padding:6px}
+.legend{color:var(--soft);font-size:14px;gap:3px 12px}.legend b{color:var(--green)}.legend em{font-style:normal;color:var(--red)}
+code,.mono{font-family:var(--mono)}code{font-size:.96em}.key{display:flex;flex-wrap:wrap;gap:6px 14px;font:16px/1.45 var(--mono);color:var(--green)}
+#reason{max-width:none;color:var(--deep);background:var(--bright);border-radius:4px;padding:11px 14px;font-size:15px}
+details{border-top:1px solid var(--line);margin:17px 0}summary{cursor:pointer;padding:14px 0 4px;color:var(--deep);font-size:17px;font-weight:bold}
+.scroller{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--soft);font-weight:normal}tbody td:nth-child(n+2){font-family:var(--mono)}.muted,del{color:#81786c}
+td strong{color:var(--green)}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px 35px}.twocol p{margin:2px 0 4px}
+footer{padding-top:15px;border-top:1px solid var(--line);margin-top:19px}footer p{max-width:none}
+@media(max-width:850px){.reading,.twocol{grid-template-columns:1fr}.zoom{display:flex;gap:12px;align-items:center}.zoom svg{width:min(43%,254px);flex-shrink:0}.reading{gap:5px}.unit{font-size:18px}}
+@media(max-width:580px){main{width:calc(100% - 28px);padding-top:13px}.intro{font-size:16px}.heading{align-items:flex-start;gap:4px}.tools{align-items:flex-start}.tools label{display:block}.tools select{margin-top:3px;display:block}.num{font-size:44px}.summary{gap:9px;font-size:15px}.scroller>.scan{min-width:730px}#display{gap:10px}.unit{width:1.15em;font-size:17px}.setting{font-size:13px}.twocol{gap:20px}footer{font-size:13px}}
+</style></head>
+<body><main>
+<nav><span>Beinecke MS 408 &nbsp; / &nbsp; f108r &nbsp; / &nbsp; строки 46–49</span><a href="read.html">Другие совпадения →</a></nav>
+<h1>Почему обрывается «Sanctus»</h1>
+<p class="intro">При разбивке IT совпали 29 латинских букв. На 30-й тот же знак должен был бы означать сразу две буквы. Здесь можно проверить каждую из них и изменить спорные пробелы.</p>
+<figure>
+<div class="scroller"><div class="scan"><svg id="image" viewBox="150 2795 2230 385" role="img" aria-label="Рукопись Войнича, лист 108 лицевой, строки 46–49. Начало чтения справа в пятой группе строки 49.">
+<image href="../stage38/cache/f108r.jpg" width="2641" height="3787"/>
+<g fill="#173f34" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" stroke="#f8efd9" stroke-width="3" paint-order="stroke"><text x="192" y="2913">46</text><text x="192" y="2981">47</text><text x="192" y="3055">48</text><text x="192" y="3129">49</text></g>
+<g id="highlights"></g>
+</svg></div></div>
+<figcaption><span>Зелёный треугольник отмечает начало. Рамка следует за выбранным знаком.</span>
+<span><a href="materials/inspect.html">Увеличения</a> · <a href="../stage38/cache/f108r.jpg">Весь снимок</a> · <a href="../stage61/reader.html#f108r.49">Транскрипции</a></span></figcaption>
+</figure>
+<section class="content">
+<div class="heading"><h2>Проверить подстановку</h2>
+<div class="btns" id="presets"><button data-set="101" title="Транскрипция Такэси Такахаси">IT</button><button data-set="000" title="Транскрипция Зандбергена и Ландини">ZL</button><button data-set="110" title="ZL со склеенными сомнительными пробелами">ZL+</button></div></div>
+<div class="tools">
+<label>Как читать <select id="method">
+<option value="paired">Строки парами</option><option value="all">Все соседние строки</option><option value="direct">Без удаления знаков</option><option value="keep_excess">Оставить группы без пары</option>
+</select></label>
+<label>С чем сравнить <select id="ref"><option value="mass">Месса, Sanctus</option><option value="book">Откровение 4, стих 8</option></select></label>
+</div>
+<div class="settings"><span class="mini">Считать одним словом</span>
+<label class="setting"><input type="checkbox" class="merge" id="g1" checked>46 · qokeed + y</label>
+<label class="setting"><input type="checkbox" class="merge" id="g2">47 · ched + al</label>
+<label class="setting"><input type="checkbox" class="merge" id="g3" checked>48 · qokeo + l</label></div>
+<div class="reading">
+<div><div class="summary" aria-live="polite"><div class="num" id="count"></div><div id="verdict"></div></div>
+<div class="legend"><span>Сверху вниз</span><span>знаки EVA</span><b>чтение по ключу</b><span>образец</span><em>первая ошибка</em></div>
+<div id="display"></div>
+<div class="mini">Нажмите букву, чтобы найти её на снимке. Пробелы показаны по образцу. Знак «?» означает, что замены нет.</div></div>
+<div class="zoom"><svg id="zoom" viewBox="1900 2820 250 155" role="img" aria-label="Увеличенный фрагмент с выбранным знаком"><image href="../stage38/cache/f108r.jpg" width="2641" height="3787"/><g id="box"></g></svg><div id="location"></div></div>
+</div>
+<div class="key" id="key"></div>
+<p id="reason"></p>
+<label class="setting" style="display:inline-flex"><input id="modified" type="checkbox">Пробная правка на строке 47, заменить ched на shed</label>
+<p class="mini">Обе транскрипции дают здесь <code>ched</code>. Пробная правка и добавление <code>s → E</code> подогнаны к ожидаемому слову. Этот результат отдельно помечен.</p>
+</section>
+<details open><summary>Что именно остаётся от каждой группы</summary>
+<p id="how"></p>
+<div class="scroller"><table><thead><tr><th>Строка · место</th><th>Сверху</th><th>На строке</th><th>С конца</th><th>По ключу</th></tr></thead><tbody id="matrix"></tbody></table></div>
+<p class="mini">В таблице показаны группы от начальной до двух следующих за первым расхождением. Зачёркнут общий конец. Первое <code>o</code> при обратном чтении <code>qokeo</code> остаётся за пределами выбранного отрывка.</p></details>
+<section class="content twocol">
+<div><h2>Откуда взялись три повтора</h2>
+<p>Прочитав <code>qokeedy</code> с конца, получаем <code>ydeekoq</code>. По таблице это <code>TUSSANC</code>. Если поставить границу на три буквы дальше, сложится <code>SANCTUS</code>. Два одинаковых слова и их соседи дают три таких отрезка.</p>
+<p>В рукописи 19 пар соседних <code>qokeedy</code>. Две из них вместе с краями соседей позволяют получить три <code>SANCTUS</code>. Только на f108r в том же порядке следом выходит <code>DOM</code>.</p></div>
+<div><h2>Где проверка не проходит</h2>
+<p>На других листах с этим ключом и тем же правилом совпало не более 17 букв подряд из 173 308 вариантов песнопений и их начал. Это снова часть повтора. На f77r для чтения <code>…NCTUS DEUS SANCTUS…</code> приходится дополнить ключ. Дальше требуется <code>FORTIS</code>, а получаются буквы <code>DO</code>.</p>
+<p>Ключ не даёт связной латыни на всём тексте. Для короткой вставки остаются необъяснёнными место старта, переход через звезду между абзацами и обрыв внутри <code>ch</code>.</p></div>
+</section>
+<details id="mirror"><summary>Почему это же слово получается в обе стороны</summary>
+<p>Шесть разных букв в семи позициях. Крайние совпадают. Если развернуть строку и поменять в таблице A с U и N с T, получится прежнее слово.</p>
+<div class="scroller"><table><thead><tr><th>Направление</th><th>В рукописи</th><th>Знаки e k o q y d</th><th>Результат</th></tr></thead>
+<tbody><tr><td>←</td><td>ekoqyde</td><td>S A N C T U</td><td>SANCTUS</td></tr>
+<tr><td>→</td><td>edyqoke</td><td>S U T C N A</td><td>SANCTUS</td></tr></tbody></table></div>
+<p>В прямом направлении при пробелах ZL и втором ключе получается <code>SER<span class="bad">T</span>PHIM SANCTUS SANCTUS SANCTUS</code>. В <a href="https://cantusdatabase.org/chant/705726/">антифоне 003592</a> перед повтором стоит <code>SERAPHIM</code>, за ним <code>PROCLAMANT</code>. Здесь после повтора уже получается T вместо P.</p>
+<p>В банке из 20,25 млн букв есть 134 позиции с тремя подряд одинаковыми отрезками вида <code>ABCDEFA</code>, где у шести разных знаков разные значения. Во всех случаях записано SANCTUS. Крайняя буква в схеме повторяет первую. Считать два направления независимыми подтверждениями нельзя.</p>
+<p><a href="chant/mirror.tsv">Обе таблицы и продолжения</a> · <a href="chant/tripled.tsv">Все места в книгах</a></p></details>
+<div class="content"><p class="sources"><a href="chant/spacings.tsv">Все разбивки</a><a href="chant/trace.tsv">Адреса знаков</a><a href="chant/maxima.tsv">Независимые отрывки</a><a href="chant/latin.tsv">Проверка языка</a><a href="chant/single.tsv">Одна ошибка</a><a href="read.html">Другие ключи</a></p></div>
+<footer>
+<p>Снимок <a href="https://collections.library.yale.edu/catalog/2002046">Beinecke Rare Book and Manuscript Library, Yale University, MS 408</a>. Транскрипции Зандбергена и Ландини и Такэси Такахаси. Координаты ориентировочные, из <a href="https://simoneresearch.com/research/voynich/explorer/">Voynich Explorer</a> Simone Systems Research и <a href="https://ryanallen.com/voynich/glyph-map.html">карты Райана Аллена</a>. Отдельные элементы EVA могут делить одну рамку. Разметка переработана для показа соответствий. <a href="../stage30/refs/NOTICE.md">Авторы и CC BY 4.0</a>.</p>
+<p>Тексты для сверки взяты из <a href="https://la.wikisource.org/wiki/Vulgata_Clementina/Apocalypsis#Caput_4">Откровения 4, стих 8</a> и <a href="https://cantusdatabase.org/chant/702201/">Cantus 509504.1</a>. Набор <a href="https://github.com/dact-chant/CantusCorpus/releases/tag/v1.0">DACT, CantusCorpus 1.0</a> использован по CC BY-NC-SA 4.0. В латыни сведены пары u/v и i/j.</p>
+</footer></main>
+<script>
+'use strict';
+function arrange(inputs, mask) {
+  const result = {};
+  for (const [line, words] of Object.entries(inputs)) {
+    const row = words.map(list => list.map(s => s.slice()));
+    if (line === '46' && mask[0]==='1') row.splice(1,2,row[1].concat(row[2]));
+    if (line === '47' && mask[1]==='1') row.splice(8,2,row[8].concat(row[9]));
+    if (line === '48' && mask[2]==='1') row.splice(1,2,row[1].concat(row[2]));
+    result[line] = row;
+  }
+  return result;
+}
+function decode(data,mask,method,ref,modified=false) {
+  const rows=arrange(data.rows,mask),result=[],trace=[], key={...data.key};
+  if(modified)key.s='e';
+  for(let n=49;n>=46;n--){
+    if(method==='paired'||method==='keep_excess'){
+      if(n%2===0)continue;
+    }else if(method==='all' && n===46)continue;
+    const line=rows[n], above=rows[n-1]||[];
+    for(let i=line.length-1;i>=0;i--){
+      const lower=line[i], upper=above[i]||[];
+      let common=0;
+      const direct=method==='direct';
+      const noPair=!direct&&!upper.length&&method!=='keep_excess';
+      if(!direct)while(common<Math.min(lower.length,upper.length)&&
+        lower[lower.length-common-1][0]===upper[upper.length-common-1][0])common++;
+      const part=noPair?[]:lower.slice(0,lower.length-common),isStart=n===49&&i===4;
+      trace.push({line:n,col:i+1,lower,upper,part,common,noPair,isStart});
+      for(let j=part.length-1;j>=0;j--){
+        const [orig,box,id]=part[j];
+        const c=modified&&id==='47.9.1'?'s':orig;
+        result.push({orig,c,box,id,label:n+'.'+(i+1)+'.'+(j+1),n,value:key[c]||'?'});
+      }
+    }
+  }
+  const left=result.findIndex(e=>e.id==='49.5.4');
+  if(left===-1)throw Error('Missing start');
+  const current=result.slice(left);
+  const target=data.targets[ref].replaceAll(' ','');
+  const sequence=current.map(r=>r.value).join('');
+  const conflict=current.findIndex((r,i)=>i<target.length&&r.value!==target[i]);
+  return {current,sequence,target,conflict,trace,rows,key};
+}
+if(typeof module!=='undefined')module.exports={arrange,decode};
+
+const data={"rows":{"46":[[["y",[375,2886,408,2938],"46.1.1"],["t",[401,2849,467,2910],"46.1.2"],["e",[452,2886,473,2908],"46.1.3"],["e",[475,2838,495,2934],"46.1.4"],["d",[492,2868,527,2909],"46.1.5"],["y",[517,2884,548,2936],"46.1.6"]],[["q",[569,2891,604,2950],"46.2.1"],["o",[604,2891,634,2921],"46.2.2"],["k",[637,2869,680,2922],"46.2.3"],["e",[667,2900,690,2921],"46.2.4"],["e",[689,2900,709,2923],"46.2.5"],["d",[712,2884,742,2926],"46.2.6"]],[["y",[751,2899,780,2955],"46.3.1"]],[["q",[810,2906,853,2946],"46.4.1"],["o",[849,2909,875,2934],"46.4.2"],["k",[877,2874,922,2938],"46.4.3"],["e",[915,2915,933,2934],"46.4.4"],["y",[931,2905,964,2950],"46.4.5"]],[["o",[1003,2911,1028,2935],"46.5.1"],["t",[1022,2879,1075,2933],"46.5.2"],["e",[1063,2908,1084,2928],"46.5.3"],["d",[1078,2889,1112,2926],"46.5.4"],["y",[1104,2888,1146,2944],"46.5.5"]],[["o",[1187,2905,1214,2930],"46.6.1"],["k",[1218,2869,1259,2928],"46.6.2"],["e",[1243,2905,1264,2926],"46.6.3"],["d",[1261,2887,1297,2926],"46.6.4"],["y",[1288,2898,1316,2948],"46.6.5"]],[["q",[1333,2889,1380,2928],"46.7.1"],["o",[1378,2886,1407,2914],"46.7.2"],["k",[1410,2852,1450,2911],"46.7.3"],["a",[1446,2880,1485,2903],"46.7.4"],["i",[1484,2881,1500,2900],"46.7.5"],["i",[1502,2881,1519,2902],"46.7.6"],["n",[1521,2864,1550,2897],"46.7.7"]],[["c",[1595,2871,1654,2896],"46.8.1"],["h",[1595,2871,1654,2896],"46.8.2"],["e",[1658,2872,1676,2892],"46.8.3"],["o",[1677,2867,1711,2898],"46.8.4"],["d",[1716,2850,1754,2893],"46.8.5"],["a",[1749,2864,1782,2895],"46.8.6"],["r",[1783,2854,1814,2899],"46.8.7"]],[["c",[1845,2860,1892,2899],"46.9.1"],["h",[1845,2860,1892,2899],"46.9.2"],["e",[1895,2870,1914,2891],"46.9.3"],["e",[1906,2872,1935,2891],"46.9.4"],["y",[1934,2867,1968,2919],"46.9.5"]],[["q",[1998,2863,2040,2924],"46.10.1"],["o",[2038,2866,2068,2894],"46.10.2"],["k",[2072,2839,2113,2893],"46.10.3"],["e",[2108,2868,2126,2886],"46.10.4"],["d",[2132,2853,2158,2885],"46.10.5"],["y",[2152,2848,2188,2897],"46.10.6"]],[["a",[2217,2856,2248,2880],"46.11.1"],["l",[2241,2837,2290,2885],"46.11.2"]]],"47":[[["y",[377,2944,404,2972],"47.1.1"],["c",[414,2949,459,2973],"47.1.2"],["h",[414,2949,459,2973],"47.1.3"],["e",[462,2950,479,2972],"47.1.4"],["d",[481,2932,523,2972],"47.1.5"]],[["c",[542,2955,599,2985],"47.2.1"],["h",[542,2955,599,2985],"47.2.2"],["o",[599,2958,627,2984],"47.2.3"],["c",[637,2926,716,2985],"47.2.4"],["k",[637,2926,716,2985],"47.2.5"],["h",[637,2926,716,2985],"47.2.6"],["e",[707,2967,726,2986],"47.2.7"],["y",[714,2964,756,3036],"47.2.8"]],[["d",[783,2966,825,3003],"47.3.1"],["a",[813,2981,846,3004],"47.3.2"],["i",[847,2981,863,3003],"47.3.3"],["n",[866,2966,897,3003],"47.3.4"]],[["s",[933,2945,988,3000],"47.4.1"],["h",[933,2945,988,3000],"47.4.2"],["e",[990,2978,1013,2997],"47.4.3"],["o",[1013,2974,1042,2998],"47.4.4"],["l",[1044,2967,1075,3011],"47.4.5"]],[["o",[1116,2966,1144,2993],"47.5.1"],["k",[1150,2929,1194,2992],"47.5.2"],["e",[1181,2962,1221,2989],"47.5.3"],["d",[1212,2949,1238,2985],"47.5.4"],["y",[1237,2956,1265,2991],"47.5.5"]],[["l",[1288,2951,1318,3005],"47.6.1"],["k",[1324,2913,1371,2983],"47.6.2"],["e",[1352,2954,1371,2973],"47.6.3"],["e",[1369,2952,1393,2971],"47.6.4"],["d",[1398,2926,1434,2970],"47.6.5"],["y",[1431,2942,1462,2982],"47.6.6"]],[["o",[1502,2925,1527,2965],"47.7.1"],["t",[1523,2901,1573,2959],"47.7.2"],["e",[1564,2937,1582,2957],"47.7.3"],["e",[1584,2936,1605,2955],"47.7.4"],["d",[1605,2918,1637,2956],"47.7.5"],["y",[1639,2926,1671,2977],"47.7.6"]],[["q",[1694,2924,1734,2965],"47.8.1"],["o",[1731,2928,1756,2955],"47.8.2"],["k",[1764,2903,1807,2952],"47.8.3"],["e",[1797,2925,1814,2948],"47.8.4"],["e",[1816,2926,1834,2946],"47.8.5"],["d",[1835,2912,1874,2948],"47.8.6"],["y",[1872,2923,1898,2969],"47.8.7"]],[["c",[1928,2938,1975,2962],"47.9.1"],["h",[1928,2938,1975,2962],"47.9.2"],["e",[1981,2942,2010,2963],"47.9.3"],["d",[2002,2926,2036,2961],"47.9.4"]],[["a",[2050,2929,2085,2956],"47.10.1"],["l",[2081,2925,2111,2964],"47.10.2"]],[["k",[2140,2899,2179,2950],"47.11.1"],["e",[2175,2926,2194,2943],"47.11.2"],["a",[2195,2924,2232,2947],"47.11.3"],["m",[2234,2910,2272,2972],"47.11.4"]]],"48":[[["p",[336,2974,510,3097],"48.1.1"],["c",[397,3027,450,3050],"48.1.2"],["h",[397,3027,450,3050],"48.1.3"],["e",[451,3029,476,3052],"48.1.4"],["e",[472,3032,488,3052],"48.1.5"],["d",[488,3014,527,3054],"48.1.6"],["y",[523,3029,557,3090],"48.1.7"]],[["q",[587,3027,628,3081],"48.2.1"],["o",[630,3027,657,3055],"48.2.2"],["k",[658,2991,693,3055],"48.2.3"],["e",[687,3035,713,3055],"48.2.4"],["o",[711,3028,743,3058],"48.2.5"]],[["l",[711,3028,790,3071],"48.3.1"]],[["o",[815,3039,842,3070],"48.4.1"],["k",[836,3011,892,3069],"48.4.2"],["e",[884,3045,903,3066],"48.4.3"],["o",[904,3039,932,3065],"48.4.4"],["l",[936,3031,961,3068],"48.4.5"]],[["k",[980,3011,1019,3068],"48.5.1"],["e",[1004,3044,1021,3063],"48.5.2"],["o",[1025,3040,1057,3064],"48.5.3"],["l",[1053,3029,1090,3073],"48.5.4"]],[["d",[1110,3026,1147,3066],"48.6.1"],["a",[1140,3034,1170,3057],"48.6.2"],["i",[1171,3035,1188,3056],"48.6.3"],["n",[1189,3020,1220,3055],"48.6.4"]],[["a",[1255,3028,1287,3051],"48.7.1"],["r",[1289,3009,1318,3053],"48.7.2"]],[["o",[1350,2990,1378,3050],"48.8.1"],["t",[1374,2975,1429,3045],"48.8.2"],["e",[1414,3022,1432,3039],"48.8.3"],["d",[1431,2999,1467,3038],"48.8.4"],["y",[1468,3013,1495,3055],"48.8.5"]],[["q",[1520,2996,1564,3049],"48.9.1"],["o",[1564,3001,1590,3025],"48.9.2"],["k",[1596,2963,1644,3022],"48.9.3"],["e",[1634,2997,1658,3018],"48.9.4"],["d",[1658,2977,1699,3019],"48.9.5"],["y",[1661,2993,1727,3042],"48.9.6"]],[["q",[1741,2989,1790,3047],"48.10.1"],["o",[1780,2992,1809,3024],"48.10.2"],["k",[1816,2965,1862,3017],"48.10.3"],["e",[1850,2978,1873,3011],"48.10.4"],["e",[1876,2988,1894,3008],"48.10.5"],["d",[1891,2973,1936,3007],"48.10.6"],["y",[1931,2984,1964,3027],"48.10.7"]],[["q",[1980,2984,2006,3035],"48.11.1"],["o",[2000,2980,2042,3006],"48.11.2"],["k",[2048,2959,2091,3006],"48.11.3"],["e",[2082,2984,2101,3001],"48.11.4"],["e",[2103,2982,2123,3002],"48.11.5"],["d",[2126,2965,2160,2999],"48.11.6"],["y",[2154,2978,2184,3023],"48.11.7"]],[["l",[2202,2966,2229,3021],"48.12.1"],["c",[2231,2971,2275,2996],"48.12.2"],["h",[2231,2971,2275,2996],"48.12.3"],["d",[2278,2959,2314,2992],"48.12.4"],["y",[2305,2973,2332,3015],"48.12.5"]]],"49":[[["o",[367,3044,390,3109],"49.1.1"],["t",[390,3044,443,3109],"49.1.2"],["e",[443,3044,462,3109],"49.1.3"],["e",[461,3044,480,3109],"49.1.4"],["d",[480,3044,509,3109],"49.1.5"],["y",[508,3044,533,3109],"49.1.6"]],[["l",[563,3081,590,3121],"49.2.1"],["c",[595,3077,648,3120],"49.2.2"],["h",[595,3077,648,3120],"49.2.3"],["e",[645,3099,675,3118],"49.2.4"],["d",[671,3084,714,3123],"49.2.5"],["y",[706,3094,742,3134],"49.2.6"]],[["q",[758,3093,797,3155],"49.3.1"],["o",[793,3095,819,3120],"49.3.2"],["k",[824,3075,871,3119],"49.3.3"],["e",[859,3096,881,3117],"49.3.4"],["e",[873,3100,898,3120],"49.3.5"],["d",[902,3084,938,3118],"49.3.6"],["y",[939,3093,969,3133],"49.3.7"]],[["q",[991,3096,1039,3139],"49.4.1"],["o",[1035,3094,1061,3122],"49.4.2"],["k",[1060,3068,1106,3125],"49.4.3"],["e",[1092,3095,1115,3120],"49.4.4"],["e",[1117,3094,1138,3118],"49.4.5"],["d",[1142,3080,1182,3116],"49.4.6"],["y",[1180,3089,1212,3137],"49.4.7"]],[["q",[1238,3080,1278,3131],"49.5.1"],["o",[1271,3085,1298,3112],"49.5.2"],["k",[1306,3050,1344,3108],"49.5.3"],["e",[1334,3080,1354,3101],"49.5.4"],["o",[1358,3075,1384,3104],"49.5.5"]],[["l",[1381,3062,1422,3111],"49.6.1"],["c",[1427,3070,1474,3099],"49.6.2"],["h",[1427,3070,1474,3099],"49.6.3"],["e",[1467,3057,1497,3097],"49.6.4"],["d",[1499,3052,1527,3095],"49.6.5"],["y",[1520,3052,1563,3112],"49.6.6"]],[["q",[1590,3051,1629,3113],"49.7.1"],["o",[1631,3048,1660,3077],"49.7.2"],["k",[1658,2977,1714,3075],"49.7.3"],["e",[1701,3052,1719,3070],"49.7.4"],["y",[1716,3044,1748,3090],"49.7.5"]],[["q",[1787,3040,1828,3108],"49.8.1"],["o",[1830,3036,1859,3065],"49.8.2"],["k",[1867,3022,1907,3067],"49.8.3"],["e",[1903,3044,1918,3063],"49.8.4"],["e",[1921,3043,1944,3063],"49.8.5"],["y",[1938,3038,1970,3074],"49.8.6"]],[["l",[2000,3029,2034,3087],"49.9.1"],["k",[2042,3010,2083,3065],"49.9.2"],["e",[2075,3040,2095,3060],"49.9.3"],["d",[2090,3022,2130,3060],"49.9.4"],["y",[2127,3025,2162,3072],"49.9.5"]],[["l",[2177,3018,2208,3060],"49.10.1"],["k",[2206,2966,2252,3051],"49.10.2"],["e",[2246,3021,2262,3041],"49.10.3"],["d",[2263,3005,2298,3043],"49.10.4"],["y",[2285,3016,2318,3075],"49.10.5"]]]},"key":{"e":"s","k":"a","o":"n","q":"c","y":"t","d":"u","h":"d","c":"o","l":"m","t":"i"},"width":2641,"height":3787,"targets":{"mass":"sanctus sanctus sanctus dominus deus sabaoth pleni sunt caeli et terra","book":"sanctus sanctus sanctus dominus deus omnipotens qui erat et qui est"}};
+const el=id=>document.getElementById(id);
+const checks=Array.from(document.querySelectorAll('.merge'));
+let state;
+function show(j) {
+  const pos=state.current[j],b=pos.box,cx=(b[0]+b[2])/2,cy=(b[1]+b[3])/2;
+  for(let n of document.querySelectorAll('.unit'))n.classList.toggle('sel',Number(n.dataset.index)===j);
+  const color=j===state.conflict?'#aa341c':'#006956';
+  const frame=(pad,w)=>'<rect x="'+(b[0]-pad)+'" y="'+(b[1]-pad)+'" width="'+(b[2]-b[0]+2*pad)+'" height="'+(b[3]-b[1]+2*pad)+'" stroke="'+color+'" stroke-width="'+w+'" rx="3" fill="none"/>';
+  el('zoom').setAttribute('viewBox',[cx-121,cy-68,242,136].join(' '));
+  el('box').innerHTML=frame(5,1.9);
+  const start=state.current[0].box,x=(start[0]+start[2])/2,y=start[3]+3;
+  el('highlights').innerHTML=frame(6,5)+'<path d="M'+x+' '+y+'l-15 32h30Z" stroke="#fff9ee" stroke-width="2.5" fill="#006956"/>';
+  el('location').innerHTML='<b>Буква '+(j+1)+' · '+pos.c+' → '+pos.value.toUpperCase()+'</b><br>Строка '+pos.n+', группа '+pos.label.split('.')[1]+', знак '+pos.label.split('.')[2]+'. Образец требует '+state.target[j].toUpperCase()+'.'+(pos.orig!==pos.c?' На снимке в EVA стоит c.':'');
+}
+function table() {
+  let on=false,extra=0,stopped=false,rows=[];
+  for (const z of state.trace) {
+    if(z.isStart)on=true;
+    if(!on)continue;
+    const text=items=>items.map(a=>a[0]).join('');
+    let used=z.part.slice().reverse();
+    if(z.isStart)used=used.slice(1);
+    const word=used.map(a=>el('modified').checked&&a[2]==='47.9.1'?'s':a[0]).join('');
+    const translated=Array.from(word,c=>(state.key[c]||'?').toUpperCase()).join('');
+    let lower=text(z.lower);
+    if(z.noPair)lower='<span class="muted">'+lower+'</span>';
+    else if(z.common)lower=text(z.part)+'<del>'+text(z.lower.slice(-z.common))+'</del>';
+    const mismatch=used.some(c=>c[2]===state.current[state.conflict].id);
+    rows.push('<tr><td>'+z.line+' · '+z.col+'</td><td>'+(el('method').value==='direct'?'—':text(z.upper)||'—')+'</td><td>'+lower+'</td><td>'+(z.noPair?'без пары':word||'∅')+'</td><td><strong class="'+(mismatch?'bad':'')+'">'+(translated||'—')+'</strong></td></tr>');
+    if(stopped&&++extra>=2)break;
+    stopped=stopped||mismatch;
+  }
+  el('matrix').innerHTML=rows.join('');
+}
+function update() {
+  const mask=checks.map(c=>Number(c.checked)).join(''),method=el('method').value,ref=el('ref').value,changed=el('modified').checked;
+  document.querySelectorAll('[data-set]').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.set===mask)));
+  state=decode(data,mask,method,ref,changed);
+  const n=state.conflict,v=state.sequence[n].toUpperCase(),expected=state.target[n].toUpperCase();
+  el('count').textContent=n;
+  const text=v==='?'?'Знак <code>'+state.current[n].c+'</code> не определён, а буква '+expected+' уже закреплена за другим знаком.':'В позиции '+(n+1)+' выходит <b class="bad">'+v+'</b>, требуется <b>'+expected+'</b>.';
+  el('verdict').innerHTML='<b>'+(changed?'Пробная правка. ':'')+'Совпало подряд '+n+' '+(n===34||n===32||n===24?'буквы':'букв')+'.</b> '+text;
+  el('key').innerHTML=Object.entries(state.key).map(([a,b])=>'<span>'+a+'→'+b.toUpperCase()+'</span>').join('');
+  let j=0,h='';
+  for(const s of data.targets[ref].split(' ')) {
+    if(j>=Math.max(n+6,35))break;
+    h+='<div class="bundle">';
+    for(const c of s){
+      const a=state.current[j];
+      if(!a)break;
+      h+='<button type="button" class="unit '+(j===n?'err':j>n?'later':'')+'" data-index="'+j+'" aria-label="Буква '+(j+1)+', '+a.c+' даёт '+a.value+', ожидается '+c+'"><span>'+a.c+'</span><b>'+a.value.toUpperCase()+'</b><i>'+c.toUpperCase()+'</i></button>';j++;
+    }
+    h+='</div>';
+  }
+  el('display').innerHTML=h;
+  el('display').querySelectorAll('button').forEach(b=>b.onclick=()=>show(Number(b.dataset.index)));
+  const why={
+    paired:'Разбиваем строки на пары 46 с 47 и 48 с 49. Нумерацию мест ведём слева. Если группам в нижней строке не хватает пары, они пропускаются. Группы с общим окончанием теряют внизу это окончание.',
+    keep_excess:'Сравниваем те же пары, но сохраняем нижние группы без верхнего соседа. После DOMIN остаётся keam.',
+    all:'Для каждой строки берём соседнюю сверху. За строкой 49 идёт 48. У каждого слова убираем общее окончание, группы без пары пропускаем.',
+    direct:'Читаем все группы с конца. Ни один знак после начала не удаляется.'
+  };
+  el('how').textContent=why[method]+' Начинаем с e в пятой группе строки 49. Читаем справа налево, в том числе внутри групп.';
+  let reason=n===29?'В DOMINUS знак c уже означает O. В следующем слове тот же c снова даёт O. Даже если объявить его E, это разрушит первое слово.':
+    n===26?(method==='all'?'После DOMIN появляется y, уже прочитанное как T в SANCTUS. До конца DOMINUS требовалось US.':'После DOMIN идёт m из keam. Для окончания US потребовалось бы вторично назначить U, хотя это уже значение d.'):
+    n===24?'Если ничего не убирать, за DOM сразу идёт y со значением T. Чтобы получить IN, нужно вычеркнуть общую часть eedy у двух первых групп.':
+    'Это пробная правка. В обеих транскрипциях стоит ched. После её изменения продолжение снова расходится с образцом.';
+  if(changed&&n<29)reason+=' Правка в 47-й строке эту ошибку не исправляет.';
+  el('reason').textContent=reason;
+  table();show(n);
+}
+for (const node of document.querySelectorAll('select,input'))node.onchange=update;
+for (const b of document.querySelectorAll('[data-set]'))b.onclick=()=>{checks.forEach((v,j)=>v.checked=b.dataset.set[j]==='1');update()};
+update();
+</script></body></html>

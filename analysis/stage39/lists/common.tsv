@@ -1,0 +1,13 @@
+id	join	keep	a	b	last
+ZL	0	1	dain	qokaiin	qokeedy
+ZL	0	0	dain	qokaiin	qokeedy
+ZL	1	1	dain	qokaiin	qokeedy
+ZL	1	0	dain	qokaiin	qokeedy
+IT	0	1	dain	qokaiin	qokeedy
+IT	0	1	qokain	qokaiin	qokain
+IT	0	0	dain	qokaiin	qokeedy
+IT	0	0	qokain	qokaiin	qokain
+IT	1	1	dain	qokaiin	qokeedy
+IT	1	1	qokain	qokaiin	qokain
+IT	1	0	dain	qokaiin	qokeedy
+IT	1	0	qokain	qokaiin	qokain

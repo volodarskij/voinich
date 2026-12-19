@@ -1,0 +1,8 @@
+ZL end page 10 8.32 7 0.1724
+ZL end quire 10 7.39 10 0.1136
+ZL mid page 2 1.99 2 0.7784
+ZL mid quire 2 1.66 8 0.5226
+IT end page 9 7.92 8 0.3417
+IT end quire 9 7.17 10 0.2327
+IT mid page 2 2.3 4 0.8391
+IT mid quire 2 2.07 11 0.6409

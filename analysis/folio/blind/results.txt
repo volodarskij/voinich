@@ -1,0 +1,30 @@
+ZL 82 16 78
+blind_null 3.93 0.0002
+words assigned 24 top1/5 16 42 median 5.0 unknown 12 null 9.76 0.0001 within 32
+blind_null 6.39 0.0022
+letters assigned 14 top1/5 20 43 median 5.0 unknown 13 null 5.84 0.0005 within 31
+blind_null 5.34 0.0001
+grams assigned 22 top1/5 20 51 median 3.5 unknown 15 null 8.66 0.0001 within 42
+blind_null 4.62 0.0001
+mixed assigned 27 top1/5 16 48 median 3.0 unknown 17 null 10.98 0.0001 within 37
+hits [22, 23, 25, 38, 45, 58, 75, 79, 80, 99, 101, 103, 104, 105, 107, 111, 114]
+adjacent 7 6.7087 0.5219
+blind_null 6.25 0.0008
+inner assigned 18 top1/5 23 50 median 4.0 unknown 13 null 7.68 0.0002 within 41
+blind_null 4.49 0.0361
+exclusive assigned 15 top1/5 18 50 median 4.0 unknown 8 null 7.54 0.0025 within 26
+IT 82 16 78
+blind_null 5.11 0.002
+words assigned 14 top1/5 13 39 median 6.0 unknown 11 null 7.55 0.0107 within 26
+blind_null 5.45 0.0166
+letters assigned 16 top1/5 19 44 median 5.0 unknown 10 null 7.12 0.0006 within 38
+blind_null 6.58 0.0007
+grams assigned 29 top1/5 23 48 median 3.0 unknown 15 null 10.96 0.0001 within 36
+blind_null 4.94 0.0002
+mixed assigned 28 top1/5 16 45 median 4.5 unknown 13 null 11.78 0.0001 within 39
+hits [23, 25, 40, 50, 58, 79, 80, 99, 101, 103, 105, 107, 114]
+adjacent 6 6.6475 0.7007
+blind_null 4.69 0.0001
+inner assigned 20 top1/5 19 49 median 4.0 unknown 16 null 10.08 0.0015 within 33
+blind_null 5.38 0.0001
+exclusive assigned 20 top1/5 20 52 median 4.0 unknown 15 null 8.91 0.0001 within 27

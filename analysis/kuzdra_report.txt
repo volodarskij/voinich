@@ -1,0 +1,48 @@
+﻿КАЛИБРОВКА НА ЛАТЫНИ (сид-слова, найденные с freq>=8): {'FUNC': 79, 'VERB': 21, 'NOUN': 22}
+  2-класса CONT: LOO 33/43 = 77%
+  2-класса FUNC: LOO 52/79 = 66%
+  3-класса LOO (справочно): NOUN 36%, VERB 43%, FUNC 62%
+  центроиды (z): NOUN logF=-0.10 Fano=+0.03 topicJS=-0.18 Ldiv=-0.00 Rdiv=-0.07
+                 VERB logF=+0.22 Fano=+0.12 topicJS=-0.07 Ldiv=+0.19 Rdiv=+0.37
+  ось СУЩ<->ГЛАГ: верно 12/22 сущ, 14/21 глаг
+
+ВОЙНИЧ: 360 типов freq>=15 классифицировано:
+  NOUN-подобных: 124 типов (3031 токенов). Топ: qotain, qo, lchey, sal, taiin, qotol, ody, aiiin, tol, tar, ches, choky, lor, lol, pchedy
+  VERB-подобных: 141 типов (4669 токенов). Топ: cthy, qoteedy, cho, qotaiin, cheo, qokchy, raiin, okeol, keedy, qotchy, otey, cheedy, odaiin, shckhy, cthol
+  FUNC-подобных: 95 типов (15649 токенов). Топ: daiin, ol, chedy, aiin, shedy, ar, chol, or, chey, y, s, qokeey, qokeedy, dar, qokain
+
+Нуль-контроль graphwalk (тот же классификатор):
+  распределение классов: {'NOUN': 250, 'VERB': 168, 'FUNC': 131} (Войнич: {'FUNC': 95, 'NOUN': 124, 'VERB': 141})
+
+МЕТОЧНАЯ ОСЬ: контентных типов 265, из них встречаются метками: 61 (23%)
+  holdout-AUC (метко-способные vs прочие по признакам): 0.73 (0.5 = неотделимы, >0.65 = ось реальна)
+  => С-подобные (меточная сторона): 104 типов (2999 ток.) | Гк-кандидаты: 161 типов (4701 ток.)
+  Гк-топ: cthy, qoteedy, qotaiin, cheo, qokchy, raiin, keedy, qotchy, cheedy, shckhy, cthol, qokeol, opchedy, sheo, sheody
+
+КЛАСТЕРЫ СУЩ-подобных (контекстные «пересечения смыслов») и их секции:
+  K0: 9 типов, 256 токенов | секции: astro×1.7, herbal×1.1 | члены: cho, os, chl, aly, odar, okeeo, lo, cham, oteo
+  K1: 10 типов, 269 токенов | секции: pharma×2.4, astro×1.9 | члены: okeol, oteol, okeody, oraiin, sy, aral, chky, ychor, odal, okeeody
+  K2: 4 типов, 141 токенов | секции: bio×2.0, astro×1.6 | члены: otey, dshedy, dchedy, okchdy
+  K3: 7 типов, 264 токенов | секции: astro×1.7, cosmo×1.2 | члены: qotain, qo, tar, oteody, otor, chockhy, okees
+  K4: 5 типов, 142 токенов | секции: cosmo×2.9, herbal×1.3 | члены: odaiin, opchey, daiiin, olkar, dan
+  K5: 7 типов, 198 токенов | секции: bio×1.9, cosmo×1.3 | члены: olaiin, pchedy, olor, otchdy, daldy, rol, ory
+  K6: 5 типов, 128 токенов | секции: cosmo×2.2, recipes×1.2 | члены: qokchdy, otair, olky, oy, otody
+  K7: 9 типов, 252 токенов | секции: pharma×1.7, astro×1.5 | члены: shody, choky, ckhy, shar, otaly, okeor, dchol, olol, ykeody
+  K8: 21 типов, 604 токенов | секции: pharma×1.4, astro×1.4 | члены: chear, ody, tol, ches, lor, chos, ykar, okor, lkar, daly
+  K9: 14 типов, 372 токенов | секции: bio×2.1, recipes×1.2 | члены: lchey, olkeedy, lol, olchedy, yteedy, ykeedy, qokam, ldy, okaly, ched
+  K10: 6 типов, 183 токенов | секции: herbal×1.2, cosmo×1.1 | члены: sal, taiin, ky, kal, dl, k
+  K11: 7 типов, 190 токенов | секции: herbal×1.6, cosmo×1.1 | члены: chal, chaiin, yty, ytedy, dary, opchdy, okchor
+
+ГЛОСС «ГЛОКАЯ КУЗДРА» (С=сущ-под., Г=глаг-под., Ф=служ., ·=редкое):
+  --- f1r ---
+    fachys[·] ykal[·] ar[Ф] ataiin[·] shol[Ф] shory[·] cthres[·] y[Ф] kor[Гк] sholdy[·]
+    sory[·] ckhar[·] or[Ф] y[Ф] kair[·] chtaiin[·] shar[С7] ase[·] cthar[Гк] cthar[Гк] dan[С4]
+    syaiir[·] sheky[Гк] or[Ф] ykaiin[Гк] shod[·] cthoary[·] cthes[·] daraiin[·] sy[С1]
+    soiin[С8] oteey[Ф] oteos[С8] roloty[·] cthiar[·] daiin[Ф] okaiin[Ф] or[Ф] okan[·]
+  --- f78r ---
+    okchdldlo[·]
+    okchdy[С2]
+    tshedor[·] shedy[Ф] qopchedy[Гк] qokedy[Ф] dy[Ф] qokol[Ф] oky[Ф]
+    qokeedy[Ф] qokedy[Ф] shedy[Ф] tchedy[Гк] otar[Ф] olkedy[Гк] dam[Ф]
+
+Сохранено: analysis/kuzdra.json

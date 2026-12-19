@@ -1,0 +1,82 @@
+id	type	page	line	match
+b3	mich	122v	N015	kuamich
+b4	mich	082v	N019	mich
+b4	goat_liver	075r	N021	pokchsleber
+b4	goat_liver	075r	N021	pokchleber
+bs1	mich	008r	N001	kumich
+bs1	mich	033v	N017	kuemich
+bs1	mich	035v	N017	kumich
+bs1	mich	036v	N004	kumich
+bs1	mich	037v	N008	kummich
+bs1	mich	039r	N009	kumich
+bs1	mich	039v	N014	kumich
+bs1	mich	040r	N005	kumich
+bs1	mich	044v	N006	kumich
+bs1	mich	045v	N003	kumich
+bs1	mich	056v	N011	kuemich
+bs1	mich	085v	N013	kumich
+bs1	mich	086r	N009	kumich
+bs1	mich	086r	N016	kumich
+bs2	goat_milk	310v	N008	gaisz milch
+er2	goat_liver	102v	N001	pochs leberr
+er2	goat_liver	102v	N002	pochs leberr
+h2	goat_milk	196v	N003	geys milch
+h4	goat_milk	054r	N003	gaiszmilch
+ha1	mich	101r	N005	kumich
+ha1	mich	101r	N015	kimich
+ha1	goat_liver	066r	N028	bock leber
+ha1	goat_liver	066r	N029	bock leber
+ka1	goat_liver	111v	N014	bockleber
+ka1	goat_liver	111v	N015	bockes leber
+ka1	goat_liver	115r	N022	bocks leber
+ka3	mich	012v	N014	mattkumich
+ka3	mich	013r	N013	mattkumich
+ka3	cond_milk	012r	N018	so nim guoti milch
+ko1	cond_milk	063r	N001	so nim schaffin milch
+m2	mich	110v	N003	mich
+m2	goat_liver	108v	N025	bock lebren
+m2	goat_liver	109r	N001	bockes leber
+m2	goat_liver	113r	N026	bockes leber
+m5	mich	140r	N021	kumich
+m9	goat_milk	018r	N025	gaismilch
+m9	goat_liver	022r	N003	pochs leber
+m9	goat_liver	022r	N003	pochs leber
+m11	mich	159r	N001	mandelmich
+m11	mich	162v	N023	mandelmich
+m11	cond_milk	163r	N026	so nim mandelmilch
+pa1	goat_liver	296v	N014	packs leberen
+sb2	mich	324r	N013	mich
+sb2	goat_milk	325v	N015	gais milch
+sb3	mich	079v	N038	mich
+so1	cond_milk	021v	N015	so nim milch
+w1	goat_liver	003v	N009	pokch leber
+w1	goat_liver	003v	N010	pokchleber
+w2	mich	078v	N021	mich
+w4	cond_milk	083r	N001	so nim zwei tail milch
+w4	cond_milk	086v	N001	so nim mandelmilch
+wo1	mich		N009	kuemich
+wo1	mich	198r	N010	kimich
+wo1	mich		N018	kumich
+wo1	goat_milk	189v	N018	gayss milch
+wo1	goat_liver	197v	N010	pockleber
+wo1	goat_liver	197v	N011	pocks leber
+wo2	cond_milk	106v	N001	so nim milch
+wo2	cond_milk	108v	N013	so nim mandel milch
+wo2	cond_milk	108v	N019	so nim mandel milch
+wo2	cond_milk	109v	N011	so nim gut mandel milch
+wo2	cond_milk	113v	N005	so nim milch
+wo3	mich		N013	mich
+wo3	goat_milk	024v	N015	gaisz milch
+wo3	goat_liver	038v	N008	pochs leberen
+wo3	goat_liver	038v	N009	pochs leberen
+wo3	goat_liver	046v	N012	pochs leberen
+wo4	mich	139r	N018	mich
+wo4	mich	139r	N021	kimmich
+wo7	mich	014r	N014	mich
+wo7	mich	023r	N019	kimich
+wo7	mich	084r	N006	mich
+wo7	mich	178v	N013	mich
+wo7	mich	188v	N016	mich
+wo7	mich	199r	N007	kumich
+wo9	mich	055v	N005	mich
+wo11	mich	263v	N011	mich

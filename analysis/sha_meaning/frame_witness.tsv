@@ -1,0 +1,11 @@
+level	page	tag	bracket	word	labels	opportunities	favorable	p_one	same_word_count	p_word
+pg	f75v	f75v.13.w9	tedy	otedy	f75v.54,f75v.56	3	1	0.3333333333333333	1	0.3333333333333333
+pg	f77r	f77r.42.w2	qokeedy	qotedy	f77r.3	5	1	0.2	1	0.2
+pg	f77r	f77r.15.w3	shedy	qotol	f77r.5	1	1	1.0	1	1.0
+pg	f82v	f82v.11.w10	rol	qotedy	f82v.2	2	1	0.5	1	0.5
+pg	f99r	f99r.18.w8	daiin	okeoly	f99r.25	1	1	1.0	1	1.0
+quire	f75v	f75v.13.w9	tedy	otedy	f75v.54,f75v.56	39	1	0.02564102564102564	1	0.09922675712149397
+quire	f77r	f77r.42.w2	qokeedy	qotedy	f77r.3	32	4	0.125	2	0.02644704433497537
+quire	f82v	f82v.11.w10	rol	qotedy	f82v.2	32	1	0.03125	2	0.02644704433497537
+quire	f77r	f77r.15.w3	shedy	qotol	f77r.5	6	1	0.16666666666666666	1	0.16666666666666666
+quire	f99r	f99r.18.w8	daiin	okeoly	f99r.25	1	1	1.0	1	1.0

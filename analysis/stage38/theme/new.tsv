@@ -1,0 +1,43 @@
+book	feature	method	sh	n	pairs	wins	rate	ids
+ZL	heads	score	Q1	4	4	1	0.25	X12 X04 X11 X13
+ZL	heads	score	Q2	6	5	4	0.8	X02 X15 X19 X03 X05 X16
+ZL	heads	two	Q1	4	4	1.5	0.375	X04 X12 X11 X13
+ZL	heads	two	Q2	6	5	4.0	0.8	X05 X15 X19 X02 X03 X16
+ZL	heads	four	Q1	4	4	2.5	0.625	X04 X12 X13 X11
+ZL	heads	four	Q2	6	5	5	1	X15 X02 X03 X05 X19 X16
+ZL	blue	score	O1	5	6	2	0.333333	X18 X06 X01 X10 X07
+ZL	blue	score	Q2	6	9	5	0.555556	X19 X02 X15 X16 X05 X03
+ZL	red	score	O1	6	5	1	0.2	X10 X07 X01 X18 X06 X14
+ZL	red	score	Q1	3	2	2	1	X04 X13 X12
+ZL	sides	score	H1	2	1	1	1	X17 X08
+ZL	sides	score	O1	5	4	0	0	X18 X10 X14 X01 X06
+ZL	sides	score	Q2	6	9	7	0.777778	X15 X16 X03 X19 X05 X02
+ZL	root	score	Q1	4	3	1	0.333333	X12 X13 X11 X04
+join	heads	score	Q1	4	4	1	0.25	X12 X04 X11 X13
+join	heads	score	Q2	6	5	5	1	X15 X02 X03 X19 X05 X16
+join	heads	two	Q1	4	4	1.5	0.375	X04 X12 X11 X13
+join	heads	two	Q2	6	5	4.0	0.8	X05 X15 X19 X02 X03 X16
+join	heads	four	Q1	4	4	2.5	0.625	X04 X12 X13 X11
+join	heads	four	Q2	6	5	5	1	X15 X02 X03 X05 X19 X16
+join	blue	score	O1	5	6	2	0.333333	X01 X10 X18 X06 X07
+join	blue	score	Q2	6	9	8	0.888889	X19 X15 X05 X03 X16 X02
+join	red	score	O1	6	5	1	0.2	X10 X07 X01 X14 X18 X06
+join	red	score	Q1	3	2	2	1	X04 X13 X12
+join	sides	score	H1	2	1	1	1	X17 X08
+join	sides	score	O1	5	4	0	0	X01 X18 X14 X10 X06
+join	sides	score	Q2	6	9	7	0.777778	X15 X05 X19 X03 X16 X02
+join	root	score	Q1	4	3	1	0.333333	X12 X13 X11 X04
+IT	heads	score	Q1	4	4	1	0.25	X12 X04 X11 X13
+IT	heads	score	Q2	6	5	4	0.8	X02 X15 X05 X19 X03 X16
+IT	heads	two	Q1	4	4	1.5	0.375	X04 X12 X11 X13
+IT	heads	two	Q2	6	5	4.0	0.8	X05 X15 X19 X02 X03 X16
+IT	heads	four	Q1	4	4	2.0	0.5	X04 X12 X11 X13
+IT	heads	four	Q2	6	5	5	1	X15 X02 X03 X05 X19 X16
+IT	blue	score	O1	5	6	0	0	X01 X06 X18 X10 X07
+IT	blue	score	Q2	6	9	2	0.222222	X16 X19 X02 X05 X15 X03
+IT	red	score	O1	6	5	0	0	X07 X18 X10 X01 X14 X06
+IT	red	score	Q1	3	2	2	1	X04 X13 X12
+IT	sides	score	H1	2	1	1	1	X17 X08
+IT	sides	score	O1	5	4	1	0.25	X18 X10 X01 X06 X14
+IT	sides	score	Q2	6	9	8	0.888889	X15 X03 X16 X19 X02 X05
+IT	root	score	Q1	4	3	1	0.333333	X12 X13 X11 X04

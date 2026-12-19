@@ -1,0 +1,5 @@
+62782 495636
+Counter({(6, 1): 1074, (10, 1): 202, (8, 1): 201, (6, 0): 36, (8, 0): 12, (10, 0): 12})
+hit counts Counter({(1, 0, 0): 202, (0, 0, 0): 12})
+end sets that support all 10 starts [('at,ere,i,it,itur', 10), ('a,i,is,um,us', 2)]
+end sets, up to 1 miss 23

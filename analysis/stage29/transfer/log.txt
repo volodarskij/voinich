@@ -1,0 +1,6 @@
+Rotation nearest at_least 37 1 5520291
+Rotation row at_least 41 1 5520291
+nearest 0 25 [10, 12, 3]
+nearest 1 15 [3, 10, 2]
+row 0 15 [10, 3, 2]
+row 1 7 [3, 3, 1]

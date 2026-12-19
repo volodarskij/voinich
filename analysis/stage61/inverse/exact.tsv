@@ -1,0 +1,41 @@
+lang	case	width	windows	matched	pairs	address	example	source	position	phrase
+la	ms	1	9078	9028	22058702	f113r.1.2	ypcheedy	Macer	7	matrem
+la	negative	1	9078	8819	16893922					
+la	positive	1	9078	9078	15875556					
+la	ms	2	7856	4657	249825	f113r.1.5	qopchedaiin oteey	Caesar3	1873	superiora unde
+la	negative	2	7856	3841	187823					
+la	positive	2	7856	7856	217445					
+la	ms	3	6812	308	854	f113r.2.7	al keeos ched	Macer	5373	cum uino mel
+la	negative	3	6812	232	707					
+la	positive	3	6812	6812	8177					
+la	ms	4	5908	0	0					
+la	negative	4	5908	3	3					
+la	positive	4	5908	5908	6011					
+la	negative	5	5133	0	0					
+la	positive	5	5133	5133	5165					
+la	positive	6	4472	4472	4489					
+la	positive	7	3917	3917	3927					
+la	positive	8	3436	3436	3442					
+la	positive	9	3012	3012	3014					
+la	positive	10	2649	2649	2649					
+it	ms	1	9078	9020	84158969	f113r.1.2	ypcheedy	Dante	77	intrai
+it	negative	1	9078	8587	68176496					
+it	positive	1	9078	9078	107450348					
+it	ms	2	7856	5323	1838949	f113r.1.7	oty lkchy	Dante	27	cosa dura
+it	negative	2	7856	4138	1497150					
+it	positive	2	7856	7856	5211509					
+it	ms	3	6812	840	19472	f113r.2.7	al keeos ched	Dante	8543	che ferro piu
+it	negative	3	6812	615	17199					
+it	positive	3	6812	6812	139050					
+it	ms	4	5908	35	91	f113r.43.6	s aiin cheeey ol	Dante	1304	i ho ben la
+it	negative	4	5908	36	118					
+it	positive	4	5908	5908	7998					
+it	ms	5	5133	1	1	f103v.23.2	l ar cheey or aiiin	Dante	47965	a te cio che tu
+it	negative	5	5133	0	0					
+it	positive	5	5133	5133	5189					
+it	ms	6	4472	0	0					
+it	positive	6	4472	4472	4476					
+it	positive	7	3917	3917	3917					
+it	positive	8	3436	3436	3436					
+it	positive	9	3012	3012	3012					
+it	positive	10	2649	2649	2649					

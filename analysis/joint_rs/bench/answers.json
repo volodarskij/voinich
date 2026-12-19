@@ -1,0 +1,164 @@
+{
+  "s0fbc0ea9": {
+    "book": "west.Liber_Psalmorum",
+    "cut": 60,
+    "direction": -1,
+    "kind": "splice60",
+    "offset0": 119341,
+    "rule": "line",
+    "step": 25,
+    "suffix_book": "recipe.bs1",
+    "suffix_offset0": 49561,
+    "text": "urexelletninonotpygeaniirtsonsertapsumicefmetatiuqinisumigeervndwurffmeldareinvndzertreibdasesai"
+  },
+  "s310459e3": {
+    "book": "west.pliny_XVII@0",
+    "direction": 1,
+    "kind": "source",
+    "offset0": 2820,
+    "rule": "position",
+    "step": 11,
+    "text": "uedicemusaquilonemaximegaudentdensioresabadflatueiuslaetioresqueetmateriefirmioresquainrepleriqu"
+  },
+  "s3ca2ed4b": {
+    "book": "recipe.wo3",
+    "direction": 1,
+    "kind": "source",
+    "offset0": 15225,
+    "rule": "line",
+    "step": 21,
+    "text": "elmuestuhaneinvirdungzustossenreischeingutstadelhundaswolgesotenistvndnymdasweiszpratilibraswein"
+  },
+  "s43cf9f21": {
+    "book": "recipe.wo9",
+    "direction": 1,
+    "kind": "source",
+    "offset0": 57998,
+    "rule": "parity",
+    "step": 10,
+    "text": "rechtetchuenermitzittronenopffelnvndzwiebelnnimdiehunerzurlegesiekulesausalsdannimdiezittronneno"
+  },
+  "s566458d1": {
+    "book": "recipe.wo7",
+    "direction": -1,
+    "kind": "blocks",
+    "offset0": 512,
+    "rule": "position",
+    "step": 16,
+    "text": "usllhazredhcnovllosnehceanhkcutssedehceubhcohksadrebvretsigeinameiwtdnnvedssiernpusbrjelrehcnamr"
+  },
+  "s5b355ba2": {
+    "book": "heb.DEU",
+    "direction": 1,
+    "kind": "source",
+    "offset0": 4778,
+    "rule": "plain",
+    "step": 0,
+    "text": "ebunfavklpmffnkefpdblvjeuajtlfutjdfnlkdavklptjfbpveefalaejvestjeautlalshnfmavmuujmpjtklhblatcbmm"
+  },
+  "s7adb9b8d": {
+    "book": "west.pliny_XXIII@0",
+    "direction": -1,
+    "kind": "source",
+    "offset0": 25905,
+    "rule": "parity",
+    "step": 24,
+    "text": "munidutissalatcidarpusainmoartnocsubinoitimoueuqmutiddermutopesrepsapmacoytipsardnamalasmitserpu"
+  },
+  "s8317e1e3": {
+    "book": "herb.bock1539-1-0002",
+    "direction": 1,
+    "kind": "source",
+    "offset0": 2537,
+    "rule": "line",
+    "step": 24,
+    "text": "rdiebosegifftigeschwemmesoyemansgessenhettobernentewurckungschreibtmanauchdemgebrantenwasserzuab"
+  },
+  "s832fbcb3": {
+    "book": "herb.bock1539-2-0007",
+    "direction": 1,
+    "kind": "source",
+    "offset0": 1709,
+    "rule": "parity",
+    "step": 23,
+    "text": "mlandistalleynderanissamenbreuchlichdensollenlassendiereichenmitzuckerwiedencozianderuberziehenw"
+  },
+  "s9bf3b82b": {
+    "book": "heb.2CH",
+    "direction": -1,
+    "kind": "shuffle",
+    "offset0": 31617,
+    "rule": "parity",
+    "step": 15,
+    "text": "jtdfjrkmlslefmvujmqfrfjnbebjeaegfjvelbeamuaelkbdfajamrlfjnejmhjsakvlftjvhlfaejsolbuftmpajeuvlmdk"
+  },
+  "sa7465cfd": {
+    "book": "herb.bock1539-1-1923",
+    "cut": 60,
+    "direction": 1,
+    "kind": "splice60",
+    "offset0": 484,
+    "rule": "plain",
+    "step": 0,
+    "suffix_book": "west.pliny_XVI@0",
+    "suffix_offset0": 30076,
+    "text": "andengertlinderkleynenstabwurtzsinteschenfarberodergroerdanncerniturexcrescentiumcacuminumarticu"
+  },
+  "sab9824c9": {
+    "book": "recipe.wo1",
+    "cut": 60,
+    "direction": 1,
+    "kind": "splice60",
+    "offset0": 57844,
+    "rule": "position",
+    "step": 10,
+    "suffix_book": "heb.2KI",
+    "suffix_offset0": 2246,
+    "text": "randiesuppenmuesmanmitprotdurchtreybenwandervischdaringesottlunjmstpjmfjtmavadtvaljefautnqlemplj"
+  },
+  "sb5379bd7": {
+    "book": "recipe.k1",
+    "direction": -1,
+    "kind": "source",
+    "offset0": 13940,
+    "rule": "plain",
+    "step": 0,
+    "text": "eownegerslasbreeidnedrewoshcohnahpeidebahtugnidnahredtimhcrudeisgalsnenienieisuhtdnvnesseniefver"
+  },
+  "sd0ea7a47": {
+    "book": "heb.JER",
+    "direction": -1,
+    "kind": "source",
+    "offset0": 17748,
+    "rule": "line",
+    "step": 24,
+    "text": "rtaeersdpfrtaersmelkaefejlbthjkmjddufabtbdmbmjqulklpbllpmuujanjajkrtaelkemunemmujlpelbaemmulemue"
+  },
+  "sf4f52d57": {
+    "book": "heb.EXO",
+    "direction": 1,
+    "kind": "source",
+    "offset0": 6925,
+    "rule": "position",
+    "step": 20,
+    "text": "tjmmpbdjmavmfagktavbtjvjlknamtlbnjjutalanjjefefefravjavkmmvhvoblvmrtjmferlvjavkmmpbdvmfcalvjavkm"
+  },
+  "sf50eaf80": {
+    "book": "west.pliny_XXI@0",
+    "direction": 1,
+    "kind": "source",
+    "offset0": 25991,
+    "rule": "plain",
+    "step": 0,
+    "text": "ciliusestpapilopestismaiorlucernistollituruerecummaturescatmaluanoctuinterluniocaeloserenoaccens"
+  },
+  "sf70b6313": {
+    "book": "herb.gart1487-2-3579",
+    "direction": -1,
+    "kind": "source",
+    "offset0": 2531,
+    "rule": "position",
+    "step": 25,
+    "text": "wletreivzshcesredoffnufodnilzsafnianinahtegllofdnahreivredoierdtuarkniramnesortulbegtugragtimodh"
+  }
+}

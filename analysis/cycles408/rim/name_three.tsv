@@ -1,0 +1,101 @@
+edition	end	mode	joined	variant	decode	ok	key
+ZL	am	full	0	label	0	0	-
+ZL	am	full	0	label	1	0	-
+ZL	am	full	0	late	0	0	-
+ZL	am	full	0	late	1	0	-
+ZL	am	full	0	genitive	0	0	-
+ZL	am	full	0	genitive	1	0	-
+ZL	am	full	0	classical	0	0	-
+ZL	am	full	0	classical	1	0	-
+ZL	am	full	0	one_p	0	1	a=dolchsody e=_ i=_ n=_ p=okal r=_ s=_ t=_ u=_ v=okainam
+ZL	am	full	0	one_p	1	0	-
+ZL	am	full	1	label	0	0	-
+ZL	am	full	1	label	1	0	-
+ZL	am	full	1	late	0	0	-
+ZL	am	full	1	late	1	0	-
+ZL	am	full	1	genitive	0	0	-
+ZL	am	full	1	genitive	1	0	-
+ZL	am	full	1	classical	0	0	-
+ZL	am	full	1	classical	1	0	-
+ZL	am	full	1	one_p	0	1	a=dolCsody e=_ i=_ n=_ p=okal r=_ s=_ t=_ u=_ v=okainam
+ZL	am	full	1	one_p	1	0	-
+ZL	am	first	0	label	0	0	-
+ZL	am	first	0	label	1	0	-
+ZL	am	first	0	late	0	0	-
+ZL	am	first	0	late	1	0	-
+ZL	am	first	0	genitive	0	0	-
+ZL	am	first	0	genitive	1	0	-
+ZL	am	first	0	classical	0	0	-
+ZL	am	first	0	classical	1	0	-
+ZL	am	first	0	one_p	0	1	a=dolchsody e=_ i=_ n=_ p=okal r=_ s=_ t=_ u=_ v=okain
+ZL	am	first	0	one_p	1	0	-
+ZL	am	first	1	label	0	0	-
+ZL	am	first	1	label	1	0	-
+ZL	am	first	1	late	0	0	-
+ZL	am	first	1	late	1	0	-
+ZL	am	first	1	genitive	0	0	-
+ZL	am	first	1	genitive	1	0	-
+ZL	am	first	1	classical	0	0	-
+ZL	am	first	1	classical	1	0	-
+ZL	am	first	1	one_p	0	1	a=dolCsody e=_ i=_ n=_ p=okal r=_ s=_ t=_ u=_ v=okain
+ZL	am	first	1	one_p	1	0	-
+ZL	ag	full	0	label	0	0	-
+ZL	ag	full	0	label	1	0	-
+ZL	ag	full	0	late	0	0	-
+ZL	ag	full	0	late	1	0	-
+ZL	ag	full	0	genitive	0	0	-
+ZL	ag	full	0	genitive	1	0	-
+ZL	ag	full	0	classical	0	0	-
+ZL	ag	full	0	classical	1	0	-
+ZL	ag	full	0	one_p	0	1	a=dolchsody e=_ i=_ n=_ p=okal r=_ s=_ t=_ u=_ v=okainag
+ZL	ag	full	0	one_p	1	0	-
+ZL	ag	full	1	label	0	0	-
+ZL	ag	full	1	label	1	0	-
+ZL	ag	full	1	late	0	0	-
+ZL	ag	full	1	late	1	0	-
+ZL	ag	full	1	genitive	0	0	-
+ZL	ag	full	1	genitive	1	0	-
+ZL	ag	full	1	classical	0	0	-
+ZL	ag	full	1	classical	1	0	-
+ZL	ag	full	1	one_p	0	1	a=dolCsody e=_ i=_ n=_ p=okal r=_ s=_ t=_ u=_ v=okainag
+ZL	ag	full	1	one_p	1	0	-
+IT	am	full	0	label	0	0	-
+IT	am	full	0	label	1	0	-
+IT	am	full	0	late	0	0	-
+IT	am	full	0	late	1	0	-
+IT	am	full	0	genitive	0	0	-
+IT	am	full	0	genitive	1	0	-
+IT	am	full	0	classical	0	0	-
+IT	am	full	0	classical	1	0	-
+IT	am	full	0	one_p	0	1	a=dylchsody e=_ i=_ n=_ p=okal r=_ s=_ t=_ u=_ v=okainam
+IT	am	full	0	one_p	1	0	-
+IT	am	full	1	label	0	0	-
+IT	am	full	1	label	1	0	-
+IT	am	full	1	late	0	0	-
+IT	am	full	1	late	1	0	-
+IT	am	full	1	genitive	0	0	-
+IT	am	full	1	genitive	1	0	-
+IT	am	full	1	classical	0	0	-
+IT	am	full	1	classical	1	0	-
+IT	am	full	1	one_p	0	1	a=dylCsody e=_ i=_ n=_ p=okal r=_ s=_ t=_ u=_ v=okainam
+IT	am	full	1	one_p	1	0	-
+IT	am	first	0	label	0	0	-
+IT	am	first	0	label	1	0	-
+IT	am	first	0	late	0	0	-
+IT	am	first	0	late	1	0	-
+IT	am	first	0	genitive	0	0	-
+IT	am	first	0	genitive	1	0	-
+IT	am	first	0	classical	0	0	-
+IT	am	first	0	classical	1	0	-
+IT	am	first	0	one_p	0	1	a=dylchsody e=_ i=_ n=_ p=okal r=_ s=_ t=_ u=_ v=okain
+IT	am	first	0	one_p	1	0	-
+IT	am	first	1	label	0	0	-
+IT	am	first	1	label	1	0	-
+IT	am	first	1	late	0	0	-
+IT	am	first	1	late	1	0	-
+IT	am	first	1	genitive	0	0	-
+IT	am	first	1	genitive	1	0	-
+IT	am	first	1	classical	0	0	-
+IT	am	first	1	classical	1	0	-
+IT	am	first	1	one_p	0	1	a=dylCsody e=_ i=_ n=_ p=okal r=_ s=_ t=_ u=_ v=okain
+IT	am	first	1	one_p	1	0	-

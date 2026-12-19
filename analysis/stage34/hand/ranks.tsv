@@ -1,0 +1,9 @@
+mode	pair	score	ref_median	rank_0to1
+standard	AB	0.99226	1.27313	0.11297
+standard	CD	1.5432	1.75497	0.27749
+light	AB	1.01986	1.27697	0.13711
+light	CD	1.45839	1.66261	0.2716
+dark	AB	1.00478	1.20764	0.18366
+dark	CD	1.62279	1.81297	0.30824
+boxes	AB	1.11123	1.27313	0.24835
+boxes	CD	1.68145	1.69574	0.4838

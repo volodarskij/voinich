@@ -1,0 +1,28 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+samples [('f66r', 16, 28), ('open56', 58, 302), ('strict', 57, 80), ('ZL', 79, 127), ('IT', 84, 135)]
+rev 1 best fit on open56 [16, 12, 28, 5, 21, 15, 237, 9, 13, 11, 28, 6] strict maximum types 13
+X 17 best fit on open56 [16, 13, 28, 8, 24, 19, 253, 16, 9, 8, 23, 4] strict maximum types 10
+e 1 best fit on open56 [16, 14, 28, 8, 25, 14, 202, 16, 24, 20, 43, 18] strict maximum types 24
+o 16374 best fit on open56 [16, 8, 28, 9, 38, 19, 274, 25, 29, 17, 47, 18] strict maximum types 29
+skipX 4254 best fit on open56 [16, 12, 28, 9, 25, 21, 254, 16, 7, 7, 20, 2] strict maximum types 15
+y 14 best fit on open56 [16, 12, 28, 6, 29, 17, 238, 8, 21, 15, 36, 10] strict maximum types 24
+extension X 0 135 1 14 13 4 3 0 1 0 0 1 0 1 0
+extension X 1 1036 0 30 29 7 6 0 1 0 0 1 0 1 0
+extension X 2 1036 0 2 1 1 0 0 1 0 0 1 0 1 0
+extension X 3 1036 0 3 2 1 0 0 1 0 0 1 0 1 0
+extension X 4 1036 0 30 29 7 6 0 1 0 0 1 0 1 0
+extension X 5 1036 0 2 1 1 0 0 1 0 0 1 0 1 0
+extension X 6 1036 0 3 2 1 0 0 1 0 0 1 0 1 0
+extension X 7 147 1 311 310 7 6 0 1 0 0 1 0 1 0
+extension X 8 624 0 4 3 1 0 0 1 0 0 1 0 1 0
+extension X 9 624 0 4 3 1 0 0 1 0 0 1 0 1 0
+extension X 10 624 0 4 3 1 0 0 1 0 0 1 0 1 0
+extension X 11 624 0 4 3 1 0 0 1 0 0 1 0 1 0
+extension X 12 339 0 1 0 1 0 0 1 0 0 1 0 1 0
+extension X 13 140 2 311 310 11 10 2 1 0 0 1 0 1 0
+extension X 14 149 1 311 310 7 6 0 1 0 0 1 0 1 0
+extension X 15 419 0 3 2 1 0 0 1 0 0 1 0 1 0
+extension X 16 139 1 311 310 7 6 0 1 0 0 1 0 1 0
+extension e 0 792 0 19 18 3 2 0 1 1 0 1 0 1 0
+extension rev 0 9870 32 4 3 3 2 2 1 0 0 1 0 1 0

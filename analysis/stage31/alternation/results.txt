@@ -1,0 +1,37 @@
+ZL non-H first-fixed False
+n 9008 t 2930 movable 3478 groups 669 first 730 vary 187 edges 5967 vary 3657
+first_t obs exp sd p low high 287.0 293.7364 5.5678 0.2614 281.0 306.0 dropQ range -6.736 -3.44 contributions A=0.00 H=-0.31 I=0.00 J=0.00 M=-1.62 N=-1.18 O=-0.33 S=-0.01 T=-3.30
+adjacent obs exp sd p low high 3827.0 3586.046 26.2754 0.0002 3528.0 3644.0 dropQ range 96.394 240.954 contributions A=0.00 H=5.08 I=0.00 J=0.51 M=66.25 N=17.47 O=4.42 S=2.67 T=144.56
+positive control statistic 0 prob 0.1 mean added 2.92 power 0.026
+positive control statistic 0 prob 0.3 mean added 7.23 power 0.152
+positive control statistic 0 prob 1.0 mean added 28.68 power 1.0
+positive control statistic 1 prob 0.1 mean added 34.47 power 0.174
+positive control statistic 1 prob 0.3 mean added 97.78 power 0.968
+positive control statistic 1 prob 1.0 mean added 319.56 power 1.0
+ZL non-H first-fixed True
+n 9008 t 2930 movable 3268 groups 643 first 730 vary 32 edges 5967 vary 3564
+adjacent obs exp sd p low high 3827.0 3591.2428 25.9285 0.0002 3533.0 3652.0 dropQ range 90.003 235.757 contributions A=0.00 H=5.49 I=0.00 J=0.50 M=60.70 N=16.58 O=4.41 S=2.32 T=145.75
+positive control statistic 1 prob 0.1 mean added 37.76 power 0.166
+positive control statistic 1 prob 0.3 mean added 92.65 power 0.896
+positive control statistic 1 prob 1.0 mean added 312.19 power 1.0
+ZL H first-fixed False
+n 2871 t 1179 movable 365 groups 139 first 487 vary 45 edges 1562 vary 382
+first_t obs exp sd p low high 246.0 245.5663 2.7333 1.0 239.975 252.0 dropQ range -2.079 2.116 contributions A=-0.99 B=-0.23 C=-1.68 D=-0.49 E=2.51 F=1.50 G=0.31 H=0.00 Q=-0.49
+adjacent obs exp sd p low high 954.0 941.3362 9.3164 0.191 921.0 962.025 dropQ range 6.421 15.43 contributions A=2.48 B=-2.77 C=0.30 D=1.28 E=3.45 F=6.24 G=0.20 H=1.61 Q=-0.13
+ZL H first-fixed True
+n 2871 t 1179 movable 312 groups 120 first 487 vary 19 edges 1562 vary 343
+adjacent obs exp sd p low high 954.0 947.0344 8.7716 0.464 927.0 967.0 dropQ range 0.28 8.536 contributions A=0.54 B=-0.82 C=0.16 D=-0.05 E=0.58 F=6.69 G=-1.57 H=1.61 Q=-0.16
+IT non-H first-fixed False
+n 9357 t 3054 movable 3811 groups 734 first 748 vary 208 edges 6212 vary 3981
+first_t obs exp sd p low high 306.0 302.2938 5.9713 0.5874 289.0 316.0 dropQ range 0.765 4.731 contributions A=0.00 H=0.29 I=0.00 J=0.00 M=2.94 N=-1.02 O=-0.34 S=1.83 T=0.01
+adjacent obs exp sd p low high 3958.0 3704.9797 27.2636 0.0002 3644.0 3768.0 dropQ range 92.755 253.02 contributions A=0.00 H=3.64 I=0.00 J=0.49 M=64.92 N=18.32 O=2.68 S=2.70 T=160.27
+IT non-H first-fixed True
+n 9357 t 3054 movable 3544 groups 695 first 748 vary 37 edges 6212 vary 3845
+adjacent obs exp sd p low high 3958.0 3710.1409 27.0066 0.0002 3650.0 3771.0 dropQ range 89.381 247.859 contributions A=0.00 H=5.41 I=0.00 J=0.50 M=60.12 N=17.74 O=2.76 S=2.85 T=158.48
+IT H first-fixed False
+n 3056 t 1255 movable 432 groups 167 first 516 vary 55 edges 1699 vary 450
+first_t obs exp sd p low high 267.0 266.5175 2.9216 1.0 260.0 273.0 dropQ range -1.507 1.944 contributions A=-0.50 B=-0.59 C=-1.46 D=-0.59 E=1.99 F=1.82 G=-0.19 H=0.00 Q=0.00
+adjacent obs exp sd p low high 1031.0 1016.4589 10.2952 0.1738 993.0 1039.0 dropQ range 6.822 16.315 contributions A=1.67 B=0.78 C=0.08 D=0.52 E=4.09 F=7.72 G=-1.77 H=2.28 Q=-0.83
+IT H first-fixed True
+n 3056 t 1255 movable 371 groups 145 first 516 vary 24 edges 1699 vary 400
+adjacent obs exp sd p low high 1031.0 1024.6246 9.32 0.5262 1004.0 1045.0 dropQ range -1.982 10.801 contributions A=0.65 B=1.84 C=-0.20 D=-0.79 E=0.97 F=8.36 G=-4.43 H=2.25 Q=-2.27

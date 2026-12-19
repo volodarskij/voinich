@@ -1,0 +1,68 @@
+[
+  {
+    "corpus": "it",
+    "task": "main",
+    "n": 1063,
+    "correct": 612.0,
+    "accuracy": 57.57,
+    "baseline": 72.62,
+    "delta_pp": -15.05,
+    "better_quires": 0,
+    "quires": 1
+  },
+  {
+    "corpus": "latin",
+    "task": "main",
+    "n": 499,
+    "correct": 233.0,
+    "accuracy": 46.69,
+    "baseline": 56.51,
+    "delta_pp": -9.82,
+    "better_quires": 0,
+    "quires": 1
+  },
+  {
+    "corpus": "shuffle",
+    "task": "main",
+    "n": 1062,
+    "correct": 540.0,
+    "accuracy": 50.85,
+    "baseline": 48.4,
+    "delta_pp": 2.45,
+    "better_quires": 1,
+    "quires": 1
+  },
+  {
+    "corpus": "zl",
+    "task": "main",
+    "n": 1062,
+    "correct": 647.0,
+    "accuracy": 60.92,
+    "baseline": 72.98,
+    "delta_pp": -12.05,
+    "better_quires": 0,
+    "quires": 1
+  },
+  {
+    "corpus": "it",
+    "task": "eo",
+    "n": 49,
+    "correct": 35.0,
+    "accuracy": 71.43,
+    "baseline": 50.0,
+    "delta_pp": 21.43,
+    "better_quires": 1,
+    "quires": 1
+  },
+  {
+    "corpus": "zl",
+    "task": "eo",
+    "n": 49,
+    "correct": 29.0,
+    "accuracy": 59.18,
+    "baseline": 50.0,
+    "delta_pp": 9.18,
+    "better_quires": 1,
+    "quires": 1
+  }
+]

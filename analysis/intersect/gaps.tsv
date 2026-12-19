@@ -1,0 +1,103 @@
+key	scope	locus	eva	mask	fixed	matches	example
+K041760	all	f75r.44	dchedy sain okedy qokedy otedy okoldy otar otam olaiin ch dar dy	_iiii_____u_	5	26	niiiidusnoue
+K041760	all	f89r2.14	tos ol chor ydaiin chey s oiiin chckhy qokeol okey okeey keey caeky qokol okeey dal cheeody oeckhy	_i________te__tn__	5	3	sinuetustateestnec
+K041760	all	f89v2.8	dain ykodaiir okor chear otees eeckhy s aiin ckhey otaiin okar dain okol ol chor dar	i_________oi_i_u	5	6	interponitoibiqu
+K041760	all	f103v.27	fcheody arar okeey okeey lchedy oteal lpar otedy qotar otaryly	__tts__i__	4	0	
+K041760	all	f106r.10	pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky	____isii_	4	218	rsibisiiu
+K041760	all	f106v.43	chedy okeey qokeedy okeey sheey qokaiin alalkalos chedy dkaiin chcthy	nt_t___n__	4	59	ntotaconte
+K041760	all	f112r.35	sain olaiin qopchdy qoky okeal chedy okeey otedy ar ar okeedy	i____nti___	4	590	iussentiete
+K041760	all	f1r.23	ydoin chol dain cthal dar shear kaiin dar shey cthar	__i_ud_u__	4	12	aritudouto
+K041760	all	f31r.10	tolshso okedy okedy qokedy qokeedy dar shedshey	_iii_u_	4	103	iiiiaut
+K041760	all	f43v.2	shedy octhy otedy chedy dar cheskhy okeody oky okaldy kchdy okar	__inu_____o	4	167	osinuataino
+K041760	all	f75r.13	pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy	__iiii__	4	215	ruiiiidi
+K041760	all	f75r.29	dain chkal dy lolkaiin ol okeedyqol dain olchey qokeedy chedy qotan	i___i_i__n_	4	167	iassibitend
+K041760	all	f75v.10	qokeed chedyky okedy lchedy darody dchedy dar olchedy otedy qoky	__is__u_i_	4	272	liislaurib
+K041760	all	f75v.46	ychey qotain sheckhy qokedy qokedy lsheckhy qokain dal tol olchedy	__nii__n__	4	4	igniiamnub
+K041760	all	f75v.48	qokear chedy shckhy dol ycheedy saino ol cheedy qokar otar dal daiin	_n_s__i___n_	4	74	inishuiusung
+K041760	all	f79v.19	ykailshy qolarshey qokedy qokedy qokedy dar olkain cham	__iiiu__	4	30	uiiiiuen
+K041760	all	f81r.5	qol cheol okeey ol ol olaiin ol orain	__tii_i_	4	46	uitiisil
+K041760	all	f81v.18	qokchdy chey ol cheky ol shedy qokedy qokedy chckhy qoky	__i_i_ii__	4	157	rsibisiiun
+K041760	all	f82v.8	qokain sheol qoteedy chedy qokey qokedy qokol chedy chedy lchy	___n_i_nn_	4	2	igintianni
+K041760	all	f83v.2	dol shedy qokedy shedy qotedar checthedy qokedy qotal chey dar	s_i___i__u	4	170	suiridiscu
+K041760	all	f89v2.16	octhos okaiir okeos dar s siin ykeody dar okal dal dosal dar am	___u___u_n_u_	4	138	lliusinuinoue
+K041760	agreed	f106r.10	pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky	____isii_	4	218	rsibisiiu
+K041760	agreed	f112r.35	sain olaiin qopchdy qoky okeal chedy okeey otedy ar ar okeedy	i____nti___	4	590	iussentiete
+K041760	agreed	f75r.13	pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy	__iiii__	4	215	ruiiiidi
+K041760	agreed	f75v.46	ychey qotain sheckhy qokedy qokedy lsheckhy qokain dal tol olchedy	__nii__n__	4	4	igniiamnub
+K041760	agreed	f81v.18	qokchdy chey ol cheky ol shedy qokedy qokedy chckhy qoky	__i_i_ii__	4	157	rsibisiiun
+K041760	agreed	f82v.8	qokain sheol qoteedy chedy qokey qokedy qokol chedy chedy lchy	___n_i_nn_	4	2	igintianni
+K041760	agreed	f83v.2	dol shedy qokedy shedy qotedar checthedy qokedy qotal chey dar	s_i___i__u	4	170	suiridiscu
+K041760	dots	f106r.10	pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky	____isii_	4	218	rsibisiiu
+K041760	dots	f112r.35	sain olaiin qopchdy qoky okeal chedy okeey otedy ar ar okeedy	i____nti___	4	590	iussentiete
+K041760	dots	f75v.46	ychey qotain sheckhy qokedy qokedy lsheckhy qokain dal tol olchedy	__nii__n__	4	4	igniiamnub
+K041760	dots	f81v.18	qokchdy chey ol cheky ol shedy qokedy qokedy chckhy qoky	__i_i_ii__	4	157	rsibisiiun
+K041760	dots	f82v.8	qokain sheol qoteedy chedy qokey qokedy qokol chedy chedy lchy	___n_i_nn_	4	2	igintianni
+K041760	dots	f83v.2	dol shedy qokedy shedy qotedar checthedy qokedy qotal chey dar	s_i___i__u	4	170	suiridiscu
+K041761	all	f75r.44	dchedy sain okedy qokedy otedy okoldy otar otam olaiin ch dar dy	_iiii_____u_	5	26	niiiidusnoue
+K041761	all	f89r2.14	tos ol chor ydaiin chey s oiiin chckhy qokeol okey okeey keey caeky qokol okeey dal cheeody oeckhy	_i________te__tn__	5	3	sinuetustateestnec
+K041761	all	f89v2.8	dain ykodaiir okor chear otees eeckhy s aiin ckhey otaiin okar dain okol ol chor dar	i_________oi_i_u	5	6	interponitoibiqu
+K041761	all	f103v.27	fcheody arar okeey okeey lchedy oteal lpar otedy qotar otaryly	__tts__i__	4	0	
+K041761	all	f106r.10	pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky	____isii_	4	218	rsibisiiu
+K041761	all	f106v.43	chedy okeey qokeedy okeey sheey qokaiin alalkalos chedy dkaiin chcthy	nt_t___n__	4	59	ntotaconte
+K041761	all	f112r.35	sain olaiin qopchdy qoky okeal chedy okeey otedy ar ar okeedy	i____nti___	4	590	iussentiete
+K041761	all	f1r.23	ydoin chol dain cthal dar shear kaiin dar shey cthar	__i_ud_u__	4	12	aritudouto
+K041761	all	f31r.10	tolshso okedy okedy qokedy qokeedy dar shedshey	_iii_u_	4	103	iiiiaut
+K041761	all	f43v.2	shedy octhy otedy chedy dar cheskhy okeody oky okaldy kchdy okar	__inu_____o	4	167	osinuataino
+K041761	all	f75r.13	pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy	__iiii__	4	215	ruiiiidi
+K041761	all	f75r.29	dain chkal dy lolkaiin ol okeedyqol dain olchey qokeedy chedy qotan	i___i_i__n_	4	167	iassibitend
+K041761	all	f75v.10	qokeed chedyky okedy lchedy darody dchedy dar olchedy otedy qoky	__is__u_i_	4	272	liislaurib
+K041761	all	f75v.46	ychey qotain sheckhy qokedy qokedy lsheckhy qokain dal tol olchedy	__nii__n__	4	4	igniiamnub
+K041761	all	f75v.48	qokear chedy shckhy dol ycheedy saino ol cheedy qokar otar dal daiin	_n_s__i___n_	4	74	inishuiusung
+K041761	all	f79v.19	ykailshy qolarshey qokedy qokedy qokedy dar olkain cham	__iiiu__	4	30	uiiiiuen
+K041761	all	f81r.5	qol cheol okeey ol ol olaiin ol orain	__tii_i_	4	46	uitiisil
+K041761	all	f81v.18	qokchdy chey ol cheky ol shedy qokedy qokedy chckhy qoky	__i_i_ii__	4	157	rsibisiiun
+K041761	all	f82v.8	qokain sheol qoteedy chedy qokey qokedy qokol chedy chedy lchy	___n_i_nn_	4	2	igintianni
+K041761	all	f83v.2	dol shedy qokedy shedy qotedar checthedy qokedy qotal chey dar	s_i___i__u	4	170	suiridiscu
+K041761	all	f89v2.16	octhos okaiir okeos dar s siin ykeody dar okal dal dosal dar am	___u___u_n_u_	4	138	lliusinuinoue
+K041761	agreed	f106r.10	pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky	____isii_	4	218	rsibisiiu
+K041761	agreed	f112r.35	sain olaiin qopchdy qoky okeal chedy okeey otedy ar ar okeedy	i____nti___	4	590	iussentiete
+K041761	agreed	f75r.13	pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy	__iiii__	4	215	ruiiiidi
+K041761	agreed	f75v.46	ychey qotain sheckhy qokedy qokedy lsheckhy qokain dal tol olchedy	__nii__n__	4	4	igniiamnub
+K041761	agreed	f81v.18	qokchdy chey ol cheky ol shedy qokedy qokedy chckhy qoky	__i_i_ii__	4	157	rsibisiiun
+K041761	agreed	f82v.8	qokain sheol qoteedy chedy qokey qokedy qokol chedy chedy lchy	___n_i_nn_	4	2	igintianni
+K041761	agreed	f83v.2	dol shedy qokedy shedy qotedar checthedy qokedy qotal chey dar	s_i___i__u	4	170	suiridiscu
+K041761	dots	f106r.10	pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky	____isii_	4	218	rsibisiiu
+K041761	dots	f112r.35	sain olaiin qopchdy qoky okeal chedy okeey otedy ar ar okeedy	i____nti___	4	590	iussentiete
+K041761	dots	f75v.46	ychey qotain sheckhy qokedy qokedy lsheckhy qokain dal tol olchedy	__nii__n__	4	4	igniiamnub
+K041761	dots	f81v.18	qokchdy chey ol cheky ol shedy qokedy qokedy chckhy qoky	__i_i_ii__	4	157	rsibisiiun
+K041761	dots	f82v.8	qokain sheol qoteedy chedy qokey qokedy qokol chedy chedy lchy	___n_i_nn_	4	2	igintianni
+K041761	dots	f83v.2	dol shedy qokedy shedy qotedar checthedy qokedy qotal chey dar	s_i___i__u	4	170	suiridiscu
+K041762	all	f75r.44	dchedy sain okedy qokedy otedy okoldy otar otam olaiin ch dar dy	_iiii_____u_	5	26	niiiidusnoue
+K041762	all	f89r2.14	tos ol chor ydaiin chey s oiiin chckhy qokeol okey okeey keey caeky qokol okeey dal cheeody oeckhy	_i________te__tn__	5	3	sinuetustateestnec
+K041762	all	f89v2.8	dain ykodaiir okor chear otees eeckhy s aiin ckhey otaiin okar dain okol ol chor dar	i_________oi_i_u	5	6	interponitoibiqu
+K041762	all	f103v.27	fcheody arar okeey okeey lchedy oteal lpar otedy qotar otaryly	__tts__i__	4	0	
+K041762	all	f106r.10	pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky	____isii_	4	218	rsibisiiu
+K041762	all	f106v.43	chedy okeey qokeedy okeey sheey qokaiin alalkalos chedy dkaiin chcthy	nt_t___n__	4	59	ntotaconte
+K041762	all	f112r.35	sain olaiin qopchdy qoky okeal chedy okeey otedy ar ar okeedy	i____nti___	4	590	iussentiete
+K041762	all	f1r.23	ydoin chol dain cthal dar shear kaiin dar shey cthar	__i_ud_u__	4	12	aritudouto
+K041762	all	f31r.10	tolshso okedy okedy qokedy qokeedy dar shedshey	_iii_u_	4	103	iiiiaut
+K041762	all	f43v.2	shedy octhy otedy chedy dar cheskhy okeody oky okaldy kchdy okar	__inu_____o	4	167	osinuataino
+K041762	all	f75r.13	pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy	__iiii__	4	215	ruiiiidi
+K041762	all	f75r.29	dain chkal dy lolkaiin ol okeedyqol dain olchey qokeedy chedy qotan	i___i_i__n_	4	167	iassibitend
+K041762	all	f75v.10	qokeed chedyky okedy lchedy darody dchedy dar olchedy otedy qoky	__is__u_i_	4	272	liislaurib
+K041762	all	f75v.46	ychey qotain sheckhy qokedy qokedy lsheckhy qokain dal tol olchedy	__nii__n__	4	4	igniiamnub
+K041762	all	f75v.48	qokear chedy shckhy dol ycheedy saino ol cheedy qokar otar dal daiin	_n_s__i___n_	4	74	inishuiusung
+K041762	all	f79v.19	ykailshy qolarshey qokedy qokedy qokedy dar olkain cham	__iiiu__	4	30	uiiiiuen
+K041762	all	f81r.5	qol cheol okeey ol ol olaiin ol orain	__tii_i_	4	46	uitiisil
+K041762	all	f81v.18	qokchdy chey ol cheky ol shedy qokedy qokedy chckhy qoky	__i_i_ii__	4	157	rsibisiiun
+K041762	all	f82v.8	qokain sheol qoteedy chedy qokey qokedy qokol chedy chedy lchy	___n_i_nn_	4	2	igintianni
+K041762	all	f83v.2	dol shedy qokedy shedy qotedar checthedy qokedy qotal chey dar	s_i___i__u	4	170	suiridiscu
+K041762	all	f89v2.16	octhos okaiir okeos dar s siin ykeody dar okal dal dosal dar am	___u___u_n_u_	4	138	lliusinuinoue
+K041762	agreed	f106r.10	pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky	____isii_	4	218	rsibisiiu
+K041762	agreed	f112r.35	sain olaiin qopchdy qoky okeal chedy okeey otedy ar ar okeedy	i____nti___	4	590	iussentiete
+K041762	agreed	f75r.13	pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy	__iiii__	4	215	ruiiiidi
+K041762	agreed	f75v.46	ychey qotain sheckhy qokedy qokedy lsheckhy qokain dal tol olchedy	__nii__n__	4	4	igniiamnub
+K041762	agreed	f81v.18	qokchdy chey ol cheky ol shedy qokedy qokedy chckhy qoky	__i_i_ii__	4	157	rsibisiiun
+K041762	agreed	f82v.8	qokain sheol qoteedy chedy qokey qokedy qokol chedy chedy lchy	___n_i_nn_	4	2	igintianni
+K041762	agreed	f83v.2	dol shedy qokedy shedy qotedar checthedy qokedy qotal chey dar	s_i___i__u	4	170	suiridiscu
+K041762	dots	f106r.10	pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky	____isii_	4	218	rsibisiiu
+K041762	dots	f112r.35	sain olaiin qopchdy qoky okeal chedy okeey otedy ar ar okeedy	i____nti___	4	590	iussentiete
+K041762	dots	f75v.46	ychey qotain sheckhy qokedy qokedy lsheckhy qokain dal tol olchedy	__nii__n__	4	4	igniiamnub
+K041762	dots	f81v.18	qokchdy chey ol cheky ol shedy qokedy qokedy chckhy qoky	__i_i_ii__	4	157	rsibisiiun
+K041762	dots	f82v.8	qokain sheol qoteedy chedy qokey qokedy qokol chedy chedy lchy	___n_i_nn_	4	2	igintianni
+K041762	dots	f83v.2	dol shedy qokedy shedy qotedar checthedy qokedy qotal chey dar	s_i___i__u	4	170	suiridiscu

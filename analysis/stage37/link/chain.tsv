@@ -1,0 +1,145 @@
+book	mode	frag	panel	locus	word	target	n	hit	alone	candidates	evidence
+ZL	any	25	f89r1	f89r1.4	otoldy	f57r	15	0	0	f11v f19r f21r f22v f23r f2r f31r f31v f32r f34r f51v f53v f55r f6v f96r	cheos aiin → f31v | daiin chodaiin → f96r | daiin ckhol → f51v | daiin ctheody → f53v | daiin dam → f11v,f22v,f23r,f32r,f34r | daiin qokeey → f31r | dal chor → f19r,f6v | oiiin daiin → f55r | qokeol chol → f21r | sheey qokey → f2r
+ZL	tri	25	f89r1	f89r1.4	otoldy	f57r	0	0	0		
+ZL	rep	25	f89r1	f89r1.4	otoldy	f57r	0	0	0		
+ZL	both	25	f89r1	f89r1.4	otoldy	f57r	0	0	0		
+ZL	any	28	f89r1	f89r1.13	otorain	f30r	15	0	0	f11v f19r f21r f22v f23r f2r f31r f31v f32r f34r f51v f53v f55r f6v f96r	cheos aiin → f31v | daiin chodaiin → f96r | daiin ckhol → f51v | daiin ctheody → f53v | daiin dam → f11v,f22v,f23r,f32r,f34r | daiin qokeey → f31r | dal chor → f19r,f6v | oiiin daiin → f55r | qokeol chol → f21r | sheey qokey → f2r
+ZL	tri	28	f89r1	f89r1.13	otorain	f30r	0	0	0		
+ZL	rep	28	f89r1	f89r1.13	otorain	f30r	0	0	0		
+ZL	both	28	f89r1	f89r1.13	otorain	f30r	0	0	0		
+ZL	any	50	f89v2	f89v2.2	okam	f10v	28	1	0	f10v f14r f14v f17v f19r f19v f1v f20v f21r f21v f22r f25v f29v f30r f30v f31v f33v f37r f39r f39v f3r f3v f43r f47v f6r f7v f8r f9r	cheor chey → f30r | chey qoaiin → f17v | chody cheor → f39v,f47v | chor cthy → f3r,f3v,f6r | cthy daiin → f10v,f20v,f21r,f21v,f7v | daiin chor → f19v,f22r,f30v,f39v,f8r,f9r | dal chody → f1v | dar aiin → f33v,f39r,f43r | dol dair → f14v | keeody daiin → f31v | shy daiin → f14r,f19r,f25v,f29v,f37r
+ZL	tri	50	f89v2	f89v2.2	okam	f10v	0	0	0		
+ZL	rep	50	f89v2	f89v2.2	okam	f10v	2	0	0	f19v f30r	cheor chey → f30r | daiin chor → f19v
+ZL	both	50	f89v2	f89v2.2	okam	f10v	0	0	0		
+ZL	any	54	f89v2	f89v2.6	chokam	f48v	28	0	0	f10v f14r f14v f17v f19r f19v f1v f20v f21r f21v f22r f25v f29v f30r f30v f31v f33v f37r f39r f39v f3r f3v f43r f47v f6r f7v f8r f9r	cheor chey → f30r | chey qoaiin → f17v | chody cheor → f39v,f47v | chor cthy → f3r,f3v,f6r | cthy daiin → f10v,f20v,f21r,f21v,f7v | daiin chor → f19v,f22r,f30v,f39v,f8r,f9r | dal chody → f1v | dar aiin → f33v,f39r,f43r | dol dair → f14v | keeody daiin → f31v | shy daiin → f14r,f19r,f25v,f29v,f37r
+ZL	tri	54	f89v2	f89v2.6	chokam	f48v	5	0	0	f39v f3r f3v f47v f6r	chody cheor → f39v,f47v | chor cthy → f3r,f3v,f6r
+ZL	rep	54	f89v2	f89v2.6	chokam	f48v	2	0	0	f19v f30r	cheor chey → f30r | daiin chor → f19v
+ZL	both	54	f89v2	f89v2.6	chokam	f48v	0	0	0		
+ZL	any	80	f99r	f99r.20	oaro	f51r	9	0	0	f10v f19v f25v f28v f30r f37r f3r f53v f54r	ckhey ckhey → f30r | ckhol daiin → f25v | daiin ckhy → f10v,f37r | daiin okor → f54r | daiin qotol → f19v | okeey daiin → f53v | okeey qokeey → f3r | qotol sheol → f28v
+ZL	tri	80	f99r	f99r.20	oaro	f51r	0	0	0		
+ZL	rep	80	f99r	f99r.20	oaro	f51r	0	0	0		
+ZL	both	80	f99r	f99r.20	oaro	f51r	0	0	0		
+ZL	any	94	f99r	f99r.46	tolsasy	f96v	9	0	0	f10v f19v f25v f28v f30r f37r f3r f53v f54r	ckhey ckhey → f30r | ckhol daiin → f25v | daiin ckhy → f10v,f37r | daiin okor → f54r | daiin qotol → f19v | okeey daiin → f53v | okeey qokeey → f3r | qotol sheol → f28v
+ZL	tri	94	f99r	f99r.46	tolsasy	f96v	1	0	0	f28v	qotol sheol → f28v
+ZL	rep	94	f99r	f99r.46	tolsasy	f96v	0	0	0		
+ZL	both	94	f99r	f99r.46	tolsasy	f96v	0	0	0		
+ZL	any	95	f99v	f99v.2	otoldy	f44r	7	0	0	f16r f17v f40v f41v f42v f44v f49r	aiin okeody → f41v | okol odaiin → f17v | otol daiin → f16r,f42v,f44v,f49r | shody qokol → f40v
+ZL	tri	95	f99v	f99v.2	otoldy	f44r	4	0	0	f16r f42v f44v f49r	otol daiin → f16r,f42v,f44v,f49r
+ZL	rep	95	f99v	f99v.2	otoldy	f44r	0	0	0		
+ZL	both	95	f99v	f99v.2	otoldy	f44r	0	0	0		
+ZL	any	116	f100r	f100r.2	sochorcfhy	f96v	27	0	0	f10r f10v f15r f15v f16v f17v f1v f20v f21r f21v f24r f25v f28v f2v f32v f35v f36v f37r f37v f3r f42r f47r f49v f4r f54r f56v f96r	chol cholody → f96r | chol daiin → f10r,f10v,f15r,f15v,f1v,f20v,f21r,f21v,f24r,f25v,f28v,f32v,f35v,f36v,f37r,f37v,f3r,f47r,f49v,f54r,f56v,f96r | chol sho → f17v | chor chol → f16v,f21r,f28v,f2v,f32v,f3r | shol shol → f42r,f47r,f4r
+ZL	tri	116	f100r	f100r.2	sochorcfhy	f96v	25	0	0	f10r f10v f15r f15v f16v f17v f1v f20v f21r f21v f24r f25v f28v f2v f32v f35v f36v f37r f37v f3r f47r f49v f54r f56v f96r	chol cholody → f96r | chol daiin → f10r,f10v,f15r,f15v,f1v,f20v,f21r,f21v,f24r,f25v,f28v,f32v,f35v,f36v,f37r,f37v,f3r,f47r,f49v,f54r,f56v,f96r | chol sho → f17v | chor chol → f16v,f21r,f28v,f2v,f32v,f3r
+ZL	rep	116	f100r	f100r.2	sochorcfhy	f96v	1	0	0	f24r	chol daiin → f24r
+ZL	both	116	f100r	f100r.2	sochorcfhy	f96v	1	0	0	f24r	chol daiin → f24r
+ZL	any	133	f100v	f100v.3	opchor	f13v	4	0	0	f1v f34r f8r f96r	chol chey → f8r | daiin cheky → f34r | okol chol → f1v | qokeol okol → f96r
+ZL	tri	133	f100v	f100v.3	opchor	f13v	1	0	0	f8r	chol chey → f8r
+ZL	rep	133	f100v	f100v.3	opchor	f13v	0	0	0		
+ZL	both	133	f100v	f100v.3	opchor	f13v	0	0	0		
+ZL	any	136	f100v	f100v.6	ykchochdy	f90v2	4	0	0	f1v f34r f8r f96r	chol chey → f8r | daiin cheky → f34r | okol chol → f1v | qokeol okol → f96r
+ZL	tri	136	f100v	f100v.6	ykchochdy	f90v2	1	0	0	f8r	chol chey → f8r
+ZL	rep	136	f100v	f100v.6	ykchochdy	f90v2	0	0	0		
+ZL	both	136	f100v	f100v.6	ykchochdy	f90v2	0	0	0		
+ZL	any	212	f102r2	f102r2.21	koldarod	f18v	9	1	0	f17v f18v f22v f23v f33v f3r f44v f56v f90v1	chol choky → f44v,f56v | daiin oky → f33v | okeey qokeey → f3r | otol shey → f90v1 | qokol daiin → f18v,f22v,f23v,f3r | ykeey okeey → f17v
+ZL	tri	212	f102r2	f102r2.21	koldarod	f18v	4	1	0	f18v f22v f23v f3r	qokol daiin → f18v,f22v,f23v,f3r
+ZL	rep	212	f102r2	f102r2.21	koldarod	f18v	1	1	1	f18v	qokol daiin → f18v
+ZL	both	212	f102r2	f102r2.21	koldarod	f18v	1	1	1	f18v	qokol daiin → f18v
+ZL	any	213	f102r2	f102r2.22	odalydary	f23r	9	0	0	f17v f18v f22v f23v f33v f3r f44v f56v f90v1	chol choky → f44v,f56v | daiin oky → f33v | okeey qokeey → f3r | otol shey → f90v1 | qokol daiin → f18v,f22v,f23v,f3r | ykeey okeey → f17v
+ZL	tri	213	f102r2	f102r2.22	odalydary	f23r	0	0	0		
+ZL	rep	213	f102r2	f102r2.22	odalydary	f23r	1	0	0	f18v	qokol daiin → f18v
+ZL	both	213	f102r2	f102r2.22	odalydary	f23r	0	0	0		
+ZL	any	225	f102v2	f102v2.14	sarol	f36r	6	0	0	f21r f28v f29r f2r f37r f56r	chey keey → f21r,f56r | chey kor → f29r,f37r | oiir chol → f28v | sho ykeey → f2r
+ZL	tri	225	f102v2	f102v2.14	sarol	f36r	0	0	0		
+ZL	rep	225	f102v2	f102v2.14	sarol	f36r	0	0	0		
+ZL	both	225	f102v2	f102v2.14	sarol	f36r	0	0	0		
+ZL	any	240	f102v1	f102v1.17	loralody	f19r	7	0	0	f24r f31v f39r f51v f54r f8v f90v2	cheol daiin → f24r,f39r | chor cheor → f8v | daiin cheody → f31v | ksheody sho → f54r | sheey ykeey → f51v | shey qokeey → f90v2
+ZL	tri	240	f102v1	f102v1.17	loralody	f19r	1	0	0	f54r	ksheody sho → f54r
+ZL	rep	240	f102v1	f102v1.17	loralody	f19r	0	0	0		
+ZL	both	240	f102v1	f102v1.17	loralody	f19r	0	0	0		
+ZL	any	8	f88r	f88r.15	okol	f15v	16	0	0	f13r f16v f17r f1v f20r f20v f22r f24v f25v f2v f32r f33v f37r f39r f49v f8r	aiin chor → f33v | aiin oky → f39r | cheol chol → f20v,f24v,f2v,f49v | chey qokol → f22r | chol chey → f8r | chol dol → f13r,f1v,f20r,f32r | dar chear → f17r | kchor chol → f25v | okaiin chol → f16v,f17r | qokor daiin → f37r
+ZL	tri	8	f88r	f88r.15	okol	f15v	1	0	0	f37r	qokor daiin → f37r
+ZL	rep	8	f88r	f88r.15	okol	f15v	0	0	0		
+ZL	both	8	f88r	f88r.15	okol	f15v	0	0	0		
+ZL	any	40	f89r2	f89r2.17	sodar	f87r	40	0	0	f10r f10v f15r f15v f16v f19v f1v f20r f20v f21r f21v f23r f24r f25r f25v f28v f2r f30r f31r f32v f33v f35v f36v f37r f37v f38v f3r f45r f47r f47v f49v f51r f54r f54v f56r f56v f5v f90v2 f96r f9v	cheky chol → f54v | chey daiin → f2r,f31r,f56v | chol daiin → f10r,f10v,f15r,f15v,f1v,f20v,f21r,f21v,f24r,f25v,f28v,f32v,f35v,f36v,f37r,f37v,f3r,f47r,f49v,f54r,f56v,f96r | chor cheky → f30r,f54v | daiin chol → f15r,f16v,f24r,f38v,f49v,f54v | daiin chy → f20r,f20v,f47v,f9v | daiin daiin → f19v,f21v,f25r,f25v,f32v,f5v | daiin daiinody → f37v | daiin dal → f21v,f23r,f5v | daiin oky → f33v | daiin qoaiin → f45r | daiin qokeol → f24r | keey qokeey → f56r | qokeey qokeol → f90v2 | qokol cheor → f51r | tol daiin → f51r
+ZL	tri	40	f89r2	f89r2.17	sodar	f87r	0	0	0		
+ZL	rep	40	f89r2	f89r2.17	sodar	f87r	1	0	0	f24r	chol daiin → f24r
+ZL	both	40	f89r2	f89r2.17	sodar	f87r	0	0	0		
+ZL	any	113	f99v	f99v.31	doldam	f55r	7	0	0	f16r f17v f40v f41v f42v f44v f49r	aiin okeody → f41v | okol odaiin → f17v | otol daiin → f16r,f42v,f44v,f49r | shody qokol → f40v
+ZL	tri	113	f99v	f99v.31	doldam	f55r	0	0	0		
+ZL	rep	113	f99v	f99v.31	doldam	f55r	0	0	0		
+ZL	both	113	f99v	f99v.31	doldam	f55r	0	0	0		
+ZL	any	94	f99r	f99r.46	tolsasy	f17v	9	0	0	f10v f19v f25v f28v f30r f37r f3r f53v f54r	ckhey ckhey → f30r | ckhol daiin → f25v | daiin ckhy → f10v,f37r | daiin okor → f54r | daiin qotol → f19v | okeey daiin → f53v | okeey qokeey → f3r | qotol sheol → f28v
+ZL	tri	94	f99r	f99r.46	tolsasy	f17v	1	0	0	f28v	qotol sheol → f28v
+ZL	rep	94	f99r	f99r.46	tolsasy	f17v	0	0	0		
+ZL	both	94	f99r	f99r.46	tolsasy	f17v	0	0	0		
+IT	any	25	f89r1	f89r1.4	otoldy	f57r	19	0	0	f11v f19r f21v f22v f23r f2r f31r f31v f32r f34r f35v f38v f43r f47r f51v f53v f55r f5v f6v	cheos aiin → f31v | chor ckhhy → f47r | daiin ckhol → f51v | daiin ctheody → f53v | daiin dal → f21v,f23r,f35v,f43r,f5v | daiin dam → f11v,f22v,f23r,f32r,f34r | daiin qokeey → f31r,f38v | dal chor → f19r,f6v | oiiin daiin → f55r | sheey qokey → f2r
+IT	tri	25	f89r1	f89r1.4	otoldy	f57r	0	0	0		
+IT	rep	25	f89r1	f89r1.4	otoldy	f57r	0	0	0		
+IT	both	25	f89r1	f89r1.4	otoldy	f57r	0	0	0		
+IT	any	28	f89r1	f89r1.13	otorain	f30r	19	0	0	f11v f19r f21v f22v f23r f2r f31r f31v f32r f34r f35v f38v f43r f47r f51v f53v f55r f5v f6v	cheos aiin → f31v | chor ckhhy → f47r | daiin ckhol → f51v | daiin ctheody → f53v | daiin dal → f21v,f23r,f35v,f43r,f5v | daiin dam → f11v,f22v,f23r,f32r,f34r | daiin qokeey → f31r,f38v | dal chor → f19r,f6v | oiiin daiin → f55r | sheey qokey → f2r
+IT	tri	28	f89r1	f89r1.13	otorain	f30r	0	0	0		
+IT	rep	28	f89r1	f89r1.13	otorain	f30r	0	0	0		
+IT	both	28	f89r1	f89r1.13	otorain	f30r	0	0	0		
+IT	any	50	f89v2	f89v2.2	okam	f10v	24	1	0	f10v f14v f15v f17v f1v f20r f20v f21r f21v f30r f33v f35v f39r f39v f3r f3v f43r f47v f49v f54r f5r f6r f7v f8r	cheo daiin → f49v | cheor chey → f30r,f5r | chey qoaiin → f17v | chody cheor → f39v,f47v | chor chor → f15v,f20r,f35v,f6r,f8r | chor cthy → f3r,f3v,f6r | cthy daiin → f10v,f20v,f21r,f21v,f7v | dal chody → f1v | dar aiin → f33v,f39r,f43r | dol dair → f14v | qokor chor → f54r
+IT	tri	50	f89v2	f89v2.2	okam	f10v	0	0	0		
+IT	rep	50	f89v2	f89v2.2	okam	f10v	1	0	0	f30r	cheor chey → f30r
+IT	both	50	f89v2	f89v2.2	okam	f10v	0	0	0		
+IT	any	54	f89v2	f89v2.6	chokam	f48v	24	0	0	f10v f14v f15v f17v f1v f20r f20v f21r f21v f30r f33v f35v f39r f39v f3r f3v f43r f47v f49v f54r f5r f6r f7v f8r	cheo daiin → f49v | cheor chey → f30r,f5r | chey qoaiin → f17v | chody cheor → f39v,f47v | chor chor → f15v,f20r,f35v,f6r,f8r | chor cthy → f3r,f3v,f6r | cthy daiin → f10v,f20v,f21r,f21v,f7v | dal chody → f1v | dar aiin → f33v,f39r,f43r | dol dair → f14v | qokor chor → f54r
+IT	tri	54	f89v2	f89v2.6	chokam	f48v	9	0	0	f15v f20r f35v f39v f3r f3v f47v f6r f8r	chody cheor → f39v,f47v | chor chor → f15v,f20r,f35v,f6r,f8r | chor cthy → f3r,f3v,f6r
+IT	rep	54	f89v2	f89v2.6	chokam	f48v	1	0	0	f30r	cheor chey → f30r
+IT	both	54	f89v2	f89v2.6	chokam	f48v	0	0	0		
+IT	any	80	f99r	f99r.20	oaro	f51r	13	0	0	f10v f19v f1v f25v f28v f30r f35v f37r f38v f3r f53v f54r f8v	ckhey ckhey → f30r | ckhol daiin → f25v | daiin ckhy → f10v,f37r | daiin okor → f54r | daiin qotol → f19v | okeey daiin → f35v,f38v,f53v | okeey qokeey → f3r | qotol sheol → f28v | shol kol → f1v,f8v
+IT	tri	80	f99r	f99r.20	oaro	f51r	0	0	0		
+IT	rep	80	f99r	f99r.20	oaro	f51r	0	0	0		
+IT	both	80	f99r	f99r.20	oaro	f51r	0	0	0		
+IT	any	94	f99r	f99r.46	tolsasy	f96v	13	0	0	f10v f19v f1v f25v f28v f30r f35v f37r f38v f3r f53v f54r f8v	ckhey ckhey → f30r | ckhol daiin → f25v | daiin ckhy → f10v,f37r | daiin okor → f54r | daiin qotol → f19v | okeey daiin → f35v,f38v,f53v | okeey qokeey → f3r | qotol sheol → f28v | shol kol → f1v,f8v
+IT	tri	94	f99r	f99r.46	tolsasy	f96v	1	0	0	f28v	qotol sheol → f28v
+IT	rep	94	f99r	f99r.46	tolsasy	f96v	0	0	0		
+IT	both	94	f99r	f99r.46	tolsasy	f96v	0	0	0		
+IT	any	95	f99v	f99v.2	otoldy	f44r	12	1	0	f16r f17v f24v f39v f40v f41v f42v f43r f44r f44v f49r f55v	aiin dol → f39v | aiin okeody → f41v | dor shol → f43r | okol odaiin → f17v | okol okaiin → f24v | otol daiin → f16r,f42v,f44r,f44v,f49r,f55v | shody qokol → f40v
+IT	tri	95	f99v	f99v.2	otoldy	f44r	6	1	0	f16r f42v f44r f44v f49r f55v	otol daiin → f16r,f42v,f44r,f44v,f49r,f55v
+IT	rep	95	f99v	f99v.2	otoldy	f44r	0	0	0		
+IT	both	95	f99v	f99v.2	otoldy	f44r	0	0	0		
+IT	any	116	f100r	f100r.2	sochorcfhy	f96v	35	0	0	f10r f10v f14v f15r f15v f16v f17v f19v f1v f20v f21r f21v f24r f25r f25v f27r f28v f2v f32v f35v f36v f37r f37v f3r f42r f47r f49r f49v f4r f51v f53v f54r f56v f5v f96r	chol cholody → f96r | chol daiin → f10r,f10v,f14v,f15r,f15v,f19v,f1v,f20v,f21r,f21v,f24r,f25v,f28v,f2v,f32v,f35v,f36v,f37r,f37v,f3r,f47r,f49r,f49v,f51v,f54r,f56v,f96r | chol sho → f17v | chor chol → f16v,f21r,f27r,f28v,f2v,f32v,f3r | daiin daiin → f19v,f21v,f25r,f25v,f32v,f35v,f37v,f47r,f53v,f5v | shol shol → f42r,f47r,f4r
+IT	tri	116	f100r	f100r.2	sochorcfhy	f96v	30	0	0	f10r f10v f14v f15r f15v f16v f17v f19v f1v f20v f21r f21v f24r f25v f27r f28v f2v f32v f35v f36v f37r f37v f3r f47r f49r f49v f51v f54r f56v f96r	chol cholody → f96r | chol daiin → f10r,f10v,f14v,f15r,f15v,f19v,f1v,f20v,f21r,f21v,f24r,f25v,f28v,f2v,f32v,f35v,f36v,f37r,f37v,f3r,f47r,f49r,f49v,f51v,f54r,f56v,f96r | chol sho → f17v | chor chol → f16v,f21r,f27r,f28v,f2v,f32v,f3r
+IT	rep	116	f100r	f100r.2	sochorcfhy	f96v	1	0	0	f24r	chol daiin → f24r
+IT	both	116	f100r	f100r.2	sochorcfhy	f96v	1	0	0	f24r	chol daiin → f24r
+IT	any	133	f100v	f100v.3	opchor	f13v	5	0	0	f1v f34r f44v f8r f96r	chol chey → f8r | daiin cheky → f34r | okol chol → f1v,f44v | qokeol okol → f96r
+IT	tri	133	f100v	f100v.3	opchor	f13v	1	0	0	f8r	chol chey → f8r
+IT	rep	133	f100v	f100v.3	opchor	f13v	0	0	0		
+IT	both	133	f100v	f100v.3	opchor	f13v	0	0	0		
+IT	any	136	f100v	f100v.6	ykchochdy	f90v2	5	0	0	f1v f34r f44v f8r f96r	chol chey → f8r | daiin cheky → f34r | okol chol → f1v,f44v | qokeol okol → f96r
+IT	tri	136	f100v	f100v.6	ykchochdy	f90v2	1	0	0	f8r	chol chey → f8r
+IT	rep	136	f100v	f100v.6	ykchochdy	f90v2	0	0	0		
+IT	both	136	f100v	f100v.6	ykchochdy	f90v2	0	0	0		
+IT	any	212	f102r2	f102r2.21	koldarod	f18v	9	1	0	f17v f18v f22v f23v f33v f3r f44v f53v f56v	chol choky → f44v,f56v | daiin oky → f33v | okeey qokeey → f3r | qokol daiin → f18v,f22v,f23v,f3r,f53v | ykeey okeey → f17v
+IT	tri	212	f102r2	f102r2.21	koldarod	f18v	5	1	0	f18v f22v f23v f3r f53v	qokol daiin → f18v,f22v,f23v,f3r,f53v
+IT	rep	212	f102r2	f102r2.21	koldarod	f18v	1	1	1	f18v	qokol daiin → f18v
+IT	both	212	f102r2	f102r2.21	koldarod	f18v	1	1	1	f18v	qokol daiin → f18v
+IT	any	213	f102r2	f102r2.22	odalydary	f23r	9	0	0	f17v f18v f22v f23v f33v f3r f44v f53v f56v	chol choky → f44v,f56v | daiin oky → f33v | okeey qokeey → f3r | qokol daiin → f18v,f22v,f23v,f3r,f53v | ykeey okeey → f17v
+IT	tri	213	f102r2	f102r2.22	odalydary	f23r	0	0	0		
+IT	rep	213	f102r2	f102r2.22	odalydary	f23r	1	0	0	f18v	qokol daiin → f18v
+IT	both	213	f102r2	f102r2.22	odalydary	f23r	0	0	0		
+IT	any	225	f102v2	f102v2.14	sarol	f36r	8	0	0	f10v f21r f29r f2r f37r f43r f56r f7v	chey keey → f21r,f56r | chey kor → f29r,f37r | dor cheey → f43r,f7v | sho ykeey → f10v,f2r | sor chey → f37r
+IT	tri	225	f102v2	f102v2.14	sarol	f36r	0	0	0		
+IT	rep	225	f102v2	f102v2.14	sarol	f36r	0	0	0		
+IT	both	225	f102v2	f102v2.14	sarol	f36r	0	0	0		
+IT	any	240	f102v1	f102v1.17	loralody	f19r	8	0	0	f24r f29v f31v f37v f54r f7v f90v2 f96v	cheey ykeey → f90v2 | cheol daiin → f24r | chor cheor → f7v | daiin cheody → f31v | kor shey → f29v | ksheody sho → f54r | sar cheor → f96v | shey qokeey → f90v2 | soiin shey → f37v
+IT	tri	240	f102v1	f102v1.17	loralody	f19r	1	0	0	f54r	ksheody sho → f54r
+IT	rep	240	f102v1	f102v1.17	loralody	f19r	0	0	0		
+IT	both	240	f102v1	f102v1.17	loralody	f19r	0	0	0		
+IT	any	8	f88r	f88r.15	okol	f15v	17	0	0	f13r f16v f17r f1v f20r f20v f22r f24r f24v f25v f27r f2v f32r f37r f49v f8r f90v1	cheol chol → f20v,f24r,f24v,f2v,f49v,f90v1 | chey qokol → f22r | chol chey → f8r | chol dal → f27r | chol dol → f13r,f1v,f20r,f32r | dar chear → f17r | kchor chol → f25v | okaiin chol → f16v,f17r | qokor daiin → f37r
+IT	tri	8	f88r	f88r.15	okol	f15v	1	0	0	f37r	qokor daiin → f37r
+IT	rep	8	f88r	f88r.15	okol	f15v	0	0	0		
+IT	both	8	f88r	f88r.15	okol	f15v	0	0	0		
+IT	any	40	f89r2	f89r2.17	sodar	f87r	27	0	0	f19v f20r f20v f21v f23r f25r f25v f2r f30r f31r f32v f33r f33v f35v f37v f43r f45r f47r f47v f51r f53v f54v f5v f6r f90v2 f94r f9v	chey daiin → f2r,f31r | chor cheky → f30r,f54v | chos aiin → f33r | daiin chy → f20r,f20v,f47v,f9v | daiin daiin → f19v,f21v,f25r,f25v,f32v,f35v,f37v,f47r,f53v,f5v | daiin dal → f21v,f23r,f35v,f43r,f5v | daiin ody → f37v | daiin oky → f33v | daiin qoaiin → f45r | dar cho → f6r | qokeey qokeol → f90v2 | qokol cheor → f51r | qokol chey → f94r
+IT	tri	40	f89r2	f89r2.17	sodar	f87r	1	0	0	f6r	dar cho → f6r
+IT	rep	40	f89r2	f89r2.17	sodar	f87r	0	0	0		
+IT	both	40	f89r2	f89r2.17	sodar	f87r	0	0	0		
+IT	any	113	f99v	f99v.31	doldam	f55r	12	0	0	f16r f17v f24v f39v f40v f41v f42v f43r f44r f44v f49r f55v	aiin dol → f39v | aiin okeody → f41v | dor shol → f43r | okol odaiin → f17v | okol okaiin → f24v | otol daiin → f16r,f42v,f44r,f44v,f49r,f55v | shody qokol → f40v
+IT	tri	113	f99v	f99v.31	doldam	f55r	0	0	0		
+IT	rep	113	f99v	f99v.31	doldam	f55r	0	0	0		
+IT	both	113	f99v	f99v.31	doldam	f55r	0	0	0		
+IT	any	94	f99r	f99r.46	tolsasy	f17v	13	0	0	f10v f19v f1v f25v f28v f30r f35v f37r f38v f3r f53v f54r f8v	ckhey ckhey → f30r | ckhol daiin → f25v | daiin ckhy → f10v,f37r | daiin okor → f54r | daiin qotol → f19v | okeey daiin → f35v,f38v,f53v | okeey qokeey → f3r | qotol sheol → f28v | shol kol → f1v,f8v
+IT	tri	94	f99r	f99r.46	tolsasy	f17v	1	0	0	f28v	qotol sheol → f28v
+IT	rep	94	f99r	f99r.46	tolsasy	f17v	0	0	0		
+IT	both	94	f99r	f99r.46	tolsasy	f17v	0	0	0		

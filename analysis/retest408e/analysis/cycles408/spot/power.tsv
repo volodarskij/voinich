@@ -1,0 +1,46 @@
+source	mode	method	background	n	previous	passed	first10	first	within25	overall	reflected	found	median
+previous	full	narrow	all	128	16	19	107	99	19	19	0	116	0.743764
+previous	full	narrow	light	33	14	11	33	33	11	11	0	33	0.783062
+previous	full	narrow	dense	95	2	8	74	66	8	8	0	83	0.703322
+previous	full	large	all	128	16	38	105	95	38	38	0	113	0.71073
+previous	full	large	light	33	14	22	33	33	22	22	0	33	0.785988
+previous	full	large	dense	95	2	16	72	62	16	16	0	80	0.665881
+previous	full	base	all	128	16	50	105	98	50	50	0	115	0.731488
+previous	full	base	light	33	14	26	33	33	26	26	0	33	0.783643
+previous	full	base	dense	95	2	24	72	65	24	24	0	82	0.696279
+new	full	narrow	all	240		39	195	176	39	39	0	218	0.720222
+new	full	narrow	light	68		28	68	68	28	28	0	68	0.789244
+new	full	narrow	dense	172		11	127	108	11	11	0	150	0.66295
+new	full	large	all	240		65	185	162	65	65	0	212	0.691925
+new	full	large	light	68		47	68	68	47	47	0	68	0.787659
+new	full	large	dense	172		18	117	94	18	18	0	144	0.632978
+new	full	base	all	240		83	188	163	83	84	0	218	0.72066
+new	full	base	light	68		54	68	68	54	54	0	68	0.785787
+new	full	base	dense	172		29	120	95	29	30	0	150	0.66332
+new	scale	narrow	all	240		29	179	158	29	29	0	205	0.705332
+new	scale	narrow	light	68		24	68	68	24	24	0	68	0.777767
+new	scale	narrow	dense	172		5	111	90	5	5	0	137	0.618189
+new	pale	narrow	all	240		13	145	125	13	13	0	163	0.60665
+new	pale	narrow	light	68		11	68	68	11	11	0	68	0.76099
+new	pale	narrow	dense	172		2	77	57	2	2	0	95	0.487189
+new	pale	large	all	240		34	133	109	34	34	0	153	0.565899
+new	pale	large	light	68		30	68	67	30	30	0	68	0.752662
+new	pale	large	dense	172		4	65	42	4	4	0	85	0
+new	pale	base	all	240		44	143	116	44	44	0	169	0.614333
+new	pale	base	light	68		35	68	68	35	35	0	68	0.754847
+new	pale	base	dense	172		9	75	48	9	9	0	101	0.518217
+new	reverse	narrow	all	240		0	92	19	0	0	0	196	0.52222
+new	reverse	narrow	light	68		0	58	12	0	0	0	68	0.552559
+new	reverse	narrow	dense	172		0	34	7	0	0	0	128	0.495223
+new	mirror	narrow	all	240		0	35	7	0	0	19	60	0
+new	mirror	narrow	light	68		0	17	6	0	0	13	18	0
+new	mirror	narrow	dense	172		0	18	1	0	0	6	42	0
+new	zero	narrow	all	240		0	0	0	0	0	0	4	0
+new	zero	narrow	light	68		0	0	0	0	0	0	1	0
+new	zero	narrow	dense	172		0	0	0	0	0	0	3	0
+new	zero	large	all	240		0	0	0	0	0	0	2	0
+new	zero	large	light	68		0	0	0	0	0	0	0	0
+new	zero	large	dense	172		0	0	0	0	0	0	2	0
+new	zero	base	all	240		0	0	0	0	0	0	4	0
+new	zero	base	light	68		0	0	0	0	0	0	1	0
+new	zero	base	dense	172		0	0	0	0	0	0	3	0

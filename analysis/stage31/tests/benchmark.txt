@@ -1,0 +1,40 @@
+la n 75 median title/length 7.0 175.0
+exact all 49 unique 37 false 18 / 5550 top1_random_tie 42.25
+hits within 1 5 10 20 50 9 26 31 34 39
+ K 17 full P0 1.05297e-10 prefix mean 9.171 zero 0 random mean 4.199 zero 48 in 10000
+ K 5 full P0 0.003811259 prefix mean 2.747 zero 148 random mean 1.366 zero 1922 in 10000
+exact_or_stem all 74 unique 49 false 43 / 5550 top1_random_tie 59.59
+hits within 1 5 10 20 50 20 55 68 73 74
+ K 17 full P0 0 prefix mean 16.773 zero 0 random mean 7.534 zero 0 in 10000
+ K 5 full P0 0 prefix mean 4.931 zero 0 random mean 2.382 zero 357 in 10000
+de n 44 median title/length 8.5 397.0
+exact all 40 unique 22 false 39 / 1892 top1_random_tie 28.99
+hits within 1 5 10 20 50 5 11 19 24 32
+ K 17 full P0 0 prefix mean 13.435 zero 0 random mean 10.779 zero 0 in 10000
+ K 5 full P0 0 prefix mean 3.999 zero 1 random mean 3.278 zero 35 in 10000
+exact_or_stem all 42 unique 20 false 93 / 1892 top1_random_tie 27.26
+hits within 1 5 10 20 50 6 12 21 27 36
+ K 17 full P0 0 prefix mean 14.944 zero 0 random mean 11.723 zero 0 in 10000
+ K 5 full P0 0 prefix mean 4.467 zero 0 random mean 3.567 zero 7 in 10000
+nat n 22 median title/length 7.0 159.5
+exact all 16 unique 14 false 2 / 462 top1_random_tie 15.0
+hits within 1 5 10 20 50 0 12 12 12 13
+ K 17 full P0 0 prefix mean 10.441 zero 0 random mean 7.182 zero 0 in 10000
+ K 5 full P0 0.0002278423 prefix mean 3.136 zero 27 random mean 2.242 zero 375 in 10000
+exact_or_stem all 19 unique 16 false 3 / 462 top1_random_tie 17.5
+hits within 1 5 10 20 50 0 16 16 16 17
+ K 17 full P0 0 prefix mean 13.319 zero 0 random mean 8.839 zero 0 in 10000
+ K 5 full P0 0 prefix mean 3.953 zero 0 random mean 2.757 zero 120 in 10000
+en n 94 median title/length 8.0 379.0
+exact all 70 unique 45 false 44 / 8742 top1_random_tie 55.59
+hits within 1 5 10 20 50 0 32 35 38 46
+ K 17 full P0 1.643673e-13 prefix mean 8.679 zero 0 random mean 3.338 zero 194 in 10000
+ K 5 full P0 0.0007743343 prefix mean 2.576 zero 250 random mean 1.056 zero 2997 in 10000
+exact_or_stem all 75 unique 42 false 85 / 8742 top1_random_tie 54.88
+hits within 1 5 10 20 50 0 33 38 43 50
+ K 17 full P0 8.120913e-17 prefix mean 9.517 zero 0 random mean 4.052 zero 76 in 10000
+ K 5 full P0 0.0002118379 prefix mean 2.831 zero 150 random mean 1.290 zero 2157 in 10000
+ZL full 0 strong 0 [[], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], []]
+ZL full 0 strong 0 [[], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], []]
+IT full 0 strong 0 [[], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], []]
+IT full 1 strong 0 [[], [], [], [], [], [], ['otol'], [], [], [], [], [], [], [], [], [], []]

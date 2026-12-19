@@ -1,0 +1,97 @@
+edition	mode	chart	variant	decode	minimum	largest	count	examples	key	conflict_size	conflicts	conflict
+ZL	full	print	label	0	1	1	4	V	e=k n=a s=nam u=i v=o	1	3	T
+ZL	full	print	label	0	0	5	2	J,V,m,S,L	a=ytoaiin c=opcholdy e=_ i=_ l=_ m=_ n=_ o=ofaroeoldan p=_ r=_ s=_ t=okal u=_ v=okainam	3	6	T,J,V
+ZL	full	print	label	1	1	1	1	J	a=p k=u l=piter o=i	1	6	T
+ZL	full	print	label	1	0	5	5	T,J,m,S,L	a=_ c=_ d=_ e=sol f=_ h=_ i=_ k=iuppiter l=_ n=_ o=_ p=mercurius r=_ s=saturnus t=luna y=_	3	4	T,J,V
+ZL	full	print	genitive	0	1	1	2	T	a=o i=ody n=s r=h s=d t=l u=c	1	5	J
+ZL	full	print	genitive	0	0	4	13	T,J,m,S	a=_ c=opcholdy e=_ i=_ l=ofaroeoldan m=_ n=dolchsody o=_ r=_ s=_ t=_ u=_ v=okal	3	5	T,J,V
+ZL	full	print	genitive	1	1	1	2	J	a=v k=o l=is o=i	1	5	T
+ZL	full	print	genitive	1	0	5	5	T,J,m,S,L	a=_ c=_ d=_ e=solis f=_ h=_ i=_ k=iovis l=_ n=_ o=_ p=mercurii r=_ s=saturni t=lune y=_	3	4	T,J,V
+ZL	full	mirror	label	0	1	1	4	V	e=k n=a s=nam u=i v=o	1	3	T
+ZL	full	mirror	label	0	0	5	2	J,V,m,L,S	a=ofaroeoldan c=opcholdy e=_ i=_ l=_ m=_ n=_ o=ytoaiin p=_ r=_ s=_ t=okal u=_ v=okainam	3	6	T,J,V
+ZL	full	mirror	label	1	1	1	1	J	a=p k=u l=piter o=i	1	6	T
+ZL	full	mirror	label	1	0	5	5	T,J,m,L,S	a=_ c=_ d=_ e=luna f=_ h=_ i=_ k=iuppiter l=_ n=_ o=_ p=mercurius r=_ s=saturnus t=sol y=_	3	4	T,J,V
+ZL	full	mirror	genitive	0	1	1	2	T	a=o i=ody n=s r=h s=d t=l u=c	1	5	J
+ZL	full	mirror	genitive	0	0	4	13	T,J,m,L	a=_ c=opcholdy e=_ i=_ l=ofaroeoldan m=_ n=_ o=_ r=_ s=_ t=dolchsody u=_ v=okal	3	5	T,J,V
+ZL	full	mirror	genitive	1	1	1	2	J	a=v k=o l=is o=i	1	5	T
+ZL	full	mirror	genitive	1	0	5	5	T,J,m,L,S	a=_ c=_ d=_ e=lune f=_ h=_ i=_ k=iovis l=_ n=_ o=_ p=mercurii r=_ s=saturni t=solis y=_	3	4	T,J,V
+ZL	full	orbits	label	0	1	1	4	M	a=o m=d r=l s=chsody	1	3	m
+ZL	full	orbits	label	0	0	5	2	M,S,V,m,J	a=dolchsody c=opcholdy e=_ i=_ l=okal m=_ n=okainam o=_ p=_ r=_ s=_ t=yfain u=_ v=_	3	6	M,m,L
+ZL	full	orbits	label	1	1	1	1	J	a=p f=u i=p n=iter y=i	1	6	M
+ZL	full	orbits	label	1	0	5	5	M,S,m,L,T	a=_ c=_ d=_ e=luna f=_ h=_ i=_ k=sol l=_ n=_ o=_ p=mercuriu r=_ s=mar t=aturnus y=s	3	4	M,S,V
+ZL	full	orbits	genitive	0	1	2	1	M,L	a=o e=roeoldan i=h l=o m=d n=a r=l s=sody t=c u=f	1	4	S
+ZL	full	orbits	genitive	0	0	4	13	M,S,V,m	a=_ c=_ e=_ i=_ l=okal m=_ n=okainam o=_ r=_ s=_ t=dolchsody u=opcholdy v=_	3	5	M,m,T
+ZL	full	orbits	genitive	1	1	1	2	S	a=l k=o l=is o=s	1	5	M
+ZL	full	orbits	genitive	1	0	5	5	M,S,m,L,T	a=_ c=_ d=_ e=lune f=_ h=_ i=_ k=solis l=_ n=_ o=_ p=mercurii r=_ s=martis t=saturni y=_	3	4	M,S,V
+ZL	first	print	label	0	1	2	1	V,M	a=f e=k m=y n=a r=ai s=n u=i v=o	1	3	T
+ZL	first	print	label	0	0	5	2	J,V,m,S,L	a=ytoaiin c=opcholdy e=_ i=_ l=_ m=_ n=_ o=ofar p=_ r=_ s=_ t=okal u=_ v=okain	3	6	T,J,V
+ZL	first	print	label	1	1	1	2	J	a=p k=u l=piter o=i	1	5	T
+ZL	first	print	label	1	0	5	5	T,J,m,S,L	a=_ c=_ d=_ f=_ h=_ i=_ k=iuppiter l=_ n=luna o=_ p=mercurius r=sol s=saturnus t=_ y=_	3	5	T,J,V
+ZL	first	print	genitive	0	1	1	2	T	a=o i=ody n=s r=h s=d t=l u=c	1	5	J
+ZL	first	print	genitive	0	0	4	13	T,J,m,S	a=_ c=opcholdy e=_ i=_ l=ofar m=_ n=dolchsody o=_ r=_ s=_ t=_ u=_ v=okal	3	5	T,J,V
+ZL	first	print	genitive	1	1	1	4	J	a=v k=o l=is o=i	1	3	T
+ZL	first	print	genitive	1	0	5	5	T,J,m,S,L	a=_ c=_ d=_ f=_ h=_ i=_ k=iovis l=_ n=lune o=_ p=mercurii r=solis s=saturni t=_ y=_	3	5	T,J,V
+ZL	first	mirror	label	0	1	2	1	V,M	a=f e=k m=y n=a r=ai s=n u=i v=o	1	3	T
+ZL	first	mirror	label	0	0	5	2	J,V,m,L,S	a=ofar c=opcholdy e=_ i=_ l=_ m=_ n=_ o=ytoaiin p=_ r=_ s=_ t=okal u=_ v=okain	3	6	T,J,V
+ZL	first	mirror	label	1	1	1	3	J	a=p k=u l=piter o=i	1	4	T
+ZL	first	mirror	label	1	0	5	5	T,J,m,L,S	a=_ c=_ d=_ f=_ h=_ i=_ k=iuppiter l=_ n=sol o=_ p=mercurius r=luna s=saturnus t=_ y=_	3	5	T,J,V
+ZL	first	mirror	genitive	0	1	1	2	T	a=o i=ody n=s r=h s=d t=l u=c	1	5	J
+ZL	first	mirror	genitive	0	0	4	13	T,J,m,L	a=_ c=opcholdy e=_ i=_ l=ofar m=_ n=_ o=_ r=_ s=_ t=dolchsody u=_ v=okal	3	5	T,J,V
+ZL	first	mirror	genitive	1	1	1	4	J	a=v k=o l=is o=i	1	3	T
+ZL	first	mirror	genitive	1	0	5	5	T,J,m,L,S	a=_ c=_ d=_ f=_ h=_ i=_ k=iovis l=_ n=solis o=_ p=mercurii r=lune s=saturni t=_ y=_	3	5	T,J,V
+ZL	first	orbits	label	0	1	1	4	M	a=o m=d r=l s=chsody	1	3	m
+ZL	first	orbits	label	0	0	5	2	M,S,V,m,J	a=dolchsody c=opcholdy e=_ i=_ l=okal m=_ n=okain o=_ p=_ r=_ s=_ t=yfain u=_ v=_	3	6	M,m,L
+ZL	first	orbits	label	1	1	1	3	V	a=n i=u k=e n=s o=v	1	4	M
+ZL	first	orbits	label	1	0	5	5	M,S,m,L,T	a=_ c=_ d=_ f=_ h=_ i=_ k=sol l=_ n=aturnus o=_ p=mercuriu r=luna s=mar t=_ y=s	3	5	M,S,V
+ZL	first	orbits	genitive	0	1	2	1	M,L	a=o e=r i=h l=o m=d n=a r=l s=sody t=c u=f	1	4	S
+ZL	first	orbits	genitive	0	0	4	13	M,S,V,m	a=_ c=_ e=_ i=_ l=okal m=_ n=okain o=_ r=_ s=_ t=dolchsody u=opcholdy v=_	3	5	M,m,T
+ZL	first	orbits	genitive	1	1	1	4	S	a=l k=o l=is o=s	1	3	M
+ZL	first	orbits	genitive	1	0	5	5	M,S,m,L,T	a=_ c=_ d=_ f=_ h=_ i=_ k=solis l=_ n=saturni o=_ p=mercurii r=lune s=martis t=_ y=_	3	5	M,S,V
+IT	full	print	label	0	1	1	4	V	e=k n=a s=nam u=i v=o	1	3	T
+IT	full	print	label	0	0	5	2	J,V,m,S,L	a=ytoaiin c=opcholdy e=_ i=_ l=_ m=_ n=_ o=dfaroeoldan p=_ r=_ s=_ t=okal u=_ v=okainam	3	6	T,J,V
+IT	full	print	label	1	1	1	1	J	a=p k=u l=piter o=i	1	6	T
+IT	full	print	label	1	0	5	5	T,J,m,S,L	a=_ c=_ d=_ e=sol f=_ h=_ i=_ k=iuppiter l=_ n=_ o=_ p=mercurius r=_ s=saturnus t=luna y=_	3	4	T,J,V
+IT	full	print	genitive	0	1	1	2	T	a=y i=ody n=s r=h s=d t=l u=c	1	5	J
+IT	full	print	genitive	0	0	4	13	T,J,m,S	a=_ c=opcholdy e=_ i=_ l=dfaroeoldan m=_ n=dylchsody o=_ r=_ s=_ t=_ u=_ v=okal	3	5	T,J,V
+IT	full	print	genitive	1	1	1	2	J	a=v k=o l=is o=i	1	5	T
+IT	full	print	genitive	1	0	5	5	T,J,m,S,L	a=_ c=_ d=_ e=solis f=_ h=_ i=_ k=iovis l=_ n=_ o=_ p=mercurii r=_ s=saturni t=lune y=_	3	4	T,J,V
+IT	full	mirror	label	0	1	1	4	V	e=k n=a s=nam u=i v=o	1	3	T
+IT	full	mirror	label	0	0	5	2	J,V,m,L,S	a=dfaroeoldan c=opcholdy e=_ i=_ l=_ m=_ n=_ o=ytoaiin p=_ r=_ s=_ t=okal u=_ v=okainam	3	6	T,J,V
+IT	full	mirror	label	1	1	1	1	J	a=p k=u l=piter o=i	1	6	T
+IT	full	mirror	label	1	0	5	5	T,J,m,L,S	a=_ c=_ d=_ e=luna f=_ h=_ i=_ k=iuppiter l=_ n=_ o=_ p=mercurius r=_ s=saturnus t=sol y=_	3	4	T,J,V
+IT	full	mirror	genitive	0	1	1	2	T	a=y i=ody n=s r=h s=d t=l u=c	1	5	J
+IT	full	mirror	genitive	0	0	4	13	T,J,m,L	a=_ c=opcholdy e=_ i=_ l=dfaroeoldan m=_ n=_ o=_ r=_ s=_ t=dylchsody u=_ v=okal	3	5	T,J,V
+IT	full	mirror	genitive	1	1	1	2	J	a=v k=o l=is o=i	1	5	T
+IT	full	mirror	genitive	1	0	5	5	T,J,m,L,S	a=_ c=_ d=_ e=lune f=_ h=_ i=_ k=iovis l=_ n=_ o=_ p=mercurii r=_ s=saturni t=solis y=_	3	4	T,J,V
+IT	full	orbits	label	0	1	1	4	M	a=y m=d r=l s=chsody	1	3	m
+IT	full	orbits	label	0	0	5	2	M,S,V,m,J	a=dylchsody c=opcholdy e=_ i=_ l=okal m=_ n=okainam o=_ p=_ r=_ s=_ t=yfain u=_ v=_	3	6	M,m,L
+IT	full	orbits	label	1	1	1	1	J	a=p f=u i=p n=iter y=i	1	6	M
+IT	full	orbits	label	1	0	5	5	M,S,m,L,T	a=_ c=_ d=_ e=luna f=_ h=_ i=_ k=sol l=_ n=_ o=_ p=mercurius r=_ s=mars t=saturnus y=_	3	4	M,S,V
+IT	full	orbits	genitive	0	1	2	1	M,L	a=y e=roeoldan i=h l=d m=d n=a r=l s=sody t=c u=f	1	4	S
+IT	full	orbits	genitive	0	0	4	13	M,S,V,m	a=_ c=_ e=_ i=_ l=okal m=_ n=okainam o=_ r=_ s=_ t=dylchsody u=opcholdy v=_	3	5	M,m,T
+IT	full	orbits	genitive	1	1	1	2	S	a=l k=o l=is o=s	1	5	M
+IT	full	orbits	genitive	1	0	5	5	M,S,m,L,T	a=_ c=_ d=_ e=lune f=_ h=_ i=_ k=solis l=_ n=_ o=_ p=mercurii r=_ s=martis t=saturni y=_	3	4	M,S,V
+IT	first	print	label	0	1	2	1	V,M	a=f e=k m=y n=a r=ai s=n u=i v=o	1	3	T
+IT	first	print	label	0	0	5	2	J,V,m,S,L	a=ytoaiin c=opcholdy e=_ i=_ l=_ m=_ n=_ o=dfar p=_ r=_ s=_ t=okal u=_ v=okain	3	6	T,J,V
+IT	first	print	label	1	1	1	2	J	a=p k=u l=piter o=i	1	5	T
+IT	first	print	label	1	0	5	5	T,J,m,S,L	a=_ c=_ d=_ f=_ h=_ i=_ k=iuppiter l=_ n=luna o=_ p=mercurius r=sol s=saturnus t=_ y=_	3	5	T,J,V
+IT	first	print	genitive	0	1	1	2	T	a=y i=ody n=s r=h s=d t=l u=c	1	5	J
+IT	first	print	genitive	0	0	4	13	T,J,m,S	a=_ c=opcholdy e=_ i=_ l=dfar m=_ n=dylchsody o=_ r=_ s=_ t=_ u=_ v=okal	3	5	T,J,V
+IT	first	print	genitive	1	1	2	1	J,S	a=i d=s f=ol k=ov l=s o=i r=s	1	3	T
+IT	first	print	genitive	1	0	5	5	T,J,m,S,L	a=_ c=_ d=_ f=_ h=_ i=_ k=iovis l=_ n=lune o=_ p=mercurii r=solis s=saturni t=_ y=_	3	5	T,J,V
+IT	first	mirror	label	0	1	2	1	V,M	a=f e=k m=y n=a r=ai s=n u=i v=o	1	3	T
+IT	first	mirror	label	0	0	5	2	J,V,m,L,S	a=dfar c=opcholdy e=_ i=_ l=_ m=_ n=_ o=ytoaiin p=_ r=_ s=_ t=okal u=_ v=okain	3	6	T,J,V
+IT	first	mirror	label	1	1	2	1	V,L	a=n d=l f=u i=u k=e n=s o=v r=a	1	4	T
+IT	first	mirror	label	1	0	5	5	T,J,m,L,S	a=_ c=_ d=_ f=_ h=_ i=_ k=iuppiter l=_ n=sol o=_ p=mercurius r=luna s=saturnus t=_ y=_	3	5	T,J,V
+IT	first	mirror	genitive	0	1	1	2	T	a=y i=ody n=s r=h s=d t=l u=c	1	5	J
+IT	first	mirror	genitive	0	0	4	13	T,J,m,L	a=_ c=opcholdy e=_ i=_ l=dfar m=_ n=_ o=_ r=_ s=_ t=dylchsody u=_ v=okal	3	5	T,J,V
+IT	first	mirror	genitive	1	1	2	1	V,L	a=n d=l f=u i=e k=e n=ris o=v r=e	1	3	T
+IT	first	mirror	genitive	1	0	5	5	T,J,m,L,S	a=_ c=_ d=_ f=_ h=_ i=_ k=iovis l=_ n=solis o=_ p=mercurii r=lune s=saturni t=_ y=_	3	5	T,J,V
+IT	first	orbits	label	0	1	1	4	M	a=y m=d r=l s=chsody	1	3	m
+IT	first	orbits	label	0	0	5	2	M,S,V,m,J	a=dylchsody c=opcholdy e=_ i=_ l=okal m=_ n=okain o=_ p=_ r=_ s=_ t=yfain u=_ v=_	3	6	M,m,L
+IT	first	orbits	label	1	1	2	1	V,L	a=n d=l f=u i=u k=e n=s o=v r=a	1	4	M
+IT	first	orbits	label	1	0	5	5	M,S,m,L,T	a=_ c=_ d=_ f=_ h=_ i=_ k=sol l=_ n=saturnus o=_ p=mercurius r=luna s=mars t=_ y=_	3	5	M,S,V
+IT	first	orbits	genitive	0	1	2	1	M,L	a=y e=r i=h l=d m=d n=a r=l s=sody t=c u=f	1	4	S
+IT	first	orbits	genitive	0	0	4	13	M,S,V,m	a=_ c=_ e=_ i=_ l=okal m=_ n=okain o=_ r=_ s=_ t=dylchsody u=opcholdy v=_	3	5	M,m,T
+IT	first	orbits	genitive	1	1	2	1	V,L	a=n d=l f=u i=e k=e n=ris o=v r=e	1	3	M
+IT	first	orbits	genitive	1	0	5	5	M,S,m,L,T	a=_ c=_ d=_ f=_ h=_ i=_ k=solis l=_ n=saturni o=_ p=mercurii r=lune s=martis t=_ y=_	3	5	M,S,V

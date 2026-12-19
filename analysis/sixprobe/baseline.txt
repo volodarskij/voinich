@@ -1,0 +1,6 @@
+forms 51269
+six keys 10 also qokeey 0 readings [('marcs', 2), ('parts', 5), ('quacum', 3)]
+max stems for 4 linked, 5 linked, 5th independent 62 8 43
+max distinct eody after 5th independent, target 13 / 14 7
+survivors 16 merged 16
+max rows among survivors {'eo': 2, 'eeo': 0, 'eed': 0, 'eeody': 0}

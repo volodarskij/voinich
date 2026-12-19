@@ -1,0 +1,13 @@
+book	map	subset	n	noStarNoPF	noStarPF	starNoPF	starPF
+ZL	row	all	367	248	12	12	95
+ZL	row	linked	261	247	11	2	1
+ZL	row	break	106	1	1	10	94
+ZL	nearest	all	367	233	27	27	80
+ZL	nearest	linked	261	232	10	17	2
+ZL	nearest	break	106	1	17	10	78
+IT	row	all	367	247	13	12	95
+IT	row	linked	265	246	11	2	6
+IT	row	break	102	1	2	10	89
+IT	nearest	all	367	232	28	27	80
+IT	nearest	linked	265	231	10	17	7
+IT	nearest	break	102	1	18	10	73

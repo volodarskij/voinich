@@ -1,0 +1,42 @@
+f28v 3 220 90 d 160 -6 projection 846 1634 peak 0.429 other 0.372
+f28v 3 240 230 d -30 71 projection 656 1711 peak 0.368 other 0.356
+f28v 3 280 50 d 159 3 projection 845 1643 peak 0.395 other 0.322
+f28v 7 220 90 d 159 -11 projection 845 1629 peak 0.439 other 0.408
+f28v 7 240 230 d -28 71 projection 658 1711 peak 0.398 other 0.382
+f28v 7 280 50 d 157 4 projection 843 1644 peak 0.405 other 0.352
+f28v 10 220 90 d 157 -15 projection 843 1625 peak 0.444 other 0.434
+f28v 10 240 230 d -27 71 projection 659 1711 peak 0.417 other 0.399
+f28v 10 280 50 d 155 4 projection 841 1644 peak 0.409 other 0.370
+f4r 3 420 5 d -38 31 projection 1049 3061 peak 0.822 other 0.253
+f4r 3 360 20 d -36 32 projection 1051 3062 peak 0.725 other 0.235
+f4r 3 370 0 d -36 33 projection 1051 3063 peak 0.751 other 0.221
+f4r 7 420 5 d -38 31 projection 1049 3061 peak 0.857 other 0.341
+f4r 7 360 20 d -35 32 projection 1052 3062 peak 0.757 other 0.292
+f4r 7 370 0 d -36 33 projection 1051 3063 peak 0.769 other 0.293
+f4r 10 420 5 d -38 31 projection 1049 3061 peak 0.862 other 0.391
+f4r 10 360 20 d -35 31 projection 1052 3061 peak 0.760 other 0.325
+f4r 10 370 0 d -36 32 projection 1051 3062 peak 0.762 other 0.333
+cap 3 0 220 90 d 161 -4 projection 847 1636 0.767
+cap 3 0 240 230 d 160 0 projection 846 1640 0.699
+cap 3 0 280 50 d 160 2 projection 846 1642 0.701
+cap 3 0 170 150 d 160 1 projection 846 1641 0.776
+cap 3 -5 220 90 d 161 -3 projection 847 1637 0.809
+cap 3 -5 240 230 d 160 0 projection 846 1640 0.754
+cap 3 -5 280 50 d 161 1 projection 847 1641 0.739
+cap 3 -5 170 150 d 161 1 projection 847 1641 0.812
+cap 3 -10 220 90 d 160 -4 projection 846 1636 0.726
+cap 3 -10 240 230 d 159 0 projection 845 1640 0.681
+cap 3 -10 280 50 d 161 -1 projection 847 1639 0.644
+cap 3 -10 170 150 d 160 0 projection 846 1640 0.727
+cap 7 0 220 90 d 160 -6 projection 846 1634 0.762
+cap 7 0 240 230 d 159 0 projection 845 1640 0.680
+cap 7 0 280 50 d 159 3 projection 845 1643 0.697
+cap 7 0 170 150 d 159 2 projection 845 1642 0.765
+cap 7 -5 220 90 d 161 -4 projection 847 1636 0.821
+cap 7 -5 240 230 d 159 1 projection 845 1641 0.751
+cap 7 -5 280 50 d 160 2 projection 846 1642 0.750
+cap 7 -5 170 150 d 160 2 projection 846 1642 0.815
+cap 7 -10 220 90 d 160 -5 projection 846 1635 0.759
+cap 7 -10 240 230 d 159 1 projection 845 1641 0.698
+cap 7 -10 280 50 d 160 0 projection 846 1640 0.674
+cap 7 -10 170 150 d 159 0 projection 845 1640 0.748

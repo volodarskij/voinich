@@ -1,0 +1,41 @@
+bank	threshold	edges	doubles	mutual_doubles	triangles	examples
+ZL	1	22438	105	423	744	ain air ar | ain air or | ain ar or | air ar or | air ar qokaiin | al ar daiin
+ZL	2	1926	39	86	64	ar chor daiin | ar chor or | chedy chol daiin | chedy chol ol | chedy daiin dain | chedy daiin okeey
+ZL_per_leaf	1	22438	105	423	744	ain air ar | ain air or | ain ar or | air ar or | air ar qokaiin | al ar daiin
+ZL_per_leaf	2	1838	36	82	62	ar chor daiin | ar chor or | chedy chol daiin | chedy chol ol | chedy daiin dain | chedy daiin okeey
+IT	1	24874	109	485	965	ain ar ol | ain ar or | ain ol or | al ar chor | al ar daiin | al ar ol
+IT	2	2160	44	94	70	ain ar ol | ain ar or | ain ol or | al ar or | ar chor daiin | ar chor ol
+IT_per_leaf	1	24874	109	485	965	ain ar ol | ain ar or | ain ol or | al ar chor | al ar daiin | al ar ol
+IT_per_leaf	2	2053	42	91	69	ain ar ol | ain ar or | ain ol or | al ar or | ar chor daiin | ar chor ol
+ZL+	1	22986	101	381	611	al ar daiin | al ar otar | al daiin dar | al otaiin otar | ar cheol chor | ar cheol daiin
+ZL+	2	1665	35	66	40	chedy chol daiin | chedy chol ol | chedy daiin okeey | chedy daiin ol | chedy daiin qokal | chedy daiin qokeey
+ZL+_per_leaf	1	22986	101	381	611	al ar daiin | al ar otar | al daiin dar | al otaiin otar | ar cheol chor | ar cheol daiin
+ZL+_per_leaf	2	1590	32	62	37	chedy chol daiin | chedy chol ol | chedy daiin okeey | chedy daiin ol | chedy daiin qokal | chedy daiin qokeey
+Latin	1	277722	36	9	1	cinis est idem
+Latin	2	29174	2	0	0	
+Dante	1	62834	43	42	41	altro che e | ben che di | ben che e | ben che fa | ben che la | ben che si
+Dante	2	9693	6	3	1	di e si
+Vulgata	1	63991	69	20	5	abraham deus domini | deus dominus ego | est me non | est non tibi | me non uos
+Vulgata	2	11522	16	3	0	
+Hebrew	1	199414	203	153	79	אברהמ אל בני | אברהמ בני על | אברהמ בני שמ | אברהמ על שמ | אבשלומ אל בני | איש אל טוב
+Hebrew	2	33977	55	18	3	איש על שמ | בני על שמ | יהוה על שמ
+CoReMA	1	180160	185	1357	6348	ab also auch | ab also dan | ab also dann | ab also dar | ab also darnach | ab also das
+CoReMA	2	46188	58	362	1008	ab also das | ab also den | ab also die | ab also gar | ab also in | ab also machen
+english	1	50899	40	121	271	and come he | and come i | and come it | and come to | and come you | and do he
+english	2	12256	14	19	17	come he i | had he i | had he it | had i it | he i it | he i you
+french	1	62443	43	47	19	cela de lui | cela de vous | de faire vous | de il lui | de il monsieur | de il tous
+french	2	12942	14	6	0	
+german	1	23931	40	5	0	
+german	2	3005	10	0	0	
+spanish	1	154419	85	27	13	aquí no sancho | estaban no todos | estaban no ya | estaban no él | estaban ya él | no quiero sancho
+spanish	2	38830	17	7	0	
+finnish	1	52416	91	0	0	
+finnish	2	6718	17	0	0	
+portuguese	1	40213	14	3	0	
+portuguese	2	5549	3	0	0	
+polish	1	29339	20	5	0	
+polish	2	1818	2	0	0	
+swedish	1	30920	26	19	9	carlsson det ja | carlsson det och | carlsson det var | carlsson drog och | carlsson och var | det du ja
+swedish	2	4260	6	0	0	
+pooled	1	1218416	876	2681	9977	a altisidora de | a altisidora es | a altisidora la | a altisidora viva | a and do | a and in
+pooled	2	215666	217	604	1473	a dar die | a dar en | a dar in | a dar se | a deus et | a deus si

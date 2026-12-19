@@ -1,0 +1,10 @@
+size 1662 columns 4 rows 5 tokens 115
+size 1662 columns 5 rows 4 tokens 101
+size 7416 columns 4 rows 21 tokens 1511
+size 7416 columns 5 rows 14 tokens 1527
+size 9078 columns 4 rows 21 tokens 1690
+size 9078 columns 5 rows 14 tokens 1706
+Latin maxima, four / five / fifth independent 62 (8, 62, ('a', 'e', 'n', 't')) (43, 62, ('a', 'e', 'n', 't'), 'are')
+linked ('at', 'ant', 'et', 'ent', 't') ['ar', 'faci', 'fi', 'incipi', 'senti', 'suffici', 'ueni', 'uol']
+independent ('at', 'ant', 'et', 'ent', 'are') ['adiuu', 'allig', 'am', 'ambul', 'ar', 'const', 'd', 'dist', 'dur', 'euoc', 'exasper', 'excit', 'existim', 'exulcer', 'germin', 'inuit', 'iudic', 'iuu', 'labor', 'leu', 'liber', 'man', 'mut', 'nec', 'oner', 'port', 'praest', 'prob', 'pugn', 'purg', 'put', 'refriger', 'reuoc', 'sec', 'sed', 'sicc', 'signific', 'spect', 'st', 'sud', 'tempt', 'uac', 'uol']
+max cells, unrestricted stems and fixed Y 64 of 70 ('a', 'e', 'n', 't') [(5, 'uol'), (5, 'ueni'), (5, 'suffici'), (5, 'senti'), (5, 'incipi'), (5, 'fi'), (5, 'faci'), (5, 'ar'), (4, 'uet'), (4, 'uac'), (4, 'tempt'), (4, 'sud'), (4, 'st'), (4, 'spect')]

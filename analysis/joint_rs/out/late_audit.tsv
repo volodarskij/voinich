@@ -1,0 +1,3 @@
+case	book	offset0	dir	rule	a	b	errors	first_bad	available	predetermined	correct	later_errors	first_later_bad	passed	fit	tail
+Z00000	control.spanish	889104	1	period3	14	0	1	43	36	8	0	10	57	0	andosumantotodallenadecongojaypesadumbresefueabuscaral	bachillersansoncarrascopareciendoleq
+Z00010	control.finnish	28750	-1	flip	18	4	1	35	36	8	1	9	58	0	ohapinaatiepaatieknysatiysnopnoinajattemiomeioinajatnak	ommaamnoioirounotienakkuarottytakkua

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шесть совпадений · Рукопись Войнича</title>
+<style>/*STYLE*/
+#tabs{display:flex;flex-wrap:wrap;gap:6px;margin:17px 0 15px}
+#tabs button{padding:7px 13px;font-size:15px}.frames{display:flex;flex-direction:column;gap:10px}.frames svg{max-height:236px}
+.row{font:clamp(17px,2.2vw,24px)/1.44 var(--mono);letter-spacing:.02em;overflow-wrap:anywhere}
+#stream{display:flex;gap:9px 16px;flex-wrap:wrap;margin:11px 0 15px;direction:ltr}
+#index{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.unit{display:block;text-align:center;cursor:pointer}.skip b{color:#948a77}.skip span{text-decoration:line-through;color:#948a77}
+#status{color:var(--red);font-weight:bold;margin:10px 0}#detail{font-size:15px;color:var(--soft)}
+#context td:nth-child(2){font:15px/1.53 var(--mono);unicode-bidi:isolate}#context tr.selected{background:var(--bright)}
+#context td{white-space:normal;overflow-wrap:anywhere}.intro{max-width:86ch}#tool{overflow-wrap:anywhere}
+#selectcase{min-width:min(100%,150px)}.plain{font-family:Arial,sans-serif}
+label{max-width:100%}#context{min-width:450px}#context td:first-child{width:128px}
+@media(max-width:600px){#stream{gap:7px 10px}.frames svg{min-width:550px}#tabs button{font-size:13px;padding:6px 9px}#caseTitle{font-size:29px}h1{font-size:35px}}
+</style></head>
+<body><main>
+<nav><span>Beinecke MS 408 &nbsp; / &nbsp; простая замена</span><a href="f108r.html">Чтение строк парами на f108r →</a></nav>
+<h1>Совпадение или ключ?</h1>
+<p class="intro">Шесть мест, где замена знаков даёт знакомые слова. Выберите отрывок и проверьте, как та же таблица читает соседние строки. Пробелы в полученных фразах взяты из сравниваемых книг.</p>
+<div id="tabs"></div>
+<div class="content">
+<div class="heading"><h2 id="caseTitle"></h2><div class="tools" id="variants"><label>Ключ <select id="selectcase"></select></label></div></div>
+<p id="info"></p>
+<figure><div id="pictures" class="frames scroller"></div>
+<figcaption><span>Начало отмечено зелёным, первое расхождение красным. Нажмите любой знак, чтобы увидеть его место.</span><span id="links"></span></figcaption></figure>
+<div id="stream"></div>
+<p class="mini" id="detail"></p>
+<div class="key" id="table"></div>
+<div class="content">
+<div class="mini">Получается при подстановке</div><div class="row" id="decoded"></div>
+<div class="mini" style="margin-top:7px">Продолжение по источнику</div><div class="row" id="goal"></div>
+<div role="status" id="status"></div>
+<p id="reason"></p>
+<p style="max-width:none" class="mini" id="sources"></p>
+</div></div>
+<section class="content" id="tool">
+<h2>Применить ключ к любому листу</h2>
+<div id="index" class="tools"><label>Транскрипция <select id="ver"><option>ZL</option><option>IT</option></select></label>
+<label>Сторона <select id="page"></select></label><button id="restart">К выбранному месту</button>
+<label class="setting"><input id="reverse" type="checkbox">Сменить направление</label></div>
+<p class="mini">В каждой строке сначала дана EVA слева направо. Ниже идёт результат в выбранном направлении с границами исходных групп. Неизвестные значения помечены «?», пропуски в исходнике разделяют участки знаком |. Пустая группа обозначена ∅.</p>
+<div class="scroller" style="max-height:470px"><table id="context"><tbody id="lines"></tbody></table></div>
+</section>
+<footer>
+<p>Источники снимков и координат — <a href="https://collections.library.yale.edu/catalog/2002046">Beinecke Rare Book and Manuscript Library, Yale University, MS 408</a>, <a href="https://simoneresearch.com/research/voynich/explorer/">Voynich Explorer</a> Simone Systems Research и <a href="https://ryanallen.com/voynich/glyph-map.html">карта Райана Аллена</a>. Координаты переработаны для выделения групп. Две буквы EVA иногда записывают одним начертанием. <a href="../stage30/refs/NOTICE.md">Авторы разметки и CC BY 4.0</a>. Транскрипции Зандбергена и Ландини и Такэси Такахаси относятся к одной рукописи.</p>
+<p><a href="out/anchor_context.tsv">Проверить продолжения</a> · <a href="out/ZL_shared.tsv">Совместимые ключи</a> · <a href="out/direct.tsv">Прямые совпадения от 19 букв</a> · <a href="f108r.html">Подробный разбор f108r</a></p>
+</footer>
+</main>
+<script>
+const data=/*PAYLOAD*/;
+const el=id=>document.getElementById(id);
+const refs={
+  wo7first:['f80r · Рецепт I','Две орфографии союза «и»','…LTZ VND GEWURTZ VNND GEUSS ANN DIE HUENNER','Два отрывка дают один и тот же ключ. На f80r начальное ain с одним i переходит в VND, а aiin в VNND. На f106r порядок обратный. Слева от LTZ в немецком тексте нужно SA. Справа обе версии требуют USS. Ни один край не подтверждается.','Книга рецептов Wo7, 149r, строки 15–17. Слово «geuß» передано как GEUSS.'],
+  wo7second:['f106r · Рецепт II','Те же буквы в обратном порядке','…LTZ VNND GEWURTZ VND GEUSS ANN DIE HUENNER','Здесь aiin и ain поменялись местами, как VNND и VND в немецкой фразе. Буква e уже передаёт W в GEWURTZ. Сразу после sh в слове shear она должна была бы обозначать U. Для следующих 24 букв потребовалось бы как минимум 16 правок.','Книга рецептов Wo7, 150v, строки 2–3. Слово «geuß» передано как GEUSS.'],
+  sanctus:['f108r · Sanctus I','Три повтора без вычёркивания','SANCTUS SANCTUS SANCTUS DOMINUS DEUS OMNIPOTENS','Внутри qokeo выбирается e. Затем два одинаковых qokeedy дают TUSSANC TUSSANC. За DOM стоит y со значением T. Чтобы получить ещё две буквы, понадобится сравнение с предыдущей строкой.','Откровение 4, стих 8.'],
+  sanctus2:['f77r · Sanctus II','Та же таблица на другом листе','SANCTUS SANCTUS SANCTUS DOMINUS DEUS OMNIPOTENS','Совпадают три SANCTUS. Дальше идёт t. Для D уже использован знак h на f108r. Если заново назначить t значение D, получится 22 буквы, но таблица потеряет совместимость с первым местом.','Откровение 4, стих 8.'],
+  neh:['f115r · Неемия','Отрывок родословия между строками','יה בנ עזיה בנ זכריה בנ אמריה בנ שפטיה בנ מהללאל','Чтение начинается в середине имени и переходит с 20-й строки на 19-ю. В этом списке несколько имён заканчиваются на יה и разделены словом בן («сын»). Три ключа одинаково воспроизводят 25 букв и дают одинаковое расхождение. Конечные формы сведены к обычным, как в поиске.','Книга Неемии 11, стих 4.'],
+  psalm:['f114v · Псалом','Четыре латинских слова','DEUS DEUS MEUS RESPICE IN ME QUARE ME DERELIQUISTI','Начало получается из двух одинаковых групп и третьей с одной заменой. Восемь таблиц дают четыре слова. Во всех восьми случаях e означает U, хотя дальше в псалме требуется I. Место остановки находится внутри группы ofcheds.','Псалтирь в Вульгате, псалом 21, стих 2.']
+};
+let a,map,heb,variant;
+const rev=s=>Array.from(s).reverse().join('');
+function render(x){return !heb?x.toUpperCase():Array.from(x,c=>data.heb[c.charCodeAt(0)-97]||c).join('')}
+function transform(s){return Array.from(s,x=>map[x]||x).join('').replaceAll('.','')}
+function spot(index) {
+ let item=document.querySelector('[data-spot="'+index+'"]');
+ if(!item)return;
+ document.querySelectorAll('[data-spot]').forEach(x=>x.classList.toggle('sel',x===item));
+ document.querySelectorAll('[data-cursor]').forEach(x=>x.setAttribute('visibility',x.dataset.cursor==index?'visible':'hidden'));
+ el('detail').textContent=item.title+'  ·  Сверху дана EVA. Внизу видна подстановка. Перечёркнутые знаки пропускаются.';
+}
+function draw(){
+ const reference=refs[a.id],target=reference[2].replace('…','').replaceAll(' ','');
+ const expected=render(a.ref).slice(0,target.length);
+ if(expected!==target)throw Error('Target '+expected+' != '+target);
+ map=Object.fromEntries(Array.from(data.abc,(c,i)=>[c,a.keys[variant][i]]));
+ el('caseTitle').textContent=reference[1];
+ el('info').textContent=a.entry.split(':')[0]+(a.dir<0?' · чтение справа налево':' · чтение слева направо')+' · '+a.n+' совпавших букв';
+ el('links').innerHTML='<a href="../stage38/cache/'+a.page+'.jpg">Снимок Yale</a> · <a href="../stage61/reader.html#'+a.entry.split(':')[0]+'">Строки</a>';
+ let fail=0;
+ el('pictures').innerHTML=a.runs.map(r=>{
+  let marks='';
+  for (const [tag,box,t] of r.boxes) {
+    const [x,y,z,h]=box;
+    if(tag==='end')fail=t;
+    if(tag==='first'||tag==='end'){
+       const color=tag==='end'?'#9c391e':'#01664f';
+       marks+='<path d="M'+(x+z)/2+' '+(h+3)+'l-11 23h22Z" fill="'+color+'" stroke="#fff9ee" stroke-width="1.5"/>';
+    }
+    marks+='<rect data-cursor="'+t+'" visibility="hidden" x="'+(x-3)+'" y="'+(y-3)+'" width="'+(z-x+6)+'" height="'+(h-y+6)+'" rx="3" stroke="'+(tag==='end'?'#a8391b':'#005848')+'" stroke-width="2.5" fill="none"/>';
+  }
+  return '<svg viewBox="'+r.view.join(' ')+'" role="img" aria-label="'+r.line+'"><image href="../stage38/cache/'+a.page+'.jpg" width="'+a.width+'" height="'+a.height+'"/>'+marks+'</svg>';
+ }).join('');
+ let stream='';
+ for(const [where,group] of a.pieces){
+    stream+='<div class="bundle">';
+    for(const [tag,c,t] of group){
+       let y=map[c],v=render(y);if(y==='.')v='·';
+       const desc=where+' · '+c+' → '+(y==='.'?'пропуск':v);
+       stream+='<button type="button" class="unit '+(tag==='end'?'err ':tag==='extra'?'later ':'')+(y==='.'?'skip':'')+'" title="'+desc+'" data-spot="'+t+'"><span>'+c+'</span><b>'+v+'</b></button>';
+    }
+    stream+='</div>';
+ }
+ el('stream').innerHTML=stream;
+ document.querySelectorAll('[data-spot]').forEach(x=>x.onclick=()=>spot(Number(x.dataset.spot)));spot(fail);
+ el('table').innerHTML=Object.entries(map).filter(([x,y])=>y!=='?').map(([x,y])=>'<span>'+x+'→'+(y==='.'?'∅':render(y))+'</span>').join('');
+ const actual=render(transform(a.tail)),limit=Math.min(target.length,a.n+7);
+ if(actual.slice(0,a.n)!==target.slice(0,a.n)||actual[a.n]===target[a.n])throw Error(a.id+' key failed');
+ function alignment(content){
+   let i=0,s='';
+   for (const letter of reference[2]){
+     if(i>=limit)break;
+     if(letter===' '||letter==='…'){s+=letter;continue}
+     s+=i===a.n?'<b class="bad">'+content[i]+'</b>':content[i];i++;
+   }
+   return s+'…';
+ }
+ for (const [id,v] of [['decoded',actual],['goal',expected]]){
+  el(id).innerHTML=alignment(v);el(id).dir=heb?'rtl':'ltr';el(id).style.textAlign='left';
+ }
+ el('status').textContent='Позиция '+(a.n+1)+'. '+(actual[a.n]==='?'?'Нет свободного соответствия для '+target[a.n]+'.':'Получается '+actual[a.n]+', нужно '+target[a.n]+'.');
+ el('reason').textContent=reference[3];
+ const link=a.id.startsWith('wo7')?'<a href="https://gams.uni-graz.at/o:corema.wo7/TEI_SOURCE">CoReMA</a>. Немецкий сборник XVI века служит для сравнения формулировок.':
+ a.id.startsWith('sanctus')?'<a href="https://la.wikisource.org/wiki/Vulgata_Clementina/Apocalypsis#Caput_4">Вульгата</a> · <a href="f108r.html">Сравнение с верхней строкой</a>.':
+ heb?'<a href="https://ebible.org/hebwlc/NEH11.htm">Westminster Leningrad Codex</a>.':'<a href="https://la.wikisource.org/wiki/Vulgata_Clementina/Liber_Psalmorum#Psalmus_21">Вульгата</a>.';
+ el('sources').innerHTML=reference[4]+' '+link;
+ context();
+}
+function context(){
+ const p=el('page').value;
+ const sign=a.dir*(el('reverse').checked?-1:1);
+ const lines=data.corpus[el('ver').value][p].slice();
+ if(sign<0)lines.reverse();
+ el('lines').innerHTML=lines.map(([id,text])=>{
+    let projected=(sign<0?rev(text):text).split(' ').map(s=>render(transform(s))||'∅').join(' ');
+    return '<tr class="'+(a.runs.some(r=>r.line===id)?'selected':'')+'"><td>'+id+' '+(sign<0?'←':'→')+'</td><td>'+text+'<br><bdi dir="'+(heb?'rtl':'ltr')+'" style="color:var(--green)">'+projected+'</bdi></td></tr>';
+ }).join('');
+ const focus=el('lines').querySelector('.selected'),wrap=el('context').parentElement;
+ wrap.scrollTop=focus?Math.max(0,focus.getBoundingClientRect().top-wrap.getBoundingClientRect().top+wrap.scrollTop-70):0;
+}
+function choosePage(p){
+ const list=Object.keys(data.corpus[el('ver').value]);
+ el('page').innerHTML=list.map(x=>'<option>'+x+'</option>').join('');
+ el('page').value=list.includes(p)?p:list[0];
+}
+function loadCase(){
+ a=data.items.find(x=>x.id===location.hash.slice(1))||data.items[0];heb=a.id==='neh';
+ document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(a.id===x.dataset.id)));
+ variant=0;
+ el('selectcase').innerHTML=a.keys.map((k,i)=>'<option value="'+i+'">'+(i+1)+' из '+a.keys.length+'</option>').join('');
+ el('variants').style.display=a.keys.length===1?'none':'flex';
+ el('reverse').checked=false;choosePage(a.page);draw();
+}
+el('tabs').innerHTML=data.items.map(x=>'<button data-id="'+x.id+'">'+refs[x.id][0]+'</button>').join('');
+document.querySelectorAll('#tabs button').forEach(x=>x.onclick=()=>{location.hash=x.dataset.id});
+el('selectcase').onchange=()=>{variant=Number(el('selectcase').value);draw()};
+el('page').onchange=el('reverse').onchange=context;
+el('ver').onchange=()=>{choosePage(el('page').value);context()};
+el('restart').onclick=()=>{choosePage(a.page);el('reverse').checked=false;context()};
+window.onhashchange=loadCase;loadCase();
+</script></body></html>

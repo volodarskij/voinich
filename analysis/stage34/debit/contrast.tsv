@@ -1,0 +1,635 @@
+variant	match	allowed	outcome	long_minus_short	lo	hi
+ZL	hand lang ill s	all	M	15.946	9.77	22.122
+ZL	hand lang ill s	all	N	6.433	-0.396	13.262
+ZL	hand lang ill s	all	R	-13.024	-18.593	-7.455
+ZL	hand lang ill s	all	L	-10.551	-16.405	-4.697
+ZL	hand lang ill s	all	M+N	22.379	14.987	29.771
+ZL	hand lang ill s	all	M+R	2.922	-4.15	9.994
+ZL	hand lang ill s	all	M+NR	9.354	3.413	15.295
+ZL	hand lang ill s	all	m	15.442	9.333	21.551
+ZL	hand lang ill s	all	in	-3.379	-8.199	1.441
+ZL	hand lang ill s	all	iin	7.746	1.586	13.906
+ZL	hand lang ill s	all	r	-13.999	-19.346	-8.652
+ZL	hand lang ill s	all	i+r	0.975	-0.853	2.803
+ZL	hand lang ill s	all	l	-10.413	-16.118	-4.708
+ZL	hand lang ill s	all	m+iin	23.188	15.49	30.886
+ZL	hand lang ill s	all	m+r	1.443	-5.611	8.497
+ZL	hand lang ill s	all	m+iin_or_r	9.189	1.912	16.466
+ZL	hand lang ill s	noM	N	13.609	4.093	23.125
+ZL	hand lang ill s	noM	R	-12.828	-20.126	-5.53
+ZL	hand lang ill s	noM	L	-2.773	-10.699	5.153
+ZL	hand lang ill s	noM	in	-0.559	-7.307	6.189
+ZL	hand lang ill s	noM	iin	10.268	1.865	18.671
+ZL	hand lang ill s	noM	i+r	1.07	-1.163	3.303
+ZL	hand lang ill s	noM	r	-13.897	-21.15	-6.644
+ZL	hand lang ill s	NR	N	18.335	8.66	28.01
+ZL	hand lang ill s	NR	R	-18.335	-28.01	-8.66
+ZL	hand lang ill s	RL	R	-7.678	-21.971	6.615
+ZL	hand lang ill s	RL	L	7.678	-6.615	21.971
+ZL	hand lang ill s	NL	N	8.137	-1.713	17.987
+ZL	hand lang ill s	NL	L	-8.137	-17.987	1.713
+ZL	p s	all	M	17.993	10.151	25.835
+ZL	p s	all	N	4.271	-5.347	13.889
+ZL	p s	all	R	-15.561	-23.344	-7.778
+ZL	p s	all	L	-7.222	-14.244	-0.2
+ZL	p s	all	M+N	22.264	11.657	32.871
+ZL	p s	all	M+R	2.432	-6.35	11.214
+ZL	p s	all	M+NR	6.703	-0.399	13.805
+ZL	p s	all	m	16.937	9.27	24.604
+ZL	p s	all	in	-6.409	-13.668	0.85
+ZL	p s	all	iin	7.79	0.131	15.449
+ZL	p s	all	r	-16.406	-23.989	-8.823
+ZL	p s	all	i+r	0.846	-2.066	3.758
+ZL	p s	all	l	-6.86	-13.611	-0.109
+ZL	p s	all	m+iin	24.726	14.886	34.566
+ZL	p s	all	m+r	0.531	-8.412	9.474
+ZL	p s	all	m+iin_or_r	8.32	-0.528	17.168
+ZL	p s	noM	N	12.492	-1.397	26.381
+ZL	p s	noM	R	-14.425	-24.038	-4.812
+ZL	p s	noM	L	0.93	-9.582	11.442
+ZL	p s	noM	in	-2.12	-12.066	7.826
+ZL	p s	noM	iin	9.655	-0.723	20.033
+ZL	p s	noM	i+r	1.702	-1.713	5.117
+ZL	p s	noM	r	-16.127	-26.098	-6.156
+ZL	p s	NR	N	23.158	9.302	37.014
+ZL	p s	NR	R	-23.158	-37.014	-9.302
+ZL	p s	RL	R	-5.76	-22.634	11.114
+ZL	p s	RL	L	5.76	-11.114	22.634
+ZL	p s	NL	N	4.697	-9.657	19.051
+ZL	p s	NL	L	-4.697	-19.051	9.657
+ZL	p k	all	M	18.128	11.949	24.307
+ZL	p k	all	N	3.24	-3.947	10.427
+ZL	p k	all	R	-14.457	-20.278	-8.636
+ZL	p k	all	L	-8.031	-13.875	-2.187
+ZL	p k	all	M+N	21.368	13.731	29.005
+ZL	p k	all	M+R	3.671	-3.583	10.925
+ZL	p k	all	M+NR	6.911	0.893	12.929
+ZL	p k	all	m	17.108	11.151	23.065
+ZL	p k	all	in	-3.72	-8.482	1.042
+ZL	p k	all	iin	5.256	-1.517	12.029
+ZL	p k	all	r	-15.053	-20.504	-9.602
+ZL	p k	all	i+r	0.596	-1.808	3.0
+ZL	p k	all	l	-7.954	-13.697	-2.211
+ZL	p k	all	m+iin	22.364	14.068	30.66
+ZL	p k	all	m+r	2.055	-4.83	8.94
+ZL	p k	all	m+iin_or_r	7.31	-0.422	15.042
+ZL	p k	noM	N	12.028	2.554	21.502
+ZL	p k	noM	R	-13.086	-20.657	-5.515
+ZL	p k	noM	L	-0.946	-8.821	6.929
+ZL	p k	noM	in	1.403	-4.8	7.606
+ZL	p k	noM	iin	7.195	-1.556	15.946
+ZL	p k	noM	i+r	0.4	-2.588	3.388
+ZL	p k	noM	r	-13.487	-20.672	-6.302
+ZL	p k	NR	N	19.475	9.333	29.617
+ZL	p k	NR	R	-19.475	-29.617	-9.333
+ZL	p k	RL	R	-1.691	-14.774	11.392
+ZL	p k	RL	L	1.691	-11.392	14.774
+ZL	p k	NL	N	4.722	-5.654	15.098
+ZL	p k	NL	L	-4.722	-15.098	5.654
+IT	hand lang ill s	all	M	16.023	9.949	22.097
+IT	hand lang ill s	all	N	6.008	-0.385	12.401
+IT	hand lang ill s	all	R	-11.641	-17.185	-6.097
+IT	hand lang ill s	all	L	-10.282	-16.313	-4.251
+IT	hand lang ill s	all	M+N	22.03	14.796	29.264
+IT	hand lang ill s	all	M+R	4.382	-2.472	11.236
+IT	hand lang ill s	all	M+NR	10.389	4.241	16.537
+IT	hand lang ill s	all	m	15.233	9.212	21.254
+IT	hand lang ill s	all	in	-4.761	-9.815	0.293
+IT	hand lang ill s	all	iin	9.097	2.87	15.324
+IT	hand lang ill s	all	r	-11.84	-17.267	-6.413
+IT	hand lang ill s	all	i+r	0.2	-1.363	1.763
+IT	hand lang ill s	all	l	-10.146	-16.18	-4.112
+IT	hand lang ill s	all	m+iin	24.328	16.55	32.106
+IT	hand lang ill s	all	m+r	3.392	-3.379	10.163
+IT	hand lang ill s	all	m+iin_or_r	12.488	5.199	19.777
+IT	hand lang ill s	noM	N	15.954	6.325	25.583
+IT	hand lang ill s	noM	R	-12.735	-19.997	-5.473
+IT	hand lang ill s	noM	L	-3.629	-12.358	5.1
+IT	hand lang ill s	noM	in	-0.03	-7.346	7.286
+IT	hand lang ill s	noM	iin	12.165	3.759	20.571
+IT	hand lang ill s	noM	i+r	-0.116	-2.091	1.859
+IT	hand lang ill s	noM	r	-12.619	-19.799	-5.439
+IT	hand lang ill s	NR	N	18.28	8.986	27.574
+IT	hand lang ill s	NR	R	-18.28	-27.574	-8.986
+IT	hand lang ill s	RL	R	-8.481	-23.444	6.482
+IT	hand lang ill s	RL	L	8.481	-6.482	23.444
+IT	hand lang ill s	NL	N	8.259	-2.252	18.77
+IT	hand lang ill s	NL	L	-8.259	-18.77	2.252
+IT	p s	all	M	15.95	7.876	24.024
+IT	p s	all	N	5.497	-4.004	14.998
+IT	p s	all	R	-12.229	-19.856	-4.602
+IT	p s	all	L	-9.131	-16.648	-1.614
+IT	p s	all	M+N	21.446	10.508	32.384
+IT	p s	all	M+R	3.72	-4.547	11.987
+IT	p s	all	M+NR	9.216	1.587	16.845
+IT	p s	all	m	14.556	6.587	22.525
+IT	p s	all	in	-7.614	-15.357	0.129
+IT	p s	all	iin	9.616	2.275	16.957
+IT	p s	all	r	-11.965	-19.506	-4.424
+IT	p s	all	i+r	-0.264	-2.383	1.855
+IT	p s	all	l	-8.658	-16.127	-1.189
+IT	p s	all	m+iin	24.171	13.858	34.484
+IT	p s	all	m+r	2.59	-5.646	10.826
+IT	p s	all	m+iin_or_r	12.206	3.999	20.413
+IT	p s	noM	N	13.332	-0.826	27.49
+IT	p s	noM	R	-10.932	-20.638	-1.226
+IT	p s	noM	L	-2.411	-13.652	8.83
+IT	p s	noM	in	-1.134	-11.798	9.53
+IT	p s	noM	iin	8.213	-1.805	18.231
+IT	p s	noM	i+r	0.2	-2.1	2.5
+IT	p s	noM	r	-11.132	-21.156	-1.108
+IT	p s	NR	N	19.822	5.273	34.371
+IT	p s	NR	R	-19.822	-34.371	-5.273
+IT	p s	RL	R	1.64	-15.291	18.571
+IT	p s	RL	L	-1.64	-18.571	15.291
+IT	p s	NL	N	8.23	-6.779	23.239
+IT	p s	NL	L	-8.23	-23.239	6.779
+IT	p k	all	M	18.706	12.551	24.861
+IT	p k	all	N	4.709	-1.979	11.397
+IT	p k	all	R	-13.67	-19.044	-8.296
+IT	p k	all	L	-9.343	-15.225	-3.461
+IT	p k	all	M+N	23.415	16.171	30.659
+IT	p k	all	M+R	5.035	-2.063	12.133
+IT	p k	all	M+NR	9.745	3.603	15.887
+IT	p k	all	m	17.598	11.625	23.571
+IT	p k	all	in	-4.132	-8.809	0.545
+IT	p k	all	iin	7.527	1.045	14.009
+IT	p k	all	r	-13.443	-18.708	-8.178
+IT	p k	all	i+r	-0.226	-2.009	1.557
+IT	p k	all	l	-9.341	-15.24	-3.442
+IT	p k	all	m+iin	25.124	17.039	33.209
+IT	p k	all	m+r	4.154	-2.762	11.07
+IT	p k	all	m+iin_or_r	11.681	4.124	19.238
+IT	p k	noM	N	14.393	5.348	23.438
+IT	p k	noM	R	-12.017	-19.328	-4.706
+IT	p k	noM	L	-3.016	-11.139	5.107
+IT	p k	noM	in	2.026	-4.133	8.185
+IT	p k	noM	iin	9.159	0.827	17.491
+IT	p k	noM	i+r	-0.928	-3.174	1.318
+IT	p k	noM	r	-11.088	-18.184	-3.992
+IT	p k	NR	N	19.405	9.738	29.072
+IT	p k	NR	R	-19.405	-29.072	-9.738
+IT	p k	RL	R	-0.996	-14.264	12.272
+IT	p k	RL	L	0.996	-12.272	14.264
+IT	p k	NL	N	6.603	-4.137	17.343
+IT	p k	NL	L	-6.603	-17.343	4.137
+joined	hand lang ill s	all	M	16.696	10.134	23.258
+joined	hand lang ill s	all	N	5.875	-1.64	13.39
+joined	hand lang ill s	all	R	-12.729	-18.665	-6.793
+joined	hand lang ill s	all	L	-10.632	-17.189	-4.075
+joined	hand lang ill s	all	M+N	22.571	14.797	30.345
+joined	hand lang ill s	all	M+R	3.967	-4.17	12.104
+joined	hand lang ill s	all	M+NR	9.842	3.272	16.412
+joined	hand lang ill s	all	m	16.107	9.685	22.529
+joined	hand lang ill s	all	in	-3.553	-8.822	1.716
+joined	hand lang ill s	all	iin	7.564	0.878	14.25
+joined	hand lang ill s	all	r	-12.348	-18.21	-6.486
+joined	hand lang ill s	all	i+r	-0.381	-2.446	1.684
+joined	hand lang ill s	all	l	-10.479	-16.899	-4.059
+joined	hand lang ill s	all	m+iin	23.671	15.453	31.889
+joined	hand lang ill s	all	m+r	3.759	-4.164	11.682
+joined	hand lang ill s	all	m+iin_or_r	11.323	3.201	19.445
+joined	hand lang ill s	noM	N	14.976	5.334	24.618
+joined	hand lang ill s	noM	R	-12.93	-20.491	-5.369
+joined	hand lang ill s	noM	L	-3.488	-12.114	5.138
+joined	hand lang ill s	noM	in	-0.748	-7.871	6.375
+joined	hand lang ill s	noM	iin	11.968	3.465	20.471
+joined	hand lang ill s	noM	i+r	-0.364	-3.167	2.439
+joined	hand lang ill s	noM	r	-12.566	-20.111	-5.021
+joined	hand lang ill s	NR	N	18.548	8.773	28.323
+joined	hand lang ill s	NR	R	-18.548	-28.323	-8.773
+joined	hand lang ill s	RL	R	-8.27	-23.603	7.063
+joined	hand lang ill s	RL	L	8.27	-7.063	23.603
+joined	hand lang ill s	NL	N	9.644	-0.843	20.131
+joined	hand lang ill s	NL	L	-9.644	-20.131	0.843
+joined	p s	all	M	17.723	9.182	26.264
+joined	p s	all	N	4.706	-5.591	15.003
+joined	p s	all	R	-14.085	-22.074	-6.096
+joined	p s	all	L	-8.476	-16.418	-0.534
+joined	p s	all	M+N	22.429	11.208	33.65
+joined	p s	all	M+R	3.637	-6.326	13.6
+joined	p s	all	M+NR	8.343	0.35	16.336
+joined	p s	all	m	17.01	8.747	25.273
+joined	p s	all	in	-7.766	-15.521	-0.011
+joined	p s	all	iin	8.524	0.734	16.314
+joined	p s	all	r	-14.248	-22.144	-6.352
+joined	p s	all	i+r	0.163	-2.657	2.983
+joined	p s	all	l	-8.703	-16.374	-1.032
+joined	p s	all	m+iin	25.533	14.812	36.254
+joined	p s	all	m+r	2.762	-7.202	12.726
+joined	p s	all	m+iin_or_r	11.285	1.173	21.397
+joined	p s	noM	N	12.346	-1.987	26.679
+joined	p s	noM	R	-11.674	-21.631	-1.717
+joined	p s	noM	L	-1.223	-12.371	9.925
+joined	p s	noM	in	-3.902	-14.374	6.57
+joined	p s	noM	iin	10.065	-0.397	20.527
+joined	p s	noM	i+r	1.448	-1.585	4.481
+joined	p s	noM	r	-13.123	-23.473	-2.773
+joined	p s	NR	N	21.74	7.359	36.121
+joined	p s	NR	R	-21.74	-36.121	-7.359
+joined	p s	RL	R	3.565	-15.991	23.121
+joined	p s	RL	L	-3.565	-23.121	15.991
+joined	p s	NL	N	5.731	-9.057	20.519
+joined	p s	NL	L	-5.731	-20.519	9.057
+joined	p k	all	M	19.197	13.161	25.233
+joined	p k	all	N	3.553	-3.755	10.861
+joined	p k	all	R	-12.854	-18.945	-6.763
+joined	p k	all	L	-10.612	-16.836	-4.388
+joined	p k	all	M+N	22.749	15.369	30.129
+joined	p k	all	M+R	6.344	-1.629	14.317
+joined	p k	all	M+NR	9.895	3.626	16.164
+joined	p k	all	m	18.207	12.312	24.102
+joined	p k	all	in	-5.234	-10.287	-0.181
+joined	p k	all	iin	6.967	-0.396	14.33
+joined	p k	all	r	-12.114	-18.008	-6.22
+joined	p k	all	i+r	-0.74	-2.963	1.483
+joined	p k	all	l	-10.519	-16.546	-4.492
+joined	p k	all	m+iin	25.174	16.364	33.984
+joined	p k	all	m+r	6.093	-1.408	13.594
+joined	p k	all	m+iin_or_r	13.059	4.433	21.685
+joined	p k	noM	N	13.599	4.503	22.695
+joined	p k	noM	R	-11.093	-19.263	-2.923
+joined	p k	noM	L	-4.037	-12.01	3.936
+joined	p k	noM	in	-0.132	-6.441	6.177
+joined	p k	noM	iin	10.375	1.257	19.493
+joined	p k	noM	i+r	-1.087	-4.085	1.911
+joined	p k	noM	r	-10.007	-17.925	-2.089
+joined	p k	NR	N	18.364	7.969	28.759
+joined	p k	NR	R	-18.364	-28.759	-7.969
+joined	p k	RL	R	2.914	-12.204	18.032
+joined	p k	RL	L	-2.914	-18.032	12.204
+joined	p k	NL	N	8.529	-1.465	18.523
+joined	p k	NL	L	-8.529	-18.523	1.465
+clear	hand lang ill s	all	M	16.753	10.276	23.23
+clear	hand lang ill s	all	N	6.026	-1.46	13.512
+clear	hand lang ill s	all	R	-12.282	-18.325	-6.239
+clear	hand lang ill s	all	L	-11.417	-17.922	-4.912
+clear	hand lang ill s	all	M+N	22.78	14.859	30.701
+clear	hand lang ill s	all	M+R	4.471	-3.241	12.183
+clear	hand lang ill s	all	M+NR	10.497	3.94	17.054
+clear	hand lang ill s	all	m	16.052	9.673	22.431
+clear	hand lang ill s	all	in	-4.166	-9.522	1.19
+clear	hand lang ill s	all	iin	8.049	1.373	14.725
+clear	hand lang ill s	all	r	-12.914	-18.912	-6.916
+clear	hand lang ill s	all	i+r	0.632	-1.24	2.504
+clear	hand lang ill s	all	l	-11.245	-17.61	-4.88
+clear	hand lang ill s	all	m+iin	24.1	15.57	32.63
+clear	hand lang ill s	all	m+r	3.137	-4.536	10.81
+clear	hand lang ill s	all	m+iin_or_r	11.186	2.979	19.393
+clear	hand lang ill s	noM	N	14.269	4.356	24.182
+clear	hand lang ill s	noM	R	-11.52	-19.128	-3.912
+clear	hand lang ill s	noM	L	-4.378	-13.03	4.274
+clear	hand lang ill s	noM	in	-1.002	-8.187	6.183
+clear	hand lang ill s	noM	iin	11.239	2.419	20.059
+clear	hand lang ill s	noM	i+r	0.695	-1.738	3.128
+clear	hand lang ill s	noM	r	-12.216	-19.914	-4.518
+clear	hand lang ill s	NR	N	16.419	6.561	26.277
+clear	hand lang ill s	NR	R	-16.419	-26.277	-6.561
+clear	hand lang ill s	RL	R	-6.281	-21.604	9.042
+clear	hand lang ill s	RL	L	6.281	-9.042	21.604
+clear	hand lang ill s	NL	N	10.164	-0.523	20.851
+clear	hand lang ill s	NL	L	-10.164	-20.851	0.523
+clear	p s	all	M	18.67	10.084	27.256
+clear	p s	all	N	4.475	-5.789	14.739
+clear	p s	all	R	-13.311	-21.346	-5.276
+clear	p s	all	L	-9.987	-17.916	-2.058
+clear	p s	all	M+N	23.145	11.84	34.45
+clear	p s	all	M+R	5.359	-4.406	15.124
+clear	p s	all	M+NR	9.835	1.866	17.804
+clear	p s	all	m	17.585	9.194	25.976
+clear	p s	all	in	-7.324	-15.266	0.618
+clear	p s	all	iin	7.635	-0.144	15.414
+clear	p s	all	r	-14.262	-22.188	-6.336
+clear	p s	all	i+r	0.95	-1.876	3.776
+clear	p s	all	l	-9.898	-17.616	-2.18
+clear	p s	all	m+iin	25.221	14.489	35.953
+clear	p s	all	m+r	3.324	-6.636	13.284
+clear	p s	all	m+iin_or_r	10.959	0.715	21.203
+clear	p s	noM	N	12.591	-1.847	27.029
+clear	p s	noM	R	-11.222	-21.214	-1.23
+clear	p s	noM	L	-1.983	-13.242	9.276
+clear	p s	noM	in	-3.171	-13.842	7.5
+clear	p s	noM	iin	9.127	-1.332	19.586
+clear	p s	noM	i+r	1.467	-1.789	4.723
+clear	p s	noM	r	-12.69	-23.061	-2.319
+clear	p s	NR	N	20.496	6.067	34.925
+clear	p s	NR	R	-20.496	-34.925	-6.067
+clear	p s	RL	R	2.897	-16.794	22.588
+clear	p s	RL	L	-2.897	-22.588	16.794
+clear	p s	NL	N	6.846	-7.951	21.643
+clear	p s	NL	L	-6.846	-21.643	7.951
+clear	p k	all	M	19.172	12.681	25.663
+clear	p k	all	N	4.36	-3.365	12.085
+clear	p k	all	R	-13.398	-19.752	-7.044
+clear	p k	all	L	-10.937	-17.485	-4.389
+clear	p k	all	M+N	23.531	15.502	31.56
+clear	p k	all	M+R	5.774	-2.308	13.856
+clear	p k	all	M+NR	10.134	3.507	16.761
+clear	p k	all	m	17.843	11.516	24.17
+clear	p k	all	in	-4.596	-9.846	0.654
+clear	p k	all	iin	7.17	-0.409	14.749
+clear	p k	all	r	-13.105	-19.243	-6.967
+clear	p k	all	i+r	-0.293	-2.503	1.917
+clear	p k	all	l	-10.835	-17.23	-4.44
+clear	p k	all	m+iin	25.012	15.689	34.335
+clear	p k	all	m+r	4.738	-2.975	12.451
+clear	p k	all	m+iin_or_r	11.907	2.983	20.831
+clear	p k	noM	N	13.852	4.064	23.64
+clear	p k	noM	R	-11.017	-19.231	-2.803
+clear	p k	noM	L	-4.671	-13.159	3.817
+clear	p k	noM	in	0.613	-5.985	7.211
+clear	p k	noM	iin	9.809	0.377	19.241
+clear	p k	noM	i+r	-0.703	-3.739	2.333
+clear	p k	noM	r	-10.314	-18.277	-2.351
+clear	p k	NR	N	19.063	8.492	29.634
+clear	p k	NR	R	-19.063	-29.634	-8.492
+clear	p k	RL	R	3.982	-11.213	19.177
+clear	p k	RL	L	-3.982	-19.177	11.213
+clear	p k	NL	N	8.668	-1.975	19.311
+clear	p k	NL	L	-8.668	-19.311	1.975
+penult	hand lang ill s	all	M	1.377	-1.581	4.335
+penult	hand lang ill s	all	N	0.242	-7.446	7.93
+penult	hand lang ill s	all	R	1.505	-4.866	7.876
+penult	hand lang ill s	all	L	-1.538	-6.601	3.525
+penult	hand lang ill s	all	M+N	1.619	-5.501	8.739
+penult	hand lang ill s	all	M+R	2.882	-4.151	9.915
+penult	hand lang ill s	all	M+NR	3.124	-2.086	8.334
+penult	hand lang ill s	all	m	1.634	-1.206	4.474
+penult	hand lang ill s	all	in	4.99	0.483	9.497
+penult	hand lang ill s	all	iin	-4.629	-12.418	3.16
+penult	hand lang ill s	all	r	2.194	-3.949	8.337
+penult	hand lang ill s	all	i+r	-0.689	-3.512	2.134
+penult	hand lang ill s	all	l	-1.93	-7.044	3.184
+penult	hand lang ill s	all	m+iin	-2.994	-10.339	4.351
+penult	hand lang ill s	all	m+r	3.828	-3.104	10.76
+penult	hand lang ill s	all	m+iin_or_r	-0.8	-7.978	6.378
+penult	hand lang ill s	noM	N	1.123	-6.353	8.599
+penult	hand lang ill s	noM	R	1.902	-4.729	8.533
+penult	hand lang ill s	noM	L	-1.362	-6.62	3.896
+penult	hand lang ill s	noM	in	5.601	0.894	10.308
+penult	hand lang ill s	noM	iin	-4.362	-12.115	3.391
+penult	hand lang ill s	noM	i+r	-0.749	-3.708	2.21
+penult	hand lang ill s	noM	r	2.65	-3.877	9.177
+penult	hand lang ill s	NR	N	0.546	-7.384	8.476
+penult	hand lang ill s	NR	R	-0.546	-8.476	7.384
+penult	hand lang ill s	RL	R	3.999	-5.393	13.391
+penult	hand lang ill s	RL	L	-3.999	-13.391	5.393
+penult	hand lang ill s	NL	N	0.632	-6.87	8.134
+penult	hand lang ill s	NL	L	-0.632	-8.134	6.87
+penult	p s	all	M	2.248	-1.277	5.773
+penult	p s	all	N	-1.429	-10.677	7.819
+penult	p s	all	R	4.356	-3.534	12.246
+penult	p s	all	L	-3.102	-9.453	3.249
+penult	p s	all	M+N	0.818	-8.124	9.76
+penult	p s	all	M+R	6.604	-2.328	15.536
+penult	p s	all	M+NR	5.174	-1.376	11.724
+penult	p s	all	m	2.114	-1.411	5.639
+penult	p s	all	in	3.502	-2.683	9.687
+penult	p s	all	iin	-4.833	-13.306	3.64
+penult	p s	all	r	4.505	-3.329	12.339
+penult	p s	all	i+r	-0.148	-3.736	3.44
+penult	p s	all	l	-3.461	-9.75	2.828
+penult	p s	all	m+iin	-2.719	-10.843	5.405
+penult	p s	all	m+r	6.618	-2.127	15.363
+penult	p s	all	m+iin_or_r	1.785	-6.545	10.115
+penult	p s	noM	N	-0.75	-9.968	8.468
+penult	p s	noM	R	5.866	-2.405	14.137
+penult	p s	noM	L	-3.192	-9.484	3.1
+penult	p s	noM	in	4.361	-2.121	10.843
+penult	p s	noM	iin	-4.802	-13.455	3.851
+penult	p s	noM	i+r	-0.055	-3.841	3.731
+penult	p s	noM	r	5.922	-2.285	14.129
+penult	p s	NR	N	-4.375	-14.057	5.307
+penult	p s	NR	R	4.375	-5.307	14.057
+penult	p s	RL	R	11.892	-1.737	25.521
+penult	p s	RL	L	-11.892	-25.521	1.737
+penult	p s	NL	N	0.529	-8.07	9.128
+penult	p s	NL	L	-0.529	-9.128	8.07
+penult	p k	all	M	1.104	-1.538	3.746
+penult	p k	all	N	-1.977	-9.678	5.724
+penult	p k	all	R	5.479	-0.81	11.768
+penult	p k	all	L	-2.99	-8.017	2.037
+penult	p k	all	M+N	-0.873	-8.23	6.484
+penult	p k	all	M+R	6.583	-0.198	13.364
+penult	p k	all	M+NR	4.606	-0.707	9.919
+penult	p k	all	m	1.109	-1.548	3.766
+penult	p k	all	in	3.671	-1.038	8.38
+penult	p k	all	iin	-5.393	-13.044	2.258
+penult	p k	all	r	4.126	-1.851	10.103
+penult	p k	all	i+r	1.353	-1.708	4.414
+penult	p k	all	l	-3.398	-8.407	1.611
+penult	p k	all	m+iin	-4.285	-11.604	3.034
+penult	p k	all	m+r	5.235	-1.31	11.78
+penult	p k	all	m+iin_or_r	-0.158	-7.141	6.825
+penult	p k	noM	N	-1.485	-9.182	6.212
+penult	p k	noM	R	6.55	-0.033	13.133
+penult	p k	noM	L	-3.453	-8.705	1.799
+penult	p k	noM	in	4.288	-0.685	9.261
+penult	p k	noM	iin	-5.281	-13.02	2.458
+penult	p k	noM	i+r	1.431	-1.78	4.642
+penult	p k	noM	r	5.12	-1.173	11.413
+penult	p k	NR	N	-4.361	-11.96	3.238
+penult	p k	NR	R	4.361	-3.238	11.96
+penult	p k	RL	R	11.762	1.72	21.804
+penult	p k	RL	L	-11.762	-21.804	-1.72
+penult	p k	NL	N	1.52	-6.322	9.362
+penult	p k	NL	L	-1.52	-9.362	6.322
+middle	hand lang ill s	all	M	16.169	9.912	22.426
+middle	hand lang ill s	all	N	5.724	-1.534	12.982
+middle	hand lang ill s	all	R	-12.629	-18.29	-6.968
+middle	hand lang ill s	all	L	-10.254	-16.13	-4.378
+middle	hand lang ill s	all	M+N	21.893	14.348	29.438
+middle	hand lang ill s	all	M+R	3.54	-3.812	10.892
+middle	hand lang ill s	all	M+NR	9.264	3.229	15.299
+middle	hand lang ill s	all	m	15.652	9.476	21.828
+middle	hand lang ill s	all	in	-3.399	-8.333	1.535
+middle	hand lang ill s	all	iin	7.237	0.532	13.942
+middle	hand lang ill s	all	r	-13.793	-19.252	-8.334
+middle	hand lang ill s	all	i+r	1.164	-0.828	3.156
+middle	hand lang ill s	all	l	-10.153	-15.881	-4.425
+middle	hand lang ill s	all	m+iin	22.889	14.873	30.905
+middle	hand lang ill s	all	m+r	1.859	-5.433	9.151
+middle	hand lang ill s	all	m+iin_or_r	9.096	1.443	16.749
+middle	hand lang ill s	noM	N	12.506	2.669	22.343
+middle	hand lang ill s	noM	R	-12.5	-19.977	-5.023
+middle	hand lang ill s	noM	L	-1.783	-9.728	6.162
+middle	hand lang ill s	noM	in	-0.375	-7.136	6.386
+middle	hand lang ill s	noM	iin	9.318	0.471	18.165
+middle	hand lang ill s	noM	i+r	0.977	-1.467	3.421
+middle	hand lang ill s	noM	r	-13.478	-20.9	-6.056
+middle	hand lang ill s	NR	N	17.188	7.248	27.128
+middle	hand lang ill s	NR	R	-17.188	-27.128	-7.248
+middle	hand lang ill s	RL	R	-7.755	-22.434	6.924
+middle	hand lang ill s	RL	L	7.755	-6.924	22.434
+middle	hand lang ill s	NL	N	7.504	-2.733	17.741
+middle	hand lang ill s	NL	L	-7.504	-17.741	2.733
+middle	p s	all	M	15.776	7.582	23.97
+middle	p s	all	N	5.535	-4.717	15.787
+middle	p s	all	R	-14.485	-22.867	-6.103
+middle	p s	all	L	-6.817	-14.133	0.499
+middle	p s	all	M+N	21.311	9.93	32.692
+middle	p s	all	M+R	1.291	-8.002	10.584
+middle	p s	all	M+NR	6.826	-0.589	14.241
+middle	p s	all	m	14.829	6.767	22.891
+middle	p s	all	in	-5.943	-13.432	1.546
+middle	p s	all	iin	8.405	0.055	16.755
+middle	p s	all	r	-15.813	-24.023	-7.603
+middle	p s	all	i+r	1.328	-1.988	4.644
+middle	p s	all	l	-6.545	-13.624	0.534
+middle	p s	all	m+iin	23.233	12.501	33.965
+middle	p s	all	m+r	-0.984	-10.348	8.38
+middle	p s	all	m+iin_or_r	7.42	-1.979	16.819
+middle	p s	noM	N	13.249	-1.598	28.096
+middle	p s	noM	R	-13.65	-23.816	-3.484
+middle	p s	noM	L	-0.165	-11.164	10.834
+middle	p s	noM	in	-1.278	-11.567	9.011
+middle	p s	noM	iin	9.469	-1.838	20.776
+middle	p s	noM	i+r	2.148	-1.725	6.021
+middle	p s	noM	r	-15.798	-26.307	-5.289
+middle	p s	NR	N	22.41	7.785	37.035
+middle	p s	NR	R	-22.41	-37.035	-7.785
+middle	p s	RL	R	-7.354	-25.065	10.357
+middle	p s	RL	L	7.354	-10.357	25.065
+middle	p s	NL	N	6.552	-9.058	22.162
+middle	p s	NL	L	-6.552	-22.162	9.058
+middle	p k	all	M	18.334	11.95	24.718
+middle	p k	all	N	3.909	-3.46	11.278
+middle	p k	all	R	-13.248	-19.313	-7.183
+middle	p k	all	L	-9.669	-15.428	-3.91
+middle	p k	all	M+N	22.243	14.326	30.16
+middle	p k	all	M+R	5.086	-2.415	12.587
+middle	p k	all	M+NR	8.996	3.022	14.97
+middle	p k	all	m	17.349	11.155	23.543
+middle	p k	all	in	-3.467	-8.522	1.588
+middle	p k	all	iin	5.769	-1.463	13.001
+middle	p k	all	r	-14.76	-20.443	-9.077
+middle	p k	all	i+r	1.512	-1.222	4.246
+middle	p k	all	l	-9.64	-15.282	-3.998
+middle	p k	all	m+iin	23.118	14.225	32.011
+middle	p k	all	m+r	2.59	-4.537	9.717
+middle	p k	all	m+iin_or_r	8.359	0.353	16.365
+middle	p k	noM	N	12.647	3.034	22.26
+middle	p k	noM	R	-11.424	-19.15	-3.698
+middle	p k	noM	L	-2.895	-10.438	4.648
+middle	p k	noM	in	1.708	-5.054	8.47
+middle	p k	noM	iin	7.688	-1.55	16.926
+middle	p k	noM	i+r	1.216	-2.18	4.612
+middle	p k	noM	r	-12.64	-19.979	-5.301
+middle	p k	NR	N	18.112	7.695	28.529
+middle	p k	NR	R	-18.112	-28.529	-7.695
+middle	p k	RL	R	-3.92	-17.16	9.32
+middle	p k	RL	L	3.92	-9.32	17.16
+middle	p k	NL	N	6.101	-4.445	16.647
+middle	p k	NL	L	-6.101	-16.647	4.445
+near	hand lang ill s	all	M	14.508	7.429	21.587
+near	hand lang ill s	all	N	4.357	-5.205	13.919
+near	hand lang ill s	all	R	-15.148	-23.018	-7.278
+near	hand lang ill s	all	L	-5.672	-13.353	2.009
+near	hand lang ill s	all	M+N	18.863	8.789	28.937
+near	hand lang ill s	all	M+R	-0.641	-10.057	8.775
+near	hand lang ill s	all	M+NR	3.716	-4.022	11.454
+near	hand lang ill s	all	m	13.755	6.928	20.582
+near	hand lang ill s	all	in	-7.331	-14.17	-0.492
+near	hand lang ill s	all	iin	9.853	1.426	18.28
+near	hand lang ill s	all	r	-15.067	-22.662	-7.472
+near	hand lang ill s	all	i+r	-0.08	-2.979	2.819
+near	hand lang ill s	all	l	-5.437	-13.015	2.141
+near	hand lang ill s	all	m+iin	23.608	13.779	33.437
+near	hand lang ill s	all	m+r	-1.312	-10.88	8.256
+near	hand lang ill s	all	m+iin_or_r	8.541	-0.712	17.794
+near	p s	all	M	14.197	3.569	24.825
+near	p s	all	N	6.632	-8.283	21.547
+near	p s	all	R	-11.04	-22.911	0.831
+near	p s	all	L	-11.382	-24.442	1.678
+near	p s	all	M+N	20.829	3.168	38.49
+near	p s	all	M+R	3.157	-8.967	15.281
+near	p s	all	M+NR	9.79	-3.65	23.23
+near	p s	all	m	14.128	3.861	24.395
+near	p s	all	in	-9.887	-21.447	1.673
+near	p s	all	iin	16.73	4.796	28.664
+near	p s	all	r	-11.343	-22.301	-0.385
+near	p s	all	i+r	0.303	-4.355	4.961
+near	p s	all	l	-10.239	-23.039	2.561
+near	p s	all	m+iin	30.857	16.53	45.184
+near	p s	all	m+r	2.784	-10.008	15.576
+near	p s	all	m+iin_or_r	19.514	5.214	33.814
+near	p k	all	M	17.191	9.286	25.096
+near	p k	all	N	-0.428	-10.6	9.744
+near	p k	all	R	-15.971	-24.803	-7.139
+near	p k	all	L	-4.001	-13.873	5.871
+near	p k	all	M+N	16.763	5.343	28.183
+near	p k	all	M+R	1.22	-8.869	11.309
+near	p k	all	M+NR	0.793	-9.371	10.957
+near	p k	all	m	16.764	9.241	24.287
+near	p k	all	in	-11.17	-17.962	-4.378
+near	p k	all	iin	9.35	0.216	18.484
+near	p k	all	r	-14.607	-22.96	-6.254
+near	p k	all	i+r	-1.364	-6.223	3.495
+near	p k	all	l	-3.798	-13.581	5.985
+near	p k	all	m+iin	26.114	14.927	37.301
+near	p k	all	m+r	2.158	-7.743	12.059
+near	p k	all	m+iin_or_r	11.508	0.444	22.572
+min10	hand lang ill s	all	M	15.237	7.446	23.028
+min10	hand lang ill s	all	N	3.769	-4.4	11.938
+min10	hand lang ill s	all	R	-12.044	-18.275	-5.813
+min10	hand lang ill s	all	L	-7.384	-14.269	-0.499
+min10	hand lang ill s	all	M+N	19.006	10.371	27.641
+min10	hand lang ill s	all	M+R	3.194	-5.455	11.843
+min10	hand lang ill s	all	M+NR	6.963	-0.037	13.963
+min10	hand lang ill s	all	m	14.407	6.86	21.954
+min10	hand lang ill s	all	in	-5.848	-11.923	0.227
+min10	hand lang ill s	all	iin	7.301	0.304	14.298
+min10	hand lang ill s	all	r	-11.852	-17.913	-5.791
+min10	hand lang ill s	all	i+r	-0.192	-1.96	1.576
+min10	hand lang ill s	all	l	-7.382	-14.115	-0.649
+min10	hand lang ill s	all	m+iin	21.708	13.193	30.223
+min10	hand lang ill s	all	m+r	2.555	-5.752	10.862
+min10	hand lang ill s	all	m+iin_or_r	9.856	1.871	17.841
+end	hand lang ill s	all	M	1.025	-17.043	19.093
+end	hand lang ill s	all	N	-8.642	-34.318	17.034
+end	hand lang ill s	all	R	11.683	-4.087	27.453
+end	hand lang ill s	all	L	-1.802	-15.106	11.502
+end	hand lang ill s	all	M+N	-7.617	-29.035	13.801
+end	hand lang ill s	all	M+R	12.708	-10.027	35.443
+end	hand lang ill s	all	M+NR	4.066	-10.096	18.228
+end	hand lang ill s	all	m	-0.364	-17.872	17.144
+end	hand lang ill s	all	in	6.945	-10.917	24.807
+end	hand lang ill s	all	iin	-16.781	-43.097	9.535
+end	hand lang ill s	all	r	-1.258	-15.219	12.703
+end	hand lang ill s	all	i+r	12.941	6.16	19.722
+end	hand lang ill s	all	l	-3.611	-16.721	9.499
+end	hand lang ill s	all	m+iin	-17.143	-40.154	5.868
+end	hand lang ill s	all	m+r	-1.622	-23.051	19.807
+end	hand lang ill s	all	m+iin_or_r	-18.401	-40.627	3.825
+end	p s	all	M	-0.705	-20.398	18.988
+end	p s	all	N	-6.724	-44.497	31.049
+end	p s	all	R	20.106	-7.631	47.843
+end	p s	all	L	-8.131	-27.773	11.511
+end	p s	all	M+N	-7.43	-42.23	27.37
+end	p s	all	M+R	19.401	-11.813	50.615
+end	p s	all	M+NR	12.676	-8.452	33.804
+end	p s	all	m	-0.705	-20.398	18.988
+end	p s	all	in	8.072	-13.341	29.485
+end	p s	all	iin	-10.705	-48.782	27.372
+end	p s	all	r	4.032	-19.301	27.365
+end	p s	all	i+r	16.074	3.032	29.116
+end	p s	all	l	-9.141	-28.892	10.61
+end	p s	all	m+iin	-11.41	-44.15	21.33
+end	p s	all	m+r	3.327	-25.698	32.352
+end	p s	all	m+iin_or_r	-7.379	-37.852	23.094
+end	p k	all	M	6.969	-9.417	23.355
+end	p k	all	N	-14.138	-39.26	10.984
+end	p k	all	R	8.633	-10.025	27.291
+end	p k	all	L	2.462	-12.519	17.443
+end	p k	all	M+N	-7.168	-29.913	15.577
+end	p k	all	M+R	15.602	-7.588	38.792
+end	p k	all	M+NR	1.465	-15.209	18.139
+end	p k	all	m	5.265	-10.426	20.956
+end	p k	all	in	-5.069	-22.697	12.559
+end	p k	all	iin	-7.436	-37.158	22.286
+end	p k	all	r	-1.599	-17.314	14.116
+end	p k	all	i+r	10.232	0.206	20.258
+end	p k	all	l	1.721	-13.081	16.523
+end	p k	all	m+iin	-2.172	-29.407	25.063
+end	p k	all	m+r	3.665	-18.773	26.103
+end	p k	all	m+iin_or_r	-3.771	-30.324	22.782

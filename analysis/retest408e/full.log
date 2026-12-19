@@ -1,0 +1,388 @@
+2.9.1+cpu 2.2.4
+HiGHS 1.12.0
+2.10.03
+>>>    2s manuscript
+5386 204 227 5385 ['f89v2.26'] [5386, 5385, 5215, 5058, 39020, 37875]
+>>>    3s editions
+H 5216 identical 5189 mismatch 27 less .8 11 alts 6
+[('f70r1', 4), ('f71v', 3), ('f102r2', 3), ('f68v1', 2), ('f70v1', 2), ('f72r2', 2), ('f112v', 2), ('f70v2', 1), ('f72r1', 1)]
+LSI Counter({'same': 5188, 'address': 123, 'rotation': 14, 'modified': 7, 'renumbered': 6}) sources Counter({'RF': 5385, 'GC': 5367, 'H': 5215, 'F': 4059, 'C': 2537, 'CD': 2196, 'U': 1990, 'V': 1918, 'T': 566, 'G': 446, 'K': 208, 'L': 204, 'D': 42, 'X': 37, 'R': 30, 'N': 28, 'J': 12, 'Z': 7, 'Q': 5, 'P': 2, 'I': 1})
+>>>    3s collate
+LSI Counter({'same': 5188, 'address': 123, 'rotation': 14, 'modified': 7, 'renumbered': 6}) sources Counter({'RF': 5385, 'GC': 5367, 'H': 5215, 'F': 4059, 'C': 2537, 'CD': 2196, 'U': 1990, 'V': 1918, 'T': 566, 'G': 446, 'K': 208, 'L': 204, 'D': 42, 'X': 37, 'R': 30, 'N': 28, 'J': 12, 'Z': 7, 'Q': 5, 'P': 2, 'I': 1})
+all [5214, 1876, 2044, 36278, 37919, 32815, 29597, 29550, 29533, 2792, 12934, 11321] distinct 6042
+parallel [5214, 1876, 2044, 35764, 37918, 32388, 29597, 29550, 29533, 2792, 12934, 11321]
+first and disputed [('f1r.1', 'fachys ykal ar ataiin shol shory · y kor sholdy', '· ykal ar · shol shory · y kor ·'), ('f69v.27', 'okeod', '·'), ('f71v.13', '·', '·'), ('f73v.5', 'otoar ykeody okodeey qopchey opaiin qoteedy dpy · qokeody · · oteody shedy otesalod · · · · opchey dy toly · ytedar · qokeey oty yteedy choldy qokalaiin ykaipy orary', 'otoar ykeody · qopchey opaiin qoteedy · · qokeody · · oteody shedy · · · · · · · toly · ytedar · qokeey oty yteedy choldy qokalaiin ykaipy orary')]
+>>>    4s gallery
+>>>    4s margins
+>>>    4s bridge
+300 independent checks
+tested 864 positive settings 288 nonempty 0
+so nim 1 6 0 66
+so nim 0 42 0 3437
+so nimm 1 6 0 66
+so nimm 0 42 0 6874
+valsch vbren 1 6 0 66
+valsch vbren 0 42 0 3396
+palsch ubren 1 6 0 66
+palsch ubren 0 42 0 3396
+gas mich 1 6 0 66
+gas mich 0 42 0 3396
+geis milch 1 6 0 66
+geis milch 0 42 0 3396
+>>>    6s bridge_omit
+>>>    6s cycles
+ZL rays67 full 0.1 0.14679 0.2 1.0
+ZL rays67 part 0.07475 0.05852 0.08356 0.1306
+ZL red full 0.0 0.0 0.0 1.0
+ZL red part 0.03724 0.04607 0.06503 0.79295
+ZL faces full 0.0 0.0 0.0 1.0
+ZL faces part 0.06982 0.06482 0.09149 0.324
+ZL rim full 0.0 0.0 0.0 1.0
+ZL rim part 0.04797 0.04944 0.07056 0.5254
+ZL rays68 full 0.0 0.0 0.0 1.0
+ZL rays68 part 0.05592 0.05214 0.07617 0.3583
+ZL pipes full 0.38095 0.41194 0.47619 0.89085
+ZL pipes part 0.05736 0.06476 0.08664 0.71005
+ZL ALL full 0.38095 0.41194 0.47619 0.89085
+ZL ALL part 0.07475 0.07642 0.09732 0.51655
+IT rays67 full 0.1 0.14679 0.2 1.0
+IT rays67 part 0.05124 0.05838 0.08582 0.6522
+IT red full 0.0 0.0 0.0 1.0
+IT red part 0.04559 0.0449 0.0637 0.436
+IT faces full 0.0 0.0 0.0 1.0
+IT faces part 0.07387 0.06191 0.08827 0.199
+IT rim full 0.11111 0.11111 0.11111 1.0
+IT rim part 0.03996 0.0535 0.07573 0.87635
+IT rays68 full 0.0 0.0 0.0 1.0
+IT rays68 part 0.05296 0.0462 0.06614 0.27115
+IT pipes full 0.3913 0.40195 0.45833 0.79055
+IT pipes part 0.04243 0.05695 0.07677 0.93255
+IT ALL full 0.3913 0.40195 0.45833 0.79055
+IT ALL part 0.07387 0.07298 0.09415 0.4166
+>>>    7s names
+('ZL', 'simple', 'forward', 'signs') 4 2 [119, 239, 204, 118, 162, 186, 195, 176, 64, 1]
+('ZL', 'simple', 'forward', 'months') 4 2 [58, 82, 295, 131, 191, 38, 23, 84, 28, 34]
+('ZL', 'simple', 'forward', 'notes') 5 3 [214, 156, 238, 188, 159, 197, 84, 81, 65, 82]
+('ZL', 'simple', 'back', 'signs') 4 2 [121, 239, 197, 116, 157, 186, 195, 176, 71, 1]
+('ZL', 'simple', 'back', 'months') 4 2 [58, 83, 295, 124, 186, 40, 23, 81, 29, 37]
+('ZL', 'simple', 'back', 'notes') 5 3 [214, 156, 238, 188, 159, 197, 85, 84, 67, 84]
+('ZL', 'joined', 'forward', 'signs') 5 1 [96, 204, 137, 87, 123, 187, 160, 154, 35, 0]
+('ZL', 'joined', 'forward', 'months') 4 2 [40, 51, 237, 108, 152, 26, 12, 59, 12, 17]
+('ZL', 'joined', 'forward', 'notes') 5 3 [202, 109, 246, 172, 113, 152, 61, 57, 37, 51]
+('ZL', 'joined', 'back', 'signs') 5 1 [96, 204, 137, 87, 114, 187, 160, 154, 38, 0]
+('ZL', 'joined', 'back', 'months') 4 2 [40, 53, 237, 105, 144, 23, 12, 57, 16, 21]
+('ZL', 'joined', 'back', 'notes') 4 3 [202, 109, 246, 172, 113, 152, 60, 59, 43, 54]
+('IT', 'simple', 'forward', 'signs') 5 1 [145, 254, 187, 120, 151, 211, 203, 171, 64, 0]
+('IT', 'simple', 'forward', 'months') 4 2 [73, 105, 278, 135, 175, 43, 28, 77, 25, 46]
+('IT', 'simple', 'forward', 'notes') 5 3 [237, 175, 246, 198, 150, 195, 88, 73, 60, 102]
+('IT', 'simple', 'back', 'signs') 4 1 [145, 254, 180, 119, 150, 211, 203, 171, 69, 0]
+('IT', 'simple', 'back', 'months') 4 2 [73, 104, 278, 128, 176, 39, 28, 73, 27, 49]
+('IT', 'simple', 'back', 'notes') 5 3 [237, 175, 246, 198, 150, 195, 89, 77, 64, 103]
+('IT', 'joined', 'forward', 'signs') 5 2 [114, 220, 123, 91, 114, 213, 169, 149, 33, 1]
+('IT', 'joined', 'forward', 'months') 4 2 [48, 64, 222, 110, 139, 26, 16, 54, 13, 28]
+('IT', 'joined', 'forward', 'notes') 5 3 [224, 127, 256, 179, 106, 156, 66, 51, 36, 69]
+('IT', 'joined', 'back', 'signs') 5 2 [112, 220, 121, 91, 108, 213, 169, 149, 35, 1]
+('IT', 'joined', 'back', 'months') 4 2 [48, 64, 222, 103, 135, 25, 16, 51, 17, 32]
+('IT', 'joined', 'back', 'notes') 5 3 [224, 127, 256, 179, 106, 156, 66, 54, 42, 71]
+>>>    9s nulls silent
+('ZL', 'simple', 'forward', 'signs') [5056, 8519, 8158, 3847, 5381, 4285, 7811, 8733, 2426, 76]
+  [8, 9] 
+('ZL', 'simple', 'forward', 'months') [2138, 2561, 9034, 2976, 3878, 847, 710, 3401, 669, 1600]
+  [7, 8, 9] 
+('ZL', 'simple', 'forward', 'notes') [4167, 3698, 4888, 3680, 2935, 4142, 2114, 2386, 1459, 1476]
+  [6, 8, 9] 
+('ZL', 'simple', 'back', 'signs') [5219, 8519, 7994, 3759, 5339, 4285, 7811, 8733, 2350, 38]
+  [8, 9] 
+('ZL', 'simple', 'back', 'months') [2138, 2498, 9034, 3216, 3768, 936, 710, 3577, 738, 1634]
+  [7, 8, 9] 
+('ZL', 'simple', 'back', 'notes') [4167, 3698, 4888, 3680, 2935, 4142, 2095, 2289, 1618, 1620]
+  [6, 8, 9] 
+('ZL', 'joined', 'forward', 'signs') [3587, 8239, 6503, 2868, 4368, 4070, 10607, 7214, 1231, 59]
+  [8, 9] 
+('ZL', 'joined', 'forward', 'months') [1008, 3610, 8130, 4252, 6104, 752, 1997, 3186, 338, 1664]
+  [7, 8, 9] 
+('ZL', 'joined', 'forward', 'notes') [5606, 5308, 7298, 4817, 4904, 3887, 6619, 3267, 1152, 4412]
+  [5, 8, 9] 
+('ZL', 'joined', 'back', 'signs') [3591, 8239, 6312, 2733, 4494, 4070, 10607, 7214, 1216, 26]
+  [8, 9] 
+('ZL', 'joined', 'back', 'months') [1008, 3238, 8130, 4340, 6308, 769, 1997, 3267, 384, 1788]
+  [7, 8, 9] 
+('ZL', 'joined', 'back', 'notes') [5606, 5308, 7298, 4817, 4904, 3887, 6931, 3186, 1252, 4155]
+  [6, 8, 9] 
+('IT', 'simple', 'forward', 'signs') [3215, 6553, 3963, 2427, 3122, 3144, 4910, 4932, 1439, 17]
+  [8, 9] 
+('IT', 'simple', 'forward', 'months') [1460, 1250, 4311, 920, 1123, 171, 192, 1148, 354, 417]
+  [7, 8, 9] 
+('IT', 'simple', 'forward', 'notes') [2049, 1750, 2142, 1703, 803, 1727, 482, 483, 345, 250]
+  [6, 7, 8, 9] 
+('IT', 'simple', 'back', 'signs') [3243, 6553, 3812, 2444, 3012, 3144, 4910, 4932, 1497, 19]
+  [8, 9] 
+('IT', 'simple', 'back', 'months') [1460, 1267, 4311, 885, 1125, 192, 192, 1189, 380, 437]
+  [7, 8, 9] 
+('IT', 'simple', 'back', 'notes') [2049, 1750, 2142, 1703, 803, 1727, 508, 459, 371, 251]
+  [7, 8, 9] 
+('IT', 'joined', 'forward', 'signs') [4520, 9006, 5981, 5350, 5570, 4083, 9942, 6977, 1578, 62]
+  [8, 9] 
+('IT', 'joined', 'forward', 'months') [1358, 3881, 7558, 7006, 6908, 845, 2091, 2661, 425, 1892]
+  [7, 8, 9] 
+('IT', 'joined', 'forward', 'notes') [6168, 5521, 6831, 6356, 5404, 3890, 5536, 2653, 1516, 4307]
+  [6, 7, 8] 
+('IT', 'joined', 'back', 'signs') [4420, 9006, 5860, 5246, 5468, 4083, 9942, 6977, 1597, 32]
+  [8, 9] 
+('IT', 'joined', 'back', 'months') [1358, 3213, 7558, 7124, 6887, 846, 2091, 2677, 533, 2180]
+  [7, 8, 9] 
+('IT', 'joined', 'back', 'notes') [6168, 5521, 6831, 6356, 5404, 3890, 5545, 2633, 1605, 4212]
+  [6, 8, 9] 
+>>>   21s nulls double
+('ZL', 'simple', 'forward', 'signs') [2522, 2044, 3889, 2203, 3242, 374, 1676, 1612, 2766, 4974]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('ZL', 'simple', 'forward', 'months') [3350, 4594, 2301, 2258, 3305, 4625, 5728, 3498, 3456, 4181]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('ZL', 'simple', 'forward', 'notes') [852, 3292, 450, 759, 3234, 1695, 3747, 3486, 2768, 3351]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('ZL', 'simple', 'back', 'signs') [2524, 2044, 3882, 2199, 3241, 374, 1676, 1612, 2792, 4992]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('ZL', 'simple', 'back', 'months') [3350, 4593, 2301, 2248, 3303, 4649, 5728, 3486, 3455, 4190]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('ZL', 'simple', 'back', 'notes') [852, 3292, 450, 759, 3234, 1695, 3751, 3498, 2768, 3351]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('ZL', 'joined', 'forward', 'signs') [2281, 1985, 3416, 1987, 2953, 387, 1606, 1495, 2283, 2536]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('ZL', 'joined', 'forward', 'months') [2840, 3871, 2183, 2053, 3019, 3278, 4281, 3021, 2609, 3190]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('ZL', 'joined', 'forward', 'notes') [853, 2992, 474, 745, 2933, 1573, 3144, 3007, 2289, 2824]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('ZL', 'joined', 'back', 'signs') [2280, 1985, 3416, 1983, 2944, 387, 1606, 1495, 2309, 2540]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('ZL', 'joined', 'back', 'months') [2840, 3875, 2183, 2051, 3010, 3295, 4281, 3007, 2614, 3199]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('ZL', 'joined', 'back', 'notes') [853, 2992, 474, 745, 2933, 1573, 3143, 3021, 2296, 2820]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('IT', 'simple', 'forward', 'signs') [2872, 2172, 3812, 2318, 3255, 431, 1795, 1611, 2902, 6830]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('IT', 'simple', 'forward', 'months') [3931, 4953, 2312, 2373, 3324, 4718, 6010, 3403, 3568, 4981]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('IT', 'simple', 'forward', 'notes') [926, 3503, 472, 803, 3251, 1832, 3919, 3388, 2899, 3883]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('IT', 'simple', 'back', 'signs') [2865, 2172, 3805, 2313, 3253, 431, 1795, 1611, 2930, 6903]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('IT', 'simple', 'back', 'months') [3931, 4946, 2312, 2362, 3318, 4708, 6010, 3388, 3582, 4988]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('IT', 'simple', 'back', 'notes') [926, 3503, 472, 803, 3251, 1832, 3920, 3403, 2912, 3890]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('IT', 'joined', 'forward', 'signs') [2590, 2110, 3348, 2069, 2963, 449, 1741, 1511, 2407, 3762]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('IT', 'joined', 'forward', 'months') [3274, 4220, 2198, 2130, 3037, 3526, 4528, 2951, 2684, 3860]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('IT', 'joined', 'forward', 'notes') [941, 3201, 498, 780, 2940, 1715, 3332, 2936, 2411, 3289]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] C=ep K=ri S=rs T=au a=d c=m d=oc e=l f=ay h=gs i=no k=io l=ng m=ec n=ue o=e p=s q=br r=ma s=ab t=br y=t
+('IT', 'joined', 'back', 'signs') [2583, 2110, 3346, 2063, 2951, 449, 1741, 1511, 2429, 3811]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('IT', 'joined', 'back', 'months') [3274, 4216, 2198, 2120, 3020, 3508, 4528, 2936, 2705, 3869]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+('IT', 'joined', 'back', 'notes') [941, 3201, 498, 780, 2940, 1715, 3329, 2951, 2429, 3292]
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] 
+>>>  150s encrypt
+('ZL', 'simple', 'forward', 'signs')
+domain {'p': 329, 'i': 54, 's': 64, 'c': 114, 'e': 179, 'a': 89, 'r': 106, 't': 104, 'u': 117, 'g': 167, 'n': 385, 'l': 406, 'o': 85}
+  sagittarius 0
+('ZL', 'simple', 'forward', 'months')
+domain {'m': 125, 'a': 227, 'r': 103, 't': 173, 'i': 53, 'u': 45, 's': 85, 'p': 420, 'l': 621, 'n': 247, 'e': 33, 'b': 124, 'o': 98, 'c': 279}
+  september 2202
+  iunius 83
+  iulius 71
+  nouember 405
+('ZL', 'simple', 'forward', 'notes')
+domain {'m': 652, 'a': 252, 'r': 103, 's': 251, 'b': 109, 'e': 35, 'i': 322, 'l': 168, 'o': 142, 'n': 259, 'g': 341, 't': 187, 'u': 289, 'c': 280}
+  octebre 1940
+  nouebre 1970
+  iollet 535
+  aberil 1908
+('ZL', 'simple', 'back', 'signs')
+domain {'p': 323, 'i': 53, 's': 64, 'c': 121, 'e': 179, 'a': 88, 'r': 108, 't': 107, 'u': 114, 'g': 175, 'n': 386, 'l': 412, 'o': 88}
+  sagittarius 1
+  scorpio 0
+('ZL', 'simple', 'back', 'months')
+domain {'m': 126, 'a': 227, 'r': 99, 't': 175, 'i': 54, 'u': 44, 's': 80, 'p': 442, 'l': 608, 'n': 275, 'e': 32, 'b': 124, 'o': 94, 'c': 283}
+  september 2270
+  iunius 114
+  iulius 91
+  nouember 481
+  aprilis 430
+('ZL', 'simple', 'back', 'notes')
+domain {'m': 641, 'a': 246, 'r': 97, 's': 255, 'b': 109, 'e': 34, 'i': 296, 'l': 164, 'o': 155, 'n': 292, 'g': 337, 't': 195, 'u': 294, 'c': 284}
+  octebre 2081
+  nouebre 2422
+  iollet 728
+  aberil 1916
+('ZL', 'joined', 'forward', 'signs')
+domain {'p': 278, 'i': 48, 's': 59, 'c': 97, 'e': 152, 'a': 78, 'r': 91, 't': 91, 'u': 103, 'g': 142, 'n': 323, 'l': 342, 'o': 73}
+  sagittarius 0
+('ZL', 'joined', 'forward', 'months')
+domain {'m': 106, 'a': 193, 'r': 89, 't': 144, 'i': 48, 'u': 40, 's': 73, 'p': 360, 'l': 544, 'n': 213, 'e': 28, 'b': 107, 'o': 82, 'c': 244}
+  september 1448
+  iunius 66
+  iulius 51
+  nouember 147
+('ZL', 'joined', 'forward', 'notes')
+domain {'m': 562, 'a': 212, 'r': 90, 's': 212, 'b': 94, 'e': 30, 'i': 270, 'l': 144, 'o': 120, 'n': 223, 'g': 286, 't': 155, 'u': 236, 'c': 245}
+  octebre 1438
+  nouebre 1239
+  iollet 289
+  aberil 1149
+('ZL', 'joined', 'back', 'signs')
+domain {'p': 271, 'i': 47, 's': 59, 'c': 105, 'e': 150, 'a': 79, 'r': 95, 't': 93, 'u': 101, 'g': 150, 'n': 324, 'l': 345, 'o': 75}
+  sagittarius 1
+  scorpio 0
+('ZL', 'joined', 'back', 'months')
+domain {'m': 103, 'a': 195, 'r': 86, 't': 146, 'i': 47, 'u': 39, 's': 70, 'p': 376, 'l': 532, 'n': 234, 'e': 27, 'b': 106, 'o': 79, 'c': 246}
+  september 1584
+  iunius 97
+  iulius 75
+  nouember 170
+  aprilis 182
+('ZL', 'joined', 'back', 'notes')
+domain {'m': 557, 'a': 206, 'r': 84, 's': 215, 'b': 96, 'e': 29, 'i': 254, 'l': 140, 'o': 133, 'n': 249, 'g': 284, 't': 162, 'u': 241, 'c': 249}
+  octebre 1537
+  nouebre 1477
+  iollet 538
+  aberil 735
+('IT', 'simple', 'forward', 'signs')
+domain {'p': 353, 'i': 57, 's': 77, 'c': 118, 'e': 172, 'a': 91, 'r': 118, 't': 119, 'u': 126, 'g': 174, 'n': 403, 'l': 354, 'o': 87}
+  sagittarius 1
+  scorpio 0
+('IT', 'simple', 'forward', 'months')
+domain {'m': 131, 'a': 208, 'r': 113, 't': 156, 'i': 65, 'u': 37, 's': 68, 'p': 440, 'l': 636, 'n': 274, 'e': 32, 'b': 132, 'o': 111, 'c': 296}
+  september 1000
+  iunius 83
+  iulius 48
+  nouember 241
+('IT', 'simple', 'forward', 'notes')
+domain {'m': 609, 'a': 239, 'r': 114, 's': 221, 'b': 127, 'e': 35, 'i': 311, 'l': 169, 'o': 165, 'n': 287, 'g': 320, 't': 172, 'u': 292, 'c': 297}
+  octebre 2191
+  nouebre 2247
+  iollet 552
+  aberil 2457
+('IT', 'simple', 'back', 'signs')
+domain {'p': 360, 'i': 56, 's': 77, 'c': 115, 'e': 161, 'a': 94, 'r': 116, 't': 120, 'u': 130, 'g': 179, 'n': 395, 'l': 347, 'o': 87}
+  sagittarius 0
+('IT', 'simple', 'back', 'months')
+domain {'m': 132, 'a': 225, 'r': 111, 't': 153, 'i': 65, 'u': 37, 's': 73, 'p': 434, 'l': 627, 'n': 299, 'e': 31, 'b': 131, 'o': 113, 'c': 297}
+  september 611
+  iunius 89
+  iulius 58
+  nouember 281
+('IT', 'simple', 'back', 'notes')
+domain {'m': 607, 'a': 234, 'r': 112, 's': 222, 'b': 123, 'e': 36, 'i': 299, 'l': 169, 'o': 168, 'n': 310, 'g': 322, 't': 169, 'u': 286, 'c': 299}
+  octebre 2441
+  nouebre 2379
+  iollet 950
+('IT', 'joined', 'forward', 'signs')
+domain {'p': 293, 'i': 50, 's': 66, 'c': 101, 'e': 144, 'a': 77, 'r': 99, 't': 99, 'u': 114, 'g': 150, 'n': 334, 'l': 301, 'o': 76}
+  sagittarius 1
+  scorpio 0
+('IT', 'joined', 'forward', 'months')
+domain {'m': 109, 'a': 175, 'r': 96, 't': 131, 'i': 57, 'u': 32, 's': 59, 'p': 375, 'l': 554, 'n': 229, 'e': 26, 'b': 112, 'o': 93, 'c': 255}
+  september 750
+  iunius 67
+  iulius 23
+  nouember 88
+('IT', 'joined', 'forward', 'notes')
+domain {'m': 510, 'a': 208, 'r': 97, 's': 186, 'b': 108, 'e': 30, 'i': 261, 'l': 143, 'o': 140, 'n': 239, 'g': 275, 't': 144, 'u': 239, 'c': 256}
+  octebre 1671
+  nouebre 1299
+  iollet 205
+  aberil 811
+('IT', 'joined', 'back', 'signs')
+domain {'p': 300, 'i': 49, 's': 66, 'c': 99, 'e': 133, 'a': 81, 'r': 98, 't': 99, 'u': 117, 'g': 156, 'n': 325, 'l': 296, 'o': 75}
+  sagittarius 0
+('IT', 'joined', 'back', 'months')
+domain {'m': 110, 'a': 198, 'r': 94, 't': 128, 'i': 57, 'u': 32, 's': 61, 'p': 369, 'l': 545, 'n': 249, 'e': 25, 'b': 111, 'o': 97, 'c': 256}
+  september 481
+  iunius 71
+  iulius 38
+  nouember 121
+('IT', 'joined', 'back', 'notes')
+domain {'m': 517, 'a': 206, 'r': 95, 's': 184, 'b': 105, 'e': 31, 'i': 252, 'l': 142, 'o': 142, 'n': 259, 'g': 275, 't': 143, 'u': 235, 'c': 258}
+  octebre 1784
+  nouebre 1589
+  iollet 668
+>>>  161s pairs
+('ZL', 'simple', 'forward', 0) simple (64, 1, 0, 0)
+('ZL', 'simple', 'forward', 0) silent (2825, 148, 0, 0)
+('ZL', 'simple', 'forward', 1) simple (65, 1, 0, 0)
+('ZL', 'simple', 'forward', 1) silent (3304, 148, 0, 0)
+('ZL', 'simple', 'back', 0) simple (71, 1, 0, 0)
+('ZL', 'simple', 'back', 0) silent (2710, 69, 0, 0)
+('ZL', 'simple', 'back', 1) simple (71, 1, 0, 0)
+('ZL', 'simple', 'back', 1) silent (3207, 69, 0, 0)
+('ZL', 'joined', 'forward', 0) simple (35, 0, 0, 0)
+('ZL', 'joined', 'forward', 0) silent (1231, 59, 0, 0)
+('ZL', 'joined', 'forward', 1) simple (36, 0, 0, 0)
+('ZL', 'joined', 'forward', 1) silent (1365, 59, 0, 0)
+('ZL', 'joined', 'back', 0) simple (38, 0, 0, 0)
+('ZL', 'joined', 'back', 0) silent (1216, 26, 0, 0)
+('ZL', 'joined', 'back', 1) simple (38, 0, 0, 0)
+('ZL', 'joined', 'back', 1) silent (1364, 26, 0, 0)
+('IT', 'simple', 'forward', 0) simple (64, 0, 0, 0)
+('IT', 'simple', 'forward', 0) silent (2678, 165, 0, 0)
+('IT', 'simple', 'forward', 1) simple (65, 0, 0, 0)
+('IT', 'simple', 'forward', 1) silent (3159, 165, 0, 0)
+('IT', 'simple', 'back', 0) simple (69, 0, 0, 0)
+('IT', 'simple', 'back', 0) silent (2583, 88, 0, 0)
+('IT', 'simple', 'back', 1) simple (69, 0, 0, 0)
+('IT', 'simple', 'back', 1) silent (3077, 88, 0, 0)
+('IT', 'joined', 'forward', 0) simple (33, 1, 0, 0)
+('IT', 'joined', 'forward', 0) silent (1592, 62, 0, 0)
+('IT', 'joined', 'forward', 1) simple (34, 1, 0, 0)
+('IT', 'joined', 'forward', 1) silent (1755, 62, 0, 0)
+('IT', 'joined', 'back', 0) simple (35, 1, 0, 0)
+('IT', 'joined', 'back', 0) silent (1617, 32, 0, 0)
+('IT', 'joined', 'back', 1) simple (35, 1, 0, 0)
+('IT', 'joined', 'back', 1) silent (1780, 32, 0, 0)
+>>>  167s variants
+('signs', 4, 4.366834170854271, 4, 5, 199, 199)
+('months', 4, 4.0201005025125625, 4, 5, 199, 199)
+('notes', 5, 5.0, 5, 5, 199, 199)
+('morgan', 4, 4.241206030150754, 4, 5, 199, 199)
+>>>  192s after
+ZL False False all [('scorpio', 41043), ('scorpius', 14419), ('sagittarius', 653), ('sagitarius', 2017)]
+ZL False False Cc [('scorpio', 40703), ('scorpius', 14344), ('sagittarius', 653), ('sagitarius', 2016)]
+ZL False True all [('scorpio', 40532), ('scorpius', 14419), ('sagittarius', 804), ('sagitarius', 2141)]
+ZL False True Cc [('scorpio', 40185), ('scorpius', 14344), ('sagittarius', 804), ('sagitarius', 2140)]
+ZL True False all [('scorpio', 24991), ('scorpius', 7862), ('sagittarius', 422), ('sagitarius', 1292)]
+ZL True False Cc [('scorpio', 24787), ('scorpius', 7811), ('sagittarius', 422), ('sagitarius', 1291)]
+ZL True True all [('scorpio', 24562), ('scorpius', 7862), ('sagittarius', 660), ('sagitarius', 1419)]
+ZL True True Cc [('scorpio', 24354), ('scorpius', 7811), ('sagittarius', 660), ('sagitarius', 1418)]
+IT False False all [('scorpio', 44529), ('scorpius', 15657), ('sagittarius', 632), ('sagitarius', 2242)]
+IT False False Cc [('scorpio', 44291), ('scorpius', 15616), ('sagittarius', 632), ('sagitarius', 2242)]
+IT False True all [('scorpio', 44316), ('scorpius', 15657), ('sagittarius', 705), ('sagitarius', 2250)]
+IT False True Cc [('scorpio', 44076), ('scorpius', 15616), ('sagittarius', 705), ('sagitarius', 2250)]
+IT True False all [('scorpio', 27586), ('scorpius', 8898), ('sagittarius', 377), ('sagitarius', 1610)]
+IT True False Cc [('scorpio', 27480), ('scorpius', 8884), ('sagittarius', 377), ('sagitarius', 1610)]
+IT True True all [('scorpio', 27558), ('scorpius', 8898), ('sagittarius', 390), ('sagitarius', 1461)]
+IT True True Cc [('scorpio', 27451), ('scorpius', 8884), ('sagittarius', 390), ('sagitarius', 1461)]
+>>>  240s latin
+>>>  248s ten
+IT ten [941, 3201, 498, 780, 2940, 1715, 3332, 2936, 2411, 3289]
+maps 28 28
+IT twelve [941, 1875, 1743, 348, 347, 780, 2940, 1715, 3332, 2936, 2411, 3289]
+maps 0 0
+IT whole [67, 154, 38, 62, 155, 114, 195, 216, 204, 192]
+maps 0 0
+IT shared [765, 2470, 434, 639, 2295, 1056, 2417, 2552, 1907, 2556]
+maps 0 0
+ZL ten [853, 2992, 474, 745, 2933, 1573, 3144, 3007, 2289, 2824]
+maps 0 0
+ZL twelve [853, 1795, 1564, 334, 346, 745, 2933, 1573, 3144, 3007, 2289, 2824]
+maps 0 0
+ZL whole [46, 124, 31, 46, 120, 78, 161, 158, 120, 125]
+maps 0 0
+ZL shared [765, 2470, 434, 639, 2295, 1056, 2417, 2552, 1907, 2556]
+maps 0 0
+>>>  308s labels
+>>>  311s pressure
+>>>  312s trials
+IT joined forward notes @0 28 1524503 t=1.47502
+IT joined forward notes @9 0 1553248 t=7.69155
+IT joined forward notes @49 0 2089124 t=36.0989

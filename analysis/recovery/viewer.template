@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>До первой ошибки · Восстановление генератора</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#242f37;background:#f4f3ed;font-family:system-ui,sans-serif;line-height:1.5}
+main{width:min(1040px,94%);margin:30px auto 60px}h1,h2,p{margin:0}
+h1{font:normal clamp(36px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:16px 0}
+h2{font-size:18px;font-weight:650}p{max-width:780px}.deck{font-size:17px}
+.tag{color:#275f5d;font-weight:700;letter-spacing:1.4px;font-size:12px;text-transform:uppercase}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:24px 0 15px}
+button,select{font:inherit;color:inherit;cursor:pointer;background:#fffefa;border:1px solid #c9cabe;border-radius:8px;min-height:44px;padding:8px 14px}
+button:hover{border-color:#1b6e62}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #be711c;outline-offset:2px}
+.tabs .on{background:#1b514d;border-color:#1b514d;color:white}
+.panel{padding:21px 24px;background:#fffefa;border:1px solid #dcdcd1;border-radius:12px;margin:15px 0}
+.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ctrl{display:grid;grid-template-columns: minmax(0,1.3fr) minmax(0,1fr);gap:22px;align-items:center}
+select{max-width:100%;width:100%;font-size:16px}
+#numbers{font-size:14px;color:#42505b}#numbers b,#total{font-size:25px;font-weight:620;font-variant-numeric:tabular-nums;color:#185853}
+#numbers b{font-size:21px}#total{font-size:27px}
+.note,footer,summary{font-size:14px;color:#525f66}.note{margin-top:5px}
+#marks{display:grid;grid-template-columns:repeat(20,1fr);gap:5px;margin:14px 0}
+#marks button{background:#e8e7df;border-color:transparent;padding:0;font:14px ui-monospace,monospace;color:#43525b;min-height:36px;border-radius:5px}
+#marks .read{background:#cae6da;color:#0f4e3a}#marks button.chosen{box-shadow:0 0 0 2px #172f36;font-weight:bold}
+#marks button:hover{border-color:#172f36}#phrase{font:normal clamp(25px,3vw,34px) Georgia,serif;color:#143a3c}
+#verdict{font-weight:650;color:#9b4a1b}#verdict.good{color:#17624b}#bits{margin:15px 0}
+.obs{margin-top:10px;font-size:15px}.track{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 12px}
+.cell{background:#eeeee9;font:16px/1.2 ui-monospace,monospace;padding:6px;color:#525960;border-radius:4px}
+.matched{background:#d6eadd;color:#144633}.bad{background:#f8d3b3;color:#7a2c00;border-bottom:2px solid #9a460b}
+#words{font:20px/1.55 Georgia,serif;margin:8px 0 12px;color:#35443f;overflow-wrap:anywhere}
+footer{padding-top:12px;border-top:1px solid #cad1ca}details{margin-top:14px}summary{cursor:pointer;color:#16634e}
+details p{font-size:15px;margin-top:8px}#legend{margin:8px 0}.ss{color:#a44920}
+@media(max-width:740px){main{margin:20px auto 40px}.ctrl{grid-template-columns:1fr;gap:10px}#marks{grid-template-columns:repeat(10,1fr)}.panel{padding:16px}.tabs button{padding:8px;font-size:14px}.deck{font-size:16px}.cell{font-size:14px;padding:5px}#marks button{font-size:12px}.tabs{gap:4px}.line{gap:7px}}
+@media(max-width:390px){.panel{padding:13px}.tabs button{padding:6px;font-size:13px}select{font-size:14px;padding:6px}#marks{gap:4px}.tag{font-size:11px}}
+</style></head>
+<body><main>
+<div class="tag">Войнич · Искусственные страницы</div>
+<h1>До первой ошибки</h1>
+<p class="deck">Генератор записал 40 фраз в последовательности знаков. Выберите модель и проверьте, как небольшие изменения прогноза влияют на чтение.</p>
+<nav class="tabs" aria-label="Что меняем"><button id="net" class="on">Модель</button><button id="memory">Память</button><button id="precision">Точность весов</button></nav>
+<section class="panel">
+<div class="ctrl"><select id="choice" aria-label="Параметр модели"></select><div id="numbers"></div></div>
+<p class="note" id="explain"></p>
+</section>
+<section class="panel">
+<div class="line"><h2>Проверенные фразы</h2><strong id="total" aria-live="polite"></strong></div>
+<div id="marks" aria-label="Выбрать страницу"></div>
+<div class="note">Зелёные номера прошли проверку. Выберите любую страницу для сравнения байтов.</div>
+</section>
+<section class="panel">
+<div class="line"><div class="tag" id="pid"></div><div class="note" id="blind"></div></div>
+<div id="words"></div>
+<div class="line"><div id="phrase"></div><div id="verdict"></div></div>
+<div class="note" id="reason"></div>
+<div id="bits"></div>
+<div id="legend" class="note">Зелёным отмечены целые совпавшие байты до первой ошибки. <span class="ss">Рыжий байт содержит первый ошибочный бит.</span></div>
+<details><summary>Как устроена эта проверка</summary><p>Все 40 текстов созданы одной LSTM с поправкой на частоты переходов между знаками. Интервальный способ использует распределение вероятностей для каждого знака. Оба исполнителя должны одинаково делить интервал. В этом опыте нет маски.</p>
+<p>Приведено начало каждой страницы. Для сравнения загружены потоки, восстановленные из полных страниц разными моделями. Браузер декодирует байты, определяет длину совпавшей части и проверяет контрольную сумму CRC32, длину и кодировку UTF-8. Первый байт сообщает длину текста, за текстом следуют четыре байта суммы. Случайный хвост скрыт.</p>
+<p>Слепой читатель видел учебные тексты и знал о возможности коротких русских фраз. Пометка «сигнал» говорит лишь о том, что оценка достигла порога 0,5. Ни одну из этих 40 фраз без исходной модели он не прочитал.</p></details>
+</section>
+<footer>Данные эксперимента на имитациях текста MS 408. Это современные искусственные сообщения. Транскрипция для обучения исходной модели — ZL3b, René Zandbergen и Gabriel Landini. Файл работает без сети.</footer>
+</main><script>
+const data=INSERT_DATA
+const $=s=>document.getElementById(s)
+const choices={
+ net:[['lstm','Заново обученная LSTM'],['author','Точная модель автора'],['raw','Автор без поправки'],['lstm_raw','Новая LSTM без поправки'],['conv','Свёрточная сеть'],['counts','Частоты переходов']],
+ memory:data.strength.map(r=>['b'+r.b,r.b=='off'?'Без поправки':'Параметр b = '+r.b.replace('.',',')]),
+ precision:[8,10,12,14,16,18,20,22,24].map(n=>['r'+n,'Округление до шага 2⁻'+String(n).split('').map(v=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[+v]).join('')]).concat([['author','Исходные веса']])
+}
+let tab='net',index=0
+const bytes=h=>h.match(/../g).map(t=>parseInt(t,16))
+const fmt=(x,n=1)=>Number(x).toFixed(n).replace('.',',')
+function unpack(a){
+ const n=a[0]
+ if(n<1||n>30)return ''
+ const msg=a.slice(1,n+1)
+ let c=0xffffffff
+ for(const x of msg){c^=x;for(let j=0;j<8;j++)c=(c>>>1)^((c&1)?0xedb88320:0)}
+ const v=a.slice(n+1,n+5).reduce((s,b)=>s*256+b,0)
+ if(((c^0xffffffff)>>>0)!==v)return ''
+ try{return new TextDecoder('utf-8',{fatal:true}).decode(new Uint8Array(msg))}catch(e){return ''}
+}
+function configure(t){
+ tab=t
+ for(const id of Object.keys(choices)){$(id).classList.toggle('on',id==tab);$(id).setAttribute('aria-pressed',String(id==tab))}
+ $('choice').replaceChildren(...choices[t].map(([key,title])=>new Option(title,key)))
+ $('choice').value={net:'lstm',precision:'r22',memory:'b3'}[t]
+ update()
+}
+function update(){
+ const key=$('choice').value
+ const a=data.streams.author.map(bytes), b=data.streams[key].map(bytes)
+ const success=a.map((r,j)=>unpack(r)===unpack(b[j]) && !!unpack(r))
+ if(tab=='net'){
+  const r=data.metrics.find(t=>t.model==key)
+  $('numbers').innerHTML='<b>'+fmt(r.top*100)+'%</b> совпадений первого выбора'
+  $('explain').textContent='Показана доля позиций, где модель и автор назвали наиболее вероятным один и тот же знак. Проверка на 40 отдельных страницах без фраз.'
+ }else if(tab=='memory'){
+  const r=data.strength.find(t=>'b'+t.b==key)
+  $('numbers').innerHTML='<b>'+fmt(r.test,6)+'</b> бита на знак'
+  $('explain').textContent='Используется исходная сеть. Чем больше b, тем слабее поправка по предыдущим знакам страницы. Автор использовал b = 4. Цена знака рассчитана на 40 страницах без фраз.'
+ }else{
+  $('numbers').textContent=key=='author'?'Без изменений':'Шаг ≈ '+(2**(-Number(key.slice(1)))).toExponential(3).replace('.',',')
+  $('explain').textContent='Каждый параметр исходной сети округлён до ближайшего узла выбранной сетки. Расчёты выполнялись с двойной точностью. Все остальные правила сохранены.'
+ }
+ $('total').textContent=success.filter(Boolean).length+' из 40'
+ $('marks').replaceChildren()
+ success.forEach((v,j)=>{
+ const m=document.createElement('button')
+ m.className=(v?'read ':'')+(j==index?'chosen':'')
+ m.setAttribute('aria-pressed',String(j==index));m.textContent=String(j+1).padStart(2,'0')
+ m.title=v?'Фраза прочитана':'Чтение не прошло проверку'
+ m.onclick=()=>{index=j;update();$('marks').children[j].focus({preventScroll:true})}
+ $('marks').append(m)})
+ const page=data.pages[index],x=a[index],y=b[index],n=x[0]+5
+ const ok=success[index]
+ let bits=0
+ while(bits<n*8&&((x[bits>>3]^y[bits>>3])&(128>>(bits%8)))==0)bits++
+ $('pid').textContent='Страница '+(index+1)+' · Группа '+page.lang
+ $('words').textContent=page.words.join(' ')+' …'
+ $('blind').textContent='Слепая проверка · '+(page.score>=.5?'есть сигнал':'нет сигнала')
+ $('phrase').textContent='«'+unpack(x)+'»'
+ $('verdict').textContent=ok?'Фраза прочитана':'Чтение отклонено'
+ $('verdict').className=ok?'good':''
+ $('reason').textContent='Исходная фраза показана для сверки. Совпало битов подряд — '+bits+' из '+n*8+'.'+(ok?' Контрольная сумма верна.':' Первая ошибка на позиции '+(bits+1)+'.')
+ $('bits').replaceChildren()
+ for(const [label,z] of [['Исходная запись',x],['Результат модели',y]]){
+   const h=document.createElement('div');h.className='obs';h.textContent=label
+   const row=document.createElement('div');row.className='track'
+   z.slice(0,n).forEach((v,j)=>{
+    const el=document.createElement('span');el.textContent=v.toString(16).padStart(2,'0')
+    el.className='cell '+(8*(j+1)<=bits?'matched':j==Math.floor(bits/8)?'bad':'')
+    el.title=v.toString(2).padStart(8,'0');row.append(el)
+   })
+   $('bits').append(h,row)
+ }
+}
+for(const t of Object.keys(choices))$(t).onclick=()=>configure(t)
+$('choice').onchange=update;configure('net')
+</script></body></html>

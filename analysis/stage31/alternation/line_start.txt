@@ -1,0 +1,18 @@
+ZL
+after l 109 1235 0.0883
+first word internal 374 1102 0.3394
+later 433 1181 0.3666
+line first 205 230 0.8913
+qoXe 320 1664 0.1923
+page lines 202 t 180 mean 175.16421642164215 p upper 0.0059 vary 21 t vary 16
+quire lines 202 t 180 mean 155.3054305430543 p upper 0.0001 vary 86 t vary 74
+hand lines 202 t 180 mean 142.7880788078808 p upper 0.0001 vary 108 t vary 92
+IT
+after l 100 1126 0.0888
+first word internal 382 1084 0.3524
+later 521 1519 0.343
+line first 208 232 0.8966
+qoXe 332 1678 0.1979
+page lines 210 t 188 mean 176.7912791279128 p upper 0.0001 vary 34 t vary 29
+quire lines 210 t 188 mean 151.3056305630563 p upper 0.0001 vary 103 t vary 90
+hand lines 210 t 188 mean 137.73987398739874 p upper 0.0001 vary 129 t vary 111

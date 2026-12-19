@@ -1,0 +1,11 @@
+group,stat,observed,null_mean,upper_tail_p
+strong,bag,5450,5533.16,0.88
+strong,line,388,385.18,0.42
+strong,offset,929,923.64,0.42
+strong,page,324,312.64,0.189
+strong,pos,1166,1159.91,0.394
+weak,bag,122,119.81,0.397
+weak,line,7,6.13,0.381
+weak,offset,18,15.68,0.24
+weak,page,7,8.38,0.893
+weak,pos,24,25.34,0.73

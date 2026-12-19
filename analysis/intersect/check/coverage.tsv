@@ -1,0 +1,91 @@
+locus	key	direction	size	known	mask	latin	latin_vulgata
+f1r.23	all	1	10	4	_ _ i _ u d _ u _ _	12	16
+f31r.10	all	1	7	4	_ i i i _ u _	103	104
+f43v.2	all	1	11	4	_ _ i n u _ _ _ _ _ o	167	215
+f75r.13	all	1	8	4	_ _ i i i i _ _	215	215
+f75r.29	all	1	11	4	i _ _ _ i _ i _ _ n _	167	212
+f75r.44	all	1	12	5	_ i i i i _ _ _ _ _ u _	26	26
+f75v.10	all	1	10	4	_ _ i s _ _ u _ i _	272	314
+f75v.46	all	1	10	4	_ _ n i i _ _ n _ _	4	5
+f75v.48	all	1	12	4	_ n _ s _ _ i _ _ _ n _	74	101
+f76r.46	all	1	10	10	i d i i i s n o n r	1	1
+f76v.28	all	1	8	4	_ n _ i _ n _ s	67	77
+f77v.12	all	1	11	4	s _ i _ n _ _ n _ _ _	28	41
+f77v.13	all	1	12	4	_ _ _ _ u _ n _ n _ _ n	90	124
+f77v.30	all	1	9	5	_ i _ i s _ n _ n	7	7
+f78v.2	all	1	10	4	_ i _ _ i _ _ s _ n	175	202
+f78v.5	all	1	11	5	_ i _ i _ i _ u _ n _	33	47
+f78v.8	all	1	9	5	i i _ _ _ u i _ i	13	14
+f79v.19	all	1	8	4	_ _ i i i u _ _	30	31
+f81r.5	all	1	8	4	_ _ t i i _ i _	46	59
+f81v.18	all	1	10	4	_ _ i _ i _ i i _ _	157	211
+f82v.8	all	1	10	4	_ _ _ n _ i _ n n _	2	7
+f83v.2	all	1	10	4	s _ i _ _ _ i _ _ u	6	8
+f84r.15	all	1	12	6	_ u _ i _ i n _ _ i u _	1	1
+f84r.36	all	1	13	4	_ u _ i _ _ _ i _ n _ _ _	2	2
+f84v.12	all	1	9	5	_ i i _ i s _ s _	1	1
+f84v.14	all	1	13	13	l i s i i i i i n u i n i	1	1
+f84v.16	all	1	11	4	_ i n _ _ _ i _ _ _ i	675	863
+f84v.17	all	1	11	4	_ _ n _ s _ n i _ _ _	65	112
+f89r2.14	all	1	18	5	_ i _ _ _ _ _ _ _ _ t e _ _ t n _ _	3	4
+f89v2.8	all	1	16	5	i _ _ _ _ _ _ _ _ _ o i _ i _ u	6	8
+f89v2.16	all	1	13	4	_ _ _ u _ _ _ u _ n _ u _	138	153
+f103v.27	all	1	10	4	_ _ t t s _ _ i _ _	0	0
+f106r.10	all	1	9	4	_ _ _ _ i s i i _	218	225
+f106v.43	all	1	10	4	n t _ t _ _ _ n _ _	59	84
+f108r.31	all	1	10	4	_ _ i _ _ _ i i i _	121	127
+f108r.33	all	1	10	5	_ _ i i _ _ o i i _	0	0
+f108r.45	K041760	1	11	11	i n t e s t i n i i n	1	1
+f108r.45	K041761	1	11	11	i n t e s t i n a i n	1	1
+f108r.45	K041762	1	11	11	i n t e s t i n o i n	1	1
+f112r.35	all	1	11	4	i _ _ _ _ n t i _ _ _	31	35
+f116r.6	all	1	9	6	i i s n _ n _ i _	1	1
+f116r.8	all	1	10	4	u _ n _ _ _ _ i _ s	90	114
+f116r.16	all	1	12	4	u n _ _ _ s _ _ i _ _ _	106	133
+f116r.17	all	1	8	4	i _ _ t _ t _ n	75	90
+f116r.22	all	1	12	4	s _ _ _ n _ _ _ _ u n _	80	95
+f1r.23	all	-1	10	4	_ _ i _ u d _ u _ _	141	162
+f31r.10	all	-1	7	4	_ i i i _ u _	86	87
+f43v.2	all	-1	11	4	_ _ i n u _ _ _ _ _ o	29	47
+f75r.13	all	-1	8	4	_ _ i i i i _ _	215	215
+f75r.29	all	-1	11	4	i _ _ _ i _ i _ _ n _	174	274
+f75r.44	all	-1	12	5	_ i i i i _ _ _ _ _ u _	7	7
+f75v.10	all	-1	10	4	_ _ i s _ _ u _ i _	245	277
+f75v.46	all	-1	10	4	_ _ n i i _ _ n _ _	138	149
+f75v.48	all	-1	12	4	_ n _ s _ _ i _ _ _ n _	117	147
+f76r.46	all	-1	10	10	i d i i i s n o n r	0	0
+f76v.28	all	-1	8	4	_ n _ i _ n _ s	90	99
+f77v.12	all	-1	11	4	s _ i _ n _ _ n _ _ _	48	71
+f77v.13	all	-1	12	4	_ _ _ _ u _ n _ n _ _ n	216	228
+f77v.30	all	-1	9	5	_ i _ i s _ n _ n	10	10
+f78v.2	all	-1	10	4	_ i _ _ i _ _ s _ n	151	186
+f78v.5	all	-1	11	5	_ i _ i _ i _ u _ n _	18	22
+f78v.8	all	-1	9	5	i i _ _ _ u i _ i	7	16
+f79v.19	all	-1	8	4	_ _ i i i u _ _	126	128
+f81r.5	all	-1	8	4	_ _ t i i _ i _	28	42
+f81v.18	all	-1	10	4	_ _ i _ i _ i i _ _	114	129
+f82v.8	all	-1	10	4	_ _ _ n _ i _ n n _	0	1
+f83v.2	all	-1	10	4	s _ i _ _ _ i _ _ u	20	24
+f84r.15	all	-1	12	6	_ u _ i _ i n _ _ i u _	3	3
+f84r.36	all	-1	13	4	_ u _ i _ _ _ i _ n _ _ _	14	19
+f84v.12	all	-1	9	5	_ i i _ i s _ s _	2	2
+f84v.14	all	-1	13	13	l i s i i i i i n u i n i	0	0
+f84v.16	all	-1	11	4	_ i n _ _ _ i _ _ _ i	310	393
+f84v.17	all	-1	11	4	_ _ n _ s _ n i _ _ _	224	296
+f89r2.14	all	-1	18	5	_ i _ _ _ _ _ _ _ _ t e _ _ t n _ _	77	102
+f89v2.8	all	-1	16	5	i _ _ _ _ _ _ _ _ _ o i _ i _ u	15	20
+f89v2.16	all	-1	13	4	_ _ _ u _ _ _ u _ n _ u _	79	96
+f103v.27	all	-1	10	4	_ _ t t s _ _ i _ _	36	43
+f106r.10	all	-1	9	4	_ _ _ _ i s i i _	156	171
+f106v.43	all	-1	10	4	n t _ t _ _ _ n _ _	9	10
+f108r.31	all	-1	10	4	_ _ i _ _ _ i i i _	134	134
+f108r.33	all	-1	10	5	_ _ i i _ _ o i i _	0	0
+f108r.45	K041760	-1	11	11	i n t e s t i n i i n	0	0
+f108r.45	K041761	-1	11	11	i n t e s t i n a i n	0	0
+f108r.45	K041762	-1	11	11	i n t e s t i n o i n	0	0
+f112r.35	all	-1	11	4	i _ _ _ _ n t i _ _ _	9	9
+f116r.6	all	-1	9	6	i i s n _ n _ i _	0	0
+f116r.8	all	-1	10	4	u _ n _ _ _ _ i _ s	135	163
+f116r.16	all	-1	12	4	u n _ _ _ s _ _ i _ _ _	89	100
+f116r.17	all	-1	8	4	i _ _ t _ t _ n	47	74
+f116r.22	all	-1	12	4	s _ _ _ n _ _ _ _ u n _	36	43

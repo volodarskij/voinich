@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Четыре ряда · рукопись Войнича, f57v</title>
+<meta name="description" content="Рукопись Войнича, лист 57. Четыре повторения в кольце, спорные знаки и проверка пятиградусной шкалы на скане Йеля.">
+<style>/*CSS*/</style>
+</head>
+<body>
+<a href="#content" class="skip">Перейти к исследованию</a>
+<header><div class="mast">
+ <svg viewBox="0 0 64 64" width="56" height="56" class="seal" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="32" cy="32" r="30"/><circle cx="32" cy="32" r="26" stroke-width="4" stroke-dasharray="1 1.4024"/><circle cx="32" cy="32" r="22.5"/><circle cx="32" cy="32" r="18"/><path d="M32 14C47 13 46 32 32 32C32 19 51 18 50 32C51 46 32 45 32 32C45 32 46 51 32 50C18 51 19 32 32 32C32 45 13 46 14 32C13 18 32 19 32 32C19 32 18 13 32 14Z"/></g></svg>
+ <div><div class="eyebrow">Войнич · лист 57 · оборот</div><h1>Четыре ряда</h1></div>
+ <div class="aside"><a href="https://collections.library.yale.edu/catalog/2002046" target="_blank" rel="noopener">Йель · MS 408 ↗</a><br>Второе кольцо снаружи</div>
+</div>
+<nav aria-label="Режим просмотра">
+ <a data-view="sign" href="#sign/9">Повторы</a><a data-view="rows" href="#rows">Все 68 групп</a><a data-view="period" href="#period">Найти период</a><a data-view="dial" href="#dial">Шкала</a><a data-view="light" href="#light">На просвет</a><a data-view="mark" href="#mark">Знак в углу</a><a data-view="about" href="#about">Источники</a>
+</nav></header>
+<main id="content" tabindex="-1"><noscript>Включите JavaScript для просмотра кадров. На листе четыре раза повторяется ряд из 17 групп. Значение знаков пока не установлено.</noscript></main>
+<footer><span>Beinecke Rare Book and Manuscript Library, Yale University · MS 408</span><a href="#about">Обозначения и границы чтения</a></footer>
+<template id="about">
+<article class="prose">
+<div class="eyebrow">Как читать лист</div>
+<h2>Повтор даёт порядок знаков</h2>
+<p>Во втором снаружи кольце f57v есть четыре похожие последовательности. Условные буквы помогают их сопоставить. Значение и звучание основного письма остаются неизвестными. В соседних кольцах встречаются и отдельные знаки, и более длинные группы.</p>
+<h3>Буквы в карточках</h3>
+<p>Транслитерация EVA обозначает вид написанного. Несколько знаков на этом листе столь редки, что для них используют номера с <code>@</code>. Они не указывают на числовое значение в самой рукописи. <code>[d:j]</code> означает два возможных чтения, вопросительный знак — неразобранное место. Условная <code>I</code> отличается от строчной <code>l</code>.</p>
+<p>Основной порядок взят из ZL3b Рене Зандбергена и Габриэля Ландини. Также приведены IT2a Такэси Такахаси и две записи из архива Ландини и Столфи. U — Хорхе Столфи, V — Джон Гроув. Редакции могут иметь общие источники. RF создан автоматически, GC использует другие обозначения. Вклад этих двух версий в подсчёты показан отдельно. <a href="https://www.voynich.nu/transcr.html">Транслитерации IVTFF</a>.</p>
+<h3>Откуда считать</h3>
+<p>Вслед за ZL за первое место принято <code>o</code> за самым широким промежутком. Весь ход по часовой стрелке. Группу <code>@169;v</code> считаем одной позицией по точкам в ZL. Вариантов разделения несколько. Смена начала или направления не меняет силы циклического повтора. Ряд с теми же местами не доказывает тождество начертаний на каждом обороте.</p>
+<p>Утверждения о 17 позициях и особой форме внизу известны давно. См. <a href="https://www.voynich.nu/q08/index.html">описание восьмой тетради</a>, сводку и ссылки на старые заметки на <a href="https://simoneresearch.com/research/voynich/explorer/f57v/">Voynich Explorer</a> и <a href="https://www.thevoynich.org/resources/readers/f57v_whole_folio_cycle_2026-10-21/visual/report.source.html">проверку расположения на thevoynich.org</a>. Часть углов уже измерялась в проекте на этапе 32. Здесь заново проверены границы на фото, центры, возможные равномерные шкалы и соответствие штрихов на другой стороне листа.</p>
+<h3>Фотографии и измерения</h3>
+<p>Пять исходных снимков 2014 года с листов f17r, f57r, f57v, f66r и f96v встроены без изменения файла. Кадр и поворот задаёт окно просмотра. Сравнение на просвет допускает зеркальный разворот. Цветные метки, лучи и круги поверх фотографий добавлены для измерений. Они не принадлежат рукописи. Встречные стороны совмещены приближённо. Цвет на экране не доказывает состав или возраст чернил.</p>
+<p>Фотографии принадлежат коллекции <a href="https://collections.library.yale.edu/catalog/2002046">Beinecke Rare Book and Manuscript Library, Yale University, MS 408</a>. <a href="https://www.voynich.nu/gallery.html">О съёмках</a>. Ранние кадры открываются в <a href="https://www.jasondavies.com/voynich/f57v/">Voynich Voyager Джейсона Дэвиса</a>. Часть исходных координат и разметка букв основного текста для проверки формы взяты из Voynich Explorer v1.3.1, Simone Systems Research (CC BY 4.0). Ryan Allen, Voynich glyph map, <a href="https://ryanallen.com/voynich/glyph-map.html">ryanallen.com/voynich</a>. Дополнительная ручная разметка и сравнения сделаны для этой электронной версии.</p>
+<h3>Проверить расчёты</h3>
+<p>Этот файл работает отдельно. Если открыт весь архив, доступны также <a href="analysis/cycles408/index.html#text/f57v.3">сопоставление полной рукописи</a>, <a href="analysis/cycles408/anchors/README.md">описание методов</a>, <a href="analysis/cycles408/anchors/boxes57.tsv">угловые границы</a>, <a href="analysis/cycles408/anchors/scale.tsv">испытания шкалы</a> и <a href="analysis/cycles408/anchors/residual57.tsv">следы на просвет</a>.</p>
+</article></template>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>/*CODE*/</script></body></html>

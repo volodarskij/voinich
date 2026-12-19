@@ -1,0 +1,145 @@
+src	variant	hand	scope	position	n	pages	sheets	tokens	has_pf	pf_after_first	g_start	pf_start	has_pair_A_only	has_pair_B_only
+ZL	first	all	all	top	707	204	50	6760	577	468	605	364		
+ZL	first	all	all	rest	3250	204	50	27613	223	182	284	44		
+ZL	first	all	all	first	707	204	50	6760	577	468	605	364	534	1
+ZL	first	all	all	second	707	204	50	7079	44	40	45	5		
+ZL	first	1	all	top	227	112	27	1876	163	125	186	91		
+ZL	first	1	all	rest	1228	112	27	8651	40	36	86	2		
+ZL	first	1	all	first	227	112	27	1876	163	125	186	91	157	0
+ZL	first	1	all	second	227	112	27	2016	6	5	9	1		
+ZL	first	2	all	top	153	46	12	1449	128	105	132	90		
+ZL	first	2	all	rest	1001	46	12	9097	102	75	115	31		
+ZL	first	2	all	first	153	46	12	1449	128	105	132	90	116	0
+ZL	first	2	all	second	153	46	12	1549	12	12	16	1		
+ZL	first	3	all	top	303	32	8	3204	262	214	268	173		
+ZL	first	3	all	rest	910	32	8	8866	69	60	69	10		
+ZL	first	3	all	first	303	32	8	3204	262	214	268	173	240	1
+ZL	first	3	all	second	303	32	8	3271	23	21	17	2		
+ZL	first	4	all	top	8	8	2	81	8	8	5	0		
+ZL	first	4	all	rest	35	8	2	286	2	2	4	0		
+ZL	first	4	all	first	8	8	2	81	8	8	5	0	7	0
+ZL	first	4	all	second	8	8	2	80	1	1	1	0		
+ZL	first	5	all	top	16	7	2	150	16	16	14	10		
+ZL	first	5	all	rest	76	7	2	713	10	9	10	1		
+ZL	first	5	all	first	16	7	2	150	16	16	14	10	14	0
+ZL	first	5	all	second	16	7	2	163	2	1	2	1		
+ZL	first	all	aligned	top	693	204	50	6633	567	461	594	356		
+ZL	first	all	aligned	rest	3178	204	50	26960	208	173	265	37		
+ZL	first	all	aligned	first	686	204	50	6560	562	458	588	353	520	1
+ZL	first	all	aligned	second	686	204	50	6867	43	39	45	5		
+ZL	first	1	aligned	top	227	112	27	1876	163	125	186	91		
+ZL	first	1	aligned	rest	1206	112	27	8487	36	32	80	2		
+ZL	first	1	aligned	first	226	112	27	1866	163	125	185	91	157	0
+ZL	first	1	aligned	second	226	112	27	2008	6	5	9	1		
+ZL	first	2	aligned	top	148	46	12	1411	126	104	129	89		
+ZL	first	2	aligned	rest	979	46	12	8885	95	72	108	26		
+ZL	first	2	aligned	first	147	46	12	1400	125	104	128	88	113	0
+ZL	first	2	aligned	second	147	46	12	1501	12	12	17	1		
+ZL	first	3	aligned	top	294	32	8	3115	254	208	260	166		
+ZL	first	3	aligned	rest	882	32	8	8589	65	58	63	8		
+ZL	first	3	aligned	first	289	32	8	3063	250	205	256	164	229	1
+ZL	first	3	aligned	second	289	32	8	3115	22	20	16	2		
+ZL	first	4	aligned	top	8	8	2	81	8	8	5	0		
+ZL	first	4	aligned	rest	35	8	2	286	2	2	4	0		
+ZL	first	4	aligned	first	8	8	2	81	8	8	5	0	7	0
+ZL	first	4	aligned	second	8	8	2	80	1	1	1	0		
+ZL	first	5	aligned	top	16	7	2	150	16	16	14	10		
+ZL	first	5	aligned	rest	76	7	2	713	10	9	10	1		
+ZL	first	5	aligned	first	16	7	2	150	16	16	14	10	14	0
+ZL	first	5	aligned	second	16	7	2	163	2	1	2	1		
+ZL	last	all	all	top	707	204	50	6760	577	468	605	364		
+ZL	last	all	all	rest	3250	204	50	27613	221	180	284	44		
+ZL	last	all	all	first	707	204	50	6760	577	468	605	364	534	1
+ZL	last	all	all	second	707	204	50	7079	44	40	45	5		
+ZL	last	all	aligned	top	693	204	50	6633	567	461	594	356		
+ZL	last	all	aligned	rest	3178	204	50	26960	206	171	265	37		
+ZL	last	all	aligned	first	686	204	50	6560	562	458	588	353	520	1
+ZL	last	all	aligned	second	686	204	50	6867	43	39	45	5		
+ZL	mask	all	all	top	707	204	50	6760	577	468	604	364		
+ZL	mask	all	all	rest	3250	204	50	27613	220	180	283	43		
+ZL	mask	all	all	first	707	204	50	6760	577	468	604	364	534	1
+ZL	mask	all	all	second	707	204	50	7079	44	40	45	5		
+ZL	mask	all	aligned	top	693	204	50	6633	567	461	593	356		
+ZL	mask	all	aligned	rest	3178	204	50	26960	205	171	264	36		
+ZL	mask	all	aligned	first	686	204	50	6560	562	458	587	353	520	1
+ZL	mask	all	aligned	second	686	204	50	6867	43	39	45	5		
+ZL	join	all	all	top	707	204	50	6274	577	468	605	364		
+ZL	join	all	all	rest	3250	204	50	25677	223	181	284	44		
+ZL	join	all	all	first	707	204	50	6274	577	468	605	364	534	1
+ZL	join	all	all	second	707	204	50	6582	44	40	45	5		
+ZL	join	all	aligned	top	693	204	50	6157	567	461	594	356		
+ZL	join	all	aligned	rest	3178	204	50	25070	208	172	265	37		
+ZL	join	all	aligned	first	686	204	50	6085	562	458	588	353	520	1
+ZL	join	all	aligned	second	686	204	50	6393	43	39	45	5		
+ZL	raw	all	all	top	707	204	50	6760	603	513	605	364		
+ZL	raw	all	all	rest	3250	204	50	27613	292	251	284	44		
+ZL	raw	all	all	first	707	204	50	6760	603	513	605	364	545	3
+ZL	raw	all	all	second	707	204	50	7079	61	57	45	5		
+ZL	raw	all	aligned	top	693	204	50	6633	593	506	594	356		
+ZL	raw	all	aligned	rest	3178	204	50	26960	276	240	265	37		
+ZL	raw	all	aligned	first	686	204	50	6560	588	503	588	353	531	3
+ZL	raw	all	aligned	second	686	204	50	6867	60	56	45	5		
+IT	first	all	all	top	714	204	50	6770	582	472	616	367		
+IT	first	all	all	rest	3242	204	50	27075	224	185	281	44		
+IT	first	all	all	first	711	204	50	6742	580	470	614	365	536	1
+IT	first	all	all	second	711	204	50	6988	45	41	48	5		
+IT	first	1	all	top	232	112	27	1892	167	129	193	93		
+IT	first	1	all	rest	1223	112	27	8456	39	35	83	2		
+IT	first	1	all	first	232	112	27	1892	167	129	193	93	160	0
+IT	first	1	all	second	232	112	27	2024	7	6	9	1		
+IT	first	2	all	top	154	46	12	1465	131	107	135	95		
+IT	first	2	all	rest	1000	46	12	8951	100	75	114	28		
+IT	first	2	all	first	153	46	12	1454	131	107	135	95	119	0
+IT	first	2	all	second	153	46	12	1546	12	12	18	1		
+IT	first	3	all	top	304	32	8	3185	260	212	269	169		
+IT	first	3	all	rest	908	32	8	8677	73	64	70	13		
+IT	first	3	all	first	302	32	8	3168	258	210	267	167	236	1
+IT	first	3	all	second	302	32	8	3178	23	21	18	2		
+IT	first	4	all	top	8	8	2	78	8	8	5	0		
+IT	first	4	all	rest	35	8	2	275	2	2	4	0		
+IT	first	4	all	first	8	8	2	78	8	8	5	0	7	0
+IT	first	4	all	second	8	8	2	76	1	1	1	0		
+IT	first	5	all	top	16	7	2	150	16	16	14	10		
+IT	first	5	all	rest	76	7	2	716	10	9	10	1		
+IT	first	5	all	first	16	7	2	150	16	16	14	10	14	0
+IT	first	5	all	second	16	7	2	164	2	1	2	1		
+IT	first	all	aligned	top	693	204	50	6566	569	464	601	359		
+IT	first	all	aligned	rest	3178	204	50	26522	211	176	266	37		
+IT	first	all	aligned	first	687	203	50	6503	566	462	597	357	522	1
+IT	first	all	aligned	second	687	203	50	6773	45	41	45	5		
+IT	first	1	aligned	top	227	112	27	1852	164	126	189	93		
+IT	first	1	aligned	rest	1206	112	27	8335	37	33	81	2		
+IT	first	1	aligned	first	226	112	27	1842	164	126	188	93	157	0
+IT	first	1	aligned	second	226	112	27	1981	7	6	9	1		
+IT	first	2	aligned	top	148	46	12	1404	126	105	131	91		
+IT	first	2	aligned	rest	979	46	12	8772	96	73	108	26		
+IT	first	2	aligned	first	147	45	12	1394	125	104	130	90	113	0
+IT	first	2	aligned	second	147	45	12	1485	12	12	16	1		
+IT	first	3	aligned	top	294	32	8	3082	255	209	262	165		
+IT	first	3	aligned	rest	882	32	8	8424	66	59	63	8		
+IT	first	3	aligned	first	290	32	8	3039	253	208	260	164	231	1
+IT	first	3	aligned	second	290	32	8	3067	23	21	17	2		
+IT	first	4	aligned	top	8	8	2	78	8	8	5	0		
+IT	first	4	aligned	rest	35	8	2	275	2	2	4	0		
+IT	first	4	aligned	first	8	8	2	78	8	8	5	0	7	0
+IT	first	4	aligned	second	8	8	2	76	1	1	1	0		
+IT	first	5	aligned	top	16	7	2	150	16	16	14	10		
+IT	first	5	aligned	rest	76	7	2	716	10	9	10	1		
+IT	first	5	aligned	first	16	7	2	150	16	16	14	10	14	0
+IT	first	5	aligned	second	16	7	2	164	2	1	2	1		
+IT	join	all	all	top	714	204	50	6770	582	472	616	367		
+IT	join	all	all	rest	3242	204	50	27075	224	185	281	44		
+IT	join	all	all	first	711	204	50	6742	580	470	614	365	536	1
+IT	join	all	all	second	711	204	50	6988	45	41	48	5		
+IT	join	all	aligned	top	693	204	50	6566	569	464	601	359		
+IT	join	all	aligned	rest	3178	204	50	26522	211	176	266	37		
+IT	join	all	aligned	first	687	203	50	6503	566	462	597	357	522	1
+IT	join	all	aligned	second	687	203	50	6773	45	41	45	5		
+IT	raw	all	all	top	714	204	50	6770	609	519	616	367		
+IT	raw	all	all	rest	3242	204	50	27075	293	253	281	44		
+IT	raw	all	all	first	711	204	50	6742	607	517	614	365	549	4
+IT	raw	all	all	second	711	204	50	6988	62	58	48	5		
+IT	raw	all	aligned	top	693	204	50	6566	596	510	601	359		
+IT	raw	all	aligned	rest	3178	204	50	26522	280	244	266	37		
+IT	raw	all	aligned	first	687	203	50	6503	593	508	597	357	535	4
+IT	raw	all	aligned	second	687	203	50	6773	62	58	45	5		

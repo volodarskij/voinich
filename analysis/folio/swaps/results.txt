@@ -1,0 +1,24 @@
+ZL False
+ZL dy 34
+ZL kt 31
+ZL pf 32
+frequency 34 Counter({'eq': 4, 'is': 3, 'ea': 3, 'dh': 3, 'en': 2, 'ei': 2, 'it': 2, 'tn': 1, 'nm': 1, 'kn': 1, 'oy': 1, 'fm': 1, 'ay': 1, 'oi': 1, 'ds': 1, 'rq': 1, 'ec': 1, 'ek': 1, 'kq': 1, 'oe': 1, 'dl': 1, 'ik': 1}) 0.003226391421176458
+context 34 Counter({'--': 29, 'kt': 3, 'lr': 1, 'mg': 1}) 0.0003671257100301662
+ZL True
+ZL dy 34
+ZL kt 31
+ZL pf 30
+frequency 34 Counter({'ei': 5, 'ay': 3, 'ih': 3, 'eq': 2, 'ea': 1, 'qm': 1, 'mg': 1, 'ek': 1, 'en': 1, 'yc': 1, 'lc': 1, 'fm': 1, 'yd': 1, 'ds': 1, 'oh': 1, 'di': 1, 'ey': 1, 'rs': 1, 'dh': 1, 'oe': 1, 'qc': 1, 'ad': 1, 'dk': 1, 'dc': 1, 'ik': 1}) 0.003378074567345235
+context 34 Counter({'--': 25, 'pf': 3, 'kt': 3, 'lr': 2, 'mg': 1}) 0.000317608187926281
+IT False
+IT dy 34
+IT kt 32
+IT pf 30
+frequency 34 Counter({'eq': 3, 'ei': 3, 'is': 3, 'dh': 3, 'en': 2, 'it': 2, 'oe': 2, 'tn': 1, 'nm': 1, 'kn': 1, 'oy': 1, 'fm': 1, 'yi': 1, 'oi': 1, 'ep': 1, 'ds': 1, 'ea': 1, 'rq': 1, 'ec': 1, 'ek': 1, 'kq': 1, 'dl': 1, 'ik': 1}) 0.0032309477005474244
+context 34 Counter({'--': 28, 'pf': 2, 'kt': 2, 'fg': 1, 'lr': 1}) 0.00036495841112410554
+IT True
+IT dy 34
+IT kt 33
+IT pf 31
+frequency 34 Counter({'ei': 4, 'ih': 3, 'ea': 2, 'en': 2, 'ey': 2, 'ay': 2, 'qm': 1, 'mg': 1, 'ek': 1, 'yc': 1, 'lc': 1, 'fm': 1, 'yd': 1, 'ds': 1, 'oh': 1, 'er': 1, 'di': 1, 'rs': 1, 'dh': 1, 'oe': 1, 'qs': 1, 'ad': 1, 'dk': 1, 'dc': 1, 'ik': 1}) 0.0033152277264877055
+context 34 Counter({'--': 30, 'pf': 2, 'mg': 1, 'kt': 1}) 0.00017835271965125943

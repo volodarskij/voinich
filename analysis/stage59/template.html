@@ -1,0 +1,80 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Войнич · Пять круговых схем</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3eb;color:#172e30;font:16px/1.49 system-ui}main{max-width:1280px;margin:auto;padding:21px 3%}header{font:13px monospace;letter-spacing:2px;color:#86511f}h1,h2{font:normal clamp(30px,4vw,47px) Georgia;margin:10px 0}h2{font-size:29px}p{margin:8px 0 16px}nav,.bar{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:10px 0}button,select{font:15px system-ui;color:inherit;background:#fffdf6;border:1px solid #b5c3bb;border-radius:6px;padding:7px 12px;cursor:pointer}button.active{background:#154c48;color:white}button:hover{border-color:#137b6f}.grid{display:grid;grid-template-columns: minmax(0,1.65fr) minmax(330px,1fr);gap:24px}#pane{height:clamp(470px,74vh,910px);background:#262a29;overflow:auto;border-radius:10px}#panel{position:relative;margin:auto}img{width:100%;display:block}svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}small{display:block;color:#546461;font-size:14px}a{color:#075756}label{cursor:pointer}summary{cursor:pointer}#compare{padding:14px 0;border-top:1px solid #b4bdb6}#number{font:28px Georgia;color:#09615e}input{accent-color:#147269}input[type=range]{width:100%}.tokens{display:flex;flex-wrap:wrap;gap:4px;margin:9px 0}.tokens span{border:1px solid #c6c5b8;border-radius:5px;padding:4px 6px;font:16px monospace;background:#fff}.tokens .match{background:#b4eace}.tokens .missing{color:#999;background:transparent}table{border-collapse:collapse;font:13px monospace;width:100%}td{padding:4px;border-bottom:1px solid #d2d3cd;word-break:break-all}td:first-child{width:83px}tr.hit{color:#075657;background:#d3eddf}footer{margin-top:20px;border-top:1px solid #c6c5b8;padding-top:12px}
+@media(max-width:800px){.grid{grid-template-columns:1fr;gap:10px}#pane{height:60vh}main{padding:14px 4%}button{padding:6px 9px}}
+</style>
+<main><header>BEINECKE MS 408 · ИССЛЕДОВАНИЕ 59</header>
+<h1>Пять круговых схем Войнича</h1>
+<nav id="tabs"></nav>
+<div class="grid"><div><div id="pane"><div id="panel"><img id="photo" alt="Скан рукописи"><svg id="marks" xmlns="http://www.w3.org/2000/svg"></svg></div></div>
+<div class="bar"><button id="minus">−</button><button id="fit">Вписать</button><button id="plus">+</button><label><input id="overlay" type="checkbox" checked> Разметка</label> <a id="src" target="_blank" rel="noopener">Скан Йеля ↗</a></div>
+<small>При увеличении прокручивайте скан. Цветные метки добавлены для анализа. Они исчезнут, если снять флажок.</small></div>
+<aside><h2 id="title"></h2><p id="desc"></p><small id="limit"></small><div class="bar" id="extra"></div>
+<div id="compare"><b>Проверка кольца на 17 лучах</b>
+<p>Сравниваем знаки из f57v.3 с первыми знаками радиальных надписей f67v1.13–29. Поворот меняет соответствие. Зелёный цвет отмечает совпадение.</p>
+<div class="bar"><select id="book" aria-label="Чтение лучей"><option>ZL</option><option>IT</option></select><select id="dir" aria-label="Направление"><option value="1">По часовой</option><option value="-1">Против часовой</option></select></div>
+<label>Сдвиг на <b id="shift"></b> позиций<input id="slider" type="range" min="0" max="16" value="0"></label>
+<div id="number"></div><div id="letters" class="tokens"></div>
+<small>В ряду оставлены 12 позиций с одной и той же строчной буквой хотя бы в трёх из четырёх повторов ZL. Точка означает пропуск. Нулевая позиция на диске выбрана условно у надписи .16.</small>
+<div class="bar"><button id="best">Лучшее совмещение</button><button id="rays">Показать лучи</button></div>
+<p>Даже лучший сдвиг даёт 3 из 12. При случайном порядке лучей не меньше трёх совпадений получилось в 66,7% проверок с подбором поворота и направления.</p>
+<details><summary>Все 17 сопоставлений</summary><table id="pairs"></table></details></div>
+</aside></div>
+<footer><small>Сканы Yale University, Beinecke Rare Book and Manuscript Library · <a href="https://collections.library.yale.edu/catalog/2002046">MS 408</a>. Чтения ZL3b и IT2a. Разметка по материалам этапов 32, 39 и 59. Вращение — исследовательская гипотеза.</small></footer></main>
+<script>
+const d=DATA;
+const pages={
+f57v:['Четыре повтора','Во втором кольце снаружи найдите четыре маленьких o. От каждого из них по часовой стрелке повторяется почти одинаковый ряд. В записи ZL он разбит на четыре группы по 17 позиций. В центре четыре фигуры.','Бирюзовые круги выделяют o. Точки показывают центры групп чернил по двум вариантам сегментации. Точки и знаки транскрипции не всегда соответствуют друг другу.'],
+f67v1:['17 надписей и 39 звёзд','Вокруг лица идут радиальные строки разной длины. Номер у внешнего конца обозначает позицию знака из ряда f57v, поставленную в соответствие этому лучу.','На рисунке нет заданного соответствия с f57v. Линии проведены по осям надписей. Это не изображённые на листе спицы.'],
+f67v2:['Четыре оси и четыре диагонали','От центрального квадрата расходятся четыре направления. Между ними видны ещё четыре отдельные диагональные группы. В ZL и IT радиальные записи .11–18 размечены поочерёдно Ro и Ri.','Бирюзовым выделены осевые, оранжевым диагональные направления. Восемь направлений не образуют двух независимых шкал.'],
+f67r2:['12 секторов вокруг звезды','Внутри секторного кольца видны двенадцать маленьких лиц. Красным текстом заполнен внешний пояс. Внутри — звезда с семью заметными остриями.','Отмечены лица, а не все знаки в каждом секторе. Число секторов само по себе не задаёт правило перехода.'],
+f67r1:['Двенадцать промежутков','Между радиальными надписями вокруг центрального лица видна 21 крупная звезда. В разных промежутках по одной или две.','В счёт не входят мелкие звёзды на внутренних клиньях. Диаграмма полезна как сравнение с f67v1.']
+};
+const el=id=>document.getElementById(id),img=el('photo'),panel=el('panel'),pane=el('pane'),svg=el('marks');
+let page='f57v',zoom=1,seg='split';
+function btn(id,s,fn){let e=document.createElement('button');e.textContent=s;e.onclick=fn;el(id).append(e);return e}
+function resize(){if(!img.naturalWidth)return;panel.style.width=zoom*Math.min(pane.clientWidth,pane.clientHeight*img.naturalWidth/img.naturalHeight)+'px'}
+function scale(x){let a=(pane.scrollLeft+pane.clientWidth/2)/panel.clientWidth,b=(pane.scrollTop+pane.clientHeight/2)/panel.clientHeight;zoom=Math.max(1,Math.min(5,x));resize();pane.scrollLeft=a*panel.clientWidth-pane.clientWidth/2;pane.scrollTop=b*panel.clientHeight-pane.clientHeight/2}
+function select(p){
+ page=p;zoom=1;img.alt='Beinecke MS 408 · '+p;img.src=d.images[p];el('src').href=d.sources[p];
+ [el('title').textContent,el('desc').textContent,el('limit').textContent]=pages[p];
+ el('compare').hidden=!['f57v','f67v1'].includes(p);el('extra').replaceChildren();
+ for(let b of el('tabs').children)b.className=b.textContent===p?'active':'';
+ if(p==='f57v')for(let [k,n] of [['main',67],['split',68]])btn('extra',n+' групп чернил',()=>{seg=k;draw()});
+ draw()
+}
+function draw(){
+ let text='',a=el('book').value,s=+el('slider').value,dir=+el('dir').value,total=0;
+ let base='#006565',hot='#ae4011';
+ function dot(x,y,r,color=base){text+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" stroke="'+color+'" fill="none" stroke-width="5"/>'}
+ function line(x,y,u,v,col){text+='<path d="M'+x+' '+y+' L'+u+' '+v+'" stroke="'+col+'" stroke-width="7" opacity=".76"/>'}
+ function num(x,y,k,col){text+='<circle cx="'+x+'" cy="'+y+'" r="41" fill="'+col+'"/><text x="'+x+'" y="'+(y+15)+'" text-anchor="middle" fill="white" font-size="46" font-family="sans-serif">'+k+'</text>'}
+ el('shift').textContent=s;el('letters').replaceChildren();el('pairs').replaceChildren();
+ for(let i=0;i<17;i++){
+ let j=(s+dir*i+17)%17,letter=d.key[i],hit=letter===d[a][j][0];total+=hit;
+ let chip=document.createElement('span');chip.textContent=letter||'·';chip.className=hit?'match':letter?'':'missing';el('letters').append(chip);
+ let r=el('pairs').insertRow();r.className=hit?'hit':'';for(let value of [d.names[j],letter||'·',d[a][j]])r.insertCell().textContent=value;
+ if(page==='f67v1'){let [x,y,u,v]=d.axes[j],col=hit?'#087344':letter?'#293964':'#746658';line(x,y,u,v,col);num(u,v,i+1,col)}
+ }
+ el('number').textContent=total+' из 12 совпадений';
+ if(page==='f57v'){
+ for(let [x,y,n] of d[seg])text+='<circle cx="'+(x*3028/1486)+'" cy="'+(y*3769/1850)+'" r="11" fill="'+(n%2?hot:base)+'" stroke="white" stroke-width="2"/>';
+ for(let [x,y] of d.anchors)dot(x,y,48);
+ for(let b of el('extra').children)b.className=b.textContent.startsWith(String(d[seg].length))?'active':'';
+ }
+ if(page==='f67r1')for(let [x,y] of d.starpoints)dot(x,y,43);
+ if(page==='f67r2')for(let [x,y] of [[465,368],[580,380],[681,456],[721,557],[715,670],[619,785],[515,819],[411,802],[313,720],[277,623],[286,530],[356,421]])dot(x*2900/1240,y*2900/1240,56);
+ if(page==='f67v2'){
+ for(let l of [[433,414,430,208],[485,450,685,435],[440,499,435,678],[399,450,220,446],[302,293,239,214],[572,327,652,239],[580,641,657,728],[295,584,208,683]])line(...l.map(x=>x*3000/970),l[0]===433||l[0]===485||l[0]===440||l[0]===399?base:hot)
+ }
+ svg.innerHTML=el('overlay').checked?text:''
+}
+for(let p in pages)btn('tabs',p,()=>select(p));
+el('minus').onclick=()=>scale(zoom/1.5);el('fit').onclick=()=>scale(1);el('plus').onclick=()=>scale(zoom*1.5);
+for(let id of ['book','dir','slider','overlay'])el(id).oninput=draw;
+el('best').onclick=()=>{let v=d[el('book').value+'scores'],i=v.indexOf(Math.max(...v));el('slider').value=i%17;el('dir').value=i<17?1:-1;select('f67v1')};
+el('rays').onclick=()=>select('f67v1');
+img.onload=()=>{svg.setAttribute('viewBox','0 0 '+img.naturalWidth+' '+img.naturalHeight);resize();pane.scrollTop=0;pane.scrollLeft=0;draw()};
+window.onresize=resize;select('f57v')
+</script></html>

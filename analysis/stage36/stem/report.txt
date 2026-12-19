@@ -1,0 +1,129 @@
+
+gap
+space 1214 1224 20 [0.    1.087 1.412 1.762 2.136 2.462 4.   ]
+inside 697 700 20 [0.    0.2   0.304 0.45  0.6   0.746 1.814]
+innerP 50 50 18 [0.087 0.329 0.392 0.534 0.699 0.94  1.226]
+otherP 18 18 10 [0.    0.067 0.237 0.39  0.614 0.809 1.05 ]
+leadP 8 8 6 [0.158 0.28  0.412 0.582 0.736 0.804 0.93 ]
+pilot 2 2 2 [0.468 0.482 0.503 0.538 0.574 0.595 0.609]
+space inside 0.974
+leadP innerP 0.521
+space leadP 0.97
+otherP innerP 0.343
+
+gap45
+space 1218 1224 20 [0.    0.928 1.304 1.682 2.048 2.386 4.   ]
+inside 699 700 20 [0.    0.158 0.261 0.409 0.557 0.714 1.814]
+innerP 50 50 18 [0.087 0.249 0.376 0.5   0.678 0.895 1.171]
+otherP 18 18 10 [0.    0.034 0.207 0.368 0.614 0.809 1.05 ]
+leadP 8 8 6 [0.105 0.232 0.327 0.512 0.658 0.757 0.93 ]
+pilot 2 2 2 [0.468 0.478 0.492 0.516 0.541 0.555 0.565]
+space inside 0.957
+leadP innerP 0.473
+space leadP 0.95
+otherP innerP 0.361
+
+gap75
+space 1210 1224 20 [0.    1.11  1.435 1.79  2.154 2.5   4.044]
+inside 694 700 20 [0.    0.218 0.333 0.478 0.636 0.772 1.86 ]
+innerP 50 50 18 [0.13  0.33  0.404 0.55  0.708 0.944 1.226]
+otherP 18 18 10 [0.    0.067 0.284 0.395 0.644 0.824 1.05 ]
+leadP 8 8 6 [0.158 0.28  0.412 0.582 0.736 0.804 0.93 ]
+pilot 2 2 2 [0.511 0.525 0.546 0.582 0.617 0.638 0.652]
+space inside 0.972
+leadP innerP 0.5
+space leadP 0.971
+otherP innerP 0.346
+
+prev_height
+space 1224 1224 20 [0.864 1.522 1.714 2.    2.333 2.619 4.238]
+inside 700 700 20 [0.75  1.609 1.842 2.219 2.72  3.191 5.211]
+innerP 50 50 18 [2.609 2.874 3.03  3.229 3.696 3.842 4.348]
+otherP 18 18 10 [2.612 2.789 2.913 3.182 4.002 4.284 4.615]
+leadP 8 8 6 [3.053 3.116 3.206 3.447 3.897 5.032 7.1  ]
+pilot 2 2 2 [3.87  4.1   4.445 5.02  5.595 5.94  6.17 ]
+space inside 0.378
+leadP innerP 0.666
+space leadP 0.005
+otherP innerP 0.497
+id	ZL	IT	kind	glyph	gaps	height
+f75r.6.w1	pcheykeeor		otherP	ch	0.381	0.381	0.381	2.762
+f75r.7.w1	pchedy	pchedy	otherP	ch	1.05	1.05	1.05	3.2
+f75r.17.w1	pchedar	pchedar	otherP	ch	0.2	0.25	0.3	2.9
+f75r.17.w2	shepchy	shepchy	innerP	ch	0.5	0.55	0.55	3.25
+f75r.23.w1	pchey	pchey	otherP	ch	0.093	0.233	0.279	3.163
+f75r.27.w4	pshar	pshar	otherP	sh	0.356	0.4	0.4	3.422
+f75r.28.w2	pchedy	pchedy	otherP	ch	0.0	0.0	0.0	3.15
+f75v.1.w1	pchedar	pchedar	leadP	ch	0.683	0.732	0.732	4.146
+f75v.1.w2	opchedy	opchedy	innerP	ch	0.537	0.585	0.585	3.073
+f75v.1.w4	opchedy	opchedy	innerP	ch	1.171	1.22	1.22	3.805
+f76r.1.w3	opshdy	opshdy	innerP	sh	0.5	0.5	0.55	3.65
+f76r.1.w5	chcphy	chcphy	space	ch	2.0	2.0	2.05	4.1
+f76r.1.w7	opshey	opshey	innerP	sh	0.95	1.0	1.05	3.05
+f76r.1.w9	opchdy	opchdy	innerP	ch	0.7	0.85	0.9	3.05
+f76r.6.w3	qopchedy	qopchedy	innerP	ch	0.368	0.421	0.474	3.053
+f76r.33.w8	pchedy	pchedy	otherP	ch	0.048	0.095	0.095	2.952
+f76r.39.w2	pshedy	pshedy	otherP	sh	0.439	0.439	0.488	4.195
+f76r.39.w3	opchedy	opchedy	innerP	ch	0.293	0.341	0.341	3.122
+f76r.39.w9	chpsheedy	chpsheedy	innerP	sh	0.244	0.927	0.927	3.756
+f76r.40.w5	opchey	opchey	innerP	ch	0.39	0.39	0.439	2.78
+f76r.51.w7	opchdy	opchdy	innerP	ch	0.417	0.458	0.5	2.875
+f76r.51.w10	qopchedy	qopchedy	innerP	ch	0.375	0.375	0.417	2.875
+f76v.1.w3	opcheey	opcheey	innerP	ch	0.762	0.762	0.762	3.714
+f76v.1.w5	opchaly	opchaly	innerP	ch	0.524	0.524	0.524	3.619
+f76v.4.w7	cpchy	cpchy	innerP	ch	0.4	0.4	0.4	3.0
+f76v.10.w3	qopchdy	qopchdy	innerP	ch	0.333	0.333	0.333	3.429
+f76v.16.w3	opshedal	opshedal	innerP	sh	0.889	0.889	0.933	3.778
+f76v.25.w1	psheoldy	psheoldy	pilot	sh	0.468	0.468	0.511	6.17
+f76v.25.w7	opchedy	opchedy	innerP	ch	0.553	0.638	0.638	3.66
+f76v.34.w6	opcheey	opcheey	innerP	ch	0.364	0.364	0.364	3.864
+f77r.9.w5	qopchedy	qopchedy	innerP	ch	0.478	0.478	0.522	2.957
+f77r.9.w6	qopchedy	qopchedy	innerP	ch	0.696	0.696	0.739	2.609
+f77r.36.w2	pchedy	pchedy	otherP	ch	0.622	0.622	0.711	2.8
+f77r.44.w2	qepchedy	qepchedy	innerP	ch	0.609	0.696	0.696	2.913
+f77r.46.w2	chlchpsheey	chlchpsheey	innerP	sh	1.0	1.0	1.043	3.826
+f77v.6.w7	qopshedy	qopshedy	innerP	sh	0.381	0.429	0.429	3.286
+f77v.29.w6	pcheol	pcheol	otherP	ch	0.615	0.615	0.615	4.615
+f78r.3.w3	qopchedy	qopchedy	innerP	ch	0.474	0.579	0.579	3.105
+f78r.34.w3	qopchedy	qopchedy	innerP	ch	0.435	0.435	0.478	2.87
+f78r.43.w2	pchedy	pchedy	otherP	ch	0.286	0.333	0.333	3.048
+f78v.1.w4	spchy	spchy	innerP	ch	0.174	0.217	0.304	4.348
+f78v.10.w8	opchedy	opchedy	innerP	ch	0.39	0.39	0.39	3.171
+f78v.20.w2	opchedy	opchedy	innerP	ch	0.4	0.4	0.4	3.84
+f79r.1.w6	otarpchdy		innerP	ch	0.25	0.292	0.292	3.708
+f79r.13.w5	opchedy	opchedy	innerP	ch	0.476	0.524	0.524	3.81
+f79r.21.w3	sharpchey		innerP	ch	0.478	0.478	0.565	3.174
+f79r.26.w6	opchedy	opchedy	innerP	ch	0.364	0.364	0.364	3.273
+f79v.10.w1	pchedy	pchedy	leadP	ch	0.341	0.439	0.439	3.561
+f79v.12.w1	pshdy	pshdy	leadP	sh	0.286	0.333	0.333	3.143
+f79v.28.w1	pchey	pchey	leadP	ch	0.524	0.619	0.619	3.333
+f79v.29.w4	opchedy	opchedy	innerP	ch	0.564	0.564	0.564	3.026
+f80r.11.w7	qopcheol	qopcheol	innerP	ch	0.526	0.526	0.579	4.0
+f80r.23.w8	pchey	epchey	otherP	ch	0.227	0.227	0.227	4.364
+f80r.26.w7	opcheeky	opcheeky	innerP	ch	0.143	0.143	0.143	2.81
+f80r.28.w1	pcheolkal	pcheolkal	leadP	ch	0.5	0.545	0.545	3.227
+f80r.38.w9	opchedy	opchedy	innerP	ch	0.261	0.348	0.348	2.783
+f80r.40.w3	shepchy	shepchy	innerP	ch	0.625	0.667	0.667	3.042
+f80v.1.w1	pchedy	pcheedy	leadP	ch	0.65	0.75	0.75	7.1
+f80v.14.w6	qopshedy	qopshedy	innerP	sh	0.7	0.7	0.7	3.25
+f80v.19.w1	psheoldy	psheoldy	pilot	sh	0.565	0.609	0.652	3.87
+f81r.1.w4	opchedy	opchedy	innerP	ch	0.711	0.711	0.711	3.2
+f81r.1.w5	olpchedy	olpchedy	innerP	ch	0.889	0.933	0.933	3.511
+f81r.8.w1	pchedy	pchedy	otherP	ch	0.293	0.293	0.39	3.317
+f81r.16.w2	qopchol	qopchol	innerP	ch	0.13	0.13	0.13	3.13
+f81r.16.w4	olpchedy	olpchedy	innerP	ch	0.087	0.087	0.13	3.565
+f81r.20.w1	qopchedy	qopchedy	innerP	ch	0.571	0.571	0.571	2.952
+f81r.26.w1	pchedy	pchedy	otherP	ch	0.0	0.0	0.0	3.59
+f81v.14.w8	lchpchdy	lchpchdy	innerP	ch	0.541	0.595	0.595	3.622
+f82r.11.w5	chopchedy	chopchedy	innerP	ch	1.05	1.05	1.1	3.3
+f82v.11.w1	pcheol	pcheol	leadP	ch	0.93	0.93	0.93	3.814
+f82v.11.w8	pchdy	pchdy	otherP	ch	0.419	0.419	0.419	4.14
+f82v.38.w1	pcheol	pcheol	otherP	ch	0.612	0.612	0.653	2.612
+f83r.1.w2	lpchedy	lpchedy	innerP	ch	0.5	0.542	0.542	3.875
+f83r.1.w5	pchedar	pchedar	otherP	ch	0.792	0.792	0.792	4.25
+f83r.1.w7	qopchedy	qopchedy	innerP	ch	0.542	0.542	0.542	3.208
+f83v.1.w8	chepchedy	chepchedy	innerP	ch	0.889	0.889	0.933	3.022
+f83v.4.w8	sheoldy	sheoldy	space	sh	2.6	2.6	2.65	2.45
+f84r.13.w8	opshed	opshed	innerP	sh	1.161	1.226	1.226	3.935
+f84r.17.w1	pchol	pchol	leadP	ch	0.105	0.158	0.158	3.053
+f84r.25.w1	pchedy	pchedy	otherP	ch	0.85	0.85	0.9	2.9

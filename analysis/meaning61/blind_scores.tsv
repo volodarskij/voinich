@@ -1,0 +1,17 @@
+book	type	signal	linked	hits	pBonferroni
+B01	order	0	0	13	1
+B02	suffix	1	1	28	5.960464477539063e-08
+B03	word	1	1	28	5.960464477539063e-08
+B04	word	1	1	28	5.960464477539063e-08
+B05	rare	0	0	9	1
+B06	suffix	1	1	28	5.960464477539063e-08
+B07	order	1	1	28	5.960464477539063e-08
+B08	word	0	0	15	1
+B09	word	0	0	14	1
+B10	rare	0	0	15	1
+B11	suffix	0	0	17	1
+B12	rare	1	1	13	1
+B13	order	0	0	13	1
+B14	rare	1	1	17	1
+B15	order	1	1	28	5.960464477539063e-08
+B16	suffix	0	0	11	1

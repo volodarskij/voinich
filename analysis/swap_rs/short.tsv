@@ -1,0 +1,17 @@
+mode	first	second	plain	rs	unit	flip	state
+ZL	f77r.14	f77r.15	0	0	0	0	0
+ZL	f77v.11	f77v.12	0	0	0	0	0
+ZL	f77v.12	f77v.13	0	0	0	0	0
+ZL	f77v.9	f77v.10	0	0	0	0	0
+ZL	f78v.23	f78v.24	2	1	8	0	0
+ZL	f83v.30	f83v.31	0	0	0	0	0
+IT	f77r.14	f77r.15	0	0	0	0	0
+IT	f77v.11	f77v.12	0	0	0	0	0
+IT	f77v.12	f77v.13	0	0	0	0	0
+IT	f77v.32	f77v.33	0	0	0	0	0
+IT	f77v.9	f77v.10	0	0	0	0	0
+IT	f83v.30	f83v.31	0	0	0	0	0
+ZL+	f77r.14	f77r.15	0	0	0	0	0
+ZL+	f77v.11	f77v.12	0	0	0	0	0
+ZL+	f77v.12	f77v.13	0	0	0	0	0
+ZL+	f77v.9	f77v.10	0	0	0	0	0

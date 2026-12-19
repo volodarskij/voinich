@@ -1,0 +1,743 @@
+edition	set	i	j	name	target	cover	lcs4	length	similarity	exact_word	common
+ZL	edge	1	1	dolchsody	damamm	0	0	1	0.111111	0	d
+ZL	edge	1	2	dolchsody	dairkal	0	0	1	0.111111	0	d l
+ZL	edge	1	3	dolchsody	okal.ary	0	0	1	0.222222	0	l o y
+ZL	edge	1	4	dolchsody	dar.echkalal	0	0	2	0.272727	0	ch
+ZL	edge	1	5	dolchsody	okol.aldy	0	0	2	0.333333	0	dy ol
+ZL	edge	1	6	dolchsody	dchesykchy	0	0	2	0.3	0	ch
+ZL	edge	1	7	dolchsody	ykeodar	0	0	2	0.111111	0	od
+ZL	edge	1	8	dolchsody	deeeoskol	0	0	2	0.222222	0	ol
+ZL	edge	1	9	dolchsody	ockhosam	0	0	1	0.222222	0	c h o s
+ZL	edge	1	10	dolchsody	kochardy	0	0	2	0.555556	0	ch dy
+ZL	edge	1	11	dolchsody	ochodare	0	0	2	0.333333	0	ch od
+ZL	edge	1	12	dolchsody	ols,aiiny	0	0	2	0.333333	0	ol
+ZL	edge	3	1	okal	damamm	0	0	1	0.166667	0	a
+ZL	edge	3	2	okal	dairkal	0	0	3	0.428571	0	kal
+ZL	edge	3	3	okal	okal.ary	1	1	4	0.571429	1	okal
+ZL	edge	3	4	okal	dar.echkalal	0	0	3	0.272727	0	kal
+ZL	edge	3	5	okal	okol.aldy	0	0	2	0.5	0	al ok
+ZL	edge	3	6	okal	dchesykchy	0	0	1	0.1	0	k
+ZL	edge	3	7	okal	ykeodar	0	0	1	0.285714	0	a k o
+ZL	edge	3	8	okal	deeeoskol	0	0	1	0.333333	0	k l o
+ZL	edge	3	9	okal	ockhosam	0	0	1	0.375	0	a k o
+ZL	edge	3	10	okal	kochardy	0	0	1	0.25	0	a k o
+ZL	edge	3	11	okal	ochodare	0	0	1	0.25	0	a o
+ZL	edge	3	12	okal	ols,aiiny	0	0	1	0.25	0	a l o
+ZL	edge	5	1	okain.a?	damamm	0	0	1	0.142857	0	a
+ZL	edge	5	2	okain.a?	dairkal	0	0	2	0.285714	0	ai ka
+ZL	edge	5	3	okain.a?	okal.ary	0	0	3	0.428571	0	oka
+ZL	edge	5	4	okain.a?	dar.echkalal	0	0	2	0.181818	0	ka
+ZL	edge	5	5	okain.a?	okol.aldy	0	0	2	0.25	0	ok
+ZL	edge	5	6	okain.a?	dchesykchy	0	0	1	0	0	k
+ZL	edge	5	7	okain.a?	ykeodar	0	0	1	0.285714	0	a k o
+ZL	edge	5	8	okain.a?	deeeoskol	0	0	1	0	0	k o
+ZL	edge	5	9	okain.a?	ockhosam	0	0	1	0.375	0	a k o
+ZL	edge	5	10	okain.a?	kochardy	0	0	1	0.125	0	a k o
+ZL	edge	5	11	okain.a?	ochodare	0	0	1	0.25	0	a o
+ZL	edge	5	12	okain.a?	ols,aiiny	0	0	2	0.375	0	ai in
+ZL	edge	6	1	opcholdy	damamm	0	0	1	0	0	d
+ZL	edge	6	2	opcholdy	dairkal	0	0	1	0	0	d l
+ZL	edge	6	3	opcholdy	okal.ary	0	0	1	0.25	0	l o y
+ZL	edge	6	4	opcholdy	dar.echkalal	0	0	2	0.272727	0	ch
+ZL	edge	6	5	opcholdy	okol.aldy	0	0	3	0.5	0	ldy
+ZL	edge	6	6	opcholdy	dchesykchy	0	0	2	0.2	0	ch
+ZL	edge	6	7	opcholdy	ykeodar	0	0	1	0.125	0	d o y
+ZL	edge	6	8	opcholdy	deeeoskol	0	0	2	0.111111	0	ol
+ZL	edge	6	9	opcholdy	ockhosam	0	0	2	0.375	0	ho
+ZL	edge	6	10	opcholdy	kochardy	0	0	2	0.5	0	ch dy
+ZL	edge	6	11	opcholdy	ochodare	0	0	3	0.375	0	cho
+ZL	edge	6	12	opcholdy	ols,aiiny	0	0	2	0.25	0	ol
+ZL	edge	7	1	ofar.oeoldan	damamm	0	0	2	0.090909	0	da
+ZL	edge	7	2	ofar.oeoldan	dairkal	0	0	2	0.181818	0	da
+ZL	edge	7	3	ofar.oeoldan	okal.ary	0	0	2	0.272727	0	ar
+ZL	edge	7	4	ofar.oeoldan	dar.echkalal	0	0	2	0.181818	0	ar da
+ZL	edge	7	5	ofar.oeoldan	okol.aldy	0	0	2	0.363636	0	ld ol
+ZL	edge	7	6	ofar.oeoldan	dchesykchy	0	0	1	0	0	d e
+ZL	edge	7	7	ofar.oeoldan	ykeodar	0	0	2	0.363636	0	ar da eo
+ZL	edge	7	8	ofar.oeoldan	deeeoskol	0	0	2	0.181818	0	eo ol
+ZL	edge	7	9	ofar.oeoldan	ockhosam	0	0	1	0.272727	0	a o
+ZL	edge	7	10	ofar.oeoldan	kochardy	0	0	2	0.181818	0	ar
+ZL	edge	7	11	ofar.oeoldan	ochodare	0	0	2	0.272727	0	ar da
+ZL	edge	7	12	ofar.oeoldan	ols,aiiny	0	0	2	0.090909	0	ol
+ZL	edge	8	1	ytoaiin	damamm	0	0	1	0.142857	0	a
+ZL	edge	8	2	ytoaiin	dairkal	0	0	2	0	0	ai
+ZL	edge	8	3	ytoaiin	okal.ary	0	0	1	0	0	a o y
+ZL	edge	8	4	ytoaiin	dar.echkalal	0	0	1	0.090909	0	a
+ZL	edge	8	5	ytoaiin	okol.aldy	0	0	1	0.25	0	a o y
+ZL	edge	8	6	ytoaiin	dchesykchy	0	0	1	0	0	y
+ZL	edge	8	7	ytoaiin	ykeodar	0	0	1	0.142857	0	a o y
+ZL	edge	8	8	ytoaiin	deeeoskol	0	0	1	0.111111	0	o
+ZL	edge	8	9	ytoaiin	ockhosam	0	0	1	0	0	a o
+ZL	edge	8	10	ytoaiin	kochardy	0	0	1	0.125	0	a o y
+ZL	edge	8	11	ytoaiin	ochodare	0	0	1	0.125	0	a o
+ZL	edge	8	12	ytoaiin	ols,aiiny	0	1	4	0.5	0	aiin
+ZL	edge	11	1	yfain	damamm	0	0	1	0.166667	0	a
+ZL	edge	11	2	yfain	dairkal	0	0	2	0.142857	0	ai
+ZL	edge	11	3	yfain	okal.ary	0	0	1	0.142857	0	a y
+ZL	edge	11	4	yfain	dar.echkalal	0	0	1	0.090909	0	a
+ZL	edge	11	5	yfain	okol.aldy	0	0	1	0.125	0	a y
+ZL	edge	11	6	yfain	dchesykchy	0	0	1	0.1	0	y
+ZL	edge	11	7	yfain	ykeodar	0	0	1	0.142857	0	a y
+ZL	edge	11	8	yfain	deeeoskol	0	0	0	0	0	
+ZL	edge	11	9	yfain	ockhosam	0	0	1	0	0	a
+ZL	edge	11	10	yfain	kochardy	0	0	1	0.125	0	a y
+ZL	edge	11	11	yfain	ochodare	0	0	1	0.125	0	a
+ZL	edge	11	12	yfain	ols,aiiny	0	0	2	0.375	0	ai in
+ZL	caption	1	1	dolchsody	otaldy	0	0	2	0.333333	0	dy
+ZL	caption	1	2	dolchsody	otoky	0	0	1	0.333333	0	o y
+ZL	caption	1	3	dolchsody	seeaiir	0	0	1	0	0	s
+ZL	caption	1	4	dolchsody	ykees.ary	0	0	1	0.222222	0	s y
+ZL	caption	1	5	dolchsody	sosaiir	0	0	2	0.111111	0	so
+ZL	caption	1	6	dolchsody	oteey.dar	0	0	1	0.111111	0	d o y
+ZL	caption	1	7	dolchsody	yto,daiir	0	0	2	0	0	od
+ZL	caption	1	8	dolchsody	sheosam	0	0	1	0.111111	0	h o s
+ZL	caption	1	9	dolchsody	ykeeody	0	0	3	0.333333	0	ody
+ZL	caption	1	10	dolchsody	okeol.sal	0	0	2	0.111111	0	ol
+ZL	caption	1	11	dolchsody	okeey.sar	0	0	1	0.111111	0	o s y
+ZL	caption	1	12	dolchsody	dalary	0	0	1	0.333333	0	d l y
+ZL	caption	3	1	okal	otaldy	0	0	2	0.5	0	al
+ZL	caption	3	2	okal	otoky	0	0	2	0.2	0	ok
+ZL	caption	3	3	okal	seeaiir	0	0	1	0.142857	0	a
+ZL	caption	3	4	okal	ykees.ary	0	0	1	0.25	0	a k
+ZL	caption	3	5	okal	sosaiir	0	0	1	0.285714	0	a o
+ZL	caption	3	6	okal	oteey.dar	0	0	1	0.25	0	a o
+ZL	caption	3	7	okal	yto,daiir	0	0	1	0.25	0	a o
+ZL	caption	3	8	okal	sheosam	0	0	1	0.285714	0	a o
+ZL	caption	3	9	okal	ykeeody	0	0	1	0.142857	0	k o
+ZL	caption	3	10	okal	okeol.sal	0	0	2	0.5	0	al ok
+ZL	caption	3	11	okal	okeey.sar	0	0	2	0.375	0	ok
+ZL	caption	3	12	okal	dalary	0	0	2	0.166667	0	al
+ZL	caption	5	1	okain.a?	otaldy	0	0	1	0.285714	0	a o
+ZL	caption	5	2	okain.a?	otoky	0	0	2	0.142857	0	ok
+ZL	caption	5	3	okain.a?	seeaiir	0	0	2	0.142857	0	ai
+ZL	caption	5	4	okain.a?	ykees.ary	0	0	1	0.25	0	a k
+ZL	caption	5	5	okain.a?	sosaiir	0	0	2	0.285714	0	ai
+ZL	caption	5	6	okain.a?	oteey.dar	0	0	1	0.25	0	a o
+ZL	caption	5	7	okain.a?	yto,daiir	0	0	2	0.25	0	ai
+ZL	caption	5	8	okain.a?	sheosam	0	0	1	0.142857	0	a o
+ZL	caption	5	9	okain.a?	ykeeody	0	0	1	0.142857	0	k o
+ZL	caption	5	10	okain.a?	okeol.sal	0	0	2	0.375	0	ok
+ZL	caption	5	11	okain.a?	okeey.sar	0	0	2	0.375	0	ok
+ZL	caption	5	12	okain.a?	dalary	0	0	1	0.142857	0	a
+ZL	caption	6	1	opcholdy	otaldy	0	0	3	0.5	0	ldy
+ZL	caption	6	2	opcholdy	otoky	0	0	1	0.375	0	o y
+ZL	caption	6	3	opcholdy	seeaiir	0	0	0	0	0	
+ZL	caption	6	4	opcholdy	ykees.ary	0	0	1	0.125	0	y
+ZL	caption	6	5	opcholdy	sosaiir	0	0	1	0	0	o
+ZL	caption	6	6	opcholdy	oteey.dar	0	0	1	0.125	0	d o y
+ZL	caption	6	7	opcholdy	yto,daiir	0	0	1	0	0	d o y
+ZL	caption	6	8	opcholdy	sheosam	0	0	1	0.125	0	h o
+ZL	caption	6	9	opcholdy	ykeeody	0	0	2	0.375	0	dy
+ZL	caption	6	10	opcholdy	okeol.sal	0	0	2	0.25	0	ol
+ZL	caption	6	11	opcholdy	okeey.sar	0	0	1	0.125	0	o y
+ZL	caption	6	12	opcholdy	dalary	0	0	1	0.125	0	d l y
+ZL	caption	7	1	ofar.oeoldan	otaldy	0	0	2	0.363636	0	ld
+ZL	caption	7	2	ofar.oeoldan	otoky	0	0	1	0.181818	0	o
+ZL	caption	7	3	ofar.oeoldan	seeaiir	0	0	1	0.090909	0	a e r
+ZL	caption	7	4	ofar.oeoldan	ykees.ary	0	0	2	0.090909	0	ar
+ZL	caption	7	5	ofar.oeoldan	sosaiir	0	0	1	0.090909	0	a o r
+ZL	caption	7	6	ofar.oeoldan	oteey.dar	0	0	2	0.363636	0	ar da
+ZL	caption	7	7	ofar.oeoldan	yto,daiir	0	0	2	0.090909	0	da
+ZL	caption	7	8	ofar.oeoldan	sheosam	0	0	2	0.272727	0	eo
+ZL	caption	7	9	ofar.oeoldan	ykeeody	0	0	2	0.272727	0	eo
+ZL	caption	7	10	ofar.oeoldan	okeol.sal	0	0	3	0.454545	0	eol
+ZL	caption	7	11	ofar.oeoldan	okeey.sar	0	0	2	0.272727	0	ar
+ZL	caption	7	12	ofar.oeoldan	dalary	0	0	2	0.181818	0	ar da
+ZL	caption	8	1	ytoaiin	otaldy	0	0	1	0.285714	0	a o t y
+ZL	caption	8	2	ytoaiin	otoky	0	0	2	0.285714	0	to
+ZL	caption	8	3	ytoaiin	seeaiir	0	0	3	0.428571	0	aii
+ZL	caption	8	4	ytoaiin	ykees.ary	0	0	1	0.125	0	a y
+ZL	caption	8	5	ytoaiin	sosaiir	0	0	3	0.428571	0	aii
+ZL	caption	8	6	ytoaiin	oteey.dar	0	0	1	0.125	0	a o t y
+ZL	caption	8	7	ytoaiin	yto,daiir	0	0	3	0.75	0	aii yto
+ZL	caption	8	8	ytoaiin	sheosam	0	0	1	0	0	a o
+ZL	caption	8	9	ytoaiin	ykeeody	0	0	1	0.142857	0	o y
+ZL	caption	8	10	ytoaiin	okeol.sal	0	0	1	0.125	0	a o
+ZL	caption	8	11	ytoaiin	okeey.sar	0	0	1	0	0	a o y
+ZL	caption	8	12	ytoaiin	dalary	0	0	1	0.142857	0	a y
+ZL	caption	11	1	yfain	otaldy	0	0	1	0.166667	0	a y
+ZL	caption	11	2	yfain	otoky	0	0	1	0	0	y
+ZL	caption	11	3	yfain	seeaiir	0	0	2	0.285714	0	ai
+ZL	caption	11	4	yfain	ykees.ary	0	0	1	0.25	0	a y
+ZL	caption	11	5	yfain	sosaiir	0	0	2	0.285714	0	ai
+ZL	caption	11	6	yfain	oteey.dar	0	0	1	0.125	0	a y
+ZL	caption	11	7	yfain	yto,daiir	0	0	2	0.375	0	ai
+ZL	caption	11	8	yfain	sheosam	0	0	1	0	0	a
+ZL	caption	11	9	yfain	ykeeody	0	0	1	0.142857	0	y
+ZL	caption	11	10	yfain	okeol.sal	0	0	1	0	0	a
+ZL	caption	11	11	yfain	okeey.sar	0	0	1	0.125	0	a y
+ZL	caption	11	12	yfain	dalary	0	0	1	0.166667	0	a y
+ZL	rays	1	1	dolchsody	otorkeol.orsheey.dary	0	0	2	0.263158	0	ol
+ZL	rays	1	2	dolchsody	okechey.cheody.cheky	0	0	3	0.277778	0	ody
+ZL	rays	1	3	dolchsody	otechodor.odcheey	0	0	2	0.3125	0	ch do od
+ZL	rays	1	4	dolchsody	chockhey.chockhy	0	0	2	0.266667	0	ch
+ZL	rays	1	5	dolchsody	yteeey.keeochy.dair.ockey	0	0	2	0.181818	0	ch
+ZL	rays	1	6	dolchsody	keechey.chy.koldy	0	0	2	0.333333	0	ch dy ol
+ZL	rays	1	7	dolchsody	pchodaiin.otch.oekeey.dy	0	0	2	0.285714	0	ch dy od
+ZL	rays	1	8	dolchsody	dcheeos.qokeeeody.eeis.olcheeg	0	1	4	0.185185	0	olch
+ZL	rays	1	9	dolchsody	ykeeo.cheo.daiin.ypcheg.oty	0	0	2	0.217391	0	ch od
+ZL	rays	1	10	dolchsody	opcheey.chso.cheey.chedaly	0	1	4	0.26087	0	chso
+ZL	rays	1	11	dolchsody	ykeeey.qokeey.olokeey.s	0	0	2	0.15	0	ol
+ZL	rays	1	12	dolchsody	osheey.keeody.cheedals	0	0	3	0.2	0	ody
+ZL	rays	1	13	dolchsody	okar.shey.qokche?r.daiiin	0	0	2	0.181818	0	ch
+ZL	rays	1	14	dolchsody	oeees.ote?y.o,keey	0	0	2	0.2	0	so
+ZL	rays	1	15	dolchsody	okeeodaiin.saii.dairal	0	0	2	0.15	0	od
+ZL	rays	1	16	dolchsody	oksheeody.or.aral	0	0	3	0.266667	0	ody
+ZL	rays	1	17	dolchsody	olar.aroky	0	0	2	0.333333	0	ol
+ZL	rays	3	1	okal	otorkeol.orsheey.dary	0	0	1	0.157895	0	a k l o
+ZL	rays	3	2	okal	okechey.cheody.cheky	0	0	2	0.111111	0	ok
+ZL	rays	3	3	okal	otechodor.odcheey	0	0	1	0.0625	0	o
+ZL	rays	3	4	okal	chockhey.chockhy	0	0	1	0.133333	0	k o
+ZL	rays	3	5	okal	yteeey.keeochy.dair.ockey	0	0	1	0.090909	0	a k o
+ZL	rays	3	6	okal	keechey.chy.koldy	0	0	1	0.133333	0	k l o
+ZL	rays	3	7	okal	pchodaiin.otch.oekeey.dy	0	0	1	0.095238	0	a k o
+ZL	rays	3	8	okal	dcheeos.qokeeeody.eeis.olcheeg	0	0	2	0.111111	0	ok
+ZL	rays	3	9	okal	ykeeo.cheo.daiin.ypcheg.oty	0	0	1	0.086957	0	a k o
+ZL	rays	3	10	okal	opcheey.chso.cheey.chedaly	0	0	2	0.130435	0	al
+ZL	rays	3	11	okal	ykeeey.qokeey.olokeey.s	0	0	2	0.15	0	ok
+ZL	rays	3	12	okal	osheey.keeody.cheedals	0	0	2	0.2	0	al
+ZL	rays	3	13	okal	okar.shey.qokche?r.daiiin	0	0	3	0.136364	0	oka
+ZL	rays	3	14	okal	oeees.ote?y.o,keey	0	0	2	0.133333	0	ok
+ZL	rays	3	15	okal	okeeodaiin.saii.dairal	0	0	2	0.2	0	al ok
+ZL	rays	3	16	okal	oksheeody.or.aral	0	0	2	0.266667	0	al ok
+ZL	rays	3	17	okal	olar.aroky	0	0	2	0.222222	0	ok
+ZL	rays	5	1	okain.a?	otorkeol.orsheey.dary	0	0	1	0.157895	0	a k o
+ZL	rays	5	2	okain.a?	okechey.cheody.cheky	0	0	2	0.111111	0	ok
+ZL	rays	5	3	okain.a?	otechodor.odcheey	0	0	1	0.0625	0	o
+ZL	rays	5	4	okain.a?	chockhey.chockhy	0	0	1	0.133333	0	k o
+ZL	rays	5	5	okain.a?	yteeey.keeochy.dair.ockey	0	0	2	0.136364	0	ai
+ZL	rays	5	6	okain.a?	keechey.chy.koldy	0	0	1	0	0	k o
+ZL	rays	5	7	okain.a?	pchodaiin.otch.oekeey.dy	0	0	2	0.190476	0	ai in
+ZL	rays	5	8	okain.a?	dcheeos.qokeeeody.eeis.olcheeg	0	0	2	0.111111	0	ok
+ZL	rays	5	9	okain.a?	ykeeo.cheo.daiin.ypcheg.oty	0	0	2	0.173913	0	ai in
+ZL	rays	5	10	okain.a?	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a o
+ZL	rays	5	11	okain.a?	ykeeey.qokeey.olokeey.s	0	0	2	0.1	0	ok
+ZL	rays	5	12	okain.a?	osheey.keeody.cheedals	0	0	1	0.15	0	a k o
+ZL	rays	5	13	okain.a?	okar.shey.qokche?r.daiiin	0	0	3	0.181818	0	oka
+ZL	rays	5	14	okain.a?	oeees.ote?y.o,keey	0	0	2	0.066667	0	ok
+ZL	rays	5	15	okain.a?	okeeodaiin.saii.dairal	0	0	2	0.3	0	ai in ok
+ZL	rays	5	16	okain.a?	oksheeody.or.aral	0	0	2	0.2	0	ok
+ZL	rays	5	17	okain.a?	olar.aroky	0	0	2	0.222222	0	ok
+ZL	rays	6	1	opcholdy	otorkeol.orsheey.dary	0	0	2	0.263158	0	ol
+ZL	rays	6	2	opcholdy	okechey.cheody.cheky	0	0	2	0.277778	0	ch dy
+ZL	rays	6	3	opcholdy	otechodor.odcheey	0	0	3	0.375	0	cho
+ZL	rays	6	4	opcholdy	chockhey.chockhy	0	0	3	0.333333	0	cho
+ZL	rays	6	5	opcholdy	yteeey.keeochy.dair.ockey	0	0	2	0.181818	0	ch
+ZL	rays	6	6	opcholdy	keechey.chy.koldy	0	1	4	0.4	0	oldy
+ZL	rays	6	7	opcholdy	pchodaiin.otch.oekeey.dy	0	1	4	0.285714	0	pcho
+ZL	rays	6	8	opcholdy	dcheeos.qokeeeody.eeis.olcheeg	0	0	2	0.148148	0	ch dy ol
+ZL	rays	6	9	opcholdy	ykeeo.cheo.daiin.ypcheg.oty	0	0	3	0.217391	0	pch
+ZL	rays	6	10	opcholdy	opcheey.chso.cheey.chedaly	0	1	4	0.304348	0	opch
+ZL	rays	6	11	opcholdy	ykeeey.qokeey.olokeey.s	0	0	2	0.2	0	ol
+ZL	rays	6	12	opcholdy	osheey.keeody.cheedals	0	0	2	0.2	0	ch dy
+ZL	rays	6	13	opcholdy	okar.shey.qokche?r.daiiin	0	0	2	0.181818	0	ch
+ZL	rays	6	14	opcholdy	oeees.ote?y.o,keey	0	0	1	0.2	0	o y
+ZL	rays	6	15	opcholdy	okeeodaiin.saii.dairal	0	0	1	0.15	0	d l o
+ZL	rays	6	16	opcholdy	oksheeody.or.aral	0	0	2	0.266667	0	dy
+ZL	rays	6	17	opcholdy	olar.aroky	0	0	2	0.222222	0	ol
+ZL	rays	7	1	ofar.oeoldan	otorkeol.orsheey.dary	0	0	3	0.368421	0	eol
+ZL	rays	7	2	ofar.oeoldan	okechey.cheody.cheky	0	0	2	0.166667	0	eo
+ZL	rays	7	3	ofar.oeoldan	otechodor.odcheey	0	0	2	0.25	0	ro
+ZL	rays	7	4	ofar.oeoldan	chockhey.chockhy	0	0	1	0.133333	0	e o
+ZL	rays	7	5	ofar.oeoldan	yteeey.keeochy.dair.ockey	0	0	2	0.181818	0	da eo ro
+ZL	rays	7	6	ofar.oeoldan	keechey.chy.koldy	0	0	3	0.2	0	old
+ZL	rays	7	7	ofar.oeoldan	pchodaiin.otch.oekeey.dy	0	0	2	0.190476	0	da oe
+ZL	rays	7	8	ofar.oeoldan	dcheeos.qokeeeody.eeis.olcheeg	0	0	2	0.185185	0	eo ol
+ZL	rays	7	9	ofar.oeoldan	ykeeo.cheo.daiin.ypcheg.oty	0	0	2	0.217391	0	da eo
+ZL	rays	7	10	ofar.oeoldan	opcheey.chso.cheey.chedaly	0	0	2	0.217391	0	da
+ZL	rays	7	11	ofar.oeoldan	ykeeey.qokeey.olokeey.s	0	0	2	0.2	0	ol
+ZL	rays	7	12	ofar.oeoldan	osheey.keeody.cheedals	0	0	2	0.25	0	da eo
+ZL	rays	7	13	ofar.oeoldan	okar.shey.qokche?r.daiiin	0	0	2	0.363636	0	ar da
+ZL	rays	7	14	ofar.oeoldan	oeees.ote?y.o,keey	0	0	2	0.266667	0	oe
+ZL	rays	7	15	ofar.oeoldan	okeeodaiin.saii.dairal	0	0	2	0.2	0	da eo
+ZL	rays	7	16	ofar.oeoldan	oksheeody.or.aral	0	0	2	0.266667	0	ar eo
+ZL	rays	7	17	ofar.oeoldan	olar.aroky	0	0	3	0.363636	0	aro
+ZL	rays	8	1	ytoaiin	otorkeol.orsheey.dary	0	0	2	0.105263	0	to
+ZL	rays	8	2	ytoaiin	okechey.cheody.cheky	0	0	1	0.111111	0	o y
+ZL	rays	8	3	ytoaiin	otechodor.odcheey	0	0	1	0.125	0	o t y
+ZL	rays	8	4	ytoaiin	chockhey.chockhy	0	0	1	0.133333	0	o y
+ZL	rays	8	5	ytoaiin	yteeey.keeochy.dair.ockey	0	0	2	0.227273	0	ai yt
+ZL	rays	8	6	ytoaiin	keechey.chy.koldy	0	0	1	0.066667	0	o y
+ZL	rays	8	7	ytoaiin	pchodaiin.otch.oekeey.dy	0	1	4	0.238095	0	aiin
+ZL	rays	8	8	ytoaiin	dcheeos.qokeeeody.eeis.olcheeg	0	0	1	0.074074	0	i o y
+ZL	rays	8	9	ytoaiin	ykeeo.cheo.daiin.ypcheg.oty	0	1	4	0.26087	0	aiin
+ZL	rays	8	10	ytoaiin	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a o y
+ZL	rays	8	11	ytoaiin	ykeeey.qokeey.olokeey.s	0	0	1	0.1	0	o y
+ZL	rays	8	12	ytoaiin	osheey.keeody.cheedals	0	0	1	0.1	0	a o y
+ZL	rays	8	13	ytoaiin	okar.shey.qokche?r.daiiin	0	0	3	0.272727	0	aii iin
+ZL	rays	8	14	ytoaiin	oeees.ote?y.o,keey	0	0	1	0.133333	0	o t y
+ZL	rays	8	15	ytoaiin	okeeodaiin.saii.dairal	0	1	4	0.25	0	aiin
+ZL	rays	8	16	ytoaiin	oksheeody.or.aral	0	0	1	0.133333	0	a o y
+ZL	rays	8	17	ytoaiin	olar.aroky	0	0	1	0.111111	0	a o y
+ZL	rays	11	1	yfain	otorkeol.orsheey.dary	0	0	1	0.105263	0	a y
+ZL	rays	11	2	yfain	okechey.cheody.cheky	0	0	1	0.055556	0	y
+ZL	rays	11	3	yfain	otechodor.odcheey	0	0	1	0	0	y
+ZL	rays	11	4	yfain	chockhey.chockhy	0	0	1	0.066667	0	y
+ZL	rays	11	5	yfain	yteeey.keeochy.dair.ockey	0	0	2	0.136364	0	ai
+ZL	rays	11	6	yfain	keechey.chy.koldy	0	0	1	0.066667	0	y
+ZL	rays	11	7	yfain	pchodaiin.otch.oekeey.dy	0	0	2	0.142857	0	ai in
+ZL	rays	11	8	yfain	dcheeos.qokeeeody.eeis.olcheeg	0	0	1	0.074074	0	i y
+ZL	rays	11	9	yfain	ykeeo.cheo.daiin.ypcheg.oty	0	0	2	0.173913	0	ai in
+ZL	rays	11	10	yfain	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a y
+ZL	rays	11	11	yfain	ykeeey.qokeey.olokeey.s	0	0	1	0.05	0	y
+ZL	rays	11	12	yfain	osheey.keeody.cheedals	0	0	1	0.1	0	a y
+ZL	rays	11	13	yfain	okar.shey.qokche?r.daiiin	0	0	2	0.181818	0	ai in
+ZL	rays	11	14	yfain	oeees.ote?y.o,keey	0	0	1	0.066667	0	y
+ZL	rays	11	15	yfain	okeeodaiin.saii.dairal	0	0	2	0.15	0	ai in
+ZL	rays	11	16	yfain	oksheeody.or.aral	0	0	1	0.133333	0	a y
+ZL	rays	11	17	yfain	olar.aroky	0	0	1	0.111111	0	a y
+ZL	behind	1	1	dolchsody	okechey.cheody.cheky	0	0	3	0.277778	0	ody
+ZL	behind	1	2	dolchsody	otechodor.odcheey	0	0	2	0.3125	0	ch do od
+ZL	behind	1	3	dolchsody	chockhey.chockhy	0	0	2	0.266667	0	ch
+ZL	behind	1	4	dolchsody	yteeey.keeochy.dair.ockey	0	0	2	0.181818	0	ch
+ZL	behind	1	5	dolchsody	keechey.chy.koldy	0	0	2	0.333333	0	ch dy ol
+ZL	behind	1	6	dolchsody	pchodaiin.otch.oekeey.dy	0	0	2	0.285714	0	ch dy od
+ZL	behind	1	7	dolchsody	opcheey.chso.cheey.chedaly	0	1	4	0.26087	0	chso
+ZL	behind	1	8	dolchsody	ykeeey.qokeey.olokeey.s	0	0	2	0.15	0	ol
+ZL	behind	1	9	dolchsody	osheey.keeody.cheedals	0	0	3	0.2	0	ody
+ZL	behind	1	10	dolchsody	okar.shey.qokche?r.daiiin	0	0	2	0.181818	0	ch
+ZL	behind	1	11	dolchsody	oeees.ote?y.o,keey	0	0	2	0.2	0	so
+ZL	behind	1	12	dolchsody	okeeodaiin.saii.dairal	0	0	2	0.15	0	od
+ZL	behind	3	1	okal	okechey.cheody.cheky	0	0	2	0.111111	0	ok
+ZL	behind	3	2	okal	otechodor.odcheey	0	0	1	0.0625	0	o
+ZL	behind	3	3	okal	chockhey.chockhy	0	0	1	0.133333	0	k o
+ZL	behind	3	4	okal	yteeey.keeochy.dair.ockey	0	0	1	0.090909	0	a k o
+ZL	behind	3	5	okal	keechey.chy.koldy	0	0	1	0.133333	0	k l o
+ZL	behind	3	6	okal	pchodaiin.otch.oekeey.dy	0	0	1	0.095238	0	a k o
+ZL	behind	3	7	okal	opcheey.chso.cheey.chedaly	0	0	2	0.130435	0	al
+ZL	behind	3	8	okal	ykeeey.qokeey.olokeey.s	0	0	2	0.15	0	ok
+ZL	behind	3	9	okal	osheey.keeody.cheedals	0	0	2	0.2	0	al
+ZL	behind	3	10	okal	okar.shey.qokche?r.daiiin	0	0	3	0.136364	0	oka
+ZL	behind	3	11	okal	oeees.ote?y.o,keey	0	0	2	0.133333	0	ok
+ZL	behind	3	12	okal	okeeodaiin.saii.dairal	0	0	2	0.2	0	al ok
+ZL	behind	5	1	okain.a?	okechey.cheody.cheky	0	0	2	0.111111	0	ok
+ZL	behind	5	2	okain.a?	otechodor.odcheey	0	0	1	0.0625	0	o
+ZL	behind	5	3	okain.a?	chockhey.chockhy	0	0	1	0.133333	0	k o
+ZL	behind	5	4	okain.a?	yteeey.keeochy.dair.ockey	0	0	2	0.136364	0	ai
+ZL	behind	5	5	okain.a?	keechey.chy.koldy	0	0	1	0	0	k o
+ZL	behind	5	6	okain.a?	pchodaiin.otch.oekeey.dy	0	0	2	0.190476	0	ai in
+ZL	behind	5	7	okain.a?	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a o
+ZL	behind	5	8	okain.a?	ykeeey.qokeey.olokeey.s	0	0	2	0.1	0	ok
+ZL	behind	5	9	okain.a?	osheey.keeody.cheedals	0	0	1	0.15	0	a k o
+ZL	behind	5	10	okain.a?	okar.shey.qokche?r.daiiin	0	0	3	0.181818	0	oka
+ZL	behind	5	11	okain.a?	oeees.ote?y.o,keey	0	0	2	0.066667	0	ok
+ZL	behind	5	12	okain.a?	okeeodaiin.saii.dairal	0	0	2	0.3	0	ai in ok
+ZL	behind	6	1	opcholdy	okechey.cheody.cheky	0	0	2	0.277778	0	ch dy
+ZL	behind	6	2	opcholdy	otechodor.odcheey	0	0	3	0.375	0	cho
+ZL	behind	6	3	opcholdy	chockhey.chockhy	0	0	3	0.333333	0	cho
+ZL	behind	6	4	opcholdy	yteeey.keeochy.dair.ockey	0	0	2	0.181818	0	ch
+ZL	behind	6	5	opcholdy	keechey.chy.koldy	0	1	4	0.4	0	oldy
+ZL	behind	6	6	opcholdy	pchodaiin.otch.oekeey.dy	0	1	4	0.285714	0	pcho
+ZL	behind	6	7	opcholdy	opcheey.chso.cheey.chedaly	0	1	4	0.304348	0	opch
+ZL	behind	6	8	opcholdy	ykeeey.qokeey.olokeey.s	0	0	2	0.2	0	ol
+ZL	behind	6	9	opcholdy	osheey.keeody.cheedals	0	0	2	0.2	0	ch dy
+ZL	behind	6	10	opcholdy	okar.shey.qokche?r.daiiin	0	0	2	0.181818	0	ch
+ZL	behind	6	11	opcholdy	oeees.ote?y.o,keey	0	0	1	0.2	0	o y
+ZL	behind	6	12	opcholdy	okeeodaiin.saii.dairal	0	0	1	0.15	0	d l o
+ZL	behind	7	1	ofar.oeoldan	okechey.cheody.cheky	0	0	2	0.166667	0	eo
+ZL	behind	7	2	ofar.oeoldan	otechodor.odcheey	0	0	2	0.25	0	ro
+ZL	behind	7	3	ofar.oeoldan	chockhey.chockhy	0	0	1	0.133333	0	e o
+ZL	behind	7	4	ofar.oeoldan	yteeey.keeochy.dair.ockey	0	0	2	0.181818	0	da eo ro
+ZL	behind	7	5	ofar.oeoldan	keechey.chy.koldy	0	0	3	0.2	0	old
+ZL	behind	7	6	ofar.oeoldan	pchodaiin.otch.oekeey.dy	0	0	2	0.190476	0	da oe
+ZL	behind	7	7	ofar.oeoldan	opcheey.chso.cheey.chedaly	0	0	2	0.217391	0	da
+ZL	behind	7	8	ofar.oeoldan	ykeeey.qokeey.olokeey.s	0	0	2	0.2	0	ol
+ZL	behind	7	9	ofar.oeoldan	osheey.keeody.cheedals	0	0	2	0.25	0	da eo
+ZL	behind	7	10	ofar.oeoldan	okar.shey.qokche?r.daiiin	0	0	2	0.363636	0	ar da
+ZL	behind	7	11	ofar.oeoldan	oeees.ote?y.o,keey	0	0	2	0.266667	0	oe
+ZL	behind	7	12	ofar.oeoldan	okeeodaiin.saii.dairal	0	0	2	0.2	0	da eo
+ZL	behind	8	1	ytoaiin	okechey.cheody.cheky	0	0	1	0.111111	0	o y
+ZL	behind	8	2	ytoaiin	otechodor.odcheey	0	0	1	0.125	0	o t y
+ZL	behind	8	3	ytoaiin	chockhey.chockhy	0	0	1	0.133333	0	o y
+ZL	behind	8	4	ytoaiin	yteeey.keeochy.dair.ockey	0	0	2	0.227273	0	ai yt
+ZL	behind	8	5	ytoaiin	keechey.chy.koldy	0	0	1	0.066667	0	o y
+ZL	behind	8	6	ytoaiin	pchodaiin.otch.oekeey.dy	0	1	4	0.238095	0	aiin
+ZL	behind	8	7	ytoaiin	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a o y
+ZL	behind	8	8	ytoaiin	ykeeey.qokeey.olokeey.s	0	0	1	0.1	0	o y
+ZL	behind	8	9	ytoaiin	osheey.keeody.cheedals	0	0	1	0.1	0	a o y
+ZL	behind	8	10	ytoaiin	okar.shey.qokche?r.daiiin	0	0	3	0.272727	0	aii iin
+ZL	behind	8	11	ytoaiin	oeees.ote?y.o,keey	0	0	1	0.133333	0	o t y
+ZL	behind	8	12	ytoaiin	okeeodaiin.saii.dairal	0	1	4	0.25	0	aiin
+ZL	behind	11	1	yfain	okechey.cheody.cheky	0	0	1	0.055556	0	y
+ZL	behind	11	2	yfain	otechodor.odcheey	0	0	1	0	0	y
+ZL	behind	11	3	yfain	chockhey.chockhy	0	0	1	0.066667	0	y
+ZL	behind	11	4	yfain	yteeey.keeochy.dair.ockey	0	0	2	0.136364	0	ai
+ZL	behind	11	5	yfain	keechey.chy.koldy	0	0	1	0.066667	0	y
+ZL	behind	11	6	yfain	pchodaiin.otch.oekeey.dy	0	0	2	0.142857	0	ai in
+ZL	behind	11	7	yfain	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a y
+ZL	behind	11	8	yfain	ykeeey.qokeey.olokeey.s	0	0	1	0.05	0	y
+ZL	behind	11	9	yfain	osheey.keeody.cheedals	0	0	1	0.1	0	a y
+ZL	behind	11	10	yfain	okar.shey.qokche?r.daiiin	0	0	2	0.181818	0	ai in
+ZL	behind	11	11	yfain	oeees.ote?y.o,keey	0	0	1	0.066667	0	y
+ZL	behind	11	12	yfain	okeeodaiin.saii.dairal	0	0	2	0.15	0	ai in
+IT	edge	1	1	dylchsody	damamm	0	0	1	0.111111	0	d
+IT	edge	1	2	dylchsody	dairkal	0	0	1	0.111111	0	d l
+IT	edge	1	3	dylchsody	okal.ary	0	0	1	0.111111	0	l o y
+IT	edge	1	4	dylchsody	dor.echkolal	0	0	2	0.363636	0	ch
+IT	edge	1	5	dylchsody	okolaldy	0	0	2	0.222222	0	dy
+IT	edge	1	6	dylchsody	dch?sykchy	0	0	2	0.3	0	ch
+IT	edge	1	7	dylchsody	ykeodar	0	0	2	0.222222	0	od
+IT	edge	1	8	dylchsody	dechoekol	0	0	2	0.222222	0	ch
+IT	edge	1	9	dylchsody	ockhosam	0	0	1	0.111111	0	c h o s
+IT	edge	1	10	dylchsody	kochardy	0	0	2	0.444444	0	ch dy
+IT	edge	1	11	dylchsody	ochodare	0	0	2	0.222222	0	ch od
+IT	edge	1	12	dylchsody	ols.aiiny	0	0	1	0.222222	0	l o s y
+IT	edge	3	1	okal	damamm	0	0	1	0.166667	0	a
+IT	edge	3	2	okal	dairkal	0	0	3	0.428571	0	kal
+IT	edge	3	3	okal	okal.ary	1	1	4	0.571429	1	okal
+IT	edge	3	4	okal	dor.echkolal	0	0	2	0.363636	0	al
+IT	edge	3	5	okal	okolaldy	0	0	2	0.5	0	al ok
+IT	edge	3	6	okal	dch?sykchy	0	0	1	0.1	0	k
+IT	edge	3	7	okal	ykeodar	0	0	1	0.285714	0	a k o
+IT	edge	3	8	okal	dechoekol	0	0	1	0.333333	0	k l o
+IT	edge	3	9	okal	ockhosam	0	0	1	0.375	0	a k o
+IT	edge	3	10	okal	kochardy	0	0	1	0.25	0	a k o
+IT	edge	3	11	okal	ochodare	0	0	1	0.25	0	a o
+IT	edge	3	12	okal	ols.aiiny	0	0	1	0.25	0	a l o
+IT	edge	5	1	okain.am	damamm	0	0	2	0.285714	0	am
+IT	edge	5	2	okain.am	dairkal	0	0	2	0.285714	0	ai ka
+IT	edge	5	3	okain.am	okal.ary	0	0	3	0.428571	0	oka
+IT	edge	5	4	okain.am	dor.echkolal	0	0	1	0.181818	0	a k o
+IT	edge	5	5	okain.am	okolaldy	0	0	2	0.25	0	ok
+IT	edge	5	6	okain.am	dch?sykchy	0	0	1	0	0	k
+IT	edge	5	7	okain.am	ykeodar	0	0	1	0.285714	0	a k o
+IT	edge	5	8	okain.am	dechoekol	0	0	1	0	0	k o
+IT	edge	5	9	okain.am	ockhosam	0	0	2	0.5	0	am
+IT	edge	5	10	okain.am	kochardy	0	0	1	0.125	0	a k o
+IT	edge	5	11	okain.am	ochodare	0	0	1	0.25	0	a o
+IT	edge	5	12	okain.am	ols.aiiny	0	0	2	0.375	0	ai in
+IT	edge	6	1	opcholdy	damamm	0	0	1	0	0	d
+IT	edge	6	2	opcholdy	dairkal	0	0	1	0	0	d l
+IT	edge	6	3	opcholdy	okal.ary	0	0	1	0.25	0	l o y
+IT	edge	6	4	opcholdy	dor.echkolal	0	0	2	0.454545	0	ch ol
+IT	edge	6	5	opcholdy	okolaldy	0	0	3	0.5	0	ldy
+IT	edge	6	6	opcholdy	dch?sykchy	0	0	2	0.2	0	ch
+IT	edge	6	7	opcholdy	ykeodar	0	0	1	0.125	0	d o y
+IT	edge	6	8	opcholdy	dechoekol	0	0	3	0.333333	0	cho
+IT	edge	6	9	opcholdy	ockhosam	0	0	2	0.375	0	ho
+IT	edge	6	10	opcholdy	kochardy	0	0	2	0.5	0	ch dy
+IT	edge	6	11	opcholdy	ochodare	0	0	3	0.375	0	cho
+IT	edge	6	12	opcholdy	ols.aiiny	0	0	2	0.25	0	ol
+IT	edge	7	1	dfar.oeoldan	damamm	0	0	2	0.181818	0	da
+IT	edge	7	2	dfar.oeoldan	dairkal	0	0	2	0.272727	0	da
+IT	edge	7	3	dfar.oeoldan	okal.ary	0	0	2	0.181818	0	ar
+IT	edge	7	4	dfar.oeoldan	dor.echkolal	0	0	2	0.272727	0	ol
+IT	edge	7	5	dfar.oeoldan	okolaldy	0	0	2	0.272727	0	ld ol
+IT	edge	7	6	dfar.oeoldan	dch?sykchy	0	0	1	0.090909	0	d
+IT	edge	7	7	dfar.oeoldan	ykeodar	0	0	2	0.363636	0	ar da eo
+IT	edge	7	8	dfar.oeoldan	dechoekol	0	0	2	0.363636	0	oe ol
+IT	edge	7	9	dfar.oeoldan	ockhosam	0	0	1	0.181818	0	a o
+IT	edge	7	10	dfar.oeoldan	kochardy	0	0	2	0.090909	0	ar
+IT	edge	7	11	dfar.oeoldan	ochodare	0	0	2	0.181818	0	ar da
+IT	edge	7	12	dfar.oeoldan	ols.aiiny	0	0	2	0.090909	0	ol
+IT	edge	8	1	ytoaiin	damamm	0	0	1	0.142857	0	a
+IT	edge	8	2	ytoaiin	dairkal	0	0	2	0	0	ai
+IT	edge	8	3	ytoaiin	okal.ary	0	0	1	0	0	a o y
+IT	edge	8	4	ytoaiin	dor.echkolal	0	0	1	0	0	a o
+IT	edge	8	5	ytoaiin	okolaldy	0	0	1	0.25	0	a o y
+IT	edge	8	6	ytoaiin	dch?sykchy	0	0	1	0	0	y
+IT	edge	8	7	ytoaiin	ykeodar	0	0	1	0.142857	0	a o y
+IT	edge	8	8	ytoaiin	dechoekol	0	0	1	0.111111	0	o
+IT	edge	8	9	ytoaiin	ockhosam	0	0	1	0	0	a o
+IT	edge	8	10	ytoaiin	kochardy	0	0	1	0.125	0	a o y
+IT	edge	8	11	ytoaiin	ochodare	0	0	1	0.125	0	a o
+IT	edge	8	12	ytoaiin	ols.aiiny	0	1	4	0.5	0	aiin
+IT	edge	11	1	yfain	damamm	0	0	1	0.166667	0	a
+IT	edge	11	2	yfain	dairkal	0	0	2	0.142857	0	ai
+IT	edge	11	3	yfain	okal.ary	0	0	1	0.142857	0	a y
+IT	edge	11	4	yfain	dor.echkolal	0	0	1	0	0	a
+IT	edge	11	5	yfain	okolaldy	0	0	1	0.125	0	a y
+IT	edge	11	6	yfain	dch?sykchy	0	0	1	0.1	0	y
+IT	edge	11	7	yfain	ykeodar	0	0	1	0.142857	0	a y
+IT	edge	11	8	yfain	dechoekol	0	0	0	0	0	
+IT	edge	11	9	yfain	ockhosam	0	0	1	0	0	a
+IT	edge	11	10	yfain	kochardy	0	0	1	0.125	0	a y
+IT	edge	11	11	yfain	ochodare	0	0	1	0.125	0	a
+IT	edge	11	12	yfain	ols.aiiny	0	0	2	0.375	0	ai in
+IT	caption	1	1	dylchsody	otaldy	0	0	2	0.222222	0	dy
+IT	caption	1	2	dylchsody	otoky	0	0	1	0.222222	0	o y
+IT	caption	1	3	dylchsody	seeoar	0	0	1	0.111111	0	o s
+IT	caption	1	4	dylchsody	ykas.asa	0	0	1	0.222222	0	s y
+IT	caption	1	5	dylchsody	sosaiir	0	0	2	0	0	so
+IT	caption	1	6	dylchsody	oteey.dar	0	0	1	0	0	d o y
+IT	caption	1	7	dylchsody	yto.daiir	0	0	2	0.111111	0	od
+IT	caption	1	8	dylchsody	sheosam	0	0	1	0.111111	0	h o s
+IT	caption	1	9	dylchsody	ykeeody	0	0	3	0.444444	0	ody
+IT	caption	1	10	dylchsody	okeol.sal	0	0	1	0.111111	0	l o s
+IT	caption	1	11	dylchsody	okeey.sar	0	0	1	0.111111	0	o s y
+IT	caption	1	12	dylchsody	dalary	0	0	1	0.333333	0	d l y
+IT	caption	3	1	okal	otaldy	0	0	2	0.5	0	al
+IT	caption	3	2	okal	otoky	0	0	2	0.2	0	ok
+IT	caption	3	3	okal	seeoar	0	0	1	0.166667	0	a o
+IT	caption	3	4	okal	ykas.asa	0	0	2	0.285714	0	ka
+IT	caption	3	5	okal	sosaiir	0	0	1	0.285714	0	a o
+IT	caption	3	6	okal	oteey.dar	0	0	1	0.25	0	a o
+IT	caption	3	7	okal	yto.daiir	0	0	1	0.25	0	a o
+IT	caption	3	8	okal	sheosam	0	0	1	0.285714	0	a o
+IT	caption	3	9	okal	ykeeody	0	0	1	0.142857	0	k o
+IT	caption	3	10	okal	okeol.sal	0	0	2	0.5	0	al ok
+IT	caption	3	11	okal	okeey.sar	0	0	2	0.375	0	ok
+IT	caption	3	12	okal	dalary	0	0	2	0.166667	0	al
+IT	caption	5	1	okain.am	otaldy	0	0	1	0.285714	0	a o
+IT	caption	5	2	okain.am	otoky	0	0	2	0.142857	0	ok
+IT	caption	5	3	okain.am	seeoar	0	0	1	0.142857	0	a o
+IT	caption	5	4	okain.am	ykas.asa	0	0	2	0.285714	0	ka
+IT	caption	5	5	okain.am	sosaiir	0	0	2	0.285714	0	ai
+IT	caption	5	6	okain.am	oteey.dar	0	0	1	0.25	0	a o
+IT	caption	5	7	okain.am	yto.daiir	0	0	2	0.25	0	ai
+IT	caption	5	8	okain.am	sheosam	0	0	2	0.285714	0	am
+IT	caption	5	9	okain.am	ykeeody	0	0	1	0.142857	0	k o
+IT	caption	5	10	okain.am	okeol.sal	0	0	2	0.375	0	ok
+IT	caption	5	11	okain.am	okeey.sar	0	0	2	0.375	0	ok
+IT	caption	5	12	okain.am	dalary	0	0	1	0.142857	0	a
+IT	caption	6	1	opcholdy	otaldy	0	0	3	0.5	0	ldy
+IT	caption	6	2	opcholdy	otoky	0	0	1	0.375	0	o y
+IT	caption	6	3	opcholdy	seeoar	0	0	1	0.125	0	o
+IT	caption	6	4	opcholdy	ykas.asa	0	0	1	0	0	y
+IT	caption	6	5	opcholdy	sosaiir	0	0	1	0	0	o
+IT	caption	6	6	opcholdy	oteey.dar	0	0	1	0.125	0	d o y
+IT	caption	6	7	opcholdy	yto.daiir	0	0	1	0	0	d o y
+IT	caption	6	8	opcholdy	sheosam	0	0	1	0.125	0	h o
+IT	caption	6	9	opcholdy	ykeeody	0	0	2	0.375	0	dy
+IT	caption	6	10	opcholdy	okeol.sal	0	0	2	0.25	0	ol
+IT	caption	6	11	opcholdy	okeey.sar	0	0	1	0.125	0	o y
+IT	caption	6	12	opcholdy	dalary	0	0	1	0.125	0	d l y
+IT	caption	7	1	dfar.oeoldan	otaldy	0	0	2	0.272727	0	ld
+IT	caption	7	2	dfar.oeoldan	otoky	0	0	1	0.181818	0	o
+IT	caption	7	3	dfar.oeoldan	seeoar	0	0	2	0.272727	0	ar eo
+IT	caption	7	4	dfar.oeoldan	ykas.asa	0	0	1	0.181818	0	a
+IT	caption	7	5	dfar.oeoldan	sosaiir	0	0	1	0.090909	0	a o r
+IT	caption	7	6	dfar.oeoldan	oteey.dar	0	0	2	0.272727	0	ar da
+IT	caption	7	7	dfar.oeoldan	yto.daiir	0	0	2	0.090909	0	da
+IT	caption	7	8	dfar.oeoldan	sheosam	0	0	2	0.272727	0	eo
+IT	caption	7	9	dfar.oeoldan	ykeeody	0	0	2	0.272727	0	eo
+IT	caption	7	10	dfar.oeoldan	okeol.sal	0	0	3	0.363636	0	eol
+IT	caption	7	11	dfar.oeoldan	okeey.sar	0	0	2	0.181818	0	ar
+IT	caption	7	12	dfar.oeoldan	dalary	0	0	2	0.272727	0	ar da
+IT	caption	8	1	ytoaiin	otaldy	0	0	1	0.285714	0	a o t y
+IT	caption	8	2	ytoaiin	otoky	0	0	2	0.285714	0	to
+IT	caption	8	3	ytoaiin	seeoar	0	0	2	0.142857	0	oa
+IT	caption	8	4	ytoaiin	ykas.asa	0	0	1	0.142857	0	a y
+IT	caption	8	5	ytoaiin	sosaiir	0	0	3	0.428571	0	aii
+IT	caption	8	6	ytoaiin	oteey.dar	0	0	1	0.125	0	a o t y
+IT	caption	8	7	ytoaiin	yto.daiir	0	0	3	0.75	0	aii yto
+IT	caption	8	8	ytoaiin	sheosam	0	0	1	0	0	a o
+IT	caption	8	9	ytoaiin	ykeeody	0	0	1	0.142857	0	o y
+IT	caption	8	10	ytoaiin	okeol.sal	0	0	1	0.125	0	a o
+IT	caption	8	11	ytoaiin	okeey.sar	0	0	1	0	0	a o y
+IT	caption	8	12	ytoaiin	dalary	0	0	1	0.142857	0	a y
+IT	caption	11	1	yfain	otaldy	0	0	1	0.166667	0	a y
+IT	caption	11	2	yfain	otoky	0	0	1	0	0	y
+IT	caption	11	3	yfain	seeoar	0	0	1	0	0	a
+IT	caption	11	4	yfain	ykas.asa	0	0	1	0.285714	0	a y
+IT	caption	11	5	yfain	sosaiir	0	0	2	0.285714	0	ai
+IT	caption	11	6	yfain	oteey.dar	0	0	1	0.125	0	a y
+IT	caption	11	7	yfain	yto.daiir	0	0	2	0.375	0	ai
+IT	caption	11	8	yfain	sheosam	0	0	1	0	0	a
+IT	caption	11	9	yfain	ykeeody	0	0	1	0.142857	0	y
+IT	caption	11	10	yfain	okeol.sal	0	0	1	0	0	a
+IT	caption	11	11	yfain	okeey.sar	0	0	1	0.125	0	a y
+IT	caption	11	12	yfain	dalary	0	0	1	0.166667	0	a y
+IT	rays	1	1	dylchsody	otorkeol.or.cheey.dary	0	0	2	0.263158	0	ch
+IT	rays	1	2	dylchsody	okechey.cheody.?eoky	0	0	3	0.277778	0	ody
+IT	rays	1	3	dylchsody	otechodor.odreeey	0	0	2	0.3125	0	ch od
+IT	rays	1	4	dylchsody	chockhdy.cheockhy	0	0	2	0.3125	0	ch dy
+IT	rays	1	5	dylchsody	ytchoy.kchochy.dair.oekey	0	0	2	0.227273	0	ch
+IT	rays	1	6	dylchsody	kchcsey.chy.koldy	0	0	2	0.333333	0	ch dy
+IT	rays	1	7	dylchsody	pchodais.otch.oekaody	0	0	3	0.315789	0	ody
+IT	rays	1	8	dylchsody	dcheeos.qokiiiody.eees.oloesdr	0	0	3	0.185185	0	ody
+IT	rays	1	9	dylchsody	ykoo.cheo.daiin.ypcheg.oty	0	0	2	0.272727	0	ch od
+IT	rays	1	10	dylchsody	opcheey.chso.cheey.chedaly	0	1	4	0.26087	0	chso
+IT	rays	1	11	dylchsody	ykeeey.qokeey.chokeear	0	0	2	0.15	0	ch
+IT	rays	1	12	dylchsody	osheey.keeody.che.dals	0	0	3	0.157895	0	ody
+IT	rays	1	13	dylchsody	okor.shey.qokcheor.doiir	0	0	2	0.238095	0	ch
+IT	rays	1	14	dylchsody	oeees.otechy.okeey	0	0	2	0.25	0	ch so
+IT	rays	1	15	dylchsody	okeeodaiin.siiin.dairal	0	0	2	0.142857	0	od
+IT	rays	1	16	dylchsody	oksheeoda.or.aral	0	0	2	0.133333	0	od
+IT	rays	1	17	dylchsody	olar.aroka	0	0	1	0.111111	0	l o
+IT	rays	3	1	okal	otorkeol.or.cheey.dary	0	0	1	0.157895	0	a k l o
+IT	rays	3	2	okal	okechey.cheody.?eoky	0	0	2	0.111111	0	ok
+IT	rays	3	3	okal	otechodor.odreeey	0	0	1	0.0625	0	o
+IT	rays	3	4	okal	chockhdy.cheockhy	0	0	1	0.125	0	k o
+IT	rays	3	5	okal	ytchoy.kchochy.dair.oekey	0	0	1	0.136364	0	a k o
+IT	rays	3	6	okal	kchcsey.chy.koldy	0	0	1	0.133333	0	k l o
+IT	rays	3	7	okal	pchodais.otch.oekaody	0	0	2	0.157895	0	ka
+IT	rays	3	8	okal	dcheeos.qokiiiody.eees.oloesdr	0	0	2	0.111111	0	ok
+IT	rays	3	9	okal	ykoo.cheo.daiin.ypcheg.oty	0	0	1	0.090909	0	a k o
+IT	rays	3	10	okal	opcheey.chso.cheey.chedaly	0	0	2	0.130435	0	al
+IT	rays	3	11	okal	ykeeey.qokeey.chokeear	0	0	2	0.15	0	ok
+IT	rays	3	12	okal	osheey.keeody.che.dals	0	0	2	0.210526	0	al
+IT	rays	3	13	okal	okor.shey.qokcheor.doiir	0	0	2	0.095238	0	ok
+IT	rays	3	14	okal	oeees.otechy.okeey	0	0	2	0.125	0	ok
+IT	rays	3	15	okal	okeeodaiin.siiin.dairal	0	0	2	0.190476	0	al ok
+IT	rays	3	16	okal	oksheeoda.or.aral	0	0	2	0.266667	0	al ok
+IT	rays	3	17	okal	olar.aroka	0	0	3	0.222222	0	oka
+IT	rays	5	1	okain.am	otorkeol.or.cheey.dary	0	0	1	0.157895	0	a k o
+IT	rays	5	2	okain.am	okechey.cheody.?eoky	0	0	2	0.111111	0	ok
+IT	rays	5	3	okain.am	otechodor.odreeey	0	0	1	0.0625	0	o
+IT	rays	5	4	okain.am	chockhdy.cheockhy	0	0	1	0.125	0	k o
+IT	rays	5	5	okain.am	ytchoy.kchochy.dair.oekey	0	0	2	0.181818	0	ai
+IT	rays	5	6	okain.am	kchcsey.chy.koldy	0	0	1	0	0	k o
+IT	rays	5	7	okain.am	pchodais.otch.oekaody	0	0	2	0.210526	0	ai ka
+IT	rays	5	8	okain.am	dcheeos.qokiiiody.eees.oloesdr	0	0	2	0.111111	0	ok
+IT	rays	5	9	okain.am	ykoo.cheo.daiin.ypcheg.oty	0	0	2	0.181818	0	ai in
+IT	rays	5	10	okain.am	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a o
+IT	rays	5	11	okain.am	ykeeey.qokeey.chokeear	0	0	2	0.15	0	ok
+IT	rays	5	12	okain.am	osheey.keeody.che.dals	0	0	1	0.157895	0	a k o
+IT	rays	5	13	okain.am	okor.shey.qokcheor.doiir	0	0	2	0.095238	0	ok
+IT	rays	5	14	okain.am	oeees.otechy.okeey	0	0	2	0.0625	0	ok
+IT	rays	5	15	okain.am	okeeodaiin.siiin.dairal	0	0	2	0.285714	0	ai in ok
+IT	rays	5	16	okain.am	oksheeoda.or.aral	0	0	2	0.266667	0	ok
+IT	rays	5	17	okain.am	olar.aroka	0	0	3	0.222222	0	oka
+IT	rays	6	1	opcholdy	otorkeol.or.cheey.dary	0	0	2	0.263158	0	ch ol
+IT	rays	6	2	opcholdy	okechey.cheody.?eoky	0	0	2	0.277778	0	ch dy
+IT	rays	6	3	opcholdy	otechodor.odreeey	0	0	3	0.375	0	cho
+IT	rays	6	4	opcholdy	chockhdy.cheockhy	0	0	3	0.3125	0	cho
+IT	rays	6	5	opcholdy	ytchoy.kchochy.dair.oekey	0	0	3	0.272727	0	cho
+IT	rays	6	6	opcholdy	kchcsey.chy.koldy	0	1	4	0.4	0	oldy
+IT	rays	6	7	opcholdy	pchodais.otch.oekaody	0	1	4	0.315789	0	pcho
+IT	rays	6	8	opcholdy	dcheeos.qokiiiody.eees.oloesdr	0	0	2	0.148148	0	ch dy ol
+IT	rays	6	9	opcholdy	ykoo.cheo.daiin.ypcheg.oty	0	0	3	0.227273	0	pch
+IT	rays	6	10	opcholdy	opcheey.chso.cheey.chedaly	0	1	4	0.304348	0	opch
+IT	rays	6	11	opcholdy	ykeeey.qokeey.chokeear	0	0	3	0.2	0	cho
+IT	rays	6	12	opcholdy	osheey.keeody.che.dals	0	0	2	0.157895	0	ch dy
+IT	rays	6	13	opcholdy	okor.shey.qokcheor.doiir	0	0	2	0.238095	0	ch
+IT	rays	6	14	opcholdy	oeees.otechy.okeey	0	0	2	0.3125	0	ch
+IT	rays	6	15	opcholdy	okeeodaiin.siiin.dairal	0	0	1	0.142857	0	d l o
+IT	rays	6	16	opcholdy	oksheeoda.or.aral	0	0	1	0.2	0	d h l o
+IT	rays	6	17	opcholdy	olar.aroka	0	0	2	0.111111	0	ol
+IT	rays	7	1	dfar.oeoldan	otorkeol.or.cheey.dary	0	0	3	0.315789	0	eol
+IT	rays	7	2	dfar.oeoldan	okechey.cheody.?eoky	0	0	2	0.111111	0	eo
+IT	rays	7	3	dfar.oeoldan	otechodor.odreeey	0	0	2	0.1875	0	ro
+IT	rays	7	4	dfar.oeoldan	chockhdy.cheockhy	0	0	2	0.125	0	eo
+IT	rays	7	5	dfar.oeoldan	ytchoy.kchochy.dair.oekey	0	0	3	0.181818	0	roe
+IT	rays	7	6	dfar.oeoldan	kchcsey.chy.koldy	0	0	3	0.2	0	old
+IT	rays	7	7	dfar.oeoldan	pchodais.otch.oekaody	0	0	2	0.210526	0	da oe
+IT	rays	7	8	dfar.oeoldan	dcheeos.qokiiiody.eees.oloesdr	0	0	2	0.185185	0	eo oe ol
+IT	rays	7	9	dfar.oeoldan	ykoo.cheo.daiin.ypcheg.oty	0	0	2	0.181818	0	da eo
+IT	rays	7	10	dfar.oeoldan	opcheey.chso.cheey.chedaly	0	0	2	0.173913	0	da
+IT	rays	7	11	dfar.oeoldan	ykeeey.qokeey.chokeear	0	0	2	0.2	0	ar
+IT	rays	7	12	dfar.oeoldan	osheey.keeody.che.dals	0	0	2	0.210526	0	da eo
+IT	rays	7	13	dfar.oeoldan	okor.shey.qokcheor.doiir	0	0	2	0.238095	0	eo
+IT	rays	7	14	dfar.oeoldan	oeees.otechy.okeey	0	0	2	0.1875	0	oe
+IT	rays	7	15	dfar.oeoldan	okeeodaiin.siiin.dairal	0	0	2	0.142857	0	da eo
+IT	rays	7	16	dfar.oeoldan	oksheeoda.or.aral	0	0	2	0.2	0	ar da eo
+IT	rays	7	17	dfar.oeoldan	olar.aroka	0	0	3	0.363636	0	aro
+IT	rays	8	1	ytoaiin	otorkeol.or.cheey.dary	0	0	2	0.105263	0	to
+IT	rays	8	2	ytoaiin	okechey.cheody.?eoky	0	0	1	0.111111	0	o y
+IT	rays	8	3	ytoaiin	otechodor.odreeey	0	0	1	0.125	0	o t y
+IT	rays	8	4	ytoaiin	chockhdy.cheockhy	0	0	1	0.125	0	o y
+IT	rays	8	5	ytoaiin	ytchoy.kchochy.dair.oekey	0	0	2	0.227273	0	ai yt
+IT	rays	8	6	ytoaiin	kchcsey.chy.koldy	0	0	1	0.066667	0	o y
+IT	rays	8	7	ytoaiin	pchodais.otch.oekaody	0	0	2	0.157895	0	ai
+IT	rays	8	8	ytoaiin	dcheeos.qokiiiody.eees.oloesdr	0	0	2	0.111111	0	ii
+IT	rays	8	9	ytoaiin	ykoo.cheo.daiin.ypcheg.oty	0	1	4	0.272727	0	aiin
+IT	rays	8	10	ytoaiin	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a o y
+IT	rays	8	11	ytoaiin	ykeeey.qokeey.chokeear	0	0	1	0.1	0	a o y
+IT	rays	8	12	ytoaiin	osheey.keeody.che.dals	0	0	1	0.105263	0	a o y
+IT	rays	8	13	ytoaiin	okor.shey.qokcheor.doiir	0	0	2	0.190476	0	ii
+IT	rays	8	14	ytoaiin	oeees.otechy.okeey	0	0	1	0.125	0	o t y
+IT	rays	8	15	ytoaiin	okeeodaiin.siiin.dairal	0	1	4	0.238095	0	aiin
+IT	rays	8	16	ytoaiin	oksheeoda.or.aral	0	0	1	0.133333	0	a o
+IT	rays	8	17	ytoaiin	olar.aroka	0	0	1	0.111111	0	a o
+IT	rays	11	1	yfain	otorkeol.or.cheey.dary	0	0	1	0.105263	0	a y
+IT	rays	11	2	yfain	okechey.cheody.?eoky	0	0	1	0.055556	0	y
+IT	rays	11	3	yfain	otechodor.odreeey	0	0	1	0	0	y
+IT	rays	11	4	yfain	chockhdy.cheockhy	0	0	1	0.0625	0	y
+IT	rays	11	5	yfain	ytchoy.kchochy.dair.oekey	0	0	2	0.136364	0	ai
+IT	rays	11	6	yfain	kchcsey.chy.koldy	0	0	1	0.066667	0	y
+IT	rays	11	7	yfain	pchodais.otch.oekaody	0	0	2	0.105263	0	ai
+IT	rays	11	8	yfain	dcheeos.qokiiiody.eees.oloesdr	0	0	1	0.037037	0	i y
+IT	rays	11	9	yfain	ykoo.cheo.daiin.ypcheg.oty	0	0	2	0.181818	0	ai in
+IT	rays	11	10	yfain	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a y
+IT	rays	11	11	yfain	ykeeey.qokeey.chokeear	0	0	1	0.05	0	a y
+IT	rays	11	12	yfain	osheey.keeody.che.dals	0	0	1	0.105263	0	a y
+IT	rays	11	13	yfain	okor.shey.qokcheor.doiir	0	0	1	0.095238	0	i y
+IT	rays	11	14	yfain	oeees.otechy.okeey	0	0	1	0.0625	0	y
+IT	rays	11	15	yfain	okeeodaiin.siiin.dairal	0	0	2	0.142857	0	ai in
+IT	rays	11	16	yfain	oksheeoda.or.aral	0	0	1	0.066667	0	a
+IT	rays	11	17	yfain	olar.aroka	0	0	1	0.111111	0	a
+IT	behind	1	1	dylchsody	okechey.cheody.?eoky	0	0	3	0.277778	0	ody
+IT	behind	1	2	dylchsody	otechodor.odreeey	0	0	2	0.3125	0	ch od
+IT	behind	1	3	dylchsody	chockhdy.cheockhy	0	0	2	0.3125	0	ch dy
+IT	behind	1	4	dylchsody	ytchoy.kchochy.dair.oekey	0	0	2	0.227273	0	ch
+IT	behind	1	5	dylchsody	kchcsey.chy.koldy	0	0	2	0.333333	0	ch dy
+IT	behind	1	6	dylchsody	pchodais.otch.oekaody	0	0	3	0.315789	0	ody
+IT	behind	1	7	dylchsody	opcheey.chso.cheey.chedaly	0	1	4	0.26087	0	chso
+IT	behind	1	8	dylchsody	ykeeey.qokeey.chokeear	0	0	2	0.15	0	ch
+IT	behind	1	9	dylchsody	osheey.keeody.che.dals	0	0	3	0.157895	0	ody
+IT	behind	1	10	dylchsody	okor.shey.qokcheor.doiir	0	0	2	0.238095	0	ch
+IT	behind	1	11	dylchsody	oeees.otechy.okeey	0	0	2	0.25	0	ch so
+IT	behind	1	12	dylchsody	okeeodaiin.siiin.dairal	0	0	2	0.142857	0	od
+IT	behind	3	1	okal	okechey.cheody.?eoky	0	0	2	0.111111	0	ok
+IT	behind	3	2	okal	otechodor.odreeey	0	0	1	0.0625	0	o
+IT	behind	3	3	okal	chockhdy.cheockhy	0	0	1	0.125	0	k o
+IT	behind	3	4	okal	ytchoy.kchochy.dair.oekey	0	0	1	0.136364	0	a k o
+IT	behind	3	5	okal	kchcsey.chy.koldy	0	0	1	0.133333	0	k l o
+IT	behind	3	6	okal	pchodais.otch.oekaody	0	0	2	0.157895	0	ka
+IT	behind	3	7	okal	opcheey.chso.cheey.chedaly	0	0	2	0.130435	0	al
+IT	behind	3	8	okal	ykeeey.qokeey.chokeear	0	0	2	0.15	0	ok
+IT	behind	3	9	okal	osheey.keeody.che.dals	0	0	2	0.210526	0	al
+IT	behind	3	10	okal	okor.shey.qokcheor.doiir	0	0	2	0.095238	0	ok
+IT	behind	3	11	okal	oeees.otechy.okeey	0	0	2	0.125	0	ok
+IT	behind	3	12	okal	okeeodaiin.siiin.dairal	0	0	2	0.190476	0	al ok
+IT	behind	5	1	okain.am	okechey.cheody.?eoky	0	0	2	0.111111	0	ok
+IT	behind	5	2	okain.am	otechodor.odreeey	0	0	1	0.0625	0	o
+IT	behind	5	3	okain.am	chockhdy.cheockhy	0	0	1	0.125	0	k o
+IT	behind	5	4	okain.am	ytchoy.kchochy.dair.oekey	0	0	2	0.181818	0	ai
+IT	behind	5	5	okain.am	kchcsey.chy.koldy	0	0	1	0	0	k o
+IT	behind	5	6	okain.am	pchodais.otch.oekaody	0	0	2	0.210526	0	ai ka
+IT	behind	5	7	okain.am	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a o
+IT	behind	5	8	okain.am	ykeeey.qokeey.chokeear	0	0	2	0.15	0	ok
+IT	behind	5	9	okain.am	osheey.keeody.che.dals	0	0	1	0.157895	0	a k o
+IT	behind	5	10	okain.am	okor.shey.qokcheor.doiir	0	0	2	0.095238	0	ok
+IT	behind	5	11	okain.am	oeees.otechy.okeey	0	0	2	0.0625	0	ok
+IT	behind	5	12	okain.am	okeeodaiin.siiin.dairal	0	0	2	0.285714	0	ai in ok
+IT	behind	6	1	opcholdy	okechey.cheody.?eoky	0	0	2	0.277778	0	ch dy
+IT	behind	6	2	opcholdy	otechodor.odreeey	0	0	3	0.375	0	cho
+IT	behind	6	3	opcholdy	chockhdy.cheockhy	0	0	3	0.3125	0	cho
+IT	behind	6	4	opcholdy	ytchoy.kchochy.dair.oekey	0	0	3	0.272727	0	cho
+IT	behind	6	5	opcholdy	kchcsey.chy.koldy	0	1	4	0.4	0	oldy
+IT	behind	6	6	opcholdy	pchodais.otch.oekaody	0	1	4	0.315789	0	pcho
+IT	behind	6	7	opcholdy	opcheey.chso.cheey.chedaly	0	1	4	0.304348	0	opch
+IT	behind	6	8	opcholdy	ykeeey.qokeey.chokeear	0	0	3	0.2	0	cho
+IT	behind	6	9	opcholdy	osheey.keeody.che.dals	0	0	2	0.157895	0	ch dy
+IT	behind	6	10	opcholdy	okor.shey.qokcheor.doiir	0	0	2	0.238095	0	ch
+IT	behind	6	11	opcholdy	oeees.otechy.okeey	0	0	2	0.3125	0	ch
+IT	behind	6	12	opcholdy	okeeodaiin.siiin.dairal	0	0	1	0.142857	0	d l o
+IT	behind	7	1	dfar.oeoldan	okechey.cheody.?eoky	0	0	2	0.111111	0	eo
+IT	behind	7	2	dfar.oeoldan	otechodor.odreeey	0	0	2	0.1875	0	ro
+IT	behind	7	3	dfar.oeoldan	chockhdy.cheockhy	0	0	2	0.125	0	eo
+IT	behind	7	4	dfar.oeoldan	ytchoy.kchochy.dair.oekey	0	0	3	0.181818	0	roe
+IT	behind	7	5	dfar.oeoldan	kchcsey.chy.koldy	0	0	3	0.2	0	old
+IT	behind	7	6	dfar.oeoldan	pchodais.otch.oekaody	0	0	2	0.210526	0	da oe
+IT	behind	7	7	dfar.oeoldan	opcheey.chso.cheey.chedaly	0	0	2	0.173913	0	da
+IT	behind	7	8	dfar.oeoldan	ykeeey.qokeey.chokeear	0	0	2	0.2	0	ar
+IT	behind	7	9	dfar.oeoldan	osheey.keeody.che.dals	0	0	2	0.210526	0	da eo
+IT	behind	7	10	dfar.oeoldan	okor.shey.qokcheor.doiir	0	0	2	0.238095	0	eo
+IT	behind	7	11	dfar.oeoldan	oeees.otechy.okeey	0	0	2	0.1875	0	oe
+IT	behind	7	12	dfar.oeoldan	okeeodaiin.siiin.dairal	0	0	2	0.142857	0	da eo
+IT	behind	8	1	ytoaiin	okechey.cheody.?eoky	0	0	1	0.111111	0	o y
+IT	behind	8	2	ytoaiin	otechodor.odreeey	0	0	1	0.125	0	o t y
+IT	behind	8	3	ytoaiin	chockhdy.cheockhy	0	0	1	0.125	0	o y
+IT	behind	8	4	ytoaiin	ytchoy.kchochy.dair.oekey	0	0	2	0.227273	0	ai yt
+IT	behind	8	5	ytoaiin	kchcsey.chy.koldy	0	0	1	0.066667	0	o y
+IT	behind	8	6	ytoaiin	pchodais.otch.oekaody	0	0	2	0.157895	0	ai
+IT	behind	8	7	ytoaiin	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a o y
+IT	behind	8	8	ytoaiin	ykeeey.qokeey.chokeear	0	0	1	0.1	0	a o y
+IT	behind	8	9	ytoaiin	osheey.keeody.che.dals	0	0	1	0.105263	0	a o y
+IT	behind	8	10	ytoaiin	okor.shey.qokcheor.doiir	0	0	2	0.190476	0	ii
+IT	behind	8	11	ytoaiin	oeees.otechy.okeey	0	0	1	0.125	0	o t y
+IT	behind	8	12	ytoaiin	okeeodaiin.siiin.dairal	0	1	4	0.238095	0	aiin
+IT	behind	11	1	yfain	okechey.cheody.?eoky	0	0	1	0.055556	0	y
+IT	behind	11	2	yfain	otechodor.odreeey	0	0	1	0	0	y
+IT	behind	11	3	yfain	chockhdy.cheockhy	0	0	1	0.0625	0	y
+IT	behind	11	4	yfain	ytchoy.kchochy.dair.oekey	0	0	2	0.136364	0	ai
+IT	behind	11	5	yfain	kchcsey.chy.koldy	0	0	1	0.066667	0	y
+IT	behind	11	6	yfain	pchodais.otch.oekaody	0	0	2	0.105263	0	ai
+IT	behind	11	7	yfain	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a y
+IT	behind	11	8	yfain	ykeeey.qokeey.chokeear	0	0	1	0.05	0	a y
+IT	behind	11	9	yfain	osheey.keeody.che.dals	0	0	1	0.105263	0	a y
+IT	behind	11	10	yfain	okor.shey.qokcheor.doiir	0	0	1	0.095238	0	i y
+IT	behind	11	11	yfain	oeees.otechy.okeey	0	0	1	0.0625	0	y
+IT	behind	11	12	yfain	okeeodaiin.siiin.dairal	0	0	2	0.142857	0	ai in

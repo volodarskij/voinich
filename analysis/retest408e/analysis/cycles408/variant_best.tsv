@@ -1,0 +1,25 @@
+ed	units	direction	family	spellings	n	max_conflicts	smallest	key
+ZL	simple	forward	simple	common	4	60	2	a=r c=i d=a e=p f=t h=c i=u k=l l=o n=s o=e p=s r=i s=u t=s y=a
+ZL	simple	forward	simple	morgan	4	57	2	a=e c=h d=c e=u f=l h=a i=s k=r l=o n=t o=s r=s s=p t=i y=r
+ZL	simple	forward	simple	both	4	67	2	a=r c=i d=a e=p f=t h=c i=u k=l l=o n=s o=e p=s r=i s=u t=s y=a
+ZL	simple	back	simple	common	4	70	2	a=e c=t d=r e=u f=o h=r i=c k=s l=l m=i n=s o=i p=a r=s s=u t=p y=a
+ZL	simple	back	simple	morgan	4	53	2	a=e c=i d=r e=e f=o h=n i=c k=s l=l n=s o=i r=g s=m t=p y=a
+ZL	simple	back	simple	both	4	69	2	a=e c=t d=r e=u f=o h=r i=c k=s l=l m=i n=s o=i p=a r=s s=u t=p y=a
+ZL	joined	forward	simple	common	5	51	1	C=e F=o K=a S=r a=i d=m e=a f=g h=r i=s k=p l=b m=n n=c o=e r=l s=l t=s y=i
+ZL	joined	forward	simple	morgan	5	45	2	C=e F=o K=a S=r a=i d=m e=a f=g h=r i=s k=p l=b m=n n=c o=e r=l s=l t=s y=i
+ZL	joined	forward	simple	both	5	60	2	C=e F=o K=a S=r a=i d=m e=a f=g h=r i=s k=p l=b m=n n=c o=e r=l s=l t=s y=i
+ZL	joined	back	simple	common	5	59	1	C=u K=c S=n a=b c=t e=r i=i k=i l=c m=l n=s o=e p=r r=s s=o t=l y=a
+ZL	joined	back	simple	morgan	4	43	2	C=s S=p T=e a=u d=r e=s f=t i=h k=l l=a o=e r=r s=o t=c y=i
+ZL	joined	back	simple	both	5	66	2	C=u K=c S=n a=b c=t e=r i=i k=i l=c m=l n=s o=e p=r r=s s=o t=l y=a
+IT	simple	forward	simple	common	5	62	1	a=i c=m d=n e=e f=e h=i i=a k=s l=l n=r o=g p=u r=b s=a t=o y=r
+IT	simple	forward	simple	morgan	5	70	2	a=i c=m d=n e=e f=e h=i i=a k=s l=l n=r o=g p=u r=b s=a t=o y=r
+IT	simple	forward	simple	both	5	76	2	a=i c=m d=n e=e f=e h=i i=a k=s l=l n=r o=g p=u r=b s=a t=o y=r
+IT	simple	back	simple	common	4	67	1	a=e c=t d=r e=u f=o h=r i=c k=s l=l m=i n=s o=i p=a r=s s=u t=p y=a
+IT	simple	back	simple	morgan	4	65	2	a=e c=c d=r e=e h=s i=s k=p l=m m=g n=e o=i r=l s=o t=n y=a
+IT	simple	back	simple	both	4	79	2	a=e c=t d=r e=u f=o h=r i=c k=s l=l m=i n=s o=i p=a r=s s=u t=p y=a
+IT	joined	forward	simple	common	5	61	2	C=l S=r T=e a=i c=e d=a e=i h=o i=r k=u l=b n=a o=e p=g q=s r=l s=m t=n y=g
+IT	joined	forward	simple	morgan	5	46	2	C=l S=r T=e a=i c=e d=a e=i h=o i=r k=u l=b n=a o=e p=g q=s r=l s=m t=n y=g
+IT	joined	forward	simple	both	5	59	2	C=l S=r T=e a=i c=e d=a e=i h=o i=r k=u l=b n=a o=e p=g q=s r=l s=m t=n y=g
+IT	joined	back	simple	common	5	62	2	C=g S=i T=o a=u c=r d=t e=r f=b h=e i=s k=o l=s m=a n=e o=a r=r s=i y=l
+IT	joined	back	simple	morgan	4	44	2	C=s S=i T=e a=s d=r e=n i=i k=c l=a n=p o=e q=m r=l s=o t=g y=i
+IT	joined	back	simple	both	5	61	2	C=g S=i T=o a=u c=r d=t e=r f=b h=e i=s k=o l=s m=a n=e o=a r=r s=i y=l

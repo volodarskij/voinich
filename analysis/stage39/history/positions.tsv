@@ -1,0 +1,2011 @@
+source	name	index	w	left	right	paid4	paid15	paid18
+ZL	f1r.4	6	daiin	cthiar	okaiin	0	0	0
+ZL	f1r.8	8	dain	chy	chor	1	0	0
+ZL	f1r.9	1	daiin		shos	0	0	0
+ZL	f1r.10	1	dain		os	0	0	0
+ZL	f1r.12	8	daiin	sckhey		0	0	0
+ZL	f1r.14	1	dain		oiin	0	0	0
+ZL	f1r.15	1	daiin		shckhey	0	0	0
+ZL	f1r.18	8	dain	ain	ckhyds	0	0	0
+ZL	f1r.20	4	dain	chey	ckhey	1	0	0
+ZL	f1r.23	3	dain	chol	cthal	0	0	0
+ZL	f1r.24	6	daiin	okol	far	0	0	0
+ZL	f1r.24	9	daiin	cthol	ctholdar	0	0	0
+ZL	f1r.25	4	daiin	oky	okchey	1	0	0
+ZL	f1v.8	10	daiin	chol		0	0	0
+ZL	f2r.1	3	daiin	ypchol	otchal	0	0	0
+ZL	f2r.6	2	dain	saiin	d	0	0	0
+ZL	f2r.9	10	dain	yky	daiisol	0	0	0
+ZL	f2r.10	5	daiin	sheky		0	0	0
+ZL	f2r.13	4	daiin	chey	chcthy	1	0	0
+ZL	f2v.2	9	daiin	chor		0	0	0
+ZL	f2v.3	8	daiin	chcthy		0	0	0
+ZL	f2v.5	9	daiin	chol		0	0	0
+ZL	f2v.6	8	daiin		o	0	0	0
+ZL	f2v.7	1	daiin		chotchey	0	0	0
+ZL	f3r.3	4	daiin	chol	cthy	1	1	1
+ZL	f3r.16	8	daiin	qokol		0	0	0
+ZL	f3v.10	2	daiin	ochos	qokshol	0	0	0
+ZL	f3v.14	1	dain		sheam	0	0	0
+ZL	f4r.3	6	daiin		shain	0	0	0
+ZL	f4r.4	4	daiin	yty	okaiin	0	0	0
+ZL	f4r.7	3	daiin	cthol	cthom	0	0	0
+ZL	f4r.9	1	daiin		ckhochy	0	0	0
+ZL	f4r.13	1	daiin		cthey	0	0	0
+ZL	f4v.3	5	daiin	shaiin	qodaiin	0	0	0
+ZL	f4v.4	4	daiin	choteol	cthey	0	0	0
+ZL	f4v.9	6	daiin	shoky		0	0	0
+ZL	f4v.11	6	daiin	qotol		0	0	0
+ZL	f5r.3	4	daiin	chy		0	0	0
+ZL	f5r.5	7	daiin	qotcheo	shodaiin	0	0	0
+ZL	f5v.1	10	daiin	ytoiiin		0	0	0
+ZL	f5v.2	5	dain	otaiin	cthor	1	0	0
+ZL	f5v.3	3	daiin	ytor		0	0	0
+ZL	f5v.3	4	daiin		otchor	0	0	0
+ZL	f5v.3	6	daiin	otchor		0	0	0
+ZL	f5v.4	6	daiin	shol	cthor	1	0	0
+ZL	f5v.5	5	daiin	otchol	dal	0	0	0
+ZL	f6r.2	1	daiin		chckhy	0	0	0
+ZL	f6r.6	3	daiin	al	ckham	0	0	0
+ZL	f6r.7	1	daiin		qodaiin	0	0	0
+ZL	f6v.7	3	daiin	ychol	cthol	0	0	0
+ZL	f6v.20	4	daiin	okol		0	0	0
+ZL	f7r.4	4	daiin	lochey		0	0	0
+ZL	f7r.7	5	dain	otchol		0	0	0
+ZL	f7r.8	8	dain	choty		0	0	0
+ZL	f7r.10	4	daiin	chor	chckhy	1	1	0
+ZL	f7v.1	7	daiin	dy	tshodody	0	0	0
+ZL	f7v.2	3	daiin	cthy	qoky	1	0	0
+ZL	f7v.2	6	daiin	chcphhy	cthol	0	0	0
+ZL	f7v.4	4	dain	choschy	sho	0	0	0
+ZL	f7v.6	5	daiin	sho	oksho	0	0	0
+ZL	f7v.8	10	daiin	r		0	0	0
+ZL	f7v.9	9	daiin	dol		0	0	0
+ZL	f8r.2	8	dain	dchy	al	0	0	0
+ZL	f8r.7	4	dain	choor		0	0	0
+ZL	f8r.8	2	dain	dcho		0	0	0
+ZL	f8r.10	1	daiin		cheey	0	0	0
+ZL	f8r.11	3	daiin	cheodaiin	do	0	0	0
+ZL	f8r.18	5	daiin		chor	0	0	0
+ZL	f8v.4	7	daiin	shealy	chary	0	0	0
+ZL	f8v.6	1	daiin		cthan	0	0	0
+ZL	f8v.6	6	dain	kaiin	ar	1	0	0
+ZL	f8v.8	6	dain	cthaiin		0	0	0
+ZL	f8v.12	8	daiin	chal		0	0	0
+ZL	f8v.17	1	dain		chear	0	0	0
+ZL	f8v.17	3	daiin	chear		0	0	0
+ZL	f9r.5	1	daiin		chor	0	0	0
+ZL	f9v.1	5	daiin	shor	qopchypcho	0	0	0
+ZL	f9v.1	10	daiin	cfhol		0	0	0
+ZL	f9v.3	4	daiin	ykaiin	cthy	0	0	0
+ZL	f9v.3	9	daiin	oeees		0	0	0
+ZL	f9v.7	5	daiin	ctchy		0	0	0
+ZL	f9v.8	2	daiin	soiin	qokcho	0	0	0
+ZL	f9v.9	1	daiin		chy	0	0	0
+ZL	f10r.2	9	daiin	oky	etyd	0	0	0
+ZL	f10r.3	4	daiin	tchy	chocthy	0	0	0
+ZL	f10r.7	6	daiin	yty	cth	0	0	0
+ZL	f10r.7	8	dain		dair	0	0	0
+ZL	f10r.8	7	daiin	chol	dar	1	0	0
+ZL	f10r.12	2	daiin		qotchy	0	0	0
+ZL	f10v.1	2	daiin	paiin	sheo	0	0	0
+ZL	f10v.1	6	daiin	qoty	cthor	0	0	0
+ZL	f10v.2	2	daiin		ckhy	0	0	0
+ZL	f10v.2	9	daiin	cthy		0	0	0
+ZL	f10v.4	3	daiin	shoiin	qotchey	0	0	0
+ZL	f10v.4	7	dain	ytor		0	0	0
+ZL	f10v.5	3	daiin	ykeey	qotchy	0	0	0
+ZL	f10v.5	7	daiin	chol	qokchy	1	0	0
+ZL	f10v.7	6	daiin	cheky		0	0	0
+ZL	f10v.7	7	dain		chckhan	0	0	0
+ZL	f11r.2	5	daiin	kshy	ytchy	0	0	0
+ZL	f11r.2	9	daiin	kchol		0	0	0
+ZL	f11r.3	7	dain	choty	chaiin	0	0	0
+ZL	f11r.3	9	daiin	chaiin		0	0	0
+ZL	f11r.4	5	daiin	dy		0	0	0
+ZL	f11r.5	6	daiin		cthy	0	0	0
+ZL	f11r.5	11	daiin	chodl		0	0	0
+ZL	f11r.6	12	daiin	s		0	0	0
+ZL	f11v.2	5	daiin	shcthy	dam	0	0	0
+ZL	f11v.2	8	dain	ykchy	dchy	0	0	0
+ZL	f13r.2	9	daiin		s	0	0	0
+ZL	f13r.6	3	daiin	dor	qotchol	0	0	0
+ZL	f13r.8	7	daiin	okchey		0	0	0
+ZL	f13v.5	2	daiin	qoky		0	0	0
+ZL	f13v.7	1	dain		okal	0	0	0
+ZL	f13v.8	2	daiin	otchy	y	0	0	0
+ZL	f13v.8	4	dain	y	ykol	0	0	0
+ZL	f14r.1	2	daiin	pcho	chopol	0	0	0
+ZL	f14r.1	5	daiin	shoiin		0	0	0
+ZL	f14r.3	4	daiin	kchor	olol	0	0	0
+ZL	f14r.4	4	daiin	shy	dorody	0	0	0
+ZL	f14r.7	2	dain	otcho	chckhy	0	0	0
+ZL	f14v.1	6	daiin	ypchor	kol	0	0	0
+ZL	f14v.2	10	daiin	chol		0	0	0
+ZL	f14v.3	3	daiin	dy	chcthy	1	0	0
+ZL	f14v.5	2	daiin	okshy	okchor	0	0	0
+ZL	f14v.5	6	daiin	qotchy	cthor	0	0	0
+ZL	f14v.8	2	daiin	chokshor		0	0	0
+ZL	f14v.8	4	daiin	okshody		0	0	0
+ZL	f15r.1	7	daiin	shey		0	0	0
+ZL	f15r.3	4	daiin		chol	0	0	0
+ZL	f15r.5	5	daiin		cthy	0	0	0
+ZL	f15r.7	1	daiin		shkaiin	0	0	0
+ZL	f15r.8	5	dain		ctholy	0	0	0
+ZL	f15r.13	5	dain	cthy		0	0	0
+ZL	f15r.14	4	daiin	chol	ithar	0	0	0
+ZL	f15v.3	2	daiin	cthor	qokor	1	0	0
+ZL	f15v.8	7	daiin	shol		0	0	0
+ZL	f15v.11	5	daiin	chol	cthy	1	1	1
+ZL	f15v.12	1	daiin		cthor	0	0	0
+ZL	f16r.1	7	daiin		dy	0	0	0
+ZL	f16r.7	1	daiin		dalchy	0	0	0
+ZL	f16r.8	6	daiin	otol		0	0	0
+ZL	f16v.8	1	daiin		chol	0	0	0
+ZL	f16v.8	4	daiin	y	chcthy	1	0	0
+ZL	f16v.12	1	daiin		yky	0	0	0
+ZL	f17v.19	1	dain		chey	0	0	0
+ZL	f17v.21	7	daiin	cpheor		0	0	0
+ZL	f18r.2	5	daiin	okchal	dy	0	0	0
+ZL	f18r.2	8	dain	chol		0	0	0
+ZL	f18r.12	3	daiin	cthol	qokchy	1	0	0
+ZL	f18v.7	5	daiin	qokol	qokol	0	0	0
+ZL	f19r.1	8	daiin	qoky	dchydy	0	0	0
+ZL	f19r.2	8	daiin	chordy	dyty	0	0	0
+ZL	f19r.4	2	daiin	qokorar	chckhy	0	0	0
+ZL	f19r.5	4	daiin	qoky		0	0	0
+ZL	f19r.6	3	daiin	shy	otytchy	0	0	0
+ZL	f19r.6	5	daiin	otytchy		0	0	0
+ZL	f19r.10	1	daiin		cthor	0	0	0
+ZL	f19r.12	3	daiin	chor	daiinol	0	0	0
+ZL	f19v.3	3	daiin	chol	qotol	1	0	0
+ZL	f19v.4	4	daiin	qotol		0	0	0
+ZL	f19v.5	3	daiin	qoteey	doty	0	0	0
+ZL	f19v.10	1	daiin		chor	0	0	0
+ZL	f19v.10	3	daiin	chor		0	0	0
+ZL	f19v.11	4	daiin	okchor	cthor	0	0	0
+ZL	f19v.12	3	daiin	okchodshy	or	0	0	0
+ZL	f20r.6	5	daiin	cheey	chy	1	0	0
+ZL	f20r.6	8	daiin	choiin		0	0	0
+ZL	f20r.7	3	daiin	lshod	choteol	0	0	0
+ZL	f20r.12	7	daiin	qoteey	dar	0	0	0
+ZL	f20v.4	5	daiin	shol		0	0	0
+ZL	f20v.7	4	daiin	cthy	sheoy	0	0	0
+ZL	f20v.8	6	daiin	chy	d	0	0	0
+ZL	f20v.10	4	daiin	chol	chy	1	0	0
+ZL	f21r.2	9	daiin	cthy		0	0	0
+ZL	f21r.4	2	daiin	pchofychy	cthain	0	0	0
+ZL	f21r.5	2	daiin	ykeey	chosy	0	0	0
+ZL	f21r.12	7	daiin	chol	chkaiin	0	0	0
+ZL	f21v.2	8	daiin	tchol		0	0	0
+ZL	f21v.3	8	daiin	qotol	dal	0	0	0
+ZL	f21v.4	5	daiin	chol		0	0	0
+ZL	f21v.4	6	daiin		chty	0	0	0
+ZL	f21v.5	7	daiin	cthy	dait	0	0	0
+ZL	f21v.6	6	daiin	todaiin		0	0	0
+ZL	f22r.1	8	daiin	okoly	opchy	0	0	0
+ZL	f22r.2	7	daiin	qokchol	okaiin	0	0	0
+ZL	f22r.2	10	dain	cthor	ckhy	1	0	0
+ZL	f22r.3	5	daiin	kchy	cthol	0	0	0
+ZL	f22r.4	3	daiin	ofchy	cfhy	0	0	0
+ZL	f22r.4	9	daiin	schor		0	0	0
+ZL	f22r.5	2	daiin	ol	qokchy	0	0	0
+ZL	f22r.5	5	daiin	dar	chor	1	0	0
+ZL	f22r.8	3	daiin	oty	ctholy	0	0	0
+ZL	f22r.9	2	dain	odaiin	cthy	0	0	0
+ZL	f22r.10	3	daiin	chor	cthoiin	0	0	0
+ZL	f22r.12	6	daiin	dchol		0	0	0
+ZL	f22r.13	3	dain	dy	qockhy	1	0	0
+ZL	f22v.2	1	daiin		y	0	0	0
+ZL	f22v.5	4	daiin	kcheor		0	0	0
+ZL	f22v.8	4	daiin	qokol	dam	1	0	0
+ZL	f22v.9	6	daiin	otaiin		0	0	0
+ZL	f22v.10	2	daiin	qokchy	s	0	0	0
+ZL	f22v.12	2	daiin	ychky	cthy	0	0	0
+ZL	f22v.14	4	daiin	shol		0	0	0
+ZL	f23r.1	10	daiin	yfchy	ololdy	0	0	0
+ZL	f23r.2	4	daiin	chor	chk	0	0	0
+ZL	f23r.2	6	dain	chk	otchy	0	0	0
+ZL	f23r.2	9	daiin	lolchor	dam	0	0	0
+ZL	f23r.2	12	dain	okchol	g	0	0	0
+ZL	f23r.3	5	daiin	kaiin		0	0	0
+ZL	f23r.4	7	dain	ofchol	yfchor	0	0	0
+ZL	f23r.5	11	dain	dol		0	0	0
+ZL	f23r.7	10	daiin	ol	alg	0	0	0
+ZL	f23r.9	11	daiin		dal	0	0	0
+ZL	f23v.3	7	daiin	l	okeeor	0	0	0
+ZL	f23v.3	9	daiin		qotcholg	0	0	0
+ZL	f23v.6	5	daiin	okol		0	0	0
+ZL	f23v.7	6	daiin	qokol		0	0	0
+ZL	f23v.7	8	daiin	sol	ylg	0	0	0
+ZL	f23v.8	2	dain	qokaiin	qokor	0	0	0
+ZL	f24r.1	8	daiin	cheol	or	1	0	0
+ZL	f24r.8	5	daiin	qoear	qokeol	0	0	0
+ZL	f24r.18	3	daiin	chol	chol	0	0	0
+ZL	f25r.1	3	daiin	soshy	cky	0	0	0
+ZL	f25r.1	6	daiin	shody	ocholdy	0	0	0
+ZL	f25r.3	7	daiin	chain	chain	0	0	0
+ZL	f25r.5	4	daiin	cthain		0	0	0
+ZL	f25r.5	5	daiin		cthain	0	0	0
+ZL	f25v.1	5	daiin	shy	qopchey	0	0	0
+ZL	f25v.2	4	daiin	chor	s	1	0	0
+ZL	f25v.2	7	daiin	okeeaiin	ckhey	0	0	0
+ZL	f25v.2	9	daiin	ckhey		0	0	0
+ZL	f25v.3	4	daiin	chol		0	0	0
+ZL	f25v.3	7	daiin	r	dshey	0	0	0
+ZL	f25v.4	4	daiin	shol	ckhear	0	0	0
+ZL	f25v.4	7	daiin	ckhol	chkear	0	0	0
+ZL	f25v.5	8	daiin	cho		0	0	0
+ZL	f25v.7	4	daiin	daiiol	shckh	0	0	0
+ZL	f26r.4	7	daiin		odam	0	0	0
+ZL	f26r.5	7	daiin		cthedy	0	0	0
+ZL	f26r.8	1	daiin		shedy	0	0	0
+ZL	f27r.2	4	dain	shol	dar	1	0	0
+ZL	f27r.3	8	daiin		chey	0	0	0
+ZL	f27r.5	7	daiin		dair	0	0	0
+ZL	f27r.8	8	dain	chey		0	0	0
+ZL	f27r.12	1	dain		cheokeey	0	0	0
+ZL	f28r.1	5	daiin	opchol		0	0	0
+ZL	f28r.6	4	daiin	otcholchy		0	0	0
+ZL	f28r.8	2	daiin	oschotshl	okchey	0	0	0
+ZL	f28r.8	5	daiin	kol		0	0	0
+ZL	f28v.4	9	daiin	shor	qoty	0	0	0
+ZL	f28v.5	3	daiin	chol	chkaiin	0	0	0
+ZL	f28v.6	1	daiin		chkaiin	0	0	0
+ZL	f28v.7	5	daiin	tsho	sho	0	0	0
+ZL	f28v.8	5	dain	cthor		0	0	0
+ZL	f28v.8	8	daiin		cthol	0	0	0
+ZL	f29r.6	5	daiin	shor		0	0	0
+ZL	f29r.8	7	daiin		cthy	0	0	0
+ZL	f29v.1	11	daiin	shy		0	0	0
+ZL	f29v.7	3	daiin	kchor	ykaiin	0	0	0
+ZL	f29v.8	4	dain	cholody		0	0	0
+ZL	f30r.11	9	daiin	sor		0	0	0
+ZL	f30r.12	4	daiin	ckhey	chkeaiin	0	0	0
+ZL	f30v.2	9	daiin	chy	ctholdy	0	0	0
+ZL	f30v.3	2	daiin	chotchol	cthol	0	0	0
+ZL	f30v.3	5	daiin	doiin	chokeor	0	0	0
+ZL	f30v.4	2	daiin	otchey	chor	0	0	0
+ZL	f30v.4	6	daiin	qotchod		0	0	0
+ZL	f30v.5	1	dain		choty	0	0	0
+ZL	f30v.10	4	daiin	otcheor		0	0	0
+ZL	f30v.11	3	daiin	chokcheey	kchydy	0	0	0
+ZL	f31r.2	2	daiin	dcheey	okeedy	0	0	0
+ZL	f31r.3	3	daiin	chey	qokeey	1	1	0
+ZL	f31r.5	1	daiin		sheeody	0	0	0
+ZL	f31r.14	4	daiin	chedy	okeedy	0	0	0
+ZL	f31v.2	8	daiin	keeody	cheody	0	0	0
+ZL	f31v.3	2	daiin	ykeeo	shedal	0	0	0
+ZL	f32r.1	4	dain	daiiody		0	0	0
+ZL	f32r.3	7	daiin	dcheodain		0	0	0
+ZL	f32r.4	4	dain	ytsho		0	0	0
+ZL	f32r.4	5	daiin		choddal	0	0	0
+ZL	f32r.5	3	daiin	qokchy		0	0	0
+ZL	f32r.8	3	daiin	ar	dam	1	0	0
+ZL	f32r.10	3	daiin	ctho		0	0	0
+ZL	f32r.13	3	dain	rol		0	0	0
+ZL	f32r.13	4	daiin		cthy	0	0	0
+ZL	f32r.14	4	daiin	shey	cths	0	0	0
+ZL	f32v.2	1	daiin		odar	0	0	0
+ZL	f32v.2	4	daiin	chy	chey	1	0	0
+ZL	f32v.2	9	dain		teor	0	0	0
+ZL	f32v.3	2	daiin	shor	chckhy	1	0	0
+ZL	f32v.3	5	dain	dsho		0	0	0
+ZL	f32v.3	6	daiin		s	0	0	0
+ZL	f32v.5	2	daiin	chokchy	shy	0	0	0
+ZL	f32v.5	7	dain	kaiin		0	0	0
+ZL	f32v.7	7	dain	r		0	0	0
+ZL	f32v.8	2	daiin	otchol		0	0	0
+ZL	f32v.8	3	daiin		ctho	0	0	0
+ZL	f32v.8	5	daiin	ctho	qotaiin	0	0	0
+ZL	f32v.9	5	daiin	chocthy	cthaiin	0	0	0
+ZL	f32v.10	5	daiin	chol	cpho	0	0	0
+ZL	f33r.1	9	daiin	lfchdy		0	0	0
+ZL	f33r.6	8	daiin	okaiin	okal	0	0	0
+ZL	f33v.1	3	daiin	ar		0	0	0
+ZL	f33v.2	6	dain	otal	chdy	1	0	0
+ZL	f33v.4	10	dain	dodl		0	0	0
+ZL	f33v.7	5	daiin	oltedy	oky	0	0	0
+ZL	f34r.4	2	daiin	ytedy	chey	0	0	0
+ZL	f34r.6	6	daiin		cheky	0	0	0
+ZL	f34r.12	12	daiin	ar	dam	1	0	0
+ZL	f34v.4	9	daiin	chedy	otam	0	0	0
+ZL	f34v.10	1	daiin		chdy	0	0	0
+ZL	f35r.2	5	daiin	tchy		0	0	0
+ZL	f35r.4	6	daiin	cheey	dainl	0	0	0
+ZL	f35r.5	5	daiin	scheey		0	0	0
+ZL	f35r.5	6	dain		or	0	0	0
+ZL	f35r.6	4	daiin	chan		0	0	0
+ZL	f35r.8	4	daiin	kaiin		0	0	0
+ZL	f35r.10	9	daiin	chochy		0	0	0
+ZL	f35r.14	6	daiin	otchor		0	0	0
+ZL	f35r.15	4	daiin	chiin	ytain	0	0	0
+ZL	f35v.3	4	daiin	chyty		0	0	0
+ZL	f35v.7	7	daiin	kol		0	0	0
+ZL	f35v.14	4	dain	tar		0	0	0
+ZL	f35v.17	2	dain		chkaly	0	0	0
+ZL	f35v.19	5	daiin	chol		0	0	0
+ZL	f36r.3	3	daiin	tchy		0	0	0
+ZL	f36r.5	1	daiin		qor	0	0	0
+ZL	f36r.6	6	dain		an	0	0	0
+ZL	f36r.9	2	daiin	ytodaly	otaro	0	0	0
+ZL	f36v.1	9	daiin	cphar		0	0	0
+ZL	f36v.2	3	daiin	chol	otaiin	1	0	0
+ZL	f36v.4	6	daiin		cthor	0	0	0
+ZL	f36v.5	3	daiin	ckhoiin	cphchar	0	0	0
+ZL	f36v.6	1	daiin		cthor	0	0	0
+ZL	f36v.6	3	daiin	cthor	dal	1	0	0
+ZL	f36v.10	2	daiin	ykchotchy	daiild	0	0	0
+ZL	f37r.1	7	daiin	chory	otod	0	0	0
+ZL	f37r.4	2	daiin	pchotchy	cfholdar	0	0	0
+ZL	f37r.4	5	daiin	chol		0	0	0
+ZL	f37r.6	6	daiin	dchol		0	0	0
+ZL	f37r.7	5	daiin	qokor		0	0	0
+ZL	f37r.10	7	daiin	shy		0	0	0
+ZL	f37r.11	2	daiin	okchor	ckhy	0	0	0
+ZL	f37r.11	4	dain	ckhy		0	0	0
+ZL	f37v.2	5	daiin	orchochor		0	0	0
+ZL	f37v.3	4	daiin	chon	dy	0	0	0
+ZL	f37v.4	4	daiin	dshor		0	0	0
+ZL	f37v.5	4	dain	ykchon		0	0	0
+ZL	f37v.7	2	daiin	qotchor		0	0	0
+ZL	f37v.8	4	daiin	chetchy		0	0	0
+ZL	f37v.11	4	daiin	cthol		0	0	0
+ZL	f37v.15	3	daiin	cheoky		0	0	0
+ZL	f37v.16	2	daiin	qotor	chotaiin	0	0	0
+ZL	f37v.18	2	daiin	oyteey	daiinody	0	0	0
+ZL	f37v.19	1	daiin		qkaiin	0	0	0
+ZL	f37v.19	4	daiin	qotal		0	0	0
+ZL	f37v.20	4	daiin	ykol	s	0	0	0
+ZL	f37v.21	3	daiin	do	cthols	0	0	0
+ZL	f37v.23	3	daiin	chol		0	0	0
+ZL	f38r.5	7	dain	ctho	ckholdy	0	0	0
+ZL	f38r.6	4	daiin		okoy	0	0	0
+ZL	f38r.6	7	daiin	chochor		0	0	0
+ZL	f38v.3	3	daiin	keor	okey	0	0	0
+ZL	f38v.3	6	daiin	keey		0	0	0
+ZL	f38v.3	8	daiin	dair	s	0	0	0
+ZL	f38v.5	2	daiin	qoty	chol	0	0	0
+ZL	f38v.6	5	daiin	tey		0	0	0
+ZL	f38v.7	1	daiin		qol	0	0	0
+ZL	f38v.7	4	dain	chy		0	0	0
+ZL	f38v.7	7	daiin	or		0	0	0
+ZL	f38v.7	8	dain		daldy	0	0	0
+ZL	f39r.14	1	daiin		shckhy	0	0	0
+ZL	f39r.14	5	daiin	ol	chedy	1	1	1
+ZL	f39r.14	8	daiin	ykeey	otal	0	0	0
+ZL	f39r.15	4	daiin	cheol	dar	1	0	0
+ZL	f39v.3	1	daiin		chor	0	0	0
+ZL	f39v.13	1	dain		ockhedy	0	0	0
+ZL	f40r.8	10	daiin	chefal	dg	0	0	0
+ZL	f40r.9	5	dain		okaiin	0	0	0
+ZL	f40v.6	4	daiin	chedy		0	0	0
+ZL	f40v.12	2	daiin	ycheekeey	okaiin	0	0	0
+ZL	f40v.13	6	daiin		chefain	0	0	0
+ZL	f41r.9	7	daiin	chekol	cheo	0	0	0
+ZL	f41v.3	8	daiin		okedy	0	0	0
+ZL	f41v.5	3	daiin	olchey	or	0	0	0
+ZL	f41v.8	1	daiin		olkeeo	0	0	0
+ZL	f42r.10	9	dain	shol		0	0	0
+ZL	f42r.11	4	daiin	chody	shol	1	0	0
+ZL	f42r.12	7	dain		dal	0	0	0
+ZL	f42r.13	6	daiin	shol		0	0	0
+ZL	f42r.13	7	dain		s	0	0	0
+ZL	f42r.14	6	daiin	chodaiin		0	0	0
+ZL	f42r.17	4	daiin	chety	chokchy	0	0	0
+ZL	f42r.19	2	daiin	otchoty	chot	0	0	0
+ZL	f42v.1	9	dain	chor		0	0	0
+ZL	f42v.2	8	dain		otol	0	0	0
+ZL	f42v.2	10	daiin	otol		0	0	0
+ZL	f42v.13	6	daiin	checthhy		0	0	0
+ZL	f42v.13	8	daiin	chokeey		0	0	0
+ZL	f43r.2	11	daiin	otchdy	dals	0	0	0
+ZL	f43r.8	8	dain	chedy	shy	1	0	0
+ZL	f43r.10	8	daiin	opchdy	qokedy	0	0	0
+ZL	f43r.13	6	daiin	qotedy	shodody	0	0	0
+ZL	f43v.8	6	daiin	chody	sheody	1	0	0
+ZL	f44r.3	5	daiin	otal	ototaykal	0	0	0
+ZL	f44r.5	8	daiin	ytey		0	0	0
+ZL	f44v.2	6	daiin	otchol	shol	0	0	0
+ZL	f44v.3	5	daiin	otol	cthy	1	0	0
+ZL	f45r.3	4	daiin	kchol	qoaiin	0	0	0
+ZL	f45r.5	10	daiin	dol		0	0	0
+ZL	f45r.6	3	daiin	okchar	ytchody	0	0	0
+ZL	f45r.8	5	dain	cthy		0	0	0
+ZL	f45r.8	8	daiin	otydal		0	0	0
+ZL	f45r.9	4	dain	chain	ykolody	0	0	0
+ZL	f45v.2	3	daiin	chor	cthy	1	1	0
+ZL	f45v.4	3	dain	qockhy	dail	0	0	0
+ZL	f46r.1	10	daiin	qoteol	shee	0	0	0
+ZL	f46r.2	7	daiin	chckhy		0	0	0
+ZL	f46r.3	1	daiin		shor	0	0	0
+ZL	f46r.3	5	daiin		she	0	0	0
+ZL	f46r.3	13	daiin	ykar		0	0	0
+ZL	f46r.11	4	daiin	shep	shdy	0	0	0
+ZL	f46r.12	2	daiin	techy	sheockhy	0	0	0
+ZL	f46v.1	12	daiin	ykchdy		0	0	0
+ZL	f46v.2	5	daiin	okaly	qokedy	0	0	0
+ZL	f46v.2	14	daiin	tody		0	0	0
+ZL	f46v.4	10	daiin	kedy	y	0	0	0
+ZL	f46v.5	7	daiin	dykaly	chedy	0	0	0
+ZL	f47r.1	5	daiin	shol	chdy	1	0	0
+ZL	f47r.3	7	dain	chol	okaiin	1	0	0
+ZL	f47r.4	5	daiin	chol	kchdal	0	0	0
+ZL	f47r.5	1	dain		olshey	0	0	0
+ZL	f47r.9	6	daiin	chol	okcho	0	0	0
+ZL	f47r.10	8	dain	tchol	dam	0	0	0
+ZL	f47r.11	3	daiin	cphy	daiiny	0	0	0
+ZL	f47v.8	1	daiin		cheotar	0	0	0
+ZL	f47v.9	5	dain	chol		0	0	0
+ZL	f47v.11	8	daiin	dchy	chy	0	0	0
+ZL	f47v.12	8	daiin	chochy		0	0	0
+ZL	f47v.13	2	daiin	dshy	chdlety	0	0	0
+ZL	f48r.2	1	daiin		yteeol	0	0	0
+ZL	f48r.4	2	dain	tolkeol	otaiin	0	0	0
+ZL	f48v.5	8	dain		tolkain	0	0	0
+ZL	f49r.2	8	daiin	dor		0	0	0
+ZL	f49r.3	4	daiin	dchor	dor	0	0	0
+ZL	f49r.12	4	daiin	kcho	chcthy	0	0	0
+ZL	f49r.13	5	daiin	tcheol	cthodd	0	0	0
+ZL	f49r.14	6	daiin	otol		0	0	0
+ZL	f49v.16	3	daiin	cheo	dol	1	0	0
+ZL	f49v.20	2	daiin		shckhy	0	0	0
+ZL	f49v.22	3	daiin	cthol	choky	0	0	0
+ZL	f49v.24	3	daiin	ckhey		0	0	0
+ZL	f49v.24	4	dain		chokag	0	0	0
+ZL	f49v.26	7	daiin	chol		0	0	0
+ZL	f49v.38	6	daiin	chor	dy	1	1	0
+ZL	f49v.40	3	daiin	chy	chol	1	0	0
+ZL	f49v.42	6	dain	kcheol		0	0	0
+ZL	f49v.44	5	daiin	chariin	chain	0	0	0
+ZL	f49v.52	4	daiin	cheey		0	0	0
+ZL	f50r.6	9	daiin		qoky	0	0	0
+ZL	f50v.6	1	daiin		kedair	0	0	0
+ZL	f50v.7	6	daiin	ykor	choky	0	0	0
+ZL	f51r.6	2	daiin	ycho	chokaiin	0	0	0
+ZL	f51r.9	2	daiin	tol	daim	0	0	0
+ZL	f51r.13	6	daiin	cpheo	ykeoldy	0	0	0
+ZL	f51v.2	7	daiin	qokey	cthy	0	0	0
+ZL	f51v.4	8	daiin	oteo	shokog	0	0	0
+ZL	f51v.6	8	daiin	chol		0	0	0
+ZL	f51v.9	1	daiin		ckhol	0	0	0
+ZL	f51v.12	2	daiin	ochockhy	cho	0	0	0
+ZL	f51v.13	1	daiin		cheol	0	0	0
+ZL	f52r.1	6	daiin	qofy	ypchy	0	0	0
+ZL	f52r.6	1	daiin		shedaiin	0	0	0
+ZL	f52v.9	1	daiin		ckheol	0	0	0
+ZL	f52v.11	1	daiin		shor	0	0	0
+ZL	f53r.2	2	dain	dol	s	1	0	0
+ZL	f53v.1	6	daiin	oltshey	qopchy	0	0	0
+ZL	f53v.2	2	daiin	okeey	sheekol	0	0	0
+ZL	f53v.4	6	dain	daiio	d	0	0	0
+ZL	f53v.5	4	daiin	chckhey	ctheody	0	0	0
+ZL	f54r.9	12	daiin	chol		0	0	0
+ZL	f54r.11	1	daiin		okor	0	0	0
+ZL	f54v.7	1	daiin		sheody	0	0	0
+ZL	f54v.16	1	daiin		chol	0	0	0
+ZL	f55r.4	1	daiin		or	0	0	0
+ZL	f55r.6	2	daiin	tcho	sho	0	0	0
+ZL	f55r.9	1	dain		cheky	0	0	0
+ZL	f55r.12	5	daiin	oiiin	okaiin	0	0	0
+ZL	f55r.13	3	daiin	ockhy	otol	0	0	0
+ZL	f55v.5	6	daiin		chedy	0	0	0
+ZL	f55v.6	2	daiin	ykaiin	ykair	0	0	0
+ZL	f55v.12	8	daiin	aiin	otam	0	0	0
+ZL	f56r.5	4	daiin	chodaly		0	0	0
+ZL	f56r.6	5	daiin	keey	y	0	0	0
+ZL	f56r.11	3	daiin	kcheey	cthol	0	0	0
+ZL	f56r.19	3	daiin	keol		0	0	0
+ZL	f56v.2	4	daiin	qoteey	qoteey	0	0	0
+ZL	f56v.3	5	daiin	qotchey	choteeey	0	0	0
+ZL	f56v.4	4	daiin	chey	d	0	0	0
+ZL	f56v.13	6	daiin	shol		0	0	0
+ZL	f56v.15	4	daiin	chol	chotaiin	0	0	0
+ZL	f56v.16	6	daiin	chol		0	0	0
+ZL	f57r.5	2	daiin		cheeodam	0	0	0
+ZL	f57r.9	8	daiin	dcheckhey	chedy	0	0	0
+ZL	f58r.9	8	daiin	sheey	e	0	0	0
+ZL	f58r.17	3	daiin	qotoly	ykal	0	0	0
+ZL	f58r.21	6	daiin	qotaily	chy	0	0	0
+ZL	f58v.6	5	daiin		choly	0	0	0
+ZL	f58v.7	2	daiin	y	qokeey	1	0	0
+ZL	f58v.17	1	daiin		alal	0	0	0
+ZL	f58v.24	2	daiin	qokal	qokal	0	0	0
+ZL	f58v.30	1	daiin		sheoikhy	0	0	0
+ZL	f58v.35	1	daiin		otain	0	0	0
+ZL	f65v.2	1	daiin		sheek	0	0	0
+ZL	f66r.61	5	daiin	daly	dal	0	0	0
+ZL	f66r.62	9	daiin	y		0	0	0
+ZL	f66r.68	3	daiin	ol		0	0	0
+ZL	f66r.68	4	daiin		dal	0	0	0
+ZL	f66r.74	8	daiin	qoky	otam	0	0	0
+ZL	f66r.76	1	daiin		sheol	0	0	0
+ZL	f66r.80	1	daiin		shey	0	0	0
+ZL	f66v.4	2	daiin	shokeshy	cheos	0	0	0
+ZL	f66v.13	3	daiin	shey	dalkal	0	0	0
+ZL	f67r2.18	2	daiin	qopchy	dal	0	0	0
+ZL	f67r2.36	2	daiin	ytor	or	0	0	0
+ZL	f67r2.43	1	daiin		aiin	0	0	0
+ZL	f67r2.48	2	dain	todaiin	dy	0	0	0
+ZL	f68v3.2	9	daiin	sheey	sheody	0	0	0
+ZL	f68v3.3	6	daiin	cheky	dar	1	0	0
+ZL	f69r.2	1	daiin		shey	0	0	0
+ZL	f70r2.4	1	daiin		okeey	0	0	0
+ZL	f70r2.7	2	daiin		she	0	0	0
+ZL	f70r2.11	1	daiin		chotal	0	0	0
+ZL	f75r.2	1	dain		shey	0	0	0
+ZL	f75r.26	1	dain		ol	0	0	0
+ZL	f75r.26	4	dain	sheol	ol	1	0	0
+ZL	f75r.29	1	dain		chkal	0	0	0
+ZL	f75r.29	8	dain	okeedyqol	olchey	0	0	0
+ZL	f75r.30	2	dain	qo	cheeky	0	0	0
+ZL	f75r.30	8	dain	qokal	chedy	1	0	0
+ZL	f75r.46	5	dain	qokedy	shedy	0	0	0
+ZL	f75v.1	6	dain		chetas	0	0	0
+ZL	f75v.3	7	daiin		chckhy	0	0	0
+ZL	f75v.13	4	dain	qokal	sheeky	1	0	0
+ZL	f75v.48	12	daiin	dal		0	0	0
+ZL	f75v.62	3	daiin	qokeedy	ol	0	0	0
+ZL	f75v.65	2	dain	qokal		0	0	0
+ZL	f75v.65	3	dain		o	0	0	0
+ZL	f75v.65	6	daiin	qoky		0	0	0
+ZL	f76r.2	5	dain	chep	okain	0	0	0
+ZL	f76r.11	9	dain	chekain	chckhy	0	0	0
+ZL	f76r.12	8	dain	keey	saiin	0	0	0
+ZL	f76r.24	6	dain	chepy	alolor	0	0	0
+ZL	f76r.32	5	dain	okaiin	chey	1	0	0
+ZL	f76r.40	6	dain	opchey	shdy	0	0	0
+ZL	f76r.41	11	dain	qoky	chedy	1	0	0
+ZL	f76r.42	1	dain		chey	0	0	0
+ZL	f76r.42	4	daiin	lsh	chey	0	0	0
+ZL	f76r.46	1	dain		shear	0	0	0
+ZL	f76r.47	1	dain		chckhy	0	0	0
+ZL	f76v.4	4	daiin	shecthy	okor	0	0	0
+ZL	f76v.10	9	daiin	shecphy	dy	0	0	0
+ZL	f76v.11	3	daiin	sheedy	oekeedy	0	0	0
+ZL	f76v.18	8	daiin	chedchey	olkedy	0	0	0
+ZL	f76v.26	4	daiin	ches	checkhy	0	0	0
+ZL	f76v.27	1	daiin		shckhey	0	0	0
+ZL	f76v.36	1	daiin		cheol	0	0	0
+ZL	f76v.40	4	daiin	qoky	shedy	1	0	0
+ZL	f77r.18	1	daiin		cheedy	0	0	0
+ZL	f77r.24	1	daiin		dol	0	0	0
+ZL	f77r.33	1	daiin		chedy	0	0	0
+ZL	f77r.41	1	daiin		sh	0	0	0
+ZL	f77r.46	1	daiin		chlchpsheey	0	0	0
+ZL	f77r.46	8	daiin	otey		0	0	0
+ZL	f77v.16	2	daiin	tedal	okaiin	0	0	0
+ZL	f77v.17	6	daiin	qokeey	olol	0	0	0
+ZL	f77v.20	1	daiin		salchedy	0	0	0
+ZL	f77v.24	1	daiin		sheekey	0	0	0
+ZL	f77v.24	4	daiin	qokeedy	dail	0	0	0
+ZL	f77v.30	8	daiin	dal	chedy	1	1	0
+ZL	f77v.37	7	daiin	roiin	shey	0	0	0
+ZL	f78r.22	3	daiin	qokain	chckhdy	0	0	0
+ZL	f78r.27	1	daiin		chckhal	0	0	0
+ZL	f78r.29	5	dain	chckhy	oty	1	0	0
+ZL	f78r.29	9	dain	oky	chy	1	0	0
+ZL	f78r.30	3	daiin	qokey	olkain	0	0	0
+ZL	f78r.33	2	daiin	ytedy	ykedy	0	0	0
+ZL	f78r.35	6	daiin	cheeky		0	0	0
+ZL	f78r.35	7	daiin		y	0	0	0
+ZL	f78r.42	1	dain		chfaiin	0	0	0
+ZL	f78v.8	9	dain	dkedy		0	0	0
+ZL	f78v.11	10	daiin	chcthy		0	0	0
+ZL	f78v.16	9	daiin	qokdy	oly	0	0	0
+ZL	f79r.14	8	dain	chey	chedy	1	1	1
+ZL	f79r.28	5	dain	o	yteey	0	0	0
+ZL	f79r.32	8	daiin	shey		0	0	0
+ZL	f79r.33	1	daiin		shedy	0	0	0
+ZL	f79r.37	8	dain	okchey		0	0	0
+ZL	f79r.43	6	daiin	qoky		0	0	0
+ZL	f79v.13	1	dain		ar	0	0	0
+ZL	f79v.21	7	dain	otshdy	cther	0	0	0
+ZL	f79v.29	1	dain		sheyteedy	0	0	0
+ZL	f79v.29	8	dain	tal	oteey	0	0	0
+ZL	f79v.35	7	dain	otol	otain	0	0	0
+ZL	f80r.24	6	dain	ol	oty	0	0	0
+ZL	f80r.51	6	daiin	cheoly	otaly	0	0	0
+ZL	f80r.52	10	daiin	y	cheol	1	0	0
+ZL	f80v.2	7	daiin	qoky	doly	0	0	0
+ZL	f80v.15	10	dain	otal	ol	1	0	0
+ZL	f80v.20	4	daiin	cheey	shey	1	0	0
+ZL	f80v.24	10	daiin	qoky		0	0	0
+ZL	f81r.10	2	dain	chol	otedy	0	0	0
+ZL	f81r.22	5	daiin	ol	ol	0	0	0
+ZL	f81v.1	10	dain	shek	ofalsheky	0	0	0
+ZL	f81v.3	2	daiin	saiin	olkeedy	0	0	0
+ZL	f81v.4	7	dain	kaiin	dy	0	0	0
+ZL	f81v.4	9	daiin	dy	chcthy	1	0	0
+ZL	f81v.5	2	daiin	okaiin	otain	0	0	0
+ZL	f81v.5	8	daiin	kar	okar	0	0	0
+ZL	f81v.7	4	daiin	sheckhal	qokeedal	0	0	0
+ZL	f81v.7	6	daiin	qokeedal	chckhy	0	0	0
+ZL	f81v.8	6	daiin	qolkeedy	dkain	0	0	0
+ZL	f81v.9	5	daiin	okeey	olor	0	0	0
+ZL	f81v.14	4	daiin	sheeky	okedy	0	0	0
+ZL	f82r.1	3	daiin	qokeol	shckhy	0	0	0
+ZL	f82r.1	7	daiin	cheey	shey	1	0	0
+ZL	f82r.15	8	daiin	dy	chdy	0	0	0
+ZL	f82r.21	1	daiin		cheoky	0	0	0
+ZL	f82r.21	5	daiin	salshey	chey	0	0	0
+ZL	f82r.23	5	daiin	lcheey	chey	0	0	0
+ZL	f82v.21	1	dain		chey	0	0	0
+ZL	f82v.29	1	daiin		chey	0	0	0
+ZL	f83r.3	5	daiin	chey	chey	0	0	0
+ZL	f83r.4	5	daiin	chkedy	shetar	0	0	0
+ZL	f83r.10	7	dain	skal	cthal	0	0	0
+ZL	f83r.27	1	dain		chedy	0	0	0
+ZL	f83r.43	1	daiin		sheol	0	0	0
+ZL	f83r.54	1	daiin		ol	0	0	0
+ZL	f83r.54	3	dain	ol	chey	1	1	1
+ZL	f83v.4	1	dain		sheedy	0	0	0
+ZL	f83v.5	6	daiin	chedol	otaiin	0	0	0
+ZL	f83v.12	1	daiin		shckhy	0	0	0
+ZL	f83v.13	9	daiin	chedy	chckhy	1	1	0
+ZL	f83v.16	1	daiin		qokal	0	0	0
+ZL	f84r.20	5	daiin	qokedy	shckhedy	0	0	0
+ZL	f84r.23	12	dain	ol	ol	0	0	0
+ZL	f84r.31	6	daiin	qokal	shedy	1	0	0
+ZL	f84r.31	12	daiin	chedy		0	0	0
+ZL	f84r.34	9	daiin	chckhy	aryly	0	0	0
+ZL	f84r.35	2	daiin	qokal		0	0	0
+ZL	f84r.35	3	dain		otey	0	0	0
+ZL	f84r.36	4	dain	shey	aiin	0	0	0
+ZL	f84v.4	6	daiin	sheeky	al	0	0	0
+ZL	f84v.11	5	daiin	cheey	chckhedy	0	0	0
+ZL	f84v.11	7	dain	chckhedy	dy	0	0	0
+ZL	f84v.11	9	daiin	dy		0	0	0
+ZL	f84v.15	4	daiin	y	checthy	0	0	0
+ZL	f84v.17	4	daiin	chedy	dol	1	0	0
+ZL	f84v.28	5	dain	shedy		0	0	0
+ZL	f84v.29	4	daiin	qokeey	okedy	0	0	0
+ZL	f84v.31	2	daiin	chal	otal	0	0	0
+ZL	f84v.37	4	dain	shey	qokeey	1	0	0
+ZL	f84v.37	6	daiin	qokeey	okaiin	1	0	0
+ZL	f84v.40	6	daiin	lkeoldy	olkedy	0	0	0
+ZL	f85r1.4	3	daiin	qokechy	chekchy	0	0	0
+ZL	f85r1.8	1	daiin		chckhdy	0	0	0
+ZL	f85r1.8	8	daiin	qodal	dal	0	0	0
+ZL	f85r1.12	9	daiin	oto	dlar	0	0	0
+ZL	f85r1.24	3	dain	ykeedy	cheedy	0	0	0
+ZL	f85r1.26	13	daiin	or		0	0	0
+ZL	f85r2.4	5	daiin	chol		0	0	0
+ZL	f85r2.9	1	daiin		qotaiin	0	0	0
+ZL	f86v4.8	1	daiin		ol	0	0	0
+ZL	f86v4.8	11	daiin	shocthhy		0	0	0
+ZL	f86v6.5	5	daiin	olkar	chear	0	0	0
+ZL	f86v6.6	1	daiin		sheol	0	0	0
+ZL	f86v6.21	3	daiin	lkeeor	olteody	0	0	0
+ZL	f86v6.36	2	daiin	dairal	qokar	0	0	0
+ZL	f86v6.40	1	daiin		ar	0	0	0
+ZL	f86v5.5	1	daiin		or	0	0	0
+ZL	f86v5.13	1	daiin		shar	0	0	0
+ZL	f86v5.16	3	daiin	qoka	ykalkain	0	0	0
+ZL	f86v5.18	11	daiin	ytedy		0	0	0
+ZL	f86v5.33	9	daiin	oty	otam	0	0	0
+ZL	f86v3.9	12	daiin	yteey	dady	0	0	0
+ZL	f86v3.25	6	daiin	qoky	chdy	0	0	0
+ZL	f86v3.25	10	daiin	qoty	am	0	0	0
+ZL	f86v3.30	6	daiin	cheey		0	0	0
+ZL	f87r.5	1	daiin		ctheey	0	0	0
+ZL	f87r.13	7	daiin	chody		0	0	0
+ZL	f87r.14	1	daiin		shol	0	0	0
+ZL	f87v.1	2	daiin		cpheodar	0	0	0
+ZL	f87v.12	8	dain	sal		0	0	0
+ZL	f88r.8	7	daiin	qokor	sar	0	0	0
+ZL	f88r.19	3	daiin	chokol	qoekol	0	0	0
+ZL	f88v.7	8	daiin	qokeey	qokeom	0	0	0
+ZL	f88v.22	3	dain	ykeodain	shedy	0	0	0
+ZL	f88v.23	5	daiin	sheol	chees	0	0	0
+ZL	f88v.24	1	daiin		sheor	0	0	0
+ZL	f88v.24	4	daiin	sheedy	shoikhy	0	0	0
+ZL	f88v.25	5	dain	checkhy	cheos	0	0	0
+ZL	f89r1.8	7	daiin	qokechy	ctheody	0	0	0
+ZL	f89r1.9	4	daiin	oiiin	qokeey	0	0	0
+ZL	f89r1.9	6	daiin	qokeey	ckhol	0	0	0
+ZL	f89r1.10	10	daiin	ckhhy		0	0	0
+ZL	f89r1.16	5	daiin	l	dalchom	0	0	0
+ZL	f89r1.17	6	daiin	qokeeol	ykhedy	0	0	0
+ZL	f89r1.17	8	daiin	ykhedy	dam	0	0	0
+ZL	f89r1.23	1	dain		oteos	0	0	0
+ZL	f89r1.23	5	daiin	cheodain	chodaiin	0	0	0
+ZL	f89r2.7	4	daiin	cheodal	chy	0	0	0
+ZL	f89r2.7	8	daiin	dolchsyckheol	chody	0	0	0
+ZL	f89r2.8	2	daiin	tol		0	0	0
+ZL	f89r2.8	3	daiin		daiinody	0	0	0
+ZL	f89r2.8	10	daiin	sain	oky	0	0	0
+ZL	f89r2.13	1	daiin		olkey	0	0	0
+ZL	f89r2.13	11	daiin	chol	chol	0	0	0
+ZL	f89r2.15	6	daiin	okeo	ockhy	0	0	0
+ZL	f89r2.23	1	daiin		cheok	0	0	0
+ZL	f89r2.23	5	daiin	keol	dal	0	0	0
+ZL	f89r2.23	10	daiin	okeol	ykeody	0	0	0
+ZL	f89r2.24	9	daiin	ky	qokeol	0	0	0
+ZL	f89r2.25	1	daiin		dal	0	0	0
+ZL	f89r2.26	9	daiin	qokeey	ycheary	0	0	0
+ZL	f89r2.26	14	daiin	cthey	dy	0	0	0
+ZL	f89r2.27	16	daiin	chey		0	0	0
+ZL	f89r2.28	7	daiin	ol	qoaiin	0	0	0
+ZL	f89r2.28	11	daiin	chkaiin	okar	0	0	0
+ZL	f89v2.8	1	dain		ykodaiir	0	0	0
+ZL	f89v2.8	12	dain	okar	okol	1	0	0
+ZL	f89v2.9	4	daiin	qoeol	chor	0	0	0
+ZL	f89v2.10	11	daiin	cheo	chkam	0	0	0
+ZL	f89v2.18	4	daiin	cthy	chos	0	0	0
+ZL	f89v2.19	8	daiin	psheoepoain	qekor	0	0	0
+ZL	f89v2.20	6	daiin	shy	odor	0	0	0
+ZL	f89v2.21	6	daiin		odaiin	0	0	0
+ZL	f89v2.21	12	daiin	keeody	qokos	0	0	0
+ZL	f89v2.22	2	daiin	ockhody	ykam	0	0	0
+ZL	f89v2.22	14	daiin	cheo		0	0	0
+ZL	f89v1.5	6	daiin	opolsy	qopol	0	0	0
+ZL	f89v1.6	7	dain	qockhy	yteey	0	0	0
+ZL	f89v1.7	2	daiin	qokey	cheey	0	0	0
+ZL	f89v1.8	7	daiin	choky	otarokar	0	0	0
+ZL	f89v1.10	6	daiin	qokol	chekal	0	0	0
+ZL	f89v1.11	9	daiin	chekal	dar	0	0	0
+ZL	f89v1.15	2	daiin	dcheocy	cthol	0	0	0
+ZL	f89v1.15	4	daiin	cthol	daldy	0	0	0
+ZL	f89v1.20	5	daiin	sair	okal	0	0	0
+ZL	f90r2.6	1	daiin		qokor	0	0	0
+ZL	f90r2.6	4	daiin	okoiin		0	0	0
+ZL	f90v2.8	5	daiin	oteeol		0	0	0
+ZL	f90v1.3	1	daiin		shody	0	0	0
+ZL	f90v1.8	1	daiin		okeeey	0	0	0
+ZL	f93r.21	3	daiin	shol	shcthy	0	0	0
+ZL	f93r.22	4	daiin	chakal		0	0	0
+ZL	f93r.29	1	dain		ckcho	0	0	0
+ZL	f94r.5	1	daiin		chekar	0	0	0
+ZL	f94v.8	3	daiin	sheocthy	cphedy	0	0	0
+ZL	f94v.12	1	daiin		chcthy	0	0	0
+ZL	f95r1.10	1	daiin		chckhy	0	0	0
+ZL	f95r1.10	5	daiin	chckhy	ykedy	0	0	0
+ZL	f95r2.2	1	daiin		shody	0	0	0
+ZL	f95r2.4	1	daiin		shody	0	0	0
+ZL	f95v2.4	1	daiin		olkain	0	0	0
+ZL	f95v2.4	6	dain	shekydy	alkain	0	0	0
+ZL	f95v2.6	1	dain		ykaly	0	0	0
+ZL	f95v1.3	10	dain	ety	al	0	0	0
+ZL	f95v1.10	8	daiin	otain		0	0	0
+ZL	f96r.5	1	daiin		chodaiin	0	0	0
+ZL	f96r.8	6	daiin	chol		0	0	0
+ZL	f96v.3	7	daiin	ytchey		0	0	0
+ZL	f96v.12	3	dain	cheekeo		0	0	0
+ZL	f99r.15	3	daiin	oteody	cpheey	0	0	0
+ZL	f99r.18	7	daiin	ckhol	okeoly	0	0	0
+ZL	f99r.18	9	daiin	okeoly	ckhy	0	0	0
+ZL	f99r.31	5	daiin	sheol	qotol	0	0	0
+ZL	f99r.42	9	daiin	ctheey	cheom	0	0	0
+ZL	f99r.43	1	daiin		cheeokeey	0	0	0
+ZL	f99r.49	5	daiin	okeey	okeol	0	0	0
+ZL	f99r.51	5	daiin	dy	okor	0	0	0
+ZL	f99v.10	10	dain	oteey		0	0	0
+ZL	f99v.11	8	daiin	toly		0	0	0
+ZL	f99v.12	5	daiin	otol	oty	0	0	0
+ZL	f99v.37	5	daiin	olkeol		0	0	0
+ZL	f100r.13	7	daiin		deeomchol	0	0	0
+ZL	f100r.25	4	daiin	chol	ctheol	0	0	0
+ZL	f100v.14	8	daiin	oteey	qokomo	0	0	0
+ZL	f100v.22	1	daiin		cheky	0	0	0
+ZL	f101r.2	25	daiin	chol		0	0	0
+ZL	f101r.4	4	daiin	sheeol	sheeol	0	0	0
+ZL	f101r.4	10	daiin	qockheol	shy	0	0	0
+ZL	f101r.5	1	daiin		ctheol	0	0	0
+ZL	f101r.7	4	daiin	ypcholy	otaiin	0	0	0
+ZL	f101r.8	7	daiin	kor	shok	0	0	0
+ZL	f101r.8	12	daiin	qoky	ol	1	0	0
+ZL	f101r.8	17	daiin	ydar	or	0	0	0
+ZL	f101r.8	21	daiin	okeey	shey	1	0	0
+ZL	f101r.8	23	daiin	shey	okol	0	0	0
+ZL	f101r.9	1	daiin		okeol	0	0	0
+ZL	f101r.9	20	daiin	qokeol		0	0	0
+ZL	f101v.21	3	dain		cheokal	0	0	0
+ZL	f101v.22	10	dain	ykhey	olcheol	0	0	0
+ZL	f101v.23	4	daiin	olor	okeey	0	0	0
+ZL	f101v.23	8	daiin	ykeol	qockhy	0	0	0
+ZL	f101v.23	10	daiin	qockhy		0	0	0
+ZL	f101v.25	1	daiin		dair	0	0	0
+ZL	f101v.25	6	daiin	qockhol	ckheey	0	0	0
+ZL	f101v.25	16	daiin	kcheol		0	0	0
+ZL	f101v.27	20	daiin	qokeey	cheodam	0	0	0
+ZL	f102r1.5	10	dain	qokol		0	0	0
+ZL	f102r1.6	1	daiin		ykeeol	0	0	0
+ZL	f102r1.8	5	daiin	chofol	oteol	0	0	0
+ZL	f102r1.9	1	daiin		orsheoldy	0	0	0
+ZL	f102r1.15	3	daiin	chol	dykeor	0	0	0
+ZL	f102r2.4	1	daiin		ckheeol	0	0	0
+ZL	f102r2.6	1	daiin		okody	0	0	0
+ZL	f102r2.18	9	daiin	qokol	oky	0	0	0
+ZL	f102v2.22	1	dain		or	0	0	0
+ZL	f102v2.32	11	daiin	ol	sy	0	0	0
+ZL	f102v2.35	10	daiin	qokeol		0	0	0
+ZL	f102v1.11	8	daiin	kolcheey	cheody	0	0	0
+ZL	f102v1.13	3	daiin	ol	qkol	0	0	0
+ZL	f102v1.13	6	daiin	cheol	qokar	0	0	0
+ZL	f103r.1	10	dain	yshdal	okal	0	0	0
+ZL	f103r.2	1	dain		shek	0	0	0
+ZL	f103r.6	2	dain	ocheey	shek	0	0	0
+ZL	f103r.10	1	daiin		ol	0	0	0
+ZL	f103r.23	1	daiin		sheckhy	0	0	0
+ZL	f103r.24	10	dain	otey	oteey	0	0	0
+ZL	f103v.1	8	daiin	qokeey	okeedaky	0	0	0
+ZL	f103v.2	1	daiin		shey	0	0	0
+ZL	f103v.6	1	dain		shey	0	0	0
+ZL	f103v.7	1	daiin		shey	0	0	0
+ZL	f103v.16	1	daiin		sheekchy	0	0	0
+ZL	f103v.19	1	daiin		chey	0	0	0
+ZL	f103v.28	1	daiin		checkhy	0	0	0
+ZL	f103v.31	9	daiin	qekchy	chckhy	0	0	0
+ZL	f103v.34	1	daiin		sheey	0	0	0
+ZL	f103v.41	1	daiin		shey	0	0	0
+ZL	f104r.6	6	dain	cheeo	ockhedy	0	0	0
+ZL	f104r.14	1	daiin		choaiin	0	0	0
+ZL	f104r.24	1	daiin		char	0	0	0
+ZL	f104r.27	8	daiin	cphaiin	ar	0	0	0
+ZL	f104r.30	4	dain	keeo	lkeodaiin	0	0	0
+ZL	f104r.45	1	daiin		olcheeo	0	0	0
+ZL	f104v.11	9	daiin	qokol		0	0	0
+ZL	f104v.25	7	daiin	chcthy	cheey	1	0	0
+ZL	f104v.28	6	daiin	qokchy	chody	0	0	0
+ZL	f104v.44	1	daiin		y	0	0	0
+ZL	f105r.5	1	daiin		yteedy	0	0	0
+ZL	f105r.15	11	daiin	shod	aral	0	0	0
+ZL	f105r.17	9	daiin	qokchedy	okedy	0	0	0
+ZL	f105r.18	3	daiin	oleedy	al	0	0	0
+ZL	f105r.24	12	daiin	dal	dam	1	0	0
+ZL	f105r.32	3	daiin	lkeol	qkair	0	0	0
+ZL	f105v.5	3	daiin	qopchdy	chedy	0	0	0
+ZL	f105v.5	5	daiin	chedy	okaildy	0	0	0
+ZL	f105v.9	4	daiin	y	okairy	0	0	0
+ZL	f105v.9	9	daiin	otchey	or	0	0	0
+ZL	f105v.15	11	daiin	opchdy	oraiin	0	0	0
+ZL	f105v.16	1	daiin		cheey	0	0	0
+ZL	f105v.21	6	daiin	cheot	qoek	0	0	0
+ZL	f105v.22	1	daiin		cheodaiin	0	0	0
+ZL	f105v.24	5	daiin	oto	ckheol	0	0	0
+ZL	f105v.27	7	daiin	orkchdy	oteedy	0	0	0
+ZL	f105v.29	10	daiin	qopchedy	opairam	0	0	0
+ZL	f105v.31	9	daiin	otar		0	0	0
+ZL	f105v.34	2	daiin	sheeo	chsd	0	0	0
+ZL	f106r.16	8	daiin	lkeeeody	chedar	0	0	0
+ZL	f106r.43	3	daiin	sheol	otedy	0	0	0
+ZL	f106v.2	1	daiin		al	0	0	0
+ZL	f106v.6	1	daiin		shody	0	0	0
+ZL	f107r.22	4	daiin	shoikhy	qotalal	0	0	0
+ZL	f107r.31	1	daiin		sheol	0	0	0
+ZL	f107r.35	1	daiin		shl	0	0	0
+ZL	f107r.43	3	daiin	aithy	sheody	0	0	0
+ZL	f107v.2	1	daiin		dckhy	0	0	0
+ZL	f107v.2	4	daiin	ol	chkal	0	0	0
+ZL	f107v.4	1	dain		cheky	0	0	0
+ZL	f107v.14	1	daiin		shaiin	0	0	0
+ZL	f107v.24	1	dain		olaiin	0	0	0
+ZL	f107v.38	1	dain		okchey	0	0	0
+ZL	f107v.47	8	daiin	qokeey	y	1	0	0
+ZL	f108r.11	9	dain	ykeeo	otalaiin	0	0	0
+ZL	f108r.12	3	dain	okchey	aloiin	0	0	0
+ZL	f108r.16	4	daiin	chckhy	dal	1	0	0
+ZL	f108r.16	6	daiin	dal		0	0	0
+ZL	f108r.18	3	daiin	lkal	ykchedy	0	0	0
+ZL	f108r.20	1	dain		chey	0	0	0
+ZL	f108r.41	6	daiin	keesho	chedy	0	0	0
+ZL	f108r.45	1	dain		sheckhy	0	0	0
+ZL	f108r.47	3	dain	chockhey	sheol	0	0	0
+ZL	f108r.48	6	dain	keol	ar	0	0	0
+ZL	f108v.2	1	daiin		shal	0	0	0
+ZL	f108v.13	1	daiin		cheol	0	0	0
+ZL	f108v.21	1	daiin		shol	0	0	0
+ZL	f108v.22	1	daiin		shey	0	0	0
+ZL	f108v.22	4	dain	sheey	alsar	0	0	0
+ZL	f108v.23	5	daiin	chodaal	checthal	0	0	0
+ZL	f108v.24	1	daiin		chekeek	0	0	0
+ZL	f108v.24	9	daiin	sheey	tchar	0	0	0
+ZL	f108v.32	1	dain		shedain	0	0	0
+ZL	f108v.35	1	daiin		chedy	0	0	0
+ZL	f108v.36	1	daiin		shechy	0	0	0
+ZL	f108v.36	9	dain	chedy	alal	0	0	0
+ZL	f108v.40	1	daiin		sheeal	0	0	0
+ZL	f108v.52	9	daiin	llchey	okeey	0	0	0
+ZL	f111r.2	1	daiin		sheeky	0	0	0
+ZL	f111r.4	4	daiin	qokeey	okedal	0	0	0
+ZL	f111r.6	1	dain		shedy	0	0	0
+ZL	f111r.8	1	daiin		o	0	0	0
+ZL	f111r.8	4	daiin	chedain	cheedy	0	0	0
+ZL	f111r.11	11	daiin	chey	daram	0	0	0
+ZL	f111r.13	9	dain	or	shey	1	0	0
+ZL	f111r.15	8	daiin	chey	oteol	0	0	0
+ZL	f111r.18	1	daiin		shecthey	0	0	0
+ZL	f111r.21	1	daiin		okar	0	0	0
+ZL	f111r.21	14	dain	cheo	sheet	0	0	0
+ZL	f111r.27	9	daiin	lkeey	chedar	0	0	0
+ZL	f111r.28	9	dain	al	chedy	1	0	0
+ZL	f111r.37	1	dain		chol	0	0	0
+ZL	f111r.38	2	daiin	dched	al	0	0	0
+ZL	f111r.41	9	daiin	qokeeal	otaral	0	0	0
+ZL	f111v.3	1	dain		chedy	0	0	0
+ZL	f111v.3	8	dain	qokeey	chcthar	0	0	0
+ZL	f111v.4	1	daiin		chey	0	0	0
+ZL	f111v.18	14	dain	ol		0	0	0
+ZL	f111v.23	10	daiin	cheol	lam	0	0	0
+ZL	f111v.43	2	daiin	ycheo	sheeky	0	0	0
+ZL	f111v.44	1	dain		teeodain	0	0	0
+ZL	f112v.5	4	daiin	okey	otal	0	0	0
+ZL	f112v.10	1	dain		sheey	0	0	0
+ZL	f112v.12	1	daiin		al	0	0	0
+ZL	f112v.13	5	daiin	chedy	chedal	0	0	0
+ZL	f112v.38	12	dain	cheo		0	0	0
+ZL	f112v.40	7	daiin	shchy	cheolor	0	0	0
+ZL	f112v.40	11	daiin	chedy		0	0	0
+ZL	f113r.11	1	daiin		cholchey	0	0	0
+ZL	f113r.28	6	daiin	akchy	cheeeo	0	0	0
+ZL	f113r.38	1	daiin		sheor	0	0	0
+ZL	f113r.38	4	daiin	qoteey	okchedy	0	0	0
+ZL	f113v.16	1	daiin		chl	0	0	0
+ZL	f113v.19	1	daiin		qokeeody	0	0	0
+ZL	f113v.34	1	daiin		cheaiin	0	0	0
+ZL	f113v.37	8	daiin	y		0	0	0
+ZL	f113v.44	1	daiin		cheal	0	0	0
+ZL	f114r.5	5	daiin	chdy		0	0	0
+ZL	f114r.6	5	daiin	chedy	ykeedy	0	0	0
+ZL	f114r.9	3	daiin	qodaiin	chey	0	0	0
+ZL	f114r.9	10	daiin	chody	dar	0	0	0
+ZL	f114r.13	2	daiin	qokchedy	octhdy	0	0	0
+ZL	f114r.17	5	daiin	qokeeodaiin	oeted	0	0	0
+ZL	f114r.19	7	daiin	qopchedy	ofchedaiin	0	0	0
+ZL	f114r.27	2	daiin	cheeo	sheedy	0	0	0
+ZL	f114r.33	1	daiin		oteed	0	0	0
+ZL	f114r.39	3	daiin	cheoltchedaiin	okar	0	0	0
+ZL	f114r.41	2	daiin	oshey	sheody	0	0	0
+ZL	f114r.43	11	dain	cheo		0	0	0
+ZL	f114r.45	1	dain		ched	0	0	0
+ZL	f114v.1	10	daiin	qotedar		0	0	0
+ZL	f114v.4	8	daiin	okeedy	chedaiin	0	0	0
+ZL	f114v.10	6	dain	chedain	chcthdy	0	0	0
+ZL	f114v.12	5	daiin	chedal	ytar	0	0	0
+ZL	f114v.12	9	dain	qotaiin	dar	0	0	0
+ZL	f114v.20	6	daiin	qokchedy	qofchdar	0	0	0
+ZL	f114v.21	9	dain	otedal	aral	0	0	0
+ZL	f114v.39	6	daiin	oteo	okaiin	0	0	0
+ZL	f114v.40	9	daiin	oteeey	oteey	0	0	0
+ZL	f115r.11	1	daiin		chedy	0	0	0
+ZL	f115r.17	4	daiin	qotchy		0	0	0
+ZL	f115r.17	5	daiin		cheocthy	0	0	0
+ZL	f115r.31	6	daiin	dchol	qopol	0	0	0
+ZL	f115r.36	1	daiin		cheey	0	0	0
+ZL	f115r.38	10	daiin	kchedy	shedy	0	0	0
+ZL	f115r.43	2	dain	dcheo	sheol	0	0	0
+ZL	f115v.16	1	dain		ar	0	0	0
+ZL	f115v.19	8	dain	qoteody	qokchedy	0	0	0
+ZL	f116r.3	1	dain		chl	0	0	0
+ZL	f116r.5	1	dain		sheed	0	0	0
+ZL	f116r.12	5	dain	okain	cheey	0	0	0
+ZL	f116r.15	6	daiin	olr	okeedy	0	0	0
+ZL	f116r.16	9	dain	qotey	otar	0	0	0
+ZL	f116r.17	1	dain		chey	0	0	0
+ZL	f116r.19	13	dain	y		0	0	0
+ZL	f116r.23	1	dain		cheeteey	0	0	0
+ZL	f116r.27	1	daiin		chey	0	0	0
+ZL	f116r.36	7	dain	l	chey	0	0	0
+ZL	f116r.38	1	daiin		qokeey	0	0	0
+ZL	f116r.48	7	dain	chey	y	1	1	0
+IT	f1r.4	6	daiin		otaiin	0	0	0
+IT	f1r.8	7	dain	oschy	chor	0	0	0
+IT	f1r.9	1	daiin		shos	0	0	0
+IT	f1r.10	1	dain		os	0	0	0
+IT	f1r.12	8	daiin	sckhey		0	0	0
+IT	f1r.14	1	dain		oiin	0	0	0
+IT	f1r.15	1	daiin		shckhey	0	0	0
+IT	f1r.18	7	dain	dasain	ckhyds	0	0	0
+IT	f1r.20	4	dain	chey	ckhey	1	0	0
+IT	f1r.23	3	dain	chol	cthal	0	0	0
+IT	f1r.24	5	daiin	okol	far	0	0	0
+IT	f1r.24	8	daiin	cthol	ctholdar	0	0	0
+IT	f1r.25	4	daiin	oky	okchey	1	0	0
+IT	f1v.8	11	daiin	chol		0	0	0
+IT	f2r.1	3	daiin	ypchol	otchal	0	0	0
+IT	f2r.9	9	dain	yky	daiirol	0	0	0
+IT	f2r.10	5	daiin	sheky		0	0	0
+IT	f2r.13	4	daiin	chey	chcthy	1	0	0
+IT	f2v.1	6	dain	o	chor	0	0	0
+IT	f2v.2	9	daiin	chor		0	0	0
+IT	f2v.3	8	daiin	chcthy		0	0	0
+IT	f2v.5	9	daiin	chol		0	0	0
+IT	f2v.6	8	daiin		otchor	0	0	0
+IT	f2v.7	1	daiin		chotchey	0	0	0
+IT	f3r.3	4	daiin	chol	cthy	1	1	1
+IT	f3r.16	8	daiin	qokol		0	0	0
+IT	f3v.10	2	daiin	ochor	qokshol	0	0	0
+IT	f3v.14	1	dain		sheam	0	0	0
+IT	f4r.3	6	daiin		shain	0	0	0
+IT	f4r.4	4	daiin	yty	okaiin	0	0	0
+IT	f4r.7	3	daiin	cthol	cthom	0	0	0
+IT	f4r.9	1	daiin		ckhochy	0	0	0
+IT	f4r.13	1	daiin		cthey	0	0	0
+IT	f4v.3	5	daiin	shaiin	qodaiin	0	0	0
+IT	f4v.4	4	daiin	choteol	cthey	0	0	0
+IT	f4v.9	5	daiin	shoky		0	0	0
+IT	f4v.11	6	daiin	qotol		0	0	0
+IT	f5r.3	4	daiin	chy	oteeen	0	0	0
+IT	f5r.5	7	daiin	qotcheo	shodaiin	0	0	0
+IT	f5v.1	8	daiin	ytoiiin		0	0	0
+IT	f5v.2	5	dain	otaiin	cthor	1	0	0
+IT	f5v.3	3	daiin	ytor		0	0	0
+IT	f5v.3	4	daiin		otchor	0	0	0
+IT	f5v.4	6	daiin	shol	cthor	1	0	0
+IT	f5v.5	5	daiin	otchol	dal	1	0	0
+IT	f6r.2	1	daiin		chckhy	0	0	0
+IT	f6r.6	3	daiin	al	ckham	0	0	0
+IT	f6r.7	1	daiin		qodaiin	0	0	0
+IT	f6v.7	3	daiin	ychol	cthol	0	0	0
+IT	f6v.20	4	daiin	okol		0	0	0
+IT	f7r.4	4	daiin	lochey		0	0	0
+IT	f7r.7	5	dain	otchol		0	0	0
+IT	f7r.8	8	dain	choty		0	0	0
+IT	f7r.10	3	daiin	chor	chckhy	1	1	0
+IT	f7v.1	7	daiin	dy	tshodody	0	0	0
+IT	f7v.2	3	daiin	cthy	qoky	1	0	0
+IT	f7v.2	6	daiin	chcphhy	cthol	0	0	0
+IT	f7v.4	4	dain	choschy	sho	0	0	0
+IT	f7v.8	7	daiin	okchor		0	0	0
+IT	f7v.9	9	daiin	dol		0	0	0
+IT	f8r.2	8	dain	dchy	al	0	0	0
+IT	f8r.7	4	dain	choor		0	0	0
+IT	f8r.8	2	daiin	ocho		0	0	0
+IT	f8r.9	8	daiin	shol	shor	1	0	0
+IT	f8r.10	1	daiin		cheey	0	0	0
+IT	f8r.11	3	daiin	cheodaiin	do	0	0	0
+IT	f8r.18	5	daiin		chor	0	0	0
+IT	f8v.4	7	daiin	shealy	chary	0	0	0
+IT	f8v.6	1	daiin		cthan	0	0	0
+IT	f8v.6	6	dain	kaiin	ar	0	0	0
+IT	f8v.8	7	dain	cthaiin		0	0	0
+IT	f8v.12	8	daiin	chal		0	0	0
+IT	f8v.17	1	dain		chear	0	0	0
+IT	f8v.17	3	daiin	chear		0	0	0
+IT	f9r.5	1	daiin		chor	0	0	0
+IT	f9v.1	5	daiin	shor	qopchypcho	0	0	0
+IT	f9v.1	10	daiin	cfhol		0	0	0
+IT	f9v.3	4	daiin	ykaiin	cthy	1	0	0
+IT	f9v.3	9	daiin	oeees		0	0	0
+IT	f9v.7	4	daiin	ctchy		0	0	0
+IT	f9v.8	2	daiin	soiin	qokcho	0	0	0
+IT	f9v.9	1	daiin		chy	0	0	0
+IT	f10r.2	9	daiin	oky	etyd	0	0	0
+IT	f10r.3	3	daiin	otchy	chocthy	0	0	0
+IT	f10r.7	5	daiin	yty	cth	0	0	0
+IT	f10r.7	7	dain		dair	0	0	0
+IT	f10r.8	7	daiin	chol	dar	1	0	0
+IT	f10r.12	2	daiin	rodaiin	qotchy	0	0	0
+IT	f10v.1	2	daiin	paiin	sheo	0	0	0
+IT	f10v.1	6	daiin	qoty	cthor	0	0	0
+IT	f10v.2	2	daiin		ckhy	0	0	0
+IT	f10v.2	9	daiin	cthy		0	0	0
+IT	f10v.4	3	daiin	shoiin	qotchey	0	0	0
+IT	f10v.4	7	dain	ytor		0	0	0
+IT	f10v.5	3	daiin	ykeey	qotchy	0	0	0
+IT	f10v.5	7	daiin	chol	qokchyky	0	0	0
+IT	f10v.7	5	daiin	cheky		0	0	0
+IT	f10v.7	6	dain		chckhan	0	0	0
+IT	f11r.2	5	daiin	kshy	ytchy	0	0	0
+IT	f11r.2	9	daiin	kchol		0	0	0
+IT	f11r.3	7	dain	choty	chaiin	0	0	0
+IT	f11r.3	9	daiin	chaiin	ded	0	0	0
+IT	f11r.4	5	daiin	dy		0	0	0
+IT	f11r.5	6	daiin	shcphy	cthy	0	0	0
+IT	f11r.5	10	daiin	chodl		0	0	0
+IT	f11r.6	11	daiin	s		0	0	0
+IT	f11v.2	5	daiin	shcthy	dam	0	0	0
+IT	f11v.2	8	dain	ykchy	dchy	0	0	0
+IT	f13r.2	9	daiin	qotey	s	0	0	0
+IT	f13r.6	3	daiin	dor	qotchol	0	0	0
+IT	f13r.8	7	daiin	okchey		0	0	0
+IT	f13v.5	2	daiin	qoky		0	0	0
+IT	f13v.7	1	dain		okal	0	0	0
+IT	f13v.7	7	daiin	koky		0	0	0
+IT	f13v.8	2	daiin	otchy	y	0	0	0
+IT	f13v.8	4	dain	y	ykol	0	0	0
+IT	f14r.1	4	daiin	shoiin		0	0	0
+IT	f14r.3	4	daiin	kchor	olol	0	0	0
+IT	f14r.4	4	daiin	shy	dorody	0	0	0
+IT	f14r.7	2	dain	otcho	chckhy	0	0	0
+IT	f14v.1	6	daiin	ypchor	kol	0	0	0
+IT	f14v.2	10	daiin	chol		0	0	0
+IT	f14v.3	3	daiin	dy	chcthy	1	0	0
+IT	f14v.5	2	daiin	okshy	okchor	0	0	0
+IT	f14v.5	6	daiin	qotchy	cthor	1	0	0
+IT	f14v.8	2	daiin	chokshor		0	0	0
+IT	f14v.8	4	daiin	okshody		0	0	0
+IT	f15r.3	4	daiin		chol	0	0	0
+IT	f15r.5	5	daiin		cthy	0	0	0
+IT	f15r.7	1	daiin		shkaiin	0	0	0
+IT	f15r.8	5	dain		ctholy	0	0	0
+IT	f15r.13	5	dain	cthy		0	0	0
+IT	f15r.14	4	daiin	chol	cthar	0	0	0
+IT	f15v.3	2	daiin	cthor	qokor	1	0	0
+IT	f15v.8	7	daiin	shol		0	0	0
+IT	f15v.11	4	daiin	chol	cthy	1	1	1
+IT	f15v.12	1	daiin		cthor	0	0	0
+IT	f16r.1	7	daiin	ychy	dy	0	0	0
+IT	f16r.7	1	daiin		dalchy	0	0	0
+IT	f16r.8	6	daiin	otol		0	0	0
+IT	f16v.8	1	daiin		chol	0	0	0
+IT	f16v.8	4	daiin	y	chcthy	1	0	0
+IT	f16v.12	1	daiin		yky	0	0	0
+IT	f17v.19	1	dain		chey	0	0	0
+IT	f17v.21	7	daiin	cpheor		0	0	0
+IT	f18r.2	5	daiin	okchal	dy	0	0	0
+IT	f18r.12	3	daiin	cthol	qokchy	1	0	0
+IT	f18v.7	5	daiin	qokol	qokol	0	0	0
+IT	f19r.1	8	daiin	qoky	dchydy	0	0	0
+IT	f19r.2	8	daiin	chordy	dyty	0	0	0
+IT	f19r.4	2	daiin	qokorar	chckhy	0	0	0
+IT	f19r.5	4	daiin	qoky	r	0	0	0
+IT	f19r.6	4	daiin	shy	otytchy	0	0	0
+IT	f19r.6	6	daiin	otytchy		0	0	0
+IT	f19r.10	1	daiin		cthor	0	0	0
+IT	f19r.12	3	daiin	chor	daiinol	0	0	0
+IT	f19v.3	3	daiin	chol	qotol	1	0	0
+IT	f19v.3	6	daiin	ytol		0	0	0
+IT	f19v.4	4	daiin	qotol		0	0	0
+IT	f19v.5	3	daiin	qoteey	doty	0	0	0
+IT	f19v.10	1	daiin		chor	0	0	0
+IT	f19v.10	3	daiin	chor	qokor	1	0	0
+IT	f19v.11	4	daiin	okchor	cthor	1	0	0
+IT	f19v.12	3	daiin	okchodshy	or	0	0	0
+IT	f20r.6	5	daiin	cheey	chy	1	0	0
+IT	f20r.6	8	daiin	choiin		0	0	0
+IT	f20r.7	2	daiin	ocholshod	choteol	0	0	0
+IT	f20r.12	7	daiin	qoteey	dar	0	0	0
+IT	f20v.4	5	daiin	shol		0	0	0
+IT	f20v.7	4	daiin	cthy	sheoy	0	0	0
+IT	f20v.8	6	daiin	chy	d	0	0	0
+IT	f20v.10	4	daiin	chol	chy	1	0	0
+IT	f21r.2	9	daiin	cthy		0	0	0
+IT	f21r.4	2	daiin	pchofychy	cthain	0	0	0
+IT	f21r.5	2	daiin	ykeey	chosy	0	0	0
+IT	f21r.12	7	daiin	chol	chkaiin	0	0	0
+IT	f21v.2	8	daiin	tchol		0	0	0
+IT	f21v.3	8	daiin	qotol	dal	0	0	0
+IT	f21v.4	5	daiin	chol		0	0	0
+IT	f21v.4	6	daiin		chty	0	0	0
+IT	f21v.5	7	daiin	cthy	dait	0	0	0
+IT	f21v.6	6	daiin	todaiin		0	0	0
+IT	f22r.1	8	daiin	okoly	opchy	0	0	0
+IT	f22r.2	7	daiin	qokchol	otaiin	0	0	0
+IT	f22r.2	10	dain	cthor	ckhydom	0	0	0
+IT	f22r.3	4	daiin	okchy	cthol	0	0	0
+IT	f22r.4	3	daiin	ofchy	cfhy	0	0	0
+IT	f22r.4	9	daiin	schor		0	0	0
+IT	f22r.5	2	daiin	ol	qokchy	0	0	0
+IT	f22r.5	5	daiin	dar	chor	1	0	0
+IT	f22r.8	3	daiin	oty	ctholy	0	0	0
+IT	f22r.9	2	dain	odaiin	cthy	0	0	0
+IT	f22r.10	3	daiin	chor	cthoiin	0	0	0
+IT	f22r.11	10	daiin	dachy		0	0	0
+IT	f22r.12	6	daiin	dchol		0	0	0
+IT	f22v.2	1	daiin		ykaiin	0	0	0
+IT	f22v.5	3	daiin	ykcheor		0	0	0
+IT	f22v.8	4	daiin	qokol	dam	1	0	0
+IT	f22v.9	6	daiin	otaiin		0	0	0
+IT	f22v.10	2	daiin	qokchy	s	0	0	0
+IT	f22v.12	2	daiin	ychky	cthy	0	0	0
+IT	f22v.14	4	daiin	shol		0	0	0
+IT	f23r.1	10	daiin	yfchy	ololdy	0	0	0
+IT	f23r.2	4	daiin	chor	chkdain	0	0	0
+IT	f23r.2	8	daiin	lolchor	dam	0	0	0
+IT	f23r.3	4	daiin	ykaiin	ctho	0	0	0
+IT	f23r.4	7	dain	ofchol	yfchor	0	0	0
+IT	f23r.5	11	dain	dol		0	0	0
+IT	f23r.7	10	daiin	ol	alg	0	0	0
+IT	f23r.9	11	daiin		dal	0	0	0
+IT	f23v.3	7	daiin		qotcholm	0	0	0
+IT	f23v.6	5	daiin	okol		0	0	0
+IT	f23v.7	6	daiin	qokol		0	0	0
+IT	f23v.7	8	daiin	sol	ylg	0	0	0
+IT	f23v.8	2	dain	qokaiin	qokor	0	0	0
+IT	f24r.1	6	daiin	cheol	or	1	0	0
+IT	f24r.8	5	daiin	qoear	qokeol	0	0	0
+IT	f24r.18	4	daiin	chol	chol	0	0	0
+IT	f25r.1	3	daiin	soshy	cky	0	0	0
+IT	f25r.1	6	daiin	shody	ocholdy	0	0	0
+IT	f25r.3	7	daiin	chain	chain	0	0	0
+IT	f25r.5	4	daiin	cthain		0	0	0
+IT	f25r.5	5	daiin		cthain	0	0	0
+IT	f25v.1	4	daiin	shy	qopchey	0	0	0
+IT	f25v.2	4	daiin	chor	s	1	0	0
+IT	f25v.2	7	daiin	okeeaiin	ckhey	0	0	0
+IT	f25v.2	9	daiin	ckhey		0	0	0
+IT	f25v.3	4	daiin	chol	shcfhor	0	0	0
+IT	f25v.3	6	daiin	shcfhor	dshey	0	0	0
+IT	f25v.4	4	daiin	shol	ckhear	0	0	0
+IT	f25v.4	7	daiin	ckhol	chkear	0	0	0
+IT	f25v.5	8	daiin	cho		0	0	0
+IT	f25v.7	4	daiin	daiiol	shckhy	0	0	0
+IT	f26r.4	7	daiin		odam	0	0	0
+IT	f26r.5	6	daiin		cthedy	0	0	0
+IT	f26r.8	1	daiin		shedy	0	0	0
+IT	f27r.2	4	dain	shol	dar	1	0	0
+IT	f27r.3	8	daiin		chey	0	0	0
+IT	f27r.5	6	daiin		dair	0	0	0
+IT	f27r.8	6	dain	tchey		0	0	0
+IT	f27r.12	1	dain		cheokeey	0	0	0
+IT	f28r.1	5	daiin	opchol		0	0	0
+IT	f28r.6	4	daiin	otcholchy		0	0	0
+IT	f28r.8	2	daiin	oschotshl	okchey	0	0	0
+IT	f28r.8	5	daiin	kol		0	0	0
+IT	f28v.4	9	daiin	shor	qoty	0	0	0
+IT	f28v.5	3	daiin	chol	chkaiin	0	0	0
+IT	f28v.6	1	daiin		chkaiin	0	0	0
+IT	f28v.7	5	daiin	tsho	sho	0	0	0
+IT	f28v.8	5	dain	cthor		0	0	0
+IT	f28v.8	8	daiin		cthol	0	0	0
+IT	f29r.6	5	daiin	shor		0	0	0
+IT	f29r.8	8	daiin		cthy	0	0	0
+IT	f29v.1	11	daiin	shy		0	0	0
+IT	f29v.7	3	daiin	kchor	ykaiin	0	0	0
+IT	f29v.8	5	dain	cholody		0	0	0
+IT	f29v.11	1	daiin		chteor	0	0	0
+IT	f30r.11	9	daiin	sor		0	0	0
+IT	f30r.12	4	daiin	ckhey	chkeaiin	0	0	0
+IT	f30v.2	9	daiin	chy	ctholdy	0	0	0
+IT	f30v.3	2	daiin	chotchol	cthol	0	0	0
+IT	f30v.3	5	daiin	doiin	chokeor	0	0	0
+IT	f30v.4	2	daiin	otchey	chor	0	0	0
+IT	f30v.4	6	daiin	qotchod		0	0	0
+IT	f30v.5	1	dain		shoty	0	0	0
+IT	f30v.10	4	daiin	otcheor		0	0	0
+IT	f30v.11	3	daiin	chokcheey	kchydy	0	0	0
+IT	f31r.2	2	daiin	dcheey	okeedy	0	0	0
+IT	f31r.3	3	daiin	chey	qokeey	1	1	0
+IT	f31r.5	1	daiin		sheoody	0	0	0
+IT	f31r.14	4	daiin	chedy	okeedy	0	0	0
+IT	f31v.2	7	daiin	kchody	cheody	0	0	0
+IT	f31v.3	2	daiin	ykeeo	shedal	0	0	0
+IT	f32r.1	4	dain	daiiody		0	0	0
+IT	f32r.3	7	daiin	dcheodain		0	0	0
+IT	f32r.4	4	dain	ytsho		0	0	0
+IT	f32r.4	5	daiin		choddal	0	0	0
+IT	f32r.5	3	daiin	qokchy		0	0	0
+IT	f32r.8	2	daiin	qoar	dam	0	0	0
+IT	f32r.10	3	daiin	ctho		0	0	0
+IT	f32r.13	4	dain	ol		0	0	0
+IT	f32r.13	5	daiin		cthy	0	0	0
+IT	f32r.14	4	daiin	shey	cths	0	0	0
+IT	f32v.2	1	daiin		odar	0	0	0
+IT	f32v.2	4	daiin	chy	chey	1	0	0
+IT	f32v.2	8	dain		teor	0	0	0
+IT	f32v.3	2	daiin	shor	chckhy	1	0	0
+IT	f32v.3	5	dain	dsho		0	0	0
+IT	f32v.3	6	daiin		s	0	0	0
+IT	f32v.4	10	daiin	dcho		0	0	0
+IT	f32v.5	2	daiin	chokchy	shy	0	0	0
+IT	f32v.5	7	dain	kaiin		0	0	0
+IT	f32v.7	6	dain	otshchor		0	0	0
+IT	f32v.8	2	daiin	otchol		0	0	0
+IT	f32v.8	3	daiin		ctho	0	0	0
+IT	f32v.8	5	daiin	ctho	qotaiin	0	0	0
+IT	f32v.9	5	daiin	chocthy	cthaiin	0	0	0
+IT	f32v.10	5	daiin	chol	cphol	0	0	0
+IT	f33r.1	9	daiin	lfchdy		0	0	0
+IT	f33r.6	7	daiin	okaiin	okal	0	0	0
+IT	f33v.1	3	daiin	ar		0	0	0
+IT	f33v.2	6	dain	otal	chdy	1	0	0
+IT	f33v.4	10	dain	dodl		0	0	0
+IT	f33v.7	5	daiin	oltedy	oky	0	0	0
+IT	f33v.8	8	daiin		dy	0	0	0
+IT	f34r.4	2	daiin	ytedy	chey	0	0	0
+IT	f34r.6	6	daiin		cheky	0	0	0
+IT	f34r.12	12	daiin	ar	dam	1	0	0
+IT	f34v.4	9	daiin	chedy	otam	0	0	0
+IT	f34v.10	1	daiin		chdy	0	0	0
+IT	f35r.2	4	daiin	qotchy		0	0	0
+IT	f35r.4	5	daiin	cheey	dainl	0	0	0
+IT	f35r.5	5	daiin	scheey	dainor	0	0	0
+IT	f35r.6	4	daiin	chan		0	0	0
+IT	f35r.8	4	daiin	kaiin		0	0	0
+IT	f35r.10	9	daiin	chochy		0	0	0
+IT	f35r.14	6	daiin	otchor		0	0	0
+IT	f35r.15	4	daiin	chiin	ytain	0	0	0
+IT	f35v.3	4	daiin	chyty		0	0	0
+IT	f35v.7	6	daiin	kol		0	0	0
+IT	f35v.12	2	daiin	dchaiin		0	0	0
+IT	f35v.12	3	daiin		dal	0	0	0
+IT	f35v.14	4	dain	tar		0	0	0
+IT	f35v.16	3	daiin	okeey		0	0	0
+IT	f35v.17	2	dain		chkaly	0	0	0
+IT	f35v.18	1	daiin		qokeeen	0	0	0
+IT	f35v.19	4	daiin	chol		0	0	0
+IT	f36r.3	3	daiin	tchy	gaiin	0	0	0
+IT	f36r.5	1	daiin		qor	0	0	0
+IT	f36r.6	5	dain		an	0	0	0
+IT	f36r.9	2	daiin	ytodaly	otaro	0	0	0
+IT	f36v.1	8	daiin	cphar		0	0	0
+IT	f36v.2	3	daiin	chol	otaiin	1	0	0
+IT	f36v.4	5	daiin		cthor	0	0	0
+IT	f36v.5	3	daiin	ckhoiin	cphchar	0	0	0
+IT	f36v.6	1	daiin		cthor	0	0	0
+IT	f36v.6	3	daiin	cthor	dal	1	0	0
+IT	f36v.10	2	daiin	ykchotchy	daiild	0	0	0
+IT	f37r.1	7	daiin	chory	otod	0	0	0
+IT	f37r.4	2	daiin	pchotchy	cfhol	0	0	0
+IT	f37r.4	6	daiin	chol		0	0	0
+IT	f37r.6	6	daiin	dchol		0	0	0
+IT	f37r.7	5	daiin	qokor		0	0	0
+IT	f37r.9	9	daiin	lol		0	0	0
+IT	f37r.10	5	daiin	chy		0	0	0
+IT	f37r.11	2	daiin	okchor	ckhy	0	0	0
+IT	f37r.11	4	dain	ckhy	diiiin	0	0	0
+IT	f37v.2	6	daiin	chor		0	0	0
+IT	f37v.3	4	daiin	chon	dy	0	0	0
+IT	f37v.4	4	daiin	dshor		0	0	0
+IT	f37v.5	4	dain	ykchon		0	0	0
+IT	f37v.7	2	daiin	qotchor		0	0	0
+IT	f37v.8	4	daiin	chetchy		0	0	0
+IT	f37v.11	4	daiin	cthol		0	0	0
+IT	f37v.15	3	daiin	cheoky		0	0	0
+IT	f37v.16	2	daiin	qotor	chotaiin	0	0	0
+IT	f37v.18	2	daiin	oyteey		0	0	0
+IT	f37v.18	3	daiin		ody	0	0	0
+IT	f37v.19	1	daiin		ykoiin	0	0	0
+IT	f37v.19	4	daiin	qotal		0	0	0
+IT	f37v.20	3	daiin	ykol	s	0	0	0
+IT	f37v.21	3	daiin	do	cthols	0	0	0
+IT	f37v.23	3	daiin	chol		0	0	0
+IT	f38r.4	8	daiin	odaiin	sy	0	0	0
+IT	f38r.5	6	dain	ctho	ckholdy	0	0	0
+IT	f38r.6	4	daiin		okoy	0	0	0
+IT	f38r.6	7	daiin	chochor		0	0	0
+IT	f38v.3	3	daiin	keor	okey	0	0	0
+IT	f38v.3	6	daiin	keey		0	0	0
+IT	f38v.3	8	daiin	dair	s	0	0	0
+IT	f38v.4	2	daiin	okeey	qokeey	1	0	0
+IT	f38v.5	2	daiin	qoty	chol	0	0	0
+IT	f38v.6	5	daiin	tey		0	0	0
+IT	f38v.7	1	daiin		qol	0	0	0
+IT	f38v.7	4	dain	chy		0	0	0
+IT	f38v.7	7	daiin	or		0	0	0
+IT	f39r.14	1	daiin		shckhy	0	0	0
+IT	f39r.14	5	daiin	ol	chedy	1	1	1
+IT	f39r.14	8	daiin	ykeey	otal	0	0	0
+IT	f39r.15	3	daiin	olcheol	dar	0	0	0
+IT	f39v.3	1	daiin		chor	0	0	0
+IT	f39v.13	1	dain		ockhedy	0	0	0
+IT	f40r.8	9	daiin	chefal	dm	0	0	0
+IT	f40r.9	5	dain		okaiin	0	0	0
+IT	f40v.6	5	daiin	eeedy		0	0	0
+IT	f40v.12	2	daiin	ycheekeey	okaiin	0	0	0
+IT	f40v.13	6	daiin		chefain	0	0	0
+IT	f41r.9	7	daiin	chekal	cheo	0	0	0
+IT	f41v.3	8	daiin		okedy	0	0	0
+IT	f41v.5	3	daiin	olchey	or	0	0	0
+IT	f41v.8	1	daiin		olkeeo	0	0	0
+IT	f42r.10	9	dain	shol		0	0	0
+IT	f42r.11	4	daiin	chody	chol	0	0	0
+IT	f42r.12	7	dain		dal	0	0	0
+IT	f42r.13	6	daiin	shol		0	0	0
+IT	f42r.13	7	dain		s	0	0	0
+IT	f42r.14	6	daiin	chodaiin		0	0	0
+IT	f42r.17	4	daiin	chety	chokchy	0	0	0
+IT	f42r.19	2	daiin	otchoty	chot	0	0	0
+IT	f42v.1	9	dain	chor		0	0	0
+IT	f42v.2	8	dain		otol	0	0	0
+IT	f42v.2	10	daiin	otol		0	0	0
+IT	f42v.13	6	daiin	checthhy		0	0	0
+IT	f42v.13	8	daiin	chokeey		0	0	0
+IT	f43r.2	11	daiin	otchdy	dal	0	0	0
+IT	f43r.8	8	dain	chedy	shy	1	0	0
+IT	f43r.10	8	daiin	opchdy	qokedy	0	0	0
+IT	f43r.13	6	daiin	qotedy	shodody	0	0	0
+IT	f43v.8	6	daiin	chody	sheody	0	0	0
+IT	f44r.3	5	daiin	otol	otota	0	0	0
+IT	f44r.5	8	daiin	ytey		0	0	0
+IT	f44v.2	6	daiin	otchol	shol	0	0	0
+IT	f44v.3	5	daiin	otol	cthy	1	0	0
+IT	f45r.3	4	daiin	kchol	qoaiin	0	0	0
+IT	f45r.6	3	daiin	okchar	ytchody	0	0	0
+IT	f45r.8	5	dain	cthy	cthey	0	0	0
+IT	f45r.8	8	daiin	otydal	m	0	0	0
+IT	f45r.9	4	dain	chain	ykolody	0	0	0
+IT	f45v.2	3	daiin	chor	cthy	1	1	0
+IT	f45v.4	3	dain	qockhy	dail	0	0	0
+IT	f46r.1	10	daiin	qoteol	shee	0	0	0
+IT	f46r.2	6	daiin	chckhy	sheksheet	0	0	0
+IT	f46r.3	1	daiin		shor	0	0	0
+IT	f46r.3	5	daiin	chckhy	she	0	0	0
+IT	f46r.3	13	daiin	ykar		0	0	0
+IT	f46r.12	2	daiin	techy	sheockhy	0	0	0
+IT	f46v.1	12	daiin	ykchdy		0	0	0
+IT	f46v.2	5	daiin	okaly	qokedy	0	0	0
+IT	f46v.2	14	daiin	tody		0	0	0
+IT	f46v.4	10	daiin	kedy	ykaiir	0	0	0
+IT	f46v.5	7	daiin		chedy	0	0	0
+IT	f47r.1	5	daiin	shol	chdy	1	0	0
+IT	f47r.3	7	dain	chol	okaiin	1	0	0
+IT	f47r.4	5	daiin	chol	kchdal	0	0	0
+IT	f47r.5	1	dain		ol	0	0	0
+IT	f47r.9	6	daiin	chol	okcho	0	0	0
+IT	f47r.10	8	dain	tchol	dam	0	0	0
+IT	f47r.11	3	daiin	cphy		0	0	0
+IT	f47r.11	4	daiin		y	0	0	0
+IT	f47v.8	1	daiin		cheotar	0	0	0
+IT	f47v.9	5	dain	chol		0	0	0
+IT	f47v.11	8	daiin	dchy	chy	0	0	0
+IT	f47v.12	8	daiin	chochy		0	0	0
+IT	f47v.13	2	daiin	dshy	chdlcty	0	0	0
+IT	f48r.2	1	daiin		yteeol	0	0	0
+IT	f48r.4	2	dain	tolkeol	otaiin	0	0	0
+IT	f48v.5	8	dain		tolkain	0	0	0
+IT	f49r.2	8	daiin	dor		0	0	0
+IT	f49r.3	4	daiin	dchor	dor	0	0	0
+IT	f49r.6	5	daiin	chol		0	0	0
+IT	f49r.12	4	daiin	kcho	chcthy	0	0	0
+IT	f49r.13	5	daiin	tcheol	cthodd	0	0	0
+IT	f49r.14	6	daiin	otol		0	0	0
+IT	f49r.15	5	daiin	dchodaiin		0	0	0
+IT	f49v.16	3	daiin	cheo	dol	1	0	0
+IT	f49v.22	3	daiin	cthol	choky	0	0	0
+IT	f49v.24	3	daiin	ckhey		0	0	0
+IT	f49v.24	4	dain		chokam	0	0	0
+IT	f49v.26	6	daiin	chol		0	0	0
+IT	f49v.38	9	daiin		qokg	0	0	0
+IT	f49v.40	3	daiin	chy	chol	1	0	0
+IT	f49v.42	6	dain	kcheol		0	0	0
+IT	f49v.44	5	daiin	chariin	chain	0	0	0
+IT	f49v.52	4	daiin	cheey		0	0	0
+IT	f50r.6	8	daiin	olkady	qoky	0	0	0
+IT	f50v.6	1	daiin		kedair	0	0	0
+IT	f50v.7	6	daiin	ykor	choky	0	0	0
+IT	f51r.4	1	daiin		cthes	0	0	0
+IT	f51r.6	4	daiin	ykcho	ykald	0	0	0
+IT	f51r.9	2	daiin	tol	daim	0	0	0
+IT	f51v.2	7	daiin	qokey	cthy	0	0	0
+IT	f51v.4	7	daiin	oteo	shokog	0	0	0
+IT	f51v.6	8	daiin	chol		0	0	0
+IT	f51v.9	1	daiin		ckhol	0	0	0
+IT	f51v.12	2	daiin	ochockhy	chockhey	0	0	0
+IT	f51v.13	1	daiin		cheol	0	0	0
+IT	f52r.6	1	daiin		shedaiin	0	0	0
+IT	f52r.8	8	daiin	dchom		0	0	0
+IT	f52v.9	1	daiin		ckheol	0	0	0
+IT	f52v.9	5	daiin	qokeyl		0	0	0
+IT	f52v.11	1	daiin		shor	0	0	0
+IT	f53r.2	2	dain	dol	schoshe	0	0	0
+IT	f53v.1	6	daiin	oltshey	qopchy	0	0	0
+IT	f53v.2	2	daiin	okeey	sheekol	0	0	0
+IT	f53v.4	2	daiin	qokol	qockhor	0	0	0
+IT	f53v.4	5	daiin	okchor		0	0	0
+IT	f53v.4	6	daiin		d	0	0	0
+IT	f53v.5	4	daiin	chckhey	ctheody	0	0	0
+IT	f54r.9	13	daiin	chol		0	0	0
+IT	f54r.11	1	daiin		okor	0	0	0
+IT	f54v.7	1	daiin		sheody	0	0	0
+IT	f54v.16	1	daiin		chol	0	0	0
+IT	f55r.4	1	daiin		or	0	0	0
+IT	f55r.6	2	daiin	tcho	sho	0	0	0
+IT	f55r.9	1	dain		cheky	0	0	0
+IT	f55r.12	5	daiin	oiiin	okaiin	0	0	0
+IT	f55r.13	3	daiin	ockhy	otol	0	0	0
+IT	f55v.1	5	daiin	otol	dodyd	0	0	0
+IT	f55v.5	6	daiin		chedy	0	0	0
+IT	f55v.6	2	daiin	ykaiin	ykair	0	0	0
+IT	f55v.6	5	daiin	cheky	y	1	0	0
+IT	f55v.7	2	daiin	okchd	sheokey	0	0	0
+IT	f55v.12	1	daiin		or	0	0	0
+IT	f55v.12	8	daiin	aiin	otam	0	0	0
+IT	f56r.5	4	daiin	chodaly		0	0	0
+IT	f56r.6	5	daiin	keey	y	0	0	0
+IT	f56r.11	3	daiin	kcheey	cthol	0	0	0
+IT	f56r.17	4	daiin	schey	dy	0	0	0
+IT	f56r.19	3	daiin	keol		0	0	0
+IT	f56v.2	4	daiin	qoteey	qoteey	0	0	0
+IT	f56v.3	5	daiin	qotchey	choteeey	0	0	0
+IT	f56v.4	3	daiin	tchey	deey	0	0	0
+IT	f56v.13	6	daiin	shol		0	0	0
+IT	f56v.15	4	daiin	chol	chotaiin	0	0	0
+IT	f56v.16	4	daiin	chol		0	0	0
+IT	f57r.5	2	daiin	qokcho	cheeodam	0	0	0
+IT	f57r.9	8	daiin	dcheckhey	chedy	0	0	0
+IT	f58r.9	8	daiin	sheey	ealam	0	0	0
+IT	f58r.17	3	daiin	qotoly	ykal	0	0	0
+IT	f58r.21	6	daiin	qotaily	chy	0	0	0
+IT	f58v.6	5	daiin	shor	choly	0	0	0
+IT	f58v.7	2	daiin	y	qokeey	1	0	0
+IT	f58v.17	1	daiin		alal	0	0	0
+IT	f58v.24	2	daiin	qokal	qokal	0	0	0
+IT	f58v.30	1	daiin		sheoikhy	0	0	0
+IT	f58v.35	1	daiin		otain	0	0	0
+IT	f65v.2	1	daiin		sheek	0	0	0
+IT	f66r.61	5	daiin	daly	dal	0	0	0
+IT	f66r.68	3	daiin	ol		0	0	0
+IT	f66r.68	4	daiin		dal	0	0	0
+IT	f66r.74	8	daiin	qoky	otam	0	0	0
+IT	f66r.76	1	daiin		sheol	0	0	0
+IT	f66r.80	1	daiin		shey	0	0	0
+IT	f66v.4	2	daiin	shokeshy	cheos	0	0	0
+IT	f66v.10	7	daiin	kal	otal	0	0	0
+IT	f66v.13	3	daiin	shey	dalkal	0	0	0
+IT	f67r2.13	2	dain	opodchol	aldy	0	0	0
+IT	f67r2.18	2	daiin	qofchy	dal	0	0	0
+IT	f67r2.35	2	daiin	chol	okol	1	0	0
+IT	f67r2.36	2	daiin	ytor	or	0	0	0
+IT	f67r2.43	1	daiin		aiin	0	0	0
+IT	f67r2.48	2	dain	todaiin	dy	0	0	0
+IT	f67v2.4	1	daiin		taedaiin	0	0	0
+IT	f68v3.2	8	daiin	sheey	sheody	1	0	0
+IT	f68v3.3	6	daiin	cheky	dasaiin	0	0	0
+IT	f69r.2	1	daiin		shey	0	0	0
+IT	f70r2.4	1	daiin		okeey	0	0	0
+IT	f70r2.7	2	daiin		she	0	0	0
+IT	f70r2.11	1	daiin		chotal	0	0	0
+IT	f75r.2	1	dain		shey	0	0	0
+IT	f75r.26	1	dain		ol	0	0	0
+IT	f75r.26	4	dain	sheol	ol	1	0	0
+IT	f75r.29	1	dain		chkal	0	0	0
+IT	f75r.29	8	dain	qol	olchey	0	0	0
+IT	f75r.30	7	dain	qokal	chedy	1	0	0
+IT	f75r.46	5	dain	qokedy	shedy	0	0	0
+IT	f75v.1	6	dain		chetas	0	0	0
+IT	f75v.3	7	daiin		chckhy	0	0	0
+IT	f75v.13	4	dain	qokal	sheeky	0	0	0
+IT	f75v.48	12	daiin	dal		0	0	0
+IT	f75v.62	3	daiin	qokchdy	ol	0	0	0
+IT	f75v.65	2	dain	qokal		0	0	0
+IT	f75v.65	3	dain		oqoky	0	0	0
+IT	f75v.65	5	daiin	oqoky		0	0	0
+IT	f76r.2	5	dain	chep	okain	0	0	0
+IT	f76r.11	9	dain	chekain	chckhy	0	0	0
+IT	f76r.12	9	dain	keey	saiin	0	0	0
+IT	f76r.24	6	dain	chepy	alolor	0	0	0
+IT	f76r.32	4	dain	okaiin	chey	1	0	0
+IT	f76r.40	6	dain	opchey	shdy	0	0	0
+IT	f76r.41	11	dain	qoky	chedy	1	0	0
+IT	f76r.42	1	dain		chey	0	0	0
+IT	f76r.42	4	daiin	lsh	chey	0	0	0
+IT	f76r.47	1	dain		chckhy	0	0	0
+IT	f76v.4	4	daiin	shecthy	okar	0	0	0
+IT	f76v.10	9	daiin	shecphy	dy	0	0	0
+IT	f76v.11	3	daiin	sheedy	oekeedy	0	0	0
+IT	f76v.18	8	daiin	chedchey	olkedy	0	0	0
+IT	f76v.26	4	daiin	ches	checkhy	0	0	0
+IT	f76v.27	1	daiin		shckhey	0	0	0
+IT	f76v.36	1	daiin		cheol	0	0	0
+IT	f76v.40	4	daiin	qoky	shedy	1	0	0
+IT	f77r.18	1	daiin		cheedy	0	0	0
+IT	f77r.24	1	daiin		dol	0	0	0
+IT	f77r.33	1	daiin		chedy	0	0	0
+IT	f77r.41	1	daiin		sh	0	0	0
+IT	f77r.46	1	daiin		chlchpsheey	0	0	0
+IT	f77r.46	7	daiin	arotey		0	0	0
+IT	f77v.16	2	daiin	tedal	okaiin	0	0	0
+IT	f77v.17	6	daiin	qokeey	olol	0	0	0
+IT	f77v.20	1	daiin		sal	0	0	0
+IT	f77v.24	1	daiin		sheekey	0	0	0
+IT	f77v.24	4	daiin	qokeedy	dail	0	0	0
+IT	f77v.30	8	daiin	dal	chedy	1	1	0
+IT	f77v.37	8	daiin	raiin	shey	0	0	0
+IT	f78r.22	3	daiin	qokain	chckhdy	0	0	0
+IT	f78r.27	1	daiin		chckhal	0	0	0
+IT	f78r.29	6	dain	chckhy	oty	1	0	0
+IT	f78r.29	10	dain	oky	chy	1	0	0
+IT	f78r.30	3	daiin	qokey	olkain	0	0	0
+IT	f78r.33	2	daiin	ytedy	ykedy	0	0	0
+IT	f78r.35	6	daiin	cheeky		0	0	0
+IT	f78r.35	7	daiin		ytees	0	0	0
+IT	f78r.42	1	dain		chfaiin	0	0	0
+IT	f78v.8	9	dain	dkedy		0	0	0
+IT	f78v.11	10	daiin	chcthy		0	0	0
+IT	f78v.16	8	daiin	qokdy	oly	0	0	0
+IT	f79r.14	8	dain	chey	chedy	1	1	1
+IT	f79r.32	8	daiin	shey	chey	1	1	0
+IT	f79r.33	1	daiin		shedy	0	0	0
+IT	f79r.37	9	dain	okchey		0	0	0
+IT	f79r.43	6	daiin	qoky	chkam	0	0	0
+IT	f79v.13	1	dain		ar	0	0	0
+IT	f79v.21	7	dain	otshdy	cther	0	0	0
+IT	f79v.29	1	dain		shey	0	0	0
+IT	f79v.29	9	dain	tal	otchy	0	0	0
+IT	f79v.35	7	dain	otol	otain	0	0	0
+IT	f80r.24	6	dain	ol	oty	1	0	0
+IT	f80r.30	8	daiin	shey	ol	1	1	0
+IT	f80r.51	6	daiin	cheoly	otaly	0	0	0
+IT	f80v.2	7	daiin	qoky	daly	0	0	0
+IT	f80v.15	9	dain	otal	ol	1	0	0
+IT	f80v.20	5	daiin	cheey	shey	1	0	0
+IT	f80v.24	10	daiin	qoky		0	0	0
+IT	f81r.10	2	dain	chol	otedy	0	0	0
+IT	f81r.22	5	daiin	ol	ol	0	0	0
+IT	f81v.1	10	dain	shek	ofal	0	0	0
+IT	f81v.3	2	daiin	saiin	olkeedy	0	0	0
+IT	f81v.4	7	dain	kaiin	dy	0	0	0
+IT	f81v.4	9	daiin	dy	chckhy	1	1	0
+IT	f81v.5	2	daiin	okaiin	otain	0	0	0
+IT	f81v.5	8	daiin	kar	okar	0	0	0
+IT	f81v.7	4	daiin	sheckhal	qokeedal	0	0	0
+IT	f81v.7	6	daiin	qokeedal	chckhy	0	0	0
+IT	f81v.8	7	daiin	keedy	dkain	0	0	0
+IT	f81v.9	5	daiin	okeey	olor	0	0	0
+IT	f81v.14	4	daiin	cseeky	okedy	0	0	0
+IT	f82r.1	3	daiin	qokeol	shckhy	0	0	0
+IT	f82r.1	7	daiin	cheey	shey	1	0	0
+IT	f82r.15	8	daiin	dy	chdy	0	0	0
+IT	f82r.21	1	daiin		cheoky	0	0	0
+IT	f82r.21	5	daiin	rolshey	chey	0	0	0
+IT	f82r.23	5	daiin	lcheey	chey	0	0	0
+IT	f82r.32	3	daiin	she	chckhey	0	0	0
+IT	f82v.21	1	dain		chey	0	0	0
+IT	f82v.29	1	daiin		chey	0	0	0
+IT	f83r.3	5	daiin	chey	chey	0	0	0
+IT	f83r.4	5	daiin	chkedy	shetar	0	0	0
+IT	f83r.10	7	dain	skal	cthal	0	0	0
+IT	f83r.27	1	dain		chedy	0	0	0
+IT	f83r.43	1	daiin		sheol	0	0	0
+IT	f83r.54	1	daiin		ol	0	0	0
+IT	f83r.54	3	dain	ol	chey	1	1	1
+IT	f83v.4	1	dain		sheedy	0	0	0
+IT	f83v.12	1	daiin		shckhy	0	0	0
+IT	f83v.13	9	daiin	chedy	chckhey	0	0	0
+IT	f83v.16	1	daiin		qokal	0	0	0
+IT	f84r.20	6	daiin	qokedy	shckhedy	0	0	0
+IT	f84r.23	12	daiin	ol	olor	0	0	0
+IT	f84r.31	6	daiin	qokal	shedy	1	0	0
+IT	f84r.31	12	daiin	chedy		0	0	0
+IT	f84r.34	11	daiin	chckhy	aryly	0	0	0
+IT	f84r.35	2	daiin	qokal		0	0	0
+IT	f84r.35	3	dain		otey	0	0	0
+IT	f84r.36	4	dain	shey	aiin	0	0	0
+IT	f84v.4	6	daiin	cseeky	al	0	0	0
+IT	f84v.11	5	daiin	cheey	chckhedy	0	0	0
+IT	f84v.11	7	dain	chckhedy	dy	0	0	0
+IT	f84v.11	9	daiin	dy		0	0	0
+IT	f84v.15	3	daiin	qokeedy	checthy	0	0	0
+IT	f84v.17	4	daiin	chedy	dol	1	0	0
+IT	f84v.28	5	dain	shedy		0	0	0
+IT	f84v.29	4	daiin	qokeey	okedy	0	0	0
+IT	f84v.31	2	daiin	cheel	otal	0	0	0
+IT	f84v.37	4	dain	shey	qokeey	1	0	0
+IT	f84v.37	6	daiin	qokeey	okaiin	1	0	0
+IT	f84v.40	6	daiin	lkeoldy	olkedy	0	0	0
+IT	f85r1.4	3	daiin	qokechy	chekchy	0	0	0
+IT	f85r1.8	1	daiin		chckhdy	0	0	0
+IT	f85r1.8	8	daiin	qodal	dal	0	0	0
+IT	f85r1.12	9	daiin	oto		0	0	0
+IT	f85r1.21	1	daiin		cheody	0	0	0
+IT	f85r1.24	3	dain	ykeedy	cheedy	0	0	0
+IT	f85r2.4	5	daiin	chol		0	0	0
+IT	f85r2.9	1	daiin		qotaiin	0	0	0
+IT	f86v4.8	1	dain		ol	0	0	0
+IT	f86v4.8	11	daiin	shockhhy		0	0	0
+IT	f86v6.5	5	daiin	olkar	chear	0	0	0
+IT	f86v6.6	1	daiin		sheol	0	0	0
+IT	f86v6.21	3	daiin	lkeeor	olteody	0	0	0
+IT	f86v6.36	2	daiin	dairal	qokar	0	0	0
+IT	f86v6.40	1	daiin		ar	0	0	0
+IT	f86v5.5	1	daiin		or	0	0	0
+IT	f86v5.13	1	daiin		shar	0	0	0
+IT	f86v5.16	3	daiin	qoko	ykalkain	0	0	0
+IT	f86v5.18	11	daiin	ytedy		0	0	0
+IT	f86v5.33	9	daiin	oty	otam	0	0	0
+IT	f86v3.9	11	daiin	yteey	dady	0	0	0
+IT	f86v3.25	5	daiin	qoky	chdy	0	0	0
+IT	f86v3.25	9	daiin	qoty	om	0	0	0
+IT	f86v3.30	6	daiin	cheey	cheokaiim	0	0	0
+IT	f87r.5	1	daiin		ctheey	0	0	0
+IT	f87r.13	6	daiin	schody		0	0	0
+IT	f87r.14	1	daiin		shol	0	0	0
+IT	f87r.15	7	daiin	qockheol		0	0	0
+IT	f87v.1	2	daiin	pcheey	cphodar	0	0	0
+IT	f87v.12	8	dain	sal		0	0	0
+IT	f88r.8	7	daiin	qokor	sar	0	0	0
+IT	f88r.19	3	daiin	chokol	qoekol	0	0	0
+IT	f88v.7	8	daiin	qokeey	qokeom	0	0	0
+IT	f88v.15	5	daiin	ol	qoteody	0	0	0
+IT	f88v.20	2	daiin	sqokeo	cheody	0	0	0
+IT	f88v.22	2	dain	dairo	ykeodain	0	0	0
+IT	f88v.22	4	dain	ykeodain	shedy	0	0	0
+IT	f88v.23	5	daiin	sheol	chees	0	0	0
+IT	f88v.24	1	daiin		sheor	0	0	0
+IT	f88v.24	4	daiin	sheedy	shoikhy	0	0	0
+IT	f88v.25	5	dain	checkhy	cheos	0	0	0
+IT	f89r1.8	7	daiin	qokechy	ctheody	0	0	0
+IT	f89r1.9	3	daiin	oiiin	qokeey	0	0	0
+IT	f89r1.9	5	daiin	qokeey	ckhol	0	0	0
+IT	f89r1.10	10	daiin	ckhhy		0	0	0
+IT	f89r1.16	5	daiin	l	dal	0	0	0
+IT	f89r1.17	6	daiin	qokeeol	ykeedy	0	0	0
+IT	f89r1.17	8	daiin	ykeedy	dam	0	0	0
+IT	f89r1.23	1	dain		oteor	0	0	0
+IT	f89r1.23	5	daiin	cheodain		0	0	0
+IT	f89r2.7	4	daiin	cheodal	chy	0	0	0
+IT	f89r2.7	8	daiin	dolchsyckheol	choy	0	0	0
+IT	f89r2.8	2	daiin	toy		0	0	0
+IT	f89r2.8	4	daiin		ody	0	0	0
+IT	f89r2.8	12	daiin	ain	oky	0	0	0
+IT	f89r2.12	9	daiin	ol	otchol	0	0	0
+IT	f89r2.13	1	daiin		olkey	0	0	0
+IT	f89r2.15	6	daiin	okeo	ockhy	0	0	0
+IT	f89r2.23	1	daiin		cheok	0	0	0
+IT	f89r2.23	4	daiin	okeol	dal	0	0	0
+IT	f89r2.23	9	daiin	okeol	ykeody	0	0	0
+IT	f89r2.24	9	daiin	key		0	0	0
+IT	f89r2.25	7	daiin	qocheey	qokeeol	0	0	0
+IT	f89r2.26	9	daiin	qokeey	ycheas	0	0	0
+IT	f89r2.26	15	daiin	cthey	dy	0	0	0
+IT	f89r2.27	18	daiin	chey		0	0	0
+IT	f89r2.28	7	daiin	ol	qoaiin	0	0	0
+IT	f89r2.28	11	daiin	chkaiin	okar	0	0	0
+IT	f89v2.8	1	daiin		ykodair	0	0	0
+IT	f89v2.8	12	dain	okar	okol	1	0	0
+IT	f89v2.9	4	daiin	qoeol		0	0	0
+IT	f89v2.10	10	daiin	cheo	chkam	0	0	0
+IT	f89v2.18	4	daiin	cthy		0	0	0
+IT	f89v2.19	7	dain	psheoepoain	qekor	0	0	0
+IT	f89v2.21	6	daiin		odaiin	0	0	0
+IT	f89v2.21	12	daiin	keeody	qokos	0	0	0
+IT	f89v2.22	2	daiin	ockhody	ykam	0	0	0
+IT	f89v1.5	6	daiin	opolsy	qopol	0	0	0
+IT	f89v1.6	7	dain	qockhy	yteey	0	0	0
+IT	f89v1.7	2	daiin	qokey	cheey	0	0	0
+IT	f89v1.8	7	daiin	choky	otar	0	0	0
+IT	f89v1.10	6	daiin	qokol	chekal	0	0	0
+IT	f89v1.11	8	daiin	chekal	dar	0	0	0
+IT	f89v1.15	2	daiin	dcheocy	cthol	0	0	0
+IT	f89v1.15	4	daiin	cthol	daldy	0	0	0
+IT	f89v1.19	3	daiin	a	ckhey	0	0	0
+IT	f89v1.20	5	daiin	sair	okal	0	0	0
+IT	f90r2.5	9	daiin	ro		0	0	0
+IT	f90r2.6	1	daiin		qokor	0	0	0
+IT	f90r2.6	4	daiin	okoiin		0	0	0
+IT	f90v2.8	5	dain	oteeol		0	0	0
+IT	f90v1.8	1	daiin		okeeey	0	0	0
+IT	f90v1.11	5	daiin	stsheol		0	0	0
+IT	f93r.21	3	daiin	shol	shcthy	0	0	0
+IT	f93r.22	4	daiin	chokal		0	0	0
+IT	f93r.28	4	daiin	cho	s	0	0	0
+IT	f93r.29	1	dain		ckcho	0	0	0
+IT	f94r.1	7	daiin	keo	otalaiin	0	0	0
+IT	f94r.5	1	daiin		chekar	0	0	0
+IT	f94v.8	3	daiin	sheocthy	cphedy	0	0	0
+IT	f94v.12	1	daiin		chcthy	0	0	0
+IT	f95r1.10	1	daiin		chckhy	0	0	0
+IT	f95r1.10	5	daiin	chckhy	ykedy	0	0	0
+IT	f95r2.2	1	daiin		shody	0	0	0
+IT	f95r2.4	1	daiin		shody	0	0	0
+IT	f95v2.4	1	daiin		olkain	0	0	0
+IT	f95v2.4	6	dain	shekydy	alkain	0	0	0
+IT	f95v2.6	1	dain		ykaly	0	0	0
+IT	f95v1.3	10	dain	ety	al	0	0	0
+IT	f95v1.10	7	daiin	otain		0	0	0
+IT	f96r.5	1	daiin		chodaiin	0	0	0
+IT	f96r.8	6	daiin	chol		0	0	0
+IT	f96v.3	7	daiin	ytchey		0	0	0
+IT	f96v.8	3	daiin	ckheol	s	0	0	0
+IT	f96v.12	3	dain	cheekeo		0	0	0
+IT	f99r.15	3	daiin	oteody	cpheey	0	0	0
+IT	f99r.18	7	daiin	ckhol	okeoly	0	0	0
+IT	f99r.18	9	daiin	okeoly	ckhy	0	0	0
+IT	f99r.31	5	daiin	sheol	qotol	0	0	0
+IT	f99r.42	9	daiin	ctheey	cheom	0	0	0
+IT	f99r.43	1	daiin		cheeokeey	0	0	0
+IT	f99r.49	5	daiin	okeey	okeols	0	0	0
+IT	f99r.51	5	daiin	dy	okor	0	0	0
+IT	f99v.10	10	dain	oteey		0	0	0
+IT	f99v.11	8	daiin	toly		0	0	0
+IT	f99v.12	5	daiin	otol	oty	0	0	0
+IT	f99v.37	5	daiin	olkeol		0	0	0
+IT	f100r.13	7	daiin	sorary		0	0	0
+IT	f100r.13	8	daiin		deeamshol	0	0	0
+IT	f100r.22	3	daiin	chol	fchodycheol	0	0	0
+IT	f100r.25	4	daiin	chol	ctheol	0	0	0
+IT	f100v.14	8	daiin	oteey	qokomo	0	0	0
+IT	f100v.22	1	daiin		cheky	0	0	0
+IT	f101r.2	23	daiin	chol		0	0	0
+IT	f101r.4	4	daiin	sheeol	sheeol	0	0	0
+IT	f101r.4	10	daiin	qockheol	shy	0	0	0
+IT	f101r.5	1	daiin		ctheol	0	0	0
+IT	f101r.7	4	daiin	ypcholy	otaiin	0	0	0
+IT	f101r.8	7	daiin	kor	shok	0	0	0
+IT	f101r.8	12	daiin	qoky		0	0	0
+IT	f101r.8	17	daiin	ydar	or	0	0	0
+IT	f101r.8	21	daiin	okeey	shea	0	0	0
+IT	f101r.8	23	daiin	shea	okol	0	0	0
+IT	f101r.9	1	daiin		okeol	0	0	0
+IT	f101r.9	19	daiin	qokeol	odar	0	0	0
+IT	f101v.21	3	dain	oeo	cheokal	0	0	0
+IT	f101v.21	11	dain		chedo	0	0	0
+IT	f101v.22	10	dain	ykeey		0	0	0
+IT	f101v.23	4	daiin	olor	okeey	0	0	0
+IT	f101v.23	8	daiin	ykeol	qockhy	0	0	0
+IT	f101v.23	10	daiin	qockhy		0	0	0
+IT	f101v.25	1	daiin		dair	0	0	0
+IT	f101v.25	6	daiin	qockhol	ckheey	0	0	0
+IT	f101v.25	16	daiin	kcheol	eteeys	0	0	0
+IT	f101v.27	20	daiin	qokeey	cheodam	0	0	0
+IT	f102r1.5	10	dain	qokol		0	0	0
+IT	f102r1.6	1	daiin		ykeeol	0	0	0
+IT	f102r1.8	5	daiin	chofol	oteol	0	0	0
+IT	f102r1.9	1	daiin		orsheoldy	0	0	0
+IT	f102r1.15	3	daiin	chol	dykeor	0	0	0
+IT	f102r2.4	1	daiin		ckheeol	0	0	0
+IT	f102r2.6	1	daiin		okody	0	0	0
+IT	f102r2.18	9	daiin	qokol	oky	0	0	0
+IT	f102v2.32	11	daiin	ol	sy	0	0	0
+IT	f102v2.35	10	dain	qokeol		0	0	0
+IT	f102v1.11	8	daiin	kolcheey	cheody	0	0	0
+IT	f102v1.13	3	daiin	ol	qkol	0	0	0
+IT	f102v1.13	6	daiin	cheol	qokar	0	0	0
+IT	f103r.1	10	dain	yshdal	okol	0	0	0
+IT	f103r.2	1	dain		shek	0	0	0
+IT	f103r.6	2	dain	ocheey	shek	0	0	0
+IT	f103r.10	1	daiin		ol	0	0	0
+IT	f103r.23	1	daiin		sheckhy	0	0	0
+IT	f103r.24	10	dain	otey	oteey	0	0	0
+IT	f103v.1	8	daiin	qokeey	okeedaky	0	0	0
+IT	f103v.2	1	daiin		sheey	0	0	0
+IT	f103v.7	1	daiin		shey	0	0	0
+IT	f103v.13	1	dain		cseey	0	0	0
+IT	f103v.19	1	daiin		chey	0	0	0
+IT	f103v.28	1	daiin		checkhy	0	0	0
+IT	f103v.31	8	daiin	qckhhy	chckhy	0	0	0
+IT	f103v.34	1	daiin		sheey	0	0	0
+IT	f103v.41	1	daiin		shey	0	0	0
+IT	f104r.6	5	dain	cheeo	ockhedy	0	0	0
+IT	f104r.14	1	daiin		choaiin	0	0	0
+IT	f104r.24	1	daiin		char	0	0	0
+IT	f104r.27	8	daiin	cphaiin	ar	0	0	0
+IT	f104r.29	2	daiin	ysheo	shody	0	0	0
+IT	f104r.30	3	dain	lkeeo	lkeodaiin	0	0	0
+IT	f104r.45	1	daiin		olcheeo	0	0	0
+IT	f104v.11	9	daiin	qokol		0	0	0
+IT	f104v.25	6	daiin	orchcthy	cheey	0	0	0
+IT	f104v.28	6	daiin	qokchy	chody	0	0	0
+IT	f104v.44	1	daiin		ycheeo	0	0	0
+IT	f105r.15	11	daiin	shod	aral	0	0	0
+IT	f105r.17	9	daiin	qopchedy	okedy	0	0	0
+IT	f105r.18	3	daiin	oleedy	al	0	0	0
+IT	f105r.24	12	daiin	dal	dam	1	0	0
+IT	f105r.32	3	daiin	lkeol	ykair	0	0	0
+IT	f105v.5	3	daiin	qopchdy	chedy	0	0	0
+IT	f105v.5	5	daiin	chedy	okaildy	0	0	0
+IT	f105v.9	4	daiin	y	okairy	0	0	0
+IT	f105v.9	9	daiin	otchey	or	0	0	0
+IT	f105v.15	10	daiin	opchdy	oraiin	0	0	0
+IT	f105v.16	1	daiin		cheey	0	0	0
+IT	f105v.22	1	daiin		cheodaiin	0	0	0
+IT	f105v.24	5	daiin	oto	ckheol	0	0	0
+IT	f105v.27	6	daiin	orkchdy	oteedy	0	0	0
+IT	f105v.29	10	daiin	qopchedy	opairam	0	0	0
+IT	f105v.31	9	daiin	otor		0	0	0
+IT	f105v.32	3	daiin	keeo	qoair	0	0	0
+IT	f105v.34	2	daiin	sheeo	chsd	0	0	0
+IT	f105v.34	11	dain	lkl		0	0	0
+IT	f106r.13	11	daiin	aiin	opal	0	0	0
+IT	f106r.16	8	daiin	lkeeeody	chedar	0	0	0
+IT	f106r.43	3	daiin	sheol	otedy	0	0	0
+IT	f106v.1	5	daiin	oteo	chopchy	0	0	0
+IT	f106v.2	1	daiin		al	0	0	0
+IT	f106v.6	1	daiin		shody	0	0	0
+IT	f107r.6	4	daiin	chotchedy	ar	0	0	0
+IT	f107r.22	4	daiin	shoikhy	qotalal	0	0	0
+IT	f107r.31	1	daiin		sheol	0	0	0
+IT	f107r.35	1	daiin		shl	0	0	0
+IT	f107r.43	3	daiin	aithy	sheody	0	0	0
+IT	f107v.2	1	daiin		dckhy	0	0	0
+IT	f107v.2	4	daiin	ol	chkal	0	0	0
+IT	f107v.4	1	dain		cheky	0	0	0
+IT	f107v.14	1	daiin		shaiin	0	0	0
+IT	f107v.24	1	dain		olaiin	0	0	0
+IT	f107v.38	1	dain		okchey	0	0	0
+IT	f107v.47	7	daiin	qokeey	y	1	0	0
+IT	f108r.10	9	daiin	qokeeo	okeyty	0	0	0
+IT	f108r.11	9	dain	ykeeo	otal	0	0	0
+IT	f108r.12	3	dain	okchey	aloiin	0	0	0
+IT	f108r.16	4	daiin	chckhy	dal	1	1	0
+IT	f108r.16	6	daiin	dal		0	0	0
+IT	f108r.18	3	daiin	lkal	ykchedy	0	0	0
+IT	f108r.20	1	dain		chey	0	0	0
+IT	f108r.41	6	daiin	keesho	chedy	0	0	0
+IT	f108r.45	1	dain		sheckhy	0	0	0
+IT	f108r.47	3	dain	chockhey	sheol	0	0	0
+IT	f108r.48	5	dain	keol	ar	0	0	0
+IT	f108v.2	1	daiin		shal	0	0	0
+IT	f108v.13	1	daiin		cheol	0	0	0
+IT	f108v.21	1	daiin		shol	0	0	0
+IT	f108v.22	1	daiin		shey	0	0	0
+IT	f108v.22	4	dain	sheey	olsar	0	0	0
+IT	f108v.23	6	daiin	deeal	checthal	0	0	0
+IT	f108v.24	1	daiin		chekeek	0	0	0
+IT	f108v.24	9	daiin	sheey	tchar	0	0	0
+IT	f108v.32	1	dain		shedain	0	0	0
+IT	f108v.35	1	daiin		chedy	0	0	0
+IT	f108v.36	1	daiin		shechy	0	0	0
+IT	f108v.36	9	dain	chedy	al	1	0	0
+IT	f108v.40	1	daiin		sheeal	0	0	0
+IT	f108v.52	9	daiin	llchey	okeey	0	0	0
+IT	f111r.4	4	daiin	qokeey	okedal	0	0	0
+IT	f111r.6	1	dain		shedy	0	0	0
+IT	f111r.8	1	daiin		o	0	0	0
+IT	f111r.8	4	daiin	chedain	cheedy	0	0	0
+IT	f111r.11	11	daiin	chey	dar	1	0	0
+IT	f111r.13	9	dain	or	shey	1	0	0
+IT	f111r.13	15	daiin	cheo		0	0	0
+IT	f111r.15	8	daiin	chey	oteol	0	0	0
+IT	f111r.18	1	daiin		shecthey	0	0	0
+IT	f111r.21	1	daiin		okar	0	0	0
+IT	f111r.21	11	dain	cheo	sheet	0	0	0
+IT	f111r.24	9	dain	oteo	char	0	0	0
+IT	f111r.27	9	daiin	lkeey	chedar	0	0	0
+IT	f111r.28	9	dain	al	chedy	1	0	0
+IT	f111r.37	1	dain		chol	0	0	0
+IT	f111r.38	2	daiin	dched	al	0	0	0
+IT	f111r.41	9	daiin	qokeeal	otaral	0	0	0
+IT	f111r.53	11	dain	chcthy		0	0	0
+IT	f111v.3	1	dain		chedy	0	0	0
+IT	f111v.3	8	dain	qokeey	chcthar	0	0	0
+IT	f111v.4	1	daiin		chey	0	0	0
+IT	f111v.18	14	dain	ol		0	0	0
+IT	f111v.23	10	daiin	cheol	lom	0	0	0
+IT	f111v.43	2	daiin	ycheo	sheeky	0	0	0
+IT	f111v.44	1	dain		teeodain	0	0	0
+IT	f112v.5	4	daiin	okey	otal	0	0	0
+IT	f112v.10	1	dain		sheey	0	0	0
+IT	f112v.12	1	daiin		al	0	0	0
+IT	f112v.13	5	daiin	chedy	chedal	0	0	0
+IT	f112v.17	1	daiin		cheeir	0	0	0
+IT	f112v.38	12	dain	cheo		0	0	0
+IT	f112v.40	7	daiin	shchy	cheolor	0	0	0
+IT	f112v.40	11	daiin	chedy		0	0	0
+IT	f113r.9	8	daiin	cheo	chky	0	0	0
+IT	f113r.11	1	daiin		cholchey	0	0	0
+IT	f113r.28	6	daiin	akchy	cheeeo	0	0	0
+IT	f113r.38	1	daiin		sheor	0	0	0
+IT	f113r.38	4	daiin	qoteey	okchedy	0	0	0
+IT	f113v.16	1	daiin		chl	0	0	0
+IT	f113v.19	1	daiin		qokeeody	0	0	0
+IT	f113v.34	1	daiin		cheaiin	0	0	0
+IT	f113v.44	1	daiin		cheal	0	0	0
+IT	f114r.5	5	daiin	chdy	dchdas	0	0	0
+IT	f114r.6	5	daiin	chedy	ykeedy	0	0	0
+IT	f114r.9	3	daiin	qodaiin	chey	0	0	0
+IT	f114r.9	10	daiin	chody	dar	0	0	0
+IT	f114r.13	2	daiin	qokchedy	octhdy	0	0	0
+IT	f114r.17	5	daiin	qokeeodaiin	octhd	0	0	0
+IT	f114r.19	7	daiin	qopchedy	ofchedaiin	0	0	0
+IT	f114r.27	2	daiin	cheeo	sheedy	0	0	0
+IT	f114r.33	1	daiin		oteed	0	0	0
+IT	f114r.39	3	daiin	cheoltchedaiin	okar	0	0	0
+IT	f114r.41	2	daiin	oshey	sheody	0	0	0
+IT	f114r.43	11	dain	cheo		0	0	0
+IT	f114r.45	1	dain		ched	0	0	0
+IT	f114v.1	10	daiin	qotedar		0	0	0
+IT	f114v.4	8	daiin	okeedy	chedain	0	0	0
+IT	f114v.10	6	dain	chedain	chcthdy	0	0	0
+IT	f114v.12	5	daiin	chedal	ytar	0	0	0
+IT	f114v.12	9	dain	qotaiin	dar	0	0	0
+IT	f114v.20	6	daiin	qokchedy	qofchdar	0	0	0
+IT	f114v.21	9	dain	otedal	aral	0	0	0
+IT	f114v.39	5	daiin	oteo	okaiin	0	0	0
+IT	f114v.40	7	daiin	oteeey	oteey	0	0	0
+IT	f115r.11	1	daiin		chedy	0	0	0
+IT	f115r.17	4	daiin	qotchy		0	0	0
+IT	f115r.17	5	daiin		cheocthy	0	0	0
+IT	f115r.31	6	daiin	dchol	qopol	0	0	0
+IT	f115r.36	1	dain		cheey	0	0	0
+IT	f115r.38	10	daiin	kchedy	sheey	0	0	0
+IT	f115r.43	2	dain	dcheo	sheol	0	0	0
+IT	f115v.16	1	dain		aroteey	0	0	0
+IT	f115v.19	8	dain	qoteody	qokchedy	0	0	0
+IT	f116r.3	1	dain		chl	0	0	0
+IT	f116r.5	1	dain		sheed	0	0	0
+IT	f116r.12	6	dain	okain	cheey	0	0	0
+IT	f116r.12	12	dain	otal	olam	0	0	0
+IT	f116r.15	6	daiin	olr	okeedy	0	0	0
+IT	f116r.16	9	dain	qotey	otar	0	0	0
+IT	f116r.17	1	dain		chey	0	0	0
+IT	f116r.19	12	dain	oty		0	0	0
+IT	f116r.23	1	dain		cheeteey	0	0	0
+IT	f116r.27	1	daiin		chey	0	0	0
+IT	f116r.36	7	dain	l	chey	0	0	0
+IT	f116r.38	1	daiin		qokeey	0	0	0
+IT	f116r.48	4	dain	olkeey	choy	0	0	0
+IT	f116r.48	8	dain	chey	y	1	0	0

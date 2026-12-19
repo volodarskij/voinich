@@ -1,0 +1,351 @@
+book	levels	wrap	negative	places	pages	eligible23	f2	f3	top	by_count	strong	lex	lex_count	pairs	same	diff	frames	cross	tokens	keys
+w1	23	0	0	31	15	1	20	11	L_nym R_haupp L_nim	L_vnd L_nym L_nim	-	0	0	2	0	0	0	0	0	ii,ij,iii,iij
+w1	23	1	0	31	15	1	20	11	L_nym R_haupp L_nim	L_vnd L_nym L_nim	-	0	0	2	0	2	0	0	0	ii,ij,iii,iij
+w1	1234	0	0	49	27	1	20	11	L_nym R_libra R_herte	L_nym L_vnd L_nim	R_libra	1	0	5	1	1	0	0	0	ii,ij,iii,iij
+w1	1234	1	0	49	27	1	20	11	L_nym R_libra R_herte	L_nym L_vnd L_nim	R_libra	1	0	5	2	3	1	1	3	ii,ij,iii,iij
+w1	23	0	1	31	21	1	20	11	R_vnd R_das	R_vnd R_das	-	0	0	0	0	0	0	0	0	dunn,chernn
+wo2	23	0	0	9	4	1	5	4	R_lot L_die	R_lot L_die	R_lot	1	1	5	0	5	0	0	0	ii,ij,iii,iij
+wo2	23	1	0	9	4	1	5	4	R_lot L_die L_vnd	R_lot L_vnd L_die	R_lot	1	1	6	0	6	0	0	0	ii,ij,iii,iij
+wo2	1234	0	0	15	7	1	5	4	R_lot L_die L_vnd	R_lot L_vnd L_die	R_lot	1	1	12	0	10	0	0	0	ii,ij,iii,iij
+wo2	1234	1	0	15	7	1	5	4	R_lot L_die L_vnd	R_lot L_vnd L_die	R_lot	1	1	14	1	13	0	0	0	ii,ij,iii,iij
+wo2	23	0	1	9	9	1	5	4	-	-	-	0	0	0	0	0	0	0	0	aller,alles
+MS-ADD-09308	23	0	0	94	56	1	30	65	R_vnces R_aue R_peny	L_and R_vnces L_tak	R_vnces R_aue R_peny	0	0	7	2	4	4	4	6	ii,ij,iii,iij
+MS-ADD-09308	23	1	0	95	56	1	30	65	R_vnces R_aue R_peny	L_and R_vnces L_tak	R_vnces R_aue R_peny R_pater	0	0	9	4	5	8	8	12	ii,ij,iii,iij
+MS-ADD-09308	1234	0	0	173	80	1	30	65	R_handful R_vnces R_dayes	L_and L_tak R_handful	R_handful R_vnces R_dayes R_peny R_pound R_sponful	0	0	43	13	21	12	12	30	ii,ij,iii,iij
+MS-ADD-09308	1234	1	0	174	80	1	30	65	R_handful R_vnces R_dayes	L_and L_tak R_handful	R_handful R_vnces R_dayes R_peny R_pound R_sponful	0	0	50	16	34	17	17	45	ii,ij,iii,iij
+MS-ADD-09308	23	0	1	95	73	1	30	65	L_and	L_and	-	0	0	1	0	0	0	0	0	wyn,frie
+a1	23	0	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+a1	23	1	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+a1	1234	0	0	2	1	0	0	1	-	-	-	0	0	1	0	1	0	0	0	ii,ij,iii,iij
+a1	1234	1	0	2	1	0	0	1	-	-	-	0	0	1	0	1	0	0	0	ii,ij,iii,iij
+a1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	a,abnemen
+b1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b1	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b1	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	abdu,al
+b2	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b2	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b2	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b2	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b2	23	0	1	2	1	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ab,aliquantum
+b3	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b3	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b3	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b3	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b3	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	79,aemlin
+b4	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b4	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b4	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b4	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b4	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	2,abent
+b5	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b5	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b5	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b5	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b5	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	14,2
+b6	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b6	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b6	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b6	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+b6	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ab,aber
+br1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+br1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+br1	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+br1	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+br1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	1/2,a
+bs1	23	0	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+bs1	23	1	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+bs1	1234	0	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+bs1	1234	1	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+bs1	23	0	1	2	1	0	1	1	-	-	-	0	0	0	0	0	0	0	0	0,1
+bs2	23	0	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+bs2	23	1	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+bs2	1234	0	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+bs2	1234	1	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+bs2	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ach,achtag
+db1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+db1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+db1	1234	0	0	1	1	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+db1	1234	1	0	1	1	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+db1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	abgerosten,abgeziechen
+ds1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ds1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ds1	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ds1	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ds1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	abent,acht
+er1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+er1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+er1	1234	0	0	2	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+er1	1234	1	0	2	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+er1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	1,10
+er2	23	0	0	4	4	0	4	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+er2	23	1	0	4	4	0	4	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+er2	1234	0	0	15	12	0	4	0	R_libra L_nym L_vnd	R_libra L_vnd L_nym	R_libra	1	1	1	0	1	0	0	0	ii,ij,iii,iij
+er2	1234	1	0	15	12	0	4	0	R_libra L_nym L_vnd	R_libra L_vnd L_nym	R_libra	1	1	1	0	1	0	0	0	ii,ij,iii,iij
+er2	23	0	1	5	5	0	4	1	-	-	-	0	0	0	0	0	0	0	0	ausz,4
+gr1	23	0	0	6	6	0	1	5	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+gr1	23	1	0	6	6	0	1	5	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+gr1	1234	0	0	13	12	1	1	5	L_slach	L_slach	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+gr1	1234	1	0	13	12	1	1	5	L_slach	L_slach	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+gr1	23	0	1	6	5	0	1	5	-	-	-	0	0	0	0	0	0	0	0	arbayß,abb
+h1	23	0	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h1	23	1	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h1	1234	0	0	2	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h1	1234	1	0	2	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h1	23	0	1	2	1	0	1	1	-	-	-	0	0	0	0	0	0	0	0	aber,abet
+h2	23	0	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h2	23	1	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h2	1234	0	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h2	1234	1	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h2	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	1/2,2
+h3	23	0	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h3	23	1	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h3	1234	0	0	6	6	0	0	1	L_nÿm	L_nÿm	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h3	1234	1	0	6	6	0	0	1	L_nÿm	L_nÿm	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h3	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	2,4
+h4	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h4	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h4	1234	0	0	1	1	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h4	1234	1	0	1	1	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+h4	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	abschla,ahut
+ha1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ha1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ha1	1234	0	0	4	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ha1	1234	1	0	4	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ha1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	aber,aen
+hi1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+hi1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+hi1	1234	0	0	1	1	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+hi1	1234	1	0	1	1	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+hi1	23	0	1	2	1	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ad,afelate
+k1	23	0	0	19	11	1	8	11	L_ader R_ader	L_ader R_ader	-	0	0	1	0	0	0	0	0	ii,ij,iii,iij
+k1	23	1	0	19	11	1	8	11	L_ader R_ader	L_ader R_ader	-	0	0	1	0	0	0	0	0	ii,ij,iii,iij
+k1	1234	0	0	38	11	1	8	11	R_loth R_tage L_oder	L_ader R_loth R_ader	R_loth	1	0	5	0	3	0	0	0	ii,ij,iii,iij
+k1	1234	1	0	38	11	1	8	11	R_loth R_tage L_ader	L_ader R_loth R_ader	R_loth	1	0	5	0	3	0	0	0	ii,ij,iii,iij
+k1	23	0	1	19	14	1	8	11	L_vnd R_mit	L_vnd R_mit	-	0	0	0	0	0	0	0	0	brode,all
+ka1	23	0	0	4	4	0	3	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ka1	23	1	0	4	4	0	3	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ka1	1234	0	0	7	5	0	3	1	-	-	-	0	0	2	0	2	0	0	0	ii,ij,iii,iij
+ka1	1234	1	0	7	5	0	3	1	-	-	-	0	0	2	0	2	0	0	0	ii,ij,iii,iij
+ka1	23	0	1	4	3	0	3	1	-	-	-	0	0	0	0	0	0	0	0	aerbisen,acht
+ka2	23	0	0	3	3	0	2	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ka2	23	1	0	3	3	0	2	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ka2	1234	0	0	12	4	1	2	1	L_nim	L_nim	-	0	0	2	0	2	0	0	0	ii,ij,iii,iij
+ka2	1234	1	0	12	4	1	2	1	L_nim	L_nim	-	0	0	2	0	2	0	0	0	ii,ij,iii,iij
+ka2	23	0	1	3	2	0	2	1	-	-	-	0	0	0	0	0	0	0	0	1/2,aine
+ka3	23	0	0	15	6	1	6	9	L_vnd	L_vnd	-	0	0	3	1	0	1	0	2	ii,ij,iii,iij
+ka3	23	1	0	15	6	1	6	9	L_vnd	L_vnd	-	0	0	3	1	2	1	0	2	ii,ij,iii,iij
+ka3	1234	0	0	35	8	1	6	9	L_man R_eiger R_moß	L_vnd R_eiger L_man	L_man R_eiger	0	0	14	1	10	1	0	2	ii,ij,iii,iij
+ka3	1234	1	0	35	8	1	6	9	L_man R_eiger R_moß	L_vnd L_man R_eiger	L_man R_eiger	0	0	14	1	13	3	2	4	ii,ij,iii,iij
+ka3	23	0	1	15	6	1	6	9	-	-	-	0	0	0	0	0	0	0	0	2,als
+ko1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ko1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ko1	1234	0	0	3	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ko1	1234	1	0	3	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ko1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	abent,ach
+m1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m1	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m1	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ab,abpacz
+m2	23	0	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m2	23	1	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m2	1234	0	0	2	1	0	1	0	-	-	-	0	0	2	0	2	0	0	0	ii,ij,iii,iij
+m2	1234	1	0	2	1	0	1	0	-	-	-	0	0	2	0	2	0	0	0	ii,ij,iii,iij
+m2	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	1/2,2
+m5	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m5	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m5	1234	0	0	1	1	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m5	1234	1	0	1	1	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m5	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	achtag,ainemm
+m6	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m6	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m6	1234	0	0	2	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m6	1234	1	0	2	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m6	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	aber,abstraÿffen
+m7	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m7	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m7	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m7	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m7	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ab,agrest
+m8	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m8	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m8	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m8	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m8	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	abes,acht
+m9	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m9	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m9	1234	0	0	1	1	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m9	1234	1	0	1	1	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m9	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	3,abgeschnten
+m10	23	0	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m10	23	1	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m10	1234	0	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m10	1234	1	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m10	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	1/2,aber
+m11	23	0	0	2	1	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m11	23	1	0	2	1	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m11	1234	0	0	4	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m11	1234	1	0	4	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+m11	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	abent,ach
+mi1	23	0	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+mi1	23	1	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+mi1	1234	0	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+mi1	1234	1	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+mi1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	aim,ainnez
+n1	23	0	0	11	8	1	2	9	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+n1	23	1	0	11	8	1	2	9	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+n1	1234	0	0	11	8	1	2	9	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+n1	1234	1	0	11	8	1	2	9	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+n1	23	0	1	11	6	1	2	9	R_vnd	R_vnd	-	0	0	1	0	1	0	0	0	daran,aÿertuter
+n2	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+n2	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+n2	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+n2	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+n2	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ab,acht
+pa1	23	0	0	3	3	0	2	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+pa1	23	1	0	3	3	0	2	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+pa1	1234	0	0	18	11	1	2	1	R_libra R_lot L_nym	L_nym R_libra R_lot	R_libra R_lot	1	1	1	0	0	1	1	2	ii,ij,iii,iij
+pa1	1234	1	0	18	11	1	2	1	R_libra R_lot L_nym	L_nym R_libra R_lot	R_libra R_lot	1	1	1	0	1	1	1	2	ii,ij,iii,iij
+pa1	23	0	1	3	3	0	2	1	-	-	-	0	0	0	0	0	0	0	0	aber,aben
+pr1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+pr1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+pr1	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+pr1	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+pr1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	abgeprant,abgesniten
+sb1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb1	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb1	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	aber,abreren
+sb2	23	0	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb2	23	1	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb2	1234	0	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb2	1234	1	0	1	1	0	1	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb2	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	abfall,aceto
+sb3	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb3	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb3	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb3	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+sb3	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ab,abgemacht
+so1	23	0	0	20	14	1	9	11	R_oder	R_oder	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+so1	23	1	0	20	14	1	9	11	R_oder L_oder R_item	R_oder L_oder R_item	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+so1	1234	0	0	34	17	1	9	11	R_lot R_oder L_oder	R_oder L_oder R_lot	-	1	1	4	0	4	0	0	0	ii,ij,iii,iij
+so1	1234	1	0	34	17	1	9	11	R_item R_lot R_oder	R_item R_oder L_oder	-	1	0	5	0	5	0	0	0	ii,ij,iii,iij
+so1	23	0	1	20	14	1	9	11	-	-	-	0	0	0	0	0	0	0	0	andren,allen
+st1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+st1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+st1	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+st1	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+st1	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	alle,aller
+ste1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ste1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ste1	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ste1	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+ste1	23	0	1	2	1	0	1	1	-	-	-	0	0	0	0	0	0	0	0	andem,ausz
+w2	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+w2	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+w2	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+w2	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+w2	23	0	1	2	1	0	1	1	-	-	-	0	0	0	0	0	0	0	0	930,931
+w4	23	0	0	7	7	0	1	6	R_oder	R_oder	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+w4	23	1	0	7	7	0	1	6	R_oder	R_oder	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+w4	1234	0	0	15	9	1	1	6	L_doch L_od R_ayer	R_vnd L_doch L_od	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+w4	1234	1	0	15	9	1	1	6	L_doch L_od L_oder	L_doch L_oder R_vnd	-	0	0	0	0	0	1	1	2	ii,ij,iii,iij
+w4	23	0	1	7	5	0	1	6	-	-	-	0	0	0	0	0	0	0	0	ain,aier
+wo1	23	0	0	2	2	0	2	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo1	23	1	0	2	2	0	2	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo1	1234	0	0	2	2	0	2	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo1	1234	1	0	2	2	0	2	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo1	23	0	1	3	2	0	2	1	-	-	-	0	0	0	0	0	0	0	0	1/2,15
+wo3	23	0	0	3	3	0	1	2	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo3	23	1	0	3	3	0	1	2	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo3	1234	0	0	14	6	1	1	2	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo3	1234	1	0	14	6	1	1	2	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo3	23	0	1	3	3	0	1	2	-	-	-	0	0	0	0	0	0	0	0	ad,abczihen
+wo4	23	0	0	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo4	23	1	0	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo4	1234	0	0	7	6	0	1	1	R_lot L_nym	L_nym R_lot	-	1	1	0	0	0	0	0	0	ii,ij,iii,iij
+wo4	1234	1	0	7	6	0	1	1	R_lot L_nym	L_nym R_lot	-	1	1	0	0	0	0	0	0	ii,ij,iii,iij
+wo4	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	200,32
+wo7	23	0	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo7	23	1	0	1	1	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo7	1234	0	0	3	3	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo7	1234	1	0	3	3	0	0	1	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo7	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	10,100
+wo8	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo8	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo8	1234	0	0	2	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo8	1234	1	0	2	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo8	23	0	1	2	1	0	1	1	-	-	-	0	0	1	0	1	0	0	0	103,104
+wo9	23	0	0	6	5	0	6	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo9	23	1	0	6	5	0	6	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo9	1234	0	0	37	25	0	6	0	L_vnd	L_vnd	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo9	1234	1	0	37	25	0	6	0	L_saffran L_vnd	L_saffran L_vnd	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo9	23	0	1	7	7	0	6	1	-	-	-	0	0	0	0	0	0	0	0	5,1
+wo10	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo10	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo10	1234	0	0	2	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo10	1234	1	0	2	2	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo10	23	0	1	2	2	0	1	1	-	-	-	0	0	0	0	0	0	0	0	11,15
+wo11	23	0	0	12	8	1	9	3	L_oder R_oder	L_oder R_oder	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wo11	23	1	0	12	8	1	9	3	L_oder R_oder	L_oder R_oder	-	0	0	1	0	0	0	0	0	ii,ij,iii,iij
+wo11	1234	0	0	26	13	1	9	3	R_lot L_nimb L_oder	R_lot L_oder L_nimb	R_lot	1	1	1	0	0	0	0	0	ii,ij,iii,iij
+wo11	1234	1	0	26	13	1	9	3	R_lot L_oder L_nimb	R_lot L_oder L_nimb	R_lot	1	1	2	0	1	0	0	0	ii,ij,iii,iij
+wo11	23	0	1	12	8	1	9	3	R_mass	R_mass	-	1	1	0	0	0	0	0	0	1/2,10
+wol1	23	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wol1	23	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wol1	1234	0	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wol1	1234	1	0	0	0	0	0	0	-	-	-	0	0	0	0	0	0	0	0	ii,ij,iii,iij
+wol1	23	0	1	2	1	0	1	1	-	-	-	0	0	0	0	0	0	0	0	alsz,auff
+ZL_all	23	0	0	990	194	1	209	814	L_chol R_cthor R_cthy	L_chol R_chey R_chedy	-	0	0	14	0	13	0	0	0	dain,daiin
+ZL_all	23	1	0	1010	194	1	209	814	L_chol R_cthor R_cthy	L_chol R_chey L_ol	-	0	0	18	0	15	0	0	0	dain,daiin
+ZL_all	1234	0	0	1022	196	1	209	814	L_chol R_cthor R_cthy	L_chol R_chey R_chedy	-	0	0	16	0	13	0	0	0	dain,daiin
+ZL_all	1234	1	0	1043	196	1	209	814	L_chol R_cthor R_cthy	L_chol R_chey L_ol	-	0	0	20	0	16	0	0	0	dain,daiin
+ZL_all	23	0	1	722	168	1	208	525	R_sheey L_otcham R_ydaiin	R_chedy R_daiin R_aiin	-	0	0	7	0	5	1	1	2	ol,chor
+ZL_M	23	0	0	131	20	1	50	82	R_chey L_qoky R_chckhy	R_chey R_ol L_qoky	-	0	0	4	0	4	0	0	0	dain,daiin
+ZL_M	23	1	0	132	20	1	50	82	R_chey L_qoky R_chckhy	R_chey R_ol L_ol	-	0	0	5	0	4	0	0	0	dain,daiin
+ZL_M	1234	0	0	133	20	1	50	82	R_chey L_qoky R_chckhy	R_chey R_ol R_chedy	-	0	0	5	0	4	0	0	0	dain,daiin
+ZL_M	1234	1	0	134	20	1	50	82	R_chey L_qoky R_chckhy	R_chey R_ol R_chedy	-	0	0	6	0	5	0	0	0	dain,daiin
+ZL_M	23	0	1	136	19	1	49	87	R_okeey R_qokain R_otar	R_ol R_qokain L_shedy	-	0	0	3	0	2	0	0	0	chey,qokar
+ZL_T	23	0	0	166	22	1	48	120	R_shey R_aral R_chey	R_chey R_chedy R_shey	-	0	0	6	0	6	0	0	0	dain,daiin
+ZL_T	23	1	0	168	22	1	48	120	L_opam R_shey R_aral	R_chey R_chedy R_shey	-	0	0	7	0	7	0	0	0	dain,daiin
+ZL_T	1234	0	0	169	22	1	48	120	R_shey R_aral R_chey	R_chey R_chedy R_shey	-	0	0	6	0	6	0	0	0	dain,daiin
+ZL_T	1234	1	0	171	22	1	48	120	L_opam R_shey R_aral	R_chey R_chedy R_shey	-	0	0	7	0	7	0	0	0	dain,daiin
+ZL_T	23	0	1	168	23	1	48	120	R_qoteedy L_shey R_shey	L_shey R_ol R_shey	-	0	0	4	0	4	0	0	0	qokaiin,sheey
+ZL_noM	23	0	0	859	174	1	159	732	L_chol R_cthor R_cthy	L_chol R_cthy R_dal	-	0	0	10	0	9	0	0	0	dain,daiin
+ZL_noM	23	1	0	878	174	1	159	732	L_chol R_cthor R_cthy	L_chol L_ol R_cthy	-	0	0	13	0	11	0	0	0	dain,daiin
+ZL_noM	1234	0	0	889	176	1	159	732	L_chol R_cthor R_cthy	L_chol R_cthy R_dal	-	0	0	11	0	9	0	0	0	dain,daiin
+ZL_noM	1234	1	0	909	176	1	159	732	L_chol R_cthor R_cthy	L_chol L_ol R_cthy	-	0	0	14	0	11	0	0	0	dain,daiin
+ZL_noM	23	0	1	574	140	1	162	419	L_s L_or L_ar	L_or L_s L_ar	L_s	0	0	0	0	0	0	0	0	aiin,shol
+ZL_join	23	0	0	918	194	1	191	761	L_chol R_cthor R_cthy	L_chol R_chey R_chedy	-	0	0	11	0	11	0	0	0	dain,daiin
+ZL_join	23	1	0	938	194	1	191	761	L_chol R_cthor R_cthy	L_chol R_chey R_chedy	-	0	0	15	0	13	0	0	0	dain,daiin
+ZL_join	1234	0	0	943	196	1	191	761	L_chol R_cthor R_cthy	L_chol R_chey R_chedy	-	0	0	13	0	11	0	0	0	dain,daiin
+ZL_join	1234	1	0	964	196	1	191	761	L_chol R_cthor R_cthy	L_chol R_chey R_chedy	-	0	0	17	0	14	0	0	0	dain,daiin
+ZL_join	23	0	1	621	159	1	192	434	L_ol L_qokain L_qoky	L_ol R_daiin L_daiin	-	0	0	1	0	1	0	0	0	chedy,chor
+IT_all	23	0	0	1020	195	1	207	834	L_chol R_cthor L_oteo	L_chol R_chey L_ol	-	0	0	12	0	11	0	0	0	dain,daiin
+IT_all	23	1	0	1034	195	1	207	834	L_chol R_cthor L_oteo	L_chol L_ol R_chey	-	0	0	15	0	12	0	0	0	dain,daiin
+IT_all	1234	0	0	1052	196	1	207	834	L_chol R_cthor L_oteo	L_chol R_chey R_chedy	-	0	0	13	0	11	0	0	0	dain,daiin
+IT_all	1234	1	0	1067	196	1	207	834	L_chol R_cthor L_oteo	L_chol L_ol R_chey	-	0	0	16	0	13	0	0	0	dain,daiin
+IT_all	23	0	1	718	142	1	203	521	R_shedy R_cheey R_chedy	R_shedy R_chedy L_aiin	-	0	0	11	0	9	1	1	2	ol,okaiin
+IT_M	23	0	0	128	20	1	46	83	R_chey L_qoky R_chckhy	R_chey R_ol R_chedy	-	0	0	4	0	4	0	0	0	dain,daiin
+IT_M	23	1	0	129	20	1	46	83	R_chey R_chckhy L_qoky	R_chey R_ol L_ol	-	0	0	5	0	4	0	0	0	dain,daiin
+IT_M	1234	0	0	130	20	1	46	83	R_chey L_qoky R_chckhy	R_chey R_ol R_chedy	-	0	0	5	0	4	0	0	0	dain,daiin
+IT_M	1234	1	0	131	20	1	46	83	R_chey R_chckhy L_qoky	R_chey R_ol R_chedy	-	0	0	6	0	5	0	0	0	dain,daiin
+IT_M	23	0	1	132	19	1	45	88	L_shedy R_shckhy L_qokeed	L_shedy L_chedy R_chedy	-	0	0	1	0	1	0	0	0	qokaiin,okedy
+IT_T	23	0	0	175	22	1	53	122	L_oteo L_cheo R_aral	R_chey R_chedy L_chedy	-	0	0	4	0	4	0	0	0	dain,daiin
+IT_T	23	1	0	175	22	1	53	122	L_oteo L_cheo L_opam	R_chey R_chedy L_chedy	-	0	0	4	0	4	0	0	0	dain,daiin
+IT_T	1234	0	0	179	22	1	53	122	L_oteo L_cheo R_aral	R_chedy R_chey L_chedy	-	0	0	4	0	4	0	0	0	dain,daiin
+IT_T	1234	1	0	179	22	1	53	122	L_oteo L_cheo L_opam	R_chedy R_chey L_chedy	-	0	0	4	0	4	0	0	0	dain,daiin
+IT_T	23	0	1	176	23	1	53	123	L_okain L_aiin L_dain	L_aiin L_okain L_qokain	-	0	0	5	0	3	0	0	0	chey,otar
+IT_noM	23	0	0	892	175	1	161	751	L_chol R_cthor L_oteo	L_chol R_dal L_ol	-	0	0	8	0	7	0	0	0	dain,daiin
+IT_noM	23	1	0	905	175	1	161	751	L_chol R_cthor L_oteo	L_chol L_ol R_dal	-	0	0	10	0	8	0	0	0	dain,daiin
+IT_noM	1234	0	0	922	176	1	161	751	L_chol R_cthor L_oteo	L_chol R_dal L_shol	-	0	0	8	0	7	0	0	0	dain,daiin
+IT_noM	1234	1	0	936	176	1	161	751	L_chol R_cthor L_oteo	L_chol L_ol R_dal	-	0	0	10	0	8	0	0	0	dain,daiin
+IT_noM	23	0	1	551	137	1	162	393	L_or L_s L_ar	L_or L_s L_ar	L_s	0	0	2	0	2	0	0	0	aiin,shol
+IT_join	23	0	0	1020	195	1	207	834	L_chol R_cthor L_oteo	L_chol R_chey L_ol	-	0	0	12	0	11	0	0	0	dain,daiin
+IT_join	23	1	0	1034	195	1	207	834	L_chol R_cthor L_oteo	L_chol L_ol R_chey	-	0	0	15	0	12	0	0	0	dain,daiin
+IT_join	1234	0	0	1052	196	1	207	834	L_chol R_cthor L_oteo	L_chol R_chey R_chedy	-	0	0	13	0	11	0	0	0	dain,daiin
+IT_join	1234	1	0	1067	196	1	207	834	L_chol R_cthor L_oteo	L_chol L_ol R_chey	-	0	0	16	0	13	0	0	0	dain,daiin
+IT_join	23	0	1	718	142	1	203	521	R_shedy R_cheey R_chedy	R_shedy R_chedy L_aiin	-	0	0	11	0	9	1	1	2	ol,okaiin

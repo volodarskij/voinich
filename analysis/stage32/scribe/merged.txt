@@ -1,0 +1,231 @@
+ACEGOSHTJ ZL
+y[kt]                             [3.326, 5.775, 10.208]
+[kt]                              [0.001, 0.053, 0.309]
+qo[kt]                            [0.272, 0.561, 1.065]
+o[kt]                             [1.219, 1.806, 2.653]
+(?:qo|y?)[kt]                     [0.794, 1.141, 1.621]
+(?:qo|[oy]?)t                     [1.532, 2.347, 3.575]
+(?:qo|[oy]?)k                     [0.722, 1.031, 1.457]
+(?:qo|[oy]?)[kt]                  [1.134, 1.524, 2.042]
+(?:cth|(?:qo|[oylsd]?)t)          [1.048, 1.548, 2.267]
+(?:c[kt]h|(?:qo|[oylsd]?)[kt])    [0.953, 1.268, 1.682]
+all words, starts after k/t
+row (?:qo|[oy]?)[kt]a gap=19/372 null_mu=22.73 p+=0.88071 p-=0.1868 critical=31 [0.385, 0.738, 1.342]
+row (?:qo|[oy]?)[kt][ecs] gap=72/372 null_mu=49.89 p+=4.744e-05 p-=0.99998 critical=62 [1.41, 2.004, 2.834]
+page (?:qo|[oy]?)[kt]a gap=19/372 null_mu=22.00 p+=0.80782 p-=0.27043 critical=31 [0.462, 0.821, 1.392]
+page (?:qo|[oy]?)[kt][ecs] gap=72/372 null_mu=49.83 p+=0.0001403 p-=0.99993 critical=62 [1.316, 1.817, 2.492]
+conditional on merged class: body markers
+  matching row
+t               gap=56/118 null_mu=52.05 p+=0.12381 p-=0.93185 critical=59
+.[ecs]          gap=72/118 null_mu=63.72 p+=0.0055364 p-=0.99796 critical=71
+.a              gap=19/118 null_mu=24.82 p+=0.99386 p-=0.018188 critical=31
+.{5}            gap=60/118 null_mu=55.50 p+=0.10313 p-=0.94296 critical=63
+.*y$            gap=45/118 null_mu=45.17 p+=0.58192 p-=0.54202 critical=52
+.*n$            gap=16/118 null_mu=17.27 p+=0.79837 p-=0.36182 critical=22
+  freq <= 0 gap=32/118 null_mu=31.22 p+=0.45472 p-=0.68367 critical=38
+  freq <= 2 gap=57/118 null_mu=51.90 p+=0.074007 p-=0.96087 critical=59
+  freq <= 10 gap=78/118 null_mu=72.75 p+=0.062755 p-=0.96843 critical=80
+  matching page
+t               gap=56/118 null_mu=39.69 p+=4.0632e-05 p-=0.99999 critical=49
+.[ecs]          gap=72/118 null_mu=57.06 p+=0.00020928 p-=0.99992 critical=66
+.a              gap=19/118 null_mu=27.44 p+=0.99618 p-=0.0091088 critical=35
+.{5}            gap=60/118 null_mu=54.53 p+=0.12526 p-=0.91613 critical=64
+.*y$            gap=45/118 null_mu=47.18 p+=0.73665 p-=0.34641 critical=56
+.*n$            gap=16/118 null_mu=16.66 p+=0.64576 p-=0.48495 critical=24
+  freq <= 0 gap=32/118 null_mu=28.89 p+=0.23061 p-=0.84424 critical=37
+  freq <= 2 gap=57/118 null_mu=46.74 p+=0.0070129 p-=0.9966 critical=56
+  freq <= 10 gap=78/118 null_mu=67.40 p+=0.0039873 p-=0.99824 critical=76
+BDFMQIN ZL
+y[kt]                             [2.126, 3.867, 7.077]
+[kt]                              [0.001, 0.057, 0.334]
+qo[kt]                            [0.097, 0.224, 0.456]
+o[kt]                             [1.435, 2.157, 3.222]
+(?:qo|y?)[kt]                     [0.395, 0.591, 0.866]
+(?:qo|[oy]?)t                     [0.866, 1.317, 1.974]
+(?:qo|[oy]?)k                     [0.577, 0.852, 1.24]
+(?:qo|[oy]?)[kt]                  [0.769, 1.041, 1.402]
+(?:cth|(?:qo|[oylsd]?)t)          [0.705, 1.037, 1.507]
+(?:c[kt]h|(?:qo|[oylsd]?)[kt])    [0.695, 0.93, 1.238]
+all words, starts after k/t
+row (?:qo|[oy]?)[kt]a gap=16/351 null_mu=24.61 p+=0.99507 p-=0.011468 critical=33 [0.222, 0.472, 0.914]
+row (?:qo|[oy]?)[kt][ecs] gap=64/351 null_mu=55.15 p+=0.066027 p-=0.95376 critical=67 [0.922, 1.322, 1.88]
+page (?:qo|[oy]?)[kt]a gap=16/351 null_mu=21.83 p+=0.94917 p-=0.086028 critical=31 [0.354, 0.661, 1.164]
+page (?:qo|[oy]?)[kt][ecs] gap=64/351 null_mu=60.29 p+=0.29756 p-=0.75571 critical=73 [0.791, 1.102, 1.52]
+conditional on merged class: body markers
+  matching row
+t               gap=50/103 null_mu=45.75 p+=0.079593 p-=0.96327 critical=52
+.[ecs]          gap=64/103 null_mu=55.51 p+=0.0028739 p-=0.99908 critical=62
+.a              gap=16/103 null_mu=24.56 p+=0.99992 p-=0.00046359 critical=31
+.{5}            gap=43/103 null_mu=39.99 p+=0.20545 p-=0.87468 critical=47
+.*y$            gap=54/103 null_mu=48.37 p+=0.055053 p-=0.97212 critical=56
+.*n$            gap=8/103 null_mu=8.68 p+=0.74965 p-=0.47037 critical=13
+  freq <= 0 gap=15/103 null_mu=16.84 p+=0.88568 p-=0.25024 critical=22
+  freq <= 2 gap=26/103 null_mu=29.44 p+=0.9639 p-=0.09284 critical=35
+  freq <= 10 gap=35/103 null_mu=40.10 p+=0.97764 p-=0.051067 critical=47
+  matching page
+t               gap=50/103 null_mu=47.10 p+=0.28178 p-=0.79288 critical=56
+.[ecs]          gap=64/103 null_mu=61.04 p+=0.25916 p-=0.81888 critical=69
+.a              gap=16/103 null_mu=21.79 p+=0.98407 p-=0.036788 critical=29
+.{5}            gap=43/103 null_mu=45.48 p+=0.76381 p-=0.31728 critical=55
+.*y$            gap=54/103 null_mu=53.70 p+=0.51956 p-=0.57771 critical=63
+.*n$            gap=8/103 null_mu=12.41 p+=0.97376 p-=0.064902 critical=19
+  freq <= 0 gap=15/103 null_mu=17.59 p+=0.86726 p-=0.22984 critical=24
+  freq <= 2 gap=26/103 null_mu=29.26 p+=0.88485 p-=0.19181 critical=37
+  freq <= 10 gap=35/103 null_mu=38.65 p+=0.87175 p-=0.19593 critical=47
+BDFMQIN IT
+y[kt]                             [2.752, 4.849, 8.602]
+[kt]                              [0.001, 0.039, 0.224]
+qo[kt]                            [0.126, 0.278, 0.548]
+o[kt]                             [1.415, 2.124, 3.162]
+(?:qo|y?)[kt]                     [0.431, 0.629, 0.902]
+(?:qo|[oy]?)t                     [0.775, 1.172, 1.745]
+(?:qo|[oy]?)k                     [0.648, 0.94, 1.346]
+(?:qo|[oy]?)[kt]                  [0.777, 1.042, 1.391]
+(?:cth|(?:qo|[oylsd]?)t)          [0.646, 0.941, 1.355]
+(?:c[kt]h|(?:qo|[oylsd]?)[kt])    [0.703, 0.932, 1.23]
+all words, starts after k/t
+row (?:qo|[oy]?)[kt]a gap=17/351 null_mu=23.09 p+=0.96388 p-=0.065514 critical=32 [0.315, 0.617, 1.129]
+row (?:qo|[oy]?)[kt][ecs] gap=63/351 null_mu=54.40 p+=0.078042 p-=0.94403 critical=67 [0.91, 1.291, 1.815]
+page (?:qo|[oy]?)[kt]a gap=17/351 null_mu=22.09 p+=0.92254 p-=0.12372 critical=31 [0.385, 0.706, 1.224]
+page (?:qo|[oy]?)[kt][ecs] gap=63/351 null_mu=59.59 p+=0.31693 p-=0.73743 critical=73 [0.786, 1.091, 1.498]
+conditional on merged class: body markers
+  matching row
+t               gap=49/101 null_mu=46.68 p+=0.25809 p-=0.84282 critical=53
+.[ecs]          gap=63/101 null_mu=54.86 p+=0.0064493 p-=0.9976 critical=62
+.a              gap=17/101 null_mu=23.64 p+=0.99731 p-=0.0087054 critical=30
+.{5}            gap=39/101 null_mu=35.20 p+=0.15557 p-=0.90612 critical=43
+.*y$            gap=51/101 null_mu=47.07 p+=0.14457 p-=0.91487 critical=54
+.*n$            gap=9/101 null_mu=10.76 p+=0.89525 p-=0.24916 critical=15
+  freq <= 0 gap=12/101 null_mu=12.13 p+=0.61674 p-=0.57736 critical=17
+  freq <= 2 gap=19/101 null_mu=21.93 p+=0.93559 p-=0.14514 critical=28
+  freq <= 10 gap=29/101 null_mu=31.96 p+=0.8803 p-=0.20396 critical=39
+  matching page
+t               gap=49/101 null_mu=47.05 p+=0.36464 p-=0.72023 critical=56
+.[ecs]          gap=63/101 null_mu=59.51 p+=0.21669 p-=0.85262 critical=68
+.a              gap=17/101 null_mu=21.26 p+=0.94048 p-=0.11081 critical=28
+.{5}            gap=39/101 null_mu=40.07 p+=0.64553 p-=0.44768 critical=49
+.*y$            gap=51/101 null_mu=51.53 p+=0.59989 p-=0.49686 critical=61
+.*n$            gap=9/101 null_mu=12.36 p+=0.93545 p-=0.13509 critical=19
+  freq <= 0 gap=12/101 null_mu=10.91 p+=0.39405 p-=0.74877 critical=17
+  freq <= 2 gap=19/101 null_mu=19.72 p+=0.65506 p-=0.47861 critical=27
+  freq <= 10 gap=29/101 null_mu=32.06 p+=0.83401 p-=0.24447 critical=40
+Other exploratory mergers ACEGOSHTJ ZL
+ch gap=66/372 null_mu=79.08 p+=0.98922 p-=0.016824 critical=92
+[dsy]ch gap=24/372 null_mu=9.11 p+=7.0955e-10 p-=1 critical=14
+[dsy]?ch gap=90/372 null_mu=88.18 p+=0.41337 p-=0.6476 critical=101
+s?o[rl] gap=27/372 null_mu=26.34 p+=0.47634 p-=0.62406 critical=35
+c[kt]h gap=5/372 null_mu=13.53 p+=0.99937 p-=0.0024367 critical=21
+([dsy]?ch|[ds]?o[lr]|c[kt]h|[ysdlo]?[kt]|qo[kt]) gap=249/372 null_mu=234.53 p+=0.028419 p-=0.97943 critical=250
+conditional on [dsy]?ch, then o gap=46/90 null_mu=43.66 p+=0.25113 p-=0.84924 critical=50
+conditional on [dsy]?ch, then e gap=27/90 null_mu=24.90 p+=0.2557 p-=0.8557 critical=31
+conditional on [dsy]?ch, then y gap=5/90 null_mu=5.70 p+=0.79537 p-=0.45231 critical=10
+conditional on [dsy]?ch, then [oy] gap=51/90 null_mu=49.36 p+=0.32486 p-=0.80198 critical=55
+Page residuals, row x last, sign test, leave-one-quire-out
+.a pages positive 5 negative 13 two-sided sign p 0.09625
+  omit A gap=18/102 null_mu=23.48 p+=0.99195 p-=0.023258 critical=29
+  omit C gap=19/109 null_mu=23.57 p+=0.98246 p-=0.046488 critical=29
+  omit E gap=6/81 null_mu=9.25 p+=0.99428 p-=0.035912 critical=13
+  omit G gap=14/94 null_mu=18.98 p+=0.99157 p-=0.026585 critical=25
+  omit O gap=19/103 null_mu=24.82 p+=0.99386 p-=0.018188 critical=31
+  omit S gap=19/107 null_mu=24.48 p+=0.99195 p-=0.023258 critical=30
+  omit H gap=19/112 null_mu=24.32 p+=0.99051 p-=0.026886 critical=30
+  omit T gap=19/118 null_mu=24.82 p+=0.99386 p-=0.018188 critical=31
+  omit J gap=19/118 null_mu=24.82 p+=0.99386 p-=0.018188 critical=31
+.[ecs] pages positive 17 negative 6 two-sided sign p 0.03469
+  omit A gap=61/102 null_mu=53.55 p+=0.010088 p-=0.9961 critical=60
+  omit C gap=65/109 null_mu=58.22 p+=0.013981 p-=0.99463 critical=65
+  omit E gap=58/81 null_mu=49.92 p+=0.00072898 p-=0.99986 critical=56
+  omit G gap=56/94 null_mu=52.05 p+=0.096025 p-=0.95375 critical=58
+  omit O gap=59/103 null_mu=51.47 p+=0.0094845 p-=0.99635 critical=58
+  omit S gap=67/107 null_mu=58.88 p+=0.003945 p-=0.99871 critical=66
+  omit H gap=66/112 null_mu=58.22 p+=0.008025 p-=0.99695 critical=65
+  omit T gap=72/118 null_mu=63.72 p+=0.0055364 p-=0.99796 critical=71
+  omit J gap=72/118 null_mu=63.72 p+=0.0055364 p-=0.99796 critical=71
+Other exploratory mergers ACEGOSHTJ IT
+ch gap=71/413 null_mu=85.96 p+=0.99167 p-=0.012702 critical=100
+[dsy]ch gap=22/413 null_mu=7.78 p+=2.4966e-09 p-=1 critical=13
+[dsy]?ch gap=93/413 null_mu=93.75 p+=0.57026 p-=0.48852 critical=108
+s?o[rl] gap=29/413 null_mu=27.94 p+=0.43813 p-=0.6546 critical=37
+c[kt]h gap=6/413 null_mu=16.33 p+=0.99986 p-=0.0005929 critical=24
+([dsy]?ch|[ds]?o[lr]|c[kt]h|[ysdlo]?[kt]|qo[kt]) gap=265/413 null_mu=248.60 p+=0.024972 p-=0.98145 critical=265
+conditional on [dsy]?ch, then o gap=49/93 null_mu=46.11 p+=0.2061 p-=0.87736 critical=53
+conditional on [dsy]?ch, then e gap=27/93 null_mu=25.52 p+=0.35508 p-=0.77237 critical=32
+conditional on [dsy]?ch, then y gap=5/93 null_mu=6.00 p+=0.83927 p-=0.37826 critical=10
+conditional on [dsy]?ch, then [oy] gap=54/93 null_mu=52.11 p+=0.30611 p-=0.80843 critical=58
+Page residuals, row x last, sign test, leave-one-quire-out
+.a pages positive 5 negative 14 two-sided sign p 0.06357
+  omit A gap=18/114 null_mu=23.08 p+=0.98202 p-=0.04345 critical=29
+  omit C gap=19/121 null_mu=23.92 p+=0.97927 p-=0.049194 critical=30
+  omit E gap=7/90 null_mu=10.28 p+=0.98766 p-=0.053014 critical=15
+  omit G gap=13/104 null_mu=18.13 p+=0.99027 p-=0.028364 critical=24
+  omit O gap=19/108 null_mu=24.58 p+=0.9878 p-=0.030716 critical=31
+  omit S gap=19/119 null_mu=24.58 p+=0.9878 p-=0.030716 critical=31
+  omit H gap=19/124 null_mu=24.92 p+=0.99048 p-=0.024543 critical=31
+  omit T gap=19/130 null_mu=24.92 p+=0.99048 p-=0.024543 critical=31
+  omit J gap=19/130 null_mu=24.92 p+=0.99048 p-=0.024543 critical=31
+.[ecs] pages positive 16 negative 9 two-sided sign p 0.22952
+  omit A gap=68/114 null_mu=61.64 p+=0.036174 p-=0.98234 critical=69
+  omit C gap=72/121 null_mu=65.31 p+=0.027077 p-=0.9874 critical=73
+  omit E gap=62/90 null_mu=55.07 p+=0.0094643 p-=0.99676 critical=61
+  omit G gap=63/104 null_mu=60.44 p+=0.23647 p-=0.85658 critical=67
+  omit O gap=62/108 null_mu=54.39 p+=0.012282 p-=0.99488 critical=62
+  omit S gap=74/119 null_mu=65.35 p+=0.0049925 p-=0.99812 critical=73
+  omit H gap=73/124 null_mu=65.64 p+=0.01985 p-=0.99083 critical=73
+  omit T gap=79/130 null_mu=71.31 p+=0.01629 p-=0.99259 critical=79
+  omit J gap=79/130 null_mu=71.31 p+=0.01629 p-=0.99259 critical=79
+Other exploratory mergers BDFMQIN ZL
+ch gap=51/351 null_mu=70.02 p+=0.99969 p-=0.00059242 critical=83
+[dsy]ch gap=15/351 null_mu=8.22 p+=0.0016258 p-=0.99963 critical=13
+[dsy]?ch gap=66/351 null_mu=78.23 p+=0.98382 p-=0.024524 critical=91
+s?o[rl] gap=17/351 null_mu=16.12 p+=0.44232 p-=0.67508 critical=24
+c[kt]h gap=8/351 null_mu=14.07 p+=0.98815 p-=0.029582 critical=21
+([dsy]?ch|[ds]?o[lr]|c[kt]h|[ysdlo]?[kt]|qo[kt]) gap=199/351 null_mu=213.08 p+=0.98045 p-=0.027263 critical=228
+conditional on [dsy]?ch, then o gap=30/66 null_mu=28.17 p+=0.27792 p-=0.8479 critical=34
+conditional on [dsy]?ch, then e gap=10/66 null_mu=12.67 p+=0.98086 p-=0.080628 critical=17
+conditional on [dsy]?ch, then y gap=11/66 null_mu=9.40 p+=0.25755 p-=0.89184 critical=14
+conditional on [dsy]?ch, then [oy] gap=41/66 null_mu=37.57 p+=0.056279 p-=0.98437 critical=42
+Page residuals, row x last, sign test, leave-one-quire-out
+.a pages positive 2 negative 12 two-sided sign p 0.01294
+  omit B gap=14/83 null_mu=21.22 p+=0.99964 p-=0.0017766 critical=27
+  omit D gap=14/86 null_mu=22.06 p+=0.99985 p-=0.00077994 critical=28
+  omit F gap=12/74 null_mu=18.52 p+=0.99982 p-=0.0013251 critical=24
+  omit M gap=13/86 null_mu=16.99 p+=0.99241 p-=0.032698 critical=22
+  omit Q gap=11/86 null_mu=19.44 p+=0.99996 p-=0.00025312 critical=25
+  omit I gap=16/100 null_mu=24.56 p+=0.99992 p-=0.00046359 critical=31
+  omit N gap=16/103 null_mu=24.56 p+=0.99992 p-=0.00046359 critical=31
+.[ecs] pages positive 13 negative 6 two-sided sign p 0.16707
+  omit B gap=55/83 null_mu=47.09 p+=0.0021439 p-=0.99943 critical=53
+  omit D gap=53/86 null_mu=44.41 p+=0.0019811 p-=0.99942 critical=51
+  omit F gap=44/74 null_mu=38.70 p+=0.023936 p-=0.99168 critical=44
+  omit M gap=50/86 null_mu=47.52 p+=0.2084 p-=0.89032 critical=53
+  omit Q gap=57/86 null_mu=46.81 p+=0.00016882 p-=0.99996 critical=53
+  omit I gap=61/100 null_mu=53.01 p+=0.0043261 p-=0.99858 critical=60
+  omit N gap=64/103 null_mu=55.51 p+=0.0028739 p-=0.99908 critical=62
+Other exploratory mergers BDFMQIN IT
+ch gap=54/351 null_mu=71.95 p+=0.99933 p-=0.0012381 critical=85
+[dsy]ch gap=17/351 null_mu=7.85 p+=0.00012623 p-=0.99997 critical=13
+[dsy]?ch gap=71/351 null_mu=79.80 p+=0.93702 p-=0.086494 critical=93
+s?o[rl] gap=16/351 null_mu=15.18 p+=0.44954 p-=0.66879 critical=23
+c[kt]h gap=10/351 null_mu=15.94 p+=0.98051 p-=0.042648 critical=24
+([dsy]?ch|[ds]?o[lr]|c[kt]h|[ysdlo]?[kt]|qo[kt]) gap=203/351 null_mu=214.46 p+=0.9493 p-=0.066584 critical=230
+conditional on [dsy]?ch, then o gap=32/71 null_mu=31.32 p+=0.46768 p-=0.69234 critical=37
+conditional on [dsy]?ch, then e gap=11/71 null_mu=13.50 p+=0.98691 p-=0.07358 critical=17
+conditional on [dsy]?ch, then y gap=10/71 null_mu=8.68 p+=0.32888 p-=0.83525 critical=13
+conditional on [dsy]?ch, then [oy] gap=42/71 null_mu=40.00 p+=0.23274 p-=0.88939 critical=45
+Page residuals, row x last, sign test, leave-one-quire-out
+.a pages positive 4 negative 11 two-sided sign p 0.11847
+  omit B gap=14/82 null_mu=19.31 p+=0.9913 p-=0.02523 critical=25
+  omit D gap=16/84 null_mu=22.14 p+=0.99576 p-=0.013172 critical=28
+  omit F gap=12/71 null_mu=18.45 p+=0.9998 p-=0.0014392 critical=23
+  omit M gap=14/87 null_mu=16.31 p+=0.90867 p-=0.19979 critical=22
+  omit Q gap=12/83 null_mu=18.36 p+=0.99786 p-=0.007647 critical=24
+  omit I gap=17/98 null_mu=23.64 p+=0.99731 p-=0.0087054 critical=30
+  omit N gap=17/101 null_mu=23.64 p+=0.99731 p-=0.0087054 critical=30
+.[ecs] pages positive 14 negative 7 two-sided sign p 0.18925
+  omit B gap=54/82 null_mu=46.94 p+=0.008563 p-=0.99709 critical=53
+  omit D gap=51/84 null_mu=42.76 p+=0.0048352 p-=0.99831 critical=50
+  omit F gap=43/71 null_mu=38.27 p+=0.040012 p-=0.98495 critical=44
+  omit M gap=52/87 null_mu=48.64 p+=0.14672 p-=0.92279 critical=55
+  omit Q gap=55/83 null_mu=45.33 p+=0.0007105 p-=0.99981 critical=52
+  omit I gap=60/98 null_mu=52.36 p+=0.0093207 p-=0.99642 critical=59
+  omit N gap=63/101 null_mu=54.86 p+=0.0064493 p-=0.9976 critical=62

@@ -1,0 +1,13 @@
+triggers	model	forecast	hits	best_prefix
+all	plain	.t...ori..ro......	2	21
+all	rs	.t...ori..so......	1	21
+all	unit	.s...ori..sn......	8	21
+all	flip	.q...ori..sl......	0	
+all	state	.q...ori..sl......	0	
+all	later_rs	.t...ori..so......	1	21
+target_only	plain	.t...ori..ro......	2	21
+target_only	rs	.t...ori..so......	1	21
+target_only	unit	.t...ori..sn......	5	21
+target_only	flip	.t...ori..sl......	1	21
+target_only	state	.t...ori..sl......	1	21
+target_only	later_rs	.t...ori..so......	1	21

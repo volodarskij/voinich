@@ -1,0 +1,760 @@
+version	one	two	n	shared
+ZL_split	f103r	f103v	0	
+ZL_split	f103r	f104r	0	
+ZL_split	f103r	f104v	1	chorol
+ZL_split	f103r	f105r	0	
+ZL_split	f103r	f105v	0	
+ZL_split	f103r	f106r	1	chpchy
+ZL_split	f103r	f106v	0	
+ZL_split	f103r	f107r	1	orol
+ZL_split	f103r	f107v	1	qoy
+ZL_split	f103r	f108r	2	dalkar ocheey
+ZL_split	f103r	f108v	2	lsheey okedar
+ZL_split	f103r	f111r	2	lokeedy shet
+ZL_split	f103r	f111v	2	sam shalky
+ZL_split	f103r	f112r	1	shdal
+ZL_split	f103r	f112v	2	chdaly olkeol
+ZL_split	f103r	f113r	1	oteeos
+ZL_split	f103r	f113v	1	ota
+ZL_split	f103r	f114r	2	chty qoedy
+ZL_split	f103r	f114v	0	
+ZL_split	f103r	f115r	0	
+ZL_split	f103r	f115v	0	
+ZL_split	f103r	f116r	2	qorain shety
+ZL_split	f103v	f104r	2	pchol raly
+ZL_split	f103v	f104v	0	
+ZL_split	f103v	f105r	1	otaly
+ZL_split	f103v	f105v	0	
+ZL_split	f103v	f106r	1	okeor
+ZL_split	f103v	f106v	3	qokeedal qokshdy qotshdy
+ZL_split	f103v	f107r	0	
+ZL_split	f103v	f107v	1	okechdy
+ZL_split	f103v	f108r	2	okeedar opar
+ZL_split	f103v	f108v	2	olcheeey qkain
+ZL_split	f103v	f111r	2	oteeam pchal
+ZL_split	f103v	f111v	3	okan olsheey oteaiin
+ZL_split	f103v	f112r	1	otear
+ZL_split	f103v	f112v	2	arar okeeshy
+ZL_split	f103v	f113r	1	lshor
+ZL_split	f103v	f113v	2	keechy ycheody
+ZL_split	f103v	f114r	0	
+ZL_split	f103v	f114v	1	qoteor
+ZL_split	f103v	f115r	1	rorol
+ZL_split	f103v	f115v	0	
+ZL_split	f103v	f116r	2	otan tokain
+ZL_split	f104r	f104v	2	qotair qotechy
+ZL_split	f104r	f105r	2	airod ysheeody
+ZL_split	f104r	f105v	2	oair pchdar
+ZL_split	f104r	f106r	3	cheodal daiir olched
+ZL_split	f104r	f106v	3	ksheody odr olcheo
+ZL_split	f104r	f107r	1	olcheol
+ZL_split	f104r	f107v	0	
+ZL_split	f104r	f108r	1	cheodar
+ZL_split	f104r	f108v	2	okeedal rl
+ZL_split	f104r	f111r	5	chcthedy daram dsheedy pchedar qod
+ZL_split	f104r	f111v	1	qocheol
+ZL_split	f104r	f112r	0	
+ZL_split	f104r	f112v	2	cheolor oeeal
+ZL_split	f104r	f113r	0	
+ZL_split	f104r	f113v	2	chokor lsheedy
+ZL_split	f104r	f114r	0	
+ZL_split	f104r	f114v	1	olkeechy
+ZL_split	f104r	f115r	1	qokcheedy
+ZL_split	f104r	f115v	0	
+ZL_split	f104r	f116r	0	
+ZL_split	f104v	f105r	1	par
+ZL_split	f104v	f105v	1	chckhdy
+ZL_split	f104v	f106r	1	ysheor
+ZL_split	f104v	f106v	2	odl qoeeda
+ZL_split	f104v	f107r	1	ockhey
+ZL_split	f104v	f107v	0	
+ZL_split	f104v	f108r	1	ychedaiin
+ZL_split	f104v	f108v	1	lkeed
+ZL_split	f104v	f111r	0	
+ZL_split	f104v	f111v	0	
+ZL_split	f104v	f112r	0	
+ZL_split	f104v	f112v	1	qopcheey
+ZL_split	f104v	f113r	0	
+ZL_split	f104v	f113v	1	airol
+ZL_split	f104v	f114r	2	oeedaiin ydaiin
+ZL_split	f104v	f114v	0	
+ZL_split	f104v	f115r	3	dlchd lcheod oltedy
+ZL_split	f104v	f115v	1	dcheedy
+ZL_split	f104v	f116r	1	als
+ZL_split	f105r	f105v	1	ckheey
+ZL_split	f105r	f106r	1	laiiin
+ZL_split	f105r	f106v	0	
+ZL_split	f105r	f107r	3	airal otcheey qockhy
+ZL_split	f105r	f107v	1	paiin
+ZL_split	f105r	f108r	0	
+ZL_split	f105r	f108v	0	
+ZL_split	f105r	f111r	1	okeeol
+ZL_split	f105r	f111v	0	
+ZL_split	f105r	f112r	2	ykair yteeo
+ZL_split	f105r	f112v	0	
+ZL_split	f105r	f113r	3	airody fchdy oiir
+ZL_split	f105r	f113v	1	paiir
+ZL_split	f105r	f114r	2	chdedy qoeeody
+ZL_split	f105r	f114v	1	qodeedy
+ZL_split	f105r	f115r	0	
+ZL_split	f105r	f115v	0	
+ZL_split	f105r	f116r	1	oleedy
+ZL_split	f105v	f106r	0	
+ZL_split	f105v	f106v	4	aildy ko lkaiir opched
+ZL_split	f105v	f107r	1	kl
+ZL_split	f105v	f107v	0	
+ZL_split	f105v	f108r	2	chedor ykeeo
+ZL_split	f105v	f108v	2	kedar pchedaiin
+ZL_split	f105v	f111r	1	daim
+ZL_split	f105v	f111v	2	tor ykeeedy
+ZL_split	f105v	f112r	3	poar qolkaiin sy
+ZL_split	f105v	f112v	0	
+ZL_split	f105v	f113r	2	olkeeol otchod
+ZL_split	f105v	f113v	2	ksheeol qoeees
+ZL_split	f105v	f114r	0	
+ZL_split	f105v	f114v	2	oaiir qopcheo
+ZL_split	f105v	f115r	2	dcheo qoek
+ZL_split	f105v	f115v	0	
+ZL_split	f105v	f116r	0	
+ZL_split	f106r	f106v	1	rody
+ZL_split	f106r	f107r	2	kairam ychol
+ZL_split	f106r	f107v	0	
+ZL_split	f106r	f108r	1	chlar
+ZL_split	f106r	f108v	2	chlal lchg
+ZL_split	f106r	f111r	1	olkeeedy
+ZL_split	f106r	f111v	0	
+ZL_split	f106r	f112r	1	cheokey
+ZL_split	f106r	f112v	0	
+ZL_split	f106r	f113r	1	okalal
+ZL_split	f106r	f113v	1	pcheol
+ZL_split	f106r	f114r	1	daiiral
+ZL_split	f106r	f114v	0	
+ZL_split	f106r	f115r	2	lkshey tcheo
+ZL_split	f106r	f115v	2	pcheo soin
+ZL_split	f106r	f116r	0	
+ZL_split	f106v	f107r	0	
+ZL_split	f106v	f107v	1	alody
+ZL_split	f106v	f108r	3	charain charam qofchdy
+ZL_split	f106v	f108v	1	tchar
+ZL_split	f106v	f111r	2	oteodaiin sheeodar
+ZL_split	f106v	f111v	1	shokar
+ZL_split	f106v	f112r	1	shkar
+ZL_split	f106v	f112v	1	lody
+ZL_split	f106v	f113r	1	kcheeor
+ZL_split	f106v	f113v	1	cholkaiin
+ZL_split	f106v	f114r	3	cheokaiin chotal okarol
+ZL_split	f106v	f114v	2	dairy lchdaiin
+ZL_split	f106v	f115r	0	
+ZL_split	f106v	f115v	0	
+ZL_split	f106v	f116r	0	
+ZL_split	f107r	f107v	4	aiinal aldy kalkal rary
+ZL_split	f107r	f108r	1	qeeey
+ZL_split	f107r	f108v	1	ycheain
+ZL_split	f107r	f111r	4	aikhy lkeeol otaral qockhedy
+ZL_split	f107r	f111v	2	lldy ykain
+ZL_split	f107r	f112r	1	alain
+ZL_split	f107r	f112v	1	okeear
+ZL_split	f107r	f113r	0	
+ZL_split	f107r	f113v	2	olkar pcholky
+ZL_split	f107r	f114r	1	ofchedy
+ZL_split	f107r	f114v	2	chokchedy yaiin
+ZL_split	f107r	f115r	2	cholor dchey
+ZL_split	f107r	f115v	1	kcheo
+ZL_split	f107r	f116r	0	
+ZL_split	f107v	f108r	1	otedam
+ZL_split	f107v	f108v	2	dalam oldy
+ZL_split	f107v	f111r	1	ltedy
+ZL_split	f107v	f111v	1	alky
+ZL_split	f107v	f112r	0	
+ZL_split	f107v	f112v	0	
+ZL_split	f107v	f113r	2	lkchy lkeeo
+ZL_split	f107v	f113v	2	otary poraiin
+ZL_split	f107v	f114r	0	
+ZL_split	f107v	f114v	1	tedaiin
+ZL_split	f107v	f115r	0	
+ZL_split	f107v	f115v	0	
+ZL_split	f107v	f116r	3	lcheor lty qcthhy
+ZL_split	f108r	f108v	1	lokeey
+ZL_split	f108r	f111r	0	
+ZL_split	f108r	f111v	0	
+ZL_split	f108r	f112r	0	
+ZL_split	f108r	f112v	4	dalkedy keedal qaiin shchy
+ZL_split	f108r	f113r	1	chokchy
+ZL_split	f108r	f113v	2	alkeedy lkedal
+ZL_split	f108r	f114r	3	chekar qoal qokeeodaiin
+ZL_split	f108r	f114v	0	
+ZL_split	f108r	f115r	1	okeedain
+ZL_split	f108r	f115v	2	chokeedy okor
+ZL_split	f108r	f116r	0	
+ZL_split	f108v	f111r	6	alal checkhed ochey qokechedy qokeeal shok
+ZL_split	f108v	f111v	1	lcheam
+ZL_split	f108v	f112r	0	
+ZL_split	f108v	f112v	1	eeedy
+ZL_split	f108v	f113r	0	
+ZL_split	f108v	f113v	1	qoteedar
+ZL_split	f108v	f114r	0	
+ZL_split	f108v	f114v	1	fcheey
+ZL_split	f108v	f115r	0	
+ZL_split	f108v	f115v	2	lkedain otedain
+ZL_split	f108v	f116r	0	
+ZL_split	f111r	f111v	6	chckhal chkeey lam oteain oteedaiin qokeain
+ZL_split	f111r	f112r	1	tedain
+ZL_split	f111r	f112v	2	qokeear soaiin
+ZL_split	f111r	f113r	3	alom cheokedy lfchedy
+ZL_split	f111r	f113v	2	chckhaiin okchy
+ZL_split	f111r	f114r	1	aiy
+ZL_split	f111r	f114v	0	
+ZL_split	f111r	f115r	3	chtar keo qokechdy
+ZL_split	f111r	f115v	4	checthey pchdam qotees sheet
+ZL_split	f111r	f116r	0	
+ZL_split	f111v	f112r	0	
+ZL_split	f111v	f112v	0	
+ZL_split	f111v	f113r	0	
+ZL_split	f111v	f113v	3	cheokain qoteal tarol
+ZL_split	f111v	f114r	1	ykeeey
+ZL_split	f111v	f114v	2	qotedal skaiin
+ZL_split	f111v	f115r	0	
+ZL_split	f111v	f115v	2	ldar qokshedy
+ZL_split	f111v	f116r	1	sheain
+ZL_split	f112r	f112v	1	opary
+ZL_split	f112r	f113r	1	ykeeor
+ZL_split	f112r	f113v	0	
+ZL_split	f112r	f114r	3	dody octhdy yky
+ZL_split	f112r	f114v	1	okary
+ZL_split	f112r	f115r	2	kody qopol
+ZL_split	f112r	f115v	2	oteedal yk
+ZL_split	f112r	f116r	3	cham cheeteey ory
+ZL_split	f112v	f113r	0	
+ZL_split	f112v	f113v	2	checkhol oror
+ZL_split	f112v	f114r	0	
+ZL_split	f112v	f114v	2	alchedy otechy
+ZL_split	f112v	f115r	0	
+ZL_split	f112v	f115v	3	polor tchedor ychedal
+ZL_split	f112v	f116r	0	
+ZL_split	f113r	f113v	0	
+ZL_split	f113r	f114r	1	ycheod
+ZL_split	f113r	f114v	2	cheoaiin ctheey
+ZL_split	f113r	f115r	3	dsheo okchdar shkchedy
+ZL_split	f113r	f115v	3	shokchy shos tcheody
+ZL_split	f113r	f116r	0	
+ZL_split	f113v	f114r	1	otees
+ZL_split	f113v	f114v	0	
+ZL_split	f113v	f115r	5	dcheos kcheor olchy qokaram qoteeol
+ZL_split	f113v	f115v	1	ysheey
+ZL_split	f113v	f116r	1	saraiin
+ZL_split	f114r	f114v	4	chcthdy chedol cheedain ychedar
+ZL_split	f114r	f115r	4	qodair qokeedaiin qotcho qoteeedy
+ZL_split	f114r	f115v	2	dalchdy okchedam
+ZL_split	f114r	f116r	0	
+ZL_split	f114v	f115r	4	olkees qolcheey qopchol qotchd
+ZL_split	f114v	f115v	0	
+ZL_split	f114v	f116r	2	oleey pshedy
+ZL_split	f115r	f115v	3	pchody qos rodaiin
+ZL_split	f115r	f116r	1	lchy
+ZL_split	f115v	f116r	0	
+ZL_join	f103r	f103v	1	lolshedy
+ZL_join	f103r	f104r	0	
+ZL_join	f103r	f104v	0	
+ZL_join	f103r	f105r	0	
+ZL_join	f103r	f105v	0	
+ZL_join	f103r	f106r	1	chpchy
+ZL_join	f103r	f106v	1	pchdy
+ZL_join	f103r	f107r	1	orol
+ZL_join	f103r	f107v	1	qoy
+ZL_join	f103r	f108r	2	dalkar ocheey
+ZL_join	f103r	f108v	2	lsheey okedar
+ZL_join	f103r	f111r	2	lokeedy sheek
+ZL_join	f103r	f111v	2	polarar shalky
+ZL_join	f103r	f112r	1	shdal
+ZL_join	f103r	f112v	2	chdaly olkeol
+ZL_join	f103r	f113r	1	oteeos
+ZL_join	f103r	f113v	1	ota
+ZL_join	f103r	f114r	2	chty qoedy
+ZL_join	f103r	f114v	0	
+ZL_join	f103r	f115r	1	darchedy
+ZL_join	f103r	f115v	1	qolkeedy
+ZL_join	f103r	f116r	2	qorain shety
+ZL_join	f103v	f104r	1	raly
+ZL_join	f103v	f104v	0	
+ZL_join	f103v	f105r	2	oraiiin otaly
+ZL_join	f103v	f105v	0	
+ZL_join	f103v	f106r	1	okeor
+ZL_join	f103v	f106v	3	qokeedal qokshdy qotshdy
+ZL_join	f103v	f107r	0	
+ZL_join	f103v	f107v	1	okechdy
+ZL_join	f103v	f108r	1	okeedar
+ZL_join	f103v	f108v	3	olchar olcheeey qkain
+ZL_join	f103v	f111r	1	oteeam
+ZL_join	f103v	f111v	3	okan olsheey oteaiin
+ZL_join	f103v	f112r	1	otear
+ZL_join	f103v	f112v	2	arar okeeshy
+ZL_join	f103v	f113r	1	lshor
+ZL_join	f103v	f113v	1	ycheody
+ZL_join	f103v	f114r	0	
+ZL_join	f103v	f114v	1	qoteor
+ZL_join	f103v	f115r	1	rorol
+ZL_join	f103v	f115v	0	
+ZL_join	f103v	f116r	4	chtain lrain otan tokain
+ZL_join	f104r	f104v	2	qotair qotechy
+ZL_join	f104r	f105r	3	airod opair ysheeody
+ZL_join	f104r	f105v	3	lraiin oair pchdar
+ZL_join	f104r	f106r	1	olched
+ZL_join	f104r	f106v	2	odr olcheo
+ZL_join	f104r	f107r	1	olcheol
+ZL_join	f104r	f107v	0	
+ZL_join	f104r	f108r	1	cheodar
+ZL_join	f104r	f108v	1	okeedal
+ZL_join	f104r	f111r	6	chcthedy daram dsheedy lkechedy pchedar qod
+ZL_join	f104r	f111v	1	qocheol
+ZL_join	f104r	f112r	0	
+ZL_join	f104r	f112v	0	
+ZL_join	f104r	f113r	1	qokchol
+ZL_join	f104r	f113v	1	chokor
+ZL_join	f104r	f114r	0	
+ZL_join	f104r	f114v	1	olkeechy
+ZL_join	f104r	f115r	1	qokcheedy
+ZL_join	f104r	f115v	0	
+ZL_join	f104r	f116r	0	
+ZL_join	f104v	f105r	1	par
+ZL_join	f104v	f105v	1	chckhdy
+ZL_join	f104v	f106r	2	otairor ysheor
+ZL_join	f104v	f106v	1	qoeeda
+ZL_join	f104v	f107r	1	ockhey
+ZL_join	f104v	f107v	1	aiiraly
+ZL_join	f104v	f108r	2	as ychedaiin
+ZL_join	f104v	f108v	2	lkeed lsaiin
+ZL_join	f104v	f111r	0	
+ZL_join	f104v	f111v	0	
+ZL_join	f104v	f112r	0	
+ZL_join	f104v	f112v	0	
+ZL_join	f104v	f113r	0	
+ZL_join	f104v	f113v	0	
+ZL_join	f104v	f114r	2	cheed oeedaiin
+ZL_join	f104v	f114v	0	
+ZL_join	f104v	f115r	4	dlchd lcheod oltedy qoteeo
+ZL_join	f104v	f115v	1	dcheedy
+ZL_join	f104v	f116r	1	sairol
+ZL_join	f105r	f105v	1	ckheey
+ZL_join	f105r	f106r	1	laiiin
+ZL_join	f105r	f106v	1	oeey
+ZL_join	f105r	f107r	3	airal otcheey qockhy
+ZL_join	f105r	f107v	2	paiin ylkaiin
+ZL_join	f105r	f108r	1	lkeol
+ZL_join	f105r	f108v	1	lal
+ZL_join	f105r	f111r	0	
+ZL_join	f105r	f111v	0	
+ZL_join	f105r	f112r	1	ykair
+ZL_join	f105r	f112v	2	alchedy oy
+ZL_join	f105r	f113r	3	airody fchdy oiir
+ZL_join	f105r	f113v	1	paiir
+ZL_join	f105r	f114r	1	qoeeody
+ZL_join	f105r	f114v	1	qodeedy
+ZL_join	f105r	f115r	0	
+ZL_join	f105r	f115v	1	kol
+ZL_join	f105r	f116r	1	oleedy
+ZL_join	f105v	f106r	0	
+ZL_join	f105v	f106v	3	aildy lkaiir opched
+ZL_join	f105v	f107r	0	
+ZL_join	f105v	f107v	0	
+ZL_join	f105v	f108r	2	chedor ykeeo
+ZL_join	f105v	f108v	2	kedar pchedaiin
+ZL_join	f105v	f111r	1	alkeey
+ZL_join	f105v	f111v	1	ykeeedy
+ZL_join	f105v	f112r	1	qolkaiin
+ZL_join	f105v	f112v	0	
+ZL_join	f105v	f113r	4	chs olkeeol otchod pchor
+ZL_join	f105v	f113v	4	kchey ksheeol otodaiin qoeees
+ZL_join	f105v	f114r	1	lkol
+ZL_join	f105v	f114v	0	
+ZL_join	f105v	f115r	0	
+ZL_join	f105v	f115v	1	chopchdy
+ZL_join	f105v	f116r	0	
+ZL_join	f106r	f106v	2	cholchedy rody
+ZL_join	f106r	f107r	1	kairam
+ZL_join	f106r	f107v	0	
+ZL_join	f106r	f108r	2	aiiny chlar
+ZL_join	f106r	f108v	2	chlal lchg
+ZL_join	f106r	f111r	2	olkeeedy qochedy
+ZL_join	f106r	f111v	0	
+ZL_join	f106r	f112r	1	cheokey
+ZL_join	f106r	f112v	0	
+ZL_join	f106r	f113r	2	okalal shosaiin
+ZL_join	f106r	f113v	1	pcheol
+ZL_join	f106r	f114r	1	daiiral
+ZL_join	f106r	f114v	2	qoted sheoal
+ZL_join	f106r	f115r	2	lkshey okcho
+ZL_join	f106r	f115v	0	
+ZL_join	f106r	f116r	0	
+ZL_join	f106v	f107r	0	
+ZL_join	f106v	f107v	1	alody
+ZL_join	f106v	f108r	2	charain qofchdy
+ZL_join	f106v	f108v	1	tchar
+ZL_join	f106v	f111r	1	sheeodar
+ZL_join	f106v	f111v	0	
+ZL_join	f106v	f112r	1	shkar
+ZL_join	f106v	f112v	0	
+ZL_join	f106v	f113r	1	chosaiin
+ZL_join	f106v	f113v	0	
+ZL_join	f106v	f114r	3	cheokaiin chotal okarol
+ZL_join	f106v	f114v	1	dairy
+ZL_join	f106v	f115r	0	
+ZL_join	f106v	f115v	0	
+ZL_join	f106v	f116r	0	
+ZL_join	f107r	f107v	4	aiinal kalkal qokaral rary
+ZL_join	f107r	f108r	1	qeeey
+ZL_join	f107r	f108v	2	teeody ycheain
+ZL_join	f107r	f111r	3	aikhy otaral qockhedy
+ZL_join	f107r	f111v	1	ykain
+ZL_join	f107r	f112r	3	alain loeey pairar
+ZL_join	f107r	f112v	0	
+ZL_join	f107r	f113r	0	
+ZL_join	f107r	f113v	2	olkar pcholky
+ZL_join	f107r	f114r	1	ofchedy
+ZL_join	f107r	f114v	3	alkal chokchedy yaiin
+ZL_join	f107r	f115r	2	cholor ycheodain
+ZL_join	f107r	f115v	1	kcheo
+ZL_join	f107r	f116r	0	
+ZL_join	f107v	f108r	1	otedam
+ZL_join	f107v	f108v	1	dalam
+ZL_join	f107v	f111r	1	ltedy
+ZL_join	f107v	f111v	1	alky
+ZL_join	f107v	f112r	0	
+ZL_join	f107v	f112v	2	taraiin teol
+ZL_join	f107v	f113r	1	lkchy
+ZL_join	f107v	f113v	3	okalchedy otary poraiin
+ZL_join	f107v	f114r	1	olair
+ZL_join	f107v	f114v	1	tedaiin
+ZL_join	f107v	f115r	0	
+ZL_join	f107v	f115v	0	
+ZL_join	f107v	f116r	3	lcheor lty qcthhy
+ZL_join	f108r	f108v	1	lokeey
+ZL_join	f108r	f111r	0	
+ZL_join	f108r	f111v	0	
+ZL_join	f108r	f112r	0	
+ZL_join	f108r	f112v	5	dalkedy keedal otalkedy qaiin shchy
+ZL_join	f108r	f113r	1	chokchy
+ZL_join	f108r	f113v	1	lkedal
+ZL_join	f108r	f114r	3	chekar qoal qokeeodaiin
+ZL_join	f108r	f114v	0	
+ZL_join	f108r	f115r	1	okeedain
+ZL_join	f108r	f115v	1	chokeedy
+ZL_join	f108r	f116r	0	
+ZL_join	f108v	f111r	6	checkhed ochey qokechedy qokeeal qokeeodar qokeeos
+ZL_join	f108v	f111v	2	lcheam qoteol
+ZL_join	f108v	f112r	0	
+ZL_join	f108v	f112v	1	eeedy
+ZL_join	f108v	f113r	0	
+ZL_join	f108v	f113v	2	oteo qoteedar
+ZL_join	f108v	f114r	0	
+ZL_join	f108v	f114v	1	fcheey
+ZL_join	f108v	f115r	0	
+ZL_join	f108v	f115v	2	lkedain otedain
+ZL_join	f108v	f116r	0	
+ZL_join	f111r	f111v	5	chckhal chkeey lam oteain qokeain
+ZL_join	f111r	f112r	1	tedain
+ZL_join	f111r	f112v	3	cholkedy qokeear soaiin
+ZL_join	f111r	f113r	1	cheokedy
+ZL_join	f111r	f113v	2	chckhaiin okchy
+ZL_join	f111r	f114r	1	aiy
+ZL_join	f111r	f114v	0	
+ZL_join	f111r	f115r	2	chtar qokechdy
+ZL_join	f111r	f115v	4	checthey olkeeo qotees sheet
+ZL_join	f111r	f116r	0	
+ZL_join	f111v	f112r	2	polar she
+ZL_join	f111v	f112v	0	
+ZL_join	f111v	f113r	0	
+ZL_join	f111v	f113v	3	cheokain qoteal tarol
+ZL_join	f111v	f114r	1	ykeeey
+ZL_join	f111v	f114v	2	qotedal skaiin
+ZL_join	f111v	f115r	0	
+ZL_join	f111v	f115v	1	qokshedy
+ZL_join	f111v	f116r	0	
+ZL_join	f112r	f112v	1	opary
+ZL_join	f112r	f113r	2	keody ykeeor
+ZL_join	f112r	f113v	0	
+ZL_join	f112r	f114r	2	octhdy yky
+ZL_join	f112r	f114v	1	okary
+ZL_join	f112r	f115r	2	orchedar qopol
+ZL_join	f112r	f115v	1	oteedal
+ZL_join	f112r	f116r	3	cham cheeteey ory
+ZL_join	f112v	f113r	0	
+ZL_join	f112v	f113v	1	checkhol
+ZL_join	f112v	f114r	0	
+ZL_join	f112v	f114v	1	otechy
+ZL_join	f112v	f115r	1	cheeor
+ZL_join	f112v	f115v	3	polor tchedor ychedal
+ZL_join	f112v	f116r	0	
+ZL_join	f113r	f113v	0	
+ZL_join	f113r	f114r	1	ycheod
+ZL_join	f113r	f114v	0	
+ZL_join	f113r	f115r	2	dsheo shkchedy
+ZL_join	f113r	f115v	3	qosain shokchy tcheody
+ZL_join	f113r	f116r	0	
+ZL_join	f113v	f114r	1	otees
+ZL_join	f113v	f114v	0	
+ZL_join	f113v	f115r	5	dcheos kcheor olchy qokaram qoteeol
+ZL_join	f113v	f115v	1	ysheey
+ZL_join	f113v	f116r	0	
+ZL_join	f114r	f114v	3	chcthdy chedol cheedain
+ZL_join	f114r	f115r	5	alodaiin qodair qokeedaiin qotcho qoteeedy
+ZL_join	f114r	f115v	2	dalchdy okchedam
+ZL_join	f114r	f116r	0	
+ZL_join	f114v	f115r	4	olkees qolcheey qopchol qotchd
+ZL_join	f114v	f115v	0	
+ZL_join	f114v	f116r	1	oleey
+ZL_join	f115r	f115v	2	pchody rodaiin
+ZL_join	f115r	f116r	1	olchdy
+ZL_join	f115v	f116r	1	sham
+IT_split	f103r	f103v	0	
+IT_split	f103r	f104r	1	kechdy
+IT_split	f103r	f104v	1	chorol
+IT_split	f103r	f105r	2	eeol ot
+IT_split	f103r	f105v	0	
+IT_split	f103r	f106r	1	chpchy
+IT_split	f103r	f106v	1	chepar
+IT_split	f103r	f107r	1	podar
+IT_split	f103r	f107v	1	qoy
+IT_split	f103r	f108r	2	dalkar ocheey
+IT_split	f103r	f108v	1	okedar
+IT_split	f103r	f111r	2	lokeedy sheek
+IT_split	f103r	f111v	1	sam
+IT_split	f103r	f112r	2	qoteeey shdal
+IT_split	f103r	f112v	3	chdaly olkeol qokeear
+IT_split	f103r	f113r	2	keeos oteeos
+IT_split	f103r	f113v	0	
+IT_split	f103r	f114r	1	chty
+IT_split	f103r	f114v	0	
+IT_split	f103r	f115r	2	chep darchedy
+IT_split	f103r	f115v	0	
+IT_split	f103r	f116r	3	qorain shety shkain
+IT_split	f103v	f104r	0	
+IT_split	f103v	f104v	0	
+IT_split	f103v	f105r	1	oshedy
+IT_split	f103v	f105v	1	opar
+IT_split	f103v	f106r	0	
+IT_split	f103v	f106v	3	qokeedal qokshdy qotshdy
+IT_split	f103v	f107r	0	
+IT_split	f103v	f107v	1	okechdy
+IT_split	f103v	f108r	2	okeedar qotear
+IT_split	f103v	f108v	1	qkain
+IT_split	f103v	f111r	2	oteeam pchal
+IT_split	f103v	f111v	3	okan olsheey oteaiin
+IT_split	f103v	f112r	1	otear
+IT_split	f103v	f112v	2	okeeshy poly
+IT_split	f103v	f113r	0	
+IT_split	f103v	f113v	3	keechy oloiin ycheody
+IT_split	f103v	f114r	0	
+IT_split	f103v	f114v	1	qoteor
+IT_split	f103v	f115r	1	rorol
+IT_split	f103v	f115v	0	
+IT_split	f103v	f116r	3	chtain loiin tokain
+IT_split	f104r	f104v	2	qocthey qotechy
+IT_split	f104r	f105r	3	airod qodaiiin ysheeody
+IT_split	f104r	f105v	2	oair pchdar
+IT_split	f104r	f106r	4	cheodal daiir olched olkair
+IT_split	f104r	f106v	3	kshedy ksheody olcheo
+IT_split	f104r	f107r	1	olcheol
+IT_split	f104r	f107v	1	olkeeor
+IT_split	f104r	f108r	1	cheodar
+IT_split	f104r	f108v	3	okeedal rl shedaiin
+IT_split	f104r	f111r	4	dsheedy lkechey pchedar qod
+IT_split	f104r	f111v	0	
+IT_split	f104r	f112r	0	
+IT_split	f104r	f112v	1	oeeal
+IT_split	f104r	f113r	0	
+IT_split	f104r	f113v	1	chokor
+IT_split	f104r	f114r	1	qoeedaiin
+IT_split	f104r	f114v	1	olkeechy
+IT_split	f104r	f115r	3	qokcheedy qotaiiin qoteeos
+IT_split	f104r	f115v	1	ysheo
+IT_split	f104r	f116r	0	
+IT_split	f104v	f105r	1	adam
+IT_split	f104v	f105v	2	chckhdy ockhhy
+IT_split	f104v	f106r	2	otairor ysheor
+IT_split	f104v	f106v	0	
+IT_split	f104v	f107r	0	
+IT_split	f104v	f107v	0	
+IT_split	f104v	f108r	1	ychedaiin
+IT_split	f104v	f108v	2	lkeed lsaiin
+IT_split	f104v	f111r	1	chcthhy
+IT_split	f104v	f111v	1	kechy
+IT_split	f104v	f112r	1	qoko
+IT_split	f104v	f112v	1	qopcheey
+IT_split	f104v	f113r	0	
+IT_split	f104v	f113v	0	
+IT_split	f104v	f114r	2	cheed oeedaiin
+IT_split	f104v	f114v	1	qoteeo
+IT_split	f104v	f115r	4	as dlchd lcheod oltedy
+IT_split	f104v	f115v	1	dcheedy
+IT_split	f104v	f116r	1	sairol
+IT_split	f105r	f105v	3	aiidy ckheey okees
+IT_split	f105r	f106r	1	laiiin
+IT_split	f105r	f106v	1	oeey
+IT_split	f105r	f107r	3	airal otcheey qockhy
+IT_split	f105r	f107v	2	pchey ylkaiin
+IT_split	f105r	f108r	0	
+IT_split	f105r	f108v	1	teedar
+IT_split	f105r	f111r	0	
+IT_split	f105r	f111v	0	
+IT_split	f105r	f112r	0	
+IT_split	f105r	f112v	0	
+IT_split	f105r	f113r	1	airody
+IT_split	f105r	f113v	1	paiir
+IT_split	f105r	f114r	2	chdedy qoeeody
+IT_split	f105r	f114v	2	oleeey qodeedy
+IT_split	f105r	f115r	0	
+IT_split	f105r	f115v	1	lkor
+IT_split	f105r	f116r	0	
+IT_split	f105v	f106r	0	
+IT_split	f105v	f106v	4	aildy lkaiir opched otos
+IT_split	f105v	f107r	1	kl
+IT_split	f105v	f107v	0	
+IT_split	f105v	f108r	1	ykeeo
+IT_split	f105v	f108v	2	kedar pchedaiin
+IT_split	f105v	f111r	0	
+IT_split	f105v	f111v	2	qoair tor
+IT_split	f105v	f112r	4	oto poar qolkaiin sy
+IT_split	f105v	f112v	0	
+IT_split	f105v	f113r	1	otchod
+IT_split	f105v	f113v	3	keeo ksheeol qoeees
+IT_split	f105v	f114r	1	lkol
+IT_split	f105v	f114v	1	oaiir
+IT_split	f105v	f115r	1	dcheo
+IT_split	f105v	f115v	0	
+IT_split	f105v	f116r	0	
+IT_split	f106r	f106v	1	rody
+IT_split	f106r	f107r	1	kairam
+IT_split	f106r	f107v	0	
+IT_split	f106r	f108r	1	chlar
+IT_split	f106r	f108v	1	lchg
+IT_split	f106r	f111r	2	oin qochedy
+IT_split	f106r	f111v	0	
+IT_split	f106r	f112r	1	cheokey
+IT_split	f106r	f112v	0	
+IT_split	f106r	f113r	2	okalal shosaiin
+IT_split	f106r	f113v	1	oporaiin
+IT_split	f106r	f114r	1	daiiral
+IT_split	f106r	f114v	0	
+IT_split	f106r	f115r	2	lkshey otais
+IT_split	f106r	f115v	0	
+IT_split	f106r	f116r	0	
+IT_split	f106v	f107r	0	
+IT_split	f106v	f107v	0	
+IT_split	f106v	f108r	1	qofchdy
+IT_split	f106v	f108v	1	tchar
+IT_split	f106v	f111r	1	sheeodar
+IT_split	f106v	f111v	3	alo kshar shokar
+IT_split	f106v	f112r	1	shkar
+IT_split	f106v	f112v	1	lody
+IT_split	f106v	f113r	3	chosaiin kcheeor osaiin
+IT_split	f106v	f113v	2	cholkaiin otches
+IT_split	f106v	f114r	3	cheokaiin chotal okarol
+IT_split	f106v	f114v	2	dairy qoteeody
+IT_split	f106v	f115r	1	keor
+IT_split	f106v	f115v	0	
+IT_split	f106v	f116r	0	
+IT_split	f107r	f107v	3	aldy kalkal rary
+IT_split	f107r	f108r	1	qeeey
+IT_split	f107r	f108v	2	teeody ycheain
+IT_split	f107r	f111r	2	otaral qockhedy
+IT_split	f107r	f111v	2	an lldy
+IT_split	f107r	f112r	3	alchor loeey pairar
+IT_split	f107r	f112v	1	okeear
+IT_split	f107r	f113r	1	chotaiin
+IT_split	f107r	f113v	1	pcholky
+IT_split	f107r	f114r	2	kais ofchedy
+IT_split	f107r	f114v	2	chokchedy yaiin
+IT_split	f107r	f115r	2	cholor dchey
+IT_split	f107r	f115v	0	
+IT_split	f107r	f116r	0	
+IT_split	f107v	f108r	1	otedam
+IT_split	f107v	f108v	2	dalam oldy
+IT_split	f107v	f111r	0	
+IT_split	f107v	f111v	1	alky
+IT_split	f107v	f112r	0	
+IT_split	f107v	f112v	0	
+IT_split	f107v	f113r	0	
+IT_split	f107v	f113v	2	otary poraiin
+IT_split	f107v	f114r	0	
+IT_split	f107v	f114v	1	tedaiin
+IT_split	f107v	f115r	0	
+IT_split	f107v	f115v	0	
+IT_split	f107v	f116r	2	lcheor lty
+IT_split	f108r	f108v	1	lokeey
+IT_split	f108r	f111r	0	
+IT_split	f108r	f111v	0	
+IT_split	f108r	f112r	0	
+IT_split	f108r	f112v	4	dalkedy keedal qaiin shchy
+IT_split	f108r	f113r	1	chokchy
+IT_split	f108r	f113v	1	lkedal
+IT_split	f108r	f114r	1	qoal
+IT_split	f108r	f114v	1	lchdain
+IT_split	f108r	f115r	1	okeedain
+IT_split	f108r	f115v	1	chokeedy
+IT_split	f108r	f116r	1	lkeal
+IT_split	f108v	f111r	6	checkhed ochey oteedain qokechedy qokeeos shok
+IT_split	f108v	f111v	2	lcheam okear
+IT_split	f108v	f112r	0	
+IT_split	f108v	f112v	2	eeedy keedain
+IT_split	f108v	f113r	1	chokeol
+IT_split	f108v	f113v	1	qoteedar
+IT_split	f108v	f114r	1	arain
+IT_split	f108v	f114v	1	fcheey
+IT_split	f108v	f115r	0	
+IT_split	f108v	f115v	2	lkedain otedain
+IT_split	f108v	f116r	0	
+IT_split	f111r	f111v	2	chckhal chkeey
+IT_split	f111r	f112r	1	tedain
+IT_split	f111r	f112v	2	aim soaiin
+IT_split	f111r	f113r	3	cheokedy lfchedy shkaiin
+IT_split	f111r	f113v	1	chckhaiin
+IT_split	f111r	f114r	0	
+IT_split	f111r	f114v	0	
+IT_split	f111r	f115r	2	chtar qokechdy
+IT_split	f111r	f115v	5	checthey lko pchdam qotees sheet
+IT_split	f111r	f116r	1	tey
+IT_split	f111v	f112r	1	polar
+IT_split	f111v	f112v	0	
+IT_split	f111v	f113r	2	alkar shckhey
+IT_split	f111v	f113v	3	cheokain qoteal tarol
+IT_split	f111v	f114r	1	ykeeey
+IT_split	f111v	f114v	2	qotedal skaiin
+IT_split	f111v	f115r	1	okchor
+IT_split	f111v	f115v	3	chotam ldar qokshedy
+IT_split	f111v	f116r	1	lom
+IT_split	f112r	f112v	1	opary
+IT_split	f112r	f113r	0	
+IT_split	f112r	f113v	0	
+IT_split	f112r	f114r	4	dody octhdy okody yky
+IT_split	f112r	f114v	0	
+IT_split	f112r	f115r	1	qopol
+IT_split	f112r	f115v	2	oteedal shckhhy
+IT_split	f112r	f116r	4	cham cheeteey ory oteeedy
+IT_split	f112v	f113r	0	
+IT_split	f112v	f113v	1	checkhol
+IT_split	f112v	f114r	1	daldy
+IT_split	f112v	f114v	1	otechy
+IT_split	f112v	f115r	2	chcfhy cheeor
+IT_split	f112v	f115v	3	polor tchedor ychedal
+IT_split	f112v	f116r	0	
+IT_split	f113r	f113v	1	lkches
+IT_split	f113r	f114r	1	ycheod
+IT_split	f113r	f114v	1	cheoaiin
+IT_split	f113r	f115r	3	dsheo lodar shkchedy
+IT_split	f113r	f115v	3	cholkeedy shokchy tcheody
+IT_split	f113r	f116r	0	
+IT_split	f113v	f114r	0	
+IT_split	f113v	f114v	0	
+IT_split	f113v	f115r	4	kcheor olchy qokaram qoteeol
+IT_split	f113v	f115v	0	
+IT_split	f113v	f116r	0	
+IT_split	f114r	f114v	3	chcthdy chedaiiin cheedain
+IT_split	f114r	f115r	3	qodair qotcho qoteeedy
+IT_split	f114r	f115v	2	dalchdy okchedam
+IT_split	f114r	f116r	0	
+IT_split	f114v	f115r	3	olkees qopchol qotchd
+IT_split	f114v	f115v	0	
+IT_split	f114v	f116r	1	pshedy
+IT_split	f115r	f115v	2	pchody qos
+IT_split	f115r	f116r	0	
+IT_split	f115v	f116r	0	

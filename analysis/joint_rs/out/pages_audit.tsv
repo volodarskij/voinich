@@ -1,0 +1,17 @@
+case	book	offset0	dir	rule	a	b	errors	first_bad	available	predetermined	correct	later_errors	first_later_bad	passed	fit	tail
+ZL_f31r.1	extra_italian.sidrach@850	282	1	plain	0	0	1	52	14	2	1	2	68	0	ixviixxiiviiiiiiviiiiiixxiiiixxviiiixiiiiviiiiviiixviiiixvix	iiivixviiixvxx
+ZL_f39r.7	extra_italian.sidrach@868	8	1	plain	0	0	1	54	26	5	0	8	65	0	illixiiixlvivvixixviiiixxixliiiiiiiiviiiiiixviiiiiiiilviiixi	iiiiabcdefghiklmnopqrstvxy
+ZL_f40r.1	extra_italian.sidrach@850	293	1	flip	13	0	1	53	3	1	0	1	61	0	iiiiiviiiiiixxiiiixxviiiixiiiiviiiiviiixviiiixvixiiivixviiix	vxx
+ZL_f80v.25	extra_italian.sidrach@850	288	-1	plain	0	0	1	60	36	14	1	13	65	0	xiviiixivxiiiivxiiiviiiiviiiixiiiivxxiiiixxiiiiiiviiiiiiviix	xiivxiiiiivxvitnupieeretteleleatoura
+ZL_f103v.4	extra_italian.sidrach@868	3	1	plain	0	0	1	60	31	8	2	6	71	0	xxiiiillixiiixlvivvixixviiiixxixliiiiiiiiviiiiiixviiiiiiiilv	iiixiiiiiabcdefghiklmnopqrstvxy
+IT_f8v.2	extra_italian.sidrach@850	276	1	plain	0	0	1	57	20	2	1	1	73	0	xviiiiixviixxiiviiiiiiviiiiiixxiiiixxviiiixiiiiviiiiviiixvii	iixvixiiivixviiixvxx
+IT_f22r.1	extra_italian.sidrach@850	282	1	plain	0	0	0		14	3	0	3	63	0	ixviixxiiviiiiiiviiiiiixxiiiixxviiiixiiiiviiiiviiixviiiixvix	iiivixviiixvxx
+IT_f22r.1	extra_italian.sidrach@850	273	-1	plain	0	0	1	50	36	10	2	10	63	0	xiiiviiiiviiiixiiiivxxiiiixxiiiiiiviiiiiiviixxiivxiiiiivxvit	nupieeretteleleatouraleatseuqeedadin
+IT_f39v.4	extra_italian.sidrach@850	295	-1	plain	0	0	1	58	36	10	6	4	67	0	xvxiiivxiviiixivxiiiivxiiiviiiiviiiixiiiivxxiiiixxiiiiiiviii	iiiviixxiivxiiiiivxvitnupieerettelel
+IT_f40r.1	extra_italian.sidrach@868	11	1	plain	0	0	1	29	23	7	0	7	64	0	ixiiixlvivvixixviiiixxixliiiiiiiiviiiiiixviiiiiiiilviiixiiii	iabcdefghiklmnopqrstvxy
+IT_f40v.2	extra_italian.sidrach@850	278	-1	plain	0	0	1	47	36	11	1	10	70	0	iiiivxiiiviiiiviiiixiiiivxxiiiixxiiiiiiviiiiiiviixxiivxiiiii	vxvitnupieeretteleleatouraleatseuqee
+IT_f70r2.1	extra_italian.sidrach@850	288	-1	plain	0	0	1	37	36	9	2	8	65	0	xiviiixivxiiiivxiiiviiiiviiiixiiiivxxiiiixxiiiiiiviiiiiiviix	xiivxiiiiivxvitnupieeretteleleatoura
+IT_f86v5.11	extra_italian.sidrach@850	274	-1	plain	0	0	1	50	36	8	1	10	70	0	vxiiiviiiiviiiixiiiivxxiiiixxiiiiiiviiiiiiviixxiivxiiiiivxvi	tnupieeretteleleatouraleatseuqeedadi
+IT_f89v1.9	extra_italian.sidrach@868	13	1	plain	0	0	1	50	21	2	0	3	69	0	iiixlvivvixixviiiixxixliiiiiiiiviiiiiixviiiiiiiilviiixiiiiia	bcdefghiklmnopqrstvxy
+IT_f101r.2	extra_italian.sidrach@850	280	1	plain	0	0	1	49	16	7	0	8	64	0	iiixviixxiiviiiiiiviiiiiixxiiiixxviiiixiiiiviiiiviiixviiiixv	ixiiivixviiixvxx
+IT_f116r.34	extra_italian.sidrach@850	282	1	plain	0	0	1	58	14	5	2	3	67	0	ixviixxiiviiiiiiviiiiiixxiiiixxviiiixiiiiviiiiviiixviiiixvix	iiivixviiixvxx

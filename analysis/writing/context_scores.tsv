@@ -1,0 +1,25 @@
+context	measurement	glyphs_1	glyphs_2	glyphs_5	folds	n1	n2	hits	hit1	hit2	balanced	perm_ge	rank_from_41	rank_from_57
+k	original	435	317	245	15	10	5	15	10	5	1.000000	1	3	1
+k	fixed	435	317	245	15	10	5	14	9	5	0.950000	2	5	13
+k	centred	435	317	245	15	10	5	14	9	5	0.950000	1	4	11
+k	annotation	435	317	245	15	10	5	15	10	5	1.000000	1		
+iin	original	312	84	9	15	10	5	15	10	5	1.000000	1	16	16
+iin	fixed	312	84	9	15	10	5	14	9	5	0.950000	1	14	16
+iin	centred	312	84	9	15	10	5	15	10	5	1.000000	1	14	16
+iin	annotation	312	84	9	15	10	5	14	9	5	0.950000	2		
+oka	original	39	91	27	14	9	5	13	9	4	0.900000	4	6	8
+oka	fixed	39	91	27	14	9	5	12	7	5	0.888889	6	7	14
+oka	centred	39	91	27	14	9	5	11	7	4	0.788889	12	8	12
+oka	annotation	39	91	27	14	9	5	12	7	5	0.888889	8		
+oke	original	42	47	66	13	8	5	10	6	4	0.775000	14	1	1
+oke	fixed	42	47	66	13	8	5	9	6	3	0.675000	48	2	8
+oke	centred	42	47	66	13	8	5	10	5	5	0.812500	11	1	2
+oke	annotation	42	47	66	13	8	5	10	6	4	0.775000	21		
+aiin#	original	270	78	9	15	10	5	15	10	5	1.000000	1	16	16
+aiin#	fixed	270	78	9	15	10	5	14	9	5	0.950000	1	14	16
+aiin#	centred	270	78	9	15	10	5	15	10	5	1.000000	1	14	16
+aiin#	annotation	270	78	9	15	10	5	15	10	5	1.000000	1		
+daiin	original	115	17	2	14	10	4	14	10	4	1.000000	1		
+daiin	fixed	115	17	2	14	10	4	13	10	3	0.875000	2		
+daiin	centred	115	17	2	14	10	4	14	10	4	1.000000	1		
+daiin	annotation	115	17	2	14	10	4	12	9	3	0.825000	17		

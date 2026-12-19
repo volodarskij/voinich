@@ -1,0 +1,121 @@
+a	b	test	side	key	n	target	loc	line_first	expanded	base	norm	flags
+b4.0211	w1.0214	first	a	b4.0211	1	1	B4_104r/-/N018/3	0	Czu	Czu	zu	heading,hi,red
+b4.0211	w1.0214	first	a	b4.0211	2	0	B4_104r/-/N018/4	0	krapphen	krapphen	krabhen	heading,hi,red
+b4.0211	w1.0214	first	a	b4.0211	3	0	B4_104r/-/N018/5	0	In	In	in	heading,hi,red
+b4.0211	w1.0214	first	a	b4.0211	4	0	B4_104r/-/N018/6	0	der	der	der	heading,hi,red
+b4.0211	w1.0214	first	a	b4.0211	5	0	B4_104r/-/N018/7	0	vasten	vastn	uasten	abbr,ex,heading,hi,red
+b4.0211	w1.0214	first	a	b4.0211	6	0	B4_104r/-/N019/1	1	STozz	STozz	stoz	hi,joined,red
+b4.0211	w1.0214	first	a	b4.0211	7	0	B4_104r/-/N019/2	0	nuss	nuss	nus	
+b4.0211	w1.0214	first	a	b4.0211	8	0	B4_104r/-/N019/3	0	kernn	kern	kern	abbr,ex
+b4.0211	w1.0214	first	a	b4.0211	9	0	B4_104r/-/N019/4	0	vnd	vnd	und	
+b4.0211	w1.0214	first	a	b4.0211	10	0	B4_104r/-/N019/5	0	veygen	veygen	ueigen	
+b4.0211	w1.0214	first	a	b4.0211	11	0	B4_104r/-/N019/6	0	durch	durch	durch	
+b4.0211	w1.0214	first	a	b4.0211	12	0	B4_104r/-/N020/1	1	ein	ein	ein	
+b4.0211	w1.0214	first	b	w1.0214	1	1	W1_025r/-/N001/1	1	Zu	Zu	zu	heading,hi,red
+b4.0211	w1.0214	first	b	w1.0214	2	0	W1_025r/-/N001/2	0	kraphem	kraphm	krabhem	abbr,ex,heading,hi,red
+b4.0211	w1.0214	first	b	w1.0214	3	0	W1_025r/-/N001/3	0	in	in	in	heading,hi,red
+b4.0211	w1.0214	first	b	w1.0214	4	0	W1_025r/-/N001/4	0	der	d	der	abbr,ex,heading,hi,red
+b4.0211	w1.0214	first	b	w1.0214	5	0	W1_025r/-/N001/5	0	vasten	vastn	uasten	abbr,ex,heading,hi,red
+b4.0211	w1.0214	first	b	w1.0214	6	0	W1_025r/-/N002/1	1	SToz	Toz	stoz	hi,joined,missing,supplied
+b4.0211	w1.0214	first	b	w1.0214	7	0	W1_025r/-/N002/2	0	nus	nus	nus	
+b4.0211	w1.0214	first	b	w1.0214	8	0	W1_025r/-/N002/3	0	kernn	kern	kern	abbr,ex
+b4.0211	w1.0214	first	b	w1.0214	9	0	W1_025r/-/N002/4	0	vnd	vnd	und	
+b4.0211	w1.0214	first	b	w1.0214	10	0	W1_025r/-/N002/5	0	veygen	veygn	ueigen	abbr,ex
+b4.0211	w1.0214	first	b	w1.0214	11	0	W1_025r/-/N002/6	0	durich	duich	durich	abbr,ex
+b4.0211	w1.0214	first	b	w1.0214	12	0	W1_025r/-/N002/7	0	einander	einand	einander	abbr,ex
+bs2.0012	h2.0077	first	a	bs2.0012	1	1	Bs2_301r/b/N027/1	1	Item	Item	item	
+bs2.0012	h2.0077	first	a	bs2.0012	2	0	Bs2_301r/b/N027/2	0	nym	nym	nim	
+bs2.0012	h2.0077	first	a	bs2.0012	3	0	Bs2_301r/b/N027/3	0	kesz	kesz	kesz	
+bs2.0012	h2.0077	first	a	bs2.0012	4	0	Bs2_301r/b/N027/4	0	vnd	vnd	und	
+bs2.0012	h2.0077	first	a	bs2.0012	5	0	Bs2_301r/b/N027/5	0	milch	milch	milch	
+bs2.0012	h2.0077	first	a	bs2.0012	6	0	Bs2_301r/b/N028/1	1	vnd	vnd	und	
+bs2.0012	h2.0077	first	a	bs2.0012	7	0	Bs2_301r/b/N028/2	0	misch	misch	misch	
+bs2.0012	h2.0077	first	a	bs2.0012	8	0	Bs2_301r/b/N028/3	0	mit	mit	mit	
+bs2.0012	h2.0077	first	a	bs2.0012	9	0	Bs2_301r/b/N028/4	0	eyern	eyern	eiern	
+bs2.0012	h2.0077	first	a	bs2.0012	10	0	Bs2_301r/b/N029/1	1	vnd	vnd	und	
+bs2.0012	h2.0077	first	a	bs2.0012	11	0	Bs2_301r/b/N029/2	0	sneyd	sneyd	sneid	
+bs2.0012	h2.0077	first	a	bs2.0012	12	0	Bs2_301r/b/N029/3	0	gesotten	gesotten	gesoten	
+bs2.0012	h2.0077	first	b	h2.0077	1	1	H2_198r/-/N025/4	0	Item	It	item	abbr,ex
+bs2.0012	h2.0077	first	b	h2.0077	2	0	H2_198r/-/N025/5	0	nym	nym	nim	
+bs2.0012	h2.0077	first	b	h2.0077	3	0	H2_198r/-/N025/6	0	kesz	kesz	kesz	
+bs2.0012	h2.0077	first	b	h2.0077	4	0	H2_198r/-/N025/7	0	vnd	vnd	und	
+bs2.0012	h2.0077	first	b	h2.0077	5	0	H2_198r/-/N025/8	0	milch	milch	milch	
+bs2.0012	h2.0077	first	b	h2.0077	6	0	H2_198r/-/N025/9	0	vnd	vnd	und	
+bs2.0012	h2.0077	first	b	h2.0077	7	0	H2_198v/-/N001/1	1	Mysch	Mysch	misch	hi
+bs2.0012	h2.0077	first	b	h2.0077	8	0	H2_198v/-/N001/2	0	es	es	es	
+bs2.0012	h2.0077	first	b	h2.0077	9	0	H2_198v/-/N001/3	0	mit	mit	mit	
+bs2.0012	h2.0077	first	b	h2.0077	10	0	H2_198v/-/N001/4	0	eirn	eirn	eirn	
+bs2.0012	h2.0077	first	b	h2.0077	11	0	H2_198v/-/N001/5	0	vnd	vnd	und	
+bs2.0012	h2.0077	first	b	h2.0077	12	0	H2_198v/-/N001/6	0	schneid	schneid	schneid	
+b4.0170	w1.0173	right	a	b4.0170	1	0	B4_096v/-/N017/6	0	Von	Von	uon	heading,hi,red
+b4.0170	w1.0173	right	a	b4.0170	2	0	B4_096v/-/N017/7	0	Wachtel	Wachtel	wachtel	heading,hi,red
+b4.0170	w1.0173	right	a	b4.0170	3	1	B4_096v/-/N018/1	1	NIm	NIm	nim	hi,red
+b4.0170	w1.0173	right	a	b4.0170	4	0	B4_096v/-/N018/2	0	wachtel	wachtel	wachtel	
+b4.0170	w1.0173	right	a	b4.0170	5	0	B4_096v/-/N018/3	0	vnd	vnd	und	
+b4.0170	w1.0173	right	a	b4.0170	6	0	B4_096v/-/N018/4	0	virtails	virtails	uirteils	
+b4.0170	w1.0173	right	a	b4.0170	7	0	B4_096v/-/N018/5	0	vnd	vnd	und	
+b4.0170	w1.0173	right	a	b4.0170	8	0	B4_096v/-/N018/6	0	legs	legs	legs	
+b4.0170	w1.0173	right	a	b4.0170	9	0	B4_096v/-/N018/7	0	In	In	in	
+b4.0170	w1.0173	right	a	b4.0170	10	0	B4_096v/-/N019/1	1	den	den	den	
+b4.0170	w1.0173	right	a	b4.0170	11	0	B4_096v/-/N019/2	0	topph	topph	tobh	
+b4.0170	w1.0173	right	a	b4.0170	12	0	B4_096v/-/N019/3	0	vnd	vnd	und	
+b4.0170	w1.0173	right	b	w1.0173	1	0	W1_019v/-/N025/1	1	Von	Von	uon	heading,hi,red
+b4.0170	w1.0173	right	b	w1.0173	2	0	W1_019v/-/N025/2	0	wachteln	wachtln	wachteln	abbr,ex,heading,hi,red
+b4.0170	w1.0173	right	b	w1.0173	3	1	W1_019v/-/N026/1	1	NIm	Im	nim	hi,joined,missing,supplied
+b4.0170	w1.0173	right	b	w1.0173	4	0	W1_019v/-/N026/2	0	wachtel	wachtl	wachtel	abbr,ex
+b4.0170	w1.0173	right	b	w1.0173	5	0	W1_019v/-/N026/3	0	vnd	vnd	und	
+b4.0170	w1.0173	right	b	w1.0173	6	0	W1_019v/-/N026/4	0	virtails	virtails	uirteils	
+b4.0170	w1.0173	right	b	w1.0173	7	0	W1_019v/-/N026/5	0	vnd	vnd	und	
+b4.0170	w1.0173	right	b	w1.0173	8	0	W1_019v/-/N026/6	0	legs	legs	legs	
+b4.0170	w1.0173	right	b	w1.0173	9	0	W1_019v/-/N026/7	0	in	in	in	
+b4.0170	w1.0173	right	b	w1.0173	10	0	W1_019v/-/N026/8	0	den	den	den	
+b4.0170	w1.0173	right	b	w1.0173	11	0	W1_019v/-/N026/9	0	toph	toph	tobh	
+b4.0170	w1.0173	right	b	w1.0173	12	0	W1_019v/-/N027/1	1	vnd	vnd	und	
+b4.0094	w1.0098	right	a	b4.0094	1	0	B4_087r/-/N026/1	1	Mawrochen	Mawrochn	mawrochen	abbr,ex,heading,hi,red
+b4.0094	w1.0098	right	a	b4.0094	2	0	B4_087r/-/N026/2	0	von	vo	uon	abbr,ex,heading,hi,red
+b4.0094	w1.0098	right	a	b4.0094	3	0	B4_087r/-/N026/3	0	hunern	hunrn	hunern	abbr,ex,heading,hi,red
+b4.0094	w1.0098	right	a	b4.0094	4	1	B4_087r/-/N026/4	0	NIm	NIm	nim	hi,red
+b4.0094	w1.0098	right	a	b4.0094	5	0	B4_087r/-/N026/5	0	das	das	das	
+b4.0094	w1.0098	right	a	b4.0094	6	0	B4_087r/-/N026/6	0	fleisch	fleisch	fleisch	
+b4.0094	w1.0098	right	a	b4.0094	7	0	B4_087r/-/N027/1	1	von	von	uon	
+b4.0094	w1.0098	right	a	b4.0094	8	0	B4_087r/-/N027/2	0	der	der	der	
+b4.0094	w1.0098	right	a	b4.0094	9	0	B4_087r/-/N027/3	0	prust	prust	brust	
+b4.0094	w1.0098	right	a	b4.0094	10	0	B4_087r/-/N027/4	0	hakch	hakch	hakch	
+b4.0094	w1.0098	right	a	b4.0094	11	0	B4_087r/-/N027/5	0	es	es	es	
+b4.0094	w1.0098	right	a	b4.0094	12	0	B4_087r/-/N027/6	0	chlain	chlain	chlein	
+b4.0094	w1.0098	right	b	w1.0098	1	0	W1_012v/-/N013/1	1	Maurochen	Maurochn	maurochen	abbr,ex,heading,hi,red
+b4.0094	w1.0098	right	b	w1.0098	2	0	W1_012v/-/N013/2	0	von	von	uon	heading,hi,red
+b4.0094	w1.0098	right	b	w1.0098	3	0	W1_012v/-/N013/3	0	huner	hun	huner	abbr,ex,heading,hi,red
+b4.0094	w1.0098	right	b	w1.0098	4	1	W1_012v/-/N014/1	1	NIm	Im	nim	hi,joined,missing,supplied
+b4.0094	w1.0098	right	b	w1.0098	5	0	W1_012v/-/N014/2	0	das	das	das	
+b4.0094	w1.0098	right	b	w1.0098	6	0	W1_012v/-/N014/3	0	vleisch	vleisch	uleisch	
+b4.0094	w1.0098	right	b	w1.0098	7	0	W1_012v/-/N014/4	0	von	von	uon	
+b4.0094	w1.0098	right	b	w1.0098	8	0	W1_012v/-/N014/5	0	der	der	der	
+b4.0094	w1.0098	right	b	w1.0098	9	0	W1_012v/-/N014/6	0	prust	prust	brust	
+b4.0094	w1.0098	right	b	w1.0098	10	0	W1_012v/-/N014/7	0	hakch	hakch	hakch	
+b4.0094	w1.0098	right	b	w1.0098	11	0	W1_012v/-/N014/8	0	es	es	es	
+b4.0094	w1.0098	right	b	w1.0098	12	0	W1_012v/-/N014/9	0	klain	klain	klein	
+b4.0189	w1.0040	right	a	b4.0189	1	0	B4_099r/-/N028/3	0	Ein	Ein	ein	heading,hi,red
+b4.0189	w1.0040	right	a	b4.0189	2	0	B4_099r/-/N028/4	0	Sulcz	Sulcz	sulz	heading,hi,red
+b4.0189	w1.0040	right	a	b4.0189	3	0	B4_099r/-/N028/5	0	von	von	uon	heading,hi,red
+b4.0189	w1.0040	right	a	b4.0189	4	0	B4_099r/-/N028/6	0	Weinperen	Weinpern	weinberen	abbr,ex,heading,hi,red
+b4.0189	w1.0040	right	a	b4.0189	5	1	B4_099r/-/N029/1	1	NIm	NIm	nim	hi,red
+b4.0189	w1.0040	right	a	b4.0189	6	0	B4_099r/-/N029/2	0	ein	ein	ein	
+b4.0189	w1.0040	right	a	b4.0189	7	0	B4_099r/-/N029/3	0	phuntt	phuntt	bhunt	
+b4.0189	w1.0040	right	a	b4.0189	8	0	B4_099r/-/N029/4	0	weinper	weinper	weinber	
+b4.0189	w1.0040	right	a	b4.0189	9	0	B4_099r/-/N029/5	0	vnd	vnd	und	
+b4.0189	w1.0040	right	a	b4.0189	10	0	B4_099r/-/N029/6	0	wasch	wasch	wasch	
+b4.0189	w1.0040	right	a	b4.0189	11	0	B4_099r/-/N030/1	1	die	die	die	
+b4.0189	w1.0040	right	a	b4.0189	12	0	B4_099r/-/N030/2	0	schon	schon	schon	
+b4.0189	w1.0040	right	b	w1.0040	1	0	W1_005v/-/N026/1	1	Ein	Ein	ein	heading,hi,red
+b4.0189	w1.0040	right	b	w1.0040	2	0	W1_005v/-/N026/2	0	swarczen	swarczn	swarzen	abbr,ex,heading,hi,red
+b4.0189	w1.0040	right	b	w1.0040	3	0	W1_005v/-/N026/3	0	igel	igl	igel	abbr,ex,heading,hi,red
+b4.0189	w1.0040	right	b	w1.0040	4	1	W1_005v/-/N027/1	1	NIm	Im	nim	hi,joined,missing,supplied
+b4.0189	w1.0040	right	b	w1.0040	5	0	W1_005v/-/N027/2	0	ein	ein	ein	
+b4.0189	w1.0040	right	b	w1.0040	6	0	W1_005v/-/N027/3	0	libra		libra	abbr,ex
+b4.0189	w1.0040	right	b	w1.0040	7	0	W1_005v/-/N027/4	0	weinper	wein	weinber	abbr,ex
+b4.0189	w1.0040	right	b	w1.0040	8	0	W1_005v/-/N027/5	0	vnd	vnd	und	
+b4.0189	w1.0040	right	b	w1.0040	9	0	W1_005v/-/N027/6	0	wasch	wasch	wasch	
+b4.0189	w1.0040	right	b	w1.0040	10	0	W1_005v/-/N027/7	0	die	die	die	
+b4.0189	w1.0040	right	b	w1.0040	11	0	W1_005v/-/N027/8	0	schon	schon	schon	
+b4.0189	w1.0040	right	b	w1.0040	12	0	W1_005v/-/N027/9	0	vnd	vnd	und	

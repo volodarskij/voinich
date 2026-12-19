@@ -1,0 +1,3473 @@
+{
+  "closed": {
+    "n": 150,
+    "rejected": 111,
+    "mean_max_p": 0.7977951699280421,
+    "closed_n": 150,
+    "accuracy": 0.6866666666666666,
+    "accepted": 39,
+    "accepted_accuracy": 0.717948717948718,
+    "accepted_correct": 28.0,
+    "mean_gain_bits": 1.1626992217532481,
+    "sum_gain_bits": 174.40488326298723,
+    "zeros": 0,
+    "brier": 0.4136590136275669,
+    "no_message_n": 60,
+    "false_message": 0,
+    "message_n": 90,
+    "true_message": 30,
+    "no_message_accepted": 9,
+    "message_accepted": 30,
+    "false_message_argmax": 0.0,
+    "true_message_argmax": 30.0
+  },
+  "other": {
+    "n": 30,
+    "rejected": 27,
+    "mean_max_p": 0.8417995044667982
+  },
+  "by": {
+    "family": {
+      "chunk": {
+        "n": 30,
+        "rejected": 21,
+        "mean_max_p": 0.6942284053818554,
+        "closed_n": 30,
+        "accuracy": 0.1,
+        "accepted": 9,
+        "accepted_accuracy": 0.0,
+        "accepted_correct": 0.0,
+        "mean_gain_bits": -0.8788854430713395,
+        "sum_gain_bits": -26.366563292140185,
+        "zeros": 0,
+        "brier": 1.2179952548512427,
+        "no_message_n": 0,
+        "false_message": 0,
+        "message_n": 30,
+        "true_message": 9,
+        "no_message_accepted": 0,
+        "message_accepted": 9,
+        "false_message_argmax": 0,
+        "true_message_argmax": 9.0
+      },
+      "copy": {
+        "n": 30,
+        "rejected": 21,
+        "mean_max_p": 0.9183072553106861,
+        "closed_n": 30,
+        "accuracy": 1.0,
+        "accepted": 9,
+        "accepted_accuracy": 1.0,
+        "accepted_correct": 9.0,
+        "mean_gain_bits": 2.1931695711179104,
+        "sum_gain_bits": 65.79508713353731,
+        "zeros": 0,
+        "brier": 0.01945665610178009,
+        "no_message_n": 30,
+        "false_message": 0,
+        "message_n": 0,
+        "true_message": 0,
+        "no_message_accepted": 9,
+        "message_accepted": 0,
+        "false_message_argmax": 0.0,
+        "true_message_argmax": 0
+      },
+      "homo": {
+        "n": 30,
+        "rejected": 11,
+        "mean_max_p": 0.8862106983953186,
+        "closed_n": 30,
+        "accuracy": 0.9666666666666667,
+        "accepted": 19,
+        "accepted_accuracy": 1.0,
+        "accepted_correct": 19.0,
+        "mean_gain_bits": 2.1282241458548747,
+        "sum_gain_bits": 63.84672437564625,
+        "zeros": 0,
+        "brier": 0.03943671940240312,
+        "no_message_n": 0,
+        "false_message": 0,
+        "message_n": 30,
+        "true_message": 19,
+        "no_message_accepted": 0,
+        "message_accepted": 19,
+        "false_message_argmax": 0,
+        "true_message_argmax": 19.0
+      },
+      "local": {
+        "n": 30,
+        "rejected": 30,
+        "mean_max_p": 0.8673875643311377,
+        "closed_n": 30,
+        "accuracy": 0.9333333333333333,
+        "accepted": 0,
+        "accepted_accuracy": null,
+        "accepted_correct": 0,
+        "mean_gain_bits": 2.0784358426572664,
+        "sum_gain_bits": 62.353075279718,
+        "zeros": 0,
+        "brier": 0.06661430136564007,
+        "no_message_n": 30,
+        "false_message": 0,
+        "message_n": 0,
+        "true_message": 0,
+        "no_message_accepted": 0,
+        "message_accepted": 0,
+        "false_message_argmax": 0,
+        "true_message_argmax": 0
+      },
+      "mono": {
+        "n": 30,
+        "rejected": 28,
+        "mean_max_p": 0.6228419262212128,
+        "closed_n": 30,
+        "accuracy": 0.43333333333333335,
+        "accepted": 2,
+        "accepted_accuracy": 0.0,
+        "accepted_correct": 0.0,
+        "mean_gain_bits": 0.2925519922075288,
+        "sum_gain_bits": 8.776559766225866,
+        "zeros": 0,
+        "brier": 0.7247921364167685,
+        "no_message_n": 0,
+        "false_message": 0,
+        "message_n": 30,
+        "true_message": 2,
+        "no_message_accepted": 0,
+        "message_accepted": 2,
+        "false_message_argmax": 0,
+        "true_message_argmax": 2.0
+      },
+      "other": {
+        "n": 30,
+        "rejected": 27,
+        "mean_max_p": 0.8417995044667982
+      }
+    },
+    "mode": {
+      "chunk": {
+        "n": 30,
+        "rejected": 21,
+        "mean_max_p": 0.6942284053818554,
+        "closed_n": 30,
+        "accuracy": 0.1,
+        "accepted": 9,
+        "accepted_accuracy": 0.0,
+        "accepted_correct": 0.0,
+        "mean_gain_bits": -0.8788854430713395,
+        "sum_gain_bits": -26.366563292140185,
+        "zeros": 0,
+        "brier": 1.2179952548512427,
+        "no_message_n": 0,
+        "false_message": 0,
+        "message_n": 30,
+        "true_message": 9,
+        "no_message_accepted": 0,
+        "message_accepted": 9,
+        "false_message_argmax": 0,
+        "true_message_argmax": 9.0
+      },
+      "column": {
+        "n": 10,
+        "rejected": 10,
+        "mean_max_p": 0.8801621538714293
+      },
+      "copy": {
+        "n": 30,
+        "rejected": 21,
+        "mean_max_p": 0.9183072553106861,
+        "closed_n": 30,
+        "accuracy": 1.0,
+        "accepted": 9,
+        "accepted_accuracy": 1.0,
+        "accepted_correct": 9.0,
+        "mean_gain_bits": 2.1931695711179104,
+        "sum_gain_bits": 65.79508713353731,
+        "zeros": 0,
+        "brier": 0.01945665610178009,
+        "no_message_n": 30,
+        "false_message": 0,
+        "message_n": 0,
+        "true_message": 0,
+        "no_message_accepted": 9,
+        "message_accepted": 0,
+        "false_message_argmax": 0.0,
+        "true_message_argmax": 0
+      },
+      "feedback": {
+        "n": 10,
+        "rejected": 8,
+        "mean_max_p": 0.9527259375803254
+      },
+      "homo": {
+        "n": 30,
+        "rejected": 11,
+        "mean_max_p": 0.8862106983953186,
+        "closed_n": 30,
+        "accuracy": 0.9666666666666667,
+        "accepted": 19,
+        "accepted_accuracy": 1.0,
+        "accepted_correct": 19.0,
+        "mean_gain_bits": 2.1282241458548747,
+        "sum_gain_bits": 63.84672437564625,
+        "zeros": 0,
+        "brier": 0.03943671940240312,
+        "no_message_n": 0,
+        "false_message": 0,
+        "message_n": 30,
+        "true_message": 19,
+        "no_message_accepted": 0,
+        "message_accepted": 19,
+        "false_message_argmax": 0,
+        "true_message_argmax": 19.0
+      },
+      "local": {
+        "n": 30,
+        "rejected": 30,
+        "mean_max_p": 0.8673875643311377,
+        "closed_n": 30,
+        "accuracy": 0.9333333333333333,
+        "accepted": 0,
+        "accepted_accuracy": null,
+        "accepted_correct": 0,
+        "mean_gain_bits": 2.0784358426572664,
+        "sum_gain_bits": 62.353075279718,
+        "zeros": 0,
+        "brier": 0.06661430136564007,
+        "no_message_n": 30,
+        "false_message": 0,
+        "message_n": 0,
+        "true_message": 0,
+        "no_message_accepted": 0,
+        "message_accepted": 0,
+        "false_message_argmax": 0,
+        "true_message_argmax": 0
+      },
+      "mixed": {
+        "n": 10,
+        "rejected": 9,
+        "mean_max_p": 0.6925104219486399
+      },
+      "mono": {
+        "n": 30,
+        "rejected": 28,
+        "mean_max_p": 0.6228419262212128,
+        "closed_n": 30,
+        "accuracy": 0.43333333333333335,
+        "accepted": 2,
+        "accepted_accuracy": 0.0,
+        "accepted_correct": 0.0,
+        "mean_gain_bits": 0.2925519922075288,
+        "sum_gain_bits": 8.776559766225866,
+        "zeros": 0,
+        "brier": 0.7247921364167685,
+        "no_message_n": 0,
+        "false_message": 0,
+        "message_n": 30,
+        "true_message": 2,
+        "no_message_accepted": 0,
+        "message_accepted": 2,
+        "false_message_argmax": 0,
+        "true_message_argmax": 2.0
+      }
+    },
+    "source": {
+      "finnish": {
+        "n": 36,
+        "rejected": 36,
+        "mean_max_p": 0.7175803230168901,
+        "closed_n": 30,
+        "accuracy": 0.5666666666666667,
+        "accepted": 0,
+        "accepted_accuracy": null,
+        "accepted_correct": 0,
+        "mean_gain_bits": 0.6568635399691318,
+        "sum_gain_bits": 19.705906199073954,
+        "zeros": 0,
+        "brier": 0.5443479908964742,
+        "no_message_n": 12,
+        "false_message": 0,
+        "message_n": 18,
+        "true_message": 0,
+        "no_message_accepted": 0,
+        "message_accepted": 0,
+        "false_message_argmax": 0,
+        "true_message_argmax": 0
+      },
+      "norwegian": {
+        "n": 36,
+        "rejected": 29,
+        "mean_max_p": 0.8118106893124765,
+        "closed_n": 30,
+        "accuracy": 0.6333333333333333,
+        "accepted": 6,
+        "accepted_accuracy": 1.0,
+        "accepted_correct": 6.0,
+        "mean_gain_bits": 0.9389954369673459,
+        "sum_gain_bits": 28.16986310902038,
+        "zeros": 0,
+        "brier": 0.4758448029649932,
+        "no_message_n": 12,
+        "false_message": 0,
+        "message_n": 18,
+        "true_message": 6,
+        "no_message_accepted": 0,
+        "message_accepted": 6,
+        "false_message_argmax": 0,
+        "true_message_argmax": 6.0
+      },
+      "polish": {
+        "n": 18,
+        "rejected": 15,
+        "mean_max_p": 0.8602826034008194,
+        "closed_n": 15,
+        "accuracy": 0.6,
+        "accepted": 3,
+        "accepted_accuracy": 0.0,
+        "accepted_correct": 0.0,
+        "mean_gain_bits": 0.5724447179500399,
+        "sum_gain_bits": 8.586670769250599,
+        "zeros": 0,
+        "brier": 0.6033512972270683,
+        "no_message_n": 6,
+        "false_message": 0,
+        "message_n": 9,
+        "true_message": 3,
+        "no_message_accepted": 0,
+        "message_accepted": 3,
+        "false_message_argmax": 0,
+        "true_message_argmax": 3.0
+      },
+      "portuguese": {
+        "n": 30,
+        "rejected": 22,
+        "mean_max_p": 0.8497723461828292,
+        "closed_n": 25,
+        "accuracy": 0.76,
+        "accepted": 8,
+        "accepted_accuracy": 0.5,
+        "accepted_correct": 4.0,
+        "mean_gain_bits": 1.5668226670129433,
+        "sum_gain_bits": 39.170566675323585,
+        "zeros": 0,
+        "brier": 0.3167144849042093,
+        "no_message_n": 10,
+        "false_message": 0,
+        "message_n": 15,
+        "true_message": 8,
+        "no_message_accepted": 0,
+        "message_accepted": 8,
+        "false_message_argmax": 0,
+        "true_message_argmax": 8.0
+      },
+      "swedish": {
+        "n": 24,
+        "rejected": 11,
+        "mean_max_p": 0.8762680266163106,
+        "closed_n": 20,
+        "accuracy": 0.8,
+        "accepted": 11,
+        "accepted_accuracy": 0.6363636363636364,
+        "accepted_correct": 7.0,
+        "mean_gain_bits": 1.4993475676959949,
+        "sum_gain_bits": 29.9869513539199,
+        "zeros": 0,
+        "brier": 0.3070004692296854,
+        "no_message_n": 8,
+        "false_message": 0,
+        "message_n": 12,
+        "true_message": 8,
+        "no_message_accepted": 3,
+        "message_accepted": 8,
+        "false_message_argmax": 0.0,
+        "true_message_argmax": 8.0
+      },
+      "welsh": {
+        "n": 36,
+        "rejected": 25,
+        "mean_max_p": 0.7737915081628329,
+        "closed_n": 30,
+        "accuracy": 0.7666666666666667,
+        "accepted": 11,
+        "accepted_accuracy": 1.0,
+        "accepted_correct": 11.0,
+        "mean_gain_bits": 1.6261641718799607,
+        "sum_gain_bits": 48.78492515639882,
+        "zeros": 0,
+        "brier": 0.27783090875620153,
+        "no_message_n": 12,
+        "false_message": 0,
+        "message_n": 18,
+        "true_message": 5,
+        "no_message_accepted": 6,
+        "message_accepted": 5,
+        "false_message_argmax": 0.0,
+        "true_message_argmax": 5.0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "0133064ba2db05729d8c",
+      "family": "local",
+      "mode": "local",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9408625321660037,
+      "p_message": 0.05559304857539529,
+      "p_true": 0.9408625321660037,
+      "credit": 1.0,
+      "gain_bits": 2.2339839486179067,
+      "brier": 0.006048862208212932,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "02e5cc5957dd350921ea",
+      "family": "other",
+      "mode": "mixed",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.953448236727279,
+      "p_message": 0.04096743954117009
+    },
+    {
+      "id": "03eb6bff7e0957a59b67",
+      "family": "mono",
+      "mode": "mono",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.7596261945809714,
+      "p_message": 0.7711525263100724,
+      "p_true": 0.7596261945809714,
+      "credit": 1.0,
+      "gain_bits": 1.9252896555406995,
+      "brier": 0.10246966896656645,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "0513beedab2b8928a5de",
+      "family": "copy",
+      "mode": "copy",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.8028489555952352,
+      "p_message": 0.07104315499585803,
+      "p_true": 0.8028489555952352,
+      "credit": 1.0,
+      "gain_bits": 2.0051285910915015,
+      "brier": 0.0582009866756378,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "06af022752f6dea131c5",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.7633207686174457,
+      "p_message": 0.9205703875350153,
+      "p_true": 0.138898995633703,
+      "credit": 0.0,
+      "gain_bits": -0.5259638326426431,
+      "brier": 1.3283740451096535,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "0823d964af055cc5f16c",
+      "family": "homo",
+      "mode": "homo",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9090534000142085,
+      "p_message": 0.9699470079934954,
+      "p_true": 0.9090534000142085,
+      "credit": 1.0,
+      "gain_bits": 2.184365044334543,
+      "brier": 0.010659673775174,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "084af6e06c2dbb9fb194",
+      "family": "other",
+      "mode": "feedback",
+      "source": "swedish",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9368240517081327,
+      "p_message": 0.9807002250011543
+    },
+    {
+      "id": "085046e3ad6bf2ff6072",
+      "family": "mono",
+      "mode": "mono",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.5266867343254438,
+      "p_message": 0.5689796250429069,
+      "p_true": 0.5266867343254438,
+      "credit": 1.0,
+      "gain_bits": 1.3969451227462593,
+      "brier": 0.3583736092014418,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "08f5b55436d50364f694",
+      "family": "homo",
+      "mode": "homo",
+      "source": "portuguese",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9364154625257038,
+      "p_message": 0.9797916175371285,
+      "p_true": 0.9364154625257038,
+      "credit": 1.0,
+      "gain_bits": 2.2271487570951347,
+      "brier": 0.005248328163042863,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "09eaa61b1bc4cd3984dc",
+      "family": "mono",
+      "mode": "mono",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.6301164822016784,
+      "p_message": 0.2917782712045966,
+      "p_true": 0.12516272199319498,
+      "credit": 0.0,
+      "gain_bits": -0.6761950607621718,
+      "brier": 1.1852818469301447,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "0c66c0cb1f5610df103f",
+      "family": "local",
+      "mode": "local",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9409037110365167,
+      "p_message": 0.03473722940684842,
+      "p_true": 0.9409037110365167,
+      "credit": 1.0,
+      "gain_bits": 2.2340470898847915,
+      "brier": 0.00452325835170731,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "0c679027867c5851f832",
+      "family": "homo",
+      "mode": "homo",
+      "source": "welsh",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.8657401549593997,
+      "p_message": 0.9703030395132486,
+      "p_true": 0.8657401549593997,
+      "credit": 1.0,
+      "gain_bits": 2.113934076448481,
+      "brier": 0.025776792387770732,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "0fb6588fb3a784d49114",
+      "family": "local",
+      "mode": "local",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9342611963400954,
+      "p_message": 0.03915833900532537,
+      "p_true": 0.9342611963400954,
+      "credit": 1.0,
+      "gain_bits": 2.223825948204673,
+      "brier": 0.005883061632594262,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "1055958cf93bac3b88da",
+      "family": "homo",
+      "mode": "homo",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9451030634418176,
+      "p_message": 0.9742486316324567,
+      "p_true": 0.9451030634418176,
+      "credit": 1.0,
+      "gain_bits": 2.2404716637346014,
+      "brier": 0.0038567477002858725,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "12e25b4e7e5b1ea2d38f",
+      "family": "other",
+      "mode": "mixed",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.6235794903184336,
+      "p_message": 0.09539220296346228
+    },
+    {
+      "id": "18f2001e10f0aabb5f8b",
+      "family": "mono",
+      "mode": "mono",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.5674987962978459,
+      "p_message": 0.13755293674609703,
+      "p_true": 0.1235639862622096,
+      "credit": 0.0,
+      "gain_bits": -0.6947416808014214,
+      "brier": 1.1773006757483613,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "195c6b6dd473b9e442a5",
+      "family": "other",
+      "mode": "mixed",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.4326580408281036,
+      "p_message": 0.19064513353187687
+    },
+    {
+      "id": "1b2ca837af4acf35dc7c",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.7730946769873944,
+      "p_message": 0.9801048848750302,
+      "p_true": 0.1404952742382073,
+      "credit": 0.0,
+      "gain_bits": -0.509478395872413,
+      "brier": 1.3410708484059195,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "1c0c33fa781b4d0c82a4",
+      "family": "homo",
+      "mode": "homo",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.7809731987848911,
+      "p_message": 0.8556212840309071,
+      "p_true": 0.7809731987848911,
+      "credit": 1.0,
+      "gain_bits": 1.9652730392205404,
+      "brier": 0.06157049062245296,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "1c15fee2ed5dc48f287d",
+      "family": "homo",
+      "mode": "homo",
+      "source": "norwegian",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9633712353919754,
+      "p_message": 0.9839358290514021,
+      "p_true": 0.9633712353919754,
+      "credit": 1.0,
+      "gain_bits": 2.268091848175584,
+      "brier": 0.0016821892504438026,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "1d4d917dfc19b3e6325b",
+      "family": "copy",
+      "mode": "copy",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9750070046555971,
+      "p_message": 0.02205602021056313,
+      "p_true": 0.9750070046555971,
+      "credit": 1.0,
+      "gain_bits": 2.2854125835243946,
+      "brier": 0.0008816493686829536,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "1dfe4c3b1029a73079ae",
+      "family": "mono",
+      "mode": "mono",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.5847465300736596,
+      "p_message": 0.10885579669275024,
+      "p_true": 0.09488956373698072,
+      "credit": 0.0,
+      "gain_bits": -1.075678671211535,
+      "brier": 1.2551396001850323,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "1e8ea29630c791b68766",
+      "family": "homo",
+      "mode": "homo",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.6738826655803553,
+      "p_message": 0.779697720446959,
+      "p_true": 0.6738826655803553,
+      "credit": 1.0,
+      "gain_bits": 1.7524974155591206,
+      "brier": 0.14855960691536338,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "202b516b5d9e70f60d7e",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "portuguese",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.8196636750675728,
+      "p_message": 0.9631742111252366,
+      "p_true": 0.10079140580133492,
+      "credit": 0.0,
+      "gain_bits": -0.988627370451706,
+      "brier": 1.4829301081905764,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "22c6d66c02451bbf6f12",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.652043087015902,
+      "p_message": 0.7269007355750198,
+      "p_true": 0.04492224966822757,
+      "credit": 0.0,
+      "gain_bits": -2.154497916393592,
+      "brier": 1.37655346989831,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "235188ed5da917c79f86",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.5409883542280612,
+      "p_message": 0.8228836680778966,
+      "p_true": 0.2704161490338449,
+      "credit": 0.0,
+      "gain_bits": 0.43518131077452243,
+      "brier": 0.8514146381547862,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "23921bc38b929d00a6a1",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.5293168762098749,
+      "p_message": 0.612986096516799,
+      "p_true": 0.06478597366578315,
+      "credit": 0.0,
+      "gain_bits": -1.6262465952528038,
+      "brier": 1.2373880655988019,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "24b4390e9f23990b97cb",
+      "family": "local",
+      "mode": "local",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9791168339524768,
+      "p_message": 0.013766235809846561,
+      "p_true": 0.9791168339524768,
+      "credit": 1.0,
+      "gain_bits": 2.2914810209187717,
+      "brier": 0.0005790235807320226,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "28183b99cf244328bc39",
+      "family": "mono",
+      "mode": "mono",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.44227675060602734,
+      "p_message": 0.5465330181954425,
+      "p_true": 0.3737191407539199,
+      "credit": 0.0,
+      "gain_bits": 0.9019544560483008,
+      "brier": 0.6070034208524844,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "291970b1b2a929abdfba",
+      "family": "copy",
+      "mode": "copy",
+      "source": "welsh",
+      "reject": false,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.7346875340952487,
+      "p_message": 0.17900746243333682,
+      "p_true": 0.7346875340952487,
+      "credit": 1.0,
+      "gain_bits": 1.877130795717996,
+      "brier": 0.0907845637021817,
+      "claims_message": false,
+      "top_message": 0.0
+    },
+    {
+      "id": "2b3ddfbc5dbdf9965d90",
+      "family": "mono",
+      "mode": "mono",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.4864206734016132,
+      "p_message": 0.8537862813652013,
+      "p_true": 0.3523390053182986,
+      "credit": 0.0,
+      "gain_bits": 0.8169641957081346,
+      "brier": 0.6714634449661494,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "2b7d8eb4338bdf77a90b",
+      "family": "homo",
+      "mode": "homo",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.940034480542308,
+      "p_message": 0.9739140555764557,
+      "p_true": 0.940034480542308,
+      "credit": 1.0,
+      "gain_bits": 2.232713675933956,
+      "brier": 0.004568533402195541,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "2be3b09b3acd33951ad6",
+      "family": "local",
+      "mode": "local",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9766391985627503,
+      "p_message": 0.013490032451564405,
+      "p_true": 0.9766391985627503,
+      "credit": 1.0,
+      "gain_bits": 2.2878256833994937,
+      "brier": 0.0007272659195232354,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "2c1a91afb3724bb3f90a",
+      "family": "local",
+      "mode": "local",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.821267305171095,
+      "p_message": 0.0760760183084438,
+      "p_true": 0.821267305171095,
+      "credit": 1.0,
+      "gain_bits": 2.037851865217597,
+      "brier": 0.045072581080921596,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "2f49c4747fc128eb145b",
+      "family": "copy",
+      "mode": "copy",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.885030930729066,
+      "p_message": 0.048551226005447756,
+      "p_true": 0.885030930729066,
+      "credit": 1.0,
+      "gain_bits": 2.1457278764720824,
+      "brier": 0.018505732552952705,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "2fa47c4565bef1239995",
+      "family": "other",
+      "mode": "column",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9753101356163278,
+      "p_message": 0.9847436215167026
+    },
+    {
+      "id": "303bfb95dbccdd23b3e1",
+      "family": "other",
+      "mode": "column",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.968460969038092,
+      "p_message": 0.9831269889575329
+    },
+    {
+      "id": "320bc30f6cc9eb53a248",
+      "family": "copy",
+      "mode": "copy",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.7688518448076721,
+      "p_message": 0.08646021604428863,
+      "p_true": 0.7688518448076721,
+      "credit": 1.0,
+      "gain_bits": 1.9427056224345787,
+      "brier": 0.07980380393074239,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "3342444804d55da29ce4",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.6326575494981891,
+      "p_message": 0.9578739407229,
+      "p_true": 0.6326575494981891,
+      "credit": 1.0,
+      "gain_bits": 1.661424796132408,
+      "brier": 0.21769051597124447,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "34f889253316a59e1b2b",
+      "family": "other",
+      "mode": "feedback",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9648920260724289,
+      "p_message": 0.9811396621145142
+    },
+    {
+      "id": "3595f0b83b4371051dd1",
+      "family": "local",
+      "mode": "local",
+      "source": "swedish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9225857632447969,
+      "p_message": 0.034863878495123096,
+      "p_true": 0.9225857632447969,
+      "credit": 1.0,
+      "gain_bits": 2.205683029825416,
+      "brier": 0.008427124870403382,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "36786b0cb11958d5e606",
+      "family": "other",
+      "mode": "column",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.8016210359689271,
+      "p_message": 0.8436733325888496
+    },
+    {
+      "id": "389a292d44f488a157cf",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "portuguese",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.765083400184886,
+      "p_message": 0.89497881911549,
+      "p_true": 0.10635652382129825,
+      "credit": 0.0,
+      "gain_bits": -0.9110914702654004,
+      "brier": 1.390560244561323,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "3af147e0ce275d2883f8",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.4289611093401908,
+      "p_message": 0.2719579485654831,
+      "p_true": 0.05464878068119287,
+      "credit": 0.0,
+      "gain_bits": -1.8717387879164527,
+      "brier": 1.1949893497571975,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "3afbfddb4eee5fd3d6a4",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "portuguese",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.6900918686631039,
+      "p_message": 0.8974183798896016,
+      "p_true": 0.18325208865345816,
+      "credit": 0.0,
+      "gain_bits": -0.12617035813306104,
+      "brier": 1.1497389186708251,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "3d305dc7c18900252162",
+      "family": "mono",
+      "mode": "mono",
+      "source": "swedish",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.8228410770803504,
+      "p_message": 0.8542701866997635,
+      "p_true": 0.8228410770803504,
+      "credit": 1.0,
+      "gain_bits": 2.0406138164939702,
+      "brier": 0.048215802427378655,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "3e527f75e6fce4b7658d",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.599048410002358,
+      "p_message": 0.9231933765856976,
+      "p_true": 0.2808672901617684,
+      "credit": 0.0,
+      "gain_bits": 0.48988861781000886,
+      "brier": 0.8809975926147313,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "406bd949c0d3bec54b78",
+      "family": "homo",
+      "mode": "homo",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9384394608421605,
+      "p_message": 0.967892288706426,
+      "p_true": 0.9384394608421605,
+      "credit": 1.0,
+      "gain_bits": 2.2302636791425736,
+      "brier": 0.004761539017959466,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "40f112c579dc0779086d",
+      "family": "copy",
+      "mode": "copy",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.7886387826266992,
+      "p_message": 0.06706782885720526,
+      "p_true": 0.7886387826266992,
+      "credit": 1.0,
+      "gain_bits": 1.9793646591236838,
+      "brier": 0.06876560863104088,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "43ad4f4f394061f7e094",
+      "family": "homo",
+      "mode": "homo",
+      "source": "welsh",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.8986247335228981,
+      "p_message": 0.9825190452461584,
+      "p_true": 0.8986247335228981,
+      "credit": 1.0,
+      "gain_bits": 2.1677187707860788,
+      "brier": 0.014998403827768922,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "4477d587674ffc14dd1d",
+      "family": "homo",
+      "mode": "homo",
+      "source": "norwegian",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9679607751361966,
+      "p_message": 0.9855557999407706,
+      "p_true": 0.9679607751361966,
+      "credit": 1.0,
+      "gain_bits": 2.274948586071081,
+      "brier": 0.0012860347249929666,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "4569ff813e4a880d9787",
+      "family": "homo",
+      "mode": "homo",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.6485288024303367,
+      "p_message": 0.7500646931968462,
+      "p_true": 0.6485288024303367,
+      "credit": 1.0,
+      "gain_bits": 1.6971706488033758,
+      "brier": 0.1685655204753475,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "46621bf21ad80480527f",
+      "family": "other",
+      "mode": "feedback",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9331908987026091,
+      "p_message": 0.9635790321080347
+    },
+    {
+      "id": "47f258c5e0100e0ed6fa",
+      "family": "mono",
+      "mode": "mono",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.7916625114953693,
+      "p_message": 0.8535710149392047,
+      "p_true": 0.03535127285679579,
+      "credit": 0.0,
+      "gain_bits": -2.500165933286154,
+      "brier": 1.5709876418260411,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "49cf39923db5f410fe99",
+      "family": "homo",
+      "mode": "homo",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.7737904548572471,
+      "p_message": 0.8705905634086006,
+      "p_true": 0.7737904548572471,
+      "credit": 1.0,
+      "gain_bits": 1.9519429324318804,
+      "brier": 0.06572946960235135,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "4ad9ddb933aa468004fd",
+      "family": "copy",
+      "mode": "copy",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9801048504760185,
+      "p_message": 0.014925076918803482,
+      "p_true": 0.9801048504760185,
+      "credit": 1.0,
+      "gain_bits": 2.2929360953199893,
+      "brier": 0.0005000528416600811,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "4c55ba4366ac372dc019",
+      "family": "copy",
+      "mode": "copy",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9236552197820519,
+      "p_message": 0.06487923497243758,
+      "p_true": 0.9236552197820519,
+      "credit": 1.0,
+      "gain_bits": 2.207354425736891,
+      "brier": 0.00791663392361151,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "4e0209b032b1b91c6c8b",
+      "family": "copy",
+      "mode": "copy",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9855928867449059,
+      "p_message": 0.011045641467603375,
+      "p_true": 0.9855928867449059,
+      "credit": 1.0,
+      "gain_bits": 2.3009918438018064,
+      "brier": 0.00026589954738160786,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "5031e7a2e8dfa540ff2d",
+      "family": "other",
+      "mode": "column",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9666390801043332,
+      "p_message": 0.9745644765027949
+    },
+    {
+      "id": "525b53046c7eaaf2aa28",
+      "family": "other",
+      "mode": "feedback",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9587600211786623,
+      "p_message": 0.9840837509511793
+    },
+    {
+      "id": "5307993d1b74a4d4acee",
+      "family": "copy",
+      "mode": "copy",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.7535775002779774,
+      "p_message": 0.24142155455455455,
+      "p_true": 0.7535775002779774,
+      "credit": 1.0,
+      "gain_bits": 1.9137558907442676,
+      "brier": 0.10780847075618913,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "54bfb91da9ba0563be29",
+      "family": "mono",
+      "mode": "mono",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.4996136083764793,
+      "p_message": 0.12905511554911306,
+      "p_true": 0.11148065129074654,
+      "credit": 0.0,
+      "gain_bits": -0.8432066639276505,
+      "brier": 1.1771375133511406,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "574585cff5cee4fc6ae6",
+      "family": "other",
+      "mode": "mixed",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.8622436447183771,
+      "p_message": 0.10276260798799315
+    },
+    {
+      "id": "5a5f72d90e48a14685e2",
+      "family": "copy",
+      "mode": "copy",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9818784863481215,
+      "p_message": 0.014865099099921444,
+      "p_true": 0.9818784863481215,
+      "credit": 1.0,
+      "gain_bits": 2.29554449298172,
+      "brier": 0.0004130159251876371,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "5b05058f2eef8b33671d",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.8498517015324712,
+      "p_message": 0.9270582484659258,
+      "p_true": 0.06169385665698159,
+      "credit": 0.0,
+      "gain_bits": -1.6968012588638905,
+      "brier": 1.605966882265413,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "5b2f08c0d7cf4d76984b",
+      "family": "homo",
+      "mode": "homo",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.8562523749459158,
+      "p_message": 0.9123917401368463,
+      "p_true": 0.8562523749459158,
+      "credit": 1.0,
+      "gain_bits": 2.098036084499731,
+      "brier": 0.02652622806082764,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "5bfacfb6107a651afb54",
+      "family": "other",
+      "mode": "mixed",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.5788543427055453,
+      "p_message": 0.37667722997266706
+    },
+    {
+      "id": "5c44c973d34b81734128",
+      "family": "mono",
+      "mode": "mono",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.4374073487452563,
+      "p_message": 0.6101067496945934,
+      "p_true": 0.4374073487452563,
+      "credit": 1.0,
+      "gain_bits": 1.1289774588617196,
+      "brier": 0.4162237796297623,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "5d794c7d87051f37737d",
+      "family": "other",
+      "mode": "mixed",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.44378171298786906,
+      "p_message": 0.4654573607929311
+    },
+    {
+      "id": "5ea1c5eb04fd73df4447",
+      "family": "homo",
+      "mode": "homo",
+      "source": "welsh",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9001937881520552,
+      "p_message": 0.9773733099894528,
+      "p_true": 0.9001937881520552,
+      "credit": 1.0,
+      "gain_bits": 2.170235609343387,
+      "brier": 0.013212101738749683,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "5fde9d8b454a121d6996",
+      "family": "local",
+      "mode": "local",
+      "source": "swedish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.7324380467571129,
+      "p_message": 0.07796733568592494,
+      "p_true": 0.7324380467571129,
+      "credit": 1.0,
+      "gain_bits": 1.8727067343932335,
+      "brier": 0.10981765845183747,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "6035ab7096bdf8449d18",
+      "family": "mono",
+      "mode": "mono",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.6879704845430812,
+      "p_message": 0.7291419869929433,
+      "p_true": 0.6879704845430812,
+      "credit": 1.0,
+      "gain_bits": 1.7823466714437395,
+      "brier": 0.16506144920855176,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "62cb7bae45c845bd5f75",
+      "family": "copy",
+      "mode": "copy",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9847591608945967,
+      "p_message": 0.010529546841005804,
+      "p_true": 0.9847591608945967,
+      "credit": 1.0,
+      "gain_bits": 2.299770932825082,
+      "brier": 0.00029178432361119194,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "65aea95a4f98b5070d5e",
+      "family": "other",
+      "mode": "feedback",
+      "source": "norwegian",
+      "reject": false,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9448395811412458,
+      "p_message": 0.9630621801111157
+    },
+    {
+      "id": "67f54a5be75f396110d8",
+      "family": "other",
+      "mode": "feedback",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9326106743265125,
+      "p_message": 0.9723114588599209
+    },
+    {
+      "id": "691f7eb1e7bbc76e2825",
+      "family": "other",
+      "mode": "feedback",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9725759992531912,
+      "p_message": 0.9869387713282047
+    },
+    {
+      "id": "6a6210bc946df309c16a",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.5611524616870703,
+      "p_message": 0.9650011737652643,
+      "p_true": 0.5611524616870703,
+      "credit": 1.0,
+      "gain_bits": 1.488392795498675,
+      "brier": 0.31038544489087866,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "6b44320d58aea057b6c9",
+      "family": "local",
+      "mode": "local",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.97407488824401,
+      "p_message": 0.020039190474496683,
+      "p_true": 0.97407488824401,
+      "credit": 1.0,
+      "gain_bits": 2.284032692990348,
+      "brier": 0.0009150088073545971,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "6d901d72383e9739be19",
+      "family": "other",
+      "mode": "feedback",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9840194055529472,
+      "p_message": 0.9902708989969606
+    },
+    {
+      "id": "6ec1eb0399b3e1360c86",
+      "family": "local",
+      "mode": "local",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.8886512321181981,
+      "p_message": 0.10180601717873276,
+      "p_true": 0.8886512321181981,
+      "credit": 1.0,
+      "gain_bits": 2.1516173173463837,
+      "brier": 0.02107065867884816,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "6f957c6fd8ec7e5b5937",
+      "family": "other",
+      "mode": "column",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.5278383177396642,
+      "p_message": 0.9396241556752866
+    },
+    {
+      "id": "6fa92f7ade4230704ef7",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.8841635766928521,
+      "p_message": 0.9772097787139856,
+      "p_true": 0.04802828305000066,
+      "credit": 0.0,
+      "gain_bits": -2.0580438599019675,
+      "brier": 1.6902859061900672,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "7005ffb0b7f9a640e1ac",
+      "family": "homo",
+      "mode": "homo",
+      "source": "norwegian",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9717449527480648,
+      "p_message": 0.9897475637403615,
+      "p_true": 0.9717449527480648,
+      "credit": 1.0,
+      "gain_bits": 2.280577709213047,
+      "brier": 0.0010349359320407931,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "70a578c13a23db1738fa",
+      "family": "local",
+      "mode": "local",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.6707317098895367,
+      "p_message": 0.2721569838040035,
+      "p_true": 0.6707317098895367,
+      "credit": 1.0,
+      "gain_bits": 1.7457358093271198,
+      "brier": 0.17858016370068688,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "7194ac78749afe96aa9d",
+      "family": "local",
+      "mode": "local",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.48292481209141597,
+      "p_message": 0.12049187232011371,
+      "p_true": 0.3965833155884704,
+      "credit": 0.0,
+      "gain_bits": 0.9876239841121598,
+      "brier": 0.6065783425533642,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "722e44b2e4a01edc0ae6",
+      "family": "mono",
+      "mode": "mono",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.5103548036679607,
+      "p_message": 0.5550327197496097,
+      "p_true": 0.5103548036679607,
+      "credit": 1.0,
+      "gain_bits": 1.3515005716356456,
+      "brier": 0.4205680855570543,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "735991dc2c447edbaf4c",
+      "family": "other",
+      "mode": "mixed",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.7620125015617553,
+      "p_message": 0.18356872670005203
+    },
+    {
+      "id": "75552a52ccb47debed44",
+      "family": "local",
+      "mode": "local",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.8424953424315244,
+      "p_message": 0.10506418152711025,
+      "p_true": 0.8424953424315244,
+      "credit": 1.0,
+      "gain_bits": 2.074668710663023,
+      "brier": 0.03241185361966797,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "78eefa5e5d0b424b7d18",
+      "family": "copy",
+      "mode": "copy",
+      "source": "welsh",
+      "reject": false,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9355075149355803,
+      "p_message": 0.039995448082005475,
+      "p_true": 0.9355075149355803,
+      "credit": 1.0,
+      "gain_bits": 2.2257492426875967,
+      "brier": 0.005380685182001827,
+      "claims_message": false,
+      "top_message": 0.0
+    },
+    {
+      "id": "7925443d014eafd0a88a",
+      "family": "copy",
+      "mode": "copy",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.8914002015175012,
+      "p_message": 0.10537313910725275,
+      "p_true": 0.8914002015175012,
+      "credit": 1.0,
+      "gain_bits": 2.1560732870984993,
+      "brier": 0.01862738880872711,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "7d48d493e2dacce318b4",
+      "family": "mono",
+      "mode": "mono",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.7177324731913841,
+      "p_message": 0.2488503858958145,
+      "p_true": 0.0850411718037207,
+      "credit": 0.0,
+      "gain_bits": -1.233766618623126,
+      "brier": 1.3754390677321393,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "7d7620cb366049631408",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.7494587723582871,
+      "p_message": 0.8966762610100126,
+      "p_true": 0.12094593790713462,
+      "credit": 0.0,
+      "gain_bits": -0.7256376842550809,
+      "brier": 1.340643622980463,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "7dd9d0ac0204fa4f744b",
+      "family": "other",
+      "mode": "column",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9892367715229677,
+      "p_message": 0.9936472911735337
+    },
+    {
+      "id": "7ec5eecad17142365adc",
+      "family": "mono",
+      "mode": "mono",
+      "source": "polish",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.7373459582483955,
+      "p_message": 0.8179464673526511,
+      "p_true": 0.04483796956264399,
+      "credit": 0.0,
+      "gain_bits": -2.1572071460979125,
+      "brier": 1.4757607051245125,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "7ef7addc4afbe5c441ed",
+      "family": "local",
+      "mode": "local",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9199593041269454,
+      "p_message": 0.07496934921376569,
+      "p_true": 0.9199593041269454,
+      "credit": 1.0,
+      "gain_bits": 2.20157004265571,
+      "brier": 0.011304515875618718,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "7f0f41c798f01ff569da",
+      "family": "local",
+      "mode": "local",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.4986852215019221,
+      "p_message": 0.08294807714474894,
+      "p_true": 0.4183667013533288,
+      "credit": 0.0,
+      "gain_bits": 1.064768029156169,
+      "brier": 0.5897811084965631,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "7f620c480e05a62907e9",
+      "family": "homo",
+      "mode": "homo",
+      "source": "welsh",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9648632829935305,
+      "p_message": 0.9895208063951519,
+      "p_true": 0.9648632829935305,
+      "credit": 1.0,
+      "gain_bits": 2.2703245331364914,
+      "brier": 0.0015991004815949753,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "8111fae1f385a6b46d37",
+      "family": "copy",
+      "mode": "copy",
+      "source": "welsh",
+      "reject": false,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9740382724351223,
+      "p_message": 0.018010613027770708,
+      "p_true": 0.9740382724351223,
+      "credit": 1.0,
+      "gain_bits": 2.283978460570001,
+      "brier": 0.0008472042528442388,
+      "claims_message": false,
+      "top_message": 0.0
+    },
+    {
+      "id": "8136aed85da99511f9a9",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "portuguese",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.7630391765834096,
+      "p_message": 0.9794508952330061,
+      "p_true": 0.15674432240093195,
+      "credit": 0.0,
+      "gain_bits": -0.3515868133833142,
+      "brier": 1.297088269074065,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "81d4d360309aea7167fb",
+      "family": "local",
+      "mode": "local",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9195753952284578,
+      "p_message": 0.04153884948619336,
+      "p_true": 0.9195753952284578,
+      "credit": 1.0,
+      "gain_bits": 2.200967864863428,
+      "brier": 0.008606446755580888,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "82f07a622b83863a8ce8",
+      "family": "local",
+      "mode": "local",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.942734731138807,
+      "p_message": 0.030256486091430196,
+      "p_true": 0.942734731138807,
+      "credit": 1.0,
+      "gain_bits": 2.236851879163056,
+      "brier": 0.004432854939002865,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "84d6cf2c8669bcf5643d",
+      "family": "homo",
+      "mode": "homo",
+      "source": "norwegian",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9226380489034688,
+      "p_message": 0.9575598941389326,
+      "p_true": 0.9226380489034688,
+      "credit": 1.0,
+      "gain_bits": 2.2057647892954586,
+      "brier": 0.007650527060783287,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "84e14b872ee6d31bed37",
+      "family": "local",
+      "mode": "local",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.84186268403374,
+      "p_message": 0.10982416838868174,
+      "p_true": 0.84186268403374,
+      "credit": 1.0,
+      "gain_bits": 2.0735849349316853,
+      "brier": 0.03773532526465096,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "8524e16ae53502e6d561",
+      "family": "copy",
+      "mode": "copy",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9109603797893754,
+      "p_message": 0.031122212148085766,
+      "p_true": 0.9109603797893754,
+      "credit": 1.0,
+      "gain_bits": 2.1873883085559864,
+      "brier": 0.011772779569374104,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "8a1f027b5e26d2861f83",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.7596293819195895,
+      "p_message": 0.9773861847451597,
+      "p_true": 0.07502056368073472,
+      "credit": 0.0,
+      "gain_bits": -1.4146419918940383,
+      "brier": 1.4532813425651079,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "8bdd93be8eb70b6d7551",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.6569313354321954,
+      "p_message": 0.7477889471898447,
+      "p_true": 0.052493000334207174,
+      "credit": 0.0,
+      "gain_bits": -1.929803035087277,
+      "brier": 1.3642028912162376,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "8cd926b80f76bde23c92",
+      "family": "local",
+      "mode": "local",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9821511040171814,
+      "p_message": 0.011755809685976427,
+      "p_true": 0.9821511040171814,
+      "credit": 1.0,
+      "gain_bits": 2.2959450003505157,
+      "brier": 0.000415279586094801,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "8d3c8fc0ea40f2ff751c",
+      "family": "local",
+      "mode": "local",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.8176002788238745,
+      "p_message": 0.036083919744451264,
+      "p_true": 0.8176002788238745,
+      "credit": 1.0,
+      "gain_bits": 2.031395688273764,
+      "brier": 0.055251716353633504,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "90ea75725092d42a67e2",
+      "family": "homo",
+      "mode": "homo",
+      "source": "norwegian",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9437252370781527,
+      "p_message": 0.9805225800018172,
+      "p_true": 0.9437252370781527,
+      "credit": 1.0,
+      "gain_bits": 2.23836688415872,
+      "brier": 0.0040546259510955045,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "91036949784b2158cfa9",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.6233231507776463,
+      "p_message": 0.6842947615191052,
+      "p_true": 0.03579839299873966,
+      "credit": 0.0,
+      "gain_bits": -2.482033268984014,
+      "brier": 1.3727429133155868,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "9165fdc2f6ae046849ac",
+      "family": "other",
+      "mode": "mixed",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.8479916037346298,
+      "p_message": 0.1469387249412721
+    },
+    {
+      "id": "944fd7e74adeb49a321d",
+      "family": "local",
+      "mode": "local",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9686162210742678,
+      "p_message": 0.015804924502734585,
+      "p_true": 0.9686162210742678,
+      "credit": 1.0,
+      "gain_bits": 2.275925163446919,
+      "brier": 0.0013483770289738004,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "97b1e15e1e4bf0ee6810",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9628729131488464,
+      "p_message": 0.9801232805990361,
+      "p_true": 0.008131581395083952,
+      "credit": 0.0,
+      "gain_bits": -4.62032024104323,
+      "brier": 1.9113121230566659,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "97ee803fc3f859543ab6",
+      "family": "mono",
+      "mode": "mono",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.6826979722346983,
+      "p_message": 0.7721499526253275,
+      "p_true": 0.6826979722346983,
+      "credit": 1.0,
+      "gain_bits": 1.771247466758339,
+      "brier": 0.1341173912362487,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "97fc993de314047be2b9",
+      "family": "homo",
+      "mode": "homo",
+      "source": "norwegian",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9718242877458365,
+      "p_message": 0.9885056902274212,
+      "p_true": 0.9718242877458365,
+      "credit": 1.0,
+      "gain_bits": 2.2806954886114172,
+      "brier": 0.0009995531022385646,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "9c85f77c604d3bf9d6d1",
+      "family": "mono",
+      "mode": "mono",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.5176825930080331,
+      "p_message": 0.21694794870641546,
+      "p_true": 0.19815578548741034,
+      "credit": 0.0,
+      "gain_bits": -0.013364910200300442,
+      "brier": 0.9815620336642584,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "9da64d208f97a801032e",
+      "family": "copy",
+      "mode": "copy",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9730756120345352,
+      "p_message": 0.01709541977428236,
+      "p_true": 0.9730756120345352,
+      "credit": 1.0,
+      "gain_bits": 2.2825519127853813,
+      "brier": 0.0009226946549641667,
+      "claims_message": false,
+      "top_message": 0.0
+    },
+    {
+      "id": "a1ab5076a647407101a0",
+      "family": "local",
+      "mode": "local",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.8308181416684413,
+      "p_message": 0.12926285057692394,
+      "p_true": 0.8308181416684413,
+      "credit": 1.0,
+      "gain_bits": 2.054532719082581,
+      "brier": 0.03900519944484815,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "a2e60663a452691d285b",
+      "family": "other",
+      "mode": "column",
+      "source": "swedish",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9833701494705345,
+      "p_message": 0.9889734089583524
+    },
+    {
+      "id": "a599ccde75e30b2d4ba7",
+      "family": "other",
+      "mode": "column",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9741794689378961,
+      "p_message": 0.9813739046435862
+    },
+    {
+      "id": "a6a08a099d71771659d5",
+      "family": "local",
+      "mode": "local",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.8647657281460689,
+      "p_message": 0.1314505236008356,
+      "p_true": 0.8647657281460689,
+      "credit": 1.0,
+      "gain_bits": 2.112309348218887,
+      "brier": 0.0342102895876141,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "adac856d4396dfe2a1a9",
+      "family": "mono",
+      "mode": "mono",
+      "source": "swedish",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.8511115462330189,
+      "p_message": 0.8797986218878096,
+      "p_true": 0.8511115462330189,
+      "credit": 1.0,
+      "gain_bits": 2.0893482231582747,
+      "brier": 0.034134142793008956,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "af3f9395682a817f394f",
+      "family": "mono",
+      "mode": "mono",
+      "source": "polish",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.6338604877317443,
+      "p_message": 0.7094883423028671,
+      "p_true": 0.03990408934107177,
+      "credit": 0.0,
+      "gain_bits": -2.3253914945606073,
+      "brier": 1.3858719939131194,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "b0f6ff5d62e99c260a83",
+      "family": "local",
+      "mode": "local",
+      "source": "swedish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.6899533271337205,
+      "p_message": 0.07012222277264087,
+      "p_true": 0.6899533271337205,
+      "credit": 1.0,
+      "gain_bits": 1.7864987720500096,
+      "brier": 0.15582496909588456,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "b5f8ed8cf1f40f0d26bf",
+      "family": "copy",
+      "mode": "copy",
+      "source": "welsh",
+      "reject": false,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9716534985536757,
+      "p_message": 0.01682280320407508,
+      "p_true": 0.9716534985536757,
+      "credit": 1.0,
+      "gain_bits": 2.2804419259281294,
+      "brier": 0.001042051890078662,
+      "claims_message": false,
+      "top_message": 0.0
+    },
+    {
+      "id": "b685fa7b9e22065331d8",
+      "family": "homo",
+      "mode": "homo",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9564667977799621,
+      "p_message": 0.9854222155997944,
+      "p_true": 0.9564667977799621,
+      "credit": 1.0,
+      "gain_bits": 2.257714888582278,
+      "brier": 0.0024413795146750778,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "b85542ed293ad9d5c619",
+      "family": "local",
+      "mode": "local",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9121818932547833,
+      "p_message": 0.05768289769041895,
+      "p_true": 0.9121818932547833,
+      "credit": 1.0,
+      "gain_bits": 2.1893215330867064,
+      "brier": 0.01106639410111736,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "baa774da19ea604494a8",
+      "family": "mono",
+      "mode": "mono",
+      "source": "swedish",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.8184889235941167,
+      "p_message": 0.8533834999204657,
+      "p_true": 0.8184889235941167,
+      "credit": 1.0,
+      "gain_bits": 2.032962893200389,
+      "brier": 0.051855975520480005,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "baede77d244cc6a29505",
+      "family": "homo",
+      "mode": "homo",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.4107152656666632,
+      "p_message": 0.5476874534554386,
+      "p_true": 0.39955452694163107,
+      "credit": 0.0,
+      "gain_bits": 0.9983924002253685,
+      "brier": 0.5468306642931977,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "bc887749ca7910e9d259",
+      "family": "mono",
+      "mode": "mono",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.559353682906927,
+      "p_message": 0.7740041742721957,
+      "p_true": 0.1820525837040698,
+      "credit": 0.0,
+      "gain_bits": -0.13564478423488577,
+      "brier": 1.0200605075841647,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "be6c7ed42e2a16f8c4f8",
+      "family": "homo",
+      "mode": "homo",
+      "source": "portuguese",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9383782041197042,
+      "p_message": 0.9793858515163547,
+      "p_true": 0.9383782041197042,
+      "credit": 1.0,
+      "gain_bits": 2.2301695040168914,
+      "brier": 0.005107767124637821,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "bf4bd0004948cff74197",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.838075189031059,
+      "p_message": 0.8810959260096481,
+      "p_true": 0.038505496150768974,
+      "credit": 0.0,
+      "gain_bits": -2.3768637087283366,
+      "brier": 1.6386475181270157,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "bfb1478088c967c81786",
+      "family": "local",
+      "mode": "local",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9119766416528302,
+      "p_message": 0.04317254820411134,
+      "p_true": 0.9119766416528302,
+      "credit": 1.0,
+      "gain_bits": 2.188996873290033,
+      "brier": 0.010665061413765923,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "bfc56a9829f6c8fb6d70",
+      "family": "mono",
+      "mode": "mono",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.6509995265550576,
+      "p_message": 0.33510156552936615,
+      "p_true": 0.022474569526731696,
+      "credit": 0.0,
+      "gain_bits": -3.153634611966195,
+      "brier": 1.4632816938499895,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "c0f8cd4897d6f93fc8da",
+      "family": "homo",
+      "mode": "homo",
+      "source": "welsh",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9442341531272136,
+      "p_message": 0.9880128183081607,
+      "p_true": 0.9442341531272136,
+      "credit": 1.0,
+      "gain_bits": 2.23914466643709,
+      "brier": 0.0042992675886241736,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "c40a2ac2d59d150871d0",
+      "family": "other",
+      "mode": "feedback",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.9513323798460575,
+      "p_message": 0.9786289270028974
+    },
+    {
+      "id": "c57be03c58e4f4f87bc9",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.7032681206101056,
+      "p_message": 0.7746169838170437,
+      "p_true": 0.0458877351268163,
+      "credit": 0.0,
+      "gain_bits": -2.123819493235157,
+      "brier": 1.4324264879433886,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "c9130e80c26df715ba36",
+      "family": "mono",
+      "mode": "mono",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.7450627551109225,
+      "p_message": 0.7645697481176533,
+      "p_true": 0.7450627551109225,
+      "credit": 1.0,
+      "gain_bits": 1.8973619459430673,
+      "brier": 0.1061380635688467,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "ccf38ace6f95dd9893d5",
+      "family": "other",
+      "mode": "feedback",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.948214338021467,
+      "p_message": 0.9664290908654453
+    },
+    {
+      "id": "ce7e6360f07563504055",
+      "family": "mono",
+      "mode": "mono",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.5854011422229117,
+      "p_message": 0.13883828746233948,
+      "p_true": 0.12037325598039085,
+      "credit": 0.0,
+      "gain_bits": -0.7324851041673469,
+      "brier": 1.192667877551385,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "cec4bf4aef0df507436a",
+      "family": "homo",
+      "mode": "homo",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9328117134893629,
+      "p_message": 0.9889656145869942,
+      "p_true": 0.9328117134893629,
+      "credit": 1.0,
+      "gain_bits": 2.2215859048408464,
+      "brier": 0.006237949365326729,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "d0604188577972860f99",
+      "family": "copy",
+      "mode": "copy",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9878848719076305,
+      "p_message": 0.007626171207288851,
+      "p_true": 0.9878848719076305,
+      "credit": 1.0,
+      "gain_bits": 2.304342919941642,
+      "brier": 0.00018646688528591067,
+      "claims_message": false,
+      "top_message": 0.0
+    },
+    {
+      "id": "d1a5cc028cd513619069",
+      "family": "copy",
+      "mode": "copy",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.98631506559916,
+      "p_message": 0.011137534630415669,
+      "p_true": 0.98631506559916,
+      "credit": 1.0,
+      "gain_bits": 2.302048570508558,
+      "brier": 0.0002372733856075742,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "d1c7918655b36e8644bb",
+      "family": "mono",
+      "mode": "mono",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.4874770716879388,
+      "p_message": 0.5527722952519847,
+      "p_true": 0.4874770716879388,
+      "credit": 1.0,
+      "gain_bits": 1.28533436380581,
+      "brier": 0.4020694767783934,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "d23cbba46af5a67026b5",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.8157858306789784,
+      "p_message": 0.8664875104211907,
+      "p_true": 0.045570010684695544,
+      "credit": 0.0,
+      "gain_bits": -2.1338433860607835,
+      "brier": 1.59213389370473,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "d8b0fe8fe8970590920d",
+      "family": "copy",
+      "mode": "copy",
+      "source": "welsh",
+      "reject": false,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9787812797894664,
+      "p_message": 0.014475763700036162,
+      "p_true": 0.9787812797894664,
+      "credit": 1.0,
+      "gain_bits": 2.2909865086371908,
+      "brier": 0.0005694409547830705,
+      "claims_message": false,
+      "top_message": 0.0
+    },
+    {
+      "id": "d8df9c53811d68b820f0",
+      "family": "homo",
+      "mode": "homo",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.8566032031785599,
+      "p_message": 0.9058046023174094,
+      "p_true": 0.8566032031785599,
+      "credit": 1.0,
+      "gain_bits": 2.0986270720470537,
+      "brier": 0.027115161136317754,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "d9755c6d81c3f9362d3e",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.621669457649515,
+      "p_message": 0.88715192891377,
+      "p_true": 0.25139074771299863,
+      "credit": 0.0,
+      "gain_bits": 0.3299315532023048,
+      "brier": 0.9559518380429953,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "daf0f7b8577bbefb7e5e",
+      "family": "local",
+      "mode": "local",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9740171491539227,
+      "p_message": 0.017588253964535575,
+      "p_true": 0.9740171491539227,
+      "credit": 1.0,
+      "gain_bits": 2.2839471735206724,
+      "brier": 0.0009092343774326614,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "db680d121d107c73e513",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.6586365473274773,
+      "p_message": 0.9568603380138829,
+      "p_true": 0.18949231745230385,
+      "credit": 0.0,
+      "gain_bits": -0.07786064130357541,
+      "brier": 1.104079579724077,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "dd539755c8d0a78b70a0",
+      "family": "copy",
+      "mode": "copy",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9825057448918098,
+      "p_message": 0.01437506359656441,
+      "p_true": 0.9825057448918098,
+      "credit": 1.0,
+      "gain_bits": 2.2964658430991762,
+      "brier": 0.0004002800488710847,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "dd62d325a38d9c265be4",
+      "family": "copy",
+      "mode": "copy",
+      "source": "swedish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9669392347334559,
+      "p_message": 0.02546282600196451,
+      "p_true": 0.9669392347334559,
+      "credit": 1.0,
+      "gain_bits": 2.2734252294092223,
+      "brier": 0.0014523863472534135,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "e11e0ce11021a4fd3bdc",
+      "family": "local",
+      "mode": "local",
+      "source": "swedish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9527927763750126,
+      "p_message": 0.03269327421026929,
+      "p_true": 0.9527927763750126,
+      "credit": 1.0,
+      "gain_bits": 2.2521624754108305,
+      "brier": 0.003118299055938267,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "e1a8bed930a641ba77cd",
+      "family": "mono",
+      "mode": "mono",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.7299700031521925,
+      "p_message": 0.7470224353030691,
+      "p_true": 0.7299700031521925,
+      "credit": 1.0,
+      "gain_bits": 1.867837180166978,
+      "brier": 0.13320623061337072,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "e344a1ddec06ce94cc1c",
+      "family": "copy",
+      "mode": "copy",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.8466696365048849,
+      "p_message": 0.1417886192098941,
+      "p_true": 0.8466696365048849,
+      "credit": 1.0,
+      "gain_bits": 2.081799151671547,
+      "brier": 0.036937866273640395,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "e47fdc3e98e2773af5bd",
+      "family": "homo",
+      "mode": "homo",
+      "source": "portuguese",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9674976583378219,
+      "p_message": 0.9861815289431903,
+      "p_true": 0.9674976583378219,
+      "credit": 1.0,
+      "gain_bits": 2.2742581694653166,
+      "brier": 0.0013383773159921773,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "e8c46c075cf52cdcdc0f",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.5697553019786005,
+      "p_message": 0.9543777346038278,
+      "p_true": 0.2963700879069224,
+      "credit": 0.0,
+      "gain_bits": 0.567399846408925,
+      "brier": 0.828736170447795,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "e8ef93e020442365a45c",
+      "family": "copy",
+      "mode": "copy",
+      "source": "polish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9098537804395207,
+      "p_message": 0.08454415822545137,
+      "p_true": 0.9098537804395207,
+      "credit": 1.0,
+      "gain_bits": 2.1856347132405314,
+      "brier": 0.011639506740045798,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "e95165ad4e817d779d2b",
+      "family": "copy",
+      "mode": "copy",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.8109951352518298,
+      "p_message": 0.07736580504262412,
+      "p_true": 0.8109951352518298,
+      "credit": 1.0,
+      "gain_bits": 2.0196932604732387,
+      "brier": 0.052169938790591674,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "e965e518404fc234c2b8",
+      "family": "copy",
+      "mode": "copy",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9537757702522536,
+      "p_message": 0.04219978418609907,
+      "p_true": 0.9537757702522536,
+      "credit": 1.0,
+      "gain_bits": 2.2536501329305034,
+      "brier": 0.0029391306720570336,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "e97545a6bddea2599f7c",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.6589307822809992,
+      "p_message": 0.955513566691007,
+      "p_true": 0.2095713122645955,
+      "credit": 0.0,
+      "gain_bits": 0.06744124318164402,
+      "brier": 1.0676888737449213,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "eb0a1681e81367f6a12d",
+      "family": "homo",
+      "mode": "homo",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9496783390908036,
+      "p_message": 0.9835895036958989,
+      "p_true": 0.9496783390908036,
+      "credit": 1.0,
+      "gain_bits": 2.2474389479918124,
+      "brier": 0.0033454319699229335,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "ec4def222a838cf0edd6",
+      "family": "other",
+      "mode": "mixed",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.5170912275345501,
+      "p_message": 0.5503929286065158
+    },
+    {
+      "id": "ecbfb4a8eac66dcbe655",
+      "family": "homo",
+      "mode": "homo",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9093973019463292,
+      "p_message": 0.9685635618318112,
+      "p_true": 0.9093973019463292,
+      "credit": 1.0,
+      "gain_bits": 2.1849107238158756,
+      "brier": 0.010516862360104897,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "f00ee227acb92a719e8e",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "polish",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.8101912735424103,
+      "p_message": 0.8874345549383196,
+      "p_true": 0.0639743759651862,
+      "credit": 0.0,
+      "gain_bits": -1.644433925249794,
+      "brier": 1.5415499698013744,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "f11c60a7f025fcad8d83",
+      "family": "mono",
+      "mode": "mono",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.4783481652329463,
+      "p_message": 0.2012686206602436,
+      "p_true": 0.1834100254158809,
+      "credit": 0.0,
+      "gain_bits": -0.12492749943961982,
+      "brier": 0.9984582013170596,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "f19167a47595861b5fb3",
+      "family": "copy",
+      "mode": "copy",
+      "source": "welsh",
+      "reject": false,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9593607572246065,
+      "p_message": 0.0337547728120541,
+      "p_true": 0.9593607572246065,
+      "credit": 1.0,
+      "gain_bits": 2.262073427119801,
+      "brier": 0.002086422079914082,
+      "claims_message": false,
+      "top_message": 0.0
+    },
+    {
+      "id": "f20fe21322c12789ebc1",
+      "family": "mono",
+      "mode": "mono",
+      "source": "swedish",
+      "reject": true,
+      "top": [
+        "mono"
+      ],
+      "max_p": 0.8187585246913962,
+      "p_message": 0.8578958123442497,
+      "p_true": 0.8187585246913962,
+      "credit": 1.0,
+      "gain_bits": 2.0334380225645985,
+      "brier": 0.04952152745759492,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "f3b4ffe903d69b118ce8",
+      "family": "local",
+      "mode": "local",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.9850832708874019,
+      "p_message": 0.010192390762109694,
+      "p_true": 0.9850832708874019,
+      "credit": 1.0,
+      "gain_bits": 2.3002456833695906,
+      "brier": 0.00028713741294089234,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "f4a67dcdf91b5f45295c",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.48743370052572504,
+      "p_message": 0.8906547776133695,
+      "p_true": 0.48743370052572504,
+      "credit": 1.0,
+      "gain_bits": 1.2852060005494628,
+      "brier": 0.41815414561683784,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "f59c1807a3810f92cfb4",
+      "family": "other",
+      "mode": "mixed",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9034434183698564,
+      "p_message": 0.08998317293229084
+    },
+    {
+      "id": "f706e0b87cb2b8415d1b",
+      "family": "other",
+      "mode": "column",
+      "source": "welsh",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.8409619402644319,
+      "p_message": 0.8795572299105622
+    },
+    {
+      "id": "f863a26d2e4cc4d1122c",
+      "family": "homo",
+      "mode": "homo",
+      "source": "portuguese",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.9473784545266154,
+      "p_message": 0.9792103244054235,
+      "p_true": 0.9473784545266154,
+      "credit": 1.0,
+      "gain_bits": 2.2439408622285133,
+      "brier": 0.0035283192108144196,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "f881c852cd0f5f21f403",
+      "family": "mono",
+      "mode": "mono",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.4378713325302072,
+      "p_message": 0.7311306040279829,
+      "p_true": 0.2566851135001234,
+      "credit": 0.0,
+      "gain_bits": 0.3599996289779666,
+      "brier": 0.7918708961457064,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "f9b01ee7771046ee85fb",
+      "family": "chunk",
+      "mode": "chunk",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "homo"
+      ],
+      "max_p": 0.6584137118834451,
+      "p_message": 0.9534471867384152,
+      "p_true": 0.15779752520430915,
+      "credit": 0.0,
+      "gain_bits": -0.3419254207796045,
+      "brier": 1.1628719758962902,
+      "claims_message": true,
+      "top_message": 1.0
+    },
+    {
+      "id": "fa32cc64169a1032670b",
+      "family": "copy",
+      "mode": "copy",
+      "source": "swedish",
+      "reject": false,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9598955229486239,
+      "p_message": 0.03283270944271801,
+      "p_true": 0.9598955229486239,
+      "credit": 1.0,
+      "gain_bits": 2.2628773884104456,
+      "brier": 0.002058916356416681,
+      "claims_message": false,
+      "top_message": 0.0
+    },
+    {
+      "id": "faba564a6f7f5f548444",
+      "family": "local",
+      "mode": "local",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "local"
+      ],
+      "max_p": 0.90190048971122,
+      "p_message": 0.03978646831713388,
+      "p_true": 0.90190048971122,
+      "credit": 1.0,
+      "gain_bits": 2.172968263946522,
+      "brier": 0.0138319687236877,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "fb3a2e5633a57128d9e2",
+      "family": "copy",
+      "mode": "copy",
+      "source": "portuguese",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.9849722234783613,
+      "p_message": 0.012779206297220097,
+      "p_true": 0.9849722234783613,
+      "credit": 1.0,
+      "gain_bits": 2.3000830406958643,
+      "brier": 0.0002910479820662782,
+      "claims_message": false,
+      "top_message": 0
+    },
+    {
+      "id": "fccd191eaa76d9d8f866",
+      "family": "other",
+      "mode": "column",
+      "source": "finnish",
+      "reject": true,
+      "top": [
+        "chunk"
+      ],
+      "max_p": 0.7740036700511181,
+      "p_message": 0.9492872543430354
+    },
+    {
+      "id": "ff6f5e97ca8fc6c4af24",
+      "family": "mono",
+      "mode": "mono",
+      "source": "norwegian",
+      "reject": true,
+      "top": [
+        "copy"
+      ],
+      "max_p": 0.48587363290875535,
+      "p_message": 0.44448330199947766,
+      "p_true": 0.16944866521681418,
+      "credit": 0.0,
+      "gain_bits": -0.23915172754910105,
+      "brier": 0.9925217688026691,
+      "claims_message": false,
+      "top_message": 0
+    }
+  ],
+  "key_sha256": "e0aa82e46020eec40636abf03b77d3be533a72f43f69fd1662bad62a8bff6fe0",
+  "predictions_sha256": "60c2d541e6f68edc6249b1bd9c976f79ca9c42b453d4d1d181e4f48eebe00309"
+}

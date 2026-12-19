@@ -1,0 +1,33 @@
+book	compound	minlen	direction	end	matched	one_example
+ZL	0	1	LR	first	0	
+ZL	0	1	LR	last	0	
+ZL	0	1	RL	first	0	
+ZL	0	1	RL	last	0	
+ZL	0	0	LR	first	3	f102v2.2 f99v.1 f99r.19
+ZL	0	0	LR	last	4	f99v.1 f99r.19 f99v.14 f99r.32
+ZL	0	0	RL	first	3	f102v2.2 f99v.1 f99r.32
+ZL	0	0	RL	last	4	f99v.1 f99r.19 f99v.14 f99r.32
+ZL	1	1	LR	first	0	
+ZL	1	1	LR	last	0	
+ZL	1	1	RL	first	0	
+ZL	1	1	RL	last	0	
+ZL	1	0	LR	first	3	f102v2.2 f99v.1 f99r.19
+ZL	1	0	LR	last	4	f99v.1 f99r.19 f99v.14 f99r.32
+ZL	1	0	RL	first	3	f102v2.2 f99v.1 f99r.32
+ZL	1	0	RL	last	4	f99v.1 f99r.19 f99v.14 f99r.32
+IT	0	1	LR	first	0	
+IT	0	1	LR	last	0	
+IT	0	1	RL	first	0	
+IT	0	1	RL	last	0	
+IT	0	0	LR	first	3	f102v2.2 f99v.1 f99r.19
+IT	0	0	LR	last	4	f99v.1 f99r.19 f99v.14 f99r.32
+IT	0	0	RL	first	3	f102v2.2 f99v.1 f102v2.1
+IT	0	0	RL	last	4	f99v.1 f99r.19 f99v.14 f99r.32
+IT	1	1	LR	first	0	
+IT	1	1	LR	last	0	
+IT	1	1	RL	first	0	
+IT	1	1	RL	last	0	
+IT	1	0	LR	first	3	f102v2.2 f99v.1 f99r.19
+IT	1	0	LR	last	4	f99v.1 f99r.19 f99v.14 f99r.32
+IT	1	0	RL	first	3	f102v2.2 f99v.1 f102v2.1
+IT	1	0	RL	last	4	f99v.1 f99r.19 f99v.14 f99r.32

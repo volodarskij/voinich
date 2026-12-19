@@ -1,0 +1,61 @@
+blind-A both 48 Counter({'abstain': 48})
+blind-A ZL 48 Counter({'abstain': 48})
+blind-B both 48 Counter({'abstain': 39, 'correct': 8, 'wrong': 1})
+blind-B ZL 48 Counter({'abstain': 34, 'correct': 12, 'wrong': 2})
+blind-C both 48 Counter({'abstain': 48})
+blind-C ZL 48 Counter({'abstain': 47, 'wrong': 1})
+blind-D both 48 Counter({'abstain': 48})
+blind-D ZL 48 Counter({'abstain': 48})
+MS Q005 otcheo daiin f114v.21
+MS Q070 oteeeon oiil -
+MS Q112 aror sheey f104r.28
+new-B both 2529 Counter({'abstain': 1622, 'correct': 907})
+new-B ZL 2529 Counter({'abstain': 1331, 'correct': 1195, 'wrong': 3})
+unknown both 4636 Counter({'abstain': 2420, 'correct': 2216})
+unknown ZL 4636 Counter({'correct': 2897, 'abstain': 1732, 'wrong': 7})
+copy-no-intent both 7165 Counter({'abstain': 4042, 'wrong': 3123})
+copy-no-intent ZL 7165 Counter({'wrong': 4102, 'abstain': 3063})
+new-C both 10000 Counter({'abstain': 9975, 'wrong': 25})
+new-C ZL 10000 Counter({'abstain': 9896, 'wrong': 104})
+types 9028
+unique-C both 9028 Counter({'abstain': 9005, 'wrong': 23})
+unique-C ZL 9028 Counter({'abstain': 8947, 'wrong': 81})
+new-D both 10000 Counter({'abstain': 9911, 'wrong': 89})
+new-D ZL 10000 Counter({'abstain': 9736, 'wrong': 264})
+types 8052
+unique-D both 8052 Counter({'abstain': 8008, 'wrong': 44})
+unique-D ZL 8052 Counter({'abstain': 7908, 'wrong': 144})
+new-E both 10000 Counter({'abstain': 8186, 'wrong': 1814})
+new-E ZL 10000 Counter({'abstain': 7677, 'wrong': 2323})
+types 5390
+unique-E both 5390 Counter({'abstain': 4305, 'wrong': 1085})
+unique-E ZL 5390 Counter({'abstain': 3987, 'wrong': 1403})
+most common [(('D', 'qokal', 'shedy', 'f103r.18'), 11), (('D', 'qokal', 'dar', 'f39r.11'), 10), (('E', 'chpch', 'edy', 'f76v.4'), 10), (('E', 'chp', 'chedy', 'f76v.4'), 8), (('E', 'chyk', 'aiin', 'f107r.43'), 7), (('E', 'okee', 'daiin', 'f108v.24'), 6), (('E', 'kol', 'chedy', 'f106v.40'), 6), (('E', 'yke', 'daiin', 'f66v.13'), 6), (('E', 'cheara', 'iin', 'f106r.21'), 6), (('E', 'sheeod', 'aiin', 'f113r.22'), 6)]
+E-strict both 10000 Counter({'abstain': 9367, 'wrong': 633})
+E-strict ZL 10000 Counter({'abstain': 9086, 'wrong': 914})
+E-strict types both 5570 Counter({'abstain': 5331, 'wrong': 239})
+E-strict types ZL 5570 Counter({'abstain': 5205, 'wrong': 365})
+aror sheey ZL 1 1 18 ['arorochees'] ['alchlsheey', 'aralosheey', 'chalsheey', 'cheeksheey', 'chlchpsheey', 'dolsheey']
+aror sheey ZL 2 0 3 [] ['chalsheey', 'otolsheey', 'otorsheey']
+aror sheey ZL 3 0 1 [] ['otorsheey']
+aror sheey IT 1 1 8 ['arorochees'] ['alosheey', 'chlchpsheey', 'farsheey', 'oepchksheey', 'otolosheey', 'otorsheey']
+aror sheey IT 2 0 1 [] ['otorsheey']
+aror sheey IT 3 0 1 [] ['otorsheey']
+oror sheey ZL 1 0 19 [] ['alchlsheey', 'aralosheey', 'arorsheey', 'chalsheey', 'cheeksheey', 'chlchpsheey']
+oror sheey ZL 2 0 4 [] ['arorsheey', 'chalsheey', 'otolsheey', 'otorsheey']
+oror sheey ZL 3 0 2 [] ['arorsheey', 'otorsheey']
+oror sheey IT 1 0 9 [] ['alosheey', 'arorsheey', 'chlchpsheey', 'farsheey', 'oepchksheey', 'otolosheey']
+oror sheey IT 2 0 2 [] ['arorsheey', 'otorsheey']
+oror sheey IT 3 0 2 [] ['arorsheey', 'otorsheey']
+otcheo daiin ZL 1 2 137 ['otcheochy', 'otcheolom'] ['aiinydaiin', 'alodaiin', 'arailodaiin', 'chdodaiin', 'chdypdaiin', 'chechdaiin']
+otcheo daiin ZL 2 0 11 [] ['arailodaiin', 'chochodaiin', 'cthiardaiin', 'otaiindaiin', 'otcheedaiin', 'oteeyldaiin']
+otcheo daiin ZL 3 0 5 [] ['arailodaiin', 'chochodaiin', 'otolpodaiin', 'qokeeodaiin', 'ycheeodaiin']
+otcheo daiin IT 1 2 121 ['otcheochy', 'otcheolom'] ['chadaiin', 'chdodaiin', 'chdypdaiin', 'chechdaiin', 'chedaiin', 'cheedaiin']
+otcheo daiin IT 2 0 4 [] ['otcheedaiin', 'qokeeodaiin', 'qopchedaiin', 'ycheeodaiin']
+otcheo daiin IT 3 0 2 [] ['qokeeodaiin', 'ycheeodaiin']
+oteeeon oiil ZL 1 0 0 [] []
+oteeeon oiil ZL 2 0 0 [] []
+oteeeon oiil ZL 3 0 0 [] []
+oteeeon oiil IT 1 0 0 [] []
+oteeeon oiil IT 2 0 0 [] []
+oteeeon oiil IT 3 0 0 [] []

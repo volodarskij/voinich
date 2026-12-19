@@ -1,0 +1,12 @@
+ZL Counter({np.str_('B'): 3720, np.str_('A'): 101}) Counter({np.str_('edy'): 688, np.str_('aiin'): 656, np.str_('ain'): 602, np.str_('eedy'): 582, np.str_('eey'): 403, np.str_('al'): 345, np.str_('ar'): 259, np.str_('chedy'): 72, np.str_('ey'): 63, np.str_('air'): 24, np.str_('chdy'): 21, np.str_('eol'): 18, np.str_('chy'): 17, np.str_('chey'): 14, np.str_('eody'): 13, np.str_('aly'): 5, np.str_('chol'): 4, np.str_('or'): 4, np.str_('eeo'): 4, np.str_('eeey'): 3, np.str_('eedar'): 3, np.str_('ody'): 2, np.str_('eor'): 2, np.str_('edar'): 2, np.str_('shdy'): 2, np.str_('l'): 2, np.str_('alal'): 1, np.str_('chor'): 1, np.str_('eeos'): 1, np.str_('an'): 1, np.str_('echy'): 1, np.str_('echdy'): 1, np.str_('edain'): 1, np.str_('eodain'): 1, np.str_('eeol'): 1, np.str_('eeedy'): 1, np.str_('eo'): 1})
+LR 0.482 [('A', 0.505), ('B', 0.481)] 6 14 1.037
+P 0.5 [('A', 0.465), ('B', 0.501)] 7 14 1.025
+L 0.492 [('A', 0.436), ('B', 0.494)] 6 14 1.02
+R 0.468 [('A', 0.554), ('B', 0.465)] 6 14 1.031
+F 1.0 [('A', 1.0), ('B', 1.0)] 14 14 0.26
+IT Counter({np.str_('B'): 4438, np.str_('A'): 145}) Counter({np.str_('edy'): 855, np.str_('ain'): 773, np.str_('aiin'): 713, np.str_('eedy'): 635, np.str_('eey'): 482, np.str_('al'): 432, np.str_('ar'): 338, np.str_('ey'): 89, np.str_('chedy'): 78, np.str_('chdy'): 26, np.str_('air'): 26, np.str_('chy'): 24, np.str_('eol'): 20, np.str_('chey'): 16, np.str_('eody'): 13, np.str_('or'): 9, np.str_('eeey'): 6, np.str_('chol'): 5, np.str_('aly'): 5, np.str_('eor'): 4, np.str_('eedar'): 4, np.str_('eeo'): 3, np.str_('l'): 3, np.str_('ody'): 2, np.str_('cho'): 2, np.str_('alal'): 2, np.str_('edar'): 2, np.str_('eo'): 2, np.str_('shdy'): 2, np.str_('edain'): 2, np.str_('eeedy'): 2, np.str_('alor'): 1, np.str_('chor'): 1, np.str_('an'): 1, np.str_('echy'): 1, np.str_('echdy'): 1, np.str_('eal'): 1, np.str_('eeol'): 1, np.str_('cheedy'): 1})
+LR 0.521 [('A', 0.586), ('B', 0.519)] 9 14 1.014
+P 0.416 [('A', 0.407), ('B', 0.416)] 1 14 1.037
+L 0.513 [('A', 0.586), ('B', 0.51)] 7 14 1.009
+R 0.501 [('A', 0.559), ('B', 0.499)] 5 14 1.024
+F 1.0 [('A', 1.0), ('B', 1.0)] 14 14 0.206

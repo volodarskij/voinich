@@ -1,0 +1,18 @@
+label	query	page	hand	best_score	locus	context_end	rank	best_other
+f89r1.4	otoldy	f57r	5	6	f57r.7	edyokold	14.0	f48v
+f89r1.13	otorain	f30r	1	10	f30r.3	inchorain	2.5	f10v,f48v,f36r
+f89v2.2	okam	f10v	1	4	f10v.7	qok	12.5	f57r,f51r,f18v
+f89v2.6	chokam	f48v	5	6	f48v.9	shodyoka	13.5	f51r
+f99r.20	oaro	f51r	1	4	f51r.7	chosar	13.5	f48v,f96v,f90v2,f18v,f23r,f36r,f87r,f55r
+f99r.46	tolsasy	f96v	1	6	f96v.7	ororyctol	9.0	f90v2,f36r,f87r
+f99v.2	otoldy	f44r	1	10	f44r.3	tolotold	2.0	f48v
+f100r.2	sochorcfhy	f96v	1	10	f96v.10	eororalchorc	6.5	f30r,f15v
+f100v.3	opchor	f13v	1	8	f13v.7	yqokchor	9.5	f15v
+f100v.6	ykchochdy	f90v2	1	6	f90v2.8	qkeodyqokch	15.5	f44r,f19r
+f102r2.21	koldarod	f18v	1	12	f18v.7	inqokoldar	1.0	
+f102r2.22	odalydary	f23r	1	8	f23r.6	eydaiidalda	8.5	f36r
+f102v2.14	sarol	f36r	1	6	f36r.9	inotaro	8.5	f96v,f23r,f55r
+f102v1.17	loralody	f19r	1	8	f19r.11	tchyqolody	4.5	f51r
+f88r.15	okol	f15v	1	6	f15v.3	inqoko	11.5	f57r,f10v,f51r,f13v,f18v,f23r,f36r,f55r
+f89r2.17	sodar	f87r	1	10	f87r.4	dysodar	1.0	
+f99v.31	doldam	f55r	2	6	f55r.7	olkardam	15.0	f44r,f23r

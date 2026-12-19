@@ -1,0 +1,971 @@
+[
+  {
+    "book": "ZL",
+    "join": true,
+    "labels": {
+      "25": "otoldy",
+      "28": "otorain",
+      "50": "okam",
+      "54": "chokam",
+      "80": "oaro",
+      "94": "tolsasy",
+      "95": "otoldy",
+      "116": "sochorcfhy",
+      "133": "opchor",
+      "136": "ykchochdy",
+      "212": "koldarod",
+      "213": "odalydary",
+      "225": "sarol",
+      "240": "loralody",
+      "8": "okol",
+      "40": "sodar",
+      "113": "doldam"
+    },
+    "strong_same_length": {
+      "54": [
+        "alchdy",
+        "alchey",
+        "chckhy",
+        "cpheeg",
+        "dshedy",
+        "fchedy",
+        "okarar",
+        "okeeor",
+        "otchdy",
+        "oteody",
+        "otoldy",
+        "qokain",
+        "ykeedy",
+        "ypairy",
+        "yteedy"
+      ],
+      "212": [],
+      "213": [
+        "okolokshy",
+        "otcholshy"
+      ],
+      "225": [
+        "cphor",
+        "cthol",
+        "cthor",
+        "daiin",
+        "okchy",
+        "otaro",
+        "qotol",
+        "soiin"
+      ],
+      "240": [
+        "osocthor",
+        "shykchor",
+        "tchykchy"
+      ]
+    },
+    "candidates": {
+      "25": [
+        "oforam"
+      ],
+      "28": [],
+      "50": [
+        "chol",
+        "chor",
+        "ckhy",
+        "cthy",
+        "dain",
+        "dsho",
+        "olty",
+        "qoty",
+        "sain",
+        "sheo",
+        "ytor"
+      ],
+      "54": [
+        "alchdy",
+        "alchey",
+        "fchedy",
+        "otchdy",
+        "qokain"
+      ],
+      "80": [],
+      "94": [],
+      "95": [],
+      "116": [],
+      "133": [
+        "octhos",
+        "otchol"
+      ],
+      "136": [],
+      "212": [],
+      "213": [],
+      "225": [
+        "cphor",
+        "cthol",
+        "cthor",
+        "okchy"
+      ],
+      "240": [],
+      "8": [],
+      "40": [
+        "cheol",
+        "cheor",
+        "cheos",
+        "chety",
+        "ckhey",
+        "cpheo",
+        "cthey",
+        "cthos",
+        "dchol",
+        "shody",
+        "tchor",
+        "ypcho"
+      ],
+      "113": []
+    },
+    "compatible_pairs": [
+      {
+        "25": "oforam",
+        "50": "olty"
+      },
+      {
+        "25": "oforam",
+        "133": "octhos"
+      },
+      {
+        "25": "oforam",
+        "133": "otchol"
+      },
+      {
+        "25": "oforam",
+        "225": "cphor"
+      },
+      {
+        "25": "oforam",
+        "225": "cthor"
+      },
+      {
+        "50": "olty",
+        "225": "cthor"
+      }
+    ],
+    "all": {
+      "maximum": 3,
+      "counts_by_size": {
+        "0": 1,
+        "1": 35,
+        "2": 6,
+        "3": 1
+      },
+      "maximizers": [
+        {
+          "words": {
+            "25": "oforam",
+            "50": "olty",
+            "225": "cthor"
+          },
+          "partial_key": {
+            "o": "o",
+            "t": "f",
+            "l": "r",
+            "d": "a",
+            "y": "m",
+            "k": "l",
+            "a": "t",
+            "m": "y",
+            "s": "c",
+            "r": "h"
+          }
+        }
+      ]
+    },
+    "strong": {
+      "maximum": 1,
+      "counts_by_size": {
+        "0": 1,
+        "1": 9
+      },
+      "maximizers": [
+        {
+          "words": {
+            "54": "alchdy"
+          },
+          "partial_key": {
+            "c": "a",
+            "h": "l",
+            "o": "c",
+            "k": "h",
+            "a": "d",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "alchey"
+          },
+          "partial_key": {
+            "c": "a",
+            "h": "l",
+            "o": "c",
+            "k": "h",
+            "a": "e",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "fchedy"
+          },
+          "partial_key": {
+            "c": "f",
+            "h": "c",
+            "o": "h",
+            "k": "e",
+            "a": "d",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "otchdy"
+          },
+          "partial_key": {
+            "c": "o",
+            "h": "t",
+            "o": "c",
+            "k": "h",
+            "a": "d",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "qokain"
+          },
+          "partial_key": {
+            "c": "q",
+            "h": "o",
+            "o": "k",
+            "k": "a",
+            "a": "i",
+            "m": "n"
+          }
+        },
+        {
+          "words": {
+            "225": "cphor"
+          },
+          "partial_key": {
+            "s": "c",
+            "a": "p",
+            "r": "h",
+            "o": "o",
+            "l": "r"
+          }
+        },
+        {
+          "words": {
+            "225": "cthol"
+          },
+          "partial_key": {
+            "s": "c",
+            "a": "t",
+            "r": "h",
+            "o": "o",
+            "l": "l"
+          }
+        },
+        {
+          "words": {
+            "225": "cthor"
+          },
+          "partial_key": {
+            "s": "c",
+            "a": "t",
+            "r": "h",
+            "o": "o",
+            "l": "r"
+          }
+        },
+        {
+          "words": {
+            "225": "okchy"
+          },
+          "partial_key": {
+            "s": "o",
+            "a": "k",
+            "r": "c",
+            "o": "h",
+            "l": "y"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "book": "IT",
+    "join": true,
+    "labels": {
+      "25": "otoldy",
+      "28": "otorain",
+      "50": "okam",
+      "54": "chokam",
+      "80": "oaro",
+      "94": "tolsasy",
+      "95": "otoldy",
+      "116": "sochorcfhy",
+      "133": "opchor",
+      "136": "ykchochdy",
+      "212": "koldarod",
+      "213": "odalydary",
+      "225": "sarol",
+      "240": "loralody",
+      "8": "okol",
+      "40": "sodar",
+      "113": "doldam"
+    },
+    "strong_same_length": {
+      "54": [
+        "alchdy",
+        "alchey",
+        "chckhy",
+        "cphheg",
+        "dchedy",
+        "dshedy",
+        "fchedy",
+        "keedal",
+        "okeeor",
+        "otchdy",
+        "oteody",
+        "otoldy",
+        "qokain",
+        "tchddy",
+        "yotedy",
+        "ytchdy",
+        "yteedy"
+      ],
+      "212": [],
+      "213": [],
+      "225": [
+        "cphor",
+        "cthol",
+        "cthor",
+        "daiin",
+        "fchom",
+        "gaiin",
+        "okchy",
+        "otaro",
+        "qotol",
+        "soiin"
+      ],
+      "240": [
+        "osocthor",
+        "tchykchy"
+      ]
+    },
+    "candidates": {
+      "25": [
+        "chctey",
+        "oforam",
+        "okoldm"
+      ],
+      "28": [],
+      "50": [
+        "chol",
+        "chor",
+        "ckhy",
+        "cthy",
+        "dain",
+        "dsho",
+        "olty",
+        "qoty",
+        "sain",
+        "sheo",
+        "ytor"
+      ],
+      "54": [
+        "alchdy",
+        "alchey",
+        "fchedy",
+        "otchdy",
+        "qokain"
+      ],
+      "80": [],
+      "94": [],
+      "95": [],
+      "116": [],
+      "133": [
+        "octhos",
+        "otchol"
+      ],
+      "136": [],
+      "212": [],
+      "213": [],
+      "225": [
+        "cphor",
+        "cthol",
+        "cthor",
+        "fchom",
+        "okchy"
+      ],
+      "240": [],
+      "8": [],
+      "40": [
+        "cheol",
+        "cheor",
+        "cheos",
+        "chety",
+        "ckhey",
+        "cthey",
+        "cthos",
+        "dchol",
+        "kchey",
+        "sheor",
+        "shody",
+        "tchos"
+      ],
+      "113": []
+    },
+    "compatible_pairs": [
+      {
+        "25": "oforam",
+        "50": "olty"
+      },
+      {
+        "25": "oforam",
+        "133": "octhos"
+      },
+      {
+        "25": "oforam",
+        "133": "otchol"
+      },
+      {
+        "25": "oforam",
+        "225": "cphor"
+      },
+      {
+        "25": "oforam",
+        "225": "cthor"
+      },
+      {
+        "25": "okoldm",
+        "133": "octhos"
+      },
+      {
+        "25": "okoldm",
+        "225": "cthol"
+      },
+      {
+        "50": "olty",
+        "225": "cthor"
+      }
+    ],
+    "all": {
+      "maximum": 3,
+      "counts_by_size": {
+        "0": 1,
+        "1": 38,
+        "2": 8,
+        "3": 1
+      },
+      "maximizers": [
+        {
+          "words": {
+            "25": "oforam",
+            "50": "olty",
+            "225": "cthor"
+          },
+          "partial_key": {
+            "o": "o",
+            "t": "f",
+            "l": "r",
+            "d": "a",
+            "y": "m",
+            "k": "l",
+            "a": "t",
+            "m": "y",
+            "s": "c",
+            "r": "h"
+          }
+        }
+      ]
+    },
+    "strong": {
+      "maximum": 1,
+      "counts_by_size": {
+        "0": 1,
+        "1": 10
+      },
+      "maximizers": [
+        {
+          "words": {
+            "54": "alchdy"
+          },
+          "partial_key": {
+            "c": "a",
+            "h": "l",
+            "o": "c",
+            "k": "h",
+            "a": "d",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "alchey"
+          },
+          "partial_key": {
+            "c": "a",
+            "h": "l",
+            "o": "c",
+            "k": "h",
+            "a": "e",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "fchedy"
+          },
+          "partial_key": {
+            "c": "f",
+            "h": "c",
+            "o": "h",
+            "k": "e",
+            "a": "d",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "otchdy"
+          },
+          "partial_key": {
+            "c": "o",
+            "h": "t",
+            "o": "c",
+            "k": "h",
+            "a": "d",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "qokain"
+          },
+          "partial_key": {
+            "c": "q",
+            "h": "o",
+            "o": "k",
+            "k": "a",
+            "a": "i",
+            "m": "n"
+          }
+        },
+        {
+          "words": {
+            "225": "cphor"
+          },
+          "partial_key": {
+            "s": "c",
+            "a": "p",
+            "r": "h",
+            "o": "o",
+            "l": "r"
+          }
+        },
+        {
+          "words": {
+            "225": "cthol"
+          },
+          "partial_key": {
+            "s": "c",
+            "a": "t",
+            "r": "h",
+            "o": "o",
+            "l": "l"
+          }
+        },
+        {
+          "words": {
+            "225": "cthor"
+          },
+          "partial_key": {
+            "s": "c",
+            "a": "t",
+            "r": "h",
+            "o": "o",
+            "l": "r"
+          }
+        },
+        {
+          "words": {
+            "225": "fchom"
+          },
+          "partial_key": {
+            "s": "f",
+            "a": "c",
+            "r": "h",
+            "o": "o",
+            "l": "m"
+          }
+        },
+        {
+          "words": {
+            "225": "okchy"
+          },
+          "partial_key": {
+            "s": "o",
+            "a": "k",
+            "r": "c",
+            "o": "h",
+            "l": "y"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "book": "ZL",
+    "join": false,
+    "labels": {
+      "25": "otoldy",
+      "28": "otorain",
+      "50": "okam",
+      "54": "chokam",
+      "80": "oaro",
+      "94": "tolsasy",
+      "95": "otoldy",
+      "116": "sochorcfhy",
+      "133": "opchor",
+      "136": "ykchochdy",
+      "212": "koldarod",
+      "213": "odalydary",
+      "225": "sarol",
+      "240": "loralody",
+      "8": "okol",
+      "40": "sodar",
+      "113": "doldam"
+    },
+    "strong_same_length": {
+      "54": [
+        "alchdy",
+        "alchey",
+        "chckhy",
+        "cpheeg",
+        "dchedy",
+        "dshedy",
+        "fchedy",
+        "okeeor",
+        "otchdy",
+        "oteody",
+        "otoldy",
+        "qokain",
+        "tchddy",
+        "ykeedy",
+        "yotedy",
+        "yteedy"
+      ],
+      "212": [],
+      "213": [],
+      "225": [
+        "cphor",
+        "cthol",
+        "cthor",
+        "daiin",
+        "fchom",
+        "okchy",
+        "otaro",
+        "qotol",
+        "soiin"
+      ],
+      "240": []
+    },
+    "candidates": {
+      "25": [
+        "oforam"
+      ],
+      "28": [],
+      "50": [
+        "chol",
+        "chor",
+        "ckhy",
+        "cthy",
+        "dain",
+        "dsho",
+        "qoty",
+        "sain",
+        "sheo",
+        "ytor"
+      ],
+      "54": [
+        "alchdy",
+        "alchey",
+        "fchedy",
+        "otchdy",
+        "qokain"
+      ],
+      "80": [],
+      "94": [],
+      "95": [],
+      "116": [],
+      "133": [
+        "octhos",
+        "otchol"
+      ],
+      "136": [],
+      "212": [],
+      "213": [],
+      "225": [
+        "cphor",
+        "cthol",
+        "cthor",
+        "fchom",
+        "okchy"
+      ],
+      "240": [],
+      "8": [],
+      "40": [
+        "cheol",
+        "cheor",
+        "cheos",
+        "chety",
+        "chody",
+        "ckhey",
+        "cpheo",
+        "cthey",
+        "cthos",
+        "dchol",
+        "shody",
+        "tchor",
+        "ypcho"
+      ],
+      "113": []
+    },
+    "compatible_pairs": [
+      {
+        "25": "oforam",
+        "133": "octhos"
+      },
+      {
+        "25": "oforam",
+        "133": "otchol"
+      },
+      {
+        "25": "oforam",
+        "225": "cphor"
+      },
+      {
+        "25": "oforam",
+        "225": "cthor"
+      }
+    ],
+    "all": {
+      "maximum": 2,
+      "counts_by_size": {
+        "0": 1,
+        "1": 36,
+        "2": 4
+      },
+      "maximizers": [
+        {
+          "words": {
+            "25": "oforam",
+            "133": "octhos"
+          },
+          "partial_key": {
+            "o": "o",
+            "t": "f",
+            "l": "r",
+            "d": "a",
+            "y": "m",
+            "p": "c",
+            "c": "t",
+            "h": "h",
+            "r": "s"
+          }
+        },
+        {
+          "words": {
+            "25": "oforam",
+            "133": "otchol"
+          },
+          "partial_key": {
+            "o": "o",
+            "t": "f",
+            "l": "r",
+            "d": "a",
+            "y": "m",
+            "p": "t",
+            "c": "c",
+            "h": "h",
+            "r": "l"
+          }
+        },
+        {
+          "words": {
+            "25": "oforam",
+            "225": "cphor"
+          },
+          "partial_key": {
+            "o": "o",
+            "t": "f",
+            "l": "r",
+            "d": "a",
+            "y": "m",
+            "s": "c",
+            "a": "p",
+            "r": "h"
+          }
+        },
+        {
+          "words": {
+            "25": "oforam",
+            "225": "cthor"
+          },
+          "partial_key": {
+            "o": "o",
+            "t": "f",
+            "l": "r",
+            "d": "a",
+            "y": "m",
+            "s": "c",
+            "a": "t",
+            "r": "h"
+          }
+        }
+      ]
+    },
+    "strong": {
+      "maximum": 1,
+      "counts_by_size": {
+        "0": 1,
+        "1": 10
+      },
+      "maximizers": [
+        {
+          "words": {
+            "54": "alchdy"
+          },
+          "partial_key": {
+            "c": "a",
+            "h": "l",
+            "o": "c",
+            "k": "h",
+            "a": "d",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "alchey"
+          },
+          "partial_key": {
+            "c": "a",
+            "h": "l",
+            "o": "c",
+            "k": "h",
+            "a": "e",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "fchedy"
+          },
+          "partial_key": {
+            "c": "f",
+            "h": "c",
+            "o": "h",
+            "k": "e",
+            "a": "d",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "otchdy"
+          },
+          "partial_key": {
+            "c": "o",
+            "h": "t",
+            "o": "c",
+            "k": "h",
+            "a": "d",
+            "m": "y"
+          }
+        },
+        {
+          "words": {
+            "54": "qokain"
+          },
+          "partial_key": {
+            "c": "q",
+            "h": "o",
+            "o": "k",
+            "k": "a",
+            "a": "i",
+            "m": "n"
+          }
+        },
+        {
+          "words": {
+            "225": "cphor"
+          },
+          "partial_key": {
+            "s": "c",
+            "a": "p",
+            "r": "h",
+            "o": "o",
+            "l": "r"
+          }
+        },
+        {
+          "words": {
+            "225": "cthol"
+          },
+          "partial_key": {
+            "s": "c",
+            "a": "t",
+            "r": "h",
+            "o": "o",
+            "l": "l"
+          }
+        },
+        {
+          "words": {
+            "225": "cthor"
+          },
+          "partial_key": {
+            "s": "c",
+            "a": "t",
+            "r": "h",
+            "o": "o",
+            "l": "r"
+          }
+        },
+        {
+          "words": {
+            "225": "fchom"
+          },
+          "partial_key": {
+            "s": "f",
+            "a": "c",
+            "r": "h",
+            "o": "o",
+            "l": "m"
+          }
+        },
+        {
+          "words": {
+            "225": "okchy"
+          },
+          "partial_key": {
+            "s": "o",
+            "a": "k",
+            "r": "c",
+            "o": "h",
+            "l": "y"
+          }
+        }
+      ]
+    }
+  }
+]

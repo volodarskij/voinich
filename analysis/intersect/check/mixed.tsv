@@ -1,0 +1,11 @@
+locus	eva	mask	shedy_forward	shedy_reverse	shedy_either	t_forward	t_reverse
+f43v.2	shedy octhy otedy chedy dar cheskhy okeody oky okaldy kchdy okar	? _ i n u _ _ _ _ _ o	acdegilmnopqrstu	aehimnorstu	acdeghilmnopqrstu	19	1
+f77v.12	lchedy shedal qokedy okal chedy qokal shedy chedy qol chdy lam	s _ i _ n _ ? n _ _ _	aceimnostu	cdghilopstu	acdeghilmnopstu	1	24
+f77v.13	sor sheol chdy qokeedy dar shedy chedy qokal chedy qokey lshedy dal	_ _ _ _ u ? n _ n _ _ n	aegimorstu	acdfgilnoqrst	acdefgilmnoqrstu	5	124
+f78r.8	dshedy qokedy okar qokedy shedy ykedy shedy qoky	_ i o i ? _ ? _	an	rt	anrt	0	7
+f81v.18	qokchdy chey ol cheky ol shedy qokedy qokedy chckhy qoky	_ _ i _ i ? i i _ _	abcdeghilmnopstux	bcdfilmnprstu	abcdefghilmnoprstux	23	3
+f83v.2	dol shedy qokedy shedy qotedar checthedy qokedy qotal chey dar	s ? i ? _ _ i _ _ u	ciptu	su	cipstu	2	0
+f84r.15	qokeey dar shedy qokedy qokeedy qokedy chedy okain chey qokedy dar olardy	_ u ? i _ i n _ _ i u _	m	c	cm	0	0
+f84r.36	shey dar shey dain aiin shedy orolykar okedy qoky chedy okedar chey alol	_ u _ i _ ? _ i _ n _ _ _	iu	ceinps	ceinpsu	0	0
+f84v.12	qokees qokedy otedy shedy qokedy dol olkeedy dol teedam	_ i i ? i s _ s _	u	n	nu	0	0
+f116r.22	dol shedy shekchy qokain chedy otar okalain shcthy oteey dar chedy lg	s ? _ _ n _ _ _ _ u n _	aceilmnopqstu	aceimnorstu	aceilmnopqrstu	10	1

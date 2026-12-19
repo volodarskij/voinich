@@ -1,0 +1,31 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Войнич · Атлас страниц</title>
+<style>
+*{box-sizing:border-box}body{max-width:1280px;margin:3vw auto;padding:0 3vw;background:#f7f5ee;color:#192f34;font:16px/1.5 system-ui}h1{font:36px Georgia;margin:0 0 16px}nav,section,#legend{display:flex;flex-wrap:wrap;gap:12px}button,select{font:inherit;border:1px solid #c0c6be;background:white;color:inherit;padding:5px 9px;border-radius:6px;cursor:pointer}main{display:grid;grid-template-columns:2fr 1fr;gap:20px;margin-top:16px}article,aside{padding:18px;background:white;border-radius:12px;min-width:0}svg{width:100%;display:block}circle{cursor:pointer;stroke:white;stroke-width:1}circle:hover{stroke:#152e32;stroke-width:3}h2{font:28px Georgia;margin:6px 0}small,#legend{font-size:14px;color:#516269}section{gap:4px}#legend{gap:10px}i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:4px}strong{font-variant-numeric:tabular-nums}#jump{margin-top:20px}#jump button{margin:3px}progress{width:100%;height:13px;accent-color:#147d73} @media(max-width:780px){main{grid-template-columns:1fr}}
+</style>
+<h1>Войнич · Атлас 195 сторон листов</h1>
+<nav><select aria-label="Чтение"><option>ZL</option><option>IT</option></select><select aria-label="Страница"></select>
+<select aria-label="Координаты"><option>Состав контекстов · PCA</option><option>Поправки Sᵩ и Sᴅ</option><option>Частоты Q и D</option></select>
+<select aria-label="Цвет"><option>Группа</option><option>Currier</option><option>Почерк</option><option>Раздел</option></select></nav>
+<main><article><div id="legend"></div><svg viewBox="0 0 700 470"></svg><small id="caption"></small></article><aside></aside></main>
+<div id="jump"></div>
+<script>
+const data=DATA_HERE,[book,page,axis,color]=document.querySelectorAll('select'),svg=document.querySelector('svg'),aside=document.querySelector('aside');
+const palette=['#00796c','#b35329','#584799','#977407','#307193','#b14b7a','#465348','#92a052','#0c4e67'];
+function select(p){page.value=p;draw()}
+function load(){let old=page.value||'f113v';page.replaceChildren(...data[book.value].points.map(r=>new Option(r[0])));page.value=old;draw()}
+function btn(p){return '<button onclick="select(\''+p+'\')">'+p+'</button>'}
+function draw(){
+let a=data[book.value],R=a.points,t=R.find(r=>r[0]==page.value),j=[14,8,10][axis.selectedIndex],c=[5,2,3,4][color.selectedIndex],keys=[...new Set(R.map(r=>r[c]))].sort();
+let scale=k=>{let v=R.map(r=>r[k]),lo=Math.min(...v),hi=Math.max(...v);return r=>(r[k]-lo)/(hi-lo)};
+let sx=scale(j),sy=scale(j+1),x=r=>38+620*sx(r),y=r=>425-392*sy(r);
+let fill=r=>palette[keys.indexOf(r[c])%palette.length];
+document.querySelector('#legend').innerHTML=keys.map(k=>'<span><i style="background:'+palette[keys.indexOf(k)]+'"></i>'+k+'</span>').join('');
+let near=t[16].split(','),other=/[rv]$/.test(t[0])?R.find(r=>r[0]==t[0].slice(0,-1)+(t[0].endsWith('r')?'v':'r')):null;
+let lines=R.filter(r=>near.includes(r[0])||r===other).map(r=>'<line x1="'+x(t)+'" y1="'+y(t)+'" x2="'+x(r)+'" y2="'+y(r)+'" stroke="'+(r===other?'#c43320':'#a7b2af')+'" stroke-width="'+(r===other?3:1.5)+'"/>').join('');
+svg.innerHTML=lines+R.map(r=>'<circle onclick="select(\''+r[0]+'\')" cx="'+x(r)+'" cy="'+y(r)+'" r="'+(r===t?9:5.5)+'" fill="'+fill(r)+'"><title>'+r[0]+' · '+r[2]+' · '+r[3]+'</title></circle>').join('')+'<circle cx="'+x(t)+'" cy="'+y(t)+'" r="11" style="fill:none;stroke:#122f34;stroke-width:2;pointer-events:none"/><text x="'+Math.min(635,x(t)+10)+'" y="'+(y(t)-13)+'">'+t[0]+'</text>';
+document.querySelector('#caption').textContent=['Первая и вторая главные компоненты передают '+a.var+'% разброса.','По горизонтали S_q, по вертикали S_d.','По горизонтали доля q, по вертикали доля d.'][axis.selectedIndex]+' Серые линии ведут к соседям в 12 измерениях. Красная связывает стороны листа.';
+aside.innerHTML='<small>Тетрадь '+t[1]+' · Currier '+t[2]+' · Почерк '+t[3]+' · Раздел '+t[4]+'</small><h2>'+t[0]+'</h2>'+[0,1].map(i=>'<p><strong>'+['Q','D'][i]+'　'+Math.round(t[10+i]*(t[6+i]+1)-.5)+' из '+t[6+i]+'</strong><br><progress max="1" value="'+t[10+i]+'"></progress><br><small>Поправка '+t[8+i].toFixed(3)+' · Энтропия '+t[12+i].toFixed(3)+'</small></p>').join('')+'<small>Полосы показывают сглаженные доли.</small><p>Ближайшие страницы</p><section>'+near.map(btn).join('')+'</section>'+(other?'<p>Оборотная сторона '+btn(other[0])+'</p>':'');
+document.querySelector('#jump').innerHTML='Крупные переходы　'+[['f54v','f55r'],['f31v','f32r'],['f113v','f114r']].map(p=>p.map(btn).join(' → ')).join('　');
+}
+book.onchange=load;page.onchange=axis.onchange=color.onchange=draw;load()
+</script></html>

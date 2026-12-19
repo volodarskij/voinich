@@ -1,0 +1,10 @@
+sample	locus	part	expected	page
+R01	f89v2.14	aux	H02	f30r
+R02	f102r2.21	control	H01	f18v
+R03	f100r.1	test	H03	f24r
+R04	f100r.2	test	H03	f24r
+R05	f89v2.5	test	H02	f30r
+R06	f89v2.3	aux	H02	f30r
+R07	f102r2.22	control	H04	f23r
+R08	f102v2.14	control	H09	f36r
+R09	f89v2.6	control	H08	f48v

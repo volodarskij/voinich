@@ -1,0 +1,25 @@
+id	mechanism	message	forecast	matched_bits	matched_blind_bits	status
+01	twin	WHEN THE BELL RINGS OPEN THE BOX	WHEN THE BELL RINGS OPEN THE BOX	256	96	exact
+02	twin	-	-	-	-	abstained-null
+03	above	-	-	-	-	abstained-null
+04	hinge	-	-	-	-	abstained-null
+05	hinge	-	-	-	-	abstained-null
+06	above	THE RED THREAD MARKS THE PASSAGE	THE RED THREAD MARKS THE PASSAGE	256	96	exact
+07	twin	KEEP THESE PAGES AWAY FROM WATER	KEEP THESE PAGES AWAY FROM WATER	256	96	exact
+08	walk	-	-	-	-	abstained-null
+09	fixed	-	-	-	-	abstained-null
+10	walk	READ THE LAST WORD ON EVERY PAGE	-	0	0	missed
+11	above	BURN THIS LETTER BEFORE YOU SAIL	BURN THIS LETTER BEFORE YOU SAIL	256	96	exact
+12	above	-	-	-	-	abstained-null
+13	twin	-	-	-	-	abstained-null
+14	rank	-	-	-	-	abstained-null
+15	hinge	THE FIRST STAR RISES IN THE EAST	-	0	0	missed
+16	hinge	CARRY THE LAMP TO THE NORTH GATE	-	0	0	missed
+17	fixed	-	-	-	-	abstained-null
+18	rank	THE OLD WELL LIES BEYOND THE OAK	THE OLD WELL LIES BEYOND THE OAK	256	96	exact
+19	fixed	MEET ME WHERE THE TWO ROADS JOIN	MEET ME WHERE THE TWO ROADS JOIN	256	96	exact
+20	rank	-	-	-	-	abstained-null
+21	walk	-	-	-	-	abstained-null
+22	walk	PLANT THE SEEDS BEFORE THE RAINS	-	0	0	missed
+23	fixed	THE ROAD IS CLEAR AFTER THE RAIN	THE ROAD IS CLEAR AFTER THE RAIN	256	96	exact
+24	rank	HIDE THIS MAP IN THE HOLLOW TREE	HIDE THIS MAP IN THE HOLLOW TREE	256	96	exact

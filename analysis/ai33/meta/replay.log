@@ -1,0 +1,38 @@
+design.md: OK
+../../../data/ref/english.txt: OK
+../../../data/ref/german.txt: OK
+../../../data/ref/french.txt: OK
+../../../data/ref/italian.txt: OK
+../../../data/ref/spanish.txt: OK
+../../../analysis/stage31/iv.py: OK
+../../../data/ZL3b-n.txt: OK
+../../../analysis/stage27/IT2a-n.txt: OK
+design.md: OK
+lock.md: OK
+make.py: OK
+features.py: OK
+samples.py: OK
+check.py: OK
+model.py: OK
+evaluate.py: OK
+frozen_code.sha256: OK
+inputs.sha256: OK
+data0.npz: OK
+data1.npz: OK
+data2.npz: OK
+data3.npz: OK
+scores.json: OK
+weights.pt: OK
+../blind/public/books.jsonl: OK
+fitted.sha256: OK
+public.sha256: OK
+predictions.tsv: OK
+linear.tsv: OK
+no_space.tsv: OK
+distance.tsv: OK
+OK. Letter relabeling and word-order ablation, all five families.
+0 2560 [40, 26, 75] 16.3
+1 500 [40, 26, 75] 3.1
+2 500 [40, 26, 75] 3.1
+3 600 [40, 26, 75] 3.7
+All ten reports match byte for byte.

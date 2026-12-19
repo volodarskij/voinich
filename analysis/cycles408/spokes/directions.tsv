@@ -1,0 +1,285 @@
+edition	panel	id	type	original	normalized	outer	inner	outer_split	inner_split	end
+ZL	f57v	10	Ro	ark[a:o]ldy	ark?ldy					y
+ZL	f57v	11	Ro	ara?arar	ara?arar					r
+ZL	f57v	12	Ro	okeely	okeely					y
+ZL	f57v	13	Ro	ocfhor,okear	ocfhor,okear			okear	ocfhor	r
+ZL	f67r1	8	Ri	otaldy	otaldy					y
+ZL	f67r1	9	Ri	otoky	otoky					y
+ZL	f67r1	10	Ri	seeaiir	seeaiir					r
+ZL	f67r1	11	Ri	ykees ary	ykees.ary	ykees	ary	ykees	ary	y
+ZL	f67r1	12	Ri	sosaiir	sosaiir					r
+ZL	f67r1	13	Ri	oteey dar	oteey.dar	oteey	dar	oteey	dar	r
+ZL	f67r1	14	Ri	yto,daiir	yto,daiir			yto	daiir	r
+ZL	f67r1	15	Ri	sheosam	sheosam					m
+ZL	f67r1	16	Ri	ykeeody	ykeeody					y
+ZL	f67r1	17	Ri	okeol sal	okeol.sal	okeol	sal	okeol	sal	l
+ZL	f67r1	18	Ri	okeey sar	okeey.sar	okeey	sar	okeey	sar	r
+ZL	f67r1	19	Ri	dalary	dalary					y
+ZL	f67v2	11	Ro	dcheeor ochepalain	dcheeor.ochepalain	ochepalain	dcheeor	ochepalain	dcheeor	n
+ZL	f67v2	12	Ri	oeolales ai[s:r]ar	oeolales.ai?ar	oeolales	ai?ar	oeolales	ai?ar	r
+ZL	f67v2	13	Ro	okydseog oeepoaly	okydseog.oeepoaly	oeepoaly	okydseog	oeepoaly	okydseog	y
+ZL	f67v2	14	Ri	o?r ykaly char	o?r.ykaly.char	o?r	char	o?r	char	r
+ZL	f67v2	15	Ro	o chekais okolaim	o.chekais.okolaim	okolaim	o	okolaim	o	m
+ZL	f67v2	16	Ri	okar alet olkao	okar.alet.olkao	okar	olkao	okar	olkao	o
+ZL	f67v2	17	Ro	qokoaiin ocfhhy	qokoaiin.ocfhhy	ocfhhy	qokoaiin	ocfhhy	qokoaiin	y
+ZL	f67v2	18	Ri	okeeey oekchdy	okeeey.oekchdy	okeeey	oekchdy	okeeey	oekchdy	y
+ZL	f67v1	13	Ro	otorkeol orsheey dary	otorkeol.orsheey.dary	dary	otorkeol	dary	otorkeol	y
+ZL	f67v1	14	Ro	okechey cheody cheky	okechey.cheody.cheky	cheky	okechey	cheky	okechey	y
+ZL	f67v1	15	Ro	otechodor odcheey	otechodor.odcheey	odcheey	otechodor	odcheey	otechodor	y
+ZL	f67v1	16	Ro	chockhey chockhy	chockhey.chockhy	chockhy	chockhey	chockhy	chockhey	y
+ZL	f67v1	17	Ro	yteeey keeochy dair ockey	yteeey.keeochy.dair.ockey	ockey	yteeey	ockey	yteeey	y
+ZL	f67v1	18	Ro	keechey chy koldy	keechey.chy.koldy	koldy	keechey	koldy	keechey	y
+ZL	f67v1	19	Ro	pchodaiin otch oekeey dy	pchodaiin.otch.oekeey.dy	dy	pchodaiin	dy	pchodaiin	y
+ZL	f67v1	20	Ro	dcheeos qokeeeody eeis olcheeg	dcheeos.qokeeeody.eeis.olcheeg	olcheeg	dcheeos	olcheeg	dcheeos	g
+ZL	f67v1	21	Ro	ykeeo cheo daiin ypcheg oty	ykeeo.cheo.daiin.ypcheg.oty	oty	ykeeo	oty	ykeeo	y
+ZL	f67v1	22	Ro	opcheey chso cheey chedaly	opcheey.chso.cheey.chedaly	chedaly	opcheey	chedaly	opcheey	y
+ZL	f67v1	23	Ro	ykeeey qokeey olokeey s	ykeeey.qokeey.olokeey.s	s	ykeeey	s	ykeeey	s
+ZL	f67v1	24	Ro	osheey keeody cheedals	osheey.keeody.cheedals	cheedals	osheey	cheedals	osheey	s
+ZL	f67v1	25	Ro	okar shey qokche[o:a]r daiiin	okar.shey.qokche?r.daiiin	daiiin	okar	daiiin	okar	n
+ZL	f67v1	26	Ro	oeees ote[ch:ee]y o,keey	oeees.ote?y.o,keey	okeey	oeees	keey	oeees	y
+ZL	f67v1	27	Ro	okeeodaiin saii dairal	okeeodaiin.saii.dairal	dairal	okeeodaiin	dairal	okeeodaiin	l
+ZL	f67v1	28	Ro	oksheeody or aral	oksheeody.or.aral	aral	oksheeody	aral	oksheeody	l
+ZL	f67v1	29	Ro	olar aroky	olar.aroky	aroky	olar	aroky	olar	y
+ZL	f68r3	2	Ri	toees ykeo,she qokolchey qokchdy	toees.ykeo,she.qokolchey.qokchdy	toees	qokchdy	toees	qokchdy	y
+ZL	f68r3	3	Ri	tochedy chocphy qokchdy dyl okald	tochedy.chocphy.qokchdy.dyl.okald	tochedy	okald	tochedy	okald	d
+ZL	f68r3	4	Ri	dchy,kchy daiir chok ockhydar	dchy,kchy.daiir.chok.ockhydar	dchykchy	ockhydar	dchy	ockhydar	r
+ZL	f68r3	5	Ri	qokol chdchol qoteey che,kechy okchdy	qokol.chdchol.qoteey.che,kechy.okchdy	qokol	okchdy	qokol	okchdy	y
+ZL	f68r3	6	Ri	dchokchy {c'hh}y okey oteos okolshy	dchokchy.c?hhy.okey.oteos.okolshy	dchokchy	okolshy	dchokchy	okolshy	y
+ZL	f68r3	7	Ri	pchody qokchy dshol d{c'y},o,tgolg?	pchody.qokchy.dshol.dc?y,o,tgolg?	pchody	dc?yotgolg?	pchody	tgolg?	?
+ZL	f68r3	8	Ri	keeoty oteey daiin dcheeody oteey	keeoty.oteey.daiin.dcheeody.oteey	keeoty	oteey	keeoty	oteey	y
+ZL	f68r3	9	Ri	dchey qokeey dcheey daiir otchal	dchey.qokeey.dcheey.daiir.otchal	dchey	otchal	dchey	otchal	l
+ZL	f68v3	6	Ri	ocheal qoeey keody cheoky okeey chody dy ote?m	ocheal.qoeey.keody.cheoky.okeey.chody.dy.ote?m	ocheal	ote?m	ocheal	ote?m	m
+ZL	f68v3	7	Ri	r al chdail schekol okeody	r.al.chdail.schekol.okeody	r	okeody	r	okeody	y
+ZL	f68v3	8	Ri	okeol cheody qoekeey ocheky eeody okchdy oko okos	okeol.cheody.qoekeey.ocheky.eeody.okchdy.oko.okos	okeol	okos	okeol	okos	s
+ZL	f68v3	9	Ri	shoekechy sheky okolchey okol[m:k]om	shoekechy.sheky.okolchey.okol?om	shoekechy	okol?om	shoekechy	okol?om	m
+ZL	f68v3	10	Ri	qokeody okeey chekchy chckhy okal,ody chedy	qokeody.okeey.chekchy.chckhy.okal,ody.chedy	qokeody	chedy	qokeody	chedy	y
+ZL	f68v3	11	Ri	ycheeo key qokal okeeg	ycheeo.key.qokal.okeeg	ycheeo	okeeg	ycheeo	okeeg	g
+ZL	f68v3	12	Ri	ochey chekchy dkeeeg cheekey teokechey saiir	ochey.chekchy.dkeeeg.cheekey.teokechey.saiir	ochey	saiir	ochey	saiir	r
+ZL	f68v3	13	Ri	ydaiil ol chek okchyd	ydaiil.ol.chek.okchyd	ydaiil	okchyd	ydaiil	okchyd	d
+ZL	f68v2	7	Ro	otey dalar	otey.dalar	dalar	otey	dalar	otey	r
+ZL	f68v2	8	Ro	otosey<->sary	otosey.sary	sary	otosey	sary	otosey	y
+ZL	f68v2	9	Ro	yshesas ar shy	yshesas.ar.shy	shy	yshesas	shy	yshesas	y
+ZL	f68v2	10	Ro	socths chety	socths.chety	chety	socths	chety	socths	y
+ZL	f68v2	11	Ro	oteoys<->orasaly	oteoys.orasaly	orasaly	oteoys	orasaly	oteoys	y
+ZL	f68v2	12	Ro	yteody chetey	yteody.chetey	chetey	yteody	chetey	yteody	y
+ZL	f68v2	13	Ro	oteeos alamchy	oteeos.alamchy	alamchy	oteeos	alamchy	oteeos	y
+ZL	f68v2	14	Ro	otchdy<->chetal	otchdy.chetal	chetal	otchdy	chetal	otchdy	l
+ZL	f68v2	15	Ro	adairchdy aiin	adairchdy.aiin	aiin	adairchdy	aiin	adairchdy	n
+ZL	f68v2	16	Ro	dchedal daiin	dchedal.daiin	daiin	dchedal	daiin	dchedal	n
+ZL	f68v2	17	Ro	ykeeepol<->ypchy	ykeeepol.ypchy	ypchy	ykeeepol	ypchy	ykeeepol	y
+ZL	f68v2	18	Ro	choteey dary	choteey.dary	dary	choteey	dary	choteey	y
+ZL	f68v1	3	Ro	dair apeeety dy	dair.apeeety.dy	dy	dair	dy	dair	y
+ZL	f68v1	4	Ro	sair aroy[s:r]er	sair.aroy?er	aroy?er	sair	aroy?er	sair	r
+ZL	f68v1	5	Ro	oteeor ara[n:?]y	oteeor.ara?y	ara?y	oteeor	ara?y	oteeor	y
+ZL	f68v1	6	Ro	okechdaral	okechdaral					l
+ZL	f68v1	7	Ro	otol ches otaly	otol.ches.otaly	otaly	otol	otaly	otol	y
+ZL	f68v1	8	Ro	okeey chek chekeys	okeey.chek.chekeys	chekeys	okeey	chekeys	okeey	s
+ZL	f68v1	9	Ro	dar shes shokey	dar.shes.shokey	shokey	dar	shokey	dar	y
+ZL	f68v1	10	Ro	oteodain sam	oteodain.sam	sam	oteodain	sam	oteodain	m
+ZL	f69r	21	Ro	chodchy chotal	chodchy.chotal	chotal	chodchy	chotal	chodchy	l
+ZL	f69r	22	Ro	okeo sho qotam	okeo.sho.qotam	qotam	okeo	qotam	okeo	m
+ZL	f69r	23	Ro	okeodar oteody	okeodar.oteody	oteody	okeodar	oteody	okeodar	y
+ZL	f69r	24	Ro	ykeeos al,dair,dar	ykeeos.al,dair,dar	aldairdar	ykeeos	dar	ykeeos	r
+ZL	f69r	25	Ro	ykeey dal oky	ykeey.dal.oky	oky	ykeey	oky	ykeey	y
+ZL	f69r	26	Ro	doly dal dar chyky	doly.dal.dar.chyky	chyky	doly	chyky	doly	y
+ZL	f69r	27	Ro	okchol qokol daly	okchol.qokol.daly	daly	okchol	daly	okchol	y
+ZL	f69r	28	Ro	ykechody otar	ykechody.otar	otar	ykechody	otar	ykechody	r
+ZL	f69r	29	Ro	dary dar aloly	dary.dar.aloly	aloly	dary	aloly	dary	y
+ZL	f69r	30	Ro	okeeocthy okar ar	okeeocthy.okar.ar	ar	okeeocthy	ar	okeeocthy	r
+ZL	f69r	31	Ro	chey ar cthorary	chey.ar.cthorary	cthorary	chey	cthorary	chey	y
+ZL	f69r	32	Ro	sair chekey sairam	sair.chekey.sairam	sairam	sair	sairam	sair	m
+ZL	f69r	33	Ro	okeeo dal okar a[r:s]	okeeo.dal.okar.a?	a?	okeeo	a?	okeeo	?
+ZL	f69r	34	Ro	sol aiir okeytam	sol.aiir.okeytam	okeytam	sol	okeytam	sol	m
+ZL	f69r	35	Ro	okeos ar,ald	okeos.ar,ald	arald	okeos	ald	okeos	d
+ZL	f69r	36	Ro	docheeo kody sar	docheeo.kody.sar	sar	docheeo	sar	docheeo	r
+ZL	f69r	37	Ro	dchokey shkchodyal	dchokey.shkchodyal	shkchodyal	dchokey	shkchodyal	dchokey	l
+ZL	f69r	38	Ro	chor al [a:y]lchy ral	chor.al.?lchy.ral	ral	chor	ral	chor	l
+ZL	f69r	39	Ro	sair,al okody otedy	sair,al.okody.otedy	otedy	sairal	otedy	sair	y
+ZL	f69r	40	Ro	okody cheody sar	okody.cheody.sar	sar	okody	sar	okody	r
+ZL	f69r	41	Ro	chokeod okeey	chokeod.okeey	okeey	chokeod	okeey	chokeod	y
+ZL	f69r	42	Ro	dkochy cthody dy	dkochy.cthody.dy	dy	dkochy	dy	dkochy	y
+ZL	f69v	4	Ri	okeey,sar	okeey,sar			okeey	sar	r
+ZL	f69v	5	Ri	okeo,dy	okeo,dy			okeo	dy	y
+ZL	f69v	6	Ri	ochoyk	ochoyk					k
+ZL	f69v	7	Ri	ykeey	ykeey					y
+ZL	f69v	8	Ri	ytory	ytory					y
+ZL	f69v	9	Ri	oeesy	oeesy					y
+ZL	f69v	10	Ri	ytody	ytody					y
+ZL	f69v	11	Ri	okody	okody					y
+ZL	f69v	12	Ri	otody	otody					y
+ZL	f69v	13	Ri	oke[a:o]l	oke?l					l
+ZL	f69v	14	Ri	okeod	okeod					d
+ZL	f69v	15	Ri	oteeys	oteeys					s
+ZL	f69v	16	Ri	oteol	oteol					l
+ZL	f69v	17	Ri	ykeydy	ykeydy					y
+ZL	f69v	18	Ri	okeod	okeod					d
+ZL	f69v	19	Ri	saral	saral					l
+ZL	f69v	20	Ri	saiir	saiir					r
+ZL	f69v	21	Ri	okolar	okolar					r
+ZL	f69v	22	Ri	ykeody	ykeody					y
+ZL	f69v	23	Ri	sarydy	sarydy					y
+ZL	f69v	24	Ri	otchy	otchy					y
+ZL	f69v	25	Ri	okeey,dy	okeey,dy			okeey	dy	y
+ZL	f69v	26	Ri	okey,[d:g]	okey,?					?
+ZL	f69v	27	Ri	okeod	okeod					d
+ZL	f69v	28	Ri	okodchy	okodchy					y
+ZL	f69v	29	Ri	okeody	okeody					y
+ZL	f69v	30	Ri	okchey[s:r]	okchey?					?
+ZL	f69v	31	Ri	oar alys	oar.alys	oar	alys	oar	alys	s
+ZL	f70r1	4	Ri	yfcheodly	yfcheodly					y
+ZL	f70r1	5	Ri	ytcheos,aly	ytcheos,aly			ytcheos	aly	y
+ZL	f70r1	6	Ri	otchy dar yky	otchy.dar.yky	otchy	yky	otchy	yky	y
+ZL	f70r1	7	Ri	opar ykchy	opar.ykchy	opar	ykchy	opar	ykchy	y
+ZL	f70r1	8	Ri	y,saikchy dam	y,saikchy.dam	ysaikchy	dam	y	dam	m
+ZL	f70r1	9	Ri	otair,oroldy	otair,oroldy			otair	oroldy	y
+ZL	f70r1	10	Ri	dchal daim	dchal.daim	dchal	daim	dchal	daim	m
+ZL	f70r1	11	Ri	yteody sam	yteody.sam	yteody	sam	yteody	sam	m
+ZL	f70r1	12	Ri	okchy,daldy	okchy,daldy			okchy	daldy	y
+ZL	f70r1	14	Ri	ykeal	ykeal					l
+ZL	f70r1	15	Ri	okeody	okeody					y
+ZL	f70r1	16	Ri	otody	otody					y
+ZL	f70r1	17	Ri	ypolol	ypolol					l
+ZL	f70r1	18	Ri	chodal	chodal					l
+ZL	f70r1	19	Ri	okasd	okasd					d
+IT	f57v	10	Ro	ackaldy	ackaldy					y
+IT	f57v	11	Ro	oralaror	oralaror					r
+IT	f57v	12	Ro	okchoy	okchoy					y
+IT	f57v	13	Ro	ocfhor okear	ocfhor.okear	okear	ocfhor	okear	ocfhor	r
+IT	f67r1	8	Ri	otaldy	otaldy					y
+IT	f67r1	9	Ri	otoky	otoky					y
+IT	f67r1	10	Ri	seeoar	seeoar					r
+IT	f67r1	11	Ri	ykas asa	ykas.asa	ykas	asa	ykas	asa	a
+IT	f67r1	12	Ri	sosaiir	sosaiir					r
+IT	f67r1	13	Ri	oteey dar	oteey.dar	oteey	dar	oteey	dar	r
+IT	f67r1	14	Ri	yto daiir	yto.daiir	yto	daiir	yto	daiir	r
+IT	f67r1	15	Ri	sheosam	sheosam					m
+IT	f67r1	16	Ri	ykeeody	ykeeody					y
+IT	f67r1	17	Ri	okeol sal	okeol.sal	okeol	sal	okeol	sal	l
+IT	f67r1	18	Ri	okeey sar	okeey.sar	okeey	sar	okeey	sar	r
+IT	f67r1	19	Ri	dalary	dalary					y
+IT	f67v2	11	Ro	dcsesor ochepalain	dcsesor.ochepalain	ochepalain	dcsesor	ochepalain	dcsesor	n
+IT	f67v2	12	Ri	oeola les airar	oeola.les.airar	oeola	airar	oeola	airar	r
+IT	f67v2	13	Ro	okydseog oafoaly	okydseog.oafoaly	oafoaly	okydseog	oafoaly	okydseog	y
+IT	f67v2	14	Ri	oar ykalo char	oar.ykalo.char	oar	char	oar	char	r
+IT	f67v2	15	Ro	ocs ekais okolarm	ocs.ekais.okolarm	okolarm	ocs	okolarm	ocs	m
+IT	f67v2	16	Ri	okaralet olkao	okaralet.olkao	okaralet	olkao	okaralet	olkao	o
+IT	f67v2	17	Ro	qokoaiis ocfhhy	qokoaiis.ocfhhy	ocfhhy	qokoaiis	ocfhhy	qokoaiis	y
+IT	f67v2	18	Ri	o?eeey oekchdy	o?eeey.oekchdy	o?eeey	oekchdy	o?eeey	oekchdy	y
+IT	f67v1	13	Ro	otorkeol or cheey dary	otorkeol.or.cheey.dary	dary	otorkeol	dary	otorkeol	y
+IT	f67v1	14	Ro	okechey cheody ?eoky	okechey.cheody.?eoky					y
+IT	f67v1	15	Ro	otechodor odreeey	otechodor.odreeey	odreeey	otechodor	odreeey	otechodor	y
+IT	f67v1	16	Ro	chockhdy cheockhy	chockhdy.cheockhy	cheockhy	chockhdy	cheockhy	chockhdy	y
+IT	f67v1	17	Ro	ytchoy kchochy dair oekey	ytchoy.kchochy.dair.oekey	oekey	ytchoy	oekey	ytchoy	y
+IT	f67v1	18	Ro	kchcsey chy koldy	kchcsey.chy.koldy	koldy	kchcsey	koldy	kchcsey	y
+IT	f67v1	19	Ro	pchodais otch oekaody	pchodais.otch.oekaody	oekaody	pchodais	oekaody	pchodais	y
+IT	f67v1	20	Ro	dcheeos qokiiiody eees oloesdr	dcheeos.qokiiiody.eees.oloesdr	oloesdr	dcheeos	oloesdr	dcheeos	r
+IT	f67v1	21	Ro	ykoo cheo daiin ypcheg oty	ykoo.cheo.daiin.ypcheg.oty	oty	ykoo	oty	ykoo	y
+IT	f67v1	22	Ro	opcheey chso cheey chedaly	opcheey.chso.cheey.chedaly	chedaly	opcheey	chedaly	opcheey	y
+IT	f67v1	23	Ro	ykeeey qokeey chokeear	ykeeey.qokeey.chokeear	chokeear	ykeeey	chokeear	ykeeey	r
+IT	f67v1	24	Ro	osheey keeody che dals	osheey.keeody.che.dals	dals	osheey	dals	osheey	s
+IT	f67v1	25	Ro	okor shey qokcheor doiir	okor.shey.qokcheor.doiir	doiir	okor	doiir	okor	r
+IT	f67v1	26	Ro	oeees otechy okeey	oeees.otechy.okeey	okeey	oeees	okeey	oeees	y
+IT	f67v1	27	Ro	okeeodaiin siiin dairal	okeeodaiin.siiin.dairal	dairal	okeeodaiin	dairal	okeeodaiin	l
+IT	f67v1	28	Ro	oksheeoda or aral	oksheeoda.or.aral	aral	oksheeoda	aral	oksheeoda	l
+IT	f67v1	29	Ro	olar aroka	olar.aroka	aroka	olar	aroka	olar	a
+IT	f68r3	2	Ri	toees ykeoshe qokolchey qokchdy	toees.ykeoshe.qokolchey.qokchdy	toees	qokchdy	toees	qokchdy	y
+IT	f68r3	3	Ri	toees chcphy qokchdy dol okyld	toees.chcphy.qokchdy.dol.okyld	toees	okyld	toees	okyld	d
+IT	f68r3	4	Ri	dchykchy daiir chok ockhodar	dchykchy.daiir.chok.ockhodar	dchykchy	ockhodar	dchykchy	ockhodar	r
+IT	f68r3	5	Ri	qokol chdchol qoteey chetechy okchdy	qokol.chdchol.qoteey.chetechy.okchdy	qokol	okchdy	qokol	okchdy	y
+IT	f68r3	6	Ri	dchokchr shhy okey oteos okolshy	dchokchr.shhy.okey.oteos.okolshy	dchokchr	okolshy	dchokchr	okolshy	y
+IT	f68r3	7	Ri	pchody qokchy dshol dsy otgoldl	pchody.qokchy.dshol.dsy.otgoldl	pchody	otgoldl	pchody	otgoldl	l
+IT	f68r3	8	Ri	kchoty oteey daiin dcheeody oteey	kchoty.oteey.daiin.dcheeody.oteey	kchoty	oteey	kchoty	oteey	y
+IT	f68r3	9	Ri	dchey qokeey dcheey daiir otchal	dchey.qokeey.dcheey.daiir.otchal	dchey	otchal	dchey	otchal	l
+IT	f68v3	6	Ri	ocheol qoeey keody cheoky okchy chodo dy oteem	ocheol.qoeey.keody.cheoky.okchy.chodo.dy.oteem	ocheol	oteem	ocheol	oteem	m
+IT	f68v3	7	Ri	r al chdail schekol okeody	r.al.chdail.schekol.okeody	r	okeody	r	okeody	y
+IT	f68v3	8	Ri	okeol cheoda qolkeey ocheky eeody okchdy oko okos	okeol.cheoda.qolkeey.ocheky.eeody.okchdy.oko.okos	okeol	okos	okeol	okos	s
+IT	f68v3	9	Ri	shoekeal sheky okolchey okoldam	shoekeal.sheky.okolchey.okoldam	shoekeal	okoldam	shoekeal	okoldam	m
+IT	f68v3	10	Ri	qokeody okeey chekchy chckhy okalody chedy	qokeody.okeey.chekchy.chckhy.okalody.chedy	qokeody	chedy	qokeody	chedy	y
+IT	f68v3	11	Ri	ycheeo key qokal okeeg	ycheeo.key.qokal.okeeg	ycheeo	okeeg	ycheeo	okeeg	g
+IT	f68v3	12	Ri	ochey chekchy dkeeeg cheekey teolkechey saiir	ochey.chekchy.dkeeeg.cheekey.teolkechey.saiir	ochey	saiir	ochey	saiir	r
+IT	f68v3	13	Ri	ydaiil ol chok okchyd	ydaiil.ol.chok.okchyd	ydaiil	okchyd	ydaiil	okchyd	d
+IT	f68v2	7	Ro	otey dalar	otey.dalar	dalar	otey	dalar	otey	r
+IT	f68v2	8	Ro	otosey<->sary	otosey.sary	sary	otosey	sary	otosey	y
+IT	f68v2	9	Ro	yshesos ar shy	yshesos.ar.shy	shy	yshesos	shy	yshesos	y
+IT	f68v2	10	Ro	socths chety	socths.chety	chety	socths	chety	socths	y
+IT	f68v2	11	Ro	oteoys<->orasaly	oteoys.orasaly	orasaly	oteoys	orasaly	oteoys	y
+IT	f68v2	12	Ro	yteody chetey	yteody.chetey	chetey	yteody	chetey	yteody	y
+IT	f68v2	13	Ro	otchos alamchy	otchos.alamchy	alamchy	otchos	alamchy	otchos	y
+IT	f68v2	14	Ro	otchdy<->chetal	otchdy.chetal	chetal	otchdy	chetal	otchdy	l
+IT	f68v2	15	Ro	adairchdy aiin	adairchdy.aiin	aiin	adairchdy	aiin	adairchdy	n
+IT	f68v2	16	Ro	dchedal daiin	dchedal.daiin	daiin	dchedal	daiin	dchedal	n
+IT	f68v2	17	Ro	ykeeepol<->ypchy	ykeeepol.ypchy	ypchy	ykeeepol	ypchy	ykeeepol	y
+IT	f68v2	18	Ro	choteey daro	choteey.daro	daro	choteey	daro	choteey	o
+IT	f68v1	3	Ro	dair cpchety dy	dair.cpchety.dy	dy	dair	dy	dair	y
+IT	f68v1	4	Ro	sair arolsas	sair.arolsas	arolsas	sair	arolsas	sair	s
+IT	f68v1	5	Ro	oteeos araly	oteeos.araly	araly	oteeos	araly	oteeos	y
+IT	f68v1	6	Ro	okechdaral	okechdaral					l
+IT	f68v1	7	Ro	otol chcs otaly	otol.chcs.otaly	otaly	otol	otaly	otol	y
+IT	f68v1	8	Ro	okeey ch ek chekeys	okeey.ch.ek.chekeys	chekeys	okeey	chekeys	okeey	s
+IT	f68v1	9	Ro	dar shes shokey	dar.shes.shokey	shokey	dar	shokey	dar	y
+IT	f68v1	10	Ro	oteodain sar	oteodain.sar	sar	oteodain	sar	oteodain	r
+IT	f69r	21	Ro	chodchy chotal	chodchy.chotal	chotal	chodchy	chotal	chodchy	l
+IT	f69r	22	Ro	okeo sho qotam	okeo.sho.qotam	qotam	okeo	qotam	okeo	m
+IT	f69r	23	Ro	okeodar oteody	okeodar.oteody	oteody	okeodar	oteody	okeodar	y
+IT	f69r	24	Ro	ykeeos al dair dar	ykeeos.al.dair.dar	dar	ykeeos	dar	ykeeos	r
+IT	f69r	25	Ro	ykeey dal oky	ykeey.dal.oky	oky	ykeey	oky	ykeey	y
+IT	f69r	26	Ro	doly dal dar chyky	doly.dal.dar.chyky	chyky	doly	chyky	doly	y
+IT	f69r	27	Ro	okchol qokol dalo	okchol.qokol.dalo	dalo	okchol	dalo	okchol	o
+IT	f69r	28	Ro	ykechody otar	ykechody.otar	otar	ykechody	otar	ykechody	r
+IT	f69r	29	Ro	dary dar aloly	dary.dar.aloly	aloly	dary	aloly	dary	y
+IT	f69r	30	Ro	okchocthy okar ar	okchocthy.okar.ar	ar	okchocthy	ar	okchocthy	r
+IT	f69r	31	Ro	cheg ar ithor ary	cheg.ar.ithor.ary	ary	cheg	ary	cheg	y
+IT	f69r	32	Ro	sair chekey dairam	sair.chekey.dairam	dairam	sair	dairam	sair	m
+IT	f69r	33	Ro	okcho dal okar ar	okcho.dal.okar.ar	ar	okcho	ar	okcho	r
+IT	f69r	34	Ro	sol aiir okeytam	sol.aiir.okeytam	okeytam	sol	okeytam	sol	m
+IT	f69r	35	Ro	okeos ar alg	okeos.ar.alg	alg	okeos	alg	okeos	g
+IT	f69r	36	Ro	docheeo kody sar	docheeo.kody.sar	sar	docheeo	sar	docheeo	r
+IT	f69r	37	Ro	dchokey shkchody al	dchokey.shkchody.al	al	dchokey	al	dchokey	l
+IT	f69r	38	Ro	chor al ylcho ral	chor.al.ylcho.ral	ral	chor	ral	chor	l
+IT	f69r	39	Ro	soir al okody otedy	soir.al.okody.otedy	otedy	soir	otedy	soir	y
+IT	f69r	40	Ro	okody cheody sar	okody.cheody.sar	sar	okody	sar	okody	r
+IT	f69r	41	Ro	chokeod okeea	chokeod.okeea	okeea	chokeod	okeea	chokeod	a
+IT	f69r	42	Ro	dkochy cthody dy	dkochy.cthody.dy	dy	dkochy	dy	dkochy	y
+IT	f69v	4	Ri	okchy sar	okchy.sar	okchy	sar	okchy	sar	r
+IT	f69v	5	Ri	okeo dy	okeo.dy	okeo	dy	okeo	dy	y
+IT	f69v	6	Ri	ochoyk	ochoyk					k
+IT	f69v	7	Ri	ykeey	ykeey					y
+IT	f69v	8	Ri	ytary	ytary					y
+IT	f69v	9	Ri	oeesa	oeesa					a
+IT	f69v	10	Ri	ytody	ytody					y
+IT	f69v	11	Ri	okody	okody					y
+IT	f69v	12	Ri	otody	otody					y
+IT	f69v	13	Ri	okeol	okeol					l
+IT	f69v	14	Ri	okeod	okeod					d
+IT	f69v	15	Ri	oteeys	oteeys					s
+IT	f69v	16	Ri	oteol	oteol					l
+IT	f69v	17	Ri	ykeydy	ykeydy					y
+IT	f69v	18	Ri	okeod	okeod					d
+IT	f69v	19	Ri	saral	saral					l
+IT	f69v	20	Ri	saiir	saiir					r
+IT	f69v	21	Ri	okolar	okolar					r
+IT	f69v	22	Ri	ykeody	ykeody					y
+IT	f69v	23	Ri	sarydy	sarydy					y
+IT	f69v	24	Ri	otchy	otchy					y
+IT	f69v	25	Ri	okchy dy	okchy.dy	okchy	dy	okchy	dy	y
+IT	f69v	26	Ri	okey d	okey.d	okey	d	okey	d	d
+IT	f69v	27	Ri	okeod	okeod					d
+IT	f69v	28	Ri	okodchy	okodchy					y
+IT	f69v	29	Ri	okeody	okeody					y
+IT	f69v	30	Ri	okchey s	okchey.s	okchey	s	okchey	s	s
+IT	f69v	31	Ri	oar alys	oar.alys	oar	alys	oar	alys	s
+IT	f70r1	4	Ri	yfcheodly	yfcheodly					y
+IT	f70r1	5	Ri	ytcheas aly	ytcheas.aly	ytcheas	aly	ytcheas	aly	y
+IT	f70r1	6	Ri	otcho dar yky	otcho.dar.yky	otcho	yky	otcho	yky	y
+IT	f70r1	7	Ri	opar ykchy	opar.ykchy	opar	ykchy	opar	ykchy	y
+IT	f70r1	8	Ri	y saimchy dam	y.saimchy.dam	y	dam	y	dam	m
+IT	f70r1	9	Ri	otair orolgy	otair.orolgy	otair	orolgy	otair	orolgy	y
+IT	f70r1	10	Ri	dchal dam	dchal.dam	dchal	dam	dchal	dam	m
+IT	f70r1	11	Ri	yteody sam	yteody.sam	yteody	sam	yteody	sam	m
+IT	f70r1	12	Ri	okchy dal dy	okchy.dal.dy	okchy	dy	okchy	dy	y
+IT	f70r1	14	Ri	ykeal	ykeal					l
+IT	f70r1	15	Ri	okeody	okeody					y
+IT	f70r1	16	Ri	otody	otody					y
+IT	f70r1	17	Ri	ypolol	ypolol					l
+IT	f70r1	18	Ri	chodal	chodal					l
+IT	f70r1	19	Ri	okosd	okosd					d

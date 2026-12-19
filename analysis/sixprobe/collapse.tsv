@@ -1,0 +1,814 @@
+contrast	Q	O	K	T	A	B	D	Y	words
+d	abs	c	e	on	da	di		t	abscedat abscedit abscondat abscondit cedat cedit condat condit
+d	abs	c	ed	ond	a	i		t	abscedat abscedit abscondat abscondit cedat cedit condat condit
+d	ac	c	ed	esser	a	i		t	accedat accedit accesserat accesserit cedat cedit cesserat cesserit
+d	ac	c	ed	esser	a	un		t	accedat accedunt accesserat accesserunt cedat cedunt cesserat cesserunt
+d	ac	c	ed	esser	i	un		t	accedit accedunt accesserit accesserunt cedit cedunt cesserit cesserunt
+d	ac	ce	d	sser	a	i		t	accedat accedit accesserat accesserit cedat cedit cesserat cesserit
+d	ac	ce	d	sser	a	un		t	accedat accedunt accesserat accesserunt cedat cedunt cesserat cesserunt
+d	ac	ce	d	sser	i	un		t	accedit accedunt accesserit accesserunt cedit cedunt cesserit cesserunt
+d	ad	a	c	lliga	ti	tu		s	actis actus adactis adactus adalligatis adalligatus alligatis alligatus
+d	ad	a	ct	lligat	i	u		s	actis actus adactis adactus adalligatis adalligatus alligatis alligatus
+d	ad	f	ereb	irm	an	a		t	adferebant adferebat adfirmant adfirmat ferebant ferebat firmant firmat
+d	ad	m	isc	ou	ea	e		t	admisceat admiscet admoueat admouet misceat miscet moueat mouet
+d	ad	m	isc	ou	ea	en		t	admisceat admiscent admoueat admouent misceat miscent moueat mouent
+d	ad	m	isc	ou	eatu	entu		r	admisceatur admiscentur admoueatur admouentur misceatur miscentur moueatur mouentur
+d	ad	m	isc	ou	eatu	etu		r	admisceatur admiscetur admoueatur admouetur misceatur miscetur moueatur mouetur
+d	ad	m	isc	ou	en	e		t	admiscent admiscet admouent admouet miscent miscet mouent mouet
+d	ad	m	isc	ou	entu	etu		r	admiscentur admiscetur admouentur admouetur miscentur miscetur mouentur mouetur
+d	ad	m	isce	oue	a	n		t	admisceat admiscent admoueat admouent misceat miscent moueat mouent
+d	ad	m	isce	oue	atu	ntu		r	admisceatur admiscentur admoueatur admouentur misceatur miscentur moueatur mouentur
+d	ad	m	isce	oue	atu	tu		r	admisceatur admiscetur admoueatur admouetur misceatur miscetur moueatur mouetur
+d	ad	m	isce	oue	ntu	tu		r	admiscentur admiscetur admouentur admouetur miscentur miscetur mouentur mouetur
+d	ad	m	isce	ouea	ntu	tu		r	admiscentur admiscetur admoueantur admoueatur miscentur miscetur moueantur moueatur
+d	ad	m	ix	o	ti	tu		s	admixtis admixtus admotis admotus mixtis mixtus motis motus
+d	ad	m	ixt	ot	i	u		s	admixtis admixtus admotis admotus mixtis mixtus motis motus
+d	ad	m	oue	ouea	ntu	tu		r	admoueantur admoueatur admouentur admouetur moueantur moueatur mouentur mouetur
+d	ad	mo	ue	uea	ntu	tu		r	admoueantur admoueatur admouentur admouetur moueantur moueatur mouentur mouetur
+d	ad	mou	e	ea	ntu	tu		r	admoueantur admoueatur admouentur admouetur moueantur moueatur mouentur mouetur
+d	ad	s	trin	ur	gi	gun		t	adstringit adstringunt adsurgit adsurgunt stringit stringunt surgit surgunt
+d	ad	s	tring	um	a	i		t	adstringat adstringit adsumat adsumit stringat stringit sumat sumit
+d	ad	s	tring	um	a	un		t	adstringat adstringunt adsumat adsumunt stringat stringunt sumat sumunt
+d	ad	s	tring	um	an	a		t	adstringant adstringat adsumant adsumat stringant stringat sumant sumat
+d	ad	s	tring	um	an	i		t	adstringant adstringit adsumant adsumit stringant stringit sumant sumit
+d	ad	s	tring	um	an	un		t	adstringant adstringunt adsumant adsumunt stringant stringunt sumant sumunt
+d	ad	s	tring	um	i	un		t	adstringit adstringunt adsumit adsumunt stringit stringunt sumit sumunt
+d	ad	s	tring	urg	i	un		t	adstringit adstringunt adsurgit adsurgunt stringit stringunt surgit surgunt
+d	ad	s	um	urg	i	un		t	adsumit adsumunt adsurgit adsurgunt sumit sumunt surgit surgunt
+d	ad	su	m	rg	i	un		t	adsumit adsumunt adsurgit adsurgunt sumit sumunt surgit surgunt
+d	ad	u	ers	r	antu	atu		r	aduersantur aduersatur adurantur aduratur uersantur uersatur urantur uratur
+d	ad	u	ersa	ra	ntu	tu		r	aduersantur aduersatur adurantur aduratur uersantur uersatur urantur uratur
+d	ad	u	ol	r	an	a		t	aduolant aduolat adurant adurat uolant uolat urant urat
+d	ante	c	ed	esser	a	i		t	antecedat antecedit antecesserat antecesserit cedat cedit cesserat cesserit
+d	ante	ce	d	sser	a	i		t	antecedat antecedit antecesserat antecesserit cedat cedit cesserat cesserit
+d	at	t	oll	rah	itu	untu		r	attollitur attolluntur attrahitur attrahuntur tollitur tolluntur trahitur trahuntur
+d	cale	f	aci	i	an	un		t	calefaciant calefaciunt calefiant calefiunt faciant faciunt fiant fiunt
+d	cl	a	r	u	i	o		s	aris aros auis auos claris claros clauis clauos
+d	cl	a	ss	u	e	i		s	asses assis aues auis classes classis claues clauis
+d	cl	a	u	us	o	u		s	auos ausos ausus auus clauos clausos clausus clauus
+d	cog	n	omin	osc	antu	atu		r	cognominantur cognominatur cognoscantur cognoscatur nominantur nominatur noscantur noscatur
+d	cog	n	omina	osca	ntu	tu		r	cognominantur cognominatur cognoscantur cognoscatur nominantur nominatur noscantur noscatur
+d	cog	no	min	sc	antu	atu		r	cognominantur cognominatur cognoscantur cognoscatur nominantur nominatur noscantur noscatur
+d	cog	no	mina	sca	ntu	tu		r	cognominantur cognominatur cognoscantur cognoscatur nominantur nominatur noscantur noscatur
+d	com	m	or	ut	antu	atu		r	commorantur commoratur commutantur commutatur morantur moratur mutantur mutatur
+d	com	m	ora	uta	ntu	tu		r	commorantur commoratur commutantur commutatur morantur moratur mutantur mutatur
+d	con	c	it	urr	an	a		t	citant citat concitant concitat concurrant concurrat currant currat
+d	con	c	oqu	urr	a	un		t	concoquat concoquunt concurrat concurrunt coquat coquunt currat currunt
+d	con	f	er	irm	an	a		t	conferant conferat confirmant confirmat ferant ferat firmant firmat
+d	con	f	er	lu	a	un		t	conferat conferunt confluat confluunt ferat ferunt fluat fluunt
+d	con	f	er	ugi	a	un		t	conferat conferunt confugiat confugiunt ferat ferunt fugiat fugiunt
+d	con	f	lu	ugi	a	un		t	confluat confluunt confugiat confugiunt fluat fluunt fugiat fugiunt
+d	con	f	lu	und	i	un		t	confluit confluunt confundit confundunt fluit fluunt fundit fundunt
+d	con	s	equ	um	itu	untu		r	consequitur consequuntur consumitur consumuntur sequitur sequuntur sumitur sumuntur
+d	con	s	er	id	i	un		t	conserit conserunt considit considunt serit serunt sidit sidunt
+d	con	s	er	ist	i	un		t	conserit conserunt consistit consistunt serit serunt sistit sistunt
+d	con	s	er	um	i	un		t	conserit conserunt consumit consumunt serit serunt sumit sumunt
+d	con	s	er	urg	i	un		t	conserit conserunt consurgit consurgunt serit serunt surgit surgunt
+d	con	s	eru	t	an	a		t	conseruant conseruat constant constat seruant seruat stant stat
+d	con	s	erue	uma	ntu	tu		r	conseruentur conseruetur consumantur consumatur seruentur seruetur sumantur sumatur
+d	con	s	id	ist	a	i		t	considat considit consistat consistit sidat sidit sistat sistit
+d	con	s	id	ist	a	un		t	considat considunt consistat consistunt sidat sidunt sistat sistunt
+d	con	s	id	ist	i	un		t	considit considunt consistit consistunt sidit sidunt sistit sistunt
+d	con	s	id	um	a	i		t	considat considit consumat consumit sidat sidit sumat sumit
+d	con	s	id	um	a	un		t	considat considunt consumat consumunt sidat sidunt sumat sumunt
+d	con	s	id	um	i	un		t	considit considunt consumit consumunt sidit sidunt sumit sumunt
+d	con	s	id	urg	a	i		t	considat considit consurgat consurgit sidat sidit surgat surgit
+d	con	s	id	urg	a	un		t	considat considunt consurgat consurgunt sidat sidunt surgat surgunt
+d	con	s	id	urg	i	un		t	considit considunt consurgit consurgunt sidit sidunt surgit surgunt
+d	con	s	ist	um	a	i		t	consistat consistit consumat consumit sistat sistit sumat sumit
+d	con	s	ist	um	a	un		t	consistat consistunt consumat consumunt sistat sistunt sumat sumunt
+d	con	s	ist	um	i	un		t	consistit consistunt consumit consumunt sistit sistunt sumit sumunt
+d	con	s	ist	urg	a	i		t	consistat consistit consurgat consurgit sistat sistit surgat surgit
+d	con	s	ist	urg	a	un		t	consistat consistunt consurgat consurgunt sistat sistunt surgat surgunt
+d	con	s	ist	urg	i	un		t	consistit consistunt consurgit consurgunt sistit sistunt surgit surgunt
+d	con	s	um	urg	a	i		t	consumat consumit consurgat consurgit sumat sumit surgat surgit
+d	con	s	um	urg	a	un		t	consumat consumunt consurgat consurgunt sumat sumunt surgat surgunt
+d	con	s	um	urg	i	un		t	consumit consumunt consurgit consurgunt sumit sumunt surgit surgunt
+d	con	si	d	st	a	i		t	considat considit consistat consistit sidat sidit sistat sistit
+d	con	si	d	st	a	un		t	considat considunt consistat consistunt sidat sidunt sistat sistunt
+d	con	si	d	st	i	un		t	considit considunt consistit consistunt sidit sidunt sistit sistunt
+d	con	su	m	rg	a	i		t	consumat consumit consurgat consurgit sumat sumit surgat surgit
+d	con	su	m	rg	a	un		t	consumat consumunt consurgat consurgunt sumat sumunt surgat surgunt
+d	con	su	m	rg	i	un		t	consumit consumunt consurgit consurgunt sumit sumunt surgit surgunt
+d	con	t	e	in	gatu	gitu		r	contegatur contegitur contingatur contingitur tegatur tegitur tingatur tingitur
+d	con	t	ec	ri	ta	tu		m	contectam contectum contritam contritum tectam tectum tritam tritum
+d	con	t	ec	ri	ti	tu		s	contectis contectus contritis contritus tectis tectus tritis tritus
+d	con	t	ect	rit	a	u		m	contectam contectum contritam contritum tectam tectum tritam tritum
+d	con	t	ect	rit	i	u		s	contectis contectus contritis contritus tectis tectus tritis tritus
+d	con	t	ect	us	a	u		m	contectam contectum contusam contusum tectam tectum tusam tusum
+d	con	t	ect	us	i	u		s	contectis contectus contusis contusus tectis tectus tusis tusus
+d	con	t	eg	end	i	un		t	contegit contegunt contendit contendunt tegit tegunt tendit tendunt
+d	con	t	eg	er	atu	itu		r	contegatur contegitur conteratur conteritur tegatur tegitur teratur teritur
+d	con	t	eg	er	atu	untu		r	contegatur conteguntur conteratur conteruntur tegatur teguntur teratur teruntur
+d	con	t	eg	er	itu	untu		r	contegitur conteguntur conteritur conteruntur tegitur teguntur teritur teruntur
+d	con	t	eg	ing	atu	itu		r	contegatur contegitur contingatur contingitur tegatur tegitur tingatur tingitur
+d	con	t	eg	rah	a	i		t	contegat contegit contrahat contrahit tegat tegit trahat trahit
+d	con	t	eg	rah	a	un		t	contegat contegunt contrahat contrahunt tegat tegunt trahat trahunt
+d	con	t	eg	rah	atu	itu		r	contegatur contegitur contrahatur contrahitur tegatur tegitur trahatur trahitur
+d	con	t	eg	rah	atu	untu		r	contegatur conteguntur contrahatur contrahuntur tegatur teguntur trahatur trahuntur
+d	con	t	eg	rah	i	un		t	contegit contegunt contrahit contrahunt tegit tegunt trahit trahunt
+d	con	t	eg	rah	itu	untu		r	contegitur conteguntur contrahitur contrahuntur tegitur teguntur trahitur trahuntur
+d	con	t	eg	und	itu	untu		r	contegitur conteguntur contunditur contunduntur tegitur teguntur tunditur tunduntur
+d	con	t	end	rah	i	un		t	contendit contendunt contrahit contrahunt tendit tendunt trahit trahunt
+d	con	t	er	ing	atu	itu		r	conteratur conteritur contingatur contingitur teratur teritur tingatur tingitur
+d	con	t	er	rah	an	a		t	conterant conterat contrahant contrahat terant terat trahant trahat
+d	con	t	er	rah	atu	itu		r	conteratur conteritur contrahatur contrahitur teratur teritur trahatur trahitur
+d	con	t	er	rah	atu	untu		r	conteratur conteruntur contrahatur contrahuntur teratur teruntur trahatur trahuntur
+d	con	t	er	rah	itu	untu		r	conteritur conteruntur contrahitur contrahuntur teritur teruntur trahitur trahuntur
+d	con	t	er	und	itu	untu		r	conteritur conteruntur contunditur contunduntur teritur teruntur tunditur tunduntur
+d	con	t	ermin	ract	i	o		s	conterminis conterminos contractis contractos terminis terminos tractis tractos
+d	con	t	ermin	us	i	o		s	conterminis conterminos contusis contusos terminis terminos tusis tusos
+d	con	t	ing	rah	atu	itu		r	contingatur contingitur contrahatur contrahitur tingatur tingitur trahatur trahitur
+d	con	t	ract	us	a	i		s	contractas contractis contusas contusis tractas tractis tusas tusis
+d	con	t	ract	us	a	o		s	contractas contractos contusas contusos tractas tractos tusas tusos
+d	con	t	ract	us	i	o		s	contractis contractos contusis contusos tractis tractos tusis tusos
+d	con	t	rah	und	itu	untu		r	contrahitur contrahuntur contunditur contunduntur trahitur trahuntur tunditur tunduntur
+d	con	t	rit	us	a	u		m	contritam contritum contusam contusum tritam tritum tusam tusum
+d	con	t	rit	us	i	u		s	contritis contritus contusis contusus tritis tritus tusis tusus
+d	con	te	g	nd	i	un		t	contegit contegunt contendit contendunt tegit tegunt tendit tendunt
+d	con	te	g	r	atu	itu		r	contegatur contegitur conteratur conteritur tegatur tegitur teratur teritur
+d	con	te	g	r	atu	untu		r	contegatur conteguntur conteratur conteruntur tegatur teguntur teratur teruntur
+d	con	te	g	r	itu	untu		r	contegitur conteguntur conteritur conteruntur tegitur teguntur teritur teruntur
+d	con	u	ell	ert	antu	untu		r	conuellantur conuelluntur conuertantur conuertuntur uellantur uelluntur uertantur uertuntur
+d	con	u	eni	ert	a	un		t	conueniat conueniunt conuertat conuertunt ueniat ueniunt uertat uertunt
+d	con	ue	ll	rt	antu	untu		r	conuellantur conuelluntur conuertantur conuertuntur uellantur uelluntur uertantur uertuntur
+d	con	ue	ni	rt	a	un		t	conueniat conueniunt conuertat conuertunt ueniat ueniunt uertat uertunt
+d	d	e	der	mitt	i	un		t	dederit dederunt demittit demittunt ederit ederunt emittit emittunt
+d	d	e	m	mitt	antu	itu		r	demantur demittantur demittitur demitur emantur emittantur emittitur emitur
+d	de	c	ed	oqu	a	i		t	cedat cedit coquat coquit decedat decedit decoquat decoquit
+d	de	c	ed	oqu	a	un		t	cedat cedunt coquat coquunt decedat decedunt decoquat decoquunt
+d	de	c	ed	oqu	i	un		t	cedit cedunt coquit coquunt decedit decedunt decoquit decoquunt
+d	de	c	ed	resc	a	i		t	cedat cedit crescat crescit decedat decedit decrescat decrescit
+d	de	c	ed	urr	i	un		t	cedit cedunt currit currunt decedit decedunt decurrit decurrunt
+d	de	c	oqu	resc	a	i		t	coquat coquit crescat crescit decoquat decoquit decrescat decrescit
+d	de	c	oqu	urr	i	un		t	coquit coquunt currit currunt decoquit decoquunt decurrit decurrunt
+d	de	f	ec	loru	eri	i		t	defecerit defecit defloruerit defloruit fecerit fecit floruerit floruit
+d	de	f	ec	lux	eri	i		t	defecerit defecit defluxerit defluxit fecerit fecit fluxerit fluxit
+d	de	f	ec	u	er	iss		e	defecere defecisse defuere defuisse fecere fecisse fuere fuisse
+d	de	f	ec	u	eri	erun		t	defecerit defecerunt defuerit defuerunt fecerit fecerunt fuerit fuerunt
+d	de	f	ec	u	eri	i		t	defecerit defecit defuerit defuit fecerit fecit fuerit fuit
+d	de	f	ec	u	erun	i		t	defecerunt defecit defuerunt defuit fecerunt fecit fuerunt fuit
+d	de	f	ece	ue	ri	run		t	defecerit defecerunt defuerit defuerunt fecerit fecerunt fuerit fuerunt
+d	de	f	ecer	lu	i	un		t	defecerit defecerunt defluit defluunt fecerit fecerunt fluit fluunt
+d	de	f	ecer	uer	i	un		t	defecerit defecerunt defuerit defuerunt fecerit fecerunt fuerit fuerunt
+d	de	f	loru	lux	eri	i		t	defloruerit defloruit defluxerit defluxit floruerit floruit fluxerit fluxit
+d	de	f	loru	u	eri	i		t	defloruerit defloruit defuerit defuit floruerit floruit fuerit fuit
+d	de	f	lu	uer	i	un		t	defluit defluunt defuerit defuerunt fluit fluunt fuerit fuerunt
+d	de	f	lux	u	eri	i		t	defluxerit defluxit defuerit defuit fluxerit fluxit fuerit fuit
+d	de	fl	oru	ux	eri	i		t	defloruerit defloruit defluxerit defluxit floruerit floruit fluxerit fluxit
+d	de	p	osit	ress	i	u		s	depositis depositus depressis depressus positis positus pressis pressus
+d	de	s	i	u	da	n		t	desidat desint desudat desunt sidat sint sudat sunt
+d	de	s	id	in	a	i		t	desidat desidit desinat desinit sidat sidit sinat sinit
+d	de	s	id	in	a	un		t	desidat desidunt desinat desinunt sidat sidunt sinat sinunt
+d	de	s	id	in	i	un		t	desidit desidunt desinit desinunt sidit sidunt sinit sinunt
+d	de	si	d	n	a	i		t	desidat desidit desinat desinit sidat sidit sinat sinit
+d	de	si	d	n	a	un		t	desidat desidunt desinat desinunt sidat sidunt sinat sinunt
+d	de	si	d	n	i	un		t	desidit desidunt desinit desinunt sidit sidunt sinit sinunt
+d	de	t	eg	rah	a	i		t	detegat detegit detrahat detrahit tegat tegit trahat trahit
+d	di	u	ers	iti	a	i		s	diuersas diuersis diuitias diuitiis uersas uersis uitias uitiis
+d	dis	c	ed	ern	i	un		t	cedit cedunt cernit cernunt discedit discedunt discernit discernunt
+d	dis	c	ed	urr	i	un		t	cedit cedunt currit currunt discedit discedunt discurrit discurrunt
+d	dis	c	ern	urr	i	un		t	cernit cernunt currit currunt discernit discernunt discurrit discurrunt
+d	dis	ce	d	rn	i	un		t	cedit cedunt cernit cernunt discedit discedunt discernit discernunt
+d	e	m	erg	itt	i	un		t	emergit emergunt emittit emittunt mergit mergunt mittit mittunt
+d	e	m	itt	olli	a	un		t	emittat emittunt emolliat emolliunt mittat mittunt molliat molliunt
+d	e	m	itt	olli	an	a		t	emittant emittat emolliant emolliat mittant mittat molliant molliat
+d	e	m	itt	olli	an	un		t	emittant emittunt emolliant emolliunt mittant mittunt molliant molliunt
+d	e	m	itt	ori	atu	untu		r	emittatur emittuntur emoriatur emoriuntur mittatur mittuntur moriatur moriuntur
+d	e	q	u	uin	i	o		s	equinis equinos equis equos quinis quinos quis quos
+d	e	r	od	u	a	un		t	erodat erodunt eruat eruunt rodat rodunt ruat ruunt
+d	e	r	od	ump	a	i		t	erodat erodit erumpat erumpit rodat rodit rumpat rumpit
+d	e	r	od	ump	a	un		t	erodat erodunt erumpat erumpunt rodat rodunt rumpat rumpunt
+d	e	r	od	ump	i	un		t	erodit erodunt erumpit erumpunt rodit rodunt rumpit rumpunt
+d	e	r	u	ump	a	un		t	eruat erumpat erumpunt eruunt ruat rumpat rumpunt ruunt
+d	e	u	eni	oc	an	a		t	eueniant eueniat euocant euocat ueniant ueniat uocant uocat
+d	e	u	eni	ol	an	a		t	eueniant eueniat euolant euolat ueniant ueniat uolant uolat
+d	e	u	oc	ol	a	en		t	euocat euocent euolat euolent uocat uocent uolat uolent
+d	e	u	oc	ol	an	a		t	euocant euocat euolant euolat uocant uocat uolant uolat
+d	e	u	oc	ol	an	en		t	euocant euocent euolant euolent uocant uocent uolant uolent
+d	e	uo	c	l	a	en		t	euocat euocent euolat euolent uocat uocent uolat uolent
+d	e	uo	c	l	an	a		t	euocant euocat euolant euolat uocant uocat uolant uolat
+d	e	uo	c	l	an	en		t	euocant euocent euolant euolent uocant uocent uolant uolent
+d	ef	f	er	odi	tu	untu		r	effertur efferuntur effoditur effodiuntur fertur feruntur foditur fodiuntur
+d	ef	f	lu	ug	a	i		t	effluat effluit effugat effugit fluat fluit fugat fugit
+d	ef	f	lu	und	a	i		t	effluat effluit effundat effundit fluat fluit fundat fundit
+d	ef	f	od	ug	ia	i		t	effodiat effodit effugiat effugit fodiat fodit fugiat fugit
+d	ef	f	ug	und	a	i		t	effugat effugit effundat effundit fugat fugit fundat fundit
+d	ef	fu	g	nd	a	i		t	effugat effugit effundat effundit fugat fugit fundat fundit
+d	ex	c	au	it	an	en		t	cauant cauent citant citent excauant excauent excitant excitent
+d	ex	c	ed	ern	a	i		t	cedat cedit cernat cernit excedat excedit excernat excernit
+d	ex	c	ed	ern	a	un		t	cedat cedunt cernat cernunt excedat excedunt excernat excernunt
+d	ex	c	ed	ern	i	un		t	cedit cedunt cernit cernunt excedit excedunt excernit excernunt
+d	ex	c	ed	esser	a	i		t	cedat cedit cesserat cesserit excedat excedit excesserat excesserit
+d	ex	c	ed	esser	a	un		t	cedat cedunt cesserat cesserunt excedat excedunt excesserat excesserunt
+d	ex	c	ed	esser	i	un		t	cedit cedunt cesserit cesserunt excedit excedunt excesserit excesserunt
+d	ex	c	ed	it	a	e		t	cedat cedet citat citet excedat excedet excitat excitet
+d	ex	c	ed	resc	i	un		t	cedit cedunt crescit crescunt excedit excedunt excrescit excrescunt
+d	ex	c	ern	esser	a	i		t	cernat cernit cesserat cesserit excernat excernit excesserat excesserit
+d	ex	c	ern	esser	a	un		t	cernat cernunt cesserat cesserunt excernat excernunt excesserat excesserunt
+d	ex	c	ern	esser	i	un		t	cernit cernunt cesserit cesserunt excernit excernunt excesserit excesserunt
+d	ex	c	ern	resc	i	un		t	cernit cernunt crescit crescunt excernit excernunt excrescit excrescunt
+d	ex	c	ess	reu	eri	i		t	cesserit cessit creuerit creuit excesserit excessit excreuerit excreuit
+d	ex	c	esser	resc	i	un		t	cesserit cesserunt crescit crescunt excesserit excesserunt excrescit excrescunt
+d	ex	ce	d	rn	a	i		t	cedat cedit cernat cernit excedat excedit excernat excernit
+d	ex	ce	d	rn	a	un		t	cedat cedunt cernat cernunt excedat excedunt excernat excernunt
+d	ex	ce	d	rn	i	un		t	cedit cedunt cernit cernunt excedit excedunt excernit excernunt
+d	ex	ce	d	sser	a	i		t	cedat cedit cesserat cesserit excedat excedit excesserat excesserit
+d	ex	ce	d	sser	a	un		t	cedat cedunt cesserat cesserunt excedat excedunt excesserat excesserunt
+d	ex	ce	d	sser	i	un		t	cedit cedunt cesserit cesserunt excedit excedunt excesserit excesserunt
+d	ex	ce	rn	sser	a	i		t	cernat cernit cesserat cesserit excernat excernit excesserat excesserit
+d	ex	ce	rn	sser	a	un		t	cernat cernunt cesserat cesserunt excernat excernunt excesserat excesserunt
+d	ex	ce	rn	sser	i	un		t	cernit cernunt cesserit cesserunt excernit excernunt excesserit excesserunt
+d	ex	p	ell	et	itu	untu		r	expellitur expelluntur expetitur expetuntur pellitur pelluntur petitur petuntur
+d	ex	p	osit	ress	i	u		s	expositis expositus expressis expressus positis positus pressis pressus
+d	ex	pe	ll	t	itu	untu		r	expellitur expelluntur expetitur expetuntur pellitur pelluntur petitur petuntur
+d	ex	s	icc	t	a	en		t	exsiccat exsiccent exstat exstent siccat siccent stat stent
+d	ex	s	t	uper	a	e		t	exstat exstet exsuperat exsuperet stat stet superat superet
+d	ex	s	t	uper	an	a		t	exstant exstat exsuperant exsuperat stant stat superant superat
+d	ex	s	t	uper	an	e		t	exstant exstet exsuperant exsuperet stant stet superant superet
+d	ex	t	end	rah	a	i		t	extendat extendit extrahat extrahit tendat tendit trahat trahit
+d	ex	t	end	rah	a	un		t	extendat extendunt extrahat extrahunt tendat tendunt trahat trahunt
+d	ex	t	end	rah	i	un		t	extendit extendunt extrahit extrahunt tendit tendunt trahit trahunt
+d	ex	t	er	rah	itu	untu		r	exteritur exteruntur extrahitur extrahuntur teritur teruntur trahitur trahuntur
+d	ge	s	tant	tation	e	ibu		s	gestantes gestantibus gestationes gestationibus stantes stantibus stationes stationibus
+d	ge	st	ant	ation	e	ibu		s	gestantes gestantibus gestationes gestationibus stantes stantibus stationes stationibus
+d	ge	sta	nt	tion	e	ibu		s	gestantes gestantibus gestationes gestationibus stantes stantibus stationes stationibus
+d	i	u	nc	nct	i	u		s	iuncis iunctis iunctus iuncus uncis unctis unctus uncus
+d	i	un	c	ct	i	u		s	iuncis iunctis iunctus iuncus uncis unctis unctus uncus
+d	im	p	er	os	iti	itu		s	imperitis imperitus impositis impositus peritis peritus positis positus
+d	im	p	eri	osi	ti	tu		s	imperitis imperitus impositis impositus peritis peritus positis positus
+d	im	p	erit	osit	i	u		s	imperitis imperitus impositis impositus peritis peritus positis positus
+d	in	c	ed	resc	a	i		t	cedat cedit crescat crescit incedat incedit increscat increscit
+d	in	c	ed	resc	a	un		t	cedat cedunt crescat crescunt incedat incedunt increscat increscunt
+d	in	c	ed	resc	i	un		t	cedit cedunt crescit crescunt incedit incedunt increscit increscunt
+d	in	c	ed	reuer	i	un		t	cedit cedunt creuerit creuerunt incedit incedunt increuerit increuerunt
+d	in	c	ed	urr	a	i		t	cedat cedit currat currit incedat incedit incurrat incurrit
+d	in	c	er	oc	ta	tu		s	certas certus coctas coctus incertas incertus incoctas incoctus
+d	in	c	er	orrup	ta	tu		m	certam certum corruptam corruptum incertam incertum incorruptam incorruptum
+d	in	c	ert	oct	a	u		s	certas certus coctas coctus incertas incertus incoctas incoctus
+d	in	c	ert	orrupt	a	u		m	certam certum corruptam corruptum incertam incertum incorruptam incorruptum
+d	in	c	lud	oqu	itu	untu		r	cluditur cluduntur coquitur coquuntur includitur includuntur incoquitur incoquuntur
+d	in	c	resc	reuer	i	un		t	crescit crescunt creuerit creuerunt increscit increscunt increuerit increuerunt
+d	in	c	resc	urr	a	i		t	crescat crescit currat currit increscat increscit incurrat incurrit
+d	in	cr	esc	euer	i	un		t	crescit crescunt creuerit creuerunt increscit increscunt increuerit increuerunt
+d	in	cre	sc	uer	i	un		t	crescit crescunt creuerit creuerunt increscit increscunt increuerit increuerunt
+d	in	d	i	u	can	ca		t	dicant dicat ducant ducat indicant indicat inducant inducat
+d	in	d	ic	uc	an	a		t	dicant dicat ducant ducat indicant indicat inducant inducat
+d	in	d	u	ures	ci	cun		t	ducit ducunt durescit durescunt inducit inducunt indurescit indurescunt
+d	in	d	uc	uresc	i	un		t	ducit ducunt durescit durescunt inducit inducunt indurescit indurescunt
+d	in	du	c	resc	i	un		t	ducit ducunt durescit durescunt inducit inducunt indurescit indurescunt
+d	in	f	er	irm	a	i		s	feras feris firmas firmis inferas inferis infirmas infirmis
+d	in	f	er	irm	a	u		s	feras ferus firmas firmus inferas inferus infirmas infirmus
+d	in	f	er	irm	i	u		s	feris ferus firmis firmus inferis inferus infirmis infirmus
+d	in	f	er	ix	i	u		s	feris ferus fixis fixus inferis inferus infixis infixus
+d	in	f	er	und	a	un		t	ferat ferunt fundat fundunt inferat inferunt infundat infundunt
+d	in	f	irm	ix	i	u		s	firmis firmus fixis fixus infirmis infirmus infixis infixus
+d	in	fi	rm	x	i	u		s	firmis firmus fixis fixus infirmis infirmus infixis infixus
+d	in	m	atur	ens	a	u		m	inmaturam inmaturum inmensam inmensum maturam maturum mensam mensum
+d	in	m	atur	ortal	i	ita		s	inmaturis inmaturitas inmortalis inmortalitas maturis maturitas mortalis mortalitas
+d	in	n	asc	it	itu	untu		r	innascitur innascuntur innititur innituntur nascitur nascuntur nititur nituntur
+d	in	p	ell	on	atu	itu		r	inpellatur inpellitur inponatur inponitur pellatur pellitur ponatur ponitur
+d	in	p	ell	on	i	un		t	inpellit inpellunt inponit inponunt pellit pellunt ponit ponunt
+d	in	s	an	it	a	i		s	insanas insanis insitas insitis sanas sanis sitas sitis
+d	in	s	e	i	da	di		t	insedat insedit insidat insidit sedat sedit sidat sidit
+d	in	s	ed	id	a	i		t	insedat insedit insidat insidit sedat sedit sidat sidit
+d	in	s	equ	er	atu	itu		r	insequatur insequitur inseratur inseritur sequatur sequitur seratur seritur
+d	in	s	er	id	i	un		t	inserit inserunt insidit insidunt serit serunt sidit sidunt
+d	in	s	er	ist	i	un		t	inserit inserunt insistit insistunt serit serunt sistit sistunt
+d	in	s	id	ist	i	un		t	insidit insidunt insistit insistunt sidit sidunt sistit sistunt
+d	in	s	t	ud	a	e		t	instat instet insudat insudet stat stet sudat sudet
+d	in	se	qu	r	atu	itu		r	insequatur insequitur inseratur inseritur sequatur sequitur seratur seritur
+d	in	si	d	st	i	un		t	insidit insidunt insistit insistunt sidit sidunt sistit sistunt
+d	in	t	eg	end	a	i		t	integat integit intendat intendit tegat tegit tendat tendit
+d	in	t	eg	end	a	un		t	integat integunt intendat intendunt tegat tegunt tendat tendunt
+d	in	t	eg	end	i	un		t	integit integunt intendit intendunt tegit tegunt tendit tendunt
+d	in	t	eg	rem	i	un		t	integit integunt intremit intremunt tegit tegunt tremit tremunt
+d	in	t	end	rem	i	un		t	intendit intendunt intremit intremunt tendit tendunt tremit tremunt
+d	in	te	g	nd	a	i		t	integat integit intendat intendit tegat tegit tendat tendit
+d	in	te	g	nd	a	un		t	integat integunt intendat intendunt tegat tegunt tendat tendunt
+d	in	te	g	nd	i	un		t	integit integunt intendit intendunt tegit tegunt tendit tendunt
+d	in	u	en	ic	to	tu		s	inuentos inuentus inuictos inuictus uentos uentus uictos uictus
+d	in	u	ent	ict	o	u		s	inuentos inuentus inuictos inuictus uentos uentus uictos uictus
+d	inae	q	ual	ualitat	e	i		s	inaequales inaequalis inaequalitates inaequalitatis quales qualis qualitates qualitatis
+d	inae	qu	al	alitat	e	i		s	inaequales inaequalis inaequalitates inaequalitatis quales qualis qualitates qualitatis
+d	inae	qua	l	litat	e	i		s	inaequales inaequalis inaequalitates inaequalitatis quales qualis qualitates qualitatis
+d	me	d	e	ica	ntu	tu		r	dentur detur dicantur dicatur medentur medetur medicantur medicatur
+d	n	a	r	u	e	i		s	ares aris aues auis nares naris naues nauis
+d	n	u	ll	mer	i	u		s	nullis nullus numeris numerus ullis ullus umeris umerus
+d	ob	s	eru	t	a	e		t	obseruat obseruet obstat obstet seruat seruet stat stet
+d	obs	c	ura	ure	ntu	tu		r	curantur curatur curentur curetur obscurantur obscuratur obscurentur obscuretur
+d	obs	cu	ra	re	ntu	tu		r	curantur curatur curentur curetur obscurantur obscuratur obscurentur obscuretur
+d	obs	cur	a	e	ntu	tu		r	curantur curatur curentur curetur obscurantur obscuratur obscurentur obscuretur
+d	p	a	l	nn	i	u		s	alis alus annis annus palis palus pannis pannus
+d	p	a	l	r	e	i		s	ales alis ares aris pales palis pares paris
+d	p	a	l	rent	e	i		s	ales alis arentes arentis pales palis parentes parentis
+d	p	a	l	riet	e	i		s	ales alis arietes arietis pales palis parietes parietis
+d	p	a	l	rt	e	i		s	ales alis artes artis pales palis partes partis
+d	p	a	l	rt	e	u		s	ales alus artes artus pales palus partes partus
+d	p	a	l	rt	i	u		s	alis alus artis artus palis palus partis partus
+d	p	a	nn	rt	i	u		s	annis annus artis artus pannis pannus partis partus
+d	p	a	r	ren	te	ti		s	arentes arentis artes artis parentes parentis partes partis
+d	p	a	r	rent	e	i		s	arentes arentis ares aris parentes parentis pares paris
+d	p	a	r	rie	te	ti		s	arietes arietis artes artis parietes parietis partes partis
+d	p	a	r	rie	te	tibu		s	arietes arietibus artes artibus parietes parietibus partes partibus
+d	p	a	r	rie	tibu	ti		s	arietibus arietis artibus artis parietibus parietis partibus partis
+d	p	a	r	riet	e	i		s	ares arietes arietis aris pares parietes parietis paris
+d	p	a	r	rt	e	i		s	ares aris artes artis pares paris partes partis
+d	p	a	ren	rie	te	ti		s	arentes arentis arietes arietis parentes parentis parietes parietis
+d	p	a	rent	riet	e	i		s	arentes arentis arietes arietis parentes parentis parietes parietis
+d	p	a	rent	rt	e	i		s	arentes arentis artes artis parentes parentis partes partis
+d	p	a	riet	rt	e	i		s	arietes arietis artes artis parietes parietis partes partis
+d	p	a	riet	rt	e	ibu		s	arietes arietibus artes artibus parietes parietibus partes partibus
+d	p	a	riet	rt	ibu	i		s	arietibus arietis artibus artis parietibus parietis partibus partis
+d	p	a	riet	ss	ibu	i		s	arietibus arietis assibus assis parietibus parietis passibus passis
+d	p	a	rt	ss	ibu	i		s	artibus artis assibus assis partibus partis passibus passis
+d	p	ar	en	ie	te	ti		s	arentes arentis arietes arietis parentes parentis parietes parietis
+d	p	ar	ent	iet	e	i		s	arentes arentis arietes arietis parentes parentis parietes parietis
+d	p	ar	ent	t	e	i		s	arentes arentis artes artis parentes parentis partes partis
+d	p	ar	iet	t	e	i		s	arietes arietis artes artis parietes parietis partes partis
+d	p	ar	iet	t	e	ibu		s	arietes arietibus artes artibus parietes parietibus partes partibus
+d	p	ar	iet	t	ibu	i		s	arietibus arietis artibus artis parietibus parietis partibus partis
+d	p	u	ll	nct	i	u		s	pullis pullus punctis punctus ullis ullus unctis unctus
+d	per	f	or	ric	atu	etu		r	foratur foretur fricatur fricetur perforatur perforetur perfricatur perfricetur
+d	per	u	ert	ngu	itu	untu		r	peruertitur peruertuntur perunguitur perunguuntur uertitur uertuntur unguitur unguuntur
+d	prae	c	ed	esser	a	i		t	cedat cedit cesserat cesserit praecedat praecedit praecesserat praecesserit
+d	prae	ce	d	sser	a	i		t	cedat cedit cesserat cesserit praecedat praecedit praecesserat praecesserit
+d	prae	f	er	ereb	an	a		t	ferant ferat ferebant ferebat praeferant praeferat praeferebant praeferebat
+d	prae	fe	r	reb	an	a		t	ferant ferat ferebant ferebat praeferant praeferat praeferebant praeferebat
+d	pro	c	ed	re	a	e		t	cedat cedet creat creet procedat procedet procreat procreet
+d	pro	f	ec	lux	eri	i		t	fecerit fecit fluxerit fluxit profecerit profecit profluxerit profluxit
+d	pro	f	ec	u	erun	i		t	fecerunt fecit fuerunt fuit profecerunt profecit profuerunt profuit
+d	pro	f	ecer	lu	i	un		t	fecerit fecerunt fluit fluunt profecerit profecerunt profluit profluunt
+d	pro	l	aps	at	i	u		s	lapsis lapsus latis latus prolapsis prolapsus prolatis prolatus
+d	pro	la	ps	t	i	u		s	lapsis lapsus latis latus prolapsis prolapsus prolatis prolatus
+d	pro	t	e	ra	cti	ctu		s	protectis protectus protractis protractus tectis tectus tractis tractus
+d	pro	t	ec	rac	ti	tu		s	protectis protectus protractis protractus tectis tectus tractis tractus
+d	pro	t	ect	ract	i	u		s	protectis protectus protractis protractus tectis tectus tractis tractus
+d	pro	t	er	rah	atu	itu		r	proteratur proteritur protrahatur protrahitur teratur teritur trahatur trahitur
+d	qua	t	er	ernis	qu	u		e	quaternisque quaternisue quaterque quaterue ternisque ternisue terque terue
+d	qua	te	r	rnis	qu	u		e	quaternisque quaternisue quaterque quaterue ternisque ternisue terque terue
+d	r	a	pt	r	a	u		m	aptam aptum aram arum raptam raptum raram rarum
+d	r	e	ger	mitt	a	i		t	egerat egerit emittat emittit regerat regerit remittat remittit
+d	r	e	ger	mitt	a	un		t	egerat egerunt emittat emittunt regerat regerunt remittat remittunt
+d	r	e	ger	mitt	i	un		t	egerit egerunt emittit emittunt regerit regerunt remittit remittunt
+d	r	e	mitt	uoc	an	a		t	emittant emittat euocant euocat remittant remittat reuocant reuocat
+d	re	f	er	und	an	a		t	ferant ferat fundant fundat referant referat refundant refundat
+d	re	l	axe	inqua	ntu	tu		r	laxentur laxetur linquantur linquatur relaxentur relaxetur relinquantur relinquatur
+d	re	m	an	i	serun	si		t	manserunt mansit miserunt misit remanserunt remansit remiserunt remisit
+d	re	m	ane	e	an	a		t	maneant maneat meant meat remaneant remaneat remeant remeat
+d	re	m	ane	itt	an	a		t	maneant maneat mittant mittat remaneant remaneat remittant remittat
+d	re	m	ans	is	erun	i		t	manserunt mansit miserunt misit remanserunt remansit remiserunt remisit
+d	re	m	anser	itt	i	un		t	manserit manserunt mittit mittunt remanserit remanserunt remittit remittunt
+d	re	m	e	itt	an	a		t	meant meat mittant mittat remeant remeat remittant remittat
+d	re	n	asc	it	atu	itu		r	nascatur nascitur nitatur nititur renascatur renascitur renitatur renititur
+d	re	n	asc	it	atu	untu		r	nascatur nascuntur nitatur nituntur renascatur renascuntur renitatur renituntur
+d	re	n	asc	it	itu	untu		r	nascitur nascuntur nititur nituntur renascitur renascuntur renititur renituntur
+d	re	p	ell	et	i	un		t	pellit pellunt petit petunt repellit repellunt repetit repetunt
+d	re	p	ell	on	atu	itu		r	pellatur pellitur ponatur ponitur repellatur repellitur reponatur reponitur
+d	re	p	ugn	ullul	an	a		t	pugnant pugnat pullulant pullulat repugnant repugnat repullulant repullulat
+d	re	p	ugn	urg	an	a		t	pugnant pugnat purgant purgat repugnant repugnat repurgant repurgat
+d	re	p	ullul	urg	an	a		t	pullulant pullulat purgant purgat repullulant repullulat repurgant repurgat
+d	re	pe	ll	t	i	un		t	pellit pellunt petit petunt repellit repellunt repetit repetunt
+d	re	pu	gn	llul	an	a		t	pugnant pugnat pullulant pullulat repugnant repugnat repullulant repullulat
+d	re	pu	gn	rg	an	a		t	pugnant pugnat purgant purgat repugnant repugnat repurgant repurgat
+d	re	pu	llul	rg	an	a		t	pullulant pullulat purgant purgat repullulant repullulat repurgant repurgat
+d	re	s	ist	olu	a	i		t	resistat resistit resoluat resoluit sistat sistit soluat soluit
+d	re	s	ist	olu	a	un		t	resistat resistunt resoluat resoluunt sistat sistunt soluat soluunt
+d	re	s	ist	olu	i	un		t	resistit resistunt resoluit resoluunt sistit sistunt soluit soluunt
+d	re	s	ist	urg	i	un		t	resistit resistunt resurgit resurgunt sistit sistunt surgit surgunt
+d	re	s	olu	urg	i	un		t	resoluit resoluunt resurgit resurgunt soluit soluunt surgit surgunt
+d	re	u	ert	oc	antu	atu		r	reuertantur reuertatur reuocantur reuocatur uertantur uertatur uocantur uocatur
+d	re	u	ert	olu	atu	untu		r	reuertatur reuertuntur reuoluatur reuoluuntur uertatur uertuntur uoluatur uoluuntur
+d	re	u	erta	oca	ntu	tu		r	reuertantur reuertatur reuocantur reuocatur uertantur uertatur uocantur uocatur
+d	red	d	a	e	ntu	tu		r	dantur datur dentur detur reddantur reddatur reddentur reddetur
+d	s	e	d	r	an	i		t	edant edit erant erit sedant sedit serant serit
+d	s	e	d	ru	antu	atu		r	edantur edatur eruantur eruatur sedantur sedatur seruantur seruatur
+d	s	e	da	rua	ntu	tu		r	edantur edatur eruantur eruatur sedantur sedatur seruantur seruatur
+d	sub	s	ec	equ	antu	atu		r	secantur secatur sequantur sequatur subsecantur subsecatur subsequantur subsequatur
+d	sub	s	ec	equ	antu	untu		r	secantur secuntur sequantur sequuntur subsecantur subsecuntur subsequantur subsequuntur
+d	sub	s	ec	equ	atu	untu		r	secatur secuntur sequatur sequuntur subsecatur subsecuntur subsequatur subsequuntur
+d	sub	s	eca	equa	ntu	tu		r	secantur secatur sequantur sequatur subsecantur subsecatur subsequantur subsequatur
+d	sub	s	equ	tern	antu	itu		r	sequantur sequitur sternantur sternitur subsequantur subsequitur substernantur substernitur
+d	sub	se	c	qu	antu	atu		r	secantur secatur sequantur sequatur subsecantur subsecatur subsequantur subsequatur
+d	sub	se	c	qu	antu	untu		r	secantur secuntur sequantur sequuntur subsecantur subsecuntur subsequantur subsequuntur
+d	sub	se	c	qu	atu	untu		r	secatur secuntur sequatur sequuntur subsecatur subsecuntur subsequatur subsequuntur
+d	sub	se	ca	qua	ntu	tu		r	secantur secatur sequantur sequatur subsecantur subsecatur subsequantur subsequatur
+d	suc	c	ed	urr	i	un		t	cedit cedunt currit currunt succedit succedunt succurrit succurrunt
+d	sup	p	osit	ress	i	u		s	positis positus pressis pressus suppositis suppositus suppressis suppressus
+d	t	a	ct	l	i	u		s	actis actus alis alus tactis tactus talis talus
+d	tu	m	ent	or	e	ibu		s	mentes mentibus mores moribus tumentes tumentibus tumores tumoribus
+d	u	i	ll	r	a	i		s	illas illis iras iris uillas uillis uiras uiris
+d	x	x	i	u	i	ii		i	xiii xiiii xuii xuiii xxiii xxiiii xxuii xxuiii
+d	x	x	i	x	i	ii		i	xiii xiiii xxii xxiii xxiiii xxxii xxxiii
+d	x	x	i	xu	i	ii		i	xiii xiiii xxiii xxiiii xxuii xxuiii xxxuii xxxuiii
+d	x	x	u	x	i	ii		i	xuii xuiii xxii xxiii xxuii xxuiii xxxii xxxiii
+d	x	x	u	xu	i	ii		i	xuii xuiii xxuii xxuiii xxxuii xxxuiii
+d	x	x	x	xu	i	ii		i	xxii xxiii xxuii xxuiii xxxii xxxiii xxxuii xxxuiii
+e=ee	ad	f	ereb	irm	a	a	n	t	adferebant adferebat adfirmant adfirmat ferebant ferebat firmant firmat
+e=ee	ad	m	isc	ou	e	e	a	t	admisceat admiscet admoueat admouet misceat miscet moueat mouet
+e=ee	ad	m	isc	ou	e	e	a	tur	admisceatur admiscetur admoueatur admouetur misceatur miscetur moueatur mouetur
+e=ee	ad	m	isc	ou	e	e	n	t	admiscent admiscet admouent admouet miscent miscet mouent mouet
+e=ee	ad	m	isc	ou	e	e	n	tur	admiscentur admiscetur admouentur admouetur miscentur miscetur mouentur mouetur
+e=ee	ad	s	tring	um	a	a	n	t	adstringant adstringat adsumant adsumat stringant stringat sumant sumat
+e=ee	ad	u	ers	r	a	a	n	tur	aduersantur aduersatur adurantur aduratur uersantur uersatur urantur uratur
+e=ee	ad	u	ol	r	a	a	n	t	aduolant aduolat adurant adurat uolant uolat urant urat
+e=ee	cog	n	omin	osc	a	a	n	tur	cognominantur cognominatur cognoscantur cognoscatur nominantur nominatur noscantur noscatur
+e=ee	cog	no	min	sc	a	a	n	tur	cognominantur cognominatur cognoscantur cognoscatur nominantur nominatur noscantur noscatur
+e=ee	com	m	or	ut	a	a	n	tur	commorantur commoratur commutantur commutatur morantur moratur mutantur mutatur
+e=ee	con	c	it	urr	a	a	n	t	citant citat concitant concitat concurrant concurrat currant currat
+e=ee	con	f	er	irm	a	a	n	t	conferant conferat confirmant confirmat ferant ferat firmant firmat
+e=ee	con	s	eru	t	a	a	n	t	conseruant conseruat constant constat seruant seruat stant stat
+e=ee	con	t	er	rah	a	a	n	t	conterant conterat contrahant contrahat terant terat trahant trahat
+e=ee	e	m	itt	olli	a	a	n	t	emittant emittat emolliant emolliat mittant mittat molliant molliat
+e=ee	e	u	eni	oc	a	a	n	t	eueniant eueniat euocant euocat ueniant ueniat uocant uocat
+e=ee	e	u	eni	ol	a	a	n	t	eueniant eueniat euolant euolat ueniant ueniat uolant uolat
+e=ee	e	u	oc	ol	a	a	n	t	euocant euocat euolant euolat uocant uocat uolant uolat
+e=ee	e	uo	c	l	a	a	n	t	euocant euocat euolant euolat uocant uocat uolant uolat
+e=ee	ef	f	od	ug	i	i	a	t	effodiat effodit effugiat effugit fodiat fodit fugiat fugit
+e=ee	ex	s	t	uper	a	a	n	t	exstant exstat exsuperant exsuperat stant stat superant superat
+e=ee	in	d	i	u	ca	ca	n	t	dicant dicat ducant ducat indicant indicat inducant inducat
+e=ee	in	d	ic	uc	a	a	n	t	dicant dicat ducant ducat indicant indicat inducant inducat
+e=ee	in	m	atur	ortal	i	i	ta	s	inmaturis inmaturitas inmortalis inmortalitas maturis maturitas mortalis mortalitas
+e=ee	p	a	r	rie	ti	ti	bu	s	arietibus arietis artibus artis parietibus parietis partibus partis
+e=ee	p	a	riet	rt	i	i	bu	s	arietibus arietis artibus artis parietibus parietis partibus partis
+e=ee	p	a	riet	ss	i	i	bu	s	arietibus arietis assibus assis parietibus parietis passibus passis
+e=ee	p	a	rt	ss	i	i	bu	s	artibus artis assibus assis partibus partis passibus passis
+e=ee	p	ar	iet	t	i	i	bu	s	arietibus arietis artibus artis parietibus parietis partibus partis
+e=ee	prae	f	er	ereb	a	a	n	t	ferant ferat ferebant ferebat praeferant praeferat praeferebant praeferebat
+e=ee	prae	fe	r	reb	a	a	n	t	ferant ferat ferebant ferebat praeferant praeferat praeferebant praeferebat
+e=ee	r	e	mitt	uoc	a	a	n	t	emittant emittat euocant euocat remittant remittat reuocant reuocat
+e=ee	re	f	er	und	a	a	n	t	ferant ferat fundant fundat referant referat refundant refundat
+e=ee	re	m	ane	e	a	a	n	t	maneant maneat meant meat remaneant remaneat remeant remeat
+e=ee	re	m	ane	itt	a	a	n	t	maneant maneat mittant mittat remaneant remaneat remittant remittat
+e=ee	re	m	e	itt	a	a	n	t	meant meat mittant mittat remeant remeat remittant remittat
+e=ee	re	p	ugn	ullul	a	a	n	t	pugnant pugnat pullulant pullulat repugnant repugnat repullulant repullulat
+e=ee	re	p	ugn	urg	a	a	n	t	pugnant pugnat purgant purgat repugnant repugnat repurgant repurgat
+e=ee	re	p	ullul	urg	a	a	n	t	pullulant pullulat purgant purgat repullulant repullulat repurgant repurgat
+e=ee	re	pu	gn	llul	a	a	n	t	pugnant pugnat pullulant pullulat repugnant repugnat repullulant repullulat
+e=ee	re	pu	gn	rg	a	a	n	t	pugnant pugnat purgant purgat repugnant repugnat repurgant repurgat
+e=ee	re	pu	llul	rg	a	a	n	t	pullulant pullulat purgant purgat repullulant repullulat repurgant repurgat
+e=ee	re	u	ert	oc	a	a	n	tur	reuertantur reuertatur reuocantur reuocatur uertantur uertatur uocantur uocatur
+e=ee	s	e	d	ru	a	a	n	tur	edantur edatur eruantur eruatur sedantur sedatur seruantur seruatur
+e=ee	sub	s	ec	equ	a	a	n	tur	secantur secatur sequantur sequatur subsecantur subsecatur subsequantur subsequatur
+e=ee	sub	se	c	qu	a	a	n	tur	secantur secatur sequantur sequatur subsecantur subsecatur subsequantur subsequatur
+e=ee	x	x	i	u	i	i	i	i	xiii xiiii xuii xuiii xxiii xxiiii xxuii xxuiii
+e=ee	x	x	i	x	i	i	i	i	xiii xiiii xxii xxiii xxiiii xxxii xxxiii
+e=ee	x	x	i	xu	i	i	i	i	xiii xiiii xxiii xxiiii xxuii xxuiii xxxuii xxxuiii
+e=ee	x	x	u	x	i	i	i	i	xuii xuiii xxii xxiii xxuii xxuiii xxxii xxxiii
+e=ee	x	x	u	xu	i	i	i	i	xuii xuiii xxuii xxuiii xxxuii xxxuiii
+e=ee	x	x	x	xu	i	i	i	i	xxii xxiii xxuii xxuiii xxxii xxxiii xxxuii xxxuiii
+k=t	ad	h	a	a	ere	erea	n	t	adhaereant adhaereat adhaerent adhaeret haereant haereat haerent haeret
+k=t	ad	h	ae	ae	re	rea	n	t	adhaereant adhaereat adhaerent adhaeret haereant haereat haerent haeret
+k=t	ad	h	aer	aer	e	ea	n	t	adhaereant adhaereat adhaerent adhaeret haereant haereat haerent haeret
+k=t	ad	i	u	u	ua	ue	n	t	adiuuant adiuuat adiuuent adiuuet iuuant iuuat iuuent iuuet
+k=t	ad	i	uu	uu	a	e	n	t	adiuuant adiuuat adiuuent adiuuet iuuant iuuat iuuent iuuet
+k=t	ad	m	o	o	ue	uea	n	tur	admoueantur admoueatur admouentur admouetur moueantur moueatur mouentur mouetur
+k=t	ad	m	ou	ou	e	ea	n	tur	admoueantur admoueatur admouentur admouetur moueantur moueatur mouentur mouetur
+k=t	cog	n	o	o	mina	sca	n	tur	cognominantur cognominatur cognoscantur cognoscatur nominantur nominatur noscantur noscatur
+k=t	con	s	t	t	a	e	n	t	constant constat constent constet stant stat stent stet
+k=t	de	f	l	l	oru	ux	er	it	defloruerit defloruit defluxerit defluxit floruerit floruit fluxerit fluxit
+k=t	di	s	t	t	a	e	n	t	distant distat distent distet stant stat stent stet
+k=t	e	u	o	o	ca	la	n	t	euocant euocat euolant euolat uocant uocat uolant uolat
+k=t	ex	c	i	i	ta	te	n	t	citant citat citent citet excitant excitat excitent excitet
+k=t	ex	c	it	it	a	e	n	t	citant citat citent citet excitant excitat excitent excitet
+k=t	ex	s	t	t	a	e	n	t	exstant exstat exstent exstet stant stat stent stet
+k=t	in	h	a	a	ere	erea	n	t	haereant haereat haerent haeret inhaereant inhaereat inhaerent inhaeret
+k=t	in	h	ae	ae	re	rea	n	t	haereant haereat haerent haeret inhaereant inhaereat inhaerent inhaeret
+k=t	in	h	aer	aer	e	ea	n	t	haereant haereat haerent haeret inhaereant inhaereat inhaerent inhaeret
+k=t	infe	s	t	t	a	e	n	t	infestant infestat infestent infestet stant stat stent stet
+k=t	l	x	x	x	xu	xui	i	i	lxxxui lxxxuii lxxxuiii xxxui xxxuii xxxuiii
+k=t	l	x	xx	xx	u	ui	i	i	lxxxui lxxxuii lxxxuiii xxxui xxxuii xxxuiii
+k=t	lx	x	x	x	u	ui	i	i	lxxxui lxxxuii lxxxuiii xxui xxuii xxuiii
+k=t	obs	c	u	u	ra	re	n	tur	curantur curatur curentur curetur obscurantur obscuratur obscurentur obscuretur
+k=t	obs	c	ur	ur	a	e	n	tur	curantur curatur curentur curetur obscurantur obscuratur obscurentur obscuretur
+k=t	p	a	r	r	ieti	ti	bu	s	arietibus arietis artibus artis parietibus parietis partibus partis
+k=t	per	u	e	e	neri	nia	n	t	peruenerint peruenerit perueniant perueniat uenerint uenerit ueniant ueniat
+k=t	per	u	en	en	eri	ia	n	t	peruenerint peruenerit perueniant perueniat uenerint uenerit ueniant ueniat
+k=t	prae	f	e	e	ra	reba	n	t	ferant ferat ferebant ferebat praeferant praeferat praeferebant praeferebat
+k=t	prae	f	er	er	a	eba	n	t	ferant ferat ferebant ferebat praeferant praeferat praeferebant praeferebat
+k=t	prae	s	t	t	a	e	n	t	praestant praestat praestent praestet stant stat stent stet
+k=t	qua	t	e	e	r	rnis	q	ue	quaternisque quaternisue quaterque quaterue ternisque ternisue terque terue
+k=t	r	e	u	u	oca	oce	n	t	euocant euocat euocent euocet reuocant reuocat reuocent reuocet
+k=t	r	e	uo	uo	ca	ce	n	t	euocant euocat euocent euocet reuocant reuocat reuocent reuocet
+k=t	r	e	uoc	uoc	a	e	n	t	euocant euocat euocent euocet reuocant reuocat reuocent reuocet
+k=t	re	m	a	a	ne	nea	n	t	maneant maneat manent manet remaneant remaneat remanent remanet
+k=t	re	m	an	an	e	ea	n	t	maneant maneat manent manet remaneant remaneat remanent remanet
+k=t	re	p	u	u	gna	llula	n	t	pugnant pugnat pullulant pullulat repugnant repugnat repullulant repullulat
+k=t	re	p	u	u	gna	rga	n	t	pugnant pugnat purgant purgat repugnant repugnat repurgant repurgat
+k=t	re	p	u	u	llula	rga	n	t	pullulant pullulat purgant purgat repullulant repullulat repurgant repurgat
+k=t	sub	s	e	e	ca	qua	n	tur	secantur secatur sequantur sequatur subsecantur subsecatur subsequantur subsequatur
+k=t	x	x	x	x	i	u	i	i	xxii xxiii xxui xxuii xxxii xxxiii xxxui xxxuii
+k=t	x	x	x	x	i	ui	i	i	xxii xxiii xxuii xxuiii xxxii xxxiii xxxuii xxxuiii
+k=t	x	x	x	x	u	ui	i	i	xxui xxuii xxuiii xxxui xxxuii xxxuiii
+q		a	b	d	icia	suma	n	t	abiciant abiciat absumant absumat adiciant adiciat adsumant adsumat
+q		a	ccend	tting	a	ere	n	t	accendant accendat accenderent accenderet attingant attingat attingerent attingeret
+q		a	cu	l	t	tissim	a	e	acutae acute acutissimae acutissime altae alte altissimae altissime
+q		a	cu	p	t	tissim	a	e	acutae acute acutissimae acutissime aptae apte aptissimae aptissime
+q		a	d	f	fer	fici	a	t	adferat adfert adficiat adficit afferat affert afficiat afficit
+q		a	df	ff	er	ici	a	t	adferat adfert adficiat adficit afferat affert afficiat afficit
+q		a	dfirm	diuu	a	e	n	t	adfirmant adfirmat adfirment adfirmet adiuuant adiuuat adiuuent adiuuet
+q		a	dfirm	equ	a	e	n	t	adfirmant adfirmat adfirment adfirmet aequant aequat aequent aequet
+q		a	dfirm	llig	a	e	n	t	adfirmant adfirmat adfirment adfirmet alligant alligat alligent alliget
+q		a	dfirm	m	a	e	n	t	adfirmant adfirmat adfirment adfirmet amant amat ament amet
+q		a	dfirm	mbul	a	e	n	t	adfirmant adfirmat adfirment adfirmet ambulant ambulat ambulent ambulet
+q		a	dfirm	r	a	e	n	t	adfirmant adfirmat adfirment adfirmet arant arat arent aret
+q		a	dhaer	rc	e	ea	n	t	adhaereant adhaereat adhaerent adhaeret arceant arceat arcent arcet
+q		a	dhaer	ug	e	ea	n	t	adhaereant adhaereat adhaerent adhaeret augeant augeat augent auget
+q		a	dhib	dmou	e	ea	n	tur	adhibeantur adhibeatur adhibentur adhibetur admoueantur admoueatur admouentur admouetur
+q		a	diu	eq	ua	ue	n	t	adiuuant adiuuat adiuuent adiuuet aequant aequat aequent aequet
+q		a	diuu	equ	a	e	n	t	adiuuant adiuuat adiuuent adiuuet aequant aequat aequent aequet
+q		a	diuu	llig	a	e	n	t	adiuuant adiuuat adiuuent adiuuet alligant alligat alligent alliget
+q		a	diuu	m	a	e	n	t	adiuuant adiuuat adiuuent adiuuet amant amat ament amet
+q		a	diuu	mbul	a	e	n	t	adiuuant adiuuat adiuuent adiuuet ambulant ambulat ambulent ambulet
+q		a	diuu	r	a	e	n	t	adiuuant adiuuat adiuuent adiuuet arant arat arent aret
+q		a	equ	llig	a	e	n	t	aequant aequat aequent aequet alligant alligat alligent alliget
+q		a	equ	m	a	e	n	t	aequant aequat aequent aequet amant amat ament amet
+q		a	equ	mbul	a	e	n	t	aequant aequat aequent aequet ambulant ambulat ambulent ambulet
+q		a	equ	r	a	e	n	t	aequant aequat aequent aequet arant arat arent aret
+q		a	estim	rbitr	a	e	n	tur	aestimantur aestimatur aestimentur aestimetur arbitrantur arbitratur arbitrentur arbitretur
+q		a	l	nn	i	u	u	s	alis alius alus aluus annis annius annus annuus
+q		a	l	p	t	tissim	a	e	altae alte altissimae altissime aptae apte aptissimae aptissime
+q		a	l	r	e	i	o	s	aleos ales alios alis areos ares arios aris
+q		a	llig	m	a	e	n	t	alligant alligat alligent alliget amant amat ament amet
+q		a	llig	mbul	a	e	n	t	alligant alligat alligent alliget ambulant ambulat ambulent ambulet
+q		a	llig	r	a	e	n	t	alligant alligat alligent alliget arant arat arent aret
+q		a	m	mbul	a	e	n	t	amant amat ambulant ambulat ambulent ambulet ament amet
+q		a	m	r	a	e	n	t	amant amat ament amet arant arat arent aret
+q		a	mbul	r	a	e	n	t	ambulant ambulat ambulent ambulet arant arat arent aret
+q		a	rc	ug	e	ea	n	t	arceant arceat arcent arcet augeant augeat augent auget
+q		c	a	o	lori	rni	bu	s	caloribus caloris carnibus carnis coloribus coloris cornibus cornis
+q		c	alid	ib	i	o	s	que	calidique calidisque calidoque calidosque cibique cibisque ciboque cibosque
+q		c	ar	au	e	ea	n	t	careant careat carent caret caueant caueat cauent cauet
+q		c	ar	oerc	e	ea	n	t	careant careat carent caret coerceant coerceat coercent coercet
+q		c	ar	ontin	e	ea	n	t	careant careat carent caret contineant contineat continent continet
+q		c	au	oerc	e	ea	n	t	caueant caueat cauent cauet coerceant coerceat coercent coercet
+q		c	au	ontin	e	ea	n	t	caueant caueat cauent cauet contineant contineat continent continet
+q		c	eleb	u	ra	re	n	tur	celebrantur celebratur celebrentur celebretur curantur curatur curentur curetur
+q		c	elebr	ern	a	e	n	tur	celebrantur celebratur celebrentur celebretur cernantur cernatur cernentur cernetur
+q		c	elebr	ur	a	e	n	tur	celebrantur celebratur celebrentur celebretur curantur curatur curentur curetur
+q		c	ern	ur	a	e	n	tur	cernantur cernatur cernentur cernetur curantur curatur curentur curetur
+q		c	i	ons	ta	te	n	t	citant citat citent citet constant constat constent constet
+q		c	it	onst	a	e	n	t	citant citat citent citet constant constat constent constet
+q		c	o	ontin	ea	ga	n	t	coeant coeat cogant cogat contineant contineat contingant contingat
+q		c	oerc	ontin	e	ea	n	t	coerceant coerceat coercent coercet contineant contineat continent continet
+q		c	ontin	ur	e	ua	n	tur	continentur continetur continuantur continuatur curentur curetur curuantur curuatur
+q		d	a	ice	ba	re	n	tur	dabantur dabatur darentur daretur dicebantur dicebatur dicerentur diceretur
+q		d	amn	elig	a	e	n	tur	damnantur damnatur damnentur damnetur deligantur deligatur deligentur deligetur
+q		d	amn	ic	a	e	n	tur	damnantur damnatur damnentur damnetur dicantur dicatur dicentur dicetur
+q		d	eb	oc	e	ea	n	t	debeant debeat debent debet doceant doceat docent docet
+q		d	eb	ol	e	ea	n	t	debeant debeat debent debet doleant doleat dolent dolet
+q		d	ecid	ic	a	ere	n	t	decidant decidat deciderent decideret dicant dicat dicerent diceret
+q		d	elig	ic	a	e	n	tur	deligantur deligatur deligentur deligetur dicantur dicatur dicentur dicetur
+q		d	emonstr	ist	a	are	n	t	demonstrant demonstrarent demonstraret demonstrat distant distarent distaret distat
+q		d	ist	ur	a	e	n	t	distant distat distent distet durant durat durent duret
+q		d	oc	ol	e	ea	n	t	doceant doceat docent docet doleant doleat dolent dolet
+q		e	g	xasp	era	ere	n	t	egerant egerat egerent egeret exasperant exasperat exasperent exasperet
+q		e	g	xulc	era	ere	n	t	egerant egerat egerent egeret exulcerant exulcerat exulcerent exulceret
+q		e	ge	xaspe	ra	re	n	t	egerant egerat egerent egeret exasperant exasperat exasperent exasperet
+q		e	ge	xulce	ra	re	n	t	egerant egerat egerent egeret exulcerant exulcerat exulcerent exulceret
+q		e	ger	uoc	a	e	n	t	egerant egerat egerent egeret euocant euocat euocent euocet
+q		e	ger	xasper	a	e	n	t	egerant egerat egerent egeret exasperant exasperat exasperent exasperet
+q		e	ger	xcid	a	e	n	t	egerant egerat egerent egeret excidant excidat excident excidet
+q		e	ger	xcit	a	e	n	t	egerant egerat egerent egeret excitant excitat excitent excitet
+q		e	ger	xistim	a	e	n	t	egerant egerat egerent egeret existimant existimat existiment existimet
+q		e	ger	xst	a	e	n	t	egerant egerat egerent egeret exstant exstat exstent exstet
+q		e	ger	xulcer	a	e	n	t	egerant egerat egerent egeret exulcerant exulcerat exulcerent exulceret
+q		e	uoc	xasper	a	e	n	t	euocant euocat euocent euocet exasperant exasperat exasperent exasperet
+q		e	uoc	xcid	a	e	n	t	euocant euocat euocent euocet excidant excidat excident excidet
+q		e	uoc	xcit	a	e	n	t	euocant euocat euocent euocet excitant excitat excitent excitet
+q		e	uoc	xistim	a	e	n	t	euocant euocat euocent euocet existimant existimat existiment existimet
+q		e	uoc	xst	a	e	n	t	euocant euocat euocent euocet exstant exstat exstent exstet
+q		e	uoc	xulcer	a	e	n	t	euocant euocat euocent euocet exulcerant exulcerat exulcerent exulceret
+q		e	xasp	xulc	era	ere	n	t	exasperant exasperat exasperent exasperet exulcerant exulcerat exulcerent exulceret
+q		e	xasp	xulc	era	ere	n	tur	exasperantur exasperatur exasperentur exasperetur exulcerantur exulceratur exulcerentur exulceretur
+q		e	xaspe	xulce	ra	re	n	t	exasperant exasperat exasperent exasperet exulcerant exulcerat exulcerent exulceret
+q		e	xaspe	xulce	ra	re	n	tur	exasperantur exasperatur exasperentur exasperetur exulcerantur exulceratur exulcerentur exulceretur
+q		e	xasper	xcid	a	e	n	t	exasperant exasperat exasperent exasperet excidant excidat excident excidet
+q		e	xasper	xcit	a	e	n	t	exasperant exasperat exasperent exasperet excitant excitat excitent excitet
+q		e	xasper	xcit	a	e	n	tur	exasperantur exasperatur exasperentur exasperetur excitantur excitatur excitentur excitetur
+q		e	xasper	xistim	a	e	n	t	exasperant exasperat exasperent exasperet existimant existimat existiment existimet
+q		e	xasper	xst	a	e	n	t	exasperant exasperat exasperent exasperet exstant exstat exstent exstet
+q		e	xasper	xulcer	a	e	n	t	exasperant exasperat exasperent exasperet exulcerant exulcerat exulcerent exulceret
+q		e	xasper	xulcer	a	e	n	tur	exasperantur exasperatur exasperentur exasperetur exulcerantur exulceratur exulcerentur exulceretur
+q		e	xci	xs	ta	te	n	t	excitant excitat excitent excitet exstant exstat exstent exstet
+q		e	xcid	xcit	a	e	n	t	excidant excidat excident excidet excitant excitat excitent excitet
+q		e	xcid	xistim	a	e	n	t	excidant excidat excident excidet existimant existimat existiment existimet
+q		e	xcid	xst	a	e	n	t	excidant excidat excident excidet exstant exstat exstent exstet
+q		e	xcid	xulcer	a	e	n	t	excidant excidat excident excidet exulcerant exulcerat exulcerent exulceret
+q		e	xcit	xistim	a	e	n	t	excitant excitat excitent excitet existimant existimat existiment existimet
+q		e	xcit	xst	a	e	n	t	excitant excitat excitent excitet exstant exstat exstent exstet
+q		e	xcit	xulcer	a	e	n	t	excitant excitat excitent excitet exulcerant exulcerat exulcerent exulceret
+q		e	xcit	xulcer	a	e	n	tur	excitantur excitatur excitentur excitetur exulcerantur exulceratur exulcerentur exulceretur
+q		e	xistim	xst	a	e	n	t	existimant existimat existiment existimet exstant exstat exstent exstet
+q		e	xistim	xulcer	a	e	n	t	existimant existimat existiment existimet exulcerant exulcerat exulcerent exulceret
+q		e	xst	xulcer	a	e	n	t	exstant exstat exstent exstet exulcerant exulcerat exulcerent exulceret
+q		f	aci	er	a	eba	n	t	faciant faciat faciebant faciebat ferant ferat ferebant ferebat
+q		f	aci	i	a	e	n	t	faciant faciat facient faciet fiant fiat fient fiet
+q		f	aci	i	a	eba	n	t	faciant faciat faciebant faciebat fiant fiat fiebant fiebat
+q		f	aci	i	e	eba	n	t	faciebant faciebat facient faciet fiebant fiebat fient fiet
+q		f	at	ou	e	ea	n	tur	fateantur fateatur fatentur fatetur foueantur foueatur fouentur fouetur
+q		f	ec	u	era	eri	n	t	fecerant fecerat fecerint fecerit fuerant fuerat fuerint fuerit
+q		f	ece	ue	ra	ri	n	t	fecerant fecerat fecerint fecerit fuerant fuerat fuerint fuerit
+q		f	ecer	uer	a	i	n	t	fecerant fecerat fecerint fecerit fuerant fuerat fuerint fuerit
+q		f	er	i	a	eba	n	t	ferant ferat ferebant ferebat fiant fiat fiebant fiebat
+q		f	lor	ou	e	ea	n	t	floreant floreat florent floret foueant foueat fouent fouet
+q		h	ab	aer	e	ea	n	t	habeant habeat habent habet haereant haereat haerent haeret
+q		i	ac	mpl	e	ea	n	t	iaceant iaceat iacent iacet impleant impleat implent implet
+q		i	ac	nhaer	e	ea	n	t	iaceant iaceat iacent iacet inhaereant inhaereat inhaerent inhaeret
+q		i	ac	nhib	e	ea	n	t	iaceant iaceat iacent iacet inhibeant inhibeat inhibent inhibet
+q		i	ac	npl	e	ea	n	t	iaceant iaceat iacent iacet inpleant inpleat inplent inplet
+q		i	ac	ub	e	ea	n	t	iaceant iaceat iacent iacet iubeant iubeat iubent iubet
+q		i	m	n	ple	plea	n	t	impleant impleat implent implet inpleant inpleat inplent inplet
+q		i	mit	uu	a	e	n	tur	imitantur imitatur imitentur imitetur iuuantur iuuatur iuuentur iuuetur
+q		i	mp	np	le	lea	n	t	impleant impleat implent implet inpleant inpleat inplent inplet
+q		i	mpl	nhaer	e	ea	n	t	impleant impleat implent implet inhaereant inhaereat inhaerent inhaeret
+q		i	mpl	nhib	e	ea	n	t	impleant impleat implent implet inhibeant inhibeat inhibent inhibet
+q		i	mpl	npl	e	ea	n	t	impleant impleat implent implet inpleant inpleat inplent inplet
+q		i	mpl	ub	e	ea	n	t	impleant impleat implent implet iubeant iubeat iubent iubet
+q		i	ncipi	nfest	a	e	n	t	incipiant incipiat incipient incipiet infestant infestat infestent infestet
+q		i	ncipi	nuit	a	e	n	t	incipiant incipiat incipient incipiet inuitant inuitat inuitent inuitet
+q		i	ncipi	udic	a	e	n	t	incipiant incipiat incipient incipiet iudicant iudicat iudicent iudicet
+q		i	ncipi	uu	a	e	n	t	incipiant incipiat incipient incipiet iuuant iuuat iuuent iuuet
+q		i	nfes	nui	ta	te	n	t	infestant infestat infestent infestet inuitant inuitat inuitent inuitet
+q		i	nfest	nuit	a	e	n	t	infestant infestat infestent infestet inuitant inuitat inuitent inuitet
+q		i	nfest	udic	a	e	n	t	infestant infestat infestent infestet iudicant iudicat iudicent iudicet
+q		i	nfest	uu	a	e	n	t	infestant infestat infestent infestet iuuant iuuat iuuent iuuet
+q		i	nhaer	nhib	e	ea	n	t	inhaereant inhaereat inhaerent inhaeret inhibeant inhibeat inhibent inhibet
+q		i	nhaer	npl	e	ea	n	t	inhaereant inhaereat inhaerent inhaeret inpleant inpleat inplent inplet
+q		i	nhaer	ub	e	ea	n	t	inhaereant inhaereat inhaerent inhaeret iubeant iubeat iubent iubet
+q		i	nhi	u	be	bea	n	t	inhibeant inhibeat inhibent inhibet iubeant iubeat iubent iubet
+q		i	nhib	npl	e	ea	n	t	inhibeant inhibeat inhibent inhibet inpleant inpleat inplent inplet
+q		i	nhib	ub	e	ea	n	t	inhibeant inhibeat inhibent inhibet iubeant iubeat iubent iubet
+q		i	npl	ub	e	ea	n	t	inpleant inpleat inplent inplet iubeant iubeat iubent iubet
+q		i	nuit	udic	a	e	n	t	inuitant inuitat inuitent inuitet iudicant iudicat iudicent iudicet
+q		i	nuit	uu	a	e	n	t	inuitant inuitat inuitent inuitet iuuant iuuat iuuent iuuet
+q		i	udic	uu	a	e	n	t	iudicant iudicat iudicent iudicet iuuant iuuat iuuent iuuet
+q		l	a	e	ua	ue	n	tur	lauantur lauatur lauentur lauetur leuantur leuatur leuentur leuetur
+q		l	abo	ibe	ra	re	n	t	laborant laborat laborent laboret liberant liberat liberent liberet
+q		l	abor	eu	a	e	n	t	laborant laborat laborent laboret leuant leuat leuent leuet
+q		l	abor	iber	a	e	n	t	laborant laborat laborent laboret liberant liberat liberent liberet
+q		l	au	eu	a	e	n	tur	lauantur lauatur lauentur lauetur leuantur leuatur leuentur leuetur
+q		l	au	iber	a	e	n	tur	lauantur lauatur lauentur lauetur liberantur liberatur liberentur liberetur
+q		l	eu	iber	a	e	n	t	leuant leuat leuent leuet liberant liberat liberent liberet
+q		l	eu	iber	a	e	n	tur	leuantur leuatur leuentur leuetur liberantur liberatur liberentur liberetur
+q		m	ace	o	ra	re	n	tur	macerantur maceratur macerentur maceretur morantur moratur morentur moretur
+q		m	acer	or	a	e	n	tur	macerantur maceratur macerentur maceretur morantur moratur morentur moretur
+q		m	acer	ut	a	e	n	tur	macerantur maceratur macerentur maceretur mutantur mutatur mutentur mutetur
+q		m	an	isc	e	ea	n	t	maneant maneat manent manet misceant misceat miscent miscet
+q		m	an	ou	e	ea	n	t	maneant maneat manent manet moueant moueat mouent mouet
+q		m	an	ut	a	e	n	t	manant manat manent manet mutant mutat mutent mutet
+q		m	ed	isc	e	ea	n	tur	medeantur medeatur medentur medetur misceantur misceatur miscentur miscetur
+q		m	ed	ou	e	ea	n	tur	medeantur medeatur medentur medetur moueantur moueatur mouentur mouetur
+q		m	isc	ou	e	ea	n	t	misceant misceat miscent miscet moueant moueat mouent mouet
+q		m	isc	ou	e	ea	n	tur	misceantur misceatur miscentur miscetur moueantur moueatur mouentur mouetur
+q		m	or	ut	a	e	n	tur	morantur moratur morentur moretur mutantur mutatur mutentur mutetur
+q		n	a	i	uali	ui	bu	s	naualibus naualis nauibus nauis niualibus niualis niuibus niuis
+q		n	au	iu	ali	i	bu	s	naualibus naualis nauibus nauis niualibus niualis niuibus niuis
+q		n	ec	eg	a	e	n	t	necant necat necent necet negant negat negent neget
+q		n	it	oc	e	ea	n	t	niteant niteat nitent nitet noceant noceat nocent nocet
+q		o	ccup	ner	a	e	n	t	occupant occupat occupent occupet onerant onerat onerent oneret
+q		o	ccup	stend	a	e	n	t	occupant occupat occupent occupet ostendant ostendat ostendent ostendet
+q		o	ner	stend	a	e	n	t	onerant onerat onerent oneret ostendant ostendat ostendent ostendet
+q		p	at	end	e	ea	n	t	pateant pateat patent patet pendeant pendeat pendent pendet
+q		p	at	lac	e	ea	n	t	pateant pateat patent patet placeant placeat placent placet
+q		p	at	oll	e	ea	n	t	pateant pateat patent patet polleant polleat pollent pollet
+q		p	at	rohib	e	ea	n	t	pateant pateat patent patet prohibeant prohibeat prohibent prohibet
+q		p	e	or	ta	te	n	t	petant petat petent petet portant portat portent portet
+q		p	e	raes	ta	te	n	t	petant petat petent petet praestant praestat praestent praestet
+q		p	e	u	ta	te	n	t	petant petat petent petet putant putat putent putet
+q		p	ed	rincip	ali	i	bu	s	pedalibus pedalis pedibus pedis principalibus principalis principibus principis
+q		p	end	lac	e	ea	n	t	pendeant pendeat pendent pendet placeant placeat placent placet
+q		p	end	oll	e	ea	n	t	pendeant pendeat pendent pendet polleant polleat pollent pollet
+q		p	end	rohib	e	ea	n	t	pendeant pendeat pendent pendet prohibeant prohibeat prohibent prohibet
+q		p	er	ro	fici	ueni	un	t	perficit perficiunt peruenit perueniunt proficit proficiunt prouenit proueniunt
+q		p	erfric	on	a	e	n	tur	perfricantur perfricatur perfricentur perfricetur ponantur ponatur ponentur ponetur
+q		p	erfric	urg	a	e	n	tur	perfricantur perfricatur perfricentur perfricetur purgantur purgatur purgentur purgetur
+q		p	et	ort	a	e	n	t	petant petat petent petet portant portat portent portet
+q		p	et	ostul	a	e	n	t	petant petat petent petet postulant postulat postulent postulet
+q		p	et	raest	a	e	n	t	petant petat petent petet praestant praestat praestent praestet
+q		p	et	rob	a	e	n	t	petant petat petent petet probant probat probent probet
+q		p	et	ugn	a	e	n	t	petant petat petent petet pugnant pugnat pugnent pugnet
+q		p	et	urg	a	e	n	t	petant petat petent petet purgant purgat purgent purget
+q		p	et	ut	a	e	n	t	petant petat petent petet putant putat putent putet
+q		p	lac	oll	e	ea	n	t	placeant placeat placent placet polleant polleat pollent pollet
+q		p	lac	rohib	e	ea	n	t	placeant placeat placent placet prohibeant prohibeat prohibent prohibet
+q		p	ler	lurim	a	i	s	que	pleraque plerasque plerique plerisque plurimaque plurimasque plurimique plurimisque
+q		p	ler	roxim	a	i	s	que	pleraque plerasque plerique plerisque proximaque proximasque proximique proximisque
+q		p	lur	rox	ima	imi	s	que	plurimaque plurimasque plurimique plurimisque proximaque proximasque proximique proximisque
+q		p	luri	roxi	ma	mi	s	que	plurimaque plurimasque plurimique plurimisque proximaque proximasque proximique proximisque
+q		p	lurim	roxim	a	i	s	que	plurimaque plurimasque plurimique plurimisque proximaque proximasque proximique proximisque
+q		p	oll	rohib	e	ea	n	t	polleant polleat pollent pollet prohibeant prohibeat prohibent prohibet
+q		p	on	urg	a	e	n	tur	ponantur ponatur ponentur ponetur purgantur purgatur purgentur purgetur
+q		p	or	raes	ta	te	n	t	portant portat portent portet praestant praestat praestent praestet
+q		p	or	u	ta	te	n	t	portant portat portent portet putant putat putent putet
+q		p	ort	ostul	a	e	n	t	portant portat portent portet postulant postulat postulent postulet
+q		p	ort	raest	a	e	n	t	portant portat portent portet praestant praestat praestent praestet
+q		p	ort	rob	a	e	n	t	portant portat portent portet probant probat probent probet
+q		p	ort	ugn	a	e	n	t	portant portat portent portet pugnant pugnat pugnent pugnet
+q		p	ort	urg	a	e	n	t	portant portat portent portet purgant purgat purgent purget
+q		p	ort	ut	a	e	n	t	portant portat portent portet putant putat putent putet
+q		p	ostul	raest	a	e	n	t	postulant postulat postulent postulet praestant praestat praestent praestet
+q		p	ostul	rob	a	e	n	t	postulant postulat postulent postulet probant probat probent probet
+q		p	ostul	ugn	a	e	n	t	postulant postulat postulent postulet pugnant pugnat pugnent pugnet
+q		p	ostul	urg	a	e	n	t	postulant postulat postulent postulet purgant purgat purgent purget
+q		p	ostul	ut	a	e	n	t	postulant postulat postulent postulet putant putat putent putet
+q		p	rae	ro	be	cesseri	n	t	praebent praebet praecesserint praecesserit probent probet processerint processerit
+q		p	rae	ro	fer	ueni	un	t	praefert praeferunt praeuenit praeueniunt profert proferunt prouenit proueniunt
+q		p	raes	u	ta	te	n	t	praestant praestat praestent praestet putant putat putent putet
+q		p	raest	rob	a	e	n	t	praestant praestat praestent praestet probant probat probent probet
+q		p	raest	ugn	a	e	n	t	praestant praestat praestent praestet pugnant pugnat pugnent pugnet
+q		p	raest	urg	a	e	n	t	praestant praestat praestent praestet purgant purgat purgent purget
+q		p	raest	ut	a	e	n	t	praestant praestat praestent praestet putant putat putent putet
+q		p	rob	ugn	a	e	n	t	probant probat probent probet pugnant pugnat pugnent pugnet
+q		p	rob	urg	a	e	n	t	probant probat probent probet purgant purgat purgent purget
+q		p	rob	ut	a	e	n	t	probant probat probent probet putant putat putent putet
+q		p	ugn	urg	a	e	n	t	pugnant pugnat pugnent pugnet purgant purgat purgent purget
+q		p	ugn	ut	a	e	n	t	pugnant pugnat pugnent pugnet putant putat putent putet
+q		p	urg	ut	a	e	n	t	purgant purgat purgent purget putant putat putent putet
+q		r	edd	eperi	a	e	n	tur	reddantur reddatur reddentur reddetur reperiantur reperiatur reperientur reperietur
+q		r	efriger	euoc	a	e	n	t	refrigerant refrigerat refrigerent refrigeret reuocant reuocat reuocent reuocet
+q		r	ema	eti	ne	nea	n	t	remaneant remaneat remanent remanet retineant retineat retinent retinet
+q		r	eman	etin	e	ea	n	t	remaneant remaneat remanent remanet retineant retineat retinent retinet
+q		r	eman	ub	e	ea	n	t	remaneant remaneat remanent remanet rubeant rubeat rubent rubet
+q		r	etin	ub	e	ea	n	t	retineant retineat retinent retinet rubeant rubeat rubent rubet
+q		s	a	o	li	rdi	bu	s	salibus salis sardibus sardis solibus solis sordibus sordis
+q		s	e	ic	ca	ce	n	t	secant secat secent secet siccant siccat siccent siccet
+q		s	e	ic	ca	ce	n	tur	secantur secatur secentur secetur siccantur siccatur siccentur siccetur
+q		s	e	ignifi	ca	ce	n	t	secant secat secent secet significant significat significent significet
+q		s	e	u	da	de	n	t	sedant sedat sedent sedet sudant sudat sudent sudet
+q		s	e	ubse	ca	qua	n	tur	secantur secatur sequantur sequatur subsecantur subsecatur subsequantur subsequatur
+q		s	ec	ed	a	e	n	t	secant secat secent secet sedant sedat sedent sedet
+q		s	ec	enti	a	e	n	t	secant secat secent secet sentiant sentiat sentient sentiet
+q		s	ec	enti	a	e	n	tur	secantur secatur secentur secetur sentiantur sentiatur sentientur sentietur
+q		s	ec	eru	a	e	n	tur	secantur secatur secentur secetur seruantur seruatur seruentur seruetur
+q		s	ec	icc	a	e	n	t	secant secat secent secet siccant siccat siccent siccet
+q		s	ec	icc	a	e	n	tur	secantur secatur secentur secetur siccantur siccatur siccentur siccetur
+q		s	ec	ign	a	e	n	tur	secantur secatur secentur secetur signantur signatur signentur signetur
+q		s	ec	ignific	a	e	n	t	secant secat secent secet significant significat significent significet
+q		s	ec	olu	a	e	n	tur	secantur secatur secentur secetur soluantur soluatur soluentur soluetur
+q		s	ec	pect	a	e	n	t	secant secat secent secet spectant spectat spectent spectet
+q		s	ec	t	a	e	n	t	secant secat secent secet stant stat stent stet
+q		s	ec	ud	a	e	n	t	secant secat secent secet sudant sudat sudent sudet
+q		s	ec	uffici	a	e	n	t	secant secat secent secet sufficiant sufficiat sufficient sufficiet
+q		s	ed	en	i	ili	bu	s	sedibus sedilibus sedilis sedis senibus senilibus senilis senis
+q		s	ed	enti	a	e	n	t	sedant sedat sedent sedet sentiant sentiat sentient sentiet
+q		s	ed	icc	a	e	n	t	sedant sedat sedent sedet siccant siccat siccent siccet
+q		s	ed	ignific	a	e	n	t	sedant sedat sedent sedet significant significat significent significet
+q		s	ed	pect	a	e	n	t	sedant sedat sedent sedet spectant spectat spectent spectet
+q		s	ed	t	a	e	n	t	sedant sedat sedent sedet stant stat stent stet
+q		s	ed	ud	a	e	n	t	sedant sedat sedent sedet sudant sudat sudent sudet
+q		s	ed	uffici	a	e	n	t	sedant sedat sedent sedet sufficiant sufficiat sufficient sufficiet
+q		s	ent	uffic	ia	ie	n	t	sentiant sentiat sentient sentiet sufficiant sufficiat sufficient sufficiet
+q		s	enti	eru	a	e	n	tur	sentiantur sentiatur sentientur sentietur seruantur seruatur seruentur seruetur
+q		s	enti	icc	a	e	n	t	sentiant sentiat sentient sentiet siccant siccat siccent siccet
+q		s	enti	icc	a	e	n	tur	sentiantur sentiatur sentientur sentietur siccantur siccatur siccentur siccetur
+q		s	enti	ign	a	e	n	tur	sentiantur sentiatur sentientur sentietur signantur signatur signentur signetur
+q		s	enti	ignific	a	e	n	t	sentiant sentiat sentient sentiet significant significat significent significet
+q		s	enti	olu	a	e	n	tur	sentiantur sentiatur sentientur sentietur soluantur soluatur soluentur soluetur
+q		s	enti	pect	a	e	n	t	sentiant sentiat sentient sentiet spectant spectat spectent spectet
+q		s	enti	t	a	e	n	t	sentiant sentiat sentient sentiet stant stat stent stet
+q		s	enti	ud	a	e	n	t	sentiant sentiat sentient sentiet sudant sudat sudent sudet
+q		s	enti	uffici	a	e	n	t	sentiant sentiat sentient sentiet sufficiant sufficiat sufficient sufficiet
+q		s	er	ol	ua	ue	n	tur	seruantur seruatur seruentur seruetur soluantur soluatur soluentur soluetur
+q		s	eru	icc	a	e	n	tur	seruantur seruatur seruentur seruetur siccantur siccatur siccentur siccetur
+q		s	eru	ign	a	e	n	tur	seruantur seruatur seruentur seruetur signantur signatur signentur signetur
+q		s	eru	olu	a	e	n	tur	seruantur seruatur seruentur seruetur soluantur soluatur soluentur soluetur
+q		s	ic	ignifi	ca	ce	n	t	siccant siccat siccent siccet significant significat significent significet
+q		s	icc	ign	a	e	n	tur	siccantur siccatur siccentur siccetur signantur signatur signentur signetur
+q		s	icc	ignific	a	e	n	t	siccant siccat siccent siccet significant significat significent significet
+q		s	icc	olu	a	e	n	tur	siccantur siccatur siccentur siccetur soluantur soluatur soluentur soluetur
+q		s	icc	pect	a	e	n	t	siccant siccat siccent siccet spectant spectat spectent spectet
+q		s	icc	t	a	e	n	t	siccant siccat siccent siccet stant stat stent stet
+q		s	icc	ud	a	e	n	t	siccant siccat siccent siccet sudant sudat sudent sudet
+q		s	icc	uffici	a	e	n	t	siccant siccat siccent siccet sufficiant sufficiat sufficient sufficiet
+q		s	ign	olu	a	e	n	tur	signantur signatur signentur signetur soluantur soluatur soluentur soluetur
+q		s	ignific	pect	a	e	n	t	significant significat significent significet spectant spectat spectent spectet
+q		s	ignific	t	a	e	n	t	significant significat significent significet stant stat stent stet
+q		s	ignific	ud	a	e	n	t	significant significat significent significet sudant sudat sudent sudet
+q		s	ignific	uffici	a	e	n	t	significant significat significent significet sufficiant sufficiat sufficient sufficiet
+q		s	ol	uffici	e	eba	n	t	solebant solebat solent solet sufficiebant sufficiebat sufficient sufficiet
+q		s	ol	ustin	e	ea	n	t	soleant soleat solent solet sustineant sustineat sustinent sustinet
+q		s	pect	t	a	e	n	t	spectant spectat spectent spectet stant stat stent stet
+q		s	pect	ud	a	e	n	t	spectant spectat spectent spectet sudant sudat sudent sudet
+q		s	pect	uffici	a	e	n	t	spectant spectat spectent spectet sufficiant sufficiat sufficient sufficiet
+q		s	t	ud	a	e	n	t	stant stat stent stet sudant sudat sudent sudet
+q		s	t	uffici	a	e	n	t	stant stat stent stet sufficiant sufficiat sufficient sufficiet
+q		s	ud	uffici	a	e	n	t	sudant sudat sudent sudet sufficiant sufficiat sufficient sufficiet
+q		t	emper	ract	a	e	n	tur	temperantur temperatur temperentur temperetur tractantur tractatur tractentur tractetur
+q		t	en	ond	e	ea	n	tur	teneantur teneatur tenentur tenetur tondeantur tondeatur tondentur tondetur
+q		t	en	um	e	ea	n	t	teneant teneat tenent tenet tumeant tumeat tument tumet
+q		u	a	o	ca	le	n	t	uacant uacat ualent ualet uocant uocat uolent uolet
+q		u	ac	eni	a	e	n	t	uacant uacat uacent uacet ueniant ueniat uenient ueniet
+q		u	ac	et	a	e	n	t	uacant uacat uacent uacet uetant uetat uetent uetet
+q		u	ac	ol	a	e	n	t	uacant uacat uacent uacet uolant uolat uolent uolet
+q		u	al	id	e	ea	n	t	ualeant ualeat ualent ualet uideant uideat uident uidet
+q		u	eni	et	a	e	n	t	ueniant ueniat uenient ueniet uetant uetat uetent uetet
+q		u	eni	ol	a	e	n	t	ueniant ueniat uenient ueniet uolant uolat uolent uolet
+q		u	et	ol	a	e	n	t	uetant uetat uetent uetet uolant uolat uolent uolet
+q		u	id	t	eba	ere	n	tur	uidebantur uidebatur uiderentur uideretur utebantur utebatur uterentur uteretur
+q		u	ide	te	ba	re	n	tur	uidebantur uidebatur uiderentur uideretur utebantur utebatur uterentur uteretur
+q		x	l	x	i	u	ii	i	xlii xliiii xlui xluiii xxii xxiiii xxui xxuiii
+q		x	u	x	i	ii	i	i	xuii xuiii xuiiii xxii xxiii xxiiii
+q		x	x	xx	i	u	i	i	xxii xxiii xxui xxuii xxxii xxxiii xxxui xxxuii
+q		x	x	xx	i	ui	i	i	xxii xxiii xxuii xxuiii xxxii xxxiii xxxuii xxxuiii
+q		x	x	xx	u	ui	i	i	xxui xxuii xxuiii xxxui xxxuii xxxuiii

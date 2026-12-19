@@ -1,0 +1,201 @@
+id	method	mask	message	capacity
+8f50c5dd17494db9	parity	1	Прибавь огня	448
+84cf619ad2e48629	parity	1	Разлей по чашкам	451
+7b68a2bc95b4bd1a	parity	0	Ковёр взлетел	446
+a159e8aa2fc711b1	parity	0	Гость в маске	447
+621388b2f8a871bb	interval	0	Новый рекорд	449
+4f11141f4d1a4e25	none	0		448
+b1e9dbc0704fca64	none	0		447
+f985bf5762a06d0f	interval	0	Забыть бы сон	456
+959e48ebb0748dec	interval	0	Духота в купе	447
+7d15e93a48af0a34	none	0		447
+9826a175739eea13	interval	0	Ужин стынет!	448
+68d2bf7eec6f463c	interval	1	Ты умеешь петь?	446
+6b0ff3ac62b2ea35	parity	0	Сосна упала	446
+e04333b4a6dd96d3	parity	0	Всем по цветку	446
+183f974f02bd2304	parity	1	Можно войти?	450
+2880561f13756159	parity	0	Тяни сильнее!	449
+818efa4ed02b2667	interval	0	Хоть бы успеть!	448
+c49b7564e9672fe9	interval	0	Мяч за линией	451
+7709e5f28ebcc78b	parity	1	Тесто подошло	448
+df54685d246e8de3	parity	1	Оттаял ручей	450
+26623a58e2e52f88	parity	1	Лучше вдвоём	444
+5636fcf5e325f80e	interval	1	Земля дрожит	448
+00bf836cab36b1a1	interval	0	Жил да был царь	446
+4ae02751ce38cc9b	none	0		447
+aa117194d21c3209	parity	1	Куда делся лес?	446
+041667dc25c46cbe	interval	0	Чек нужен?	447
+c7b7e4a83e606b78	none	0		447
+0f02fc1c36715148	none	0		446
+bd96057c50dab186	parity	0	Где циркуль?	447
+7d524bbbfa2b9e5f	none	0		450
+f61ce0dace253618	none	0		447
+d59f09551482a514	interval	0	Кофе сбежал	449
+20f30f21cabc139c	interval	1	Доставка в мае	447
+31589bb2c6396068	parity	1	Поехали домой!	448
+7e3e3c3c591620d0	parity	1	Волшебный сад	448
+46da3e66631c7bae	interval	0	Будь начеку	447
+ef26acadb6f1f329	interval	1	Мы чемпионы!	448
+fee2c6ba13355265	none	0		447
+9912ec95d4e84537	interval	1	Пускай поёт	448
+9963f18b11b33a24	none	0		450
+122c94142a0359c1	interval	0	Дай откусить!	449
+19812a2760fff2f6	parity	1	Сова на охоте	452
+347b8dea5b5ec00b	interval	1	Тропа виляет	448
+f1819e751dd08637	parity	1	Нам по пути	445
+683a40dabd90b8d9	none	0		446
+f9cbf202bc4e03e3	interval	1	Зелье готово	446
+af0ed1648a3e340e	interval	0	Тент провис	446
+424fa8ef67607458	parity	0	Вымыть посуду	448
+116a68cf95b89d7a	interval	0	Снимок размыт	449
+7dbbad5425b4db8c	none	0		449
+456417acaf00c949	none	0		448
+a97877b3d78f86c9	interval	1	Да я шучу	449
+deb0e960d1a2ed7a	interval	0	Сидим в партере	449
+a710f034ac920e22	parity	1	Караван ушёл	447
+fd92c25e4ed0ebde	none	0		448
+bb19ce335782c5f2	interval	0	Мне не спится	448
+207bc4b3394cd70e	interval	0	Сбились с курса	449
+1e0715a061a2e204	parity	0	На фото дед	448
+dd45290e180231fc	interval	1	Полетел пух	447
+a3c9039bf470fee1	interval	1	Куда я попал?	448
+75e350c59fad1c95	parity	1	Зря я так	449
+33972d82b7c0d132	parity	1	Трон занял сын	450
+e822053ddc172848	parity	1	Каша без масла	447
+c2d192c7687e3a9c	interval	1	Всех не унести	446
+7d0fd1ded3dd4165	interval	1	Выучу стихи	447
+73785ef15a1d2d82	none	0		455
+37fbcc075025962d	interval	0	Почта рядом	445
+c570dec9d9595272	interval	0	Успеем к чаю?	449
+c69f43c131747659	none	0		447
+563cbe10bf2890c2	interval	0	Рис на пару	446
+fc26a8fc2c5eb2af	parity	0	Ты откуда?	450
+0591b9785b7298a2	parity	1	Зацвёл миндаль	445
+7d4e60ace1cdf1a8	none	0		451
+152d60e9f5c5ff66	interval	0	Схожу за мукой	447
+9dc841bc5e455e02	interval	0	Пропала казна	442
+fd2fd00090179d02	parity	0	Не разбуди её	448
+4f28348995846285	interval	1	Успех у публики	446
+f5d49be4fcaba6be	parity	0	Вход с торца	447
+49a41c32e67f9afb	parity	1	Дворец изо льда	448
+cf074e05cbe7e634	parity	0	Кто из вас?	448
+aff1fbcc94310b24	interval	1	Слышишь меня?	451
+1d04135348387654	parity	1	Плохо видно!	450
+05439de796181d7d	parity	1	Вопрос решён	448
+10ece406b5ac102b	interval	1	Кот под пледом	447
+5f90cfa33264c36f	interval	1	Давно пора	450
+badf9e1765dc5e4a	none	0		450
+c676d8997eb9d5a5	interval	1	Солнце печёт	448
+0df26646add7e962	parity	0	Хрустнул лёд	448
+f8fcab4b8ff0eb3a	interval	1	Тяжёлый рюкзак	445
+de65f994eb894916	none	0		447
+d66662ebe5db0fc6	parity	1	Где твой конь?	448
+e67c2d24a88d5755	interval	0	Куда деть жмых?	449
+d85986fd96c77bf8	interval	0	Идём за мной!	452
+2299291f4bd60f41	interval	1	Корица есть?	449
+64e901121eaee5ca	interval	1	Успел на рейс	448
+85643b9ce48699be	interval	0	Я на минутку	448
+bdd84130534d46c8	parity	0	Твой ход!	447
+37660000b156c1cc	interval	0	На ужин плов	447
+062be978651fcfbe	parity	1	Финиш близко	448
+24daa1a737e8480f	interval	1	Печём блины	446
+895d34a8939e2c9e	parity	1	До скорого!	448
+419f636dbf121bda	parity	1	Беги сюда!	451
+92e2c28935040711	parity	0	Отдай пас!	453
+77336653e38f9b6a	interval	1	Добавь воды	449
+7b7ff9c2be18fde3	parity	1	Подъём в шесть	450
+5f24bf8a91d71c23	interval	1	Чья это шутка?	448
+83153081c7887f37	parity	1	Стой у арки!	445
+9a5f4053c5afc116	parity	0	Зреют арбузы	450
+a47d1834824f43ea	interval	0	Зал ревёт	451
+b0a3a0207ac40ea9	parity	1	Хор на сцене	448
+e015f794e941de93	interval	0	Какая радуга!	449
+cf8faf2a44f638c8	interval	1	В кустах ёжик	448
+6481b2fb9c6f11f1	none	0		444
+1219c3e82efdc02e	interval	1	Боюсь высоты	445
+1a2069ae086c6db6	parity	0	Ещё по ложке?	448
+4d7620d677670856	parity	0	Соло на трубе	446
+cdee0d6cf915bf27	none	0		450
+d91c1cbb54fbc693	none	0		448
+7bb3a3b7baf5be3b	none	0		453
+c4b07c6f90f343ac	parity	1	Тут нет сети	447
+9eab7bd5c9e52582	interval	1	Ему виднее	448
+29efd27ee7801081	none	0		447
+48b3b9ff2174dc0e	parity	1	Трамвай ушёл	448
+df918ff9feaa681d	parity	0	Вижу маяк!	445
+d750ca227569b387	none	0		449
+de6ae64fd9f964bc	parity	0	Костёр потух	450
+cf6f2251986d7a04	none	0		448
+9722aa00af1eb6c2	interval	1	Нужна отвёртка	450
+a7d0659c92b045f5	interval	0	Цедра горчит	449
+e5120ac61c7e8183	parity	1	Утюг выключен?	448
+2c4fede33abba2d2	parity	0	Жарю лук	448
+7ca4da67af4456e1	none	0		443
+2e688ab4a78856c1	parity	1	Что за чудо!	447
+280373f5c59493b1	parity	0	Скрипка поёт	451
+dd407b195959ac6d	interval	1	Ничья в матче	450
+bd629939b159f08e	parity	0	Как ты вырос!	449
+ccce20ed97008f4b	none	0		447
+d113765e445dd360	parity	0	Забыли про нас?	447
+a07ab46f28166256	none	0		446
+3321f4fa5f1ff692	parity	1	Сдали багаж	447
+d0e776ebc1b974d2	parity	1	Тесно втроём	448
+b42242078e17eebc	parity	0	Погоня близко	448
+005b2a2ebd51d9f7	none	0		448
+78952cb7a8256eaa	parity	1	Сели батарейки	448
+66d1de34053728ac	interval	0	Копыта стучат	444
+861f86365958ccc7	interval	1	Люблю хурму	447
+924d799b5a046e47	none	0		442
+7540c5bdefeeabbd	interval	0	Ем за двоих	445
+d687faf4b0509ec7	parity	1	С меня хватит	450
+cde467d351881244	parity	0	Утро началось	447
+82367eb850716786	parity	0	Горн зовёт	448
+b79db98775762cdb	interval	1	Не тот ответ	446
+dce3bf427d308616	parity	1	Не уходи!	448
+6ff197752bf398cb	parity	0	Дошли без карт	449
+8a4352339b170a1d	none	0		446
+a0f9e62d62056a7a	interval	1	Волна накрыла	448
+f127cd7d1776156b	interval	0	Не верю ушам	449
+47236097de4a4425	interval	0	Взяли высоту	448
+28941d22d4da297b	parity	0	И что дальше?	448
+5da8138a0dd9a9df	parity	0	Я вижу фею!	447
+65c9f01b72c9e61b	parity	1	Скучаю по вам	450
+8f7f51f0d494a794	interval	0	Хижина на сваях	447
+30b91c110a18a9cd	parity	0	Небо в тучах	448
+57526571eeef7f8b	interval	1	Вот это да!	447
+66a90b4407b729bf	parity	0	Пиши от руки	450
+b6c651eca7a67a95	interval	1	Искры взвились	451
+a3197d5f6ebd146c	interval	0	Что стряслось?	447
+26a927d96da050c2	interval	0	С чего начать?	446
+27f5f58777a4fd0a	parity	1	Актёр охрип	448
+23da6a132ec976fb	interval	0	Море штормит	448
+3041b31e215a3eee	interval	1	Дело за тобой	447
+6ef2a33c2ffe5f4c	interval	0	Позови врача	449
+0952a377482aad70	interval	1	Всё ещё зима	449
+585e67c06357235b	parity	0	Жаль расстаться	452
+7e28f069eb9734d1	none	0		447
+afab0a8cf240a731	parity	1	Урок окончен	447
+9130eb1a5786ce6b	interval	1	Побудь со мной	446
+3ae01cb9324f4e87	none	0		450
+efc81f6bac032076	parity	1	Мокрые кеды	447
+a2bd807961000944	none	0		450
+1f1704a661a93314	none	0		449
+5563cf0aca991c7b	interval	0	Проезд закрыт	456
+478f00299d94e7c0	parity	0	Повсюду мох	447
+1f885f564ace6819	parity	1	Вот и всё	447
+0c2b6dd176bf8284	interval	1	Убери со стола	447
+45f1dd6e8a14c4c7	interval	0	Золото в шахте	446
+7dfeca9953c4e12d	none	0		450
+6d9ea910263e11da	parity	0	Ветер в лицо	448
+113695f3a803ca54	none	0		447
+602b1cff851b9569	interval	1	Лифт застрял	446
+84df179f812901e2	parity	0	Билет на бал	448
+e1a80cd04d7dfb31	parity	0	Опять пробка	449
+69476ebd06e1b0ac	parity	0	Сумерки в горах	449
+e5a2b5aa0eb6916b	interval	1	Время вышло	448
+49ca5ddc16b4e28d	interval	1	Дракон уснул	444
+5ce60528b900b06e	none	0		450
+42b29aa3a0df2e7e	none	0		445
+65eb3333bba2a31a	parity	0	Вишнёвый пирог	445
+25acb97d7dfb815b	interval	0	Счёт пополнил	447
+b6481115e8db51d9	parity	0	Бобр грызёт сук	444

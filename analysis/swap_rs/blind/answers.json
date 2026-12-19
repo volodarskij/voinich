@@ -1,0 +1,580 @@
+{
+  "B01": {
+    "kind": "source",
+    "shifted": true,
+    "source": {
+      "book": "pliny_XVI",
+      "offset0": 34186,
+      "length": 64
+    },
+    "pieces": [
+      {
+        "book": "pliny_XVI",
+        "offset0": 34186,
+        "length": 64
+      }
+    ],
+    "text": "sacpirisquaedamsicutetpraecocesmalussiluestrisbiferasequenseiusf",
+    "mapping": {
+      "w143": "i",
+      "w145": "u",
+      "w197": "s",
+      "w207": "i",
+      "w215": "m",
+      "w282": "b",
+      "w363": "q",
+      "w420": "s",
+      "w438": "d",
+      "w482": "l",
+      "w489": "f",
+      "w504": "c",
+      "w543": "e",
+      "w589": "r",
+      "w640": "t",
+      "w715": "u",
+      "w722": "p",
+      "w753": "c",
+      "w779": "e",
+      "w857": "n",
+      "w866": "t",
+      "w921": "a",
+      "w926": "p",
+      "w954": "a",
+      "w984": "o",
+      "w999": "i"
+    },
+    "reversal_starts0": [
+      30,
+      42
+    ]
+  },
+  "B02": {
+    "kind": "splice",
+    "shifted": false,
+    "source": null,
+    "pieces": [
+      {
+        "book": "pliny_XVIII",
+        "offset0": 90191,
+        "length": 32
+      },
+      {
+        "book": "pliny_XIII",
+        "offset0": 16128,
+        "length": 32
+      }
+    ],
+    "text": "ubentaliquipraetereasuperneimpleperittempestiuaehabetsignumhuics",
+    "mapping": {
+      "w124": "s",
+      "w129": "n",
+      "w144": "m",
+      "w146": "q",
+      "w228": "e",
+      "w285": "m",
+      "w399": "t",
+      "w489": "u",
+      "w503": "g",
+      "w518": "l",
+      "w521": "p",
+      "w533": "e",
+      "w552": "u",
+      "w563": "i",
+      "w658": "r",
+      "w719": "h",
+      "w738": "r",
+      "w745": "b",
+      "w758": "m",
+      "w773": "c",
+      "w934": "t",
+      "w936": "h",
+      "w945": "a",
+      "w959": "s",
+      "w965": "a",
+      "w969": "e"
+    },
+    "reversal_starts0": [
+      18,
+      43
+    ]
+  },
+  "B03": {
+    "kind": "source",
+    "shifted": false,
+    "source": {
+      "book": "pliny_XXXI",
+      "offset0": 5491,
+      "length": 64
+    },
+    "pieces": [
+      {
+        "book": "pliny_XXXI",
+        "offset0": 5491,
+        "length": 64
+      }
+    ],
+    "text": "mtotiensqueetnoctescatentemalbisserpentibusuicenumcubitorumidemi",
+    "mapping": {
+      "w188": "i",
+      "w262": "o",
+      "w280": "a",
+      "w299": "i",
+      "w318": "b",
+      "w354": "m",
+      "w363": "s",
+      "w401": "c",
+      "w432": "s",
+      "w452": "u",
+      "w454": "r",
+      "w478": "i",
+      "w484": "l",
+      "w513": "c",
+      "w522": "t",
+      "w536": "e",
+      "w670": "d",
+      "w687": "n",
+      "w688": "p",
+      "w746": "r",
+      "w768": "e",
+      "w773": "a",
+      "w822": "t",
+      "w928": "q",
+      "w977": "u",
+      "w991": "t"
+    },
+    "reversal_starts0": [
+      21,
+      51
+    ]
+  },
+  "B04": {
+    "kind": "shuffle",
+    "shifted": false,
+    "source": null,
+    "pieces": [
+      {
+        "book": "pliny_XII",
+        "offset0": 23158,
+        "length": 64
+      }
+    ],
+    "text": "mdelirarieulteinomseatpatnspnuiqpmnuereerelgrtriueaclugaglrccete",
+    "mapping": {
+      "w161": "c",
+      "w223": "e",
+      "w265": "r",
+      "w281": "g",
+      "w294": "u",
+      "w343": "o",
+      "w349": "n",
+      "w356": "c",
+      "w410": "s",
+      "w533": "q",
+      "w540": "t",
+      "w555": "u",
+      "w564": "n",
+      "w665": "a",
+      "w680": "l",
+      "w704": "e",
+      "w724": "l",
+      "w756": "t",
+      "w876": "g",
+      "w878": "r",
+      "w900": "p",
+      "w926": "i",
+      "w942": "i",
+      "w960": "m",
+      "w975": "d",
+      "w999": "n"
+    },
+    "reversal_starts0": [
+      7,
+      40
+    ]
+  },
+  "B05": {
+    "kind": "source",
+    "shifted": true,
+    "source": {
+      "book": "pliny_XVIII",
+      "offset0": 64271,
+      "length": 64
+    },
+    "pieces": [
+      {
+        "book": "pliny_XVIII",
+        "offset0": 64271,
+        "length": 64
+      }
+    ],
+    "text": "xcusauerinttractuseorumquiineademregionedissedereunamdiscordiamp",
+    "mapping": {
+      "w103": "i",
+      "w114": "e",
+      "w134": "t",
+      "w152": "m",
+      "w174": "a",
+      "w256": "n",
+      "w284": "u",
+      "w288": "d",
+      "w323": "s",
+      "w329": "r",
+      "w400": "q",
+      "w448": "g",
+      "w526": "r",
+      "w594": "n",
+      "w634": "u",
+      "w658": "x",
+      "w686": "o",
+      "w708": "m",
+      "w870": "c",
+      "w882": "i",
+      "w898": "c",
+      "w913": "p",
+      "w974": "d",
+      "w977": "t"
+    },
+    "reversal_starts0": [
+      11,
+      57
+    ]
+  },
+  "B06": {
+    "kind": "source",
+    "shifted": true,
+    "source": {
+      "book": "pliny_XIII",
+      "offset0": 27471,
+      "length": 64
+    },
+    "pieces": [
+      {
+        "book": "pliny_XIII",
+        "offset0": 27471,
+        "length": 64
+      }
+    ],
+    "text": "loresuiridesterraconduntbarbarietinlinuntceraartificesuerofrumen",
+    "mapping": {
+      "w149": "a",
+      "w178": "e",
+      "w223": "s",
+      "w231": "b",
+      "w246": "c",
+      "w266": "e",
+      "w298": "m",
+      "w325": "l",
+      "w371": "o",
+      "w398": "s",
+      "w402": "u",
+      "w440": "n",
+      "w470": "a",
+      "w553": "o",
+      "w701": "n",
+      "w702": "i",
+      "w753": "d",
+      "w768": "r",
+      "w822": "i",
+      "w824": "t",
+      "w830": "f",
+      "w862": "d",
+      "w896": "c",
+      "w933": "u",
+      "w952": "n",
+      "w968": "r",
+      "w999": "u"
+    },
+    "reversal_starts0": [
+      23,
+      58
+    ]
+  },
+  "B07": {
+    "kind": "source",
+    "shifted": false,
+    "source": {
+      "book": "pliny_II",
+      "offset0": 35796,
+      "length": 64
+    },
+    "pieces": [
+      {
+        "book": "pliny_II",
+        "offset0": 35796,
+        "length": 64
+      }
+    ],
+    "text": "sutdieispeciesnocteluceretclipeusardensaboccasuadortumscintillan",
+    "mapping": {
+      "w133": "b",
+      "w193": "m",
+      "w257": "a",
+      "w281": "e",
+      "w311": "t",
+      "w316": "e",
+      "w361": "u",
+      "w386": "o",
+      "w445": "s",
+      "w448": "l",
+      "w470": "i",
+      "w491": "d",
+      "w502": "r",
+      "w521": "l",
+      "w523": "c",
+      "w544": "p",
+      "w589": "c",
+      "w593": "n",
+      "w648": "t",
+      "w828": "s",
+      "w849": "e",
+      "w852": "u",
+      "w886": "d",
+      "w962": "s"
+    },
+    "reversal_starts0": [
+      11,
+      44
+    ]
+  },
+  "B08": {
+    "kind": "shuffle",
+    "shifted": true,
+    "source": null,
+    "pieces": [
+      {
+        "book": "pliny_XXIV",
+        "offset0": 27988,
+        "length": 64
+      }
+    ],
+    "text": "euoaocuauuiapspnmypmuqnaonaueaaixtanelmsissettifnilsieipsxnocatg",
+    "mapping": {
+      "w182": "i",
+      "w206": "n",
+      "w257": "l",
+      "w355": "o",
+      "w370": "x",
+      "w379": "m",
+      "w397": "e",
+      "w406": "o",
+      "w425": "e",
+      "w451": "m",
+      "w504": "y",
+      "w559": "f",
+      "w604": "c",
+      "w634": "t",
+      "w641": "c",
+      "w650": "t",
+      "w652": "s",
+      "w690": "p",
+      "w736": "i",
+      "w785": "p",
+      "w801": "a",
+      "w838": "s",
+      "w864": "n",
+      "w903": "g",
+      "w921": "u",
+      "w943": "s",
+      "w967": "q"
+    },
+    "reversal_starts0": [
+      24,
+      45
+    ]
+  },
+  "B09": {
+    "kind": "source",
+    "shifted": false,
+    "source": {
+      "book": "pliny_XVII",
+      "offset0": 81045,
+      "length": 64
+    },
+    "pieces": [
+      {
+        "book": "pliny_XVII",
+        "offset0": 81045,
+        "length": 64
+      }
+    ],
+    "text": "magnitudinemexcesseredetrahantursubnascunturenimquaeseriusmature",
+    "mapping": {
+      "w123": "d",
+      "w143": "h",
+      "w188": "u",
+      "w212": "n",
+      "w236": "b",
+      "w245": "g",
+      "w273": "m",
+      "w333": "s",
+      "w381": "t",
+      "w533": "m",
+      "w574": "t",
+      "w575": "e",
+      "w635": "n",
+      "w639": "r",
+      "w669": "q",
+      "w714": "t",
+      "w784": "a",
+      "w794": "r",
+      "w798": "a",
+      "w823": "i",
+      "w885": "x",
+      "w916": "u",
+      "w929": "c",
+      "w950": "u"
+    },
+    "reversal_starts0": [
+      17,
+      62
+    ]
+  },
+  "B10": {
+    "kind": "source",
+    "shifted": false,
+    "source": {
+      "book": "pliny_XIX",
+      "offset0": 44073,
+      "length": 64
+    },
+    "pieces": [
+      {
+        "book": "pliny_XIX",
+        "offset0": 44073,
+        "length": 64
+      }
+    ],
+    "text": "iisnitrumincoquendoetiamuiriditatemcustoditutetapicianacocturaol",
+    "mapping": {
+      "w134": "q",
+      "w178": "m",
+      "w187": "c",
+      "w197": "o",
+      "w212": "o",
+      "w278": "i",
+      "w340": "n",
+      "w346": "e",
+      "w421": "r",
+      "w468": "c",
+      "w536": "s",
+      "w537": "t",
+      "w555": "a",
+      "w590": "l",
+      "w621": "p",
+      "w661": "u",
+      "w697": "o",
+      "w753": "r",
+      "w816": "a",
+      "w860": "n",
+      "w910": "d",
+      "w925": "i",
+      "w952": "i",
+      "w984": "m"
+    },
+    "reversal_starts0": [
+      29,
+      45
+    ]
+  },
+  "B11": {
+    "kind": "splice",
+    "shifted": true,
+    "source": null,
+    "pieces": [
+      {
+        "book": "pliny_XV",
+        "offset0": 17306,
+        "length": 32
+      },
+      {
+        "book": "pliny_XXVII",
+        "offset0": 7272,
+        "length": 32
+      }
+    ],
+    "text": "nexpertiscunctahominibusquippecunisandrosaemonsiueutaliiappellau",
+    "mapping": {
+      "w176": "n",
+      "w207": "e",
+      "w230": "t",
+      "w258": "c",
+      "w288": "u",
+      "w310": "l",
+      "w322": "c",
+      "w341": "m",
+      "w422": "q",
+      "w438": "e",
+      "w458": "o",
+      "w503": "t",
+      "w527": "b",
+      "w620": "c",
+      "w645": "a",
+      "w657": "i",
+      "w661": "h",
+      "w698": "s",
+      "w707": "i",
+      "w729": "a",
+      "w764": "i",
+      "w774": "n",
+      "w831": "x",
+      "w850": "p",
+      "w888": "r",
+      "w931": "d",
+      "w949": "s",
+      "w953": "u",
+      "w965": "e"
+    },
+    "reversal_starts0": [
+      28,
+      40
+    ]
+  },
+  "B12": {
+    "kind": "source",
+    "shifted": true,
+    "source": {
+      "book": "pliny_XXI",
+      "offset0": 10094,
+      "length": 64
+    },
+    "pieces": [
+      {
+        "book": "pliny_XXI",
+        "offset0": 10094,
+        "length": 64
+      }
+    ],
+    "text": "incorycomontedeinlycioemonteolympiomoxcenturipinosiciliaealiquit",
+    "mapping": {
+      "w287": "a",
+      "w320": "i",
+      "w331": "x",
+      "w332": "n",
+      "w355": "s",
+      "w411": "y",
+      "w414": "l",
+      "w471": "i",
+      "w584": "u",
+      "w600": "o",
+      "w606": "p",
+      "w634": "e",
+      "w672": "q",
+      "w717": "c",
+      "w745": "a",
+      "w758": "m",
+      "w823": "l",
+      "w845": "i",
+      "w850": "t",
+      "w876": "r",
+      "w896": "d",
+      "w907": "c",
+      "w953": "y",
+      "w961": "n",
+      "w972": "o"
+    },
+    "reversal_starts0": [
+      16,
+      45
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+[
+{
+"name": "Antolla_minor",
+"flower_color": "yellow",
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "Bortines",
+"flower_color": "yellow",
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": "bulb"
+},
+{
+"name": "Torogas",
+"flower_color": "white",
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "Nigras",
+"flower_color": "yellow",
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": "bulb"
+},
+{
+"name": "Stellaria",
+"flower_color": "red",
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": "tuber"
+},
+{
+"name": "Bonifatia",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": "simple_broad",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "Betonega",
+"flower_color": "red",
+"flower_shape": null,
+"leaf_shape": "simple_broad",
+"root_type": null
+},
+{
+"name": "Instanutia",
+"flower_color": "red",
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": "rhizome_segmented"
+},
+{
+"name": "Canalaritas",
+"flower_color": "white",
+"flower_shape": null,
+"leaf_shape": "palmate_lobed",
+"root_type": "forked"
+},
+{
+"name": "Rena",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": "palmate_lobed",
+"root_type": null
+},
+{
+"name": "Triacho",
+"flower_color": "white",
+"flower_shape": null,
+"leaf_shape": "simple_broad",
+"root_type": null
+},
+{
+"name": "Bososilles",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": "tuber"
+},
+{
+"name": "Angalles",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": "simple_broad",
+"root_type": "bulb"
+},
+{
+"name": "Toros",
+"flower_color": "white",
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "Grantia",
+"flower_color": "red",
+"flower_shape": null,
+"leaf_shape": "simple_broad",
+"root_type": "tuber"
+},
+{
+"name": "Tortorollis",
+"flower_color": "red",
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "Lingua_cornena",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "Trifolio",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": "palmate_lobed",
+"root_type": null
+},
+{
+"name": "Ariola",
+"flower_color": "red",
+"flower_shape": null,
+"leaf_shape": "simple_broad",
+"root_type": null
+},
+{
+"name": "Superna",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "Faba_inversa",
+"flower_color": "red",
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "Paris",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": "whorled",
+"root_type": null
+},
+{
+"name": "Ciloga",
+"flower_color": "red",
+"flower_shape": null,
+"leaf_shape": "linear",
+"root_type": null
+},
+{
+"name": "Antollas",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": "palmate_lobed",
+"root_type": null
+},
+{
+"name": "Antolla_lupanas",
+"flower_color": "yellow",
+"flower_shape": null,
+"leaf_shape": "palmate_lobed",
+"root_type": null
+},
+{
+"name": "Cofflesanas",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "Cancealis",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": null,
+"root_type": null
+},
+{
+"name": "Toffanas",
+"flower_color": "white",
+"flower_shape": null,
+"leaf_shape": "palmate_lobed",
+"root_type": "rhizome_segmented"
+},
+{
+"name": "Brancha_lupina",
+"flower_color": "yellow",
+"flower_shape": null,
+"leaf_shape": "palmate_lobed",
+"root_type": null
+},
+{
+"name": "Salsifica",
+"flower_color": null,
+"flower_shape": null,
+"leaf_shape": "linear",
+"root_type": null
+}
+]

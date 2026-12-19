@@ -1,0 +1,3 @@
+Latin >=33 tails 4 max 45 supporting 4 structured endings 1
+4 endings 747425 max [(45, 0, ('con', 'de', 'in', 're'), ('fer', 'fici', 'un', 't'))] with Y 91 (10, 1, ('incipi', 'senti', 'ueni', 'uol'), ('a', 'e', 'n', 't'))
+open56 >=33 tails 7 max 36 supporting 4 structured endings 7

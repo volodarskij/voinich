@@ -1,0 +1,13 @@
+text	test	reversed	units	pairs	exactly_1	exactly_2	at_least_3	max_or_cap	prefix5	both
+ZL	tail	0	636	201930	149	3	0	2	0	0
+ZL	tail	1	636	201930	45	0	0	1	0	0
+ZL	local	0	206	21321	186	4	0	2	-	-
+ZL	local	1	206	21321	75	0	0	1	-	-
+ZL+	tail	0	614	188191	65	0	0	1	0	0
+ZL+	tail	1	614	188191	28	0	0	1	0	0
+ZL+	local	0	206	21321	97	0	0	1	-	-
+ZL+	local	1	206	21321	46	0	0	1	-	-
+IT	tail	0	632	199396	124	1	0	2	0	0
+IT	tail	1	632	199396	52	0	0	1	0	0
+IT	local	0	206	21321	153	1	0	2	-	-
+IT	local	1	206	21321	79	0	0	1	-	-

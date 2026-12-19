@@ -1,0 +1,716 @@
+book	rank	p	l	i	w	v	x	ext
+w1	1	008v	N032	3	ij	2	nym	daran
+w1	1	017v	N004	11	ij	2	nym	so
+w1	1	018v	N020	8	ij	2	nym	vnd
+w1	1	018v	N031	7	ij	2	nym	vnd
+w1	1	028r	N019	4	iij	3	nym	vnd
+w1	1	029v	N030	4	ij	2	nym	so
+w1	2	027v	N017	6	ij	2	haupp	chnouleach
+w1	2	029r	N015	2	iij	3	haupp	knouleach
+w1	3	007r	N009	2	ij	2	nim	
+w1	3	028r	N013	2	ij	2	nim	
+w1	3	029r	N015	2	iij	3	nim	
+w1	4	004r	N025	9	iij	3	vnd	lungel
+w1	4	004r	N026	2	ij	2	vnd	
+w1	4	015v	N010	9	ij	2	vnd	tag
+w1	4	027r	N007	11	ij	2	vnd	geraich
+w1	4	027v	N017	6	ij	2	vnd	tutern
+w1	4	028r	N032	2	iij	3	vnd	
+w1	4	028r	N032	6	ij	2	vnd	ayr
+w1	4	029v	N005	9	ij	2	vnd	saluay
+wo2	1	101r	N014	5	ij	2	lot	quecksilbers
+wo2	1	101r	N018	7	ij	2	lot	queck
+wo2	1	112r	N009	1	iij	3	lot	suesser
+wo2	1	112r	N009	6	ij	2	lot	ÿngebers
+wo2	1	114r	N002	5	iij	3	lot	ingebers
+wo2	1	114r	N003	3	ij	2	lot	zimin
+wo2	1	114r	N017	6	iij	3	lot	ingeber
+wo2	1	114r	N018	4	ij	2	lot	zÿmmin
+wo2	2	101r	N018	7	ij	2	die	nim
+wo2	2	115r	N005	8	iij	3	die	denne
+MS-ADD-09308	1	40v	N009	3	iij	3	vnces	of
+MS-ADD-09308	1	61r	N005	1	iij	3	vnces	of
+MS-ADD-09308	1	68v	N016	5	ij	2	vnces	of
+MS-ADD-09308	1	75v	N011	2	ij	2	vnces	ȝedewal
+MS-ADD-09308	1	80v	N004	3	iij	3	vnces	colofoine
+MS-ADD-09308	1	80v	N006	2	iij	3	vnces	mirre
+MS-ADD-09308	1	80v	N008	1	ij	2	vnces	francencense
+MS-ADD-09308	1	80v	N011	3	iij	3	vnces	eruginis
+MS-ADD-09308	1	88v	N005	4	ij	2	vnces	
+MS-ADD-09308	1	88v	N006	3	iij	3	vnces	and
+MS-ADD-09308	1	88v	N007	4	ii	2	vnces	and
+MS-ADD-09308	2	53r	N013	1	iij	3	aue	maria
+MS-ADD-09308	2	54r	N004	5	iij	3	aue	and
+MS-ADD-09308	2	62v	N002	2	iij	3	aue	maria
+MS-ADD-09308	2	78r	N015	9	ij	2	aue	
+MS-ADD-09308	2	78v	N002	6	iij	3	aue	and
+MS-ADD-09308	3	27r	N006	1	ij	2	peny	weiȝte
+MS-ADD-09308	3	27r	N007	6	iij	3	peny	weiȝte
+MS-ADD-09308	3	32v	N012	5	iij	3	peny	weiȝte
+MS-ADD-09308	3	32v	N013	5	iij	3	peny	weiȝte
+MS-ADD-09308	3	42r	N003	2	ij	2	peny	weiȝt
+MS-ADD-09308	7	11v	N001	7	iii	3	tak	and
+MS-ADD-09308	7	20v	N010	2	ii	2	tak	
+MS-ADD-09308	7	33v	N015	8	iij	3	tak	and
+MS-ADD-09308	7	53r	N005	3	iij	3	tak	feueres
+MS-ADD-09308	7	60v	N014	6	iij	3	tak	entret
+MS-ADD-09308	7	70r	N008	5	iij	3	tak	entretis
+MS-ADD-09308	7	83v	N010	5	ij	2	tak	brosed
+MS-ADD-09308	7	85v	N007	4	ij	2	tak	and
+MS-ADD-09308	7	87r	N007	2	ij	2	tak	
+MS-ADD-09308	9	21r	N009	8	iii	3	and	dayes
+MS-ADD-09308	9	24r	N011	9	iii	3	and	erbes
+MS-ADD-09308	9	27r	N007	6	iij	3	and	cene
+MS-ADD-09308	9	31v	N015	4	ij	2	and	pound
+MS-ADD-09308	9	32v	N013	5	iij	3	and	sed
+MS-ADD-09308	9	40v	N009	3	iij	3	and	hony
+MS-ADD-09308	9	42r	N010	3	iij	3	and	puse
+MS-ADD-09308	9	51r	N012	3	iij	3	and	wyn
+MS-ADD-09308	9	54r	N004	5	iij	3	and	noster
+MS-ADD-09308	9	56v	N002	3	iij	3	and	sowe
+MS-ADD-09308	9	56v	N003	3	iij	3	and	ious
+MS-ADD-09308	9	56v	N004	2	iij	3	and	
+MS-ADD-09308	9	56v	N004	7	iij	3	and	letuse
+MS-ADD-09308	9	60v	N003	3	iij	3	and	leues
+MS-ADD-09308	9	66v	N004	6	iij	3	and	ladi
+MS-ADD-09308	9	68v	N016	5	ij	2	and	hony
+MS-ADD-09308	9	78r	N016	2	ij	2	and	
+MS-ADD-09308	9	78v	N002	6	iij	3	and	noster
+MS-ADD-09308	9	78v	N002	9	iij	3	and	aue
+k1	1	015r	N024	9	ij	2	ader	persig
+k1	1	023r	N030	5	iij	3	ader	ij
+k1	1	028v	N021	12	ij	2	ader	i
+k1	1	029r	N009	3	iij	3	ader	zcwei
+k1	2	006v	N015	8	iij	3	ader	
+k1	2	023r	N006	7	iij	3	ader	iiij
+k1	2	023r	N030	3	ij	2	ader	iij
+ka3	1	013v	N013	9	ij	2	vnd	keckt
+ka3	1	013v	N017	3	iij	3	vnd	keckt
+ka3	1	014r	N004	5	iij	3	vnd	brot
+ka3	1	014v	N010	2	ij	2	vnd	
+so1	1	003r	N023	8	iij	3	oder	fier
+so1	1	006v	N030	7	iij	3	oder	iiij
+so1	1	011v	N022	4	ij	2	oder	iij
+so1	1	018r	N011	4	iij	3	oder	fier
+so1	1	018v	N008	5	ij	2	oder	iij
+w4	1	085r	N002	4	ij	2	oder	treÿ
+w4	1	094r	N010	11	iij	3	oder	
+wo11	1	217v	N017	5	ij	2	oder	vol
+wo11	1	218r	N003	2	ij	2	oder	
+wo11	1	230v	N009	7	iij	3	oder	ij
+wo11	2	218r	N001	8	iij	3	oder	vj
+wo11	2	230v	N009	5	ij	2	oder	iij
+ZL_all	1	f1r	23	3	dain	2	chol	ydoin
+ZL_all	1	f1v	8	11	daiin	3	chol	chody
+ZL_all	1	f2v	5	10	daiin	3	chol	dor
+ZL_all	1	f3r	3	4	daiin	3	chol	qocheor
+ZL_all	1	f10r	8	8	daiin	3	chol	
+ZL_all	1	f10v	5	7	daiin	3	chol	qotor
+ZL_all	1	f14v	2	10	daiin	3	chol	ty
+ZL_all	1	f15r	14	4	daiin	3	chol	kchy
+ZL_all	1	f15v	11	5	daiin	3	chol	cheor
+ZL_all	1	f18r	2	9	dain	2	chol	
+ZL_all	1	f19v	3	3	daiin	3	chol	otchy
+ZL_all	1	f20v	10	4	daiin	3	chol	chocthy
+ZL_all	1	f21r	12	7	daiin	3	chol	chor
+ZL_all	1	f21v	4	5	daiin	3	chol	choty
+ZL_all	1	f24r	18	3	daiin	3	chol	ycheol
+ZL_all	1	f25v	3	4	daiin	3	chol	kchor
+ZL_all	1	f28v	5	3	daiin	3	chol	otol
+ZL_all	1	f32v	10	5	daiin	3	chol	chor
+ZL_all	1	f35v	19	5	daiin	3	chol	keol
+ZL_all	1	f36v	2	3	daiin	3	chol	qotor
+ZL_all	1	f37r	4	5	daiin	3	chol	cfholdar
+ZL_all	1	f37v	23	3	daiin	3	chol	yto
+ZL_all	1	f47r	3	7	dain	2	chol	ckhey
+ZL_all	1	f47r	4	5	daiin	3	chol	chokain
+ZL_all	1	f47r	9	6	daiin	3	chol	okal
+ZL_all	1	f47v	9	5	dain	2	chol	chol
+ZL_all	1	f49v	26	7	daiin	3	chol	s
+ZL_all	1	f51v	6	9	daiin	3	chol	
+ZL_all	1	f54r	9	13	daiin	3	chol	sho
+ZL_all	1	f56v	15	4	daiin	3	chol	chol
+ZL_all	1	f56v	16	6	daiin	3	chol	chol
+ZL_all	1	f81r	10	2	dain	2	chol	
+ZL_all	1	f85r2	4	5	daiin	3	chol	oraiin
+ZL_all	1	f89r2	13	11	daiin	3	chol	cheky
+ZL_all	1	f96r	8	6	daiin	3	chol	qokeeey
+ZL_all	1	f100r	25	4	daiin	3	chol	qkeeody
+ZL_all	1	f101r	2	25	daiin	3	chol	oiiin
+ZL_all	1	f102r1	15	3	daiin	3	chol	or
+ZL_all	2	f5v	2	5	dain	2	cthor	chots
+ZL_all	2	f5v	4	6	daiin	3	cthor	okch
+ZL_all	2	f10v	1	6	daiin	3	cthor	otydy
+ZL_all	2	f14v	5	6	daiin	3	cthor	oty
+ZL_all	2	f15v	12	1	daiin	3	cthor	chol
+ZL_all	2	f19r	10	1	daiin	3	cthor	chol
+ZL_all	2	f19v	11	4	daiin	3	cthor	otam
+ZL_all	2	f36v	4	7	daiin	3	cthor	
+ZL_all	2	f36v	6	1	daiin	3	cthor	daiin
+ZL_all	3	f3r	3	4	daiin	3	cthy	
+ZL_all	3	f9v	3	4	daiin	3	cthy	otaiin
+ZL_all	3	f11r	5	6	daiin	3	cthy	d
+ZL_all	3	f15r	5	6	daiin	3	cthy	dy
+ZL_all	3	f15v	11	5	daiin	3	cthy	
+ZL_all	3	f22r	9	2	dain	2	cthy	ctheo
+ZL_all	3	f22v	12	2	daiin	3	cthy	
+ZL_all	3	f29r	8	8	daiin	3	cthy	
+ZL_all	3	f32r	13	4	daiin	3	cthy	
+ZL_all	3	f44v	3	5	daiin	3	cthy	cthy
+ZL_all	3	f45v	2	3	daiin	3	cthy	okchol
+ZL_all	3	f51v	2	8	daiin	3	cthy	
+ZL_all	8	f17v	19	1	dain	2	chey	qoaiin
+ZL_all	8	f27r	3	9	daiin	3	chey	dam
+ZL_all	8	f32v	2	4	daiin	3	chey	
+ZL_all	8	f34r	4	2	daiin	3	chey	aiin
+ZL_all	8	f76r	32	5	dain	2	chey	dalshedy
+ZL_all	8	f76r	42	1	dain	2	chey	lsh
+ZL_all	8	f76r	42	4	daiin	3	chey	lchedy
+ZL_all	8	f82r	21	5	daiin	3	chey	qol
+ZL_all	8	f82r	23	5	daiin	3	chey	qokeeedy
+ZL_all	8	f82v	21	1	dain	2	chey	qokeeey
+ZL_all	8	f82v	29	1	daiin	3	chey	qoky
+ZL_all	8	f83r	3	5	daiin	3	chey	lchedy
+ZL_all	8	f83r	54	3	dain	2	chey	ldalor
+ZL_all	8	f103v	19	1	daiin	3	chey	lkeey
+ZL_all	8	f108r	20	1	dain	2	chey	qokeedy
+ZL_all	8	f111v	4	1	daiin	3	chey	chokedair
+ZL_all	8	f114r	9	3	daiin	3	chey	kal
+ZL_all	8	f116r	17	1	dain	2	chey	qokeey
+ZL_all	8	f116r	27	1	daiin	3	chey	qokey
+ZL_all	8	f116r	36	7	dain	2	chey	sheckhy
+ZL_all	69	f39r	14	5	daiin	3	chedy	ykeey
+ZL_all	69	f46v	5	7	daiin	3	chedy	okeedy
+ZL_all	69	f55v	5	7	daiin	3	chedy	talam
+ZL_all	69	f57r	9	9	daiin	3	chedy	cthedy
+ZL_all	69	f75r	30	8	dain	2	chedy	o
+ZL_all	69	f76r	41	11	dain	2	chedy	
+ZL_all	69	f77r	33	1	daiin	3	chedy	qol
+ZL_all	69	f77v	30	8	daiin	3	chedy	
+ZL_all	69	f79r	14	8	dain	2	chedy	qol
+ZL_all	69	f83r	27	1	dain	2	chedy	qokeedy
+ZL_all	69	f105v	5	3	daiin	3	chedy	daiin
+ZL_all	69	f108r	41	6	daiin	3	chedy	keedal
+ZL_all	69	f108v	35	1	daiin	3	chedy	lchedy
+ZL_all	69	f111r	28	9	dain	2	chedy	qotain
+ZL_all	69	f111v	3	1	dain	2	chedy	shedal
+ZL_all	69	f115r	11	1	daiin	3	chedy	chol
+ZL_M	1	f76r	32	5	dain	2	chey	dalshedy
+ZL_M	1	f76r	42	1	dain	2	chey	lsh
+ZL_M	1	f76r	42	4	daiin	3	chey	lchedy
+ZL_M	1	f82r	21	5	daiin	3	chey	qol
+ZL_M	1	f82r	23	5	daiin	3	chey	qokeeedy
+ZL_M	1	f82v	21	1	dain	2	chey	qokeeey
+ZL_M	1	f82v	29	1	daiin	3	chey	qoky
+ZL_M	1	f83r	3	5	daiin	3	chey	lchedy
+ZL_M	1	f83r	54	3	dain	2	chey	ldalor
+ZL_M	2	f75v	65	6	daiin	3	qoky	o
+ZL_M	2	f76r	41	11	dain	2	qoky	shey
+ZL_M	2	f76v	40	4	daiin	3	qoky	shedy
+ZL_M	2	f79r	43	6	daiin	3	qoky	cheol
+ZL_M	2	f80v	2	7	daiin	3	qoky	chckhy
+ZL_M	2	f80v	24	10	daiin	3	qoky	chedy
+ZL_M	3	f75v	3	8	daiin	3	chckhy	lkar
+ZL_M	3	f76r	11	9	dain	2	chckhy	sal
+ZL_M	3	f76r	47	1	dain	2	chckhy	
+ZL_M	3	f81v	7	6	daiin	3	chckhy	schedy
+ZL_M	3	f83v	13	9	daiin	3	chckhy	cheor
+ZL_M	10	f75r	26	1	dain	2	ol	sheol
+ZL_M	10	f75r	26	4	dain	2	ol	qoly
+ZL_M	10	f75v	62	3	daiin	3	ol	olsheey
+ZL_M	10	f80v	15	10	dain	2	ol	dal
+ZL_M	10	f81r	22	5	daiin	3	ol	chedar
+ZL_M	10	f83r	54	1	daiin	3	ol	dain
+ZL_M	10	f84r	23	12	dain	2	ol	or
+ZL_T	1	f103v	2	1	daiin	3	shey	qokal
+ZL_T	1	f103v	6	1	dain	2	shey	qokeedy
+ZL_T	1	f103v	7	1	daiin	3	shey	chol
+ZL_T	1	f103v	41	1	daiin	3	shey	l
+ZL_T	1	f108v	22	1	daiin	3	shey	sheey
+ZL_T	1	f111r	13	9	dain	2	shey	arain
+ZL_T	2	f105r	15	11	daiin	3	aral	
+ZL_T	2	f114v	21	9	dain	2	aral	
+ZL_T	3	f103v	19	1	daiin	3	chey	lkeey
+ZL_T	3	f108r	20	1	dain	2	chey	qokeedy
+ZL_T	3	f111v	4	1	daiin	3	chey	chokedair
+ZL_T	3	f114r	9	3	daiin	3	chey	kal
+ZL_T	3	f116r	17	1	dain	2	chey	qokeey
+ZL_T	3	f116r	27	1	daiin	3	chey	qokey
+ZL_T	3	f116r	36	7	dain	2	chey	sheckhy
+ZL_T	15	f105v	5	3	daiin	3	chedy	daiin
+ZL_T	15	f108r	41	6	daiin	3	chedy	keedal
+ZL_T	15	f108v	35	1	daiin	3	chedy	lchedy
+ZL_T	15	f111r	28	9	dain	2	chedy	qotain
+ZL_T	15	f111v	3	1	dain	2	chedy	shedal
+ZL_T	15	f115r	11	1	daiin	3	chedy	chol
+ZL_noM	1	f1r	23	3	dain	2	chol	ydoin
+ZL_noM	1	f1v	8	11	daiin	3	chol	chody
+ZL_noM	1	f2v	5	10	daiin	3	chol	dor
+ZL_noM	1	f3r	3	4	daiin	3	chol	qocheor
+ZL_noM	1	f10r	8	8	daiin	3	chol	
+ZL_noM	1	f10v	5	7	daiin	3	chol	qotor
+ZL_noM	1	f14v	2	10	daiin	3	chol	ty
+ZL_noM	1	f15r	14	4	daiin	3	chol	kchy
+ZL_noM	1	f15v	11	5	daiin	3	chol	cheor
+ZL_noM	1	f18r	2	9	dain	2	chol	
+ZL_noM	1	f19v	3	3	daiin	3	chol	otchy
+ZL_noM	1	f20v	10	4	daiin	3	chol	chocthy
+ZL_noM	1	f21r	12	7	daiin	3	chol	chor
+ZL_noM	1	f21v	4	5	daiin	3	chol	choty
+ZL_noM	1	f24r	18	3	daiin	3	chol	ycheol
+ZL_noM	1	f25v	3	4	daiin	3	chol	kchor
+ZL_noM	1	f28v	5	3	daiin	3	chol	otol
+ZL_noM	1	f32v	10	5	daiin	3	chol	chor
+ZL_noM	1	f35v	19	5	daiin	3	chol	keol
+ZL_noM	1	f36v	2	3	daiin	3	chol	qotor
+ZL_noM	1	f37r	4	5	daiin	3	chol	cfholdar
+ZL_noM	1	f37v	23	3	daiin	3	chol	yto
+ZL_noM	1	f47r	3	7	dain	2	chol	ckhey
+ZL_noM	1	f47r	4	5	daiin	3	chol	chokain
+ZL_noM	1	f47r	9	6	daiin	3	chol	okal
+ZL_noM	1	f47v	9	5	dain	2	chol	chol
+ZL_noM	1	f49v	26	7	daiin	3	chol	s
+ZL_noM	1	f51v	6	9	daiin	3	chol	
+ZL_noM	1	f54r	9	13	daiin	3	chol	sho
+ZL_noM	1	f56v	15	4	daiin	3	chol	chol
+ZL_noM	1	f56v	16	6	daiin	3	chol	chol
+ZL_noM	1	f85r2	4	5	daiin	3	chol	oraiin
+ZL_noM	1	f89r2	13	11	daiin	3	chol	cheky
+ZL_noM	1	f96r	8	6	daiin	3	chol	qokeeey
+ZL_noM	1	f100r	25	4	daiin	3	chol	qkeeody
+ZL_noM	1	f101r	2	25	daiin	3	chol	oiiin
+ZL_noM	1	f102r1	15	3	daiin	3	chol	or
+ZL_noM	2	f5v	2	5	dain	2	cthor	chots
+ZL_noM	2	f5v	4	6	daiin	3	cthor	okch
+ZL_noM	2	f10v	1	6	daiin	3	cthor	otydy
+ZL_noM	2	f14v	5	6	daiin	3	cthor	oty
+ZL_noM	2	f15v	12	1	daiin	3	cthor	chol
+ZL_noM	2	f19r	10	1	daiin	3	cthor	chol
+ZL_noM	2	f19v	11	4	daiin	3	cthor	otam
+ZL_noM	2	f36v	4	7	daiin	3	cthor	
+ZL_noM	2	f36v	6	1	daiin	3	cthor	daiin
+ZL_noM	3	f3r	3	4	daiin	3	cthy	
+ZL_noM	3	f9v	3	4	daiin	3	cthy	otaiin
+ZL_noM	3	f11r	5	6	daiin	3	cthy	d
+ZL_noM	3	f15r	5	6	daiin	3	cthy	dy
+ZL_noM	3	f15v	11	5	daiin	3	cthy	
+ZL_noM	3	f22r	9	2	dain	2	cthy	ctheo
+ZL_noM	3	f22v	12	2	daiin	3	cthy	
+ZL_noM	3	f29r	8	8	daiin	3	cthy	
+ZL_noM	3	f32r	13	4	daiin	3	cthy	
+ZL_noM	3	f44v	3	5	daiin	3	cthy	cthy
+ZL_noM	3	f45v	2	3	daiin	3	cthy	okchol
+ZL_noM	3	f51v	2	8	daiin	3	cthy	
+ZL_noM	6	f5v	5	5	daiin	3	dal	chol
+ZL_noM	6	f21v	3	8	daiin	3	dal	
+ZL_noM	6	f23r	9	13	daiin	3	dal	
+ZL_noM	6	f36v	6	3	daiin	3	dal	dys
+ZL_noM	6	f42r	12	8	dain	2	dal	
+ZL_noM	6	f66r	61	5	daiin	3	dal	shedy
+ZL_noM	6	f66r	68	4	daiin	3	dal	dol
+ZL_noM	6	f67r2	18	2	daiin	3	dal	
+ZL_noM	6	f85r1	8	8	daiin	3	dal	shdar
+ZL_noM	6	f89r2	23	5	daiin	3	dal	dair
+ZL_noM	6	f89r2	25	1	daiin	3	dal	sheol
+ZL_noM	6	f108r	16	4	daiin	3	dal	daiin
+ZL_join	1	f1r	23	3	dain	2	chol	ydoin
+ZL_join	1	f1v	8	10	daiin	3	chol	chody
+ZL_join	1	f3r	3	4	daiin	3	chol	qocheor
+ZL_join	1	f10r	8	8	daiin	3	chol	
+ZL_join	1	f10v	5	6	daiin	3	chol	qotor
+ZL_join	1	f15r	14	4	daiin	3	chol	kchy
+ZL_join	1	f15v	11	4	daiin	3	chol	cheor
+ZL_join	1	f18r	2	9	dain	2	chol	
+ZL_join	1	f20v	10	4	daiin	3	chol	chocthy
+ZL_join	1	f21r	12	7	daiin	3	chol	chor
+ZL_join	1	f21v	4	5	daiin	3	chol	choty
+ZL_join	1	f24r	18	3	daiin	3	chol	ycheol
+ZL_join	1	f25v	3	4	daiin	3	chol	kchor
+ZL_join	1	f28v	5	3	daiin	3	chol	otol
+ZL_join	1	f32v	10	5	daiin	3	chol	chor
+ZL_join	1	f35v	19	4	daiin	3	chol	ykeol
+ZL_join	1	f36v	2	3	daiin	3	chol	qotor
+ZL_join	1	f37r	4	5	daiin	3	chol	cfholdar
+ZL_join	1	f37v	23	3	daiin	3	chol	yto
+ZL_join	1	f47r	3	7	dain	2	chol	ckhey
+ZL_join	1	f47r	4	5	daiin	3	chol	chokain
+ZL_join	1	f47r	9	5	daiin	3	chol	okal
+ZL_join	1	f47v	9	5	dain	2	chol	chol
+ZL_join	1	f49v	26	5	daiin	3	chol	kchos
+ZL_join	1	f54r	9	12	daiin	3	chol	ssho
+ZL_join	1	f56v	15	4	daiin	3	chol	chol
+ZL_join	1	f56v	16	4	daiin	3	chol	chol
+ZL_join	1	f81r	10	2	dain	2	chol	
+ZL_join	1	f89r2	13	11	daiin	3	chol	cheky
+ZL_join	1	f96r	8	6	daiin	3	chol	qokeeey
+ZL_join	1	f100r	25	4	daiin	3	chol	qkeeody
+ZL_join	1	f102r1	15	3	daiin	3	chol	or
+ZL_join	2	f5v	2	5	dain	2	cthor	chots
+ZL_join	2	f10v	1	5	daiin	3	cthor	otydy
+ZL_join	2	f14v	5	5	daiin	3	cthor	oty
+ZL_join	2	f15v	12	1	daiin	3	cthor	chol
+ZL_join	2	f19r	10	1	daiin	3	cthor	chol
+ZL_join	2	f19v	11	4	daiin	3	cthor	otam
+ZL_join	2	f36v	4	4	daiin	3	cthor	
+ZL_join	2	f36v	6	1	daiin	3	cthor	daiin
+ZL_join	3	f3r	3	4	daiin	3	cthy	
+ZL_join	3	f9v	3	4	daiin	3	cthy	otaiin
+ZL_join	3	f11r	5	6	daiin	3	cthy	dychodldaiin
+ZL_join	3	f15r	5	5	daiin	3	cthy	dy
+ZL_join	3	f15v	11	4	daiin	3	cthy	
+ZL_join	3	f22r	9	2	dain	2	cthy	ctheor
+ZL_join	3	f22v	12	2	daiin	3	cthy	
+ZL_join	3	f29r	8	7	daiin	3	cthy	
+ZL_join	3	f32r	13	3	daiin	3	cthy	
+ZL_join	3	f44v	3	5	daiin	3	cthy	cthy
+ZL_join	3	f45v	2	3	daiin	3	cthy	okchol
+ZL_join	3	f51v	2	8	daiin	3	cthy	
+ZL_join	4	f17v	19	1	dain	2	chey	qoaiin
+ZL_join	4	f27r	3	9	daiin	3	chey	dam
+ZL_join	4	f32v	2	4	daiin	3	chey	
+ZL_join	4	f34r	4	2	daiin	3	chey	aiin
+ZL_join	4	f76r	32	4	dain	2	chey	dalshedy
+ZL_join	4	f76r	42	1	dain	2	chey	lsh
+ZL_join	4	f76r	42	4	daiin	3	chey	lchedy
+ZL_join	4	f82r	21	5	daiin	3	chey	qol
+ZL_join	4	f82r	23	5	daiin	3	chey	qokeeedy
+ZL_join	4	f82v	21	1	dain	2	chey	qokeeey
+ZL_join	4	f82v	29	1	daiin	3	chey	qoky
+ZL_join	4	f83r	3	5	daiin	3	chey	lchedy
+ZL_join	4	f83r	54	3	dain	2	chey	ldalor
+ZL_join	4	f103v	19	1	daiin	3	chey	lkeey
+ZL_join	4	f108r	20	1	dain	2	chey	qokeedy
+ZL_join	4	f111v	4	1	daiin	3	chey	chokedair
+ZL_join	4	f114r	9	3	daiin	3	chey	kaldody
+ZL_join	4	f116r	17	1	dain	2	chey	qokeey
+ZL_join	4	f116r	27	1	daiin	3	chey	qokey
+ZL_join	4	f116r	36	7	dain	2	chey	sheckhy
+ZL_join	69	f46v	5	7	daiin	3	chedy	okeedy
+ZL_join	69	f55v	5	7	daiin	3	chedy	talam
+ZL_join	69	f57r	9	8	daiin	3	chedy	cthedy
+ZL_join	69	f75r	30	7	dain	2	chedy	okalolshedy
+ZL_join	69	f76r	41	10	dain	2	chedy	
+ZL_join	69	f77r	33	1	daiin	3	chedy	qolkeedy
+ZL_join	69	f77v	30	8	daiin	3	chedy	
+ZL_join	69	f83r	27	1	dain	2	chedy	qokeedy
+ZL_join	69	f105v	5	3	daiin	3	chedy	daiin
+ZL_join	69	f108r	41	6	daiin	3	chedy	keedal
+ZL_join	69	f108v	35	1	daiin	3	chedy	lchedy
+ZL_join	69	f111v	3	1	dain	2	chedy	shedal
+ZL_join	69	f115r	11	1	daiin	3	chedy	chol
+IT_all	1	f1r	23	3	dain	2	chol	
+IT_all	1	f1v	8	12	daiin	3	chol	chody
+IT_all	1	f2v	5	10	daiin	3	chol	dor
+IT_all	1	f3r	3	4	daiin	3	chol	qocheor
+IT_all	1	f10r	8	8	daiin	3	chol	
+IT_all	1	f10v	5	7	daiin	3	chol	qotor
+IT_all	1	f14v	2	10	daiin	3	chol	ty
+IT_all	1	f15r	14	4	daiin	3	chol	kchy
+IT_all	1	f15v	11	4	daiin	3	chol	cheor
+IT_all	1	f19v	3	3	daiin	3	chol	otchy
+IT_all	1	f20v	10	4	daiin	3	chol	chocthy
+IT_all	1	f21r	12	7	daiin	3	chol	chor
+IT_all	1	f21v	4	5	daiin	3	chol	choty
+IT_all	1	f24r	18	4	daiin	3	chol	cheol
+IT_all	1	f25v	3	4	daiin	3	chol	kchor
+IT_all	1	f28v	5	3	daiin	3	chol	otol
+IT_all	1	f32v	10	5	daiin	3	chol	chor
+IT_all	1	f35v	19	4	daiin	3	chol	ykeol
+IT_all	1	f36v	2	3	daiin	3	chol	qotar
+IT_all	1	f37r	4	6	daiin	3	chol	dar
+IT_all	1	f37v	23	3	daiin	3	chol	yto
+IT_all	1	f47r	3	7	dain	2	chol	ckhey
+IT_all	1	f47r	4	5	daiin	3	chol	chokain
+IT_all	1	f47r	9	6	daiin	3	chol	okal
+IT_all	1	f47v	9	5	dain	2	chol	chol
+IT_all	1	f49r	6	5	daiin	3	chol	sheoty
+IT_all	1	f49v	26	6	daiin	3	chol	kchos
+IT_all	1	f51v	6	9	daiin	3	chol	otykol
+IT_all	1	f54r	9	14	daiin	3	chol	sho
+IT_all	1	f56v	15	4	daiin	3	chol	chol
+IT_all	1	f56v	16	4	daiin	3	chol	chol
+IT_all	1	f67r2	35	2	daiin	3	chol	
+IT_all	1	f81r	10	2	dain	2	chol	
+IT_all	1	f85r2	4	5	daiin	3	chol	oraiin
+IT_all	1	f96r	8	6	daiin	3	chol	qokeeey
+IT_all	1	f100r	22	3	daiin	3	chol	folshody
+IT_all	1	f100r	25	4	daiin	3	chol	qkeeody
+IT_all	1	f101r	2	23	daiin	3	chol	aiin
+IT_all	1	f102r1	15	3	daiin	3	chol	or
+IT_all	2	f5v	2	5	dain	2	cthor	chots
+IT_all	2	f5v	4	6	daiin	3	cthor	okchy
+IT_all	2	f10v	1	6	daiin	3	cthor	otydy
+IT_all	2	f14v	5	6	daiin	3	cthor	oty
+IT_all	2	f15v	12	1	daiin	3	cthor	chol
+IT_all	2	f19r	10	1	daiin	3	cthor	chol
+IT_all	2	f19v	11	4	daiin	3	cthor	otam
+IT_all	2	f36v	4	6	daiin	3	cthor	
+IT_all	2	f36v	6	1	daiin	3	cthor	daiin
+IT_all	3	f51v	4	8	daiin	3	oteo	
+IT_all	3	f106v	1	5	daiin	3	oteo	opaiiral
+IT_all	3	f111r	24	9	dain	2	oteo	lkechedy
+IT_all	3	f114v	39	5	daiin	3	oteo	kecheokeo
+IT_all	8	f17v	19	1	dain	2	chey	qoaiin
+IT_all	8	f27r	3	9	daiin	3	chey	dam
+IT_all	8	f32v	2	4	daiin	3	chey	tcho
+IT_all	8	f34r	4	2	daiin	3	chey	aiin
+IT_all	8	f76r	32	4	dain	2	chey	dal
+IT_all	8	f76r	42	1	dain	2	chey	lsh
+IT_all	8	f76r	42	4	daiin	3	chey	lchedy
+IT_all	8	f79r	32	8	daiin	3	chey	ol
+IT_all	8	f82r	21	5	daiin	3	chey	qol
+IT_all	8	f82r	23	5	daiin	3	chey	qokeeedy
+IT_all	8	f82v	21	1	dain	2	chey	qokeeey
+IT_all	8	f82v	29	1	daiin	3	chey	qoky
+IT_all	8	f83r	3	5	daiin	3	chey	lchedy
+IT_all	8	f83r	54	3	dain	2	chey	ldalor
+IT_all	8	f103v	19	1	daiin	3	chey	lkeey
+IT_all	8	f108r	20	1	dain	2	chey	qokeedy
+IT_all	8	f111v	4	1	daiin	3	chey	chokedair
+IT_all	8	f114r	9	3	daiin	3	chey	kal
+IT_all	8	f116r	17	1	dain	2	chey	qokeey
+IT_all	8	f116r	27	1	daiin	3	chey	qokey
+IT_all	8	f116r	36	7	dain	2	chey	sheckhy
+IT_all	65	f22r	5	2	daiin	3	ol	
+IT_all	65	f23r	7	10	daiin	3	ol	r
+IT_all	65	f32r	13	4	dain	2	ol	r
+IT_all	65	f39r	14	5	daiin	3	ol	chekl
+IT_all	65	f66r	68	3	daiin	3	ol	sair
+IT_all	65	f80r	24	6	dain	2	ol	r
+IT_all	65	f81r	22	5	daiin	3	ol	qol
+IT_all	65	f83r	54	3	dain	2	ol	daiin
+IT_all	65	f84r	23	12	daiin	3	ol	shedy
+IT_all	65	f88v	15	5	daiin	3	ol	opykey
+IT_all	65	f89r2	12	9	daiin	3	ol	shor
+IT_all	65	f89r2	28	7	daiin	3	ol	ain
+IT_all	65	f102v2	32	11	daiin	3	ol	cheeor
+IT_all	65	f102v1	13	3	daiin	3	ol	toiin
+IT_all	65	f107v	2	4	daiin	3	ol	dckhy
+IT_all	65	f111v	18	14	dain	2	ol	r
+IT_M	1	f76r	32	4	dain	2	chey	dal
+IT_M	1	f76r	42	1	dain	2	chey	lsh
+IT_M	1	f76r	42	4	daiin	3	chey	lchedy
+IT_M	1	f79r	32	8	daiin	3	chey	ol
+IT_M	1	f82r	21	5	daiin	3	chey	qol
+IT_M	1	f82r	23	5	daiin	3	chey	qokeeedy
+IT_M	1	f82v	21	1	dain	2	chey	qokeeey
+IT_M	1	f82v	29	1	daiin	3	chey	qoky
+IT_M	1	f83r	3	5	daiin	3	chey	lchedy
+IT_M	1	f83r	54	3	dain	2	chey	ldalor
+IT_M	2	f76r	41	11	dain	2	qoky	shey
+IT_M	2	f76v	40	4	daiin	3	qoky	shedy
+IT_M	2	f79r	43	6	daiin	3	qoky	cheol
+IT_M	2	f80v	2	7	daiin	3	qoky	chckhy
+IT_M	2	f80v	24	10	daiin	3	qoky	chedy
+IT_M	3	f75v	3	8	daiin	3	chckhy	lkar
+IT_M	3	f76r	11	9	dain	2	chckhy	sal
+IT_M	3	f76r	47	1	dain	2	chckhy	oraiin
+IT_M	3	f81v	4	9	daiin	3	chckhy	
+IT_M	3	f81v	7	6	daiin	3	chckhy	schedy
+IT_M	11	f75r	26	1	dain	2	ol	sheol
+IT_M	11	f75r	26	4	dain	2	ol	qoly
+IT_M	11	f75v	62	3	daiin	3	ol	olsheey
+IT_M	11	f80r	30	8	daiin	3	ol	
+IT_M	11	f80v	15	9	dain	2	ol	dal
+IT_M	11	f81r	22	5	daiin	3	ol	chedar
+IT_M	11	f83r	54	1	daiin	3	ol	dain
+IT_M	12	f75r	30	7	dain	2	chedy	okalol
+IT_M	12	f76r	41	11	dain	2	chedy	qokchdyl
+IT_M	12	f77r	33	1	daiin	3	chedy	qol
+IT_M	12	f77v	30	8	daiin	3	chedy	
+IT_M	12	f79r	14	8	dain	2	chedy	qol
+IT_M	12	f83r	27	1	dain	2	chedy	qokeedy
+IT_T	1	f106v	1	5	daiin	3	oteo	opaiiral
+IT_T	1	f111r	24	9	dain	2	oteo	lkechedy
+IT_T	1	f114v	39	5	daiin	3	oteo	kecheokeo
+IT_T	2	f111r	13	15	daiin	3	cheo	teey
+IT_T	2	f111r	21	11	dain	2	cheo	kydeedy
+IT_T	2	f112v	38	12	dain	2	cheo	lkain
+IT_T	2	f113r	9	8	daiin	3	cheo	okaiin
+IT_T	2	f114r	43	11	dain	2	cheo	qotar
+IT_T	3	f105r	15	11	daiin	3	aral	
+IT_T	3	f114v	21	9	dain	2	aral	
+IT_T	4	f103v	19	1	daiin	3	chey	lkeey
+IT_T	4	f108r	20	1	dain	2	chey	qokeedy
+IT_T	4	f111v	4	1	daiin	3	chey	chokedair
+IT_T	4	f114r	9	3	daiin	3	chey	kal
+IT_T	4	f116r	17	1	dain	2	chey	qokeey
+IT_T	4	f116r	27	1	daiin	3	chey	qokey
+IT_T	4	f116r	36	7	dain	2	chey	sheckhy
+IT_T	15	f105v	5	5	daiin	3	chedy	daiin
+IT_T	15	f108v	36	9	dain	2	chedy	chal
+IT_T	15	f112v	13	5	daiin	3	chedy	otchedy
+IT_T	15	f112v	40	11	daiin	3	chedy	okain
+IT_T	15	f114r	6	5	daiin	3	chedy	daiiin
+IT_T	19	f105v	5	3	daiin	3	chedy	daiin
+IT_T	19	f108r	41	6	daiin	3	chedy	keedal
+IT_T	19	f108v	35	1	daiin	3	chedy	lchedy
+IT_T	19	f111r	28	9	dain	2	chedy	qotain
+IT_T	19	f111v	3	1	dain	2	chedy	shedal
+IT_T	19	f115r	11	1	daiin	3	chedy	chol
+IT_noM	1	f1r	23	3	dain	2	chol	
+IT_noM	1	f1v	8	12	daiin	3	chol	chody
+IT_noM	1	f2v	5	10	daiin	3	chol	dor
+IT_noM	1	f3r	3	4	daiin	3	chol	qocheor
+IT_noM	1	f10r	8	8	daiin	3	chol	
+IT_noM	1	f10v	5	7	daiin	3	chol	qotor
+IT_noM	1	f14v	2	10	daiin	3	chol	ty
+IT_noM	1	f15r	14	4	daiin	3	chol	kchy
+IT_noM	1	f15v	11	4	daiin	3	chol	cheor
+IT_noM	1	f19v	3	3	daiin	3	chol	otchy
+IT_noM	1	f20v	10	4	daiin	3	chol	chocthy
+IT_noM	1	f21r	12	7	daiin	3	chol	chor
+IT_noM	1	f21v	4	5	daiin	3	chol	choty
+IT_noM	1	f24r	18	4	daiin	3	chol	cheol
+IT_noM	1	f25v	3	4	daiin	3	chol	kchor
+IT_noM	1	f28v	5	3	daiin	3	chol	otol
+IT_noM	1	f32v	10	5	daiin	3	chol	chor
+IT_noM	1	f35v	19	4	daiin	3	chol	ykeol
+IT_noM	1	f36v	2	3	daiin	3	chol	qotar
+IT_noM	1	f37r	4	6	daiin	3	chol	dar
+IT_noM	1	f37v	23	3	daiin	3	chol	yto
+IT_noM	1	f47r	3	7	dain	2	chol	ckhey
+IT_noM	1	f47r	4	5	daiin	3	chol	chokain
+IT_noM	1	f47r	9	6	daiin	3	chol	okal
+IT_noM	1	f47v	9	5	dain	2	chol	chol
+IT_noM	1	f49r	6	5	daiin	3	chol	sheoty
+IT_noM	1	f49v	26	6	daiin	3	chol	kchos
+IT_noM	1	f51v	6	9	daiin	3	chol	otykol
+IT_noM	1	f54r	9	14	daiin	3	chol	sho
+IT_noM	1	f56v	15	4	daiin	3	chol	chol
+IT_noM	1	f56v	16	4	daiin	3	chol	chol
+IT_noM	1	f67r2	35	2	daiin	3	chol	
+IT_noM	1	f85r2	4	5	daiin	3	chol	oraiin
+IT_noM	1	f96r	8	6	daiin	3	chol	qokeeey
+IT_noM	1	f100r	22	3	daiin	3	chol	folshody
+IT_noM	1	f100r	25	4	daiin	3	chol	qkeeody
+IT_noM	1	f101r	2	23	daiin	3	chol	aiin
+IT_noM	1	f102r1	15	3	daiin	3	chol	or
+IT_noM	2	f5v	2	5	dain	2	cthor	chots
+IT_noM	2	f5v	4	6	daiin	3	cthor	okchy
+IT_noM	2	f10v	1	6	daiin	3	cthor	otydy
+IT_noM	2	f14v	5	6	daiin	3	cthor	oty
+IT_noM	2	f15v	12	1	daiin	3	cthor	chol
+IT_noM	2	f19r	10	1	daiin	3	cthor	chol
+IT_noM	2	f19v	11	4	daiin	3	cthor	otam
+IT_noM	2	f36v	4	6	daiin	3	cthor	
+IT_noM	2	f36v	6	1	daiin	3	cthor	daiin
+IT_noM	3	f51v	4	8	daiin	3	oteo	
+IT_noM	3	f106v	1	5	daiin	3	oteo	opaiiral
+IT_noM	3	f111r	24	9	dain	2	oteo	lkechedy
+IT_noM	3	f114v	39	5	daiin	3	oteo	kecheokeo
+IT_noM	5	f5v	5	5	daiin	3	dal	chol
+IT_noM	5	f21v	3	8	daiin	3	dal	
+IT_noM	5	f23r	9	13	daiin	3	dal	
+IT_noM	5	f35v	12	3	daiin	3	dal	s
+IT_noM	5	f36v	6	3	daiin	3	dal	dys
+IT_noM	5	f42r	12	8	dain	2	dal	
+IT_noM	5	f43r	2	11	daiin	3	dal	s
+IT_noM	5	f66r	61	5	daiin	3	dal	shedy
+IT_noM	5	f66r	68	4	daiin	3	dal	dol
+IT_noM	5	f67r2	18	2	daiin	3	dal	
+IT_noM	5	f85r1	8	8	daiin	3	dal	shdar
+IT_noM	5	f89r1	16	5	daiin	3	dal	chom
+IT_noM	5	f89r2	23	4	daiin	3	dal	dair
+IT_noM	5	f108r	16	4	daiin	3	dal	daiin
+IT_noM	41	f22r	5	2	daiin	3	ol	
+IT_noM	41	f23r	7	10	daiin	3	ol	r
+IT_noM	41	f32r	13	4	dain	2	ol	r
+IT_noM	41	f39r	14	5	daiin	3	ol	chekl
+IT_noM	41	f66r	68	3	daiin	3	ol	sair
+IT_noM	41	f88v	15	5	daiin	3	ol	opykey
+IT_noM	41	f89r2	12	9	daiin	3	ol	shor
+IT_noM	41	f89r2	28	7	daiin	3	ol	ain
+IT_noM	41	f102v2	32	11	daiin	3	ol	cheeor
+IT_noM	41	f102v1	13	3	daiin	3	ol	toiin
+IT_noM	41	f107v	2	4	daiin	3	ol	dckhy
+IT_noM	41	f111v	18	14	dain	2	ol	r
+IT_join	1	f1r	23	3	dain	2	chol	
+IT_join	1	f1v	8	12	daiin	3	chol	chody
+IT_join	1	f2v	5	10	daiin	3	chol	dor
+IT_join	1	f3r	3	4	daiin	3	chol	qocheor
+IT_join	1	f10r	8	8	daiin	3	chol	
+IT_join	1	f10v	5	7	daiin	3	chol	qotor
+IT_join	1	f14v	2	10	daiin	3	chol	ty
+IT_join	1	f15r	14	4	daiin	3	chol	kchy
+IT_join	1	f15v	11	4	daiin	3	chol	cheor
+IT_join	1	f19v	3	3	daiin	3	chol	otchy
+IT_join	1	f20v	10	4	daiin	3	chol	chocthy
+IT_join	1	f21r	12	7	daiin	3	chol	chor
+IT_join	1	f21v	4	5	daiin	3	chol	choty
+IT_join	1	f24r	18	4	daiin	3	chol	cheol
+IT_join	1	f25v	3	4	daiin	3	chol	kchor
+IT_join	1	f28v	5	3	daiin	3	chol	otol
+IT_join	1	f32v	10	5	daiin	3	chol	chor
+IT_join	1	f35v	19	4	daiin	3	chol	ykeol
+IT_join	1	f36v	2	3	daiin	3	chol	qotar
+IT_join	1	f37r	4	6	daiin	3	chol	dar
+IT_join	1	f37v	23	3	daiin	3	chol	yto
+IT_join	1	f47r	3	7	dain	2	chol	ckhey
+IT_join	1	f47r	4	5	daiin	3	chol	chokain
+IT_join	1	f47r	9	6	daiin	3	chol	okal
+IT_join	1	f47v	9	5	dain	2	chol	chol
+IT_join	1	f49r	6	5	daiin	3	chol	sheoty
+IT_join	1	f49v	26	6	daiin	3	chol	kchos
+IT_join	1	f51v	6	9	daiin	3	chol	otykol
+IT_join	1	f54r	9	14	daiin	3	chol	sho
+IT_join	1	f56v	15	4	daiin	3	chol	chol
+IT_join	1	f56v	16	4	daiin	3	chol	chol
+IT_join	1	f67r2	35	2	daiin	3	chol	
+IT_join	1	f81r	10	2	dain	2	chol	
+IT_join	1	f85r2	4	5	daiin	3	chol	oraiin
+IT_join	1	f96r	8	6	daiin	3	chol	qokeeey
+IT_join	1	f100r	22	3	daiin	3	chol	folshody
+IT_join	1	f100r	25	4	daiin	3	chol	qkeeody
+IT_join	1	f101r	2	23	daiin	3	chol	aiin
+IT_join	1	f102r1	15	3	daiin	3	chol	or
+IT_join	2	f5v	2	5	dain	2	cthor	chots
+IT_join	2	f5v	4	6	daiin	3	cthor	okchy
+IT_join	2	f10v	1	6	daiin	3	cthor	otydy
+IT_join	2	f14v	5	6	daiin	3	cthor	oty
+IT_join	2	f15v	12	1	daiin	3	cthor	chol
+IT_join	2	f19r	10	1	daiin	3	cthor	chol
+IT_join	2	f19v	11	4	daiin	3	cthor	otam
+IT_join	2	f36v	4	6	daiin	3	cthor	
+IT_join	2	f36v	6	1	daiin	3	cthor	daiin
+IT_join	3	f51v	4	8	daiin	3	oteo	
+IT_join	3	f106v	1	5	daiin	3	oteo	opaiiral
+IT_join	3	f111r	24	9	dain	2	oteo	lkechedy
+IT_join	3	f114v	39	5	daiin	3	oteo	kecheokeo
+IT_join	8	f17v	19	1	dain	2	chey	qoaiin
+IT_join	8	f27r	3	9	daiin	3	chey	dam
+IT_join	8	f32v	2	4	daiin	3	chey	tcho
+IT_join	8	f34r	4	2	daiin	3	chey	aiin
+IT_join	8	f76r	32	4	dain	2	chey	dal
+IT_join	8	f76r	42	1	dain	2	chey	lsh
+IT_join	8	f76r	42	4	daiin	3	chey	lchedy
+IT_join	8	f79r	32	8	daiin	3	chey	ol
+IT_join	8	f82r	21	5	daiin	3	chey	qol
+IT_join	8	f82r	23	5	daiin	3	chey	qokeeedy
+IT_join	8	f82v	21	1	dain	2	chey	qokeeey
+IT_join	8	f82v	29	1	daiin	3	chey	qoky
+IT_join	8	f83r	3	5	daiin	3	chey	lchedy
+IT_join	8	f83r	54	3	dain	2	chey	ldalor
+IT_join	8	f103v	19	1	daiin	3	chey	lkeey
+IT_join	8	f108r	20	1	dain	2	chey	qokeedy
+IT_join	8	f111v	4	1	daiin	3	chey	chokedair
+IT_join	8	f114r	9	3	daiin	3	chey	kal
+IT_join	8	f116r	17	1	dain	2	chey	qokeey
+IT_join	8	f116r	27	1	daiin	3	chey	qokey
+IT_join	8	f116r	36	7	dain	2	chey	sheckhy
+IT_join	65	f22r	5	2	daiin	3	ol	
+IT_join	65	f23r	7	10	daiin	3	ol	r
+IT_join	65	f32r	13	4	dain	2	ol	r
+IT_join	65	f39r	14	5	daiin	3	ol	chekl
+IT_join	65	f66r	68	3	daiin	3	ol	sair
+IT_join	65	f80r	24	6	dain	2	ol	r
+IT_join	65	f81r	22	5	daiin	3	ol	qol
+IT_join	65	f83r	54	3	dain	2	ol	daiin
+IT_join	65	f84r	23	12	daiin	3	ol	shedy
+IT_join	65	f88v	15	5	daiin	3	ol	opykey
+IT_join	65	f89r2	12	9	daiin	3	ol	shor
+IT_join	65	f89r2	28	7	daiin	3	ol	ain
+IT_join	65	f102v2	32	11	daiin	3	ol	cheeor
+IT_join	65	f102v1	13	3	daiin	3	ol	toiin
+IT_join	65	f107v	2	4	daiin	3	ol	dckhy
+IT_join	65	f111v	18	14	dain	2	ol	r

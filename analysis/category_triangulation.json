@@ -1,0 +1,19 @@
+{
+ "q1": {
+  "real": 0.115,
+  "null": 0.901,
+  "n": 104,
+  "base": 0.202
+ },
+ "q2": {
+  "singletons_pct": 91.1,
+  "null_singletons_pct": 19.4,
+  "mean_cell": 1.06,
+  "ncells": 490,
+  "nwords": 518
+ },
+ "q3": {
+  "in_big_cells_pct": 1.2,
+  "median_cell": 1
+ }
+}

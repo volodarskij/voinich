@@ -1,0 +1,14 @@
+bank 615 2517619 2489329
+controls 100 of 100
+{'v': 'ZL', 'mode': 0, 'd': 1, 'segments': 748, 'windows': 128000, 'exact': 0, 'one': 0}
+{'v': 'ZL', 'mode': 0, 'd': -1, 'segments': 748, 'windows': 128000, 'exact': 0, 'one': 0}
+{'v': 'ZL', 'mode': 1, 'd': 1, 'segments': 710, 'windows': 110935, 'exact': 0, 'one': 0}
+{'v': 'ZL', 'mode': 1, 'd': -1, 'segments': 710, 'windows': 110935, 'exact': 0, 'one': 0}
+{'v': 'ZL', 'mode': 2, 'd': 1, 'segments': 677, 'windows': 97573, 'exact': 0, 'one': 0}
+{'v': 'ZL', 'mode': 2, 'd': -1, 'segments': 677, 'windows': 97573, 'exact': 0, 'one': 0}
+{'v': 'IT', 'mode': 0, 'd': 1, 'segments': 280, 'windows': 160794, 'exact': 0, 'one': 0}
+{'v': 'IT', 'mode': 0, 'd': -1, 'segments': 280, 'windows': 160794, 'exact': 0, 'one': 0}
+{'v': 'IT', 'mode': 1, 'd': 1, 'segments': 280, 'windows': 142340, 'exact': 0, 'one': 0}
+{'v': 'IT', 'mode': 1, 'd': -1, 'segments': 280, 'windows': 142340, 'exact': 0, 'one': 0}
+{'v': 'IT', 'mode': 2, 'd': 1, 'segments': 274, 'windows': 127898, 'exact': 0, 'one': 0}
+{'v': 'IT', 'mode': 2, 'd': -1, 'segments': 274, 'windows': 127898, 'exact': 0, 'one': 0}

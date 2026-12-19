@@ -1,0 +1,12 @@
+ZL3b-n.txt full page 8 diagrams 392 382.0 0.4242063492063492
+ZL3b-n.txt full page 7 diagrams 380 349.2857142857143 0.2494047619047619
+ZL3b-n.txt outer (203, 229.772, 0.8998409)
+ZL3b-n.txt inner (219, 193.642, 0.1131661)
+ZL3b-n.txt either (338, 340.558, 0.5377247)
+all exact label–Cc pairs, index 0=outer, 1=inner, other=unrelated [('f72r2.9', 'okal', 'f72r2.22', 1), ('f72r2.10', 'okaly', 'f72r2.22', 1), ('f72r2.11', 'okal', 'f72r2.22', 1), ('f72r2.18', 'okaly', 'f72r2.22', 1), ('f72v3.16', 'okeeol', 'f72v3.20', 1), ('f73r.19', 'opaiin', 'f73r.22', 1), ('f73v.12', 'ykeody', 'f73v.5', 0), ('f73v.13', 'oteody', 'f73v.5', 0), ('f73v.23', 'otedy', 'f73v.5', -1), ('f73v.13', 'oteody', 'f73v.22', 1)]
+IT2a-n.txt full page 8 diagrams 451 397.125 0.13075396825396826
+IT2a-n.txt full page 7 diagrams 433 360.2857142857143 0.04563492063492063
+IT2a-n.txt outer (232, 250.667, 0.7906675)
+IT2a-n.txt inner (238, 227.679, 0.2896557)
+IT2a-n.txt either (396, 393.741, 0.3852544)
+all exact label–Cc pairs, index 0=outer, 1=inner, other=unrelated [('f72r2.9', 'okal', 'f72r2.22', 1), ('f72r2.10', 'okaly', 'f72r2.22', 1), ('f72r2.11', 'okal', 'f72r2.22', 1), ('f72r2.18', 'okaly', 'f72r2.22', 1), ('f72r2.23', 'otal', 'f72r2.22', 0), ('f72v3.10', 'otoly', 'f72v3.20', 1), ('f72v3.16', 'okeeol', 'f72v3.20', 1), ('f73r.19', 'opaiin', 'f73r.22', 1), ('f73v.12', 'ykeody', 'f73v.5', 0), ('f73v.23', 'otedy', 'f73v.5', -1)]

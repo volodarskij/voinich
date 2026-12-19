@@ -1,0 +1,81 @@
+id	method	mask	message	capacity
+5ea9c456d0c316d9	interval	0	Тут конюшня	448
+c82961c2eb05efc0	none	0		447
+e717e8f92b251531	none	0		448
+ff552f117d029bc2	parity	0	Сундук открыт	446
+9ad6451f01954d25	none	0		448
+d8b1de33b8efa273	none	0		447
+8afa40c7fe8a3735	none	0		454
+9c348d39fc9d72e4	none	0		453
+7f21e57d0daa2557	none	0		448
+dde8b11a68ceb86c	parity	0	Мыло в ящике	444
+80a55145cd6245cb	parity	0	Печать цела	452
+1ded450210fccbf8	parity	0	Тишина в саду	449
+bbda13d9f728ca0f	none	0		450
+17e3ce347c787f25	none	0		448
+c0693a0e0e808441	none	0		448
+5403aadee61070d6	none	0		448
+bcb52829d983bb6d	none	0		449
+61e901d0159377b0	none	0		449
+b0aeae58b34bf10c	none	0		449
+0dead97ef3d5d30a	interval	0	Балка трещит	448
+9dea2de04bf5c83c	parity	0	Перо упало	448
+25f8e796e58015ab	none	0		448
+1b8c324f5b577039	none	0		447
+dc819b843745fee7	none	0		448
+8ffe9b2741042d82	none	0		449
+58071c56d23a792a	none	0		448
+4b997b5d9693c480	none	0		444
+2898658fc46d473a	none	0		445
+7ce577563ad20651	none	0		448
+2f7da639e8c72e22	none	0		448
+5141bc0fbd598df0	parity	0	Вылез жук	447
+e1bb05b517aad03d	none	0		454
+be08186780ff5375	parity	0	Ткань синяя	447
+70235bcf60f635b5	interval	0	Берег крут	449
+db35fbbf08495e30	parity	0	Жду на углу	452
+05e6e768da1f39b8	none	0		448
+c2370af8dde77014	none	0		452
+3a6d87b432d3bdac	none	0		445
+68cd2be192a8a673	parity	0	Свет погас	451
+1414cb8a9a589647	parity	0	Письмо пришло	448
+2ff0ec25516f7c1f	none	0		448
+29debb6b563e136a	none	0		449
+c086d44b0c722421	interval	0	Юг за холмом	445
+e69632b1911473d9	none	0		448
+9ba8a1cee9349abb	interval	0	Вёсла в лодке	448
+7bad55e97bc9bf7e	none	0		448
+b05421effc901e28	none	0		447
+651f7435d667c1b9	interval	0	Мак зацвёл	450
+cfaeb5f96cd45b14	none	0		449
+2ed0ce422208ccc0	none	0		446
+5dd04b88afde5a88	interval	0	Ведро течёт	449
+3630296f9cbe1dc9	none	0		448
+9a870ee83c59e257	parity	0	Клубок унёс	446
+dcafa1be18a4d79e	none	0		448
+b7cfafe04880a8df	interval	0	Изба пуста	448
+7764cf017d308c6f	none	0		444
+5fe56c3846dfb6c5	parity	0	Две монеты	446
+cae342f318680cab	none	0		445
+daee675dc518dd53	parity	0	Куры во дворе	449
+dde586fe9e6571f5	none	0		448
+40b26004404cf23d	none	0		445
+e237ff48ddc38813	parity	0	Яркий луч	448
+ceb81c549928a291	interval	0	Стул у окна	450
+432dcbc5f4785c29	none	0		450
+afac3ac5a90f5405	interval	0	Нитка тонка	448
+68b4e5009fcb53ea	parity	0	Хлеб подгорел	447
+32745978f8d5bb0d	none	0		447
+f336051f29d02693	none	0		443
+f236a6e499bbb337	none	0		448
+a7f2f8bf91b2f204	interval	0	Филин молчит	449
+f5acade9a2e0cd80	parity	0	Пустой кошель	443
+240579b1a3426998	interval	0	Гул за стеной	446
+2f48cda5bffc2a8e	interval	0	Сломан обруч	444
+3a4e128a7cb2526e	none	0		449
+3837e45eaba54568	interval	0	Мост починили	448
+d085ba0e31299631	interval	0	Яма у ворот	449
+1c89f1625e49cd54	none	0		448
+853413a3e6178278	none	0		448
+e63c6c1a3afe272a	interval	0	Скала вдали	446
+fd9177e020535c56	none	0		449

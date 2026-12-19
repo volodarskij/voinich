@@ -1,0 +1,9 @@
+variant	decode	minimum	valid	n
+label	0	1	0	5040
+label	0	0	0	5040
+label	1	1	0	5040
+label	1	0	0	5040
+genitive	0	1	0	5040
+genitive	0	0	0	5040
+genitive	1	1	0	5040
+genitive	1	0	0	5040

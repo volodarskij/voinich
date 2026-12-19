@@ -1,0 +1,4 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+union 452965
+total 2925 six / +7 [(34, 2), (1631, 781), (416, 203), (195, 113), (2925, 1471), (918, 449), (525, 302)]

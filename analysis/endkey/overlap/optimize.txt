@@ -1,0 +1,11 @@
+Candidates through seven (including empty) {'A': 17007, 'extra': 14683, 'fourExtra': 979, 'links': 6508, 'low5': 14, 'low6': 47, 'low7': 359, 'possible': 420, 'threeTriples': 1248, 'twoTriples': 2335, 'yd': 29080}
+floor 5 True True Counter({5: 9})
+no solutions through 5
+discarding erased word qoky
+best 6-1 ('t', 'ret', 'at', 'bat', 'bit') [('qok', 'tene'), ('ok', 'habe'), ('sh', 'uide'), ('ch', 'da'), ('ot', 'time')] absent [('cheedy', 'daat'), ('okedain', 'haberentur'), ('otain', 'timentur'), ('qokeedar', 'tenea'), ('qoteedy', 'iudicaat'), ('shear', 'uideba')]
+best 6-2 ('t', 'ret', 'bat', 'at', 'bit') [('qok', 'uide'), ('ok', 'da'), ('sh', 'habe'), ('ch', 'tene'), ('ot', 'time')] absent [('okeedar', 'daba'), ('okey', 'daat'), ('otain', 'timentur'), ('qokeedar', 'uideba'), ('qotey', 'iudicaat'), ('shedain', 'haberentur')]
+floor 6 True False Counter()
+no solutions through 6
+best 7-1 ('t', 'bit', 'nt', 'ret', 're') [('qok', 'uide'), ('ok', 'da'), ('sh', 'habe'), ('ch', 'uoca'), ('ot', 'purga')] absent [('chedain', 'uocabitis'), ('chedy', 'uocabit'), ('okeedain', 'dantis'), ('okeedar', 'danmus'), ('otedain', 'purgabitis'), ('otedar', 'purgabimus'), ('qokeedar', 'uidenmus')]
+best 7-2 ('t', 'bat', 'at', 'ret', 'ntes') [('qok', 'uide'), ('ok', 'habe'), ('sh', 'dice'), ('ch', 'da'), ('ot', 'uoca')] absent [('chedain', 'dabas'), ('cheedy', 'daat'), ('okedain', 'habebas'), ('otedain', 'uocabas'), ('oteedy', 'uocaat'), ('sheain', 'diceres'), ('sheedy', 'diceat')]
+best 7-3 ('t', 'bat', 'at', 'ret', 're') [('qok', 'uide'), ('ok', 'habe'), ('sh', 'dice'), ('ch', 'da'), ('ot', 'uoca')] absent [('chedain', 'dabas'), ('cheedy', 'daat'), ('okedain', 'habebas'), ('otedain', 'uocabas'), ('oteedy', 'uocaat'), ('sheain', 'diceres'), ('sheedy', 'diceat')]

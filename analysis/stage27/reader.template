@@ -1,0 +1,69 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Войнич · Сверка чтений</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f6ef;color:#232923;margin:0;font:17px/1.55 system-ui,sans-serif}header,main,footer{width:min(1080px,92%);margin:auto}
+header{padding-top:35px}header p,figcaption,small,.note,footer{color:#60665e}h1,h2,h3{font:normal clamp(38px,5vw,62px)/1.15 Georgia,serif;letter-spacing:-.035em;margin:14px 0}h2{font-size:clamp(28px,3vw,40px);margin-top:32px}h3{font-size:23px;margin-bottom:5px}p{max-width:78ch;margin:9px 0 18px}a,strong,.ok{color:#126052}a{text-underline-offset:3px}strong{font-weight:650}code{font:0.97em/1.45 ui-monospace,monospace;overflow-wrap:anywhere;letter-spacing:normal}header small{font-size:12px;letter-spacing:.15em;font-weight:600}nav{display:flex;flex-wrap:wrap;gap:0 18px;border-block:1px solid #c4c6b8;margin:24px 0}button,input,select{cursor:pointer;color:inherit;font:inherit}button{background:transparent;border:none;color:#155649;padding:8px 0}nav button{padding:12px 0 10px;border-bottom:3px solid transparent;font-size:16px}nav button[aria-pressed=true]{border-bottom-color:#a55031;color:#752e17}input,select{background:white;border:1px solid #a5a89a;border-radius:5px;padding:8px 10px;min-width:0;max-width:100%}input{cursor:text}button:hover{text-decoration:underline}figure{margin:0}img{width:100%;display:block;border-radius:3px}figcaption,.note,footer{font-size:14px}figcaption{margin:6px 0 12px}section{padding-bottom:25px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:26px 0 12px}.grid p{font-size:16px}.small img{height:clamp(150px,25vw,295px);object-fit:contain;background:#ede7dd}.grid h3{margin-top:7px}.frame{overflow:auto;margin:15px 0 26px}table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;font-size:16px}td,th{border-bottom:1px solid #d9dace;padding:10px 14px 10px 0;vertical-align:top}th{font-size:14px;color:#64685e;font-weight:600}td button{padding:0;text-decoration:underline;text-underline-offset:3px}td code{white-space:nowrap}tr:hover{background:#efede4}.bad{color:#a0341e}.tools{display:flex;gap:9px 13px;flex-wrap:wrap;align-items:center}.tools input{flex:1;min-width:170px}.tools button{padding:8px 12px;background:#e1ebe2;border-radius:5px}.item{padding:10px 0 13px;border-bottom:1px solid #d9dace}.item code{display:block;font-size:16px;white-space:normal;word-break:break-word}.item a{margin-right:12px;font-size:15px}mark{background:#f1d788;padding:2px 0}.hint{padding:12px 18px;border-left:3px solid #a55031;background:#f2ebde}footer{margin-bottom:45px;border-top:1px solid #b4b9ac;padding-top:19px}
+@media(max-width:690px){.grid{grid-template-columns:1fr;gap:16px}nav{gap:0 14px}nav button{font-size:14px;padding:9px 0}td,th{font-size:14px}body{font-size:16px}.small img{height:auto}header{padding-top:22px}}
+</style>
+<header><small>BEINECKE MS 408　/　ЭТАП 27</small><h1>Войнич. Сверка чтений</h1>
+<p>Где удаётся восстановить знак, где расходятся две записи рукописи и что можно проверить на пергаменте. Значения слов остаются неизвестными.</p>
+<nav aria-label="Разделы"><button>Разночтения</button><button>Проверка правила</button><button>Первый лист</button><button>Подписи</button><button>Поиск по EVA</button></nav></header>
+<main>
+<section><h2>Два спорных знака</h2><p>В обоих местах модель выбрала <code>o</code>. Это совпадает с записью Такахаси (IT). Квадратные скобки показывают варианты ZL. По клику на снимок откроется оригинал в Йеле.</p>
+<div class="grid">@@EXAMPLES@@</div>
+<h2>Все 36 разночтений</h2><p>Проверены пары из двух отдельных букв после <code>ch</code> и <code>sh</code> в основном тексте с метками A/B. В 28 строках у Такахаси нашёлся ровно один из двух вариантов. Модель выбрала его 24 раза, первая версия в скобках ZL совпала 16 раз.</p>
+<div class="tools"><label for="filter">Показать</label><select id="filter"><option value="">Все случаи</option><option value="−">Расхождения</option><option value="+">Совпадения</option><option value="?">Без сверки</option></select><small id="count"></small></div>
+<div class="frame"><table><thead><tr><th>Строка ZL</th><th>Группа</th><th>Варианты ZL</th><th>Выбор модели</th><th>Версия IT</th></tr></thead><tbody id="variants"></tbody></table></div><p class="note">Нажмите номер строки, чтобы увидеть контекст. Прочерк означает, что варианты не удалось однозначно сопоставить. Обе записи описывают одну рукопись.</p></section>
+<section hidden><h2>Сколько даёт правый контекст</h2>
+<p>Скрываем одну букву в уже прочитанном слове. Для <code>ch_dy</code> справа остаётся <code>dy</code>. Частоты берём из остальных тетрадей. Точность показывает долю угаданных пропусков в EVA.</p>
+<div class="frame"><table><thead><tr><th>Что дано при выборе e или o</th><th>ZL</th><th>IT</th></tr></thead><tbody>
+<tr><td>Общая частота</td><td>68,3%</td><td>68,1%</td></tr><tr><td>Группа A/B</td><td>78,4%</td><td>78,0%</td></tr>
+<tr><td>Два символа справа</td><td>86,9%</td><td>86,9%</td></tr><tr><td>Те же символы и другие слова страницы</td><td>93,0%</td><td>92,8%</td></tr>
+<tr><td><b>Два символа и группа A/B</b></td><td><strong>93,7%</strong></td><td><strong>93,4%</strong></td></tr>
+<tr><td>То же, только ранее не виденные шаблоны</td><td>91,1%</td><td>90,1%</td></tr></tbody></table></div>
+<p>В основном тесте 9 716 пропусков в ZL и 9 914 в IT. В более трудной задаче, когда скрывается любая одна буква после <code>ch/sh</code>, получаем 79,3% в каждой редакции. Единица подсчёта здесь — буква транслитерации.</p>
+<h2>Где правило даёт сбой</h2><p>Даже одна и та же строка допускает обе формы. На f115r.15 после каждой идёт одно и то же слово. Страница, остальные буквы слова и следующее слово вместе не всегда задают единственный ответ.</p>
+<div class="grid">@@COUNTER@@</div>
+<p class="note">Связь с окружением знака описана у <a href="https://arxiv.org/pdf/2604.25979">Parisel</a>. Здесь проверяется восстановление пропуска на отложенной тетради.</p></section>
+<section hidden><h2>Что видно на f1r</h2><p>У зелёных листьев на первой странице есть объяснение. С оборота просвечивает растение f1v. На f1r четыре абзаца с короткими окончаниями справа. Для перевода первого абзаца как описания растения пока нет опоры.</p>
+<div class="grid">@@FRONT@@</div>
+<table><thead><tr><th>Номера отрезков в IVTFF</th><th>Отнесённое вправо окончание</th></tr></thead><tbody>@@ENDINGS@@</tbody></table>
+<p>24 отрезка основного текста и четыре окончания. Функция окончаний неизвестна. <button onclick="lookup('f1r')">Посмотреть запись f1r →</button></p></section>
+<section hidden><h2>Проверка по похожим растениям</h2><p>В 14 парах с однозначной подписью она ни разу целиком не встретилась в основном тексте на стороне с похожим рисунком. В двух из 13 доступных случаев слово нашлось на другой стороне, в первой строке.</p>
+<div class="grid small">@@PAIRS@@</div>
+<p class="hint">Первую строку на обороте заметили уже после просмотра вхождений. На трёх дополнительных парах правило дало 0 из 3. Восемь из 14 подписей вообще не встречаются в основном тексте ни одной редакции.</p>
+<p>На f99v.2 слово может относиться и к сосуду, и к корню. <code>opchor</code> встречается также на f49r.1. По этим примерам нельзя назвать растение.</p>
+<div class="tools"><button onclick="lookup('otoldy')">Найти otoldy</button><button onclick="lookup('opchor')">Найти opchor</button></div></section>
+<section hidden><h2>Поиск по записи ZL 3b</h2><p>Введите отдельное слово EVA, номер страницы или адрес строки. Точка и запятая разделяют слова. Спорное написание сохраняется в скобках. Обозначения EVA передают начертания.</p>
+<form class="tools" id="form"><input id="term" aria-label="Слово EVA или номер страницы" placeholder="Например, chody или f8r.16" maxlength="100"><select id="kind" aria-label="Вид текста"><option value="">Все типы</option><option value="P0">Текст P0</option><option value="L">Подписи L</option><option value="Pt">Окончания Pt</option></select><button>Найти</button></form>
+<div class="tools"><button onclick="lookup('f43v.8')">f43v.8</button><button onclick="lookup('f115r.15')">f115r.15</button><button onclick="lookup('kchokchy')">kchokchy</button><button onclick="lookup('chotam')">chotam</button></div>
+<p id="total" role="status"></p><div id="hits"></div><button id="more" hidden>Показать ещё</button></section>
+</main>
+<footer>Йельский университет, библиотека Бейнеке · <a href="https://collections.library.yale.edu/catalog/2002046">MS 408</a>　/　<a href="https://www.voynich.nu/transcr.html">Транслитерации ZL 3b и IT 2a</a>　/　<a href="https://www.voynich.nu/q19/index.html">Нумерация растений</a><p>Файлы и поиск работают локально. Внешние ссылки ведут к источникам. Составлено 12 декабря 2026 года.</p></footer>
+<script>
+const V=@@DATA@@, T=@@TEXT@@, S=@@SCANS@@;
+const $=id=>document.getElementById(id),tabs=[...document.querySelectorAll('nav button')],pages=[...document.querySelectorAll('section')];
+function show(i){pages.forEach((p,j)=>p.hidden=j!==i);tabs.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));window.scrollTo(0,0)}
+tabs.forEach((b,i)=>b.onclick=()=>show(i));show(0);
+function render(){
+ const list=V.filter(x=>!$('filter').value||x.status===$('filter').value);
+ $('count').textContent=list.length+' из '+V.length;
+ $('variants').innerHTML=list.map(r=>'<tr><td><button onclick="lookup(\''+r.locus+'\')">'+r.locus+'</button></td><td>'+r.group+'</td><td><code>'+r.masked+'</code></td><td><code>'+r.choice+'</code></td><td class="'+(r.status==='+'?'ok':r.status==='−'?'bad':'')+'"><code>'+(r.IT_same_line==='-'?'—':r.IT_same_line)+'</code></td></tr>').join('');
+}
+$('filter').onchange=render;render();
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+let hits=[],limit=0,query='';
+function find(){
+ query=$('term').value.trim().toLowerCase();const kind=$('kind').value;
+ hits=Object.entries(T).filter(([k,[t,v]])=>query&&t.startsWith(kind)&&(k.toLowerCase()===query||k.split('.')[0].toLowerCase()===query||v.split(/[.,]|<[-~]>/).includes(query)));
+ $('total').textContent='Найдено строк — '+hits.length;limit=0;$('hits').textContent='';more()
+}
+function more(){
+ for(const [k,[t,v]] of hits.slice(limit,limit+60)){
+ const d=document.createElement('div');d.className='item';const ids=S[k.split('.')[0].replace(/([rv])\d+$/,'$1')]||[];
+ d.innerHTML='<b>'+esc(k)+'</b>　<small>'+esc(t)+'</small>　'+ids.map((id,i)=>'<a target="_blank" rel="noopener" href="https://collections.library.yale.edu/catalog/2002046?child_oid='+id+'">Скан'+(ids.length>1?' '+(i+1):'')+' ↗</a>').join('')+'<code>'+v.split(/([.,]|<[-~]>)/).map(w=>w===query?'<mark>'+esc(w)+'</mark>':esc(w)).join('')+'</code>';
+ $('hits').append(d)}
+ limit+=60;$('more').hidden=limit>=hits.length
+}
+$('more').onclick=more;$('form').onsubmit=e=>{e.preventDefault(); find()};$('kind').onchange=find;
+function lookup(q){$('term').value=q;$('kind').value='';show(4);find()}
+</script></html>

@@ -1,0 +1,2652 @@
+{
+ "kor": {
+  "freq": 26,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.35,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.38
+ },
+ "shar": {
+  "freq": 33,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 1.85,
+  "cluster": 7,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.43
+ },
+ "cthar": {
+  "freq": 17,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.99,
+  "cluster": 1,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.12
+ },
+ "dan": {
+  "freq": 15,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.49,
+  "cluster": 4,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.33
+ },
+ "sheky": {
+  "freq": 33,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 2.31,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.2
+ },
+ "ykaiin": {
+  "freq": 45,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 7.23,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.26
+ },
+ "sy": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 1.87,
+  "cluster": 1,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.4
+ },
+ "soiin": {
+  "freq": 19,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 2.07,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.29
+ },
+ "oteos": {
+  "freq": 25,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 9.37,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.48
+ },
+ "sair": {
+  "freq": 29,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.1,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 2,
+  "field_conf": 0.28
+ },
+ "chear": {
+  "freq": 49,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 1.25,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.58
+ },
+ "odar": {
+  "freq": 23,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 4.42,
+  "cluster": 0,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.37
+ },
+ "sh": {
+  "freq": 23,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.21,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.2
+ },
+ "shody": {
+  "freq": 50,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 2.55,
+  "cluster": 7,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.59
+ },
+ "otchol": {
+  "freq": 27,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.76,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.31
+ },
+ "chocthy": {
+  "freq": 17,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 2.39,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.31
+ },
+ "os": {
+  "freq": 33,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 3.08,
+  "cluster": 0,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.49
+ },
+ "ols": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 1.94,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.48
+ },
+ "oteol": {
+  "freq": 36,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 2.18,
+  "cluster": 1,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.54
+ },
+ "ckhey": {
+  "freq": 27,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 4.73,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.31
+ },
+ "cthey": {
+  "freq": 45,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 3.71,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.19
+ },
+ "oiin": {
+  "freq": 34,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 1.73,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.4
+ },
+ "odaiin": {
+  "freq": 58,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 2.46,
+  "cluster": 4,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.7
+ },
+ "cthy": {
+  "freq": 96,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 3.07,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.46
+ },
+ "kol": {
+  "freq": 38,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.5,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.3
+ },
+ "chal": {
+  "freq": 46,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.58,
+  "cluster": 11,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.6
+ },
+ "kchy": {
+  "freq": 35,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 3.1,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.27
+ },
+ "chodaiin": {
+  "freq": 42,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 1.87,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.27
+ },
+ "tchey": {
+  "freq": 22,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 2.77,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "sheo": {
+  "freq": 48,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 2.25,
+  "cluster": 0,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.36
+ },
+ "she": {
+  "freq": 26,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.35,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.18
+ },
+ "daiiin": {
+  "freq": 20,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.03,
+  "cluster": 4,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.51
+ },
+ "shaiin": {
+  "freq": 20,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.37,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.16
+ },
+ "shear": {
+  "freq": 23,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.35,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.33
+ },
+ "cho": {
+  "freq": 76,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 1.96,
+  "cluster": 0,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.73
+ },
+ "cthol": {
+  "freq": 54,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.64,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.45
+ },
+ "ycheey": {
+  "freq": 18,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 2.18,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.15
+ },
+ "okchey": {
+  "freq": 32,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 1.27,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.22
+ },
+ "choty": {
+  "freq": 38,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.05,
+  "cluster": 1,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.16
+ },
+ "yteey": {
+  "freq": 28,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 5.81,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.25
+ },
+ "ckhy": {
+  "freq": 36,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.64,
+  "cluster": 7,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.55
+ },
+ "choky": {
+  "freq": 40,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.03,
+  "cluster": 7,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.61
+ },
+ "ctho": {
+  "freq": 17,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.79,
+  "cluster": 0,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.27
+ },
+ "lol": {
+  "freq": 37,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 3.39,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.54
+ },
+ "qo": {
+  "freq": 50,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 1.63,
+  "cluster": 3,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.54
+ },
+ "ky": {
+  "freq": 30,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 1.92,
+  "cluster": 10,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.7
+ },
+ "dchor": {
+  "freq": 24,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.97,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.22
+ },
+ "pol": {
+  "freq": 19,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.29,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.24
+ },
+ "ychor": {
+  "freq": 16,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 2.46,
+  "cluster": 1,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.31
+ },
+ "dchy": {
+  "freq": 26,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.61,
+  "cluster": 4,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.14
+ },
+ "keol": {
+  "freq": 21,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 1.87,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.25
+ },
+ "cthor": {
+  "freq": 40,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 3.14,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.51
+ },
+ "chety": {
+  "freq": 21,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 1.78,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "sal": {
+  "freq": 48,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 2.05,
+  "cluster": 10,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.46
+ },
+ "cheo": {
+  "freq": 74,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 1.99,
+  "cluster": 0,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.32
+ },
+ "odain": {
+  "freq": 17,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 1.73,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.31
+ },
+ "otchy": {
+  "freq": 40,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.29,
+  "cluster": 0,
+  "propagated": true,
+  "ring_anchor": 2,
+  "field_conf": 0.23
+ },
+ "kchor": {
+  "freq": 20,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.71,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.2
+ },
+ "tchor": {
+  "freq": 22,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.31,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.19
+ },
+ "cham": {
+  "freq": 17,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.19,
+  "cluster": 0,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.2
+ },
+ "qodaiin": {
+  "freq": 42,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 3.88,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.22
+ },
+ "shodaiin": {
+  "freq": 22,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 2.23,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.13
+ },
+ "ckhol": {
+  "freq": 21,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 2.81,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.33
+ },
+ "okor": {
+  "freq": 31,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 3.17,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.42
+ },
+ "ykchy": {
+  "freq": 19,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.68,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.12
+ },
+ "okeol": {
+  "freq": 63,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 4.99,
+  "cluster": 1,
+  "propagated": false,
+  "ring_anchor": 3,
+  "field_conf": 0.63
+ },
+ "ytchy": {
+  "freq": 15,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.71,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.2
+ },
+ "qokchy": {
+  "freq": 66,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.16,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.24
+ },
+ "yty": {
+  "freq": 22,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.0,
+  "cluster": 11,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.45
+ },
+ "chky": {
+  "freq": 17,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 1.99,
+  "cluster": 1,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.33
+ },
+ "chaiin": {
+  "freq": 45,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.71,
+  "cluster": 11,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.59
+ },
+ "qotchy": {
+  "freq": 61,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.56,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.24
+ },
+ "qotaiin": {
+  "freq": 75,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 2.71,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.36
+ },
+ "tchy": {
+  "freq": 28,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 3.03,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.34
+ },
+ "odal": {
+  "freq": 15,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 1.64,
+  "cluster": 1,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.29
+ },
+ "sheor": {
+  "freq": 46,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 2.99,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.29
+ },
+ "otor": {
+  "freq": 35,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 1.76,
+  "cluster": 3,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.44
+ },
+ "okeody": {
+  "freq": 35,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 3.87,
+  "cluster": 1,
+  "propagated": false,
+  "ring_anchor": 5,
+  "field_conf": 0.49
+ },
+ "qotol": {
+  "freq": 44,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 1.69,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "ody": {
+  "freq": 44,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.31,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.35
+ },
+ "key": {
+  "freq": 15,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 1.64,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.32
+ },
+ "oaiin": {
+  "freq": 25,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 1.76,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.4
+ },
+ "qoaiin": {
+  "freq": 22,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 1.39,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.22
+ },
+ "sheody": {
+  "freq": 48,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 2.25,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.33
+ },
+ "k": {
+  "freq": 16,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.75,
+  "cluster": 10,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.34
+ },
+ "dchol": {
+  "freq": 18,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 2.05,
+  "cluster": 7,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.34
+ },
+ "qotor": {
+  "freq": 26,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.35,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.18
+ },
+ "taiin": {
+  "freq": 44,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.31,
+  "cluster": 10,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.65
+ },
+ "ytaiin": {
+  "freq": 38,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 8.03,
+  "cluster": 4,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.17
+ },
+ "choy": {
+  "freq": 16,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.54,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.12
+ },
+ "tar": {
+  "freq": 42,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.91,
+  "cluster": 3,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.58
+ },
+ "chokaiin": {
+  "freq": 15,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 1.38,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.19
+ },
+ "kchey": {
+  "freq": 22,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.0,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.22
+ },
+ "shckhy": {
+  "freq": 56,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 2.72,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.36
+ },
+ "kchdy": {
+  "freq": 18,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 2.26,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "lor": {
+  "freq": 39,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 1.77,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.61
+ },
+ "qokam": {
+  "freq": 25,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 1.66,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.38
+ },
+ "qokor": {
+  "freq": 32,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 1.53,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.33
+ },
+ "chockhy": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 2.81,
+  "cluster": 3,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.32
+ },
+ "ches": {
+  "freq": 41,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 2.1,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.69
+ },
+ "chain": {
+  "freq": 19,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 1.96,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.26
+ },
+ "ty": {
+  "freq": 20,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.88,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.26
+ },
+ "qotchey": {
+  "freq": 18,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 1.51,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.2
+ },
+ "daiir": {
+  "freq": 25,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 3.94,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.19
+ },
+ "ey": {
+  "freq": 19,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 2.58,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.11
+ },
+ "dchey": {
+  "freq": 16,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 1.91,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.12
+ },
+ "qody": {
+  "freq": 19,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.14,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.13
+ },
+ "cheal": {
+  "freq": 30,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.73,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.32
+ },
+ "rol": {
+  "freq": 20,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 3.27,
+  "cluster": 5,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.42
+ },
+ "cheeky": {
+  "freq": 24,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 2.27,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "raiin": {
+  "freq": 64,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.21,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.3
+ },
+ "choly": {
+  "freq": 17,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 3.63,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.21
+ },
+ "ot": {
+  "freq": 15,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 3.29,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.18
+ },
+ "tchol": {
+  "freq": 17,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.59,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.24
+ },
+ "oraiin": {
+  "freq": 32,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 5.09,
+  "cluster": 1,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.43
+ },
+ "chkaiin": {
+  "freq": 18,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 1.88,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.29
+ },
+ "tor": {
+  "freq": 22,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 2.23,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.35
+ },
+ "kchol": {
+  "freq": 24,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.54,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.26
+ },
+ "qokchol": {
+  "freq": 15,
+  "class": "VERB",
+  "section": "herbal",
+  "sec_lift": 2.71,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "shcthy": {
+  "freq": 32,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 2.21,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.19
+ },
+ "qoteey": {
+  "freq": 42,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.81,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.3
+ },
+ "okchy": {
+  "freq": 25,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 2.96,
+  "cluster": 1,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.08
+ },
+ "okchor": {
+  "freq": 17,
+  "class": "NOUN",
+  "section": "herbal",
+  "sec_lift": 2.19,
+  "cluster": 11,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.45
+ },
+ "oldy": {
+  "freq": 26,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.72,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "daldy": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 1.56,
+  "cluster": 5,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.44
+ },
+ "cthody": {
+  "freq": 16,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 3.68,
+  "cluster": 1,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.11
+ },
+ "ydaiin": {
+  "freq": 17,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 2.18,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.31
+ },
+ "olol": {
+  "freq": 18,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.72,
+  "cluster": 7,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.42
+ },
+ "cheos": {
+  "freq": 37,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 2.65,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.32
+ },
+ "ykeody": {
+  "freq": 16,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 6.16,
+  "cluster": 7,
+  "propagated": false,
+  "ring_anchor": 2,
+  "field_conf": 0.28
+ },
+ "oy": {
+  "freq": 15,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 2.47,
+  "cluster": 6,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.35
+ },
+ "tol": {
+  "freq": 42,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 1.64,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.32
+ },
+ "chl": {
+  "freq": 27,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 2.05,
+  "cluster": 0,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.64
+ },
+ "okeor": {
+  "freq": 20,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 2.95,
+  "cluster": 7,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.36
+ },
+ "otey": {
+  "freq": 60,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 2.88,
+  "cluster": 2,
+  "propagated": false,
+  "ring_anchor": 2,
+  "field_conf": 0.75
+ },
+ "otody": {
+  "freq": 15,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 3.29,
+  "cluster": 6,
+  "propagated": false,
+  "ring_anchor": 3,
+  "field_conf": 0.42
+ },
+ "sheal": {
+  "freq": 18,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 2.74,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.22
+ },
+ "chs": {
+  "freq": 15,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 2.47,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.32
+ },
+ "daly": {
+  "freq": 29,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 2.55,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "dl": {
+  "freq": 19,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 3.21,
+  "cluster": 10,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.4
+ },
+ "qor": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 1.82,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.42
+ },
+ "olaiin": {
+  "freq": 51,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 2.31,
+  "cluster": 5,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.73
+ },
+ "okeeey": {
+  "freq": 27,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 2.55,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "chckhey": {
+  "freq": 30,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.5,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.2
+ },
+ "okeeol": {
+  "freq": 15,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 4.11,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.24
+ },
+ "cheeor": {
+  "freq": 16,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 4.3,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "shecthy": {
+  "freq": 19,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 3.73,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "ctheey": {
+  "freq": 15,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 4.58,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.19
+ },
+ "om": {
+  "freq": 20,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 1.56,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.3
+ },
+ "ykar": {
+  "freq": 34,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 4.19,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.52
+ },
+ "opchey": {
+  "freq": 30,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 2.03,
+  "cluster": 4,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.5
+ },
+ "ytar": {
+  "freq": 23,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 5.31,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.34
+ },
+ "teey": {
+  "freq": 21,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 2.35,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "qokchey": {
+  "freq": 27,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.92,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.16
+ },
+ "otchey": {
+  "freq": 33,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 1.85,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.26
+ },
+ "checthy": {
+  "freq": 30,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 3.27,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.25
+ },
+ "keody": {
+  "freq": 21,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 1.94,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.16
+ },
+ "qokeol": {
+  "freq": 49,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 5.41,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "qockhy": {
+  "freq": 17,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 4.04,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.26
+ },
+ "chees": {
+  "freq": 36,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 1.37,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.38
+ },
+ "ytedy": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.08,
+  "cluster": 11,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.49
+ },
+ "olchedy": {
+  "freq": 36,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 3.48,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.4
+ },
+ "shdy": {
+  "freq": 42,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 2.42,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.32
+ },
+ "okchdy": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 1.94,
+  "cluster": 2,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.41
+ },
+ "okeo": {
+  "freq": 17,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 7.98,
+  "cluster": 0,
+  "propagated": true,
+  "ring_anchor": 1,
+  "field_conf": 0.3
+ },
+ "qoteedy": {
+  "freq": 77,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 2.97,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.42
+ },
+ "opchedy": {
+  "freq": 49,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.83,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.18
+ },
+ "yteedy": {
+  "freq": 28,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.18,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.44
+ },
+ "pchedy": {
+  "freq": 36,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.57,
+  "cluster": 5,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.48
+ },
+ "tchedy": {
+  "freq": 34,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.99,
+  "cluster": 2,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.25
+ },
+ "ory": {
+  "freq": 17,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.56,
+  "cluster": 5,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.35
+ },
+ "shes": {
+  "freq": 15,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 5.75,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.39
+ },
+ "chos": {
+  "freq": 37,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 3.72,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.51
+ },
+ "ldy": {
+  "freq": 22,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.23,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.36
+ },
+ "dary": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 2.35,
+  "cluster": 11,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.28
+ },
+ "checkhy": {
+  "freq": 47,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 2.55,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.34
+ },
+ "lo": {
+  "freq": 18,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.26,
+  "cluster": 0,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.34
+ },
+ "qokeor": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 4.21,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.22
+ },
+ "ykeedy": {
+  "freq": 28,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.18,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 2,
+  "field_conf": 0.47
+ },
+ "qokeody": {
+  "freq": 33,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 5.06,
+  "cluster": 1,
+  "propagated": true,
+  "ring_anchor": 1,
+  "field_conf": 0.2
+ },
+ "chedaiin": {
+  "freq": 38,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.91,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "ykedy": {
+  "freq": 16,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.04,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.33
+ },
+ "okeeo": {
+  "freq": 20,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 2.47,
+  "cluster": 0,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.54
+ },
+ "keedy": {
+  "freq": 62,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.9,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.36
+ },
+ "okees": {
+  "freq": 15,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 4.11,
+  "cluster": 3,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.33
+ },
+ "lkedy": {
+  "freq": 26,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.26,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.26
+ },
+ "chedar": {
+  "freq": 34,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.44,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.39
+ },
+ "chedal": {
+  "freq": 25,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 2.49,
+  "cluster": 3,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.36
+ },
+ "lchey": {
+  "freq": 49,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.56,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.58
+ },
+ "shal": {
+  "freq": 15,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.84,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.2
+ },
+ "otchedy": {
+  "freq": 33,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 4.93,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.29
+ },
+ "chdal": {
+  "freq": 18,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 5.65,
+  "cluster": 6,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.22
+ },
+ "aiiin": {
+  "freq": 44,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 4.62,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.25
+ },
+ "cheedy": {
+  "freq": 59,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 2.22,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.45
+ },
+ "kchedy": {
+  "freq": 21,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.14,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.27
+ },
+ "okaly": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 3.52,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 4,
+  "field_conf": 0.36
+ },
+ "aiir": {
+  "freq": 28,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 3.08,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "qokchdy": {
+  "freq": 51,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 3.19,
+  "cluster": 6,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.73
+ },
+ "qopchdy": {
+  "freq": 16,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.59,
+  "cluster": 11,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.13
+ },
+ "chdaiin": {
+  "freq": 16,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 2.46,
+  "cluster": 2,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.12
+ },
+ "chedain": {
+  "freq": 19,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.36,
+  "cluster": 3,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "kedy": {
+  "freq": 47,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 2.09,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.47
+ },
+ "chdar": {
+  "freq": 22,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.77,
+  "cluster": 3,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.37
+ },
+ "kal": {
+  "freq": 26,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 1.46,
+  "cluster": 10,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.63
+ },
+ "tedy": {
+  "freq": 40,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 2.86,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.26
+ },
+ "kain": {
+  "freq": 42,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 1.95,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.37
+ },
+ "olor": {
+  "freq": 27,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 3.03,
+  "cluster": 5,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.6
+ },
+ "olchey": {
+  "freq": 25,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 3.05,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "aly": {
+  "freq": 26,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 3.32,
+  "cluster": 0,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.38
+ },
+ "okair": {
+  "freq": 19,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.46,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.22
+ },
+ "olkaiin": {
+  "freq": 29,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 2.81,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.2
+ },
+ "olky": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 3.37,
+  "cluster": 6,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.47
+ },
+ "olkedy": {
+  "freq": 26,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 4.19,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "lshedy": {
+  "freq": 40,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 3.0,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.33
+ },
+ "qotchedy": {
+  "freq": 25,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.35,
+  "cluster": 3,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.14
+ },
+ "qokeed": {
+  "freq": 18,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.42,
+  "cluster": 3,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "dchedy": {
+  "freq": 26,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 1.89,
+  "cluster": 2,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.53
+ },
+ "dshedy": {
+  "freq": 34,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 3.2,
+  "cluster": 2,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.6
+ },
+ "oteody": {
+  "freq": 41,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 6.31,
+  "cluster": 3,
+  "propagated": false,
+  "ring_anchor": 2,
+  "field_conf": 0.45
+ },
+ "aral": {
+  "freq": 19,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 2.6,
+  "cluster": 1,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.36
+ },
+ "otchdy": {
+  "freq": 26,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 3.13,
+  "cluster": 5,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.4
+ },
+ "opchdy": {
+  "freq": 18,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 4.52,
+  "cluster": 11,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.45
+ },
+ "shed": {
+  "freq": 18,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 1.92,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.16
+ },
+ "teedy": {
+  "freq": 15,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.84,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.3
+ },
+ "qokchedy": {
+  "freq": 40,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.51,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "teol": {
+  "freq": 16,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 3.07,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.14
+ },
+ "sheckhy": {
+  "freq": 33,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 3.3,
+  "cluster": 2,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.25
+ },
+ "ched": {
+  "freq": 18,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 1.73,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.39
+ },
+ "lkeedy": {
+  "freq": 37,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.8,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "lkeey": {
+  "freq": 39,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 3.01,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.24
+ },
+ "olkeedy": {
+  "freq": 44,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 2.77,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.62
+ },
+ "okchedy": {
+  "freq": 24,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.45,
+  "cluster": 6,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.2
+ },
+ "qotchdy": {
+  "freq": 22,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 4.62,
+  "cluster": 2,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.11
+ },
+ "qockhey": {
+  "freq": 18,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 3.82,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.18
+ },
+ "qokeeody": {
+  "freq": 16,
+  "class": "NOUN",
+  "section": "pharma",
+  "sec_lift": 1.84,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.18
+ },
+ "qokeeey": {
+  "freq": 28,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.22,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.29
+ },
+ "okeeody": {
+  "freq": 15,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 5.75,
+  "cluster": 1,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.3
+ },
+ "opaiin": {
+  "freq": 15,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 4.07,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.26
+ },
+ "otaly": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "astro",
+  "sec_lift": 5.28,
+  "cluster": 7,
+  "propagated": false,
+  "ring_anchor": 5,
+  "field_conf": 0.31
+ },
+ "tal": {
+  "freq": 25,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 3.26,
+  "cluster": 10,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.34
+ },
+ "qotey": {
+  "freq": 23,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 1.89,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.31
+ },
+ "qotain": {
+  "freq": 60,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.0,
+  "cluster": 3,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.72
+ },
+ "qokair": {
+  "freq": 21,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 1.81,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.21
+ },
+ "olkeey": {
+  "freq": 38,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 2.58,
+  "cluster": 0,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.2
+ },
+ "otair": {
+  "freq": 26,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.39,
+  "cluster": 6,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.52
+ },
+ "cheeo": {
+  "freq": 19,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 3.27,
+  "cluster": 0,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.32
+ },
+ "lkar": {
+  "freq": 31,
+  "class": "NOUN",
+  "section": "cosmo",
+  "sec_lift": 2.63,
+  "cluster": 8,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.49
+ },
+ "sheeky": {
+  "freq": 15,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.91,
+  "cluster": 7,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.26
+ },
+ "oteo": {
+  "freq": 16,
+  "class": "VERB",
+  "section": "astro",
+  "sec_lift": 8.47,
+  "cluster": 0,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.43
+ },
+ "qoeey": {
+  "freq": 15,
+  "class": "VERB",
+  "section": "pharma",
+  "sec_lift": 2.62,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.18
+ },
+ "ral": {
+  "freq": 18,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 2.42,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.31
+ },
+ "olkar": {
+  "freq": 19,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 9.64,
+  "cluster": 4,
+  "propagated": false,
+  "ring_anchor": 1,
+  "field_conf": 0.51
+ },
+ "lshey": {
+  "freq": 16,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 2.38,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "olshedy": {
+  "freq": 21,
+  "class": "NOUN",
+  "section": "bio",
+  "sec_lift": 3.63,
+  "cluster": 2,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.33
+ },
+ "lkaiin": {
+  "freq": 48,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.81,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.3
+ },
+ "olkain": {
+  "freq": 34,
+  "class": "VERB",
+  "section": "bio",
+  "sec_lift": 4.17,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.32
+ },
+ "lchdy": {
+  "freq": 15,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 2.07,
+  "cluster": 9,
+  "propagated": false,
+  "ring_anchor": 0,
+  "field_conf": 0.3
+ },
+ "qopchedy": {
+  "freq": 31,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.34,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.29
+ },
+ "qokeeo": {
+  "freq": 18,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.5,
+  "cluster": 0,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.21
+ },
+ "lkain": {
+  "freq": 34,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.85,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.28
+ },
+ "rain": {
+  "freq": 22,
+  "class": "VERB",
+  "section": "recipes",
+  "sec_lift": 2.36,
+  "cluster": 5,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.23
+ },
+ "lky": {
+  "freq": 19,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 2.55,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.16
+ },
+ "qoeedy": {
+  "freq": 19,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 2.14,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.22
+ },
+ "rar": {
+  "freq": 16,
+  "class": "NOUN",
+  "section": "recipes",
+  "sec_lift": 2.38,
+  "cluster": 8,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.36
+ },
+ "lkchedy": {
+  "freq": 15,
+  "class": "VERB",
+  "section": "cosmo",
+  "sec_lift": 2.71,
+  "cluster": 9,
+  "propagated": true,
+  "ring_anchor": 0,
+  "field_conf": 0.13
+ }
+}

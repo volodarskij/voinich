@@ -1,0 +1,13 @@
+sample	fixture	expected	result	correct
+B01	source	flip	flip	1
+B02	splice	reject	reject	1
+B03	source	plain	plain	1
+B04	shuffle	reject	reject	1
+B05	source	flip	flip	1
+B06	source	flip	flip	1
+B07	source	plain	plain	1
+B08	shuffle	reject	reject	1
+B09	source	plain	plain	1
+B10	source	plain	plain	1
+B11	splice	reject	reject	1
+B12	source	flip	flip	1

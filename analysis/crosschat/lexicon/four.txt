@@ -1,0 +1,15 @@
+ZL False none [ 1.605  1.238 -1.45  -0.917] [np.float64(0.625), np.float64(1.0)] 5 36
+ZL False dain [ 0.     1.552 -1.193 -0.987] [np.float64(0.625), np.float64(0.9)] 6 36
+ZL False dal [ 1.919  0.    -1.301 -0.873] [np.float64(0.625), np.float64(1.0)] 4 36
+ZL False s [ 1.862  1.387  0.    -1.241] [np.float64(0.625), np.float64(0.8)] 9 36
+ZL False dam [ 1.535  1.282 -1.774  0.   ] [np.float64(0.625), np.float64(1.0)] 4 36
+ZL True none [ 1.535  1.337 -1.341 -0.819] [np.float64(0.625), np.float64(1.0)] 5 36
+ZL True dain [ 0.     1.718 -1.165 -0.964] [np.float64(0.625), np.float64(0.9)] 6 36
+ZL True dal [ 1.916  0.    -1.244 -0.767] [np.float64(0.625), np.float64(1.0)] 4 36
+ZL True s [ 1.711  1.434  0.    -1.017] [np.float64(0.625), np.float64(0.8)] 9 36
+ZL True dam [ 1.389  1.389 -1.539  0.   ] [np.float64(0.625), np.float64(1.0)] 4 36
+IT False none [ 1.368  1.046 -1.269 -0.97 ] [np.float64(0.375), np.float64(1.0)] 8 36
+IT False dain [ 0.     1.444 -1.115 -1.124] [np.float64(0.25), np.float64(0.9)] 18 36
+IT False dal [ 1.766  0.    -1.239 -1.03 ] [np.float64(0.625), np.float64(1.0)] 4 36
+IT False s [ 1.522  1.076  0.    -1.211] [np.float64(0.625), np.float64(0.6)] 14 36
+IT False dam [ 1.214  0.987 -1.51   0.   ] [np.float64(0.375), np.float64(1.0)] 10 36

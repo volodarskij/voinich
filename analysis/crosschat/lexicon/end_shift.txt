@@ -1,0 +1,8 @@
+ZL short 90 ar al ain aiin am [ 9  7 19 42 13] expected [18.2 14.6 16.6 35.2  5.4] lower [0.0022 0.005  0.8298 0.9744 1.    ]
+ZL full 474 ar al ain aiin am [ 65  86  49 102 172] expected [ 98.6  72.   68.4 179.2  55.8] lower [1.000e-04 9.852e-01 1.400e-03 1.000e-04 1.000e+00]
+ZL shortT 55 ar al ain aiin am [ 5  3 15 22 10] expected [11.4  8.7 11.9 19.4  3.6] lower [0.0081 0.0089 0.9225 0.8531 1.    ]
+ZL shortOther 35 ar al ain aiin am [ 4  4  4 20  3] expected [ 6.7  6.   4.7 15.7  1.9] lower [0.113  0.1982 0.4535 0.9788 0.9453]
+IT short 83 ar al ain aiin am [ 8  6 17 38 14] expected [15.8 13.2 15.  33.5  5.4] lower [0.0054 0.0053 0.8059 0.9122 1.    ]
+IT full 454 ar al ain aiin am [ 61  84  50  95 164] expected [ 90.2  69.7  68.5 173.9  51.8] lower [1.00e-04 9.87e-01 1.60e-03 1.00e-04 1.00e+00]
+IT shortT 49 ar al ain aiin am [ 4  2 14 18 11] expected [ 9.2  7.7 10.7 17.7  3.8] lower [0.0218 0.0065 0.9417 0.6086 1.    ]
+IT shortOther 34 ar al ain aiin am [ 4  4  3 20  3] expected [ 6.7  5.5  4.3 15.8  1.6] lower [0.1173 0.28   0.3111 0.9746 0.9691]

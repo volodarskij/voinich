@@ -1,0 +1,25 @@
+ed	units	direction	list	Pisces	Aries	Taurus	Gemini	Cancer	Leo	Virgo	Libra	Scorpio	Sagittarius	solution	incompatible	key
+ZL	simple	forward	signs	2522	2044	3889	2203	3242	374	1676	1612	2766	4974	0	pisces aries taurus gemini cancer leo uirgo libra scorpio sagittarius	
+ZL	simple	forward	months	3350	4594	2301	2258	3305	4625	5728	3498	3456	4181	0	martius aprilis maius iunius iulius augustus september october nouember december	
+ZL	simple	forward	notes	852	3292	450	759	3234	1695	3747	3486	2768	3351	0	mars aberil may iong iollet augst septebr octebre nouebre decebre	
+ZL	simple	back	signs	2524	2044	3882	2199	3241	374	1676	1612	2792	4992	0	pisces aries taurus gemini cancer leo uirgo libra scorpio sagittarius	
+ZL	simple	back	months	3350	4593	2301	2248	3303	4649	5728	3486	3455	4190	0	martius aprilis maius iunius iulius augustus september october nouember december	
+ZL	simple	back	notes	852	3292	450	759	3234	1695	3751	3498	2768	3351	0	mars aberil may iong iollet augst septebr octebre nouebre decebre	
+ZL	joined	forward	signs	2281	1985	3416	1987	2953	387	1606	1495	2283	2536	0	pisces aries taurus gemini cancer leo uirgo libra scorpio sagittarius	
+ZL	joined	forward	months	2840	3871	2183	2053	3019	3278	4281	3021	2609	3190	0	martius aprilis maius iunius iulius augustus september october nouember december	
+ZL	joined	forward	notes	853	2992	474	745	2933	1573	3144	3007	2289	2824	0	mars aberil may iong iollet augst septebr octebre nouebre decebre	
+ZL	joined	back	signs	2280	1985	3416	1983	2944	387	1606	1495	2309	2540	0	pisces aries taurus gemini cancer leo uirgo libra scorpio sagittarius	
+ZL	joined	back	months	2840	3875	2183	2051	3010	3295	4281	3007	2614	3199	0	martius aprilis maius iunius iulius augustus september october nouember december	
+ZL	joined	back	notes	853	2992	474	745	2933	1573	3143	3021	2296	2820	0	mars aberil may iong iollet augst septebr octebre nouebre decebre	
+IT	simple	forward	signs	2872	2172	3812	2318	3255	431	1795	1611	2902	6830	0	pisces aries taurus gemini cancer leo uirgo libra scorpio sagittarius	
+IT	simple	forward	months	3931	4953	2312	2373	3324	4718	6010	3403	3568	4981	0	martius aprilis maius iunius iulius augustus september october nouember december	
+IT	simple	forward	notes	926	3503	472	803	3251	1832	3919	3388	2899	3883	0	mars aberil may iong iollet augst septebr octebre nouebre decebre	
+IT	simple	back	signs	2865	2172	3805	2313	3253	431	1795	1611	2930	6903	0	pisces aries taurus gemini cancer leo uirgo libra scorpio sagittarius	
+IT	simple	back	months	3931	4946	2312	2362	3318	4708	6010	3388	3582	4988	0	martius aprilis maius iunius iulius augustus september october nouember december	
+IT	simple	back	notes	926	3503	472	803	3251	1832	3920	3403	2912	3890	0	mars aberil may iong iollet augst septebr octebre nouebre decebre	
+IT	joined	forward	signs	2590	2110	3348	2069	2963	449	1741	1511	2407	3762	0	pisces aries taurus gemini cancer leo uirgo libra scorpio sagittarius	
+IT	joined	forward	months	3274	4220	2198	2130	3037	3526	4528	2951	2684	3860	0	martius aprilis maius iunius iulius augustus september october nouember december	
+IT	joined	forward	notes	941	3201	498	780	2940	1715	3332	2936	2411	3289	1	-	C=ep K=ri S=rs T=au a=d c=m d=oc e=l f=ay h=gs i=no k=io l=ng m=ec n=ue o=e p=s q=br r=ma s=ab t=br y=t
+IT	joined	back	signs	2583	2110	3346	2063	2951	449	1741	1511	2429	3811	0	pisces aries taurus gemini cancer leo uirgo libra scorpio sagittarius	
+IT	joined	back	months	3274	4216	2198	2120	3020	3508	4528	2936	2705	3869	0	martius aprilis maius iunius iulius augustus september october nouember december	
+IT	joined	back	notes	941	3201	498	780	2940	1715	3329	2951	2429	3292	0	mars aberil may iong iollet augst septebr octebre nouebre decebre	

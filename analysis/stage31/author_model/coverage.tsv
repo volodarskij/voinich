@@ -1,0 +1,13 @@
+q	source	paragraph	n	before_filter	after_filter	single_subsequence	union	union_Lc
+O	ZL	own	66	1	0	4	4	0
+O	ZL	any	66	2	0	7	7	0
+O	IT	own	66	1	0	4	4	0
+O	IT	any	66	2	0	7	7	0
+O	ZL+	own	70	1	0	5	5	0
+O	ZL+	any	70	2	0	9	9	0
+S	ZL	own	92	4	1	10	11	0
+S	ZL	any	92	8	1	16	17	0
+S	IT	own	96	5	3	5	8	0
+S	IT	any	96	5	3	14	15	0
+S	ZL+	own	94	5	1	12	13	0
+S	ZL+	any	94	9	1	20	21	1

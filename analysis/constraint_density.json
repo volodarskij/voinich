@@ -1,0 +1,39 @@
+{
+ "n_codes": 230,
+ "thresholds": {
+  "R": 0.9561470990346486,
+  "L": 0.9473684210526316,
+  "S": 0.1711693974551347,
+  "P": 0.19126391569681145
+ },
+ "stages": [
+  {
+   "constraints": "соседи справа",
+   "mean_confusion": 216.4,
+   "median": 222,
+   "unique": 0,
+   "residual_bits": 7.758
+  },
+  {
+   "constraints": "+сосед слева",
+   "mean_confusion": 193.19,
+   "median": 204,
+   "unique": 0,
+   "residual_bits": 7.576
+  },
+  {
+   "constraints": "+раздел",
+   "mean_confusion": 64.57,
+   "median": 63,
+   "unique": 0,
+   "residual_bits": 5.876
+  },
+  {
+   "constraints": "+позиция в строке",
+   "mean_confusion": 50.19,
+   "median": 51,
+   "unique": 1,
+   "residual_bits": 5.315
+  }
+ ]
+}

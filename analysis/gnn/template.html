@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Войнич · Что восстановила графовая сеть</title>
+<style>
+*{box-sizing:border-box} :root{--bg:#f4f3ed;--box:#fffefa;--ink:#172f35;--soft:#54666b;--edge:#d8deda;--green:#08614d;--light:#e4f3ec;--orange:#9c4823;--serif:Georgia,'Times New Roman',serif}
+body{background:var(--bg);color:var(--ink);margin:0;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1130px,95%);margin:28px auto}h1,h2,h3,p{margin:0}
+h1,h2{font:normal clamp(34px,4.4vw,52px)/1.12 var(--serif);letter-spacing:-.023em}
+h2{font-size:clamp(24px,2.7vw,31px);margin-bottom:12px}h3{font-size:17px}
+header{margin:0 3px 20px}.tag{font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--green);margin-bottom:6px}
+header p{max-width:940px;margin-top:12px}
+.grid{display:grid;grid-template-columns:1.04fr 1fr;gap:15px}
+.box{background:var(--box);border:1px solid var(--edge);border-radius:16px;padding:20px;min-width:0}
+.row,nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+nav{margin-bottom:15px;gap:7px}
+button,select{font:inherit;max-width:100%;cursor:pointer;color:inherit;border:1px solid #b2c2ba;border-radius:9px;background:var(--box);padding:8px 12px;min-height:38px}
+button:hover,select:hover{color:var(--green);background:var(--light);border-color:var(--green)}
+button[aria-pressed=true]{color:#fff;background:var(--green);border-color:var(--green)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+button[disabled]{opacity:.4;cursor:default}
+select{color:var(--ink);font-size:16px;margin-top:4px;width:100%}
+label{display:block;min-width:0;flex:1}
+label,.note,small,footer{font-size:14px;color:var(--soft)}
+[hidden]{display:none!important}
+#square{margin:19px 0 13px;display:grid;grid-template-columns:minmax(0,1fr) minmax(52px,.56fr) minmax(0,1fr);grid-template-rows:auto 100px auto;align-items:center}
+.word{display:grid;justify-items:center;padding:9px 3px;background:#f5f6ef;border-color:#d2dcd5}
+.word b{font:600 23px var(--serif)}.word span{font-size:13px;margin-top:4px}
+.rod{position:relative;display:grid;align-items:center;justify-items:center;min-height:100%;--tone:#0b6d56}
+.rod:before{content:'';position:absolute;width:100%;height:3px;background:var(--tone)}
+.rod.v:before{height:100%;width:3px}
+.rod.miss{--tone:#ad5525}
+.rod.miss:before{background:repeating-linear-gradient(90deg,var(--tone) 0 5px,transparent 5px 9px)}
+.rod.miss.v:before{background:repeating-linear-gradient(0deg,var(--tone) 0 5px,transparent 5px 9px)}
+.rod b{font-size:14px;color:var(--tone);z-index:1;padding:3px;background:var(--box)}
+#mid{text-align:center;font:normal 23px/1.15 var(--serif)}
+#sample,.quote{background:#f6f3e9;border-radius:11px;padding:14px;overflow-wrap:anywhere}
+.phrase{font:20px/1.6 var(--serif);margin:7px 0}
+mark{background:#fad997;color:#1a322a;padding:1px 3px;border-radius:4px}
+hr{border:none;border-top:1px solid var(--edge);margin:15px 0}
+table{width:100%;border-spacing:0;font-size:15px;margin:12px 0}td,th{text-align:right;padding:6px 3px;border-bottom:1px solid #e2e7e4}
+th{font-size:13px;color:var(--soft);font-weight:500;vertical-align:bottom}th:first-child,td:first-child{text-align:left}
+th:last-child,td:last-child{padding-right:0}td:first-child{overflow-wrap:anywhere}
+.ok{color:var(--green);font-weight:650}.no{color:var(--orange)}
+.pick{font:600 17px var(--serif);min-height:29px;padding:4px 7px}
+#transition{display:grid;grid-template-columns:18px repeat(6,1fr);gap:4px;margin:14px 0;align-items:center;text-align:center}
+#transition button{padding:7px 0;font-size:14px;min-width:0;background:var(--shade);color:#152d30;border-color:transparent}
+#transition button[aria-pressed=true]{background:var(--green);color:white}
+#transition button:hover{border-color:var(--green)}
+#flist button{font-size:15px;padding:4px 7px;min-height:32px}
+#flist{gap:5px} .quote+p,#sample+p,#flist,p+p,.row+p{margin-top:10px}
+footer{margin:18px 3px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.box{padding:16px}#square{max-width:550px;margin-inline:auto}}
+@media(max-width:530px){main{margin:15px auto}.box{padding:12px}.word b{font-size:18px}.word span,.note,small,footer{font-size:13px}nav{gap:5px}nav button{padding:7px;font-size:14px}table{font-size:13px}td,th{padding:6px 1px}th{font-size:12px}.pick{font-size:15px}#transition{gap:2px}#transition button{font-size:12px}#square{grid-template-rows:auto 86px auto}.row{gap:8px}.row label{min-width:112px}#families .row label,#hiddenLinks .row label{min-width:180px}.word{max-width:100%}}
+</style></head>
+<body><main>
+<header><div class="tag">Рукопись Войнича · 154 слова</div><h1>Что восстановила графовая сеть</h1>
+<p>Сеть с учётом общих соседей нашла 83 верные связи среди 100 самых высоких прогнозов по пяти проверкам. В предсказании следующего слова на других листах её преимущество перед сетью без графа мало и неустойчиво.</p></header>
+<nav aria-label="Разделы"><button data-tab="families">Семейства</button><button data-tab="hiddenLinks">Скрытые связи</button><button data-tab="groups">Группы</button><button data-tab="next">Продолжения</button></nav>
+<section class="grid" id="families">
+<div class="box"><div class="tag">01 · Повторяющиеся замены</div><h2>Четыре варианта записи</h2>
+<div class="row"><label>Семейство<select id="motif"></select></label><label>Метод<select id="mode"><option value="6">ГНС + соседи</option><option value="5">Только ГНС</option><option value="4">По написанию</option></select></label></div>
+<div id="square"></div><p class="note" id="edits"></p><hr>
+<p><span class="ok">Сплошная линия</span> означает попадание в первую двадцатку, <span class="no">пунктир</span> — место ниже. Указан ранг в той части, где проверялась связь. В исходном графе присутствуют все четыре стороны.</p>
+</div>
+<div class="box"><div class="tag">Свидетельства в тетради T</div><h2 id="picked"></h2>
+<div id="sample" aria-live="polite"></div><p id="agreement"></p>
+<p class="note">Выберите слово на схеме. Каждому углу соответствует строка на отдельном физическом листе. В обоих чтениях совпадают слово и его позиция. У каждой связи своё испытание, четыре стороны могут скрываться в разных частях.</p>
+<hr><p>Из 131 возможной четвёрки 16 имеют все четыре связи. В среднем при перемешивании внутри типов замен получается 13. Этого различия недостаточно, чтобы установить правило словообразования.</p>
+</div></section>
+<section class="grid" id="hiddenLinks" hidden>
+<div class="box"><div class="tag">02 · Сходство по трансформеру</div><h2>Какие связи удалось найти</h2>
+<p>Разбили 11 781 возможную пару на пять частей. В каждой проверке одну часть целиком скрыли. В таблице — сумма верных ответов по пяти спискам.</p>
+<table><thead><tr><th>Способ</th><th>Первые<br>20 × 5</th><th>По числу<br>скрытых</th><th>AP</th></tr></thead><tbody id="recovery"></tbody></table>
+<p class="note">В первой числовой колонке отобрано 100 кандидатов. Во второй для каждой части заранее известно число скрытых связей, всего 213. AP — средняя точность по ранжированному списку. При равных баллах берём ожидание по возможным порядкам.</p>
+<hr><p>Цель — повторить отбор трансформера среди известных слов. Промах означает, что пара не прошла его порог взаимной пятёрки.</p></div>
+<div class="box"><div class="row"><label>Скрытая часть<select id="fold"></select></label><label>Порядок кандидатов<select id="order"></select></label></div>
+<table><thead><tr><th>Пара слов</th><th>Место</th><th>В графе</th></tr></thead><tbody id="candidates"></tbody></table>
+<div class="row"><button id="before">←</button><small id="range"></small><button id="after">→</button></div><p class="note" id="scope"></p><hr><p id="miss" class="note"></p>
+</div></section>
+<section class="grid" id="groups" hidden>
+<div class="box"><div class="tag">03 · Переходы в тетради T</div><h2>Какая группа идёт следом</h2>
+<label>Транскрипция<select id="trans"><option>ZL</option><option>IT</option></select></label>
+<p class="note">Строка — группа слева, столбец — справа. Каждая строка в сумме даёт 100% до округления.</p>
+<div id="transition"></div><div id="transitionDetail" aria-live="polite"></div></div>
+<div class="box"><div class="tag">Сходные прогнозы слева и справа</div><h2 id="groupTitle"></h2><p id="role"></p>
+<div id="flist" class="row"></div><hr><p class="note">Нажмите на слово для перехода к прогнозам. Для обзора заранее выбрано шесть групп. Их состав определён по обучению вне T. Номера условны, грамматические функции не установлены.</p></div>
+</section>
+<section class="grid" id="next" hidden>
+<div class="box"><div class="tag">04 · Следующее слово</div><h2>Десять первых кандидатов</h2>
+<div class="row"><label>Левое слово<select id="src"></select></label><label>Транскрипция<select id="book"><option>ZL</option><option>IT</option></select></label></div>
+<label>Набор продолжений<select id="restrict"><option value="new">Без виденных пар</option><option value="all">Все 154 слова</option><option value="strict">Новый в обоих порядках</option></select></label>
+<table><thead><tr><th>Дальше</th><th>ГНС</th><th>Без графа<br>место</th><th>Частоты¹<br>место</th><th>В T<br>раз</th></tr></thead><tbody id="picks"></tbody></table>
+<p class="note">¹ Сглаженная модель по краям слов. Проценты — прогноз ГНС после отбора и перенормировки. Пропущенные в словаре пары не склеиваются. Нулевое число наблюдений не исключает возможного соседства.</p>
+</div><div class="box"><div class="tag">Проверка по тексту</div><h2 id="combination"></h2>
+<div id="passage" aria-live="polite"></div><button id="other">Другой пример</button><hr>
+<p>Выберите кандидата в таблице. Прогноз использует только левое слово и фиксированный граф. Текст T служит для сверки.</p>
+<p class="note">При исключении знакомых направлений в десятку попало 318 из 1 118 новых вхождений в ZL и 370 из 1 277 в IT. Результат почти совпал с сетью без обмена между узлами.</p></div>
+</section>
+<footer>Транскрипции одного памятника · ZL3b René Zandbergen и Gabriel Landini · IT2a Takeshi Takahashi · Beinecke Rare Book and Manuscript Library, Yale University, MS 408. Обозначения EVA. ГНС — графовая нейронная сеть.</footer></main><script>
+'use strict';
+const data=@DATA@;
+const el=id=>document.getElementById(id),put=(id,v)=>el(id).innerHTML=v,val=id=>el(id).value,
+opt=(id,arr)=>el(id).replaceChildren(...arr.map(([k,n])=>new Option(n,k))),
+tr=items=>'<tr>'+items.map(t=>'<td>'+t+'</td>').join('')+'</tr>',
+fmt=(v,k=1)=>Number(v).toFixed(k).replace('.',','),pct=(v,k=1)=>fmt(100*v,k)+'%',
+words=data.nodes.map(r=>r.word),groups=Object.fromEntries(data.nodes.map(r=>[r.word,r])),tabs=[...document.querySelectorAll('nav button')];
+function tab(name){for(let b of tabs){const on=b.dataset.tab===name;b.setAttribute('aria-pressed',on);el(b.dataset.tab).hidden=!on}}
+for(const t of tabs)t.onclick=()=>tab(t.dataset.tab);
+function proof(ed,addr,pair){
+ const [id,pos]=addr.replace('?','').split(':'),ws=data.proof[ed][id].split(' '),p=+pos-1;
+ ws[p]='<mark>'+ws[p];ws[p+Number(pair)]+='</mark>';
+ return '<b>'+id+'</b> · '+ed+' · № '+pos+(addr.includes('?')?' · сомнительный пробел':'')+'<div class="phrase">'+ws.join(' ')+'</div>';
+}
+let chosen=0;
+function square(){
+ const m=data.squares.find(t=>t.id===val('motif')),ws=m.words.split(' '),ix=+val('mode'),addr=m.both_proof.split(' ');
+ let total=0;
+ function node(i){
+   return '<button class="word" data-index="'+i+'" aria-pressed="'+(i===chosen)+'"><b>'+ws[i]+'</b><span>'+addr[i].split(':')[0]+'</span></button>';
+ }
+ function rod(i,j,v=false){
+   const row=data.pairs.find(p=>p[3]===1&&[p[0],p[1]].includes(ws[i])&&[p[0],p[1]].includes(ws[j]));
+   if(row[ix]<=20)total++;
+   return '<div class="rod '+(v?'v ':'')+(row[ix]>20?'miss':'')+'" aria-label="Место '+row[ix]+' в части '+(row[2]+1)+'"><b>№ '+row[ix]+'</b></div>';
+ }
+ const top=rod(0,1),left=rod(0,2,true),right=rod(1,3,true),bottom=rod(2,3);
+ put('square',node(0)+top+node(1)+left+'<div id="mid">'+total+' / 4</div>'+right+node(2)+bottom+node(3));
+ for(const b of el('square').querySelectorAll('button'))b.onclick=()=>{chosen=+b.dataset.index;square();el('square').querySelector('[aria-pressed="true"]').focus({preventScroll:true})};
+ const [a,b]=m.edits.split(' ').map(v=>v.replace('/',' ↔ '));
+ put('edits','По горизонтали '+a+', по вертикали '+b+'. В центре — сколько из четырёх связей попало в первые 20.');
+ const r=groups[ws[chosen]];
+ put('picked',r.word+' · группа '+r.group);
+ put('sample',proof('ZL',addr[chosen],false)+'<hr>'+proof('IT',addr[chosen].replace('?',''),false));
+ put('agreement','Группа совпала с общим разбиением в <b>'+Math.round(r.agreement*10)+' из 10</b> отдельных запусков.');
+}
+opt('motif',data.squares.map(m=>[m.id,m.template]));el('motif').value='137';
+el('motif').onchange=()=>{chosen=0;square()};el('mode').onchange=square;
+const methods=['Общие соседи','Написание','ГНС','ГНС и общие соседи'];
+put('recovery',['common','form','graph','hybrid'].map((m,i)=>{
+ const rows=data.scores.filter(r=>r.method===m),sum=k=>rows.reduce((a,b)=>a+ +b[k],0);
+ return tr([methods[i],fmt(sum('top20'),i===0?1:0),fmt(sum('topK'),i===0?1:0),fmt(sum('ap')/5,3)]);
+}).join(''));
+opt('order',methods.slice(1).map((m,i)=>[i+4,m]));el('order').value='6';
+opt('fold',data.scores.filter(t=>t.method==='hybrid').map(t=>[t.fold,'Часть '+(+t.fold+1)]));
+let page=0;
+function candidate(){
+ const f=+val('fold'),i=+val('order'),rows=data.pairs.filter(p=>p[2]===f&&p[i]<=50).sort((a,b)=>a[i]-b[i]);
+ put('candidates',rows.slice(page*10,page*10+10).map(r=>tr([r[0]+' — '+r[1],r[i],r[3]?'<b class="ok">да</b>':'<span class="no">нет</span>'])).join(''));
+ el('before').disabled=!page;el('after').disabled=page===4;
+ put('range','Места '+(10*page+1)+'–'+(10*page+10)+' из 50 показанных');
+ const misses=data.audit.filter(r=>+r.part===f+1&&r.linked==='0');
+ put('miss','Промахи ГНС с общими соседями в первой двадцатке этой части. В скобках — наименьший размер списка взаимных соседей, при котором трансформер связал бы пару. Исходный порог равен пяти.<br><b>'+misses.map(r=>r.left+' — '+r.right+' ('+r.min_k+')').join(', ')+'</b>');
+ const record=data.scores.find(t=>+t.fold===f&&t.method==='hybrid');
+ put('scope','Среди '+record.n+' пар этой части скрыто '+record.positives+' связей. В первой двадцатке выбранного метода нашлось '+rows.slice(0,20).filter(p=>p[3]).length+'.');
+}
+el('fold').onchange=el('order').onchange=()=>{page=0;candidate()};el('before').onclick=()=>{page--;candidate()};el('after').onclick=()=>{page++;candidate()};
+let from=2,to=6;
+function transition(){
+ let cells='<span>→</span>'+[1,2,3,4,5,6].map(x=>'<b>'+x+'</b>').join('');
+ const rows=data.transitions.filter(r=>r.ed===val('trans'));
+ for(const r of rows){
+    const a=+r.left_group,b=+r.right_group;
+    if(b===1)cells+='<b>'+a+'</b>';
+    cells+='<button data-cell="'+a+b+'" aria-label="'+a+' → '+b+' · '+pct(r.share)+'" aria-pressed="'+(from===a&&to===b)+'" style="--shade:rgba(23,151,119,'+Math.min(.47,.02+ +r.share)+')">'+pct(r.share,0)+'</button>';
+ }
+ put('transition',cells);
+ for(const b of el('transition').querySelectorAll('button'))b.onclick=()=>{
+   from=+b.dataset.cell[0];to=+b.dataset.cell[1];transition();el('transition').querySelector('[aria-pressed="true"]').focus({preventScroll:true});
+ };
+ const a=rows.find(r=>+r.left_group===from&&+r.right_group===to);
+ put('transitionDetail','<h3>'+from+' → '+to+' · '+a.test+' из '+a.test_source+'</h3><p>Доля переходов '+pct(a.share)+'. Общая доля группы '+to+' справа '+pct(a.base_share)+'.</p>'+(+a.test?'<p class="note">Самый частый стык '+a.top_letters.split('').join(' → ')+', '+a.top_count+' из '+a.test+'.</p>':''));
+ const g=data.classes.find(x=>+x.group===to);
+ put('groupTitle','Группа справа · '+to);
+ put('role','<b>'+g.n+'</b> форм. Среднее совпадение с группой по десяти запускам '+pct(g.agreement)+'. По прогнозу слева характерны <b>'+g.left.split(' ').join(', ')+'</b>, справа — <b>'+g.right.split(' ').join(', ')+'</b>.');
+ put('flist',data.nodes.filter(x=>+x.group===to).map(t=>'<button>'+t.word+'</button>').join(''));
+ for(const b of el('flist').querySelectorAll('button'))b.onclick=()=>{el('src').value=b.textContent;el('book').value=val('trans');tab('next');forecast();el('src').focus()};
+}
+el('trans').onchange=transition;
+let target='',example=0;
+function forecast(keep=false){
+ const a=val('src'),i=words.indexOf(a),ed=val('book'),set=val('restrict'),m=data.forecasts[ed];
+ const ids=words.map((w,k)=>k).filter(j=>set==='all'||(!m.train[i][j]&&(set==='new'||!m.train[j][i]))).sort((x,y)=>m.full[i][y]-m.full[i][x]);
+ const mass=ids.reduce((z,j)=>z+m.full[i][j],0),top=ids.slice(0,10);
+ if(!keep){target=words[top.find(j=>m.test[i][j])??top[0]];example=0}
+ const place=(k,j)=>1+ids.filter(t=>m[k][i][t]>m[k][i][j]).length+(ids.filter(t=>m[k][i][t]===m[k][i][j]).length-1)/2;
+ put('picks',top.map(j=>tr(['<button class="pick" aria-pressed="'+(target===words[j])+'">'+words[j]+'</button>',pct(m.full[i][j]/mass,2),place('plain',j),String(place('reference',j)).replace('.',','),m.test[i][j]])).join(''));
+ for(const b of el('picks').querySelectorAll('button'))b.onclick=()=>{target=b.textContent;example=0;forecast(true);el('picks').querySelector('[aria-pressed="true"]').focus({preventScroll:true})};
+ const list=data.observed[ed][a+'/'+target]?.split(' ')||[],idx=example%Math.max(1,list.length);
+ put('combination',a+' → '+target);
+ put('passage','<p>В учебных строках '+m.train[i][words.indexOf(target)]+' вхождений. В тетради T найдено '+list.length+'.</p>'+(list.length?'<div class="quote">'+proof(ed,list[idx],true)+'<small>Пример '+(idx+1)+' из '+list.length+'</small></div>':'<p class="note">В отобранных строках T эта пара не встретилась.</p>'));
+ el('other').hidden=list.length<2;
+}
+opt('src',words.map(w=>[w,w]));el('src').value='kaiin';
+for(const i of ['src','book','restrict'])el(i).onchange=()=>forecast();
+el('other').onclick=()=>{example++;forecast(true)};
+tab('families');square();candidate();transition();forecast();
+</script></body></html>

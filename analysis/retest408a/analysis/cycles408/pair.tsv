@@ -1,0 +1,49 @@
+ed	units	direction	wrap	family	n_scorpio	n_sagittarius	paired_maps	compatible	key
+ZL	simple	forward	0	simple	64	1	0	0	
+ZL	simple	forward	0	silent	2825	148	0	0	
+ZL	simple	forward	0	encode				1	a=k c=cheteeycheteeeosaiinchetchodychedararcheteeyotecosarairalorsheteeyteey g=eodyokodeeyqopcheyopaiinqoteedydpyotedyshedyqokeodycheoralokegaloteodyshedyotesalodairchyykeesa i=l o=ch p=dyykeydamoteosalara r=eo s=y t=y u=yd
+ZL	simple	forward	1	simple	65	1	0	0	
+ZL	simple	forward	1	silent	3304	148	0	0	
+ZL	simple	forward	1	encode				1	
+ZL	simple	back	0	simple	71	1	0	0	
+ZL	simple	back	0	silent	2710	69	0	0	
+ZL	simple	back	0	encode				1	a=r c=laradyehcp g=aroypiakyniialakoqydlohcydeetyytoyeekoqy i=e o=ehcl p=ehclasy r=ad s=y t=e u=t
+ZL	simple	back	1	simple	71	1	0	0	
+ZL	simple	back	1	silent	3207	69	0	0	
+ZL	simple	back	1	encode				1	
+ZL	joined	forward	0	simple	35	0	0	0	
+ZL	joined	forward	0	silent	1231	59	0	0	
+ZL	joined	forward	0	encode				1	a=k c=CeteeyCeteeeosaiinCetCodyCedararCeteeyotecosarairalorSeteeyteey g=eodyokodeeyqopCeyopaiinqoteedydpyotedySedyqokeodyCeoralokegaloteodySedyotesalodairCyykeesa i=l o=C p=dyykeydamoteosalara r=eo s=y t=y u=yd
+ZL	joined	forward	1	simple	36	0	0	0	
+ZL	joined	forward	1	silent	1365	59	0	0	
+ZL	joined	forward	1	encode				1	
+ZL	joined	back	0	simple	38	0	0	0	
+ZL	joined	back	0	silent	1216	26	0	0	
+ZL	joined	back	0	encode				1	a=r c=laradyeCp g=aroypiakyniialakoqydloCydeetyytoyeekoqy i=e o=eCl p=eClasy r=ad s=y t=e u=t
+ZL	joined	back	1	simple	38	0	0	0	
+ZL	joined	back	1	silent	1364	26	0	0	
+ZL	joined	back	1	encode				1	
+IT	simple	forward	0	simple	64	0	0	0	
+IT	simple	forward	0	silent	2678	165	0	0	
+IT	simple	forward	0	encode				1	a=k c=ch g=eodyokodeeyqopcheyopaiinqoteedydpyotedycsedyqokeodycheoralokedaloteodyshedyotesalodairc i=h o=eteey p=heteeeosaiinchetchodychedararc r=c s=y t=y u=sal
+IT	simple	forward	1	simple	65	0	0	0	
+IT	simple	forward	1	silent	3159	165	0	0	
+IT	simple	forward	1	encode				1	
+IT	simple	back	0	simple	69	0	0	0	
+IT	simple	back	0	silent	2583	88	0	0	
+IT	simple	back	0	encode				1	a=do c=dyeehcsyeehioqniiadyehcraporohosaetoyehcratos g=lasetoydehsydoetoladekolaroehcydoekoqydescydetoypdydeetoqniiapoyehcpoq i=y o=ee p=yeetloseeerotomororadhcydehcpohcrariasniialaloniiapolarad r=ko s=a t=e u=doekyr
+IT	simple	back	1	simple	69	0	0	0	
+IT	simple	back	1	silent	3077	88	0	0	
+IT	simple	back	1	encode				1	
+IT	joined	forward	0	simple	33	1	0	0	
+IT	joined	forward	0	silent	1592	62	0	0	
+IT	joined	forward	0	encode				1	a=k c=CeteeyCeteeeosaiinCetCodyCedararCeteeyoteorarairalorSetCytCy g=eodyokodeeyqopCeyopaiinqoteedydpyotedycsedyqokeodyCeoralokedaloteodySedyotesalodairCyykCsa i=l o=C p=dyykeydomoteosalara r=eo s=y t=y u=yd
+IT	joined	forward	1	simple	34	1	0	0	
+IT	joined	forward	1	silent	1755	62	0	0	
+IT	joined	forward	1	encode				1	
+IT	joined	back	0	simple	35	1	0	0	
+IT	joined	back	0	silent	1617	32	0	0	
+IT	joined	back	0	encode				1	a=do c=dyeeCsyeehioqniiadyeCraporohosaetoyeCratos g=lasetoydeSydoetoladekolaroeCydoekoqydescydetoypdydeetoqniiapoyeCpoq i=y o=ee p=yeetloseeerotomororadCydeCpoCrariasniialaloniiapolarad r=ko s=a t=e u=doekyr
+IT	joined	back	1	simple	35	1	0	0	
+IT	joined	back	1	silent	1780	32	0	0	
+IT	joined	back	1	encode				1	

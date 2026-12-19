@@ -1,0 +1,6 @@
+f68r3.1 xy 5907.0 1793.5 stars, word, label 305.06 139.17 310.69 distance word/cluster 165.89 in sector False
+f68r3.22 xy 5920.0 1797.5 stars, word, label 304.76 139.5 310.19 distance word/cluster 165.26 in sector False
+ZL f68r3.10 dchol,day dcholday Taurus []
+ZL f68r3.11 doaro doaro Taurus []
+IT f68r3.10 dchol.dal dcholdal Taurus []
+IT f68r3.11 doaro doaro Taurus []

@@ -1,0 +1,11 @@
+model	test	delta_pp	better	worse	p	p_max
+frequency	frequency	0.03957	20	12	0.25	0.99609375
+frequency	context	-13.75456	0	34	0.001953125	0.001953125
+frequency	position	-3.40221	5	29	0.005859375	0.060546875
+frequency	ending	-21.29038	0	32	0.001953125	0.001953125
+frequency	word	-20.80102	0	33	0.001953125	0.001953125
+context	frequency	-0.00408	3	6	0.609375	1.0
+context	context	-0.03886	1	8	0.1875	0.876953125
+context	position	-0.00574	3	6	0.59375	1.0
+context	ending	-0.07983	1	5	0.125	0.685546875
+context	word	-0.05335	3	6	0.375	0.96484375

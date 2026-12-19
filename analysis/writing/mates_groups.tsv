@@ -1,0 +1,129 @@
+src	parser	mode	idf_pages	vocabulary	block	quire	choices	sheets	hit_inside	hit_outside	hit_joint
+ZL	study	raw	171	1825	1	1	4	1/8 2/7 3/6 4/5	3	2	2
+ZL	study	raw	171	1825	2	3	4	17/24 18/23 19/22 20/21	2	2	2
+ZL	study	raw	171	1825	3	4	4	25/32 26/31 27/30 28/29	3	1	3
+ZL	study	raw	171	1825	4	5	4	33/40 34/39 35/38 36/37	3	3	3
+ZL	study	raw	171	1825	5	6	4	41/48 42/47 43/46 44/45	3	3	3
+ZL	study	raw	171	1825	6	7	2	50/55 51/54	2	2	2
+ZL	study	raw	171	1825	7	13	5	75/84 76/83 77/82 78/81 79/80	3	1	2
+ZL	study	hand	171	1825	1	1	4	1/8 2/7 3/6 4/5	3	2	2
+ZL	study	hand	171	1825	2	3	4	17/24 18/23 19/22 20/21	2	2	2
+ZL	study	hand	171	1825	3	4	3	25/32 27/30 28/29	2	0	2
+ZL	study	hand	171	1825	4	5	2	33/40 34/39	2	1	2
+ZL	study	hand	171	1825	5	5	2	35/38 36/37	1	2	1
+ZL	study	hand	171	1825	6	6	2	42/47 44/45	2	2	2
+ZL	study	hand	171	1825	7	13	5	75/84 76/83 77/82 78/81 79/80	3	1	2
+ZL	study	theme	171	1825	1	1	3	2/7 3/6 4/5	2	1	2
+ZL	study	theme	171	1825	2	3	4	17/24 18/23 19/22 20/21	2	2	2
+ZL	study	theme	171	1825	3	4	3	25/32 27/30 28/29	2	0	2
+ZL	study	theme	171	1825	4	5	2	33/40 34/39	2	1	2
+ZL	study	theme	171	1825	5	5	2	35/38 36/37	1	2	1
+ZL	study	theme	171	1825	6	6	2	42/47 44/45	2	2	2
+ZL	study	theme	171	1825	7	13	4	75/84 77/82 78/81 79/80	2	2	2
+ZL	study	herbal	171	1825	1	1	3	2/7 3/6 4/5	2	1	2
+ZL	study	herbal	171	1825	2	3	4	17/24 18/23 19/22 20/21	2	2	2
+ZL	study	herbal	171	1825	3	4	3	25/32 27/30 28/29	2	0	2
+ZL	study	herbal	171	1825	4	5	2	33/40 34/39	2	1	2
+ZL	study	herbal	171	1825	5	5	2	35/38 36/37	1	2	1
+ZL	study	herbal	171	1825	6	6	2	42/47 44/45	2	2	2
+ZL	study	noncentral	171	1825	1	1	2	2/7 3/6	1	1	1
+ZL	study	noncentral	171	1825	2	3	3	17/24 18/23 19/22	2	1	2
+ZL	study	noncentral	171	1825	3	4	2	25/32 27/30	1	1	1
+ZL	study	noncentral	171	1825	4	5	2	33/40 34/39	2	1	2
+ZL	study	noncentral	171	1825	5	13	3	75/84 77/82 78/81	1	1	2
+ZL	orders	raw	171	1959	1	1	4	1/8 2/7 3/6 4/5	3	2	2
+ZL	orders	raw	171	1959	2	3	4	17/24 18/23 19/22 20/21	4	2	3
+ZL	orders	raw	171	1959	3	4	4	25/32 26/31 27/30 28/29	3	2	3
+ZL	orders	raw	171	1959	4	5	4	33/40 34/39 35/38 36/37	3	3	2
+ZL	orders	raw	171	1959	5	6	4	41/48 42/47 43/46 44/45	3	3	3
+ZL	orders	raw	171	1959	6	7	2	50/55 51/54	2	2	2
+ZL	orders	raw	171	1959	7	13	5	75/84 76/83 77/82 78/81 79/80	3	1	2
+ZL	orders	hand	171	1959	1	1	4	1/8 2/7 3/6 4/5	3	2	2
+ZL	orders	hand	171	1959	2	3	4	17/24 18/23 19/22 20/21	4	2	3
+ZL	orders	hand	171	1959	3	4	3	25/32 27/30 28/29	2	1	2
+ZL	orders	hand	171	1959	4	5	2	33/40 34/39	2	1	1
+ZL	orders	hand	171	1959	5	5	2	35/38 36/37	1	2	1
+ZL	orders	hand	171	1959	6	6	2	42/47 44/45	2	2	2
+ZL	orders	hand	171	1959	7	13	5	75/84 76/83 77/82 78/81 79/80	3	1	2
+ZL	orders	theme	171	1959	1	1	3	2/7 3/6 4/5	2	1	2
+ZL	orders	theme	171	1959	2	3	4	17/24 18/23 19/22 20/21	4	2	3
+ZL	orders	theme	171	1959	3	4	3	25/32 27/30 28/29	2	1	2
+ZL	orders	theme	171	1959	4	5	2	33/40 34/39	2	1	1
+ZL	orders	theme	171	1959	5	5	2	35/38 36/37	1	2	1
+ZL	orders	theme	171	1959	6	6	2	42/47 44/45	2	2	2
+ZL	orders	theme	171	1959	7	13	4	75/84 77/82 78/81 79/80	2	2	2
+ZL	orders	herbal	171	1959	1	1	3	2/7 3/6 4/5	2	1	2
+ZL	orders	herbal	171	1959	2	3	4	17/24 18/23 19/22 20/21	4	2	3
+ZL	orders	herbal	171	1959	3	4	3	25/32 27/30 28/29	2	1	2
+ZL	orders	herbal	171	1959	4	5	2	33/40 34/39	2	1	1
+ZL	orders	herbal	171	1959	5	5	2	35/38 36/37	1	2	1
+ZL	orders	herbal	171	1959	6	6	2	42/47 44/45	2	2	2
+ZL	orders	noncentral	171	1959	1	1	2	2/7 3/6	1	1	1
+ZL	orders	noncentral	171	1959	2	3	3	17/24 18/23 19/22	3	1	2
+ZL	orders	noncentral	171	1959	3	4	2	25/32 27/30	1	1	1
+ZL	orders	noncentral	171	1959	4	5	2	33/40 34/39	2	1	1
+ZL	orders	noncentral	171	1959	5	13	3	75/84 77/82 78/81	2	1	2
+IT	study	raw	171	1859	1	1	4	1/8 2/7 3/6 4/5	2	2	2
+IT	study	raw	171	1859	2	3	4	17/24 18/23 19/22 20/21	3	2	2
+IT	study	raw	171	1859	3	4	4	25/32 26/31 27/30 28/29	3	1	3
+IT	study	raw	171	1859	4	5	4	33/40 34/39 35/38 36/37	3	3	2
+IT	study	raw	171	1859	5	6	4	41/48 42/47 43/46 44/45	4	3	3
+IT	study	raw	171	1859	6	7	2	50/55 51/54	2	2	2
+IT	study	raw	171	1859	7	13	5	75/84 76/83 77/82 78/81 79/80	3	1	2
+IT	study	hand	171	1859	1	1	4	1/8 2/7 3/6 4/5	2	2	2
+IT	study	hand	171	1859	2	3	4	17/24 18/23 19/22 20/21	3	2	2
+IT	study	hand	171	1859	3	4	3	25/32 27/30 28/29	2	0	2
+IT	study	hand	171	1859	4	5	2	33/40 34/39	2	1	1
+IT	study	hand	171	1859	5	5	2	35/38 36/37	1	2	1
+IT	study	hand	171	1859	6	6	2	42/47 44/45	2	2	2
+IT	study	hand	171	1859	7	13	5	75/84 76/83 77/82 78/81 79/80	3	1	2
+IT	study	theme	171	1859	1	1	3	2/7 3/6 4/5	2	1	1
+IT	study	theme	171	1859	2	3	4	17/24 18/23 19/22 20/21	3	2	2
+IT	study	theme	171	1859	3	4	3	25/32 27/30 28/29	2	0	2
+IT	study	theme	171	1859	4	5	2	33/40 34/39	2	1	1
+IT	study	theme	171	1859	5	5	2	35/38 36/37	1	2	1
+IT	study	theme	171	1859	6	6	2	42/47 44/45	2	2	2
+IT	study	theme	171	1859	7	13	4	75/84 77/82 78/81 79/80	2	2	2
+IT	study	herbal	171	1859	1	1	3	2/7 3/6 4/5	2	1	1
+IT	study	herbal	171	1859	2	3	4	17/24 18/23 19/22 20/21	3	2	2
+IT	study	herbal	171	1859	3	4	3	25/32 27/30 28/29	2	0	2
+IT	study	herbal	171	1859	4	5	2	33/40 34/39	2	1	1
+IT	study	herbal	171	1859	5	5	2	35/38 36/37	1	2	1
+IT	study	herbal	171	1859	6	6	2	42/47 44/45	2	2	2
+IT	study	noncentral	171	1859	1	1	2	2/7 3/6	2	1	1
+IT	study	noncentral	171	1859	2	3	3	17/24 18/23 19/22	3	1	1
+IT	study	noncentral	171	1859	3	4	2	25/32 27/30	1	1	1
+IT	study	noncentral	171	1859	4	5	2	33/40 34/39	2	1	1
+IT	study	noncentral	171	1859	5	13	3	75/84 77/82 78/81	1	1	1
+IT	orders	raw	171	1986	1	1	4	1/8 2/7 3/6 4/5	3	2	2
+IT	orders	raw	171	1986	2	3	4	17/24 18/23 19/22 20/21	3	2	3
+IT	orders	raw	171	1986	3	4	4	25/32 26/31 27/30 28/29	3	2	3
+IT	orders	raw	171	1986	4	5	4	33/40 34/39 35/38 36/37	3	3	2
+IT	orders	raw	171	1986	5	6	4	41/48 42/47 43/46 44/45	4	3	3
+IT	orders	raw	171	1986	6	7	2	50/55 51/54	2	2	2
+IT	orders	raw	171	1986	7	13	5	75/84 76/83 77/82 78/81 79/80	3	2	2
+IT	orders	hand	171	1986	1	1	4	1/8 2/7 3/6 4/5	3	2	2
+IT	orders	hand	171	1986	2	3	4	17/24 18/23 19/22 20/21	3	2	3
+IT	orders	hand	171	1986	3	4	3	25/32 27/30 28/29	2	1	2
+IT	orders	hand	171	1986	4	5	2	33/40 34/39	2	1	1
+IT	orders	hand	171	1986	5	5	2	35/38 36/37	1	2	1
+IT	orders	hand	171	1986	6	6	2	42/47 44/45	2	2	2
+IT	orders	hand	171	1986	7	13	5	75/84 76/83 77/82 78/81 79/80	3	2	2
+IT	orders	theme	171	1986	1	1	3	2/7 3/6 4/5	2	1	1
+IT	orders	theme	171	1986	2	3	4	17/24 18/23 19/22 20/21	3	2	3
+IT	orders	theme	171	1986	3	4	3	25/32 27/30 28/29	2	1	2
+IT	orders	theme	171	1986	4	5	2	33/40 34/39	2	1	1
+IT	orders	theme	171	1986	5	5	2	35/38 36/37	1	2	1
+IT	orders	theme	171	1986	6	6	2	42/47 44/45	2	2	2
+IT	orders	theme	171	1986	7	13	4	75/84 77/82 78/81 79/80	2	2	2
+IT	orders	herbal	171	1986	1	1	3	2/7 3/6 4/5	2	1	1
+IT	orders	herbal	171	1986	2	3	4	17/24 18/23 19/22 20/21	3	2	3
+IT	orders	herbal	171	1986	3	4	3	25/32 27/30 28/29	2	1	2
+IT	orders	herbal	171	1986	4	5	2	33/40 34/39	2	1	1
+IT	orders	herbal	171	1986	5	5	2	35/38 36/37	1	2	1
+IT	orders	herbal	171	1986	6	6	2	42/47 44/45	2	2	2
+IT	orders	noncentral	171	1986	1	1	2	2/7 3/6	2	1	1
+IT	orders	noncentral	171	1986	2	3	3	17/24 18/23 19/22	3	1	2
+IT	orders	noncentral	171	1986	3	4	2	25/32 27/30	1	1	1
+IT	orders	noncentral	171	1986	4	5	2	33/40 34/39	2	1	1
+IT	orders	noncentral	171	1986	5	13	3	75/84 77/82 78/81	1	1	1

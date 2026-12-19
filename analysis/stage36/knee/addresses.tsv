@@ -1,0 +1,78 @@
+id	page	bi	word	top	ids	yes	maybe	rare
+f75r.1	f75r	M1	kchedykary	1	f75r_01			
+f75r.27	f75r	M1	pdalshor	0	f75r_08	f75r_08		contact-P+pose deeper+mouth deeper+pose event-N+pose face-L+pose knee+pose mouth+pose pose pose+upright
+f75r.32	f75r	M1	polshy	0	f75r_09 f75r_11			face-R+reach-L
+f75v.1	f75v	M1	pchedar	1				
+f75v.38	f75v	M1	tolsheor	0				
+f75v.43	f75v	M1	pokain	0				
+f76r.1	f76r	M2	potchokor	1				
+f76r.39	f76r	M2	polalchdy	0				
+f76r.44	f76r	M2	poleedaran	0				
+f76r.51	f76r	M2	qkor	0				
+f76v.1	f76v	M2	polarar	1	f76v_01			contact-W contact-W+event-N contact-W+face-R contact-W+mouth contact-W+reach-R contact-W+upright
+f76v.10	f76v	M2	cphdor	0	f76v_02			contact-W contact-W+deeper contact-W+event-N contact-W+face-R contact-W+knee contact-W+reach-R contact-W+upright deeper+reach-R
+f76v.16	f76v	M2	polshdal	0	f76v_03			event-N+held event-N+object-loop face-R+held face-R+object-loop held+mouth held+object-loop held+reach-R held+upright mouth+object-loop object-loop object-loop+reach-R object-loop+upright
+f76v.25	f76v	M2	psheoldy	0	f76v_04	f76v_04		contact-P+pose contact-P+reach-L deeper+mouth deeper+pose event-N+pose face-R+pose face-R+reach-L knee+pose mouth+pose mouth+reach-L pose pose+reach-L pose+upright
+f76v.34	f76v	M2	sakaiin	0	f76v_05			contact-P+face-C event-N+face-C face-C
+f76v.37	f76v	M2	qoeedy	0				
+f77r.9	f77r	M3	poldarais	1				
+f77r.25	f77r	M3	otedy	0	f77r_03		f77r_03	
+f77r.38	f77r	M3	pol	0	f77r_04		f77r_04	
+f77v.6	f77v	M3	qetedy	1				
+f77v.16	f77v	M3	tedal	0	f77v_04		f77v_04	
+f78r.3	f78r	M4	tshedor	1				
+f78v.20	f78v	M4	qofcheol	0	f78v_01 f78v_02 f78v_03 f78v_06 f78v_08 f78v_09			
+f79r.1	f79r	M5	torain	1	f79r_01			contact-P+reach-L
+f79r.7	f79r	M5	polchedy	0				
+f79r.13	f79r	M5	pshorol	0	f79r_02			contact-P+event-F contact-P+hip-R contact-P+reach-L event-F+reach-L hip-R+reach-L
+f79r.21	f79r	M5	pol	0	f79r_03 f79r_04		f79r_03 f79r_04	deeper+reach-R event-F+reach-L hip-R+reach-L
+f79r.26	f79r	M5	polaiin	0				
+f79r.31	f79r	M5	polshey	0				
+f79r.35	f79r	M5	polchedy	0				
+f79r.39	f79r	M5	polkeey	0				
+f79v.1	f79v	M5	poldshedy	1	f79v_01		f79v_01	event-N+held event-N+object-star face-R+held face-R+object-star held+mouth held+object-star held+reach-R held+upright mouth+object-star object-star object-star+reach-R object-star+upright
+f79v.10	f79v	M5	pchedy	0	f79v_02			contact-P+held contact-P+object-disk event-N+held event-N+object-disk face-R+held face-R+object-disk held+knee held+mouth held+object-disk held+reach-R knee+object-disk mouth+object-disk object-disk object-disk+reach-R
+f79v.12	f79v	M5	pshdy	0				
+f79v.23	f79v	M5	tolkey	0				
+f79v.28	f79v	M5	pchey	0				
+f79v.33	f79v	M5	por	0				
+f79v.37	f79v	M5	pol	0				
+f80r.11	f80r	M5	pdol	1				
+f80r.28	f80r	M5	pcheolkal	0				
+f80r.40	f80r	M5	torolshsdy	0	f80r_16		f80r_16	contact-W contact-W+face-L contact-W+mouth contact-W+reach-L contact-W+upright mouth+reach-L
+f80r.47	f80r	M5	polchy	0				
+f80v.1	f80v	M5	pchedy	1				
+f80v.7	f80v	M5	polshol	0				
+f80v.14	f80v	M5	tshedy	0				
+f80v.19	f80v	M5	psheoldy	0	f80v_03 f80v_04	f80v_03 f80v_04		contact-W contact-W+deeper contact-W+face-L contact-W+knee contact-W+mouth contact-W+pose contact-W+reach-L contact-W+upright deeper+held deeper+hip-L deeper+mouth deeper+object-star deeper+pose deeper+reach-R event-F+face-R event-F+held event-F+hip-L event-F+mouth event-F+object-star event-F+pose event-F+reach-R face-L+pose face-R+held face-R+hip-L face-R+object-star face-R+pose held+hip-L held+knee held+mouth held+object-star held+pose held+reach-R held+upright hip-L hip-L+knee hip-L+mouth hip-L+object-star hip-L+pose hip-L+reach-R hip-L+upright knee+object-star knee+pose mouth+object-star mouth+pose mouth+reach-L object-star object-star+pose object-star+reach-R object-star+upright pose pose+reach-L pose+reach-R pose+upright
+f80v.23	f80v	M5	polteshol	0				
+f80v.27	f80v	M5	pshol	0				
+f80v.30	f80v	M5	pol	0	f80v_05 f80v_06		f80v_05	contact-PW contact-PW+event-N contact-PW+face-R contact-PW+mouth contact-PW+upright event-F+reach-L hip-R+reach-L
+f80v.38	f80v	M5	polkedy	0				
+f81r.1	f81r	M4	polchoy	1				
+f81r.16	f81r	M4	polchdy	0				
+f81v.1	f81v	M4	par	1				
+f81v.10	f81v	M4	polshy	0				
+f82r.1	f82r	M3	qosheedy	1	f82r_02		f82r_02	contact-P+reach-L mouth+reach-L
+f82r.11	f82r	M3	kolchdy	0	f82r_03	f82r_03		contact-P+pose deeper+mouth deeper+pose event-N+pose face-R+pose knee+pose mouth+pose pose pose+upright
+f82r.20	f82r	M3	posalshy	0				
+f82v.5	f82v	M3	tokol	1				
+f82v.11	f82v	M3	pcheol	0				
+f82v.15	f82v	M3	tar	0				
+f82v.20	f82v	M3	tolsheol	0	f82v_04 f82v_05		f82v_04 f82v_05	contact-P+event-F contact-P+hip-R event-F+mouth hip-R+mouth
+f82v.28	f82v	M3	tchal	0				
+f82v.33	f82v	M3	qody	0				
+f83r.1	f83r	M2	tchedy	1	f83r_01		f83r_01	
+f83r.9	f83r	M2	pchor	0	f83r_02	f83r_02		contact-P+pose deeper+mouth deeper+pose deeper+reach-R event-N+pose face-R+pose knee+pose mouth+pose pose pose+reach-R pose+upright
+f83r.18	f83r	M2	pdalshdy	0	f83r_03		f83r_03	
+f83v.1	f83v	M2	poldaky	1	f83v_01		f83v_01	
+f83v.11	f83v	M2	pchedar	0	f83v_03	f83v_03		contact-P+face-C contact-P+pose contact-P+reach-B deeper+face-C deeper+mouth deeper+pose deeper+reach-B event-N+face-C event-N+pose event-N+reach-B face-C face-C+knee face-C+mouth face-C+pose face-C+reach-B face-C+upright knee+pose knee+reach-B mouth+pose mouth+reach-B pose pose+reach-B pose+upright reach-B reach-B+upright
+f83v.21	f83v	M2	qokeed	0				
+f84r.13	f84r	M1	kol	1				
+f84r.17	f84r	M1	pchol	0				
+f84r.20	f84r	M1	psholpchcfhdy	0				
+f84r.22	f84r	M1	qotchsdy	0				
+f84r.36	f84r	M1	shey	0	f84r_25 f84r_26			
+f84v.3	f84v	M1	kor	1	f84v_01 f84v_02 f84v_03			
+f84v.7	f84v	M1	poiin	0	f84v_05 f84v_06 f84v_07			
+f84v.21	f84v	M1	pcholshedy	0				

@@ -1,0 +1,16 @@
+Synthetic controls recovered 16, 13, and all four single collapses.
+open56 0 15 complete columns; 300 tokens
+open56 1 28 complete columns; 1722 tokens
+open56 2 33 complete columns; 2115 tokens
+16 cells 721 in 32 1495
+max shared suffixes, freq>=1,2,5,8 [['Latin', 369381, 8, 5, 4, 2], ['open56', 9078, 33, 21, 13, 11]]
+Latin equal-size samples 40 maxima [2, 1, 1, 0]
+min length 2 15955 sets of Q O K T with >=1 common suffix
+common suffix counts [(1, 15088), (2, 670), (3, 127), (4, 51), (5, 13), (6, 3), (7, 2), (8, 1)]
+with full row and column Counter({7: 1637, 8: 912, 9: 579, 10: 270, 11: 100, 12: 41, 13: 14, 14: 9, 15: 1})
+best [(15, ('ad', 'm', 'isc', 'ou'), ('e', 'ea', 'n', 'tur')), (14, ('x', 'x', 'u', 'x'), ('i', 'ii', 'i', 'i')), (14, ('ex', 's', 't', 'uper'), ('a', 'e', 'n', 't')), (14, ('ex', 's', 'icc', 't'), ('a', 'e', 'n', 't'))]
+single collapses Counter({'d': 405, 'q': 312, 'e=ee': 53, 'k=t': 43})
+example d ('abs', 'c', 'e', 'on') ('da', 'di', '', 't') abscedat abscedit abscondat abscondit cedat cedit condat condit
+example e=ee ('ad', 'f', 'ereb', 'irm') ('a', 'a', 'n', 't') adferebant adferebat adfirmant adfirmat ferebant ferebat firmant firmat
+example k=t ('ad', 'h', 'a', 'a') ('ere', 'erea', 'n', 't') adhaereant adhaereat adhaerent adhaeret haereant haereat haerent haeret
+example q ('', 'a', 'b', 'd') ('icia', 'suma', 'n', 't') abiciant abiciat absumant absumat adiciant adiciat adsumant adsumat

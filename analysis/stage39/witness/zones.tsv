@@ -1,0 +1,73 @@
+book	zone	sector	lines	words_with_i	words_without_i	unknown	maxrun_min	maxrun_max	text
+ZL	red	1	1	0	3	0	0	0	ykshy.s.aram
+ZL	red	2	2	0	3	0	0	0	ykecho.ols.eesydy
+ZL	red	3	3	0	2	1	0	0	[{c'}:@164;]ey.shs.okar
+ZL	red	4	4	0	2	0	0	0	shekchy.sykos
+ZL	red	5	5	0	2	0	0	0	ykeody.okchy
+ZL	red	6	6	0	1	0	0	0	dchetay
+ZL	red	7	7	0	3	0	0	0	ykchy.kchey.ykchys
+ZL	red	8	8	0	1	0	0	0	chkchdar
+ZL	red	9	9	0	2	0	0	0	ykar.ykaly
+ZL	red	10	10	0	3	0	0	0	lkshy,kchy.okar
+ZL	red	11	11	0	3	0	0	0	chky.chykchs.chy
+ZL	red	12	12	0	2	0	0	0	ykees.ykchos
+ZL	Pb	1	13 14	2	5	0	2	2	<%>opodchol.s.ain.aldy / soeey.doiin.oldy<$>
+ZL	Pb	2	16 17 18	4	6	0	2	3	<%>oda[eiin:iiin].okoes.oekain.y / otchey.soraiir.dy / qopchy.daiin.dal<$>
+ZL	Pb	3	19 20 21	2	7	0	1	1	<%>ydchos.ain.ar.amy / chocfhy.saral / sain.am.ar<$>
+ZL	Pb	4	23 24 25	1	5	0	1	1	<%>oparchy.salsain / sodar.ofar.ar / ydam<$>
+ZL	Pb	5	26 27	1	6	0	2	2	<%>yteoor.yto.ykor / okeo,r.aiin.am<$>
+ZL	Pb	6	29 30	1	3	0	2	2	<%>ytody.saiin / ochol.olol<$>
+ZL	Pb	7	32 33	2	5	0	2	2	<%>dosar.odas.air.alaiin / dokan.oear.odal<$>
+ZL	Pb	8	35 36	2	4	0	2	2	<%>chol.[g:d]iin.okol / ytor.daiin.or<$>
+ZL	Pb	9	38 39 40	2	6	0	2	2	<%>otoldos.octhole / sor.chedaiin.dy / yteos.oiin.og<$>
+ZL	Pb	10	41 42 43	2	7	0	2	2	<%>ytoeopchey.chekody / sosho.chos.ockhy / daiin.aiin.os.qsg<$>
+ZL	Pb	11	44 45 46	2	6	0	3	3	<%>ofydy.sheody.aiin / ycheody.es.odaiiin / yekees.oraly<$>
+ZL	Pb	12	48 49 50 51	4	5	0	2	2	<%>todaiin.dain.dy / os,choer.aiin / choee[a:y].sal / da[d:g]aiin<$>
+ZL	Ls	1	52	0	1	0	0	0	qotoear
+ZL	Ls	2	53	0	1	0	0	0	dchdar
+ZL	Ls	3	54	0	2	0	0	0	y,saldal
+ZL	Ls	4	55	0	1	0	0	0	ytodal
+ZL	Ls	5	56	1	1	0	2	2	tol.daiin
+ZL	Ls	6	57	0	2	0	0	0	otar,dy
+ZL	Ls	7	58	0	3	0	0	0	cho.dal,g
+ZL	Ls	8	59	0	1	0	0	0	ytchodly
+ZL	Ls	9	60	0	1	0	0	0	octhys
+ZL	Ls	10	61	0	1	0	0	0	ytokar
+ZL	Ls	11	62	0	1	0	0	0	otolor
+ZL	Ls	12	63	0	1	0	0	0	okodar
+IT	red	1	1	0	2	0	0	0	ykchyr.aram
+IT	red	2	2	0	3	0	0	0	ykecho.ols.eesydy
+IT	red	3	3	0	3	0	0	0	soy.shr.okar
+IT	red	4	4	0	1	1	0	0	shekchy.?ykor
+IT	red	5	5	0	2	0	0	0	ykeody.okchy
+IT	red	6	6	0	1	0	0	0	dchetdy
+IT	red	7	7	0	2	0	0	0	rfchykchey.ykchys
+IT	red	8	8	0	1	0	0	0	chkchdar
+IT	red	9	9	0	2	0	0	0	ykar.ykaly
+IT	red	10	10	0	2	0	0	0	lkshykchy.okar
+IT	red	11	11	0	3	0	0	0	chky.chykchr.chy
+IT	red	12	12	0	2	0	0	0	ykchs.ykchos
+IT	Pb	1	13 14	2	4	0	2	2	<%>opodchol.dain.aldy / sochy.doiin.oldy<$>
+IT	Pb	2	16 17 18	4	6	0	2	2	<%>odaiin.otocs.oekain.y / otchoy.soraiis.dy / qofchy.daiin.dal<$>
+IT	Pb	3	19 20 21	2	7	0	1	1	<%>ydchos.ain.ar.amy / chocfhy.saral / rain.am.or<$>
+IT	Pb	4	23 24 25	1	5	0	2	2	<%>eoporchy.salsoiin / sodar.ofor.ar / ydag<$>
+IT	Pb	5	26 27	1	5	0	2	2	<%>yteoor.yto.ykor / okeor.aiin.am<$>
+IT	Pb	6	29 30	1	3	0	2	2	<%>ytody.saiin / ochol.olol<$>
+IT	Pb	7	32 33	2	5	0	2	2	<%>dorar.odar.ais.aloiin / dakan.osar.odal<$>
+IT	Pb	8	35 36	2	4	0	2	2	<%>chol.daiin.okol / ytor.daiin.or<$>
+IT	Pb	9	38 39 40	2	6	0	2	2	<%>otoldos.octhole / sor.chedaiin.dy / yteos.oiin.om<$>
+IT	Pb	10	41 42 43	2	7	0	2	2	<%>ytoeopchey.chekody / soshe.chos.ockhy / daiin.aiin.os.yrl<$>
+IT	Pb	11	44 45 46	2	6	0	3	3	<%>ofydy.sheody.aiin / ycheody.es.odaiiin / yekees.oraly<$>
+IT	Pb	12	48 49 50 51	3	4	1	2	2	<%>todaiin.dain.dy / orchoer.aiin / choeey.sar / dacsa?ry?<$>
+IT	Ls	1	52	0	1	0	0	0	qotoear
+IT	Ls	2	53	0	1	0	0	0	dchodar
+IT	Ls	3	54	0	1	0	0	0	ysaldal
+IT	Ls	4	55	0	1	0	0	0	ytodal
+IT	Ls	5	56	1	1	0	2	2	tol.daiin
+IT	Ls	6	57	0	1	0	0	0	otardy
+IT	Ls	7	58	0	1	0	0	0	chodalg
+IT	Ls	8	59	0	1	0	0	0	ytchodyy
+IT	Ls	9	60	0	1	0	0	0	octhys
+IT	Ls	10	61	0	1	0	0	0	ytokar
+IT	Ls	11	62	0	1	0	0	0	otolor
+IT	Ls	12	63	0	1	0	0	0	okadar

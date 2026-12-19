@@ -1,0 +1,49 @@
+merges	channel	trim	correct	first_error	input	output	wanted	got	mass34
+000	paired	suffix	26	f108r.47:11.4	ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+000	paired	both	26	f108r.47:11.4	ekoqydeekoqydeekoqydehcltomaekladydeekoqydeetoeklk	sanctussanctussanctusdomin??sam?utussanctussinsama	u	?	26
+000	all	suffix	26	f108r.48:11.7	ekoqydeekoqydeekoqydehcltoydeekoqydeekoqydekoqtora	sanctussanctussanctusdomintussanctussanctusancin??	u	t	26
+000	direct	suffix	24	f108r.49:1.6	ekoqydeekoqydeekoqydehclydeetoydhclydeekoqydeekoqy	sanctussanctussanctusdomtussintudomtussanctussanct	i	t	25
+000	paired4	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+000	keep_excess	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+001	paired	suffix	26	f108r.47:11.4	ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+001	paired	both	26	f108r.47:11.4	ekoqydeekoqydeekoqydehcltomaekladydeekoqydeetoeklk	sanctussanctussanctusdomin??sam?utussanctussinsama	u	?	26
+001	all	suffix	26	f108r.48:11.5	ekoqydeekoqydeekoqydehcltoydhclydeekoqydeekoqkoqto	sanctussanctussanctusdomintudomtussanctussancancin	u	t	27
+001	direct	suffix	24	f108r.49:1.6	ekoqydeekoqydeekoqydehclydeetoydhclydeekoqydeekoqy	sanctussanctussanctusdomtussintudomtussanctussanct	i	t	25
+001	paired4	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+001	keep_excess	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+010	paired	suffix	26	f108r.47:10.4	ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+010	paired	both	26	f108r.47:10.4	ekoqydeekoqydeekoqydehcltomaekladydeekoqydeetoeklk	sanctussanctussanctusdomin??sam?utussanctussinsama	u	?	26
+010	all	suffix	26	f108r.48:10.7	ekoqydeekoqydeekoqydehcltoydeekoqydekoqtoraniadloe	sanctussanctussanctusdomintussanctusancin?????umns	u	t	26
+010	direct	suffix	24	f108r.49:1.6	ekoqydeekoqydeekoqydehclydeetoydhclydeekoqydeekoqy	sanctussanctussanctusdomtussintudomtussanctussanct	i	t	25
+010	paired4	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+010	keep_excess	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+011	paired	suffix	26	f108r.47:10.4	ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+011	paired	both	26	f108r.47:10.4	ekoqydeekoqydeekoqydehcltomaekladydeekoqydeetoeklk	sanctussanctussanctusdomin??sam?utussanctussinsama	u	?	26
+011	all	suffix	26	f108r.48:10.7	ekoqydeekoqydeekoqydehcltoydeekoqydeekoqkoqtorania	sanctussanctussanctusdomintussanctussancancin?????	u	t	26
+011	direct	suffix	24	f108r.49:1.6	ekoqydeekoqydeekoqydehclydeetoydhclydeekoqydeekoqy	sanctussanctussanctusdomtussintudomtussanctussanct	i	t	25
+011	paired4	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+011	keep_excess	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcydeekoqydeetoe	sanctussanctussanctusdomin??sam?usdotussanctussins	u	?	26
+100	paired	suffix	29	f108r.47:9.1	ekoqydeekoqydeekoqydehcltodehcdeekoqydeetoydeekllo	sanctussanctussanctusdominusdoussanctussintussammn	e	o	33
+100	paired	both	29	f108r.47:9.1	ekoqydeekoqydeekoqydehcltodehcdeekoqydeetoydeekllo	sanctussanctussanctusdominusdoussanctussintussammn	e	o	33
+100	all	suffix	26	f108r.48:11.7	ekoqydeekoqydeekoqydehcltoydeekoqydeekoqydekoqtora	sanctussanctussanctusdomintussanctussanctusancin??	u	t	26
+100	direct	suffix	24	f108r.49:1.6	ekoqydeekoqydeekoqydehclydeetoydhclydeekoqydeekoqy	sanctussanctussanctusdomtussintudomtussanctussanct	i	t	25
+100	paired4	suffix	29		ekoqydeekoqydeekoqydehcltodehcdeekoqydeetoydeekllo	sanctussanctussanctusdominusdoussanctussintussammn	e	o	33
+100	keep_excess	suffix	26		ekoqydeekoqydeekoqydehcltomaekdehcdeekoqydeetoydee	sanctussanctussanctusdomin??sausdoussanctussintuss	u	?	28
+101	paired	suffix	29	f108r.47:9.1	ekoqydeekoqydeekoqydehcltodehcdeekoqydeetoydeekllo	sanctussanctussanctusdominusdoussanctussintussammn	e	o	33
+101	paired	both	29	f108r.47:9.1	ekoqydeekoqydeekoqydehcltodehcdeekoqydeetoydeekllo	sanctussanctussanctusdominusdoussanctussintussammn	e	o	33
+101	all	suffix	26	f108r.48:11.5	ekoqydeekoqydeekoqydehcltoydhclydeekoqydeekoqkoqto	sanctussanctussanctusdomintudomtussanctussancancin	u	t	27
+101	direct	suffix	24	f108r.49:1.6	ekoqydeekoqydeekoqydehclydeetoydhclydeekoqydeekoqy	sanctussanctussanctusdomtussintudomtussanctussanct	i	t	25
+101	paired4	suffix	29		ekoqydeekoqydeekoqydehcltodehcdeekoqydeetoydeekllo	sanctussanctussanctusdominusdoussanctussintussammn	e	o	33
+101	keep_excess	suffix	26		ekoqydeekoqydeekoqydehcltomaekdehcdeekoqydeetoydee	sanctussanctussanctusdomin??sausdoussanctussintuss	u	?	28
+110	paired	suffix	26	f108r.47:10.4	ekoqydeekoqydeekoqydehcltomaekladehcdeekoqydeetoyd	sanctussanctussanctusdomin??sam?usdoussanctussintu	u	?	26
+110	paired	both	26	f108r.47:10.4	ekoqydeekoqydeekoqydehcltomaekladehcdeekoqydeetoyd	sanctussanctussanctusdomin??sam?usdoussanctussintu	u	?	26
+110	all	suffix	26	f108r.48:10.7	ekoqydeekoqydeekoqydehcltoydeekoqydekoqtoraniadloe	sanctussanctussanctusdomintussanctusancin?????umns	u	t	26
+110	direct	suffix	24	f108r.49:1.6	ekoqydeekoqydeekoqydehclydeetoydhclydeekoqydeekoqy	sanctussanctussanctusdomtussintudomtussanctussanct	i	t	25
+110	paired4	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcdeekoqydeetoyd	sanctussanctussanctusdomin??sam?usdoussanctussintu	u	?	26
+110	keep_excess	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcdeekoqydeetoyd	sanctussanctussanctusdomin??sam?usdoussanctussintu	u	?	26
+111	paired	suffix	26	f108r.47:10.4	ekoqydeekoqydeekoqydehcltomaekladehcdeekoqydeetoyd	sanctussanctussanctusdomin??sam?usdoussanctussintu	u	?	26
+111	paired	both	26	f108r.47:10.4	ekoqydeekoqydeekoqydehcltomaekladehcdeekoqydeetoyd	sanctussanctussanctusdomin??sam?usdoussanctussintu	u	?	26
+111	all	suffix	26	f108r.48:10.7	ekoqydeekoqydeekoqydehcltoydeekoqydeekoqkoqtorania	sanctussanctussanctusdomintussanctussancancin?????	u	t	26
+111	direct	suffix	24	f108r.49:1.6	ekoqydeekoqydeekoqydehclydeetoydhclydeekoqydeekoqy	sanctussanctussanctusdomtussintudomtussanctussanct	i	t	25
+111	paired4	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcdeekoqydeetoyd	sanctussanctussanctusdomin??sam?usdoussanctussintu	u	?	26
+111	keep_excess	suffix	26		ekoqydeekoqydeekoqydehcltomaekladehcdeekoqydeetoyd	sanctussanctussanctusdomin??sam?usdoussanctussintu	u	?	26

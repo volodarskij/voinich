@@ -1,0 +1,721 @@
+edition	selection	signal	block	signs	blocks	concordant	discordant	fraction	common_OR
+ZL	top_inner	o-others	page	pf	150	410	146	0.73741007194	2.7467793787
+ZL	top_inner	o-others	page	tk	152	2704	785	0.77500716538	3.0632092523
+ZL	top_inner	o-others	page	teke	62	101	23	0.81451612903	3.4821769416
+ZL	top_inner	o-others	hand	pf	5	13079	4870	0.72867569224	2.5702199198
+ZL	top_inner	o-others	hand	tk	5	58779	21290	0.73410433501	2.5954580652
+ZL	top_inner	o-others	hand	teke	5	1893	551	0.77454991817	2.8387556108
+ZL	top_inner	o-others	page_after	pf	322	180	49	0.78602620087	2.9144894868
+ZL	top_inner	o-others	page_after	tk	400	1032	315	0.76614699332	3.2715971376
+ZL	top_inner	o-others	page_after	teke	111	34	7	0.82926829268	3.208
+ZL	top_inner	o-others	page_right	pf	666	27	6	0.81818181818	3.2197802198
+ZL	top_inner	o-others	page_right	tk	853	198	37	0.84255319149	4.5802979148
+ZL	top_inner	o-others	page_right	teke	151	17	3	0.85	5.5555555556
+ZL	top_inner	o-others	quire_right	pf	378	436	163	0.72787979967	2.6226247147
+ZL	top_inner	o-others	quire_right	tk	420	2618	914	0.74122310306	3.2943856234
+ZL	top_inner	o-others	quire_right	teke	71	195	44	0.81589958159	3.6461500736
+ZL	top_inner	o-others	hand_right	pf	301	637	263	0.70777777778	2.2075205454
+ZL	top_inner	o-others	hand_right	tk	312	3091	1110	0.73577719591	2.7869910519
+ZL	top_inner	o-others	hand_right	teke	62	212	48	0.81538461538	4.3509547595
+ZL	top_inner	o-qo	page	pf	122	91	49	0.65	1.9260938045
+ZL	top_inner	o-qo	page	tk	129	990	395	0.71480144404	2.4387469704
+ZL	top_inner	o-qo	page	teke	42	47	4	0.92156862745	10.330769231
+ZL	top_inner	o-qo	hand	pf	5	2645	1592	0.62426244985	1.7359180831
+ZL	top_inner	o-qo	hand	tk	5	23337	11352	0.67274928652	1.9591776768
+ZL	top_inner	o-qo	hand	teke	5	754	207	0.78459937565	3.1374570447
+ZL	top_inner	o-qo	page_after	pf	193	43	20	0.68253968254	1.9886297376
+ZL	top_inner	o-qo	page_after	tk	284	424	178	0.70431893688	2.6963556174
+ZL	top_inner	o-qo	page_after	teke	67	16	1	0.94117647059	10.875
+ZL	top_inner	o-qo	page_right	pf	350	9	3	0.75	2.25
+ZL	top_inner	o-qo	page_right	tk	538	77	27	0.74038461538	3.0384103442
+ZL	top_inner	o-qo	page_right	teke	91	10	0	1	
+ZL	top_inner	o-qo	quire_right	pf	223	149	66	0.69302325581	1.5330748331
+ZL	top_inner	o-qo	quire_right	tk	259	1136	632	0.64253393665	2.2396173744
+ZL	top_inner	o-qo	quire_right	teke	41	91	20	0.81981981982	3.6255159475
+ZL	top_inner	o-qo	hand_right	pf	176	194	103	0.6531986532	1.3201036274
+ZL	top_inner	o-qo	hand_right	tk	191	1330	715	0.65036674817	2.1354327562
+ZL	top_inner	o-qo	hand_right	teke	36	99	20	0.83193277311	4.5620051267
+ZL	top_inner	before_o	page	pf	150	518	214	0.70765027322	2.1282707629
+ZL	top_inner	before_o	page	tk	152	2974	1017	0.74517664746	2.4731660932
+ZL	top_inner	before_o	page	teke	62	71	34	0.67619047619	2.2474874942
+ZL	top_inner	before_o	hand	pf	5	15715	6827	0.69714311064	2.0643208067
+ZL	top_inner	before_o	hand	tk	5	65438	25280	0.72133424458	2.4315183225
+ZL	top_inner	before_o	hand	teke	5	1397	709	0.66334283001	1.7262809938
+ZL	top_inner	before_o	page_after	pf	322	228	78	0.74509803922	2.6233651939
+ZL	top_inner	before_o	page_after	tk	400	1008	346	0.74446085672	2.6425202055
+ZL	top_inner	before_o	page_after	teke	111	24	8	0.75	2.4923076923
+ZL	top_inner	before_o	page_right	pf	666	29	16	0.64444444444	2.1271137026
+ZL	top_inner	before_o	page_right	tk	853	196	53	0.78714859438	3.1101044592
+ZL	top_inner	before_o	page_right	teke	151	10	3	0.76923076923	4.4444444444
+ZL	top_inner	before_o	quire_right	pf	378	530	240	0.68831168831	2.7692477069
+ZL	top_inner	before_o	quire_right	tk	420	3054	876	0.77709923664	2.7429147865
+ZL	top_inner	before_o	quire_right	teke	71	126	50	0.71590909091	2.0052770449
+ZL	top_inner	before_o	hand_right	pf	301	780	369	0.67885117493	2.269966964
+ZL	top_inner	before_o	hand_right	tk	312	3486	1156	0.75096940974	2.491923928
+ZL	top_inner	before_o	hand_right	teke	62	136	69	0.66341463415	1.9037666013
+ZL	top_inner	start	page	pf	150	163	280	0.36794582393	0.59547037612
+ZL	top_inner	start	page	tk	152	869	1179	0.42431640625	0.64881642144
+ZL	top_inner	start	page	teke	62	21	19	0.525	1.0882254558
+ZL	top_inner	start	hand	pf	5	5422	7739	0.41197477395	0.65298159503
+ZL	top_inner	start	hand	tk	5	19421	26670	0.42136208804	0.64734690092
+ZL	top_inner	start	hand	teke	5	501	384	0.56610169492	1.0284640318
+ZL	top_inner	start	page_after	pf	322	56	169	0.24888888889	0.42151471233
+ZL	top_inner	start	page_after	tk	400	270	397	0.4047976012	0.62882690258
+ZL	top_inner	start	page_after	teke	111	7	8	0.46666666667	0.86538461538
+ZL	top_inner	start	page_right	pf	666	9	21	0.3	0.48875351453
+ZL	top_inner	start	page_right	tk	853	38	45	0.4578313253	0.92292260663
+ZL	top_inner	start	page_right	teke	151	3	2	0.6	0.9
+ZL	top_inner	start	quire_right	pf	378	159	290	0.35412026726	0.63360978837
+ZL	top_inner	start	quire_right	tk	420	479	786	0.37865612648	0.72157514773
+ZL	top_inner	start	quire_right	teke	71	57	15	0.79166666667	3.180952381
+ZL	top_inner	start	hand_right	pf	301	223	338	0.39750445633	0.66630556945
+ZL	top_inner	start	hand_right	tk	312	621	935	0.39910025707	0.63795786326
+ZL	top_inner	start	hand_right	teke	62	59	19	0.75641025641	1.6347529
+ZL	top_inner	l	page	pf	150	55	220	0.2	0.20096927733
+ZL	top_inner	l	page	tk	152	198	1494	0.1170212766	0.16259880543
+ZL	top_inner	l	page	teke	62	3	40	0.06976744186	0.087083436665
+ZL	top_inner	l	hand	pf	5	1932	6430	0.2310452045	0.30953831507
+ZL	top_inner	l	hand	tk	5	4209	29494	0.12488502507	0.15656341754
+ZL	top_inner	l	hand	teke	5	190	900	0.17431192661	0.23038754847
+ZL	top_inner	l	page_after	pf	322	23	90	0.20353982301	0.17496667301
+ZL	top_inner	l	page_after	tk	400	74	543	0.11993517018	0.18818656274
+ZL	top_inner	l	page_after	teke	111	0	7	0	0
+ZL	top_inner	l	page_right	pf	666	5	15	0.25	0.14891774892
+ZL	top_inner	l	page_right	tk	853	10	126	0.073529411765	0.14846590179
+ZL	top_inner	l	page_right	teke	151	0	2	0	0
+ZL	top_inner	l	quire_right	pf	378	91	350	0.20634920635	0.15770091746
+ZL	top_inner	l	quire_right	tk	420	148	1743	0.078265468006	0.13852669228
+ZL	top_inner	l	quire_right	teke	71	5	85	0.055555555556	0.16572310859
+ZL	top_inner	l	hand_right	pf	301	127	514	0.19812792512	0.26538752579
+ZL	top_inner	l	hand_right	tk	312	166	1850	0.082341269841	0.15553564555
+ZL	top_inner	l	hand_right	teke	62	20	91	0.18018018018	0.24541782226
+ZL	body_inner	o-others	page	pf	72	23	10	0.69696969697	2.8394607843
+ZL	body_inner	o-others	page	tk	175	25093	8916	0.73783410274	2.4012440976
+ZL	body_inner	o-others	page	teke	131	650	176	0.78692493947	3.2006003583
+ZL	body_inner	o-others	hand	pf	5	586	340	0.63282937365	1.66153504
+ZL	body_inner	o-others	hand	tk	5	760760	335988	0.69365068366	2.1408699312
+ZL	body_inner	o-others	hand	teke	5	12785	5830	0.68681171099	2.0247887753
+ZL	body_inner	o-others	page_after	pf	102	16	7	0.69565217391	3.8787878788
+ZL	body_inner	o-others	page_after	tk	713	14072	4664	0.75106746371	2.6034125791
+ZL	body_inner	o-others	page_after	teke	272	263	79	0.76900584795	3.3818586741
+ZL	body_inner	o-others	page_right	pf	161	3	1	0.75	4
+ZL	body_inner	o-others	page_right	tk	2139	3243	963	0.77104136947	3.1682812415
+ZL	body_inner	o-others	page_right	teke	461	122	37	0.76729559748	3.9486036914
+ZL	body_inner	o-others	quire_right	pf	116	25	6	0.8064516129	3.1286096257
+ZL	body_inner	o-others	quire_right	tk	832	43666	13697	0.76122239074	2.3983424762
+ZL	body_inner	o-others	quire_right	teke	194	1501	469	0.76192893401	2.2985039906
+ZL	body_inner	o-others	hand_right	pf	93	48	31	0.60759493671	1.2144927536
+ZL	body_inner	o-others	hand_right	tk	536	71615	27257	0.72432033336	2.2261539579
+ZL	body_inner	o-others	hand_right	teke	141	2306	1011	0.69520651191	1.8787493401
+ZL	body_inner	o-qo	page	pf	41	0	2	0	0
+ZL	body_inner	o-qo	page	tk	172	10915	3354	0.76494498563	2.8193244022
+ZL	body_inner	o-qo	page	teke	100	333	64	0.83879093199	4.072356227
+ZL	body_inner	o-qo	hand	pf	5	34	72	0.32075471698	0.38548752834
+ZL	body_inner	o-qo	hand	tk	5	334221	126526	0.72538942196	2.4437920697
+ZL	body_inner	o-qo	hand	teke	5	6422	1975	0.76479695129	3.2911784496
+ZL	body_inner	o-qo	page_after	pf	50	0	2	0	0
+ZL	body_inner	o-qo	page_after	tk	577	6417	1899	0.77164502165	3.1328927487
+ZL	body_inner	o-qo	page_after	teke	189	138	32	0.81176470588	3.6466492353
+ZL	body_inner	o-qo	page_right	pf	70	0	0		
+ZL	body_inner	o-qo	page_right	tk	1418	1472	399	0.78674505612	3.756364288
+ZL	body_inner	o-qo	page_right	teke	310	73	15	0.82954545455	6.4746502743
+ZL	body_inner	o-qo	quire_right	pf	51	5	3	0.625	1.6666666667
+ZL	body_inner	o-qo	quire_right	tk	528	20963	6736	0.75681432543	2.7384787212
+ZL	body_inner	o-qo	quire_right	teke	140	987	223	0.81570247934	3.4513334876
+ZL	body_inner	o-qo	hand_right	pf	40	8	7	0.53333333333	0.832
+ZL	body_inner	o-qo	hand_right	tk	339	33203	11777	0.73817252112	2.5572202303
+ZL	body_inner	o-qo	hand_right	teke	108	1313	332	0.79817629179	3.0443328704
+ZL	body_inner	before_o	page	pf	72	36	10	0.78260869565	2.9405864198
+ZL	body_inner	before_o	page	tk	175	20159	13588	0.59735680209	1.4645111841
+ZL	body_inner	before_o	page	teke	131	411	228	0.64319248826	1.9462207766
+ZL	body_inner	before_o	hand	pf	5	819	351	0.7	2.358220622
+ZL	body_inner	before_o	hand	tk	5	625589	449501	0.58189453906	1.3529411224
+ZL	body_inner	before_o	hand	teke	5	8211	7917	0.50911458333	0.99735427202
+ZL	body_inner	before_o	page_after	pf	102	21	6	0.77777777778	4.7260273973
+ZL	body_inner	before_o	page_after	tk	713	10341	6663	0.60815102329	1.5447160332
+ZL	body_inner	before_o	page_after	teke	272	164	97	0.62835249042	2.1654550841
+ZL	body_inner	before_o	page_right	pf	161	4	1	0.8	5
+ZL	body_inner	before_o	page_right	tk	2139	2520	1587	0.61358655953	1.7390759111
+ZL	body_inner	before_o	page_right	teke	461	69	49	0.58474576271	1.7509475338
+ZL	body_inner	before_o	quire_right	pf	116	32	11	0.74418604651	3.3777878926
+ZL	body_inner	before_o	quire_right	tk	832	33147	17467	0.65489785435	1.6334665493
+ZL	body_inner	before_o	quire_right	teke	194	760	651	0.53862508859	1.2280658198
+ZL	body_inner	before_o	hand_right	pf	93	53	38	0.58241758242	1.1808811305
+ZL	body_inner	before_o	hand_right	tk	536	58104	34306	0.62876312087	1.4684281689
+ZL	body_inner	before_o	hand_right	teke	141	1359	1591	0.4606779661	0.99998578333
+ZL	body_inner	start	page	pf	72	15	30	0.33333333333	0.62148564664
+ZL	body_inner	start	page	tk	175	8465	7323	0.53616670889	0.91585934881
+ZL	body_inner	start	page	teke	131	183	140	0.56656346749	1.0305892542
+ZL	body_inner	start	hand	pf	5	360	716	0.33457249071	0.44710155233
+ZL	body_inner	start	hand	tk	5	262979	259134	0.5036821531	0.9691249181
+ZL	body_inner	start	hand	teke	5	5162	3659	0.5851944224	1.3751854365
+ZL	body_inner	start	page_after	pf	102	8	15	0.34782608696	0.476
+ZL	body_inner	start	page_after	tk	713	4018	3555	0.53056912716	0.9147981847
+ZL	body_inner	start	page_after	teke	272	74	57	0.56488549618	1.0288849572
+ZL	body_inner	start	page_right	pf	161	1	2	0.33333333333	0.4
+ZL	body_inner	start	page_right	tk	2139	854	710	0.54603580563	0.89775218928
+ZL	body_inner	start	page_right	teke	461	44	20	0.6875	1.61580967
+ZL	body_inner	start	quire_right	pf	116	18	19	0.48648648649	0.58661043753
+ZL	body_inner	start	quire_right	tk	832	8327	9117	0.47735611098	0.85734979142
+ZL	body_inner	start	quire_right	teke	194	292	232	0.5572519084	1.3010310757
+ZL	body_inner	start	hand_right	pf	93	33	38	0.46478873239	0.64128226577
+ZL	body_inner	start	hand_right	tk	536	16185	18211	0.47054890104	0.882839857
+ZL	body_inner	start	hand_right	teke	141	793	420	0.6537510305	1.6199839163
+ZL	body_inner	l	page	pf	72	2	18	0.1	0.16129032258
+ZL	body_inner	l	page	tk	175	1523	10188	0.13004867219	0.16204695784
+ZL	body_inner	l	page	teke	131	13	214	0.057268722467	0.076482463829
+ZL	body_inner	l	hand	pf	5	15	206	0.067873303167	0.17429357339
+ZL	body_inner	l	hand	tk	5	39035	245877	0.13700721626	0.1688514068
+ZL	body_inner	l	hand	teke	5	448	3441	0.11519670867	0.13059744766
+ZL	body_inner	l	page_after	pf	102	1	10	0.090909090909	0.089285714286
+ZL	body_inner	l	page_after	tk	713	877	5702	0.13330293358	0.16110442206
+ZL	body_inner	l	page_after	teke	272	7	82	0.078651685393	0.070862497831
+ZL	body_inner	l	page_right	pf	161	0	1	0	0
+ZL	body_inner	l	page_right	tk	2139	210	1435	0.12765957447	0.13882035309
+ZL	body_inner	l	page_right	teke	461	3	49	0.057692307692	0.09206121473
+ZL	body_inner	l	quire_right	pf	116	1	4	0.2	0.17857142857
+ZL	body_inner	l	quire_right	tk	832	2024	17262	0.10494659338	0.12972018074
+ZL	body_inner	l	quire_right	teke	194	16	357	0.042895442359	0.12320365618
+ZL	body_inner	l	hand_right	pf	93	1	4	0.2	0.15625
+ZL	body_inner	l	hand_right	tk	536	3219	24446	0.11635640701	0.1545444288
+ZL	body_inner	l	hand_right	teke	141	109	621	0.14931506849	0.15554910282
+ZL	top_first	o-others	page	pf	126	0	9	0	0
+ZL	top_first	o-others	page	tk	110	1	0	1	
+ZL	top_first	o-others	page	teke	8	0	0		
+ZL	top_first	o-others	hand	pf	4	14	155	0.082840236686	0.21499318492
+ZL	top_first	o-others	hand	tk	5	22	67	0.24719101124	0.53661784288
+ZL	top_first	o-others	hand	teke	3	0	0		
+ZL	top_first	o-others	page_after	pf	192	0	1	0	0
+ZL	top_first	o-others	page_after	tk	170	0	0		
+ZL	top_first	o-others	page_after	teke	8	0	0		
+ZL	top_first	o-others	page_right	pf	323	0	0		
+ZL	top_first	o-others	page_right	tk	220	0	0		
+ZL	top_first	o-others	page_right	teke	9	0	0		
+ZL	top_first	o-others	quire_right	pf	279	0	0		
+ZL	top_first	o-others	quire_right	tk	193	0	0		
+ZL	top_first	o-others	quire_right	teke	9	0	0		
+ZL	top_first	o-others	hand_right	pf	260	0	0		
+ZL	top_first	o-others	hand_right	tk	165	0	0		
+ZL	top_first	o-others	hand_right	teke	9	0	0		
+ZL	top_first	o-qo	page	pf	3	0	0		
+ZL	top_first	o-qo	page	tk	11	0	0		
+ZL	top_first	o-qo	page	teke	2	0	0		
+ZL	top_first	o-qo	hand	pf	3	0	0		
+ZL	top_first	o-qo	hand	tk	3	0	5	0	0
+ZL	top_first	o-qo	hand	teke	2	0	0		
+ZL	top_first	o-qo	page_after	pf	3	0	0		
+ZL	top_first	o-qo	page_after	tk	11	0	0		
+ZL	top_first	o-qo	page_after	teke	2	0	0		
+ZL	top_first	o-qo	page_right	pf	3	0	0		
+ZL	top_first	o-qo	page_right	tk	11	0	0		
+ZL	top_first	o-qo	page_right	teke	2	0	0		
+ZL	top_first	o-qo	quire_right	pf	3	0	0		
+ZL	top_first	o-qo	quire_right	tk	11	0	0		
+ZL	top_first	o-qo	quire_right	teke	2	0	0		
+ZL	top_first	o-qo	hand_right	pf	3	0	0		
+ZL	top_first	o-qo	hand_right	tk	11	0	0		
+ZL	top_first	o-qo	hand_right	teke	2	0	0		
+ZL	top_first	before_o	page	pf	126	0	11	0	0
+ZL	top_first	before_o	page	tk	110	5	23	0.17857142857	0.33271719039
+ZL	top_first	before_o	page	teke	8	0	0		
+ZL	top_first	before_o	hand	pf	4	13	293	0.042483660131	0.067969263972
+ZL	top_first	before_o	hand	tk	5	141	775	0.153930131	0.22322534127
+ZL	top_first	before_o	hand	teke	3	0	4	0	0
+ZL	top_first	before_o	page_after	pf	192	0	1	0	0
+ZL	top_first	before_o	page_after	tk	170	0	5	0	0
+ZL	top_first	before_o	page_after	teke	8	0	0		
+ZL	top_first	before_o	page_right	pf	323	0	0		
+ZL	top_first	before_o	page_right	tk	220	0	0		
+ZL	top_first	before_o	page_right	teke	9	0	0		
+ZL	top_first	before_o	quire_right	pf	279	0	1	0	0
+ZL	top_first	before_o	quire_right	tk	193	1	4	0.2	0.4
+ZL	top_first	before_o	quire_right	teke	9	0	0		
+ZL	top_first	before_o	hand_right	pf	260	0	1	0	0
+ZL	top_first	before_o	hand_right	tk	165	1	4	0.2	0.30769230769
+ZL	top_first	before_o	hand_right	teke	9	0	0		
+ZL	top_first	start	page	pf	126	11	1	0.91666666667	7.1538461538
+ZL	top_first	start	page	tk	110	55	5	0.91666666667	6.9324675325
+ZL	top_first	start	page	teke	8	0	0		
+ZL	top_first	start	hand	pf	4	285	78	0.78512396694	3.8877980386
+ZL	top_first	start	hand	tk	5	1705	167	0.91079059829	8.8826975584
+ZL	top_first	start	hand	teke	3	4	0	1	
+ZL	top_first	start	page_after	pf	192	1	1	0.5	2
+ZL	top_first	start	page_after	tk	170	8	1	0.88888888889	10
+ZL	top_first	start	page_after	teke	8	0	0		
+ZL	top_first	start	page_right	pf	323	0	0		
+ZL	top_first	start	page_right	tk	220	0	0		
+ZL	top_first	start	page_right	teke	9	0	0		
+ZL	top_first	start	quire_right	pf	279	1	0	1	
+ZL	top_first	start	quire_right	tk	193	8	1	0.88888888889	5
+ZL	top_first	start	quire_right	teke	9	0	0		
+ZL	top_first	start	hand_right	pf	260	1	1	0.5	1
+ZL	top_first	start	hand_right	tk	165	11	1	0.91666666667	9.5
+ZL	top_first	start	hand_right	teke	9	0	0		
+ZL	top_first	l	page	pf	126	1	0	1	
+ZL	top_first	l	page	tk	110	0	23	0	0
+ZL	top_first	l	page	teke	8	0	0		
+ZL	top_first	l	hand	pf	4	15	0	1	
+ZL	top_first	l	hand	tk	5	0	581	0	0
+ZL	top_first	l	hand	teke	3	1	1	0.5	1
+ZL	top_first	l	page_after	pf	192	1	0	1	
+ZL	top_first	l	page_after	tk	170	0	3	0	0
+ZL	top_first	l	page_after	teke	8	0	0		
+ZL	top_first	l	page_right	pf	323	0	0		
+ZL	top_first	l	page_right	tk	220	0	0		
+ZL	top_first	l	page_right	teke	9	0	0		
+ZL	top_first	l	quire_right	pf	279	0	0		
+ZL	top_first	l	quire_right	tk	193	0	4	0	0
+ZL	top_first	l	quire_right	teke	9	0	0		
+ZL	top_first	l	hand_right	pf	260	0	0		
+ZL	top_first	l	hand_right	tk	165	0	7	0	0
+ZL	top_first	l	hand_right	teke	9	0	0		
+ZL	body_first	o-others	page	pf	26	0	0		
+ZL	body_first	o-others	page	tk	166	80	125	0.39024390244	0.72276529466
+ZL	body_first	o-others	page	teke	51	2	0	1	
+ZL	body_first	o-others	hand	pf	4	1	0	1	
+ZL	body_first	o-others	hand	tk	5	4948	7639	0.39310399619	0.55890644723
+ZL	body_first	o-others	hand	teke	4	65	42	0.60747663551	1.6842975207
+ZL	body_first	o-others	page_after	pf	33	0	0		
+ZL	body_first	o-others	page_after	tk	391	35	39	0.47297297297	0.99040464237
+ZL	body_first	o-others	page_after	teke	66	2	0	1	
+ZL	body_first	o-others	page_right	pf	42	0	0		
+ZL	body_first	o-others	page_right	tk	598	14	6	0.7	1.7605633803
+ZL	body_first	o-others	page_right	teke	75	0	0		
+ZL	body_first	o-others	quire_right	pf	36	0	0		
+ZL	body_first	o-others	quire_right	tk	311	79	116	0.40512820513	0.95890714689
+ZL	body_first	o-others	quire_right	teke	59	2	1	0.66666666667	1.6666666667
+ZL	body_first	o-others	hand_right	pf	31	0	0		
+ZL	body_first	o-others	hand_right	tk	202	322	372	0.46397694524	0.8542407877
+ZL	body_first	o-others	hand_right	teke	47	0	2	0	0
+ZL	body_first	o-qo	page	pf	3	0	0		
+ZL	body_first	o-qo	page	tk	116	43	29	0.59722222222	1.4248941023
+ZL	body_first	o-qo	page	teke	27	0	0		
+ZL	body_first	o-qo	hand	pf	3	0	0		
+ZL	body_first	o-qo	hand	tk	5	2148	2191	0.49504494123	1.1169202257
+ZL	body_first	o-qo	hand	teke	4	28	2	0.93333333333	16.325
+ZL	body_first	o-qo	page_after	pf	3	0	0		
+ZL	body_first	o-qo	page_after	tk	202	22	9	0.70967741935	2.2747252747
+ZL	body_first	o-qo	page_after	teke	33	0	0		
+ZL	body_first	o-qo	page_right	pf	3	0	0		
+ZL	body_first	o-qo	page_right	tk	266	10	2	0.83333333333	3
+ZL	body_first	o-qo	page_right	teke	34	0	0		
+ZL	body_first	o-qo	quire_right	pf	3	0	0		
+ZL	body_first	o-qo	quire_right	tk	136	37	30	0.55223880597	1.3277254135
+ZL	body_first	o-qo	quire_right	teke	27	0	0		
+ZL	body_first	o-qo	hand_right	pf	3	0	0		
+ZL	body_first	o-qo	hand_right	tk	75	154	133	0.53658536585	1.2517805413
+ZL	body_first	o-qo	hand_right	teke	23	0	0		
+ZL	body_first	before_o	page	pf	26	0	0		
+ZL	body_first	before_o	page	tk	166	86	331	0.20623501199	0.28805443744
+ZL	body_first	before_o	page	teke	51	2	4	0.33333333333	0.5
+ZL	body_first	before_o	hand	pf	4	1	0	1	
+ZL	body_first	before_o	hand	tk	5	5773	17495	0.24810899089	0.27623635824
+ZL	body_first	before_o	hand	teke	4	51	152	0.25123152709	0.36680750712
+ZL	body_first	before_o	page_after	pf	33	0	0		
+ZL	body_first	before_o	page_after	tk	391	30	115	0.20689655172	0.34020947493
+ZL	body_first	before_o	page_after	teke	66	2	2	0.5	0.83333333333
+ZL	body_first	before_o	page_right	pf	42	0	0		
+ZL	body_first	before_o	page_right	tk	598	7	32	0.17948717949	0.29205607477
+ZL	body_first	before_o	page_right	teke	75	0	0		
+ZL	body_first	before_o	quire_right	pf	36	0	0		
+ZL	body_first	before_o	quire_right	tk	311	101	284	0.26233766234	0.47165347168
+ZL	body_first	before_o	quire_right	teke	59	4	7	0.36363636364	0.67857142857
+ZL	body_first	before_o	hand_right	pf	31	0	0		
+ZL	body_first	before_o	hand_right	tk	202	407	806	0.33553173949	0.44470960691
+ZL	body_first	before_o	hand_right	teke	47	4	15	0.21052631579	0.14736842105
+ZL	body_first	start	page	pf	26	0	0		
+ZL	body_first	start	page	tk	166	410	17	0.96018735363	20.273231944
+ZL	body_first	start	page	teke	51	4	0	1	
+ZL	body_first	start	hand	pf	4	0	1	0	0
+ZL	body_first	start	hand	tk	5	17686	1712	0.91174347871	13.60395795
+ZL	body_first	start	hand	teke	4	108	0	1	
+ZL	body_first	start	page_after	pf	33	0	0		
+ZL	body_first	start	page_after	tk	391	124	6	0.95384615385	12.123300229
+ZL	body_first	start	page_after	teke	66	3	0	1	
+ZL	body_first	start	page_right	pf	42	0	0		
+ZL	body_first	start	page_right	tk	598	24	3	0.88888888889	6.4285714286
+ZL	body_first	start	page_right	teke	75	0	0		
+ZL	body_first	start	quire_right	pf	36	0	0		
+ZL	body_first	start	quire_right	tk	311	270	12	0.95744680851	11.732094844
+ZL	body_first	start	quire_right	teke	59	1	0	1	
+ZL	body_first	start	hand_right	pf	31	0	0		
+ZL	body_first	start	hand_right	tk	202	679	78	0.89696169089	8.5104964835
+ZL	body_first	start	hand_right	teke	47	5	0	1	
+ZL	body_first	l	page	pf	26	0	0		
+ZL	body_first	l	page	tk	166	0	72	0	0
+ZL	body_first	l	page	teke	51	0	1	0	0
+ZL	body_first	l	hand	pf	4	0	0		
+ZL	body_first	l	hand	tk	5	122	2209	0.052338052338	0.046133046625
+ZL	body_first	l	hand	teke	4	0	26	0	0
+ZL	body_first	l	page_after	pf	33	0	0		
+ZL	body_first	l	page_after	tk	391	0	23	0	0
+ZL	body_first	l	page_after	teke	66	0	1	0	0
+ZL	body_first	l	page_right	pf	42	0	0		
+ZL	body_first	l	page_right	tk	598	0	4	0	0
+ZL	body_first	l	page_right	teke	75	0	1	0	0
+ZL	body_first	l	quire_right	pf	36	0	0		
+ZL	body_first	l	quire_right	tk	311	3	72	0.04	0.11270634368
+ZL	body_first	l	quire_right	teke	59	0	4	0	0
+ZL	body_first	l	hand_right	pf	31	0	0		
+ZL	body_first	l	hand_right	tk	202	14	135	0.093959731544	0.086860049149
+ZL	body_first	l	hand_right	teke	47	0	4	0	0
+IT	top_inner	o-others	page	pf	151	433	182	0.70406504065	2.3250722861
+IT	top_inner	o-others	page	tk	158	2838	812	0.77753424658	3.0709297827
+IT	top_inner	o-others	page	teke	64	106	27	0.7969924812	3.1522477522
+IT	top_inner	o-others	hand	pf	5	13533	5998	0.6928984691	2.1937000462
+IT	top_inner	o-others	hand	tk	5	61466	22431	0.73263644707	2.5609317259
+IT	top_inner	o-others	hand	teke	5	1910	544	0.77832110839	2.729155742
+IT	top_inner	o-others	page_after	pf	328	188	75	0.71482889734	2.1635581981
+IT	top_inner	o-others	page_after	tk	417	1085	314	0.77555396712	3.3864599723
+IT	top_inner	o-others	page_after	teke	112	37	8	0.82222222222	3.8433121019
+IT	top_inner	o-others	page_right	pf	687	27	8	0.77142857143	2.1187969925
+IT	top_inner	o-others	page_right	tk	885	199	39	0.83613445378	4.6421439544
+IT	top_inner	o-others	page_right	teke	151	20	3	0.86956521739	5.7777777778
+IT	top_inner	o-others	quire_right	pf	394	463	180	0.7200622084	2.2286922573
+IT	top_inner	o-others	quire_right	tk	439	2665	930	0.74130737135	3.377022974
+IT	top_inner	o-others	quire_right	teke	71	212	45	0.82490272374	3.0135071762
+IT	top_inner	o-others	hand_right	pf	307	690	303	0.69486404834	2.0678492128
+IT	top_inner	o-others	hand_right	tk	321	3141	1171	0.728432282	2.6936312545
+IT	top_inner	o-others	hand_right	teke	59	238	51	0.82352941176	3.2251754395
+IT	top_inner	o-qo	page	pf	120	90	62	0.59210526316	1.4074901249
+IT	top_inner	o-qo	page	tk	132	1019	400	0.71811134602	2.5596868957
+IT	top_inner	o-qo	page	teke	40	49	10	0.83050847458	5.1370316431
+IT	top_inner	o-qo	hand	pf	5	2700	1917	0.58479532164	1.4909794197
+IT	top_inner	o-qo	hand	tk	5	23933	11705	0.67155844885	1.9589215628
+IT	top_inner	o-qo	hand	teke	5	741	237	0.75766871166	2.4442700157
+IT	top_inner	o-qo	page_after	pf	195	46	27	0.6301369863	1.620918895
+IT	top_inner	o-qo	page_after	tk	294	426	174	0.71	2.735975936
+IT	top_inner	o-qo	page_after	teke	65	18	3	0.85714285714	4.95
+IT	top_inner	o-qo	page_right	pf	361	9	3	0.75	2.25
+IT	top_inner	o-qo	page_right	tk	549	80	28	0.74074074074	3.0776475111
+IT	top_inner	o-qo	page_right	teke	87	12	0	1	
+IT	top_inner	o-qo	quire_right	pf	229	142	72	0.66355140187	1.5316429418
+IT	top_inner	o-qo	quire_right	tk	265	1126	629	0.6415954416	2.3289173346
+IT	top_inner	o-qo	quire_right	teke	39	105	19	0.84677419355	2.9163636364
+IT	top_inner	o-qo	hand_right	pf	177	189	113	0.62582781457	1.3617651319
+IT	top_inner	o-qo	hand_right	tk	193	1342	738	0.64519230769	2.1180632329
+IT	top_inner	o-qo	hand_right	teke	33	111	19	0.85384615385	3.5583561644
+IT	top_inner	before_o	page	pf	151	548	244	0.69191919192	1.9363305438
+IT	top_inner	before_o	page	tk	158	3100	1076	0.74233716475	2.4102194831
+IT	top_inner	before_o	page	teke	64	81	30	0.72972972973	2.6134792627
+IT	top_inner	before_o	hand	pf	5	16474	7529	0.68633087531	1.9768998172
+IT	top_inner	before_o	hand	tk	5	67646	26755	0.71658139215	2.3120246377
+IT	top_inner	before_o	hand	teke	5	1519	641	0.70324074074	2.0537325825
+IT	top_inner	before_o	page_after	pf	328	236	99	0.70447761194	2.0322528976
+IT	top_inner	before_o	page_after	tk	417	1080	342	0.75949367089	2.7042646452
+IT	top_inner	before_o	page_after	teke	112	29	9	0.76315789474	2.9815668203
+IT	top_inner	before_o	page_right	pf	687	30	18	0.625	1.7152224824
+IT	top_inner	before_o	page_right	tk	885	204	48	0.80952380952	3.4855668441
+IT	top_inner	before_o	page_right	teke	151	11	3	0.78571428571	4.2222222222
+IT	top_inner	before_o	quire_right	pf	394	562	252	0.69041769042	2.3446513728
+IT	top_inner	before_o	quire_right	tk	439	3089	861	0.78202531646	2.900632995
+IT	top_inner	before_o	quire_right	teke	71	128	59	0.68449197861	1.8071334562
+IT	top_inner	before_o	hand_right	pf	307	841	390	0.68318440292	2.1267059223
+IT	top_inner	before_o	hand_right	tk	321	3493	1166	0.74973170208	2.5217269932
+IT	top_inner	before_o	hand_right	teke	59	150	82	0.64655172414	1.8878021757
+IT	top_inner	start	page	pf	151	182	326	0.35826771654	0.59312796558
+IT	top_inner	start	page	tk	158	855	1159	0.42452830189	0.63992953904
+IT	top_inner	start	page	teke	64	16	22	0.42105263158	0.8485915493
+IT	top_inner	start	hand	pf	5	6133	8607	0.41607869742	0.65202439375
+IT	top_inner	start	hand	tk	5	18956	27267	0.41009886853	0.63446466567
+IT	top_inner	start	hand	teke	5	385	476	0.44715447154	0.67756239706
+IT	top_inner	start	page_after	pf	328	69	197	0.25939849624	0.48814093492
+IT	top_inner	start	page_after	tk	417	253	409	0.38217522659	0.58832439688
+IT	top_inner	start	page_after	teke	112	7	7	0.5	0.88983050847
+IT	top_inner	start	page_right	pf	687	9	22	0.29032258065	0.4855679702
+IT	top_inner	start	page_right	tk	885	31	43	0.41891891892	0.74572305893
+IT	top_inner	start	page_right	teke	151	3	2	0.6	0.9
+IT	top_inner	start	quire_right	pf	394	159	357	0.30813953488	0.56220217361
+IT	top_inner	start	quire_right	tk	439	416	729	0.36331877729	0.69442559872
+IT	top_inner	start	quire_right	teke	71	29	19	0.60416666667	1.5811539598
+IT	top_inner	start	hand_right	pf	307	238	425	0.35897435897	0.65759383831
+IT	top_inner	start	hand_right	tk	321	559	862	0.39338494018	0.63984997944
+IT	top_inner	start	hand_right	teke	59	33	22	0.6	1.0645705072
+IT	top_inner	l	page	pf	151	59	208	0.22097378277	0.23505562482
+IT	top_inner	l	page	tk	158	212	1600	0.11699779249	0.1707968728
+IT	top_inner	l	page	teke	64	16	46	0.25806451613	0.21084337349
+IT	top_inner	l	hand	pf	5	1913	6154	0.2371389612	0.31573356899
+IT	top_inner	l	hand	tk	5	4439	30809	0.12593622333	0.16777788184
+IT	top_inner	l	hand	teke	5	272	871	0.23797025372	0.32258064516
+IT	top_inner	l	page_after	pf	328	26	80	0.24528301887	0.23601992966
+IT	top_inner	l	page_after	tk	417	75	596	0.11177347243	0.18943800137
+IT	top_inner	l	page_after	teke	112	3	10	0.23076923077	0.42
+IT	top_inner	l	page_right	pf	687	5	13	0.27777777778	0.18201058201
+IT	top_inner	l	page_right	tk	885	8	134	0.056338028169	0.1281295125
+IT	top_inner	l	page_right	teke	151	1	2	0.33333333333	1.5
+IT	top_inner	l	quire_right	pf	394	99	313	0.24029126214	0.18700399993
+IT	top_inner	l	quire_right	tk	439	110	1856	0.055951169888	0.12388061742
+IT	top_inner	l	quire_right	teke	71	10	84	0.10638297872	0.34156860329
+IT	top_inner	l	hand_right	pf	307	125	476	0.20798668885	0.27608569384
+IT	top_inner	l	hand_right	tk	321	129	1932	0.062590975255	0.14507911901
+IT	top_inner	l	hand_right	teke	59	28	90	0.23728813559	0.32349001771
+IT	body_inner	o-others	page	pf	74	29	9	0.76315789474	4.6725146199
+IT	body_inner	o-others	page	tk	176	25848	9285	0.7357185552	2.3628321252
+IT	body_inner	o-others	page	teke	134	654	186	0.77857142857	2.9785376251
+IT	body_inner	o-others	hand	pf	5	640	273	0.70098576123	2.1834366382
+IT	body_inner	o-others	hand	tk	5	790783	354306	0.6905864959	2.1014741973
+IT	body_inner	o-others	hand	teke	5	13220	6441	0.67239713138	1.9075060608
+IT	body_inner	o-others	page_after	pf	107	19	6	0.76	9.3333333333
+IT	body_inner	o-others	page_after	tk	720	14238	4673	0.75289514039	2.5556871838
+IT	body_inner	o-others	page_after	teke	277	265	80	0.76811594203	3.1562086188
+IT	body_inner	o-others	page_right	pf	167	5	1	0.83333333333	7
+IT	body_inner	o-others	page_right	tk	2216	3306	992	0.76919497441	3.0478300685
+IT	body_inner	o-others	page_right	teke	474	118	37	0.76129032258	3.5016836179
+IT	body_inner	o-others	quire_right	pf	115	26	6	0.8125	4.0409090909
+IT	body_inner	o-others	quire_right	tk	859	42635	14103	0.75143642709	2.3740174879
+IT	body_inner	o-others	quire_right	teke	200	1472	495	0.74834773767	2.2788292963
+IT	body_inner	o-others	hand_right	pf	92	41	18	0.69491525424	2.7712399333
+IT	body_inner	o-others	hand_right	tk	567	71487	28002	0.71854174833	2.1740029163
+IT	body_inner	o-others	hand_right	teke	147	2258	1049	0.68279407318	1.7960832639
+IT	body_inner	o-qo	page	pf	41	0	2	0	0
+IT	body_inner	o-qo	page	tk	171	11283	3528	0.76179866316	2.7710669998
+IT	body_inner	o-qo	page	teke	104	349	67	0.83894230769	3.9136423838
+IT	body_inner	o-qo	hand	pf	5	34	65	0.34343434343	0.7521773555
+IT	body_inner	o-qo	hand	tk	5	349683	132820	0.72472710014	2.4258529047
+IT	body_inner	o-qo	hand	teke	5	6731	2265	0.74822143175	3.0214775227
+IT	body_inner	o-qo	page_after	pf	52	0	2	0	0
+IT	body_inner	o-qo	page_after	tk	582	6488	1927	0.77100415924	3.0946557707
+IT	body_inner	o-qo	page_after	teke	196	141	32	0.81502890173	3.6598657067
+IT	body_inner	o-qo	page_right	pf	73	0	0		
+IT	body_inner	o-qo	page_right	tk	1470	1528	436	0.77800407332	3.5216699198
+IT	body_inner	o-qo	page_right	teke	322	70	15	0.82352941176	6.2653651482
+IT	body_inner	o-qo	quire_right	pf	53	5	3	0.625	1.6666666667
+IT	body_inner	o-qo	quire_right	tk	559	20658	6793	0.75254089104	2.6823085929
+IT	body_inner	o-qo	quire_right	teke	146	954	232	0.80438448567	3.462118181
+IT	body_inner	o-qo	hand_right	pf	43	7	5	0.58333333333	1.4666666667
+IT	body_inner	o-qo	hand_right	tk	364	33289	11870	0.73715095551	2.5159685651
+IT	body_inner	o-qo	hand_right	teke	110	1285	353	0.78449328449	2.9149887917
+IT	body_inner	before_o	page	pf	74	40	13	0.75471698113	2.217791411
+IT	body_inner	before_o	page	tk	176	20677	13900	0.59799866964	1.4342297575
+IT	body_inner	before_o	page	teke	134	407	237	0.63198757764	1.787444291
+IT	body_inner	before_o	hand	pf	5	883	320	0.73399833749	2.2792809238
+IT	body_inner	before_o	hand	tk	5	647573	473690	0.57753890033	1.3258490626
+IT	body_inner	before_o	hand	teke	5	8510	8422	0.50259862981	0.97478397622
+IT	body_inner	before_o	page_after	pf	107	23	9	0.71875	3.0827067669
+IT	body_inner	before_o	page_after	tk	720	10410	6585	0.61253309797	1.5267731134
+IT	body_inner	before_o	page_after	teke	277	165	83	0.66532258065	2.1389865506
+IT	body_inner	before_o	page_right	pf	167	5	1	0.83333333333	7
+IT	body_inner	before_o	page_right	tk	2216	2550	1595	0.61519903498	1.6838036621
+IT	body_inner	before_o	page_right	teke	474	66	44	0.6	1.6623769984
+IT	body_inner	before_o	quire_right	pf	115	31	13	0.70454545455	3.3727272727
+IT	body_inner	before_o	quire_right	tk	859	32577	18457	0.63833914645	1.5675447184
+IT	body_inner	before_o	quire_right	teke	200	761	661	0.53516174402	1.1985730671
+IT	body_inner	before_o	hand_right	pf	92	46	30	0.60526315789	1.7846368472
+IT	body_inner	before_o	hand_right	tk	567	57969	36270	0.61512749499	1.4132683859
+IT	body_inner	before_o	hand_right	teke	147	1351	1565	0.46330589849	0.96813236979
+IT	body_inner	start	page	pf	74	18	30	0.375	0.77810133955
+IT	body_inner	start	page	tk	176	8536	6936	0.55170630817	0.9930663583
+IT	body_inner	start	page	teke	134	158	146	0.51973684211	0.9392436443
+IT	body_inner	start	hand	pf	5	363	732	0.33150684932	0.52251254181
+IT	body_inner	start	hand	tk	5	272571	253508	0.51811800129	1.0113499902
+IT	body_inner	start	hand	teke	5	4900	3808	0.56270096463	1.2625866925
+IT	body_inner	start	page_after	pf	107	9	15	0.375	0.56470588235
+IT	body_inner	start	page_after	tk	720	4031	3253	0.55340472268	0.97741468119
+IT	body_inner	start	page_after	teke	277	56	65	0.46280991736	0.8510803268
+IT	body_inner	start	page_right	pf	167	1	2	0.33333333333	0.4
+IT	body_inner	start	page_right	tk	2216	862	640	0.57390146471	0.99167529343
+IT	body_inner	start	page_right	teke	474	37	18	0.67272727273	1.6272784412
+IT	body_inner	start	quire_right	pf	115	20	22	0.47619047619	0.88260254597
+IT	body_inner	start	quire_right	tk	859	9090	8386	0.5201419089	0.92643712254
+IT	body_inner	start	quire_right	teke	200	264	255	0.50867052023	1.0776474876
+IT	body_inner	start	hand_right	pf	92	32	38	0.45714285714	0.82047866848
+IT	body_inner	start	hand_right	tk	567	17007	16868	0.50205166052	0.93364421687
+IT	body_inner	start	hand_right	teke	147	705	475	0.59745762712	1.3915511082
+IT	body_inner	l	page	pf	74	3	18	0.14285714286	0.24590163934
+IT	body_inner	l	page	tk	176	1628	10770	0.13131150186	0.17715700919
+IT	body_inner	l	page	teke	134	13	226	0.054393305439	0.07261957967
+IT	body_inner	l	hand	pf	5	40	226	0.15037593985	0.30290507466
+IT	body_inner	l	hand	tk	5	43154	259298	0.14268049145	0.18246641086
+IT	body_inner	l	hand	teke	5	443	3764	0.10530068933	0.12006118787
+IT	body_inner	l	page_after	pf	107	2	9	0.18181818182	0.18987341772
+IT	body_inner	l	page_after	tk	720	950	5941	0.13786097809	0.1722140521
+IT	body_inner	l	page_after	teke	277	6	85	0.065934065934	0.063565848058
+IT	body_inner	l	page_right	pf	167	0	1	0	0
+IT	body_inner	l	page_right	tk	2216	208	1535	0.11933448078	0.15689404887
+IT	body_inner	l	page_right	teke	474	3	47	0.06	0.09464289091
+IT	body_inner	l	quire_right	pf	115	1	5	0.16666666667	0.10989010989
+IT	body_inner	l	quire_right	tk	859	1995	17514	0.10226049516	0.14481318869
+IT	body_inner	l	quire_right	teke	200	14	357	0.037735849057	0.12546050392
+IT	body_inner	l	hand_right	pf	92	2	6	0.25	0.20089285714
+IT	body_inner	l	hand_right	tk	567	3626	24992	0.12670347334	0.1735309276
+IT	body_inner	l	hand_right	teke	147	109	622	0.14911080711	0.15416708863
+IT	top_first	o-others	page	pf	127	0	10	0	0
+IT	top_first	o-others	page	tk	122	1	0	1	
+IT	top_first	o-others	page	teke	8	0	0		
+IT	top_first	o-others	hand	pf	4	16	157	0.092485549133	0.2323566879
+IT	top_first	o-others	hand	tk	5	35	118	0.22875816993	0.36565900846
+IT	top_first	o-others	hand	teke	4	0	0		
+IT	top_first	o-others	page_after	pf	198	0	1	0	0
+IT	top_first	o-others	page_after	tk	185	0	0		
+IT	top_first	o-others	page_after	teke	8	0	0		
+IT	top_first	o-others	page_right	pf	333	0	0		
+IT	top_first	o-others	page_right	tk	242	0	0		
+IT	top_first	o-others	page_right	teke	10	0	0		
+IT	top_first	o-others	quire_right	pf	285	0	0		
+IT	top_first	o-others	quire_right	tk	212	0	0		
+IT	top_first	o-others	quire_right	teke	10	0	0		
+IT	top_first	o-others	hand_right	pf	268	0	0		
+IT	top_first	o-others	hand_right	tk	178	0	0		
+IT	top_first	o-others	hand_right	teke	10	0	0		
+IT	top_first	o-qo	page	pf	3	0	0		
+IT	top_first	o-qo	page	tk	11	0	0		
+IT	top_first	o-qo	page	teke	3	0	0		
+IT	top_first	o-qo	hand	pf	3	0	0		
+IT	top_first	o-qo	hand	tk	3	2	8	0.2	0.25
+IT	top_first	o-qo	hand	teke	3	0	0		
+IT	top_first	o-qo	page_after	pf	3	0	0		
+IT	top_first	o-qo	page_after	tk	11	0	0		
+IT	top_first	o-qo	page_after	teke	3	0	0		
+IT	top_first	o-qo	page_right	pf	3	0	0		
+IT	top_first	o-qo	page_right	tk	11	0	0		
+IT	top_first	o-qo	page_right	teke	3	0	0		
+IT	top_first	o-qo	quire_right	pf	3	0	0		
+IT	top_first	o-qo	quire_right	tk	11	0	0		
+IT	top_first	o-qo	quire_right	teke	3	0	0		
+IT	top_first	o-qo	hand_right	pf	3	0	0		
+IT	top_first	o-qo	hand_right	tk	11	0	0		
+IT	top_first	o-qo	hand_right	teke	3	0	0		
+IT	top_first	before_o	page	pf	127	0	13	0	0
+IT	top_first	before_o	page	tk	122	6	23	0.20689655172	0.36044362292
+IT	top_first	before_o	page	teke	8	0	0		
+IT	top_first	before_o	hand	pf	4	15	301	0.04746835443	0.074941881197
+IT	top_first	before_o	hand	tk	5	177	924	0.16076294278	0.19477935388
+IT	top_first	before_o	hand	teke	4	0	4	0	0
+IT	top_first	before_o	page_after	pf	198	0	1	0	0
+IT	top_first	before_o	page_after	tk	185	1	4	0.2	0.33333333333
+IT	top_first	before_o	page_after	teke	8	0	0		
+IT	top_first	before_o	page_right	pf	333	0	0		
+IT	top_first	before_o	page_right	tk	242	0	0		
+IT	top_first	before_o	page_right	teke	10	0	0		
+IT	top_first	before_o	quire_right	pf	285	0	1	0	0
+IT	top_first	before_o	quire_right	tk	212	0	5	0	0
+IT	top_first	before_o	quire_right	teke	10	0	0		
+IT	top_first	before_o	hand_right	pf	268	0	1	0	0
+IT	top_first	before_o	hand_right	tk	178	0	8	0	0
+IT	top_first	before_o	hand_right	teke	10	0	0		
+IT	top_first	start	page	pf	127	21	0	1	
+IT	top_first	start	page	tk	122	59	6	0.90769230769	6.4380952381
+IT	top_first	start	page	teke	8	0	0		
+IT	top_first	start	hand	pf	4	448	79	0.85009487666	5.0795529181
+IT	top_first	start	hand	tk	5	1918	248	0.88550323176	7.8320534224
+IT	top_first	start	hand	teke	4	3	0	1	
+IT	top_first	start	page_after	pf	198	8	0	1	
+IT	top_first	start	page_after	tk	185	5	2	0.71428571429	2.6666666667
+IT	top_first	start	page_after	teke	8	0	0		
+IT	top_first	start	page_right	pf	333	0	0		
+IT	top_first	start	page_right	tk	242	0	0		
+IT	top_first	start	page_right	teke	10	0	0		
+IT	top_first	start	quire_right	pf	285	1	0	1	
+IT	top_first	start	quire_right	tk	212	9	0	1	
+IT	top_first	start	quire_right	teke	10	0	0		
+IT	top_first	start	hand_right	pf	268	1	0	1	
+IT	top_first	start	hand_right	tk	178	14	0	1	
+IT	top_first	start	hand_right	teke	10	0	0		
+IT	top_first	l	page	pf	127	0	0		
+IT	top_first	l	page	tk	122	0	23	0	0
+IT	top_first	l	page	teke	8	0	0		
+IT	top_first	l	hand	pf	4	14	0	1	
+IT	top_first	l	hand	tk	5	0	609	0	0
+IT	top_first	l	hand	teke	4	1	0	1	
+IT	top_first	l	page_after	pf	198	0	0		
+IT	top_first	l	page_after	tk	185	0	1	0	0
+IT	top_first	l	page_after	teke	8	0	0		
+IT	top_first	l	page_right	pf	333	0	0		
+IT	top_first	l	page_right	tk	242	0	0		
+IT	top_first	l	page_right	teke	10	0	0		
+IT	top_first	l	quire_right	pf	285	0	0		
+IT	top_first	l	quire_right	tk	212	0	4	0	0
+IT	top_first	l	quire_right	teke	10	0	0		
+IT	top_first	l	hand_right	pf	268	0	0		
+IT	top_first	l	hand_right	tk	178	0	6	0	0
+IT	top_first	l	hand_right	teke	10	0	0		
+IT	body_first	o-others	page	pf	29	0	0		
+IT	body_first	o-others	page	tk	167	88	144	0.37931034483	0.66966729124
+IT	body_first	o-others	page	teke	54	4	0	1	
+IT	body_first	o-others	hand	pf	4	2	0	1	
+IT	body_first	o-others	hand	tk	5	5538	8791	0.38648893852	0.54131931393
+IT	body_first	o-others	hand	teke	4	65	41	0.61320754717	1.7446567358
+IT	body_first	o-others	page_after	pf	36	0	0		
+IT	body_first	o-others	page_after	tk	391	40	53	0.43010752688	0.75154427327
+IT	body_first	o-others	page_after	teke	67	4	0	1	
+IT	body_first	o-others	page_right	pf	42	0	0		
+IT	body_first	o-others	page_right	tk	627	15	6	0.71428571429	2.3636363636
+IT	body_first	o-others	page_right	teke	78	0	0		
+IT	body_first	o-others	quire_right	pf	35	0	0		
+IT	body_first	o-others	quire_right	tk	323	83	140	0.37219730942	0.73097724633
+IT	body_first	o-others	quire_right	teke	61	4	1	0.8	3
+IT	body_first	o-others	hand_right	pf	32	0	0		
+IT	body_first	o-others	hand_right	tk	217	345	440	0.43949044586	0.76782980377
+IT	body_first	o-others	hand_right	teke	49	4	1	0.8	7.5
+IT	body_first	o-qo	page	pf	3	0	0		
+IT	body_first	o-qo	page	tk	118	46	35	0.56790123457	1.3055435565
+IT	body_first	o-qo	page	teke	28	2	0	1	
+IT	body_first	o-qo	hand	pf	3	0	0		
+IT	body_first	o-qo	hand	tk	5	2297	2663	0.46310483871	0.96764335636
+IT	body_first	o-qo	hand	teke	4	29	5	0.85294117647	7.9545454545
+IT	body_first	o-qo	page_after	pf	3	0	0		
+IT	body_first	o-qo	page_after	tk	210	23	13	0.63888888889	1.6656662665
+IT	body_first	o-qo	page_after	teke	33	2	0	1	
+IT	body_first	o-qo	page_right	pf	3	0	0		
+IT	body_first	o-qo	page_right	tk	283	10	1	0.90909090909	6
+IT	body_first	o-qo	page_right	teke	36	0	0		
+IT	body_first	o-qo	quire_right	pf	3	0	0		
+IT	body_first	o-qo	quire_right	tk	145	38	38	0.5	1.1965590384
+IT	body_first	o-qo	quire_right	teke	28	2	0	1	
+IT	body_first	o-qo	hand_right	pf	3	0	0		
+IT	body_first	o-qo	hand_right	tk	80	158	173	0.47734138973	1.0467214433
+IT	body_first	o-qo	hand_right	teke	24	2	0	1	
+IT	body_first	before_o	page	pf	29	0	0		
+IT	body_first	before_o	page	tk	167	110	356	0.23605150215	0.32214286355
+IT	body_first	before_o	page	teke	54	2	3	0.4	0.71428571429
+IT	body_first	before_o	hand	pf	4	3	0	1	
+IT	body_first	before_o	hand	tk	5	7531	18271	0.29187659871	0.33438602393
+IT	body_first	before_o	hand	teke	4	58	158	0.26851851852	0.35977281629
+IT	body_first	before_o	page_after	pf	36	0	0		
+IT	body_first	before_o	page_after	tk	391	44	133	0.24858757062	0.37707161715
+IT	body_first	before_o	page_after	teke	67	2	2	0.5	0.83333333333
+IT	body_first	before_o	page_right	pf	42	0	0		
+IT	body_first	before_o	page_right	tk	627	6	35	0.14634146341	0.21703296703
+IT	body_first	before_o	page_right	teke	78	0	0		
+IT	body_first	before_o	quire_right	pf	35	1	0	1	
+IT	body_first	before_o	quire_right	tk	323	113	316	0.2634032634	0.440632679
+IT	body_first	before_o	quire_right	teke	61	4	9	0.30769230769	0.42168674699
+IT	body_first	before_o	hand_right	pf	32	1	0	1	
+IT	body_first	before_o	hand_right	tk	217	497	821	0.37708649469	0.51009653225
+IT	body_first	before_o	hand_right	teke	49	4	15	0.21052631579	0.12631578947
+IT	body_first	start	page	pf	29	0	0		
+IT	body_first	start	page	tk	167	447	16	0.96544276458	24.114848329
+IT	body_first	start	page	teke	54	5	0	1	
+IT	body_first	start	hand	pf	4	0	4	0	0
+IT	body_first	start	hand	tk	5	18655	1887	0.90813942167	13.40567812
+IT	body_first	start	hand	teke	4	137	0	1	
+IT	body_first	start	page_after	pf	36	0	0		
+IT	body_first	start	page_after	tk	391	135	6	0.95744680851	14.767591499
+IT	body_first	start	page_after	teke	67	3	0	1	
+IT	body_first	start	page_right	pf	42	0	0		
+IT	body_first	start	page_right	tk	627	32	3	0.91428571429	7.5714285714
+IT	body_first	start	page_right	teke	78	0	0		
+IT	body_first	start	quire_right	pf	35	0	1	0	0
+IT	body_first	start	quire_right	tk	323	297	13	0.95806451613	12.5405735
+IT	body_first	start	quire_right	teke	61	2	0	1	
+IT	body_first	start	hand_right	pf	32	0	1	0	0
+IT	body_first	start	hand_right	tk	217	666	95	0.87516425756	8.2489692723
+IT	body_first	start	hand_right	teke	49	6	0	1	
+IT	body_first	l	page	pf	29	0	0		
+IT	body_first	l	page	tk	167	0	86	0	0
+IT	body_first	l	page	teke	54	0	2	0	0
+IT	body_first	l	hand	pf	4	0	0		
+IT	body_first	l	hand	tk	5	0	2418	0	0
+IT	body_first	l	hand	teke	4	0	34	0	0
+IT	body_first	l	page_after	pf	36	0	0		
+IT	body_first	l	page_after	tk	391	0	32	0	0
+IT	body_first	l	page_after	teke	67	0	1	0	0
+IT	body_first	l	page_right	pf	42	0	0		
+IT	body_first	l	page_right	tk	627	0	5	0	0
+IT	body_first	l	page_right	teke	78	0	1	0	0
+IT	body_first	l	quire_right	pf	35	0	0		
+IT	body_first	l	quire_right	tk	323	0	88	0	0
+IT	body_first	l	quire_right	teke	61	0	4	0	0
+IT	body_first	l	hand_right	pf	32	0	0		
+IT	body_first	l	hand_right	tk	217	0	159	0	0
+IT	body_first	l	hand_right	teke	49	0	4	0	0

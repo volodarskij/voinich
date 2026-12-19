@@ -1,0 +1,6 @@
+order	rule	orders	both_z	individually	labels	doubles	joint
+1	q_silent	11586	1032	992	602	0	0
+1	four	33024	1932	1916	982	0	0
+-1	q_silent	18336	3020	2820	1770	0	0
+-1	four	886344	128788	121143	84393	0	0
+-1	q_fixed	280	142	142	133	0	0

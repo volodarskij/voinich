@@ -1,0 +1,692 @@
+{
+  "2a6a3c9018aa": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      3,
+      1,
+      9,
+      2,
+      11,
+      6,
+      7,
+      8,
+      5,
+      4,
+      0,
+      10
+    ]
+  },
+  "93c2f0fb5e51": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "1abec8687f80": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      5,
+      4,
+      0,
+      10,
+      1,
+      11,
+      3,
+      2,
+      9,
+      6,
+      8,
+      7
+    ]
+  },
+  "64674f983770": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "7b12f33092c5": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      7,
+      6,
+      3,
+      4,
+      9,
+      11,
+      8,
+      0,
+      1,
+      5,
+      10,
+      2
+    ]
+  },
+  "24ff954076f6": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      8,
+      3,
+      4,
+      5,
+      9,
+      1,
+      0,
+      11,
+      10,
+      7,
+      2,
+      6
+    ]
+  },
+  "f35c9a90a726": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      4,
+      2,
+      7,
+      0,
+      10,
+      6,
+      5,
+      11,
+      9,
+      3,
+      1,
+      8
+    ]
+  },
+  "5659d7d32360": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      10,
+      5,
+      0,
+      7,
+      6,
+      1,
+      8,
+      2,
+      11,
+      9,
+      4,
+      3
+    ]
+  },
+  "1deaf2750346": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      4,
+      1,
+      7,
+      9,
+      11,
+      3,
+      0,
+      6,
+      5,
+      8,
+      2,
+      10
+    ]
+  },
+  "4936f3210ebf": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      3,
+      9,
+      7,
+      10,
+      6,
+      4,
+      5,
+      11,
+      2,
+      0,
+      8,
+      1
+    ]
+  },
+  "2bc817066efe": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "816a45c0487d": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "faa40c931223": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "1ed9fba38de5": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "497bed42a876": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      2,
+      0,
+      7,
+      5,
+      1,
+      3,
+      9,
+      11,
+      6,
+      8,
+      4,
+      10
+    ]
+  },
+  "575d61cd5ab7": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "44e3d8d2b0f9": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      0,
+      5,
+      7,
+      4,
+      3,
+      8,
+      2,
+      1,
+      10,
+      6,
+      11,
+      9
+    ]
+  },
+  "109246e24d30": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      1,
+      8,
+      9,
+      0,
+      2,
+      4,
+      6,
+      10,
+      7,
+      3,
+      11,
+      5
+    ]
+  },
+  "8fdb880cea1e": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "bb742c378802": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "4b475500d3ef": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "0cb07f2ac7b1": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "a843c4e6a94f": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      7,
+      0,
+      10,
+      8,
+      2,
+      11,
+      4,
+      9,
+      6,
+      1,
+      5,
+      3
+    ]
+  },
+  "bcb0fa4b2c27": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      9,
+      11,
+      0,
+      3,
+      8,
+      5,
+      2,
+      4,
+      1,
+      7,
+      10,
+      6
+    ]
+  },
+  "385539abbb00": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      10,
+      2,
+      5,
+      0,
+      1,
+      7,
+      9,
+      4,
+      6,
+      11,
+      3,
+      8
+    ]
+  },
+  "1851c42daf5e": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      0,
+      8,
+      9,
+      5,
+      3,
+      10,
+      11,
+      1,
+      7,
+      6,
+      4,
+      2
+    ]
+  },
+  "9a7b89ff0831": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "857647dfd359": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      4,
+      10,
+      1,
+      11,
+      6,
+      7,
+      9,
+      3,
+      0,
+      2,
+      5,
+      8
+    ]
+  },
+  "0ef8a9196acc": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      6,
+      11,
+      10,
+      8,
+      7,
+      5,
+      1,
+      2,
+      0,
+      9,
+      3,
+      4
+    ]
+  },
+  "c129a1ea10a7": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      2,
+      1,
+      4,
+      6,
+      10,
+      5,
+      0,
+      9,
+      3,
+      11,
+      7,
+      8
+    ]
+  },
+  "54a6509b42ce": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      10,
+      1,
+      11,
+      3,
+      6,
+      5,
+      2,
+      8,
+      7,
+      9,
+      0,
+      4
+    ]
+  },
+  "b4f02f620f39": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "10311ab577ab": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "1f80417f3ef8": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      0,
+      3,
+      4,
+      1,
+      8,
+      7,
+      11,
+      2,
+      5,
+      9,
+      10,
+      6
+    ]
+  },
+  "52f7fad84867": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "28fb9a358154": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "5ba457361ce2": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      6,
+      1,
+      5,
+      11,
+      9,
+      4,
+      2,
+      3,
+      7,
+      10,
+      8,
+      0
+    ]
+  },
+  "88b6a8793f9b": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      8,
+      7,
+      1,
+      6,
+      2,
+      11,
+      4,
+      0,
+      5,
+      9,
+      3,
+      10
+    ]
+  },
+  "b666d303f0d6": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "3c31170bd5af": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "102ee4974488": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "28e253bc7306": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "d194f432636c": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "72829e19a553": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      7,
+      10,
+      2,
+      8,
+      4,
+      11,
+      0,
+      1,
+      3,
+      6,
+      5,
+      9
+    ]
+  },
+  "226c504d8afa": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      7,
+      5,
+      3,
+      1,
+      2,
+      6,
+      9,
+      0,
+      4,
+      11,
+      8,
+      10
+    ]
+  },
+  "7862e26348ac": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "684217b90b89": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      3,
+      9,
+      8,
+      11,
+      1,
+      5,
+      4,
+      10,
+      2,
+      7,
+      6,
+      0
+    ]
+  },
+  "49b06e98c54d": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "b69a95588ef1": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "59a848407695": {
+    "mechanism": "edges",
+    "message": true,
+    "B_to_A": [
+      7,
+      8,
+      11,
+      0,
+      4,
+      2,
+      5,
+      1,
+      9,
+      10,
+      3,
+      6
+    ]
+  },
+  "4b017ca6519d": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "9c95ddd13ab6": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      7,
+      4,
+      8,
+      9,
+      3,
+      6,
+      10,
+      2,
+      5,
+      0,
+      11,
+      1
+    ]
+  },
+  "79de46d35a3d": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "190d0dbeddbd": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      9,
+      11,
+      3,
+      8,
+      10,
+      6,
+      7,
+      2,
+      0,
+      4,
+      1,
+      5
+    ]
+  },
+  "f3f858f8e5fc": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      1,
+      9,
+      0,
+      6,
+      5,
+      11,
+      10,
+      3,
+      7,
+      2,
+      8,
+      4
+    ]
+  },
+  "b838df84e93b": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "201bb90e5958": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "195c9b45ea5f": {
+    "mechanism": "repeat",
+    "message": true,
+    "B_to_A": [
+      11,
+      3,
+      10,
+      8,
+      5,
+      1,
+      9,
+      4,
+      2,
+      7,
+      6,
+      0
+    ]
+  },
+  "b463ff9de43e": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  },
+  "d93c687e4a1c": {
+    "mechanism": "none",
+    "message": false,
+    "B_to_A": null
+  }
+}

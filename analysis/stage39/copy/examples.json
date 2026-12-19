@@ -1,0 +1,58 @@
+{
+  "ZL_C1": {
+    "same": 55,
+    "reverse": 91,
+    "copy_209": {
+      "f76r.42": "dain chey lsh daiin chey lchedy ? qotal shedy dy shecthy otalam",
+      "f81v.4": "qokaiin okain cheeky dy ol kaiin dain dy daiin chcthy",
+      "f84v.11": "? qoeedy ol cheey daiin chckhedy dain dy daiin"
+    },
+    "copy_19": {
+      "f76r.42": "daiin chey lsh dain chey lchedy ? qotal shedy dy shecthy otalam",
+      "f81v.4": "qokain okaiin cheeky dy ol kaiin daiin dy dain chcthy",
+      "f84v.11": "? qoeedy ol cheey daiin chckhedy daiin dy dain"
+    }
+  },
+  "ZL_C0": {
+    "same": 15,
+    "reverse": 27,
+    "copy_127": {
+      "f76r.42": "dain chey lsh daiin chey lchedy ? qotal shedy dy shecthy otalam",
+      "f81v.4": "qokain okaiin cheeky dy ol kaiin dain dy daiin chcthy",
+      "f84v.11": "? qoeedy ol cheey daiin chckhedy dain dy daiin"
+    },
+    "copy_26": {
+      "f76r.42": "daiin chey lsh dain chey lchedy ? qotal shedy dy shecthy otalam",
+      "f81v.4": "qokain okaiin cheeky dy ol kain daiin dy dain chcthy",
+      "f84v.11": "? qoeedy ol cheey daiin chckhedy daiin dy dain"
+    }
+  },
+  "IT_C1": {
+    "same": 50,
+    "reverse": 90,
+    "copy_167": {
+      "f76r.42": "dain chey lsh daiin chey lchedy qolaiin qotal shedy dy shecthy otalam",
+      "f81v.4": "qokain okain cheeky dy ol kaiin dain dy daiin chckhy",
+      "f84v.11": "csedy qoeedy ol cheey dain chckhedy dain dy daiin"
+    },
+    "copy_25": {
+      "f76r.42": "daiin chey lsh dain chey lchedy qolain qotal shedy dy shecthy otalam",
+      "f81v.4": "qokain okaiin cheeky dy ol kaiin daiin dy dain chckhy",
+      "f84v.11": "csedy qoeedy ol cheey daiin chckhedy daiin dy dain"
+    }
+  },
+  "IT_C0": {
+    "same": 26,
+    "reverse": 24,
+    "copy_462": {
+      "f76r.42": "dain chey lsh daiin chey lchedy qolain qotal shedy dy shecthy otalam",
+      "f81v.4": "qokaiin okaiin cheeky dy ol kaiin dain dy daiin chckhy",
+      "f84v.11": "csedy qoeedy ol cheey daiin chckhedy dain dy daiin"
+    },
+    "copy_52": {
+      "f76r.42": "daiin chey lsh dain chey lchedy qolaiin qotal shedy dy shecthy otalam",
+      "f81v.4": "qokaiin okaiin cheeky dy ol kain daiin dy dain chckhy",
+      "f84v.11": "csedy qoeedy ol cheey daiin chckhedy daiin dy dain"
+    }
+  }
+}

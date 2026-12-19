@@ -1,0 +1,65 @@
+all total n min median max
+space 1224 1214 0.0 1.762 4.0
+inside 700 697 0.0 0.45 1.814
+innerP 50 50 0.087 0.534 1.226
+otherP 18 18 0.0 0.3905 1.05
+leadP 8 8 0.158 0.5820000000000001 0.93
+pilot 2 2 0.468 0.5385 0.609
+opening lines total n min median max
+space 100 100 0.1 1.8335 3.244
+inside 94 94 0.0 0.4 0.905
+innerP 37 37 0.087 0.542 1.226
+otherP 5 5 0.4 0.439 0.792
+leadP 8 8 0.158 0.5820000000000001 0.93
+pilot 2 2 0.468 0.5385 0.609
+sh only total n min median max
+space 573 567 0.0 1.783 3.86
+inside 247 246 0.0 0.432 1.814
+innerP 8 8 0.429 0.908 1.226
+otherP 2 2 0.4 0.4195 0.439
+leadP 1 1 0.333 0.333 0.333
+pilot 2 2 0.468 0.5385 0.609
+ch only total n min median max
+space 651 647 0.0 1.737 4.0
+inside 453 451 0.0 0.45 1.111
+innerP 42 42 0.087 0.524 1.22
+otherP 16 16 0.0 0.357 1.05
+leadP 7 7 0.158 0.619 0.93
+pilot 0 0 None None None
+ZL=IT on target word total n min median max
+space 1186 1176 0.0 1.762 4.0
+inside 631 628 0.0 0.435 1.814
+innerP 48 48 0.087 0.542 1.226
+otherP 16 16 0.0 0.4095 1.05
+leadP 7 7 0.158 0.545 0.93
+pilot 2 2 0.468 0.5385 0.609
+same pages as leadP
+f75v [('leadP', (1, 1, 0.732, 0.732)), ('innerP', (2, 2, 0.585, 0.9025)), ('space', (41, 41, 0.6, 1.682))]
+f79v [('leadP', (3, 3, 0.333, 0.439)), ('innerP', (1, 1, 0.564, 0.564)), ('space', (35, 34, 0.833, 1.6019999999999999))]
+f80r [('leadP', (1, 1, 0.545, 0.545)), ('innerP', (4, 4, 0.143, 0.437)), ('space', (96, 96, 0.136, 1.826))]
+f80v [('leadP', (1, 1, 0.75, 0.75)), ('innerP', (1, 1, 0.7, 0.7)), ('space', (60, 60, 0.045, 1.6355))]
+f82v [('leadP', (1, 1, 0.93, 0.93)), ('innerP', (0, 0, None, None)), ('space', (56, 56, 0.0, 1.7015))]
+f84r [('leadP', (1, 1, 0.158, 0.158)), ('innerP', (1, 1, 1.226, 1.226)), ('space', (50, 50, 0.0, 1.7839999999999998))]
+po extra
+leadP 14 14 0.267 0.6745000000000001 1.256
+innerP 5 4 0.478 0.8015 1.484
+caps counts for 45, 55, 65, 80 px by box and visual anchor
+leadP ch sh 14 [9, 6, 6, 6] [8, 6, 6, 5]
+leadP o 29 [26, 25, 24, 21] [27, 26, 22, 21]
+leadP all 47 [39, 34, 33, 30] [38, 35, 31, 29]
+innerP ch sh 50 [0, 0, 0, 0] [0, 0, 0, 0]
+innerP o 0 [0, 0, 0, 0] [0, 0, 0, 0]
+innerP all 50 [0, 0, 0, 0] [0, 0, 0, 0]
+moreInner ch sh 16 [1, 1, 0, 0] [0, 0, 0, 0]
+moreInner o 7 [0, 0, 0, 0] [0, 0, 0, 0]
+moreInner all 23 [1, 1, 0, 0] [0, 0, 0, 0]
+pilot ch sh 2 [2, 1, 0, 0] [1, 1, 0, 0]
+pilot o 0 [0, 0, 0, 0] [0, 0, 0, 0]
+pilot all 2 [2, 1, 0, 0] [1, 1, 0, 0]
+long caps in first words with pch/psh, by visual anchor
+f79r.13.w1 108 110 stem/examples/f79r.13.w1-2.jpg
+f79v.10.w1 113 114 stem/examples/f79v.10.w1-2.jpg
+f79v.28.w1 96 96 stem/examples/f79v.28.w1-2.jpg
+f83r.9.w1 153 154 stem/examples/f83r.9.w1-2.jpg
+f83v.11.w1 77 82 stem/examples/f83v.11.w1-2.jpg
+f84v.21.w1 152 154 stem/examples/f84v.21.w1-2.jpg

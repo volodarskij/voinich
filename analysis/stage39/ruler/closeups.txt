@@ -1,0 +1,13 @@
+iiif/T09.jpg https://collections.library.yale.edu/iiif/2/1006194/4627,862,230,298/690,/294/default.jpg
+iiif/T05.jpg https://collections.library.yale.edu/iiif/2/1006194/4203,401,294,266/882,/324/default.jpg
+iiif/T01.jpg https://collections.library.yale.edu/iiif/2/1006194/3622,240,276,158/828,/355/default.jpg
+iiif/T07.jpg https://collections.library.yale.edu/iiif/2/1006194/4455,607,270,294/810,/308/default.jpg
+iiif/T15.jpg https://collections.library.yale.edu/iiif/2/1006194/4637,1784,226,298/678,/248/default.jpg
+iiif/T12.jpg https://collections.library.yale.edu/iiif/2/1006194/4755,1330,142,268/426,/271/default.jpg
+iiif/T21.jpg https://collections.library.yale.edu/iiif/2/1006194/3994,2441,298,234/894,/205/default.jpg
+iiif/T19.jpg https://collections.library.yale.edu/iiif/2/1006194/4269,2259,292,276/876,/220/default.jpg
+iiif/T23.jpg https://collections.library.yale.edu/iiif/2/1006194/3706,2562,284,176/852,/189/default.jpg
+iiif/T34.jpg https://collections.library.yale.edu/iiif/2/1006194/2543,1949,254,298/762,/121/default.jpg
+iiif/T39.jpg https://collections.library.yale.edu/iiif/2/1006194/2569,683,262,296/786,/56/default.jpg
+iiif/T42.jpg https://collections.library.yale.edu/iiif/2/1006194/2859,394,296,264/888,/35/default.jpg
+iiif/T44.jpg https://collections.library.yale.edu/iiif/2/1006194/3132,274,296,216/888,/19/default.jpg

@@ -1,0 +1,8 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+valid H,F pairs 749922
+merged 0 oriented solutions 19660854 injective 16776492 coverage patterns 408508
+merged 1 oriented solutions 3168791 injective 0 coverage patterns 216354
+0 f66_long keys 10 minimum additions - sets 0 examples []
+0 f66 keys 0 minimum additions 5 sets 20 examples [('qokeey', 'qokeedy', 'qoky', 'okedy', 'dyky'), ('qokeey', 'qokeedy', 'okedy', 'keody', 'dyky'), ('qokeey', 'qokeedy', 'okedy', 'kody', 'ykeeody'), ('qokeey', 'qokeedy', 'okedy', 'ykeeody', 'dyky')]
+0 qok_ok keys 12 minimum additions - sets 0 examples []

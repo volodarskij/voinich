@@ -1,0 +1,6 @@
+pairs 30 eligible 30 correct 30 expectation 0.6500352510892288
+original 1.0387046512877813 Counter({'homo': 25, 'chunk': 4, 'copy': 1}) 6 0
+fixed_two 1.5720877266213469 Counter({'homo': 30}) 0 0
+own 0.9543901949693521 Counter({'chunk': 30}) 13 13
+paired_bpe 1.5720877266213469 Counter({'homo': 30}) 0 0
+paired_blocks 1.101944610153182 Counter({'chunk': 24, 'homo': 3, 'copy': 3}) 2 2

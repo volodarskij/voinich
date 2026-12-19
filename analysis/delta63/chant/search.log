@@ -1,0 +1,28 @@
+independent pairs 1196
+independent pairs 1781
+independent pairs 1306
+forms 87 library 174072 19048333
+('IT', 'chant', 'any', 'all') 29 f108r.49:5.4 sanctussanctussanctusdominusd
+('IT', 'chant', 'any', 'new') 16 f77r.15:3.2 nctusdeussanctus
+('IT', 'chant', 'any', 'other') 17 f77r.19:6.3 anctussanctussanc
+('IT', 'old', 'any', 'all') 29 f108r.49:5.4 sanctussanctussanctusdominusd
+('IT', 'old', 'any', 'new') 12 f84v.35:4.4 usderpfanvnd
+('IT', 'old', 'any', 'other') 17 f77r.19:6.3 anctussanctussanc
+('IT+', 'chant', 'any', 'all') 29 f108r.49:5.4 sanctussanctussanctusdominusd
+('IT+', 'chant', 'any', 'new') 16 f77r.15:3.2 nctusdeussanctus
+('IT+', 'chant', 'any', 'other') 17 f77r.19:6.3 anctussanctussanc
+('IT+', 'old', 'any', 'all') 29 f108r.49:5.4 sanctussanctussanctusdominusd
+('IT+', 'old', 'any', 'new') 12 f84v.35:4.4 usderpfanvnd
+('IT+', 'old', 'any', 'other') 17 f77r.19:6.3 anctussanctussanc
+('ZL', 'chant', 'any', 'all') 27 f108r.49:5.4 sanctussanctussanctusdomine
+('ZL', 'chant', 'any', 'new') 16 f77r.15:3.2 nctusdeussanctus
+('ZL', 'chant', 'any', 'other') 17 f77r.19:6.3 anctussanctussanc
+('ZL', 'old', 'any', 'all') 26 f108r.49:5.4 sanctussanctussanctusdomin
+('ZL', 'old', 'any', 'new') 12 f84v.35:4.4 usderpfanvnd
+('ZL', 'old', 'any', 'other') 17 f77r.19:6.3 anctussanctussanc
+('ZL+', 'chant', 'any', 'all') 27 f108r.49:5.4 sanctussanctussanctusdomine
+('ZL+', 'chant', 'any', 'new') 13 f84r.21:9.2 emsanctusdein
+('ZL+', 'chant', 'any', 'other') 17 f77r.19:6.3 anctussanctussanc
+('ZL+', 'old', 'any', 'all') 26 f108r.49:5.4 sanctussanctussanctusdomin
+('ZL+', 'old', 'any', 'new') 12 f116r.7:7.3 sinegranisin
+('ZL+', 'old', 'any', 'other') 17 f77r.19:6.3 anctussanctussanc

@@ -1,0 +1,6 @@
+model	method	pages	exact	wrong	abstain	auc	positive_half
+blind_dev	none	64	0	0	64		2
+blind_dev	parity	64	64	0	0	1.0	64
+blind_dev	interval	64	0	0	64	0.9775390625	59
+blind_dev	parity_pad	64	0	0	64	0.998779296875	63
+blind_dev	interval_pad	64	0	0	64	0.52587890625	6

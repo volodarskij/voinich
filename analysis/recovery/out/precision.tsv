@@ -1,0 +1,16 @@
+model	pages	minimum	median	maximum	length_ok	exact
+author	40	176	232.0	264	40	40
+raw	40	11	19.0	36	40	0
+lstm	40	2	4.0	5	0	0
+lstm_raw	40	2	4.0	5	0	0
+conv	40	3	5.0	13	9	0
+counts	40	0	1.0	1	0	0
+round_8	40	9	9.0	11	40	0
+round_10	40	13	14.0	18	40	0
+round_12	40	11	14.5	19	40	0
+round_14	40	13	14.0	15	40	0
+round_16	40	17	19.5	32	40	0
+round_18	40	18	29.5	50	40	0
+round_20	40	20	58.0	220	40	1
+round_22	40	41	219.5	264	40	24
+round_24	40	25	220.0	264	40	30

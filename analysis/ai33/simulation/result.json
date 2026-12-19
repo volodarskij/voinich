@@ -1,0 +1,75 @@
+{
+  "SPAM_known": {
+    "n": 393,
+    "read": "Семь листьев.",
+    "n_t": 160,
+    "first_t": 18,
+    "n_first": 37,
+    "repeat": 251,
+    "n_near": 362,
+    "price": 0.77127,
+    "changes": 196,
+    "id": "4"
+  },
+  "SPAM_random": {
+    "n": 415,
+    "read": null,
+    "n_t": 177,
+    "first_t": 19,
+    "n_first": 37,
+    "repeat": 217,
+    "n_near": 362,
+    "price": 0.81653,
+    "changes": 201,
+    "id": "1"
+  },
+  "half_known": {
+    "n": 512,
+    "read": "Семь листьев.",
+    "n_t": 242,
+    "first_t": 23,
+    "n_first": 37,
+    "repeat": 176,
+    "n_near": 362,
+    "price": 1.11328,
+    "changes": 236,
+    "id": "2"
+  },
+  "half_random": {
+    "n": 512,
+    "read": null,
+    "n_t": 244,
+    "first_t": 13,
+    "n_first": 37,
+    "repeat": 189,
+    "n_near": 362,
+    "price": 1.18196,
+    "changes": 270,
+    "id": "3"
+  },
+  "original": {
+    "n": 426,
+    "read": null,
+    "n_t": 186,
+    "first_t": 16,
+    "n_first": 37,
+    "repeat": 223,
+    "n_near": 362,
+    "price": 0.83569,
+    "changes": 0,
+    "max_difference": 1.4901161193847656e-07,
+    "id": "5"
+  },
+  "damaged": {
+    "n": 397,
+    "read": null,
+    "n_t": 161,
+    "first_t": 18,
+    "n_first": 37,
+    "repeat": 249,
+    "n_near": 362,
+    "price": 0.77671,
+    "changes": 197,
+    "id": "6"
+  }
+}

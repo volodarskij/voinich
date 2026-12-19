@@ -1,0 +1,18 @@
+ZL M 11 panels 98 labels 36 paragraphs 308 eligible lines
+line-end events eligible 3 penultimate 1 events ['f80r.26'] expected 0.4554 p 0.39732
+all positions lines 33 expected 26.3619 p 0.13590
+ZL nonP 19 panels 217 labels 51 paragraphs 370 eligible lines
+line-end events eligible 3 penultimate 1 events ['f80r.26'] expected 0.4554 p 0.39732
+all positions lines 37 expected 23.9920 p 0.08010
+ZL pharma 15 panels 209 labels 40 paragraphs 170 eligible lines
+line-end events eligible 1 penultimate 1 events ['f99v.34'] expected 0.3333 p 0.33333
+all positions lines 12 expected 10.2553 p 0.33750
+IT M 11 panels 105 labels 38 paragraphs 316 eligible lines
+line-end events eligible 3 penultimate 1 events ['f80r.26'] expected 0.5040 p 0.42857
+all positions lines 35 expected 27.5707 p 0.12290
+IT nonP 18 panels 230 labels 49 paragraphs 364 eligible lines
+line-end events eligible 3 penultimate 1 events ['f80r.26'] expected 0.5040 p 0.42857
+all positions lines 39 expected 24.9425 p 0.06080
+IT pharma 15 panels 216 labels 42 paragraphs 169 eligible lines
+line-end events eligible 2 penultimate 2 events ['f99v.34', 'f102v2.38'] expected 0.8333 p 0.16667
+all positions lines 15 expected 9.9510 p 0.09950

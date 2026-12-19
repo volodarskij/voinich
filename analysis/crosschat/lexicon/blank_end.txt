@@ -1,0 +1,12 @@
+f111r.35.w6 ['dam', 'dam'] 93 daiin [104, 100, 111, 117, 117, 111, 115, 107, 120, 118]
+110 dark 0.0094 ink in dam 0.0921 clear width 35
+130 dark 0.0274 ink in dam 0.1634 clear width 29
+150 dark 0.0372 ink in dam 0.2049 clear width 23
+f112r.10.w5 ['dam', 'dam'] 115 daiin []
+110 dark 0.0005 ink in dam 0.0399 clear width 200
+130 dark 0.0079 ink in dam 0.1461 clear width 43
+150 dark 0.0355 ink in dam 0.2291 clear width 16
+f104r.9.w5 ['dam', 'dam'] 107 daiin [136, 121, 141, 140]
+110 dark 0.0015 ink in dam 0.096 clear width 1
+130 dark 0.0071 ink in dam 0.1947 clear width 0
+150 dark 0.0107 ink in dam 0.261 clear width 0

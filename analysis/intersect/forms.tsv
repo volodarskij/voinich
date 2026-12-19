@@ -1,0 +1,65 @@
+eva	row	tail	ZL	IT	ZL+	in178	labels	classes	sections
+okaiin	ok	aiin	204	203	203	1	Lf=1,Lt=1	BP	B=30,C=2,H=59,P=4,S=98,T=11
+otaiin	ot	aiin	140	141	136	1	Lz=1	Z	B=12,C=4,H=33,P=3,S=79,T=9
+qokaiin	qok	aiin	265	262	263	1			B=81,C=3,H=34,P=2,S=125,T=20
+qotaiin	qot	aiin	79	79	78	1			B=13,C=4,H=14,S=42,T=6
+okain	ok	ain	135	140	132	1	Lc=1,Ln=1	BP	B=38,H=19,S=71,T=7
+otain	ot	ain	94	95	93	1			B=22,C=2,H=11,S=53,T=6
+qokain	qok	ain	277	279	276	1			B=158,C=1,H=7,P=1,S=102,T=8
+qotain	qot	ain	60	64	59	1			B=20,S=36,T=4
+okal	ok	al	134	126	118	1	L0=1,Ln=1,Lz=3	BZ	B=23,C=3,H=39,P=5,S=58,T=6
+otal	ot	al	124	128	107	1	Lf=1,Lz=2	PZ	B=21,C=2,H=24,P=3,S=60,T=14
+qokal	qok	al	187	187	178	1	L0=1,Ln=1	B	B=101,C=9,H=12,P=3,S=50,T=12
+qotal	qot	al	59	59	56	1			B=25,C=2,H=6,S=19,T=7
+okar	ok	ar	122	116	110	1	Ln=1	B	B=17,C=1,H=38,P=4,S=46,T=16
+otar	ot	ar	124	124	104	1			B=20,C=2,H=25,P=1,S=62,T=14
+qokar	qok	ar	154	151	144	1			B=45,C=2,H=29,P=5,S=49,T=24
+qotar	qot	ar	63	63	61	1			B=16,C=1,H=9,S=29,T=8
+okchdy	ok	chdy	15	16	15	0	Ln=1,Lt=1	B	B=4,H=5,S=4,T=2
+otchdy	ot	chdy	24	24	24	1	Ln=1	B	B=3,H=8,S=9,T=4
+qokchdy	qok	chdy	49	54	49	1			B=10,C=1,H=15,S=15,T=8
+qotchdy	qot	chdy	21	22	20	1			B=1,C=1,H=5,S=11,T=3
+okchedy	ok	chedy	22	21	21	0			B=2,C=1,H=2,S=16,T=1
+otchedy	ot	chedy	33	32	31	1			B=6,C=3,H=3,S=17,T=4
+qokchedy	qok	chedy	40	39	40	1			B=6,C=1,H=2,S=30,T=1
+qotchedy	qot	chedy	25	24	24	1			B=4,C=1,H=1,S=17,T=2
+okchey	ok	chey	29	31	30	1			B=4,C=1,H=13,P=1,S=9,T=1
+otchey	ot	chey	31	29	30	1			A=1,B=4,C=3,H=10,S=12,T=1
+qokchey	qok	chey	27	30	27	1			B=4,C=1,H=5,P=1,S=15,T=1
+qotchey	qot	chey	18	19	19	1			B=2,C=1,H=9,S=6
+okchy	ok	chy	24	29	25	0			B=1,C=1,H=16,P=1,S=2,T=3
+otchy	ot	chy	41	42	40	1			B=2,H=31,S=5,T=3
+qokchy	qok	chy	65	68	62	1			B=5,H=43,P=1,S=14,T=2
+qotchy	qot	chy	59	63	59	1			B=4,H=47,P=2,S=6
+okedy	ok	edy	108	112	107	1	Ln=1,Lz=1	BZ	B=40,C=1,H=25,S=31,T=11
+otedy	ot	edy	139	138	136	1	Ln=2,Lt=2,Lz=1	BZ	B=44,C=2,H=23,S=60,T=10
+qokedy	qok	edy	275	272	270	1			B=158,C=4,H=40,P=1,S=61,T=11
+qotedy	qot	edy	87	90	86	1	Lt=1	B	B=45,H=12,S=25,T=5
+okeedy	ok	eedy	103	103	98	1			B=36,H=16,P=1,S=46,T=4
+oteedy	ot	eedy	90	91	89	1	Lt=1	B	B=21,C=3,H=5,S=57,T=4
+qokeedy	qok	eedy	306	305	303	1			B=147,C=1,H=12,S=136,T=10
+qoteedy	qot	eedy	75	73	74	1			B=40,H=2,S=31,T=2
+okeey	ok	eey	156	158	152	1	Lz=1	Z	A=2,B=15,C=2,H=15,P=23,S=95,T=4
+oteey	ot	eey	104	107	99	1	Lt=1	B	A=1,B=16,C=6,H=11,P=5,S=61,T=4
+qokeey	qok	eey	303	304	298	1			A=1,B=78,C=2,H=22,P=21,S=165,T=14
+qoteey	qot	eey	41	40	41	1			B=7,C=2,H=8,P=1,S=22,T=1
+okeol	ok	eol	57	57	57	1	Lz=1	Z	B=3,H=10,P=31,S=13
+oteol	ot	eol	30	34	30	1	Lf=1	P	B=3,H=12,P=5,S=9,T=1
+qokeol	qok	eol	50	51	47	1			A=1,B=1,C=1,H=8,P=25,S=14
+qoteol	qot	eol	11	11	10	0			H=3,P=5,S=3
+okey	ok	ey	55	55	54	1	Lz=1	Z	A=2,B=11,H=11,P=12,S=18,T=1
+otey	ot	ey	43	41	39	1	Lz=1	Z	B=14,C=1,H=6,P=1,S=18,T=3
+qokey	qok	ey	108	107	102	1			A=1,B=35,C=1,H=8,P=11,S=42,T=10
+qotey	qot	ey	23	24	22	1			B=6,H=1,P=1,S=12,T=3
+okol	ok	ol	63	69	55	1	Lf=2,Ln=1,Lz=1	BPZ	A=3,B=6,C=2,H=25,P=17,S=8,T=2
+otol	ot	ol	65	71	61	1	Ls=1,Lt=1	BZ	B=10,C=1,H=31,P=6,S=11,T=6
+qokol	qok	ol	95	102	88	1			B=21,C=1,H=33,P=22,S=14,T=4
+qotol	qot	ol	43	47	39	1			B=7,H=20,P=3,S=9,T=4
+okor	ok	or	29	31	26	1	Lf=1	P	B=3,C=1,H=13,P=8,S=4
+otor	ot	or	32	37	32	0	Ls=1	Z	A=1,B=4,H=17,S=8,T=2
+qokor	qok	or	30	36	28	1			B=4,H=10,P=2,S=12,T=2
+qotor	qot	or	26	28	24	0			B=1,C=1,H=18,S=6
+oky	ok	y	88	92	83	1	Lf=2,Lz=3	PZ	B=11,H=51,P=5,S=12,T=9
+oty	ot	y	103	101	98	1	Ln=1,Lz=1	BZ	B=16,C=3,H=51,P=1,S=26,T=6
+qoky	qok	y	144	147	133	1			B=60,C=1,H=34,P=6,S=33,T=10
+qoty	qot	y	86	85	76	1			B=27,C=2,H=31,S=20,T=6

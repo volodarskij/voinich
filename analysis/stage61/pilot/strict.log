@@ -1,0 +1,7 @@
+calibration 850 {'eligible': 473, 'found': 473, 'rank1': 845, 'accepted': 639, 'true_transfer': 492, 'false_transfer': 0}
+historic ZL {'words': 35036, 'covered': 32382, 'windows': 22376, 'eligible': 18937, 'comparisons': 6763349550, 'exact': 0, 'one': 0}
+historic IT {'words': 34491, 'covered': 31741, 'windows': 21855, 'eligible': 18409, 'comparisons': 6574774350, 'exact': 0, 'one': 2}
+historic ZL+ {'words': 32576, 'covered': 27991, 'windows': 20017, 'eligible': 15466, 'comparisons': 5523681900, 'exact': 0, 'one': 0}
+ref ZL {'words': 35036, 'covered': 32382, 'windows': 22376, 'eligible': 18937, 'comparisons': 14820872617, 'exact': 46, 'one': 1846}
+ref IT {'words': 34491, 'covered': 31741, 'windows': 21855, 'eligible': 18409, 'comparisons': 14407638169, 'exact': 46, 'one': 2752}
+ref ZL+ {'words': 32576, 'covered': 27991, 'windows': 20017, 'eligible': 15466, 'comparisons': 12104325706, 'exact': 46, 'one': 1347}

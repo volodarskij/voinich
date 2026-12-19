@@ -1,0 +1,15 @@
+form Latin previously extra
+qokeedy dicant 8 0
+qokedy dicent 1 0
+oteedy ierant 0 2
+qokar dicunt 242 3
+qotaiin dierum 19 3
+qokey dicet 0 2
+qokeey dicat 8 2
+round trip (known key) 2622
+ZL adjacent among 7 83 attested 0
+ZL dicant 12 343 33 527
+ZL 3 23 343 53 527
+IT adjacent among 7 77 attested 0
+IT dicant 13 382 34 577
+IT 3 26 382 58 577

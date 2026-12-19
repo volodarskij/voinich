@@ -1,0 +1,42 @@
+{
+  "ms": {
+    "rule": "collapse",
+    "lang": "it",
+    "reverse": true,
+    "key": "iuealhmtpdcrsnogfbq",
+    "n": 49152,
+    "h0": 3.8454568013804016,
+    "h5": 4.477847055340985,
+    "gain": -0.6323902539605832
+  },
+  "shuffle": {
+    "rule": "collapse",
+    "lang": "it",
+    "reverse": true,
+    "key": "iuealhdrmtcsgnopfbq",
+    "n": 49152,
+    "h0": 3.8463663576610165,
+    "h5": 4.536886246658857,
+    "gain": -0.6905198889978403
+  },
+  "hidden_la": {
+    "rule": "first",
+    "lang": "la",
+    "reverse": false,
+    "key": "epuigtmhqsconbladrf",
+    "n": 9342,
+    "h0": 3.9409516038765062,
+    "h5": 2.7423360747171106,
+    "gain": 1.1986155291593956
+  },
+  "hidden_it": {
+    "rule": "last",
+    "lang": "it",
+    "reverse": false,
+    "key": "cuoremfsigpbqtndlha",
+    "n": 9342,
+    "h0": 3.9349800778555366,
+    "h5": 2.6929351272877686,
+    "gain": 1.242044950567768
+  }
+}

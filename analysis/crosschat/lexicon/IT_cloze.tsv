@@ -1,0 +1,1908 @@
+q	line	at	left	right	actual	guess	base	prior	confirm	examples
+A	f1r.14	2	dain	chol	oiin	olaiin	chol	daiin	oiin	f107v.24
+A	f1r.15	9	chol	chal	kor	chol	chol	daiin	kor	f42r.20
+A	f1r.16	7	dor	sho	chodaiin	chor	chol	daiin		f37v.9
+A	f1r.20	3	chor	dain	chey	ctho	daiin	daiin	chey	f38r.5
+A	f1r.20	4	chey	ckhey	dain	ckhey	daiin	daiin	dain	f99r.44
+A	f1r.22	5	chol	shey	tshodeesy	kor	daiin	daiin	tshodeesy	f29v.3
+A	f1r.24	6	daiin	cthol	far	cphol	daiin	daiin	far	f32v.10
+A	f1r.25	2	ycheey	oky	okay	kchy	aiin	daiin	okeey	f53v.12
+A	f1v.1	6	char	am	cfhar	ar	ar	daiin	cfhar	f58r.27
+A	f1v.7	3	ol	cheol	choeee	chedy	chedy	daiin	choees	f81v.6
+A	f2r.12	2	okol	chor	chy	al	okaiin	daiin	chy	f89v2.8
+A	f2r.13	2	sho	chey	ykeey	qochy	chol	daiin	ykeey	f20r.3
+A	f2r.13	4	chey	chcthy	daiin	eekain	qokain	daiin	daiin	f103r.14
+A	f3r.3	4	chol	cthy	daiin	daiin	daiin	daiin	daiin	f15v.11
+A	f3r.5	2	qokol	s	chololy	chedy	daiin	daiin	chololy	f40v.7
+A	f3r.5	4	s	cthol	cham	cheor	aiin	daiin	cham	f24r.7
+A	f3r.8	3	chor	oky	chol	oldor	daiin	daiin	chol	f22r.5
+A	f3r.13	2	qokeey	shey	qot	rain	ol	daiin	qot	f116r.36
+A	f3r.15	3	shor	chor	or	qokar	chor	daiin	or	f86v5.10
+A	f3r.16	2	oteol	s	chol	okeey	chor	daiin	chol	f38v.1
+A	f3r.20	4	odaiin	s	chol	cthl	daiin	daiin	chol	f15r.9
+A	f3v.1	6	ckhol	s	ykoaiin	dchog	daiin	daiin	ykoaiin	f93v.5
+A	f3v.6	2	or	kor	cheor	chey	chey	daiin	cheor	f102v2.37
+A	f3v.12	5	tchor	s	kcham	shol	aiin	daiin	kcham	f93r.19
+A	f4r.1	4	sheol	sheey	ol	qokeoefy	ol	daiin	ol	f89r2.22
+A	f4r.2	2	dchor	shol	chol	otol	chol	daiin	shol	f44v.1
+A	f4r.3	4	chy	qotaiin	chaiin	ky	chedy	daiin	chaiin	f21r.10
+A	f4r.4	3	chy	daiin	yty	choiin	daiin	daiin	yty	f20r.6
+A	f4r.6	2	chor	dy	shytchy	cphol	chol	daiin		f9v.2
+A	f4v.8	3	chor	sho	cthol	chol	chol	daiin	cthol	f100r.23
+A	f4v.10	3	sheo	chol	okeody	ckhey	chol	daiin	okeody	f104r.23
+A	f4v.12	6	keey	char	shar	qokain	qokain	daiin	shar	f113v.32
+A	f5r.2	3	okey	sho	qokaiin	chos	daiin	daiin	qokaiin	f102v2.38
+A	f5r.3	9	otchy	dy	qotcho	chcphy	daiin	daiin		f20v.5
+A	f5r.4	3	sheody	s	chan	qoctheol	qokedy	daiin	chan	f54v.7
+A	f5r.6	2	sho	chey	cheor	qochy	chol	daiin	cheor	f20r.3
+A	f5v.1	7	chodaiin	daiin	ytoiiin	cthy	cthy	daiin	ytoiiin	f10v.2
+A	f5v.3	2	qotcho	daiin	ytor	kchor	cheol	daiin	ytor	f29v.7
+A	f5v.4	5	ykoiin	daiin	shol	qotal	qotal	daiin	shol	f37v.19
+A	f5v.4	7	daiin	okchy	cthor	qotchol	cthy	daiin		f13r.6
+A	f6r.4	2	dar	s	cho	sheekal	ol	daiin	cho	f54r.8
+A	f6r.7	5	s	okaiin	chol	aiin	aiin	daiin	chol	f55v.10
+A	f6v.7	4	daiin	dol	cthol	dal	chol	daiin	cthol	f66r.68
+A	f6v.15	3	s	chy	os	y	aiin	daiin	or	f27r.10
+A	f7r.8	7	keey	dain	choty	okchey	qokeey	daiin	choty	f79r.37
+A	f7v.3	6	ky	dor	ty	cthar	cthar	daiin	ty	f19r.7
+A	f7v.3	9	cheey	cheol	ol	keo	or	daiin		f101v.24
+A	f7v.3	10	ol	dy	cheol	kal	chedy	daiin		f78v.17
+A	f7v.7	3	chor	odaiin	cheor	aiin	okaiin	daiin		f105v.35
+A	f7v.9	6	dor	dy	deol	chseeor	chol	daiin	deol	f30r.6
+A	f8r.1	8	shy	shor	cfhodar	qokar	shor	daiin	cfhodar	f86v5.2
+A	f8r.4	3	chor	sheey	chor	cheeky	ol	daiin	chor	f44r.5
+A	f8r.9	6	ofchey	shol	dsheey	roiry	roiry	daiin		f44r.8
+A	f8r.15	2	dchey	chol	ckhol	qochar	keey	daiin	ckhol	f30r.9
+A	f8r.15	7	chy	dol	etodaiin	cthody	daiin	daiin	ctodaiin	f29v.8
+A	f8v.3	6	chear	chaiin	shol	shor	chol	daiin	shol	f35r.9
+B	f9r.1	4	cthor	s	orchey	ykaiiin	chol	daiin	orchey	f36r.6
+B	f9r.5	9	otchol	dy	ot	ytaiin	daiin	daiin	ot	f44v.6
+B	f9r.8	6	okain	dal	d	okechdy	chedy	daiin	d	f107v.45
+B	f9v.2	5	cthor	chor	chol	oscho	chol	daiin	chol	f37v.2
+B	f9v.2	6	chol	cphol	chor	daiin	chol	daiin	chor	f32v.10
+B	f9v.2	7	chor	dy	cphol	shytchy	daiin	daiin	cphol	f4r.6
+B	f9v.9	2	daiin	tor	chy	shody	dy	daiin	chy	f95r2.4
+B	f10r.3	8	or	dy	yty	cheey	aiin	daiin	yty	f39r.3
+B	f10r.4	3	chaiin	ctho	chcthy	chcthy	daiin	daiin	chcthy	f44v.12
+B	f10v.1	5	pcheey	daiin	qoty	dal	daiin	daiin	qoty	f105r.24
+B	f10v.2	8	chodaiin	daiin	cthy	ytoiiin	sho	daiin	cthy	f5v.1
+B	f10v.7	5	cheky	dain	daiin	qokal	daiin	daiin	daiin	f75r.30
+B	f11r.4	4	kchy	daiin	dy	dchol	qotchol	daiin	dy	f22r.12
+B	f11r.5	9	dy	daiin	chodl	qokedy	daiin	daiin		f84r.20
+B	f11r.6	9	chody	s	cthy	cthdy	daiin	daiin	cthy	f46r.8
+B	f11r.7	2	qotchy	cthy	okchol	dchy	daiin	daiin	okchol	f35v.4
+B	f11v.2	4	chckhy	daiin	shcthy	qoky	daiin	daiin	shcthy	f80v.2
+B	f13r.5	8	otchol	dy	cfhol	ytaiin	daiin	daiin		f44v.6
+B	f13r.6	4	daiin	okchy	qotchol	cthor	otaiin	daiin	qotchol	f5v.4
+B	f13r.7	3	qoky	dy	chol	qofain	chedy	daiin	chol	f95r1.6
+B	f13v.10	4	chy	kchor	kchey	she	she	daiin	kchey	f30v.2
+B	f14r.2	2	o	soiiin	ykeey	cheol	cheol	daiin	ykeey	f89r2.27
+B	f14r.11	4	dy	dar	shey	qokal	daiin	daiin	shey	f77v.41
+B	f14v.1	5	dy	daiin	ypchor	qokedy	daiin	daiin	ypchor	f84r.20
+B	f14v.2	7	cthy	ty	otchy	dy	dy	daiin	otchy	f33v.5
+B	f14v.5	6	qotchy	cthor	daiin	chody	daiin	daiin	daiin	f56r.16
+B	f15r.1	5	shy	shey	chtols	qolar	ol	daiin	chtols	f79v.19
+B	f15r.9	5	odaiin	s	cthl	chol	daiin	daiin	cthl	f3r.20
+B	f15r.14	3	kchy	daiin	chol	dchol	qotchol	daiin	chol	f22r.12
+B	f15v.2	7	cthy	dar	kain	okody	daiin	daiin		f101v.20
+B	f15v.3	3	daiin	okeor	qokor	daldy	chedy	daiin	qokor	f89v1.15
+B	f15v.7	4	sho	chy	s	ar	chol	daiin		f20v.8
+B	f15v.7	6	chy	chy	s	chaiin	daiin	daiin	s	f35r.12
+B	f15v.8	4	ol	oty	oiin	dain	chedy	daiin	oiin	f80r.24
+B	f15v.8	5	oiin	shol	oty	sho	shol	daiin	oty	f23v.7
+B	f15v.11	3	cheor	daiin	chol	sheedy	ol	daiin	chol	f76v.11
+B	f15v.11	4	chol	cthy	daiin	daiin	daiin	daiin	daiin	f3r.3
+B	f15v.12	3	cthor	chor	chol	oscho	chol	daiin	chol	f37v.2
+B	f16r.3	5	qoy	choky	koiin	chodair	s	daiin	koiin	f89v1.8
+B	f16r.11	5	cthy	kchy	chy	okchy	chy	daiin	chy	f22r.12
+C	f17r.3	2	chol	chy	or	keol	chol	daiin	or	f2v.6
+C	f17r.9	3	chckhy	dar	o	qokal	daiin	daiin		f77v.22
+C	f17v.2	5	okol	okal	odaiin	aiin	aiin	daiin	odaiin	f86v4.8
+C	f17v.5	3	chol	tchol	dolcheey	chytchy	shol	daiin	dolcheey	f9r.7
+C	f17v.14	4	okeeol	okeol	chodaiin	saiin	okeor	daiin	chodaiin	f99v.22
+C	f17v.17	5	dol	cthor	qopchaiin	ksheo	daiin	daiin	qopchaiin	f42r.10
+C	f18r.5	3	shor	cthol	cthaiin	cthol	daiin	daiin	cthaiin	f28r.3
+C	f18r.6	7	dar	dal	dar	okal	ol	daiin	dar	f78v.5,f89v2.16
+C	f18r.10	3	shor	ol	qokchol	qokeey	shol	daiin	qokchol	f81r.6
+C	f18v.3	3	shy	qoky	qoky	kolshd	shedy	daiin		f80v.23
+C	f19r.5	4	qoky	r	daiin	kedy	chedy	daiin		f40v.16
+C	f19r.6	2	y	shy	shor	sheedy	daiin	daiin		f81r.29
+C	f19r.7	3	ky	dor	cthar	ty	ty	daiin	cthar	f7v.3
+C	f19r.8	6	chor	shy	dorl	ody	chol	daiin	dorl	f47v.5
+C	f19v.3	2	otchy	daiin	chol	qodal	daiin	daiin	chol	f85r1.8
+C	f19v.3	5	qotol	daiin	ytol	sheol	sheol	daiin		f99r.31
+C	f19v.4	4	qotol	daiin	daiin	sheol	sheol	daiin	daiin	f99r.31
+C	f19v.6	4	cthol	s	chocthy	poldy	daiin	daiin	chocthy	f88r.26
+C	f19v.11	3	dar	daiin	okchor	chol	ol	daiin		f37r.4
+C	f19v.11	5	daiin	otam	cthor	shar	daiin	daiin	cthor	f86v5.13
+C	f20r.6	4	qotol	daiin	cheey	sheol	sheol	daiin	cheey	f99r.31
+C	f20r.6	7	chy	daiin	choiin	yty	daiin	daiin	choiin	f4r.4
+C	f20r.7	6	dol	otaiin	shol	aiin	ol	daiin	shol	f105v.31
+C	f20r.8	3	cheo	cheody	r	doiin	daiin	daiin	r	f102v1.21
+C	f20r.12	7	qoteey	dar	daiin	qoteedy	daiin	daiin	daiin	f75r.42
+C	f20v.4	2	sho	aiin	or	r	or	daiin	or	f104v.27
+C	f20v.4	3	or	shol	aiin	shkair	aiin	daiin	aiin	f33v.9
+C	f20v.5	8	otchy	dy	chcphy	qotcho	daiin	daiin	chcphy	f5r.3
+C	f20v.8	4	sho	chy	ar	s	chol	daiin	ar	f15v.7
+C	f20v.8	5	ar	daiin	chy	aiin	al	daiin	chy	f55v.12
+C	f20v.9	4	cho	chol	cthy	s	s	daiin	cthy	f6r.7,f93r.6
+C	f20v.10	4	chol	chy	daiin	keol	chol	daiin	daiin	f2v.6
+C	f20v.10	6	chy	ety	chor	kcheeor	chor	daiin	chor	f113r.10
+C	f21r.2	2	saiin	oky	chcphy	olaiin	ar	daiin	chcphy	f76r.49
+C	f21r.6	5	chol	qokeol	kol	cheey	chol	daiin	kol	f100v.15
+C	f21r.10	4	chy	qotaiin	ky	chaiin	chedy	daiin	ky	f4r.3
+C	f21r.11	3	chol	tchol	shol	chytchy	shol	daiin	shol	f9r.7
+C	f21r.12	4	sheey	chor	ysheol	qotaiin	qokain	daiin	ysheol	f113v.14
+C	f21r.12	7	chol	chkaiin	daiin	daiin	daiin	daiin	daiin	f28v.5
+C	f21v.2	7	choty	daiin	tchol	chyty	ol	daiin	tchol	f35v.3
+C	f21v.4	2	sho	choty	chodaiin	kshey	keey	daiin	chodaiin	f42r.14
+C	f21v.4	4	choty	daiin	chol	chyty	ol	daiin	chol	f35v.3
+C	f22r.2	6	kor	daiin	qokchol	qokor	shey	daiin	qokchol	f37r.7
+C	f22r.5	5	dar	chor	daiin	chcthy	ol	daiin	daiin	f103v.3
+C	f22r.5	7	chor	oky	oldor	chol	ar	daiin	oldor	f3r.8
+C	f22r.12	3	cthy	kchy	okchy	chy	chy	daiin	okchy	f16r.11
+C	f22v.6	3	shy	otaiin	tchor	ykolor	daiin	daiin	tchor	f43r.8
+C	f22v.7	3	chor	chory	qokchol	qokeeor	cheky	daiin	qokchol	f99r.17
+C	f22v.8	4	qokol	dam	daiin	cheeo	chol	daiin	daiin	f104r.9
+C	f23r.2	3	ar	daiin	chor	aiin	al	daiin	chor	f55v.12
+C	f23r.2	7	otchy	daiin	lolchor	qodal	daiin	daiin	lolchor	f85r1.8
+C	f23r.5	3	qokchol	chol	ytom	qokchody	chor	daiin	ytym	f93v.4
+C	f23r.5	6	dair	ar	chol	otar	al	daiin		f105r.32
+C	f23r.5	8	ar	ol	ol	aiin	aiin	daiin	ol	f113r.46
+C	f23r.10	7	odal	dy	chal	sho	qokaiin	daiin	chal	f45v.8
+C	f23v.5	3	chear	dol	shor	chol	aiin	daiin	shor	f88r.31
+C	f23v.7	3	oiin	shol	sho	oty	chol	daiin	sho	f15v.8
+C	f23v.8	8	chor	dam	olol	chom	chol	daiin	olol	f54r.11
+C	f23v.9	4	dar	ar	oldar	okar	ar	daiin	oldar	f86v6.23
+C	f23v.10	3	chy	chol	kshol	daiin	chol	daiin	kshol	f49v.40
+C	f24r.3	5	okol	ckhy	qotar	cheody	daiin	daiin	qotar	f51r.4
+C	f24r.6	4	otal	qoky	qocthol	chckhy	shedy	daiin	qocthol	f80v.2
+C	f24r.7	4	s	cthol	cheor	cham	aiin	daiin	cheor	f3r.5
+C	f24r.15	4	ol	s	dal	okachey	daiin	daiin	dal	f90r1.5
+C	f24r.16	4	dal	dal	dam	chdy	shedy	daiin	dam	f76r.28,f89v1.14
+C	f24v.13	4	chol	sho	odor	oeear	daiin	daiin	odor	f58v.14
+D	f25r.1	4	daiin	shody	cky	cphodar	aiin	daiin	cky	f87v.1
+D	f25v.5	5	dshey	dol	qochol	olkchy	chol	daiin	qochol	f84v.14
+D	f26r.3	9	y	saiin	sheey	qotalody	cheol	daiin		f58v.2
+D	f26r.3	10	sheey	s	saiin	chcthso	ol	daiin		f100r.12
+D	f26r.10	2	shese	sheos	aiin	shodaiin	shodaiin	daiin	aiin	f90v2.1
+D	f26v.2	4	qokedy	sar	otedy	chckhdy	chedy	daiin	otedy	f83r.21
+D	f26v.2	7	y	qokedy	etedy	cheky	shedy	daiin	etedy	f33r.3
+D	f26v.3	8	ckhdy	chedy	odar	qokain	qokain	daiin		f78r.32
+D	f26v.3	10	chedy	okchdy	ytedy	qokshd	qokain	daiin	ytedy	f94v.5
+D	f26v.5	4	qoteedy	qotedy	qokody	chedy	qokeedy	daiin	qokody	f76v.13
+D	f26v.6	2	toeedy	shedy	keody	otor	otor	daiin	keody	f65v.4
+D	f26v.6	8	or	dar	cheeky	aiin	aiin	daiin	cheeky	f86v6.17
+D	f26v.6	10	dar	cheky	chey	chor	aiin	daiin	chey	f54v.4
+D	f27r.2	4	shol	dar	dain	ykol	daiin	daiin	dain	f89v1.17
+D	f27r.3	9	daiin	dam	chey	ctheody	daiin	daiin	chey	f89r1.8
+D	f27r.4	3	chor	chy	char	chy	daiin	daiin	char	f56r.1
+D	f27r.5	3	chees	shy	ctho	ykeor	ar	daiin	ctho	f88r.11
+D	f27r.6	2	chy	chor	tchols	saiin	chor	daiin		f88r.20
+D	f27r.10	4	s	chy	y	os	aiin	daiin	y	f6v.15
+D	f28r.3	3	shor	cthol	cthol	cthaiin	chol	daiin	cthol	f18r.5
+D	f28r.7	7	dshor	dar	dol	ykaiin	ykaiin	daiin	dol	f86v6.9
+D	f28r.8	3	daiin	kol	okchey	oteedy	shol	daiin	okchey	f105v.27
+D	f28v.3	2	chor	chy	chol	chy	daiin	daiin	chol	f56r.1
+D	f28v.4	8	sheol	daiin	shor	stsheol	chol	daiin	shor	f90v1.11
+D	f28v.5	2	otol	daiin	chol	chedy	chol	daiin	chol	f84v.17
+D	f28v.5	3	chol	chkaiin	daiin	daiin	daiin	daiin	daiin	f21r.12
+D	f29r.2	6	chol	choky	chchoty	chol	chol	daiin		f44v.11
+D	f29v.2	4	chol	chey	cthy	ar	chol	daiin	cthy	f58v.33
+D	f29v.3	3	chol	shey	kor	tshodeesy	daiin	daiin	kor	f1r.22
+D	f29v.7	2	qotcho	daiin	kchor	ytor	cheol	daiin	kchor	f5v.3
+D	f29v.8	8	chy	dol	cthody	etodaiin	daiin	daiin	cthody	f8r.15
+D	f29v.9	3	chokor	chy	chor	chkar	chkar	daiin	chor	f56r.4
+D	f29v.12	3	otchey	y	s	okain	daiin	daiin	s	f79r.24
+D	f30r.3	2	chodaiin	chey	chory	qokaiin	cthy	daiin		f76r.28
+D	f30r.3	4	chey	saiin	doiin	keey	qokeedy	daiin		f102v2.21
+D	f30r.3	6	saiin	cheey	chorain	okain	ol	daiin		f108v.49
+D	f30r.6	8	dor	dy	chseeor	deol	chol	daiin	chseeor	f7v.9
+D	f30r.9	2	dchey	chol	qochar	ckhol	keey	daiin	qochar	f8r.15
+D	f30r.11	3	cheor	cheor	chey	ar	ol	daiin	chey	f115r.9
+D	f30v.2	3	chy	kchor	she	kchey	kchey	daiin	she	f13v.10
+D	f31r.4	2	qotar	dar	chy	okedy	okedy	daiin	chy	f43r.5
+D	f31r.4	6	r	cheey	ar	ol	aiin	daiin	ar	f75r.12
+D	f31r.7	3	saiin	sheol	checkhey	ol	ol	daiin	checkhey	f79r.15
+D	f31r.8	2	shedy	cheol	qokedy	qokaiin	ol	daiin	qokedy	f76r.32
+D	f31r.11	3	qokchy	chey	dal	okal	daiin	daiin	dal	f55v.9
+D	f31r.12	5	sheey	dar	chedaiin	tcheo	qokain	daiin	chedaiin	f104v.42
+D	f31r.14	4	chedy	okeedy	daiin	qokeey	qokeey	daiin	daiin	f111v.38
+D	f31v.1	3	sheedy	oteedy	otedy	qotchedar	qokeedy	daiin	otedy	f104v.35
+D	f31v.3	3	daiin	okedy	shedal	olkeedy	chedy	daiin	shedal	f81v.3
+D	f31v.4	8	al	okeedy	ockhedy	solshey	chedy	daiin	ockhedy	f76r.55
+D	f31v.11	3	ar	chedy	ckheos	shol	al	daiin	ckheos	f114r.29
+D	f32r.2	3	okchor	ckhy	sheor	daiin	daiin	daiin	sheor	f37r.11
+D	f32r.2	4	sheor	dal	ckhy	sholfchor	ol	daiin	ckhy	f88r.7
+D	f32r.7	2	otol	ol	dol	ekchody	chol	daiin	dol	f54r.3
+D	f32r.13	3	r	dain	ol	ol	aiin	daiin		f80r.24,f111v.18
+D	f32v.2	2	daiin	chy	odar	qol	daiin	daiin	odar	f38v.7
+D	f32v.2	3	odar	daiin	chy	sheey	shey	daiin	chy	f108v.24
+D	f32v.2	6	chey	ldy	tcho	okeey	otedy	daiin		f79v.33
+D	f32v.3	2	shor	chckhy	daiin	ykal	qokain	daiin	daiin	f46r.3
+D	f32v.3	5	dsho	daiin	dain	cphy	dal	daiin	dain	f47r.11
+D	f32v.4	6	chaiin	r	qotcho	ckhy	chy	daiin	qotcho	f35r.10
+D	f32v.10	5	chol	cphol	daiin	chor	chol	daiin		f9v.2
+D	f32v.10	6	daiin	cthol	cphol	far	chol	daiin		f1r.24
+E	f33r.1	8	otchedy	daiin	lfchdy	chedy	qokeedy	daiin	lfchdy	f112v.13
+E	f33r.3	3	y	qokedy	cheky	etedy	shedy	daiin	cheky	f26v.2
+E	f33r.3	4	cheky	shedy	qokedy	ol	ol	daiin	qokedy	f81v.18
+E	f33r.4	10	chkeey	aiin	far	lkar	or	daiin	far	f111r.30
+E	f33r.5	7	kor	okal	aiin	chaiin	shey	daiin	aiin	f47r.9
+E	f33r.7	6	aiin	okain	cheekaiin	chcthy	or	daiin	cheekaiin	f106v.4
+E	f33v.5	2	tchdy	okaiin	chody	sheeey	dar	daiin	chody	f105v.37
+E	f33v.5	8	cthy	ty	dy	otchy	otchy	daiin	dy	f14v.2
+E	f33v.6	6	chdy	oldy	chdy	dalal	okedy	daiin	chdy	f81v.3
+E	f33v.9	6	or	shol	shkair	aiin	aiin	daiin	shkair	f20v.4
+E	f33v.9	13	okain	dy	dal	cheeky	chedy	daiin	dal	f81v.4
+E	f34r.5	2	qoteedy	shedy	shedy	qokaiin	qokedy	daiin	shedy	f77r.11,f77r.14
+E	f34r.5	9	chedy	okaiin	otey	qockhey	qokain	daiin	otey	f106v.35
+E	f34r.14	4	y	ol	kar	olkor	ol	daiin	kar	f95r2.6
+E	f34r.14	11	chedy	cheky	chcthedy	qotain	qokain	daiin	chcthedy	f80r.45
+E	f34v.3	5	olchdy	or	char	sar	sar	daiin	char	f84r.30
+E	f34v.3	10	chcthy	chckhy	okchdy	chdy	qokain	daiin	okchdy	f94v.12
+E	f34v.6	4	qokchdy	cheol	qokees	otedy	qokal	daiin	qokees	f85r1.3
+E	f34v.7	3	chedy	keedy	chey	qol	ol	daiin	chey	f77r.33
+E	f34v.11	3	ody	aiin	s	ar	or	daiin	s	f86v5.14
+E	f35r.2	3	chokaiin	daiin	qotchy	ykcho	chody	daiin		f51r.6
+E	f35r.4	4	ckhol	daiin	cheey	chckhey	daiin	daiin	cheey	f53v.5
+E	f35r.9	3	chear	chear	aiin	okain	or	daiin	aiin	f113r.33
+E	f35r.9	5	chear	chaiin	shor	shol	chol	daiin		f8v.3
+E	f35r.10	4	chaiin	r	ckhy	qotcho	shaiin	daiin	ckhy	f32v.4
+E	f35r.10	6	r	s	chl	choy	aiin	daiin	chl	f101v.20
+E	f35r.12	3	chy	chy	chaiin	s	daiin	daiin	chaiin	f15v.7
+E	f35v.4	3	qotchy	cthy	dchy	okchol	daiin	daiin	dchy	f11r.7
+E	f36r.6	3	cthor	s	ykaiiin	orchey	chol	daiin		f9r.1
+E	f36v.2	2	qotar	daiin	chol	ytedy	chol	daiin		f86v5.18
+E	f36v.3	5	otaiin	otar	qopchor	ykaiin	otal	daiin	qopchor	f86v5.20
+E	f37r.4	5	dar	daiin	chol	okchor	ol	daiin		f19v.11
+E	f37r.7	4	kor	daiin	qokor	qokchol	shey	daiin	qokor	f22r.2
+E	f37r.11	2	okchor	ckhy	daiin	sheor	daiin	daiin	daiin	f32r.2
+E	f37v.2	4	cthor	chor	oscho	chol	chol	daiin		f9v.2,f15v.12
+E	f37v.3	3	shy	daiin	chon	kcheey	daiin	daiin	chon	f56r.11
+E	f37v.9	2	dor	sho	chor	chodaiin	chol	daiin	chor	f1r.16
+E	f37v.19	3	ykoiin	daiin	qotal	shol	shol	daiin		f5v.4
+E	f38r.5	5	chor	dain	ctho	chey	daiin	daiin	ctho	f1r.20
+E	f38v.1	5	oteol	s	okeey	chol	chol	daiin		f3r.16
+E	f38v.3	8	dair	s	daiin	shkeeo	al	daiin	daiin	f90r1.3
+E	f38v.4	2	okeey	qokeey	daiin	okeeedy	qokeey	daiin		f104v.43
+E	f38v.5	4	chol	dody	oteeol	qotchedy	qotchedy	daiin	oteeol	f112r.8
+E	f38v.7	2	daiin	chy	qol	odar	daiin	daiin	qol	f32v.2
+E	f39r.1	6	shey	dy	fsey	qokey	qokain	daiin	/	f102v1.10
+E	f39r.1	12	shey	dy	koly	qokey	qokain	daiin	/	f102v1.10
+E	f39r.3	10	or	dy	cheey	yty	aiin	daiin		f10r.3
+E	f39r.8	2	lchedy	qokaiin	shedy	pchedy	chedy	daiin	shedy	f78r.43
+E	f39r.11	4	aiin	ykar	y	shee	qokaiin	daiin		f46r.3
+E	f39r.12	5	olor	aiin	chls	ched	or	daiin	chls	f108v.39
+E	f39r.12	7	aiin	ches	oky	chdy	otal	daiin	oky	f112r.13
+E	f39r.12	8	oky	aiin	ches	okar	or	daiin	ches	f102v2.33
+E	f39r.13	5	qokaiin	kar	chor	chey	chol	daiin	chor	f106v.39
+E	f39r.13	9	otedy	saiin	tedy	cheol	qokeedy	daiin		f85r1.3
+E	f39r.14	6	daiin	ykeey	chedy	checkhy	cheey	daiin	chedy	f103v.28
+E	f39r.14	8	ykeey	otal	daiin	otaiin	okeey	daiin	daiin	f105v.15
+E	f39v.5	6	otar	aiin	or	ytar	or	daiin	or	f86v5.20
+E	f39v.5	7	or	okaiin	aiin	aiin	aiin	daiin	aiin	f55v.9,f107r.11
+E	f39v.7	3	shedy	sheedy	qokar	ol	qol	daiin	qokar	f78v.24
+E	f39v.9	9	shody	shdy	okal	otchdy	qokeedy	daiin		f43r.11
+E	f39v.11	8	chckhy	dy	dalor	ykedy	daiin	daiin	dalor	f43r.13
+E	f39v.13	2	dain	otedy	ockhedy	ar	chey	daiin	ockhedy	f108r.48
+E	f40r.1	8	olkedy	ar	opches	ches	or	daiin	opches	f81r.31
+E	f40r.2	3	okar	dar	okedy	otar	ar	daiin	okedy	f75r.36
+E	f40r.4	9	oky	ol	okoldy	cheeor	chol	daiin	okoldy	f102v2.32
+E	f40r.5	5	okol	chedy	ol	chedy	okaiin	daiin	ol	f113r.5
+E	f40r.6	2	tor	ar	or	arol	chey	daiin	or	f80v.41
+E	f40r.6	9	chdy	oraiin	kar	raly	dol	daiin	kar	f103v.46
+E	f40v.3	3	air	okaiin	ain	kalkal	okaiin	daiin	ain	f107v.20
+E	f40v.7	3	qokol	s	chedy	chololy	daiin	daiin	chedy	f3r.5
+E	f40v.15	2	qokchey	or	qody	dal	dal	daiin	qody	f86v3.17
+E	f40v.15	4	or	okaiin	aiiin	aiin	aiin	daiin		f55v.9,f107r.11
+E	f40v.16	5	ar	qoky	okar	chey	al	daiin	okar	f115r.27
+E	f40v.16	6	okar	kedy	qoky	otal	ol	daiin	qoky	f112v.8
+E	f40v.16	7	qoky	r	kedy	daiin	chedy	daiin	kedy	f19r.5
+E	f40v.18	3	otain	okal	chckhy	okais	ar	daiin	chckhy	f81r.25
+F	f41r.4	7	cthey	oteey	chees	qokeey	chey	daiin		f100r.13
+F	f41v.3	5	aiin	okedy	shekey	sheedar	otedy	daiin	shekey	f112v.30
+F	f41v.7	8	aiin	oly	okeody	okain	ol	daiin	okeody	f79r.42
+F	f41v.8	2	daiin	lkol	olkeeo	ckheol	shckhy	daiin	olkeeo	f105v.24
+F	f42r.10	3	dol	cthor	ksheo	qopchaiin	daiin	daiin	ksheo	f17v.17
+F	f42r.10	6	otol	chol	cthol	kchos	chol	daiin	cthol	f49v.26
+F	f42r.14	2	sho	choty	kshey	chodaiin	cthy	daiin	kshey	f21v.4
+F	f42r.20	7	chol	chal	chol	kor	chor	daiin	shol	f1r.15
+F	f42v.11	2	qo	qokeey	aiin	qokeey	qokain	daiin	aiin	f108r.6
+F	f42v.13	5	shey	daiin	checthhy	kchedy	qokain	daiin	checthhy	f115r.38
+F	f43r.1	10	aiin	dar	cphhy	al	okal	daiin	cphey	f105v.6
+F	f43r.2	3	oteol	ar	ytedy	otedy	ar	daiin	ytedy	f113v.10
+F	f43r.4	4	tedy	or	kar	dar	dar	daiin		f84r.32
+F	f43r.5	6	qotar	dar	okedy	chy	shedy	daiin	okedy	f31r.4
+F	f43r.8	10	shy	otaiin	ykolor	tchor	daiin	daiin		f22v.6
+F	f43r.9	3	qotedy	cheey	dor	chedar	ol	daiin	dor	f82r.13
+F	f43r.11	6	shody	shdy	otchdy	okal	okal	daiin	oteedy	f39v.9
+F	f43r.12	3	shol	shedy	qokol	qokor	ol	daiin	qokol	f108r.14
+F	f43r.13	10	chckhy	dy	ykedy	dalor	daiin	daiin		f39v.11
+F	f43v.2	2	shedy	otedy	octhy	qol	qokedy	daiin	octhy	f84v.26
+F	f43v.6	7	shedy	otey	pchdol	qokaiin	qokeey	daiin	pchdol	f80v.6
+F	f43v.8	3	ochedy	chedy	oteody	cheedy	lkaiin	daiin	oteody	f104v.7
+F	f43v.8	7	daiin	ykar	sheody	ykalkain	ar	daiin	sheody	f86v5.16
+F	f43v.12	9	chedy	oteol	cthey	qokain	qokain	daiin	cthey	f103r.19
+F	f43v.13	6	dy	otedy	keody	dar	qokedy	daiin	keody	f82v.6
+F	f43v.13	8	otedy	okedar	cheetam	qokedy	qokedy	daiin	cheetam	f76v.7
+F	f43v.14	3	chedy	chedal	okeedy	daiin	qokaiin	daiin	okeedy	f112v.13
+F	f43v.14	5	chedal	cheky	olkey	fchedy	chedy	daiin	olkey	f77v.27
+F	f44r.5	5	chor	sheey	cheeky	chor	ol	daiin		f8r.4
+F	f44r.6	7	qotchy	dar	otchy	oty	daiin	daiin	otchy	f52r.4
+F	f44r.8	5	ofchey	shol	roiry	dsheey	dsheey	daiin		f8r.9
+F	f44r.9	5	qoky	qokchy	qotchy	chckhy	daiin	daiin	qotchy	f77v.26
+F	f44r.10	3	okchy	ykol	qoto	shdy	shdy	daiin	qoto	f66r.58
+F	f44r.10	7	choky	dam	chol	chol	chol	daiin	chol	f114v.16
+F	f44v.1	5	dchor	shol	otol	chol	chol	daiin		f4r.2
+F	f44v.2	8	shol	ar	qotor	qokain	okar	daiin	qotor	f58v.31
+F	f44v.11	3	chol	choky	chol	chchoty	daiin	daiin	chol	f29r.2
+F	f44v.11	6	okaiin	otal	cthy	otaiin	otaiin	daiin	cthy	f114v.31
+F	f44v.12	4	chaiin	ctho	chcthy	chcthy	daiin	daiin	chcthy	f10r.4
+F	f45r.1	5	shey	char	qop	qokain	qokain	daiin	qop	f111v.19
+F	f45r.2	2	shor	qoky	cthy	ytoldy	shedy	daiin	cthy	f52r.2
+F	f45r.8	7	cthey	daiin	otydal	qokol	chol	daiin		f89v1.10
+F	f45v.1	5	chey	shor	fsholom	qokoiin	shor	daiin	fsholom	f56v.1
+F	f45v.3	2	qokchy	or	l	orar	daiin	daiin	l	f76r.5
+F	f45v.8	3	odal	dy	sho	chal	chal	daiin	sho	f23r.10
+F	f46r.3	3	shor	chckhy	ykal	daiin	daiin	daiin		f32v.3
+F	f46r.3	11	aiin	ykar	shee	y	ar	daiin	shee	f39r.11
+F	f46r.4	3	chol	chckhy	kaldy	olkol	daiin	daiin	kaldy	f82v.37
+F	f46r.7	4	qokaiin	qokchdy	ytchdy	chody	chedy	daiin	ytchdy	f107r.25
+F	f46r.8	8	chody	s	cthdy	cthy	daiin	daiin	cthdy	f11r.6
+F	f46r.8	10	s	chey	cheos	aiin	aiin	daiin	cheos	f103r.14
+F	f46r.14	5	cheol	dam	okal	kol	daiin	daiin	okal	f89r2.13
+F	f46v.1	5	shedy	ytedy	opchedy	qokedy	chedy	daiin	opchedy	f81v.12
+F	f46v.2	6	daiin	otar	qokedy	otol	aiin	daiin	qokedy	f55r.13
+F	f46v.2	9	ar	otedy	oldy	daiiidy	aiin	daiin	oldy	f105v.6
+F	f46v.3	10	qoty	chedy	shedy	ol	ol	daiin	shedy	f76r.3
+F	f46v.5	9	chedy	s	okeedy	olchey	daiin	daiin	okeedy	f84v.34
+F	f46v.5	10	okeedy	ar	s	qochy	qokeedy	daiin	s	f76r.45
+F	f46v.6	4	chedy	qotedy	olaiin	qotedy	qokeey	daiin		f82v.7
+F	f46v.7	5	ched	chedy	l	chedy	al	daiin	lchedy	f106r.2
+F	f47r.1	5	shol	chdy	daiin	qotar	or	daiin	daiin	f95r2.6
+F	f47r.3	2	dor	chy	chol	chol	chol	daiin	chol	f101r.5
+F	f47r.3	6	ckhey	dain	chol	daiin	daiin	daiin	chol	f49v.24
+F	f47r.4	3	cthey	chol	chokain	okal	chol	daiin	chokain	f101r.2
+F	f47r.6	8	shol	chdy	shol	qotar	or	daiin	shol	f95r2.6
+F	f47r.9	3	kor	okal	chaiin	aiin	shey	daiin	chaiin	f33r.5
+F	f47r.11	2	dsho	daiin	cphy	dain	dal	daiin	cphy	f32v.3
+F	f47v.4	3	sheey	sho	kol	ksheody	daiin	daiin	kol	f54r.7
+F	f47v.5	4	chor	shy	ody	dorl	daiin	daiin	ody	f19r.8
+F	f47v.13	3	daiin	chaiin	chdlcty	chol	chol	daiin	chdlety	f49v.40
+F	f48r.6	5	qokedy	qotol	lotal	lshedy	shedy	daiin	lotal	f82v.6
+F	f48v.2	6	otar	cthdy	yotedy	olchedy	ol	daiin	yotedy	f78r.31
+F	f48v.6	4	okar	or	otar	aral	ar	daiin	otar	f108v.10
+F	f48v.9	2	tor	okal	shody	kain	or	daiin	shody	f80v.21
+F	f48v.9	7	oly	lol	loldy	chaly	shey	daiin	loldy	f76r.43
+F	f48v.10	11	cthey	ar	okar	ckheeody	daiin	daiin	okar	f96v.5
+G	f49r.3	5	daiin	cheo	dor	okeeey	daiin	daiin		f90v1.8
+G	f49r.5	2	chor	chey	sheor	ydaiin	chol	daiin	sheor	f89r2.14
+G	f49r.12	3	cheo	daiin	kcho	ro	daiin	daiin	kcho	f90r2.5
+G	f49r.21	3	chor	shol	ety	cheky	chol	daiin	ety	f89r2.13
+G	f49v.4	2	qokchy	sho	qokchod	qotched	daiin	daiin	qokchod	f104v.19
+G	f49v.24	3	ckhey	dain	daiin	chol	chol	daiin	daiin	f47r.3
+G	f49v.26	2	qokeol	otol	chokeeody	chockhy	chockhy	daiin	chokeeody	f99v.12
+G	f49v.26	4	otol	chol	kchos	cthol	chol	daiin		f42r.10
+G	f49v.36	4	chol	cho	s	cheol	cheol	daiin	s	f100r.27
+G	f49v.40	2	oaiin	daiin	chy	ypcholy	ol	daiin	chy	f101r.7
+G	f49v.40	3	chy	chol	daiin	kshol	chol	daiin	daiin	f23v.10
+G	f49v.40	4	daiin	chaiin	chol	chdlcty	chy	daiin	chol	f47v.13
+G	f50r.4	2	tchdy	chedy	qokar	dar	dar	daiin	qokas	f115r.22
+G	f50r.4	4	chedy	qokaiin	qokchdy	qokaiin	shedy	daiin	qokchdy	f77r.34
+G	f50r.5	7	ar	qokchdy	y	arody	al	daiin	y	f86v6.3
+G	f50r.6	7	cheeor	daiin	olkady	ol	ol	daiin		f102v2.32
+G	f50r.7	3	qotal	otaiin	kaiin	yshey	shedy	daiin	kaiin	f86v5.17
+G	f50r.9	4	ykeey	qokain	kaiin	loeey	okeey	daiin	kaiin	f78v.6
+G	f50v.6	2	daiin	okal	kedair	checthy	aiin	daiin	kedair	f84v.15
+G	f50v.6	7	okar	okedy	okchey	okedy	ar	daiin	okchey	f108r.33
+G	f50v.7	7	daiin	qotchdy	choky	chckhdy	chey	daiin	choky	f85r1.8
+G	f50v.8	8	chckhy	okain	olkaiin	qokedy	qokain	daiin	olkaiin	f108r.34
+G	f51r.4	2	daiin	okol	cthes	chedar	dain	daiin		f106r.16
+G	f51r.4	4	okol	ckhy	cheody	qotar	daiin	daiin	cheody	f24r.3
+G	f51r.6	3	chokaiin	daiin	ykcho	qotchy	chody	daiin		f35r.2
+G	f51r.8	4	ckhey	qokey	ckheody	qkeody	ckhey	daiin		f102r2.19
+G	f52r.2	3	shor	qoky	ytoldy	cthy	shedy	daiin	ykoldy	f45r.2
+G	f52r.4	5	qotchy	dar	oty	otchy	qokchy	daiin	oty	f44r.6
+G	f52r.8	4	shey	s	kom	lol	qokain	daiin	kom	f103r.14
+G	f52v.5	4	cheor	dy	cpheodor	sheol	ol	daiin		f78v.32
+G	f53r.2	3	dain	oty	schoshe	otchy	chedy	daiin		f79v.29
+G	f53v.5	3	ckhol	daiin	chckhey	cheey	daiin	daiin	chckhey	f35r.4
+G	f53v.12	2	ycheey	oky	kchy	okay	aiin	daiin	kchy	f1r.25
+G	f54r.3	4	otol	ol	ekchody	dol	chol	daiin		f32r.7
+G	f54r.3	6	ol	or	s	olaiin	chedy	daiin	s	f40r.9
+G	f54r.7	2	dor	sheey	s	oldy	chol	daiin	s	f99r.43
+G	f54r.7	4	sheey	sho	ksheody	kol	qokaiin	daiin	ksheody	f47v.4
+G	f54r.7	6	sho	cheey	or	qokar	ol	daiin	or	f107v.27
+G	f54r.8	5	dar	s	sheekal	cho	ol	daiin	sheekal	f6r.4
+G	f54r.9	2	o	or	aiin	aiin	aiin	daiin		f115r.21
+G	f54r.9	6	sal	chor	qokor	dar	chedy	daiin	qokor	f87r.5
+G	f54r.9	7	qokor	ckhol	chor	sharal	daiin	daiin	chor	f58r.35
+G	f54r.10	3	ol	or	dol	olaiin	chedy	daiin	dol	f40r.9
+G	f54r.10	5	or	chol	chol	aiin	aiin	daiin	chol	f101r.2
+G	f54r.11	7	chor	dam	chom	olol	daiin	daiin		f23v.8
+G	f54r.11	10	or	chol	sho	aiin	aiin	daiin	sho	f101r.2
+G	f54v.3	6	chody	cheol	ykoldam	qotain	chedy	daiin	ykoldam	f115r.15
+G	f54v.4	2	dar	cheky	chor	chey	aiin	daiin	chor	f26v.6
+G	f54v.6	3	cheol	qodaiin	shocthy	oteey	chol	daiin	shocthy	f106v.10
+G	f54v.7	3	sheody	s	qoctheol	chan	qokedy	daiin	qoctheol	f5r.4
+G	f54v.10	4	chckhy	dal	qokal	daiin	daiin	daiin	qokal	f108r.16
+G	f54v.16	2	daiin	oldaiin	chol	qopol	ol	daiin	chol	f89v1.5
+G	f55r.2	3	or	chody	aiin	aiin	aiin	daiin	aiin	f86v5.32
+G	f55r.2	9	okar	ykar	ol	qokaiin	ar	daiin	ol	f86v5.15
+G	f55r.2	10	ol	or	ykar	olaiin	chedy	daiin		f40r.9
+G	f55r.3	7	chdy	okaiin	qokar	chckhy	qokain	daiin	qokar	f94v.12
+G	f55r.5	2	y	aiin	or	ches	or	daiin	or	f78r.19
+G	f55r.5	3	or	okal	aiin	oiiin	aiin	daiin	aiin	f78v.30
+G	f55r.7	4	chody	qotchdy	kshdy	kotody	chey	daiin	kshdy	f66v.7
+G	f55r.10	11	dar	ol	chd	otakeol	ol	daiin		f113v.42
+G	f55r.13	4	daiin	otar	otol	qokedy	aiin	daiin	otol	f46v.2
+G	f55v.3	9	aiin	kar	ol	aly	chol	daiin	ol	f106v.1
+G	f55v.9	3	qokchy	chey	okal	dal	daiin	daiin	okal	f31r.11
+G	f55v.10	4	s	okaiin	aiin	chol	aiin	daiin	aiin	f6r.7
+G	f55v.12	3	or	olkeechy	cheky	arorsheey	arorsheey	daiin		f104r.28
+G	f55v.12	8	aiin	otam	daiin	okal	daiin	daiin	daiin	f80v.21
+G	f56r.2	3	chol	kor	choly	chol	chey	daiin		f1r.15,f29v.3
+G	f56r.4	4	chokor	chy	chkar	chor	chor	daiin	chkor	f29v.9
+G	f56r.6	4	dchey	daiin	keey	chokol	okol	daiin	keey	f88r.19
+G	f56r.11	2	shy	daiin	kcheey	chon	daiin	daiin	kcheey	f37v.3
+G	f56r.16	2	qotchy	cthor	chody	daiin	daiin	daiin		f14v.5
+G	f56r.16	3	chody	chey	cthor	cheor	daiin	daiin		f89v2.9
+G	f56v.1	4	chey	shor	qokoiin	fsholom	chear	daiin	qokoiin	f45v.1
+H	f58r.5	7	ar	char	al	akaiiky	aiin	daiin	al	f107v.23
+H	f58r.7	2	saiin	dal	cholkeey	cheocphey	ol	daiin	cholkeey	f89r1.15
+H	f58r.8	8	otey	dy	kal	qoky	qokedy	daiin	kal	f75v.45
+H	f58r.9	6	aiin	sheey	arary	alchl	ol	daiin	arary	f113r.6
+H	f58r.10	5	shar	otar	chepchey	al	aiin	daiin	chepchey	f103v.41
+H	f58r.17	5	ykal	qoky	dalchdy	chdy	chedy	daiin	dalchdy	f94r.8
+H	f58r.17	8	dal	s	ytchody	sheol	shedy	daiin	ytchody	f89r2.25
+H	f58r.23	2	shol	chotar	aleedy	tchedy	aiin	daiin		f106r.15
+H	f58r.27	11	char	am	ar	cfhar	aiin	daiin		f1v.1
+H	f58r.31	8	chol	qokal	kam	qooiin	shedy	daiin	kam	f102v1.11
+H	f58r.35	4	qokor	ckhol	sharal	chor	chor	daiin	sharal	f54r.9
+H	f58v.2	6	y	saiin	qotalody	sheey	cheol	daiin		f26r.3
+H	f58v.3	5	ckheey	okey	qokeol	qokeor	chol	daiin		f102v2.38
+H	f58v.7	2	y	qokeey	daiin	cheey	chedy	daiin	daiin	f103v.4
+H	f58v.7	3	daiin	qokar	qokeey	qokeeody	chedy	daiin	qokeey	f113v.19
+H	f58v.10	7	qokal	okal	qokaiin	otain	chedy	daiin		f111r.54
+H	f58v.14	5	chol	sho	oeear	odor	daiin	daiin	oeear	f24v.13
+H	f58v.18	5	qockhy	aiin	dar	chos	dain	daiin	dar	f67r2.74
+H	f58v.21	6	otal	dair	qokal	cheo	ol	daiin		f114r.16
+H	f58v.24	2	qokal	qokal	daiin	shoky	shedy	daiin	daiin	f82v.10
+H	f58v.27	2	qokar	aiin	s	ol	or	daiin	s	f75v.39
+H	f58v.30	5	sheky	qokeey	qokal	shedy	chedy	daiin	qokal	f116r.25
+H	f58v.31	7	qotal	qokain	shol	shey	shedy	daiin		f82v.22
+H	f58v.31	8	shol	ar	qokain	qotor	daiin	daiin	qokain	f44v.2
+H	f58v.33	3	chol	chey	ar	cthy	daiin	daiin	ar	f29v.2
+H	f58v.38	6	qokol	okor	okol	shsdy	daiin	daiin	okal	f95r2.9
+H	f65v.2	2	daiin	l	sheek	olcheeo	ched	daiin	sheek	f104r.45
+H	f65v.4	2	toeedy	shedy	otor	keody	keody	daiin	otar	f26v.6
+H	f66r.51	6	okedy	qokal	qokeedy	qokedy	qokedy	daiin	qokeedy	f83r.12
+H	f66r.51	7	qokeedy	okedy	qokal	dar	qokeedy	daiin	qokal	f78v.8
+H	f66r.53	2	shdy	chdy	qotedy	qokaiin	olkedy	daiin	qotedy	f95r1.2
+H	f66r.58	11	okchy	ykol	shdy	qoto	qoto	daiin		f44r.10
+H	f66r.66	4	dal	qokar	shedy	tchedy	shedy	daiin		f86v6.24
+H	f66r.68	5	daiin	dol	dal	cthol	chol	daiin	dal	f6v.7
+H	f66r.70	4	chdy	shedy	keody	tal	ol	daiin	keody	f84v.19
+H	f66r.71	7	dal	qokeody	shol	chedy	chedy	daiin	shol	f89r1.7
+H	f66r.72	6	ol	lshedy	ld	checkhy	qokey	daiin	ld	f76v.20
+H	f66r.75	11	shecthy	ol	r	qotain	qokal	daiin	r	f80v.10
+H	f66r.76	5	qokedy	qokaly	lchey	qokedy	shedy	daiin	lchey	f75v.14
+H	f66r.77	3	ar	qokal	olkeol	ockhey	aiin	daiin	olkeol	f107r.41
+H	f66r.77	8	chody	qoky	sheody	chey	shedy	daiin	sheody	f107v.48
+H	f66r.78	5	lshedy	cheedy	lchedy	qokeedy	qol	daiin	lchedy	f76v.20
+H	f66v.4	6	dol	dal	shckhy	oty	shedy	daiin	chckhy	f78v.2
+H	f66v.7	5	chody	qotchdy	kotody	kshdy	choky	daiin	kotody	f55r.7
+I	f67r1.4	5	air	cheey	soar	okaiin	ol	daiin		f105v.22
+I	f67r2.74	6	qockhy	aiin	chos	dar	dain	daiin	chos	f58v.18
+I	f67r2.74	9	okeeody	odaiin	qokoaiin	okeeyteedy	okaiin	daiin		f105r.19
+I	f68r2.1	3	chor	dar	sheal	sal	daiin	daiin	sheal	f87r.5
+I	f68r2.1	4	sheal	opchey	dar	pchedain	qokeedy	daiin	dar	f111v.45
+I	f68v3.2	5	sheey	chal	otchol	qokain	qokain	daiin	otchol	f116r.21
+I	f68v3.2	8	sheey	sheody	daiin	kar	daiin	daiin	daiin	f104r.26
+I	f68v3.2	9	daiin	qokol	sheody	ykchedy	chedy	daiin	sheody	f108r.18
+J	f69r.1	8	ol	otal	ot	char	shedy	daiin	ot	f103v.17
+M	f75r.1	4	okeey	shy	qokar	okeey	daiin	daiin		f116r.2
+M	f75r.5	6	r	ol	ain	or	aiin	daiin	ain	f101r.2
+M	f75r.5	8	ol	sheedy	ol	cheedaiin	daiin	daiin		f112v.23
+M	f75r.7	5	chedy	chy	qokar	qokaiin	daiin	daiin	qokar	f95r1.4
+M	f75r.10	6	qokain	dy	chckhy	shalkl	chedy	daiin	chckhy	f111v.37
+M	f75r.11	2	qokeedy	oly	qokain	chtain	aiin	daiin	qokair	f116r.32
+M	f75r.12	6	r	cheey	ol	ar	aiin	daiin	ol	f31r.4
+M	f75r.12	8	cheey	dy	shey	teeodan	daiin	daiin	shey	f8r.10
+M	f75r.15	10	shedy	qoky	okchdy	qokeeo	qokeedy	daiin	okchdy	f115r.2
+M	f75r.19	6	shey	qokain	ithey	kedy	shey	daiin	ithey	f107v.9
+M	f75r.22	6	or	kar	shey	chol	aiin	daiin	shey	f94r.4
+M	f75r.26	3	ol	dain	sheol	dol	daiin	daiin	sheol	f23r.5
+M	f75r.26	4	sheol	ol	dain	shody	daiin	daiin	dain	f103r.40
+M	f75r.27	4	qoty	shedy	pshar	lpaiin	chy	daiin	pshar	f106r.42
+M	f75r.27	8	dar	otedy	otar	chd	aiin	daiin		f34r.3
+M	f75r.27	10	otedy	rol	dy	do	do	daiin		f114r.20
+M	f75r.30	6	cheky	dain	qokal	daiin	daiin	daiin	qokal	f10v.7
+M	f75r.31	7	chey	qokedy	qoked	qokeedy	chedy	daiin	qoked	f105r.8,f108v.38
+M	f75r.34	4	dar	otar	oty	kol	aiin	daiin		f105r.35
+M	f75r.35	5	dar	shedy	dar	raiin	aiin	daiin	dar	f108v.30
+M	f75r.36	6	okar	dar	otar	okedy	ar	daiin		f40r.2
+M	f75r.38	2	qokeedy	qokedy	qokeedy	oteey	qokeedy	daiin	qokeedy/qokedy	f108v.33
+M	f75r.38	3	qokeedy	qokedy	qokedy	oteey	qokeedy	daiin	qokeedy/qokedy	f108v.33
+M	f75r.38	4	qokedy	qokeedy	qokedy	qokeedy	qokeedy	daiin	qokedy	f108r.48
+M	f75r.40	4	qokain	dal	shedy	oteol	daiin	daiin	shedy	f104r.43
+M	f75r.40	5	shedy	keedy	dal	shokal	al	daiin	dal	f108r.21
+M	f75r.42	5	qoteey	dar	qoteedy	daiin	daiin	daiin		f20r.12
+M	f75r.45	8	otedy	otedy	qotedy	okedy	qokedy	daiin	qotedy	f108r.32
+M	f75v.1	3	opchedy	opchedy	qokedy	kolfchdy	qokchdy	daiin	qokedy	f112r.27
+M	f75v.3	4	qokain	dal	okal	oteol	daiin	daiin	okal	f104r.43
+M	f75v.3	9	chckhy	chckhy	lkar	okaiin	daiin	daiin	lkar	f95r1.10
+M	f75v.7	3	qokal	ol	dal	saiin	or	daiin	dal	f85r1.27
+M	f75v.10	10	dar	otedy	olchedy	chd	aiin	daiin	olchedy	f34r.3
+M	f75v.10	11	olchedy	qoky	otedy	qokeol	qokeedy	daiin	otedy	f106r.6
+M	f75v.13	5	dain	qoky	sheeky	shedy	chey	daiin	sheeky	f111r.6
+M	f75v.14	4	qokedy	qokaly	qokedy	lchey	shedy	daiin	qokedy	f66r.76
+M	f75v.15	8	qokar	qokain	chedy	checkhy	shey	daiin	chedy	f103r.13
+M	f75v.16	7	shedy	keedy	qolol	shokal	al	daiin	qolol	f108r.21
+M	f75v.39	8	qokal	chey	or	cheol	ol	daiin	or	f102v1.11
+M	f75v.39	11	qokar	aiin	ol	s	or	daiin	ol	f58v.27
+M	f75v.40	7	ol	cheey	sheedy	air	aiin	daiin	sheedy	f94v.10
+M	f75v.41	10	shey	qol	qoky	osheeky	chey	daiin	qoky	f116r.4
+M	f75v.41	11	qoky	cheey	qol	aiin	daiin	daiin	qol	f115r.33
+M	f75v.45	11	otey	dy	qoky	kal	oty	daiin	qoky	f58r.8
+M	f75v.47	5	dar	shedy	ol	raiin	aiin	daiin	ol	f108v.30
+M	f75v.47	6	ol	qokedy	shedy	chedy	chedy	daiin	shedy	f112r.30
+M	f75v.47	7	shedy	qokeedy	qokedy	qokeey	qokeey	daiin	qokedy	f116r.25
+M	f75v.48	3	chedy	dol	shckhy	chedy	qokeey	daiin	shckhy	f105r.13
+M	f75v.48	11	otar	daiin	dal	oto	ar	daiin	dal	f105v.24
+M	f75v.49	5	chedy	sheol	qol	qokeeos	qokeey	daiin		f108v.17
+M	f76r.2	7	okain	shedy	qokeor	qotal	chey	daiin	qokeor	f103v.20
+M	f76r.3	3	qokeey	qokeed	qokey	qodar	qokedy	daiin	qokey	f90r1.8
+M	f76r.3	8	qotedy	shol	otedy	qokeey	chol	daiin	otedy	f103r.15
+M	f76r.3	11	qoty	chedy	ol	shedy	chy	daiin	ol	f46v.3
+M	f76r.5	3	qokchy	or	orar	l	daiin	daiin		f45v.3
+M	f76r.6	7	shedy	sheey	qokedy	qody	qokeey	daiin	qokedy	f86v6.27
+M	f76r.6	12	al	dar	chedain	chor	chedy	daiin	chedain	f89v2.8
+M	f76r.8	6	qokeey	chey	shedy	qokeol	qokeey	daiin	shedy	f89r2.24
+M	f76r.8	8	chey	okey	lkeedy	okey	qokeey	daiin	lkeedy	f102v2.36
+M	f76r.12	6	shdy	ol	qo	shor	or	daiin	qa	f86v6.4
+M	f76r.12	8	ol	dain	keey	dol	daiin	daiin	keey	f23r.5
+M	f76r.13	6	okaiin	okeedy	sheckhey	chckhy	chedy	daiin	sheckhey	f107r.7
+M	f76r.13	10	dal	chedy	ykal	shedy	chor	daiin		f66r.61
+M	f76r.16	6	okeey	checkhy	kain	qokar	qokaiin	daiin	kain	f103r.13
+M	f76r.17	6	chol	shedy	lkain	sheky	daiin	daiin	lkain	f116r.25
+M	f76r.17	8	shedy	okain	qokeedy	qochdaiin	qokeey	daiin	qokeedy	f111v.18
+M	f76r.19	5	qokeey	qokar	chedy	lkchey	qokeey	daiin	chedy	f113r.8
+M	f76r.20	4	chedy	qokey	lchedy	chckhy	shey	daiin	lchedy	f41r.8
+M	f76r.21	9	dar	shedy	sain	raiin	aiin	daiin	sain	f108v.30
+M	f76r.23	2	sheedy	chedy	qokedy	qotal	qokeedy	daiin	qokedy	f114v.9
+M	f76r.23	7	chckhy	l	olchy	checkhd	ched	daiin	olchy	f104r.25
+M	f76r.23	9	l	shedy	ain	chedy	chedy	daiin	ain	f104v.6
+M	f76r.25	4	qokeey	chckhy	lchedy	raiin	daiin	daiin	lchedy	f108v.13
+M	f76r.25	9	chey	lkl	qolal	lraiin	okaiin	daiin		f105v.17
+M	f76r.26	7	ain	qokaiin	chey	aiiin	shey	daiin	chey	f107v.3
+M	f76r.26	8	chey	okain	qokaiin	qokeeey	qokeey	daiin	qokaiin	f111v.50
+M	f76r.28	7	chodaiin	chey	qokaiin	chory	cthy	daiin	qokaiin	f30r.3
+M	f76r.29	5	qokar	qokain	shedy	checkhy	shey	daiin	shedy	f103r.13
+M	f76r.30	5	chedy	qokey	qo	chckhy	shey	daiin	qo	f41r.8
+M	f76r.30	7	qokey	sheeky	dalaiin	lkar	daiin	daiin	dalaiin	f103r.5
+M	f76r.32	3	ain	dain	okaiin	olkeey	ol	daiin	okaiin	f116r.48
+M	f76r.32	5	dain	dal	chey	okol	daiin	daiin		f103r.1
+M	f76r.32	6	chey	shedy	dal	chodaiin	qokeedy	daiin		f86v5.30
+M	f76r.32	8	shedy	cheol	qokaiin	qokedy	qokeey	daiin		f31r.8
+M	f76r.33	2	qokedy	kal	lkey	chdy	chey	daiin	lkey	f34v.9
+M	f76r.33	5	shedy	qol	qopchey	qokey	chey	daiin		f108v.28
+M	f76r.35	11	qol	chckhy	chcthy	loiin	chedy	daiin	chcthy	f116r.4
+M	f76r.38	2	oteey	chey	lchey	otain	aiin	daiin	lchey	f107v.48
+M	f76r.40	7	dain	qokedar	shdy	shedain	shedy	daiin	shdy	f108v.32
+M	f76r.41	5	lcheey	shckhy	qokey	lkain	lkain	daiin	qokey	f103v.45
+M	f76r.41	9	qokal	qoky	shey	shdy	shedy	daiin	shey	f94r.3
+M	f76r.41	10	shey	dain	qoky	sheey	qokain	daiin	qoky	f108v.22
+M	f76r.41	11	qoky	chedy	dain	okeal	chedy	daiin	dain	f112r.35
+M	f76r.42	3	chey	daiin	lsh	kolcheey	chol	daiin	lsh	f102v1.11
+M	f76r.43	8	oly	lol	chaly	loldy	loldy	daiin	chaly	f48v.9
+M	f76r.44	7	lkaiin	otain	olshedy	chey	chedy	daiin		f113r.50
+M	f76r.45	8	okeedy	ar	qochy	s	qokeedy	daiin		f46v.5
+M	f76r.45	10	ar	sheey	ain	aiin	al	daiin		f106r.40
+M	f76r.48	4	lkeedy	okain	qoky	chearaiin	chckhy	daiin	qoky	f106r.21
+M	f76r.48	8	oteedy	shedy	okedor	lkedy	qokeedy	daiin	okedor	f103v.17
+M	f76r.49	2	saiin	oky	olaiin	chcphy	ar	daiin	olaiin	f21r.2
+M	f76r.51	3	shedy	keedy	shey	shokal	al	daiin	shey	f108r.21
+M	f76r.52	4	qokeedy	lkedy	qokedy	cheky	qokeey	daiin	qokedy	f112v.36
+M	f76r.54	2	dal	chedy	or	shedy	chor	daiin	or	f66r.61
+M	f76r.55	3	sheey	or	or	oleeey	daiin	daiin		f105r.8
+M	f76r.55	6	al	okeedy	solshey	ockhedy	chedy	daiin	solshey	f31v.4
+M	f76r.56	2	qokaiin	shedy	ol	opchal	ol	daiin	ol	f107r.13
+M	f76v.2	7	shedy	qokeedy	chedy	qokeey	qokeey	daiin	chedy	f116r.25
+M	f76v.6	6	chckhey	aiin	sheor	qoky	or	daiin	sheor	f115r.33
+M	f76v.7	8	okeedy	qokedy	otedy	oteeody	qokeedy	daiin	otedy	f113r.2
+M	f76v.7	9	otedy	okedar	qokedy	cheetam	cheetam	daiin	qokedy	f43v.13
+M	f76v.11	2	cheor	daiin	sheedy	chol	chol	daiin	sheedy	f15v.11
+M	f76v.13	6	okeeedy	chedy	qoteedy	okain	okain	daiin	qoteedy	f111r.9
+M	f76v.13	7	qoteedy	qotedy	chedy	qokody	shedy	daiin	chedy	f26v.5
+M	f76v.14	5	otedy	otedy	cthedy	okedy	qokedy	daiin	cthedy	f108r.32
+M	f76v.15	3	lsheedy	chedy	chedal	qokaiin	qokaiin	daiin	chedal	f113v.48
+M	f76v.19	4	sheey	shedy	otar	qokal	qotal	daiin	otar	f103v.2
+M	f76v.20	2	dol	qokedy	sheetey	okoldy	chedy	daiin	sheetey	f105v.3
+M	f76v.20	5	ol	lshedy	checkhy	ld	oteey	daiin	checkhy	f66r.72
+M	f76v.20	7	lshedy	cheedy	qokeedy	lchedy	qoky	daiin	qokeedy	f66r.78
+M	f76v.23	3	qokeedy	qokol	qoteey	okeey	qokeedy	daiin	qotchy	f41v.4
+M	f76v.23	4	qoteey	shedy	qokol	qotal	daiin	daiin		f103r.1
+M	f76v.24	2	qokeey	dal	lsheey	shekeey	daiin	daiin	lsheey	f68v2.2
+M	f76v.26	3	qokaiin	daiin	ches	chdy	chol	daiin	ches	f114r.5
+M	f76v.27	8	ain	ain	r	or	ol	daiin	r	f89r2.28
+M	f76v.28	5	chey	sair	qokeedy	okchol	chey	daiin		f89v1.20
+M	f76v.28	6	qokeedy	sheckhy	sair	qokedy	qokedy	daiin		f108v.38
+M	f76v.29	4	qokeedy	lchdy	qolkey	qokeedy	qokeedy	daiin	qolkey	f108r.48
+M	f76v.29	9	al	okaiin	ches	keolor	aiin	daiin	ches	f112r.31
+M	f76v.39	2	sshey	qokaiin	lshedy	qokedy	qokedy	daiin	lshedy	f103r.53
+M	f76v.40	3	shedy	daiin	qoky	qokchedy	chol	daiin	qoky	f114v.20
+M	f76v.40	4	qoky	shedy	daiin	cholkched	chedy	daiin	daiin	f115r.27
+M	f76v.40	6	shedy	qokaiin	chey	shedy	chedy	daiin	chey	f103v.7
+M	f76v.41	7	qol	aiin	r	eees	or	daiin	r	f108v.28
+M	f77r.10	4	ar	qotaiin	shey	chey	aiin	daiin	shey	f113r.45
+M	f77r.11	2	qoteedy	shedy	qokaiin	shedy	otaiin	daiin	qokaiin	f34r.5
+M	f77r.11	6	shedy	qokeedy	shcthey	qokeey	qokeey	daiin	shcthey	f116r.25
+M	f77r.12	6	chedy	sheol	shedaiin	qokeeos	qokeey	daiin		f108v.17
+M	f77r.13	2	qokeedy	shol	qolsheedy	qokeedy	qokeedy	daiin		f103r.45
+M	f77r.13	4	shol	chedy	tedy	shedar	daiin	daiin	tedy	f103r.45
+M	f77r.13	6	chedy	qokedy	lsheedy	dalkedy	qokeey	daiin	lsheedy	f108r.45
+M	f77r.14	5	qoteedy	shedy	qokaiin	shedy	otaiin	daiin	qokaiin	f34r.5
+M	f77r.14	7	shedy	qotedy	qokeedy	qokeed	qokeey	daiin	qokeedy	f108v.4
+M	f77r.16	6	shedy	qokeedy	qolcheedy	qokeey	qokeey	daiin	qolcheedy	f116r.25
+M	f77r.17	2	qoteedy	qokedy	qoteedy	otedy	otedy	daiin	qoteedy	f108v.31
+M	f77r.19	8	qokeey	chey	laiin	qokeol	qokeey	daiin	laiin	f89r2.24
+M	f77r.23	7	qokeedy	qokol	chedy	okeey	qokeedy	daiin		f41v.4
+M	f77r.25	5	qokal	dal	shedar	okad	daiin	daiin	shedar	f55r.11
+M	f77r.27	4	okaiin	qokeedy	shedy	qokeey	qokeey	daiin	shedy	f115r.32
+M	f77r.27	5	shedy	qotedy	qokeedy	qokeed	qokeey	daiin	qokeedy	f108v.4
+M	f77r.31	2	qokain	qokeey	chckhy	chechey	chedy	daiin	chckhy	f111v.30
+M	f77r.32	5	ol	cheey	chealor	air	aiin	daiin	chealor	f94v.10
+M	f77r.33	3	chedy	keedy	qol	chey	al	daiin	qol	f34v.7
+M	f77r.34	2	qokaiin	chedy	shedy	okar	chedy	daiin	shedy	f112v.35
+M	f77r.34	3	shedy	qol	chedy	qokey	chey	daiin		f108v.28
+M	f77r.34	5	qol	qokaiin	chedy	lsheedy	chedy	daiin		f113v.48
+M	f77r.34	6	chedy	qokaiin	qokaiin	qokchdy	qokeey	daiin	qolchedy	f50r.4
+M	f77r.34	8	qokaiin	raiin	checkhy	lky	chol	daiin	checkhy	f106r.27
+M	f77r.35	3	okaiin	qokain	chedy	sheey	shey	daiin	chedy	f111v.17
+M	f77r.38	3	shedy	qokaiin	qoeedy	shedy	chedy	daiin	qoeedy	f103v.7
+M	f77r.38	5	qokaiin	qol	chcphey	okar	chey	daiin	chcphey	f55v.8
+M	f77r.42	5	qokeedy	raiin	qokeey	qokeey	qokeedy	daiin		f108v.13
+M	f77r.43	4	cheedy	qoteedy	qotaiin	qokaiin	chedy	daiin	qotaiin	f104v.10
+M	f77r.43	5	qotaiin	qotedy	qoteedy	chdy	shedy	daiin	qoteedy	f114v.11
+M	f77r.43	6	qoteedy	raiin	qotedy	dar	dar	daiin	qotedy	f108v.30
+M	f77r.44	7	cheey	dy	loly	teeodan	daiin	daiin	loly	f8r.10
+M	f77r.45	3	ches	dal	lchear	aiin	aiin	daiin	lchear	f39r.12
+M	f77v.6	9	qotedy	qokedy	qotedy	otedy	otedy	daiin	qotedy	f108r.31
+M	f77v.8	2	qokeeey	qokeedy	shedy	shedain	dair	daiin	shedy	f108v.47
+M	f77v.8	4	qokeedy	qokedy	qodykey	oteey	qokeedy	daiin	qodykey	f108v.33
+M	f77v.9	10	ol	qokedy	sheedy	chedy	chedy	daiin	sheedy	f112r.30
+M	f77v.9	11	sheedy	chedy	qokedy	qotal	qokeedy	daiin	qokedy	f114v.9
+M	f77v.11	6	qokal	dal	chedy	okad	daiin	daiin	chedy	f55r.11
+M	f77v.11	8	dal	qokeedy	shedy	ody	qokeedy	daiin	shedy	f86v6.24
+M	f77v.12	2	lchedy	qokedy	shedal	okeey	chedy	daiin	shedal	f108r.45
+M	f77v.12	8	shedy	qol	chedy	qokey	chey	daiin	chedy	f108v.28
+M	f77v.13	2	sor	chdy	sheol	aiin	aiin	daiin	sheol	f112r.13
+M	f77v.13	4	chdy	dar	qokeedy	chckhdy	daiin	daiin	qokeedy	f39r.7
+M	f77v.13	5	qokeedy	shedy	dar	qokeol	qokeedy	daiin	dar	f111v.5
+M	f77v.13	6	dar	chedy	shedy	yteedy	aiin	daiin	shedy	f116r.8
+M	f77v.13	10	chedy	lshedy	qokey	qokedy	oteey	daiin	qokey	f111r.4
+M	f77v.14	10	qol	ar	rar	cheds	chedy	daiin	rar	f116r.33
+M	f77v.16	6	qokedy	otedy	qokain	otedy	qokeedy	daiin	qokain	f112r.24
+M	f77v.22	7	chckhy	dar	qokal	o	daiin	daiin	qokal	f17r.9
+M	f77v.23	2	qokal	ol	chees	saiin	or	daiin	chees	f85r1.27
+M	f77v.23	9	ches	dal	ol	aiin	aiin	daiin	ol	f39r.12
+M	f77v.25	7	dal	qokeedy	sheedy	ody	qokeedy	daiin	sheedy	f86v6.24
+M	f77v.26	5	sheor	qoky	qokedy	qotchor	chey	daiin	qokedy	f90r1.2
+M	f77v.26	7	qoky	qokchy	chckhy	qotchy	qotchy	daiin	chckhy	f44r.9
+M	f77v.27	4	chedal	cheky	fchedy	olkey	chedy	daiin	fchedy	f43v.14
+M	f77v.27	6	cheky	chedy	sain	choal	daiin	daiin	sain	f43v.14
+M	f77v.27	8	chedy	ol	qokain	ltar	qokeey	daiin	qokain	f66r.61
+M	f77v.29	8	pcheol	ol	lfol	cheol	cheol	daiin	lfol	f101r.1
+M	f77v.30	3	ol	qokedy	sheey	chedy	chedy	daiin	sheey	f112r.30
+M	f77v.30	5	qokedy	qokaiin	lchedy	lkaiin	qokeedy	daiin	lchedy	f107r.8
+M	f77v.30	7	qokaiin	daiin	dal	chdy	chol	daiin	dal	f114r.5
+M	f77v.30	8	dal	chedy	daiin	shedy	chor	daiin	daiin	f66r.61
+M	f77v.31	3	shedy	shcthy	qokaiin	qokealdy	qotain	daiin	qokaiin	f103r.6
+M	f77v.31	4	qokaiin	qotedy	shcthy	opcheol	shedy	daiin	shcthy	f107v.8
+M	f77v.32	4	qokal	qokaiin	chedy	chedy	chedy	daiin		f104r.34
+M	f77v.33	2	qokaiin	rar	cheky	chol	chey	daiin	cheky	f104r.20
+M	f77v.33	3	cheky	chedy	rar	choal	daiin	daiin	rar	f43v.14
+M	f77v.36	8	qol	chey	raiin	cheey	cheey	daiin	raiin	f103r.50
+M	f77v.37	6	qokain	raiin	cheey	ar	ar	daiin		f116r.34
+M	f77v.40	5	cheey	saiin	qokaiin	qokeey	chckhy	daiin	qokaiin	f89r2.24
+M	f77v.40	6	qokaiin	shedy	saiin	opchal	ol	daiin	saiin	f107r.13
+M	f77v.41	5	dy	dar	qokal	shey	daiin	daiin	qokal	f14r.11
+M	f78r.4	2	qokeedy	shedy	qokedy	qokeol	qokeedy	daiin	qokedy	f111v.5
+M	f78r.5	3	cheky	chedy	dol	choal	daiin	daiin	dol	f43v.14
+M	f78r.5	4	dol	qokedy	chedy	okoldy	chedy	daiin	chedy	f105v.3
+M	f78r.6	8	otor	or	dor	odor	aiin	daiin	dor	f85r1.28
+M	f78r.7	4	qokedy	dal	qokedy	chokal	daiin	daiin	qokedy	f66v.5
+M	f78r.13	9	dy	dy	qoteedy	ty	daiin	daiin		f33v.5
+M	f78r.14	4	or	dol	chckhdy	aiin	aiin	daiin	chckhdy	f39v.1,f99v.34
+M	f78r.15	4	qokedy	dal	okedy	chokal	daiin	daiin	okedy	f66v.5
+M	f78r.18	3	chedy	dar	qokain	qokey	qokeey	daiin	qokain	f103v.3
+M	f78r.19	2	y	aiin	ches	or	or	daiin		f55r.5
+M	f78r.19	4	aiin	qokain	okeedy	shey	shey	daiin	okeedy	f111v.10
+M	f78r.20	3	shedy	shdy	dal	qokeedy	qokaiin	daiin		f116r.10
+M	f78r.29	2	s	ol	sheky	aiin	aiin	daiin		f85r1.13
+M	f78r.29	4	ol	chckhy	kedy	oqaiin	daiin	daiin	kedy	f103v.18
+M	f78r.29	5	kedy	dain	chckhy	ety	daiin	daiin	chckhy	f95v1.3
+M	f78r.29	7	dain	qokor	oty	cheedy	daiin	daiin	oty	f85r1.24
+M	f78r.30	2	qokeedy	daiin	qokey	chotchedy	qokeedy	daiin	qokey	f107r.6
+M	f78r.31	5	otal	otar	shedy	okeeey	aiin	daiin	shedy	f112r.5
+M	f78r.31	7	otar	cthdy	olchedy	yotedy	chody	daiin	olchedy	f48v.2
+M	f78r.32	3	ckhdy	chedy	qokain	odar	odar	daiin	qokain	f26v.3
+M	f78r.35	5	qokain	daiin	cheeky	cheol	chol	daiin	cheeky	f111v.23
+M	f78r.40	3	qol	qokaiin	shedy	lsheedy	chedy	daiin	shedy	f113v.48
+M	f78r.43	2	lchedy	qokaiin	pchedy	shedy	chedy	daiin	pchedy	f39r.8
+M	f78v.2	10	dol	dal	oty	shckhy	daiin	daiin	oty	f66v.4
+M	f78v.6	6	ykeey	qokain	loeey	kaiin	shey	daiin	lchey	f50r.9
+M	f78v.6	8	qokain	qokedy	okedy	cheoly	chedy	daiin	okedy	f106r.10
+M	f78v.7	6	qokeedy	otar	qokedy	doltshdy	qokeedy	daiin	qokedy	f85r1.4
+M	f78v.7	7	qokedy	otedy	otar	otedy	qokeedy	daiin	otar	f112r.24
+M	f78v.8	3	otedy	oteedy	qokain	cheoty	chedy	daiin	qokain	f105r.18
+M	f78v.8	6	qokeedy	okedy	dar	qokal	qokeedy	daiin	dar	f66r.51
+M	f78v.11	9	qokain	daiin	chcthy	cheol	chol	daiin	chcthy	f111v.23
+M	f78v.13	3	chedy	qokey	qokedy	chckhy	shey	daiin	qokedy	f41r.8
+M	f78v.14	5	olkedy	chedy	okol	otor	okedy	daiin	okol	f86v6.23
+M	f78v.15	6	or	chckhey	cheef	okain	aiin	daiin	cheef	f95r2.4
+M	f78v.16	5	qokedy	lchedy	okey	oteedy	chedy	daiin	okey	f105r.8
+M	f78v.16	7	lchedy	daiin	qokdy	qokeeal	chedy	daiin	qokdy	f111r.41
+M	f78v.17	10	ol	dy	kal	cheol	daiin	daiin		f7v.3
+M	f78v.18	2	chedy	qokedy	shckhy	dalkedy	qokeey	daiin	shckhy	f108r.45
+M	f78v.19	3	ol	shedy	chedar	ain	daiin	daiin	chedar	f111v.14
+M	f78v.20	3	opchedy	opchedy	qokain	kolfchdy	qokchdy	daiin		f112r.27
+M	f78v.20	4	qokain	lchey	opchedy	qokeey	chedy	daiin		f116r.35
+M	f78v.21	6	ol	shedy	qokar	ain	daiin	daiin	qokar	f111v.14
+M	f78v.24	3	shedy	sheedy	ol	qokar	qotol	daiin	ol	f39v.7
+M	f78v.26	5	otain	shedy	ol	lol	ar	daiin	ol	f103r.11
+M	f78v.27	6	ol	sheey	ols	rar	aiin	daiin	ols	f107r.19
+M	f78v.28	6	ol	chcthy	oteedy	kedaiiin	daiin	daiin	oteedy	f34v.3
+M	f78v.29	8	s	ol	aiiin	aiin	aiin	daiin	aiiin	f85r1.13
+M	f78v.30	6	or	okal	oiiin	aiin	aiin	daiin	oiiin	f55r.5
+M	f78v.32	3	cheor	dy	sheol	cpheodor	chol	daiin	sheol	f52v.5
+M	f79r.1	5	or	otar	shek	aiin	aiin	daiin		f85r1.33,f86v5.13
+M	f79r.5	2	qokal	chcthy	shedy	chedy	daiin	daiin	shedy	f111v.39
+M	f79r.5	8	qol	chey	shal	cheey	cheey	daiin	shal	f103r.50
+M	f79r.6	9	cheey	chey	qol	qokeey	qokeey	daiin		f111v.47
+M	f79r.7	7	cheey	chey	qokain	qokeey	qokeey	daiin	qokain	f111v.47
+M	f79r.7	9	chey	qokar	qoty	okam	qokeey	daiin	qoty	f86v6.16
+M	f79r.14	6	qol	chey	cheey	cheey	cheey	daiin	cheey	f103r.50
+M	f79r.15	8	saiin	sheol	ol	checkhey	or	daiin		f31r.7
+M	f79r.15	9	ol	lchey	sheol	chedy	chedy	daiin	sheol	f113r.43
+M	f79r.16	6	otal	qokain	sheey	lchedy	shey	daiin	sheey	f111v.15
+M	f79r.16	7	sheey	shey	qokain	kaiin	qokain	daiin	qokain	f111v.18
+M	f79r.18	5	chey	otain	qokain	qokaiin	aiin	daiin	qokain	f107r.14
+M	f79r.18	6	qokain	otain	otain	chtal	chedy	daiin	otain	f111v.15
+M	f79r.18	7	otain	otal	otain	oleedy	ar	daiin	otain	f116r.12
+M	f79r.18	8	otain	ol	otal	ain	ar	daiin	otal	f103r.28
+M	f79r.18	9	otal	dam	ol	qotar	daiin	daiin	ol	f86v6.18
+M	f79r.23	8	or	otshedy	olkl	aiin	aiin	daiin		f114r.37
+M	f79r.24	7	otchey	y	okain	s	daiin	daiin	okain	f29v.12
+M	f79r.25	7	shedy	chcthy	oteey	qotar	daiin	daiin	oteey	f103r.22
+M	f79r.26	6	qokchdy	shol	opchedy	qopchol	qokaiin	daiin	opchedy	f86v3.18
+M	f79r.34	3	kchedy	sheey	qotas	daiin	chedy	daiin	qotas	f115r.38
+M	f79r.36	4	ol	os	cheey	okaiin	s	daiin		f105v.11
+M	f79r.37	3	ol	sheey	ol	rar	aiin	daiin	ol	f107r.19
+M	f79r.37	8	keey	dain	okchey	choty	qokeey	daiin		f7r.8
+M	f79r.40	7	ol	chckhy	okaiin	oqaiin	daiin	daiin	okaiin	f103v.18
+M	f79r.41	2	qokain	qotain	shedy	cheey	chedy	daiin	shedy	f103r.50
+M	f79r.42	6	aiin	oly	okain	okeody	aiin	daiin	okain	f41v.7
+M	f79r.43	3	shey	cheol	qokain	qokeedy	qokain	daiin	qokain	f103v.6
+M	f79r.43	7	daiin	ar	chkam	qoair	okar	daiin		f105v.32
+M	f79v.3	3	sheol	qokain	okchy	keey	shey	daiin		f113v.32
+M	f79v.4	4	qotain	chedy	sol	okedy	qokain	daiin	sol	f116r.11
+M	f79v.6	4	ain	qokain	chedy	shey	shey	daiin	chedy	f116r.39
+M	f79v.6	7	chedy	dar	olshedy	qokey	qokeey	daiin		f103v.3
+M	f79v.8	2	ychedy	okedy	qotey	qokedy	qokedy	daiin	qotey	f103r.4
+M	f79v.8	7	qokeey	lol	qoteedy	cheokcheo	qokeey	daiin	qoteedy	f104v.29
+M	f79v.9	3	ol	qokeedy	sheey	sheedy	qokeedy	daiin	sheey	f104r.4
+M	f79v.17	2	qol	chol	sheey	shckheol	chedy	daiin	sheey	f101v.27
+M	f79v.17	5	ol	qokaiin	dar	tey	chedy	daiin	dar	f86v6.35
+M	f79v.18	2	qokain	qokeey	sheey	chechey	chedy	daiin	sheey	f111v.30
+M	f79v.19	3	shy	shey	qolar	chtols	kor	daiin	qolar	f15r.1
+M	f79v.19	7	qokedy	dar	qokedy	qokeedy	qokeedy	daiin	qokedy	f31r.10
+M	f79v.20	3	lchey	shedy	qety	qokaiin	qokaly	daiin	qety	f106r.25
+M	f79v.23	3	okar	okaiin	ol	olkaiin	ar	daiin	ol	f114r.26
+M	f79v.24	9	oteey	lol	qokchy	otain	qokeey	daiin	qokeey	f103r.11
+M	f79v.27	4	okain	otain	opar	chkal	chey	daiin		f107v.15
+M	f79v.29	2	dain	keedy	shey	ol	chey	daiin		f86v4.8
+M	f79v.29	8	otey	dain	tal	oty	chedy	daiin	tal	f116r.19
+M	f79v.29	10	dain	oty	otchy	schoshe	dar	daiin	oteey	f53r.2
+M	f79v.30	2	qokain	okar	sheeky	chcthy	chedy	daiin	sheeky	f116r.30
+M	f79v.32	2	olkeey	or	ol	qokear	okar	daiin	ol	f86v6.11
+M	f79v.33	10	chey	ldy	okeey	tcho	chol	daiin	okeey	f32v.2
+M	f79v.35	3	cheey	chl	kain	dal	aiin	daiin	kain	f105v.16
+M	f79v.35	6	ol	dain	otol	dol	daiin	daiin	otol	f23r.5
+M	f79v.35	7	otol	otain	dain	chedal	chol	daiin	dain	f114v.2
+M	f79v.35	9	otain	oteedy	ol	oty	ar	daiin	ol	f95r2.2
+M	f79v.38	5	shedy	okain	qokeey	qochdaiin	qokeey	daiin	qokeey	f111v.18
+M	f79v.39	2	qokeedy	sheey	ykeey	qokey	qokeedy	daiin	ykeey	f108v.45
+M	f79v.39	4	sheey	or	or	oleeey	daiin	daiin	or	f105r.8
+M	f80r.12	6	chckhy	okal	qokain	okaiin	aiin	daiin		f107v.17
+M	f80r.12	7	qokain	qotain	okal	cheey	chedy	daiin	okal	f103r.50
+M	f80r.13	6	qokal	qokain	cheety	cheody	shey	daiin		f107v.14
+M	f80r.13	9	qokar	chedy	qokain	otain	okar	daiin	qokain	f111v.24
+M	f80r.16	4	qokar	chedy	ol	otain	okar	daiin	ol	f111v.24
+M	f80r.19	8	qokal	qokain	chcthy	cheody	shey	daiin	chcthy	f107v.14
+M	f80r.22	5	qokal	qoky	keol	shdy	shedy	daiin		f94r.3
+M	f80r.22	7	qoky	shedy	qokal	cholkched	chedy	daiin	qokal	f115r.27
+M	f80r.24	5	r	dain	ol	ol	aiin	daiin	ol	f32r.13,f111v.18
+M	f80r.24	6	ol	oty	dain	oiin	aiin	daiin	dain	f15v.8
+M	f80r.25	6	sol	dol	lshedy	eeey	chol	daiin	lshedy	f102r2.10
+M	f80r.26	3	dar	otedy	shecthy	chd	aiin	daiin	shecthy	f34r.3
+M	f80r.27	6	ol	oraiin	olkain	chs	dol	daiin	olkain	f101v.27
+M	f80r.29	2	okchey	chedy	qoky	al	okedy	daiin	qoky	f112v.38
+M	f80r.30	3	qokal	qokain	chcthy	cheody	shey	daiin	chcthy	f107v.14
+M	f80r.34	6	ol	olchey	qockhey	okolol	char	daiin	qockhey	f101r.2
+M	f80r.35	6	qol	qokaiin	shedy	lsheedy	chedy	daiin		f113v.48
+M	f80r.36	2	qokeey	tain	rchey	chey	chey	daiin	rchey	f111v.47
+M	f80r.36	4	tain	qokain	oteey	shol	shol	daiin	oteey	f103v.46
+M	f80r.41	3	otal	qokar	chedy	ytchdy	chedy	daiin	chedy	f95v1.2
+M	f80r.41	4	chedy	ol	qokar	ltar	qokeey	daiin	qokar	f66r.61
+M	f80r.44	3	shckhy	chedy	qokolkain	qokl	ol	daiin	qokolkain	f111v.24
+M	f80r.44	5	chedy	checthy	qokain	qokeey	qokeey	daiin	qokain	f111v.41
+M	f80r.45	4	qokan	qotain	chedy	oteedy	oteedy	daiin	chedy	f103v.25
+M	f80r.45	5	chedy	cheky	qotain	chcthedy	chor	daiin	qotain	f34r.14
+M	f80r.47	4	okain	cheey	okaiin	dain	chey	daiin	okaiin	f116r.12
+M	f80r.47	5	okaiin	kain	cheey	okal	chey	daiin		f108r.12
+M	f80r.51	5	al	daiin	cheoly	ydar	chol	daiin	cheoly	f101r.8
+M	f80r.51	7	daiin	otain	otaly	cheal	otaiin	daiin	otaly	f113v.44
+M	f80r.52	2	sol	shey	tl	raiin	chol	daiin	tl	f115r.38
+M	f80v.2	3	qotedy	otal	olkain	qopchedy	otedy	daiin	olkain	f108r.21
+M	f80v.2	5	otal	qoky	chckhy	qocthol	chedy	daiin	chckhy	f24r.6
+M	f80v.2	6	chckhy	daiin	qoky	shcthy	daiin	daiin	qoky	f11v.2
+M	f80v.3	4	qokaiin	otaiin	chcthy	qoteedy	aiin	daiin	chcthy	f104v.10
+M	f80v.4	3	qokar	chedy	qokain	otain	okar	daiin	qokain	f111v.24
+M	f80v.5	2	okeedy	olkeedy	chedy	qokeedy	qokeedy	daiin	chedy	f112v.15
+M	f80v.6	6	shedy	otey	qokaiin	pchdol	chedy	daiin	qokaiin	f43v.6
+M	f80v.8	4	shedy	sheol	qokain	qotor	qokeey	daiin	qokain	f113r.45
+M	f80v.10	2	sol	qokaiin	sheey	sheedy	chey	daiin	sheey	f106v.36
+M	f80v.10	8	shecthy	ol	qotain	r	r	daiin		f66r.75
+M	f80v.12	5	qokaiin	qokol	chedy	olkeey	chey	daiin		f107v.38
+M	f80v.12	6	chedy	olkain	qokol	olchedy	chol	daiin	qokol	f116r.11
+M	f80v.14	2	tshedy	shedy	qokain	okal	qokeedy	daiin	qokain	f107v.11
+M	f80v.15	10	dain	dal	ol	okol	daiin	daiin	ol	f103r.1
+M	f80v.16	5	dy	dy	qotal	ty	daiin	daiin	qotal	f33v.5
+M	f80v.21	2	tor	okal	kain	shody	chey	daiin		f48v.9
+M	f80v.21	8	aiin	otam	okal	daiin	daiin	daiin	okal	f55v.12
+M	f80v.22	3	qokal	chey	ol	cheol	ol	daiin	ol	f102v1.11
+M	f80v.22	6	dal	shedy	or	keeedal	shedy	daiin	or	f107v.45
+M	f80v.23	8	shy	qoky	kolshd	qoky	daiin	daiin	kolshd	f18v.3
+M	f80v.25	9	or	sar	checthy	odaiin	aiin	daiin	checthy	f86v3.17
+M	f80v.26	6	chey	shedy	lchedy	chodaiin	qokeedy	daiin	lchedy	f86v5.30
+M	f80v.28	3	qokain	al	or	okain	ar	daiin	or	f111v.22
+M	f80v.32	3	shol	or	kair	alodar	daiin	daiin	kair	f108r.32
+M	f80v.36	5	ol	daly	shey	chdy	chedy	daiin	shey	f106v.3
+M	f80v.39	3	aiin	qokain	chey	shey	shey	daiin	chey	f111v.10
+M	f80v.39	7	ol	qokeedy	chckhy	sheedy	qokeedy	daiin	chckhy	f104r.4
+M	f80v.40	8	ol	qotal	chedy	sheey	okedy	daiin	chedy	f103r.43
+M	f80v.41	2	tor	ar	arol	or	or	daiin	arol	f40r.6
+M	f80v.42	9	chdy	dar	ldol	chckhdy	daiin	daiin	ldol	f39r.7
+M	f81r.2	5	qokol	otar	chol	cheol	daiin	daiin	chol	f86v6.9
+M	f81r.2	6	chol	chedy	otar	ol	daiin	daiin	otar	f112r.30
+M	f81r.4	4	ol	chcthy	ol	kedaiiin	daiin	daiin	ol	f34v.3
+M	f81r.4	5	ol	ykeedy	chcthy	qoteedy	daiin	daiin	chcthy	f103v.4
+M	f81r.6	3	ol	oteey	eses	teedy	aiin	daiin	eses	f94v.2
+M	f81r.6	6	shor	ol	qokeey	qokchol	shol	daiin	qokeey	f18r.10
+M	f81r.8	3	qokeey	qotey	oty	shol	qokeedy	daiin	oty	f103r.15
+M	f81r.8	4	oty	oteey	qotey	raral	daiin	daiin	qotey	f106v.45
+M	f81r.13	3	shedy	qol	qotedy	qokey	chey	daiin	qotedy	f108v.28
+M	f81r.15	3	ol	qokeedy	cheedy	sheedy	qokeedy	daiin	cheedy	f104r.4
+M	f81r.15	4	cheedy	otedy	qokeedy	qokeedy	otaiin	daiin	qokeedy	f108r.38
+M	f81r.17	3	okeedy	qokedy	shey	oteeody	qokeedy	daiin	shey	f113r.2
+M	f81r.20	3	qol	qokeey	chedy	keedy	chedy	daiin	chedy	f103r.52
+M	f81r.20	4	chedy	odaiin	qokeey	qotaiin	qokeey	daiin	qokeey	f104v.3
+M	f81r.22	3	chedy	ol	qol	ltar	qokeey	daiin	qol	f66r.61
+M	f81r.25	5	otain	okal	okais	chckhy	ar	daiin	okair	f40v.18
+M	f81r.29	2	y	shy	sheedy	shor	daiin	daiin	sheedy	f19r.6
+M	f81r.31	4	ol	shedy	lchedy	ain	daiin	daiin	lchedy	f111v.14
+M	f81r.31	6	shedy	olkedy	shy	otain	otain	daiin	shy	f103v.16
+M	f81r.31	8	olkedy	ar	ches	opches	otor	daiin	ches	f40r.1
+M	f81v.2	8	kain	al	olkain	chedain	ar	daiin	olkain	f111v.7
+M	f81v.3	3	daiin	okedy	olkeedy	shedal	okar	daiin	olkeedy	f31v.3
+M	f81v.3	8	chdy	oldy	dalal	chdy	chdy	daiin	dalal	f33v.6
+M	f81v.4	3	okain	dy	cheeky	dal	chey	daiin	cheeky	f33v.9
+M	f81v.4	6	ol	dain	kaiin	dol	daiin	daiin	kaiin	f23r.5
+M	f81v.5	2	okaiin	otain	daiin	cphoal	otaiin	daiin	daiin	f113r.32
+M	f81v.5	4	otain	okeedy	chckhy	dar	ar	daiin	chckhy	f94r.5
+M	f81v.6	4	ol	cheol	chedy	choeee	aiin	daiin	chedy	f1v.7
+M	f81v.6	7	lky	aiin	ls	ltal	chedar	daiin		f108v.1
+M	f81v.6	9	aiin	daldy	okain	ol	ol	daiin	okain	f85r1.13
+M	f81v.8	4	shedy	qol	sheedy	qokey	chey	daiin		f108v.28
+M	f81v.8	5	sheedy	keedy	qol	shtar	al	daiin		f111r.16
+M	f81v.11	3	qokeey	oky	okeey	qotaiin	daiin	daiin	okeey	f107v.6
+M	f81v.12	3	ol	shedy	chdy	ain	daiin	daiin	chdy	f111v.14
+M	f81v.12	5	shedy	ytedy	qokedy	opchedy	chedy	daiin	qokedy	f46v.1
+M	f81v.14	6	okedy	qokedy	qokeed	okedy	chedy	daiin	qokeed	f31r.10
+M	f81v.15	2	qokal	ol	chedy	saiin	or	daiin	chedy	f85r1.27
+M	f81v.15	7	qofchedy	chedy	r	chcfhor	shedy	daiin	r	f113r.16
+M	f81v.16	6	chy	lshedy	rshdy	pshedy	oteey	daiin	rshdy	f116r.27
+M	f81v.18	5	cheky	shedy	ol	qokedy	daiin	daiin	ol	f33r.3
+M	f81v.18	6	ol	qokedy	shedy	chedy	chedy	daiin	shedy	f112r.30
+M	f81v.22	3	qol	cheey	oiin	or	aiin	daiin	oiin	f116r.49
+M	f81v.22	6	dal	shedy	lohedy	keeedal	shedy	daiin		f107v.45
+M	f81v.25	5	chedy	ol	yshchey	ltar	qokeey	daiin		f66r.61
+M	f82r.4	7	qokal	qoky	sheckhy	shdy	shedy	daiin	sheckhy	f94r.3
+M	f82r.7	8	qoky	cheey	ls	aiin	daiin	daiin	ls	f115r.33
+M	f82r.8	6	cheey	qotal	qokey	lkedy	qokeey	daiin	qokey	f115r.30
+M	f82r.12	8	okal	chedy	okair	chody	chedy	daiin		f112r.18
+M	f82r.13	4	qokeedy	chedar	qotedy	shedy	lky	daiin	qotedy	f108v.32
+M	f82r.13	5	qotedy	cheey	chedar	dor	otedy	daiin	chedar	f43r.9
+M	f82r.14	5	qokain	qokeey	deeedy	chechey	chedy	daiin	deeedy	f111v.30
+M	f82r.15	7	qokaiin	daiin	dy	chdy	chol	daiin	dy	f114r.5
+M	f82r.17	4	chedy	qokedy	qokeeey	dalkedy	qokeey	daiin	qokeeey	f108r.45
+M	f82r.17	6	qokedy	qokeedy	lteedy	qokeedy	qokeedy	daiin	lteedy	f108r.48
+M	f82r.18	3	otain	shedy	shedy	lol	ar	daiin	shedy	f103r.11
+M	f82r.18	6	dal	qokeey	chedar	dair	chedy	daiin	chedar	f89r2.23
+M	f82r.21	8	qol	qokeey	chedy	keedy	chedy	daiin	chedy	f103r.52
+M	f82r.22	5	qokaiin	qol	shckhey	okar	chey	daiin	shckhey	f55v.8
+M	f82r.24	5	sal	qokeey	raiin	araiin	chedy	daiin	raiin	f103v.29
+M	f82r.24	8	lkeey	raiin	qokeey	lchedy	chol	daiin	qokeey	f107v.34
+M	f82r.25	8	lchedy	sheey	lor	raiin	chedy	daiin	lar	f107v.34
+M	f82r.27	5	qokeedy	qoteedy	rshedy	qokedy	qokeedy	daiin	rshedy	f111r.29
+M	f82r.30	4	cheol	shedy	qoteey	chorol	chol	daiin	qoteey	f103r.46
+M	f82v.5	4	qokeedy	shol	qokedal	qokeedy	qokeedy	daiin	qokedal	f103r.45
+M	f82v.6	2	qokedy	qotol	lshedy	lotal	daiin	daiin	lshedy	f48r.6
+M	f82v.6	5	dol	shedy	shedy	qoked	ol	daiin	shedy	f105r.13
+M	f82v.6	8	dy	otedy	dar	keody	daiin	daiin		f43v.13
+M	f82v.7	4	chedy	qotedy	qotedy	olaiin	qokeey	daiin	qotedy	f46v.6
+M	f82v.7	8	qotal	qokal	qoty	sheal	shedy	daiin	qoty	f103r.43
+M	f82v.8	5	chedy	qokedy	qokey	dalkedy	qokeey	daiin	qokey	f108r.45
+M	f82v.9	7	shey	oteedy	teeol	oteodo	qokain	daiin	teeol	f111r.15
+M	f82v.10	3	qokal	qokal	shoky	daiin	shedy	daiin	shoky	f58v.24
+M	f82v.12	2	dal	dar	shol	doral	daiin	daiin	shol	f89v2.16
+M	f82v.12	4	dar	qoky	ol	olfchey	chey	daiin	ol	f103v.1
+M	f82v.12	6	qoky	chedy	qol	okeal	chedy	daiin	qol	f112r.35
+M	f82v.13	4	qokar	qokain	chckhy	checkhy	shey	daiin	chckhy	f103r.13
+M	f82v.16	3	lchey	raiin	cheey	olkey	qokaly	daiin	cheey	f116r.35
+M	f82v.16	8	qokain	dy	okal	shalkl	chedy	daiin	okal	f111v.37
+M	f82v.18	8	qokal	qokeedy	olkeedy	shedy	qokeey	daiin	olkeedy	f103v.2
+M	f82v.21	4	qokeeey	okaiin	qoky	dair	dair	daiin	qoky	f105v.34
+M	f82v.21	7	okain	otain	olkain	chkal	chey	daiin	olkain	f107v.15
+M	f82v.22	5	qotal	qokain	shey	shol	shedy	daiin	shey	f58v.31
+M	f82v.26	8	qokal	qokaiin	shedy	chedy	chedy	daiin	shedy	f104r.34
+M	f82v.28	6	qokar	qokain	shey	checkhy	shey	daiin	shey	f103r.13
+M	f82v.28	7	shey	otshedy	qokain	sheal	sheal	daiin	qokain	f103r.44
+M	f82v.29	3	chey	shedy	qoky	chodaiin	qokeedy	daiin	qoky	f86v5.30
+M	f82v.30	4	chey	shedy	qokain	chodaiin	qokeedy	daiin	qokain	f86v5.30
+M	f82v.31	2	qokeey	chey	rain	qokeol	qokeey	daiin		f89r2.24
+M	f82v.33	8	opchedy	shty	qfol	lky	lky	daiin	qfol	f112r.27
+M	f82v.34	3	qokain	otaiin	cheky	shocthy	aiin	daiin	cheky	f107v.4
+M	f82v.34	5	otaiin	okain	olor	ofar	otal	daiin	olor	f95r2.3
+M	f82v.35	6	qokain	otal	otain	otal	otaiin	daiin	otain	f86v6.42
+M	f82v.35	7	otain	okeedy	otal	dar	ar	daiin	otal	f94r.5
+M	f82v.35	8	otal	qokal	okeedy	olky	shedy	daiin	okeedy	f86v6.37
+M	f82v.37	6	chol	chckhy	olkol	kaldy	daiin	daiin	olkol	f46r.4
+M	f83r.2	2	sol	qokaiin	cheey	sheedy	chey	daiin	cheey	f106v.36
+M	f83r.3	7	chey	qokaiin	lchedy	qokshey	chedy	daiin	lchedy	f103v.34
+M	f83r.3	9	qokaiin	dar	qotal	yky	okal	daiin	qotal	f23r.6
+M	f83r.5	5	qoty	shedy	cheg	lpaiin	chy	daiin		f106r.42
+M	f83r.6	4	qokal	qokaiin	olchedy	chedy	chedy	daiin	olchedy	f104r.34
+M	f83r.6	7	chedy	lchedy	qokeedy	otal	qokeey	daiin	qokeedy	f111v.15
+M	f83r.9	4	qokedy	qokchdy	lsheedy	otcheodaiin	qokeedy	daiin	lsheedy	f114v.21
+M	f83r.12	8	okedy	qokal	qokedy	qokeedy	shedy	daiin	qokedy	f66r.51
+M	f83r.16	6	chedy	checthy	qokain	qokeey	qokeey	daiin	qokain	f111v.41
+M	f83r.19	9	dal	shey	shedy	qoair	chor	daiin	shedy	f89r2.6
+M	f83r.20	3	qoteedy	qokedy	qokeey	otedy	otedy	daiin	qokeey	f108v.31
+M	f83r.21	7	lkedy	qokedy	qokchedy	qoeey	chedy	daiin	qokchedy	f105r.21
+M	f83r.21	9	qokedy	sar	chckhdy	otedy	otedy	daiin	chckhdy	f26v.2
+M	f83r.23	8	shecthy	chedy	otor	oteodaiin	qokeedy	daiin	otor	f111r.26
+M	f83v.2	2	dol	qokedy	shedy	okoldy	chedy	daiin	shedy	f105v.3
+M	f83v.2	9	qotal	dar	chey	cheotain	shedy	daiin	chey	f107r.34
+M	f83v.3	4	dal	shedy	olkedy	keeedal	shedy	daiin	olkedy	f107v.45
+M	f83v.3	6	shedy	qokaiin	qotaldy	shedy	chedy	daiin	qotaldy	f103v.7
+M	f83v.3	8	qokaiin	shedy	dair	opchal	ol	daiin	dair	f107r.13
+M	f83v.7	5	chedy	dol	dy	chedy	qokeey	daiin	dy	f105r.13
+M	f83v.7	8	qokal	qokeedy	olkshedy	shedy	qokeey	daiin	olkshedy	f103v.2
+M	f83v.15	4	shey	cheol	qokeey	qokeedy	qokain	daiin	qokeey	f103v.6
+M	f83v.15	5	qokeey	dal	cheol	shekeey	daiin	daiin	cheol	f68v2.2
+M	f83v.17	4	qokaiin	qokear	sheol	olkeey	shedy	daiin	sheol	f86v6.11
+M	f83v.18	6	okaiin	qokeedy	chedy	qokeey	qokeey	daiin	chedy	f115r.32
+M	f83v.19	6	okaiin	checkhy	chear	qokeechy	qokaiin	daiin	chear	f106r.5
+M	f83v.20	3	cheor	cheol	olol	cheotey	ol	daiin	olol	f88r.30
+M	f83v.24	2	ol	qokeedy	cheedy	sheedy	qokeedy	daiin	cheedy	f104r.4
+M	f83v.26	2	sal	shey	chear	sheol	dar	daiin	chear	f90v2.6
+M	f83v.26	5	qokar	qokain	shedy	checkhy	shey	daiin	shedy	f103r.13
+M	f83v.29	2	ol	shedy	cheal	ain	daiin	daiin	cheal	f111v.14
+M	f83v.29	3	cheal	chey	shedy	lain	ol	daiin	shedy	f111v.31
+M	f83v.30	3	chedy	otal	qokal	sheedy	qokeey	daiin	qokal	f116r.16
+M	f84r.15	4	shedy	qokeedy	qokedy	qokeey	qokeey	daiin	qokedy	f116r.25
+M	f84r.15	7	qokedy	okain	chedy	qoeechy	qokedy	daiin	chedy	f108v.2
+M	f84r.15	10	chey	dar	qokedy	daiin	daiin	daiin	qokedy	f111r.11
+M	f84r.16	6	ol	shedy	cheol	ain	daiin	daiin	cheol	f111v.14
+M	f84r.18	3	ol	qokedy	shedy	chedy	chedy	daiin		f112r.30
+M	f84r.18	5	qokedy	okedy	shedy	chdy	otedy	daiin	shedy	f46v.5
+M	f84r.20	4	qokeedy	qokedy	dy	oteey	qokeedy	daiin	dy	f108v.33
+M	f84r.20	9	qokaiin	dar	checthy	yky	okal	daiin	checthy	f23r.6
+M	f84r.20	11	dar	am	checthy	olkar	aiin	daiin	checthy	f86v5.4
+M	f84r.22	5	ol	qokedy	shedy	chedy	chedy	daiin	shedy	f112r.30
+M	f84r.22	6	shedy	qokeedy	qokedy	qokeey	qokeey	daiin	qokedy	f116r.25
+M	f84r.22	7	qokedy	qokeedy	qokeedy	qokeedy	qokeedy	daiin	qokeedy	f108r.48
+M	f84r.22	9	qokeedy	raiin	chedy	qokeey	qokeedy	daiin	chedy	f108v.13
+M	f84r.22	11	raiin	otar	chey	otedy	aiin	daiin	chey	f111r.7
+M	f84r.22	12	chey	dar	otar	daiin	daiin	daiin	otar	f111r.11
+M	f84r.23	11	shedy	daiin	ol	qokchedy	chol	daiin		f114v.20
+M	f84r.25	9	qotedy	okedy	ol	oteedy	otedy	daiin	ol	f108r.39
+M	f84r.25	10	ol	otedy	okedy	aiin	aiin	daiin	okedy	f103r.40
+M	f84r.27	4	shcthy	dar	olky	oteey	daiin	daiin	olky	f116r.22
+M	f84r.29	8	checkhy	chedy	otar	qokain	dar	daiin	otar	f103r.13
+M	f84r.30	6	olchdy	or	sar	char	char	daiin	sar	f34v.3
+M	f84r.31	5	shedy	daiin	qokal	qokchedy	chol	daiin	qokal	f114v.20
+M	f84r.32	10	tedy	or	dar	kar	otain	daiin	dar	f43r.4
+M	f84r.36	4	shey	aiin	dain	keedal	or	daiin	dain	f112v.28
+M	f84v.3	3	shedy	qotedy	otedy	qokeed	qokeey	daiin	otedy	f108v.4
+M	f84v.7	5	okedy	okeedy	qoky	okeey	chedy	daiin		f112r.37
+M	f84v.8	2	qokedy	qokeedy	okedy	qokeedy	qokeedy	daiin	okedy	f108r.48
+M	f84v.8	3	okedy	okeedy	qokeedy	okeey	chedy	daiin	qokeedy	f112r.37
+M	f84v.8	4	qokeedy	shedy	okeedy	qokeol	qokeedy	daiin	okeedy	f111v.5
+M	f84v.11	3	qoeedy	cheey	ol	qokchedy	chol	daiin	ol	f114r.38
+M	f84v.14	2	dshey	dol	olkchy	qochol	chol	daiin	olkeey	f25v.5
+M	f84v.14	7	okedy	qokedy	okedy	okedy	chedy	daiin	okedy	f31r.10
+M	f84v.14	9	qokedy	dar	dol	qokeedy	qokeedy	daiin	dal	f31r.10
+M	f84v.14	11	dar	chedy	ol	yteedy	aiin	daiin	ol	f116r.8
+M	f84v.15	3	qokeedy	checthy	daiin	chkal	qokeey	daiin		f111r.31
+M	f84v.15	4	daiin	okal	checthy	kedair	aiin	daiin	checthy	f50v.6
+M	f84v.16	4	chedy	kedy	qol	chcthy	chedy	daiin		f95v1.3
+M	f84v.16	7	shey	qokey	qokedy	okol	shey	daiin	qokedy	f99v.24
+M	f84v.16	12	ol	qokedy	shedy	chedy	chedy	daiin	shedy	f112r.30
+M	f84v.17	3	otol	daiin	chedy	chol	chol	daiin	chedy	f28v.5
+M	f84v.17	4	chedy	dol	daiin	chedy	qokeey	daiin	daiin	f105r.13
+M	f84v.17	5	daiin	sheedy	dol	sheor	qotol	daiin	dol	f88v.24
+M	f84v.19	7	chdy	shedy	tal	keody	qokaiin	daiin	tal	f66r.70
+M	f84v.20	3	qoky	shedy	qokedy	cholkched	chedy	daiin	qokedy	f115r.27
+M	f84v.20	4	qokedy	qokeedy	shedy	qokeedy	qokeedy	daiin		f108r.48
+M	f84v.22	6	qokedy	okedy	kchdy	chdy	otedy	daiin	kchdy	f46v.5
+M	f84v.24	2	ycheey	olkain	okeedy	ky	ky	daiin		f95r1.4
+M	f84v.25	5	okal	chedy	chedy	chody	chedy	daiin	chedy	f112r.18
+M	f84v.26	2	ol	shedy	qokar	ain	daiin	daiin		f111v.14
+M	f84v.26	4	shedy	otedy	qol	octhy	qokedy	daiin		f43v.2
+M	f84v.28	5	shedy	daiin	dain	qokchedy	chol	daiin	dain	f114v.20
+M	f84v.29	3	shedy	daiin	qokeey	qokchedy	chol	daiin	qokeey	f114v.20
+M	f84v.29	4	qokeey	okedy	daiin	chdal	qokeey	daiin	daiin	f108r.27
+M	f84v.29	5	daiin	oldy	okedy	ykeeol	chey	daiin	okedy	f102r1.6
+M	f84v.30	3	ol	qokedy	keed	chedy	chedy	daiin	keed	f112r.30
+M	f84v.31	4	otal	otal	chdy	qokaiin	otaiin	daiin	chdy	f107v.13
+M	f84v.32	2	qokedy	kal	shey	chdy	chey	daiin	shey	f34v.9
+M	f84v.33	4	qokedy	dar	chey	qokeedy	qokeedy	daiin	chey	f31r.10
+M	f84v.33	5	chey	okey	dar	okey	qokeey	daiin	dar	f102v2.36
+M	f84v.34	3	ol	olchey	chedy	okolol	char	daiin		f101r.2
+M	f84v.34	4	chedy	s	olchey	okeedy	qokeey	daiin	alchey	f46v.5
+M	f84v.35	3	ol	shedy	okain	ain	daiin	daiin	okain	f111v.14
+M	f84v.35	9	chedy	lol	okedy	qokeedy	qokeey	daiin	okedy	f107v.35
+M	f84v.37	3	qokaiin	dain	shey	chcthy	daiin	daiin	shey	f111r.53
+M	f84v.37	6	qokeey	okaiin	daiin	olkeeey	daiin	daiin	daiin	f113v.29
+M	f84v.37	7	daiin	qokal	okaiin	sheey	shedy	daiin	okaiin	f103v.2
+N	f85r1.2	5	otedy	oraiin	dol	shcthy	qokedy	daiin		f103r.32
+N	f85r1.3	8	qokchdy	cheol	otedy	qokees	qokal	daiin	otedy	f34v.6
+N	f85r1.3	9	otedy	saiin	cheol	tedy	qokeedy	daiin	cheol	f39r.13
+N	f85r1.4	7	qokeedy	otar	doltshdy	qokedy	qokeedy	daiin	doltshdy	f78v.7
+N	f85r1.8	2	daiin	qotchdy	chckhdy	choky	choky	daiin	chckhdy	f50v.7
+N	f85r1.9	5	dair	sheol	csedar	or	al	daiin		f102v1.19
+N	f85r1.11	10	raiin	aiin	dalor	arain	or	daiin	dolor	f114r.38
+N	f85r1.12	10	daiin	am		dar	dar	daiin	dlar	f111r.11
+N	f85r1.13	5	okaiin	qotal	ykeeeody	chedy	chedy	daiin	ykeeeody	f113r.32
+N	f85r1.13	10	aiin	daldy	ol	okain	okaiin	daiin	ol	f81v.6
+N	f85r1.15	4	okaiin	al	okal	ykar	ar	daiin	okal	f108v.27
+N	f85r1.16	3	qokar	cheey	okary	oaiin	ol	daiin		f102v1.13
+N	f85r1.17	3	shey	shor	olkedaiin	qockhol	qokain	daiin	olkedaiin	f101r.1
+N	f85r1.23	8	aiin	dy	chol	cholal	okal	daiin	chol	f107r.19
+N	f85r1.24	4	dain	qokor	cheedy	oty	daiin	daiin		f78r.29
+N	f85r1.24	5	cheedy	chedy	qokor	okain	qokeedy	daiin	qokar	f111v.42
+N	f85r1.28	6	otor	or	odor	dor	ar	daiin		f78r.6
+N	f85r1.29	7	qokchdy	okar	qotol	qokchdy	qokal	daiin	qotol	f50r.5
+N	f85r1.30	8	chdy	otchdy	otal	qotor	raiin	daiin	otal	f115r.16
+N	f85r1.33	8	or	otar	aiin	shek	aiin	daiin	aiin	f79r.1
+N	f85r1.34	8	qokar	otarar	shty	otedy	otedy	daiin	shty	f108r.39
+N	f86v4.8	2	dain	keedy	ol	shey	ol	daiin		f79v.29
+N	f86v4.8	5	otar	okol	olshedy	ar	ar	daiin	olshedy	f113v.13
+N	f86v4.8	7	okol	okal	aiin	odaiin	okaiin	daiin	aiin	f17v.2
+N	f86v6.3	7	ar	qokchdy	arody	y	al	daiin	arody	f50r.5
+N	f86v6.3	9	qokchdy	okar	chdal	qokchdy	qokal	daiin	chdal	f50r.5
+N	f86v6.4	3	shdy	ol	shor	qo	olkedy	daiin	shor	f76r.12
+N	f86v6.6	6	chedy	qotain	orsheeen	chchy	chedy	daiin		f104v.38
+N	f86v6.7	2	qokaiin	or	ylchedor	cheey	chedy	daiin		f104v.33
+N	f86v6.7	8	olkal	shedy	or	shar	ol	daiin	or	f80v.42
+N	f86v6.9	2	dshor	dar	ykaiin	dol	dol	daiin	ykaiin	f28r.7
+N	f86v6.9	5	sheey	cheol	qokol	qokol	qokain	daiin	qokol	f89v1.6
+N	f86v6.9	6	qokol	otar	cheol	chol	chedy	daiin	cheol	f81r.2
+N	f86v6.11	2	qokaiin	qokear	olkeey	sheol	shedy	daiin		f83v.17
+N	f86v6.11	3	olkeey	or	qokear	ol	ol	daiin	qokeor	f79v.32
+N	f86v6.15	7	qokain	cheor	odaiiin	akar	ol	daiin	odaiiin	f106r.43
+N	f86v6.16	4	qokaiin	otain	yteey	otaiin	shedy	daiin	ykeey	f104r.45
+N	f86v6.16	7	chey	qokar	okam	qoty	qokeedy	daiin	okam	f79r.7
+N	f86v6.17	3	or	dar	aiin	cheeky	aiin	daiin	aiin	f26v.6
+N	f86v6.17	10	opchdy	ar	olain	qokshd	daiin	daiin	olain	f106v.18
+N	f86v6.18	6	dar	chol	aiiin	chear	chol	daiin	aiiin	f88r.31
+N	f86v6.18	11	otal	dam	qotar	ol	daiin	daiin		f79r.18
+N	f86v6.21	9	sheey	ar	tar	or	qokain	daiin	tar	f112v.3
+N	f86v6.23	3	olkedy	chedy	otor	okol	qokedy	daiin	otor	f78v.14
+N	f86v6.23	5	chedy	opchedy	qokar	opchsd	qokain	daiin	qokar	f108r.25
+N	f86v6.23	8	dar	ar	okar	oldar	ar	daiin	ykar	f23v.9
+N	f86v6.24	11	dal	qokar	tchedy	shedy	shedy	daiin	tchedy	f66r.66
+N	f86v6.26	5	chedy	qokchy	cholkeod	teedy	qotchy	daiin	cholkeog	f112r.9
+N	f86v6.27	7	shedy	sheey	qody	qokedy	ol	daiin	qody	f76r.6
+N	f86v6.27	10	qotedy	qokchdy	olkeey	araiin	qokeedy	daiin	olkeey	f112r.34
+N	f86v6.35	9	ol	qokaiin	tey	dar	shedy	daiin	tey	f79v.17
+N	f86v6.37	4	qoeedy	otal	qotar	chodain	ol	daiin	qotar	f106v.12
+N	f86v6.37	6	otal	qokal	olky	okeedy	chedy	daiin	olky	f82v.35
+N	f86v6.42	2	otaiin	otal	qokain	otar	otaiin	daiin	qokain	f105v.26
+N	f86v6.42	3	qokain	otal	otal	otain	otaiin	daiin	otal	f82v.35
+N	f86v5.2	4	qokar	qokar	shy	okar	shedy	daiin	shy	f95r2.6
+N	f86v5.2	5	shy	shor	qokar	cfhodar	daiin	daiin	qokar	f8r.1
+N	f86v5.4	10	dar	am	olkar	checthy	aiin	daiin	olkar	f84r.20
+N	f86v5.8	9	otar	chdy	aiin	ol	ol	daiin	aiin	f106v.3
+N	f86v5.10	3	olkal	shedy	kar	shar	ol	daiin	kar	f80v.42
+N	f86v5.10	6	shor	chor	qokar	or	chor	daiin	qokar	f3r.15
+N	f86v5.13	2	daiin	otam	shar	cthor	daiin	daiin	shar	f19v.11
+N	f86v5.13	9	or	otar	aiin	shek	aiin	daiin	aiin	f79r.1
+N	f86v5.14	2	qoar	al	aiiin	shar	aiin	daiin	aiiin	f103v.41
+N	f86v5.14	4	al	ar	ody	dar	ar	daiin	ody	f105v.6
+N	f86v5.14	5	ody	aiin	ar	s	s	daiin	ar	f34v.11
+N	f86v5.15	8	okar	ykar	qokaiin	ol	ar	daiin	qokaiin	f55r.2
+N	f86v5.16	4	daiin	ykar	ykalkain	sheody	ar	daiin	ykalkain	f43v.8
+N	f86v5.17	6	qotal	otaiin	yshey	kaiin	shedy	daiin	yshey	f50r.7
+N	f86v5.18	10	qotar	daiin	ytedy	chol	chol	daiin	ytedy	f36v.2
+N	f86v5.20	6	otaiin	otar	ykaiin	qopchor	otaiin	daiin		f36v.3
+N	f86v5.20	8	otar	aiin	ytar	or	or	daiin		f39v.5
+N	f86v5.21	4	aiin	yteey	okaiin	saiin	or	daiin	okaiin	f114r.33
+N	f86v5.24	8	otaiin	otaiin	olkar	al	otal	daiin	olkar	f113v.26
+N	f86v5.27	4	aiin	shody	otar	chotal	aiin	daiin	otar	f106v.16
+N	f86v5.31	3	kaiin	chol	ytchdy	chckhy	chol	daiin	ytchdy	f107r.37
+N	f86v5.32	7	or	chody	aiin	aiin	aiin	daiin	aiin	f55r.2
+N	f86v5.32	8	aiin	chey	chody	okeey	okain	daiin	chody	f108v.50
+N	f86v5.32	9	chody	ol	chey	dal	cheor	daiin	chey	f93r.3
+N	f86v3.17	3	qokchey	or	dal	qody	chey	daiin	dal	f40v.15
+N	f86v3.17	5	or	sar	odaiin	checthy	aiin	daiin	odaiin	f80v.25
+N	f86v3.18	4	qokchdy	shol	qopchol	opchedy	qokal	daiin	qopchol	f79r.26
+O	f87r.5	6	chor	dar	sal	sheal	daiin	daiin		f68r2.1
+O	f87r.5	7	sal	chor	dar	qokor	chedy	daiin		f54r.9
+O	f87r.14	2	daiin	cthey	shol	chodaiin	chey	daiin	shol	f96r.5
+O	f87v.1	3	daiin	shody	cphodar	cky	aiin	daiin	cpheodar	f25r.1
+O	f88r.7	6	sheor	dal	sholfchor	ckhy	ol	daiin	sholfchor	f32r.2
+O	f88r.11	5	chees	shy	ykeor	ctho	ar	daiin		f27r.5
+O	f88r.19	2	dchey	daiin	chokol	keey	keey	daiin	chokol	f56r.6
+O	f88r.20	5	chy	chor	saiin	tchols	chor	daiin		f27r.6
+O	f88r.26	5	cthol	s	poldy	chocthy	daiin	daiin	poldy	f19v.6
+O	f88r.27	2	qokol	qokol	chol	daiin	chedy	daiin	chol	f18v.7
+O	f88r.28	3	cheol	chey	chol	qokar	chol	daiin	chol	f107v.17
+O	f88r.30	3	cheor	cheol	cheotey	olol	ol	daiin	cheotey	f83v.20
+O	f88r.31	2	dar	chol	chear	aiiin	chol	daiin	chear	f86v6.18
+O	f88r.31	3	chear	dol	chol	shor	ol	daiin	chol	f23v.5
+O	f88v.16	6	qoky	cheody	chees	qokeeor	daiin	daiin	chees	f115r.2
+O	f88v.19	4	ol	olaiin	qokeey	ol	ol	daiin	qokeey	f99v.34
+O	f88v.20	4	cheody	cheockhy	oteol	rodaiin	rodaiin	daiin	oteol	f115r.21
+O	f88v.22	6	shedy	lchdy	qoteo	ithy	qokeedy	daiin	qoteo	f103v.41
+O	f88v.24	2	daiin	sheedy	sheor	dol	ol	daiin	sheor	f84v.17
+O	f88v.24	5	daiin	qokeody	shoikhy	okody	qokeey	daiin	shoikhy	f102r2.6
+O	f89r1.7	5	dal	qokeody	chedy	shol	shedy	daiin	chedy	f66r.71
+O	f89r1.8	8	daiin	dam	ctheody	chey	daiin	daiin	ctheody	f27r.3
+O	f89r1.9	6	daiin	qokain	ckhol	otedy	chedy	daiin	ckhol	f106r.43
+O	f89r1.15	6	saiin	dal	cheocphey	cholkeey	ol	daiin	cheocphey	f58r.7
+O	f89r1.17	3	cheol	qotey	seey	sheeey	qokeedy	daiin		f103r.41
+O	f89r1.21	3	dam	dal	shoety	chody	chody	daiin	shoety	f93r.3
+O	f89r2.6	9	dal	shey	qoair	shedy	shedy	daiin		f83r.19
+O	f89r2.7	5	daiin	chedain	chy	o	daiin	daiin	chy	f111r.8
+O	f89r2.7	9	daiin	cheedy	choy	cheeir	ol	daiin	chody	f112v.17
+O	f89r2.13	9	chor	shol	cheky	ety	chol	daiin		f49r.21
+O	f89r2.13	14	cheol	dam	kol	okal	daiin	daiin		f46r.14
+O	f89r2.13	17	olcheol	cheol	dol	cheky	qokain	daiin	dol	f100r.25
+O	f89r2.14	4	chor	chey	ydaiin	sheor	daiin	daiin	ydaiin	f49r.5
+O	f89r2.22	3	sheol	sheey	qokeoefy	ol	ol	daiin	qokeoefy	f4r.1
+O	f89r2.23	6	dal	qokeey	dair	chedar	shedy	daiin	dair	f82r.18
+O	f89r2.23	14	cheey	cheo	ykeol	qor	daiin	daiin	okeol	f112r.17
+O	f89r2.24	8	okeey	daiin	key	kchody	chol	daiin	ky	f31v.2
+O	f89r2.24	12	cheey	saiin	qokeey	qokaiin	qokaiin	daiin	qokeey	f77v.40
+O	f89r2.25	3	dal	s	sheol	ytchody	shedy	daiin	sheol	f58r.17
+O	f89r2.25	8	daiin	qokeody	qokeeol	okody	qokeey	daiin		f102r2.6
+O	f89r2.25	9	qokeeol	chol	qokeody	chor	chor	daiin		f100r.15
+O	f89r2.27	9	cheey	cheal	qokeol	lkaiin	qokeedy	daiin	qokeol	f108v.49
+O	f89r2.27	14	o	soiiin	cheol	ykeey	ykeey	daiin		f14r.2
+O	f89r2.28	2	o	ain	r	ain	aiin	daiin	r	f111r.45
+O	f89r2.28	4	ain	ain	or	r	ar	daiin	ar	f76v.27
+O	f89v2.8	13	dain	al	okol	al	ar	daiin		f108v.36
+O	f89v2.8	14	okol	chor	al	chy	chol	daiin	ol	f2r.12
+O	f89v2.8	15	al	dar	chor	chedain	chedy	daiin		f76r.6
+O	f89v2.9	3	okeey	daiin	qoeol	kchody	chol	daiin	qoeol	f31v.2
+O	f89v2.9	6	chor	cheos	chor	okas	daiin	daiin	chos	f115v.40
+O	f89v2.9	7	chor	qol	cheos	od	chedy	daiin		f115r.3
+O	f89v2.9	12	chody	chey	cheor	cthor	daiin	daiin	cheor	f56r.16
+O	f89v2.16	11	dal	dar	doral	shol	shedy	daiin	dosal	f82v.12
+O	f89v2.20	3	dair	okaiin	chey	ar	al	daiin	chey	f113v.9
+O	f89v1.5	7	daiin	oldaiin	qopol	chol	chol	daiin	qopol	f54v.16
+O	f89v1.6	3	sheey	cheol	qokol	qokol	qokain	daiin	qokol	f86v6.9
+O	f89v1.6	8	dain	otar	yteey	chcthar	aiin	daiin	yteey	f111v.3
+O	f89v1.8	5	qoy	choky	chodair	koiin	koiin	daiin	chodair	f16r.3
+O	f89v1.10	5	cthey	daiin	qokol	otydal	chol	daiin	qokol	f45r.8
+O	f89v1.15	5	daiin	okeor	daldy	qokor	chedy	daiin	daldy	f15v.3
+O	f89v1.17	3	shol	dar	ykol	dain	daiin	daiin		f27r.2
+O	f89v1.18	2	qokol	qokol	cheol	daiin	chedy	daiin	sheol	f18v.7
+O	f89v1.18	5	dal	dam	chol	daiin	daiin	daiin	chol	f105r.24
+O	f89v1.20	3	chey	sair	okchol	qokeedy	qokeedy	daiin	okchol	f76v.28
+O	f90r1.2	4	sheor	qoky	qotchor	qokedy	ol	daiin	qotchor	f77v.26
+O	f90r1.3	2	dair	s	shkeeo	daiin	al	daiin	shkeea	f38v.3
+O	f90r1.3	4	s	okor	sary	aiin	aiin	daiin		f101v.20
+O	f90r1.5	6	ol	s	okachey	dal	daiin	daiin		f24r.15
+O	f90r1.8	7	qokeey	qokeed	qodar	qokey	shedy	daiin	qodar	f76r.3
+O	f90r2.4	2	al	ain	s	s	ar	daiin		f114r.23
+O	f90r2.5	8	cheo	daiin	ro	kcho	daiin	daiin		f49r.12
+O	f90v2.1	8	shese	sheos	shodaiin	aiin	aiin	daiin		f26r.10
+O	f90v2.3	2	saiin	sheey	sheom	okeey	ol	daiin	sheom	f112v.16
+O	f90v2.6	2	sal	shey	sheol	chear	shedy	daiin	sheol	f83v.26
+O	f90v2.6	3	sheol	qokeey	shey	shedy	chedy	daiin	shey	f108v.45
+O	f90v2.6	4	shey	qokeol	qokeey	otoy	qokain	daiin	qokeey	f103r.11
+O	f90v1.8	2	daiin	cheo	okeeey	dor	aiin	daiin	okeeey	f49r.3
+O	f90v1.11	4	sheol	daiin	stsheol	shor	chol	daiin		f28v.4
+Q	f93r.2	8	s	s	oteodal	chy	aiin	daiin	oteodal	f15v.7
+Q	f93r.3	6	dam	dal	chody	shoety	shoety	daiin	chody	f89r1.21
+Q	f93r.3	7	chody	ol	dal	chey	cheor	daiin	dal	f86v5.32
+Q	f93r.6	4	s	s	cho	chy	aiin	daiin	cho	f15v.7
+Q	f93r.19	2	tchor	s	shol	kcham	aiin	daiin		f3v.12
+Q	f93v.4	3	shol	qokchol	shdchy	qokeey	qokeey	daiin	shdchy	f113r.17
+Q	f93v.4	5	qokchol	chol	qokchody	ytom	dar	daiin	qokchody	f23r.5
+Q	f93v.5	5	ckhol	s	dchog	ykoaiin	daiin	daiin	dchog	f3v.1
+Q	f94r.1	8	daiin	oar	otalaiin	dar	dar	daiin		f114r.9
+Q	f94r.4	9	or	kar	chol	shey	aiin	daiin	chol	f75r.22
+Q	f94r.8	4	ykal	qoky	chdy	dalchdy	chedy	daiin	chdy	f58r.17
+Q	f94v.1	4	char	okal	qokchedy	aiin	aiin	daiin	qokchedy	f108v.26
+Q	f94v.2	2	ol	oteey	teedy	eses	shedy	daiin	teedy	f81r.6
+Q	f94v.5	3	chedy	okchdy	qokshd	ytedy	qokain	daiin	qokshd	f26v.3
+Q	f94v.10	6	shy	ar	tar	lar	daiin	daiin		f116r.2
+Q	f94v.12	3	chcthy	chckhy	chdy	okchdy	qokain	daiin	chdy	f34v.3
+Q	f94v.12	4	chdy	okaiin	chckhy	qokar	qokain	daiin	chckhy	f55r.3
+Q	f95r1.2	6	shdy	chdy	qokaiin	qotedy	olkedy	daiin	qokaiin	f66r.53
+Q	f95r1.4	2	ycheey	olkain	ky	okeedy	okeedy	daiin	ky	f84v.24
+Q	f95r1.4	6	kain	chedy	cholky	okeey	okeey	daiin	cholky	f107r.9
+Q	f95r1.4	8	chedy	chy	qokaiin	qokar	daiin	daiin	qokaiin	f75r.7
+Q	f95r1.6	9	qoky	dy	qofain	chol	daiin	daiin	qofain	f13r.7
+Q	f95r1.9	4	chol	chdy	tar	chedy	daiin	daiin	tar	f115v.28
+Q	f95r1.10	3	chckhy	chckhy	okaiin	lkar	qokain	daiin	okaiin	f75v.3
+Q	f95r2.2	7	otain	oteedy	oty	ol	ar	daiin	oty	f79v.35
+Q	f95r2.3	8	otaiin	okain	ofar	olor	otal	daiin	ofar	f82v.34
+Q	f95r2.4	2	daiin	tor	shody	chy	chy	daiin	shody	f9v.9
+Q	f95r2.4	5	or	chckhey	okain	cheef	aiin	daiin	okain	f78v.15
+Q	f95r2.6	2	y	ol	olkor	kar	or	daiin	olkor	f34r.14
+Q	f95r2.6	4	ol	qotar	shol	chedaiin	chedy	daiin	shol	f104v.9
+Q	f95r2.6	9	qokar	qokar	okar	shy	shedy	daiin	okar	f86v5.2
+Q	f95r2.7	4	qokal	or	dol	oty	chedy	daiin	dol	f103r.17
+Q	f95r2.8	3	kaiin	okal	ycheol	otair	aiin	daiin		f107r.26
+Q	f95r2.9	4	qokol	okor	shsdy	okol	daiin	daiin		f58v.38
+Q	f95v2.3	5	okar	aiin	or	opor	ar	daiin	or	f112r.43
+Q	f95v2.3	6	or	chckhy	aiin	ykeear	aiin	daiin	aiin	f107v.17
+Q	f95v2.3	9	okal	okal	otain	opchol	chedy	daiin		f107v.16
+Q	f95v1.2	9	otal	qokar	ytchdy	chedy	chedy	daiin	ytchdy	f80r.41
+Q	f95v1.3	3	qokaiin	okain	ychar	shedy	chedy	daiin		f106r.25
+Q	f95v1.3	7	chedy	kedy	chcthy	qol	ol	daiin		f84v.16
+Q	f95v1.3	9	kedy	dain	ety	chckhy	daiin	daiin		f78r.29
+Q	f95v1.11	7	aiin	otain	shekain	sheeor	otaiin	daiin	shekaiin	f111v.11
+Q	f96r.5	2	daiin	cthey	chodaiin	shol	daiin	daiin	chodaiin	f87r.14
+Q	f96r.6	2	lor	chol	ckheey	chedy	aiin	daiin	ckheey	f115v.28
+Q	f96v.5	3	cthey	ar	ckheeody	okar	okar	daiin	ckheeody	f48v.10
+S	f99r.16	3	shor	sheol	sshor	sheol	shol	daiin		f104v.27
+S	f99r.16	5	sheol	sheol	kol	sheol	ol	daiin		f104v.27
+S	f99r.17	6	okeol	oraiin	ckhor	oty	daiin	daiin	ckhor	f112v.2
+S	f99r.17	9	chor	chory	qokeeor	qokchol	qokchol	daiin	qokeeor	f22v.7
+S	f99r.43	5	dor	sheey	oldy	s	chol	daiin	oldy	f54r.7
+S	f99r.43	9	okeeey	aiin	s	dal	or	daiin	s	f112r.20
+S	f99r.44	4	chey	ckhey	ckhey	dain	daiin	daiin	ckhey	f1r.20
+S	f99r.49	3	keey	okeey	keeor	lchedy	qokeey	daiin	keear	f108r.45
+S	f99r.51	6	daiin	okeey	okor	al	qokeey	daiin	okor	f111r.38
+S	f99v.12	3	qokeol	otol	chockhy	chokeeody	okey	daiin	chockhy	f49v.26
+S	f99v.22	4	okeeol	okeol	saiin	chodaiin	qokeedy	daiin		f17v.14
+S	f99v.24	4	shey	qokey	okol	qokedy	shey	daiin		f84v.16
+S	f99v.34	3	ol	olaiin	ol	qokeey	ol	daiin	ol	f88v.19
+S	f99v.34	9	qokeeor	aiin	or	sheo	ar	daiin	or	f106r.13
+S	f99v.34	11	aiin	dam	dol	ain	daiin	daiin		f111r.35
+S	f99v.37	4	qokol	daiin	olkeol	qokol	chedy	daiin	olkeol	f104v.11
+S	f100r.12	9	sheey	s	chcthso	saiin	daiin	daiin		f26r.3
+S	f100r.13	3	cthey	oteey	qokeey	chees	chey	daiin	qokeey	f41r.4
+S	f100r.15	3	shol	chor	qokeeol	cthom	chol	daiin	qokeeol	f6r.12
+S	f100r.15	4	qokeeol	chol	chor	qokeody	daiin	daiin	chor	f89r2.25
+S	f100r.23	6	shol	chor	qockhol	cthom	chol	daiin	qockhol	f6r.12
+S	f100r.23	8	chor	sho	chol	cthol	daiin	daiin	chol	f4v.8
+S	f100r.25	7	olcheol	cheol	cheky	dol	qokain	daiin	cheky	f89r2.13
+S	f100r.27	2	chol	cho	cheol	s	s	daiin	cheol	f49v.36
+S	f100v.15	6	cheol	chol	qoolkeey	qoeedy	chol	daiin	qoolkeey	f112v.21
+S	f100v.15	8	chol	qokeol	cheey	kol	daiin	daiin	cheey	f21r.6
+S	f101r.1	2	pcheol	ol	cheol	lfol	shedy	daiin	sheol	f77v.29
+S	f101r.1	5	shey	shor	qockhol	olkedaiin	qokain	daiin	qockhol	f85r1.17
+S	f101r.2	5	cthey	chol	okal	chokain	chol	daiin		f47r.4
+S	f101r.2	9	okeey	or	r	qokal	qokeey	daiin		f108v.46
+S	f101r.2	10	r	ol	or	ain	aiin	daiin	or	f75r.5
+S	f101r.5	2	daiin	cheol	ctheol	otchol	ol	daiin	ctheol	f89r2.12
+S	f101r.5	6	or	cheol	aiin	aiin	aiin	daiin	aiin	f112r.20
+S	f101r.5	13	okeol	chol	dor	ockhhy	daiin	daiin	dor	f104v.3
+S	f101r.5	14	dor	chy	chol	chol	chol	daiin		f47r.3
+S	f101r.7	3	oaiin	daiin	ypcholy	chy	ol	daiin	ypcholy	f49v.40
+S	f101r.8	16	al	daiin	ydar	cheoly	chol	daiin	ydar	f80r.51
+S	f101r.8	24	daiin	chear	okol	otal	qokain	daiin		f112v.5
+S	f101v.20	9	s	okor	aiin	sary	aiin	daiin	aiin	f90r1.3
+S	f101v.20	20	r	s	choy	chl	aiin	daiin	choy	f35r.10
+S	f101v.20	25	cthy	dar	okody	kain	daiin	daiin	okody	f15v.2
+S	f101v.24	13	cheey	cheol	keo	ol	ol	daiin	keo	f7v.3
+S	f101v.27	7	qol	chol	shckheol	sheey	chedy	daiin	shckheol	f79v.17
+S	f101v.27	13	ol	oraiin	chs	olkain	chedy	daiin	chs	f80r.27
+S	f102r1.6	2	daiin	oldy	ykeeol	okedy	chey	daiin	ykeeol	f84v.29
+S	f102r1.10	7	dol	dol	doleodaiin	olkeedy	chol	daiin		f84v.12
+S	f102r1.15	4	daiin	sheey	dykeor	shey	ol	daiin	dykeor	f108v.22
+S	f102r2.10	4	sol	dol	eeey	lshedy	shedy	daiin	eeey	f80r.25
+S	f102r2.11	4	ykeey	qokeey	okeey	lchey	okeey	daiin	okeey	f103v.24
+S	f102r2.18	5	dol	dol	shey	olkeedy	chol	daiin	shey	f84v.12
+S	f102r2.19	6	ckhey	qokey	qkeody	ckheody	daiin	daiin	qkhody	f51r.8
+S	f102r2.20	2	ykeey	cheor	keeol	okeey	okeey	daiin		f17v.20,f79r.31
+S	f102v2.21	11	chey	saiin	keey	doiin	qokeedy	daiin	keey	f30r.3
+S	f102v2.22	3	or	cheol	oiin	aiin	aiin	daiin	aiin	f112r.20
+S	f102v2.22	5	cheol	chol	soiir	qoeedy	chol	daiin		f112v.21
+S	f102v2.23	3	okey	okey	shey	chedy	chedy	daiin	shey	f103r.8
+S	f102v2.32	9	oky	ol	cheeor	okoldy	chol	daiin	cheeor	f40r.4
+S	f102v2.32	10	cheeor	daiin	ol	olkady	ol	daiin	ol	f50r.6
+S	f102v2.33	3	sho	cheor		cholo	ol	daiin		f2v.4
+S	f102v2.33	10	oky	aiin	okar	ches	or	daiin		f39r.12
+S	f102v2.37	3	or	kor	chey	cheor	aiin	daiin		f3v.6
+S	f102v2.38	4	ckheey	okey	qokeor	qokeol	qokeol	daiin	qokeor	f58v.3
+S	f102v2.38	6	okey	sho	chos	qokaiin	daiin	daiin	chos	f5r.2
+S	f102v1.11	3	chol	qokal	qooiin	kam	shedy	daiin		f58r.31
+S	f102v1.11	7	chey	daiin	kolcheey	lsh	chol	daiin	kolcheey	f76r.42
+S	f102v1.13	4	daiin	cheol	qkol	otchol	ol	daiin	qkol	f89r2.12
+S	f102v1.13	8	qokar	cheey	oaiin	okary	ol	daiin	oaiin	f85r1.16
+S	f102v1.19	3	dair	sheol	or	csedar	al	daiin	or	f85r1.9
+S	f102v1.19	4	or	okeeol	sheol	aiiin	aiiin	daiin	sheol	f113v.30
+S	f102v1.21	7	cheo	cheody	doiin	r	daiin	daiin		f20r.8
+T	f103r.1	7	qoteey	shedy	qotal	qokol	daiin	daiin	qotal	f76v.23
+T	f103r.4	2	ychedy	okedy	qokedy	qotey	qokedy	daiin	qokedy	f79v.8
+T	f103r.5	6	qokey	sheeky	lkar	dalaiin	ar	daiin	lkar	f76r.30
+T	f103r.6	7	shedy	shcthy	qokealdy	qokaiin	qokaiin	daiin	qokealdy	f77v.31
+T	f103r.8	3	okey	okey	chedy	shey	qokeol	daiin	chedy	f102v2.23
+T	f103r.10	11	shedy	oteedy	teolshy	qotain	qokeedy	daiin	teolshy	f79r.41
+T	f103r.11	3	oteey	lol	otain	qokchy	qokeedy	daiin		f79v.24
+T	f103r.11	6	shedy	chey	okain	odaiin	qokedy	daiin		f95v1.5
+T	f103r.11	10	shey	qokeol	otoy	qokeey	qokeey	daiin	otoy	f90v2.6
+T	f103r.13	5	okeey	checkhy	qokar	kain	daiin	daiin	qokar	f76r.16
+T	f103r.13	7	checkhy	chedy	qokain	otar	qokain	daiin	qokain	f84r.29
+T	f103r.14	2	okain	chedy	shekain	sheody	shedy	daiin	shekain	f95v1.3
+T	f103r.14	7	shey	s	lol	kom	daiin	daiin	lol	f52r.8
+T	f103r.14	9	s	chey	aiin	cheos	aiin	daiin	aiin	f46r.8
+T	f103r.14	11	chey	chcthy	eekain	daiin	daiin	daiin	eekain	f2r.13
+T	f103r.15	2	qotedy	shol	qokeey	otedy	qotedy	daiin		f76r.3
+T	f103r.15	3	qokeey	qotey	shol	oty	dar	daiin		f81r.8
+T	f103r.17	8	qokal	or	oty	dol	shedy	daiin	oty	f95r2.7
+T	f103r.19	7	chedy	oteol	qokain	cthey	daiin	daiin	qokain	f43v.12
+T	f103r.22	7	shedy	chcthy	qotar	oteey	daiin	daiin	qotar	f79r.25
+T	f103r.23	2	daiin	lchedy	sheckhy	chey	chedy	daiin	sheckhy	f76r.42,f83r.3
+T	f103r.28	8	otain	ol	ain	otal	shedy	daiin	ain	f79r.18
+T	f103r.32	7	otedy	oraiin	shcthy	dol	dol	daiin	shcthy	f85r1.2
+T	f103r.35	7	sheol	qokeedy	shedain	chdy	shedy	daiin	shedain	f77v.13
+T	f103r.36	6	qokeey	otey	shdy	qokeey	qokaiin	daiin	shdy	f75v.45
+T	f103r.37	7	qokeedy	shey	chsky	oly	qokar	daiin		f76v.2
+T	f103r.38	3	qokain	chckhy	shcthy	qotain	qokain	daiin	shcthy	f80r.12
+T	f103r.38	7	checkhy	shedy	lokain	sal	qokar	daiin	lokain	f77v.10
+T	f103r.40	5	sheol	ol	shody	dain	ol	daiin		f75r.26
+T	f103r.40	7	ol	otedy	aiin	okedy	shedy	daiin		f84r.25
+T	f103r.41	2	cheol	qotey	sheeey	seey	dar	daiin	sheeey	f89r1.17
+T	f103r.43	4	ol	qotal	sheey	chedy	chedy	daiin	sheey	f80v.40
+T	f103r.43	6	qotal	qokal	sheal	qoty	chedy	daiin	sheal	f82v.7
+T	f103r.44	4	shey	otshedy	sheal	qokain	qokain	daiin	sheal	f82v.28
+T	f103r.45	4	shol	chedy	shedar	tedy	ol	daiin	shedar	f77r.13
+T	f103r.46	5	cheol	shedy	chorol	qoteey	ol	daiin	chorol	f82r.30
+T	f103r.50	5	cheey	qokeey	chey	qcthey	daiin	daiin	chey	f82r.23
+T	f103r.50	6	chey	okeey	qokeey	eeeokor	qokeey	daiin	qokeey	f89r2.24
+T	f103r.52	4	qol	qokeey	keedy	chedy	chedy	daiin	keedy	f81r.20,f82r.21
+T	f103r.53	2	sshey	qokaiin	qokedy	lshedy	lshedy	daiin	qokedy	f76v.39
+T	f103v.1	3	dar	qoky	olfchey	ol	shedy	daiin	olfchey	f82v.12
+T	f103v.2	2	daiin	qokal	sheey	okaiin	shedy	daiin	shey	f84v.37
+T	f103v.2	3	sheey	shedy	qokal	otar	ol	daiin		f76v.19
+T	f103v.2	6	qokeedy	shey	qoteor	oly	qokar	daiin	qoteor	f76v.2
+T	f103v.3	6	dar	chor	chcthy	daiin	ol	daiin		f22r.5
+T	f103v.4	2	y	qokeey	cheey	daiin	shedy	daiin	cheey	f58v.7
+T	f103v.4	7	ol	ykeedy	qoteedy	chcthy	daiin	daiin	qoteedy	f81r.4
+T	f103v.10	8	otedy	aiin	lor	or	or	daiin	lor	f85r1.33
+T	f103v.14	3	sheol	qokeedy	sho	chdy	shedy	daiin	sho	f77v.13
+T	f103v.16	6	shedy	olkedy	otain	shy	shedy	daiin		f81r.31
+T	f103v.17	5	oteedy	shedy	lkedy	okedor	ol	daiin	lkedy	f76r.48
+T	f103v.17	9	ol	otal	char	ot	daiin	daiin	char	f69r.1
+T	f103v.20	8	okain	shedy	qotal	qokeor	ol	daiin	qotal	f76r.2
+T	f103v.24	2	ykeey	qokeey	lchey	okeey	daiin	daiin	lchey	f102r2.11
+T	f103v.25	4	qokan	qotain	oteedy	chedy	chedy	daiin	oteedy	f80r.45
+T	f103v.26	3	qokeey	oteey	sheety	teey	shedy	daiin	sheety	f79v.18
+T	f103v.28	2	daiin	ykeey	checkhy	chedy	cheey	daiin	checkhy	f39r.14
+T	f103v.29	7	sal	qokeey	araiin	raiin	shedy	daiin	araiin	f82r.24
+T	f103v.30	7	otedy	lchedy	poly	okedy	chedy	daiin	poly	f76r.46
+T	f103v.31	2	okeey	chey	l	sor	daiin	daiin	l	f102v2.36
+T	f103v.33	4	qokain	okaiin	okey	shedy	ol	daiin	okey	f80r.30
+T	f103v.34	5	chey	qokaiin	qokshey	lchedy	shedy	daiin		f83r.3
+T	f103v.37	4	qokain	shey	ol	dar	ol	daiin		f76r.29
+T	f103v.38	5	chey	chol	chey	so	chol	daiin	chey	f47r.6
+T	f103v.41	2	daiin	lshey	shey	cheedy	shedy	daiin		f77r.18
+T	f103v.41	6	qoar	al	shar	aiiin	aiin	daiin		f86v5.14
+T	f103v.41	7	shar	otar	al	chepchey	aiin	daiin		f58r.10
+T	f103v.41	10	shedy	lchdy	ithy	qoteo	qokey	daiin	ithy	f88v.22
+T	f103v.45	5	lcheey	shckhy	lkain	qokey	daiin	daiin	lkain	f76r.41
+T	f103v.46	2	tain	qokain	shol	oteey	chey	daiin	shol	f80r.36
+T	f103v.46	7	chdy	oraiin	raly	kar	dol	daiin		f40r.6
+T	f104r.5	3	qotaiin	ol	qoshedy	qokaiin	qokaiin	daiin	qoshedy	f86v6.35
+T	f104r.5	7	ol	al	chedacphy	s	or	daiin	chedaiphy	f80r.51,f101r.8
+T	f104r.6	6	dain	qokeedy	ockhedy	olchey	shedy	daiin	ockhedy	f75r.29
+T	f104r.8	5	qokaiin	qokar	chedal	okeor	chedy	daiin	chedal	f40v.17
+T	f104r.8	7	qokar	qokal	odar	shody	shedy	daiin	odar	f86v5.29
+T	f104r.9	4	qokol	dam	cheeo	daiin	daiin	daiin	cheeo	f22v.8
+T	f104r.20	5	qokaiin	rar	chol	cheky	cheky	daiin	chol	f77v.33
+T	f104r.20	10	ar	ar	ain	aiin	aiin	daiin	ain	f76r.15
+T	f104r.23	3	sheo	chol	ckhey	okeody	chol	daiin		f4v.10
+T	f104r.25	6	chckhy	l	checkhd	olchy	chey	daiin	checkhd	f76r.23
+T	f104r.26	3	sheey	sheody	kar	daiin	daiin	daiin	kar	f68v3.2
+T	f104r.28	4	or	olkeechy	arorsheey	cheky	cheky	daiin		f55v.12
+T	f104r.41	9	qokain	dar	oqockhy	dar	ol	daiin	oqockhy	f75r.35
+T	f104r.44	3	cheey	qokeey	qoeedaiin	qcthey	daiin	daiin	qoeedaiin	f82r.23
+T	f104r.45	2	daiin	l	olcheeo	sheek	chey	daiin	olcheeo	f65v.2
+T	f104r.45	10	qokaiin	otain	otaiin	yteey	shedy	daiin		f86v6.16
+T	f104v.3	3	chedy	odaiin	qotaiin	qokeey	okol	daiin	qotaiin	f81r.20
+T	f104v.3	6	okeol	chol	ockhhy	dor	okeol	daiin	ockhey	f101r.5
+T	f104v.6	7	l	shedy	chedy	ain	shedy	daiin	chedy	f76r.23
+T	f104v.7	8	ochedy	chedy	cheedy	oteody	oteody	daiin		f43v.8
+T	f104v.9	6	qokaiin	ol	cheor	otar	shedy	daiin	cheor	f86v6.35
+T	f104v.9	8	ol	qotar	chedaiin	shol	shedy	daiin	chedaiin	f95r2.6
+T	f104v.10	2	shol	qokaiin	cheedy	odal	shedy	daiin	cheedy	f39r.9
+T	f104v.10	3	cheedy	qoteedy	qokaiin	qotaiin	qokeedy	daiin	qokaiin	f77r.43
+T	f104v.10	4	qokaiin	otaiin	qoteedy	chcthy	ol	daiin	qoteedy	f80v.3
+T	f104v.11	8	qokol	daiin	qokol	olkeol	chol	daiin	qokol	f99v.37
+T	f104v.19	8	qokchy	sho	qotched	qokchod	daiin	daiin	qotched	f49v.4
+T	f104v.23	10	otar	ol	qotair	otar	chedy	daiin		f75r.34
+T	f104v.27	3	shor	sheol	sheol	sshor	ol	daiin	sheol	f99r.16
+T	f104v.27	4	sheol	sheol	sheol	kol	ol	daiin	sheol	f99r.16
+T	f104v.27	9	sho	aiin	r	or	or	daiin	r	f20v.4
+T	f104v.28	7	daiin	qodaiin	chody	shor	daiin	daiin	chody	f52v.11
+T	f104v.29	4	qokeey	lol	cheokcheo	qoteedy	qokeedy	daiin	cheokcheo	f79v.8
+T	f104v.33	6	qokaiin	or	cheey	ylchedor	ol	daiin	cheey	f86v6.7
+T	f104v.35	3	sheedy	oteedy	qotchedar	otedy	qokeedy	daiin	qotchedar	f31v.1
+T	f104v.38	3	chedy	qotain	chchy	orsheeen	chedy	daiin	chchy	f86v6.6
+T	f104v.39	11	ar	ar	lkchs	aiin	aiin	daiin	lkchs	f76r.15
+T	f104v.42	7	sheey	dar	tcheo	chedaiin	qokain	daiin	teeeo	f31r.12
+T	f104v.43	5	okeey	qokeey	okeeedy	daiin	daiin	daiin		f38v.4
+T	f105r.8	2	sheey	or	oleeey	or	qokain	daiin	oleeey	f76r.55,f79v.39
+T	f105r.8	7	chey	qokedy	qokeedy	qoked	shedy	daiin	qokeedy	f75r.31
+T	f105r.8	8	qokeedy	oteedy	qokedy	qokar	qokeedy	daiin	qokedy	f79v.31
+T	f105r.8	9	qokedy	lchedy	oteedy	okey	chedy	daiin	oteedy	f78v.16
+T	f105r.13	6	dol	shedy	qoked	shedy	ol	daiin		f82v.6
+T	f105r.18	4	daiin	chedy	al	sal	ol	daiin	al	f77v.20
+T	f105r.18	9	otedy	oteedy	cheoty	qokain	qokeedy	daiin	cheoty	f78v.8
+T	f105r.19	8	okeeody	odaiin	okeeyteedy	qokoaiin	qokoaiin	daiin	okeeyteedy	f67r2.74
+T	f105r.21	3	lkedy	qokedy	qoeey	qokchedy	qokal	daiin	qoeey	f83r.21
+T	f105r.24	11	pcheey	daiin	dal	qoty	daiin	daiin	dal	f10v.1
+T	f105r.24	12	dal	dam	daiin	chol	daiin	daiin	daiin	f89v1.18
+T	f105r.32	9	dair	ar	otar	chol	or	daiin	otar	f23r.5
+T	f105r.35	6	dar	otar	kol	oty	aiin	daiin	kal	f75r.34
+T	f105v.6	6	aiin	dar	al	cphhy	ol	daiin	al	f43r.1
+T	f105v.6	7	al	ar	dar	ody	s	daiin	dar	f86v5.14
+T	f105v.6	9	ar	otedy	daiiidy	oldy	aiin	daiin	daiiidy	f46v.2
+T	f105v.11	4	ol	os	okaiin	cheey	s	daiin	okaiin	f79r.36
+T	f105v.15	4	ykeey	otal	otaiin	daiin	daiin	daiin		f39r.14
+T	f105v.16	3	cheey	chl	dal	kain	qokar	daiin	dal	f79v.35
+T	f105v.17	4	chey	lkl	lraiin	qolal	qolal	daiin		f76r.25
+T	f105v.22	5	air	cheey	okaiin	soar	or	daiin	okaiin	f67r1.4
+T	f105v.24	4	otar	daiin	oto	dal	chedy	daiin	oto	f75v.48
+T	f105v.24	6	daiin	lkol	ckheol	olkeeo	shckhy	daiin	ckheol	f41v.8
+T	f105v.26	4	otaiin	otal	otar	qokain	ol	daiin	otar	f86v6.42
+T	f105v.27	7	daiin	kol	oteedy	okchey	chol	daiin		f28r.8
+T	f105v.31	4	dol	otaiin	aiin	shol	ol	daiin	aiin	f20r.7
+T	f105v.32	4	daiin	ar	qoair	chkam	s	daiin		f79r.43
+T	f105v.34	5	qokeeey	okaiin	dair	qoky	chol	daiin	dair	f82v.21
+T	f105v.35	6	chor	odaiin	aiin	cheor	chol	daiin	aiin	f7v.7
+T	f105v.35	7	aiin	chedy	odaiin	ofy	ol	daiin	odaiin	f86v6.1
+T	f105v.37	9	tchdy	okaiin	sheeey	chody	qol	daiin	sheeey	f33v.5
+T	f106r.2	9	ched	chedy	chedy	l	shedy	daiin	chedy	f46v.7
+T	f106r.5	5	okaiin	checkhy	qokeechy	chear	qokaiin	daiin	qokeechy	f83v.19
+T	f106r.6	10	olchedy	qoky	qokeol	otedy	ol	daiin	qokeol	f75v.10
+T	f106r.10	4	qokain	qokedy	cheoly	okedy	shedy	daiin	cheoly	f78v.6
+T	f106r.13	5	qokeeor	aiin	sheo	or	or	daiin	sheo	f99v.34
+T	f106r.15	4	shol	chotar	tchedy	aleedy	aleedy	daiin	tchedy	f58r.23
+T	f106r.16	9	daiin	okol	chedar	cthes	daiin	daiin	chedar	f51r.4
+T	f106r.18	4	qokeedy	okeedy	otol	qoeedy	qokeedy	daiin	otol	f84v.10
+T	f106r.21	5	lkeedy	okain	chearaiin	qoky	qokaiin	daiin	chearaiin	f76r.48
+T	f106r.25	5	lchey	shedy	qokaiin	qety	ol	daiin	qokaiin	f79v.20
+T	f106r.25	6	qokaiin	okain	shedy	ychar	or	daiin	shedy	f95v1.3
+T	f106r.27	4	qokaiin	raiin	lky	checkhy	chedy	daiin	lky	f77r.34
+T	f106r.39	9	cheey	aiin	okchar	or	or	daiin	okchar	f88r.27
+T	f106r.40	3	ar	sheey	aiin	ain	ol	daiin	aiin	f76r.45
+T	f106r.40	8	shedy	chey	qokal	odaiin	qokedy	daiin	qokal	f95v1.5
+T	f106r.43	4	daiin	qokain	otedy	ckhol	chedy	daiin	otedy	f89r1.9
+T	f106r.43	6	qokain	cheor	akar	odaiiin	ol	daiin	okar	f86v6.15
+T	f106v.1	9	kar	aiin	alalor	or	or	daiin	alalor	f39v.1
+T	f106v.1	11	aiin	kar	aly	ol	chor	daiin	aly	f55v.3
+T	f106v.3	9	otar	chdy	ol	aiin	chedy	daiin	al	f86v5.8
+T	f106v.3	10	ol	daly	chdy	shey	chedy	daiin		f80v.36
+T	f106v.4	4	aiin	okain	chcthy	cheekaiin	or	daiin	chcthy	f33r.7
+T	f106v.10	3	cheol	qodaiin	oteey	shocthy	chol	daiin	oteey	f54v.6
+T	f106v.12	3	qoeedy	otal	chodain	qotar	ol	daiin		f86v6.37
+T	f106v.12	5	otal	qokaiin	chdy	cheam	shedy	daiin		f58r.10
+T	f106v.16	4	aiin	shody	chotal	otar	otar	daiin	chotal	f86v5.27
+T	f106v.18	5	opchdy	ar	qokshd	olain	dar	daiin	qokshd	f86v6.17
+T	f106v.22	4	qokaiin	qokar	okshy	okeor	chedy	daiin	okshy	f40v.17
+T	f106v.23	6	chdy	chedy	chol	olaiin	qokain	daiin	chol	f39r.4
+T	f106v.23	7	chol	qotaiin	chedy	kechy	daiin	daiin	chedy	f32v.1
+T	f106v.35	9	chedy	okaiin	qockhey	otey	qokain	daiin	qockhey	f34r.5
+T	f106v.39	2	qokaiin	kar	chey	chor	chor	daiin	chey	f39r.13
+T	f106v.43	6	cheey	al	qokaiin	r	or	daiin		f76v.9
+T	f106v.43	7	qokaiin	al	al	ykar	or	daiin	al	f86v5.15
+T	f106v.45	3	okeey	chey	cheodain	sor	daiin	daiin	cheodain	f102v2.36
+T	f106v.45	8	oty	oteey	raral	qotey	shedy	daiin	rasal	f81r.8
+T	f106v.46	3	okain	chedy	cheokaiin	sheody	shedy	daiin	cheokaiin	f95v1.3
+T	f107r.6	3	qokeedy	daiin	chotchedy	qokey	chol	daiin		f78r.30
+T	f107r.7	4	okaiin	okeedy	chckhy	sheckhey	daiin	daiin	chckhy	f76r.13
+T	f107r.8	6	qokedy	qokaiin	lkaiin	lchedy	shedy	daiin	lkaiin	f77v.30
+T	f107r.8	8	qokaiin	al	qokor	ykar	or	daiin	qokar	f86v5.15
+T	f107r.9	5	kain	chedy	okeey	cholky	shey	daiin	okeey	f95r1.4
+T	f107r.11	10	okaiin	okaiin	ekar	okaiin	okaiin	daiin	okar	f40r.9
+T	f107r.14	11	chey	otain	qokaiin	qokain	qokain	daiin	qokaiin	f79r.18
+T	f107r.19	7	aiin	dy	cholal	chol	ol	daiin	cholal	f85r1.23
+T	f107r.25	3	chal	chedy	kal	aiiin	dar	daiin	kal	f77v.19
+T	f107r.25	6	qokaiin	qokchdy	chody	ytchdy	chedy	daiin	chody	f46r.7
+T	f107r.26	6	kaiin	okal	otair	ycheol	qokain	daiin	otair	f95r2.8
+T	f107r.34	6	qotal	dar	cheotain	chey	chedy	daiin	cheotain	f83v.2
+T	f107r.35	9	qotaiin	ol	al	qokaiin	qokaiin	daiin	al	f86v6.35
+T	f107r.37	3	kaiin	chol	chckhy	ytchdy	chol	daiin		f86v5.31
+T	f107r.41	3	ar	qokal	ockhey	olkeol	aiin	daiin	ockhey	f66r.77
+T	f107r.46	9	otal	qokaiin	taiin	cheam	shedy	daiin	taiin	f58r.10
+T	f107r.50	5	chol	qotaiin	taidy	kechy	daiin	daiin	taidy	f32v.1
+T	f107v.2	5	daiin	qokedy	chkal	dail	shedy	daiin	chkal	f77v.24
+T	f107v.2	12	otar	ol	alkain	otar	chedy	daiin	alkain	f75r.34
+T	f107v.3	3	ain	qokaiin	aiiin	chey	ol	daiin	aiiin	f76r.26
+T	f107v.4	5	qokain	otaiin	shocthy	cheky	ol	daiin	shocthy	f82v.34
+T	f107v.6	6	qokeey	oky	qotaiin	okeey	daiin	daiin	qotaiin	f81v.11
+T	f107v.8	6	qokaiin	qotedy	opcheol	shcthy	chedy	daiin	opcheol	f77v.31
+T	f107v.9	3	shey	qokain	kedy	ithey	chedy	daiin	kedy	f75r.19
+T	f107v.9	5	qokain	qokaiin	qokedy	sheedy	shedy	daiin	qokedy	f77r.35
+T	f107v.10	3	shey	qokaiin	qokair	qoty	shedy	daiin	qokair	f80r.35
+T	f107v.11	2	tshedy	shedy	okal	qokain	qokain	daiin	okal	f80v.14
+T	f107v.12	2	qokeey	chol	lcheol	otal	chol	daiin	lcheol	f58v.20
+T	f107v.13	6	otal	otal	qokaiin	chdy	shedy	daiin	qokaiin	f84v.31
+T	f107v.13	8	otal	qokaiin	shoeky	cheam	shedy	daiin	shocky	f58r.10
+T	f107v.14	5	qokar	qokal	qokal	shody	shedy	daiin	qokal	f86v5.29
+T	f107v.16	3	okal	okal	opchol	otain	chedy	daiin	opchol	f95v2.3
+T	f107v.17	3	or	chckhy	ykeear	aiin	aiin	daiin	ykeear	f95v2.3
+T	f107v.17	5	chckhy	okal	okaiin	qokain	daiin	daiin	okaiin	f80r.12
+T	f107v.17	9	cheol	chey	qokar	chol	chol	daiin	qokar	f88r.28
+T	f107v.19	5	okaiin	okaiin	chkain	okaiin	okaiin	daiin	chkain	f40r.9
+T	f107v.20	4	air	okaiin	kalkal	ain	or	daiin	kalkal	f40v.3
+T	f107v.23	3	ar	char	akaiiky	al	aiin	daiin	akaiiky	f58r.5
+T	f107v.24	2	dain	chol	olaiin	oiin	chol	daiin	olaiin	f1r.14
+T	f107v.26	6	qokain	okaiin	otal	shedy	ol	daiin	otal	f80r.30
+T	f107v.27	9	sho	cheey	qokar	or	ol	daiin	qokor	f54r.7
+T	f107v.30	4	okaiin	otaiin	lkeody	or	daiin	daiin	lkeody	f17v.6
+T	f107v.34	4	lkeey	raiin	lchedy	qokeey	qokeey	daiin		f82r.24
+T	f107v.34	5	lchedy	sheey	raiin	lor	ol	daiin	raiin	f82r.25
+T	f107v.35	5	chcthy	shedy	lkar	qokain	qokain	daiin	lkar	f80r.30
+T	f107v.35	9	chedy	lol	qokeedy	okedy	qokeedy	daiin	qokeedy	f84v.35
+T	f107v.38	5	qokaiin	qokol	olkeey	chedy	chedy	daiin	olkeey	f80v.12
+T	f107v.39	8	okaiin	okaiin	odaiin	okaiin	okaiin	daiin		f40r.9
+T	f107v.45	3	okain	dal	okechdy	d	shedy	daiin	okechdy	f9r.8
+T	f107v.46	6	aiin	chedy	al	ofy	ol	daiin		f86v6.1
+T	f107v.46	10	qoteey	qokeey	oteey	shedy	daiin	daiin		f82r.30
+T	f107v.48	4	qokeedy	chey	chody	rol	qokedy	daiin	chody	f79v.14
+T	f107v.48	5	chody	qoky	chey	sheody	qokedy	daiin	chey	f66r.77
+T	f107v.48	8	oteey	chey	otain	lchey	daiin	daiin	otain	f76r.38
+T	f107v.48	10	chey	al	aiin	r	r	daiin		f76v.38
+T	f108r.5	3	chey	okeey	oteey	eeeokor	qokeey	daiin	oteey	f89r2.24
+T	f108r.6	3	cheol	qokeey	qo	shey	chol	daiin	qo	f83v.15
+T	f108r.6	4	qo	qokeey	qokeey	aiin	ol	daiin	qokeey	f42v.11
+T	f108r.10	10	daiin	ody	okeyty	daiin	daiin	daiin		f37v.18,f89r2.8
+T	f108r.12	7	qokaiin	okaiin	chlam	ol	ol	daiin	chlam	f80v.20
+T	f108r.12	9	okaiin	kain	okal	cheey	ol	daiin	okal	f80r.47
+T	f108r.14	3	shol	shedy	qokor	qokol	ol	daiin	qokar	f43r.12
+T	f108r.15	3	cheey	qokeey	chey	qcthey	daiin	daiin	chey	f82r.23
+T	f108r.16	4	chckhy	dal	daiin	qokal	daiin	daiin	daiin	f54v.10
+T	f108r.18	4	daiin	qokol	ykchedy	sheody	chedy	daiin	ykchedy	f68v3.2
+T	f108r.20	2	dain	qokeedy	chey	olchey	shedy	daiin	chey	f75r.29
+T	f108r.20	3	chey	chol	qokeedy	so	chol	daiin		f47r.6
+T	f108r.21	8	qotedy	otal	qopchedy	olkain	qokeedy	daiin	qopchedy	f80v.2
+T	f108r.22	3	shol	qokaiin	dal	odal	shedy	daiin	dal	f39r.9
+T	f108r.22	5	qokaiin	ol	otal	otar	shedy	daiin	otal	f86v6.35
+T	f108r.22	8	shedy	chey	qokey	odaiin	qokedy	daiin	qokey	f95v1.5
+T	f108r.25	6	chedy	opchedy	opchsd	qokar	qokain	daiin	opchsd	f86v6.23
+T	f108r.25	11	ol	al	rain	s	or	daiin	rain	f80r.51,f101r.8
+T	f108r.26	2	dair	chedy	okal	ol	ol	daiin	okal	f82v.7
+T	f108r.26	3	okal	qokeedy	chedy	okedy	chedy	daiin	chedy	f66r.51
+T	f108r.27	6	qokeey	okedy	chdal	daiin	daiin	daiin	chdal	f84v.29
+T	f108r.31	5	qokeedy	qotedy	qokoy	rcheey	qokeedy	daiin		f82v.17
+T	f108r.31	7	qotedy	qokedy	otedy	qotedy	shedy	daiin		f77v.6
+T	f108r.32	4	qokey	otedy	lkeedy	shckhy	qokedy	daiin	lkeedy	f76r.41
+T	f108r.32	10	shol	or	alodar	kair	daiin	daiin	alodar	f80v.32
+T	f108r.33	5	okedy	chdy	okeol	chdy	qokedy	daiin	okeol	f85r1.30
+T	f108r.33	8	okar	okedy	okedy	okchey	ol	daiin	okedy	f50v.6
+T	f108r.34	3	chckhy	okain	qokedy	olkaiin	qokain	daiin	qokedy	f50v.8
+T	f108r.36	6	okedy	chdy	qotal	chdy	qokedy	daiin	qotal	f85r1.30
+T	f108r.36	8	chdy	chedy	chedal	olaiin	qokain	daiin	chedal	f39r.4
+T	f108r.37	8	qokeey	al	chedl	raiin	or	daiin	chedl	f77r.42
+T	f108r.38	3	cheedy	otedy	qokeedy	qokeedy	qokeedy	daiin	qokeedy	f81r.15
+T	f108r.39	5	qokar	otarar	otedy	shty	shty	daiin	otedy	f85r1.34
+T	f108r.39	10	qotedy	okedy	oteedy	ol	qokeedy	daiin	oteedy	f84r.25
+T	f108r.42	8	qokeey	otain	okeedain	qokain	daiin	daiin	okeedain	f82v.35
+T	f108r.45	5	keey	okeey	lchedy	keeor	qokeey	daiin	lchedy	f99r.49
+T	f108r.45	6	lchedy	qokedy	okeey	shedal	shedy	daiin	okeey	f77v.12
+T	f108r.46	4	qokey	okedy	otedy	qokeed	daiin	daiin	otedy	f76r.3
+T	f108r.46	9	cheey	al	qokedy	r	or	daiin	qokedy	f76v.9
+T	f108r.48	6	dain	otedy	ar	ockhedy	ol	daiin	ar	f39v.13
+T	f108r.48	10	qokeedy	lchdy	qokeedy	qolkey	qokey	daiin	qokeedy	f76v.29
+T	f108r.49	3	lchedy	qokeedy	qokeedy	olshedy	shedy	daiin	qokeedy	f77r.23
+T	f108v.1	6	lky	aiin	ltal	ls	ls	daiin	ltal	f81v.6
+T	f108v.2	2	daiin	qokedy	shal	dail	shedy	daiin	shal	f77v.24
+T	f108v.2	4	qokedy	okain	qoeechy	chedy	qokedy	daiin		f84r.15
+T	f108v.5	4	okal	qokeedy	otchedy	okedy	chedy	daiin	otchedy	f66r.51
+T	f108v.5	6	qokeedy	okeedy	raraiin	qoeedy	qokeedy	daiin		f84v.10
+T	f108v.6	5	lchedy	qokeedy	loety	olshedy	shedy	daiin	loety	f77r.23
+T	f108v.8	5	qokeedy	okeedy	okeedy	qoeedy	qokeedy	daiin	okeedy	f84v.10
+T	f108v.10	7	okar	or	aral	otar	ar	daiin		f48v.6
+T	f108v.13	3	cheol	qokeedy	qokeey	chey	shedy	daiin	qokeey	f76v.28
+T	f108v.13	6	qokeey	chckhy	raiin	lchedy	daiin	daiin	raiin	f76r.25
+T	f108v.22	2	daiin	sheey	shey	dykeor	ol	daiin	shey	f102r1.15
+T	f108v.22	3	shey	dain	sheey	qoky	daiin	daiin	sheey	f76r.41
+T	f108v.24	8	odar	daiin	sheey	chy	chy	daiin	sheey	f32v.2
+T	f108v.25	9	aiin	qokeey	cheey	ockhey	shedy	daiin	cheey	f58v.18
+T	f108v.25	11	qokeey	al	qokeeaiin	raiin	or	daiin	qokeeaiin	f77r.42
+T	f108v.26	11	char	okal	aiin	qokchedy	aiin	daiin	aiin	f94v.1
+T	f108v.27	11	okaiin	al	ykar	okal	or	daiin	ykar	f85r1.15
+T	f108v.28	5	qol	aiin	eees	r	or	daiin	eees	f76v.41
+T	f108v.29	5	cheol	qokeedy	chedeey	chey	shedy	daiin	chedeey	f76v.28
+T	f108v.30	8	qoteedy	raiin	dar	qotedy	chedy	daiin	dar	f77r.43
+T	f108v.30	11	shedy	oteedy	qotain	qotain	qokeedy	daiin	qotain	f79r.41
+T	f108v.32	2	dain	qokedar	shedain	shdy	shedy	daiin	shedain	f76r.40
+T	f108v.32	6	qokeedy	chedar	shedy	qotedy	ol	daiin	shedy	f82r.13
+T	f108v.35	2	daiin	lchedy	chedy	chey	chedy	daiin	chedy	f76r.42,f83r.3
+T	f108v.35	4	lchedy	qokeedy	sholkeedy	olshedy	shedy	daiin	sholkeedy	f77r.23
+T	f108v.35	8	qokeey	oteedy	qokeedy	qokedy	qokeedy	daiin	qokeedy	f76v.11
+T	f108v.36	2	daiin	qokedy	shechy	dail	shedy	daiin	shechy	f77v.24
+T	f108v.36	7	chal	chedy	chal	aiiin	dar	daiin	chal	f77v.19
+T	f108v.36	10	dain	al	al	okol	or	daiin		f89v2.8
+T	f108v.38	3	qokeedy	chey	qokeedy	rol	qokedy	daiin	qokeedy	f79v.14
+T	f108v.38	5	chey	qokedy	qokeedy	qoked	shedy	daiin	qokeedy	f75r.31
+T	f108v.38	6	qokeedy	sheckhy	qokedy	sair	qokal	daiin	qokedy	f76v.28
+T	f108v.39	10	olor	aiin	ched	chls	or	daiin		f39r.12
+T	f108v.39	12	aiin	chedy	oteey	ofy	ol	daiin		f86v6.1
+T	f108v.44	8	qokeey	oteey	lsheey	teey	shedy	daiin	lsheey	f79v.18
+T	f108v.45	2	sheol	qokeey	shedy	shey	daiin	daiin	shedy	f90v2.6
+T	f108v.45	3	shedy	chedar	qokeey	dal	ol	daiin	qokeey	f82r.18
+T	f108v.45	8	qokeedy	sheey	qokey	ykeey	ol	daiin	qokey	f79v.39
+T	f108v.46	5	okeey	or	qokal	r	daiin	daiin		f101r.2
+T	f108v.47	3	qokeeey	qokeedy	shedain	shedy	shedy	daiin	shedain	f77v.8
+T	f108v.49	2	saiin	cheey	okain	chorain	ol	daiin	okain	f30r.3
+T	f108v.49	4	cheey	cheal	lkaiin	qokeol	qokain	daiin	lkaiin	f89r2.27
+T	f108v.49	7	cheol	qokeedy	keear	chey	shedy	daiin	keear	f76v.28
+T	f108v.50	7	qokeedy	oteey	checkhy	qokail	shedy	daiin	checkhy	f80r.39
+T	f108v.50	10	aiin	chey	okeey	chody	ol	daiin	okeey	f86v5.32
+T	f108v.52	3	cheol	qokeedy	qokeedy	chey	shedy	daiin	qokeedy	f76v.28
+T	f111r.4	5	daiin	chedy	okedal	sal	ol	daiin	okedal	f77v.20
+T	f111r.4	7	chedy	lshedy	qokedy	qokey	qokey	daiin		f77v.13
+T	f111r.6	2	dain	qoky	shedy	sheeky	shedy	daiin	shedy	f75v.13
+T	f111r.7	3	qokeey	oteedy	checthey	qokedy	qokeedy	daiin	checthey	f76v.11
+T	f111r.7	10	raiin	otar	otedy	chey	qokeey	daiin	otedy	f84r.22
+T	f111r.7	11	otedy	aiin	otar	or	or	daiin	otar	f85r1.33
+T	f111r.8	2	daiin	chedain	o	chy	chy	daiin	o	f89r2.7
+T	f111r.9	7	okeeedy	chedy	okain	qoteedy	qoteedy	daiin	okain	f76v.13
+T	f111r.9	8	okain	chedy	chedy	sheody	shedy	daiin		f95v1.3
+T	f111r.14	10	oteey	chedy	pchedey	qokalol	ol	daiin	pchedey	f83v.7
+T	f111r.15	5	shey	oteedy	oteodo	teeol	qokeedy	daiin	oteody	f82v.9
+T	f111r.16	11	sheedy	keedy	shtar	qol	ol	daiin	shtar	f81v.8
+T	f111r.26	3	shecthy	chedy	oteodaiin	otor	qokal	daiin	oteodaiin	f83r.23
+T	f111r.27	4	qokeey	otey	qokeody	qokeey	qokaiin	daiin	qokeody	f75v.45
+T	f111r.27	10	daiin	chedy	chedar	sal	ol	daiin		f77v.20
+T	f111r.29	11	qokeedy	qoteedy	qokedy	rshedy	qokedy	daiin	qokedy	f82r.27
+T	f111r.30	7	chkeey	aiin	lkar	far	or	daiin	lkar	f33r.4
+T	f111r.30	9	aiin	qokeey	chedy	ockhey	shedy	daiin	chedy	f58v.18
+T	f111r.31	8	qokeedy	checthy	chkal	daiin	qokain	daiin	chkal	f84v.15
+T	f111r.35	3	ar	ain	aiin	dair	r	daiin		f86v6.23
+T	f111r.35	4	aiin	dam	ain	dol	daiin	daiin	aiy	f99v.34
+T	f111r.38	3	daiin	okeey	al	okor	qokeey	daiin	al	f99r.51
+T	f111r.41	8	lchedy	daiin	qokeeal	qokdy	shedy	daiin	qokeeal	f78v.16
+T	f111r.45	2	o	ain	ain	r	r	daiin		f89r2.28
+T	f111r.46	8	chey	al	lkar	r	r	daiin	lkar	f76v.38
+T	f111r.51	6	kar	aiin	r	or	or	daiin	r	f39v.1
+T	f111r.53	10	qokaiin	dain	chcthy	shey	ol	daiin		f84v.37
+T	f111r.54	5	qokal	okal	otain	qokaiin	shedy	daiin	otain	f58v.10
+T	f111v.3	3	chedy	otedy	shedal	qokeey	qokedy	daiin	shedal	f84r.13
+T	f111v.3	9	dain	otar	chcthar	yteey	aiin	daiin	chcthar	f89v1.6
+T	f111v.6	6	qokeey	chol	lkeey	otal	chol	daiin	lkeey	f58v.20
+T	f111v.6	11	aiin	al	ar	qool	or	daiin		f55v.3
+T	f111v.7	11	kain	al	chedain	olkain	shey	daiin	chedain	f81v.2
+T	f111v.11	4	aiin	otain	sheeor	shekain	otaiin	daiin		f95v1.11
+T	f111v.11	6	otain	qokain	otedy	tshes	shedy	daiin	otedy	f95v1.11
+T	f111v.12	4	shey	qokaiin	okeeey	qoty	shedy	daiin	okeeey	f80r.35
+T	f111v.15	5	otain	al	qokaiin	r	r	daiin	qokaiin	f86v5.9
+T	f111v.15	9	chedy	lchedy	otal	qokeedy	chedy	daiin	otal	f83r.6
+T	f111v.15	10	otal	qokain	lchedy	sheey	chedy	daiin	lchedy	f79r.16
+T	f111v.15	12	qokain	otain	chtal	otain	chckhy	daiin	chtal	f79r.18
+T	f111v.17	4	okaiin	qokain	sheey	chedy	chedy	daiin	sheey	f77r.35
+T	f111v.17	6	qokain	chckhy	chkal	qotain	qokain	daiin	chkal	f80r.12
+T	f111v.18	6	sheey	shey	kaiin	qokain	ol	daiin		f79r.16
+T	f111v.18	13	r	dain	ol	ol	aiin	daiin	ol	f32r.13,f80r.24
+T	f111v.19	6	shey	char	qokain	qop	chear	daiin	qokain	f45r.1
+T	f111v.22	7	qokain	al	okain	or	or	daiin	okain	f80v.28
+T	f111v.23	2	qokaiin	qokar	sheckhy	okeor	chedy	daiin	sheckhy	f40v.17
+T	f111v.24	4	otain	lkain	chedy	chey	ol	daiin	chedy	f80r.51
+T	f111v.24	8	shckhy	chedy	qokl	qokolkain	ol	daiin	qokl	f80r.44
+T	f111v.30	7	qokeey	otain	qetain	qokain	daiin	daiin	qetain	f82v.35
+T	f111v.30	9	otain	lkain	ar	chey	ol	daiin	ar	f80r.51
+T	f111v.31	5	cheal	chey	lain	shedy	shedy	daiin	lain	f83v.29
+T	f111v.36	6	ar	ain	ar	dair	r	daiin	ar	f86v6.23
+T	f111v.38	8	chedy	okeedy	qokeey	daiin	qokain	daiin	qokeey	f31r.14
+T	f111v.39	3	qokal	chcthy	chedy	shedy	daiin	daiin	chedy	f79r.5
+T	f111v.41	8	chedy	checthy	qokeey	qokain	qokain	daiin	qokeey	f80r.44,f83r.16
+T	f111v.42	7	cheedy	chedy	okain	qokor	qokeedy	daiin	okain	f85r1.24
+T	f111v.42	8	okain	chedy	chedy	sheody	shedy	daiin	chedy	f95v1.3
+T	f111v.45	5	sheal	opchey	pchedain	dar	dar	daiin	pchedain	f68r2.1
+T	f111v.47	4	qokeey	tain	chey	rchey	rol	daiin		f80r.36
+T	f111v.49	10	chey	okeey	qokain	eeeokor	qokeey	daiin		f89r2.24
+T	f111v.50	5	chey	okain	qokeeey	qokaiin	qokaiin	daiin	qokeeey	f76r.26
+T	f112r.5	5	otal	otar	okeeey	shedy	aiin	daiin	okeeey	f78r.31
+T	f112r.6	5	qokeedy	oteey	olkeedy	qokail	shedy	daiin		f80r.39
+T	f112r.8	4	chol	dody	qotchedy	oteeol	oteeol	daiin	qotchedy	f38v.5
+T	f112r.9	7	chedy	qokchy	teedy	cholkeod	qotchy	daiin	teedy	f86v6.26
+T	f112r.10	2	dair	chedy	al	ol	ol	daiin	al	f82v.7
+T	f112r.11	3	qoteey	qokeey	qeol	shedy	daiin	daiin	qeol	f82r.30
+T	f112r.12	6	qokeey	oteedy	qotain	qokedy	qokeedy	daiin	qotain	f76v.11
+T	f112r.13	2	sor	chdy	aiin	sheol	ol	daiin	aiin	f77v.13
+T	f112r.13	3	aiin	ches	chdy	oky	otaiin	daiin	chdy	f39r.12
+T	f112r.17	5	cheey	cheo	qor	ykeol	daiin	daiin	qor	f89r2.23
+T	f112r.17	7	cheo	cheey	ral	r	r	daiin	ral	f89r2.27
+T	f112r.20	9	okeeey	aiin	dal	s	s	daiin	dal	f99r.43
+T	f112r.27	7	opchedy	shty	lky	qfol	qfol	daiin	lky	f82v.33
+T	f112r.28	4	qokeedy	oteedy	qokain	qokar	qokeedy	daiin	qokain	f79v.31
+T	f112r.28	5	qokain	chckhy	oteedy	qotain	qokain	daiin	oteedy	f80r.12
+T	f112r.29	9	qokeey	al	olor	raiin	or	daiin	olor	f77r.42
+T	f112r.30	6	chol	chedy	ol	otar	daiin	daiin	ol	f81r.2
+T	f112r.31	3	al	okaiin	keolor	ches	ol	daiin	keolor	f76v.29
+T	f112r.32	3	ar	ar	al	aiin	aiin	daiin	al	f76r.15
+T	f112r.34	7	qotedy	qokchdy	araiin	olkeey	qokeedy	daiin	araiin	f86v6.27
+T	f112r.35	7	chedy	otedy	okeey	qokeey	qokedy	daiin	okeey	f84r.13
+T	f112r.38	8	qokey	okedy	okal	qokeed	daiin	daiin	okal	f76r.3
+T	f112r.39	4	otedy	aiin	opal	or	or	daiin	opal	f85r1.33
+T	f112r.43	4	okar	aiin	opor	or	or	daiin	opor	f95v2.3
+T	f112v.2	8	okeol	oraiin	oty	ckhor	dol	daiin	oty	f99r.17
+T	f112v.3	4	sheey	ar	or	tar	s	daiin	or	f86v6.21
+T	f112v.5	5	daiin	chear	otal	okol	or	daiin	otal	f101r.8
+T	f112v.8	7	okar	kedy	otal	qoky	ol	daiin	otal	f40v.16
+T	f112v.9	3	ar	okaiin	iiin	aiin	aiin	daiin	aiin	f86v5.21
+T	f112v.12	7	qokeedy	oteey	qochaiin	qokail	shedy	daiin	qochaiin	f80r.39
+T	f112v.13	4	otchedy	daiin	chedy	lfchdy	cheky	daiin	chedy	f33r.1
+T	f112v.13	5	chedy	chedal	daiin	okeedy	qokain	daiin	daiin	f43v.14
+T	f112v.13	6	daiin	chedy	chedal	sal	ol	daiin	chedal	f77v.20
+T	f112v.15	3	okeedy	olkeedy	qokeedy	chedy	chedy	daiin	qokeedy	f80v.5
+T	f112v.16	2	saiin	sheey	okeey	sheom	ol	daiin		f90v2.3
+T	f112v.17	2	daiin	cheedy	cheeir	choy	ol	daiin		f89r2.7
+T	f112v.18	2	saiin	aiin	or	or	or	daiin	or	f39v.3
+T	f112v.21	6	chol	qokaiin	keedy	shokchy	shedy	daiin	keedy	f29r.7
+T	f112v.22	4	cheol	qokeey	chedy	shey	chol	daiin	chedy	f83v.15
+T	f112v.23	6	ol	sheedy	cheedaiin	ol	ol	daiin	cheedaiin	f75r.5
+T	f112v.26	4	checkhy	qokeedy	cheeol	lshedy	shedy	daiin	cheeol	f76v.20
+T	f112v.28	2	shey	aiin	keedal	dain	or	daiin	keedal	f84r.36
+T	f112v.30	6	aiin	okedy	sheedar	shekey	ol	daiin	sheedar	f41v.3
+T	f112v.34	4	checkhy	qokeedy	lkeedy	lshedy	shedy	daiin	lkeedy	f76v.20
+T	f112v.35	4	qokaiin	chedy	okar	shedy	ol	daiin	okees	f77r.34
+T	f112v.36	7	qokeedy	lkedy	cheky	qokedy	qokedy	daiin	cheky	f76r.52
+T	f112v.38	5	okchey	chedy	al	qoky	qoky	daiin	al	f80r.29
+T	f113r.5	11	okol	chedy	chedy	ol	ol	daiin	chedy	f40r.5
+T	f113r.6	4	cheey	aiin	oteeos	or	or	daiin	oteeos	f88r.27
+T	f113r.6	6	aiin	otal	otain	okal	okal	daiin	otain	f33r.5,f58r.18
+T	f113r.6	10	aiin	sheey	alchl	arary	ol	daiin	alchl	f58r.9
+T	f113r.8	5	qokeey	qokar	lkchey	chedy	chedy	daiin	lkchey	f76r.19
+T	f113r.9	5	qokaiin	okaiin	cho	ol	ol	daiin	cho	f80v.20
+T	f113r.10	5	chy	ety	kcheeor	chor	chor	daiin	kcheeor	f20v.10
+T	f113r.16	6	qofchedy	chedy	chcfhor	r	shedy	daiin	chcfhor	f81v.15
+T	f113r.17	4	shol	qokchol	qokeey	shdchy	dy	daiin		f93v.4
+T	f113r.32	7	okaiin	otain	cphoal	daiin	chckhy	daiin	cphoal	f81v.5
+T	f113r.32	10	okaiin	qotal	chedy	ykeeeody	chedy	daiin	chedy	f85r1.13
+T	f113r.33	3	chear	chear	okain	aiin	or	daiin	okain	f35r.9
+T	f113r.43	10	ol	lchey	chedy	sheol	chey	daiin	chedy	f79r.15
+T	f113r.45	3	ar	qotaiin	chey	shey	cheedy	daiin		f77r.10
+T	f113r.45	8	shedy	sheol	qotor	qokain	qokedy	daiin	qotor	f80v.8
+T	f113r.46	11	ar	ol	aiin	ol	aiin	daiin		f23r.5
+T	f113r.49	11	aiin	al	otain	qool	or	daiin	otain	f55v.3
+T	f113r.50	5	lkaiin	otain	chey	olshedy	shedy	daiin	chey	f76r.44
+T	f113v.9	2	dair	okaiin	ar	chey	ol	daiin	ar	f89v2.20
+T	f113v.10	3	oteol	ar	otedy	ytedy	chor	daiin		f43r.2
+T	f113v.13	3	otar	okol	ar	olshedy	chedy	daiin	ar	f86v4.8
+T	f113v.14	4	sheey	chor	qotaiin	ysheol	chol	daiin	qotaiin	f21r.12
+T	f113v.14	10	qokaiin	okaiin	okal	ol	ol	daiin		f80v.20
+T	f113v.19	2	daiin	qokar	qokeeody	qokeey	chedy	daiin	qokeeody	f58v.7
+T	f113v.19	4	qokar	qokaiin	okaiin	sheecthey	shedy	daiin	okaiin	f82v.36
+T	f113v.22	7	okaiin	okaiin	cheody	okaiin	okaiin	daiin	cheody	f40r.9
+T	f113v.26	9	otaiin	otaiin	al	olkar	ol	daiin	al	f86v5.24
+T	f113v.29	4	qokeey	okaiin	olkeeey	daiin	daiin	daiin	olkeeey	f84v.37
+T	f113v.29	7	ar	okaiin	cthey	aiin	aiin	daiin		f86v5.21
+T	f113v.30	4	or	okeeol	aiiin	sheol	sheol	daiin		f102v1.19
+T	f113v.30	7	otain	al	ar	r	r	daiin		f86v5.9
+T	f113v.31	7	okaiin	otaiin	chckhaiin	or	daiin	daiin	chckhaiin	f17v.6
+T	f113v.32	2	sheol	qokain	keey	okchy	chedy	daiin		f79v.3
+T	f113v.32	3	keey	char	qokain	shar	choty	daiin	qokain	f4v.12
+T	f113v.32	4	qokain	ar	char	dar	s	daiin	char	f78r.18
+T	f113v.34	6	qokain	qokaiin	otecheedy	sheedy	shedy	daiin	otecheedy	f77r.35
+T	f113v.39	7	otain	qokain	chekey	tshes	shedy	daiin	chekey	f95v1.11
+T	f113v.42	11	dar	ol	otakeol	chd	ol	daiin	otakeol	f55r.10
+T	f113v.44	2	daiin	otain	cheal	otaly	chckhy	daiin	cheal	f80r.51
+T	f113v.46	3	cheey	al	lain	r	or	daiin	lain	f76v.9
+T	f113v.48	5	lsheedy	chedy	qokaiin	chedal	qokedy	daiin	qokaiin	f76v.15
+T	f114r.9	11	daiin	oar	dar	otalaiin	s	daiin		f94r.1
+T	f114r.15	13	qokaiin	al	ched	ykar	or	daiin	ched	f86v5.15
+T	f114r.16	9	otal	dair	cheo	qokal	ol	daiin	cheo	f58v.21
+T	f114r.20	8	oteedy	aiin	qoted	ol	or	daiin	qoted	f78r.38
+T	f114r.20	12	otedy	rol	do	dy	chedy	daiin	do	f75r.27
+T	f114r.23	7	al	ain	s	s	r	daiin	s	f90r2.4
+T	f114r.26	6	okar	okaiin	olkaiin	ol	ol	daiin	olkaiin	f79v.23
+T	f114r.27	3	daiin	qodaiin	sheedy	shor	daiin	daiin	sheedy	f52v.11
+T	f114r.29	11	ar	chedy	shol	ckheos	ol	daiin	shol	f31v.11
+T	f114r.33	4	aiin	yteey	saiin	okaiin	okaiin	daiin	saiin	f86v5.21
+T	f114r.33	5	saiin	aiin	yteey	or	or	daiin	yteey	f39v.3
+T	f114r.37	3	or	otshedy	aiin	olkl	olkl	daiin	aiin	f79r.23
+T	f114r.38	2	qoeedy	cheey	qokchedy	ol	ol	daiin	qokchedy	f84v.11
+T	f114r.38	5	raiin	aiin	arain	dalor	or	daiin		f85r1.11
+T	f114v.2	5	otol	otain	chedal	dain	chol	daiin	chedal	f79v.35
+T	f114v.6	8	shedy	chedar	qepoepy	dal	ol	daiin	qepoepy	f82r.18
+T	f114v.7	5	cheey	aiin	s	or	or	daiin		f88r.27
+T	f114v.9	10	sheedy	chedy	qotal	qokedy	qokeedy	daiin	qotal	f76r.23,f77v.9
+T	f114v.11	3	qotaiin	qotedy	chdy	qoteedy	qotedy	daiin	chdy	f77r.43
+T	f114v.16	11	choky	dam	chol	chol	chol	daiin	chol	f44r.10
+T	f114v.21	6	qokedy	qokchdy	otcheodaiin	lsheedy	qokedy	daiin	otcheodaiin	f83r.9
+T	f114v.31	7	okaiin	otal	otaiin	cthy	daiin	daiin	otaiin	f44v.11
+T	f114v.41	6	qokaiin	al	otain	ykar	or	daiin	otain	f86v5.15
+T	f115r.2	3	shedy	qoky	qokeeo	okchdy	qokedy	daiin	qokeeo	f75r.15
+T	f115r.2	5	qoky	cheody	qokeeor	chees	daiin	daiin	qokeeor	f88v.16
+T	f115r.3	3	chor	qol	od	cheos	chedy	daiin	od	f89v2.9
+T	f115r.8	8	qokain	dar	qoteeol	dar	ol	daiin	qoteeol	f75r.35
+T	f115r.9	7	cheor	cheor	ar	chey	ol	daiin		f30r.11
+T	f115r.11	4	chol	qokaiin	chedy	shokchy	shedy	daiin		f29r.7
+T	f115r.15	8	chody	cheol	qotain	ykoldam	chol	daiin	qotain	f54v.3
+T	f115r.16	9	chdy	otchdy	qotor	otal	otal	daiin	qotor	f85r1.30
+T	f115r.20	7	qoky	al	chor	dar	daiin	daiin	chor	f58r.32
+T	f115r.21	3	o	or	aiin	aiin	aiin	daiin		f54r.9
+T	f115r.21	4	aiin	al	or	qool	or	daiin		f55v.3
+T	f115r.21	6	al	cheody	chy	dal	daiin	daiin	chy	f89r1.18
+T	f115r.21	8	cheody	cheockhy	rodaiin	oteol	oteol	daiin	rodaiin	f88v.20
+T	f115r.22	4	tchdy	chedy	dar	qokar	qol	daiin	dar	f50r.4
+T	f115r.27	4	ar	qoky	chey	okar	aiin	daiin	chey	f40v.16
+T	f115r.28	4	al	cheody	saiin	dal	daiin	daiin	saiin	f89r1.18
+T	f115r.30	9	cheey	qotal	lkedy	qokey	dy	daiin		f82r.8
+T	f115r.33	5	chckhey	aiin	qoky	sheor	or	daiin	qoky	f76v.6
+T	f115r.38	7	sol	shey	raiin	tl	shedy	daiin	raiin	f80r.52
+T	f115r.38	9	shey	daiin	kchedy	checthhy	chol	daiin	kchedy	f42v.13
+T	f115r.38	10	kchedy	sheey	daiin	qotas	qotas	daiin		f79r.34
+T	f115r.44	7	qokain	ar	otar	dar	s	daiin	otar	f78r.18
+T	f115v.22	7	qokeedy	qotedy	qokeedy	rcheey	qokeedy	daiin	qokeedy	f82v.17
+T	f115v.23	5	otedy	lchedy	shdy	okedy	chedy	daiin	shdy	f76r.46
+T	f115v.27	3	cheo	cheey	lkain	r	r	daiin	lkain	f89r2.27
+T	f115v.28	4	lor	chol	chedy	ckheey	ar	daiin	chedy	f96r.6
+T	f115v.28	6	chol	chdy	chedy	tar	daiin	daiin	chedy	f95r1.9
+T	f115v.40	5	chor	cheos	okas	chor	chol	daiin		f89v2.9
+T	f115v.43	7	qokar	qokaiin	cheos	sheecthey	shedy	daiin	cheos	f82v.36
+T	f116r.2	5	okeey	shy	okeey	qokar	daiin	daiin	okeey	f75r.1
+T	f116r.2	7	shy	ar	lar	tar	s	daiin	lar	f94v.10
+T	f116r.4	3	shey	qol	osheeky	qoky	chedy	daiin	osheeky	f75v.41
+T	f116r.4	5	qol	chckhy	loiin	chcthy	chedy	daiin	laiin	f76r.35
+T	f116r.5	8	oteedy	aiin	otor	ol	or	daiin	otor	f78r.38
+T	f116r.6	7	chedy	otedy	ykoloin	qokeey	qokedy	daiin	ykolain	f84r.13
+T	f116r.8	9	otedy	lchedy	ldy	okedy	chedy	daiin	ldy	f76r.46
+T	f116r.10	3	checkhy	shedy	dar	sal	qokar	daiin	dar	f77v.10
+T	f116r.10	5	shedy	shdy	qokeedy	dal	dal	daiin	qokeedy	f78r.20
+T	f116r.11	7	qotain	chedy	okedy	sol	chedy	daiin	okedy	f79v.4
+T	f116r.11	9	chedy	olkain	olchedy	qokol	qokain	daiin	olchedy	f80v.12
+T	f116r.12	6	okain	cheey	dain	okaiin	ol	daiin	dain	f80r.47
+T	f116r.12	10	otain	otal	oleedy	otain	shedy	daiin	olchdy	f79r.18
+T	f116r.15	9	qoky	al	dar	dar	daiin	daiin	dar	f58r.32
+T	f116r.16	3	chedy	otal	sheedy	qokal	qokain	daiin	sheedy	f83v.30
+T	f116r.17	3	chey	okeey	qokeey	eeeokor	qokeey	daiin	qokeey	f89r2.24
+T	f116r.18	3	qokey	otedy	rain	shckhy	qokedy	daiin		f76r.41
+T	f116r.19	11	otey	dain	oty	tal	qokedy	daiin		f79v.29
+T	f116r.21	3	sheey	chal	qokain	otchol	odal	daiin	qokain	f68v3.2
+T	f116r.22	9	shcthy	dar	oteey	olky	daiin	daiin	oteey	f84r.27
+T	f116r.22	10	oteey	chedy	dar	qokalol	ol	daiin	dar	f83v.7
+T	f116r.24	4	chcthy	shedy	oty	qokain	qokain	daiin	oty	f80r.30
+T	f116r.25	2	chol	shedy	sheky	lkain	ol	daiin	sheky	f76r.17
+T	f116r.25	3	sheky	qokeey	shedy	qokal	qokal	daiin	shedy	f58v.30
+T	f116r.27	9	chy	lshedy	pshedy	rshdy	qokey	daiin	pshedy	f81v.16
+T	f116r.30	4	qokain	okar	chcthy	sheeky	chedy	daiin	chcthy	f79v.30
+T	f116r.32	9	lchedy	qokeedy	rshey	olshedy	shedy	daiin	rshey	f77r.23
+T	f116r.32	11	qokeedy	oly	chtain	qokain	qokeedy	daiin	chtain	f75r.11
+T	f116r.33	8	qol	ar	cheds	rar	chedy	daiin	cheds	f77v.14
+T	f116r.34	2	qokain	raiin	ar	cheey	ol	daiin	ar	f77v.37
+T	f116r.35	4	qokain	lchey	qokeey	opchedy	chey	daiin	qokeey	f78v.20
+T	f116r.35	6	lchey	raiin	olkey	cheey	qokeey	daiin	olkey	f82v.16
+T	f116r.36	2	qokeey	shey	rain	qot	ol	daiin	rain	f3r.13
+T	f116r.38	2	daiin	lshey	qokeey	cheedy	shedy	daiin	qokeey	f77r.18
+T	f116r.38	5	qokain	shey	chkar	dar	ol	daiin		f76r.29
+T	f116r.39	5	ain	qokain	shey	chedy	ol	daiin	shey	f79v.6
+T	f116r.48	3	ain	dain	olkeey	okaiin	ol	daiin		f76r.32
+T	f116r.49	7	qol	cheey	or	oiin	chedy	daiin	or	f81v.22

@@ -1,0 +1,181 @@
+edition	sector	symbol	variant	side	same_planet	same_sector	full	word	largest	shared
+ZL	1	T	dolchsody	1	0	1	0	0	2	ch do dy od ol so
+ZL	1	T	dolchsody	2	1	0	0	0	2	ch dy od ol so
+ZL	1	T	dolchsody	3	0	0	0	0	3	hso
+ZL	1	T	dolchsody	4	0	0	0	0	3	sod
+ZL	1	T	dolchsody	5	0	0	0	0	3	ody
+ZL	1	T	dolchsody	6	0	0	0	0	3	ody
+ZL	1	T	dolchsody	7	0	0	0	0	2	ch do od ol
+ZL	1	T	dolchsody	8	0	0	0	0	2	ch od ol
+ZL	1	T	dolchsody	9	0	0	0	0	2	ch do dy ol so
+ZL	1	T	dolchsody	10	0	0	0	0	3	ody
+ZL	1	T	dolchsody	11	0	0	0	0	3	chs ody sod
+ZL	1	T	dolchsody	12	0	0	0	0	2	ch dy od
+ZL	3	J	okal	1	0	0	0	0	2	al
+ZL	3	J	okal	2	0	0	0	0	2	al ka ok
+ZL	3	J	okal	3	0	1	0	0	3	oka
+ZL	3	J	okal	4	0	0	0	0	2	al
+ZL	3	J	okal	5	0	0	0	0	3	oka
+ZL	3	J	okal	6	0	0	0	0	1	a l o
+ZL	3	J	okal	7	0	0	0	0	3	oka
+ZL	3	J	okal	8	0	0	0	0	2	ok
+ZL	3	J	okal	9	0	0	0	0	3	kal
+ZL	3	J	okal	10	0	0	0	0	3	oka
+ZL	3	J	okal	11	0	0	0	0	2	al
+ZL	3	J	okal	12	1	0	0	0	2	al ok
+ZL	5	V	okain.am	1	0	0	0	0	4	aina
+ZL	5	V	okain.am	2	0	0	0	0	4	kain
+ZL	5	V	okain.am	3	0	0	0	0	5	ainam
+ZL	5	V	okain.am	4	0	0	0	0	3	ain
+ZL	5	V	okain.am	5	0	1	0	0	4	inam
+ZL	5	V	okain.am	6	0	0	0	0	2	ai in
+ZL	5	V	okain.am	7	0	0	0	0	3	oka
+ZL	5	V	okain.am	8	0	0	0	0	2	ai in ok
+ZL	5	V	okain.am	9	0	0	0	0	2	ai in ka
+ZL	5	V	okain.am	10	1	0	0	0	3	ina oka
+ZL	5	V	okain.am	11	0	0	0	0	3	ain
+ZL	5	V	okain.am	12	0	0	0	0	3	ain
+ZL	5	V	okain.ag	1	0	0	0	0	4	aina
+ZL	5	V	okain.ag	2	0	0	0	0	4	kain
+ZL	5	V	okain.ag	3	0	0	0	0	4	aina
+ZL	5	V	okain.ag	4	0	0	0	0	3	ain
+ZL	5	V	okain.ag	5	0	1	0	0	3	ina
+ZL	5	V	okain.ag	6	0	0	0	0	2	ai in
+ZL	5	V	okain.ag	7	0	0	0	0	3	oka
+ZL	5	V	okain.ag	8	0	0	0	0	2	ai in ok
+ZL	5	V	okain.ag	9	0	0	0	0	2	ai in ka
+ZL	5	V	okain.ag	10	1	0	0	0	3	ina oka
+ZL	5	V	okain.ag	11	0	0	0	0	3	ain
+ZL	5	V	okain.ag	12	0	0	0	0	3	ain
+ZL	6	m	opcholdy	1	0	0	0	0	4	chol oldy
+ZL	6	m	opcholdy	2	0	0	0	0	4	opch
+ZL	6	m	opcholdy	3	0	0	0	0	3	cho
+ZL	6	m	opcholdy	4	0	0	0	0	2	ch op
+ZL	6	m	opcholdy	5	0	0	0	0	3	old
+ZL	6	m	opcholdy	6	0	1	0	0	4	chol
+ZL	6	m	opcholdy	7	0	0	0	0	3	cho old
+ZL	6	m	opcholdy	8	0	0	0	0	4	chol
+ZL	6	m	opcholdy	9	1	0	0	0	3	hol old
+ZL	6	m	opcholdy	10	0	0	0	0	4	opch
+ZL	6	m	opcholdy	11	0	0	0	0	2	ch dy ol
+ZL	6	m	opcholdy	12	0	0	0	0	3	cho
+ZL	7	S	ofar.oeoldan	1	0	0	0	0	3	old
+ZL	7	S	ofar.oeoldan	2	0	0	0	0	2	ar da oe ol
+ZL	7	S	ofar.oeoldan	3	0	0	0	0	3	lda
+ZL	7	S	ofar.oeoldan	4	0	0	0	0	4	ofar
+ZL	7	S	ofar.oeoldan	5	0	0	0	0	4	olda
+ZL	7	S	ofar.oeoldan	6	0	0	0	0	3	old
+ZL	7	S	ofar.oeoldan	7	0	1	0	0	3	aro
+ZL	7	S	ofar.oeoldan	8	0	0	0	0	2	ar da ol
+ZL	7	S	ofar.oeoldan	9	0	0	0	0	3	old
+ZL	7	S	ofar.oeoldan	10	0	0	0	0	3	oeo
+ZL	7	S	ofar.oeoldan	11	0	0	0	0	2	da eo fa of ol
+ZL	7	S	ofar.oeoldan	12	0	0	0	0	2	ar da oe
+ZL	8	L	ytoaiin	1	0	0	0	0	3	iin
+ZL	8	L	ytoaiin	2	0	0	0	0	4	aiin
+ZL	8	L	ytoaiin	3	0	0	0	0	2	ai in
+ZL	8	L	ytoaiin	4	0	0	0	0	3	yto
+ZL	8	L	ytoaiin	5	0	0	0	0	4	aiin
+ZL	8	L	ytoaiin	6	0	0	0	0	4	aiin
+ZL	8	L	ytoaiin	7	0	0	0	0	4	aiin
+ZL	8	L	ytoaiin	8	0	1	0	0	4	aiin
+ZL	8	L	ytoaiin	9	0	0	0	0	4	aiin
+ZL	8	L	ytoaiin	10	0	0	0	0	4	aiin
+ZL	8	L	ytoaiin	11	0	0	0	0	4	aiin
+ZL	8	L	ytoaiin	12	0	0	0	0	4	aiin
+ZL	11	M	yfain	1	0	0	0	0	3	ain
+ZL	11	M	yfain	2	0	0	0	0	3	ain
+ZL	11	M	yfain	3	0	0	0	0	3	ain
+ZL	11	M	yfain	4	1	0	0	0	3	ain
+ZL	11	M	yfain	5	0	0	0	0	3	ain
+ZL	11	M	yfain	6	0	0	0	0	2	ai in
+ZL	11	M	yfain	7	0	0	0	0	2	ai fa in
+ZL	11	M	yfain	8	0	0	0	0	2	ai in
+ZL	11	M	yfain	9	0	0	0	0	2	ai in
+ZL	11	M	yfain	10	0	0	0	0	2	ai in
+ZL	11	M	yfain	11	0	1	0	0	2	ai in
+ZL	11	M	yfain	12	0	0	0	0	3	ain
+IT	1	T	dylchsody	1	0	1	0	0	2	ch dy od so
+IT	1	T	dylchsody	2	1	0	0	0	2	ch dy od so
+IT	1	T	dylchsody	3	0	0	0	0	2	ch so
+IT	1	T	dylchsody	4	0	0	0	0	3	sod
+IT	1	T	dylchsody	5	0	0	0	0	3	ody
+IT	1	T	dylchsody	6	0	0	0	0	3	ody
+IT	1	T	dylchsody	7	0	0	0	0	2	ch od
+IT	1	T	dylchsody	8	0	0	0	0	3	ody
+IT	1	T	dylchsody	9	0	0	0	0	2	ch dy so
+IT	1	T	dylchsody	10	0	0	0	0	3	ody
+IT	1	T	dylchsody	11	0	0	0	0	3	ody sod
+IT	1	T	dylchsody	12	0	0	0	0	3	chs
+IT	3	J	okal	1	0	0	0	0	2	al
+IT	3	J	okal	2	0	0	0	0	2	al ka
+IT	3	J	okal	3	0	1	0	0	3	oka
+IT	3	J	okal	4	0	0	0	0	2	al
+IT	3	J	okal	5	0	0	0	0	3	oka
+IT	3	J	okal	6	0	0	0	0	1	a l o
+IT	3	J	okal	7	0	0	0	0	2	al ka
+IT	3	J	okal	8	0	0	0	0	2	ok
+IT	3	J	okal	9	0	0	0	0	3	kal
+IT	3	J	okal	10	0	0	0	0	3	oka
+IT	3	J	okal	11	0	0	0	0	2	al
+IT	3	J	okal	12	1	0	0	0	3	oka
+IT	5	V	okain.am	1	0	0	0	0	4	aina
+IT	5	V	okain.am	2	0	0	0	0	4	kain
+IT	5	V	okain.am	3	0	0	0	0	5	ainam
+IT	5	V	okain.am	4	0	0	0	0	2	in
+IT	5	V	okain.am	5	0	1	0	0	4	inam
+IT	5	V	okain.am	6	0	0	0	0	2	ai in
+IT	5	V	okain.am	7	0	0	0	0	2	ai in ka
+IT	5	V	okain.am	8	0	0	0	0	2	ai in ok
+IT	5	V	okain.am	9	0	0	0	0	2	ai in ka
+IT	5	V	okain.am	10	1	0	0	0	3	ina oka
+IT	5	V	okain.am	11	0	0	0	0	3	ain
+IT	5	V	okain.am	12	0	0	0	0	3	ain oka
+IT	6	m	opcholdy	1	0	0	0	0	5	chold
+IT	6	m	opcholdy	2	0	0	0	0	3	cho
+IT	6	m	opcholdy	3	0	0	0	0	3	cho
+IT	6	m	opcholdy	4	0	0	0	0	2	ch op
+IT	6	m	opcholdy	5	0	0	0	0	3	old
+IT	6	m	opcholdy	6	0	1	0	0	4	chol
+IT	6	m	opcholdy	7	0	0	0	0	3	cho old
+IT	6	m	opcholdy	8	0	0	0	0	5	chold
+IT	6	m	opcholdy	9	1	0	0	0	3	hol old
+IT	6	m	opcholdy	10	0	0	0	0	4	opch
+IT	6	m	opcholdy	11	0	0	0	0	2	ch dy ol
+IT	6	m	opcholdy	12	0	0	0	0	3	cho
+IT	7	S	dfar.oeoldan	1	0	0	0	0	4	olda
+IT	7	S	dfar.oeoldan	2	0	0	0	0	2	ar da oe ol
+IT	7	S	dfar.oeoldan	3	0	0	0	0	3	lda
+IT	7	S	dfar.oeoldan	4	0	0	0	0	3	aro
+IT	7	S	dfar.oeoldan	5	0	0	0	0	4	olda
+IT	7	S	dfar.oeoldan	6	0	0	0	0	3	old
+IT	7	S	dfar.oeoldan	7	0	1	0	0	3	aro
+IT	7	S	dfar.oeoldan	8	0	0	0	0	4	olda
+IT	7	S	dfar.oeoldan	9	0	0	0	0	3	old
+IT	7	S	dfar.oeoldan	10	0	0	0	0	3	oeo
+IT	7	S	dfar.oeoldan	11	0	0	0	0	2	da eo fa ol
+IT	7	S	dfar.oeoldan	12	0	0	0	0	2	ar da oe
+IT	8	L	ytoaiin	1	0	0	0	0	3	iin
+IT	8	L	ytoaiin	2	0	0	0	0	4	aiin
+IT	8	L	ytoaiin	3	0	0	0	0	2	ai in
+IT	8	L	ytoaiin	4	0	0	0	0	3	iin yto
+IT	8	L	ytoaiin	5	0	0	0	0	4	aiin
+IT	8	L	ytoaiin	6	0	0	0	0	4	aiin
+IT	8	L	ytoaiin	7	0	0	0	0	3	iin
+IT	8	L	ytoaiin	8	0	1	0	0	4	aiin
+IT	8	L	ytoaiin	9	0	0	0	0	4	aiin
+IT	8	L	ytoaiin	10	0	0	0	0	4	aiin
+IT	8	L	ytoaiin	11	0	0	0	0	4	aiin
+IT	8	L	ytoaiin	12	0	0	0	0	4	aiin
+IT	11	M	yfain	1	0	0	0	0	3	ain
+IT	11	M	yfain	2	0	0	0	0	3	ain
+IT	11	M	yfain	3	0	0	0	0	3	ain
+IT	11	M	yfain	4	1	0	0	0	2	in
+IT	11	M	yfain	5	0	0	0	0	3	ain
+IT	11	M	yfain	6	0	0	0	0	2	ai in
+IT	11	M	yfain	7	0	0	0	0	2	ai fa in
+IT	11	M	yfain	8	0	0	0	0	2	ai in
+IT	11	M	yfain	9	0	0	0	0	2	ai in
+IT	11	M	yfain	10	0	0	0	0	2	ai in
+IT	11	M	yfain	11	0	1	0	0	2	ai in
+IT	11	M	yfain	12	0	0	0	0	3	ain

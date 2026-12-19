@@ -1,0 +1,316 @@
+{
+  "new_spans": {
+    "main": {
+      "n": 500,
+      "correct": 498,
+      "balanced": 0.9960000000000001,
+      "mean_bits": 2.266841260551424,
+      "accepted": 480,
+      "right": 480,
+      "imitations": 200,
+      "false_message": 0,
+      "unknown": 0,
+      "unknown_reject": 0,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          99,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          99,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    "no_space": {
+      "n": 500,
+      "correct": 459,
+      "balanced": 0.9179999999999999,
+      "mean_bits": 2.0114449345199215,
+      "accepted": 472,
+      "right": 432,
+      "imitations": 200,
+      "false_message": 40,
+      "unknown": 0,
+      "unknown_reject": 0,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          41,
+          0,
+          0,
+          0,
+          59
+        ]
+      ]
+    },
+    "linear": {
+      "n": 500,
+      "correct": 497,
+      "balanced": 0.994,
+      "mean_bits": 2.255746117754895,
+      "accepted": 480,
+      "right": 479,
+      "imitations": 200,
+      "false_message": 0,
+      "unknown": 0,
+      "unknown_reject": 0,
+      "confusion": [
+        [
+          100,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          97,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          100,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    "aliased_signs": {
+      "n": 46,
+      "eligible": 46,
+      "correct": 46,
+      "random_expected": 0.709152007412877,
+      "similarity": 0.9773387774021565,
+      "mono_similarity": 0.9310207537504814
+    }
+  },
+  "spanish": {
+    "main": {
+      "n": 600,
+      "correct": 599,
+      "balanced": 0.9983333333333334,
+      "mean_bits": 2.2589159002431063,
+      "accepted": 268,
+      "right": 268,
+      "imitations": 240,
+      "false_message": 0,
+      "unknown": 0,
+      "unknown_reject": 0,
+      "confusion": [
+        [
+          120,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          120,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          120,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          119,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          120
+        ]
+      ]
+    },
+    "no_space": {
+      "n": 600,
+      "correct": 556,
+      "balanced": 0.9266666666666667,
+      "mean_bits": 2.031090292301973,
+      "accepted": 249,
+      "right": 249,
+      "imitations": 240,
+      "false_message": 0,
+      "unknown": 0,
+      "unknown_reject": 0,
+      "confusion": [
+        [
+          119,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          120,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          120,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          120,
+          0
+        ],
+        [
+          43,
+          0,
+          0,
+          0,
+          77
+        ]
+      ]
+    },
+    "linear": {
+      "n": 600,
+      "correct": 592,
+      "balanced": 0.9866666666666667,
+      "mean_bits": 2.252985378055121,
+      "accepted": 262,
+      "right": 262,
+      "imitations": 240,
+      "false_message": 0,
+      "unknown": 0,
+      "unknown_reject": 0,
+      "confusion": [
+        [
+          120,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          118,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          120,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          114,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          120
+        ]
+      ]
+    },
+    "aliased_signs": {
+      "n": 50,
+      "eligible": 50,
+      "correct": 50,
+      "random_expected": 0.747907889212237,
+      "similarity": 0.9823242290340336,
+      "mono_similarity": 0.9407183191078442
+    }
+  }
+}

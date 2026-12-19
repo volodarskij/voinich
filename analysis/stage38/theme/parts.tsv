@@ -1,0 +1,64 @@
+book	sh	pairs	wins	score	obs
+ZL	A1	3	1	0.333333	f1v=1 f8v=2 f8r=0
+ZL	A2	2	2	1	f2v=1 f7v=2 f2r=2
+ZL	A3	3	2	0.666667	f6r=2 f3r=0 f6v=2 f3v=2
+ZL	A4	4	1	0.25	f5v=2 f5r=1 f4r=2 f4v=1
+ZL	B2	4	2	0.5	f15v=1 f10v=2 f15r=2 f10r=1
+ZL	B3	4	3	0.75	f11v=1 f14v=2 f14r=1 f11r=2
+ZL	B4	1	1	1	f13r=1 f13v=2
+ZL	C2	3	3	1	f18v=1 f23v=2 f23r=2 f18r=2
+ZL	C3	3	2	0.666667	f19r=2 f22v=1 f19v=2 f22r=2
+ZL	C4	3	2	0.666667	f20r=2 f21r=0 f21v=2 f20v=2
+ZL	D1	4	4	1	f25r=0 f25v=0 f32v=2 f32r=2
+ZL	D4	2	2	1	f28r=1 f29r=2 f29v=2
+ZL	E1	4	3	0.75	f40v=1 f33r=2 f40r=1 f33v=2
+ZL	E2	3	2	0.666667	f34r=2 f39r=1 f34v=2 f39v=2
+ZL	E3	4	4	1	f38v=1 f35r=1 f38r=2 f35v=2
+ZL	F1	2	2	1	f41v=1 f48r=2 f48v=2
+ZL	F2	5	0	0	f47v=2 f42v=1 f47r=0 f42r=0
+ZL	F4	3	3	1	f44r=1 f45v=2 f45r=2 f44v=2
+ZL	G1	4	2	0.5	f49r=2 f56v=1 f49v=1 f56r=2
+ZL	G2	3	3	1	f50r=1 f50v=1 f55v=1 f55r=2
+ZL	G4	5	3	0.6	f52r=1 f53v=2 f52v=0 f53r=2
+join	A1	3	1	0.333333	f1v=1 f8v=2 f8r=0
+join	A2	2	2	1	f2v=1 f7v=2 f2r=2
+join	A3	3	3	1	f3r=0 f6r=2 f6v=2 f3v=2
+join	A4	4	4	1	f5r=1 f4v=1 f4r=2 f5v=2
+join	B2	4	2	0.5	f15v=1 f15r=2 f10v=2 f10r=1
+join	B3	4	2	0.5	f14v=2 f11v=1 f14r=1 f11r=2
+join	B4	1	1	1	f13r=1 f13v=2
+join	C2	3	3	1	f18v=1 f23v=2 f23r=2 f18r=2
+join	C3	3	3	1	f22v=1 f19r=2 f19v=2 f22r=2
+join	C4	3	2	0.666667	f21v=2 f21r=0 f20r=2 f20v=2
+join	D1	4	4	1	f25v=0 f25r=0 f32v=2 f32r=2
+join	D4	2	2	1	f28r=1 f29r=2 f29v=2
+join	E1	4	4	1	f40v=1 f40r=1 f33r=2 f33v=2
+join	E2	3	1	0.333333	f34r=2 f34v=2 f39r=1 f39v=2
+join	E3	4	4	1	f38v=1 f35r=1 f38r=2 f35v=2
+join	F1	2	2	1	f41v=1 f48v=2 f48r=2
+join	F2	5	1	0.2	f47v=2 f47r=0 f42v=1 f42r=0
+join	F4	3	3	1	f44r=1 f45r=2 f45v=2 f44v=2
+join	G1	4	3	0.75	f56v=1 f49r=2 f49v=1 f56r=2
+join	G2	3	3	1	f50v=1 f50r=1 f55v=1 f55r=2
+join	G4	5	2	0.4	f53v=2 f52r=1 f52v=0 f53r=2
+IT	A1	3	2	0.666667	f1v=1 f8r=0 f8v=2
+IT	A2	2	2	1	f2v=1 f7v=2 f2r=2
+IT	A3	3	3	1	f3r=0 f6r=2 f6v=2 f3v=2
+IT	A4	4	1	0.25	f4r=2 f5r=1 f5v=2 f4v=1
+IT	B2	4	2	0.5	f15v=1 f15r=2 f10v=2 f10r=1
+IT	B3	4	3	0.75	f11v=1 f14v=2 f14r=1 f11r=2
+IT	B4	1	0	0	f13v=2 f13r=1
+IT	C2	3	2	0.666667	f23v=2 f18v=1 f23r=2 f18r=2
+IT	C3	3	2	0.666667	f19r=2 f22v=1 f19v=2 f22r=2
+IT	C4	3	3	1	f21r=0 f21v=2 f20r=2 f20v=2
+IT	D1	4	4	1	f25r=0 f25v=0 f32v=2 f32r=2
+IT	D4	2	1	0.5	f29r=2 f28r=1 f29v=2
+IT	E1	4	3	0.75	f40v=1 f33r=2 f40r=1 f33v=2
+IT	E2	3	1	0.333333	f34r=2 f34v=2 f39r=1 f39v=2
+IT	E3	4	4	1	f38v=1 f35r=1 f38r=2 f35v=2
+IT	F1	2	2	1	f41v=1 f48v=2 f48r=2
+IT	F2	5	1	0.2	f47v=2 f47r=0 f42v=1 f42r=0
+IT	F4	3	3	1	f44r=1 f45r=2 f45v=2 f44v=2
+IT	G1	4	2	0.5	f49r=2 f56v=1 f49v=1 f56r=2
+IT	G2	3	3	1	f50r=1 f50v=1 f55v=1 f55r=2
+IT	G4	5	4	0.8	f52v=0 f53v=2 f52r=1 f53r=2

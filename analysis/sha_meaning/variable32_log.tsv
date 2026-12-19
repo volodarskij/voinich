@@ -1,0 +1,3 @@
+direction	diagnostics
+1	roots=2769 cubes=95 DDCCD=73 candidates=94640 passed_no_gap=16469
+-1	roots=2769 cubes=95 DDCCD=65 candidates=93077 passed_no_gap=14462

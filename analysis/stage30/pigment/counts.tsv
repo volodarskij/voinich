@@ -1,0 +1,129 @@
+book	commas	scope	tokens	query	whole_tokens	tokens_containing	rows_containing_ignoring_spaces	whole_loci_le_10	contains_examples_le_10
+ZL	join	P	31650	ios	0	1	1		f23v.12/olaiios
+ZL	join	P	31650	an	3	103	94	f2r.12 f36r.6 f85r2.16	
+ZL	join	P	31650	on	0	5	4		f13v.7/shon f29v.5/tochon f37v.3/qokchon f37v.3/chon f37v.5/ykchon
+ZL	join	P	31650	iosanon	0	0	0		
+ZL	join	P	31650	iosaron	0	0	0		
+ZL	join	P	31650	ytoail	0	0	0		
+ZL	join	P	31650	rot	0	6	246		f66r.55/rotaiin f82v.6/darotedy f93r.6/tarotor f106v.2/charotar f115v.16/aroteey f116r.7/rotydy
+ZL	join	P	31650	i	0	6430	3120		
+ZL	join	P	31650	o	39	18842	4059		
+ZL	join	P	31650	s	170	6036	3040		
+ZL	join	P	31650	a	1	11705	3712	f89v1.19	
+ZL	join	P	31650	n	3	5694	2949	f14v.6 f32r.11 f35r.11	
+ZL	join	P	31650	r	65	6000	2950		
+ZL	join	P	31650	t	0	5804	2867		
+ZL	join	P	31650	p	0	1437	795		
+ZL	join	P	31650	g	6	94	94	f18r.11 f18v.2 f23r.3 f23v.9 f26v.3 f86v6.33	
+ZL	join	all_except_f2r.15	34624	ios	0	1	1		f23v.12/olaiios
+ZL	join	all_except_f2r.15	34624	an	3	112	103	f2r.12 f36r.6 f85r2.16	
+ZL	join	all_except_f2r.15	34624	on	0	7	6		f13v.7/shon f17r.13/oteeeon f29v.5/tochon f37v.3/qokchon f37v.3/chon f37v.5/ykchon f70r1.3/ofchon
+ZL	join	all_except_f2r.15	34624	iosanon	0	0	0		
+ZL	join	all_except_f2r.15	34624	iosaron	0	0	0		
+ZL	join	all_except_f2r.15	34624	ytoail	1	1	1	f2r.14	f2r.14/ytoail
+ZL	join	all_except_f2r.15	34624	rot	0	7	275		f66r.55/rotaiin f72v1.1/sarotedy f82v.6/darotedy f93r.6/tarotor f106v.2/charotar f115v.16/aroteey f116r.7/rotydy
+ZL	join	all_except_f2r.15	34624	i	0	6834	3326		
+ZL	join	all_except_f2r.15	34624	o	72	20777	4892		
+ZL	join	all_except_f2r.15	34624	s	198	6666	3335		
+ZL	join	all_except_f2r.15	34624	a	2	12982	4295	f57v.2 f89v1.19	
+ZL	join	all_except_f2r.15	34624	n	3	5966	3099	f14v.6 f32r.11 f35r.11	
+ZL	join	all_except_f2r.15	34624	r	85	6725	3351		
+ZL	join	all_except_f2r.15	34624	t	7	6603	3215	f57v.3 f57v.3 f57v.3 f57v.3 f57v.5 f66r.40 f66r.45	
+ZL	join	all_except_f2r.15	34624	p	5	1566	885	f49v.17 f49v.31 f57v.3 f57v.3 f66r.48	
+ZL	join	all_except_f2r.15	34624	g	6	116	116	f18r.11 f18v.2 f23r.3 f23v.9 f26v.3 f86v6.33	
+ZL	split	P	34105	ios	0	1	1		f23v.12/aiios
+ZL	split	P	34105	an	4	104	95	f2r.12 f36r.6 f85r2.16 f107r.9	
+ZL	split	P	34105	on	0	5	4		f13v.7/shon f29v.5/tochon f37v.3/qokchon f37v.3/chon f37v.5/ykchon
+ZL	split	P	34105	iosanon	0	0	0		
+ZL	split	P	34105	iosaron	0	0	0		
+ZL	split	P	34105	ytoail	0	0	0		
+ZL	split	P	34105	rot	0	3	246		f66r.55/rotaiin f82v.6/darotedy f116r.7/rotydy
+ZL	split	P	34105	i	0	6477	3128		
+ZL	split	P	34105	o	143	19241	4059		
+ZL	split	P	34105	s	304	6105	3046		
+ZL	split	P	34105	a	6	12037	3717	f40r.2 f89v1.19 f104v.39 f108v.14 f113v.29 f113v.41	
+ZL	split	P	34105	n	3	5726	2958	f14v.6 f32r.11 f35r.11	
+ZL	split	P	34105	r	135	6135	2955		
+ZL	split	P	34105	t	7	5848	2869	f27r.6 f27r.8 f27r.8 f42v.11 f56r.10 f56v.4 f80r.38	
+ZL	split	P	34105	p	2	1450	795	f26r.7 f113v.36	
+ZL	split	P	34105	g	9	94	94	f18r.11 f18v.2 f23r.2 f23r.3 f23r.4 f23v.8 f23v.9 f26v.3 f86v6.33	
+ZL	split	all_except_f2r.15	37314	ios	0	1	1		f23v.12/aiios
+ZL	split	all_except_f2r.15	37314	an	4	113	104	f2r.12 f36r.6 f85r2.16 f107r.9	
+ZL	split	all_except_f2r.15	37314	on	0	7	6		f13v.7/shon f17r.13/oteeeon f29v.5/tochon f37v.3/qokchon f37v.3/chon f37v.5/ykchon f70r1.3/ofchon
+ZL	split	all_except_f2r.15	37314	iosanon	0	0	0		
+ZL	split	all_except_f2r.15	37314	iosaron	0	0	0		
+ZL	split	all_except_f2r.15	37314	ytoail	1	1	1	f2r.14	f2r.14/ytoail
+ZL	split	all_except_f2r.15	37314	rot	0	3	275		f66r.55/rotaiin f82v.6/darotedy f116r.7/rotydy
+ZL	split	all_except_f2r.15	37314	i	0	6886	3334		
+ZL	split	all_except_f2r.15	37314	o	188	21205	4893		
+ZL	split	all_except_f2r.15	37314	s	339	6741	3341		
+ZL	split	all_except_f2r.15	37314	a	8	13367	4301	f40r.2 f57v.2 f69v.3 f89v1.19 f104v.39 f108v.14 f113v.29 f113v.41	
+ZL	split	all_except_f2r.15	37314	n	3	6001	3108	f14v.6 f32r.11 f35r.11	
+ZL	split	all_except_f2r.15	37314	r	161	6886	3356		
+ZL	split	all_except_f2r.15	37314	t	14	6657	3217		
+ZL	split	all_except_f2r.15	37314	p	7	1579	885	f26r.7 f49v.17 f49v.31 f57v.3 f57v.3 f66r.48 f113v.36	
+ZL	split	all_except_f2r.15	37314	g	11	116	116		
+IT	join	P	34382	ios	0	0	0		
+IT	join	P	34382	an	6	114	105	f2r.12 f36r.6 f85r2.16 f86v5.28 f107r.9 f111v.32	
+IT	join	P	34382	on	0	4	3		f29v.5/tochon f37v.3/qokchon f37v.3/chon f37v.5/ykchon
+IT	join	P	34382	iosanon	0	0	0		
+IT	join	P	34382	iosaron	0	0	0		
+IT	join	P	34382	ytoail	0	0	0		
+IT	join	P	34382	rot	0	5	253		f10r.11/rotcho f66r.55/rotaiin f77r.46/arotey f115v.16/aroteey f116r.7/rotydy
+IT	join	P	34382	i	0	6614	3157		
+IT	join	P	34382	o	50	19741	4069		
+IT	join	P	34382	s	217	6332	3119		
+IT	join	P	34382	a	1	12203	3732	f89v1.19	
+IT	join	P	34382	n	3	5837	2981	f14v.6 f32r.11 f35r.11	
+IT	join	P	34382	r	74	6307	3013		
+IT	join	P	34382	t	1	6011	2911	f113v.5	
+IT	join	P	34382	p	0	1485	810		
+IT	join	P	34382	g	11	74	74		
+IT	join	all_except_f2r.15	37711	ios	0	0	0		
+IT	join	all_except_f2r.15	37711	an	7	126	117	f2r.12 f36r.6 f72v3.26 f85r2.16 f86v5.28 f107r.9 f111v.32	
+IT	join	all_except_f2r.15	37711	on	0	4	3		f29v.5/tochon f37v.3/qokchon f37v.3/chon f37v.5/ykchon
+IT	join	all_except_f2r.15	37711	iosanon	0	0	0		
+IT	join	all_except_f2r.15	37711	iosaron	0	0	0		
+IT	join	all_except_f2r.15	37711	ytoail	0	0	0		
+IT	join	all_except_f2r.15	37711	rot	0	5	285		f10r.11/rotcho f66r.55/rotaiin f77r.46/arotey f115v.16/aroteey f116r.7/rotydy
+IT	join	all_except_f2r.15	37711	i	0	7033	3366		
+IT	join	all_except_f2r.15	37711	o	81	21802	4950		
+IT	join	all_except_f2r.15	37711	s	243	7044	3439		
+IT	join	all_except_f2r.15	37711	a	3	13571	4320	f57v.2 f68r3.16 f89v1.19	
+IT	join	all_except_f2r.15	37711	n	4	6123	3138	f14v.6 f32r.11 f35r.11 f57v.3	
+IT	join	all_except_f2r.15	37711	r	98	7130	3447		
+IT	join	all_except_f2r.15	37711	t	8	6846	3268	f57v.3 f57v.3 f57v.3 f57v.3 f57v.5 f66r.40 f66r.45 f113v.5	
+IT	join	all_except_f2r.15	37711	p	5	1615	901	f49v.17 f49v.31 f57v.3 f57v.3 f66r.48	
+IT	join	all_except_f2r.15	37711	g	11	95	95		
+IT	split	P	34382	ios	0	0	0		
+IT	split	P	34382	an	6	114	105	f2r.12 f36r.6 f85r2.16 f86v5.28 f107r.9 f111v.32	
+IT	split	P	34382	on	0	4	3		f29v.5/tochon f37v.3/qokchon f37v.3/chon f37v.5/ykchon
+IT	split	P	34382	iosanon	0	0	0		
+IT	split	P	34382	iosaron	0	0	0		
+IT	split	P	34382	ytoail	0	0	0		
+IT	split	P	34382	rot	0	5	253		f10r.11/rotcho f66r.55/rotaiin f77r.46/arotey f115v.16/aroteey f116r.7/rotydy
+IT	split	P	34382	i	0	6614	3157		
+IT	split	P	34382	o	50	19741	4069		
+IT	split	P	34382	s	217	6332	3119		
+IT	split	P	34382	a	1	12203	3732	f89v1.19	
+IT	split	P	34382	n	3	5837	2981	f14v.6 f32r.11 f35r.11	
+IT	split	P	34382	r	74	6307	3013		
+IT	split	P	34382	t	1	6011	2911	f113v.5	
+IT	split	P	34382	p	0	1485	810		
+IT	split	P	34382	g	11	74	74		
+IT	split	all_except_f2r.15	37711	ios	0	0	0		
+IT	split	all_except_f2r.15	37711	an	7	126	117	f2r.12 f36r.6 f72v3.26 f85r2.16 f86v5.28 f107r.9 f111v.32	
+IT	split	all_except_f2r.15	37711	on	0	4	3		f29v.5/tochon f37v.3/qokchon f37v.3/chon f37v.5/ykchon
+IT	split	all_except_f2r.15	37711	iosanon	0	0	0		
+IT	split	all_except_f2r.15	37711	iosaron	0	0	0		
+IT	split	all_except_f2r.15	37711	ytoail	0	0	0		
+IT	split	all_except_f2r.15	37711	rot	0	5	285		f10r.11/rotcho f66r.55/rotaiin f77r.46/arotey f115v.16/aroteey f116r.7/rotydy
+IT	split	all_except_f2r.15	37711	i	0	7033	3366		
+IT	split	all_except_f2r.15	37711	o	81	21802	4950		
+IT	split	all_except_f2r.15	37711	s	243	7044	3439		
+IT	split	all_except_f2r.15	37711	a	3	13571	4320	f57v.2 f68r3.16 f89v1.19	
+IT	split	all_except_f2r.15	37711	n	4	6123	3138	f14v.6 f32r.11 f35r.11 f57v.3	
+IT	split	all_except_f2r.15	37711	r	98	7130	3447		
+IT	split	all_except_f2r.15	37711	t	8	6846	3268	f57v.3 f57v.3 f57v.3 f57v.3 f57v.5 f66r.40 f66r.45 f113v.5	
+IT	split	all_except_f2r.15	37711	p	5	1615	901	f49v.17 f49v.31 f57v.3 f57v.3 f66r.48	
+IT	split	all_except_f2r.15	37711	g	11	95	95		

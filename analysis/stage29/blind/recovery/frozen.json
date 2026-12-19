@@ -1,0 +1,10 @@
+{
+  "01": ["same_word",1,6,"WHEN THE BELL RINGS "],
+  "06": ["same_last_as_previous",4,4,"THE RED THREAD MARKS"],
+  "07": ["different_words",2,3,"KEEP THESE PAGES AWA"],
+  "11": ["other_last_than_previous",5,2,"BURN THIS LETTER BEF"],
+  "18": ["longer",3,5,"THE OLD WELL LIES BE"],
+  "19": ["no_q_prefix",2,null,"MEET ME WHERE THE TW"],
+  "23": ["y_suffix",7,null,"THE ROAD IS CLEAR AF"],
+  "24": ["shorter",0,7,"HIDE THIS MAP IN THE"]
+}

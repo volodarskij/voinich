@@ -1,0 +1,350 @@
+edition	test	page	locus	word	w	order	score	freq	fscore
+ZL	direct	f1r	f1r.3	8	daraiin	n s y o t e l ch p f	0.622222	o y e n ch l s t f p	0.844444
+ZL	direct	f1r	f1r.18	6	dar	n y s ch o e l t p f	0.688889	o y e n ch l s t f p	0.844444
+ZL	direct	f1r	f1r.22	10	dar	y o n ch l e f t s p	0.822222	o y e n ch l s t f p	0.844444
+ZL	direct	f1r	f1r.23	5	dar	e n y ch o l f t s p	0.822222	o y e n ch l s t f p	0.844444
+ZL	direct	f1r	f1r.23	8	dar	e y ch o n l f t s p	0.8	o y e n ch l s t f p	0.844444
+ZL	direct	f1v	f1v.5	5	dar	ch e y t o n l s p	0.633333	o y l ch e t s n p	0.611111
+ZL	direct	f1v	f1v.9	6	dar	o l ch t e y s p n	0.566667	o y l ch e t s n p	0.611111
+ZL	direct	f1v	f1v.9	11	dar	t o ch e y l s p n	0.566667	o y l ch e t s n p	0.611111
+ZL	direct	f3v	f3v.2	7	dar	o ch l s e y n t	0.588889	o ch e y l t n s	0.655556
+ZL	direct	f5v	f5v.3	8	darchor	ch o t e s l y n p	0.544444	o ch t n l e y s p	0.677778
+ZL	direct	f6r	f6r.4	1	dar	ch o s e t y n l p f	0.644444	o ch y n e l t s f p	0.822222
+ZL	direct	f6r	f6r.9	1	dar	e o l s t n ch y f p	0.688889	o ch y n e l t s f p	0.822222
+ZL	direct	f8r	f8r.16	8	dar	ch o l y n e s p t f	0.755556	o ch y e l n t s p f	0.755556
+ZL	direct	f8r	f8r.19	4	dar	o l n ch e s y p t f	0.8	o ch y e l n t s p f	0.755556
+ZL	direct	f8v	f8v.5	3	dar	o t ch e n l y s p	0.655556	o ch l y n e t s p	0.7
+ZL	direct	f8v	f8v.5	7	dar	n y t ch e o l s p	0.611111	o ch l y n e t s p	0.7
+ZL	direct	f8v	f8v.7	3	dar	e y ch o t n l s p	0.655556	o ch l y n e t s p	0.7
+ZL	direct	f9v	f9v.9	5	dary	y t o l ch n f p e s	0.555556	o y ch t n l e p f s	0.688889
+ZL	direct	f10r	f10r.8	8	dar	o y ch n t s p l e	0.588889	o ch y t n l p e s	0.633333
+ZL	direct	f13r	f13r.3	11	dar	o ch y t l p n s e	0.566667	o y ch l t p n s e	0.566667
+ZL	direct	f14r	f14r.5	2	dar	l o t y ch n s e p	0.522222	o y ch l n e t s p	0.7
+ZL	direct	f14r	f14r.11	5	dar	o t y e ch l s n p	0.588889	o y ch l n e t s p	0.7
+ZL	direct	f14v	f14v.4	6	darody	o y t s n ch l p f	0.611111	y o ch t n l p f s	0.655556
+ZL	direct	f14v	f14v.7	11	dardy	y ch o n l p f t s	0.722222	y o ch t n l p f s	0.655556
+ZL	direct	f15v	f15v.2	8	dar	o n e ch y l t s p	0.855556	o ch y n t l s e p	0.677778
+ZL	direct	f17r	f17r.1	2	daram	y ch o p t l s n e f	0.511111	o y ch l e p t s n f	0.644444
+ZL	direct	f17r	f17r.10	1	dar	ch e o y l t n f p s	0.733333	o y ch l e p t s n f	0.644444
+ZL	direct	f17v	f17v.5	5	dar	y o e n t s ch p l f	0.666667	o e l ch y n t s p f	0.755556
+ZL	direct	f17v	f17v.22	2	dar	ch e y o l p n f t s	0.733333	o e l ch y n t s p f	0.755556
+ZL	direct	f18r	f18r.1	2	darodcf	o f y ch l t n e s p	0.644444	o ch y l n t e p f s	0.733333
+ZL	direct	f18r	f18r.1	5	dar	o ch y l t n e s p f	0.711111	o ch y l n t e p f s	0.733333
+ZL	direct	f18r	f18r.6	6	dar	l o n y ch s t e p f	0.688889	o ch y l n t e p f s	0.733333
+ZL	direct	f18r	f18r.6	7	dar	l o n y ch s t e p f	0.688889	o ch y l n t e p f s	0.733333
+ZL	direct	f18r	f18r.8	6	dary	y ch o l n s t e p f	0.666667	o ch y l n t e p f s	0.733333
+ZL	direct	f18r	f18r.10	1	dar	o ch l y n s t e p f	0.711111	o ch y l n t e p f s	0.733333
+ZL	direct	f18r	f18r.13	6	dar	y ch e n p o f l t s	0.644444	o ch y l n t e p f s	0.733333
+ZL	direct	f18v	f18v.4	6	dar	y ch o e s l t n	0.544444	o y ch l t e s n	0.544444
+ZL	direct	f18v	f18v.7	7	dar	y t o l ch e s n	0.433333	o y ch l t e s n	0.544444
+ZL	direct	f18v	f18v.8	4	daror	o y t ch l e s n	0.5	o y ch l t e s n	0.544444
+ZL	direct	f19r	f19r.7	7	dar	o ch y l t n s p e	0.633333	o y ch t n l s p e	0.611111
+ZL	direct	f19v	f19v.2	6	darom	o t ch y l n e s p	0.611111	o ch y t n l e s p	0.677778
+ZL	direct	f20r	f20r.3	8	daral	l o ch t e y p n s f	0.577778	o ch y e t n l p s f	0.711111
+ZL	direct	f20r	f20r.12	8	dar	o ch n e y t p l s f	0.777778	o ch y e t n l p s f	0.711111
+ZL	direct	f22r	f22r.3	8	dar	n p ch o f y l s e t	0.644444	o y ch l n t p s e f	0.644444
+ZL	direct	f22r	f22r.5	4	dar	n ch o l y e t p f s	0.755556	o y ch l n t p s e f	0.644444
+ZL	direct	f23r	f23r.6	6	dar	o l ch e y t s n p f	0.666667	o l y ch n t e f s p	0.711111
+ZL	direct	f23r	f23r.7	5	dar	o ch l n y s e t p f	0.755556	o l y ch n t e f s p	0.711111
+ZL	direct	f23r	f23r.10	9	dar	y n l o p ch f t e s	0.644444	o l y ch n t e f s p	0.711111
+ZL	direct	f23v	f23v.9	3	dar	o l t ch e s y n p	0.544444	o l ch y t e n s p	0.611111
+ZL	direct	f24v	f24v.7	3	dar	o l ch y s n e f t p	0.733333	o ch e l y t s n p f	0.711111
+ZL	direct	f25v	f25v.5	1	dar	ch o e y l n t s p f	0.755556	o ch e n y l t s p f	0.822222
+ZL	direct	f26r	f26r.7	3	dar	e o y p ch s n f l t	0.688889	y e o ch s n l p t f	0.733333
+ZL	direct	f26v	f26v.3	3	dar	ch e o l f y t s n p	0.688889	e y o ch s t p n l f	0.644444
+ZL	direct	f26v	f26v.6	4	dar	ch e y s o t p n l f	0.6	e y o ch s t p n l f	0.644444
+ZL	direct	f26v	f26v.6	9	dar	ch e y t p o s n l f	0.533333	e y o ch s t p n l f	0.644444
+ZL	direct	f26v	f26v.7	2	dar	ch e o t y s n p l f	0.622222	e y o ch s t p n l f	0.644444
+ZL	direct	f27r	f27r.2	5	dar	o y ch l e s n t f	0.655556	y ch o e l t s n f	0.588889
+ZL	direct	f27v	f27v.5	5	dar	o l ch t y e s p f	0.633333	o ch y e l s t p f	0.766667
+ZL	direct	f28r	f28r.7	8	dar	o s ch t l n e y p	0.566667	o ch y l t n e p s	0.655556
+ZL	direct	f28v	f28v.9	6	dar	o l n p e ch y t s	0.7	o ch y n l t e p s	0.7
+ZL	direct	f29v	f29v.2	9	dary	y ch o l e n t s	0.566667	o y ch n t l e s	0.611111
+ZL	direct	f29v	f29v.6	6	dar	ch s o y t n e l	0.522222	o y ch n t l e s	0.611111
+ZL	direct	f29v	f29v.11	4	dar	ch y t o e s n l	0.5	o y ch n t l e s	0.611111
+ZL	direct	f30r	f30r.12	6	dar	ch o y n t e s f l p	0.711111	ch e o y n s l t p f	0.755556
+ZL	direct	f31r	f31r.4	3	dar	l o ch e y n t s f p	0.711111	e y o ch l n s t f p	0.777778
+ZL	direct	f31r	f31r.10	7	dar	e y o l ch n s t f p	0.755556	e y o ch l n s t f p	0.777778
+ZL	direct	f31r	f31r.12	6	dar	o l e y t s ch n f p	0.644444	e y o ch l n s t f p	0.777778
+ZL	direct	f31v	f31v.10	1	dar	ch o l e s n y p t f	0.733333	e o y ch l s n t p f	0.755556
+ZL	direct	f32r	f32r.9	2	dary	y ch o n s l t e f p	0.688889	o ch y l n t e s f p	0.755556
+ZL	direct	f33r	f33r.4	8	dar	ch e y f n s p o t l	0.644444	o y e ch n l t f s p	0.822222
+ZL	direct	f33r	f33r.7	1	dar	ch o s n e y t p f l	0.688889	o y e ch n l t f s p	0.822222
+ZL	direct	f33v	f33v.3	1	dar	ch y o t l e n f p s	0.644444	y o ch e n l t s f p	0.755556
+ZL	direct	f33v	f33v.6	2	dar	o l n ch y t e f p s	0.755556	y o ch e n l t s f p	0.755556
+ZL	direct	f33v	f33v.8	1	dar	e y o ch n s l t f p	0.777778	y o ch e n l t s f p	0.755556
+ZL	direct	f33v	f33v.8	12	dar	n o y s ch l e t f p	0.755556	y o ch e n l t s f p	0.755556
+ZL	direct	f34r	f34r.1	8	dar	y t e o l ch n s f p	0.6	y o e ch l t n s f p	0.733333
+ZL	direct	f34r	f34r.3	4	dar	ch o t e y l n s f p	0.688889	y o e ch l t n s f p	0.733333
+ZL	direct	f34r	f34r.9	10	dardy	y t ch e o l f s n p	0.555556	y o e ch l t n s f p	0.733333
+ZL	direct	f34r	f34r.14	13	daram	s ch e y o l p f t n	0.577778	y o e ch l t n s f p	0.733333
+ZL	direct	f36r	f36r.4	9	dar	n o ch l y s t p f	0.766667	o y n ch l t s p f	0.744444
+ZL	direct	f37r	f37r.8	8	dar	y ch o t n l e f p s	0.666667	o y ch n t l e f p s	0.733333
+ZL	direct	f39r	f39r.3	4	darshed	e o y ch t l n s p f	0.711111	y e o ch l n s t f p	0.755556
+ZL	direct	f39r	f39r.3	7	dar	ch e y t o l n s p f	0.644444	y e o ch l n s t f p	0.755556
+ZL	direct	f39r	f39r.7	7	dar	l y e s n ch o f t p	0.6	y e o ch l n s t f p	0.755556
+ZL	direct	f39r	f39r.11	11	dar	n ch y s o l e t f p	0.733333	y e o ch l n s t f p	0.755556
+ZL	direct	f39r	f39r.15	5	dar	o l n f ch e t y p s	0.733333	y e o ch l n s t f p	0.755556
+ZL	direct	f39r	f39r.16	4	dar	y t e o ch f n p l s	0.577778	y e o ch l n s t f p	0.755556
+ZL	direct	f39v	f39v.2	8	dar	ch y o l e n f s t p	0.777778	o y e n ch l t f p s	0.822222
+ZL	direct	f39v	f39v.8	5	dar	l e ch o y n t f s p	0.711111	o y e n ch l t f p s	0.822222
+ZL	direct	f39v	f39v.8	10	dar	n t l ch e o y f s p	0.644444	o y e n ch l t f p s	0.822222
+ZL	direct	f39v	f39v.10	1	dar	y o ch f n e l s p t	0.8	o y e n ch l t f p s	0.822222
+ZL	direct	f40r	f40r.2	4	dar	y ch e n o l s t f p	0.711111	o y e ch l n t s p f	0.755556
+ZL	direct	f40r	f40r.4	4	dar	o l n y ch e t f s p	0.777778	o y e ch l n t s p f	0.755556
+ZL	direct	f40r	f40r.8	3	dar	ch e o y n f l t s p	0.8	o y e ch l n t s p f	0.755556
+ZL	direct	f40r	f40r.9	9	daram	s n o l ch e y t p f	0.666667	o y e ch l n t s p f	0.755556
+ZL	direct	f41v	f41v.2	9	dar	e y t ch s n o l p f	0.555556	e o y l ch t n p s f	0.688889
+ZL	direct	f42r	f42r.4	4	dar	n o ch y t p l e s f	0.688889	o ch l y n t e s p f	0.711111
+ZL	direct	f42r	f42r.11	7	dar	ch y e o l n p t s f	0.688889	o ch l y n t e s p f	0.711111
+ZL	direct	f43r	f43r.1	11	dar	y t e o l ch n s p f	0.577778	y o e t ch l n p s f	0.644444
+ZL	direct	f43r	f43r.2	6	dar	o l y t ch n s e p f	0.6	y o e t ch l n p s f	0.644444
+ZL	direct	f43r	f43r.2	9	daral	l o t ch y n s e p f	0.577778	y o e t ch l n p s f	0.644444
+ZL	direct	f43r	f43r.3	12	dar	n y s t e l ch o p f	0.555556	y o e t ch l n p s f	0.644444
+ZL	direct	f43r	f43r.5	7	dar	ch o e t y n l p s f	0.688889	y o e t ch l n p s f	0.644444
+ZL	direct	f43v	f43v.2	5	dar	ch e s y o l t n p f	0.622222	y e o ch t l n s p f	0.666667
+ZL	direct	f43v	f43v.3	12	dary	y e ch s n o l t p f	0.644444	y e o ch t l n s p f	0.666667
+ZL	direct	f43v	f43v.12	3	dar	ch e y o t n l s p f	0.688889	y e o ch t l n s p f	0.666667
+ZL	direct	f43v	f43v.15	8	dary	y t o s l e n ch p f	0.511111	y e o ch t l n s p f	0.666667
+ZL	direct	f44r	f44r.6	9	dar	o l t y ch p e f s n	0.488889	o y ch e t l p s n f	0.622222
+ZL	direct	f45r	f45r.2	9	dar	o ch y l n e p t f	0.722222	o y l ch n t e p f	0.633333
+ZL	direct	f45r	f45r.6	8	dary	y l ch o t n e p f	0.544444	o y l ch n t e p f	0.633333
+ZL	direct	f45r	f45r.7	5	dar	t ch o l y n e p f	0.522222	o y l ch n t e p f	0.633333
+ZL	direct	f45v	f45v.5	4	dar	o t y l p n ch e s f	0.533333	o y ch l t n e p s f	0.666667
+ZL	direct	f46r	f46r.9	13	dardam	t ch e y l o p n f s	0.533333	y e o ch l t n s p f	0.688889
+ZL	direct	f46r	f46r.13	6	dar	o l s n y t ch e p f	0.622222	y e o ch l t n s p f	0.688889
+ZL	direct	f47v	f47v.10	9	dar	ch o y e n s l t p	0.722222	ch y o e l t n s p	0.655556
+ZL	direct	f49v	f49v.20	4	dar	ch o l n y e t s f p	0.755556	o ch e y l n t s f p	0.8
+ZL	direct	f50r	f50r.7	10	dariin	n y e o t ch p l s f	0.688889	o y ch e n l t s p f	0.755556
+ZL	direct	f50r	f50r.8	5	dar	e n t p o l y ch s f	0.555556	o y ch e n l t s p f	0.755556
+ZL	direct	f50r	f50r.10	4	darin	n ch y p e o l f s t	0.755556	o y ch e n l t s p f	0.755556
+ZL	direct	f50v	f50v.4	1	dar	o n l e y ch t p f	0.744444	o y e ch n l t p f	0.722222
+ZL	direct	f51v	f51v.5	8	dar	y o e t n ch l s f p	0.733333	o y e ch l n t s p f	0.755556
+ZL	direct	f52r	f52r.1	9	dar	y t o l e s ch p n f	0.511111	o y t ch l e n s p f	0.622222
+ZL	direct	f52r	f52r.4	6	dar	o t y ch l n e s f p	0.644444	o y t ch l e n s p f	0.622222
+ZL	direct	f53r	f53r.8	2	dar	o t y ch l e s n	0.477778	o y t ch e l s n	0.522222
+ZL	direct	f54r	f54r.8	4	dar	e l s n o t ch y p f	0.622222	o l ch e y s t n p f	0.688889
+ZL	direct	f54v	f54v.1	5	dar	o e y n s l ch p t	0.766667	o y l ch e n t s p	0.655556
+ZL	direct	f54v	f54v.4	1	dar	ch o e y l n t s p	0.722222	o y l ch e n t s p	0.655556
+ZL	direct	f55r	f55r.9	3	dar	ch y l o e n t p f s	0.666667	o y ch l n e t s p f	0.733333
+ZL	direct	f55r	f55r.9	8	dar	n y o l e ch t p f s	0.755556	o y ch l n e t s p f	0.733333
+ZL	direct	f55r	f55r.10	10	darchd	ch o l e y t n p f s	0.688889	o y ch l n e t s p f	0.733333
+ZL	direct	f55v	f55v.7	11	dary	y t ch e o n l s f p	0.6	o y n e ch l t s f p	0.844444
+ZL	direct	f58r	f58r.18	1	darar	o l ch y n t e s p f	0.688889	o l y ch e t n s p f	0.644444
+ZL	direct	f58r	f58r.32	5	dar	l ch o t y s e p n f	0.511111	o l y ch e t n s p f	0.644444
+ZL	direct	f58v	f58v.18	5	dar	n o e y l ch t p s f	0.8	o l y e ch t n s p f	0.666667
+ZL	direct	f58v	f58v.19	7	dar	ch o e y l t n p s f	0.711111	o l y e ch t n s p f	0.666667
+ZL	direct	f58v	f58v.34	6	dar	p e y o ch l n t s f	0.6	o l y e ch t n s p f	0.666667
+ZL	direct	f66r	f66r.53	8	dar	o t e y ch n l p s f	0.666667	o e y l ch t n s p f	0.733333
+ZL	direct	f66r	f66r.58	7	dar	o e y l ch t p s n f	0.666667	o e y l ch t n s p f	0.733333
+ZL	direct	f66r	f66r.63	7	dar	o f l ch e y s p t n	0.644444	o e y l ch t n s p f	0.733333
+ZL	direct	f66r	f66r.69	7	dary	y o e s l t ch f n p	0.622222	o e y l ch t n s p f	0.733333
+ZL	direct	f66v	f66v.3	7	dar	o t l ch y e n s f p	0.6	e o y ch l t s n f p	0.733333
+ZL	direct	f66v	f66v.12	9	dar	y e s n l o t f ch p	0.6	e o y ch l t s n f p	0.733333
+ZL	direct	f67r2	f67r2.72	1	dar	l n y o f p t ch s e	0.577778	o y e s n l ch t p f	0.733333
+ZL	direct	f68r1	f68r1.3	8	daram	ch o n y l t e p s	0.7	e o ch y t l p s n	0.633333
+ZL	direct	f68r1	f68r1.6	1	dary	y ch o l t e p s n	0.522222	e o ch y t l p s n	0.633333
+ZL	direct	f68r2	f68r2.1	4	dar	o p ch e y l t s n	0.588889	o e ch y l t s p n	0.7
+ZL	direct	f68v3	f68v3.3	7	dar	n y t e o l ch s p	0.633333	e o y ch l t s n p	0.677778
+ZL	direct	f68v3	f68v3.17	3	darol	o l y s n e p t ch	0.633333	e o y ch l t s n p	0.677778
+ZL	direct	f68v3	f68v3.19	3	dar	t ch e y p o l s n	0.433333	e o y ch l t s n p	0.677778
+ZL	direct	f75r	f75r.6	3	dar	o e y n ch p t l s	0.744444	y e o l ch n t s p	0.655556
+ZL	direct	f75r	f75r.26	7	dar	p l o t y e ch s n	0.388889	y e o l ch n t s p	0.655556
+ZL	direct	f75r	f75r.27	7	dar	o t y l ch e p s n	0.477778	y e o l ch n t s p	0.655556
+ZL	direct	f75r	f75r.32	5	dar	ch s y e o t l n p	0.522222	y e o l ch n t s p	0.655556
+ZL	direct	f75r	f75r.33	10	darom	o s l e y t n ch p	0.566667	y e o l ch n t s p	0.655556
+ZL	direct	f75r	f75r.34	4	dar	o t y l n e s ch p	0.588889	y e o l ch n t s p	0.655556
+ZL	direct	f75r	f75r.35	4	dar	e y o l s t ch n p	0.611111	y e o l ch n t s p	0.655556
+ZL	direct	f75r	f75r.35	5	dar	e y o l s t ch n p	0.611111	y e o l ch n t s p	0.655556
+ZL	direct	f75r	f75r.36	7	dardardy	y o e t ch l n s p	0.633333	y e o l ch n t s p	0.655556
+ZL	direct	f75r	f75r.40	1	dar	e y o n l s t ch p	0.7	y e o l ch n t s p	0.655556
+ZL	direct	f75r	f75r.44	11	dar	y s e o l t n ch p	0.544444	y e o l ch n t s p	0.655556
+ZL	direct	f75r	f75r.49	2	dara	y ch t s n o l e p	0.477778	y e o l ch n t s p	0.655556
+ZL	direct	f75v	f75v.10	6	dar	o y ch e l t s n p	0.655556	o y e l ch n t s p	0.7
+ZL	direct	f75v	f75v.10	9	dar	o l ch e y t s n p	0.633333	o y e l ch n t s p	0.7
+ZL	direct	f75v	f75v.12	13	dar	o l y ch e n s t p	0.655556	o y e l ch n t s p	0.7
+ZL	direct	f75v	f75v.38	3	dar	o l e ch y n s p t	0.744444	o y e l ch n t s p	0.7
+ZL	direct	f75v	f75v.47	4	dar	o l e y t ch s n p	0.611111	o y e l ch n t s p	0.7
+ZL	direct	f76r	f76r.6	13	dar	o n ch e s l y t p f	0.822222	e y o l ch n t s p f	0.711111
+ZL	direct	f76r	f76r.8	10	dar	n ch e o l y t s p f	0.777778	e y o l ch n t s p f	0.711111
+ZL	direct	f76r	f76r.9	14	dar	l y o t e n ch s p f	0.6	e y o l ch n t s p f	0.711111
+ZL	direct	f76r	f76r.21	9	dar	s n e y o l ch p t f	0.688889	e y o l ch n t s p f	0.711111
+ZL	direct	f76r	f76r.29	7	dar	e y l o n ch s p t f	0.755556	e y o l ch n t s p f	0.711111
+ZL	direct	f76r	f76r.30	1	darchey	ch e y o l n s p t f	0.755556	e y o l ch n t s p f	0.711111
+ZL	direct	f76r	f76r.33	16	dar	ch e o y l s n t p f	0.733333	e y o l ch n t s p f	0.711111
+ZL	direct	f76r	f76r.51	8	dar	ch e y o p l t n s f	0.644444	e y o l ch n t s p f	0.711111
+ZL	direct	f77r	f77r.25	8	daror	o t e y n ch l s p f	0.711111	e o y l ch n t s p f	0.733333
+ZL	direct	f77r	f77r.47	7	dary	y l o s p ch e t n f	0.533333	e o y l ch n t s p f	0.733333
+ZL	direct	f77v	f77v.6	6	dar	o p e y t l ch s n f	0.555556	e y o l ch n t s f p	0.733333
+ZL	direct	f77v	f77v.13	5	dar	e y ch o l n t s f p	0.733333	e y o l ch n t s f p	0.733333
+ZL	direct	f77v	f77v.14	1	darcheedal	ch e l y o n t s f p	0.688889	e y o l ch n t s f p	0.733333
+ZL	direct	f77v	f77v.21	7	darory	o y l ch e n s t f p	0.733333	e y o l ch n t s f p	0.733333
+ZL	direct	f77v	f77v.22	8	dar	o l ch e s y n t f p	0.711111	e y o l ch n t s f p	0.733333
+ZL	direct	f77v	f77v.33	6	dar	y o t l n s ch e p f	0.577778	e y o l ch n t s f p	0.733333
+ZL	direct	f77v	f77v.35	8	dary	y o t ch l e n s p f	0.6	e y o l ch n t s f p	0.733333
+ZL	direct	f77v	f77v.39	9	dar	o e y l ch n s t p f	0.777778	e y o l ch n t s f p	0.733333
+ZL	direct	f77v	f77v.41	6	dar	ch n l e y o t p s f	0.666667	e y o l ch n t s f p	0.733333
+ZL	direct	f78r	f78r.18	5	dar	o n y e ch l s t f p	0.888889	y e o l n ch t s p f	0.711111
+ZL	direct	f78r	f78r.34	5	dar	o n e l y s ch t f p	0.844444	y e o l n ch t s p f	0.711111
+ZL	direct	f78v	f78v.5	8	dar	o l ch e y t n p s f	0.666667	o e y l ch t n s f p	0.755556
+ZL	direct	f78v	f78v.8	6	dar	o e y n ch l t p s f	0.8	o e y l ch t n s f p	0.755556
+ZL	direct	f79r	f79r.4	2	dar	o t e s y l ch n p f	0.555556	o e y l ch t n s p f	0.733333
+ZL	direct	f79r	f79r.44	4	dar	ch e o y t n p l s f	0.666667	o e y l ch t n s p f	0.733333
+ZL	direct	f79v	f79v.6	9	dar	y t o e l n s ch p f	0.6	e o y l n t ch p s f	0.711111
+ZL	direct	f79v	f79v.17	5	dar	o n ch e y t l s p f	0.844444	e o y l n t ch p s f	0.711111
+ZL	direct	f79v	f79v.19	8	dar	o l n ch e y t s p f	0.777778	e o y l n t ch p s f	0.711111
+ZL	direct	f79v	f79v.42	8	daral	l p o e y t ch n s f	0.533333	e o y l n t ch p s f	0.711111
+ZL	direct	f80r	f80r.11	10	darshey	e y o l t ch n s p f	0.666667	o e y l ch n t s p f	0.755556
+ZL	direct	f80r	f80r.25	1	dar	e l ch y o n s t p f	0.688889	o e y l ch n t s p f	0.755556
+ZL	direct	f80r	f80r.26	2	dar	e y o t l ch p n s f	0.6	o e y l ch n t s p f	0.755556
+ZL	direct	f80r	f80r.29	9	dar	y e o l ch n s t p f	0.711111	o e y l ch n t s p f	0.755556
+ZL	direct	f80v	f80v.42	10	dar	l s o n e y p ch f t	0.688889	o y l e n ch t p s f	0.711111
+ZL	direct	f81v	f81v.1	6	dar	o l p ch e y n f s t	0.688889	y e o l ch n t s p f	0.688889
+ZL	direct	f81v	f81v.13	5	dar	y e p o t l n ch s f	0.555556	y e o l ch n t s p f	0.688889
+ZL	direct	f81v	f81v.16	8	dar	ch y p s e o l n t f	0.533333	y e o l ch n t s p f	0.688889
+ZL	direct	f82r	f82r.12	4	dar	ch e o l y t s n p	0.633333	e y o l ch n t s p	0.677778
+ZL	direct	f82v	f82v.6	8	darotedy	o t e y ch l s n p f	0.644444	o e y l ch t n s p f	0.733333
+ZL	direct	f82v	f82v.11	2	dar	o e y ch l p t s n f	0.711111	o e y l ch t n s p f	0.733333
+ZL	direct	f82v	f82v.12	3	dar	o l y ch e t s n p f	0.622222	o e y l ch t n s p f	0.733333
+ZL	direct	f83r	f83r.3	10	dar	o e y ch n t l s p	0.744444	e y o l ch s t n p	0.655556
+ZL	direct	f83v	f83v.2	10	dar	o t n ch y l e s p	0.677778	e o l y ch n t s p	0.677778
+ZL	direct	f84r	f84r.15	2	dar	e y o ch n l t p s f	0.733333	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.15	11	dar	o l y t e ch p s n f	0.555556	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.20	9	dar	ch e y o n l t s p f	0.733333	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.22	13	dar	e o y t l ch n p s f	0.644444	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.23	1	dar	e o y t l ch n p s f	0.644444	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.26	4	dar	y s ch o e l p n f t	0.622222	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.27	5	dar	o p l n f ch e y s t	0.666667	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.29	3	dar	o l ch e y s t n p f	0.688889	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.32	4	dar	o l e y t ch n s p f	0.666667	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.32	10	dar	o l y t ch e n s p f	0.6	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.34	5	daraldy	l y o t e n ch s p f	0.6	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.36	2	dar	e y n o l ch t s p f	0.733333	y e o l ch t n s p f	0.666667
+ZL	direct	f84r	f84r.44	6	dar	o y t e l ch p s n f	0.577778	y e o l ch t n s p f	0.666667
+ZL	direct	f84v	f84v.1	2	dar	ch y o s n e l t p f	0.711111	e o y l ch n t s p f	0.733333
+ZL	direct	f84v	f84v.1	4	dar	o s n e y l t ch p f	0.733333	e o y l ch n t s p f	0.733333
+ZL	direct	f84v	f84v.14	10	dar	o l ch e y s n t p f	0.711111	e o y l ch n t s p f	0.733333
+ZL	direct	f84v	f84v.33	5	dar	o e y l ch n s t p f	0.777778	e o y l ch n t s p f	0.733333
+ZL	direct	f84v	f84v.49	1	darchy	ch y o e t s n l p f	0.644444	e o y l ch n t s p f	0.733333
+ZL	direct	f85r1	f85r1.12	6	dar	e n o t l y s ch p f	0.666667	o e y ch l t n p s f	0.733333
+ZL	direct	f85r1	f85r1.14	1	daror	o e y t s n ch l p f	0.688889	o e y ch l t n p s f	0.733333
+ZL	direct	f85r1	f85r1.14	10	dar	l o n e ch y p t s f	0.777778	o e y ch l t n p s f	0.733333
+ZL	direct	f85r1	f85r1.26	7	dar	s n ch y o e t l p f	0.644444	o e y ch l t n p s f	0.733333
+ZL	direct	f85r1	f85r1.26	11	dar	o n y ch e t l s p f	0.8	o e y ch l t n p s f	0.733333
+ZL	direct	f85r1	f85r1.31	4	dar	y p ch o l e t s n f	0.511111	o e y ch l t n p s f	0.733333
+ZL	direct	f85r1	f85r1.31	7	dar	e ch l o y t s n p f	0.666667	o e y ch l t n p s f	0.733333
+ZL	direct	f85r2	f85r2.15	2	dar	ch e y o t n l s p f	0.688889	o e y n ch l t s p f	0.822222
+ZL	direct	f86v4	f86v4.5	6	dar	o l y ch e t n s p	0.611111	o e l y n ch t s p	0.722222
+ZL	direct	f86v4	f86v4.9	1	dar	o l e y p ch t n s	0.611111	o e l y n ch t s p	0.722222
+ZL	direct	f86v6	f86v6.8	11	dar	o y n e l ch t s p f	0.8	o y e l n ch t p s f	0.733333
+ZL	direct	f86v6	f86v6.9	3	dar	e y o l ch t n s p f	0.688889	o y e l n ch t p s f	0.733333
+ZL	direct	f86v6	f86v6.14	10	dar	o l t n ch y e p f s	0.666667	o y e l n ch t p s f	0.733333
+ZL	direct	f86v6	f86v6.17	4	dar	n e o f y t p ch l s	0.711111	o y e l n ch t p s f	0.733333
+ZL	direct	f86v6	f86v6.18	5	dar	n ch o l e y t p f s	0.777778	o y e l n ch t p s f	0.733333
+ZL	direct	f86v6	f86v6.23	7	dar	y n o l e ch t p f s	0.733333	o y e l n ch t p s f	0.733333
+ZL	direct	f86v6	f86v6.28	7	dar	e y t o l ch n p f s	0.622222	o y e l n ch t p s f	0.733333
+ZL	direct	f86v6	f86v6.31	8	dar	o l ch e y t s n p f	0.666667	o y e l n ch t p s f	0.733333
+ZL	direct	f86v6	f86v6.33	1	dar	o l n y ch e t s p f	0.733333	o y e l n ch t p s f	0.733333
+ZL	direct	f86v6	f86v6.39	3	dar	o t l n y ch e p s f	0.6	o y e l n ch t p s f	0.733333
+ZL	direct	f86v5	f86v5.4	9	dar	o l n t e y ch p f s	0.711111	o y e t l n ch p s f	0.666667
+ZL	direct	f86v5	f86v5.26	8	dar	o l p y e ch n t s f	0.6	o y e t l n ch p s f	0.666667
+ZL	direct	f86v3	f86v3.19	9	dar	n y l o ch e t p f s	0.711111	e y o ch t n l s p f	0.711111
+ZL	direct	f86v3	f86v3.20	3	dar	ch o y e l t p f n s	0.666667	e y o ch t n l s p f	0.711111
+ZL	direct	f86v3	f86v3.22	2	dar	o l t e y p ch f n s	0.555556	e y o ch t n l s p f	0.711111
+ZL	direct	f87r	f87r.5	8	dar	ch o t s e n p y l	0.544444	o e y s ch l t n p	0.677778
+ZL	direct	f87v	f87v.15	6	daraiing	n s o l e y ch t p	0.655556	o e y ch s l n t p	0.722222
+ZL	direct	f88r	f88r.9	8	dar	o ch e y l s n p t f	0.8	o e l ch y s n t p f	0.755556
+ZL	direct	f88r	f88r.31	1	dar	ch e o l y f n s t p	0.777778	o e l ch y s n t p f	0.755556
+ZL	direct	f88v	f88v.10	1	dar	ch e o l y t p n f s	0.666667	o e y ch l n t s p f	0.777778
+ZL	direct	f88v	f88v.10	4	daraly	l y o t p e n f ch s	0.511111	o e y ch l n t s p f	0.777778
+ZL	direct	f89r1	f89r1.6	6	dar	e y o s l n ch t p	0.655556	o e y l ch n t s p	0.722222
+ZL	direct	f89r1	f89r1.15	8	darolg	o l e y n ch s t p	0.722222	o e y l ch n t s p	0.722222
+ZL	direct	f89r2	f89r2.12	12	dar	ch o l e p n y t s f	0.688889	o e y ch l n s t p f	0.8
+ZL	direct	f89v2	f89v2.8	16	dar	y ch e o l n s t f p	0.711111	o e y ch n l s t p f	0.822222
+ZL	direct	f89v2	f89v2.16	5	dar	s n y e o l ch f p t	0.711111	o e y ch n l s t p f	0.822222
+ZL	direct	f89v2	f89v2.16	9	dar	o l s y e ch f p n t	0.644444	o e y ch n l s t p f	0.822222
+ZL	direct	f89v2	f89v2.16	13	dar	y o e l ch s f p n t	0.733333	o e y ch n l s t p f	0.822222
+ZL	direct	f89v2	f89v2.18	7	dar	n ch o e y t f l s p	0.822222	o e y ch n l s t p f	0.822222
+ZL	direct	f89v2	f89v2.21	1	dar	o y l e n s ch t p f	0.733333	o e y ch n l s t p f	0.822222
+ZL	direct	f89v1	f89v1.11	10	dar	o n t e f ch y s l p	0.755556	o y l e ch n s t f p	0.755556
+ZL	direct	f89v1	f89v1.17	4	daram	o l y ch e s n t f p	0.688889	o y l e ch n s t f p	0.755556
+ZL	direct	f90r1	f90r1.2	6	darala	l e s y o t ch n f p	0.555556	o y e ch l s t p f n	0.688889
+ZL	direct	f90r1	f90r1.7	1	dar	ch o s y l t e f p n	0.577778	o y e ch l s t p f n	0.688889
+ZL	direct	f90v2	f90v2.6	9	dar	ch o y e s l t n p f	0.688889	e o y ch l s t n p f	0.733333
+ZL	direct	f93v	f93v.2	8	dar	ch o s y l e n t p	0.611111	o y e ch l t s n p	0.677778
+ZL	direct	f93v	f93v.4	10	dar	t o y ch l s n e p	0.522222	o y e ch l t s n p	0.677778
+ZL	direct	f93v	f93v.6	8	dar	o e s y ch l t n p	0.655556	o y e ch l t s n p	0.677778
+ZL	direct	f93v	f93v.9	10	dar	y ch o l s e p t n	0.588889	o y e ch l t s n p	0.677778
+ZL	direct	f94r	f94r.5	7	dar	y o s n ch t l e f p	0.666667	o y ch l e n t p s f	0.688889
+ZL	direct	f94v	f94v.1	6	dar	o p ch y t e n l s f	0.6	o y e t ch n l p s f	0.688889
+ZL	direct	f94v	f94v.10	10	dar	t o n y ch e l p s f	0.666667	o y e t ch n l p s f	0.688889
+ZL	direct	f95r1	f95r1.11	6	dar	y o l e ch p f n t s	0.688889	y o ch e n l t p f s	0.733333
+ZL	direct	f95r2	f95r2.1	7	daraiin	n l o y ch t e f p s	0.711111	o y ch l e n t f p s	0.733333
+ZL	direct	f95v2	f95v2.7	2	dar	ch y n t s l o p f e	0.511111	o y n l t e ch s f p	0.755556
+ZL	direct	f95v1	f95v1.8	6	dar	o e y ch t n l s p f	0.755556	o y e ch t n l s f p	0.755556
+ZL	direct	f99r	f99r.28	4	dar	o t ch p e l f y s n	0.488889	o e y l ch n s t p f	0.777778
+ZL	direct	f99v	f99v.39	1	dar	o l ch e y n s t p	0.7	o l e y n ch t s p	0.7
+ZL	direct	f101r	f101r.3	25	dar	y ch e o l n t s p f	0.666667	o e l y ch n t s p f	0.733333
+ZL	direct	f101r	f101r.9	5	dar	o l t e ch y n s p f	0.644444	o e l y ch n t s p f	0.733333
+ZL	direct	f101r	f101r.9	22	dar	o ch l e y s t n p f	0.711111	o e l y ch n t s p f	0.733333
+ZL	direct	f101v	f101v.20	26	dar	y ch e o n l s t p f	0.711111	o e y l ch n s t p f	0.777778
+ZL	direct	f101v	f101v.23	24	dar	t e o l y ch n s p f	0.577778	o e y l ch n s t p f	0.777778
+ZL	direct	f102r1	f102r1.4	5	daraiiin	n e o l y ch t p f s	0.777778	o e l y n ch s t p f	0.777778
+ZL	direct	f102v2	f102v2.32	1	dar	ch e o l y s n p t	0.7	e o y ch s l n t p	0.7
+ZL	direct	f102v2	f102v2.38	1	dar	ch e y o s t n p l	0.611111	e o y ch s l n t p	0.7
+ZL	direct	f102v1	f102v1.9	10	dar	o ch l y n e s p t	0.744444	o e y ch l n s t p	0.766667
+ZL	direct	f103r	f103r.8	1	daroal	o l e y ch n s t p	0.7	e o y l ch t n p s	0.655556
+ZL	direct	f103r	f103r.11	1	dar	o t e y n l ch p s	0.633333	e o y l ch t n p s	0.655556
+ZL	direct	f103r	f103r.25	1	dar	e y o n ch l t p s	0.722222	e o y l ch t n p s	0.655556
+ZL	direct	f103r	f103r.54	3	darchedy	ch e y o t p l n s	0.566667	e o y l ch t n p s	0.655556
+ZL	direct	f103v	f103v.1	2	dar	o l f ch e y n t s p	0.688889	e y o l ch n t p s f	0.688889
+ZL	direct	f103v	f103v.3	5	dar	ch y o t e n l s p f	0.666667	e y o l ch n t p s f	0.688889
+ZL	direct	f104r	f104r.3	13	daram	o l e y ch n t p s f	0.688889	o e y ch l n t p s f	0.755556
+ZL	direct	f104r	f104r.41	10	dar	y l e ch o t n p s f	0.577778	o e y ch l n t p s f	0.755556
+ZL	direct	f104v	f104v.42	8	dar	ch e o t n y l p s f	0.688889	e o ch y l n t s p f	0.777778
+ZL	direct	f105r	f105r.1	2	dar	ch y o e p n s l t f	0.688889	e o y l ch t n p s f	0.688889
+ZL	direct	f105r	f105r.30	3	dar	o n y t e ch l s f p	0.8	e o y l ch t n p s f	0.688889
+ZL	direct	f105r	f105r.32	6	dar	o p ch y t e l n s f	0.577778	e o y l ch t n p s f	0.688889
+ZL	direct	f105r	f105r.35	5	dar	l o t p ch e y f n s	0.488889	e o y l ch t n p s f	0.688889
+ZL	direct	f105v	f105v.6	4	dar	n l y o t e ch f p s	0.688889	o e y l n ch t p s f	0.755556
+ZL	direct	f105v	f105v.6	7	dar	y o t e n ch l f p s	0.711111	o e y l n ch t p s f	0.755556
+ZL	direct	f105v	f105v.15	7	dar	ch o l e y p n t s f	0.688889	o e y l n ch t p s f	0.755556
+ZL	direct	f105v	f105v.33	13	dar	e o n ch s y t l p f	0.8	o e y l n ch t p s f	0.755556
+ZL	direct	f106r	f106r.23	9	dar	o p e y ch l t n s f	0.644444	o e y ch l n t p s f	0.755556
+ZL	direct	f106r	f106r.36	2	dar	e o l t y s n ch p f	0.622222	o e y ch l n t p s f	0.755556
+ZL	direct	f106v	f106v.7	12	dar	l o n ch e t y p s f	0.711111	o y e ch l n t s p f	0.755556
+ZL	direct	f106v	f106v.19	1	darshy	y o t n l ch e s p f	0.644444	o y e ch l n t s p f	0.755556
+ZL	direct	f107r	f107r.24	9	dar	n p ch o l f y e t s	0.644444	o e l y ch n t p s f	0.711111
+ZL	direct	f107r	f107r.34	7	dar	o n t p l e ch y f s	0.644444	o e l y ch n t p s f	0.711111
+ZL	direct	f107r	f107r.36	1	dar	l ch o e y n p f t s	0.711111	o e l y ch n t p s f	0.711111
+ZL	direct	f107v	f107v.22	1	dar	l o n ch p y t e s	0.633333	o e y l n ch t p s	0.722222
+ZL	direct	f108v	f108v.9	2	dar	ch e l o n y t s p f	0.711111	e o y l ch n t s p f	0.733333
+ZL	direct	f108v	f108v.29	1	dar	ch e y o l p n t s f	0.688889	e o y l ch n t s p f	0.733333
+ZL	direct	f108v	f108v.30	7	dar	n e y o t l ch s p f	0.733333	e o y l ch n t s p f	0.733333
+ZL	direct	f111r	f111r.6	13	dary	y s e o ch t l n p f	0.577778	e y o l ch n t s p f	0.711111
+ZL	direct	f111r	f111r.11	12	daram	e o y t ch l n s p f	0.688889	e y o l ch n t s p f	0.711111
+ZL	direct	f111r	f111r.27	1	dar	e o y t l ch n s p f	0.666667	e y o l ch n t s p f	0.711111
+ZL	direct	f113r	f113r.2	1	dar	o e y t ch l s n p f	0.688889	o e ch y l n t s p f	0.8
+ZL	direct	f113v	f113v.14	1	dar	l e y o t n ch s p f	0.622222	o e l y ch t n p s f	0.688889
+ZL	direct	f113v	f113v.42	11	dar	o t e l y ch s n p f	0.6	o e l y ch t n p s f	0.688889
+ZL	direct	f114r	f114r.6	11	dary	y ch e o l s n f t p	0.711111	o e y ch n l t p s f	0.777778
+ZL	direct	f114r	f114r.9	11	dar	o l e y ch n s f t p	0.777778	o e y ch n l t p s f	0.777778
+ZL	direct	f114r	f114r.19	11	dar	o t y s ch e n l p f	0.555556	o e y ch n l t p s f	0.777778
+ZL	direct	f114v	f114v.1	2	dar	ch e n o l f y t s p	0.777778	o e y ch t n l p s f	0.733333
+ZL	direct	f114v	f114v.12	10	dar	e y o t s n ch p f l	0.6	o e y ch t n l p s f	0.733333
+ZL	direct	f114v	f114v.20	10	dary	y ch e o n t l p s f	0.644444	o e y ch t n l p s f	0.733333
+ZL	direct	f115r	f115r.4	11	dardyr	y ch e o l s n t p f	0.666667	o e ch y l n t s p f	0.8
+ZL	direct	f115r	f115r.7	1	dar	ch e y o t n l p s f	0.666667	o e ch y l n t s p f	0.8
+ZL	direct	f115r	f115r.8	10	dar	l o p ch e y n t s f	0.6	o e ch y l n t s p f	0.8
+ZL	direct	f115r	f115r.8	14	darom	o ch e n t y l p s f	0.755556	o e ch y l n t s p f	0.8
+ZL	direct	f115r	f115r.16	3	dar	o l t e y ch n p f s	0.622222	o e ch y l n t s p f	0.8
+ZL	direct	f115r	f115r.19	4	darailchedy	l ch e y p o t f s n	0.533333	o e ch y l n t s p f	0.8
+ZL	direct	f115r	f115r.22	4	dar	ch e y o p l n t s f	0.666667	o e ch y l n t s p f	0.8
+ZL	direct	f115r	f115r.36	7	dar	o n l s ch e y p t f	0.777778	o e ch y l n t s p f	0.8
+ZL	direct	f115r	f115r.41	1	dar	o l ch y e t n p s f	0.644444	o e ch y l n t s p f	0.8
+ZL	direct	f115v	f115v.45	5	dary	y ch o l t e s n p f	0.6	e o y ch l t n s p f	0.733333
+ZL	direct	f116r	f116r.8	1	dar	y t e ch o n l s p f	0.6	e y o l n ch t s p f	0.733333
+ZL	direct	f116r	f116r.10	3	dar	e y o n l t ch s p f	0.733333	e y o l n ch t s p f	0.733333
+ZL	direct	f116r	f116r.15	9	dar	l e y ch o t n p s f	0.577778	e y o l n ch t s p f	0.733333
+ZL	direct	f116r	f116r.16	1	dar	ch e y o t l n p s f	0.644444	e y o l n ch t s p f	0.733333
+ZL	direct	f116r	f116r.22	10	dar	ch e y l n t o s p f	0.644444	e y o l n ch t s p f	0.733333

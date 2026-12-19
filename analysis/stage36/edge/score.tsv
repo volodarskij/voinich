@@ -1,0 +1,6 @@
+subset	n	case	ctrl_n	ctrl	wins	loss	ties
+all	38	5	26	15	18	1	19
+local	17	3	13	9	9	0	8
+same	29	3	21	10	11	0	18
+ch	18	1	10	5	9	0	9
+other	20	4	16	10	9	1	10

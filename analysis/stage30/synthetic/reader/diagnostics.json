@@ -1,0 +1,1082 @@
+{
+  "2a6a3c9018aa": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 56
+    },
+    "accepted": "boundary"
+  },
+  "93c2f0fb5e51": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 96
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 120
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 32
+    },
+    "accepted": null
+  },
+  "1abec8687f80": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 19,
+      "matched": 11,
+      "optima": 15
+    },
+    "union": {
+      "edges": 36,
+      "matched": 12,
+      "optima": 90
+    },
+    "accepted": "literal"
+  },
+  "64674f983770": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 15
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "union": {
+      "edges": 36,
+      "matched": 12,
+      "optima": 88
+    },
+    "accepted": null
+  },
+  "7b12f33092c5": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 64
+    },
+    "union": {
+      "edges": 32,
+      "matched": 12,
+      "optima": 40
+    },
+    "accepted": "literal"
+  },
+  "24ff954076f6": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 4
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 32,
+      "matched": 12,
+      "optima": 15
+    },
+    "accepted": "boundary"
+  },
+  "f35c9a90a726": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "union": {
+      "edges": 32,
+      "matched": 12,
+      "optima": 35
+    },
+    "accepted": "literal"
+  },
+  "5659d7d32360": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 144
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 58
+    },
+    "accepted": "literal"
+  },
+  "1deaf2750346": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 30,
+      "matched": 12,
+      "optima": 12
+    },
+    "accepted": "boundary"
+  },
+  "4936f3210ebf": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 9
+    },
+    "union": {
+      "edges": 33,
+      "matched": 12,
+      "optima": 52
+    },
+    "accepted": "literal"
+  },
+  "2bc817066efe": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 96
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 12
+    },
+    "union": {
+      "edges": 32,
+      "matched": 12,
+      "optima": 22
+    },
+    "accepted": null
+  },
+  "816a45c0487d": {
+    "literal": {
+      "edges": 18,
+      "matched": 9,
+      "optima": 1296
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 56
+    },
+    "accepted": null
+  },
+  "faa40c931223": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 4
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 4
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 49
+    },
+    "accepted": null
+  },
+  "1ed9fba38de5": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 10
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 4
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 74
+    },
+    "accepted": null
+  },
+  "497bed42a876": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "union": {
+      "edges": 33,
+      "matched": 12,
+      "optima": 22
+    },
+    "accepted": "literal"
+  },
+  "575d61cd5ab7": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 20
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 60
+    },
+    "accepted": null
+  },
+  "44e3d8d2b0f9": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 10
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 36,
+      "matched": 12,
+      "optima": 58
+    },
+    "accepted": "boundary"
+  },
+  "109246e24d30": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 4
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 56
+    },
+    "accepted": "boundary"
+  },
+  "8fdb880cea1e": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 108
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 91
+    },
+    "accepted": null
+  },
+  "bb742c378802": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 96
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 18
+    },
+    "accepted": null
+  },
+  "4b475500d3ef": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 12
+    },
+    "boundary": {
+      "edges": 19,
+      "matched": 11,
+      "optima": 8
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 64
+    },
+    "accepted": null
+  },
+  "0cb07f2ac7b1": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 10
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "union": {
+      "edges": 32,
+      "matched": 12,
+      "optima": 32
+    },
+    "accepted": null
+  },
+  "a843c4e6a94f": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "union": {
+      "edges": 33,
+      "matched": 12,
+      "optima": 37
+    },
+    "accepted": "literal"
+  },
+  "bcb0fa4b2c27": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 59
+    },
+    "accepted": "boundary"
+  },
+  "385539abbb00": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 32,
+      "matched": 12,
+      "optima": 22
+    },
+    "accepted": "boundary"
+  },
+  "1851c42daf5e": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 12
+    },
+    "union": {
+      "edges": 36,
+      "matched": 12,
+      "optima": 96
+    },
+    "accepted": "literal"
+  },
+  "9a7b89ff0831": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 72
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 9
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 56
+    },
+    "accepted": null
+  },
+  "857647dfd359": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 144
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 80
+    },
+    "accepted": "boundary"
+  },
+  "0ef8a9196acc": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 4
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 16
+    },
+    "accepted": "boundary"
+  },
+  "c129a1ea10a7": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 64
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 44
+    },
+    "accepted": "boundary"
+  },
+  "54a6509b42ce": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 58
+    },
+    "accepted": "literal"
+  },
+  "b4f02f620f39": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 96
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 12
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 59
+    },
+    "accepted": null
+  },
+  "10311ab577ab": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 128
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 74
+    },
+    "accepted": null
+  },
+  "1f80417f3ef8": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 56
+    },
+    "accepted": "literal"
+  },
+  "52f7fad84867": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 12
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 72
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 38
+    },
+    "accepted": null
+  },
+  "28fb9a358154": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "union": {
+      "edges": 33,
+      "matched": 12,
+      "optima": 36
+    },
+    "accepted": null
+  },
+  "5ba457361ce2": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 80
+    },
+    "accepted": "literal"
+  },
+  "88b6a8793f9b": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 40
+    },
+    "accepted": "boundary"
+  },
+  "b666d303f0d6": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 96
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 72
+    },
+    "accepted": null
+  },
+  "3c31170bd5af": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 10
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 18
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 60
+    },
+    "accepted": null
+  },
+  "102ee4974488": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 96
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 48
+    },
+    "union": {
+      "edges": 32,
+      "matched": 12,
+      "optima": 4
+    },
+    "accepted": null
+  },
+  "28e253bc7306": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 120
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 65
+    },
+    "accepted": null
+  },
+  "d194f432636c": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 96
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 58
+    },
+    "accepted": null
+  },
+  "72829e19a553": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 32,
+      "matched": 12,
+      "optima": 17
+    },
+    "accepted": "boundary"
+  },
+  "226c504d8afa": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 33,
+      "matched": 12,
+      "optima": 50
+    },
+    "accepted": "boundary"
+  },
+  "7862e26348ac": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 72
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 10
+    },
+    "union": {
+      "edges": 31,
+      "matched": 12,
+      "optima": 18
+    },
+    "accepted": null
+  },
+  "684217b90b89": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 4
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 33,
+      "matched": 12,
+      "optima": 37
+    },
+    "accepted": "boundary"
+  },
+  "49b06e98c54d": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 4
+    },
+    "union": {
+      "edges": 36,
+      "matched": 12,
+      "optima": 116
+    },
+    "accepted": null
+  },
+  "b69a95588ef1": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "union": {
+      "edges": 33,
+      "matched": 12,
+      "optima": 30
+    },
+    "accepted": null
+  },
+  "59a848407695": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 72
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 44
+    },
+    "accepted": "boundary"
+  },
+  "4b017ca6519d": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 144
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 144
+    },
+    "union": {
+      "edges": 31,
+      "matched": 12,
+      "optima": 11
+    },
+    "accepted": null
+  },
+  "9c95ddd13ab6": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 19,
+      "matched": 11,
+      "optima": 4
+    },
+    "union": {
+      "edges": 36,
+      "matched": 12,
+      "optima": 69
+    },
+    "accepted": "literal"
+  },
+  "79de46d35a3d": {
+    "literal": {
+      "edges": 18,
+      "matched": 10,
+      "optima": 108
+    },
+    "boundary": {
+      "edges": 19,
+      "matched": 10,
+      "optima": 126
+    },
+    "union": {
+      "edges": 33,
+      "matched": 12,
+      "optima": 30
+    },
+    "accepted": null
+  },
+  "190d0dbeddbd": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 16
+    },
+    "union": {
+      "edges": 32,
+      "matched": 12,
+      "optima": 24
+    },
+    "accepted": "literal"
+  },
+  "f3f858f8e5fc": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 19,
+      "matched": 11,
+      "optima": 4
+    },
+    "union": {
+      "edges": 36,
+      "matched": 12,
+      "optima": 62
+    },
+    "accepted": "literal"
+  },
+  "b838df84e93b": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 12
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 4
+    },
+    "union": {
+      "edges": 32,
+      "matched": 12,
+      "optima": 24
+    },
+    "accepted": null
+  },
+  "201bb90e5958": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 4
+    },
+    "union": {
+      "edges": 33,
+      "matched": 12,
+      "optima": 24
+    },
+    "accepted": null
+  },
+  "195c9b45ea5f": {
+    "literal": {
+      "edges": 18,
+      "matched": 12,
+      "optima": 1
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "union": {
+      "edges": 35,
+      "matched": 12,
+      "optima": 48
+    },
+    "accepted": "literal"
+  },
+  "b463ff9de43e": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 10
+    },
+    "union": {
+      "edges": 34,
+      "matched": 12,
+      "optima": 44
+    },
+    "accepted": null
+  },
+  "d93c687e4a1c": {
+    "literal": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 6
+    },
+    "boundary": {
+      "edges": 18,
+      "matched": 11,
+      "optima": 8
+    },
+    "union": {
+      "edges": 31,
+      "matched": 12,
+      "optima": 18
+    },
+    "accepted": null
+  }
+}

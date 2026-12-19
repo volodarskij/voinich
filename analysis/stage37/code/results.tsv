@@ -1,0 +1,7 @@
+mode	books	items	valid	meaning	long	extend	correct	base	first	exact	whole	bits_per_book
+carry	16	384	16	16	16	193	374	374	325	319	8	19.821
+copy	16	384	16	0	16	198	377	377	305	322	9	20.847
+noise	16	384	0	0	0	186						
+one	16	384	16	0	0	198	363	305	334	261	2	16.656
+real	1	24	0	0	0	13						
+twin	16	384	16	16	16	205	376	376	321	306	8	20.494

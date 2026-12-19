@@ -1,0 +1,5 @@
+mode	metric	observed	mean	max	ge	trials	tail
+IT	one_e	1	0.01001	1	10	999	0.011
+IT	all_e	1	0.07307	2	71	999	0.072
+IT	one_e_noM1	0	0.004	1	999	999	1.0
+IT	all_e_noM1	0	0.03904	2	999	999	1.0

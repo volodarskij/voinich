@@ -1,0 +1,126 @@
+sample	tip	body	confidence	comment
+V001	220	82	cut	Росчерк доходит до правого края
+V002	109	82	normal	
+V003	102	82	unsure	Тонкая косая линия справа кажется отдельной
+V004	112	82	normal	
+V005	122	86	normal	
+V006	109	82	normal	
+V007	128	82	normal	
+V008	103	82	normal	
+V009	93	66	normal	
+V010	102	82	normal	
+V011	112	82	normal	
+V012	111	82	normal	
+V013	173	82	normal	
+V014	97	82	normal	
+V015	107	81	normal	
+V016	110	82	normal	
+V017	107	86	normal	
+V018	111	82	normal	
+V019	113	82	normal	
+V020	220	80	cut	Обе длинные линии выходят за правый край
+V021	104	82	normal	
+V022	83	57	normal	
+V023	113	82	normal	
+V024	99	81	unsure	Верх петли касается строки выше
+V025	114	81	unsure	Правая петля и начало тела очень бледные
+V026	179	82	normal	
+V027	122	93	normal	
+V028	113	82	normal	
+V029	102	81	normal	
+V030	205	82	unsure	Справа к петле подходит штрих сверху
+V031	202	82	normal	
+V032	101	82	normal	
+V033	108	82	normal	
+V034	109	82	normal	
+V035	206	81	normal	
+V036	84	58	normal	
+V037	103	81	unsure	Очень слабый контраст
+V038	105	81	normal	
+V039	165	82	normal	
+V040	116	82	normal	
+V041	103	82	normal	
+V042	105	81	normal	
+V043	110	81	normal	
+V044	109	82	normal	
+V045	119	82	normal	
+V046	107	82	normal	
+V047	152	81	normal	
+V048	101	85	unsure	Бледный и частично исчезающий контур петли
+V049	140	89	normal	
+V050	91	81	normal	
+V051	175	81	normal	
+V052	126	81	normal	
+V053	108	82	normal	
+V054	119	81	normal	
+V055	128	82	normal	
+V056	220	82	cut	Правая петля обрезана
+V057	156	82	normal	
+V058	193	82	unsure	Тонкая линия от строки выше касается конца петли
+V059	104	82	normal	
+V060	114	82	normal	
+V061	112	82	normal	
+V062	64	44	normal	
+V063	196	82	normal	
+V064	121	82	normal	
+V065	108	82	normal	
+V066	103	81	normal	
+V067	128	108	normal	
+V068	108	81	normal	
+V069	106	82	normal	
+V070	118	83	normal	
+V071	220	82	cut	Перекладина выходит за правый край
+V072	98	82	normal	
+V073	100	82	normal	
+V074	61	43	normal	
+V075	117	81	normal	
+V076	127	72	normal	
+V077	115	87	normal	
+V078	131	81	normal	
+V079	116	82	normal	
+V080	142	82	normal	
+V081	98	82	normal	
+V082	89	62	normal	
+V083	174	66	normal	
+V084	113	82	normal	
+V085	108	81	normal	
+V086	104	81	normal	
+V087	127	82	normal	
+V088	188	82	normal	
+V089	117	81	unsure	Верх петли накладывается на предыдущую строку
+V090	115	82	normal	
+V091	143	82	unsure	Дальняя сторона петли почти исчезла
+V092	105	82	normal	
+V093	191	79	normal	
+V094	108	82	normal	
+V095	106	82	normal	
+V096	96	65	normal	
+V097	103	83	normal	
+V098	117	82	cut	Петля срезана сверху, взят правый видимый край
+V099	104	82	normal	
+V100	115	81	normal	
+V101	101	82	normal	
+V102	110	81	normal	
+V103	133	85	normal	
+V104	114	82	normal	
+V105	105	81	normal	
+V106	151	82	normal	
+V107	106	82	normal	
+V108	117	79	normal	
+V109	110	81	normal	
+V110	106	87	unsure	Тёмная полоса мешает различить края
+V111	107	82	normal	
+V112	106	82	normal	
+V113	103	82	normal	
+V114	102	81	normal	
+V115	121	82	normal	
+V116	116	83	normal	
+V117	192	82	normal	
+V118	103	82	normal	
+V119	113	82	normal	
+V120	123	82	normal	
+V121	112	82	normal	
+V122	111	82	normal	
+V123	113	81	normal	
+V124	104	82	normal	
+V125	112	82	normal	

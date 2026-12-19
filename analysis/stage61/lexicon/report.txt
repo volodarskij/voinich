@@ -1,0 +1,30 @@
+Dictionary 51269 excluding Macer 50079
+Top 50 ms tokens 3222
+Macer with known key 50 excluding source 49 ['decoctio']
+Types and counts [('aiin', 174), ('chedy', 169), ('qokeey', 136), ('ar', 127), ('al', 123), ('qokeedy', 115), ('chey', 107), ('daiin', 104), ('ol', 104), ('qokaiin', 102), ('shedy', 98), ('l', 87), ('okaiin', 86), ('okeey', 80), ('qokain', 76), ('otaiin', 67), ('or', 65), ('cheey', 64), ('shey', 61), ('y', 60), ('chol', 56), ('qokedy', 54), ('okain', 52), ('oteey', 52), ('otar', 51), ('otedy', 48), ('otain', 44), ('otal', 44), ('cheol', 43), ('lchedy', 43), ('oteedy', 42), ('sheey', 41), ('ain', 39), ('lkaiin', 39), ('okal', 39), ('okeedy', 39), ('qokal', 39), ('o', 38), ('okar', 38), ('cheo', 36), ('dar', 36), ('qokar', 36), ('chdy', 35), ('qotaiin', 35), ('raiin', 35), ('dain', 33), ('qokey', 33), ('r', 33), ('chckhy', 32), ('kaiin', 32)]
+real13 SAT 525
+Extension 5 / 37
+real14 UNSAT 4553
+real50 UNSAT 488
+negative50 UNSAT 1
+positive50 SAT 24
+Exact synthetic top words at first solution 50
+Unseen forms tokens 10304 dictionary 9883 exact 9883
+Known key on those tokens 10304
+UNSAT 1 14 4553 0
+UNSAT 2 12 4496 12
+UNSAT 3 11 15390 11
+UNSAT 4 9 3212 9
+UNSAT 5 11 5965 11
+UNSAT 6 9 721 0
+UNSAT 7 8 974 0
+UNSAT 8 9 1554 0
+UNSAT 9 12 5323 0
+UNSAT 10 7 3898 0
+UNSAT 11 9 3264 0
+UNSAT 12 10 3534 0
+UNSAT 13 6 2373 6
+UNSAT 14 7 537 0
+UNSAT 15 12 3464 0
+At least types (4, ('aiin', 'otal', 'lkaiin', 'qokar'))
+At least tokens (199, ('okeey', 'otal', 'lkaiin', 'qokar'))

@@ -1,0 +1,20 @@
+ZL e~ pos 11284 16 0.5607 0.98279
+ZL e~ near 11284 16 0.5755 1.00975
+ZL e~ far 11284 16 0.5773 1.00608
+ZL e~ fake 9162 16 0.9973 0.09936
+gain -0.02696 positive quires 4
+ZL i pos 4572 14 0.4874 1.01588
+ZL i near 4572 14 0.5118 1.09723
+ZL i far 4572 14 0.4884 1.10149
+ZL i fake 3725 14 0.9882 0.16485
+gain -0.08134 positive quires 6
+IT e~ pos 11454 16 0.5573 0.98826
+IT e~ near 11454 16 0.567 1.01701
+IT e~ far 11454 16 0.5624 1.01577
+IT e~ fake 9182 16 0.9974 0.10235
+gain -0.02875 positive quires 5
+IT i pos 4461 14 0.4988 1.01375
+IT i near 4461 14 0.4961 1.1161
+IT i far 4461 14 0.5331 1.05608
+IT i fake 3579 14 0.9835 0.1746
+gain -0.10235 positive quires 7

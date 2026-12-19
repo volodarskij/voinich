@@ -1,0 +1,13 @@
+collection	mode	whole_line	adjacent_dar	also15	boundaries	boundaries_adjacent_dar	boundaries_also15	both_bounded	distinct_boundary_text
+ALL	all	193897	6827	96	8984	404	10	0	7629
+ALL	five	104344	3604	38	5017	239	5	0	4201
+CoReMA	all	76553	3727	16	4464	146	2	0	3406
+CoReMA	five	44387	2071	9	2643	92	1	0	1977
+Dante	all	14636	505	1	736	15	0	0	727
+Dante	five	6807	224	0	396	12	0	0	391
+Hebrew	all	32060	926	25	1870	135	3	0	1728
+Hebrew	five	18795	518	2	1067	79	1	0	984
+Latin	all	56001	1256	46	1434	77	5	0	1347
+Latin	five	27794	592	23	716	44	3	0	670
+Vulgata	all	14647	413	8	480	31	0	0	421
+Vulgata	five	6561	199	4	195	12	0	0	179

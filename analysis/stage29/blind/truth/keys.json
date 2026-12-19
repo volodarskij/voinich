@@ -1,0 +1,335 @@
+{
+  "seed": 709831465102,
+  "source": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "sha256": "4359f41f9a14c24128f1f332cb14300a52292110f40065bf7350e6806704b4d6",
+  "keys": {
+    "01.txt": {
+      "op": "twin",
+      "group": "B",
+      "params": {
+        "i": 2,
+        "j": 7,
+        "inv": 1
+      },
+      "message": "WHEN THE BELL RINGS OPEN THE BOX",
+      "seed": 10416999345302479095,
+      "sha256": "35141530b19a9e73a2c6a0afb20e1c339f28855c3b5474d4d39fcd16704cc878"
+    },
+    "02.txt": {
+      "op": "twin",
+      "group": "B",
+      "params": {
+        "i": 2,
+        "j": 7,
+        "inv": 1
+      },
+      "message": null,
+      "seed": 4748228606803861051,
+      "sha256": "7798ae5d3a144d543ac33397e0eb2a5909104349e3140a9434355f1fd1254ed7"
+    },
+    "03.txt": {
+      "op": "above",
+      "group": "A",
+      "params": {
+        "i": 5,
+        "j": 5,
+        "inv": 0
+      },
+      "message": null,
+      "seed": 1945701827640320110,
+      "sha256": "56b9b6395b29de582d52903ba4117f3f75629e8763381bafce3d24d42c8354e0"
+    },
+    "04.txt": {
+      "op": "hinge",
+      "group": "A",
+      "params": {
+        "i": 5,
+        "j": 6,
+        "inv": 0,
+        "table": "cqdo"
+      },
+      "message": null,
+      "seed": 251710668330615590,
+      "sha256": "f12da5989fa56dca009d673ac18336480e8d7456ba998b7d2642158f288e4d4c"
+    },
+    "05.txt": {
+      "op": "hinge",
+      "group": "B",
+      "params": {
+        "i": 2,
+        "j": 3,
+        "inv": 1,
+        "table": "ocqs"
+      },
+      "message": null,
+      "seed": 6635401273463492587,
+      "sha256": "db0493d4ebddd8294633343ac8029bf914570c07a3b749f283312d281ac836c3"
+    },
+    "06.txt": {
+      "op": "above",
+      "group": "A",
+      "params": {
+        "i": 5,
+        "j": 5,
+        "inv": 0
+      },
+      "message": "THE RED THREAD MARKS THE PASSAGE",
+      "seed": 6170214049119395713,
+      "sha256": "224320d8e8c84c1b9189c81c6aef04f59ebd798f2fe99af4990f832ee62e44f1"
+    },
+    "07.txt": {
+      "op": "twin",
+      "group": "A",
+      "params": {
+        "i": 3,
+        "j": 4,
+        "inv": 0
+      },
+      "message": "KEEP THESE PAGES AWAY FROM WATER",
+      "seed": 7088887786433581639,
+      "sha256": "a8536b789870ea69c8664cbce77029147a4160c99c072333afd720a4b2adf189"
+    },
+    "08.txt": {
+      "op": "walk",
+      "group": "A",
+      "params": {
+        "route": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "inv": 0
+      },
+      "message": null,
+      "seed": 2117606240896357510,
+      "sha256": "987c0df61b4a06e29e8ad42600d6b1e84ab18881536c36661c61de35c110407e"
+    },
+    "09.txt": {
+      "op": "fixed",
+      "group": "B",
+      "params": {
+        "j": 3,
+        "edge": 0,
+        "letter": "q",
+        "inv": 1
+      },
+      "message": null,
+      "seed": 7614881551603752118,
+      "sha256": "db5266d6fd98d330acdac264daef89f8c3cea0e1abed3ab12782dcbd3803394f"
+    },
+    "10.txt": {
+      "op": "walk",
+      "group": "B",
+      "params": {
+        "route": [
+          5,
+          2,
+          8,
+          4,
+          1,
+          7,
+          3,
+          6
+        ],
+        "inv": 1
+      },
+      "message": "READ THE LAST WORD ON EVERY PAGE",
+      "seed": 7763586220586579443,
+      "sha256": "128cbd7c8840411aa30dbf566a204ab35c75f0ba60155955ad9379239c3a695b"
+    },
+    "11.txt": {
+      "op": "above",
+      "group": "B",
+      "params": {
+        "i": 6,
+        "j": 3,
+        "inv": 1
+      },
+      "message": "BURN THIS LETTER BEFORE YOU SAIL",
+      "seed": 14693737773256128023,
+      "sha256": "5803c79d6128a9bc6f47a46a4b6f4ae77588504bd72d4b2cd37810b69031f0aa"
+    },
+    "12.txt": {
+      "op": "above",
+      "group": "B",
+      "params": {
+        "i": 6,
+        "j": 3,
+        "inv": 1
+      },
+      "message": null,
+      "seed": 10416318383852747754,
+      "sha256": "1c2c2c8e6c145353b7a42172e70e848962f16d1f0dc6ed7c291b5d34ca54ee63"
+    },
+    "13.txt": {
+      "op": "twin",
+      "group": "A",
+      "params": {
+        "i": 3,
+        "j": 4,
+        "inv": 0
+      },
+      "message": null,
+      "seed": 1152894836293282723,
+      "sha256": "12d9136c3f9e5053b901bec200c0d943beffd9c01399cbcbc660132eb7a86917"
+    },
+    "14.txt": {
+      "op": "rank",
+      "group": "B",
+      "params": {
+        "i": 4,
+        "j": 6,
+        "inv": 1
+      },
+      "message": null,
+      "seed": 4656910964716988454,
+      "sha256": "f0f6d3cd3b29742b0318176918472a121bdb0c80cef4344605f6824fe70082c9"
+    },
+    "15.txt": {
+      "op": "hinge",
+      "group": "B",
+      "params": {
+        "i": 2,
+        "j": 3,
+        "inv": 1,
+        "table": "ocqs"
+      },
+      "message": "THE FIRST STAR RISES IN THE EAST",
+      "seed": 18201809554212844687,
+      "sha256": "6e233eb8505192b7140c2d5c52cd8e0e4ca4f36e1121bbf4873f985d22d45f7d"
+    },
+    "16.txt": {
+      "op": "hinge",
+      "group": "A",
+      "params": {
+        "i": 5,
+        "j": 6,
+        "inv": 0,
+        "table": "cqdo"
+      },
+      "message": "CARRY THE LAMP TO THE NORTH GATE",
+      "seed": 1806985654702635474,
+      "sha256": "1ce8a88dc034135e9be2a75844673f4ce8185a0793eafd1f7ec8883fc4298318"
+    },
+    "17.txt": {
+      "op": "fixed",
+      "group": "A",
+      "params": {
+        "j": 8,
+        "edge": -1,
+        "letter": "y",
+        "inv": 0
+      },
+      "message": null,
+      "seed": 17706278927235112680,
+      "sha256": "81162bbf7d11040d64cec3c3dafea2ee711848f6afb2e0027aa84e9ad00e2fd1"
+    },
+    "18.txt": {
+      "op": "rank",
+      "group": "B",
+      "params": {
+        "i": 4,
+        "j": 6,
+        "inv": 1
+      },
+      "message": "THE OLD WELL LIES BEYOND THE OAK",
+      "seed": 18351044431797968069,
+      "sha256": "bd7a9b787faa33174f28c3af6a5cfca94254032e74608a1e66d11eb5c5afb5f6"
+    },
+    "19.txt": {
+      "op": "fixed",
+      "group": "B",
+      "params": {
+        "j": 3,
+        "edge": 0,
+        "letter": "q",
+        "inv": 1
+      },
+      "message": "MEET ME WHERE THE TWO ROADS JOIN",
+      "seed": 1071308824998051593,
+      "sha256": "98780be396c54e50b0ae5d32d4a16aec3e2c8b9a6c9ceb2e7e4f1f08c0e2de67"
+    },
+    "20.txt": {
+      "op": "rank",
+      "group": "A",
+      "params": {
+        "i": 1,
+        "j": 8,
+        "inv": 0
+      },
+      "message": null,
+      "seed": 2707453154696488788,
+      "sha256": "caf81642192526f7dba333605321601f1d6e7b322dcd4b48df9493f48ec87e5f"
+    },
+    "21.txt": {
+      "op": "walk",
+      "group": "B",
+      "params": {
+        "route": [
+          5,
+          2,
+          8,
+          4,
+          1,
+          7,
+          3,
+          6
+        ],
+        "inv": 1
+      },
+      "message": null,
+      "seed": 1396543255363077923,
+      "sha256": "a45609439f1542769373e4164154da9f388c0feb5aa24f6b131dcf79c74a9641"
+    },
+    "22.txt": {
+      "op": "walk",
+      "group": "A",
+      "params": {
+        "route": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "inv": 0
+      },
+      "message": "PLANT THE SEEDS BEFORE THE RAINS",
+      "seed": 17656762729426165376,
+      "sha256": "0b1e1e87327c0d7e5530d225c90b0d89d94c5e9241b38a6d8dc966d0caea7e09"
+    },
+    "23.txt": {
+      "op": "fixed",
+      "group": "A",
+      "params": {
+        "j": 8,
+        "edge": -1,
+        "letter": "y",
+        "inv": 0
+      },
+      "message": "THE ROAD IS CLEAR AFTER THE RAIN",
+      "seed": 1219987920616559292,
+      "sha256": "54be365b152185e68a451aac215ec6dc163b0d272d6cc1794429f82901098033"
+    },
+    "24.txt": {
+      "op": "rank",
+      "group": "A",
+      "params": {
+        "i": 1,
+        "j": 8,
+        "inv": 0
+      },
+      "message": "HIDE THIS MAP IN THE HOLLOW TREE",
+      "seed": 8383503999210865798,
+      "sha256": "5682834124e458df20b60fddf7b2f7b634c41f85260d5a579805d06d5cf819d9"
+    }
+  }
+}

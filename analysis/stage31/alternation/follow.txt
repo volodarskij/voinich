@@ -1,0 +1,50 @@
+ZL-H-n906 511 vary 502 obs 319 expected 283.02 delta 35.98 sd 10.45 upper 0.0005
+ZL-Cc-n820 630 vary 622 obs 377 expected 339.5 delta 37.5 sd 11.69 upper 0.0009
+ZL-Lz-n173 129 vary 129 obs 68 expected 71.8 delta -3.8 sd 4.83 upper 0.8152
+ZL non-H
+page 5967 vary 3657 obs 3827 expected 3586.93 delta 240.07 sd 26.14 upper 0.0002
+page-hard 3115 vary 1781 obs 2027 expected 1879.54 delta 147.46 sd 18.33 upper 0.0002
+prediction 2298 kept 806 wins 398 loss 229 ties 179 frac 0.6048 perm avg 0.5005 upper 0.0002
+page1 3738 vary 2321 obs 2410 expected 2247.82 delta 162.18 sd 21.63 upper 0.0002
+page2 1637 vary 999 obs 1036 expected 984.14 delta 51.86 sd 13.88 upper 0.0002
+page3 592 vary 337 obs 381 expected 354.98 delta 26.02 sd 8.32 upper 0.0012
+para 5967 vary 1603 obs 3827 expected 3742.56 delta 84.44 sd 17.3 upper 0.0002
+para-hard 3115 vary 717 obs 2027 expected 1974.83 delta 52.17 sd 12.28 upper 0.0002
+line 5967 vary 293 obs 3827 expected 3818.23 delta 8.77 sd 7.1 upper 0.1276
+line-hard 3115 vary 134 obs 2027 expected 2022.33 delta 4.67 sd 4.75 upper 0.1916
+ZL H
+page 1562 vary 382 obs 954 expected 941.41 delta 12.59 sd 9.29 upper 0.0986
+page-hard 717 vary 164 obs 441 expected 436.25 delta 4.75 sd 5.75 upper 0.2338
+prediction 321 kept 132 wins 56 loss 44 ties 32 frac 0.5455 perm avg 0.5009 upper 0.131
+page1 932 vary 237 obs 576 expected 572.88 delta 3.12 sd 7.27 upper 0.3612
+page2 436 vary 105 obs 269 expected 259.35 delta 9.65 sd 5.1 upper 0.0324
+page3 194 vary 40 obs 109 expected 109.18 delta -0.18 sd 2.92 upper 0.5938
+para 1562 vary 250 obs 954 expected 950.39 delta 3.61 sd 7.55 upper 0.3462
+para-hard 717 vary 101 obs 441 expected 441.8 delta -0.8 sd 4.66 upper 0.6078
+line 1562 vary 47 obs 954 expected 953.88 delta 0.12 sd 3.56 upper 0.5436
+line-hard 717 vary 20 obs 441 expected 441.0 delta 0.0 sd 1.98 upper 0.5988
+IT-H-n957 544 vary 544 obs 343 expected 302.67 delta 40.33 sd 10.49 upper 0.0003
+IT-Cc-n872 660 vary 647 obs 391 expected 357.45 delta 33.55 sd 11.79 upper 0.0021
+IT-Lz-n182 134 vary 134 obs 74 expected 75.46 delta -1.46 sd 4.99 upper 0.6546
+IT non-H
+page 6212 vary 3981 obs 3958 expected 3705.22 delta 252.78 sd 27.29 upper 0.0002
+page-hard 3053 vary 1833 obs 1970 expected 1830.38 delta 139.62 sd 18.63 upper 0.0002
+prediction 2508 kept 895 wins 434 loss 261 ties 200 frac 0.5966 perm avg 0.5 upper 0.0002
+page1 3874 vary 2507 obs 2490 expected 2313.12 delta 176.88 sd 22.46 upper 0.0002
+page2 1707 vary 1081 obs 1074 expected 1022.05 delta 51.95 sd 14.49 upper 0.0002
+page3 631 vary 393 obs 394 expected 370.06 delta 23.94 sd 9.03 upper 0.0056
+para 6212 vary 1787 obs 3958 expected 3865.43 delta 92.57 sd 18.68 upper 0.0002
+para-hard 3053 vary 747 obs 1970 expected 1913.63 delta 56.37 sd 12.64 upper 0.0002
+line 6212 vary 336 obs 3958 expected 3947.6 delta 10.4 sd 7.72 upper 0.0986
+line-hard 3053 vary 138 obs 1970 expected 1964.41 delta 5.59 sd 4.96 upper 0.1536
+IT H
+page 1699 vary 450 obs 1031 expected 1016.24 delta 14.76 sd 10.3 upper 0.0824
+page-hard 692 vary 162 obs 422 expected 412.32 delta 9.68 sd 6.07 upper 0.0614
+prediction 379 kept 159 wins 69 loss 51 ties 39 frac 0.5566 perm avg 0.4998 upper 0.0658
+page1 979 vary 271 obs 602 expected 596.69 delta 5.31 sd 7.69 upper 0.267
+page2 507 vary 136 obs 304 expected 295.5 delta 8.5 sd 5.6 upper 0.075
+page3 213 vary 43 obs 125 expected 124.05 delta 0.95 sd 3.19 upper 0.4532
+para 1699 vary 288 obs 1031 expected 1023.85 delta 7.15 sd 8.21 upper 0.21
+para-hard 692 vary 93 obs 422 expected 419.44 delta 2.56 sd 4.23 upper 0.3176
+line 1699 vary 54 obs 1031 expected 1030.41 delta 0.59 sd 3.59 upper 0.489
+line-hard 692 vary 19 obs 422 expected 421.53 delta 0.47 sd 1.77 upper 0.514

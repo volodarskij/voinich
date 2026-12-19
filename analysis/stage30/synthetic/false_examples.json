@@ -1,0 +1,361 @@
+{
+  "abstain": {
+    "book": {
+      "id": "9f8ee93a5785",
+      "A": [
+        [
+          "qokcheody cheodal dair cholkeedy qokedy qokeody qokeeody cthey",
+          "otchaiin shees otol ykoiin orar daiin keeokechy cthey daiin daraly",
+          "daiino d aim qokaiin otchol dain shody shol chotchy"
+        ],
+        [
+          "pchaiin ofchy daiin cfhy doroiin sheol sy cheotol cphoaiin cphey",
+          "tchotchey chokeeodol orald otchodar dcho dchog cheol okchy tch",
+          "chody cheor saiin dochod chol sheor qotchor qoky darala",
+          "olchey coain shol dain ocphal opsheas cthodaiin otaldam"
+        ],
+        [
+          "sho chocfhey opom shod chcphy opshody ocphoraiin cthy chy cheeol",
+          "sal saldam daiin okey sheeody chodaiin s otaldam",
+          "ykeeol chol chey eeoseeo s sheeo kar cthy cthor chotols",
+          "oldy shey chol chy doldam qotaiin daiin shain"
+        ],
+        [
+          "oshor sho pcheey pchey ofchey dsheey sholdaiin qoteol saldam chor dain",
+          "qokchy qotchy tol fsholom shor ykchy dod opchaiin olald",
+          "okoiin choty qokchol qokeol qor cheey qod char cthal"
+        ],
+        [
+          "fchodaiin shopchey qko shey daiin qekor okeor otol sheey daldaiin",
+          "dshe ykchy choty oky shan shoty chshy shy",
+          "daiin chy tor chyty dary ytoldy chocthy qokchy dory",
+          "qoeees or oaiin qocthy orald daiin cthey choaiin",
+          "oral choky cthy chaiin shaiin daiin qodaiin o dald"
+        ],
+        [
+          "oral cpheol ckey pchol ckhey ypchol osain okeom yteody qokeeodal ykald",
+          "odchaiin cthy okchy kchy osal daiin ycthol s olcheety",
+          "dol dor daiin qotchol okchy chor qotol daiin ckholy"
+        ],
+        [
+          "otaiin daiin cthain o tolosheey qocthey tolchory qodair okeey daly",
+          "sho okos choty s ar oky cheeor ol daiin sy",
+          "orcho ykeodain dain cheodor doly chcthody s cthar"
+        ],
+        [
+          "psheessheeor qoepsheody odar sheey ysheol chor chol daiin chkaiin",
+          "qotchor cheor chey cheor qkhody qokey ody keeody chody",
+          "orcho ckhy ckhockhy shy dksheey cthy otaly chck chopchol sam",
+          "ychain chckhhy okshy eeey dol cheol doaiin qkeeey cthey",
+          "doiin cheain cphol dar shol okchol cheo aldam"
+        ],
+        [
+          "potoy shol dair cphoal dar chey tody ckhy dain daiin",
+          "oeor oraiin tchar ocki odor chain qokod doly chees dal",
+          "ychol chol or chor om qokaiin chos odaiin cthl s y",
+          "oral cthy chor shor cphor daiin chain dar"
+        ],
+        [
+          "pchol oiir chol tsho daiin oky cheody cheoky",
+          "olaiin chcphy oky chdoly orar ol otchy ytchdam",
+          "oschotshl shopchy qoky qotchy oty dar okaiin or otaiin cphal",
+          "chy t chols od cho dcheeey oram chotchy",
+          "daiin chor sor cthy chokoiin shol dsholdy cheey chos ckhs"
+        ],
+        [
+          "posaiin she aiin chep oty dy cheocthy oksheo dol dairg",
+          "oshol sho tshaiin chkaiin yshor shy daiin otytchy chal",
+          "daiin okor or ol qokod otaly otchy cthody",
+          "okadaiin choraly sho opcheol shody sholdy qokal chey oldy sheodal qotchos",
+          "dchor shol shol cthol kchol shol chotchey tchol"
+        ],
+        [
+          "ksheo qokchy choldshy qokody chol oldam s aiin",
+          "dcheodaiin ckheody ckhody qokchon shy chon daiin dy",
+          "ytchy chy t chol okol shocthy qokor oloiram",
+          "dol fchol cphol daiin ckhear oram daiin choly"
+        ]
+      ],
+      "B": [
+        "doldam",
+        "sheol",
+        "osain",
+        "oldam",
+        "orald",
+        "okos",
+        "orar",
+        "osal",
+        "doly",
+        "oram",
+        "otaly",
+        "saldam"
+      ]
+    },
+    "false_answer": null,
+    "decision": {
+      "literal": {
+        "edges": 18,
+        "matched": 11,
+        "optima": 4
+      },
+      "boundary": {
+        "edges": 18,
+        "matched": 10,
+        "optima": 72
+      },
+      "union": {
+        "edges": 34,
+        "matched": 12,
+        "optima": 24
+      },
+      "accepted": null
+    }
+  },
+  "boundary": {
+    "book": {
+      "id": "65e8f16b1d53",
+      "A": [
+        [
+          "ykor ycphko odory shar chal dy dar etyd",
+          "soydy qoteey qot chor qot shey qokody doldam cheody",
+          "otchar dy choy qoty chy kchy koshet okeeol cheols deear"
+        ],
+        [
+          "ycheor cthy chor cthaiin qoctholy dy sheoldam sodar ol",
+          "oshaiin dyky oeees deeeod aiin qodain chotshy dodar",
+          "sain okeey cheor chol sho odaiin okeol s aiin olaiir dchy"
+        ],
+        [
+          "tocphol shaiin qotor dchey qochar chol keeaiin chcthey chor cheky",
+          "odaiin qoko qop char soin chan chol cthaiin chory",
+          "chol chol dar otchar etaiin cthol chy qotchy qoty cheecthy",
+          "otchol chey chor chokaly chor otchy ykyd daldy"
+        ],
+        [
+          "kshol qooiiin shor pshoiiin shepchy shol okchey ckhey qokololal okeol",
+          "okshes cho ksho l desey qyoeey dol chkey dain",
+          "tchos oteey saiin qotaiin cthey y chor chy ydy chaiin",
+          "ytey tch y kaiin cthor otol chotey teey s",
+          "ysho otshy okaiin cthy oltchy oldy shot otchol dar yty"
+        ],
+        [
+          "paiin chear aiin daiin otaldy chol daiin yd",
+          "oy choy keaiin chckhey ol chor qokol daiin qokol dar dy",
+          "otol chokchy kchoar shol seees chom cheeykam daly"
+        ],
+        [
+          "tosheo fcheody shekey or shos qokchy okol chkol otoly",
+          "otchol sheol shey chapchy otear chear char daly",
+          "otol ctheor ctheol cheeor okaiin okcho laldan daldaldy"
+        ],
+        [
+          "tsho qotshy cthol d chor otol ykeey chey daiin chcthy",
+          "ysho qykeeol chol sho kchy chol oldy ithar ytol dor dom",
+          "odaiin cheol okchy sachy cheor roshckhy sorshy aiin cheokal tolchory",
+          "oteodsho chol odaiin chol s aiin shol cfhol pchear"
+        ],
+        [
+          "olaiin ypchol daiin okol l cthol da tshodody",
+          "otor oiin sho shol shy chtols shey daiin",
+          "dals al dal cheody dainaldy tchor cho olsy dchold"
+        ],
+        [
+          "tocphol shaiin qotor ofchor oty qokor chol cthol tchalody",
+          "oldeey otshy oky otaly eosaiin otoraiin shey ols aiiin choksy",
+          "oykeeey chey kshey choroiin dyky schy s aiin doal qoky",
+          "yt ykyd otchy chok y chey keey qokeey chokeey choksy"
+        ],
+        [
+          "pchor o okain dal shear chchotaiin chal daiin",
+          "or cho kesey shey o kal chal ytaiin ol otchy cphal",
+          "sar sheoldy otcheor daiin okey keey daiin dair daiin dchy",
+          "dcheey chol shol chokaiin choeky dcky chy qokey daiin cthy",
+          "okshey ol dchckhy qoky qotchy qokchy d y dcheeol"
+        ],
+        [
+          "dor shy daiiin chckom s s sho chol oldam",
+          "lor ckheey chol cholody cheol ctheor cthey dsheog okeey dama",
+          "daiin sheor sheedy daiin shoikhy qokeody doikhy shol chaiin otaldy dolas",
+          "yshaiin ykhey octhey dy daiin okor okeey s cheor chocthy"
+        ],
+        [
+          "fchaiin shykeody daiiody dain sho tchy tchy oty qopy",
+          "sokaiin char otam ctho dain yfchor olfchor qodar",
+          "okchey chor daiin okain cheodaiin sheey ytcheey qotchy chodain",
+          "o aiin char otear ckheokey chcthody s odar"
+        ]
+      ],
+      "B": [
+        "doldam",
+        "sodar",
+        "oldy",
+        "sachy",
+        "otear",
+        "olsy",
+        "otaldy",
+        "otaly",
+        "ykyd",
+        "okain",
+        "odory",
+        "okol"
+      ]
+    },
+    "false_answer": [
+      10,
+      11,
+      7,
+      1,
+      6,
+      8,
+      5,
+      4,
+      0,
+      3,
+      2,
+      9
+    ],
+    "decision": {
+      "literal": {
+        "edges": 18,
+        "matched": 11,
+        "optima": 4
+      },
+      "boundary": {
+        "edges": 18,
+        "matched": 12,
+        "optima": 1
+      },
+      "union": {
+        "edges": 35,
+        "matched": 12,
+        "optima": 70
+      },
+      "accepted": "boundary"
+    }
+  },
+  "literal": {
+    "book": {
+      "id": "b0b56e06929a",
+      "A": [
+        [
+          "okchey ofchy daiin oram shol keey choty cthols",
+          "dor oiin okeody qokeol sheoy okols dy shey",
+          "ykeeor cheos qkhey taiin s she otey sy"
+        ],
+        [
+          "podeesho oteeos sheor ytch chcthy qotol daiin daiin",
+          "ytol daiin ykam s chty chy cthey dair qokchol dy aral",
+          "chokaiin sh kcheals sho ykyd cthol chocthy qoky",
+          "chodaiin cho ry chey doiin sain okols dshy o tyol ytchom"
+        ],
+        [
+          "pchor ypcheey choky ypchy olcfholy qokechy daiin ctheody dam",
+          "sor chaiin chcthy tsheos qopal chol cthol daimg",
+          "qokol chol qokol oror chey daiin d eey tad dain",
+          "oral chol shol tchol qotor choiin chetchy dam"
+        ],
+        [
+          "okol soshy daiin cky shody darar qokshey dam",
+          "oral ol cheor qoeor ytshy otchdal dchal dchy qotor",
+          "shain choraly sho ar chy daiin os s aiin",
+          "olaiin okeol cheo sheey qokol daiin oky oky"
+        ],
+        [
+          "kchor sheod sheodaiin sho shol shor fshodchy otchy chcphy dy",
+          "okeokear ol cheeol oty esedy chy ychocphy oldy oldain",
+          "olo cthochy otaiin oekey ckhey chol dain shody"
+        ],
+        [
+          "torshor opchy ykyd dy qopchy shol opchor d o lchey",
+          "kodaiin cthy qokeey daiin sho tco chy chtshy dair am",
+          "ykeey chor ykaiin daiin cthy otaiin okor okeey qokyd",
+          "daiino d aim qokaiin yteal okal qotchy cthody chodchy"
+        ],
+        [
+          "olkeeody sheol qokeoefy sheey opcheor opcheol shody shocthy qokor qotchody",
+          "otchodol shocthody shockhy otchodor dy d chs archeody",
+          "yteey char or shy kor ese chor chy dam",
+          "otsho or otory sheod chkodal daikeody qokorar sheody qoko ltcheody otal"
+        ],
+        [
+          "dorsheoy ctheol qockhey y chor chy ydy chaiin",
+          "dchor y kol pchor oror odain chor dair shty",
+          "daiin shey okcheor sheodom chol cthol chkor oporar",
+          "dchol chy kchy oram daiin tchor kcham s",
+          "otol shey qockhey dol shey dol sheey qokol daiin qokeody cheody daldy"
+        ],
+        [
+          "tsheoarom shor or chor olchsy chom otchom okshody daiin dol dair dam",
+          "okey otchey otchey qockhodal sockhody dchy dain cthols",
+          "ydsh dyeees y chckom s shey ytal chol daiin",
+          "oeeey chol daiin chol cthhodal chos ckheody keody chodol ykey"
+        ],
+        [
+          "tchody shocthol choky scharchy oeesody kchey pchy cpharom",
+          "qoaiin cheoy olcheody qoekeol cho chckhy otcham chor cfham s",
+          "dain chol dar otchar cthy daiin dait oporar",
+          "tar otor s okche do dchy dain al",
+          "orcho sheey qokol cheol cheky daiin oekey dam"
+        ],
+        [
+          "pshodaiin qoorar chopy chofol daiin oteol dain yfchor olfchor otchald",
+          "oral kol kechy okain dy oty qokaiin teor",
+          "ychol oir okor choor ockhy chcthy qot char chor sholo",
+          "ychol chol or chor saiin ctheo s ar",
+          "daiin dalchy dyky schy shol qokchy qotomody dchol daiin"
+        ],
+        [
+          "otochor cheo kcho daiin chcthy oty shor qotyd chory",
+          "ytchy chy okam chyty dary ytoldy ckhol daiin otal",
+          "sho chey teor shey s ary okol chetaiin"
+        ]
+      ],
+      "B": [
+        "choky",
+        "okols",
+        "ytal",
+        "darar",
+        "okain",
+        "oror",
+        "oekey",
+        "otory",
+        "ykyd",
+        "okam",
+        "oram",
+        "oldy"
+      ]
+    },
+    "false_answer": [
+      2,
+      1,
+      8,
+      3,
+      10,
+      7,
+      9,
+      6,
+      5,
+      11,
+      0,
+      4
+    ],
+    "decision": {
+      "literal": {
+        "edges": 18,
+        "matched": 12,
+        "optima": 1
+      },
+      "boundary": {
+        "edges": 18,
+        "matched": 11,
+        "optima": 9
+      },
+      "union": {
+        "edges": 33,
+        "matched": 12,
+        "optima": 32
+      },
+      "accepted": "literal"
+    }
+  }
+}

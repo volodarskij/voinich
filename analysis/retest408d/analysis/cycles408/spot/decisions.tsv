@@ -1,0 +1,10 @@
+batch	group	n	pages	distinct	P	M	A	T	O	F
+first	other	134	72	134	0	15	27	73	13	6
+first	negative	2	1	2	0	2	0	0	0	0
+first	positive	5	2	5	5	0	0	0	0	0
+more	other	89	58	80	0	12	33	40	3	1
+more	repeat	11	6	0	5	5	0	1	0	0
+both	other	223	95	214	0	27	60	113	16	7
+both	negative	2	1	2	0	2	0	0	0	0
+both	positive	5	2	5	5	0	0	0	0	0
+both	repeat	11	6	0	5	5	0	1	0	0

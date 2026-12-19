@@ -1,0 +1,7 @@
+key_id	version	collection	direction	locus1	locus2	locus3	offset1	offset2	offset3	test_locus	predictions	transfer	transfer2	transfer3	n_shared	n_shared_values
+W000001	ZL+	CoReMA	-1	f82r.21	f83v.16	f84v.17	317117	142940	273805	f103v.31	_ _ prat vnd _ mit _ in _ vnd _	2	0	0	3	3
+W000002	ZL+	CoReMA	-1	f82r.21	f83v.16	f84v.17	258478	142940	273805	f103v.31	_ _ prat vnd _ mit _ in _ vnd _	2	0	0	3	3
+W000003	ZL+	CoReMA	-1	f82r.21	f83v.16	f84v.17	18056	142940	273805	f103v.31	_ _ prat vnd _ mit _ in _ vnd _	2	0	0	3	3
+W000004	ZL+	CoReMA	-1	f82r.21	f83v.16	f84v.17	317117	142940	445448	f103v.31	_ _ prat vnd _ mit _ in _ vnd _	2	0	0	3	3
+W000005	ZL+	CoReMA	-1	f82r.21	f83v.16	f84v.17	258478	142940	445448	f103v.31	_ _ prat vnd _ mit _ in _ vnd _	2	0	0	3	3
+W000006	ZL+	CoReMA	-1	f82r.21	f83v.16	f84v.17	18056	142940	445448	f103v.31	_ _ prat vnd _ mit _ in _ vnd _	2	0	0	3	3

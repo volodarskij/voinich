@@ -1,0 +1,114 @@
+ZL 0 all dd_words lines pages / words lines pages ; doubled lines 19 19 16 / 34105 4119 206 3363
+f11v.6 ddy f18v.8 ddy f19v.9 ddor f32r.4 choddal f48v.4 tchddy f49r.13 cthodd f49v.6 koddy f66r.50 shddy f76r.2 qotddyar f83r.26 qokylddy f102r1.16 ddor f105r.17 okeeddl f105v.1 ypcheddy f105v.8 opcheddl f105v.11 ckhddl f114r.2 qoteeddy f114v.2 choddy f115v.21 qopcheddy f115v.32 chddy
+ZL 0 HA1 dd_words lines pages / words lines pages ; doubled lines 6 6 6 / 7734 1225 95 885
+ZL 0 B dd_words lines pages / words lines pages ; doubled lines 1 1 1 / 1020 149 14 101
+ZL 0 f11v dd_words lines pages / words lines pages ; doubled lines 1 1 1 / 47 6 1 2
+rarest [('f11v.1', (3, 'shcph')), ('f11v.2', (45, 'shcth')), ('f11v.3', (397, 'ld')), ('f11v.4', (0, 'lc')), ('f11v.6', (4, 'rg')), ('f11v.7', (178, 'cthe'))]
+ZL 1 all dd_words lines pages / words lines pages ; doubled lines 20 20 17 / 31650 4119 206 3359
+ZL 1 HA1 dd_words lines pages / words lines pages ; doubled lines 7 7 7 / 7176 1225 95 880
+ZL 1 B dd_words lines pages / words lines pages ; doubled lines 1 1 1 / 927 149 14 101
+ZL 1 f11v dd_words lines pages / words lines pages ; doubled lines 1 1 1 / 43 6 1 2
+IT 0 all dd_words lines pages / words lines pages ; doubled lines 21 21 18 / 34382 4118 206 3399
+f11v.6 ddy f18v.8 ddy f19v.9 ddor f32r.4 choddal f42v.4 dd f48v.4 tchddy f49r.13 cthodd f49v.6 koddy f66r.50 shddy f70r2.5 ddl f76r.2 qotddyar f83r.26 qokylddy f102r1.16 ddor f105r.17 okeeddl f105v.1 ypcheddy f105v.8 opcheddl f105v.11 ckhddl f114r.2 qoteeddy f114v.2 choddy f115v.21 qopcheddy f115v.32 chddy
+IT 0 HA1 dd_words lines pages / words lines pages ; doubled lines 7 7 7 / 7864 1225 95 906
+IT 0 B dd_words lines pages / words lines pages ; doubled lines 1 1 1 / 1019 149 14 106
+IT 0 f11v dd_words lines pages / words lines pages ; doubled lines 1 1 1 / 47 6 1 2
+rarest [('f11v.1', (3, 'shcph')), ('f11v.2', (45, 'shcth')), ('f11v.3', (654, 'ky')), ('f11v.4', (16, 'er')), ('f11v.6', (3, 'rg')), ('f11v.7', (73, 'sch'))]
+IT 1 all dd_words lines pages / words lines pages ; doubled lines 21 21 18 / 34382 4118 206 3399
+IT 1 HA1 dd_words lines pages / words lines pages ; doubled lines 7 7 7 / 7864 1225 95 906
+IT 1 B dd_words lines pages / words lines pages ; doubled lines 1 1 1 / 1019 149 14 106
+IT 1 f11v dd_words lines pages / words lines pages ; doubled lines 1 1 1 / 47 6 1 2
+join part alt 0 0 0
+f49v 26
+2 {'observed': 8, 'mean': 8.423, 'ge': 19, 'n': 26, 'p': 0.73077}
+1 {'observed': 7, 'mean': 6.308, 'ge': 9, 'n': 26, 'p': 0.34615}
+0 {'observed': 11, 'mean': 12.923, 'ge': 25, 'n': 26, 'p': 0.96154}
+f66r 34
+2 {'observed': 13, 'mean': 13.188, 'ge': 19, 'n': 32, 'p': 0.59375}
+1 {'observed': 8, 'mean': 8.906, 'ge': 24, 'n': 32, 'p': 0.75}
+0 {'observed': 19, 'mean': 19.188, 'ge': 23, 'n': 32, 'p': 0.71875}
+f75v 6
+2 {'observed': 3, 'mean': 1.8, 'ge': 1, 'n': 5, 'p': 0.2}
+1 {'observed': 3, 'mean': 1.8, 'ge': 1, 'n': 5, 'p': 0.2}
+0 {'observed': 5, 'mean': 4.4, 'ge': 3, 'n': 5, 'p': 0.6}
+f76r 9
+2 {'observed': 3, 'mean': 3.667, 'ge': 8, 'n': 9, 'p': 0.88889}
+1 {'observed': 1, 'mean': 2.111, 'ge': 9, 'n': 9, 'p': 1.0}
+0 {'observed': 7, 'mean': 7.0, 'ge': 6, 'n': 9, 'p': 0.66667}
+all 2 {'observed': 27, 'mean': 27.077, 'ge': 21406, 'n': 37440, 'p': 0.57174}
+no quire M {'observed': 21, 'mean': 21.611, 'ge': 551, 'n': 832, 'p': 0.66226} only M {'observed': 6, 'mean': 5.467, 'ge': 22, 'n': 45, 'p': 0.48889}
+all 1 {'observed': 19, 'mean': 19.125, 'ge': 21347, 'n': 37440, 'p': 0.57017}
+no quire M {'observed': 15, 'mean': 15.214, 'ge': 487, 'n': 832, 'p': 0.58534} only M {'observed': 4, 'mean': 3.911, 'ge': 29, 'n': 45, 'p': 0.64444}
+all 0 {'observed': 42, 'mean': 43.511, 'ge': 29157, 'n': 37440, 'p': 0.77877}
+no quire M {'observed': 30, 'mean': 32.111, 'ge': 738, 'n': 832, 'p': 0.88702} only M {'observed': 12, 'mean': 11.4, 'ge': 23, 'n': 45, 'p': 0.51111}
+positive 1000 1000
+rarity log1p low better 41.2674795854008 34.43473354814317 29 29
+join part alt 0 1 0
+f49v 26
+2 {'observed': 8, 'mean': 8.692, 'ge': 19, 'n': 26, 'p': 0.73077}
+1 {'observed': 7, 'mean': 6.462, 'ge': 9, 'n': 26, 'p': 0.34615}
+0 {'observed': 12, 'mean': 13.462, 'ge': 24, 'n': 26, 'p': 0.92308}
+f66r 34
+2 {'observed': 13, 'mean': 13.625, 'ge': 24, 'n': 32, 'p': 0.75}
+1 {'observed': 8, 'mean': 9.062, 'ge': 23, 'n': 32, 'p': 0.71875}
+0 {'observed': 19, 'mean': 19.562, 'ge': 26, 'n': 32, 'p': 0.8125}
+f75v 6
+2 {'observed': 3, 'mean': 1.8, 'ge': 1, 'n': 5, 'p': 0.2}
+1 {'observed': 3, 'mean': 1.8, 'ge': 1, 'n': 5, 'p': 0.2}
+0 {'observed': 5, 'mean': 5.2, 'ge': 4, 'n': 5, 'p': 0.8}
+f76r 9
+2 {'observed': 4, 'mean': 4.667, 'ge': 8, 'n': 9, 'p': 0.88889}
+1 {'observed': 2, 'mean': 3.111, 'ge': 8, 'n': 9, 'p': 0.88889}
+0 {'observed': 8, 'mean': 8.333, 'ge': 7, 'n': 9, 'p': 0.77778}
+all 2 {'observed': 28, 'mean': 28.784, 'ge': 25104, 'n': 37440, 'p': 0.67051}
+no quire M {'observed': 21, 'mean': 22.317, 'ge': 643, 'n': 832, 'p': 0.77284} only M {'observed': 7, 'mean': 6.467, 'ge': 20, 'n': 45, 'p': 0.44444}
+all 1 {'observed': 20, 'mean': 20.435, 'ge': 23041, 'n': 37440, 'p': 0.61541}
+no quire M {'observed': 15, 'mean': 15.524, 'ge': 542, 'n': 832, 'p': 0.65144} only M {'observed': 5, 'mean': 4.911, 'ge': 28, 'n': 45, 'p': 0.62222}
+all 0 {'observed': 44, 'mean': 46.557, 'ge': 34268, 'n': 37440, 'p': 0.91528}
+no quire M {'observed': 31, 'mean': 33.024, 'ge': 756, 'n': 832, 'p': 0.90865} only M {'observed': 13, 'mean': 13.533, 'ge': 37, 'n': 45, 'p': 0.82222}
+join part alt 1 0 0
+f49v 26
+2 {'observed': 8, 'mean': 8.654, 'ge': 21, 'n': 26, 'p': 0.80769}
+1 {'observed': 7, 'mean': 6.538, 'ge': 11, 'n': 26, 'p': 0.42308}
+0 {'observed': 11, 'mean': 12.923, 'ge': 25, 'n': 26, 'p': 0.96154}
+f66r 34
+2 {'observed': 13, 'mean': 13.5, 'ge': 23, 'n': 32, 'p': 0.71875}
+1 {'observed': 8, 'mean': 9.219, 'ge': 26, 'n': 32, 'p': 0.8125}
+0 {'observed': 19, 'mean': 19.188, 'ge': 23, 'n': 32, 'p': 0.71875}
+f75v 6
+2 {'observed': 4, 'mean': 2.2, 'ge': 1, 'n': 5, 'p': 0.2}
+1 {'observed': 3, 'mean': 1.8, 'ge': 1, 'n': 5, 'p': 0.2}
+0 {'observed': 5, 'mean': 4.4, 'ge': 3, 'n': 5, 'p': 0.6}
+f76r 9
+2 {'observed': 2, 'mean': 3.556, 'ge': 9, 'n': 9, 'p': 1.0}
+1 {'observed': 1, 'mean': 2.111, 'ge': 9, 'n': 9, 'p': 1.0}
+0 {'observed': 7, 'mean': 7.0, 'ge': 6, 'n': 9, 'p': 0.66667}
+all 2 {'observed': 27, 'mean': 27.909, 'ge': 25572, 'n': 37440, 'p': 0.68301}
+no quire M {'observed': 21, 'mean': 22.154, 'ge': 625, 'n': 832, 'p': 0.7512} only M {'observed': 6, 'mean': 5.756, 'ge': 26, 'n': 45, 'p': 0.57778}
+all 1 {'observed': 19, 'mean': 19.668, 'ge': 24857, 'n': 37440, 'p': 0.66392}
+no quire M {'observed': 15, 'mean': 15.757, 'ge': 580, 'n': 832, 'p': 0.69712} only M {'observed': 4, 'mean': 3.911, 'ge': 29, 'n': 45, 'p': 0.64444}
+all 0 {'observed': 42, 'mean': 43.511, 'ge': 29157, 'n': 37440, 'p': 0.77877}
+no quire M {'observed': 30, 'mean': 32.111, 'ge': 738, 'n': 832, 'p': 0.88702} only M {'observed': 12, 'mean': 11.4, 'ge': 23, 'n': 45, 'p': 0.51111}
+join part alt 0 0 1
+f49v 26
+2 {'observed': 8, 'mean': 8.423, 'ge': 19, 'n': 26, 'p': 0.73077}
+1 {'observed': 7, 'mean': 6.308, 'ge': 9, 'n': 26, 'p': 0.34615}
+0 {'observed': 11, 'mean': 12.923, 'ge': 25, 'n': 26, 'p': 0.96154}
+f66r 34
+2 {'observed': 12, 'mean': 13.161, 'ge': 26, 'n': 31, 'p': 0.83871}
+1 {'observed': 8, 'mean': 8.935, 'ge': 23, 'n': 31, 'p': 0.74194}
+0 {'observed': 19, 'mean': 19.194, 'ge': 19, 'n': 31, 'p': 0.6129}
+f75v 6
+2 {'observed': 3, 'mean': 1.8, 'ge': 1, 'n': 5, 'p': 0.2}
+1 {'observed': 3, 'mean': 1.8, 'ge': 1, 'n': 5, 'p': 0.2}
+0 {'observed': 5, 'mean': 4.4, 'ge': 3, 'n': 5, 'p': 0.6}
+f76r 9
+2 {'observed': 3, 'mean': 3.667, 'ge': 8, 'n': 9, 'p': 0.88889}
+1 {'observed': 1, 'mean': 2.111, 'ge': 9, 'n': 9, 'p': 1.0}
+0 {'observed': 7, 'mean': 7.0, 'ge': 6, 'n': 9, 'p': 0.66667}
+all 2 {'observed': 26, 'mean': 27.051, 'ge': 25441, 'n': 36270, 'p': 0.70143}
+no quire M {'observed': 20, 'mean': 21.584, 'ge': 649, 'n': 806, 'p': 0.80521} only M {'observed': 6, 'mean': 5.467, 'ge': 22, 'n': 45, 'p': 0.48889}
+all 1 {'observed': 19, 'mean': 19.154, 'ge': 20740, 'n': 36270, 'p': 0.57182}
+no quire M {'observed': 15, 'mean': 15.243, 'ge': 461, 'n': 806, 'p': 0.57196} only M {'observed': 4, 'mean': 3.911, 'ge': 29, 'n': 45, 'p': 0.64444}
+all 0 {'observed': 42, 'mean': 43.517, 'ge': 27977, 'n': 36270, 'p': 0.77135}
+no quire M {'observed': 30, 'mean': 32.117, 'ge': 701, 'n': 806, 'p': 0.86973} only M {'observed': 12, 'mean': 11.4, 'ge': 23, 'n': 45, 'p': 0.51111}

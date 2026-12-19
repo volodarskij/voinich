@@ -1,0 +1,1208 @@
+fold	position	before	after	count
+0	middle	e		267
+0	middle		e	216
+0	end	r	l	192
+0	end	l	r	190
+0	start	s	c	184
+0	start	c	s	168
+0	start	q		159
+0	start		q	145
+0	middle	t	k	137
+0	start		d	133
+0	start	d		127
+0	middle		d	124
+0	middle		i	121
+0	middle	d		117
+0	middle	i		116
+0	middle	k	t	109
+0	start		o	88
+0	start	o		78
+0	end	y		60
+0	middle	e	d	57
+0	end		y	56
+0	start	k		55
+0	start	l		55
+0	start		k	53
+0	end	l		52
+0	middle	o	a	50
+0	middle		t	48
+0	start	t		48
+0	start		l	48
+0	end		l	46
+0	middle		k	43
+0	start	y		43
+0	middle	a	o	42
+0	start	o	a	42
+0	middle	t		41
+0	start	s	d	41
+0	start	a	o	41
+0	start		t	40
+0	start	d	s	38
+0	middle	d	e	38
+0	start	d	k	37
+0	start	s		35
+0	end	r	m	33
+0	start	y	o	33
+0	start	o	y	32
+0	end	o	y	30
+0	start		s	30
+0	middle	k		30
+0	start	k	d	29
+0	end	r		29
+0	middle	k	d	27
+0	end		r	25
+0	start	t	d	25
+0	start		y	24
+0	start	o	l	23
+0	middle		o	23
+0	end	l	m	22
+0	end	m	r	22
+0	start	s	y	21
+0	middle	o		21
+0	middle	l		21
+0	end	m	l	20
+0	end	y	o	20
+0	middle		l	20
+0	start	p		18
+0	middle	d	k	18
+0	end	r	n	17
+0	start	d	o	17
+0	start		p	16
+0	middle	s	c	15
+0	end		o	15
+0	start	d	t	15
+0	middle	o	e	15
+0	start	k	t	14
+0	start	r	s	14
+0	start	r		14
+0	start	y	s	13
+0	end	n	r	13
+0	middle	k	l	12
+0	start	t	k	12
+0	middle	e	o	11
+0	start	o	r	10
+0	start	r	d	10
+0	middle	c	s	10
+0	start	s	o	10
+0	middle	l	k	10
+0	middle	t	d	10
+0	start	l	d	9
+0	middle		h	9
+0	end	s		9
+0	end	l	d	9
+0	start	l	s	9
+0	end	r	s	9
+0	middle	h		8
+0	end	s	y	8
+0	end	s	r	8
+0	end	y	d	8
+0	end	h		7
+0	end	s	l	7
+0	start	d	y	7
+0	start	o	s	7
+0	start	o	d	7
+0	end	y	s	7
+0	end	y	l	7
+0	end	l	s	7
+0	start		r	7
+0	start		a	7
+0	middle	k	e	7
+0	start	l	o	7
+0	start	q	d	7
+0	start	l	r	7
+0	middle	d	t	6
+0	middle	c		6
+0	middle		a	6
+0	start	s	q	6
+0	end	d	y	6
+0	start	y	d	5
+0	middle		c	5
+0	start	s	t	5
+0	start	k	s	5
+0	end	l	y	5
+0	start	s	r	5
+0	middle	k	r	5
+0	start	s	l	5
+0	start	t	s	5
+0	middle	a		5
+0	middle	e	k	5
+0	start	q	s	5
+0	start	y	l	5
+0	middle	f		4
+0	end	m		4
+0	end	n	m	4
+0	start	r	o	4
+0	start	d	q	4
+0	middle	p	t	4
+0	middle		p	4
+0	start	p	d	4
+0	end	r	y	4
+0	start	k	p	4
+0	start	r	y	4
+0	middle	r	k	4
+0	start	a		4
+0	end	n	l	4
+0	end	r	k	4
+0	start	d	r	4
+0	middle	k	p	4
+0	middle		s	4
+0	start	r	q	4
+0	middle	s		4
+0	middle	t	l	4
+0	start	a	d	4
+0	end	d	l	3
+0	end	l	n	3
+0	start	k	o	3
+0	end	r	f	3
+0	middle	f	p	3
+0	middle	d	p	3
+0	middle	p	k	3
+0	middle	r		3
+0	start	y	t	3
+0	end	t		3
+0	start	t	q	3
+0	start	l	q	3
+0	end	l	t	3
+0	end		d	3
+0	end	e	o	3
+0	start	l	y	3
+0	end	d		3
+0	end		s	3
+0	middle	t	r	3
+0	start	t	r	3
+0	middle	e	h	3
+0	middle	t	e	3
+0	start	q	l	3
+0	middle	p		3
+0	end	l	k	2
+0	middle		f	2
+0	end	g	m	2
+0	end	y	n	2
+0	start	s	m	2
+0	start	o	t	2
+0	middle	r	l	2
+0	end	o		2
+0	start	l	g	2
+0	end	y	e	2
+0	end	r	d	2
+0	start	y	k	2
+0	middle	d	r	2
+0	start	p	s	2
+0	start	d	p	2
+0	start	s	k	2
+0	middle	l	e	2
+0	middle	p	d	2
+0	end	t	l	2
+0	end	y	a	2
+0	start	l	t	2
+0	end		g	2
+0	start	y	r	2
+0	start	k	q	2
+0	start	t	p	2
+0	middle	e	y	2
+0	start	q	p	2
+0	end	d	s	2
+0	start	p	q	2
+0	start	f		2
+0	start	p	l	2
+0	start	t	l	2
+0	middle	d	l	2
+0	middle	e	s	2
+0	middle	r	d	2
+0	middle	t	f	1
+0	end	l	g	1
+0	middle	m	g	1
+0	end		t	1
+0	end	i	l	1
+0	end	s	n	1
+0	end	r	i	1
+0	middle	t	o	1
+0	start	o	c	1
+0	middle	l	r	1
+0	middle	h	s	1
+0	start	n	o	1
+0	end	g	p	1
+0	end	y	r	1
+0	start	s	g	1
+0	end	m	y	1
+0	start		f	1
+0	start	t	y	1
+0	start	g	y	1
+0	start	o	k	1
+0	start	f	o	1
+0	start	s	p	1
+0	end	k	l	1
+0	start	o	e	1
+0	middle	t	h	1
+0	end	f		1
+0	end	f	r	1
+0	middle	h	t	1
+0	start	q	k	1
+0	end	p	t	1
+0	end	o	e	1
+0	start	d	f	1
+0	middle	d	s	1
+0	middle	s	k	1
+0	start	l	a	1
+0	start	l	n	1
+0	middle	o	y	1
+0	start	l	f	1
+0	start	f	t	1
+0	end	n	i	1
+0	end	y	g	1
+0	end	e	y	1
+0	end	m	s	1
+0	middle	p	f	1
+0	end		e	1
+0	start	d	l	1
+0	start	y	m	1
+0	end	t	r	1
+0	end	y	t	1
+0	start	p	t	1
+0	end	o	n	1
+0	end	s	d	1
+0	middle	e	t	1
+0	middle	l	t	1
+0	middle	a	e	1
+0	middle	c	e	1
+0	end	g	l	1
+0	start	f	y	1
+0	start	l	p	1
+0	end	y	f	1
+0	end	a	y	1
+0	end	p	l	1
+0	middle	r	t	1
+0	middle	y		1
+0	middle	k	o	1
+0	start	t	o	1
+0	start	q	t	1
+0	middle	i	a	1
+0	end	y	k	1
+0	start	r	p	1
+0	end	l	i	1
+0	middle	l	p	1
+0	middle	f	r	1
+0	middle	y	e	1
+0	middle	p	l	1
+0	end	d	o	1
+0	end	d	g	1
+0	end	s	m	1
+0	end		m	1
+0	middle	h	e	1
+0	end	y	h	1
+0	start	e	o	1
+0	middle		y	1
+0	middle	s	e	1
+0	end		h	1
+0	middle		r	1
+0	end	o	s	1
+0	start	r	l	1
+1	middle	e		229
+1	middle		e	220
+1	end	r	l	173
+1	end	l	r	160
+1	start		q	151
+1	start	q		148
+1	middle	i		135
+1	middle		d	129
+1	middle		i	126
+1	start		d	126
+1	middle	d		125
+1	middle	t	k	122
+1	start	s	c	119
+1	start	d		114
+1	start	c	s	112
+1	middle	k	t	99
+1	start		o	85
+1	start	o		78
+1	start		k	63
+1	start	k		61
+1	end		y	54
+1	start	o	a	53
+1	middle	d	e	50
+1	end	y		47
+1	middle	e	d	46
+1	start		t	45
+1	middle		t	45
+1	start	a	o	45
+1	start	t		44
+1	end		l	42
+1	middle		k	41
+1	start	o	l	39
+1	start	l		38
+1	start	o	y	37
+1	middle	o	a	37
+1	end	r	m	37
+1	start	y		36
+1	middle	k		36
+1	end	l		36
+1	start		l	35
+1	start	s	d	34
+1	middle	t		34
+1	start	d	s	33
+1	start	s		32
+1	start	y	o	32
+1	start	d	k	31
+1	middle	o		30
+1	end	o	y	30
+1	middle	a	o	30
+1	middle		o	28
+1	end	y	o	27
+1	end		r	25
+1	middle	k	d	25
+1	end	r		24
+1	middle	o	e	24
+1	start	t	d	23
+1	start		a	23
+1	start		y	22
+1	middle		l	22
+1	end	l	m	22
+1	start		s	21
+1	end	m	l	21
+1	end	r	n	21
+1	start	l	o	21
+1	start	k	d	20
+1	middle	d	k	20
+1	end	m	r	20
+1	middle	e	o	20
+1	start	s	y	18
+1	start	d	t	17
+1	middle	l		15
+1	start	k	t	14
+1	start	y	s	13
+1	start	d	o	13
+1	middle	c	s	13
+1	middle	l	k	13
+1	start	o	r	13
+1	start	a		13
+1	start	t	k	12
+1	middle	t	d	12
+1	start		r	12
+1	end	n	r	11
+1	middle	d	t	11
+1	start	s	o	11
+1	start	r	s	11
+1	start	r		11
+1	middle	k	e	11
+1	middle	s	c	10
+1	end	l	d	10
+1	start	l	s	10
+1	end		o	10
+1	end	r	s	10
+1	end	y	l	10
+1	end	l	s	10
+1	end	s		9
+1	middle	k	l	9
+1	start	r	d	9
+1	middle	l	t	9
+1	start	d	y	8
+1	start	o	s	8
+1	end	y	s	8
+1	middle	p	k	8
+1	end	s	r	8
+1	start	l	y	8
+1	middle	k	p	8
+1	middle	t	l	8
+1	middle	k	r	7
+1	start	p		7
+1	start		p	7
+1	end	s	y	7
+1	middle	r	k	7
+1	middle	e	k	7
+1	start	l	r	7
+1	start	y	l	7
+1	middle		h	6
+1	start	s	r	6
+1	end	s	l	6
+1	middle		a	6
+1	end	h		6
+1	start	s	l	6
+1	middle	a		6
+1	end	d	y	6
+1	middle	p		6
+1	middle	p	t	5
+1	middle	h		5
+1	start	p	d	5
+1	end	l	y	5
+1	start	r	y	5
+1	start	l	q	5
+1	start	d	l	5
+1	end	d		5
+1	end	y	d	5
+1	end	o	s	5
+1	middle	t	e	5
+1	middle		p	4
+1	start	y	d	4
+1	middle	d	p	4
+1	middle	c		4
+1	start	o	d	4
+1	start	s	t	4
+1	start	k	s	4
+1	middle	r		4
+1	start	y	t	4
+1	end	o		4
+1	start	o	k	4
+1	end	m		4
+1	end	d	l	4
+1	start	t	s	4
+1	start	l	a	4
+1	start	k	p	4
+1	end		d	4
+1	start	y	r	4
+1	end	d	o	4
+1	middle	r	d	4
+1	start	q	l	4
+1	middle	t	o	3
+1	end	n	m	3
+1	start	y	k	3
+1	middle	d	r	3
+1	end	r	y	3
+1	end	k	l	3
+1	start	l	d	3
+1	end	t		3
+1	start	s	k	3
+1	start	r	o	3
+1	end	l	t	3
+1	end	t	l	3
+1	end	e	o	3
+1	end	r	k	3
+1	start	d	r	3
+1	start	k	o	3
+1	middle	t	r	3
+1	middle	e	h	3
+1	middle	f	k	3
+1	start	a	r	3
+1	start	a	l	3
+1	middle	f		2
+1	middle	f	p	2
+1	middle	l	r	2
+1	start	o	t	2
+1	end	l	n	2
+1	end	y	r	2
+1	middle	r	l	2
+1	start	l	g	2
+1	end	r	d	2
+1	start	t	q	2
+1	middle	d	s	2
+1	start	d	p	2
+1	middle	p	d	2
+1	end	y	a	2
+1	start	l	t	2
+1	end	t	r	2
+1	end		g	2
+1	end		s	2
+1	middle	e	t	2
+1	start	t	r	2
+1	start	a	d	2
+1	middle	s		2
+1	start	f		2
+1	middle		r	2
+1	start	r	l	2
+1	middle	r	t	2
+1	start	k	r	2
+1	middle	o	t	2
+1	middle	t	f	2
+1	start	o	c	1
+1	middle		c	1
+1	middle	h	s	1
+1	start	n	o	1
+1	end	g	p	1
+1	start	s	g	1
+1	end	m	y	1
+1	start		f	1
+1	start	t	y	1
+1	start	g	y	1
+1	end	y	e	1
+1	start	f	o	1
+1	start	s	p	1
+1	start	p	s	1
+1	start	o	e	1
+1	middle	t	h	1
+1	end	f		1
+1	end	f	r	1
+1	middle	h	t	1
+1	start	q	k	1
+1	end	p	t	1
+1	start	d	q	1
+1	end	o	e	1
+1	start	d	f	1
+1	middle	s	k	1
+1	start	l	n	1
+1	middle	o	y	1
+1	start	l	f	1
+1	start	f	t	1
+1	middle	l	e	1
+1	end	n	i	1
+1	end	y	g	1
+1	end	e	y	1
+1	end	m	s	1
+1	middle	p	f	1
+1	end	n	l	1
+1	end		e	1
+1	start	s	m	1
+1	end	y	n	1
+1	start	y	m	1
+1	end	l	k	1
+1	end	y	t	1
+1	start	p	t	1
+1	end	o	n	1
+1	end	s	d	1
+1	middle	a	e	1
+1	middle	c	e	1
+1	middle	p	l	1
+1	end	d	g	1
+1	end	s	m	1
+1	end		m	1
+1	middle	d	l	1
+1	start	q	d	1
+1	middle	h	e	1
+1	end	y	h	1
+1	middle		s	1
+1	start	e	o	1
+1	middle		y	1
+1	middle	e	s	1
+1	middle	s	e	1
+1	end		h	1
+1	end	d	s	1
+1	end	r	t	1
+1	end	t	y	1
+1	middle	q	l	1
+1	start	f	l	1
+1	end	s	o	1
+1	end	s	n	1
+1	start	p	k	1
+1	middle	k	f	1
+1	middle	p	r	1
+1	end		t	1
+1	end	m	n	1
+1	end	s	g	1
+1	start	m	y	1
+1	start	m	l	1
+1	start	k	a	1
+1	start	r	k	1
+1	middle	l	d	1
+1	start	r	a	1
+1	start	e	k	1
+1	start	d	a	1
+1	start	q	s	1
+1	middle	a	i	1
+1	start	k	l	1
+1	middle	d	o	1
+1	start	c		1
+1	middle	k	o	1
+1	end	k	o	1
+1	middle	t	p	1
+1	end	o	a	1
+1	start	q	t	1
+1	start	l	p	1
+1	start	p	l	1
+1	middle	f	e	1
+1	end	k	y	1
+1	start	q	o	1
+2	middle	e		296
+2	middle		e	295
+2	start	q		226
+2	start		q	226
+2	middle		d	213
+2	middle	d		199
+2	end	l	r	189
+2	end	r	l	184
+2	start	s	c	171
+2	start	c	s	167
+2	middle	t	k	161
+2	middle	k	t	146
+2	middle	i		138
+2	middle		i	123
+2	start		d	109
+2	start	d		104
+2	start		o	100
+2	middle	e	d	90
+2	start	o		89
+2	start	l		80
+2	start		l	74
+2	middle	d	e	68
+2	end	y		62
+2	end		y	58
+2	start		k	53
+2	start	a	o	48
+2	start	s		47
+2	middle	o	a	46
+2	start	o	l	46
+2	start	o	a	45
+2	start	k		43
+2	end	l		43
+2	middle		t	43
+2	middle	a	o	41
+2	start	t		41
+2	start	y		40
+2	start		t	39
+2	end		l	34
+2	middle	t		34
+2	start	d	s	34
+2	middle		k	33
+2	start	s	d	32
+2	middle		l	32
+2	start		s	31
+2	middle	k		30
+2	end	l	m	28
+2	end	r	m	28
+2	start	k	d	26
+2	end	r		26
+2	middle	k	d	26
+2	start	y	o	25
+2	middle	l		25
+2	start	d	k	24
+2	start	o	y	24
+2	start	l	o	23
+2	middle	o		22
+2	start		y	21
+2	end		r	21
+2	end	r	n	21
+2	start		a	21
+2	start	t	d	20
+2	end	m	r	19
+2	end	o	y	19
+2	end	m	l	19
+2	middle	o	e	19
+2	middle		o	18
+2	end	y	o	18
+2	middle	d	k	17
+2	start	r		17
+2	start	p		16
+2	start	d	t	16
+2	start	l	s	16
+2	middle	l	k	16
+2	middle	e	o	16
+2	end	n	r	15
+2	start	r	d	15
+2	start	t	k	15
+2	start	r	s	15
+2	start		r	15
+2	start		p	15
+2	middle	d	t	14
+2	middle	s	c	14
+2	start	s	y	13
+2	middle	k	l	13
+2	start	d	o	13
+2	start	a		13
+2	start	l	r	12
+2	end		o	11
+2	end	s	y	11
+2	start	o	r	11
+2	middle	t	d	11
+2	middle	k	e	11
+2	start	y	l	11
+2	start	y	s	10
+2	end	y	d	10
+2	start	s	o	10
+2	end	d	y	10
+2	start	l	d	9
+2	middle		h	9
+2	end	s		9
+2	end	y	l	9
+2	middle	k	r	9
+2	middle	k	p	9
+2	start	k	t	8
+2	middle	r	k	8
+2	middle	a		8
+2	middle	t	l	8
+2	start	l	y	8
+2	middle	l	t	8
+2	middle	h		7
+2	start	d	y	7
+2	end	y	s	7
+2	middle	c	s	7
+2	start	s	l	7
+2	start	l	q	7
+2	middle	e	k	7
+2	middle	t	e	7
+2	start	q	l	7
+2	end	h		6
+2	start	o	s	6
+2	start	k	s	6
+2	middle	p	k	6
+2	middle		a	6
+2	start	t	s	6
+2	start	s	q	6
+2	start	q	s	6
+2	start	q	d	6
+2	end	l	s	6
+2	end	m		5
+2	start	r	o	5
+2	start	p	d	5
+2	start	y	d	5
+2	middle	d	p	5
+2	middle		c	5
+2	end	l	d	5
+2	start	o	d	5
+2	start	s	t	5
+2	start	r	y	5
+2	middle	p		5
+2	end	o	s	5
+2	middle	f		4
+2	end	s	l	4
+2	end	s	r	4
+2	middle	c		4
+2	end	l	y	4
+2	start	s	r	4
+2	middle	r		4
+2	start	o	k	4
+2	start	t	q	4
+2	start	l	a	4
+2	start	d	r	4
+2	middle		s	4
+2	start	r	q	4
+2	middle	s		4
+2	middle	t	r	4
+2	start	y	r	4
+2	middle	r	d	4
+2	start	d	l	4
+2	middle	t	f	3
+2	end	d	l	3
+2	end	l	n	3
+2	start	k	o	3
+2	end	r	f	3
+2	start	d	q	3
+2	middle	p	t	3
+2	middle	f	p	3
+2	middle		p	3
+2	middle	t	o	3
+2	end	r	s	3
+2	end	o		3
+2	middle	d	r	3
+2	end	r	y	3
+2	middle	e	h	3
+2	end	n	l	3
+2	middle	r	t	3
+2	start	p	l	3
+2	end	d	o	3
+2	middle	f	k	3
+2	start	a	r	3
+2	start	a	l	3
+2	middle		f	2
+2	end	g	m	2
+2	end		t	2
+2	end	s	n	2
+2	end	n	m	2
+2	middle	l	r	2
+2	start	y	t	2
+2	end	y	r	2
+2	middle	r	l	2
+2	end	y	e	2
+2	end	r	d	2
+2	start	y	k	2
+2	middle	d	s	2
+2	start	d	p	2
+2	start	k	p	2
+2	start	s	k	2
+2	middle	l	e	2
+2	start	k	q	2
+2	start	t	p	2
+2	middle	e	y	2
+2	start	q	p	2
+2	middle	p	d	2
+2	end	d	s	2
+2	start	a	d	2
+2	start	p	q	2
+2	start	f		2
+2	start	l	p	2
+2	start	t	l	2
+2	middle	k	o	2
+2	start	q	t	2
+2	start	t	r	2
+2	middle	e	s	2
+2	start	l	t	2
+2	end		d	2
+2	middle		r	2
+2	start	r	l	2
+2	end	k	l	2
+2	end	d		2
+2	start	k	r	2
+2	middle	o	t	2
+2	end	l	k	1
+2	end	l	g	1
+2	middle	m	g	1
+2	end	i	l	1
+2	end	y	n	1
+2	start	s	m	1
+2	end	r	i	1
+2	start	o	c	1
+2	middle	h	s	1
+2	start	o	t	1
+2	start	n	o	1
+2	end	g	p	1
+2	start	s	g	1
+2	end	m	y	1
+2	start		f	1
+2	start	t	y	1
+2	start	g	y	1
+2	start	l	g	1
+2	start	d	f	1
+2	middle	s	k	1
+2	start	l	n	1
+2	middle	o	y	1
+2	start	l	f	1
+2	start	f	t	1
+2	end	n	i	1
+2	middle	a	e	1
+2	middle	c	e	1
+2	end	l	t	1
+2	end	r	k	1
+2	end	g	l	1
+2	start	f	y	1
+2	end	y	f	1
+2	end	a	y	1
+2	end	p	l	1
+2	end		s	1
+2	middle	y		1
+2	start	t	o	1
+2	middle	i	a	1
+2	middle	d	l	1
+2	start	p	s	1
+2	end	y	k	1
+2	start	r	p	1
+2	end	l	i	1
+2	middle	l	p	1
+2	middle	f	r	1
+2	middle	y	e	1
+2	start	e	o	1
+2	middle		y	1
+2	middle	s	e	1
+2	end		h	1
+2	end	y	a	1
+2	end	r	t	1
+2	end	t	y	1
+2	middle	q	l	1
+2	start	f	l	1
+2	end	s	o	1
+2	start	p	k	1
+2	middle	k	f	1
+2	end	t	r	1
+2	middle	p	r	1
+2	end	m	n	1
+2	end	s	g	1
+2	start	m	y	1
+2	start	m	l	1
+2	start	k	a	1
+2	start	r	k	1
+2	middle	e	t	1
+2	middle	l	d	1
+2	start	r	a	1
+2	start	e	k	1
+2	start	d	a	1
+2	middle	a	i	1
+2	start	k	l	1
+2	middle	d	o	1
+2	start	c		1
+2	end	k	o	1
+2	middle	t	p	1
+2	end	o	a	1
+2	end	t	l	1
+2	middle	f	e	1
+2	end	k	y	1
+2	start	q	o	1
+3	middle	e		294
+3	middle		e	289
+3	start	q		223
+3	middle		d	215
+3	start		q	210
+3	middle	d		207
+3	start	s	c	180
+3	start	c	s	177
+3	end	l	r	175
+3	end	r	l	171
+3	middle	t	k	168
+3	middle	k	t	144
+3	middle		i	128
+3	middle	i		118
+3	start		d	115
+3	start		o	108
+3	start	d		102
+3	middle	e	d	89
+3	start	o		88
+3	start	l		79
+3	middle	d	e	72
+3	start		l	71
+3	end	y		56
+3	end		y	51
+3	start	o	a	49
+3	start	k		48
+3	start		k	41
+3	middle	o	a	41
+3	middle	a	o	40
+3	end	l		40
+3	end		l	40
+3	start	a	o	40
+3	start	o	l	39
+3	middle		t	38
+3	start	s		36
+3	middle	k		36
+3	start		t	35
+3	middle		l	34
+3	middle		k	33
+3	start	o	y	33
+3	start	t		32
+3	end	r	m	31
+3	middle	k	d	30
+3	end	o	y	29
+3	start		s	29
+3	start	y		28
+3	start	d	k	28
+3	middle	t		26
+3	start	s	d	25
+3	end	l	m	24
+3	middle		o	24
+3	start		a	24
+3	start		y	23
+3	end	r		23
+3	middle	o	e	23
+3	middle	l		23
+3	end		r	22
+3	end	y	o	22
+3	start	d	s	21
+3	end	m	l	21
+3	start	r		21
+3	start	y	o	21
+3	start	l	o	21
+3	middle	o		20
+3	middle	d	k	20
+3	end	r	n	19
+3	start		p	19
+3	middle	e	o	19
+3	start	k	d	18
+3	end	m	r	17
+3	start		r	17
+3	end	n	r	15
+3	start	t	k	15
+3	middle	t	d	15
+3	start	r	d	14
+3	start	r	s	14
+3	start	p		13
+3	end	s	y	13
+3	start	t	d	13
+3	start	l	s	13
+3	end		o	12
+3	start	k	t	12
+3	middle	c	s	12
+3	start	a		12
+3	middle	d	t	11
+3	start	s	y	11
+3	end	d	y	11
+3	end	y	d	10
+3	end	l	s	10
+3	middle	k	e	10
+3	start	l	r	10
+3	middle	t	l	10
+3	start	y	l	10
+3	middle	s	c	9
+3	start	l	d	9
+3	start	d	t	9
+3	middle	k	p	9
+3	middle	l	t	9
+3	middle	l	k	9
+3	start	o	r	8
+3	end	y	s	8
+3	end	r	s	8
+3	start	d	o	8
+3	start	l	y	8
+3	middle	a		8
+3	middle	r	k	8
+3	end	s	r	7
+3	end	y	l	7
+3	start	q	d	7
+3	start	q	l	7
+3	middle	p	k	7
+3	middle		h	6
+3	start	y	s	6
+3	end	l	d	6
+3	start	s	l	6
+3	start	k	s	6
+3	end	s		6
+3	start	s	q	6
+3	middle		a	6
+3	start	q	s	6
+3	middle	t	e	6
+3	middle	k	r	6
+3	start	l	q	6
+3	end	h		5
+3	end	d	l	5
+3	end	m		5
+3	start	o	d	5
+3	start	d	l	5
+3	end	d		5
+3	middle	t	r	5
+3	start	y	r	5
+3	start	s	o	5
+3	middle	s		5
+3	middle	k	l	5
+3	middle	e	k	5
+3	middle	h		4
+3	end	s	l	4
+3	start	d	q	4
+3	middle	c		4
+3	end	n	l	4
+3	end	r	k	4
+3	start	d	r	4
+3	start	s	t	4
+3	start	r	q	4
+3	start	r	y	4
+3	start	a	d	4
+3	middle		c	4
+3	start	p	d	4
+3	middle	p		4
+3	end	d	o	4
+3	end	o	s	4
+3	middle	t	f	3
+3	end	n	m	3
+3	start	k	o	3
+3	start	r	o	3
+3	end	r	f	3
+3	end	k	l	3
+3	start	y	t	3
+3	middle	p	t	3
+3	end	t		3
+3	start	s	r	3
+3	middle	p	d	3
+3	end	t	l	3
+3	start	o	s	3
+3	end		d	3
+3	end	e	o	3
+3	start	l	t	3
+3	end		s	3
+3	middle		s	3
+3	middle	d	p	3
+3	start	t	s	3
+3	start	f		3
+3	middle	r	t	3
+3	start	p	l	3
+3	start	t	q	3
+3	end	o		3
+3	middle	f	k	3
+3	start	a	r	3
+3	start	a	l	3
+3	start	o	k	3
+3	start	l	a	3
+3	end	l	k	2
+3	middle		f	2
+3	middle	f		2
+3	end	g	m	2
+3	end		t	2
+3	end	s	n	2
+3	end	y	n	2
+3	start	s	m	2
+3	start	p	s	2
+3	end	r	y	2
+3	end	l	t	2
+3	end	t	r	2
+3	end		g	2
+3	start	k	p	2
+3	start	y	k	2
+3	middle	e	t	2
+3	start	s	k	2
+3	start	t	r	2
+3	start	k	q	2
+3	start	t	p	2
+3	middle	e	y	2
+3	start	q	p	2
+3	start	p	q	2
+3	start	l	p	2
+3	start	t	l	2
+3	middle	k	o	2
+3	start	q	t	2
+3	middle	d	l	2
+3	start	d	y	2
+3	middle	t	o	2
+3	middle	r	d	2
+3	start	k	r	2
+3	middle	o	t	2
+3	end	l	n	1
+3	end	l	g	1
+3	middle	m	g	1
+3	end	i	l	1
+3	end	r	i	1
+3	start	f	o	1
+3	start	s	p	1
+3	start	o	e	1
+3	middle	t	h	1
+3	end	f		1
+3	end	f	r	1
+3	middle	h	t	1
+3	start	q	k	1
+3	end	p	t	1
+3	end	o	e	1
+3	end	l	y	1
+3	end	y	g	1
+3	start	o	t	1
+3	end	e	y	1
+3	end	m	s	1
+3	middle	p	f	1
+3	end	y	a	1
+3	end		e	1
+3	start	y	m	1
+3	end	y	t	1
+3	start	p	t	1
+3	end	o	n	1
+3	end	s	d	1
+3	middle	f	p	1
+3	end	d	s	1
+3	end	g	l	1
+3	start	f	y	1
+3	end	y	f	1
+3	end	a	y	1
+3	end	p	l	1
+3	end	y	e	1
+3	middle	y		1
+3	start	t	o	1
+3	middle	i	a	1
+3	end	y	k	1
+3	middle	e	s	1
+3	start	r	p	1
+3	end	l	i	1
+3	start	y	d	1
+3	middle	l	e	1
+3	middle	l	p	1
+3	middle	f	r	1
+3	middle	y	e	1
+3	middle		p	1
+3	middle	p	l	1
+3	start	l	g	1
+3	end	d	g	1
+3	end	s	m	1
+3	end		m	1
+3	middle	h	e	1
+3	end	y	h	1
+3	end	r	t	1
+3	end	t	y	1
+3	middle	q	l	1
+3	start	f	l	1
+3	end	s	o	1
+3	start	p	k	1
+3	end	y	r	1
+3	middle	d	r	1
+3	middle	k	f	1
+3	middle	p	r	1
+3	end	m	n	1
+3	end	s	g	1
+3	start	m	y	1
+3	start	m	l	1
+3	start	k	a	1
+3	start	r	k	1
+3	middle	d	s	1
+3	middle	l	d	1
+3	start	r	a	1
+3	start	r	l	1
+3	start	e	k	1
+3	start	d	a	1
+3	middle	l	r	1
+3	middle	a	i	1
+3	start	k	l	1
+3	middle	d	o	1
+3	start	c		1
+3	end	k	o	1
+3	middle		r	1
+3	middle	t	p	1
+3	end	o	a	1
+3	middle	f	e	1
+3	end	k	y	1
+3	middle	r		1
+3	start	q	o	1

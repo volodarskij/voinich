@@ -1,0 +1,10 @@
+mode	scope	all_events	tested_events	sides	windows	no_unknown	latin_starts	free	plain	rs	unit	flip	state
+ZL	all	28	27	18	729	342	2604949	0	0	0	0	0	0
+ZL	outside_M1	25	24	16	571	250	2604949	0	0	0	0	0	0
+ZL	f84r	1	1	1	44	36	2604949	0	0	0	0	0	0
+IT	all	25	24	16	763	748	2604949	0	0	0	0	0	0
+IT	outside_M1	21	20	13	563	548	2604949	0	0	0	0	0	0
+IT	f84r	1	1	1	44	44	2604949	0	0	0	0	0	0
+ZL+	all	22	19	11	514	254	2604949	0	0	0	0	0	0
+ZL+	outside_M1	19	16	9	353	164	2604949	0	0	0	0	0	0
+ZL+	f84r	1	1	1	45	32	2604949	0	0	0	0	0	0

@@ -1,0 +1,321 @@
+order	rule	common	row	tail	eva	start	rest	word	needed	available	count	doubled
+1	q_silent	356	ok	aiin	okaiin	co	actus	coactus	BP	BP	3	0
+1	q_silent	356	ok	ain	okain	co	actae	coactae	BP	BP	3	0
+1	q_silent	356	ok	al	okal	co	ngruat	congruat	BZ	BZ	2	0
+1	q_silent	356	ok	ar	okar	co	acto	coacto	B	BPZ	4	0
+1	q_silent	356	ok	chdy	okchdy	co	cta	cocta	B	BP	94	0
+1	q_silent	356	ok	chedy	okchedy	co	acta	coacta		BPZ	15	0
+1	q_silent	356	ok	chey	okchey	co	a	coa		P	1	0
+1	q_silent	356	ok	chy	okchy	co		co		B	1	0
+1	q_silent	356	ok	edy	okedy	co	nstare	constare	BZ	BPZ	14	0
+1	q_silent	356	ok	eedy	okeedy	co	actum	coactum		-BP	8	0
+1	q_silent	356	ok	eey	okeey	co	ctis	coctis	Z	PZ	10	0
+1	q_silent	356	ok	eol	okeol	co	gnita	cognita	Z	-BPZ	10	0
+1	q_silent	356	ok	ey	okey	co	lle	colle	Z	PZ	7	0
+1	q_silent	356	ok	ol	okol	co	nsistunt	consistunt	BPZ	BPZ	4	0
+1	q_silent	356	ok	or	okor	co	cti	cocti	P	BP	29	0
+1	q_silent	356	ok	y	oky	co	ncipiat	concipiat	PZ	PZ	5	0
+1	q_silent	356	ot	aiin	otaiin	i	actus	iactus	Z	PZ	3	0
+1	q_silent	356	ot	ain	otain	i	actae	iactae		B	1	0
+1	q_silent	356	ot	al	otal	i	ngruat	ingruat	PZ	PZ	2	0
+1	q_silent	356	ot	ar	otar	i	acto	iacto		P	1	0
+1	q_silent	356	ot	chdy	otchdy	i	cta	icta	B	BZ	3	0
+1	q_silent	356	ot	chedy	otchedy	i	acta	iacta		Z	1	0
+1	q_silent	356	ot	chey	otchey	i	a	ia		B	1	0
+1	q_silent	356	ot	chy	otchy	i		i		-BPZ	165	1
+1	q_silent	356	ot	edy	otedy	i	nstare	instare	BZ	BZ	4	0
+1	q_silent	356	ot	eedy	oteedy	i	actum	iactum	B	B	2	0
+1	q_silent	356	ot	eey	oteey	i	ctis	ictis	B	B	2	0
+1	q_silent	356	ot	eol	oteol	i	gnita	ignita	P	P	1	0
+1	q_silent	356	ot	ey	otey	i	lle	ille	Z	-BPZ	86	0
+1	q_silent	356	ot	ol	otol	i	nsistunt	insistunt	BZ	-BZ	5	0
+1	q_silent	356	ot	or	otor	i	cti	icti	Z	-BZ	3	0
+1	q_silent	356	ot	y	oty	i	ncipiat	incipiat	BZ	-BPZ	11	0
+1	q_silent	356	qok	aiin	qokaiin	co	actus	coactus		BP	3	0
+1	q_silent	356	qok	ain	qokain	co	actae	coactae		BP	3	0
+1	q_silent	356	qok	al	qokal	co	ngruat	congruat	B	BZ	2	0
+1	q_silent	356	qok	ar	qokar	co	acto	coacto		BPZ	4	0
+1	q_silent	356	qok	chdy	qokchdy	co	cta	cocta		BP	94	0
+1	q_silent	356	qok	chedy	qokchedy	co	acta	coacta		BPZ	15	0
+1	q_silent	356	qok	chey	qokchey	co	a	coa		P	1	0
+1	q_silent	356	qok	chy	qokchy	co		co		B	1	0
+1	q_silent	356	qok	edy	qokedy	co	nstare	constare		BPZ	14	0
+1	q_silent	356	qok	eedy	qokeedy	co	actum	coactum		-BP	8	0
+1	q_silent	356	qok	eey	qokeey	co	ctis	coctis		PZ	10	0
+1	q_silent	356	qok	eol	qokeol	co	gnita	cognita		-BPZ	10	0
+1	q_silent	356	qok	ey	qokey	co	lle	colle		PZ	7	0
+1	q_silent	356	qok	ol	qokol	co	nsistunt	consistunt		BPZ	4	0
+1	q_silent	356	qok	or	qokor	co	cti	cocti		BP	29	0
+1	q_silent	356	qok	y	qoky	co	ncipiat	concipiat		PZ	5	0
+1	q_silent	356	qot	aiin	qotaiin	i	actus	iactus		PZ	3	0
+1	q_silent	356	qot	ain	qotain	i	actae	iactae		B	1	0
+1	q_silent	356	qot	al	qotal	i	ngruat	ingruat		PZ	2	0
+1	q_silent	356	qot	ar	qotar	i	acto	iacto		P	1	0
+1	q_silent	356	qot	chdy	qotchdy	i	cta	icta		BZ	3	0
+1	q_silent	356	qot	chedy	qotchedy	i	acta	iacta		Z	1	0
+1	q_silent	356	qot	chey	qotchey	i	a	ia		B	1	0
+1	q_silent	356	qot	chy	qotchy	i		i		-BPZ	165	1
+1	q_silent	356	qot	edy	qotedy	i	nstare	instare	B	BZ	4	0
+1	q_silent	356	qot	eedy	qoteedy	i	actum	iactum		B	2	0
+1	q_silent	356	qot	eey	qoteey	i	ctis	ictis		B	2	0
+1	q_silent	356	qot	eol	qoteol	i	gnita	ignita		P	1	0
+1	q_silent	356	qot	ey	qotey	i	lle	ille		-BPZ	86	0
+1	q_silent	356	qot	ol	qotol	i	nsistunt	insistunt		-BZ	5	0
+1	q_silent	356	qot	or	qotor	i	cti	icti		-BZ	3	0
+1	q_silent	356	qot	y	qoty	i	ncipiat	incipiat		-BPZ	11	0
+1	four	23	ok	aiin	okaiin	de	cocta	decocta	BP	-BP	198	0
+1	four	23	ok	ain	okain	de	cisis	decisis	BP	BP	3	0
+1	four	23	ok	al	okal	de	est	deest	BZ	BPZ	11	0
+1	four	23	ok	ar	okar	de	cidenda	decidenda	B	B	1	0
+1	four	23	ok	chdy	okchdy	de	cidit	decidit	B	-BP	7	0
+1	four	23	ok	chedy	okchedy	de	cessit	decessit		B	2	0
+1	four	23	ok	chey	okchey	de	cedunt	decedunt		B	1	0
+1	four	23	ok	chy	okchy	de	cedat	decedat		BPZ	5	0
+1	four	23	ok	edy	okedy	de	cidere	decidere	BZ	BPZ	11	0
+1	four	23	ok	eedy	okeedy	de	ciderent	deciderent		BP	2	0
+1	four	23	ok	eey	okeey	de	cipere	decipere	Z	PZ	2	0
+1	four	23	ok	eol	okeol	de	cidunt	decidunt	Z	BPZ	15	0
+1	four	23	ok	ey	okey	de	cedens	decedens	Z	Z	1	0
+1	four	23	ok	ol	okol	de		de	BPZ	-BPZ	1005	0
+1	four	23	ok	or	okor	de	cedit	decedit	P	BP	3	0
+1	four	23	ok	y	oky	de	cidat	decidat	PZ	PZ	3	0
+1	four	23	ot	aiin	otaiin	in	cocta	incocta	Z	BPZ	6	0
+1	four	23	ot	ain	otain	in	cisis	incisis		BP	5	0
+1	four	23	ot	al	otal	in	est	inest	PZ	-BPZ	31	0
+1	four	23	ot	ar	otar	in	cidenda	incidenda		B	13	0
+1	four	23	ot	chdy	otchdy	in	cidit	incidit	B	BP	48	0
+1	four	23	ot	chedy	otchedy	in	cessit	incessit		P	2	0
+1	four	23	ot	chey	otchey	in	cedunt	incedunt		-BP	3	0
+1	four	23	ot	chy	otchy	in	cedat	incedat		-	1	0
+1	four	23	ot	edy	otedy	in	cidere	incidere	BZ	BPZ	36	0
+1	four	23	ot	eedy	oteedy	in	ciderent	inciderent	B	B	4	0
+1	four	23	ot	eey	oteey	in	cipere	incipere	B	B	5	0
+1	four	23	ot	eol	oteol	in	cidunt	incidunt	P	BP	5	0
+1	four	23	ot	ey	otey	in	cedens	incedens	Z	Z	1	0
+1	four	23	ot	ol	otol	in		in	BZ	-BPZ	9690	0
+1	four	23	ot	or	otor	in	cedit	incedit	Z	Z	1	0
+1	four	23	ot	y	oty	in	cidat	incidat	BZ	BPZ	18	0
+1	four	23	qok	aiin	qokaiin	ex	cocta	excocta		-BP	5	0
+1	four	23	qok	ain	qokain	ex	cisis	excisis		BP	5	0
+1	four	23	qok	al	qokal	ex	est	exest	B	BP	4	0
+1	four	23	qok	ar	qokar	ex	cidenda	excidenda		B	18	0
+1	four	23	qok	chdy	qokchdy	ex	cidit	excidit		B	17	0
+1	four	23	qok	chedy	qokchedy	ex	cessit	excessit		BP	7	0
+1	four	23	qok	chey	qokchey	ex	cedunt	excedunt		BPZ	10	0
+1	four	23	qok	chy	qokchy	ex	cedat	excedat		-BPZ	5	0
+1	four	23	qok	edy	qokedy	ex	cidere	excidere		BP	19	0
+1	four	23	qok	eedy	qokeedy	ex	ciderent	exciderent		B	1	0
+1	four	23	qok	eey	qokeey	ex	cipere	excipere		BPZ	5	0
+1	four	23	qok	eol	qokeol	ex	cidunt	excidunt		-B	10	0
+1	four	23	qok	ey	qokey	ex	cedens	excedens		BPZ	7	0
+1	four	23	qok	ol	qokol	ex		ex		-BPZ	3178	0
+1	four	23	qok	or	qokor	ex	cedit	excedit		-BPZ	16	0
+1	four	23	qok	y	qoky	ex	cidat	excidat		-BP	10	0
+1	four	23	qot	aiin	qotaiin	prae	cocta	praecocta		P	1	0
+1	four	23	qot	ain	qotain	prae	cisis	praecisis		BP	6	0
+1	four	23	qot	al	qotal	prae	est	praeest		P	1	0
+1	four	23	qot	ar	qotar	prae	cidenda	praecidenda		B	2	0
+1	four	23	qot	chdy	qotchdy	prae	cidit	praecidit		-	2	0
+1	four	23	qot	chedy	qotchedy	prae	cessit	praecessit		BP	2	0
+1	four	23	qot	chey	qotchey	prae	cedunt	praecedunt		-	1	0
+1	four	23	qot	chy	qotchy	prae	cedat	praecedat		P	1	0
+1	four	23	qot	edy	qotedy	prae	cidere	praecidere	B	BP	4	0
+1	four	23	qot	eedy	qoteedy	prae	ciderent	praeciderent		B	1	0
+1	four	23	qot	eey	qoteey	prae	cipere	praecipere		BP	2	0
+1	four	23	qot	eol	qoteol	prae	cidunt	praecidunt		BP	2	0
+1	four	23	qot	ey	qotey	prae	cedens	praecedens		P	1	0
+1	four	23	qot	ol	qotol	prae		prae		-BPZ	15	0
+1	four	23	qot	or	qotor	prae	cedit	praecedit		BPZ	5	0
+1	four	23	qot	y	qoty	prae	cidat	praecidat		-	1	0
+-1	four	647	ok	aiin	okaiin	a	public	publica	BP	BPZ	11	0
+-1	four	647	ok	ain	okain	a	medic	medica	BP	BP	8	0
+-1	four	647	ok	al	okal	a	solid	solida	BZ	BPZ	12	0
+-1	four	647	ok	ar	okar	a	uerb	uerba	B	-BPZ	21	0
+-1	four	647	ok	chdy	okchdy	a	sorb	sorba	B	BP	7	0
+-1	four	647	ok	chedy	okchedy	a	acerb	acerba		BP	8	0
+-1	four	647	ok	chey	okchey	a	alb	alba		-BPZ	75	0
+-1	four	647	ok	chy	okchy	a		a		-BPZ	1870	0
+-1	four	647	ok	edy	okedy	a	long	longa	BZ	-BPZ	60	0
+-1	four	647	ok	eedy	okeedy	a	graec	graeca		-BPZ	41	0
+-1	four	647	ok	eey	okeey	a	loc	loca	Z	-BPZ	29	0
+-1	four	647	ok	eol	okeol	a	sicc	sicca	Z	-BPZ	70	0
+-1	four	647	ok	ey	okey	a	gelid	gelida	Z	BPZ	7	0
+-1	four	647	ok	ol	okol	a	e	ea	BPZ	-BPZ	749	0
+-1	four	647	ok	or	okor	a	uad	uada	P	-BPZ	5	0
+-1	four	647	ok	y	oky	a	secund	secunda	PZ	-BPZ	53	0
+-1	four	647	ot	aiin	otaiin	um	public	publicum	Z	-PZ	3	0
+-1	four	647	ot	ain	otain	um	medic	medicum		BP	14	0
+-1	four	647	ot	al	otal	um	solid	solidum	PZ	-BPZ	15	0
+-1	four	647	ot	ar	otar	um	uerb	uerbum		P	1	0
+-1	four	647	ot	chdy	otchdy	um	sorb	sorbum	B	BP	2	0
+-1	four	647	ot	chedy	otchedy	um	acerb	acerbum		B	4	0
+-1	four	647	ot	chey	otchey	um	alb	album		-BP	77	0
+-1	four	647	ot	chy	otchy	um		um		-B	9	0
+-1	four	647	ot	edy	otedy	um	long	longum	BZ	-BPZ	29	0
+-1	four	647	ot	eedy	oteedy	um	graec	graecum	B	-BPZ	49	0
+-1	four	647	ot	eey	oteey	um	loc	locum	B	-BPZ	66	0
+-1	four	647	ot	eol	oteol	um	sicc	siccum	P	-BP	31	0
+-1	four	647	ot	ey	otey	um	gelid	gelidum	Z	Z	1	0
+-1	four	647	ot	ol	otol	um	e	eum	BZ	-BPZ	188	0
+-1	four	647	ot	or	otor	um	uad	uadum	Z	PZ	2	0
+-1	four	647	ot	y	oty	um	secund	secundum	BZ	-BPZ	64	0
+-1	four	647	qok	aiin	qokaiin	o	public	publico		P	3	0
+-1	four	647	qok	ain	qokain	o	medic	medico		BP	14	0
+-1	four	647	qok	al	qokal	o	solid	solido	B	BP	4	0
+-1	four	647	qok	ar	qokar	o	uerb	uerbo		-BP	4	0
+-1	four	647	qok	chdy	qokchdy	o	sorb	sorbo		P	3	0
+-1	four	647	qok	chedy	qokchedy	o	acerb	acerbo		BP	2	0
+-1	four	647	qok	chey	qokchey	o	alb	albo		-BP	67	0
+-1	four	647	qok	chy	qokchy	o		o		-BP	26	0
+-1	four	647	qok	edy	qokedy	o	long	longo		-BPZ	30	0
+-1	four	647	qok	eedy	qokeedy	o	graec	graeco		-BPZ	53	0
+-1	four	647	qok	eey	qokeey	o	loc	loco		-BPZ	195	0
+-1	four	647	qok	eol	qokeol	o	sicc	sicco		-BP	23	0
+-1	four	647	qok	ey	qokey	o	gelid	gelido		Z	1	0
+-1	four	647	qok	ol	qokol	o	e	eo		-BPZ	909	0
+-1	four	647	qok	or	qokor	o	uad	uado		-B	4	0
+-1	four	647	qok	y	qoky	o	secund	secundo		BPZ	35	0
+-1	four	647	qot	aiin	qotaiin	is	public	publicis		PZ	4	0
+-1	four	647	qot	ain	qotain	is	medic	medicis		BP	37	0
+-1	four	647	qot	al	qotal	is	solid	solidis		-P	2	0
+-1	four	647	qot	ar	qotar	is	uerb	uerbis		BPZ	6	0
+-1	four	647	qot	chdy	qotchdy	is	sorb	sorbis		P	2	0
+-1	four	647	qot	chedy	qotchedy	is	acerb	acerbis		P	4	0
+-1	four	647	qot	chey	qotchey	is	alb	albis		-BP	18	0
+-1	four	647	qot	chy	qotchy	is		is		-BPZ	348	0
+-1	four	647	qot	edy	qotedy	is	long	longis	B	-BP	33	0
+-1	four	647	qot	eedy	qoteedy	is	graec	graecis		-BPZ	118	0
+-1	four	647	qot	eey	qoteey	is	loc	locis		-BPZ	166	0
+-1	four	647	qot	eol	qoteol	is	sicc	siccis		BP	41	0
+-1	four	647	qot	ey	qotey	is	gelid	gelidis		-P	2	0
+-1	four	647	qot	ol	qotol	is	e	eis		-BP	26	0
+-1	four	647	qot	or	qotor	is	uad	uadis		-PZ	3	0
+-1	four	647	qot	y	qoty	is	secund	secundis		BP	3	0
+-1	q_fixed	313	ok	aiin	okaiin	i	loc	loci	BP	BPZ	23	0
+-1	q_fixed	313	ok	ain	okain	i	bulb	bulbi	BP	BP	20	0
+-1	q_fixed	313	ok	al	okal	i	pute	putei	BZ	-BZ	4	0
+-1	q_fixed	313	ok	ar	okar	i	sorb	sorbi	B	BP	2	0
+-1	q_fixed	313	ok	chdy	okchdy	i	graec	graeci	B	-BPZ	436	0
+-1	q_fixed	313	ok	chedy	okchedy	i	alb	albi		BP	39	0
+-1	q_fixed	313	ok	chey	okchey	i	cib	cibi		BP	86	0
+-1	q_fixed	313	ok	chy	okchy	i		i		-BPZ	165	1
+-1	q_fixed	313	ok	edy	okedy	i	ill	illi	BZ	-BPZ	117	0
+-1	q_fixed	313	ok	eedy	okeedy	i	morb	morbi		-BP	67	0
+-1	q_fixed	313	ok	eey	okeey	i	umbilic	umbilici	Z	BZ	3	0
+-1	q_fixed	313	ok	eol	okeol	i	modic	modici	Z	BPZ	5	0
+-1	q_fixed	313	ok	ey	okey	i	e	ei	Z	-BPZ	189	0
+-1	q_fixed	313	ok	ol	okol	i	ali	alii	BPZ	-BPZ	420	0
+-1	q_fixed	313	ok	or	okor	i	suc	suci	P	BP	59	0
+-1	q_fixed	313	ok	y	oky	i	radi	radii	PZ	BPZ	13	0
+-1	q_fixed	313	ot	aiin	otaiin	o	loc	loco	Z	-BPZ	195	0
+-1	q_fixed	313	ot	ain	otain	o	bulb	bulbo		P	6	0
+-1	q_fixed	313	ot	al	otal	o	pute	puteo	PZ	-BPZ	5	0
+-1	q_fixed	313	ot	ar	otar	o	sorb	sorbo		P	3	0
+-1	q_fixed	313	ot	chdy	otchdy	o	graec	graeco	B	-BPZ	53	0
+-1	q_fixed	313	ot	chedy	otchedy	o	alb	albo		-BP	67	0
+-1	q_fixed	313	ot	chey	otchey	o	cib	cibo		-BP	208	0
+-1	q_fixed	313	ot	chy	otchy	o		o		-BP	26	0
+-1	q_fixed	313	ot	edy	otedy	o	ill	illo	BZ	-BPZ	90	0
+-1	q_fixed	313	ot	eedy	oteedy	o	morb	morbo	B	BPZ	126	0
+-1	q_fixed	313	ot	eey	oteey	o	umbilic	umbilico	B	B	9	0
+-1	q_fixed	313	ot	eol	oteol	o	modic	modico	P	BP	19	0
+-1	q_fixed	313	ot	ey	otey	o	e	eo	Z	-BPZ	909	0
+-1	q_fixed	313	ot	ol	otol	o	ali	alio	BZ	-BPZ	173	0
+-1	q_fixed	313	ot	or	otor	o	suc	suco	Z	-BPZ	196	0
+-1	q_fixed	313	ot	y	oty	o	radi	radio	BZ	BZ	5	0
+-1	q_fixed	313	qok	aiin	qokaiin	is	loc	locis		-BPZ	166	0
+-1	q_fixed	313	qok	ain	qokain	is	bulb	bulbis		BP	6	0
+-1	q_fixed	313	qok	al	qokal	is	pute	puteis	B	-BPZ	9	0
+-1	q_fixed	313	qok	ar	qokar	is	sorb	sorbis		P	2	0
+-1	q_fixed	313	qok	chdy	qokchdy	is	graec	graecis		-BPZ	118	0
+-1	q_fixed	313	qok	chedy	qokchedy	is	alb	albis		-BP	18	0
+-1	q_fixed	313	qok	chey	qokchey	is	cib	cibis		-BP	106	0
+-1	q_fixed	313	qok	chy	qokchy	is		is		-BPZ	348	0
+-1	q_fixed	313	qok	edy	qokedy	is	ill	illis		-BPZ	82	0
+-1	q_fixed	313	qok	eedy	qokeedy	is	morb	morbis		BP	130	0
+-1	q_fixed	313	qok	eey	qokeey	is	umbilic	umbilicis		P	2	0
+-1	q_fixed	313	qok	eol	qokeol	is	modic	modicis		-BP	7	0
+-1	q_fixed	313	qok	ey	qokey	is	e	eis		-BP	26	0
+-1	q_fixed	313	qok	ol	qokol	is	ali	aliis		-BPZ	247	0
+-1	q_fixed	313	qok	or	qokor	is	suc	sucis		BP	9	0
+-1	q_fixed	313	qok	y	qoky	is	radi	radiis		-PZ	8	0
+-1	q_fixed	313	qot	aiin	qotaiin	os	loc	locos		BP	3	0
+-1	q_fixed	313	qot	ain	qotain	os	bulb	bulbos		BP	8	0
+-1	q_fixed	313	qot	al	qotal	os	pute	puteos		P	1	0
+-1	q_fixed	313	qot	ar	qotar	os	sorb	sorbos		P	1	0
+-1	q_fixed	313	qot	chdy	qotchdy	os	graec	graecos		-BPZ	52	0
+-1	q_fixed	313	qot	chedy	qotchedy	os	alb	albos		-P	5	0
+-1	q_fixed	313	qot	chey	qotchey	os	cib	cibos		-BPZ	54	0
+-1	q_fixed	313	qot	chy	qotchy	os		os		-BPZ	201	0
+-1	q_fixed	313	qot	edy	qotedy	os	ill	illos	B	-BPZ	22	0
+-1	q_fixed	313	qot	eedy	qoteedy	os	morb	morbos		-BPZ	53	0
+-1	q_fixed	313	qot	eey	qoteey	os	umbilic	umbilicos		B	1	0
+-1	q_fixed	313	qot	eol	qoteol	os	modic	modicos		BPZ	3	0
+-1	q_fixed	313	qot	ey	qotey	os	e	eos		-BPZ	127	0
+-1	q_fixed	313	qot	ol	qotol	os	ali	alios		-BPZ	56	0
+-1	q_fixed	313	qot	or	qotor	os	suc	sucos		-PZ	4	0
+-1	q_fixed	313	qot	y	qoty	os	radi	radios		-PZ	9	0
+-1	q_silent	2279	ok	aiin	okaiin	m	solida	solidam	BP	BP	2	0
+-1	q_silent	2279	ok	ain	okain	m	sicca	siccam	BP	BPZ	7	0
+-1	q_silent	2279	ok	al	okal	m	alia	aliam	BZ	BPZ	33	0
+-1	q_silent	2279	ok	ar	okar	m	alba	albam	B	-BPZ	9	0
+-1	q_silent	2279	ok	chdy	okchdy	m	pastinaca	pastinacam	B	BP	6	0
+-1	q_silent	2279	ok	chedy	okchedy	m	gleba	glebam		-P	2	0
+-1	q_silent	2279	ok	chey	okchey	m	a	am		BZ	6	0
+-1	q_silent	2279	ok	chy	okchy	m		m		-BPZ	85	0
+-1	q_silent	2279	ok	edy	okedy	m	ea	eam	BZ	-BPZ	262	0
+-1	q_silent	2279	ok	eedy	okeedy	m	inproba	inprobam		Z	1	0
+-1	q_silent	2279	ok	eey	okeey	m	herba	herbam	Z	-BPZ	75	0
+-1	q_silent	2279	ok	eol	okeol	m	formica	formicam	Z	Z	1	0
+-1	q_silent	2279	ok	ey	okey	m	linea	lineam	Z	BPZ	5	0
+-1	q_silent	2279	ok	ol	okol	m	uia	uiam	BPZ	-BPZ	9	0
+-1	q_silent	2279	ok	or	okor	m	medica	medicam	P	BP	4	0
+-1	q_silent	2279	ok	y	oky	m	plaga	plagam	PZ	BPZ	23	0
+-1	q_silent	2279	ot	aiin	otaiin	s	solida	solidas	Z	Z	1	0
+-1	q_silent	2279	ot	ain	otain	s	sicca	siccas		P	3	0
+-1	q_silent	2279	ot	al	otal	s	alia	alias	PZ	-BPZ	165	0
+-1	q_silent	2279	ot	ar	otar	s	alba	albas		BPZ	10	0
+-1	q_silent	2279	ot	chdy	otchdy	s	pastinaca	pastinacas	B	B	1	0
+-1	q_silent	2279	ot	chedy	otchedy	s	gleba	glebas		-P	4	0
+-1	q_silent	2279	ot	chey	otchey	s	a	as		BZ	3	0
+-1	q_silent	2279	ot	chy	otchy	s		s		-BPZ	58	0
+-1	q_silent	2279	ot	edy	otedy	s	ea	eas	BZ	-BPZ	137	0
+-1	q_silent	2279	ot	eedy	oteedy	s	inproba	inprobas	B	B	1	0
+-1	q_silent	2279	ot	eey	oteey	s	herba	herbas	B	-BPZ	39	0
+-1	q_silent	2279	ot	eol	oteol	s	formica	formicas	P	-P	2	0
+-1	q_silent	2279	ot	ey	otey	s	linea	lineas	Z	-BPZ	12	0
+-1	q_silent	2279	ot	ol	otol	s	uia	uias	BZ	-BPZ	10	0
+-1	q_silent	2279	ot	or	otor	s	medica	medicas	Z	PZ	8	0
+-1	q_silent	2279	ot	y	oty	s	plaga	plagas	BZ	BPZ	10	0
+-1	q_silent	2279	qok	aiin	qokaiin	m	solida	solidam		BP	2	0
+-1	q_silent	2279	qok	ain	qokain	m	sicca	siccam		BPZ	7	0
+-1	q_silent	2279	qok	al	qokal	m	alia	aliam	B	BPZ	33	0
+-1	q_silent	2279	qok	ar	qokar	m	alba	albam		-BPZ	9	0
+-1	q_silent	2279	qok	chdy	qokchdy	m	pastinaca	pastinacam		BP	6	0
+-1	q_silent	2279	qok	chedy	qokchedy	m	gleba	glebam		-P	2	0
+-1	q_silent	2279	qok	chey	qokchey	m	a	am		BZ	6	0
+-1	q_silent	2279	qok	chy	qokchy	m		m		-BPZ	85	0
+-1	q_silent	2279	qok	edy	qokedy	m	ea	eam		-BPZ	262	0
+-1	q_silent	2279	qok	eedy	qokeedy	m	inproba	inprobam		Z	1	0
+-1	q_silent	2279	qok	eey	qokeey	m	herba	herbam		-BPZ	75	0
+-1	q_silent	2279	qok	eol	qokeol	m	formica	formicam		Z	1	0
+-1	q_silent	2279	qok	ey	qokey	m	linea	lineam		BPZ	5	0
+-1	q_silent	2279	qok	ol	qokol	m	uia	uiam		-BPZ	9	0
+-1	q_silent	2279	qok	or	qokor	m	medica	medicam		BP	4	0
+-1	q_silent	2279	qok	y	qoky	m	plaga	plagam		BPZ	23	0
+-1	q_silent	2279	qot	aiin	qotaiin	s	solida	solidas		Z	1	0
+-1	q_silent	2279	qot	ain	qotain	s	sicca	siccas		P	3	0
+-1	q_silent	2279	qot	al	qotal	s	alia	alias		-BPZ	165	0
+-1	q_silent	2279	qot	ar	qotar	s	alba	albas		BPZ	10	0
+-1	q_silent	2279	qot	chdy	qotchdy	s	pastinaca	pastinacas		B	1	0
+-1	q_silent	2279	qot	chedy	qotchedy	s	gleba	glebas		-P	4	0
+-1	q_silent	2279	qot	chey	qotchey	s	a	as		BZ	3	0
+-1	q_silent	2279	qot	chy	qotchy	s		s		-BPZ	58	0
+-1	q_silent	2279	qot	edy	qotedy	s	ea	eas	B	-BPZ	137	0
+-1	q_silent	2279	qot	eedy	qoteedy	s	inproba	inprobas		B	1	0
+-1	q_silent	2279	qot	eey	qoteey	s	herba	herbas		-BPZ	39	0
+-1	q_silent	2279	qot	eol	qoteol	s	formica	formicas		-P	2	0
+-1	q_silent	2279	qot	ey	qotey	s	linea	lineas		-BPZ	12	0
+-1	q_silent	2279	qot	ol	qotol	s	uia	uias		-BPZ	10	0
+-1	q_silent	2279	qot	or	qotor	s	medica	medicas		PZ	8	0
+-1	q_silent	2279	qot	y	qoty	s	plaga	plagas		BPZ	10	0

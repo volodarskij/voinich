@@ -1,0 +1,10 @@
+version	where	mark	source	mark_pattern	source_pattern	matches	all_words	contains_chty
+ZL_split	f104r.28	valschvbrensonimgafmicho	olkeechyorcharcheeolsoro	ABCDEFAGHIJDKJLMNBOMLEFK	ABCDDEFGAHEFIHEFDDABJAHA	[]	olkeechy or char cheeo l s or or aiin atam ysheodaiin shody yteedy cheedar or air cheoltar arodly	False
+ZL_split	f104r.28	valschvbrensonimgeismilch	olkeechyorcharcheeolsoror	ABCDEFAGHIJDKJLMNILDMLCEF	ABCDDEFGAHEFIHEFDDABJAHAH	[]	olkeechy or char cheeo l s or or aiin atam ysheodaiin shody yteedy cheedar or air cheoltar arodly	False
+ZL_split	f114v.21	chtyykeescheg	qokchdyotedal	ABCDDEFFGABFH	ABCDEFGBHIFJK	[]	qokchdy otedal dain aral ychedar shod qokaiin qotchey chockhy olkedy otechy ykedckhy	False
+ZL_join	f104r.28	valschvbrensonimgafmicho	olkeechyorcharcheeolsoro	ABCDEFAGHIJDKJLMNBOMLEFK	ABCDDEFGAHEFIHEFDDABJAHA	[]	olkeechy or char cheeol s or oraiin atam ysheodaiin shody yteedy cheedar orair cheoltar arodly	False
+ZL_join	f104r.28	valschvbrensonimgeismilch	olkeechyorcharcheeolsoror	ABCDEFAGHIJDKJLMNILDMLCEF	ABCDDEFGAHEFIHEFDDABJAHAH	[]	olkeechy or char cheeol s or oraiin atam ysheodaiin shody yteedy cheedar orair cheoltar arodly	False
+ZL_join	f114v.21	chtyykeescheg	qokchdyotedal	ABCDDEFFGABFH	ABCDEFGBHIFJK	[]	qokchdy otedal dain aral ychedar shod qokaiin qotchey chockhy olkedy otechy ykedckhy	False
+IT_split	f104r.28	valschvbrensonimgafmicho	olkeechyorcharcheeolsoro	ABCDEFAGHIJDKJLMNBOMLEFK	ABCDDEFGAHEFIHEFDDABJAHA	[]	olkeechy or char cheeol sor or aiin otam ysheo daiin shody yteedy cheedar or air cheoltar arodly	False
+IT_split	f104r.28	valschvbrensonimgeismilch	olkeechyorcharcheeolsoror	ABCDEFAGHIJDKJLMNILDMLCEF	ABCDDEFGAHEFIHEFDDABJAHAH	[]	olkeechy or char cheeol sor or aiin otam ysheo daiin shody yteedy cheedar or air cheoltar arodly	False
+IT_split	f114v.21	chtyykchscheg	qokchdyotedal	ABCDDEABFABGH	ABCDEFGBHIFJK	[]	qokchdy otedal dain aral ychedar shod qokaiin qotchey chockhy olkedy otechy ykedckhy	False

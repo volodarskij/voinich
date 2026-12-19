@@ -1,0 +1,1286 @@
+{
+  "01": {
+    "previous": {},
+    "grouped": {
+      "WHEN THE BELL RINGS ": [
+        [
+          "#c",
+          [
+            "~",
+            "1",
+            "6"
+          ]
+        ],
+        [
+          "first=c",
+          [
+            "~",
+            "1",
+            "6"
+          ]
+        ],
+        [
+          "#s",
+          [
+            "~",
+            "1",
+            "6"
+          ]
+        ],
+        [
+          "first=s",
+          [
+            "~",
+            "1",
+            "6"
+          ]
+        ]
+      ]
+    },
+    "counts_equal_and_same_length": {
+      "1,6": [
+        55,
+        160
+      ]
+    },
+    "positions": [
+      {
+        "types": 96,
+        "starting_q": 29,
+        "ending_y": 62
+      },
+      {
+        "types": 31,
+        "starting_q": 0,
+        "ending_y": 95
+      },
+      {
+        "types": 86,
+        "starting_q": 26,
+        "ending_y": 70
+      },
+      {
+        "types": 87,
+        "starting_q": 33,
+        "ending_y": 57
+      },
+      {
+        "types": 93,
+        "starting_q": 27,
+        "ending_y": 53
+      },
+      {
+        "types": 92,
+        "starting_q": 37,
+        "ending_y": 42
+      },
+      {
+        "types": 31,
+        "starting_q": 0,
+        "ending_y": 95
+      },
+      {
+        "types": 87,
+        "starting_q": 31,
+        "ending_y": 69
+      }
+    ]
+  },
+  "02": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {
+      "1,6": [
+        71,
+        160
+      ]
+    },
+    "positions": [
+      {
+        "types": 92,
+        "starting_q": 33,
+        "ending_y": 61
+      },
+      {
+        "types": 29,
+        "starting_q": 0,
+        "ending_y": 101
+      },
+      {
+        "types": 94,
+        "starting_q": 28,
+        "ending_y": 57
+      },
+      {
+        "types": 95,
+        "starting_q": 24,
+        "ending_y": 54
+      },
+      {
+        "types": 85,
+        "starting_q": 24,
+        "ending_y": 57
+      },
+      {
+        "types": 91,
+        "starting_q": 31,
+        "ending_y": 55
+      },
+      {
+        "types": 30,
+        "starting_q": 0,
+        "ending_y": 101
+      },
+      {
+        "types": 88,
+        "starting_q": 43,
+        "ending_y": 71
+      }
+    ]
+  },
+  "03": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 96,
+        "starting_q": 18,
+        "ending_y": 51
+      },
+      {
+        "types": 93,
+        "starting_q": 27,
+        "ending_y": 38
+      },
+      {
+        "types": 90,
+        "starting_q": 22,
+        "ending_y": 42
+      },
+      {
+        "types": 94,
+        "starting_q": 22,
+        "ending_y": 45
+      },
+      {
+        "types": 90,
+        "starting_q": 27,
+        "ending_y": 50
+      },
+      {
+        "types": 102,
+        "starting_q": 28,
+        "ending_y": 40
+      },
+      {
+        "types": 96,
+        "starting_q": 16,
+        "ending_y": 42
+      },
+      {
+        "types": 101,
+        "starting_q": 19,
+        "ending_y": 42
+      }
+    ]
+  },
+  "04": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 101,
+        "starting_q": 19,
+        "ending_y": 49
+      },
+      {
+        "types": 82,
+        "starting_q": 15,
+        "ending_y": 42
+      },
+      {
+        "types": 90,
+        "starting_q": 18,
+        "ending_y": 44
+      },
+      {
+        "types": 86,
+        "starting_q": 20,
+        "ending_y": 42
+      },
+      {
+        "types": 87,
+        "starting_q": 25,
+        "ending_y": 47
+      },
+      {
+        "types": 95,
+        "starting_q": 26,
+        "ending_y": 45
+      },
+      {
+        "types": 89,
+        "starting_q": 18,
+        "ending_y": 45
+      },
+      {
+        "types": 85,
+        "starting_q": 10,
+        "ending_y": 58
+      }
+    ]
+  },
+  "05": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 97,
+        "starting_q": 22,
+        "ending_y": 57
+      },
+      {
+        "types": 95,
+        "starting_q": 31,
+        "ending_y": 60
+      },
+      {
+        "types": 84,
+        "starting_q": 38,
+        "ending_y": 56
+      },
+      {
+        "types": 92,
+        "starting_q": 22,
+        "ending_y": 62
+      },
+      {
+        "types": 89,
+        "starting_q": 38,
+        "ending_y": 63
+      },
+      {
+        "types": 97,
+        "starting_q": 34,
+        "ending_y": 46
+      },
+      {
+        "types": 88,
+        "starting_q": 33,
+        "ending_y": 56
+      },
+      {
+        "types": 93,
+        "starting_q": 34,
+        "ending_y": 57
+      }
+    ]
+  },
+  "06": {
+    "previous": {
+      "THE RED THREAD MARKS": [
+        [
+          "prev[4]=now[4].final"
+        ]
+      ]
+    },
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 101,
+        "starting_q": 19,
+        "ending_y": 52
+      },
+      {
+        "types": 97,
+        "starting_q": 14,
+        "ending_y": 44
+      },
+      {
+        "types": 92,
+        "starting_q": 14,
+        "ending_y": 41
+      },
+      {
+        "types": 93,
+        "starting_q": 22,
+        "ending_y": 38
+      },
+      {
+        "types": 95,
+        "starting_q": 12,
+        "ending_y": 45
+      },
+      {
+        "types": 99,
+        "starting_q": 14,
+        "ending_y": 52
+      },
+      {
+        "types": 85,
+        "starting_q": 25,
+        "ending_y": 49
+      },
+      {
+        "types": 87,
+        "starting_q": 19,
+        "ending_y": 47
+      }
+    ]
+  },
+  "07": {
+    "previous": {
+      "KEEP THESE PAGES AWA": [
+        [
+          "prev[2]=now[2].initial",
+          "prev[2]=now[3].initial"
+        ],
+        [
+          "prev[3]=now[2].initial",
+          "prev[3]=now[3].initial"
+        ]
+      ]
+    },
+    "grouped": {
+      "KEEP THESE PAGES AWA": [
+        [
+          "#c",
+          [
+            "2",
+            "3"
+          ]
+        ],
+        [
+          "first=c",
+          [
+            "2",
+            "3"
+          ]
+        ],
+        [
+          "#s",
+          [
+            "2",
+            "3"
+          ]
+        ],
+        [
+          "first=s",
+          [
+            "2",
+            "3"
+          ]
+        ],
+        [
+          "adjacent_copy",
+          [
+            "~",
+            "2"
+          ]
+        ]
+      ]
+    },
+    "counts_equal_and_same_length": {
+      "2,3": [
+        106,
+        160
+      ]
+    },
+    "positions": [
+      {
+        "types": 99,
+        "starting_q": 16,
+        "ending_y": 31
+      },
+      {
+        "types": 88,
+        "starting_q": 17,
+        "ending_y": 40
+      },
+      {
+        "types": 24,
+        "starting_q": 0,
+        "ending_y": 70
+      },
+      {
+        "types": 23,
+        "starting_q": 0,
+        "ending_y": 70
+      },
+      {
+        "types": 82,
+        "starting_q": 23,
+        "ending_y": 52
+      },
+      {
+        "types": 88,
+        "starting_q": 23,
+        "ending_y": 45
+      },
+      {
+        "types": 91,
+        "starting_q": 24,
+        "ending_y": 42
+      },
+      {
+        "types": 90,
+        "starting_q": 25,
+        "ending_y": 33
+      }
+    ]
+  },
+  "08": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 90,
+        "starting_q": 14,
+        "ending_y": 42
+      },
+      {
+        "types": 92,
+        "starting_q": 17,
+        "ending_y": 56
+      },
+      {
+        "types": 94,
+        "starting_q": 22,
+        "ending_y": 46
+      },
+      {
+        "types": 93,
+        "starting_q": 22,
+        "ending_y": 37
+      },
+      {
+        "types": 90,
+        "starting_q": 21,
+        "ending_y": 49
+      },
+      {
+        "types": 95,
+        "starting_q": 18,
+        "ending_y": 67
+      },
+      {
+        "types": 96,
+        "starting_q": 16,
+        "ending_y": 43
+      },
+      {
+        "types": 86,
+        "starting_q": 25,
+        "ending_y": 51
+      }
+    ]
+  },
+  "09": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 91,
+        "starting_q": 22,
+        "ending_y": 46
+      },
+      {
+        "types": 88,
+        "starting_q": 21,
+        "ending_y": 59
+      },
+      {
+        "types": 67,
+        "starting_q": 99,
+        "ending_y": 73
+      },
+      {
+        "types": 85,
+        "starting_q": 43,
+        "ending_y": 63
+      },
+      {
+        "types": 92,
+        "starting_q": 35,
+        "ending_y": 57
+      },
+      {
+        "types": 89,
+        "starting_q": 34,
+        "ending_y": 61
+      },
+      {
+        "types": 93,
+        "starting_q": 22,
+        "ending_y": 68
+      },
+      {
+        "types": 93,
+        "starting_q": 38,
+        "ending_y": 60
+      }
+    ]
+  },
+  "10": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 85,
+        "starting_q": 30,
+        "ending_y": 68
+      },
+      {
+        "types": 91,
+        "starting_q": 39,
+        "ending_y": 56
+      },
+      {
+        "types": 82,
+        "starting_q": 37,
+        "ending_y": 70
+      },
+      {
+        "types": 83,
+        "starting_q": 30,
+        "ending_y": 76
+      },
+      {
+        "types": 92,
+        "starting_q": 30,
+        "ending_y": 80
+      },
+      {
+        "types": 97,
+        "starting_q": 33,
+        "ending_y": 58
+      },
+      {
+        "types": 97,
+        "starting_q": 27,
+        "ending_y": 64
+      },
+      {
+        "types": 86,
+        "starting_q": 31,
+        "ending_y": 68
+      }
+    ]
+  },
+  "11": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 91,
+        "starting_q": 25,
+        "ending_y": 58
+      },
+      {
+        "types": 92,
+        "starting_q": 21,
+        "ending_y": 44
+      },
+      {
+        "types": 96,
+        "starting_q": 32,
+        "ending_y": 46
+      },
+      {
+        "types": 88,
+        "starting_q": 31,
+        "ending_y": 64
+      },
+      {
+        "types": 89,
+        "starting_q": 32,
+        "ending_y": 54
+      },
+      {
+        "types": 93,
+        "starting_q": 37,
+        "ending_y": 62
+      },
+      {
+        "types": 93,
+        "starting_q": 40,
+        "ending_y": 53
+      },
+      {
+        "types": 91,
+        "starting_q": 40,
+        "ending_y": 46
+      }
+    ]
+  },
+  "12": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 97,
+        "starting_q": 35,
+        "ending_y": 60
+      },
+      {
+        "types": 95,
+        "starting_q": 29,
+        "ending_y": 64
+      },
+      {
+        "types": 94,
+        "starting_q": 35,
+        "ending_y": 52
+      },
+      {
+        "types": 86,
+        "starting_q": 35,
+        "ending_y": 64
+      },
+      {
+        "types": 95,
+        "starting_q": 38,
+        "ending_y": 57
+      },
+      {
+        "types": 80,
+        "starting_q": 34,
+        "ending_y": 61
+      },
+      {
+        "types": 86,
+        "starting_q": 25,
+        "ending_y": 66
+      },
+      {
+        "types": 89,
+        "starting_q": 33,
+        "ending_y": 65
+      }
+    ]
+  },
+  "13": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {
+      "2,3": [
+        95,
+        160
+      ]
+    },
+    "positions": [
+      {
+        "types": 88,
+        "starting_q": 21,
+        "ending_y": 50
+      },
+      {
+        "types": 92,
+        "starting_q": 18,
+        "ending_y": 54
+      },
+      {
+        "types": 24,
+        "starting_q": 0,
+        "ending_y": 62
+      },
+      {
+        "types": 24,
+        "starting_q": 0,
+        "ending_y": 62
+      },
+      {
+        "types": 81,
+        "starting_q": 17,
+        "ending_y": 51
+      },
+      {
+        "types": 93,
+        "starting_q": 19,
+        "ending_y": 48
+      },
+      {
+        "types": 101,
+        "starting_q": 17,
+        "ending_y": 48
+      },
+      {
+        "types": 97,
+        "starting_q": 17,
+        "ending_y": 43
+      }
+    ]
+  },
+  "14": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {
+      "3,5": [
+        0,
+        0
+      ]
+    },
+    "positions": [
+      {
+        "types": 95,
+        "starting_q": 30,
+        "ending_y": 48
+      },
+      {
+        "types": 87,
+        "starting_q": 23,
+        "ending_y": 61
+      },
+      {
+        "types": 93,
+        "starting_q": 33,
+        "ending_y": 56
+      },
+      {
+        "types": 89,
+        "starting_q": 31,
+        "ending_y": 59
+      },
+      {
+        "types": 94,
+        "starting_q": 27,
+        "ending_y": 58
+      },
+      {
+        "types": 87,
+        "starting_q": 37,
+        "ending_y": 56
+      },
+      {
+        "types": 89,
+        "starting_q": 23,
+        "ending_y": 63
+      },
+      {
+        "types": 92,
+        "starting_q": 37,
+        "ending_y": 61
+      }
+    ]
+  },
+  "15": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 90,
+        "starting_q": 30,
+        "ending_y": 56
+      },
+      {
+        "types": 84,
+        "starting_q": 36,
+        "ending_y": 60
+      },
+      {
+        "types": 81,
+        "starting_q": 34,
+        "ending_y": 58
+      },
+      {
+        "types": 84,
+        "starting_q": 26,
+        "ending_y": 63
+      },
+      {
+        "types": 93,
+        "starting_q": 17,
+        "ending_y": 54
+      },
+      {
+        "types": 97,
+        "starting_q": 32,
+        "ending_y": 59
+      },
+      {
+        "types": 91,
+        "starting_q": 25,
+        "ending_y": 76
+      },
+      {
+        "types": 91,
+        "starting_q": 35,
+        "ending_y": 65
+      }
+    ]
+  },
+  "16": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 91,
+        "starting_q": 17,
+        "ending_y": 37
+      },
+      {
+        "types": 86,
+        "starting_q": 28,
+        "ending_y": 59
+      },
+      {
+        "types": 88,
+        "starting_q": 14,
+        "ending_y": 42
+      },
+      {
+        "types": 86,
+        "starting_q": 20,
+        "ending_y": 34
+      },
+      {
+        "types": 95,
+        "starting_q": 13,
+        "ending_y": 39
+      },
+      {
+        "types": 95,
+        "starting_q": 30,
+        "ending_y": 48
+      },
+      {
+        "types": 90,
+        "starting_q": 23,
+        "ending_y": 47
+      },
+      {
+        "types": 93,
+        "starting_q": 15,
+        "ending_y": 56
+      }
+    ]
+  },
+  "17": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 102,
+        "starting_q": 31,
+        "ending_y": 40
+      },
+      {
+        "types": 96,
+        "starting_q": 16,
+        "ending_y": 44
+      },
+      {
+        "types": 92,
+        "starting_q": 23,
+        "ending_y": 50
+      },
+      {
+        "types": 100,
+        "starting_q": 15,
+        "ending_y": 48
+      },
+      {
+        "types": 85,
+        "starting_q": 15,
+        "ending_y": 36
+      },
+      {
+        "types": 89,
+        "starting_q": 14,
+        "ending_y": 36
+      },
+      {
+        "types": 89,
+        "starting_q": 20,
+        "ending_y": 41
+      },
+      {
+        "types": 90,
+        "starting_q": 17,
+        "ending_y": 67
+      }
+    ]
+  },
+  "18": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {
+      "3,5": [
+        0,
+        0
+      ]
+    },
+    "positions": [
+      {
+        "types": 95,
+        "starting_q": 34,
+        "ending_y": 61
+      },
+      {
+        "types": 88,
+        "starting_q": 32,
+        "ending_y": 50
+      },
+      {
+        "types": 82,
+        "starting_q": 30,
+        "ending_y": 53
+      },
+      {
+        "types": 79,
+        "starting_q": 43,
+        "ending_y": 63
+      },
+      {
+        "types": 100,
+        "starting_q": 27,
+        "ending_y": 50
+      },
+      {
+        "types": 85,
+        "starting_q": 35,
+        "ending_y": 39
+      },
+      {
+        "types": 87,
+        "starting_q": 19,
+        "ending_y": 59
+      },
+      {
+        "types": 85,
+        "starting_q": 42,
+        "ending_y": 67
+      }
+    ]
+  },
+  "19": {
+    "previous": {},
+    "grouped": {
+      "MEET ME WHERE THE TW": [
+        [
+          "#q",
+          [
+            "~",
+            "2"
+          ]
+        ],
+        [
+          "first=q",
+          [
+            "~",
+            "2"
+          ]
+        ]
+      ]
+    },
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 85,
+        "starting_q": 26,
+        "ending_y": 57
+      },
+      {
+        "types": 88,
+        "starting_q": 31,
+        "ending_y": 70
+      },
+      {
+        "types": 67,
+        "starting_q": 104,
+        "ending_y": 66
+      },
+      {
+        "types": 88,
+        "starting_q": 43,
+        "ending_y": 57
+      },
+      {
+        "types": 90,
+        "starting_q": 38,
+        "ending_y": 52
+      },
+      {
+        "types": 92,
+        "starting_q": 31,
+        "ending_y": 52
+      },
+      {
+        "types": 93,
+        "starting_q": 31,
+        "ending_y": 61
+      },
+      {
+        "types": 86,
+        "starting_q": 40,
+        "ending_y": 58
+      }
+    ]
+  },
+  "20": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {
+      "0,7": [
+        0,
+        0
+      ]
+    },
+    "positions": [
+      {
+        "types": 94,
+        "starting_q": 21,
+        "ending_y": 35
+      },
+      {
+        "types": 98,
+        "starting_q": 17,
+        "ending_y": 57
+      },
+      {
+        "types": 86,
+        "starting_q": 18,
+        "ending_y": 50
+      },
+      {
+        "types": 81,
+        "starting_q": 24,
+        "ending_y": 59
+      },
+      {
+        "types": 97,
+        "starting_q": 16,
+        "ending_y": 48
+      },
+      {
+        "types": 91,
+        "starting_q": 22,
+        "ending_y": 46
+      },
+      {
+        "types": 91,
+        "starting_q": 27,
+        "ending_y": 43
+      },
+      {
+        "types": 89,
+        "starting_q": 20,
+        "ending_y": 34
+      }
+    ]
+  },
+  "21": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 102,
+        "starting_q": 26,
+        "ending_y": 60
+      },
+      {
+        "types": 90,
+        "starting_q": 35,
+        "ending_y": 65
+      },
+      {
+        "types": 82,
+        "starting_q": 32,
+        "ending_y": 79
+      },
+      {
+        "types": 88,
+        "starting_q": 42,
+        "ending_y": 74
+      },
+      {
+        "types": 93,
+        "starting_q": 37,
+        "ending_y": 77
+      },
+      {
+        "types": 82,
+        "starting_q": 31,
+        "ending_y": 73
+      },
+      {
+        "types": 85,
+        "starting_q": 27,
+        "ending_y": 62
+      },
+      {
+        "types": 89,
+        "starting_q": 28,
+        "ending_y": 81
+      }
+    ]
+  },
+  "22": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 94,
+        "starting_q": 19,
+        "ending_y": 45
+      },
+      {
+        "types": 94,
+        "starting_q": 9,
+        "ending_y": 57
+      },
+      {
+        "types": 88,
+        "starting_q": 20,
+        "ending_y": 46
+      },
+      {
+        "types": 90,
+        "starting_q": 16,
+        "ending_y": 38
+      },
+      {
+        "types": 85,
+        "starting_q": 13,
+        "ending_y": 49
+      },
+      {
+        "types": 92,
+        "starting_q": 17,
+        "ending_y": 46
+      },
+      {
+        "types": 90,
+        "starting_q": 23,
+        "ending_y": 46
+      },
+      {
+        "types": 96,
+        "starting_q": 23,
+        "ending_y": 42
+      }
+    ]
+  },
+  "23": {
+    "previous": {},
+    "grouped": {
+      "THE ROAD IS CLEAR AF": [
+        [
+          "last=y",
+          [
+            "7"
+          ]
+        ]
+      ]
+    },
+    "counts_equal_and_same_length": {},
+    "positions": [
+      {
+        "types": 91,
+        "starting_q": 21,
+        "ending_y": 52
+      },
+      {
+        "types": 97,
+        "starting_q": 30,
+        "ending_y": 39
+      },
+      {
+        "types": 87,
+        "starting_q": 21,
+        "ending_y": 33
+      },
+      {
+        "types": 95,
+        "starting_q": 18,
+        "ending_y": 47
+      },
+      {
+        "types": 86,
+        "starting_q": 19,
+        "ending_y": 44
+      },
+      {
+        "types": 82,
+        "starting_q": 17,
+        "ending_y": 41
+      },
+      {
+        "types": 93,
+        "starting_q": 18,
+        "ending_y": 36
+      },
+      {
+        "types": 90,
+        "starting_q": 21,
+        "ending_y": 50
+      }
+    ]
+  },
+  "24": {
+    "previous": {},
+    "grouped": {},
+    "counts_equal_and_same_length": {
+      "0,7": [
+        0,
+        0
+      ]
+    },
+    "positions": [
+      {
+        "types": 94,
+        "starting_q": 24,
+        "ending_y": 46
+      },
+      {
+        "types": 89,
+        "starting_q": 25,
+        "ending_y": 49
+      },
+      {
+        "types": 97,
+        "starting_q": 32,
+        "ending_y": 51
+      },
+      {
+        "types": 88,
+        "starting_q": 24,
+        "ending_y": 40
+      },
+      {
+        "types": 87,
+        "starting_q": 17,
+        "ending_y": 49
+      },
+      {
+        "types": 89,
+        "starting_q": 15,
+        "ending_y": 48
+      },
+      {
+        "types": 94,
+        "starting_q": 28,
+        "ending_y": 32
+      },
+      {
+        "types": 91,
+        "starting_q": 14,
+        "ending_y": 52
+      }
+    ]
+  }
+}

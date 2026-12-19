@@ -1,0 +1,121 @@
+group	hand	position	metric	n	pages	shift	lo	hi	p
+k	1	first	F	24	47	-0.05469			
+k	1	first	H	24	47	0.061133			
+k	1	first	rel_h	23	46	0.768504			
+k	1	start	F	22	45	-0.086839			
+k	1	start	H	22	45	0.02107			
+k	1	start	rel_h	22	43	0.598221			
+k	2	first	F	10	31	0.079189			
+k	2	first	H	10	31	0.132328			
+k	2	first	rel_h	9	28	0.757435			
+k	2	start	F	10	30	-0.042627			
+k	2	start	H	10	30	-0.003163			
+k	2	start	rel_h	10	26	0.422329			
+k	3	first	F	8	24	-0.018084			
+k	3	first	H	8	24	-0.031996			
+k	3	first	rel_h	8	24	0.616904			
+k	3	start	F	8	29	-0.009023			
+k	3	start	H	8	29	0.006354			
+k	3	start	rel_h	8	29	0.372862			
+k	ALL	first	F	43	106	-0.009217			
+k	ALL	first	H	43	106	0.066304			
+k	ALL	first	rel_h	41	102	0.737536			
+k	ALL	start	F	41	107	-0.054612			
+k	ALL	start	H	41	107	0.018393			
+k	ALL	start	rel_h	41	101	0.502095			
+kt	1	first	F	27	86	-0.120764			
+kt	1	first	H	27	86	0.02678			
+kt	1	first	rel_h	27	80	0.790001			
+kt	1	start	F	24	68	-0.133268			
+kt	1	start	H	24	68	0.012066			
+kt	1	start	rel_h	24	64	0.641488			
+kt	2	first	F	10	34	0.120692			
+kt	2	first	H	10	34	0.147164			
+kt	2	first	rel_h	9	27	0.73002			
+kt	2	start	F	10	33	-0.017074			
+kt	2	start	H	10	33	-0.002751			
+kt	2	start	rel_h	10	25	0.444534			
+kt	3	first	F	8	30	0.008467			
+kt	3	first	H	8	30	-0.018545			
+kt	3	first	rel_h	8	30	0.688291			
+kt	3	start	F	8	29	-0.019969			
+kt	3	start	H	8	29	0.000906			
+kt	3	start	rel_h	8	29	0.418056			
+kt	ALL	first	F	47	158	-0.045491	-0.096638	0.004536	0.956621
+kt	ALL	first	H	47	158	0.043167	0.000854	0.084597	0.025199
+kt	ALL	first	rel_h	46	145	0.762889	0.696644	0.828653	2e-05
+kt	ALL	start	F	43	133	-0.079635	-0.117938	-0.040864	0.9998
+kt	ALL	start	H	43	133	0.010482	-0.025353	0.045887	0.289214
+kt	ALL	start	rel_h	43	121	0.546683	0.469581	0.627321	2e-05
+n	1	first	F	27	70	-0.149638			
+n	1	first	H	27	70	-0.070874			
+n	1	first	rel_h	27	70	0.138685			
+n	1	start	F	23	50	-0.10926			
+n	1	start	H	23	50	-0.078451			
+n	1	start	rel_h	23	49	0.179206			
+n	2	first	F	9	15	0.026861			
+n	2	first	H	9	15	0.11509			
+n	2	first	rel_h	9	15	0.205235			
+n	2	start	F	8	21	0.03374			
+n	2	start	H	8	21	0.050776			
+n	2	start	rel_h	8	21	-0.013239			
+n	3	first	F	8	24	0.086637			
+n	3	first	H	8	24	0.091656			
+n	3	first	rel_h	8	24	0.049178			
+n	3	start	F	8	27	0.027789			
+n	3	start	H	8	27	0.070612			
+n	3	start	rel_h	8	27	0.084341			
+n	ALL	first	F	46	113	-0.058491			
+n	ALL	first	H	46	113	0.010902			
+n	ALL	first	rel_h	46	113	0.132111			
+n	ALL	start	F	40	99	-0.054461			
+n	ALL	start	H	40	99	-0.020608			
+n	ALL	start	rel_h	40	98	0.113163			
+short	1	first	F	27	109	0.016734			
+short	1	first	H	27	109	-0.008985			
+short	1	first	rel_h	27	93	0.035272			
+short	1	start	F	26	77	-0.028619			
+short	1	start	H	26	77	-0.016183			
+short	1	start	rel_h	25	66	-0.01345			
+short	2	first	F	11	40	0.071471			
+short	2	first	H	11	40	0.0602			
+short	2	first	rel_h	10	27	0.023604			
+short	2	start	F	10	35	-0.006256			
+short	2	start	H	10	35	-0.011172			
+short	2	start	rel_h	10	23	-0.033429			
+short	3	first	F	8	30	0.047314			
+short	3	first	H	8	30	0.001756			
+short	3	first	rel_h	8	30	0.001246			
+short	3	start	F	8	29	-0.002798			
+short	3	start	H	8	29	-0.007565			
+short	3	start	rel_h	8	29	0.044184			
+short	ALL	first	F	48	188	0.036052	0.015949	0.056544	0.00044
+short	ALL	first	H	48	188	0.008704	-0.012326	0.029885	0.218676
+short	ALL	first	rel_h	47	158	0.0227	-0.002352	0.049584	0.049319
+short	ALL	start	F	45	144	-0.020278	-0.042691	0.000346	0.965161
+short	ALL	start	H	45	144	-0.015388	-0.03165	-1.2e-05	0.970541
+short	ALL	start	rel_h	44	121	-0.005449	-0.032178	0.021232	0.653967
+t	1	first	F	27	70	-0.151393			
+t	1	first	H	27	70	-0.007626			
+t	1	first	rel_h	27	64	0.816226			
+t	1	start	F	21	54	-0.124703			
+t	1	start	H	21	54	0.020313			
+t	1	start	rel_h	21	52	0.625066			
+t	2	first	F	9	19	0.194145			
+t	2	first	H	9	19	0.017531			
+t	2	first	rel_h	9	16	0.61038			
+t	2	start	F	9	23	0.087258			
+t	2	start	H	9	23	0.024181			
+t	2	start	rel_h	9	21	0.288614			
+t	3	first	F	8	24	0.001468			
+t	3	first	H	8	24	-0.035881			
+t	3	first	rel_h	8	24	0.697025			
+t	3	start	F	8	29	-0.042913			
+t	3	start	H	8	29	-0.019367			
+t	3	start	rel_h	8	29	0.418869			
+t	ALL	first	F	46	120	-0.058019			
+t	ALL	first	H	46	120	-0.010952			
+t	ALL	first	rel_h	46	111	0.749831			
+t	ALL	start	F	39	107	-0.054644			
+t	ALL	start	H	39	107	0.008628			
+t	ALL	start	rel_h	39	103	0.498557			

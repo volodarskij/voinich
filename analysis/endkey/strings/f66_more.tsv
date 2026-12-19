@@ -1,0 +1,13 @@
+mode	count	n	base_T	base_diff	four	four_diff	four_plus_eod	four_plus_eod_diff	seven	seven_diff	eight	eight_diff
+rev	T_extensions	1	1	0	1	0	0	0	1	0	0	0
+rev	keys	1	1	0	1	0	0	0	1	0	0	0
+X	T_extensions	17	51	34	18	1	0	0	17	0	0	0
+X	keys	17	17	15	17	1	0	0	17	0	0	0
+e	T_extensions	1	327	326	1	0	1	0	1	0	1	0
+e	keys	1	1	1	1	0	1	0	1	0	1	0
+o	T_extensions	16374	923747	907373	18404	13026	887	609	13885	8785	356	273
+o	keys	16374	16374	8235	5689	1151	362	91	5184	741	127	44
+skipX	T_extensions	4254	18438	14184	4822	1371	4	0	4203	753	4	0
+skipX	keys	4254	4254	1703	3574	472	4	0	3470	273	4	0
+y	T_extensions	14	67	53	21	7	21	7	19	5	19	5
+y	keys	14	14	8	14	5	14	5	14	3	14	3

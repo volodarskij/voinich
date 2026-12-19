@@ -1,0 +1,69 @@
+signs a d e ee iin k o q r t y
+six, min collisions, e != ee, min collisions given e != ee 3518 0 1510 0
+collision counts [(0, 1), (1, 90), (2, 436), (3, 971), (4, 1152), (5, 622), (6, 164), (7, 45), (8, 33), (9, 4)]
+word frequency alone cumulative min_collisions cumulative_distinct_e_ee min_collisions_distinct_e_ee
+qokeey 136 2323 2323 1 315 1
+aiin 174 3153 2089 1 308 1
+ar 127 3172 1954 1 302 1
+daiin 104 1033 622 1 110 1
+qokaiin 102 2631 486 1 94 1
+okaiin 86 1157 159 2 19 3
+okeey 80 1199 116 2 8 8
+otaiin 67 1283 99 2 8 8
+or 65 2522 74 2 8 8
+y 60 3518 74 2 8 8
+oteey 52 1780 72 2 8 8
+otar 51 1330 49 2 6 8
+otedy 48 2503 47 2 4 8
+okeedy 39 2068 39 2 4 8
+o 38 3518 39 2 4 8
+okar 38 1138 38 3 4 8
+dar 36 1007 28 3 2 8
+raiin 35 1267 16 5 2 8
+r 33 3518 16 5 2 8
+kaiin 32 1183 14 7 2 8
+all accepted for length >= 0
+all accepted for length >= 3
+all accepted for length >= 4
+Top 50, readable outside six 20 1403
+all best hit types, their tokens, minus collisions (20, 1403, -7) max tokens independently 1403
+iuxxxxxlxxi lxxxui lxxxui xxxui lxxix lxxix lxxxi lxxxi
+rejected
+injective best hit types, their tokens, minus collisions (9, 619, 0) max tokens independently 619
+euitnrapmls partus parius altus parem palen paris parts
+rejected qokeey=parts daiin=uen qokaiin=paren okaiin=aren okeey=arts otaiin=alen oteey=alts otar=alem okar=arem dar=uem kaiin=ren
+qokeey best hit types, their tokens, minus collisions (20, 1403, -7) max tokens independently 1403
+iuxxxxxlxxi lxxxui lxxxui xxxui lxxix lxxix lxxxi lxxxi
+rejected
+qokeey, e != ee best hit types, their tokens, minus collisions (20, 1403, -8) max tokens independently 1403
+iiiuixxxixi xxxuii xxxiii xxuii xxxii xxxii xxxii xxxui
+rejected
+readings all:  ['lxxxui', 'xuiiii', 'xxiiii', 'xxuiii', 'xxxiii', 'xxxuii']
+all with at least one Roman numeral in seed: 14
+After rejecting canonical Roman numerals >= 3 letters (u=v) 3472
+qokeey 2280 1 301 1
+aiin 2046 1 294 1
+ar 1911 1 288 1
+daiin 598 1 102 1
+qokaiin 462 1 86 1
+okaiin 135 2 11 3
+okeey 92 2 0 -
+otaiin 75 2 0 -
+or 50 2 0 -
+y 50 2 0 -
+oteey 48 2 0 -
+otar 29 2 0 -
+otedy 29 2 0 -
+okeedy 21 2 0 -
+o 21 2 0 -
+okar 20 3 0 -
+dar 14 3 0 -
+raiin 2 5 0 -
+r 2 5 0 -
+kaiin 0 - 0 -
+no numerals shortest rejected additions of size 9 count 16
+ar daiin okaiin okeey otar okar dar raiin kaiin [2, 2, 1, 2, 1, 2, 1, 16, 2]
+ar daiin okaiin okeey okeedy okar dar raiin kaiin [1, 2, 1, 3, 1, 4, 1, 13, 2]
+ar daiin okaiin oteey otar okar dar raiin kaiin [1, 2, 1, 2, 1, 3, 3, 18, 4]
+no numerals and distinct e,ee shortest rejected additions of size 2 count 1
+okeey otedy [485, 121]

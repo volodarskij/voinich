@@ -1,0 +1,10 @@
+open56 8 22 176 3242
+ZL 8 16 128 6348
+IT 8 16 128 6389
+strict 8 14 112 4322
+ZL_all 8 36 288 11821
+IT_all 8 34 272 11748
+strict_all 8 26 208 7514
+f66r 8 0 0 0
+f96r 8 0 0 0
+both on same line, strict [('f66r.54', 1), ('f96r.2', 1)]

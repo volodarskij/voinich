@@ -1,0 +1,16 @@
+mode	model	length	first_error	place	group	expected	actual	right_after	known_after	total_errors
+ZL	plain	59	23	f84r.23:10	shedy	r	s	0	11	13
+ZL	rs	59	24	f84r.23:11	ol	o	l	0	11	12
+ZL	unit	59	24	f84r.23:11	ol	n	l	0	11	12
+ZL	flip	59	26	f84r.23:13	ol	o	p	0	11	11
+ZL	state	59	26	f84r.23:13	ol	l	p	0	11	11
+IT	plain	58	23	f84r.23:10	shedy	r	s	0	10	12
+IT	rs	58	24	f84r.23:11	ol	o	l	0	10	11
+IT	unit	58	24	f84r.23:11	ol	n	l	0	10	11
+IT	flip	58	29	f84r.24:3	shedy	r	u	0	10	10
+IT	state	58	29	f84r.24:3	shedy	s	u	0	10	10
+ZL+	plain	54	22	f84r.23:10	shedy	r	a	0	7	9
+ZL+	rs	54	22	f84r.23:10	shedy	s	a	0	7	9
+ZL+	unit	54	22	f84r.23:10	shedy	s	a	0	7	9
+ZL+	flip	54	22	f84r.23:10	shedy	s	a	0	7	9
+ZL+	state	54	22	f84r.23:10	shedy	s	a	0	7	9

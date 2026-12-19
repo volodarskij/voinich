@@ -1,0 +1,219 @@
+w1	w2	count	leaves	loc
+okaiin	okaiin	6	4	f16v.9:2 f33r.6:6 f40r.9:6 f40r.9:7 f113v.22:1 f113v.22:8
+okaiin	okal	3	3	f85r1.15:3 f107v.17:5 f108r.12:8
+okaiin	okar	2	2	f40r.4:6 f107r.11:9
+okaiin	otaiin	6	5	f15r.11:1 f105v.34:6 f107r.34:8 f107v.32:4 f112v.9:4 f114v.31:6
+okaiin	otain	2	2	f111v.43:6 f112r.31:4
+okaiin	otar	2	2	f105v.24:2 f113v.22:9
+okaiin	otedy	3	2	f76v.31:7 f114r.12:4 f114r.31:4
+okaiin	oteedy	2	2	f76v.7:3 f113r.50:9
+okaiin	oteey	2	2	f106v.41:6 f112r.29:6
+okaiin	qokaiin	2	2	f86v6.16:2 f113v.19:4
+okain	okaiin	2	2	f80r.47:3 f107r.21:3
+okain	okal	2	2	f50v.3:8 f111v.51:4
+okain	okar	2	2	f58v.30:7 f80v.30:6
+okain	qokain	3	2	f103r.18:6 f106r.29:6 f106r.47:2
+okal	okaiin	2	2	f76r.13:4 f99v.33:4
+okal	otal	2	2	f33r.5:8 f58r.18:9
+okar	okedy	4	4	f33v.8:6 f40r.2:2 f84v.19:9 f108r.33:7
+okar	otar	5	4	f48v.6:3 f75r.34:6 f75r.36:5 f85r1.29:10 f104r.8:10
+okchedy	qokal	2	2	f81v.24:2 f112r.40:5
+okedy	okedy	4	3	f31r.10:3 f84r.46:5 f84v.14:6 f108r.33:8
+okedy	okey	2	2	f31v.3:4 f84v.22:7
+okedy	otedy	3	3	f76r.46:3 f84r.25:10 f108r.3:6
+okedy	qokedy	6	6	f31r.10:4 f75r.44:3 f78v.6:8 f83r.12:7 f84v.14:7 f108r.27:7
+okedy	qokeedy	2	2	f66r.51:5 f84v.8:2
+okedy	qoky	4	3	f77r.22:9 f84r.36:9 f84v.7:4 f103r.21:7
+okeedy	otedy	3	3	f43r.12:8 f76v.7:7 f81v.10:4
+okeedy	qokain	2	2	f78r.19:4 f106v.23:12
+okeedy	qokeedy	7	6	f79v.13:7 f83r.30:2 f103r.36:3 f108r.40:3 f108v.50:5 f111r.20:8 f112v.15:2
+okeedy	qokeey	3	2	f103v.3:10 f103v.12:4 f112r.14:5
+okeedy	qoky	2	2	f81v.5:5 f116r.15:7
+okeey	okeey	5	5	f101r.4:19 f103v.27:3 f104v.44:7 f111r.2:3 f116r.2:4
+okeey	oky	2	2	f1r.25:2 f81v.11:3
+okeey	qokar	2	2	f75r.1:2 f103r.13:4
+okeey	qokeedy	3	3	f106v.43:2 f108v.13:8 f112v.4:6
+okeey	qokeey	9	7	f3r.14:3 f99r.50:2 f102r2.11:4 f103r.27:2 f108r.27:4 f108r.42:1 f108v.52:10 f111v.9:8 f112r.9:3
+okeey	qokol	2	2	f41v.4:8 f79v.14:3
+okeol	okeol	2	2	f99v.38:4 f102v2.18:3
+okey	okal	2	2	f34v.11:5 f58v.28:2
+okey	okeey	2	2	f89r2.14:10 f102v2.36:7
+okol	okaiin	2	2	f24v.4:3 f114v.31:5
+otaiin	okal	2	2	f112v.8:4 f114v.38:6
+otaiin	okeedy	2	2	f79v.28:7 f112r.14:4
+otaiin	okeey	2	2	f105v.33:7 f113v.40:7
+otaiin	otaiin	4	4	f38r.2:4 f101r.7:5 f104r.45:10 f113v.31:8
+otaiin	otain	3	3	f78v.31:5 f86v5.3:8 f106v.29:6
+otaiin	otal	5	4	f50r.7:4 f105v.12:9 f106v.19:2 f114v.31:7 f114v.37:5
+otaiin	otar	3	3	f66v.11:6 f105v.26:3 f107r.34:9
+otaiin	otedy	3	3	f83r.22:7 f108r.2:7 f113v.5:2
+otain	okain	2	2	f58v.35:2 f76v.5:2
+otain	okar	3	3	f76r.44:9 f82v.21:8 f113v.44:3
+otain	otain	3	2	f79r.18:6 f103v.15:10 f103v.24:8
+otain	otal	3	3	f79r.18:7 f82v.35:6 f113r.6:6
+otain	otar	2	2	f112r.4:3 f116r.18:9
+otal	okaiin	2	2	f107v.26:6 f113r.32:5
+otal	otaiin	2	2	f108r.2:6 f114v.30:7
+otal	otal	2	2	f86v6.42:3 f107r.51:6
+otal	qokal	3	3	f58v.21:5 f95r2.7:2 f103r.21:4
+otar	otaiin	2	2	f86v3.24:7 f105v.12:8
+otar	otchy	2	2	f85r1.29:11 f94v.4:2
+otar	otedy	2	2	f78v.7:8 f114r.20:10
+otar	qotain	2	2	f111v.3:10 f113v.21:2
+otchedy	qokeedy	3	3	f83r.22:2 f108v.5:4 f112v.24:4
+otchedy	qoty	2	2	f113r.10:11 f114r.29:13
+otchey	qokeey	2	2	f83r.26:1 f106v.38:3
+otedy	okedy	4	4	f39v.13:3 f76r.46:4 f84v.14:5 f108r.46:5
+otedy	otal	2	2	f78r.10:4 f108r.32:7
+otedy	qokain	3	3	f78v.8:2 f106r.43:4 f111v.11:7
+otedy	qokedy	5	4	f76v.7:8 f78r.7:2 f108r.31:7 f108r.48:8 f111v.5:4
+otedy	qokeedy	5	5	f105r.3:9 f106r.46:3 f108v.1:3 f111r.38:8 f112r.15:4
+otedy	qotar	2	2	f76v.31:8 f103v.27:8
+otedy	qotedy	3	2	f75r.45:7 f75v.7:9 f84v.3:3
+otedy	qoty	2	2	f84r.25:6 f116r.20:13
+oteedy	okedy	3	2	f108r.39:11 f111v.4:9 f111v.41:6
+oteedy	okeey	2	2	f103r.26:1 f112r.6:2
+oteedy	oteey	2	2	f105r.18:10 f112r.12:7
+oteedy	qokeedy	4	3	f78v.8:4 f108r.47:7 f108v.8:3 f113v.5:8
+oteedy	qokeey	2	2	f111r.4:2 f113v.49:3
+oteedy	qokey	2	2	f107v.48:1 f112r.38:6
+oteedy	qotaiin	2	2	f104v.35:4 f105v.3:10
+oteedy	qotar	2	2	f84r.41:2 f116r.4:9
+oteedy	qoty	2	2	f86v3.25:8 f104v.12:6
+oteey	otain	3	3	f80r.39:3 f103r.11:2 f107v.48:7
+oteey	otal	2	2	f41r.4:8 f103v.23:7
+oteey	oty	2	2	f79v.29:9 f113r.1:6
+oteey	qokaiin	2	2	f82r.26:7 f113r.9:3
+oteey	qokain	2	2	f80r.36:4 f104r.43:7
+oteey	qokeedy	2	2	f111r.12:6 f112v.4:4
+oteey	qokeey	2	2	f79v.24:8 f112r.29:7
+otey	okaiin	2	2	f34r.5:10 f76v.31:6
+otey	qokedy	2	2	f76r.5:7 f80v.6:7
+otey	qokeey	2	2	f103r.36:7 f112r.11:5
+otol	oty	3	3	f9v.4:6 f76v.32:9 f106v.44:10
+oty	qoty	2	2	f46v.3:8 f80r.24:7
+qokaiin	okain	5	5	f55r.12:8 f76r.26:8 f80v.30:5 f81v.4:1 f106r.19:4
+qokaiin	okal	5	4	f58v.10:7 f104r.37:8 f107r.32:3 f113v.14:9 f113v.33:4
+qokaiin	okar	3	3	f55v.8:3 f86v6.35:9 f113v.19:5
+qokaiin	otaiin	4	2	f104r.34:6 f104r.44:8 f104r.45:9 f114r.32:3
+qokaiin	otain	2	2	f107r.14:9 f114v.41:5
+qokaiin	otal	4	3	f76r.50:7 f107r.46:10 f107v.13:6 f108r.22:4
+qokaiin	qokar	3	3	f80r.13:7 f86v6.28:1 f107r.8:7
+qokain	okaiin	4	4	f75v.42:5 f77r.27:2 f81v.6:1 f86v6.16:9
+qokain	okain	5	3	f80r.19:9 f80r.32:6 f84v.25:1 f111v.22:6 f111v.49:7
+qokain	okal	3	3	f75v.3:3 f80r.12:7 f82v.16:7
+qokain	okar	2	2	f48v.6:2 f106r.43:5
+qokain	otain	3	3	f75v.67:2 f79r.18:5 f82v.35:5
+qokain	otal	3	3	f86v6.42:2 f107v.26:5 f116r.25:7
+qokain	otar	4	4	f75r.14:9 f95v1.2:4 f103v.14:9 f115r.44:6
+qokain	oteedy	2	2	f78v.8:3 f112r.28:4
+qokain	qokain	3	3	f77v.35:3 f80r.42:4 f115r.42:7
+qokal	okar	2	2	f75r.11:6 f104r.8:9
+qokal	okeey	2	2	f81v.24:3 f107v.15:2
+qokal	otal	3	3	f83v.30:3 f106v.12:8 f107r.41:4
+qokal	oty	3	2	f95v1.4:2 f103r.17:7 f103r.24:4
+qokal	qokal	3	3	f77v.39:4 f80r.13:4 f107v.14:5
+qokar	okaiin	2	2	f55r.3:7 f113v.19:3
+qokar	okar	6	5	f40r.2:1 f40r.5:2 f55r.2:7 f85r1.16:2 f86v6.28:2 f95r2.6:8
+qokar	otedy	2	2	f48v.5:5 f108r.39:5
+qokar	qokain	3	2	f80r.13:8 f80v.4:2 f86v6.16:8
+qokar	qokal	3	3	f81v.19:7 f107v.14:4 f108v.5:9
+qokar	qokey	2	2	f58v.32:3 f115v.16:9
+qokchdy	otar	2	2	f95r2.8:7 f105v.13:3
+qokchdy	qokaiin	2	2	f50r.4:4 f104r.20:3
+qokchdy	qokal	3	3	f75v.7:1 f76r.5:11 f107r.25:7
+qokchdy	qokchdy	2	2	f50r.5:3 f80v.8:6
+qokchdy	qokol	2	2	f66v.8:3 f106v.24:3
+qokedy	okain	4	4	f50v.3:7 f108r.34:3 f111r.23:6 f116r.24:1
+qokedy	okal	2	2	f77v.12:3 f84r.24:4
+qokedy	okar	3	3	f50v.6:5 f78r.8:2 f108r.7:5
+qokedy	okedy	4	4	f78r.15:3 f84v.8:1 f103r.4:2 f108r.33:3
+qokedy	okey	2	2	f34v.7:8 f78v.16:5
+qokedy	otal	3	3	f78r.31:3 f95v1.2:7 f107v.2:6
+qokedy	otar	2	2	f46v.2:6 f78v.7:7
+qokedy	otedy	7	7	f26v.2:3 f75r.44:4 f78v.8:1 f83r.21:2 f84v.12:2 f106r.10:7 f112r.24:6
+qokedy	oteedy	3	3	f76v.11:6 f79v.5:6 f105r.8:8
+qokedy	qokaiin	2	2	f103r.53:2 f107v.9:5
+qokedy	qokain	6	5	f75r.13:6 f77v.16:5 f77v.38:3 f78r.5:5 f108v.36:3 f115v.39:4
+qokedy	qokal	5	5	f41r.8:6 f77v.20:3 f83r.12:8 f103r.32:3 f108r.31:9
+qokedy	qokar	2	2	f80v.4:1 f115r.6:4
+qokedy	qokedy	15	8	f41r.3:5 f75r.13:4 f75r.13:5 f75r.38:3 f75v.14:3 f75v.46:4 f77v.24:6 f78r.7:3 f78r.7:6 f79v.19:5 f79v.19:6 f81v.18:7 fRos.140:2 f108r.26:7 f108r.31:8
+qokedy	qokeedy	14	7	f31r.10:5 f75r.37:4 f75r.38:4 f75r.42:2 f75v.47:7 f76r.52:2 f80r.15:1 f84r.15:4 f84r.22:6 f108r.31:3 f108r.48:9 f108v.12:6 f108v.33:8 f112v.33:4
+qokedy	qokeey	2	2	f76r.5:1 f77r.21:4
+qokedy	qokey	3	2	f78v.13:3 f84v.16:7 f84v.30:4
+qokedy	qoky	4	4	f75v.60:2 f77v.26:5 f83r.20:7 f84r.31:9
+qokedy	qotal	2	2	f79v.5:2 f83v.2:7
+qokedy	qoteedy	3	3	f79v.12:3 f83r.7:8 f111r.29:11
+qokeedy	okedy	3	3	f41r.9:1 f84v.38:2 f112r.15:5
+qokeedy	okeedy	4	3	f76v.8:5 f84v.8:3 f108v.8:4 f108v.42:6
+qokeedy	okeey	5	5	f41v.4:7 f84r.29:1 f106v.43:3 f111r.20:9 f112v.4:5
+qokeedy	otedy	3	3	f78r.10:3 f81r.15:4 f108r.38:3
+qokeedy	oteedy	4	4	f75r.41:2 f76v.3:2 f77r.11:7 f108v.35:8
+qokeedy	oteey	2	2	f104r.43:6 f108v.33:6
+qokeedy	qokaiin	5	5	f40v.17:2 f77r.26:2 f104v.9:4 f106r.46:4 f113v.33:3
+qokeedy	qokain	5	4	f79v.7:5 f79v.15:2 f83v.24:3 f112r.28:3 f116r.9:3
+qokeedy	qokal	7	5	f66r.51:6 f77v.35:6 f82r.2:5 f82r.5:3 f83v.7:9 f83v.19:3 f103r.41:11
+qokeedy	qokar	6	4	f77r.19:5 f79v.31:5 f79v.40:8 f80r.16:2 f80r.18:5 f82v.36:3
+qokeedy	qokedy	12	10	f26r.5:9 f26r.8:9 f41r.10:6 f75r.38:2 f76r.52:3 f77r.21:3 f78r.4:1 f78v.7:6 f84r.15:5 f105r.8:7 f108v.38:5 f111r.29:10
+qokeedy	qokeedy	18	9	f75r.38:1 f75r.39:2 f77r.19:4 f77r.29:3 f77r.42:3 f79v.4:1 f83v.18:3 f84r.22:7 f103r.45:1 f108r.48:10 f108r.49:3 f108v.38:2 f108v.40:3 f108v.40:4 f108v.45:6 f108v.52:3 f111r.18:8 f115v.22:6
+qokeedy	qokeey	9	5	f77r.42:4 f84r.17:7 f103r.36:4 f105r.3:10 f108r.42:3 f108v.6:6 f108v.13:4 f108v.47:4 f108v.49:8
+qokeedy	qokey	3	3	f75r.36:3 f78r.30:1 f108v.45:7
+qokeedy	qoky	4	4	f75r.6:7 f83r.30:3 f95r1.8:4 f112v.4:7
+qokeedy	qotain	3	3	f79v.4:2 f104r.6:8 f112v.23:8
+qokeedy	qotal	2	2	f76v.12:4 f77r.29:4
+qokeedy	qotedy	6	4	f77r.14:7 f77r.27:5 f77r.42:1 f80v.1:3 f82r.13:3 f115v.22:7
+qokeedy	qoteey	2	2	f75r.42:3 f77r.20:3
+qokeedy	qotey	2	2	f76r.16:8 f108v.40:5
+qokeey	okain	4	3	f58v.30:6 f79v.38:5 f79v.41:2 f112v.2:4
+qokeey	okeedy	2	2	f79v.38:2 f111v.38:9
+qokeey	okeey	7	5	f76r.16:4 f81v.11:2 f103r.27:9 f103r.50:7 f103v.4:3 f112r.13:5 f116r.17:3
+qokeey	okey	2	2	f79r.4:6 f103r.4:4
+qokeey	otedy	2	2	f84r.13:3 f108v.40:8
+qokeey	oteey	3	3	f79v.24:7 f83v.7:1 f100r.13:3
+qokeey	otey	2	2	f75v.45:9 f112r.11:4
+qokeey	qokaiin	4	4	f79v.10:3 f82r.14:7 f83v.16:6 f111r.52:3
+qokeey	qokain	4	3	f82v.35:4 f103v.3:11 f116r.8:4 f116r.35:2
+qokeey	qokal	3	3	f58v.31:5 f75r.23:3 f77v.42:2
+qokeey	qokar	2	2	f58v.7:3 f108v.6:7
+qokeey	qokedy	9	7	f76v.11:5 f78r.24:3 f79v.14:1 f83r.20:3 f83r.25:3 f107r.8:4 f111r.8:6 f111r.23:5 f112r.11:6
+qokeey	qokeedy	9	4	f108r.6:5 f108r.42:2 f108v.13:3 f108v.35:7 f111r.31:5 f111v.5:7 f111v.40:7 f115r.32:4 f116r.25:4
+qokeey	qokeey	12	7	f75v.45:8 f76r.19:3 f103r.46:7 f103r.48:4 f103r.53:7 f103v.1:6 f107v.44:6 f108r.6:4 f108v.40:7 f108v.46:9 f111r.20:1 f112v.16:7
+qokeey	qokeol	2	2	f89r2.24:3 f90v2.6:4
+qokeey	qokey	3	3	f76r.3:2 f80v.24:2 f111v.9:9
+qokeey	qoky	4	4	f75r.5:9 f82r.7:6 f83r.26:2 f112r.19:10
+qokeey	qotedy	4	4	f75v.43:6 f77r.31:3 f84r.42:5 f108v.34:3
+qokeol	okey	2	2	f58v.3:4 f89r2.14:9
+qokeol	okol	2	2	f96r.5:6 f100v.17:3
+qokey	okar	2	2	f75r.36:4 f78v.28:3
+qokey	okedy	2	2	f75r.45:3 f108r.50:5
+qokey	qokain	2	2	f75r.30:4 f111v.9:10
+qokey	qokedy	3	3	f75r.46:1 f82v.8:5 f84v.33:2
+qokey	qokeedy	2	2	f107v.48:2 f108v.42:8
+qokey	qokeey	4	4	f80v.33:5 f107v.47:6 f108r.49:7 f112r.19:9
+qokey	qoty	2	2	f80v.24:3 f103r.54:4
+qokol	oteey	2	2	f90r1.7:6 f107v.38:6
+qokol	qokaiin	2	2	f45r.2:4 f107v.8:4
+qokol	qokol	2	2	f88r.27:3 f104v.11:7
+qoky	qokal	2	2	f80r.22:5 f103v.11:3
+qoky	qotchy	2	2	f44r.9:4 f52r.4:3
+qotaiin	qokaiin	2	2	f78r.39:1 f86v6.35:5
+qotain	okedy	2	2	f80r.12:9 f116r.11:6
+qotain	oteedy	4	3	f79r.41:3 f79v.25:4 f108v.30:10 f112r.12:6
+qotain	qokain	2	2	f104v.38:4 f115v.15:3
+qotar	okar	2	2	f94r.2:9 f113v.11:8
+qotar	okedy	2	2	f43r.5:5 f85r1.27:3
+qotar	otal	2	2	f80r.14:11 f86v6.37:4
+qotar	otar	2	2	f33r.2:8 f111v.34:8
+qotchdy	qotar	3	2	f106v.11:5 f106v.16:6 f114r.43:8
+qotchy	qokchy	5	5	f18v.9:2 f21v.2:4 f32r.5:1 f44r.9:5 f115r.38:4
+qotedy	otedy	3	3	f75r.45:8 f76r.3:7 f108v.21:8
+qotedy	qokeedy	5	5	f43r.12:5 f77r.42:2 f81r.9:2 f83v.4:5 f84r.17:6
+qotedy	qotedy	4	3	f26v.5:5 f77r.31:4 f77v.6:8 f82v.7:5
+qoteedy	qokain	2	2	f77r.37:3 f116r.13:8
+qoteedy	qokedy	3	3	f77r.17:2 f79v.12:4 f115r.5:6
+qoteedy	qokeedy	2	2	f77r.26:1 f82r.27:6
+qoteedy	qoteedy	3	3	f77r.17:1 f83r.7:9 f108v.4:4
+qoteey	oteey	2	2	f107v.46:8 f108r.10:3
+qoteey	qotain	2	2	f111r.32:6 f112v.39:7
+qoty	qokal	2	2	f79r.9:7 f82v.7:9
+qoty	qokar	2	2	f58v.32:2 f79r.7:9

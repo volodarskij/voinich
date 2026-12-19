@@ -1,0 +1,7 @@
+error	minimum	maximum	contradiction	rules_out
+0	192	135	57	1
+5	182	145	37	1
+10	172	155	17	1
+14	164	163	1	1
+15	162	165	-3	0
+20	152	175	-23	0

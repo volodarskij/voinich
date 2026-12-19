@@ -1,0 +1,228 @@
+page	hand	bifolium	language	section	width	height	sid	sha256	url	N_words	N_glyphs
+f1r	1	A1	A	T	2972	3766	1006076	d02e73e9d81daa461d39beda0340b2acccadcd9db898605fc00b4f126e3e60bf	https://collections.library.yale.edu/iiif/2/1006076/full/full/0/default.jpg	215	840
+f1v	1	A1	A	H	2804	3797	1006077	43065eacad8a743816eb2b7d9acd8cf882a9bb498f1cea84602d12fede99f77d	https://collections.library.yale.edu/iiif/2/1006077/full/full/0/default.jpg	92	328
+f2r	1	A2	A	H	2691	3770	1006078	826533a0760798acf5a4caa01ac29fe95eb1ed13a9fb26ac82900a8aea11d53f	https://collections.library.yale.edu/iiif/2/1006078/full/full/0/default.jpg	105	407
+f2v	1	A2	A	H	2771	3797	1006079	ae2e9591c75389fe093e7f35d5c670781d196c253d472030dd4a1d1c86ae1cb7	https://collections.library.yale.edu/iiif/2/1006079/full/full/0/default.jpg	61	241
+f3r	1	A3	A	H	2691	3770	1006080	6ea4d4023a3b199463eee9e30508726a9314391f05a613bce3f87ae8d23fd151	https://collections.library.yale.edu/iiif/2/1006080/full/full/0/default.jpg	114	491
+f3v	1	A3	A	H	2762	3797	1006081	b9c19a872d6456fa58f76f15dec1d61bc80cc353fceff33f11abdaae87ce199e	https://collections.library.yale.edu/iiif/2/1006081/full/full/0/default.jpg	85	325
+f4r	1	A4	A	H	2682	3740	1006082	fb166d0fe36d8cb635bb73b1d70b7d62e51a5f1ebf896f51921bd1854a06d904	https://collections.library.yale.edu/iiif/2/1006082/full/full/0/default.jpg	64	270
+f4v	1	A4	A	H	2768	3797	1006083	afec0f17556cb8cec1f1bc529ba4b572fc32363702091bacda4c7c1e0ebf37bc	https://collections.library.yale.edu/iiif/2/1006083/full/full/0/default.jpg	84	351
+f5r	1	A4	A	H	2636	3723	1006084	e0e966c2a24f6b434b34cd1e1d4ee9aef2cec281c6ad071847e8e8b50d799acb	https://collections.library.yale.edu/iiif/2/1006084/full/full/0/default.jpg	54	228
+f5v	1	A4	A	H	2759	3797	1006085	c294a7576438c7673149f7b6294378127721daa5a48d045643feb812a6c49f40	https://collections.library.yale.edu/iiif/2/1006085/full/full/0/default.jpg	48	206
+f6r	1	A3	A	H	2662	3727	1006086	2e9e318c945c1a961ab676c81827b4ee71c993d3d02a1adb9365bbb007ffa4dc	https://collections.library.yale.edu/iiif/2/1006086/full/full/0/default.jpg	86	328
+f6v	1	A3	A	H	2753	3797	1006087	c05ffc33745eca87cb0387cf47868f2a0a62f2cf6c3f7929a35a2e64834c40dc	https://collections.library.yale.edu/iiif/2/1006087/full/full/0/default.jpg	116	420
+f7r	1	A2	A	H	2656	3721	1006088	fd4529ff994cfaefe9bf75966a59eede9ab0ea59e3514bf3aaf0a45c0df0e2a0	https://collections.library.yale.edu/iiif/2/1006088/full/full/0/default.jpg	66	287
+f7v	1	A2	A	H	2806	3797	1006089	81fed5fa8e1b174ff1176899b76d08003148445bdc6f68f3c7f59f8c6729e841	https://collections.library.yale.edu/iiif/2/1006089/full/full/0/default.jpg	78	311
+f8r	1	A1	A	H	2660	3719	1006090	2dfbbfab02ca4220a7ad1ade4b6be69d0401df9a64762e3883ffa87640e07e7e	https://collections.library.yale.edu/iiif/2/1006090/full/full/0/default.jpg	151	598
+f8v	1	A1	A	H	2791	3797	1006091	726c5a8de19709f2286423802e7d1e18f2c58cc558d5680e57a3377e9623ca1c	https://collections.library.yale.edu/iiif/2/1006091/full/full/0/default.jpg	118	475
+f9r	1	B1	A	H	2691	3737	1006092	a5f3a7b1a3f9c0e791a3365d801884c64d996749719d84ffb11f0f06fbb30925	https://collections.library.yale.edu/iiif/2/1006092/full/full/0/default.jpg	85	342
+f9v	1	B1	A	H	2812	3797	1006093	790a7493a31133cf9375fb7471d1d1167df4988bcadeb74ea2528a0ba562e693	https://collections.library.yale.edu/iiif/2/1006093/full/full/0/default.jpg	86	344
+f10r	1	B2	A	H	2691	3739	1006094	8d8d5636691bae1be1ff908afad1388c25c53154e8808be572675ae8500c2ac5	https://collections.library.yale.edu/iiif/2/1006094/full/full/0/default.jpg	92	360
+f10v	1	B2	A	H	2839	3797	1006095	5cff25a923f5e8173a2a8ad21ec247d7c9bd090ac379322d5dda4d17be916403	https://collections.library.yale.edu/iiif/2/1006095/full/full/0/default.jpg	57	232
+f11r	1	B3	A	H	2672	3744	1006096	5307f28c9c4f65506ea6ce6c46182de03463afc0a5cdcb59ca67453a2f18f811	https://collections.library.yale.edu/iiif/2/1006096/full/full/0/default.jpg	59	212
+f11v	1	B3	A	H	2825	3775	1006097	896a5297fd4ac6a4ca215ae5e000ac8d6a50ea6063283a28b42ba1974d681d51	https://collections.library.yale.edu/iiif/2/1006097/full/full/0/default.jpg	50	174
+f13r	1	B4	A	H	2601	3723	1006098	454eb5f05db936ed0cf729c3881af0ded0993bc116246c6c8fd0c2789f4e9833	https://collections.library.yale.edu/iiif/2/1006098/full/full/0/default.jpg	77	299
+f13v	1	B4	A	H	2812	3770	1006099	79ac3ff85ed178229cd4bafc6332c606684dd0eba37221758a7ec430c86544f0	https://collections.library.yale.edu/iiif/2/1006099/full/full/0/default.jpg	69	253
+f14r	1	B3	A	H	2662	3739	1006100	1c2b3a255fc01cb6db6f1c2e971ee93e6911ef1acc2ef0800a6a7eae2572945c	https://collections.library.yale.edu/iiif/2/1006100/full/full/0/default.jpg	76	306
+f14v	1	B3	A	H	2812	3772	1006101	97dbdbe273597957d62db2cf3a6d9769a0121cba1d0bb682c8008a6d2de622a6	https://collections.library.yale.edu/iiif/2/1006101/full/full/0/default.jpg	75	282
+f15r	1	B2	A	H	2648	3729	1006102	94d811f32199d1a092ff7eedb50ef6b7d3e35fa609093a55cdd3937a056b0edf	https://collections.library.yale.edu/iiif/2/1006102/full/full/0/default.jpg	94	364
+f15v	1	B2	A	H	2835	3776	1006103	d224773e2e39ef02719c25560e8072e6407bdea9f8d1bdf8da515adb5c2fc127	https://collections.library.yale.edu/iiif/2/1006103/full/full/0/default.jpg	72	262
+f16r	1	B1	A	H	2658	3758	1006104	1a7e9d3d9e6c647d73899317cf21c2967ded0e30517c5020e7c2093f6d99f265	https://collections.library.yale.edu/iiif/2/1006104/full/full/0/default.jpg	84	336
+f16v	1	B1	A	H	2840	3793	1006105	0001f9fb64430a47afa2c9dfa94e8eba1b6423ab0d3c3b9ae2a7c43e406d3a5e	https://collections.library.yale.edu/iiif/2/1006105/full/full/0/default.jpg	76	292
+f17r	1	C1	A	H	2649	3743	1006106	9ed091881b24f31504a5daa064c131f06b0bce10e8346f3dbe20de6cdaf2452f	https://collections.library.yale.edu/iiif/2/1006106/full/full/0/default.jpg	80	323
+f17v	1	C1	A	H	2843	3775	1006107	61070cc9fb18d90711adcab577dee66e7e7958b6733dcddb0b484d01388979ec	https://collections.library.yale.edu/iiif/2/1006107/full/full/0/default.jpg	135	556
+f18r	1	C2	A	H	2649	3743	1006108	01659aa94a6176b56c621f50c9cbe8c467836d6265a03d8edb1e97e236126e78	https://collections.library.yale.edu/iiif/2/1006108/full/full/0/default.jpg	84	343
+f18v	1	C2	A	H	2846	3781	1006109	a0f14ccc11f76d832def734e32e33dccea82222e0b198ac3d73c93e8d1fcc47f	https://collections.library.yale.edu/iiif/2/1006109/full/full/0/default.jpg	69	265
+f19r	1	C3	A	H	2649	3743	1006110	c05e13bd154a93d77e2f601f11d9bd886fdf4524a49dbae0339b0bd864f7283c	https://collections.library.yale.edu/iiif/2/1006110/full/full/0/default.jpg	78	292
+f19v	1	C3	A	H	2849	3769	1006111	7a64b4d65a273b4974ba51828e697f4053862975f826c13308421a1fcce0bcd3	https://collections.library.yale.edu/iiif/2/1006111/full/full/0/default.jpg	78	318
+f20r	1	C4	A	H	2649	3743	1006112	2090ee8a14985ae1db08d465bb9229a7490620ac9f5c288118f3c37cc4c9398e	https://collections.library.yale.edu/iiif/2/1006112/full/full/0/default.jpg	89	403
+f20v	1	C4	A	H	2849	3769	1006113	472ca57a0abf61ab000cd26c6065b007073a95a0cf662ff4cc7d4158c94b52b7	https://collections.library.yale.edu/iiif/2/1006113/full/full/0/default.jpg	86	321
+f21r	1	C4	A	H	2649	3743	1006114	0d28a9ed56ad63a46a0fa8be769600b635ea6cd703989016f1d07308cc067c88	https://collections.library.yale.edu/iiif/2/1006114/full/full/0/default.jpg	104	419
+f21v	1	C4	A	H	2849	3769	1006115	f10bf37a910e69fb8ea1f34d74b79522b6c7d0bebed77fe13ce40240f792ab53	https://collections.library.yale.edu/iiif/2/1006115/full/full/0/default.jpg	58	235
+f22r	1	C3	A	H	2649	3743	1006116	7bfb7bf49850d6d8df30ebae5a1ea8adc7b27bb714cb0e24453724805bd72a3e	https://collections.library.yale.edu/iiif/2/1006116/full/full/0/default.jpg	111	441
+f22v	1	C3	A	H	2849	3795	1006117	0243271c28759a1a45350cd058270a12ea131860652cf1a3f7c14e47fe4ed6b2	https://collections.library.yale.edu/iiif/2/1006117/full/full/0/default.jpg	77	327
+f23r	1	C2	A	H	2650	3705	1006118	accaf5bdc2bcbbb97171d591f8352258329671eb68d095f4fe3f556979ff2e07	https://collections.library.yale.edu/iiif/2/1006118/full/full/0/default.jpg	110	431
+f23v	1	C2	A	H	2849	3780	1006119	4ce0750cd5118df63ca35fe955dcf3add4160d2ddb5e2770e47bb9930e992fc3	https://collections.library.yale.edu/iiif/2/1006119/full/full/0/default.jpg	95	373
+f24r	1	C1	A	H	2688	3719	1006120	3700fe396154e836b0acd3da86aef1d307f9d2da773208e476ee9db2e80de9e6	https://collections.library.yale.edu/iiif/2/1006120/full/full/0/default.jpg	110	392
+f24v	1	C1	A	H	2864	3771	1006121	0b814f58b56dff9351ae0d2f0db18a965fd6d67bb9f8302265b76f8ce5cd9f87	https://collections.library.yale.edu/iiif/2/1006121/full/full/0/default.jpg	85	344
+f25r	1	D1	A	H	2709	3743	1006122	1089c404ba05823109860af916e7dba2833cf99b98834c1534f3c66fcfaad1a4	https://collections.library.yale.edu/iiif/2/1006122/full/full/0/default.jpg	47	211
+f25v	1	D1	A	H	2863	3769	1006123	0f135a9525a84dfccf038a2221c7178dfbfb3b1a1fe4b6d0f62aeb6e8b655d73	https://collections.library.yale.edu/iiif/2/1006123/full/full/0/default.jpg	60	248
+f26r	2	D2	B	H	2727	3743	1006124	a593efb741d70ec23ae25c3725dbf2c8e8b3f8d2392cea6eb06921ac5949a6db	https://collections.library.yale.edu/iiif/2/1006124/full/full/0/default.jpg	90	384
+f26v	2	D2	B	H	2849	3769	1006125	3378e154f7ef8a45405cb008277aa1dc2229388c456cd3c66438bcca54d02c6b	https://collections.library.yale.edu/iiif/2/1006125/full/full/0/default.jpg	93	421
+f27r	1	D3	A	H	2708	3743	1006126	978616e82efb3a452075ab98f7cde7351c373af0ecf668896c77af4f48abb9d5	https://collections.library.yale.edu/iiif/2/1006126/full/full/0/default.jpg	94	322
+f27v	1	D3	A	H	2849	3769	1006127	a84bedb17fc768a2e3c5e335b158c86cbef92636d010ef5811fa90b68951d608	https://collections.library.yale.edu/iiif/2/1006127/full/full/0/default.jpg	61	228
+f28r	1	D4	A	H	2727	3743	1006128	b7c3fa283b7d2647e512dac6a665c5d37945e5aab8e21798292069ef26d67c04	https://collections.library.yale.edu/iiif/2/1006128/full/full/0/default.jpg	68	288
+f28v	1	D4	A	H	2885	3780	1006129	2d325310e4ec264132340974cb71ec7f0cdb2f62820f97e644145dec72d84605	https://collections.library.yale.edu/iiif/2/1006129/full/full/0/default.jpg	68	261
+f29r	1	D4	A	H	2718	3743	1006130	ea8217a4cea6a3861e183a95e82d3e4ee3308aef8025bc2e9c9bce8a7a0c92d6	https://collections.library.yale.edu/iiif/2/1006130/full/full/0/default.jpg	65	251
+f29v	1	D4	A	H	2876	3777	1006131	1739f36ccfddb9121b2acec4faea712136aeeb4ad5fb2889ba5484549d791503	https://collections.library.yale.edu/iiif/2/1006131/full/full/0/default.jpg	94	353
+f30r	1	D3	A	H	2742	3743	1006132	df1a0812c502a83e77529d664416c5fec91f23353fd83f75f9d40c12fceb03b6	https://collections.library.yale.edu/iiif/2/1006132/full/full/0/default.jpg	99	407
+f30v	1	D3	A	H	2849	3769	1006133	d6eed32377c25b7c13b88e83cb6981a9d16b5dcbe3c433b7611c4e0105cb0035	https://collections.library.yale.edu/iiif/2/1006133/full/full/0/default.jpg	63	284
+f31r	2	D2	B	H	2717	3743	1006134	3968b083d7346a556796d60e97a9ea66a4bb911fa1d085cfa046e9e0b37edc64	https://collections.library.yale.edu/iiif/2/1006134/full/full/0/default.jpg	103	472
+f31v	2	D2	B	H	2849	3769	1006135	666bd3a13edd196866270ff7d8034b8c65695139087cd4ae0da6fdfa31133921	https://collections.library.yale.edu/iiif/2/1006135/full/full/0/default.jpg	110	480
+f32r	1	D1	A	H	2734	3731	1006136	fd6f925e17822b61b6339a768dff769f29b132ed6cb0ccb7efee616a1d4db26b	https://collections.library.yale.edu/iiif/2/1006136/full/full/0/default.jpg	76	309
+f32v	1	D1	A	H	2849	3769	1006137	e664856322574dcfb8bcf225a9d880ce28ab6d65bf6236e47624ae05c7d3764b	https://collections.library.yale.edu/iiif/2/1006137/full/full/0/default.jpg	89	314
+f33r	2	E1	B	H	2766	3743	1006138	28e6d9f02b9ca96b85275b7c6dd6e94453d3a2f5c6038d9966933d0229da9e74	https://collections.library.yale.edu/iiif/2/1006138/full/full/0/default.jpg	74	335
+f33v	2	E1	B	H	2871	3769	1006139	41b148c40e9cf73c63044c5415d3c2bbeebffc20153a36762f35e8134da42941	https://collections.library.yale.edu/iiif/2/1006139/full/full/0/default.jpg	114	400
+f34r	2	E2	B	H	2777	3743	1006140	4108828356258d68d2b53ef29d484f0648c269ecc4984781248e7803ba51e353	https://collections.library.yale.edu/iiif/2/1006140/full/full/0/default.jpg	143	595
+f34v	2	E2	B	H	2881	3787	1006141	2f68183982075a405f7e2cc11ea06b76b263f80f20f01083279e7f03dcb4f78a	https://collections.library.yale.edu/iiif/2/1006141/full/full/0/default.jpg	117	511
+f35r	1	E3	A	H	2793	3743	1006142	d190cd19497ea5e59b702d3abaf8513b3b706b79f16cd24947b5615efa455d71	https://collections.library.yale.edu/iiif/2/1006142/full/full/0/default.jpg	94	394
+f35v	1	E3	A	H	2853	3769	1006143	564412e99b04406f51afe2c8f9ab20320518b3e71b91deee48fb16ee1ad3ffbd	https://collections.library.yale.edu/iiif/2/1006143/full/full/0/default.jpg	91	356
+f36r	1	E4	A	H	2793	3743	1006144	807e9b5aa1ea72b90c39f71c5ae1cfa4aa0c303b4dd889340c2814f1cff62da2	https://collections.library.yale.edu/iiif/2/1006144/full/full/0/default.jpg	63	249
+f36v	1	E4	A	H	2849	3769	1006145	fbbf69e740ae7a922f7e4f6cff836004827df15ab917eb6bcc43430a5c89edc2	https://collections.library.yale.edu/iiif/2/1006145/full/full/0/default.jpg	76	299
+f37r	1	E4	A	H	2793	3743	1006146	4daf7373cfed96fcd9e3d6cb6a9a50cf413e27cc93cf507fee17bee93d8f6d28	https://collections.library.yale.edu/iiif/2/1006146/full/full/0/default.jpg	78	331
+f37v	1	E4	A	H	2882	3769	1006147	56d2086b7ce7a126a494d472276b0f5fe025775604a9afd55e5bd8e2ef6f8649	https://collections.library.yale.edu/iiif/2/1006147/full/full/0/default.jpg	89	412
+f38r	1	E3	A	H	2793	3743	1006148	9e4ea17ac6b9b184dae0a423bea8feab3eab48eb203dddcf786b3201e6e76b2a	https://collections.library.yale.edu/iiif/2/1006148/full/full/0/default.jpg	44	169
+f38v	1	E3	A	H	2882	3769	1006149	4a24360ad6ad267cbc3f8cc3b50a5b84e332b8d2bb655e85683e8b5de2768161	https://collections.library.yale.edu/iiif/2/1006149/full/full/0/default.jpg	68	252
+f39r	2	E2	B	H	2793	3743	1006150	c86b9bc0182e1385136465d92ce9c43f31320bfab55d7b2e87e1ea81a7330bf0	https://collections.library.yale.edu/iiif/2/1006150/full/full/0/default.jpg	157	670
+f39v	2	E2	B	H	2882	3769	1006151	13cafc785fd69c7471bc670480becc6338cf20682e1d196c2ef14f03abee8586	https://collections.library.yale.edu/iiif/2/1006151/full/full/0/default.jpg	146	571
+f40r	2	E1	B	H	2793	3734	1006152	540cff9e3a031c5de5ba9d5c7e388cd50980b0d225a1f89b97bda2c6f0de60b7	https://collections.library.yale.edu/iiif/2/1006152/full/full/0/default.jpg	103	403
+f40v	2	E1	B	H	2882	3769	1006153	bce0c42319b096126ad9fe0558ecfb8a61335867cbd1869e0865eaacf54c1087	https://collections.library.yale.edu/iiif/2/1006153/full/full/0/default.jpg	105	467
+f41r	5	F1	B	H	2840	3743	1006154	7631b874dbb3e2f48ade864485a0210cb207f2c7878181e458582beba86877ba	https://collections.library.yale.edu/iiif/2/1006154/full/full/0/default.jpg	97	482
+f41v	5	F1	B	H	2882	3769	1006155	bc753d5f30cfcbd5ad6479bb16205652d55b94da16fcbba1d78574674e3743ea	https://collections.library.yale.edu/iiif/2/1006155/full/full/0/default.jpg	66	330
+f42r	1	F2	A	H	2843	3743	1006156	5e86508e3ecdb425b791fdcba0305f51cdf9a78182d082055a3da0b55012660a	https://collections.library.yale.edu/iiif/2/1006156/full/full/0/default.jpg	141	577
+f42v	1	F2	A	H	2882	3769	1006157	bd2a7f2bbaf4c789d51f239248d81c151f4fc1c9f5ab6f51c148646a9d301f66	https://collections.library.yale.edu/iiif/2/1006157/full/full/0/default.jpg	116	443
+f43r	2	F3	B	H	2837	3751	1006158	cf92565c8f400c987e59359d77c297fc52afc2f6996bd60e5421cbc1074a4bd2	https://collections.library.yale.edu/iiif/2/1006158/full/full/0/default.jpg	153	681
+f43v	2	F3	B	H	2882	3769	1006159	13c816595b0ec2ae3ed702ff1b17fe1b3756faec0dbc51ca95ca04873206c133	https://collections.library.yale.edu/iiif/2/1006159/full/full/0/default.jpg	151	680
+f44r	1	F4	A	H	2799	3728	1006160	f9cd059bb34057bf9635a1d1443cafd3b358cdb64ec0c5e1ff73bfc091da0eb3	https://collections.library.yale.edu/iiif/2/1006160/full/full/0/default.jpg	74	316
+f44v	1	F4	A	H	2882	3769	1006161	dd57f4055f9c933913cf550f76b2786cdeeeeea74fd9641c55f148903e4cd3db	https://collections.library.yale.edu/iiif/2/1006161/full/full/0/default.jpg	100	378
+f45r	1	F4	A	H	2823	3706	1006162	32afa9bda4154db2e3236081b0d7603dfc34bf11b1844a5084881b764dafe4f8	https://collections.library.yale.edu/iiif/2/1006162/full/full/0/default.jpg	89	361
+f45v	1	F4	A	H	2900	3769	1006163	f49fcf1b8abb327483cdf272104a0dc628f31394a413908c866eb0094bd2d224	https://collections.library.yale.edu/iiif/2/1006163/full/full/0/default.jpg	85	316
+f46r	2	F3	B	H	2865	3719	1006164	bc11de34e89d67f2b61c63473c3273256aa45d3d6beac4195c95625c07422740	https://collections.library.yale.edu/iiif/2/1006164/full/full/0/default.jpg	163	676
+f46v	2	F3	B	H	2938	3769	1006165	bee511bff7d50d8ef83a70b598e1c2d8733cd1e6ad72b070f7fbd4e2171cb0ec	https://collections.library.yale.edu/iiif/2/1006165/full/full/0/default.jpg	111	488
+f47r	1	F2	A	H	2826	3716	1006166	5a0a7f262b1fbccb44cd7e6ae69097476b92ff38f4124a50532a79e4f2619033	https://collections.library.yale.edu/iiif/2/1006166/full/full/0/default.jpg	76	296
+f47v	1	F2	A	H	2932	3769	1006167	bcdae68e9bf1f172ad100b598b3189a2eff85cb7b67a151f7bb4a44f1f56f94e	https://collections.library.yale.edu/iiif/2/1006167/full/full/0/default.jpg	85	329
+f48r	5	F1	B	H	2859	3719	1006168	f34ccbd6fbb72b5a469ca16b1b07ded862be76e01e0dcf9133940ffdd10c672e	https://collections.library.yale.edu/iiif/2/1006168/full/full/0/default.jpg	89	433
+f48v	5	F1	B	H	2950	3769	1006169	c0ecc85912878c5c27ad64d560dd088e703ea95e68a87aaecb112a4aabcbe516	https://collections.library.yale.edu/iiif/2/1006169/full/full/0/default.jpg	128	532
+f49r	1	G1	A	H	2837	3762	1006170	c125a5ffc5121e31e07dbaebd4515d6375e2f71feff312690dc943e62e0d8d56	https://collections.library.yale.edu/iiif/2/1006170/full/full/0/default.jpg	114	465
+f49v	1	G1	A	H	2935	3769	1006171	3c03e0e8b3d3e75f93ba7a7619a029b7ffbe33d7243f32222ad59ac7555dfd96	https://collections.library.yale.edu/iiif/2/1006171/full/full/0/default.jpg	169	648
+f50r	2	G2	B	H	2840	3751	1006172	a48565bbb583e5b9564f7ad0754d1cbe5802a9d8af48e64825434ad1b05ad70d	https://collections.library.yale.edu/iiif/2/1006172/full/full/0/default.jpg	93	429
+f50v	2	G2	B	H	2942	3769	1006173	bbd4d60e069704fdfe91394ac07387022341c6cf08eb7d6d2160a34ea5b7677d	https://collections.library.yale.edu/iiif/2/1006173/full/full/0/default.jpg	100	457
+f51r	1	G3	A	H	2835	3764	1006174	d3335f9fe15abe0d4473e881f411f658fe7a4db70fcb03c13dad8a2f49cf6cc1	https://collections.library.yale.edu/iiif/2/1006174/full/full/0/default.jpg	89	420
+f51v	1	G3	A	H	2927	3769	1006175	7e794abb1dfddce9f2cee013a7f1aaec880b86e884ae17298354863b0108734e	https://collections.library.yale.edu/iiif/2/1006175/full/full/0/default.jpg	82	376
+f52r	1	G4	A	H	2826	3757	1006176	002748147666ab2ec1d81be186248a7a9b58e001a8b61a53498b8d7f49193206	https://collections.library.yale.edu/iiif/2/1006176/full/full/0/default.jpg	69	287
+f52v	1	G4	A	H	2935	3769	1006177	9792c5070fa339a220781439d0b8864d48b2e2dc071cd051b24e501d565ddb39	https://collections.library.yale.edu/iiif/2/1006177/full/full/0/default.jpg	78	324
+f53r	1	G4	A	H	2793	3707	1006178	a415de024d9cf57a8a607c764d9a8d038803dcaabda8a77f7325645fa0c73f89	https://collections.library.yale.edu/iiif/2/1006178/full/full/0/default.jpg	61	237
+f53v	1	G4	A	H	2940	3769	1006179	717481f74b5552c603f38ec3b2ae4de2f447320e18d3aaf368a8ccd211e1df11	https://collections.library.yale.edu/iiif/2/1006179/full/full/0/default.jpg	73	332
+f54r	1	G3	A	H	2793	3718	1006180	471b393530cf2f80116e8bcfb9712b43e991db175b919e594a1587cca21f2eaa	https://collections.library.yale.edu/iiif/2/1006180/full/full/0/default.jpg	110	391
+f54v	1	G3	A	H	2999	3769	1006181	97c02cfada6ad1c2450bdac0e345cddc4d4788570813b84ac65ccdcd360dbc13	https://collections.library.yale.edu/iiif/2/1006181/full/full/0/default.jpg	93	374
+f55r	2	G2	B	H	2793	3738	1006182	24e4b496a7e198a6bcd8d98044112d45418c157f2f2a54fdf997e01de6d53126	https://collections.library.yale.edu/iiif/2/1006182/full/full/0/default.jpg	124	507
+f55v	2	G2	B	H	2979	3769	1006183	0e9b1dac025cad189bc7258f41fb8cafc6fcff70f9c4e5bb4f85c9bb79ad5a80	https://collections.library.yale.edu/iiif/2/1006183/full/full/0/default.jpg	105	440
+f56r	1	G1	A	H	2793	3707	1006184	d81272aa14671b1b6672fe7556c15ac177c734685d9ef7448237a2cc08dc899d	https://collections.library.yale.edu/iiif/2/1006184/full/full/0/default.jpg	103	402
+f56v	1	G1	A	H	2979	3769	1006185	d92ba733bf53dc49e8d81df2d1873d5f36c52f98cf67292ea43e66a844a61cc9	https://collections.library.yale.edu/iiif/2/1006185/full/full/0/default.jpg	91	372
+f57r	5	H1	B	H	2823	3733	1006186	473727b2ea1dd000a4a15eaa57302a48c410d4f6e670abdd607cd7c7461ff98c	https://collections.library.yale.edu/iiif/2/1006186/full/full/0/default.jpg	87	413
+f57v	1	H1		C	3028	3769	1006187	2bf46dbeaaaab4a97075f46f503582da0eef2b352eb92277d7a3b6db1a3a0b8c	https://collections.library.yale.edu/iiif/2/1006187/full/full/0/default.jpg	198	461
+f58r	3	H2	A	S	2793	3749	1006188	2897cf3214d13176c9d708a9f4f9030752a50922271ade7286c0c2cd73b811fd	https://collections.library.yale.edu/iiif/2/1006188/full/full/0/default.jpg	378	1734
+f58v	3	H2	A	S	2986	3769	1006189	7319cd29982e6ac56192d02b8546a4b65aace9f2e65f3c782a1c019a94d3b3fc	https://collections.library.yale.edu/iiif/2/1006189/full/full/0/default.jpg	375	1686
+f65r	3	H2		H	2793	3707	1006190	dc7a0c45454665f33287804ec56f8eaa952a691540fc6fd434e79d75c7ce597f	https://collections.library.yale.edu/iiif/2/1006190/full/full/0/default.jpg	3	12
+f65v	3	H2		H	3010	3769	1006191	d3ebd8bfcf12a0a98f9ecc96ee345e82c7cc15d5c786c93c63ccd2f923ea1714	https://collections.library.yale.edu/iiif/2/1006191/full/full/0/default.jpg	45	183
+f66r	5	H1	B	T	2793	3707	1006192	47d6a239bb7dbdc8d5e1a2238f2e10cf533d8abb409338017761bd3aed0a7554	https://collections.library.yale.edu/iiif/2/1006192/full/full/0/default.jpg	348	1504
+f66v	5	H1	B	H	2997	3769	1006193	8304c6ba3605207c67f4f843974e60e947b423f21255a06656d6af3055fa53ce	https://collections.library.yale.edu/iiif/2/1006193/full/full/0/default.jpg	114	524
+f67r1	4	I1		A	4972	3738	1006194	0518312a566ee713a46c9887d8b8b9d7141d14095e360661789c1dad9b5c0d1c	https://collections.library.yale.edu/iiif/2/1006194/full/full/0/default.jpg	167	751
+f67r2	4	I1		A	4972	3738	1006194	0518312a566ee713a46c9887d8b8b9d7141d14095e360661789c1dad9b5c0d1c	https://collections.library.yale.edu/iiif/2/1006194/full/full/0/default.jpg	190	829
+f67v2	4	I1		C	5059	3753	1006195	4799e8ebd8d968ea28dae919cfb86065566662b4e77c8b429d12e3e6e685638b	https://collections.library.yale.edu/iiif/2/1006195/full/full/0/default.jpg	62	299
+f67v1	4	I1		A	5059	3753	1006195	4799e8ebd8d968ea28dae919cfb86065566662b4e77c8b429d12e3e6e685638b	https://collections.library.yale.edu/iiif/2/1006195/full/full/0/default.jpg	73	380
+f68r1	4	I1		A	7993	3828	1006196	4b0f31d1e08b8f026886aa599232b7dfcd33417b1eef43a44e619c3ebd21faa5	https://collections.library.yale.edu/iiif/2/1006196/full/full/0/default.jpg	65	341
+f68r2	4	I1		A	7993	3828	1006196	4b0f31d1e08b8f026886aa599232b7dfcd33417b1eef43a44e619c3ebd21faa5	https://collections.library.yale.edu/iiif/2/1006196/full/full/0/default.jpg	82	420
+f68r3	4	I1		A	7993	3828	1006196	4b0f31d1e08b8f026886aa599232b7dfcd33417b1eef43a44e619c3ebd21faa5	https://collections.library.yale.edu/iiif/2/1006196/full/full/0/default.jpg	106	519
+f68v3	4	I1		C	8135	3843	1006197	06d33798cd4f901771b9869078d3f29f7e7ef5a490a9abc6dd09f3a3adec867f	https://collections.library.yale.edu/iiif/2/1006197/full/full/0/default.jpg	169	757
+f68v2	4	I1		A	8135	3843	1006197	06d33798cd4f901771b9869078d3f29f7e7ef5a490a9abc6dd09f3a3adec867f	https://collections.library.yale.edu/iiif/2/1006197/full/full/0/default.jpg	103	497
+f68v1	4	I1		A	8135	3843	1006197	06d33798cd4f901771b9869078d3f29f7e7ef5a490a9abc6dd09f3a3adec867f	https://collections.library.yale.edu/iiif/2/1006197/full/full/0/default.jpg	97	426
+f69r	4	J1		C	2793	3763	1006198	b830e74480830c0d5e8f7b56025473e051743f9ec50685b6fe316ecd493f0f01	https://collections.library.yale.edu/iiif/2/1006198/full/full/0/default.jpg	158	649
+f69v	4	J1		C	8886	3876	1006199	709419c3c6861c216b1746261884e08a38f1b5a2b052ad129e78cdd73697b5e9	https://collections.library.yale.edu/iiif/2/1006199/full/full/0/default.jpg	142	582
+f70r1	4	J1		C	8886	3876	1006199	709419c3c6861c216b1746261884e08a38f1b5a2b052ad129e78cdd73697b5e9	https://collections.library.yale.edu/iiif/2/1006199/full/full/0/default.jpg	112	513
+f70r2	4	J1		C	8886	3876	1006199	709419c3c6861c216b1746261884e08a38f1b5a2b052ad129e78cdd73697b5e9	https://collections.library.yale.edu/iiif/2/1006199/full/full/0/default.jpg	246	1025
+f70v2	4	J1		Z	3945	3772	1006200	062ff6a9f14d0c16eb12dc8f6dc480771b7c19746ebdb20302b998e66181ccea	https://collections.library.yale.edu/iiif/2/1006200/full/full/0/default.jpg	131	644
+f70v1	4	J1		Z	2979	3700	1006201	c8f24b6be5451aba49eb793784c43cb7fc8341dca8a58ff43fc1eebf4877b60c	https://collections.library.yale.edu/iiif/2/1006201/full/full/0/default.jpg	86	433
+f71r	4	K1		Z	2793	3762	1006202	6405841a75a8fa24dd9e5c93ad090ee56bf26c77757f3b1634487e27b509e61b	https://collections.library.yale.edu/iiif/2/1006202/full/full/0/default.jpg	90	456
+f71v	4	K1		Z	8865	3018	1006203	45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269	https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg	100	454
+f72r1	4	K1		Z	8865	3018	1006203	45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269	https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg	105	500
+f72r2	4	K1		Z	8865	3018	1006203	45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269	https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg	113	526
+f72r3	4	K1		Z	8865	3018	1006203	45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269	https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg	165	826
+f72v3	4	K1		Z	5976	3794	1006204	2552b2eafb7948d182e52ec49e96a5d92a774917924aea594fb1ac3af3bfcdc5	https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg	119	634
+f72v2	4	K1		Z	5976	3794	1006204	2552b2eafb7948d182e52ec49e96a5d92a774917924aea594fb1ac3af3bfcdc5	https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg	108	560
+f72v1	4	K1		Z	2979	3712	1006205	c0ac0dbc3e4b4a6eb2b8edf26dc762a7f9bf26ac9c385fa6bdc770725622b1e7	https://collections.library.yale.edu/iiif/2/1006205/full/full/0/default.jpg	104	523
+f73r	4	L1		Z	2834	3761	1006206	5bc8e07dbd61cc1f218cfc4449cd527be118aa7884878ec4c8e568e9c2d89bad	https://collections.library.yale.edu/iiif/2/1006206/full/full/0/default.jpg	96	493
+f73v	4	L1		Z	2979	3724	1006207	4227e5261bb5986e605ddb4f58fa1526640955d778c06916a1c34734bb431141	https://collections.library.yale.edu/iiif/2/1006207/full/full/0/default.jpg	99	486
+f75r	2	M1	B	B	2852	3759	1006208	6fd33917722a97ef0c93f905885963332645c1a1c81f60f03a165b12007a7fc3	https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg	418	1823
+f75v	2	M1	B	B	2868	3735	1006209	654edf15a65d1a2bb0d7bb4995f8f6fba1625d5eed847c9b6969d1c44e385a23	https://collections.library.yale.edu/iiif/2/1006209/full/full/0/default.jpg	360	1539
+f76r	2	M2	B	T	2793	3769	1006210	39d264ab4e6fbb9cad1de45b7efedb6f4b9cb497cb587214926fcbaf6590ec68	https://collections.library.yale.edu/iiif/2/1006210/full/full/0/default.jpg	570	2404
+f76v	2	M2	B	B	2823	3712	1006211	affdb2ff70e84ae277d3d30d18b3a468bd4eded393f70514978ad8b0c48df49e	https://collections.library.yale.edu/iiif/2/1006211/full/full/0/default.jpg	400	1894
+f77r	2	M3	B	B	2793	3752	1006212	9ad387ccea37cd8a25ce9602817eb19af5105c545a238203715efe454e5b24ad	https://collections.library.yale.edu/iiif/2/1006212/full/full/0/default.jpg	332	1624
+f77v	2	M3	B	B	2861	3697	1006213	e2e2f629753bfe6a9c111d8157ac63cfc4524966cbf367ddaaffece07cffdab2	https://collections.library.yale.edu/iiif/2/1006213/full/full/0/default.jpg	332	1553
+f78r	2	M4	B	B	2793	3761	1006214	0054f691ac8fddcac324fba6b385f8ad578cd0f2f9879d5498a325bab0310893	https://collections.library.yale.edu/iiif/2/1006214/full/full/0/default.jpg	298	1332
+f78v	2	M4	B	B	2841	3706	1006215	9c574f3a564cc55252633174784745a075689be93a9c7249f381f71434f282e0	https://collections.library.yale.edu/iiif/2/1006215/full/full/0/default.jpg	295	1235
+f79r	2	M5	B	B	2784	3755	1006216	a0f51d21267270b55ac69fc947a4a3443e2a32fc263b162c51a27ad9745eb979	https://collections.library.yale.edu/iiif/2/1006216/full/full/0/default.jpg	383	1668
+f79v	2	M5	B	B	2811	3714	1006217	81d647bbc752211d5bf671f7791c59fc8dceaa60e20e7f7a075319b44ed879c1	https://collections.library.yale.edu/iiif/2/1006217/full/full/0/default.jpg	356	1683
+f80r	2	M5	B	B	2793	3733	1006218	81223a0b0aa0a24fe821cf62a9bdf4ac504f222ab3cfcb89fcedd7946bceada0	https://collections.library.yale.edu/iiif/2/1006218/full/full/0/default.jpg	446	2007
+f80v	2	M5	B	B	2837	3712	1006219	29c94fba8ec872eb71faab93fc4a02e09cd4ef31d1b9001bd44f011d141cfb0b	https://collections.library.yale.edu/iiif/2/1006219/full/full/0/default.jpg	376	1660
+f81r	2	M4	B	B	2776	3737	1006220	e5e83f606eb9c3089051035f53ea694bcb1dadb5a93ee0064019c903ec6802fe	https://collections.library.yale.edu/iiif/2/1006220/full/full/0/default.jpg	210	891
+f81v	2	M4	B	B	2835	3705	1006221	bb1a2316e7fc2966f5761f591d79339c75dcfbc6c2c9ab2b88a37e800266d4bf	https://collections.library.yale.edu/iiif/2/1006221/full/full/0/default.jpg	255	1111
+f82r	2	M3	B	B	2753	3745	1006222	269cb42307824ab82764f80009429e58d98c649371d8efe10d2a1f54132a21ef	https://collections.library.yale.edu/iiif/2/1006222/full/full/0/default.jpg	291	1426
+f82v	2	M3	B	B	2821	3709	1006223	4c86853e2d6e62690ec0106dcc3812c95f009022b06e7edfd347386728003142	https://collections.library.yale.edu/iiif/2/1006223/full/full/0/default.jpg	320	1513
+f83r	2	M2	B	B	2753	3745	1006224	dc353557586906cbe4210f503cc57af58599a3948517fb45b1d222760be96729	https://collections.library.yale.edu/iiif/2/1006224/full/full/0/default.jpg	345	1647
+f83v	2	M2	B	B	2858	3693	1006225	dc4610b14efc89e3eded3b887b28b95f8c98a07adb4bed6d83a10e37daf0c7e9	https://collections.library.yale.edu/iiif/2/1006225/full/full/0/default.jpg	261	1252
+f84r	2	M1	B	B	2753	3745	1006226	7e8fa7c29b6c6ab462ad5359bdabfcd60505622700f6e5cb18478d20cbd79fbe	https://collections.library.yale.edu/iiif/2/1006226/full/full/0/default.jpg	368	1610
+f84v	2	M1	B	B	2838	3697	1006227	e47d19f00b8c50c3216c4e48106c0b229c61091b403f52bb084bf89fa9fe5f6f	https://collections.library.yale.edu/iiif/2/1006227/full/full/0/default.jpg	341	1514
+f85r1	2	N1	B	T	2775	3745	1006228	630363719d71b356384a71aaded860df772fd23ad28dd8e6dc2db9901b6e08a1	https://collections.library.yale.edu/iiif/2/1006228/full/full/0/default.jpg	347	1618
+f85r2	2	N1	B	C	7754	3890	1006229	dde619e85e35601b9206051389873f6cb092a17f04a8fcd02b32fe3961ea37ce	https://collections.library.yale.edu/iiif/2/1006229/full/full/0/default.jpg	156	730
+fRos	4	N1	B	C	7925	7268	1006231	4b08afeee514691b0a511099ca299aed544d6fd1782b7dee8df163dfc06354ed	https://collections.library.yale.edu/iiif/2/1006231/full/full/0/default.jpg	540	2490
+f86v4	2	N1	B	C	7754	3890	1006229	dde619e85e35601b9206051389873f6cb092a17f04a8fcd02b32fe3961ea37ce	https://collections.library.yale.edu/iiif/2/1006229/full/full/0/default.jpg	191	848
+f86v6	2	N1	B	T	7754	3890	1006229	dde619e85e35601b9206051389873f6cb092a17f04a8fcd02b32fe3961ea37ce	https://collections.library.yale.edu/iiif/2/1006229/full/full/0/default.jpg	490	2251
+f86v5	2	N1	B	T	4897	3788	1006230	4c5f7642e7da2be07242968faa92a2d0bb1cb88e8589d30f5d2acbfc3cc7e0be	https://collections.library.yale.edu/iiif/2/1006230/full/full/0/default.jpg	390	1694
+f86v3	2	N1	B	C	4897	3788	1006230	4c5f7642e7da2be07242968faa92a2d0bb1cb88e8589d30f5d2acbfc3cc7e0be	https://collections.library.yale.edu/iiif/2/1006230/full/full/0/default.jpg	281	1385
+f87r	1	O1	A	H	2753	3745	1006232	eb9c7020f670d4d9070a4d37130db9e250b9b4ecf33ab34ffb0596512fa53a6c	https://collections.library.yale.edu/iiif/2/1006232/full/full/0/default.jpg	102	464
+f87v	1	O1	A	H	2893	3697	1043429	3bac9e01c7bd848fa947b4877d1166f8e9f38822c7bd209e9574a88f6cb181c0	https://collections.library.yale.edu/iiif/2/1043429/full/full/0/default.jpg	92	400
+f88r	1	O2	A	P	2714	3735	1037112	a1d21ccad0df430b47f3b3df2829bbefb8c4d1644cb70310e6d1de4b01c20013	https://collections.library.yale.edu/iiif/2/1037112/full/full/0/default.jpg	150	648
+f88v	1	O2	A	P	9078	3777	1006233	3b553c70d0c068cb39a276d391127165c5d9d868ec08e7f5eb2e73b32bb95d1e	https://collections.library.yale.edu/iiif/2/1006233/full/full/0/default.jpg	145	736
+f89r1	1	O2	A	P	9078	3777	1006233	3b553c70d0c068cb39a276d391127165c5d9d868ec08e7f5eb2e73b32bb95d1e	https://collections.library.yale.edu/iiif/2/1006233/full/full/0/default.jpg	141	640
+f89r2	1	O2	A	P	9078	3777	1006233	3b553c70d0c068cb39a276d391127165c5d9d868ec08e7f5eb2e73b32bb95d1e	https://collections.library.yale.edu/iiif/2/1006233/full/full/0/default.jpg	234	1079
+f89v2	1	O2	A	P	4204	3809	1006234	b6b0dd8ba7cd316f3b09a8b156d1eed0eb36ad8ec9086b975969f4f8f7dd5406	https://collections.library.yale.edu/iiif/2/1006234/full/full/0/default.jpg	181	778
+f89v1	1	O2	A	P	7796	3761	1006235	6aaa777945f288a8ba206921709292eaaf4ea972f9a0bb59cdf3040aaed3e15a	https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg	154	704
+f90r1	1	O1	A	H	7796	3761	1006235	6aaa777945f288a8ba206921709292eaaf4ea972f9a0bb59cdf3040aaed3e15a	https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg	69	315
+f90r2	1	O1	A	H	7796	3761	1006235	6aaa777945f288a8ba206921709292eaaf4ea972f9a0bb59cdf3040aaed3e15a	https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg	47	196
+f90v2	1	O1	A	H	2737	3752	1006236	f315895bc403e9b78bdda4d207789ed7b5a38654a47715e4571fdfc140c619c6	https://collections.library.yale.edu/iiif/2/1006236/full/full/0/default.jpg	68	300
+f90v1	1	O1	A	H	2838	3697	1006237	4fe01cc0f7c1424c62cdd0fbd83092ab928493b908970b05eb112ab9d91a7793	https://collections.library.yale.edu/iiif/2/1006237/full/full/0/default.jpg	96	439
+f93r	1	Q1	A	H	2718	3758	1006238	e8ab4d7dcf7d758e2f0e05f9579ef5366a846c273f309ae603616a5e74bbec3a	https://collections.library.yale.edu/iiif/2/1006238/full/full/0/default.jpg	152	631
+f93v	1	Q1	A	H	2838	3697	1006239	ed9a4f5e3c4be33611749ce05c303aa7553c5cf3523882d87d05c7aac86e0e32	https://collections.library.yale.edu/iiif/2/1006239/full/full/0/default.jpg	89	400
+f94r	3	Q2	B	H	2728	3754	1006240	ad33592ad7f29a6e9fc6b9e45444286231f06a903d95b54d1195b17cfdca417b	https://collections.library.yale.edu/iiif/2/1006240/full/full/0/default.jpg	79	367
+f94v	3	Q2	B	H	7642	3801	1006241	04405b1d121a3c73571bad7f5b887b8cf3776a829ee6482e8a82ca095918071d	https://collections.library.yale.edu/iiif/2/1006241/full/full/0/default.jpg	97	434
+f95r1	3	Q2	B	H	7642	3801	1006241	04405b1d121a3c73571bad7f5b887b8cf3776a829ee6482e8a82ca095918071d	https://collections.library.yale.edu/iiif/2/1006241/full/full/0/default.jpg	102	464
+f95r2	3	Q2	B	H	7642	3801	1006241	04405b1d121a3c73571bad7f5b887b8cf3776a829ee6482e8a82ca095918071d	https://collections.library.yale.edu/iiif/2/1006241/full/full/0/default.jpg	79	342
+f95v2	3	Q2	B	H	2731	3750	1006242	9cdbb63ffcc2b43314bf5b9d812e59f1c0f0ce17c811270bc977a1ae71e7a960	https://collections.library.yale.edu/iiif/2/1006242/full/full/0/default.jpg	60	288
+f95v1	3	Q2	B	H	2838	3697	1006243	e9f7a4ceb162f393086b1f0be4d5c11edf4d72b8e8ea3420fdb13d8ff58efb51	https://collections.library.yale.edu/iiif/2/1006243/full/full/0/default.jpg	118	549
+f96r	1	Q1	A	H	2699	3745	1006244	3feb9d44f6498e7dc085dd9f3eee9a5f29db941d2d401accd54948d5fae3b613	https://collections.library.yale.edu/iiif/2/1006244/full/full/0/default.jpg	84	375
+f96v	1	Q1	A	H	2858	3697	1006245	7aad14a896b53ddc78f3c7239d358389f215654c26fd9db7dfc43329439c1f15	https://collections.library.yale.edu/iiif/2/1006245/full/full/0/default.jpg	56	276
+f99r	1	S1	A	P	2702	3765	1006246	f17eba5496a1b1d92f589c33ee9be256a379ec8d2bba3da1ebe2ff5a2e3e2901	https://collections.library.yale.edu/iiif/2/1006246/full/full/0/default.jpg	194	866
+f99v	1	S1	A	P	2802	3697	1006247	111f6dfc34b8ecb9230cb5a0d144afef4cbd788048ddda2f440108941c91d5e5	https://collections.library.yale.edu/iiif/2/1006247/full/full/0/default.jpg	176	880
+f100r	1	S2	A	P	2676	3756	1006248	6dcf72a0d7eac14da2232987c9cc1521e6d70c9f0f92d3eb39b55fc075520429	https://collections.library.yale.edu/iiif/2/1006248/full/full/0/default.jpg	110	538
+f100v	1	S2	A	P	7486	3715	1006249	72637b9770f40f7a8ff6b96a551e64775e88994ae69bafec0b43d48974364c33	https://collections.library.yale.edu/iiif/2/1006249/full/full/0/default.jpg	93	423
+f101r	1	S2	A	P	7486	3715	1006249	72637b9770f40f7a8ff6b96a551e64775e88994ae69bafec0b43d48974364c33	https://collections.library.yale.edu/iiif/2/1006249/full/full/0/default.jpg	227	942
+f101v	1	S2	A	P	2698	3779	1006250	1122f1b13afdf1509402334816f95e5e9baa2b6c94aa9e347b04aa2e4e54f36b	https://collections.library.yale.edu/iiif/2/1006250/full/full/0/default.jpg	215	970
+f102r1	1	S1	A	P	8176	3864	1006251	30fd529fc6bf8999d5be48024ee6a1676af55e8d66dc0a4f77993fe2565e9d94	https://collections.library.yale.edu/iiif/2/1006251/full/full/0/default.jpg	107	559
+f102r2	1	S1	A	P	8176	3864	1006251	30fd529fc6bf8999d5be48024ee6a1676af55e8d66dc0a4f77993fe2565e9d94	https://collections.library.yale.edu/iiif/2/1006251/full/full/0/default.jpg	144	634
+f102v2	1	S1	A	P	2981	3795	1006252	8cdb1030d805b968932146124915cb0d86f7abf853167ffec028b59599820fad	https://collections.library.yale.edu/iiif/2/1006252/full/full/0/default.jpg	190	795
+f102v1	1	S1	A	P	2838	3697	1006253	e3ed770ad77b1c1127b8e60b2ee2d9e226ab4089d4861b85dbf22299925397ce	https://collections.library.yale.edu/iiif/2/1006253/full/full/0/default.jpg	128	614
+f103r	3	T1	B	S	2688	3805	1006254	28a65644ebf9a16dc41c073e6535117d924765fae6af474dbd1e3fe2b167beda	https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg	532	2506
+f103v	3	T1	B	S	2762	3697	1006255	dd2444928b8dd5d1e60fbd58e04e4be38ed877f9d491058a7c6b779ceb18a75b	https://collections.library.yale.edu/iiif/2/1006255/full/full/0/default.jpg	454	2022
+f104r	3	T2	B	S	2677	3811	1006256	2ee5f2a32ed2e242d60dcb34398c9b8be6af0341872a476e3905f1314ebe716f	https://collections.library.yale.edu/iiif/2/1006256/full/full/0/default.jpg	448	2197
+f104v	3	T2	B	S	2744	3704	1006257	c6caadfdcdcc2afb0351ecb3b9f94cdc8c61be0cf005aa16d16aea024e336ccd	https://collections.library.yale.edu/iiif/2/1006257/full/full/0/default.jpg	477	2274
+f105r	3	T3	B	S	2662	3771	1006258	0401750e6d83ed74cd4fea79f99c2aba5e2c8dcd90ed0f2641be81c7b722e82f	https://collections.library.yale.edu/iiif/2/1006258/full/full/0/default.jpg	379	1840
+f105v	3	T3	B	S	2663	3701	1006259	540787c3d0aa7a13c1cc620fe222a13d0b2409eaa69e19de56d2544cfdf3c678	https://collections.library.yale.edu/iiif/2/1006259/full/full/0/default.jpg	399	1916
+f106r	3	T4	B	S	2635	3787	1006260	1aad6bd53b227df51ba6f9b19812558a8b4f4313f97dd1a8b272ee4c60fefb31	https://collections.library.yale.edu/iiif/2/1006260/full/full/0/default.jpg	432	2157
+f106v	3	T4	B	S	2670	3697	1006261	41e4c5cd7a0b171517dea7724fc3b858ffe38293f043f317061e93a99c47ffc5	https://collections.library.yale.edu/iiif/2/1006261/full/full/0/default.jpg	444	2138
+f107r	3	T5	B	S	2641	3787	1006262	eb97d7b784be55eaa92781031d3ccefc3e37f9eda41314a9ed996e711a041a58	https://collections.library.yale.edu/iiif/2/1006262/full/full/0/default.jpg	487	2338
+f107v	3	T5	B	S	2689	3697	1006263	46316d4cb82f2ccdd1c8d414ee99ad60f72d6154c28b888d00c484245d75704c	https://collections.library.yale.edu/iiif/2/1006263/full/full/0/default.jpg	462	2234
+f108r	3	T6	B	S	2641	3787	1006264	afad28189500567259ef2041cd1c591644bf6d6c86ac6a39cd1c09503693ad76	https://collections.library.yale.edu/iiif/2/1006264/full/full/0/default.jpg	494	2430
+f108v	3	T6	B	S	2649	3706	1006265	df3fce237ad489c5fcdc1c8dab2a5b21b7c338bc3b88ca588cc79434f9499a7b	https://collections.library.yale.edu/iiif/2/1006265/full/full/0/default.jpg	581	2839
+f111r	3	T6	B	S	2622	3783	1006266	12ea5325dcdc68d0ea9480bb369d1d95b4dc3accd1ff0d9b84beea8827cfdf31	https://collections.library.yale.edu/iiif/2/1006266/full/full/0/default.jpg	624	2980
+f111v	3	T6	B	S	2666	3697	1006267	00729a36de336f57b387fc364441057b31b4bc51f6c5e915352d9185121cbcbf	https://collections.library.yale.edu/iiif/2/1006267/full/full/0/default.jpg	568	2576
+f112r	3	T5	B	S	2602	3787	1006268	f59b3420ff3fdbe6f360c12993304a12b11acdef1a2978784efcd77541c0d9b3	https://collections.library.yale.edu/iiif/2/1006268/full/full/0/default.jpg	401	1851
+f112v	3	T5	B	S	2664	3697	1006269	c421f574928c767cada83c01295370c078b66234610d262e286079a7a5a4cc1a	https://collections.library.yale.edu/iiif/2/1006269/full/full/0/default.jpg	420	2055
+f113r	3	T4	B	S	2582	3787	1006270	ad748f9012b174be520b7ac837fdadf913e49a696323920ca655ecf5474afb5c	https://collections.library.yale.edu/iiif/2/1006270/full/full/0/default.jpg	529	2535
+f113v	3	T4	B	S	2666	3697	1006271	d5b4940ea3d934848bf98c751616172339e8f0e587e41aaea15023e1a314eca3	https://collections.library.yale.edu/iiif/2/1006271/full/full/0/default.jpg	502	2361
+f114r	3	T3	B	S	2599	3787	1006272	fc76cfcb2e6f8911b3928c59772c9c4eca7854dd2a260bec81972f78b883aa37	https://collections.library.yale.edu/iiif/2/1006272/full/full/0/default.jpg	460	2315
+f114v	3	T3	B	S	2671	3697	1006273	159d08488392d651c1818e825d3defce83187ad6997610d179dbfe76be30e4e3	https://collections.library.yale.edu/iiif/2/1006273/full/full/0/default.jpg	376	1895
+f115r	?	T2	B	S	2584	3786	1006274	6de34408de10afa401805534c691341824f0660e054d836f9be5e8620cb17668	https://collections.library.yale.edu/iiif/2/1006274/full/full/0/default.jpg	461	2172
+f115v	3	T2	B	S	2676	3697	1006275	5700486404459fe1abfc11f6347aa0171bd651e39bcf71d594beecfb170ed8a3	https://collections.library.yale.edu/iiif/2/1006275/full/full/0/default.jpg	410	2003
+f116r	3	T1	B	S	2559	3787	1006276	4451503bbcbf9f9ab541c65c630bd37bfb06991c708abf29b2ad184ee09ac20c	https://collections.library.yale.edu/iiif/2/1006276/full/full/0/default.jpg	553	2303
+f116v	3	T1		T	2686	3697	1006277	0f2e8691a66f255159b28f3fc2984633016f96c30c6d4d89cff6396708e5bb17	https://collections.library.yale.edu/iiif/2/1006277/full/full/0/default.jpg	2	8

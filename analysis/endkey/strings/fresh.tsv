@@ -1,0 +1,49 @@
+test	eight_distinct	q	o	k	t	e	ee	d	y	X
+all_28	0	re	l	ega	ege	ba	re	tu	r	n
+all_28	0	re	l	ege	ega	ba	re	tu	r	n
+all_28	0	re	le	ga	ge	ba	re	tu	r	n
+all_28	0	re	le	ge	ga	ba	re	tu	r	n
+all_28	1	al	l	ega	ege	ba	re	tu	r	n
+all_28	1	al	l	ege	ega	ba	re	tu	r	n
+all_28	1	al	le	ga	ge	ba	re	tu	r	n
+all_28	1	al	le	ge	ga	ba	re	tu	r	n
+each_its_own	0	e	m	e	ana	n	re	ti	s	
+each_its_own	0	e	m	e	ancipa	n	re	ti	s	
+each_its_own	0	e	m	e	ere	n	re	ti	s	
+each_its_own	0	e	m	e	erge	n	re	ti	s	
+each_its_own	1	al	l	ega	ege	ba	re	tu	r	
+each_its_own	1	al	l	ege	ega	ba	re	tu	r	
+each_its_own	1	al	le	ga	ge	ba	re	tu	r	
+each_its_own	1	al	le	ge	ga	ba	re	tu	r	
+plus_ok	0	re	l	ega	ege	ba	re	tu	r	n
+plus_ok	0	re	l	ege	ega	ba	re	tu	r	n
+plus_ok	0	re	le	ga	ge	ba	re	tu	r	n
+plus_ok	0	re	le	ge	ga	ba	re	tu	r	n
+plus_ok	1	al	l	ega	ege	ba	re	tu	r	n
+plus_ok	1	al	l	ege	ega	ba	re	tu	r	n
+plus_ok	1	al	le	ga	ge	ba	re	tu	r	n
+plus_ok	1	al	le	ge	ga	ba	re	tu	r	n
+plus_qot	0	re	l	ega	ege	ba	re	tu	r	n
+plus_qot	0	re	l	ege	ega	ba	re	tu	r	n
+plus_qot	0	re	le	ga	ge	ba	re	tu	r	n
+plus_qot	0	re	le	ge	ga	ba	re	tu	r	n
+plus_qot	1	al	l	ega	ege	ba	re	tu	r	n
+plus_qot	1	al	l	ege	ega	ba	re	tu	r	n
+plus_qot	1	al	le	ga	ge	ba	re	tu	r	n
+plus_qot	1	al	le	ge	ga	ba	re	tu	r	n
+shared_qok	0	re	l	ega	ege	ba	re	tu	r	n
+shared_qok	0	re	l	ege	ega	ba	re	tu	r	n
+shared_qok	0	re	le	ga	ge	ba	re	tu	r	n
+shared_qok	0	re	le	ge	ga	ba	re	tu	r	n
+shared_qok	1	al	l	ega	ege	ba	re	tu	r	n
+shared_qok	1	al	l	ege	ega	ba	re	tu	r	n
+shared_qok	1	al	le	ga	ge	ba	re	tu	r	n
+shared_qok	1	al	le	ge	ga	ba	re	tu	r	n
+shared_qok_key	0	re	l	ega	ege	ba	re	tu	r	n
+shared_qok_key	0	re	l	ege	ega	ba	re	tu	r	n
+shared_qok_key	0	re	le	ga	ge	ba	re	tu	r	n
+shared_qok_key	0	re	le	ge	ga	ba	re	tu	r	n
+shared_qok_key	1	al	l	ega	ege	ba	re	tu	r	n
+shared_qok_key	1	al	l	ege	ega	ba	re	tu	r	n
+shared_qok_key	1	al	le	ga	ge	ba	re	tu	r	n
+shared_qok_key	1	al	le	ge	ga	ba	re	tu	r	n

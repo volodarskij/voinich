@@ -1,0 +1,13 @@
+book	model	subset	n	A_high	A_low	B_high	B_low	accuracy	balanced
+ZL	rate	all	195	91	23	28	53	0.73846	0.72628
+ZL	rate	odd	195	94	20	28	53	0.75385	0.73944
+ZL	rate	H	127	82	13	10	22	0.8189	0.77533
+ZL	context	all	195	85	29	18	63	0.75897	0.7617
+ZL	context	odd	195	83	31	19	62	0.74359	0.74675
+ZL	context	H	127	75	20	3	29	0.8189	0.84786
+IT	rate	all	195	93	21	23	58	0.77436	0.76592
+IT	rate	odd	195	94	20	24	57	0.77436	0.76413
+IT	rate	H	127	83	12	6	26	0.85827	0.84309
+IT	context	all	195	93	21	18	63	0.8	0.79678
+IT	context	odd	195	91	23	19	62	0.78462	0.78184
+IT	context	H	127	82	13	3	29	0.87402	0.8847

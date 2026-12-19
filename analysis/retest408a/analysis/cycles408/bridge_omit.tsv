@@ -1,0 +1,37 @@
+source66	start116	inserted	EVA66	goal66	count	fixed	example
+ZL	aror	-	otCeoCtyykeesCeg	dermusdel	55	C=- S=nim a=so e=- o=- r=- t=- y=-	C=- S=nim a=so e=- g=del k=der o=- r=- s=mus t=- y=-
+ZL	aror	-	otCeoCtyykeesCeg	dermusmel	55	C=- S=nim a=so e=- o=- r=- t=- y=-	C=- S=nim a=so e=- g=mel k=der o=- r=- s=mus t=- y=-
+ZL	aror	-	otCeoCtyykeesCeg	dermussdel	66	C=- S=nim a=so e=- o=- r=- t=- y=-	C=- S=nim a=so e=- g=sdel k=de o=- r=- s=rmus t=- y=-
+ZL	oror	-	otCeoCtyykeesCeg	dermusdel	0		
+ZL	oror	-	otCeoCtyykeesCeg	dermusmel	0		
+ZL	oror	-	otCeoCtyykeesCeg	dermussdel	0		
+ZL	aror	a	otCeoaCtyykeesCeg	dermusdel	0		
+ZL	aror	a	otCeoaCtyykeesCeg	dermusmel	0		
+ZL	aror	a	otCeoaCtyykeesCeg	dermussdel	0		
+ZL	oror	a	otCeoaCtyykeesCeg	dermusdel	0		
+ZL	oror	a	otCeoaCtyykeesCeg	dermusmel	0		
+ZL	oror	a	otCeoaCtyykeesCeg	dermussdel	0		
+ZL	aror	daiin	otCeodaiinCtyykeesCeg	dermusdel	0		
+ZL	aror	daiin	otCeodaiinCtyykeesCeg	dermusmel	0		
+ZL	aror	daiin	otCeodaiinCtyykeesCeg	dermussdel	0		
+ZL	oror	daiin	otCeodaiinCtyykeesCeg	dermusdel	0		
+ZL	oror	daiin	otCeodaiinCtyykeesCeg	dermusmel	0		
+ZL	oror	daiin	otCeodaiinCtyykeesCeg	dermussdel	0		
+IT	aror	-	otCeoCtyykCsCeg	dermusdel	55	C=- S=nim a=so e=- o=- r=- t=- y=-	C=- S=nim a=so e=- g=del k=der o=- r=- s=mus t=- y=-
+IT	aror	-	otCeoCtyykCsCeg	dermusmel	55	C=- S=nim a=so e=- o=- r=- t=- y=-	C=- S=nim a=so e=- g=mel k=der o=- r=- s=mus t=- y=-
+IT	aror	-	otCeoCtyykCsCeg	dermussdel	66	C=- S=nim a=so e=- o=- r=- t=- y=-	C=- S=nim a=so e=- g=sdel k=de o=- r=- s=rmus t=- y=-
+IT	oror	-	otCeoCtyykCsCeg	dermusdel	0		
+IT	oror	-	otCeoCtyykCsCeg	dermusmel	0		
+IT	oror	-	otCeoCtyykCsCeg	dermussdel	0		
+IT	aror	a	otCeoaCtyykCsCeg	dermusdel	0		
+IT	aror	a	otCeoaCtyykCsCeg	dermusmel	0		
+IT	aror	a	otCeoaCtyykCsCeg	dermussdel	0		
+IT	oror	a	otCeoaCtyykCsCeg	dermusdel	0		
+IT	oror	a	otCeoaCtyykCsCeg	dermusmel	0		
+IT	oror	a	otCeoaCtyykCsCeg	dermussdel	0		
+IT	aror	daiin	otCeodaiinCtyykCsCeg	dermusdel	0		
+IT	aror	daiin	otCeodaiinCtyykCsCeg	dermusmel	0		
+IT	aror	daiin	otCeodaiinCtyykCsCeg	dermussdel	0		
+IT	oror	daiin	otCeodaiinCtyykCsCeg	dermusdel	0		
+IT	oror	daiin	otCeodaiinCtyykCsCeg	dermusmel	0		
+IT	oror	daiin	otCeodaiinCtyykCsCeg	dermussdel	0		

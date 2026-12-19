@@ -1,0 +1,20 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+20-form oriented counts 454312 Counter({('union', 0): 454312, ('paradigms', 0): 452672, ('union', 1): 353908, ('paradigms', 1): 352360, ('attested', 0): 8876, ('attested', 1): 6988, ('medieval', 0): 3376, ('medieval', 1): 2536})
+union 0 454312 qokeeody 7 10 10
+union 0 454312 qokeody 4 10 0
+union 0 454312 oteody 8 10 0
+union 0 454312 oteeody 3 10 10
+union 0 454312 qoteody 5 10 0
+union 0 454312 qoteeody 1 10 10
+union 0 454312 okeeody 6 10 10
+union 0 454312 okeody 5 10 0
+union 0 454312 qokeeo 10 122301 0
+union 0 454312 okeeo 11 122741 0
+union 0 454312 oteeo 5 122741 0
+union 0 454312 qoteeo 3 122301 0
+union 0 454312 qokeed 8 53037 5
+union 0 454312 okeed 1 53100 10
+union 0 454312 oteed 5 53100 10
+union 0 454312 qoteed 1 53037 5
+with qokeeody 10

@@ -1,0 +1,7 @@
+version	unit	min_constraints	triples	shared_injective	pass_1	pass_3
+ZL	letter	16	27485	225	12	1
+ZL	word	10	982	55	0	0
+IT	letter	16	424	24	47	0
+IT	word	10	12734	2882	0	0
+ZL+	letter	14	10171	1625	2900	670
+ZL+	word	10	95	10	0	0

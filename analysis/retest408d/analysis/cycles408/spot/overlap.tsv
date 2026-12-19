@@ -1,0 +1,7 @@
+mode	mirror	n	D	R	narrow	large	base	in_old_list	old_pass
+narrow	0	2	2	0	2	2	2	0	0
+narrow	1	0	0	0	0	0	0	0	0
+large	0	13	11	2	2	13	13	0	0
+large	1	0	0	0	0	0	0	0	0
+base	0	149	85	64	2	13	149	4	0
+base	1	6	4	2	0	0	6	1	0

@@ -1,0 +1,13 @@
+run	rule	body	method	panels	pairs	ties	acc	p
+b4	first	all	tri	72	372	128	0.512368	0.3606
+b4	rare	all	tri	72	372	13	0.876224	0.0002
+b4	noexact	all	tri	72	372	2	0.769974	0.0002
+b4	omit10	all	tri	72	372	3	0.745337	0.0002
+b4	strict	all	tri	72	367	2	0.855622	0.0002
+b4	strict	rest	tri	72	367	2	0.759325	0.0002
+bs1	first	all	tri	98	167	48	0.613946	0.002
+bs1	rare	all	tri	98	167	1	0.848639	0.0002
+bs1	noexact	all	tri	98	167	1	0.834184	0.0002
+bs1	omit10	all	tri	98	167	0	0.789116	0.0002
+bs1	strict	all	tri	98	167	0	0.979592	0.0002
+bs1	strict	rest	tri	98	167	0	0.860544	0.0002

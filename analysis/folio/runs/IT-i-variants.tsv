@@ -1,0 +1,191 @@
+frame	n	variants
+daIn	1024	daiin×809 dain×200 daiiin×15
+qokaIn	534	qokain×274 qokaiin×258 qokaiiin×2
+aIn	533	aiin×408 ain×85 aiiin×40
+okaIn	340	okaiin×199 okain×137 okaiiin×4
+otaIn	232	otaiin×138 otain×93 otaiiin×1
+saIn	200	saiin×135 sain×64 saiiin×1
+qotaIn	141	qotaiin×75 qotain×64 qotaiiin×2
+kaIn	114	kaiin×64 kain×47 kaiiin×3
+daIr	99	dair×85 daiir×14
+raIn	98	raiin×72 rain×25 raiiin×1
+lkaIn	85	lkaiin×49 lkain×35 lkaiiin×1
+odaIn	76	odaiin×57 odain×16 odaiiin×3
+aIr	73	air×56 aiir×17
+chaIn	64	chaiin×45 chain×18 chaiiin×1
+oraIn	63	oraiin×33 orain×26 oraiiin×4
+olkaIn	62	olkain×33 olkaiin×29
+taIn	58	taiin×41 tain×16 taiiin×1
+olaIn	57	olaiin×43 olain×13 olaiiin×1
+chodaIn	52	chodaiin×43 chodain×9
+ykaIn	51	ykaiin×40 ykain×10 ykaiiin×1
+qodaIn	49	qodaiin×38 qodain×9 qodaiiin×2
+ytaIn	48	ytaiin×38 ytain×10
+oIn	44	oiin×29 oiiin×10 oin×4 oiiiin×1
+chedaIn	43	chedaiin×23 chedain×18 chedaiiin×2
+oaIn	36	oaiin×25 oain×11
+qoaIn	30	qoaiin×23 qoain×7
+shaIn	29	shaiin×20 shain×8 shaiiin×1
+chkaIn	29	chkaiin×17 chkain×12
+soIn	28	soiin×18 soiiin×6 soin×4
+saIr	27	sair×23 saiir×4
+shodaIn	26	shodaiin×22 shodain×4
+chokaIn	26	chokaiin×16 chokain×10
+okaIr	26	okair×20 okaiir×6
+ydaIn	25	ydaiin×20 ydain×5
+chdaIn	25	chdaiin×16 chdain×9
+doIn	24	doiin×18 doiiin×3 doin×3
+shedaIn	21	shedain×11 shedaiin×9 shedaiiin×1
+cheodaIn	20	cheodaiin×11 cheodain×8 cheodaiiin×1
+laIn	20	laiin×13 lain×5 laiiin×2
+qokaIr	20	qokair×17 qokaiir×3
+otaIr	18	otair×16 otaiir×2
+cthaIn	17	cthaiin×13 cthain×4
+chekaIn	14	chekain×7 chekaiin×6 chekaiiin×1
+daIm	12	daim×7 daiim×5
+chotaIn	12	chotaiin×8 chotain×4
+alkaIn	12	alkain×7 alkaiin×5
+oldaIn	11	oldaiin×9 oldain×2
+sheaIn	11	sheaiin×9 sheain×2
+osaIn	11	osaiin×7 osain×3 osaiiin×1
+araIn	11	araiin×9 arain×2
+ykaIr	10	ykair×8 ykaiir×2
+opaIn	10	opaiin×9 opain×1
+qokoIn	9	qokoiin×6 qokoiiin×2 qokoin×1
+todaIn	9	todaiin×7 todain×2
+daIdy	8	daiidy×7 daiiidy×1
+cphaIn	8	cphaiin×7 cphain×1
+soraIn	8	soraiin×7 sorain×1
+pchodaIn	8	pchodaiin×5 pchodain×3
+alaIn	8	alaiin×4 alain×3 alaiiin×1
+aIm	8	aim×6 aiim×2
+chetaIn	8	chetain×5 chetaiin×3
+qoIn	8	qoiiin×4 qoiin×3 qoin×1
+shekaIn	8	shekain×5 shekaiin×2 shekaiiin×1
+shkaIn	7	shkaiin×4 shkain×3
+oaIr	7	oaiir×4 oair×3
+shoIn	7	shoiin×6 shoin×1
+raraIn	7	raraiin×6 raraiiin×1
+tedaIn	7	tedain×4 tedaiin×3
+qokedaIn	7	qokedain×4 qokedaiin×3
+daIs	6	dais×3 daiis×3
+loIn	6	loiin×4 loiiin×2
+qolaIn	6	qolain×3 qolaiin×3
+qolkaIn	6	qolkain×4 qolkaiin×2
+pchedaIn	6	pchedaiin×4 pchedain×2
+solkaIn	6	solkaiin×3 solkain×3
+oloIn	6	oloiin×5 oloin×1
+daIral	6	dairal×4 daiiral×2
+ldaIn	6	ldaiin×3 ldain×2 ldaiiin×1
+cheokaIn	6	cheokain×4 cheokaiin×2
+saraIn	6	sarain×3 saraiin×3
+lkaIr	6	lkair×4 lkaiir×2
+aIl	6	ail×5 aiil×1
+okedaIn	6	okedaiin×3 okedain×3
+chtaIn	5	chtaiin×3 chtain×2
+cheaIn	5	cheaiin×3 cheain×2
+choraIn	5	choraiin×4 chorain×1
+ytoIn	5	ytoiin×4 ytoiiin×1
+qoaIr	5	qoair×4 qoaiir×1
+dchaIn	5	dchaiin×4 dchain×1
+poraIn	5	poraiin×3 porain×2
+daIry	5	dairy×4 daiiry×1
+qoraIn	5	qorain×4 qoraiin×1
+olkaIr	5	olkair×4 olkaiir×1
+cholkaIn	5	cholkaiin×4 cholkain×1
+cheedaIn	5	cheedaiin×3 cheedain×2
+kodaIn	4	kodaiin×3 kodain×1
+yaIr	4	yaiir×2 yair×2
+ckhaIn	4	ckhaiin×3 ckhain×1
+rodaIn	4	rodaiin×3 rodain×1
+oIr	4	oiir×3 oir×1
+odaIr	4	odaiir×2 odair×2
+soaIn	4	soaiin×3 soain×1
+shokaIn	4	shokaiin×3 shokain×1
+dykaIn	4	dykaiin×3 dykain×1
+podaIr	4	podair×2 podaiir×2
+paIr	4	pair×2 paiir×2
+cheekaIn	4	cheekain×3 cheekaiin×1
+olaIr	4	olaiir×3 olair×1
+dalaIn	4	dalaiin×3 dalain×1
+qokeaIn	4	qokeain×3 qokeaiin×1
+tchodaIn	4	tchodaiin×3 tchodain×1
+skaIn	4	skaiin×3 skain×1
+oltaIn	4	oltain×2 oltaiin×2
+otedaIn	4	otedaiin×2 otedain×2
+aIrody	4	airody×3 aiirody×1
+charaIn	4	charain×3 charaiin×1
+qokeedaIn	4	qokeedain×3 qokeedaiin×1
+daraIn	3	daraiin×2 daraiiin×1
+qosaIn	3	qosaiin×2 qosain×1
+koraIn	3	koraiin×2 korain×1
+tdaIn	3	tdain×2 tdaiin×1
+okchaIn	3	okchaiin×2 okchain×1
+qotchaIn	3	qotchaiin×2 qotchain×1
+kchaIn	3	kchaiin×2 kchain×1
+qokchaIn	3	qokchaiin×2 qokchain×1
+daIl	3	dail×2 daiil×1
+saIm	3	saim×2 saiim×1
+teeodaIn	3	teeodaiin×2 teeodain×1
+ltaIn	3	ltain×2 ltaiin×1
+aIny	3	aiiny×2 ainy×1
+saIrol	3	sairol×2 saiirol×1
+sheokaIn	3	sheokaiin×2 sheokain×1
+oteaIn	3	oteaiin×2 oteain×1
+qoeedaIn	3	qoeedaiin×2 qoeedain×1
+ychedaIn	3	ychedaiin×2 ychedain×1
+cheoaIn	3	cheoaiin×2 cheoain×1
+aIral	3	airal×2 aiiral×1
+aIldy	3	aildy×2 aiildy×1
+kaIs	3	kais×2 kaiis×1
+okeedaIn	3	okeedain×2 okeedaiin×1
+ykeedaIn	3	ykeedain×2 ykeedaiin×1
+dasaIn	2	dasain×1 dasaiin×1
+daIny	2	daiiny×1 daiiiny×1
+daIrol	2	daiirol×1 dairol×1
+olsaIn	2	olsaiin×1 olsain×1
+ychtaIn	2	ychtaiin×1 ychtain×1
+chaIr	2	chaiir×1 chair×1
+schaIn	2	schain×1 schaiin×1
+lokaIn	2	lokaiin×1 lokain×1
+dIn	2	diiin×1 diiiin×1
+ykaIl	2	ykaiil×1 ykail×1
+qooIn	2	qooiiin×1 qooiin×1
+dcheodaIn	2	dcheodain×1 dcheodaiin×1
+lchaIn	2	lchaiin×1 lchain×1
+chcthaIn	2	chcthaiin×1 chcthain×1
+chefaIn	2	chefaiin×1 chefain×1
+solaIn	2	solaiin×1 solain×1
+tchaIn	2	tchaiin×1 tchain×1
+qotodaIn	2	qotodaiin×1 qotodain×1
+okeodaIn	2	okeodaiin×1 okeodain×1
+yteodaIn	2	yteodaiin×1 yteodain×1
+olaIny	2	olaiiny×1 olainy×1
+qetaIn	2	qetaiin×1 qetain×1
+cheykaIn	2	cheykain×1 cheykaiin×1
+schedaIr	2	schedair×1 schedaiir×1
+chtaIr	2	chtair×1 chtaiir×1
+qokeeodaIn	2	qokeeodain×1 qokeeodaiin×1
+ytaIm	2	ytaiim×1 ytaim×1
+ykeodaIn	2	ykeodain×1 ykeodaiin×1
+otalaIn	2	otalaiin×1 otalain×1
+qofaIn	2	qofain×1 qofaiin×1
+lkeodaIn	2	lkeodaiin×1 lkeodain×1
+akaIn	2	akain×1 akaiin×1
+raIs	2	rais×1 raiis×1
+In	2	in×1 iiin×1
+aIrol	2	aiirol×1 airol×1
+opaIm	2	opaiim×1 opaim×1
+lraIn	2	lraiin×1 lrain×1
+qopdaIn	2	qopdaiin×1 qopdain×1
+aIry	2	aiiry×1 airy×1
+loaIn	2	loain×1 loaiin×1
+otaraIn	2	otaraiin×1 otarain×1
+cheotaIn	2	cheotain×1 cheotaiin×1
+qoklaIn	2	qoklaiin×1 qoklain×1
+aloIn	2	aloiin×1 aloiiin×1
+ycheeodaIn	2	ycheeodain×1 ycheeodaiin×1
+okalaIn	2	okalaiin×1 okalain×1
+sheeodaIn	2	sheeodaiin×1 sheeodain×1
+pcheodaIn	2	pcheodaiin×1 pcheodain×1
+dchedaIn	2	dchedain×1 dchedaiin×1

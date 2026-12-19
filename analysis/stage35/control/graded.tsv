@@ -1,0 +1,146 @@
+batch	source	mode	hidden	unique_templates	decision	best	confidence	right	both	correct	offered	forced	alt
+B001	german	plain	dem	45	dem	dem	0.9998	dem	dem	1	1	1	1
+B002	german	plain	den	45	den	den	0.9910	dem	den	1	1	1	1
+B003	all	random	in		-	in	0.7868	l	l	1	0		
+B004	base	style	r	17	in	in	0.9998	in	in	0	1	0	0
+B005	all	style	in	39	iin	iin	0.9848	iin	iin	0	1	0	0
+B006	all	random	l		-	in	0.1662	iin	l	1	0		
+B007	base	random	l		-	iin	0.4792	iin	iin	1	0		
+B008	base	style	l	15	-	iin	0.9088	iin	iin	1	0	0	0
+B009	base	random	iin		in	in	0.9694	iin	iin	0	1		
+B010	all	random	r		-	iin	0.9352	l	l	1	0		
+B011	all	random	l		-	iin	0.1002	l	iin	1	0		
+B012	all	style	in	45	-	iin	0.6604	l	l	1	0	0	0
+B013	german	random	der		-	dem	0.5946	den	den	1	0		
+B014	german	style	der	45	-	die	0.7858	die	die	1	0	0	0
+B015	all	random	iin		-	iin	0.2234	l	l	1	0		
+B016	all	plain	r	45	-	in	0.1750	l	l	0	0	0	0
+B017	base	plain	in	7	in	in	0.9982	in	l	1	1	1	0
+B018	german	plain	den	45	-	den	0.5226	den	den	0	0	1	1
+B019	base	random	iin		-	in	0.6374	iin	iin	1	0		
+B020	base	plain	r	23	-	iin	0.7970	l	iin	0	0	0	0
+B021	base	real	m	39	in	in	0.9880	l	iin		1		
+B022	all	plain	l	45	-	in	0.6036	l	l	0	0	0	1
+B023	german	random	der		-	dem	0.8650	dem	den	1	0		
+B024	all	plain	in	45	-	iin	0.6670	l	l	0	0	0	0
+B025	base	plain	in	9	in	in	0.9998	iin	iin	1	1	1	0
+B026	german	random	der		den	den	0.9986	der	den	0	1		
+B027	base	style	iin	45	iin	iin	0.9656	in	iin	0	1	1	1
+B028	base	plain	l	16	-	r	0.9132	iin	l	0	0	0	1
+B029	all	style	l	45	-	l	0.6064	l	l	1	0	1	1
+B030	german	style	die	45	-	die	0.8246	dem	die	1	0	1	1
+B031	base	plain	l	20	-	r	0.8092	in	iin	0	0	0	0
+B032	all	plain	r	45	-	l	0.6984	l	l	0	0	0	0
+B033	all	random	r		-	iin	0.6388	iin	l	1	0		
+B034	german	style	dem	45	der	der	0.9896	dem	der	0	1	0	0
+B035	german	random	die		der	der	0.9976	der	der	0	1		
+B036	base	style	in	10	in	in	0.9986	l	l	0	1	1	0
+B037	german	random	den		dem	dem	0.9922	der	der	0	1		
+B038	base	random	r		in	in	0.9936	iin	iin	0	1		
+B039	german	plain	der	45	der	der	0.9998	der	der	1	1	1	1
+B040	german	style	die	45	-	die	0.0524	der	die	1	0	1	1
+B041	german	style	den	45	-	den	0.3458	den	den	1	0	1	1
+B042	all	random	iin		-	l	0.3764	iin	l	1	0		
+B043	german	plain	dem	45	dem	dem	0.9998	dem	dem	1	1	1	1
+B044	base	plain	l	14	-	iin	0.3904	r	iin	0	0	0	0
+B045	all	plain	l	45	in	in	0.9590	iin	l	0	1	0	1
+B046	base	style	l	17	-	in	0.1756	iin	iin	1	0	0	0
+B047	german	random	den		dem	dem	0.9990	der	der	0	1		
+B048	base	style	in	9	-	l	0.9178	l	l	1	0	0	0
+B049	all	random	l		-	in	0.4818	l	l	1	0		
+B050	german	style	die	45	-	den	0.9370	dem	den	1	0	0	0
+B051	german	plain	dem	45	dem	dem	0.9998	dem	dem	1	1	1	1
+B052	german	plain	der	45	der	der	0.9998	der	der	1	1	1	1
+B053	base	style	r	18	-	iin	0.9372	iin	iin	1	0	0	0
+B054	all	style	l	45	-	in	0.9450	l	l	1	0	0	1
+B055	all	random	l		-	iin	0.7012	l	l	1	0		
+B056	all	random	r		-	iin	0.6994	iin	iin	1	0		
+B057	all	style	l	45	-	iin	0.3218	l	l	1	0	0	1
+B058	base	plain	iin	28	iin	iin	0.9838	iin	iin	1	1	1	1
+B059	all	style	l	45	-	r	0.4672	iin	iin	1	0	0	0
+B060	base	plain	r	10	l	l	0.9998	iin	iin	0	1	0	0
+B061	all	random	in		-	iin	0.0652	l	l	1	0		
+B062	german	style	den	45	-	der	0.2086	die	den	1	0	0	1
+B063	german	style	der	45	-	der	0.6924	der	der	1	0	1	1
+B064	all	style	r	45	-	in	0.8052	l	l	1	0	0	0
+B065	all	plain	in	37	-	r	0.5822	l	l	0	0	0	0
+B066	all	random	in		-	in	0.1064	l	l	1	0		
+B067	german	random	die		-	die	0.3834	der	der	1	0		
+B068	german	random	dem		dem	dem	0.9962	den	den	0	1		
+B069	base	plain	iin	29	iin	iin	0.9686	iin	iin	1	1	1	1
+B070	all	random	iin		-	iin	0.1994	l	l	1	0		
+B071	german	plain	die	45	die	die	0.9918	die	die	1	1	1	1
+B072	base	plain	iin	39	iin	iin	0.9932	iin	iin	1	1	1	1
+B073	german	random	dem		-	den	0.5988	dem	den	1	0		
+B074	german	plain	den	45	den	den	0.9996	den	den	1	1	1	1
+B075	all	random	in		-	iin	0.8744	l	l	1	0		
+B076	german	plain	dem	45	dem	dem	0.9998	dem	dem	1	1	1	1
+B077	german	style	dem	45	-	dem	0.8156	dem	den	1	0	1	0
+B078	german	random	dem		dem	dem	0.9946	dem	der	0	1		
+B079	german	style	den	45	-	die	0.3944	den	den	1	0	0	1
+B080	german	style	die	45	-	der	0.9250	der	der	1	0	0	0
+B081	german	random	dem		-	dem	0.6728	der	den	1	0		
+B082	base	plain	l	16	iin	iin	0.9962	iin	iin	0	1	0	0
+B083	german	plain	die	45	die	die	0.9974	die	die	1	1	1	1
+B084	german	random	den		dem	dem	0.9998	den	den	0	1		
+B085	all	style	r	45	-	iin	0.1514	l	l	1	0	0	0
+B086	base	plain	r	12	in	in	0.9998	iin	l	0	1	0	0
+B087	all	plain	iin	45	-	iin	0.6886	iin	iin	0	0	1	1
+B088	all	plain	r	45	-	iin	0.7666	iin	iin	0	0	0	0
+B089	all	plain	in	37	-	iin	0.3382	l	iin	0	0	0	0
+B090	base	plain	in	7	in	in	0.9998	l	iin	1	1	1	0
+B091	all	plain	l	45	l	l	0.9568	l	l	1	1	1	1
+B092	base	style	r	19	in	in	0.9952	l	in	0	1	0	0
+B093	base	plain	iin	36	iin	iin	0.9862	r	iin	1	1	1	1
+B094	base	plain	in	10	in	in	0.9950	l	iin	1	1	1	0
+B095	base	random	in		in	in	0.9854	iin	l	0	1		
+B096	base	random	in		in	in	0.9954	in	iin	0	1		
+B097	base	random	l		-	in	0.3818	iin	iin	1	0		
+B098	all	plain	iin	45	-	iin	0.5280	iin	iin	0	0	1	1
+B099	german	random	der		-	den	0.8330	dem	den	1	0		
+B100	all	style	in	43	-	r	0.0978	l	l	1	0	0	0
+B101	base	random	r		in	in	0.9960	iin	iin	0	1		
+B102	base	style	iin	37	iin	iin	0.9996	iin	iin	0	1	1	1
+B103	all	style	iin	45	l	l	0.9986	l	l	0	1	0	0
+B104	all	random	iin		-	l	0.9136	iin	l	1	0		
+B105	base	random	in		-	in	0.8770	iin	iin	1	0		
+B106	base	style	in	9	in	in	0.9988	l	iin	0	1	1	0
+B107	base	random	in		in	in	0.9988	iin	iin	0	1		
+B108	german	plain	der	45	der	der	0.9998	der	der	1	1	1	1
+B109	base	style	l	22	in	in	0.9904	l	l	0	1	0	1
+B110	german	random	die		der	der	0.9830	dem	der	0	1		
+B111	base	random	r		-	in	0.5402	iin	iin	1	0		
+B112	german	plain	die	45	die	die	0.9854	die	die	1	1	1	1
+B113	all	plain	r	45	-	iin	0.6246	l	l	0	0	0	0
+B114	all	plain	iin	45	iin	iin	0.9970	iin	iin	1	1	1	1
+B115	german	random	die		dem	dem	0.9932	den	den	0	1		
+B116	base	style	r	16	iin	iin	0.9714	iin	iin	0	1	0	0
+B117	all	plain	l	45	-	in	0.3738	iin	l	0	0	0	1
+B118	german	style	der	45	der	der	0.9834	der	der	0	1	1	1
+B119	all	random	r		-	iin	0.8176	iin	iin	1	0		
+B120	all	plain	in	45	-	iin	0.6948	l	l	0	0	0	0
+B121	base	style	iin	39	-	iin	0.7956	iin	iin	1	0	1	1
+B122	all	style	iin	45	iin	iin	0.9506	l	iin	0	1	1	1
+B123	german	random	den		-	dem	0.8498	dem	den	1	0		
+B124	all	plain	iin	45	iin	iin	0.9956	iin	iin	1	1	1	1
+B125	all	style	iin	45	-	iin	0.8224	iin	iin	1	0	1	1
+B126	all	style	in	45	-	in	0.7132	l	l	1	0	1	0
+B127	german	plain	die	45	die	die	0.9924	die	die	1	1	1	1
+B128	base	style	iin	36	-	in	0.8712	in	iin	1	0	0	1
+B129	german	style	den	45	den	den	0.9624	dem	den	0	1	1	1
+B130	german	plain	den	45	den	den	0.9962	den	den	1	1	1	1
+B131	all	style	r	45	-	in	0.5802	l	l	1	0	0	0
+B132	german	style	dem	45	dem	dem	0.9898	dem	dem	0	1	1	1
+B133	german	style	dem	45	der	der	0.9954	dem	der	0	1	0	0
+B134	german	style	der	45	-	dem	0.8116	den	den	1	0	0	0
+B135	base	random	iin		-	iin	0.7702	iin	iin	1	0		
+B136	base	style	l	14	-	iin	0.2190	l	l	1	0	0	1
+B137	all	style	iin	45	-	r	0.5008	iin	iin	1	0	0	1
+B138	base	random	iin		-	iin	0.9198	iin	iin	1	0		
+B139	base	random	l		-	r	0.0520	iin	l	1	0		
+B140	base	style	in	9	-	in	0.6284	iin	iin	1	0	1	0
+B141	all	style	r	45	-	l	0.6254	l	l	1	0	0	0
+B142	german	plain	der	45	der	der	0.9998	der	der	1	1	1	1
+B143	base	random	r		-	in	0.9158	iin	iin	1	0		
+B144	base	random	l		-	in	0.5044	l	l	1	0		
+B145	base	plain	r	17	in	in	0.9998	l	iin	0	1	0	0

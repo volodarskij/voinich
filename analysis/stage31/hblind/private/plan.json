@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "seed_sha256": "b4f2ab77b08325c069c33be62c2826d66e6ce564b62464e41b0259a48cba60b4",
+  "source_sha256": {
+    "historical/articles.json": "576d95b2f282b61f4df32be18c05f38c22c57d5c25b4963a9b8b92eea4092522",
+    "german/articles.json": "ff0f07a89257f7d90d7af277d7e6cb20c06204aa38580abf4c4532bcc23f3960",
+    "english/articles.json": "0d7126fff1e5c775133fb30c96f0861b1e98fc7d0c8789d237f48fc18a640e3d",
+    "english/links.tsv": "f054fd1536a059e8523be4441226862b82b8de2f02d2c67ff0e6c7657e5742b4"
+  },
+  "words": 80,
+  "open": 12,
+  "hidden": 5,
+  "languages": [
+    "la",
+    "de",
+    "en"
+  ],
+  "reserved_fraction": 0.3,
+  "conditions_per_language": {
+    "homophones": {
+      "paired": 5,
+      "disjoint": 3,
+      "mosaic": 2
+    },
+    "digraphs": {
+      "paired": 3,
+      "disjoint": 1,
+      "mosaic": 2
+    },
+    "suffix_noise": {
+      "paired": 2,
+      "disjoint": 1,
+      "mosaic": 1
+    }
+  },
+  "secret_assignments": "uniform independent permutation per trial",
+  "selection": "first sample, no filtering on repeat, similarity, assignment or performance",
+  "null": "disjoint sources or disjoint sources with a separate random permutation per 3-9 word block of each split",
+  "codec_1": "challenge algorithm, 18 singles, equal probability",
+  "codec_2": "two equiprobable digraphs per input letter, two uses per output symbol in each place",
+  "codec_3": "suffix code, 14 singles, 2-4 homophones, after each input letter independent 0.15 probability of a null code",
+  "estimate": {
+    "body_tokens": 81600,
+    "labels": 1020,
+    "output_bytes_approx": 900000,
+    "cpu_seconds_estimate_upper": 10,
+    "rss_MiB_estimate_upper": 100,
+    "external_calls": 0
+  }
+}

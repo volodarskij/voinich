@@ -1,0 +1,8 @@
+case	book	offset0	dir	rule	a	b	errors	available	predetermined	tail_errors	passed
+Z00010	west.pliny_XII@0:0	1991	1	carry	11	7	1	36	8	9	0
+Z00010	west.Apocalypsis:0	13579	1	carry	9	6	1	36	8	8	0
+Z00010	chant.414462a:0	763	1	period3	12	18	1	36	8	10	0
+Z00010	chant.414465a:0	175	1	period3	12	18	1	36	8	10	0
+Z01000	chant.414462a:0	763	1	period3	12	18	1	36	10	11	0
+Z01000	chant.414465a:0	175	1	period3	12	18	1	36	10	11	0
+Z01010	chant.805939a:0	12	1	flip	22	17	1	28	8	9	0

@@ -1,0 +1,13 @@
+6-1 full common 19 max cells incl fixed9 143 /155 am max 6 of 10 [('s', 'res')]
+6-2 full common 19 max cells incl fixed9 143 /155 am max 6 of 10 [('s', 'res')]
+7-1 full common 16 max cells incl fixed9 137 /155 am max 5 of 10 [('', 'bi'), ('bis', 'bibis'), ('bitur', 'bibitur'), ('bunt', 'bibunt'), ('ndo', 'bindo')]
+7-2 full common 17 max cells incl fixed9 139 /155 am max 5 of 10 [('bant', 'babant'), ('bantur', 'babantur'), ('batur', 'babatur'), ('mus', 'bamus'), ('ndo', 'bando')]
+7-3 full common 17 max cells incl fixed9 139 /155 am max 5 of 10 [('bant', 'babant'), ('bantur', 'babantur'), ('batur', 'babatur'), ('mus', 'bamus'), ('ndo', 'bando')]
+6 11 new hit counts [(3, 32), (4, 24), (5, 64), (6, 32), (7, 24), (8, 8), (9, 8)]
+6 * open56 2056 6-2-7 252 395 -0.708479 6-2-7 -0.708479
+6 * ZL 4277 6-2-7 548 998 -0.51522 6-2-7 -0.51522
+6 * IT 4272 6-2-7 557 1002 -0.502563 6-2-7 -0.502563
+7 11 new hit counts [(0, 8), (1, 8), (2, 8), (3, 72), (4, 48), (5, 80), (6, 32), (7, 32)]
+7 * open56 2056 7-3-70 202 395 -1.287952 7-3-70 -1.287952
+7 * ZL 4277 7-3-70 404 998 -1.032509 7-3-7 -0.987042
+7 * IT 4272 7-3-70 399 1002 -1.030837 7-3-12 -0.984515

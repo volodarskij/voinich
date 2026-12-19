@@ -1,0 +1,19 @@
+unit	direction	kind	goal	group	book	run_word_start	unit_start	A	B	C	D	E	missed	missing
+word	1	any	pairs	CoReMA	b4	13414	6	der	nym	nicht	vnd	nym	0	
+word	1	any	triples	CoReMA	bs1	7241	349	rechthaupt	mach	also	also	mach	7	AAE BAB BBA BBE BED CEE EAB
+word	1	any	all	CoReMA	bs1	7241	349	rechthaupt	mach	also	also	mach	16	AA AD BA CA EA AAE BAB BBA BBE BED CEE EAB CCCC DCCD DDCC DDCCD
+word	1	five	pairs	CoReMA	er2	3294	4346	nym	dan	die	visch	vnd	1	BD
+word	1	five	triples	CoReMA	er2	3294	7995	woll	dar	vmb	vnd	leg	15	AAE AEC BAB BBA BBE BCB BCC BDC BED CCC CEE DDC DDD EAB ECE
+word	1	five	all	CoReMA	mi1	1	614	wein	vnd	mach	in	ain	25	AE AAE AEC BBA BBE BDC BED CCC CCD CDC CEE DCB DCC DCE DDC DDD ECE ABCC BCDC CCCC CDCE DCCD DDCC BCDCE DDCCD
+word	1	CD_only	pairs	Hebrew	ISA	1	1391	זה	ואמר	קדוש	קדוש	יהוה	7	AA AD BA BB CA CB DB
+word	1	CD_only	triples	Dante	Dante	1	94098	li	altri	santo	santo	e	10	AAE AEC BAB BBA BBE BCB BED CEE DCB ECE
+word	1	CD_only	all	Dante	Dante	1	94098	li	altri	santo	santo	e	22	AA AD BB CA CB DB EC ED AAE AEC BAB BBA BBE BCB BED CEE DCB ECE CCCC DCCD DDCC DDCCD
+word	-1	any	pairs	CoReMA	bs1	7241	350	das	mach	also	also	mach	0	
+word	-1	any	triples	CoReMA	bs1	7241	350	das	mach	also	also	mach	7	AAE BAB BBA BBE BED CEE EAB
+word	-1	any	all	CoReMA	bs1	7241	350	das	mach	also	also	mach	11	AAE BAB BBA BBE BED CEE EAB CCCC DCCD DDCC DDCCD
+word	-1	five	pairs	CoReMA	b4	13414	8	visch	die	nym	vnd	nicht	1	AE
+word	-1	five	triples	CoReMA	ha1	28	165	den	in	wasser	daz	vnd	13	AAE BBA BBE BCC BED CCC CCD CDC CEE DCC DDC DDD EAB
+word	-1	five	all	CoReMA	ha1	28	165	den	in	wasser	daz	vnd	22	CC AAE BBA BBE BCC BED CCC CCD CDC CEE DCC DDC DDD EAB ABCC BCDC CCCC CDCE DCCD DDCC BCDCE DDCCD
+word	-1	CD_only	pairs	Hebrew	ISA	1	1392	צבאות	יהוה	קדוש	קדוש	ואמר	8	AA AD AE CA EA EC ED EE
+word	-1	CD_only	triples	Dante	Dante	1	94099	come	e	santo	santo	altri	10	AAE AEC BBA BBE BCB BED CEE DCB EAB ECE
+word	-1	CD_only	all	Hebrew	ISA	1	1392	צבאות	יהוה	קדוש	קדוש	ואמר	23	AA AD AE CA EA EC ED EE AAE AEC BAB BBA BBE BCB BED CEE DCB EAB ECE CCCC DCCD DDCC DDCCD

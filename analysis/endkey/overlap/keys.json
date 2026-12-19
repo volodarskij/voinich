@@ -1,0 +1,1222 @@
+[
+  {
+    "id": "6-1",
+    "a": [
+      "",
+      "t",
+      "tur",
+      "nt",
+      "ntur"
+    ],
+    "v": [
+      "t",
+      "ret",
+      "at",
+      "bat",
+      "bit"
+    ],
+    "groups": [
+      [
+        "B",
+        1,
+        "tene"
+      ],
+      [
+        "B",
+        1,
+        "habe"
+      ],
+      [
+        "F",
+        1,
+        "uide"
+      ],
+      [
+        "D",
+        1,
+        "da"
+      ],
+      [
+        "D",
+        1,
+        "time"
+      ],
+      [
+        "J",
+        0,
+        "imple"
+      ],
+      [
+        "J",
+        0,
+        "iube"
+      ],
+      [
+        "J",
+        1,
+        "iudica"
+      ],
+      [
+        "E",
+        0,
+        "uale"
+      ],
+      [
+        "E",
+        0,
+        "sede"
+      ],
+      [
+        "E",
+        0,
+        "doce"
+      ],
+      [
+        "E",
+        0,
+        "sustine"
+      ],
+      [
+        "E",
+        0,
+        "debe"
+      ],
+      [
+        "E",
+        0,
+        "lice"
+      ],
+      [
+        "A",
+        0,
+        "de"
+      ],
+      [
+        "A",
+        0,
+        "uoca"
+      ],
+      [
+        "A",
+        0,
+        "purga"
+      ],
+      [
+        "A",
+        0,
+        "cura"
+      ],
+      [
+        "A",
+        0,
+        "sicca"
+      ],
+      [
+        "A",
+        0,
+        "dele"
+      ],
+      [
+        "A",
+        0,
+        "serua"
+      ],
+      [
+        "A",
+        0,
+        "proba"
+      ],
+      [
+        "A",
+        0,
+        "lauda"
+      ],
+      [
+        "A",
+        0,
+        "puta"
+      ],
+      [
+        "A",
+        0,
+        "libera"
+      ],
+      [
+        "A",
+        0,
+        "supera"
+      ],
+      [
+        "A",
+        0,
+        "sana"
+      ],
+      [
+        "A",
+        0,
+        "leua"
+      ],
+      [
+        "A",
+        0,
+        "muta"
+      ],
+      [
+        "A",
+        0,
+        "excita"
+      ],
+      [
+        "A",
+        0,
+        "caue"
+      ],
+      [
+        "A",
+        0,
+        "demonstra"
+      ],
+      [
+        "A",
+        0,
+        "nomina"
+      ],
+      [
+        "A",
+        0,
+        "ala"
+      ]
+    ],
+    "starts": {
+      "qok": "tene",
+      "qoked": "tenere",
+      "qokeed": "tenea",
+      "ok": "habe",
+      "oked": "habere",
+      "okeed": "habea",
+      "sh": "uide",
+      "shed": "uidere",
+      "she": "uideba",
+      "ch": "da",
+      "ched": "dare",
+      "ot": "time",
+      "oted": "timere",
+      "k": "imple",
+      "lk": "iube",
+      "qot": "iudica",
+      "lch": "uale",
+      "lsh": "sede",
+      "olch": "doce",
+      "otch": "sustine",
+      "qockh": "debe",
+      "qopch": "lice",
+      "alk": "de",
+      "ar": "uoca",
+      "chd": "purga",
+      "cheod": "cura",
+      "chk": "sicca",
+      "chod": "dele",
+      "chot": "serua",
+      "d": "proba",
+      "l": "lauda",
+      "o": "puta",
+      "od": "libera",
+      "ol": "supera",
+      "olk": "sana",
+      "or": "leua",
+      "otar": "muta",
+      "pched": "excita",
+      "pcheod": "caue",
+      "qo": "demonstra",
+      "r": "nomina",
+      "yched": "ala"
+    },
+    "ends": {
+      "y": "t",
+      "ar": "",
+      "al": "nt",
+      "ain": "ntur",
+      "aiin": "tur",
+      "edy": "ret",
+      "eedy": "at",
+      "ey": "bat",
+      "eey": "bit"
+    }
+  },
+  {
+    "id": "6-2",
+    "a": [
+      "",
+      "t",
+      "tur",
+      "nt",
+      "ntur"
+    ],
+    "v": [
+      "t",
+      "ret",
+      "bat",
+      "at",
+      "bit"
+    ],
+    "groups": [
+      [
+        "B",
+        1,
+        "uide"
+      ],
+      [
+        "B",
+        2,
+        "da"
+      ],
+      [
+        "F",
+        1,
+        "habe"
+      ],
+      [
+        "D",
+        0,
+        "tene"
+      ],
+      [
+        "D",
+        1,
+        "time"
+      ],
+      [
+        "J",
+        0,
+        "imple"
+      ],
+      [
+        "J",
+        0,
+        "iube"
+      ],
+      [
+        "J",
+        1,
+        "iudica"
+      ],
+      [
+        "E",
+        0,
+        "uale"
+      ],
+      [
+        "E",
+        0,
+        "sede"
+      ],
+      [
+        "E",
+        0,
+        "doce"
+      ],
+      [
+        "E",
+        0,
+        "sustine"
+      ],
+      [
+        "E",
+        0,
+        "debe"
+      ],
+      [
+        "E",
+        0,
+        "lice"
+      ],
+      [
+        "A",
+        0,
+        "de"
+      ],
+      [
+        "A",
+        0,
+        "uoca"
+      ],
+      [
+        "A",
+        0,
+        "purga"
+      ],
+      [
+        "A",
+        0,
+        "cura"
+      ],
+      [
+        "A",
+        0,
+        "sicca"
+      ],
+      [
+        "A",
+        0,
+        "dele"
+      ],
+      [
+        "A",
+        0,
+        "serua"
+      ],
+      [
+        "A",
+        0,
+        "proba"
+      ],
+      [
+        "A",
+        0,
+        "lauda"
+      ],
+      [
+        "A",
+        0,
+        "puta"
+      ],
+      [
+        "A",
+        0,
+        "libera"
+      ],
+      [
+        "A",
+        0,
+        "supera"
+      ],
+      [
+        "A",
+        0,
+        "sana"
+      ],
+      [
+        "A",
+        0,
+        "leua"
+      ],
+      [
+        "A",
+        0,
+        "muta"
+      ],
+      [
+        "A",
+        0,
+        "excita"
+      ],
+      [
+        "A",
+        0,
+        "caue"
+      ],
+      [
+        "A",
+        0,
+        "demonstra"
+      ],
+      [
+        "A",
+        0,
+        "nomina"
+      ],
+      [
+        "A",
+        0,
+        "ala"
+      ]
+    ],
+    "starts": {
+      "qok": "uide",
+      "qoked": "uidere",
+      "qokeed": "uideba",
+      "ok": "da",
+      "oked": "dare",
+      "okeed": "daba",
+      "sh": "habe",
+      "shed": "habere",
+      "she": "habea",
+      "ch": "tene",
+      "ched": "tenere",
+      "ot": "time",
+      "oted": "timere",
+      "k": "imple",
+      "lk": "iube",
+      "qot": "iudica",
+      "lch": "uale",
+      "lsh": "sede",
+      "olch": "doce",
+      "otch": "sustine",
+      "qockh": "debe",
+      "qopch": "lice",
+      "alk": "de",
+      "ar": "uoca",
+      "chd": "purga",
+      "cheod": "cura",
+      "chk": "sicca",
+      "chod": "dele",
+      "chot": "serua",
+      "d": "proba",
+      "l": "lauda",
+      "o": "puta",
+      "od": "libera",
+      "ol": "supera",
+      "olk": "sana",
+      "or": "leua",
+      "otar": "muta",
+      "pched": "excita",
+      "pcheod": "caue",
+      "qo": "demonstra",
+      "r": "nomina",
+      "yched": "ala"
+    },
+    "ends": {
+      "y": "t",
+      "ar": "",
+      "al": "nt",
+      "ain": "ntur",
+      "aiin": "tur",
+      "edy": "ret",
+      "eedy": "bat",
+      "ey": "at",
+      "eey": "bit"
+    }
+  },
+  {
+    "id": "7-1",
+    "a": [
+      "s",
+      "t",
+      "tis",
+      "tur",
+      "mus"
+    ],
+    "v": [
+      "t",
+      "bit",
+      "nt",
+      "ret",
+      "re"
+    ],
+    "groups": [
+      [
+        "B",
+        1,
+        "uide"
+      ],
+      [
+        "B",
+        2,
+        "da"
+      ],
+      [
+        "F",
+        0,
+        "habe"
+      ],
+      [
+        "D",
+        2,
+        "uoca"
+      ],
+      [
+        "D",
+        2,
+        "purga"
+      ],
+      [
+        "J",
+        0,
+        "iudica"
+      ],
+      [
+        "J",
+        0,
+        "time"
+      ],
+      [
+        "J",
+        0,
+        "debe"
+      ],
+      [
+        "E",
+        0,
+        "sta"
+      ],
+      [
+        "E",
+        0,
+        "tene"
+      ],
+      [
+        "E",
+        0,
+        "uale"
+      ],
+      [
+        "E",
+        0,
+        "habita"
+      ],
+      [
+        "E",
+        0,
+        "genera"
+      ],
+      [
+        "E",
+        0,
+        "imple"
+      ],
+      [
+        "A",
+        0,
+        "sci"
+      ],
+      [
+        "A",
+        0,
+        "audi"
+      ],
+      [
+        "A",
+        0,
+        "puta"
+      ],
+      [
+        "A",
+        0,
+        "dice"
+      ],
+      [
+        "A",
+        0,
+        "credi"
+      ],
+      [
+        "A",
+        0,
+        "ea"
+      ],
+      [
+        "A",
+        0,
+        "peti"
+      ],
+      [
+        "A",
+        0,
+        "quaere"
+      ],
+      [
+        "A",
+        0,
+        "dica"
+      ],
+      [
+        "A",
+        0,
+        "ignora"
+      ],
+      [
+        "A",
+        0,
+        "lega"
+      ],
+      [
+        "A",
+        0,
+        "accipie"
+      ],
+      [
+        "A",
+        0,
+        "uidea"
+      ],
+      [
+        "A",
+        0,
+        "dici"
+      ],
+      [
+        "A",
+        0,
+        "inuenie"
+      ],
+      [
+        "A",
+        0,
+        "colliga"
+      ],
+      [
+        "A",
+        0,
+        "habea"
+      ],
+      [
+        "A",
+        0,
+        "mitta"
+      ],
+      [
+        "A",
+        0,
+        "creda"
+      ],
+      [
+        "A",
+        0,
+        "quaeri"
+      ]
+    ],
+    "starts": {
+      "qok": "uide",
+      "qoked": "uidebi",
+      "qokeed": "uiden",
+      "ok": "da",
+      "oked": "dabi",
+      "okeed": "dan",
+      "sh": "habe",
+      "shed": "habebi",
+      "she": "habere",
+      "ch": "uoca",
+      "ched": "uocabi",
+      "ot": "purga",
+      "oted": "purgabi",
+      "k": "iudica",
+      "lk": "time",
+      "qot": "debe",
+      "lch": "sta",
+      "lsh": "tene",
+      "olch": "uale",
+      "otch": "habita",
+      "qockh": "genera",
+      "qopch": "imple",
+      "alk": "sci",
+      "ar": "audi",
+      "chd": "puta",
+      "cheod": "dice",
+      "chk": "credi",
+      "chod": "ea",
+      "chot": "peti",
+      "d": "quaere",
+      "l": "dica",
+      "o": "ignora",
+      "od": "lega",
+      "ol": "accipie",
+      "olk": "uidea",
+      "or": "dici",
+      "otar": "inuenie",
+      "pched": "colliga",
+      "pcheod": "habea",
+      "qo": "mitta",
+      "r": "creda",
+      "yched": "quaeri"
+    },
+    "ends": {
+      "y": "t",
+      "ar": "mus",
+      "al": "s",
+      "ain": "tis",
+      "aiin": "tur",
+      "edy": "bit",
+      "eedy": "nt",
+      "ey": "ret",
+      "eey": "re"
+    }
+  },
+  {
+    "id": "7-2",
+    "a": [
+      "s",
+      "t",
+      "tur",
+      "nt",
+      "ntur"
+    ],
+    "v": [
+      "t",
+      "bat",
+      "at",
+      "ret",
+      "ntes"
+    ],
+    "groups": [
+      [
+        "B",
+        0,
+        "uide"
+      ],
+      [
+        "B",
+        1,
+        "habe"
+      ],
+      [
+        "F",
+        2,
+        "dice"
+      ],
+      [
+        "D",
+        2,
+        "da"
+      ],
+      [
+        "D",
+        2,
+        "uoca"
+      ],
+      [
+        "J",
+        0,
+        "tene"
+      ],
+      [
+        "J",
+        0,
+        "imple"
+      ],
+      [
+        "J",
+        0,
+        "iube"
+      ],
+      [
+        "E",
+        0,
+        "uale"
+      ],
+      [
+        "E",
+        0,
+        "time"
+      ],
+      [
+        "E",
+        0,
+        "sede"
+      ],
+      [
+        "E",
+        0,
+        "doce"
+      ],
+      [
+        "E",
+        0,
+        "sustine"
+      ],
+      [
+        "E",
+        0,
+        "pertine"
+      ],
+      [
+        "A",
+        0,
+        "de"
+      ],
+      [
+        "A",
+        0,
+        "purga"
+      ],
+      [
+        "A",
+        0,
+        "cura"
+      ],
+      [
+        "A",
+        0,
+        "sicca"
+      ],
+      [
+        "A",
+        0,
+        "puta"
+      ],
+      [
+        "A",
+        0,
+        "iudica"
+      ],
+      [
+        "A",
+        0,
+        "sana"
+      ],
+      [
+        "A",
+        0,
+        "specta"
+      ],
+      [
+        "A",
+        0,
+        "existima"
+      ],
+      [
+        "A",
+        0,
+        "caue"
+      ],
+      [
+        "A",
+        0,
+        "ala"
+      ],
+      [
+        "A",
+        0,
+        "tracta"
+      ],
+      [
+        "A",
+        0,
+        "aequa"
+      ],
+      [
+        "A",
+        0,
+        "misce"
+      ],
+      [
+        "A",
+        0,
+        "significa"
+      ],
+      [
+        "A",
+        0,
+        "alliga"
+      ],
+      [
+        "A",
+        0,
+        "nece"
+      ],
+      [
+        "A",
+        0,
+        "dica"
+      ],
+      [
+        "A",
+        0,
+        "redde"
+      ],
+      [
+        "A",
+        0,
+        "manda"
+      ]
+    ],
+    "starts": {
+      "qok": "uide",
+      "qoked": "uideba",
+      "qokeed": "uidea",
+      "ok": "habe",
+      "oked": "habeba",
+      "okeed": "habea",
+      "sh": "dice",
+      "shed": "diceba",
+      "she": "dicere",
+      "ch": "da",
+      "ched": "daba",
+      "ot": "uoca",
+      "oted": "uocaba",
+      "k": "tene",
+      "lk": "imple",
+      "qot": "iube",
+      "lch": "uale",
+      "lsh": "time",
+      "olch": "sede",
+      "otch": "doce",
+      "qockh": "sustine",
+      "qopch": "pertine",
+      "alk": "de",
+      "ar": "purga",
+      "chd": "cura",
+      "cheod": "sicca",
+      "chk": "puta",
+      "chod": "iudica",
+      "chot": "sana",
+      "d": "specta",
+      "l": "existima",
+      "o": "caue",
+      "od": "ala",
+      "ol": "tracta",
+      "olk": "aequa",
+      "or": "misce",
+      "otar": "significa",
+      "pched": "alliga",
+      "pcheod": "nece",
+      "qo": "dica",
+      "r": "redde",
+      "yched": "manda"
+    },
+    "ends": {
+      "y": "t",
+      "ar": "nt",
+      "al": "ntur",
+      "ain": "s",
+      "aiin": "tur",
+      "edy": "bat",
+      "eedy": "at",
+      "ey": "ret",
+      "eey": "ntes"
+    }
+  },
+  {
+    "id": "7-3",
+    "a": [
+      "s",
+      "t",
+      "tur",
+      "nt",
+      "ntur"
+    ],
+    "v": [
+      "t",
+      "bat",
+      "at",
+      "ret",
+      "re"
+    ],
+    "groups": [
+      [
+        "B",
+        0,
+        "uide"
+      ],
+      [
+        "B",
+        1,
+        "habe"
+      ],
+      [
+        "F",
+        2,
+        "dice"
+      ],
+      [
+        "D",
+        2,
+        "da"
+      ],
+      [
+        "D",
+        2,
+        "uoca"
+      ],
+      [
+        "J",
+        0,
+        "tene"
+      ],
+      [
+        "J",
+        0,
+        "imple"
+      ],
+      [
+        "J",
+        0,
+        "iube"
+      ],
+      [
+        "E",
+        0,
+        "uale"
+      ],
+      [
+        "E",
+        0,
+        "time"
+      ],
+      [
+        "E",
+        0,
+        "sede"
+      ],
+      [
+        "E",
+        0,
+        "doce"
+      ],
+      [
+        "E",
+        0,
+        "sustine"
+      ],
+      [
+        "E",
+        0,
+        "debe"
+      ],
+      [
+        "A",
+        0,
+        "de"
+      ],
+      [
+        "A",
+        0,
+        "purga"
+      ],
+      [
+        "A",
+        0,
+        "cura"
+      ],
+      [
+        "A",
+        0,
+        "sicca"
+      ],
+      [
+        "A",
+        0,
+        "puta"
+      ],
+      [
+        "A",
+        0,
+        "iudica"
+      ],
+      [
+        "A",
+        0,
+        "sana"
+      ],
+      [
+        "A",
+        0,
+        "specta"
+      ],
+      [
+        "A",
+        0,
+        "existima"
+      ],
+      [
+        "A",
+        0,
+        "caue"
+      ],
+      [
+        "A",
+        0,
+        "ala"
+      ],
+      [
+        "A",
+        0,
+        "tracta"
+      ],
+      [
+        "A",
+        0,
+        "aequa"
+      ],
+      [
+        "A",
+        0,
+        "misce"
+      ],
+      [
+        "A",
+        0,
+        "significa"
+      ],
+      [
+        "A",
+        0,
+        "alliga"
+      ],
+      [
+        "A",
+        0,
+        "nece"
+      ],
+      [
+        "A",
+        0,
+        "dica"
+      ],
+      [
+        "A",
+        0,
+        "redde"
+      ],
+      [
+        "A",
+        0,
+        "manda"
+      ]
+    ],
+    "starts": {
+      "qok": "uide",
+      "qoked": "uideba",
+      "qokeed": "uidea",
+      "ok": "habe",
+      "oked": "habeba",
+      "okeed": "habea",
+      "sh": "dice",
+      "shed": "diceba",
+      "she": "dicere",
+      "ch": "da",
+      "ched": "daba",
+      "ot": "uoca",
+      "oted": "uocaba",
+      "k": "tene",
+      "lk": "imple",
+      "qot": "iube",
+      "lch": "uale",
+      "lsh": "time",
+      "olch": "sede",
+      "otch": "doce",
+      "qockh": "sustine",
+      "qopch": "debe",
+      "alk": "de",
+      "ar": "purga",
+      "chd": "cura",
+      "cheod": "sicca",
+      "chk": "puta",
+      "chod": "iudica",
+      "chot": "sana",
+      "d": "specta",
+      "l": "existima",
+      "o": "caue",
+      "od": "ala",
+      "ol": "tracta",
+      "olk": "aequa",
+      "or": "misce",
+      "otar": "significa",
+      "pched": "alliga",
+      "pcheod": "nece",
+      "qo": "dica",
+      "r": "redde",
+      "yched": "manda"
+    },
+    "ends": {
+      "y": "t",
+      "ar": "nt",
+      "al": "ntur",
+      "ain": "s",
+      "aiin": "tur",
+      "edy": "bat",
+      "eedy": "at",
+      "ey": "ret",
+      "eey": "re"
+    }
+  }
+]

@@ -1,0 +1,340 @@
+{
+ "transfer": {
+  "lolo": 0.847,
+  "lofo": 0.844,
+  "ok": true
+ },
+ "axis": {
+  "logF": 0.009,
+  "Fano": -0.071,
+  "topicJS": -0.199,
+  "Ldiv": 0.277,
+  "Rdiv": 0.018,
+  "asymRL": -0.217,
+  "repLine": 0.4,
+  "LnbF": -0.038,
+  "RnbF": -0.818
+ },
+ "candidates": [
+  {
+   "w": "ram",
+   "score": 4.853,
+   "freq": 12,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "recipes×2.0"
+  },
+  {
+   "w": "oram",
+   "score": 4.764,
+   "freq": 11,
+   "kuzdra": "·",
+   "label": true,
+   "topsec": "astro×2.2"
+  },
+  {
+   "w": "sam",
+   "score": 4.726,
+   "freq": 12,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "astro×3.1"
+  },
+  {
+   "w": "ly",
+   "score": 3.577,
+   "freq": 10,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "bio×3.8"
+  },
+  {
+   "w": "oteeody",
+   "score": 3.059,
+   "freq": 12,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "astro×5.1"
+  },
+  {
+   "w": "alam",
+   "score": 3.031,
+   "freq": 11,
+   "kuzdra": "·",
+   "label": true,
+   "topsec": "recipes×1.9"
+  },
+  {
+   "w": "chom",
+   "score": 2.86,
+   "freq": 13,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "herbal×2.9"
+  },
+  {
+   "w": "ary",
+   "score": 2.774,
+   "freq": 23,
+   "kuzdra": "Ф",
+   "label": true,
+   "topsec": "astro×3.8"
+  },
+  {
+   "w": "ypchedy",
+   "score": 2.419,
+   "freq": 10,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "herbal×2.0"
+  },
+  {
+   "w": "qotam",
+   "score": 2.227,
+   "freq": 12,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "recipes×2.3"
+  },
+  {
+   "w": "pchdy",
+   "score": 2.057,
+   "freq": 10,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "recipes×1.4"
+  },
+  {
+   "w": "qopchey",
+   "score": 2.041,
+   "freq": 10,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "cosmo×2.0"
+  },
+  {
+   "w": "chdam",
+   "score": 2.006,
+   "freq": 10,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "herbal×1.7"
+  },
+  {
+   "w": "shdar",
+   "score": 1.929,
+   "freq": 10,
+   "kuzdra": "·",
+   "label": true,
+   "topsec": "cosmo×10.2"
+  },
+  {
+   "w": "dary",
+   "score": 1.89,
+   "freq": 21,
+   "kuzdra": "С11",
+   "label": true,
+   "topsec": "astro×2.3"
+  },
+  {
+   "w": "qopchedy",
+   "score": 1.886,
+   "freq": 31,
+   "kuzdra": "Гк",
+   "label": false,
+   "topsec": "recipes×2.3"
+  },
+  {
+   "w": "cthar",
+   "score": 1.821,
+   "freq": 17,
+   "kuzdra": "С?",
+   "label": false,
+   "topsec": "herbal×3.0"
+  },
+  {
+   "w": "choy",
+   "score": 1.784,
+   "freq": 16,
+   "kuzdra": "Гк",
+   "label": false,
+   "topsec": "herbal×2.5"
+  },
+  {
+   "w": "opaiin",
+   "score": 1.764,
+   "freq": 15,
+   "kuzdra": "С8",
+   "label": true,
+   "topsec": "cosmo×4.1"
+  },
+  {
+   "w": "opchedy",
+   "score": 1.685,
+   "freq": 49,
+   "kuzdra": "Гк",
+   "label": false,
+   "topsec": "recipes×1.8"
+  },
+  {
+   "w": "lchdy",
+   "score": 1.652,
+   "freq": 15,
+   "kuzdra": "С9",
+   "label": false,
+   "topsec": "recipes×2.1"
+  },
+  {
+   "w": "shar",
+   "score": 1.65,
+   "freq": 33,
+   "kuzdra": "Гк",
+   "label": true,
+   "topsec": "cosmo×1.8"
+  },
+  {
+   "w": "k",
+   "score": 1.596,
+   "freq": 16,
+   "kuzdra": "С10",
+   "label": false,
+   "topsec": "herbal×2.8"
+  },
+  {
+   "w": "sy",
+   "score": 1.593,
+   "freq": 21,
+   "kuzdra": "С1",
+   "label": false,
+   "topsec": "pharma×1.9"
+  },
+  {
+   "w": "dam",
+   "score": 1.591,
+   "freq": 81,
+   "kuzdra": "Ф",
+   "label": true,
+   "topsec": "herbal×1.7"
+  },
+  {
+   "w": "aram",
+   "score": 1.568,
+   "freq": 10,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "astro×2.5"
+  },
+  {
+   "w": "lky",
+   "score": 1.524,
+   "freq": 19,
+   "kuzdra": "С?",
+   "label": false,
+   "topsec": "recipes×2.5"
+  },
+  {
+   "w": "sheody",
+   "score": 1.517,
+   "freq": 48,
+   "kuzdra": "Гк",
+   "label": false,
+   "topsec": "pharma×2.3"
+  },
+  {
+   "w": "ldy",
+   "score": 1.49,
+   "freq": 22,
+   "kuzdra": "С9",
+   "label": false,
+   "topsec": "bio×2.2"
+  },
+  {
+   "w": "shee",
+   "score": 1.468,
+   "freq": 12,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "pharma×1.6"
+  },
+  {
+   "w": "x",
+   "score": 1.466,
+   "freq": 10,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "herbal×3.4"
+  },
+  {
+   "w": "sheod",
+   "score": 1.465,
+   "freq": 10,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "recipes×1.7"
+  },
+  {
+   "w": "qodar",
+   "score": 1.448,
+   "freq": 12,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "cosmo×5.1"
+  },
+  {
+   "w": "okary",
+   "score": 1.382,
+   "freq": 10,
+   "kuzdra": "·",
+   "label": true,
+   "topsec": "astro×2.5"
+  },
+  {
+   "w": "om",
+   "score": 1.374,
+   "freq": 20,
+   "kuzdra": "С8",
+   "label": false,
+   "topsec": "recipes×1.6"
+  },
+  {
+   "w": "shedaiin",
+   "score": 1.368,
+   "freq": 13,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "cosmo×11.0"
+  },
+  {
+   "w": "oteody",
+   "score": 1.359,
+   "freq": 41,
+   "kuzdra": "Гк",
+   "label": true,
+   "topsec": "astro×6.3"
+  },
+  {
+   "w": "opchey",
+   "score": 1.354,
+   "freq": 30,
+   "kuzdra": "Гк",
+   "label": true,
+   "topsec": "cosmo×2.0"
+  },
+  {
+   "w": "sheky",
+   "score": 1.353,
+   "freq": 33,
+   "kuzdra": "Гк",
+   "label": false,
+   "topsec": "bio×2.3"
+  },
+  {
+   "w": "chotar",
+   "score": 1.352,
+   "freq": 11,
+   "kuzdra": "·",
+   "label": false,
+   "topsec": "astro×2.2"
+  }
+ ]
+}

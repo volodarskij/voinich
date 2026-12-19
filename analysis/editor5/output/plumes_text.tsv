@@ -1,0 +1,25 @@
+src	p	hand	sheet	line	kind	num	of	final	value	bare	marked	next	word	read	box
+ZL	f2r	1	A2	f2r.10	+P0	1	9	0	qo'ky	qoky	1	.ch	f2r.10.w1	qoky	462,2615,598,2697
+ZL	f5v	1	A4	f5v.3	+P0	7	9	0	q'o	qo	1	.da	f5v.3.w7	qo	1858,843,1934,892
+ZL	f19r	1	C3	f19r.7	+P0	1	7	0	qo'k	qok	1	.ch	f19r.7.w1	qok	392,889,617,968
+ZL	f22v	1	C3	f22v.1	@P0	8	8	1	qo'd	qod	1		f22v.1.w8	qod	2396,485,2496,569
+ZL	f24r	1	C1	f24r.14	+P0	3	5	0	qod	qod	0	.ch	f24r.14.w3	qod	780,1434,912,1504
+ZL	f25r	1	D1	f25r.2	+P0	6	9	0	qod	qod	0	.sh	f25r.2.w6	qod	1321,449,1422,513
+ZL	f34r	2	E2	f34r.9	+P0	2	9	0	qod	qod	0	<->	f34r.9.w2	qod	584,794,691,857
+ZL	f49r	1	G1	f49r.2	+P0	6	8	0	q'o	qo	1	.do	f49r.2.w6	qo	1541,432,1628,503
+ZL	f49r	1	G1	f49r.14	+P0	1	6	0	q'o	qo	1	.sh	f49r.14.w1	qo	500,2395,587,2429
+ZL	f49r	1	G1	f49r.16	+P0	1	4	0	q'ocho	qocho	1	.ch	f49r.16.w1	qocho	513,2530,692,2597
+ZL	f49v	1	G1	f49v.20	=P0	1	4	0	q'oksho	qoksho	1	,da	f49v.20.w1	qoksho	917,1261,1190,1393
+ZL	f50v	2	G2	f50v.8	+P0	10	10	1	qo'd	qod	1		f50v.8.w10	qod	2617,850,2724,933
+ZL	f51v	1	G3	f51v.3	+P0	4	8	0	qod	qod	0	.yt	f51v.3.w4	qod	1498,658,1597,708
+ZL	f87r	1	O1	f87r.15	+P0	6	7	0	q'ockheo	qockheo	1	,ld	f87r.15.w6	qockheo	1422,1704,1657,1799
+ZL	f104r	3	T2	f104r.5	+P0	12	12	1	qod	qod	0		f104r.5.w12	qod	2356,425,2455,477
+ZL	f111r	3	T6	f111r.29	+P0	13	13	1	qod	qod	0		f111r.29.w13	qod	2129,1609,2214,1671
+IT	f22v	1	C3	f22v.1	@P0	8	8	1	qod	qod	0		f22v.1.w8	qod	2396,485,2496,569
+IT	f24r	1	C1	f24r.14	+P0	3	5	0	qod	qod	0	.ch	f24r.14.w3	qod	780,1434,912,1504
+IT	f25r	1	D1	f25r.2	+P0	6	10	0	qod	qod	0	.sh	f25r.2.w6	qod	1321,449,1422,513
+IT	f34r	2	E2	f34r.9	+P0	2	9	0	qod	qod	0	<->	f34r.9.w2	qod	584,794,691,857
+IT	f50v	2	G2	f50v.8	+P0	10	10	1	qod	qod	0		f50v.8.w10	qod	2617,850,2724,933
+IT	f51v	1	G3	f51v.3	+P0	4	8	0	qod	qod	0	.yt	f51v.3.w4	qod	1498,658,1597,708
+IT	f104r	3	T2	f104r.5	+P0	12	12	1	qod	qod	0		f104r.5.w12	qod	2356,425,2455,477
+IT	f111r	3	T6	f111r.29	+P0	13	13	1	qod	qod	0		f111r.29.w13	qod	2129,1609,2214,1671

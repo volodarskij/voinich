@@ -1,0 +1,282 @@
+{
+  "header_bits": 115,
+  "fields": {
+    "book": {
+      "offset": 0,
+      "width": 2,
+      "codes": {
+        "IT": 1,
+        "ZL": 2,
+        "-": 0
+      }
+    },
+    "folio": {
+      "offset": 2,
+      "width": 7,
+      "codes": null
+    },
+    "side": {
+      "offset": 9,
+      "width": 2,
+      "codes": {
+        "r": 1,
+        "v": 2,
+        "-": 0
+      }
+    },
+    "panel": {
+      "offset": 11,
+      "width": 3,
+      "codes": null
+    },
+    "spread": {
+      "offset": 14,
+      "width": 7,
+      "codes": null
+    },
+    "ros": {
+      "offset": 21,
+      "width": 1,
+      "codes": null
+    },
+    "line": {
+      "offset": 22,
+      "width": 8,
+      "codes": null
+    },
+    "paragraph": {
+      "offset": 30,
+      "width": 5,
+      "codes": null
+    },
+    "global_par": {
+      "offset": 35,
+      "width": 10,
+      "codes": null
+    },
+    "par_line": {
+      "offset": 45,
+      "width": 6,
+      "codes": null
+    },
+    "start": {
+      "offset": 51,
+      "width": 1,
+      "codes": null
+    },
+    "end": {
+      "offset": 52,
+      "width": 1,
+      "codes": null
+    },
+    "kind": {
+      "offset": 53,
+      "width": 5,
+      "codes": {
+        "Ca": 1,
+        "Cc": 2,
+        "L0": 3,
+        "La": 4,
+        "Lc": 5,
+        "Lf": 6,
+        "Ln": 7,
+        "Lp": 8,
+        "Ls": 9,
+        "Lt": 10,
+        "Lx": 11,
+        "Lz": 12,
+        "P0": 13,
+        "P1": 14,
+        "Pb": 15,
+        "Pc": 16,
+        "Pr": 17,
+        "Pt": 18,
+        "Ri": 19,
+        "Ro": 20,
+        "-": 0
+      }
+    },
+    "marker": {
+      "offset": 58,
+      "width": 4,
+      "codes": {
+        "!": 1,
+        "&": 2,
+        "*": 3,
+        "+": 4,
+        "/": 5,
+        "=": 6,
+        "@": 7,
+        "~": 8,
+        "-": 0
+      }
+    },
+    "hand": {
+      "offset": 62,
+      "width": 3,
+      "codes": {
+        "-": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    "quire": {
+      "offset": 65,
+      "width": 5,
+      "codes": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5,
+        "F": 6,
+        "G": 7,
+        "H": 8,
+        "I": 9,
+        "J": 10,
+        "K": 11,
+        "L": 12,
+        "M": 13,
+        "N": 14,
+        "O": 15,
+        "Q": 16,
+        "S": 17,
+        "T": 18,
+        "-": 0
+      }
+    },
+    "language": {
+      "offset": 70,
+      "width": 2,
+      "codes": {
+        "A": 1,
+        "B": 2,
+        "-": 0
+      }
+    },
+    "illustration": {
+      "offset": 72,
+      "width": 4,
+      "codes": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "H": 4,
+        "P": 5,
+        "S": 6,
+        "T": 7,
+        "Z": 8,
+        "-": 0
+      }
+    },
+    "tag_P": {
+      "offset": 76,
+      "width": 5,
+      "codes": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5,
+        "F": 6,
+        "G": 7,
+        "H": 8,
+        "I": 9,
+        "J": 10,
+        "K": 11,
+        "L": 12,
+        "M": 13,
+        "N": 14,
+        "O": 15,
+        "P": 16,
+        "Q": 17,
+        "R": 18,
+        "S": 19,
+        "T": 20,
+        "U": 21,
+        "V": 22,
+        "W": 23,
+        "X": 24,
+        "-": 0
+      }
+    },
+    "tag_F": {
+      "offset": 81,
+      "width": 4,
+      "codes": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "d": 4,
+        "e": 5,
+        "f": 6,
+        "u": 7,
+        "v": 8,
+        "w": 9,
+        "x": 10,
+        "y": 11,
+        "z": 12,
+        "-": 0
+      }
+    },
+    "tag_B": {
+      "offset": 85,
+      "width": 3,
+      "codes": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "-": 0
+      }
+    },
+    "tag_C": {
+      "offset": 88,
+      "width": 3,
+      "codes": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "X": 6,
+        "Y": 7,
+        "-": 0
+      }
+    },
+    "tag_X": {
+      "offset": 91,
+      "width": 3,
+      "codes": {
+        "C": 1,
+        "M": 2,
+        "O": 3,
+        "S": 4,
+        "V": 5,
+        "-": 0
+      }
+    },
+    "slots": {
+      "offset": 94,
+      "width": 7,
+      "codes": null
+    },
+    "unknown": {
+      "offset": 101,
+      "width": 5,
+      "codes": null
+    },
+    "symbols": {
+      "offset": 106,
+      "width": 9,
+      "codes": null
+    }
+  },
+  "alphabet": " _oeaydiklrtnqshcpfmg",
+  "unit_bits": 5
+}

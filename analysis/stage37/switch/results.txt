@@ -1,0 +1,122 @@
+all P0 paragraphs 483 lengths Counter({4: 110, 3: 108, 5: 65, 6: 50, 2: 47, 7: 24, 8: 20, 10: 12, 9: 10, 13: 7, 14: 5, 11: 5, 16: 3, 19: 2, 21: 2, 12: 2, 15: 2, 1: 2, 25: 2, 26: 1, 17: 1, 32: 1, 23: 1, 30: 1})
+GROUPS 67 SLOTS [('N', 459.0), ('Y', 246.0), ('p', 226.0), ('f', 20.0), ('ka', 160.0), ('kb', 36.602), ('pb', 4.748)]
+model  free  available  upper_point  upper_2.58  X-0.5Y  SE  reject
+KT           0   36.602  0.1488  0.2221  -86.398 16.381 True
+ADD         22   91.674  0.4621  0.5959   -9.326 10.365 False
+VARIABLE    87   51.131  0.5615  0.6655   15.131  8.691 False
+o           21   11.286  0.1312  0.2231  -90.714 16.263 True
+e           21    0.000  0.0854  0.1714 -102.000 16.866 True
+a           21    0.000  0.0854  0.1714 -102.000 16.866 True
+y           21   46.941  0.2762  0.3729  -55.059 11.164 True
+d           21   38.297  0.2410  0.3581  -63.703 15.345 True
+i           21    0.000  0.0854  0.1714 -102.000 16.866 True
+k           21    1.783  0.0926  0.1800 -100.217 16.950 True
+l           21    7.418  0.1155  0.2053  -94.582 16.383 True
+r           21    0.640  0.0880  0.1738 -101.360 16.815 True
+t           21   21.991  0.1748  0.2803  -80.009 15.996 True
+n           21    0.000  0.0854  0.1714 -102.000 16.866 True
+q           21    8.639  0.1205  0.2118  -93.361 16.586 True
+s           21   24.055  0.1832  0.2723  -77.945 14.008 True
+h           21    0.000  0.0854  0.1714 -102.000 16.866 True
+c           21    0.000  0.0854  0.1714 -102.000 16.866 True
+m           21    0.000  0.0854  0.1714 -102.000 16.866 True
+g           21    0.000  0.0854  0.1714 -102.000 16.866 True
+ch          21    8.571  0.1202  0.2118  -93.429 16.495 True
+sh          21   12.518  0.1363  0.2336  -89.482 16.657 True
+qo          21    0.674  0.0881  0.1746 -101.326 16.887 True
+P_o         38   11.286  0.2003  0.3072  -73.714 15.341 True
+P_e         38    0.000  0.1545  0.2480  -85.000 15.630 True
+P_a         38    0.000  0.1545  0.2480  -85.000 15.630 True
+P_y         38   46.941  0.3453  0.4462  -38.059 10.424 True
+P_d         38   38.297  0.3102  0.4421  -46.703 14.272 True
+P_i         38    0.000  0.1545  0.2480  -85.000 15.630 True
+P_k         38    1.783  0.1617  0.2569  -83.217 15.692 True
+P_l         38    7.418  0.1846  0.2819  -77.582 15.132 True
+P_r         38    0.640  0.1571  0.2502  -84.360 15.565 True
+P_t         38   21.991  0.2439  0.3558  -63.009 14.633 True
+P_n         38    0.000  0.1545  0.2480  -85.000 15.630 True
+P_q         38    8.639  0.1896  0.2916  -76.361 15.439 True
+P_s         38   24.055  0.2523  0.3504  -60.945 12.970 True
+P_h         38    0.000  0.1545  0.2480  -85.000 15.630 True
+P_c         38    0.000  0.1545  0.2480  -85.000 15.630 True
+P_m         38    0.000  0.1545  0.2480  -85.000 15.630 True
+P_g         38    0.000  0.1545  0.2480  -85.000 15.630 True
+P_ch        38    8.571  0.1893  0.2897  -76.429 15.282 True
+P_sh        38   12.518  0.2054  0.3133  -72.482 15.479 True
+P_qo        38    0.674  0.1572  0.2517  -84.326 15.664 True
+test 5 (B-A): -123.39823344017195 18.04350752473935 reject True
+leave-one-leaf-out point range
+KT 0.14167448330307394 0.1568359760344848
+P-fixed 0.3277863632166994 0.35818671437850114
+shared 0.25600665685925117 0.28597465702981484
+ADD 0.4429390222265588 0.4786714712687605
+VARIABLE 0.5509120990350113 0.5796903137803326
+Exploratory: donor enrichment needed for majority (if new KT can arise arbitrarily, if retained KT also needed)
+3.3604935378992766 7.731867245735734
+quire PF counts [  9   9  11  11  13  13   6   4   0   0  34   8   4   3   4 117]
+quire standardized D at .5, leave-one-quire-out point range
+KT -1.8852836042839491 0.13927796806793155 0.19146053267396101
+P-fixed -1.5500621611143761 0.32974501241457493 0.37956426178212177
+shared -1.791162194566829 0.26645387317406866 0.29937558253683877
+ADD -0.6400823371952393 0.44164404420763537 0.5006609750589496
+VARIABLE 2.740861682187107 0.5502581763368614 0.5830307472111672
+quire test 5 (B-A)/SE -2.953339084132403
+language x hand, groups with observed PF; point max over donors selected separately
+('A', '1') 143 62 KT 0.140 FIX 0.537
+('B', '2') 90 57 KT 0.212 FIX 0.178
+('B', '3') 205 118 KT 0.111 FIX 0.399
+('B', '5') 14 9 KT 0.208 FIX 0.216
+max fixed donor per language and hand 0.3759516596240666
+checks: KT, P-fixed/f-free, shared source, ADD, VARIABLE. Each point/upper
+main              leaves/groups= 67 n=459 pf=246 0.149/0.222 0.345/0.446 0.276/0.373 0.462/0.596 0.562/0.666 deltaKT=0.269
+quire             leaves/groups= 16 n=459 pf=246 0.149/inf 0.345/inf 0.276/inf 0.462/inf 0.562/inf deltaKT=0.269
+omit quire T      leaves/groups= 59 n=262 pf=129 0.191/0.297 0.355/0.567 0.278/0.443 0.501/0.696 0.583/0.701 deltaKT=0.303
+nearest           leaves/groups= 67 n=449 pf=242 0.128/0.199 0.360/0.559 0.289/0.468 0.471/0.610 0.533/0.669 deltaKT=0.276
+missing eligible  leaves/groups= 67 n=459 pf=246 0.198/0.286 0.394/0.501 0.325/0.423 0.502/0.642 0.607/0.714 deltaKT=0.270
+allow unchanged   leaves/groups= 67 n=459 pf=246 0.168/0.250 0.365/0.466 0.295/0.393 0.481/0.614 0.581/0.687 deltaKT=0.269
+both              leaves/groups= 67 n=459 pf=246 0.217/0.314 0.413/0.524 0.344/0.444 0.521/0.661 0.626/0.737 deltaKT=0.270
+ZL joined         leaves/groups= 67 n=457 pf=245 0.151/0.225 0.373/0.477 0.303/0.403 0.459/0.587 0.556/0.663 deltaKT=0.269
+IT                leaves/groups= 67 n=484 pf=250 0.160/0.235 0.362/0.474 0.294/0.400 0.463/0.598 0.598/0.705 deltaKT=0.281
+IT joined         leaves/groups= 67 n=484 pf=250 0.160/0.235 0.362/0.474 0.294/0.400 0.463/0.598 0.598/0.705 deltaKT=0.281
+inner matched slots 3793
+PF 85 8.71 A-B 76.29
+KT 199 181.73 A-B 17.27
+PFch 53 4.61 A-B 48.39
+KTch 44 38.39 A-B 5.61
+lch 18 38.63 A-B -20.63
+ch 462 780.49 A-B -318.49
+sh 526 304.8 A-B 221.20
+inner frame '' before ch, A/B [('p', 35, 2.44), ('f', 18, 2.17), ('k', 27, 23.84), ('t', 17, 14.54), ('l', 18, 38.63), ('add', 462, 780.49)]
+inner frame 'o' before ch, A/B [('p', 94, 3.65), ('f', 21, 0.77), ('k', 12, 30.46), ('t', 34, 30.27), ('l', 8, 20.04), ('add', 3, 3.43)]
+inner frame 'qo' before ch, A/B [('p', 52, 2.03), ('f', 14, 0.25), ('k', 30, 32.93), ('t', 31, 24.51), ('l', 1, 2.41), ('add', 0, 6.84)]
+Illustrative A and exact first-position matches in B of eligible paragraphs, False = same paragraph, True = same page only, capped at 4 per class
+no exact support 153
+('without', 'f102r1.3', 'polaiin', [('f102r1.4', 'dsheody'), ('f102r1.5', 'ytol'), ('f102r1.6', 'daiin')])
+('without', 'f102r1.8', 'pshodaiin', [('f102r1.9', 'daiin'), ('f102r1.10', 'ycheol'), ('f102r1.11', 'dcheo')])
+('without', 'f102v2.17', 'podeesho', [('f102v2.18', 'ocheos'), ('f102v2.19', 'deeeo'), ('f102v2.20', 'qokeor'), ('f102v2.21', 'ycheey'), ('f102v2.22', 'dain'), ('f102v2.23', 'okey')])
+('without', 'f103r.1', 'pchedal', [('f103r.2', 'dain'), ('f103r.3', 'yshdain'), ('f103r.4', 'ychedy')])
+d 9
+(False, 'f80v.30', 'pol', 'f80v.34', 'dol')
+(True, 'f111r.44', 'pchedar', 'f111r.14', 'dchedar')
+(True, 'f112r.31', 'pair', 'f112r.10', 'dair')
+(True, 'f112r.34', 'pair', 'f112r.10', 'dair')
+y 9
+(False, 'f9v.5', 'pchor', 'f9v.11', 'ychor')
+(True, 'f103r.37', 'pchedy', 'f103r.4', 'ychedy')
+(True, 'f103v.27', 'fcheody', 'f103v.23', 'ycheody')
+(True, 'f106r.13', 'pcheol', 'f106r.33', 'ycheol')
+ADD 5
+(False, 'f22r.1', 'pol', 'f22r.2', 'ol')
+(False, 'f24r.1', 'por', 'f24r.4', 'or')
+(True, 'f107v.37', 'poraiin', 'f107v.26', 'oraiin')
+(True, 'f107v.45', 'porain', 'f107v.33', 'orain')
+t 5
+(False, 'f52v.1', 'pchor', 'f52v.4', 'tchor')
+(False, 'f80v.30', 'pol', 'f80v.35', 'tol')
+(True, 'f107r.30', 'pair', 'f107r.39', 'tair')
+(True, 'f107v.43', 'pol', 'f107v.36', 'tol')
+s 5
+(False, 'f80v.1', 'pchedy', 'f80v.3', 'schedy')
+(True, 'f107r.30', 'pair', 'f107r.17', 'sair')
+(True, 'f112r.42', 'pol', 'f112r.21', 'sol')
+(True, 'f79r.21', 'pol', 'f79r.19', 'sol')

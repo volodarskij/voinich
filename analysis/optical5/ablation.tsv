@@ -1,0 +1,11 @@
+removed	target	n	accuracy	bits
+axis	EVA	1525	0.34951	2.91537
+axis	shape	1525	0.18951	3.8136
+height	EVA	1525	0.34426	2.96797
+height	shape	1525	0.17967	3.87173
+joins	EVA	1525	0.35934	2.93298
+joins	shape	1525	0.1941	3.82669
+loops	EVA	1525	0.34885	2.89421
+loops	shape	1525	0.20262	3.78525
+nodes	EVA	1525	0.3482	2.93012
+nodes	shape	1525	0.18951	3.81156

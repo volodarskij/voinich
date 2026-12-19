@@ -1,0 +1,5 @@
+Key {'l': 'a', 'a': 't', 'r': 'e', 'ch': 'c', 'ee': 'i', 'y': 'o', 'o': 'ch', 'iiin': 'u'}
+Neighbor ('y', 'ch', 'e', 'o', 'd', 'y') ('f', 'a', 'r', 'e')
+Neighbor ('o', 't', 'ee', 'y') ('f', 'a', 'r')
+Count histogram [(0, 445), (1, 47), (2, 6), (3, 1)]
+At least one hit 54 / 499

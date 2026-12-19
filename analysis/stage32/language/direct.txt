@@ -1,0 +1,54 @@
+ZL True both
+page  leaves=50 n_line= 634 n_cut=250 L_line=+0.3016 L_cut=+0.1480 line-cut +0.1536 [+0.0620,+0.2630] p+=0.00128
+dist  leaves=37 n_line= 200 n_cut=163 L_line=+0.3810 L_cut=+0.1288 line-cut +0.2521 [+0.1262,+0.3856] p+=0.00102
+exact leaves=37 n_line= 179 n_cut=161 L_line=+0.3699 L_cut=+0.1366 line-cut +0.2332 [+0.1096,+0.3781] p+=0.00120
+adj   leaves=37 n_line= 238 n_cut=164 L_line=+0.3263 L_cut=+0.1829 line-cut +0.1434 [-0.0178,+0.3437] p+=0.04986
+row   leaves=45 n_line= 198 n_cut=203 L_line=+0.3103 L_cut=+0.1773 line-cut +0.1330 [+0.0178,+0.2454] p+=0.02178
+ZL True pilot
+page  leaves=27 n_line= 417 n_cut=164 L_line=+0.3154 L_cut=+0.1280 line-cut +0.1873 [+0.0735,+0.3471] p+=0.00350
+dist  leaves=21 n_line= 135 n_cut=119 L_line=+0.3295 L_cut=+0.0924 line-cut +0.2371 [+0.0850,+0.3946] p+=0.00816
+exact leaves=21 n_line= 121 n_cut=118 L_line=+0.3086 L_cut=+0.0932 line-cut +0.2154 [+0.0752,+0.3879] p+=0.00820
+adj   leaves=23 n_line= 189 n_cut=118 L_line=+0.3404 L_cut=+0.1525 line-cut +0.1879 [+0.0256,+0.4650] p+=0.02302
+row   leaves=25 n_line= 130 n_cut=132 L_line=+0.3030 L_cut=+0.1591 line-cut +0.1439 [-0.0168,+0.2925] p+=0.06430
+ZL True holdout
+page  leaves=23 n_line= 217 n_cut= 86 L_line=+0.2755 L_cut=+0.1860 line-cut +0.0894 [-0.0379,+0.2572] p+=0.09816
+dist  leaves=16 n_line=  65 n_cut= 44 L_line=+0.5201 L_cut=+0.2273 line-cut +0.2928 [+0.0272,+0.5551] p+=0.03582
+exact leaves=16 n_line=  58 n_cut= 43 L_line=+0.5380 L_cut=+0.2558 line-cut +0.2822 [+0.0072,+0.5507] p+=0.04816
+adj   leaves=14 n_line=  49 n_cut= 46 L_line=+0.2902 L_cut=+0.2609 line-cut +0.0293 [-0.3131,+0.4099] p+=0.44268
+row   leaves=20 n_line=  68 n_cut= 71 L_line=+0.3239 L_cut=+0.2113 line-cut +0.1127 [-0.0526,+0.2941] p+=0.12786
+IT True both
+page  leaves=54 n_line= 684 n_cut=309 L_line=+0.2837 L_cut=+0.1424 line-cut +0.1413 [+0.0484,+0.2505] p+=0.00262
+dist  leaves=42 n_line= 237 n_cut=197 L_line=+0.3925 L_cut=+0.1472 line-cut +0.2453 [+0.1042,+0.3987] p+=0.00172
+exact leaves=41 n_line= 191 n_cut=185 L_line=+0.4091 L_cut=+0.1405 line-cut +0.2685 [+0.1319,+0.4192] p+=0.00090
+adj   leaves=41 n_line= 313 n_cut=218 L_line=+0.3049 L_cut=+0.1606 line-cut +0.1444 [-0.0001,+0.3227] p+=0.03626
+row   leaves=52 n_line= 270 n_cut=277 L_line=+0.2708 L_cut=+0.1444 line-cut +0.1264 [+0.0072,+0.2500] p+=0.02988
+IT True pilot
+page  leaves=29 n_line= 410 n_cut=184 L_line=+0.3128 L_cut=+0.1250 line-cut +0.1878 [+0.0806,+0.3416] p+=0.00186
+dist  leaves=23 n_line= 158 n_cut=135 L_line=+0.3586 L_cut=+0.1333 line-cut +0.2252 [+0.0473,+0.4244] p+=0.01780
+exact leaves=22 n_line= 134 n_cut=128 L_line=+0.3672 L_cut=+0.1250 line-cut +0.2422 [+0.0711,+0.4341] p+=0.01186
+adj   leaves=23 n_line= 213 n_cut=139 L_line=+0.3200 L_cut=+0.1295 line-cut +0.1905 [+0.0418,+0.4209] p+=0.01378
+row   leaves=28 n_line= 156 n_cut=160 L_line=+0.2938 L_cut=+0.1250 line-cut +0.1688 [+0.0181,+0.3291] p+=0.03608
+IT True holdout
+page  leaves=25 n_line= 274 n_cut=125 L_line=+0.2409 L_cut=+0.1680 line-cut +0.0729 [-0.0657,+0.2548] p+=0.17756
+dist  leaves=19 n_line=  79 n_cut= 62 L_line=+0.4666 L_cut=+0.1774 line-cut +0.2891 [+0.0518,+0.5210] p+=0.01836
+exact leaves=19 n_line=  57 n_cut= 57 L_line=+0.5031 L_cut=+0.1754 line-cut +0.3277 [+0.0753,+0.5703] p+=0.01424
+adj   leaves=18 n_line= 100 n_cut= 79 L_line=+0.2785 L_cut=+0.2152 line-cut +0.0633 [-0.1958,+0.3883] p+=0.34294
+row   leaves=24 n_line= 114 n_cut=117 L_line=+0.2393 L_cut=+0.1709 line-cut +0.0684 [-0.1103,+0.2703] p+=0.26670
+ZL False both
+page  leaves=50 n_line= 553 n_cut=227 L_line=+0.3078 L_cut=+0.1718 line-cut +0.1360 [+0.0279,+0.2590] p+=0.01000
+dist  leaves=34 n_line= 169 n_cut=140 L_line=+0.3736 L_cut=+0.1643 line-cut +0.2093 [+0.0381,+0.3976] p+=0.01836
+exact leaves=33 n_line= 140 n_cut=131 L_line=+0.3982 L_cut=+0.1603 line-cut +0.2379 [+0.0628,+0.4331] p+=0.01448
+adj   leaves=36 n_line= 214 n_cut=148 L_line=+0.3194 L_cut=+0.1959 line-cut +0.1235 [-0.0527,+0.3296] p+=0.09426
+row   leaves=45 n_line= 162 n_cut=167 L_line=+0.3234 L_cut=+0.2216 line-cut +0.1018 [-0.0168,+0.2308] p+=0.06314
+ZL False pilot
+page  leaves=27 n_line= 358 n_cut=148 L_line=+0.3130 L_cut=+0.1351 line-cut +0.1778 [+0.0359,+0.3561] p+=0.01410
+dist  leaves=18 n_line= 113 n_cut=105 L_line=+0.3283 L_cut=+0.1238 line-cut +0.2045 [-0.0193,+0.4635] p+=0.05720
+exact leaves=18 n_line=  95 n_cut= 99 L_line=+0.3535 L_cut=+0.1111 line-cut +0.2424 [+0.0142,+0.5122] p+=0.04108
+adj   leaves=21 n_line= 165 n_cut=105 L_line=+0.3518 L_cut=+0.1524 line-cut +0.1994 [+0.0134,+0.4862] p+=0.03246
+row   leaves=25 n_line= 102 n_cut=104 L_line=+0.3077 L_cut=+0.2019 line-cut +0.1058 [-0.0533,+0.2933] p+=0.12926
+ZL False holdout
+page  leaves=23 n_line= 195 n_cut= 79 L_line=+0.2982 L_cut=+0.2405 line-cut +0.0577 [-0.0719,+0.2277] p+=0.21526
+dist  leaves=16 n_line=  56 n_cut= 35 L_line=+0.5095 L_cut=+0.2857 line-cut +0.2238 [-0.0389,+0.4216] p+=0.06854
+exact leaves=15 n_line=  45 n_cut= 32 L_line=+0.5365 L_cut=+0.3125 line-cut +0.2240 [-0.0667,+0.4462] p+=0.08806
+adj   leaves=15 n_line=  49 n_cut= 43 L_line=+0.2403 L_cut=+0.3023 line-cut -0.0620 [-0.3532,+0.2981] p+=0.64522
+row   leaves=20 n_line=  60 n_cut= 63 L_line=+0.3492 L_cut=+0.2540 line-cut +0.0952 [-0.0845,+0.2830] p+=0.19616

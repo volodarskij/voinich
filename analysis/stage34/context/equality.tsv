@@ -1,0 +1,7 @@
+version	restriction	comparisons	equal_word	equal_eva	equal_bench	equal_ligature	equal_any	examples
+ZL_split	same_pos	563	47	7	15	6	70	f104r.28@15~f114v.21@16 f104r.28@19~f114v.21@16 f105v.31@25~f104r.18@21 f105v.31@30~f104r.18@21 f105v.31@31~f104r.18@21 f107r.18@7~f106r.24@9 f113v.48@18~f114v.21@16
+ZL_split	middle3	79	10	3	1	2	15	f104r.28@15~f114v.21@16 f104r.28@19~f114v.21@16 f113v.48@18~f114v.21@16
+ZL_join	same_pos	370	23	3	5	5	33	f104r.28@15~f114v.21@16 f107r.18@8~f106r.24@9 f113v.48@16~f114v.21@16
+ZL_join	middle3	62	3	2	1	1	7	f104r.28@15~f114v.21@16 f113v.48@16~f114v.21@16
+IT_split	same_pos	239	14	5	5	7	29	f104r.28@15~f114v.21@16 f104r.44@11~f114v.21@16 f104r.44@13~f114v.21@16 f107r.18@9~f106r.24@9 f113v.9@29~f104v.14@27
+IT_split	middle3	18	1	3	1	0	5	f104r.28@15~f114v.21@16 f104r.44@11~f114v.21@16 f104r.44@13~f114v.21@16

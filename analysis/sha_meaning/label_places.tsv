@@ -1,0 +1,715 @@
+mode	sample	page	label	stem	exact	q	pages_exact	pages_q
+ZL	bath	f75v	f75v.18	okshy	0	0		
+ZL	bath	f75v	f75v.36	olkchy	0	0		
+ZL	bath	f75v	f75v.37	otoly	0	0		
+ZL	bath	f75v	f75v.52	olol	1	1	f75v,f77v,f78r,f83v	f75v
+ZL	bath	f75v	f75v.54	otedy	1	1	f75v,f77r,f77v,f78r,f80r,f82r,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+ZL	bath	f75v	f75v.55	oteey	1	0	f75v,f80r,f82r,f83v,f84r	f77r,f82r
+ZL	bath	f77r	f77r.2	olkchs	0	0		
+ZL	bath	f77r	f77r.3	otedy	1	1	f75v,f77r,f77v,f78r,f80r,f82r,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+ZL	bath	f77r	f77r.4	otork	0	0		
+ZL	bath	f77r	f77r.5	otol	0	1	f75v,f80r	f77r,f77v,f80r,f82v,f84r
+ZL	bath	f77r	f77r.49	otchdy	0	0	f75v,f83r,f84r	f75v
+ZL	bath	f77v	f77v.3	olkeedal	0	0		
+ZL	bath	f77v	f77v.4	otolor	0	0		
+ZL	bath	f77v	f77v.44	okalo	0	0		
+ZL	bath	f78r	f78r.1	okchdldlo	0	0		
+ZL	bath	f78r	f78r.2	okchdy	0	1	f80r,f83v	f75v,f78r,f83r
+ZL	bath	f78r	f78r.47	okaral	0	0		
+ZL	bath	f80r	f80r.2	olchdy	0	0	f77v,f84r	f83v
+ZL	bath	f80r	f80r.3	okaly	1	0	f78r,f80r	f75v,f77r,f78r,f82r,f83v
+ZL	bath	f80r	f80r.4	okolo	0	0		
+ZL	bath	f80r	f80r.6	opor	0	0		f84r
+ZL	bath	f80r	f80r.7	olky	1	0	f77v,f80r,f84r	f77v,f83v
+ZL	bath	f80r	f80r.8	otalshedy	0	0	f83v	
+ZL	bath	f80r	f80r.9	okar	0	1	f75v,f78r,f82v	f75v,f77r,f80r,f82r,f82v,f83v,f84r
+ZL	bath	f82r	f82r.36	okal	1	1	f75v,f77v,f78r,f80r,f82r,f82v,f84r	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+ZL	bath	f82r	f82r.44	olaiin	0	0	f77r,f84r	f82v
+ZL	bath	f82v	f82v.1	otechdy	0	0		
+ZL	bath	f82v	f82v.2	otedy	0	1	f75v,f77r,f77v,f78r,f80r,f82r,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+ZL	bath	f82v	f82v.4	otedal	0	0		
+ZL	bath	f82v	f82v.39	olkeedy	1	0	f82v,f83r,f83v,f84r	f83v
+ZL	bath	f82v	f82v.40	okalchy	0	0		
+ZL	bath	f82v	f82v.41	okain	1	1	f75v,f78r,f80r,f82r,f82v,f83r,f84r	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+ZL	bath	f82v	f82v.43	okedor	0	0		
+ZL	bath	f82v	f82v.44	okol	0	1	f77v,f83v	f77r,f78r,f82v,f83r,f84r
+ZL	bath	f82v	f82v.46	olkol	1	0	f75v,f82v	
+ZL	bath	f82v	f82v.47	otedol	0	0		
+ZL	bath	f82v	f82v.48	oteedy	1	1	f77r,f78r,f82v,f84r	f75v,f77r,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+ZL	bath	f83r	f83r.46	olsaiin	0	0		
+ZL	bath	f83v	f83v.9	ololary	0	0		
+ZL	bath	f83v	f83v.10	okarchy	0	0		
+ZL	bath	f83v	f83v.34	okchdy	1	0	f80r,f83v	f75v,f78r,f83r
+ZL	bath	f83v	f83v.35	okaiin	1	1	f75v,f77r,f77v,f78r,f80r,f82v,f83v,f84r	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+ZL	bath	f84r	f84r.4	okedy	1	1	f75v,f77r,f77v,f78r,f80r,f83r,f84r	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+ZL	bath	f84r	f84r.8	otedy	1	1	f75v,f77r,f77v,f78r,f80r,f82r,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+ZL	bath	f84r	f84r.10	okolshy	0	0		
+ZL	bath	f84r	f84r.11	otoly	0	0		
+ZL	bath	f84r	f84r.47	otaly	0	0	f80r,f82v	
+ZL	bath_outside_M1	f77r	f77r.2	olkchs	0	0		
+ZL	bath_outside_M1	f77r	f77r.3	otedy	1	1	f77r,f77v,f78r,f80r,f82r,f83r,f83v	f77r,f77v,f78r,f82r,f82v,f83r,f83v
+ZL	bath_outside_M1	f77r	f77r.4	otork	0	0		
+ZL	bath_outside_M1	f77r	f77r.5	otol	0	1	f80r	f77r,f77v,f80r,f82v
+ZL	bath_outside_M1	f77r	f77r.49	otchdy	0	0	f83r	
+ZL	bath_outside_M1	f77v	f77v.3	olkeedal	0	0		
+ZL	bath_outside_M1	f77v	f77v.4	otolor	0	0		
+ZL	bath_outside_M1	f77v	f77v.44	okalo	0	0		
+ZL	bath_outside_M1	f78r	f78r.1	okchdldlo	0	0		
+ZL	bath_outside_M1	f78r	f78r.2	okchdy	0	1	f80r,f83v	f78r,f83r
+ZL	bath_outside_M1	f78r	f78r.47	okaral	0	0		
+ZL	bath_outside_M1	f80r	f80r.2	olchdy	0	0	f77v	f83v
+ZL	bath_outside_M1	f80r	f80r.3	okaly	1	0	f78r,f80r	f77r,f78r,f82r,f83v
+ZL	bath_outside_M1	f80r	f80r.4	okolo	0	0		
+ZL	bath_outside_M1	f80r	f80r.6	opor	0	0		
+ZL	bath_outside_M1	f80r	f80r.7	olky	1	0	f77v,f80r	f77v,f83v
+ZL	bath_outside_M1	f80r	f80r.8	otalshedy	0	0	f83v	
+ZL	bath_outside_M1	f80r	f80r.9	okar	0	1	f78r,f82v	f77r,f80r,f82r,f82v,f83v
+ZL	bath_outside_M1	f82r	f82r.36	okal	1	1	f77v,f78r,f80r,f82r,f82v	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v
+ZL	bath_outside_M1	f82r	f82r.44	olaiin	0	0	f77r	f82v
+ZL	bath_outside_M1	f82v	f82v.1	otechdy	0	0		
+ZL	bath_outside_M1	f82v	f82v.2	otedy	0	1	f77r,f77v,f78r,f80r,f82r,f83r,f83v	f77r,f77v,f78r,f82r,f82v,f83r,f83v
+ZL	bath_outside_M1	f82v	f82v.4	otedal	0	0		
+ZL	bath_outside_M1	f82v	f82v.39	olkeedy	1	0	f82v,f83r,f83v	f83v
+ZL	bath_outside_M1	f82v	f82v.40	okalchy	0	0		
+ZL	bath_outside_M1	f82v	f82v.41	okain	1	1	f78r,f80r,f82r,f82v,f83r	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v
+ZL	bath_outside_M1	f82v	f82v.43	okedor	0	0		
+ZL	bath_outside_M1	f82v	f82v.44	okol	0	1	f77v,f83v	f77r,f78r,f82v,f83r
+ZL	bath_outside_M1	f82v	f82v.46	olkol	1	0	f82v	
+ZL	bath_outside_M1	f82v	f82v.47	otedol	0	0		
+ZL	bath_outside_M1	f82v	f82v.48	oteedy	1	1	f77r,f78r,f82v	f77r,f78r,f80r,f82r,f82v,f83r,f83v
+ZL	bath_outside_M1	f83r	f83r.46	olsaiin	0	0		
+ZL	bath_outside_M1	f83v	f83v.9	ololary	0	0		
+ZL	bath_outside_M1	f83v	f83v.10	okarchy	0	0		
+ZL	bath_outside_M1	f83v	f83v.34	okchdy	1	0	f80r,f83v	f78r,f83r
+ZL	bath_outside_M1	f83v	f83v.35	okaiin	1	1	f77r,f77v,f78r,f80r,f82v,f83v	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v
+ZL	plant	f100r	f100r.3	otear	0	0		
+ZL	plant	f100r	f100r.16	okeeos	0	0	f102v2	
+ZL	plant	f100r	f100r.18	orol	0	0		
+ZL	plant	f100r	f100r.19	olcheom	0	0		
+ZL	plant	f100r	f100r.20	oteol	0	0	f102r1,f102v1,f88v	f102r1,f102v1,f89r2
+ZL	plant	f100r	f100r.21	okols	0	0	f89v2	
+ZL	plant	f100v	f100v.3	opchor	0	0		
+ZL	plant	f100v	f100v.10	okcheor	0	0		
+ZL	plant	f101v	f101v.2	otaldy	0	0		
+ZL	plant	f101v	f101v.6	orar	0	0	f99r	
+ZL	plant	f101v	f101v.10	okol	0	1	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f101v,f102r1,f102r2,f102v1,f88r,f89r2,f89v1,f99r,f99v
+ZL	plant	f101v	f101v.15	olkor	0	0		
+ZL	plant	f101v	f101v.17	odor	0	0	f89v2	
+ZL	plant	f101v	f101v.18	olaran	0	0		
+ZL	plant	f102r1	f102r1.2	otodeeodor	0	0		
+ZL	plant	f102r2	f102r2.22	odalydary	0	0		
+ZL	plant	f102v1	f102v1.3	okeody	1	1	f102r1,f102r2,f102v1,f102v2,f99v	f100r,f101v,f102r1,f102r2,f102v1,f102v2,f88r,f88v,f89r1,f89r2,f89v1
+ZL	plant	f102v1	f102v1.6	opchytcy	0	0		
+ZL	plant	f102v1	f102v1.18	opchdard	0	0		
+ZL	plant	f102v2	f102v2.3	oror	0	0		
+ZL	plant	f102v2	f102v2.8	otory	0	0		
+ZL	plant	f102v2	f102v2.10	okody	0	0	f101v,f102r2,f102v1	f88v
+ZL	plant	f102v2	f102v2.12	okoroeey	0	0		
+ZL	plant	f102v2	f102v2.13	opchy	0	0		
+ZL	plant	f102v2	f102v2.15	olrodar	0	0		
+ZL	plant	f102v2	f102v2.27	okeeoraiin	0	0		
+ZL	plant	f102v2	f102v2.28	okockhy	0	0		
+ZL	plant	f88r	f88r.1	otorchety	0	0		
+ZL	plant	f88r	f88r.3	orald	0	0		
+ZL	plant	f88r	f88r.4	oldar	0	0		
+ZL	plant	f88r	f88r.5	otoky	0	0		
+ZL	plant	f88r	f88r.6	otaly	0	0		
+ZL	plant	f88r	f88r.12	otaldy	0	0		
+ZL	plant	f88r	f88r.13	oram	0	0		
+ZL	plant	f88r	f88r.15	okol	1	1	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f101v,f102r1,f102r2,f102v1,f88r,f89r2,f89v1,f99r,f99v
+ZL	plant	f88r	f88r.17	otyda	0	0		
+ZL	plant	f88r	f88r.23	ofyskydal	0	0		
+ZL	plant	f88r	f88r.25	ofaldo	0	0		
+ZL	plant	f88v	f88v.5	otokol	0	0		
+ZL	plant	f88v	f88v.11	otoram	0	0		
+ZL	plant	f88v	f88v.14	okaiin	0	0	f88r,f89v1,f89v2,f99v	f89v1,f99v
+ZL	plant	f88v	f88v.28	otydary	0	0		
+ZL	plant	f88v	f88v.29	otdordy	0	0		
+ZL	plant	f89r1	f89r1.1	okchshy	0	0		
+ZL	plant	f89r1	f89r1.3	oldam	0	0	f102r2	
+ZL	plant	f89r1	f89r1.4	otoldy	0	0		
+ZL	plant	f89r1	f89r1.13	otorain	0	0		
+ZL	plant	f89r2	f89r2.1	odory	0	0		
+ZL	plant	f89r2	f89r2.3	opchosam	0	0		
+ZL	plant	f89r2	f89r2.5	opcheor	1	0	f89r2	
+ZL	plant	f89r2	f89r2.29	okain	0	0		f89r1
+ZL	plant	f89r2	f89r2.31	ofakal	0	0		
+ZL	plant	f89r2	f89r2.32	otalsy	0	0		
+ZL	plant	f89r2	f89r2.34	otolarol	0	0		
+ZL	plant	f89v1	f89v1.1	okoraldy	0	0		
+ZL	plant	f89v1	f89v1.2	otoikhy	0	0		
+ZL	plant	f89v1	f89v1.3	otchar	0	0		
+ZL	plant	f89v2	f89v2.2	okam	0	0		
+ZL	plant	f89v2	f89v2.23	opaloiiry	0	0		
+ZL	plant	f89v2	f89v2.24	otaram	0	0		
+ZL	plant	f99r	f99r.8	okor	1	0	f100v,f101v,f102r2,f89r1,f89v2,f99r,f99v	f88r,f99v
+ZL	plant	f99r	f99r.11	okary	0	0		
+ZL	plant	f99r	f99r.12	okolo	0	0		
+ZL	plant	f99r	f99r.13	otalam	0	0		
+ZL	plant	f99r	f99r.14	otoldy	0	0		
+ZL	plant	f99r	f99r.19	oparal	0	0		
+ZL	plant	f99r	f99r.20	oaro	0	0		
+ZL	plant	f99r	f99r.25	okeoly	1	0	f99r	
+ZL	plant	f99r	f99r.33	okos	0	0		f89v2
+ZL	plant	f99r	f99r.34	oekey	0	0		
+ZL	plant	f99v	f99v.2	otoldy	0	0		
+ZL	plant	f99v	f99v.4	oldy	1	0	f102r1,f88r,f89r2,f99r,f99v	
+ZL	plant	f99v	f99v.6	otaly	0	0		
+ZL	plant	f99v	f99v.7	olsy	0	0		
+ZL	plant	f99v	f99v.9	otoky	0	0		
+ZL	plant	f99v	f99v.14	okoldody	0	0		
+ZL	plant	f99v	f99v.15	oeeesary	0	0		
+ZL	plant	f99v	f99v.19	otolsar	0	0		
+ZL	plant	f99v	f99v.20	osary	0	0		
+ZL	plant	f99v	f99v.26	okechy	0	0		f89r1
+ZL	plant	f99v	f99v.27	otal	0	0	f100r,f101v,f89v2	
+ZL	plant	f99v	f99v.29	okeodor	0	0		
+ZL	plant	f99v	f99v.30	olky	0	0		
+ZL	plant_Lf	f100r	f100r.3	otear	0	0		
+ZL	plant_Lf	f100r	f100r.16	okeeos	0	0	f102v2	
+ZL	plant_Lf	f100r	f100r.18	orol	0	0		
+ZL	plant_Lf	f100r	f100r.19	olcheom	0	0		
+ZL	plant_Lf	f100r	f100r.20	oteol	0	0	f102r1,f102v1,f88v	f102r1,f102v1,f89r2
+ZL	plant_Lf	f100r	f100r.21	okols	0	0	f89v2	
+ZL	plant_Lf	f100v	f100v.3	opchor	0	0		
+ZL	plant_Lf	f100v	f100v.10	okcheor	0	0		
+ZL	plant_Lf	f101v	f101v.2	otaldy	0	0		
+ZL	plant_Lf	f101v	f101v.6	orar	0	0	f99r	
+ZL	plant_Lf	f101v	f101v.10	okol	0	1	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f101v,f102r1,f102r2,f102v1,f88r,f89r2,f89v1,f99r,f99v
+ZL	plant_Lf	f101v	f101v.15	olkor	0	0		
+ZL	plant_Lf	f101v	f101v.17	odor	0	0	f89v2	
+ZL	plant_Lf	f101v	f101v.18	olaran	0	0		
+ZL	plant_Lf	f102r1	f102r1.2	otodeeodor	0	0		
+ZL	plant_Lf	f102r2	f102r2.22	odalydary	0	0		
+ZL	plant_Lf	f102v1	f102v1.3	okeody	1	1	f102r1,f102r2,f102v1,f102v2,f99v	f100r,f101v,f102r1,f102r2,f102v1,f102v2,f88r,f88v,f89r1,f89r2,f89v1
+ZL	plant_Lf	f102v1	f102v1.6	opchytcy	0	0		
+ZL	plant_Lf	f102v1	f102v1.18	opchdard	0	0		
+ZL	plant_Lf	f102v2	f102v2.3	oror	0	0		
+ZL	plant_Lf	f102v2	f102v2.8	otory	0	0		
+ZL	plant_Lf	f102v2	f102v2.10	okody	0	0	f101v,f102r2,f102v1	f88v
+ZL	plant_Lf	f102v2	f102v2.12	okoroeey	0	0		
+ZL	plant_Lf	f102v2	f102v2.13	opchy	0	0		
+ZL	plant_Lf	f102v2	f102v2.15	olrodar	0	0		
+ZL	plant_Lf	f102v2	f102v2.27	okeeoraiin	0	0		
+ZL	plant_Lf	f102v2	f102v2.28	okockhy	0	0		
+ZL	plant_Lf	f88r	f88r.3	orald	0	0		
+ZL	plant_Lf	f88r	f88r.4	oldar	0	0		
+ZL	plant_Lf	f88r	f88r.5	otoky	0	0		
+ZL	plant_Lf	f88r	f88r.6	otaly	0	0		
+ZL	plant_Lf	f88r	f88r.13	oram	0	0		
+ZL	plant_Lf	f88r	f88r.15	okol	1	1	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f101v,f102r1,f102r2,f102v1,f88r,f89r2,f89v1,f99r,f99v
+ZL	plant_Lf	f88r	f88r.17	otyda	0	0		
+ZL	plant_Lf	f88r	f88r.25	ofaldo	0	0		
+ZL	plant_Lf	f88v	f88v.5	otokol	0	0		
+ZL	plant_Lf	f88v	f88v.14	okaiin	0	0	f88r,f89v1,f89v2,f99v	f89v1,f99v
+ZL	plant_Lf	f88v	f88v.28	otydary	0	0		
+ZL	plant_Lf	f88v	f88v.29	otdordy	0	0		
+ZL	plant_Lf	f89r1	f89r1.3	oldam	0	0	f102r2	
+ZL	plant_Lf	f89r1	f89r1.4	otoldy	0	0		
+ZL	plant_Lf	f89r1	f89r1.13	otorain	0	0		
+ZL	plant_Lf	f89r2	f89r2.3	opchosam	0	0		
+ZL	plant_Lf	f89r2	f89r2.5	opcheor	1	0	f89r2	
+ZL	plant_Lf	f89r2	f89r2.31	ofakal	0	0		
+ZL	plant_Lf	f89r2	f89r2.32	otalsy	0	0		
+ZL	plant_Lf	f89r2	f89r2.34	otolarol	0	0		
+ZL	plant_Lf	f89v1	f89v1.2	otoikhy	0	0		
+ZL	plant_Lf	f89v1	f89v1.3	otchar	0	0		
+ZL	plant_Lf	f89v2	f89v2.2	okam	0	0		
+ZL	plant_Lf	f89v2	f89v2.24	otaram	0	0		
+ZL	plant_Lf	f99r	f99r.8	okor	1	0	f100v,f101v,f102r2,f89r1,f89v2,f99r,f99v	f88r,f99v
+ZL	plant_Lf	f99r	f99r.11	okary	0	0		
+ZL	plant_Lf	f99r	f99r.12	okolo	0	0		
+ZL	plant_Lf	f99r	f99r.13	otalam	0	0		
+ZL	plant_Lf	f99r	f99r.14	otoldy	0	0		
+ZL	plant_Lf	f99r	f99r.20	oaro	0	0		
+ZL	plant_Lf	f99r	f99r.25	okeoly	1	0	f99r	
+ZL	plant_Lf	f99r	f99r.33	okos	0	0		f89v2
+ZL	plant_Lf	f99r	f99r.34	oekey	0	0		
+ZL	plant_Lf	f99v	f99v.2	otoldy	0	0		
+ZL	plant_Lf	f99v	f99v.4	oldy	1	0	f102r1,f88r,f89r2,f99r,f99v	
+ZL	plant_Lf	f99v	f99v.6	otaly	0	0		
+ZL	plant_Lf	f99v	f99v.7	olsy	0	0		
+ZL	plant_Lf	f99v	f99v.9	otoky	0	0		
+ZL	plant_Lf	f99v	f99v.15	oeeesary	0	0		
+ZL	plant_Lf	f99v	f99v.19	otolsar	0	0		
+ZL	plant_Lf	f99v	f99v.20	osary	0	0		
+ZL	plant_Lf	f99v	f99v.26	okechy	0	0		f89r1
+ZL	plant_Lf	f99v	f99v.27	otal	0	0	f100r,f101v,f89v2	
+ZL	plant_Lf	f99v	f99v.29	okeodor	0	0		
+ZL	plant_Lf	f99v	f99v.30	olky	0	0		
+IT	bath	f75v	f75v.18	okshy	0	0		
+IT	bath	f75v	f75v.36	olkchy	0	1		f75v
+IT	bath	f75v	f75v.37	otoly	0	0		
+IT	bath	f75v	f75v.52	olol	1	1	f75v,f77v,f78r,f83v	f75v
+IT	bath	f75v	f75v.54	otedy	1	1	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+IT	bath	f75v	f75v.55	oteey	1	0	f75v,f80r,f82r,f83v,f84r	f77r,f82r
+IT	bath	f77r	f77r.2	olkchs	0	0		
+IT	bath	f77r	f77r.3	otedy	1	1	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+IT	bath	f77r	f77r.4	otork	0	0		
+IT	bath	f77r	f77r.5	otol	0	1	f75v,f80r	f77r,f77v,f80r,f82v,f84r
+IT	bath	f77r	f77r.49	otchdy	0	0	f75v,f83r,f84r	f75v,f83v
+IT	bath	f77v	f77v.3	olkeedal	0	0		
+IT	bath	f77v	f77v.4	otolor	0	0		
+IT	bath	f77v	f77v.44	okalo	0	0		
+IT	bath	f78r	f78r.1	okchdldlo	0	0		
+IT	bath	f78r	f78r.2	okchdy	0	1	f80r,f83v	f75v,f78r,f82r,f83r
+IT	bath	f78r	f78r.47	okaral	0	0		
+IT	bath	f80r	f80r.2	olchdy	0	0	f77v,f84r	f83v
+IT	bath	f80r	f80r.3	okaly	1	0	f78r,f80r,f84r	f75v,f77r,f78r,f82r,f83v
+IT	bath	f80r	f80r.4	okolo	0	0		
+IT	bath	f80r	f80r.6	opor	0	0		f84r
+IT	bath	f80r	f80r.7	olky	1	0	f77v,f80r,f84r	f77v,f83v
+IT	bath	f80r	f80r.8	otalshedy	0	0	f83v	
+IT	bath	f80r	f80r.9	okar	0	1	f75v,f78r	f75v,f77r,f80r,f82r,f82v,f83v,f84r
+IT	bath	f82r	f82r.36	okal	1	1	f75v,f77v,f78r,f80r,f82r,f82v,f84r	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+IT	bath	f82r	f82r.44	olaiin	0	0	f77r,f84r	f82v
+IT	bath	f82v	f82v.1	otechdy	0	0		
+IT	bath	f82v	f82v.2	otedy	1	1	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+IT	bath	f82v	f82v.4	otedal	0	0		
+IT	bath	f82v	f82v.39	olkeedy	1	0	f82v,f83r,f83v,f84r	f83v
+IT	bath	f82v	f82v.40	okalchy	0	0		
+IT	bath	f82v	f82v.41	okain	1	1	f75v,f78r,f80r,f82r,f82v,f83r,f84r	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+IT	bath	f82v	f82v.43	okedor	0	0		
+IT	bath	f82v	f82v.44	okol	0	1	f77v,f83v	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+IT	bath	f82v	f82v.46	olkol	1	0	f75v,f80r,f82v	
+IT	bath	f82v	f82v.47	otedol	0	0		
+IT	bath	f82v	f82v.48	oteedy	1	1	f77r,f78r,f82v,f84r	f75v,f77r,f78r,f80r,f82r,f82v,f83r,f84r
+IT	bath	f83r	f83r.46	olsaiin	0	0		
+IT	bath	f83v	f83v.9	ololary	0	0		
+IT	bath	f83v	f83v.10	okarchy	0	0		
+IT	bath	f83v	f83v.34	okchdy	1	0	f80r,f83v	f75v,f78r,f82r,f83r
+IT	bath	f83v	f83v.35	okaiin	1	1	f75v,f77r,f77v,f78r,f80r,f82v,f83v,f84r	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+IT	bath	f84r	f84r.4	okedy	1	1	f75v,f77r,f77v,f78r,f80r,f83r,f84r	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+IT	bath	f84r	f84r.8	otedy	1	1	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+IT	bath	f84r	f84r.10	okolshy	0	0		
+IT	bath	f84r	f84r.11	otoly	0	0		
+IT	bath	f84r	f84r.47	otaly	0	0	f80r,f82v	
+IT	bath_outside_M1	f77r	f77r.2	olkchs	0	0		
+IT	bath_outside_M1	f77r	f77r.3	otedy	1	1	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v	f77r,f77v,f78r,f82r,f82v,f83r,f83v
+IT	bath_outside_M1	f77r	f77r.4	otork	0	0		
+IT	bath_outside_M1	f77r	f77r.5	otol	0	1	f80r	f77r,f77v,f80r,f82v
+IT	bath_outside_M1	f77r	f77r.49	otchdy	0	0	f83r	f83v
+IT	bath_outside_M1	f77v	f77v.3	olkeedal	0	0		
+IT	bath_outside_M1	f77v	f77v.4	otolor	0	0		
+IT	bath_outside_M1	f77v	f77v.44	okalo	0	0		
+IT	bath_outside_M1	f78r	f78r.1	okchdldlo	0	0		
+IT	bath_outside_M1	f78r	f78r.2	okchdy	0	1	f80r,f83v	f78r,f82r,f83r
+IT	bath_outside_M1	f78r	f78r.47	okaral	0	0		
+IT	bath_outside_M1	f80r	f80r.2	olchdy	0	0	f77v	f83v
+IT	bath_outside_M1	f80r	f80r.3	okaly	1	0	f78r,f80r	f77r,f78r,f82r,f83v
+IT	bath_outside_M1	f80r	f80r.4	okolo	0	0		
+IT	bath_outside_M1	f80r	f80r.6	opor	0	0		
+IT	bath_outside_M1	f80r	f80r.7	olky	1	0	f77v,f80r	f77v,f83v
+IT	bath_outside_M1	f80r	f80r.8	otalshedy	0	0	f83v	
+IT	bath_outside_M1	f80r	f80r.9	okar	0	1	f78r	f77r,f80r,f82r,f82v,f83v
+IT	bath_outside_M1	f82r	f82r.36	okal	1	1	f77v,f78r,f80r,f82r,f82v	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v
+IT	bath_outside_M1	f82r	f82r.44	olaiin	0	0	f77r	f82v
+IT	bath_outside_M1	f82v	f82v.1	otechdy	0	0		
+IT	bath_outside_M1	f82v	f82v.2	otedy	1	1	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v	f77r,f77v,f78r,f82r,f82v,f83r,f83v
+IT	bath_outside_M1	f82v	f82v.4	otedal	0	0		
+IT	bath_outside_M1	f82v	f82v.39	olkeedy	1	0	f82v,f83r,f83v	f83v
+IT	bath_outside_M1	f82v	f82v.40	okalchy	0	0		
+IT	bath_outside_M1	f82v	f82v.41	okain	1	1	f78r,f80r,f82r,f82v,f83r	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v
+IT	bath_outside_M1	f82v	f82v.43	okedor	0	0		
+IT	bath_outside_M1	f82v	f82v.44	okol	0	1	f77v,f83v	f77r,f77v,f78r,f82r,f82v,f83r,f83v
+IT	bath_outside_M1	f82v	f82v.46	olkol	1	0	f80r,f82v	
+IT	bath_outside_M1	f82v	f82v.47	otedol	0	0		
+IT	bath_outside_M1	f82v	f82v.48	oteedy	1	1	f77r,f78r,f82v	f77r,f78r,f80r,f82r,f82v,f83r
+IT	bath_outside_M1	f83r	f83r.46	olsaiin	0	0		
+IT	bath_outside_M1	f83v	f83v.9	ololary	0	0		
+IT	bath_outside_M1	f83v	f83v.10	okarchy	0	0		
+IT	bath_outside_M1	f83v	f83v.34	okchdy	1	0	f80r,f83v	f78r,f82r,f83r
+IT	bath_outside_M1	f83v	f83v.35	okaiin	1	1	f77r,f77v,f78r,f80r,f82v,f83v	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v
+IT	plant	f100r	f100r.3	otear	0	0		
+IT	plant	f100r	f100r.16	okeeos	0	0		
+IT	plant	f100r	f100r.18	orol	0	0		
+IT	plant	f100r	f100r.19	olcheom	0	0		
+IT	plant	f100r	f100r.20	oteol	0	0	f102r1,f102v1,f88v,f99v	f102r1,f102v1,f89r2
+IT	plant	f100r	f100r.21	okols	0	0	f89v2	
+IT	plant	f100v	f100v.3	opchor	0	0		
+IT	plant	f100v	f100v.10	okcheor	0	0		
+IT	plant	f101v	f101v.2	otaldy	0	0		
+IT	plant	f101v	f101v.6	orar	0	0	f99r	
+IT	plant	f101v	f101v.10	okol	0	0	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f102r1,f102r2,f88r,f89r2,f89v1,f99r,f99v
+IT	plant	f101v	f101v.15	olkor	0	0		
+IT	plant	f101v	f101v.17	odor	0	0	f89v2	
+IT	plant	f101v	f101v.18	olaran	0	0		
+IT	plant	f102r1	f102r1.2	otodeeodor	0	0		
+IT	plant	f102r2	f102r2.22	odalydary	0	0		
+IT	plant	f102v1	f102v1.3	okeody	1	1	f102r1,f102r2,f102v1,f102v2,f99v	f100r,f101v,f102r1,f102r2,f102v1,f102v2,f88r,f88v,f89r1,f89r2,f89v1
+IT	plant	f102v1	f102v1.6	opchytcy	0	0		
+IT	plant	f102v1	f102v1.18	opchdard	0	0		
+IT	plant	f102v2	f102v2.3	oror	0	0		
+IT	plant	f102v2	f102v2.8	otory	0	0		
+IT	plant	f102v2	f102v2.10	okody	0	0	f101v,f102r2,f102v1	f88v
+IT	plant	f102v2	f102v2.12	okoroeey	0	0		
+IT	plant	f102v2	f102v2.13	opchy	0	0		
+IT	plant	f102v2	f102v2.15	olrodar	0	0		
+IT	plant	f102v2	f102v2.27	okeeoraiin	0	0		
+IT	plant	f102v2	f102v2.28	okockhy	0	0		
+IT	plant	f88r	f88r.1	otorchety	0	0		
+IT	plant	f88r	f88r.3	orald	0	0		
+IT	plant	f88r	f88r.4	oldar	0	0		
+IT	plant	f88r	f88r.5	otoky	0	0		
+IT	plant	f88r	f88r.6	otaly	0	0		
+IT	plant	f88r	f88r.12	otaldy	0	0		
+IT	plant	f88r	f88r.13	oram	0	0		
+IT	plant	f88r	f88r.15	okol	1	1	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f102r1,f102r2,f88r,f89r2,f89v1,f99r,f99v
+IT	plant	f88r	f88r.17	otyda	0	0		
+IT	plant	f88r	f88r.23	ofyskydal	0	0		
+IT	plant	f88r	f88r.25	ofaldo	0	0		
+IT	plant	f88v	f88v.5	otokol	0	0		
+IT	plant	f88v	f88v.11	otoram	0	0		
+IT	plant	f88v	f88v.14	okaiin	0	0	f88r,f89v1,f89v2,f99v	f89v1,f99v
+IT	plant	f88v	f88v.28	otydary	0	0		
+IT	plant	f88v	f88v.29	otdordy	0	0		
+IT	plant	f89r1	f89r1.1	okchshy	0	0		
+IT	plant	f89r1	f89r1.3	oldam	0	0	f102r2	
+IT	plant	f89r1	f89r1.4	otoldy	0	0		
+IT	plant	f89r1	f89r1.13	otorain	0	0		
+IT	plant	f89r2	f89r2.1	odory	0	0		
+IT	plant	f89r2	f89r2.3	opchosam	0	0		
+IT	plant	f89r2	f89r2.5	opcheor	1	0	f89r2	
+IT	plant	f89r2	f89r2.29	okain	0	0		f89r1
+IT	plant	f89r2	f89r2.31	ofakal	0	0		
+IT	plant	f89r2	f89r2.32	otalsy	0	0		
+IT	plant	f89r2	f89r2.34	otolarol	0	0		
+IT	plant	f89v1	f89v1.1	okoraldy	0	0		
+IT	plant	f89v1	f89v1.2	otoikhy	0	0		
+IT	plant	f89v1	f89v1.3	otchar	0	0		
+IT	plant	f89v2	f89v2.2	okam	0	0		
+IT	plant	f89v2	f89v2.23	opaloiiry	0	0		
+IT	plant	f89v2	f89v2.24	otaram	0	0		
+IT	plant	f99r	f99r.8	okor	1	0	f100v,f101v,f102r2,f89r1,f89v2,f99r,f99v	f88r,f89v2,f99v
+IT	plant	f99r	f99r.11	okary	0	0		
+IT	plant	f99r	f99r.12	okolo	0	0		
+IT	plant	f99r	f99r.13	otalam	0	0		
+IT	plant	f99r	f99r.14	otoldy	0	0		
+IT	plant	f99r	f99r.19	oparal	0	0		
+IT	plant	f99r	f99r.20	oaro	0	0		
+IT	plant	f99r	f99r.25	okeoly	1	0	f99r	
+IT	plant	f99r	f99r.33	okos	0	0		f89v2
+IT	plant	f99r	f99r.34	oekey	0	0		
+IT	plant	f99v	f99v.2	otoldy	0	0		
+IT	plant	f99v	f99v.4	oldy	1	0	f102r1,f88r,f89r2,f99r,f99v	
+IT	plant	f99v	f99v.6	otaly	0	0		
+IT	plant	f99v	f99v.7	olsy	0	0		
+IT	plant	f99v	f99v.9	otoky	0	0		
+IT	plant	f99v	f99v.14	okoldody	0	0		
+IT	plant	f99v	f99v.15	oeeesary	0	0		
+IT	plant	f99v	f99v.19	otolsar	0	0		
+IT	plant	f99v	f99v.20	osary	0	0		
+IT	plant	f99v	f99v.26	okechy	0	0		f89r1
+IT	plant	f99v	f99v.27	otal	0	0	f100r,f101v,f89v1,f89v2	
+IT	plant	f99v	f99v.29	okeodor	0	0		
+IT	plant	f99v	f99v.30	olky	0	0		
+IT	plant_Lf	f100r	f100r.3	otear	0	0		
+IT	plant_Lf	f100r	f100r.16	okeeos	0	0		
+IT	plant_Lf	f100r	f100r.18	orol	0	0		
+IT	plant_Lf	f100r	f100r.19	olcheom	0	0		
+IT	plant_Lf	f100r	f100r.20	oteol	0	0	f102r1,f102v1,f88v,f99v	f102r1,f102v1,f89r2
+IT	plant_Lf	f100r	f100r.21	okols	0	0	f89v2	
+IT	plant_Lf	f100v	f100v.3	opchor	0	0		
+IT	plant_Lf	f100v	f100v.10	okcheor	0	0		
+IT	plant_Lf	f101v	f101v.2	otaldy	0	0		
+IT	plant_Lf	f101v	f101v.6	orar	0	0	f99r	
+IT	plant_Lf	f101v	f101v.10	okol	0	0	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f102r1,f102r2,f88r,f89r2,f89v1,f99r,f99v
+IT	plant_Lf	f101v	f101v.15	olkor	0	0		
+IT	plant_Lf	f101v	f101v.17	odor	0	0	f89v2	
+IT	plant_Lf	f101v	f101v.18	olaran	0	0		
+IT	plant_Lf	f102r1	f102r1.2	otodeeodor	0	0		
+IT	plant_Lf	f102r2	f102r2.22	odalydary	0	0		
+IT	plant_Lf	f102v1	f102v1.3	okeody	1	1	f102r1,f102r2,f102v1,f102v2,f99v	f100r,f101v,f102r1,f102r2,f102v1,f102v2,f88r,f88v,f89r1,f89r2,f89v1
+IT	plant_Lf	f102v1	f102v1.6	opchytcy	0	0		
+IT	plant_Lf	f102v1	f102v1.18	opchdard	0	0		
+IT	plant_Lf	f102v2	f102v2.3	oror	0	0		
+IT	plant_Lf	f102v2	f102v2.8	otory	0	0		
+IT	plant_Lf	f102v2	f102v2.10	okody	0	0	f101v,f102r2,f102v1	f88v
+IT	plant_Lf	f102v2	f102v2.12	okoroeey	0	0		
+IT	plant_Lf	f102v2	f102v2.13	opchy	0	0		
+IT	plant_Lf	f102v2	f102v2.15	olrodar	0	0		
+IT	plant_Lf	f102v2	f102v2.27	okeeoraiin	0	0		
+IT	plant_Lf	f102v2	f102v2.28	okockhy	0	0		
+IT	plant_Lf	f88r	f88r.3	orald	0	0		
+IT	plant_Lf	f88r	f88r.4	oldar	0	0		
+IT	plant_Lf	f88r	f88r.5	otoky	0	0		
+IT	plant_Lf	f88r	f88r.6	otaly	0	0		
+IT	plant_Lf	f88r	f88r.13	oram	0	0		
+IT	plant_Lf	f88r	f88r.15	okol	1	1	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f102r1,f102r2,f88r,f89r2,f89v1,f99r,f99v
+IT	plant_Lf	f88r	f88r.17	otyda	0	0		
+IT	plant_Lf	f88r	f88r.25	ofaldo	0	0		
+IT	plant_Lf	f88v	f88v.5	otokol	0	0		
+IT	plant_Lf	f88v	f88v.14	okaiin	0	0	f88r,f89v1,f89v2,f99v	f89v1,f99v
+IT	plant_Lf	f88v	f88v.28	otydary	0	0		
+IT	plant_Lf	f88v	f88v.29	otdordy	0	0		
+IT	plant_Lf	f89r1	f89r1.3	oldam	0	0	f102r2	
+IT	plant_Lf	f89r1	f89r1.4	otoldy	0	0		
+IT	plant_Lf	f89r1	f89r1.13	otorain	0	0		
+IT	plant_Lf	f89r2	f89r2.3	opchosam	0	0		
+IT	plant_Lf	f89r2	f89r2.5	opcheor	1	0	f89r2	
+IT	plant_Lf	f89r2	f89r2.31	ofakal	0	0		
+IT	plant_Lf	f89r2	f89r2.32	otalsy	0	0		
+IT	plant_Lf	f89r2	f89r2.34	otolarol	0	0		
+IT	plant_Lf	f89v1	f89v1.2	otoikhy	0	0		
+IT	plant_Lf	f89v1	f89v1.3	otchar	0	0		
+IT	plant_Lf	f89v2	f89v2.2	okam	0	0		
+IT	plant_Lf	f89v2	f89v2.24	otaram	0	0		
+IT	plant_Lf	f99r	f99r.8	okor	1	0	f100v,f101v,f102r2,f89r1,f89v2,f99r,f99v	f88r,f89v2,f99v
+IT	plant_Lf	f99r	f99r.11	okary	0	0		
+IT	plant_Lf	f99r	f99r.12	okolo	0	0		
+IT	plant_Lf	f99r	f99r.13	otalam	0	0		
+IT	plant_Lf	f99r	f99r.14	otoldy	0	0		
+IT	plant_Lf	f99r	f99r.20	oaro	0	0		
+IT	plant_Lf	f99r	f99r.25	okeoly	1	0	f99r	
+IT	plant_Lf	f99r	f99r.33	okos	0	0		f89v2
+IT	plant_Lf	f99r	f99r.34	oekey	0	0		
+IT	plant_Lf	f99v	f99v.2	otoldy	0	0		
+IT	plant_Lf	f99v	f99v.4	oldy	1	0	f102r1,f88r,f89r2,f99r,f99v	
+IT	plant_Lf	f99v	f99v.6	otaly	0	0		
+IT	plant_Lf	f99v	f99v.7	olsy	0	0		
+IT	plant_Lf	f99v	f99v.9	otoky	0	0		
+IT	plant_Lf	f99v	f99v.15	oeeesary	0	0		
+IT	plant_Lf	f99v	f99v.19	otolsar	0	0		
+IT	plant_Lf	f99v	f99v.20	osary	0	0		
+IT	plant_Lf	f99v	f99v.26	okechy	0	0		f89r1
+IT	plant_Lf	f99v	f99v.27	otal	0	0	f100r,f101v,f89v1,f89v2	
+IT	plant_Lf	f99v	f99v.29	okeodor	0	0		
+IT	plant_Lf	f99v	f99v.30	olky	0	0		
+ZL+	bath	f75v	f75v.18	okshy	0	0		
+ZL+	bath	f75v	f75v.36	olkchy	0	0		
+ZL+	bath	f75v	f75v.37	otoly	0	0		
+ZL+	bath	f75v	f75v.52	olol	1	0	f75v,f77v,f78r,f83v	
+ZL+	bath	f75v	f75v.54	otedy	1	1	f75v,f77r,f77v,f78r,f80r,f82r,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+ZL+	bath	f75v	f75v.55	oteey	1	0	f75v,f80r,f82r,f83v,f84r	f77r,f82r
+ZL+	bath	f77r	f77r.2	olkchs	0	0		
+ZL+	bath	f77r	f77r.3	otedy	1	1	f75v,f77r,f77v,f78r,f80r,f82r,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+ZL+	bath	f77r	f77r.4	otork	0	0		
+ZL+	bath	f77r	f77r.5	otol	0	1	f75v,f80r	f77r,f77v,f80r,f82v,f84r
+ZL+	bath	f77r	f77r.49	otchdy	0	0	f75v,f83r,f84r	f75v
+ZL+	bath	f77v	f77v.3	olkeedal	0	0		
+ZL+	bath	f77v	f77v.4	otolor	0	0		
+ZL+	bath	f77v	f77v.44	okalo	0	0		
+ZL+	bath	f78r	f78r.1	okchdldlo	0	0		
+ZL+	bath	f78r	f78r.2	okchdy	0	1	f80r,f83v	f75v,f78r,f83r
+ZL+	bath	f78r	f78r.47	okaral	0	0		
+ZL+	bath	f80r	f80r.2	olchdy	0	0	f77v,f84r	f83v
+ZL+	bath	f80r	f80r.3	okaly	1	0	f78r,f80r	f75v,f77r,f78r,f82r,f83v
+ZL+	bath	f80r	f80r.4	okolo	0	0		
+ZL+	bath	f80r	f80r.6	opor	0	0		f84r
+ZL+	bath	f80r	f80r.7	olky	1	0	f80r,f84r	f77v,f83v
+ZL+	bath	f80r	f80r.8	otalshedy	0	0	f78r,f83v	
+ZL+	bath	f80r	f80r.9	okar	0	1	f75v,f78r	f75v,f77r,f80r,f82r,f82v,f83v
+ZL+	bath	f82r	f82r.36	okal	1	1	f75v,f77v,f78r,f80r,f82r,f82v,f84r	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+ZL+	bath	f82r	f82r.44	olaiin	0	0	f77r,f84r	f82v
+ZL+	bath	f82v	f82v.1	otechdy	0	0		
+ZL+	bath	f82v	f82v.2	otedy	0	1	f75v,f77r,f77v,f78r,f80r,f82r,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+ZL+	bath	f82v	f82v.4	otedal	0	0		
+ZL+	bath	f82v	f82v.39	olkeedy	1	0	f78r,f82v,f83r,f83v,f84r	f77r,f83v
+ZL+	bath	f82v	f82v.40	okalchy	0	0		
+ZL+	bath	f82v	f82v.41	okain	1	1	f75v,f78r,f80r,f82r,f82v,f83r,f84r	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+ZL+	bath	f82v	f82v.43	okedor	0	0		
+ZL+	bath	f82v	f82v.44	okol	0	1	f77v,f83v	f77r,f78r,f82v,f83r,f84r
+ZL+	bath	f82v	f82v.46	olkol	1	0	f75v,f82v	
+ZL+	bath	f82v	f82v.47	otedol	0	0		
+ZL+	bath	f82v	f82v.48	oteedy	1	1	f77r,f78r,f82v,f84r	f75v,f77r,f78r,f82r,f82v,f83r,f83v,f84r
+ZL+	bath	f83r	f83r.46	olsaiin	0	0		
+ZL+	bath	f83v	f83v.9	ololary	0	0		
+ZL+	bath	f83v	f83v.10	okarchy	0	0		
+ZL+	bath	f83v	f83v.34	okchdy	1	0	f80r,f83v	f75v,f78r,f83r
+ZL+	bath	f83v	f83v.35	okaiin	1	1	f75v,f77r,f77v,f78r,f80r,f82v,f83v,f84r	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+ZL+	bath	f84r	f84r.4	okedy	1	1	f75v,f77r,f77v,f78r,f80r,f83r,f84r	f75v,f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v,f84r
+ZL+	bath	f84r	f84r.8	otedy	1	1	f75v,f77r,f77v,f78r,f80r,f82r,f83r,f83v,f84r	f75v,f77r,f77v,f78r,f82r,f82v,f83r,f83v,f84r
+ZL+	bath	f84r	f84r.10	okolshy	0	0		
+ZL+	bath	f84r	f84r.11	otoly	0	0		
+ZL+	bath	f84r	f84r.47	otaly	0	0	f80r,f82v	
+ZL+	bath_outside_M1	f77r	f77r.2	olkchs	0	0		
+ZL+	bath_outside_M1	f77r	f77r.3	otedy	1	1	f77r,f77v,f78r,f80r,f82r,f83r,f83v	f77r,f77v,f78r,f82r,f82v,f83r,f83v
+ZL+	bath_outside_M1	f77r	f77r.4	otork	0	0		
+ZL+	bath_outside_M1	f77r	f77r.5	otol	0	1	f80r	f77r,f77v,f80r,f82v
+ZL+	bath_outside_M1	f77r	f77r.49	otchdy	0	0	f83r	
+ZL+	bath_outside_M1	f77v	f77v.3	olkeedal	0	0		
+ZL+	bath_outside_M1	f77v	f77v.4	otolor	0	0		
+ZL+	bath_outside_M1	f77v	f77v.44	okalo	0	0		
+ZL+	bath_outside_M1	f78r	f78r.1	okchdldlo	0	0		
+ZL+	bath_outside_M1	f78r	f78r.2	okchdy	0	1	f80r,f83v	f78r,f83r
+ZL+	bath_outside_M1	f78r	f78r.47	okaral	0	0		
+ZL+	bath_outside_M1	f80r	f80r.2	olchdy	0	0	f77v	f83v
+ZL+	bath_outside_M1	f80r	f80r.3	okaly	1	0	f78r,f80r	f77r,f78r,f82r,f83v
+ZL+	bath_outside_M1	f80r	f80r.4	okolo	0	0		
+ZL+	bath_outside_M1	f80r	f80r.6	opor	0	0		
+ZL+	bath_outside_M1	f80r	f80r.7	olky	1	0	f80r	f77v,f83v
+ZL+	bath_outside_M1	f80r	f80r.8	otalshedy	0	0	f78r,f83v	
+ZL+	bath_outside_M1	f80r	f80r.9	okar	0	1	f78r	f77r,f80r,f82r,f82v,f83v
+ZL+	bath_outside_M1	f82r	f82r.36	okal	1	1	f77v,f78r,f80r,f82r,f82v	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v
+ZL+	bath_outside_M1	f82r	f82r.44	olaiin	0	0	f77r	f82v
+ZL+	bath_outside_M1	f82v	f82v.1	otechdy	0	0		
+ZL+	bath_outside_M1	f82v	f82v.2	otedy	0	1	f77r,f77v,f78r,f80r,f82r,f83r,f83v	f77r,f77v,f78r,f82r,f82v,f83r,f83v
+ZL+	bath_outside_M1	f82v	f82v.4	otedal	0	0		
+ZL+	bath_outside_M1	f82v	f82v.39	olkeedy	1	0	f78r,f82v,f83r,f83v	f77r,f83v
+ZL+	bath_outside_M1	f82v	f82v.40	okalchy	0	0		
+ZL+	bath_outside_M1	f82v	f82v.41	okain	1	1	f78r,f80r,f82r,f82v,f83r	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v
+ZL+	bath_outside_M1	f82v	f82v.43	okedor	0	0		
+ZL+	bath_outside_M1	f82v	f82v.44	okol	0	1	f77v,f83v	f77r,f78r,f82v,f83r
+ZL+	bath_outside_M1	f82v	f82v.46	olkol	1	0	f82v	
+ZL+	bath_outside_M1	f82v	f82v.47	otedol	0	0		
+ZL+	bath_outside_M1	f82v	f82v.48	oteedy	1	1	f77r,f78r,f82v	f77r,f78r,f82r,f82v,f83r,f83v
+ZL+	bath_outside_M1	f83r	f83r.46	olsaiin	0	0		
+ZL+	bath_outside_M1	f83v	f83v.9	ololary	0	0		
+ZL+	bath_outside_M1	f83v	f83v.10	okarchy	0	0		
+ZL+	bath_outside_M1	f83v	f83v.34	okchdy	1	0	f80r,f83v	f78r,f83r
+ZL+	bath_outside_M1	f83v	f83v.35	okaiin	1	1	f77r,f77v,f78r,f80r,f82v,f83v	f77r,f77v,f78r,f80r,f82r,f82v,f83r,f83v
+ZL+	plant	f100r	f100r.3	otear	0	0		
+ZL+	plant	f100r	f100r.16	okeeos	0	0	f102v2	
+ZL+	plant	f100r	f100r.18	orol	0	0		
+ZL+	plant	f100r	f100r.19	olcheom	0	0		
+ZL+	plant	f100r	f100r.20	oteol	0	0	f102r1,f102v1,f88v	f102r1,f102v1,f89r2
+ZL+	plant	f100r	f100r.21	okols	0	0		
+ZL+	plant	f100v	f100v.3	opchor	0	0		
+ZL+	plant	f100v	f100v.10	okcheor	0	0		
+ZL+	plant	f101v	f101v.2	otaldy	0	0		
+ZL+	plant	f101v	f101v.6	orar	0	0	f99r	
+ZL+	plant	f101v	f101v.10	okol	0	1	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f101v,f102r1,f102r2,f102v1,f88r,f89r2,f89v1,f99r,f99v
+ZL+	plant	f101v	f101v.15	olkor	0	0		
+ZL+	plant	f101v	f101v.17	odor	0	0	f89v2	
+ZL+	plant	f101v	f101v.18	olaran	0	0		
+ZL+	plant	f102r1	f102r1.2	otodeeodor	0	0		
+ZL+	plant	f102r2	f102r2.22	odalydary	0	0		
+ZL+	plant	f102v1	f102v1.3	okeody	1	1	f102r1,f102r2,f102v1,f102v2,f99v	f100r,f101v,f102r1,f102r2,f102v1,f102v2,f88r,f88v,f89r1,f89r2,f89v1
+ZL+	plant	f102v1	f102v1.6	opchytcy	0	0		
+ZL+	plant	f102v1	f102v1.18	opchdard	0	0		
+ZL+	plant	f102v2	f102v2.3	oror	0	0		
+ZL+	plant	f102v2	f102v2.8	otory	0	0		
+ZL+	plant	f102v2	f102v2.10	okody	0	0	f101v,f102r2,f102v1	f88v
+ZL+	plant	f102v2	f102v2.12	okoroeey	0	0		
+ZL+	plant	f102v2	f102v2.13	opchy	0	0		
+ZL+	plant	f102v2	f102v2.15	olrodar	0	0		
+ZL+	plant	f102v2	f102v2.27	okeeoraiin	0	0		
+ZL+	plant	f102v2	f102v2.28	okockhy	0	0		
+ZL+	plant	f88r	f88r.1	otorchety	0	0		
+ZL+	plant	f88r	f88r.3	orald	0	0		
+ZL+	plant	f88r	f88r.4	oldar	0	0		
+ZL+	plant	f88r	f88r.5	otoky	0	0		
+ZL+	plant	f88r	f88r.6	otaly	0	0		
+ZL+	plant	f88r	f88r.12	otaldy	0	0		
+ZL+	plant	f88r	f88r.13	oram	0	0		
+ZL+	plant	f88r	f88r.15	okol	1	1	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f101v,f102r1,f102r2,f102v1,f88r,f89r2,f89v1,f99r,f99v
+ZL+	plant	f88r	f88r.17	otyda	0	0		
+ZL+	plant	f88r	f88r.23	ofyskydal	0	0		
+ZL+	plant	f88r	f88r.25	ofaldo	0	0		
+ZL+	plant	f88v	f88v.5	otokol	0	0		
+ZL+	plant	f88v	f88v.11	otoram	0	0		
+ZL+	plant	f88v	f88v.14	okaiin	0	0	f88r,f89v1,f89v2,f99v	f89v1,f99v
+ZL+	plant	f88v	f88v.28	otydary	0	0		
+ZL+	plant	f88v	f88v.29	otdordy	0	0		
+ZL+	plant	f89r1	f89r1.1	okchshy	0	0		
+ZL+	plant	f89r1	f89r1.3	oldam	0	0	f102r2	
+ZL+	plant	f89r1	f89r1.4	otoldy	0	0		
+ZL+	plant	f89r1	f89r1.13	otorain	0	0		
+ZL+	plant	f89r2	f89r2.1	odory	0	0		
+ZL+	plant	f89r2	f89r2.3	opchosam	0	0		
+ZL+	plant	f89r2	f89r2.5	opcheor	1	0	f89r2	
+ZL+	plant	f89r2	f89r2.29	okain	0	0		f89r1
+ZL+	plant	f89r2	f89r2.31	ofakal	0	0		
+ZL+	plant	f89r2	f89r2.32	otalsy	0	0		
+ZL+	plant	f89r2	f89r2.34	otolarol	0	0		
+ZL+	plant	f89v1	f89v1.1	okoraldy	0	0		
+ZL+	plant	f89v1	f89v1.2	otoikhy	0	0		
+ZL+	plant	f89v1	f89v1.3	otchar	0	0		
+ZL+	plant	f89v2	f89v2.2	okam	0	0		
+ZL+	plant	f89v2	f89v2.23	opaloiiry	0	0		
+ZL+	plant	f89v2	f89v2.24	otaram	0	0		
+ZL+	plant	f99r	f99r.8	okor	1	0	f100v,f101v,f102r2,f89v2,f99r,f99v	f88r,f99v
+ZL+	plant	f99r	f99r.11	okary	0	0		
+ZL+	plant	f99r	f99r.12	okolo	0	0		
+ZL+	plant	f99r	f99r.13	otalam	0	0		
+ZL+	plant	f99r	f99r.14	otoldy	0	0		
+ZL+	plant	f99r	f99r.19	oparal	0	0		
+ZL+	plant	f99r	f99r.20	oaro	0	0		
+ZL+	plant	f99r	f99r.25	okeoly	1	0	f99r	
+ZL+	plant	f99r	f99r.33	okos	0	0		f89v2
+ZL+	plant	f99r	f99r.34	oekey	0	0		
+ZL+	plant	f99v	f99v.2	otoldy	0	0		
+ZL+	plant	f99v	f99v.4	oldy	0	0	f102r1,f88r,f89r2,f99r	
+ZL+	plant	f99v	f99v.6	otaly	0	0		
+ZL+	plant	f99v	f99v.7	olsy	0	0		
+ZL+	plant	f99v	f99v.9	otoky	0	0		
+ZL+	plant	f99v	f99v.14	okoldody	0	0		
+ZL+	plant	f99v	f99v.15	oeeesary	0	0		
+ZL+	plant	f99v	f99v.19	otolsar	0	0		
+ZL+	plant	f99v	f99v.20	osary	0	0		
+ZL+	plant	f99v	f99v.26	okechy	0	0		f89r1
+ZL+	plant	f99v	f99v.27	otal	0	0	f100r,f101v,f89v2	
+ZL+	plant	f99v	f99v.29	okeodor	0	0		
+ZL+	plant	f99v	f99v.30	olky	0	0		
+ZL+	plant_Lf	f100r	f100r.3	otear	0	0		
+ZL+	plant_Lf	f100r	f100r.16	okeeos	0	0	f102v2	
+ZL+	plant_Lf	f100r	f100r.18	orol	0	0		
+ZL+	plant_Lf	f100r	f100r.19	olcheom	0	0		
+ZL+	plant_Lf	f100r	f100r.20	oteol	0	0	f102r1,f102v1,f88v	f102r1,f102v1,f89r2
+ZL+	plant_Lf	f100r	f100r.21	okols	0	0		
+ZL+	plant_Lf	f100v	f100v.3	opchor	0	0		
+ZL+	plant_Lf	f100v	f100v.10	okcheor	0	0		
+ZL+	plant_Lf	f101v	f101v.2	otaldy	0	0		
+ZL+	plant_Lf	f101v	f101v.6	orar	0	0	f99r	
+ZL+	plant_Lf	f101v	f101v.10	okol	0	1	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f101v,f102r1,f102r2,f102v1,f88r,f89r2,f89v1,f99r,f99v
+ZL+	plant_Lf	f101v	f101v.15	olkor	0	0		
+ZL+	plant_Lf	f101v	f101v.17	odor	0	0	f89v2	
+ZL+	plant_Lf	f101v	f101v.18	olaran	0	0		
+ZL+	plant_Lf	f102r1	f102r1.2	otodeeodor	0	0		
+ZL+	plant_Lf	f102r2	f102r2.22	odalydary	0	0		
+ZL+	plant_Lf	f102v1	f102v1.3	okeody	1	1	f102r1,f102r2,f102v1,f102v2,f99v	f100r,f101v,f102r1,f102r2,f102v1,f102v2,f88r,f88v,f89r1,f89r2,f89v1
+ZL+	plant_Lf	f102v1	f102v1.6	opchytcy	0	0		
+ZL+	plant_Lf	f102v1	f102v1.18	opchdard	0	0		
+ZL+	plant_Lf	f102v2	f102v2.3	oror	0	0		
+ZL+	plant_Lf	f102v2	f102v2.8	otory	0	0		
+ZL+	plant_Lf	f102v2	f102v2.10	okody	0	0	f101v,f102r2,f102v1	f88v
+ZL+	plant_Lf	f102v2	f102v2.12	okoroeey	0	0		
+ZL+	plant_Lf	f102v2	f102v2.13	opchy	0	0		
+ZL+	plant_Lf	f102v2	f102v2.15	olrodar	0	0		
+ZL+	plant_Lf	f102v2	f102v2.27	okeeoraiin	0	0		
+ZL+	plant_Lf	f102v2	f102v2.28	okockhy	0	0		
+ZL+	plant_Lf	f88r	f88r.3	orald	0	0		
+ZL+	plant_Lf	f88r	f88r.4	oldar	0	0		
+ZL+	plant_Lf	f88r	f88r.5	otoky	0	0		
+ZL+	plant_Lf	f88r	f88r.6	otaly	0	0		
+ZL+	plant_Lf	f88r	f88r.13	oram	0	0		
+ZL+	plant_Lf	f88r	f88r.15	okol	1	1	f100v,f102r1,f102r2,f88r,f88v,f89v1,f89v2,f99v	f101v,f102r1,f102r2,f102v1,f88r,f89r2,f89v1,f99r,f99v
+ZL+	plant_Lf	f88r	f88r.17	otyda	0	0		
+ZL+	plant_Lf	f88r	f88r.25	ofaldo	0	0		
+ZL+	plant_Lf	f88v	f88v.5	otokol	0	0		
+ZL+	plant_Lf	f88v	f88v.14	okaiin	0	0	f88r,f89v1,f89v2,f99v	f89v1,f99v
+ZL+	plant_Lf	f88v	f88v.28	otydary	0	0		
+ZL+	plant_Lf	f88v	f88v.29	otdordy	0	0		
+ZL+	plant_Lf	f89r1	f89r1.3	oldam	0	0	f102r2	
+ZL+	plant_Lf	f89r1	f89r1.4	otoldy	0	0		
+ZL+	plant_Lf	f89r1	f89r1.13	otorain	0	0		
+ZL+	plant_Lf	f89r2	f89r2.3	opchosam	0	0		
+ZL+	plant_Lf	f89r2	f89r2.5	opcheor	1	0	f89r2	
+ZL+	plant_Lf	f89r2	f89r2.31	ofakal	0	0		
+ZL+	plant_Lf	f89r2	f89r2.32	otalsy	0	0		
+ZL+	plant_Lf	f89r2	f89r2.34	otolarol	0	0		
+ZL+	plant_Lf	f89v1	f89v1.2	otoikhy	0	0		
+ZL+	plant_Lf	f89v1	f89v1.3	otchar	0	0		
+ZL+	plant_Lf	f89v2	f89v2.2	okam	0	0		
+ZL+	plant_Lf	f89v2	f89v2.24	otaram	0	0		
+ZL+	plant_Lf	f99r	f99r.8	okor	1	0	f100v,f101v,f102r2,f89v2,f99r,f99v	f88r,f99v
+ZL+	plant_Lf	f99r	f99r.11	okary	0	0		
+ZL+	plant_Lf	f99r	f99r.12	okolo	0	0		
+ZL+	plant_Lf	f99r	f99r.13	otalam	0	0		
+ZL+	plant_Lf	f99r	f99r.14	otoldy	0	0		
+ZL+	plant_Lf	f99r	f99r.20	oaro	0	0		
+ZL+	plant_Lf	f99r	f99r.25	okeoly	1	0	f99r	
+ZL+	plant_Lf	f99r	f99r.33	okos	0	0		f89v2
+ZL+	plant_Lf	f99r	f99r.34	oekey	0	0		
+ZL+	plant_Lf	f99v	f99v.2	otoldy	0	0		
+ZL+	plant_Lf	f99v	f99v.4	oldy	0	0	f102r1,f88r,f89r2,f99r	
+ZL+	plant_Lf	f99v	f99v.6	otaly	0	0		
+ZL+	plant_Lf	f99v	f99v.7	olsy	0	0		
+ZL+	plant_Lf	f99v	f99v.9	otoky	0	0		
+ZL+	plant_Lf	f99v	f99v.15	oeeesary	0	0		
+ZL+	plant_Lf	f99v	f99v.19	otolsar	0	0		
+ZL+	plant_Lf	f99v	f99v.20	osary	0	0		
+ZL+	plant_Lf	f99v	f99v.26	okechy	0	0		f89r1
+ZL+	plant_Lf	f99v	f99v.27	otal	0	0	f100r,f101v,f89v2	
+ZL+	plant_Lf	f99v	f99v.29	okeodor	0	0		
+ZL+	plant_Lf	f99v	f99v.30	olky	0	0		

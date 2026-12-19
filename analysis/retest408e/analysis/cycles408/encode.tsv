@@ -1,0 +1,25 @@
+ed	units	direction	list	solution	considered	key
+ZL	simple	forward	signs	0	sagittarius=0	
+ZL	simple	forward	months	0	september=2202 iunius=83 iulius=71 nouember=405	
+ZL	simple	forward	notes	0	octebre=1940 nouebre=1970 iollet=535 aberil=1908	
+ZL	simple	back	signs	0	sagittarius=1 scorpio=0	
+ZL	simple	back	months	0	september=2270 iunius=114 iulius=91 nouember=481 aprilis=430	
+ZL	simple	back	notes	0	octebre=2081 nouebre=2422 iollet=728 aberil=1916	
+ZL	joined	forward	signs	0	sagittarius=0	
+ZL	joined	forward	months	0	september=1448 iunius=66 iulius=51 nouember=147	
+ZL	joined	forward	notes	0	octebre=1438 nouebre=1239 iollet=289 aberil=1149	
+ZL	joined	back	signs	0	sagittarius=1 scorpio=0	
+ZL	joined	back	months	0	september=1584 iunius=97 iulius=75 nouember=170 aprilis=182	
+ZL	joined	back	notes	0	octebre=1537 nouebre=1477 iollet=538 aberil=735	
+IT	simple	forward	signs	0	sagittarius=1 scorpio=0	
+IT	simple	forward	months	0	september=1000 iunius=83 iulius=48 nouember=241	
+IT	simple	forward	notes	0	octebre=2191 nouebre=2247 iollet=552 aberil=2457	
+IT	simple	back	signs	0	sagittarius=0	
+IT	simple	back	months	0	september=611 iunius=89 iulius=58 nouember=281	
+IT	simple	back	notes	0	octebre=2441 nouebre=2379 iollet=950	
+IT	joined	forward	signs	0	sagittarius=1 scorpio=0	
+IT	joined	forward	months	0	september=750 iunius=67 iulius=23 nouember=88	
+IT	joined	forward	notes	0	octebre=1671 nouebre=1299 iollet=205 aberil=811	
+IT	joined	back	signs	0	sagittarius=0	
+IT	joined	back	months	0	september=481 iunius=71 iulius=38 nouember=121	
+IT	joined	back	notes	0	octebre=1784 nouebre=1589 iollet=668	

@@ -1,0 +1,656 @@
+{
+  "01": {
+    "original": {
+      "hits": {
+        "WHEN THE BELL RINGS ": [
+          [
+            "!",
+            "lex(1,6)%2"
+          ],
+          [
+            "!prev[1]=now[1].initial",
+            "prev[1]=now[6].initial"
+          ],
+          [
+            "prev[1]=now[1].initial",
+            "!prev[1]=now[6].initial"
+          ],
+          [
+            "!prev[6]=now[1].initial",
+            "prev[6]=now[6].initial"
+          ],
+          [
+            "prev[6]=now[1].initial",
+            "!prev[6]=now[6].initial"
+          ],
+          [
+            "!",
+            "nc(1)%2",
+            "nc(6)%2"
+          ],
+          [
+            "!",
+            "ns(1)%2",
+            "ns(6)%2"
+          ],
+          [
+            "lex(1,6)>=0",
+            "lex(1,6)>=1"
+          ]
+        ]
+      },
+      "near": [
+        [
+          0,
+          "lex(1,6)%2"
+        ]
+      ],
+      "classes": 6204
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 6140
+    }
+  },
+  "02": {
+    "original": {
+      "hits": {},
+      "near": [],
+      "classes": 6267
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 6231
+    }
+  },
+  "03": {
+    "original": {
+      "hits": {},
+      "near": [],
+      "classes": 7189
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7157
+    }
+  },
+  "04": {
+    "original": {
+      "hits": {},
+      "near": [
+        [
+          5,
+          "lag1[3]<now[3].first2"
+        ]
+      ],
+      "classes": 7123
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7048
+    }
+  },
+  "05": {
+    "original": {
+      "hits": {},
+      "near": [],
+      "classes": 7269
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7211
+    }
+  },
+  "06": {
+    "original": {
+      "hits": {
+        "THE RED THREAD MARKS": [
+          [
+            "prev[4]=now[4].final"
+          ],
+          [
+            "!prev[4]>now[4].final",
+            "prev[4]<now[4].final"
+          ],
+          [
+            "prev[4]>now[4].final",
+            "!prev[4]<now[4].final"
+          ]
+        ]
+      },
+      "near": [
+        [
+          0,
+          "prev[4]=now[4].final"
+        ],
+        [
+          1,
+          "!prev[4]=now[4].final"
+        ]
+      ],
+      "classes": 7121
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7062
+    }
+  },
+  "07": {
+    "original": {
+      "hits": {
+        "KEEP THESE PAGES AWA": [
+          [
+            "lex(2,3)%2"
+          ],
+          [
+            "prev[2]=now[2].initial",
+            "prev[2]=now[3].initial"
+          ],
+          [
+            "!prev[2]=now[2].initial",
+            "!prev[2]=now[3].initial"
+          ],
+          [
+            "prev[3]=now[2].initial",
+            "prev[3]=now[3].initial"
+          ],
+          [
+            "!prev[3]=now[2].initial",
+            "!prev[3]=now[3].initial"
+          ],
+          [
+            "nc(2)%2",
+            "nc(3)%2"
+          ],
+          [
+            "!",
+            "lex(2,3)>=0",
+            "lex(2,3)>=1"
+          ]
+        ]
+      },
+      "near": [
+        [
+          0,
+          "lex(2,3)%2"
+        ]
+      ],
+      "classes": 6194
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 6158
+    }
+  },
+  "08": {
+    "original": {
+      "hits": {},
+      "near": [
+        [
+          5,
+          "prev[0]>now[0].length"
+        ]
+      ],
+      "classes": 7198
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7155
+    }
+  },
+  "09": {
+    "original": {
+      "hits": {},
+      "near": [],
+      "classes": 7205
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [
+        [
+          4,
+          "lag1[1]<now[1].parity"
+        ],
+        [
+          5,
+          "!lag1[1]<now[1].parity"
+        ]
+      ],
+      "classes": 7144
+    }
+  },
+  "10": {
+    "original": {
+      "hits": {},
+      "near": [
+        [
+          4,
+          "lag1[4]>now[4].y"
+        ],
+        [
+          5,
+          "!lag1[4]>now[4].y"
+        ]
+      ],
+      "classes": 7228
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7154
+    }
+  },
+  "11": {
+    "original": {
+      "hits": {
+        "BURN THIS LETTER BEF": [
+          [
+            "!prev[5]=now[2].final"
+          ]
+        ]
+      },
+      "near": [
+        [
+          0,
+          "!prev[5]=now[2].final"
+        ],
+        [
+          1,
+          "prev[5]=now[2].final"
+        ]
+      ],
+      "classes": 7204
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7144
+    }
+  },
+  "12": {
+    "original": {
+      "hits": {},
+      "near": [],
+      "classes": 7226
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7211
+    }
+  },
+  "13": {
+    "original": {
+      "hits": {},
+      "near": [],
+      "classes": 6138
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 6096
+    }
+  },
+  "14": {
+    "original": {
+      "hits": {},
+      "near": [],
+      "classes": 7192
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7164
+    }
+  },
+  "15": {
+    "original": {
+      "hits": {},
+      "near": [],
+      "classes": 7181
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7134
+    }
+  },
+  "16": {
+    "original": {
+      "hits": {},
+      "near": [],
+      "classes": 7189
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7141
+    }
+  },
+  "17": {
+    "original": {
+      "hits": {},
+      "near": [
+        [
+          5,
+          "lag1[7]<now[7].y"
+        ]
+      ],
+      "classes": 7187
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7144
+    }
+  },
+  "18": {
+    "original": {
+      "hits": {},
+      "near": [
+        [
+          5,
+          "prev[5]>now[5].length"
+        ]
+      ],
+      "classes": 7204
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7144
+    }
+  },
+  "19": {
+    "original": {
+      "hits": {
+        "IEET IE THERE THE TT": [
+          [
+            "lag1[2]>now[2].q"
+          ],
+          [
+            "!lag1[2]=now[2].q",
+            "lag1[2]<now[2].q"
+          ],
+          [
+            "lag1[2]=now[2].q",
+            "!lag1[2]<now[2].q"
+          ]
+        ],
+        "MEET ME WHERE THE TW": [
+          [
+            "!",
+            "nq(2)%2"
+          ],
+          [
+            "!lag2[2]=now[2].first2",
+            "lag2[2]<now[2].q"
+          ],
+          [
+            "lag2[2]=now[2].first2",
+            "!lag2[2]<now[2].q"
+          ],
+          [
+            "lag1[2]=now[2].q",
+            "lag1:nq(2)%2"
+          ],
+          [
+            "!",
+            "!lag1[2]=now[2].q",
+            "lag1!:nq(2)%2"
+          ]
+        ],
+        "MEET ME UHERE THE TW": [
+          [
+            "!prev[2]=now[2].initial",
+            "lag1[2]<now[2].q"
+          ],
+          [
+            "prev[2]=now[2].initial",
+            "!lag1[2]<now[2].q"
+          ]
+        ],
+        "LEET ME WHERE DHD TW": [
+          [
+            "!lag2[2]=now[2].initial",
+            "lag2[2]<now[2].q"
+          ],
+          [
+            "lag2[2]=now[2].initial",
+            "!lag2[2]<now[2].q"
+          ]
+        ],
+        "IEET IE VHERE THE TT": [
+          [
+            "prev[2]=now[2].initial",
+            "lag1:nq(2)%2"
+          ],
+          [
+            "!",
+            "!prev[2]=now[2].initial",
+            "lag1!:nq(2)%2"
+          ]
+        ]
+      },
+      "near": [
+        [
+          0,
+          "lag1[2]>now[2].q"
+        ],
+        [
+          0,
+          "nq(2)%2"
+        ],
+        [
+          1,
+          "!lag1[2]>now[2].q"
+        ],
+        [
+          1,
+          "ord(2,1)=111"
+        ],
+        [
+          3,
+          "ord(2,2)>=107"
+        ],
+        [
+          3,
+          "prev[2]>now[2].initial"
+        ],
+        [
+          4,
+          "!prev[2]>now[2].initial"
+        ],
+        [
+          4,
+          "ord(2,2)>=105"
+        ]
+      ],
+      "classes": 7225
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7153
+    }
+  },
+  "20": {
+    "original": {
+      "hits": {},
+      "near": [],
+      "classes": 7179
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7112
+    }
+  },
+  "21": {
+    "original": {
+      "hits": {},
+      "near": [
+        [
+          5,
+          "lag1[4]>now[4].y"
+        ],
+        [
+          5,
+          "prev[4]>now[4].final"
+        ]
+      ],
+      "classes": 7171
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7161
+    }
+  },
+  "22": {
+    "original": {
+      "hits": {},
+      "near": [],
+      "classes": 7151
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7096
+    }
+  },
+  "23": {
+    "original": {
+      "hits": {
+        "THE RHAD IR BHEAR AD": [
+          [
+            "lag1[7]<now[7].y"
+          ],
+          [
+            "!lag1[7]=now[7].y",
+            "lag1[7]>now[7].y"
+          ],
+          [
+            "lag1[7]=now[7].y",
+            "!lag1[7]>now[7].y"
+          ]
+        ],
+        "THE ROAD IS CLEAR AF": [
+          [
+            "ord(7,-1)%2"
+          ],
+          [
+            "!lag1[7]=now[7].y",
+            "lag1:ord(7,-1)%2"
+          ],
+          [
+            "!",
+            "lag1[7]=now[7].y",
+            "lag1!:ord(7,-1)%2"
+          ],
+          [
+            "ord(7,-1)>>1&1",
+            "ord(7,-1)>=110"
+          ],
+          [
+            "!",
+            "ord(7,-1)>>2&1",
+            "ord(7,-1)=114"
+          ]
+        ],
+        "THE ROAD IS CLEAR AD": [
+          [
+            "!",
+            "ord(7,-2)%2",
+            "ord(7,-2)=101"
+          ]
+        ]
+      },
+      "near": [
+        [
+          0,
+          "lag1[7]<now[7].y"
+        ],
+        [
+          0,
+          "ord(7,-1)%2"
+        ],
+        [
+          1,
+          "!lag1[7]<now[7].y"
+        ],
+        [
+          1,
+          "prev[7]<now[7].final"
+        ],
+        [
+          2,
+          "!prev[7]<now[7].final"
+        ],
+        [
+          3,
+          "ny(7)%2"
+        ],
+        [
+          3,
+          "ny(7)>=1"
+        ],
+        [
+          4,
+          "ord(7,-2)>=105"
+        ]
+      ],
+      "classes": 7144
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7084
+    }
+  },
+  "24": {
+    "original": {
+      "hits": {},
+      "near": [
+        [
+          4,
+          "len(7)>=5"
+        ],
+        [
+          4,
+          "prev[5]<now[7].length"
+        ],
+        [
+          5,
+          "!prev[5]<now[7].length"
+        ],
+        [
+          5,
+          "len(7)>=6"
+        ],
+        [
+          5,
+          "prev[0]<now[7].length"
+        ],
+        [
+          5,
+          "prev[2]<now[7].length"
+        ]
+      ],
+      "classes": 7310
+    },
+    "shuffled": {
+      "hits": {},
+      "near": [],
+      "classes": 7274
+    }
+  }
+}

@@ -1,0 +1,50 @@
+same 49
+score (14, 0.035156, 'A=0 B=3 C=-1 D=3 E=0 F=2 G=5 M=0 O=2 Q=1 S=-1')
+mean width 2.500, px 61.37 letters [('a', 2), ('c', 10), ('d', 10), ('o', 11), ('q', 1), ('r', 1), ('s', 9), ('y', 5)] qo 1 value 23
+mean width 2.429, px 58.24 letters [('c', 16), ('d', 6), ('e', 1), ('k', 2), ('l', 1), ('o', 13), ('q', 2), ('r', 1), ('s', 5), ('y', 2)] qo 2 value 9
+Y/d/s (11, 0.03125) lower-qo (1, 0.5) lower-k/t (2, 0.5)
+same-IT 48
+score (12, 0.035156, 'A=0 B=3 C=-1 D=3 E=0 F=2 G=3 M=0 O=2 Q=1 S=-1')
+mean width 2.487, px 60.96 letters [('a', 2), ('c', 10), ('d', 10), ('o', 11), ('q', 1), ('r', 1), ('s', 9), ('y', 4)] qo 1 value 22
+mean width 2.424, px 58.04 letters [('c', 16), ('d', 6), ('e', 1), ('k', 1), ('l', 1), ('o', 13), ('q', 2), ('r', 1), ('s', 5), ('y', 2)] qo 2 value 10
+Y/d/s (10, 0.03125) lower-qo (1, 0.5) lower-k/t (1, 0.5)
+same-inside 34
+score (12, 0.03125, 'A=0 B=2 D=3 E=0 F=1 G=4 M=0 O=2 Q=1 S=-1')
+mean width 2.389, px 59.85 letters [('a', 1), ('c', 8), ('d', 8), ('o', 6), ('q', 1), ('r', 1), ('s', 7), ('y', 2)] qo 1 value 16
+mean width 2.364, px 57.82 letters [('c', 14), ('d', 4), ('e', 1), ('k', 2), ('o', 6), ('q', 2), ('r', 1), ('s', 3), ('y', 1)] qo 2 value 4
+Y/d/s (9, 0.015625) lower-qo (1, 0.5) lower-k/t (2, 0.5)
+same-reverse-width 22
+score (6, 0.09375, 'B=2 C=-1 D=2 E=1 F=1 G=1 M=0 O=1 S=-1')
+mean width 2.303, px 57.59 letters [('c', 5), ('d', 7), ('o', 2), ('q', 1), ('s', 5), ('y', 2)] qo 1 value 13
+mean width 2.421, px 59.36 letters [('c', 8), ('d', 3), ('e', 1), ('o', 4), ('q', 1), ('s', 5)] qo 1 value 7
+Y/d/s (6, 0.054688) lower-qo (0, 0.75) lower-k/t (0, 1.0)
+same-herbal 45
+score (15, 0.023438, 'A=0 B=3 C=-1 D=3 E=0 F=2 G=5 O=2 Q=1')
+mean width 2.503, px 61.29 letters [('a', 2), ('c', 10), ('d', 10), ('o', 9), ('r', 1), ('s', 8), ('y', 5)] qo 0 value 23
+mean width 2.439, px 58.67 letters [('c', 16), ('d', 5), ('e', 1), ('k', 2), ('l', 1), ('o', 11), ('q', 2), ('s', 5), ('y', 2)] qo 2 value 8
+Y/d/s (11, 0.03125) lower-qo (2, 0.25) lower-k/t (2, 0.5)
+broad 81
+score (17, 0.05957, 'A=3 B=1 C=-1 D=4 E=0 F=6 G=5 M=1 O=1 Q=1 S=-4')
+mean width 2.960, px 73.31 letters [('a', 5), ('c', 16), ('d', 15), ('o', 20), ('q', 1), ('r', 1), ('s', 14), ('y', 9)] qo 1 value 37
+mean width 2.799, px 66.89 letters [('c', 28), ('d', 10), ('e', 1), ('k', 2), ('o', 21), ('q', 3), ('r', 1), ('s', 7), ('y', 8)] qo 3 value 20
+Y/d/s (13, 0.063477) lower-qo (2, 0.375) lower-k/t (2, 0.5)
+broad-IT 76
+score (13, 0.09668, 'A=3 B=1 C=-1 D=1 E=0 F=6 G=4 M=1 O=1 Q=1 S=-4')
+mean width 2.953, px 72.91 letters [('a', 4), ('c', 16), ('d', 15), ('o', 19), ('q', 1), ('r', 1), ('s', 12), ('y', 8)] qo 1 value 34
+mean width 2.797, px 66.75 letters [('c', 25), ('d', 10), ('e', 1), ('k', 2), ('o', 20), ('q', 2), ('r', 1), ('s', 7), ('y', 8)] qo 2 value 21
+Y/d/s (10, 0.115234) lower-qo (1, 0.5) lower-k/t (2, 0.5)
+broad-inside 54
+score (18, 0.029297, 'A=2 B=1 C=-1 D=5 E=0 F=5 G=4 M=1 O=2 Q=1 S=-2')
+mean width 2.881, px 71.19 letters [('a', 3), ('c', 10), ('d', 12), ('o', 10), ('q', 1), ('r', 1), ('s', 9), ('y', 8)] qo 1 value 28
+mean width 2.725, px 65.96 letters [('c', 22), ('d', 7), ('e', 1), ('k', 2), ('o', 13), ('q', 2), ('s', 4), ('y', 3)] qo 2 value 10
+Y/d/s (15, 0.018555) lower-qo (1, 0.5) lower-k/t (2, 0.5)
+broad-reverse-width 29
+score (6, 0.277344, 'A=1 B=1 C=-1 D=5 E=-2 F=5 G=-2 M=1 S=-2')
+mean width 2.634, px 66.14 letters [('c', 8), ('d', 6), ('o', 5), ('q', 1), ('r', 1), ('s', 5), ('y', 3)] qo 1 value 13
+mean width 2.678, px 65.24 letters [('c', 7), ('d', 6), ('o', 9), ('q', 3), ('s', 3), ('y', 1)] qo 3 value 7
+Y/d/s (4, 0.324219) lower-qo (2, 0.375) lower-k/t (0, 1.0)
+broad-herbal 71
+score (20, 0.019531, 'A=3 B=1 C=-1 D=4 E=0 F=6 G=5 O=1 Q=1')
+mean width 2.881, px 70.24 letters [('a', 3), ('c', 16), ('d', 15), ('o', 14), ('r', 1), ('s', 13), ('y', 9)] qo 0 value 37
+mean width 2.724, px 65.17 letters [('c', 26), ('d', 9), ('e', 1), ('k', 2), ('o', 16), ('q', 3), ('r', 1), ('s', 6), ('y', 7)] qo 3 value 17
+Y/d/s (15, 0.019531) lower-qo (3, 0.25) lower-k/t (2, 0.5)

@@ -1,0 +1,4 @@
+method	n	correct	unique	entropy	lower
+r	64	50	61	5.9062	5.0734
+in	64	48	62	5.9375	4.9375
+mixed	64	47	63	5.9688	4.883

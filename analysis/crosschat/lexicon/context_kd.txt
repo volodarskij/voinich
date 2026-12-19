@@ -1,0 +1,48 @@
+ZL ol am 2 1 2 10
+ZL ol eeody 0 1 0 4
+ZL ol ees 0 1 0 2
+ZL ol eey 1 2 0 36
+ZL ol eol 0 3 0 4
+ZL ol ey 0 2 0 8
+ZL ol or 2 0 0 2
+ZL ol y 7 0 16 19
+avg ol 8 0.2970238095238095
+ZL ch aly 0 1 3 1
+ZL ch am 0 1 8 1
+ZL ch chol 0 2 0 1
+ZL ch chy 0 6 1 0
+ZL ch eey 0 7 1 6
+ZL ch ey 0 4 0 2
+ZL ch ol 0 2 2 1
+ZL ch or 0 2 9 0
+ZL ch y 9 3 120 12
+avg ch 9 -0.5119448452781786
+ZL True A 1 Counter({np.float64(-1.0): 1}) -1.0
+ZL True B 24 Counter({np.float64(1.0): 16, np.float64(0.0): 7, np.float64(-1.0): 1}) 0.495
+ZL False A 8 Counter({np.float64(-1.0): 4, np.float64(0.0): 2, np.float64(1.0): 2}) -0.25
+ZL False B 52 Counter({np.float64(1.0): 42, np.float64(0.0): 9, np.float64(-1.0): 1}) 0.662
+IT ol aim 1 0 0 1
+IT ol am 3 1 2 8
+IT ol eeody 0 1 0 5
+IT ol ees 0 1 0 2
+IT ol eey 1 2 0 38
+IT ol eol 0 3 0 4
+IT ol ey 0 2 0 8
+IT ol or 1 0 1 2
+IT ol y 7 0 15 19
+avg ol 9 0.34542483660130713
+IT ch aly 0 1 3 1
+IT ch am 0 1 8 2
+IT ch chol 0 2 0 1
+IT ch chy 0 6 1 0
+IT ch eey 0 7 1 6
+IT ch ey 0 4 0 2
+IT ch o 0 1 1 0
+IT ch ol 0 2 2 1
+IT ch or 0 1 8 0
+IT ch y 9 3 123 14
+avg ch 10 -0.5507334028501911
+IT True A 1 Counter({np.float64(-1.0): 1}) -1.0
+IT True B 25 Counter({np.float64(1.0): 18, np.float64(0.0): 6, np.float64(-1.0): 1}) 0.522
+IT False A 8 Counter({np.float64(-1.0): 4, np.float64(0.0): 2, np.float64(1.0): 2}) -0.25
+IT False B 56 Counter({np.float64(1.0): 46, np.float64(0.0): 9, np.float64(-1.0): 1}) 0.642

@@ -1,0 +1,12 @@
+IT 0 1 train bit/token 2.8757 2.0 s
+IT 0 12 train bit/token 1.7019 14.5 s
+IT 0 24 train bit/token 1.6592 28.7 s
+IT 1 1 train bit/token 2.7306 2.2 s
+IT 1 12 train bit/token 1.6992 18.5 s
+IT 1 24 train bit/token 1.6537 37.7 s
+IT 2 1 train bit/token 2.6642 2.8 s
+IT 2 12 train bit/token 1.6422 22.1 s
+IT 2 24 train bit/token 1.594 44.1 s
+IT 3 1 train bit/token 2.796 3.2 s
+IT 3 12 train bit/token 1.6435 23.3 s
+IT 3 24 train bit/token 1.5941 46.6 s

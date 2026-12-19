@@ -1,0 +1,28 @@
+dataset	rows	endings	unique_types	tokens	stems	shared_endings
+open56	8	22	176	3242	ch,k,lk,ok,ot,qok,qot,sh	aiin,ain,al,am,ar,chdy,chy,edal,edar,edy,eed,eedy,eeey,eeo,eeol,eey,eody,eol,ey,ol,or,y
+open56	6	27	162	2493	k,lk,ok,ot,qok,qot	aiin,ain,air,al,am,ar,chdy,chedy,chey,chy,edal,edar,edy,eed,eedy,eeey,eeo,eeody,eeol,eey,eody,eol,ey,ol,or,shedy,y
+open56	5	31	155	2796	ch,ok,ot,qok,sh	aiin,ain,al,am,ar,aram,chdy,chy,eal,ear,echy,edaiin,edain,edal,edam,edar,edy,eed,eedain,eedy,eeey,eeo,eeol,eey,eody,eol,eor,ey,ol,or,y
+ZL	8	16	128	6348	ch,k,lk,ok,ot,qok,qot,sh	aiin,ain,am,an,ar,edy,eedy,eeody,eey,eo,eol,ey,ody,ol,or,y
+ZL	6	20	120	3689	k,lk,ok,ot,qok,qot	aiin,ain,aldy,am,an,ar,chedy,chey,edy,eed,eedy,eeody,eey,eo,eol,ey,ody,ol,or,y
+ZL	5	41	205	6889	ch,ok,ot,qok,sh	aiin,ain,air,al,aly,am,an,ar,ed,edal,edar,edy,eedy,eeody,eeol,eeor,eeos,ees,eey,eo,eod,eody,eol,eoly,eom,eor,eos,es,ey,o,oaiin,od,ody,oiin,ol,oldy,oly,or,os,shy,y
+IT	8	16	128	6389	ch,k,lk,ok,ot,qok,qot,sh	aiin,ain,am,an,ar,edy,eedy,eeody,eey,eo,eol,ey,ody,ol,or,y
+IT	6	20	120	3713	k,lk,ok,ot,qok,qot	aiin,ain,aldy,am,an,ar,chedy,chey,edy,eed,eedy,eeody,eey,eo,eol,ey,ody,ol,or,y
+IT	5	44	220	7111	ch,ok,ot,qok,sh	aiin,ain,air,al,aly,am,an,ar,chy,ed,edal,edar,edy,eedy,eeo,eeody,eeol,eeor,eeos,ees,eey,eo,eod,eody,eol,eoly,eom,eor,eos,es,ey,o,oaiin,od,ody,oiin,ol,oldy,oly,or,os,oy,shy,y
+strict	8	14	112	4322	ch,k,lk,ok,ot,qok,qot,sh	aiin,ain,am,ar,edy,eedy,eeody,eey,eol,ey,ody,ol,or,y
+strict	6	17	102	2492	k,lk,ok,ot,qok,qot	aiin,ain,aldy,am,ar,chedy,chey,edy,eedy,eeody,eey,eol,ey,ody,ol,or,y
+strict	5	32	160	4614	ch,ok,ot,qok,sh	aiin,ain,al,aly,am,ar,ed,edal,edar,edy,eedy,eeody,eeol,eeor,eey,eody,eol,eoly,eom,eor,eos,ey,o,od,ody,oiin,ol,oldy,oly,or,shy,y
+ZL_all	8	36	288	11821	ch,k,lk,ok,ot,qok,qot,sh	aiiin,aiin,ain,air,al,am,an,ar,chdy,chy,echy,ed,edal,edar,edy,eed,eedar,eedy,eeey,eeo,eeody,eeol,eeor,eeos,ees,eey,eo,eody,eol,eor,ey,o,ody,ol,or,y
+ZL_all	6	44	264	7716	k,lk,ok,ot,qok,qot	aiiin,aiin,ain,air,al,aldy,am,an,ar,chdy,chedy,cheol,chey,chor,chy,echy,ed,edal,edar,edy,eed,eedar,eedy,eeedy,eeey,eeo,eeody,eeol,eeor,eeos,ees,eey,eo,eody,eol,eor,ey,o,ody,ol,or,shedy,shey,y
+ZL_all	5	65	325	11035	ch,ok,ot,qok,sh	a,aiiin,aiin,ain,air,al,aly,am,an,ar,aram,chdy,chy,dy,eaiin,eal,ear,echy,ed,edaiin,edain,edal,edam,edar,edy,eed,eedain,eedar,eedy,eees,eeey,eeo,eeody,eeol,eeor,eeos,ees,eey,eo,eod,eody,eol,eoly,eom,eor,eos,eoy,es,eshy,ey,o,oaiin,od,odaiin,odar,ody,oiin,ol,oldy,oly,or,os,oy,shy,y
+IT_all	8	34	272	11748	ch,k,lk,ok,ot,qok,qot,sh	aiiin,aiin,ain,air,al,am,an,ar,chdy,chy,echy,ed,edal,edar,edy,eed,eedy,eees,eeey,eeo,eeody,eeol,eeos,eey,eo,eody,eol,eor,ey,o,ody,ol,or,y
+IT_all	6	42	252	7723	k,lk,ok,ot,qok,qot	aiiin,aiin,ain,air,al,aldy,am,an,ar,chdy,chedy,cheol,chey,chor,chy,echy,ed,edal,edar,edy,eed,eedy,eeedy,eees,eeey,eeo,eeody,eeol,eeos,eey,eo,eody,eol,eor,ey,o,ody,ol,or,shedy,shey,y
+IT_all	5	65	325	11136	ch,ok,ot,qok,sh	aiiin,aiin,ain,air,al,aly,am,an,ar,aram,chdy,chy,dy,eaiin,eal,ear,echy,ed,edaiin,edain,edal,edam,edar,edy,eeal,eed,eedain,eedar,eedy,eees,eeey,eeo,eeody,eeol,eeor,eeos,ees,eey,eo,eod,eody,eol,eoly,eom,eor,eos,eoy,es,eshy,ey,o,oaiin,od,odaiin,ody,oiin,ol,oldy,oly,om,or,os,oy,shy,y
+strict_all	8	26	208	7514	ch,k,lk,ok,ot,qok,qot,sh	aiiin,aiin,ain,al,am,ar,chdy,chy,edar,edy,eed,eedy,eeey,eeo,eeody,eeol,eey,eo,eody,eol,eor,ey,ody,ol,or,y
+strict_all	6	34	204	5024	k,lk,ok,ot,qok,qot	aiiin,aiin,ain,air,al,aldy,am,ar,chdy,chedy,chey,chor,chy,echy,edar,edy,eed,eedy,eeey,eeo,eeody,eeol,eey,eo,eody,eol,eor,ey,ody,ol,or,shedy,shey,y
+strict_all	5	50	250	7174	ch,ok,ot,qok,sh	aiiin,aiin,ain,al,aly,am,an,ar,chdy,chy,eaiin,eal,ear,ed,edaiin,edain,edal,edam,edar,edy,eed,eedar,eedy,eeey,eeo,eeody,eeol,eeor,ees,eey,eo,eody,eol,eoly,eom,eor,eos,ey,o,od,odaiin,ody,oiin,ol,oldy,oly,or,oy,shy,y
+f66r	8	0	0	0	ch,k,lk,ok,ot,qok,qot,sh	
+f66r	6	0	0	0	k,lk,ok,ot,qok,qot	
+f66r	5	0	0	0	ch,ok,ot,qok,sh	
+f96r	8	0	0	0	ch,k,lk,ok,ot,qok,qot,sh	
+f96r	6	0	0	0	k,lk,ok,ot,qok,qot	
+f96r	5	0	0	0	ch,ok,ot,qok,sh	

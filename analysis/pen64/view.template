@@ -1,0 +1,142 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ошибка без помарки · Войнич, f76r</title>
+<style>
+*{box-sizing:border-box}html{background:#f5f2eb;color:#213735;font:16px/1.53 system-ui,sans-serif}
+body{max-width:1076px;margin:auto;padding:28px 30px 60px}a{color:#19625d;text-underline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:center;font-size:.81rem;letter-spacing:.07em;color:#3a605b;text-transform:uppercase;border-bottom:1px solid #c6ccc1;padding-bottom:15px}
+h1,h2{font:normal clamp(2.35rem,5.3vw,4.35rem)/1.07 Georgia,serif;letter-spacing:-.04em;margin:28px 0 12px}
+h2{font-size:clamp(1.7rem,3vw,2.4rem);margin-top:0}p{margin:8px 0 14px}.lead{max-width:810px;font-size:1.04rem}
+button{color:inherit;background:transparent;font:inherit;cursor:pointer;border:1px solid #aeb9af;transition:background .15s;border-radius:6px;padding:8px 16px}
+button:focus-visible,summary:focus-visible{outline:3px solid #af582c;outline-offset:3px}button:hover{background:#e8e8dc}
+nav{display:flex;gap:6px;margin:21px 0 18px}nav button{font-size:.95rem;font-weight:550}
+button[aria-pressed=true]:not(.sample){color:#fff;background:#174d46;border-color:#174d46}
+main{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;margin-bottom:24px;align-items:start}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sample{min-width:0;background:#fffdf9;border:1px solid #cbc8bc;text-align:left;overflow:hidden;padding:0;border-radius:9px}
+.sample[aria-pressed=true]{outline:3px solid #176a5d;outline-offset:-1px;background:#e5efea}
+canvas{display:block;width:100%;height:auto}.meta{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;gap:4px;flex-wrap:wrap}
+.meta b,code,.value{font:600 1.04em/1.3 ui-monospace,monospace}.small,small{font-size:.83rem;color:#48615c}
+.note{background:#e9e9dd;border-radius:9px;padding:18px 20px;min-height:316px}
+.form{display:flex;align-items:center;gap:9px;margin:10px 0;flex-wrap:wrap}.form span{width:7.6rem;font-size:.92em}
+.form button{font:600 1.09rem monospace;min-width:68px;padding:8px 12px}.value{font-size:1.38rem;padding:10px 0 4px;color:#8a3919}
+hr{border:none;border-top:1px solid #c6ccc1;margin:17px 0}
+#explain{margin-bottom:0;font-size:.97rem}
+#wide{border-radius:8px}#source{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin:8px 0 0;flex-wrap:wrap}
+section{margin-top:30px;border-top:1px solid #c6ccc1;padding-top:24px}#result{max-width:825px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #d5d5c9;padding:9px 5px}th:first-child,td:first-child{text-align:left}
+th{font-size:.85em;font-weight:550}td strong{color:#8a3919}summary{cursor:pointer;font-size:1.09em;font-weight:550}
+details{margin-top:25px}details img{max-width:100%;margin-top:12px}footer{margin-top:36px;border-top:1px solid #bec6bc;padding-top:13px;font-size:.83rem;color:#485d58}
+@media(max-width:800px){main{grid-template-columns:1fr;gap:14px}.note{min-height:0}body{padding:18px 16px 34px}.meta{padding:7px}.meta b{font-size:.9rem}.small,small{font-size:.77rem}header{font-size:.69rem}nav button{padding:8px 10px}nav{gap:4px}.choices{gap:9px}.note{padding:12px 14px}.form span{width:6.7rem}#wide{min-height:65px;object-fit:cover}th,td{font-size:.86rem}th{font-weight:500}}
+.qchoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.task{padding:18px;background:#e6ebe2;border-radius:10px}
+.qchoices button{font:500 clamp(1rem,2.4vw,1.35rem) ui-monospace,monospace;text-align:left;background:#fffdf9;min-height:75px;overflow-wrap:anywhere;white-space:pre-wrap;padding:10px}
+.qchoices button:enabled:hover{background:#e5f4ed}.qchoices button span{color:#235fa9;font-weight:800}.qchoices button.found{background:#174d46;color:white}
+.qchoices small{display:block;color:inherit;margin-top:8px;font:13px system-ui}.qfoot{display:flex;justify-content:space-between;align-items:center;margin:15px 0;gap:8px;font-size:.95rem}.qfoot button{background:#174d46;color:white}
+button:disabled{cursor:default}#forward:disabled{background:transparent;color:#577268}#feedback{font-size:.92em}details p{max-width:825px}
+@media(max-width:500px){.task{padding:10px}.qfoot{font-size:.84rem}.qfoot button{padding:8px}.form span{width:5.4rem}.form button{min-width:55px}.meta small{font-size:.7rem}}
+</style>
+<header><span>Войнич &nbsp; / &nbsp; MS 408</span><a href="https://collections.library.yale.edu/iiif/2/1006210/full/full/0/default.jpg" target="_blank" rel="noopener">Лист f76r ↗</a></header>
+<h1>Ошибка без помарки</h1>
+<p class="lead">Можно ли, уже начав слово иначе, дописать его и сохранить смысл? Попробуйте на одном листе. Все фрагменты подлинные. Правила чтения придуманы для проверки.</p>
+<nav><button id="word">1 &nbsp; Внутри слова</button><button id="next">2 &nbsp; За пробелом</button></nav>
+<main>
+<div><div class="choices" id="list"></div>
+<p class="small" id="hint"></p></div>
+<div class="note"><div id="goal"></div>
+<div class="form"><span>Начало</span><button id="c">ch</button><button id="s">sh</button></div>
+<div class="form"><span id="op">Середина</span><button id="one">e</button><button id="two">ee</button></div>
+<hr><div aria-live="polite"><div class="value" id="value"></div><p id="explain"></p></div></div></main>
+<canvas id="wide" width="1540" height="244" aria-label="Соседние слова и выделенный фрагмент на снимке"></canvas>
+<div id="source" class="small"><strong id="where"></strong><span>Рамка добавлена поверх снимка</span></div>
+<section id="quiz">
+<h2>Куда поставить надстрочный знак?</h2>
+<p>Две записи с одной стороны листа. У одной начало <code>ch</code>, у другой <code>sh</code>. Угадайте, где было <code>sh</code>, глядя на следующее слово. Синим показано место пропуска.</p>
+<div class="task"><div class="qchoices"><button id="q0"></button><button id="q1"></button></div>
+<div class="qfoot"><span id="ncard"></span><button id="forward" disabled>Следующая пара →</button></div>
+<div id="feedback" aria-live="polite"></div></div>
+<details><summary>Как помогает длина</summary>
+<p>Если отдавать <code>sh</code> месту, где правый сосед длиннее, получаем 149 удач и 96 ошибок. В 83 сравнениях длины равны, в задания они не вошли. С учётом ничьих и весов групп результат 58,3%.</p>
+<p>Оба чтения совпадают на трёх соседних словах, <code>ch/sh</code> стоит только в начале центральной группы, а у правого соседа таких знаков нет. Совпадают треть строки правого слова и наличие либо отсутствие начального <code>q</code>. Здесь длина измерена по буквам EVA. В нескольких заданиях может встречаться один и тот же фрагмент. Правило выбрано после просмотра данных.</p>
+</details></section>
+<section><h2>Что видно по всей рукописи</h2><p id="result"></p>
+<table><thead><tr><th>Различие</th><th>Слева · ZL</th><th>Справа · ZL</th><th>Справа · IT</th></tr></thead>
+<tbody><tr><td><code>ch / sh</code></td><td>55,8%</td><td><strong>61,0%</strong></td><td><strong>62,2%</strong></td></tr>
+<tr><td><code>i / ii</code> перед n</td><td>53,8%</td><td>50,9%</td><td>50,4%</td></tr>
+<tr><td><code>e / ee</code></td><td>54,9%</td><td>53,1%</td><td>52,3%</td></tr>
+<tr><td><code>k / t</code></td><td>54,7%</td><td>56,0%</td><td>54,9%</td></tr></tbody></table>
+<p class="small">Два места на одной стороне, буквы кроме проверяемого различия совпадают. Нужно расставить две формы по местам. Случайный результат равен 50%. Проценты взвешены по группам. Модель учится на других тетрадях. Два прочтения одной книги обозначены ZL и IT. Буквы EVA передают начертания, их произношение неизвестно.</p>
+</section>
+<details><summary>А это исправление? Увеличение крючка на f82r</summary>
+<p>У <code>qoesedy</code> соединение крючка с основанием исчезает при одном пороге яркости и появляется при другом. То же бывает и в других местах. По фото нельзя установить, когда писец решил добавить штрих.</p>
+<img alt="Фрагменты с крючками и две пороговые маски" src="data:image/png;base64,%%TEST%%">
+</details>
+<footer>Снимки <a href="https://collections.library.yale.edu/catalog/2002046">Beinecke Rare Book and Manuscript Library, Yale University, MS 408</a>. Транскрипции <a href="https://www.voynich.nu/transcr.html">Zandbergen–Landini и Takahashi</a>. Для окон использованы координаты <a href="https://ryanallen.com/voynich/glyph-map.html">Ryan Allen, Voynich glyph map</a> и <a href="https://simoneresearch.com/research/voynich/explorer/data/">J. Simone, Voynich Explorer 1.3.1</a> по <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Выбраны фрагменты и добавлены рамки.</footer>
+<script>
+const data=%%WORDS%%,img=new Image(), $=id=>document.getElementById(id);
+let mode=0, x=0, y=0;
+function mark(el,on){$(el).setAttribute('aria-pressed',String(Boolean(on)))}
+function draw(can,o,wide){
+ if(wide)can.height=innerWidth<700?370:244;
+ const g=can.getContext('2d'), w=wide?(innerWidth<700?510:890):(mode?284:177), h=w*can.height/can.width;
+ const a=(o.x+o.r-w)/2,b=(o.top+o.bottom-h)/2,k=can.width/w;
+ g.drawImage(img,a,b,w,h,0,0,can.width,can.height);
+ if(wide){g.strokeStyle='#913819';g.lineWidth=3.5;g.strokeRect((o.x-6-a)*k,(o.top-5-b)*k,(o.r-o.x+12)*k,(o.bottom-o.top+10)*k)}
+}
+function update(){
+ const idx=2*x+y,z=data[4*mode+idx],v=x^y;
+ for (const [t,on] of Object.entries({c:!x,s:x,one:!y,two:y,word:!mode,next:mode}))mark(t,on);
+ for(let i=0;i<4;i++)mark('e'+i,i===idx);
+ $('where').textContent='f76r · строка '+z.row+' · '+(mode?'группы '+z.j+' и '+(z.j+1):'группа '+z.j)+' · '+z.txt;
+ $('value').textContent=z.txt+(mode?(x===y?'   ✓':'   ×'):'   →   '+v);
+ $('explain').textContent=mode?(x===y?'Пример подходит под правило. В соседней ячейке с тем же началом есть и противоположный случай.':'Контрпример с того же листа. Писец сочетал это начало с обоими вариантами следующего слова.'):[
+ 'Обе добавки отсутствуют. Получили ноль. Теперь выберите sh, оставив одну e.',
+ 'Одна добавка меняет ноль на единицу. Если дописать надстрочный знак над ch, снова получится ноль.',
+ 'Сейчас читается единица. Поставьте вторую e, чтобы вернуть ноль без зачёркивания.',
+ 'Две добавки компенсировали друг друга. В нашем коде sheedy и chedy дают один результат. В рукописи такое равенство не установлено.'][idx];
+ draw($('wide'),z,true)
+}
+function change(m){
+ mode=m;x=y=0;
+ $('list').replaceChildren();
+ data.slice(m*4,m*4+4).forEach((z,i)=>{
+ let el=document.createElement('button');el.id='e'+i;el.className='sample';
+ el.innerHTML='<canvas width="580" height="285"></canvas><div class="meta"><b>'+z.txt+'</b><small>строка '+z.row+'</small></div>';
+ el.setAttribute('aria-label',z.txt+', строка '+z.row);
+ $('list').append(el);draw(el.firstChild,z,false);
+ el.onclick=()=>{x=i>>1;y=i%2;update()}
+ });
+ $('goal').innerHTML=mode?'<b>Гипотеза о следующем слове</b><p>Пусть за словом на <code>sh</code> идёт слово с начальным <code>q</code>, а за словом на <code>ch</code> — без него. Выберите два разных продолжения.</p>':'<b>Попробуйте сохранить ноль</b><p>Считайте добавки. Надстрочный знак и вторая <code>e</code> дают по единице. Чётная сумма означает 0, нечётная — 1.</p>';
+ $('op').textContent=mode?'Дальше':'Середина';$('one').textContent=mode?'ol':'e';$('two').textContent=mode?'qol':'ee';
+ $('hint').textContent=mode?'Один лист, один и тот же остаток следующего слова. Обе транскрипции согласны во всех четырёх местах.':'Выберите один из четырёх снимков. На этой стороне листа в ZL встречаются 23 chedy, 1 cheedy, 28 shedy и 2 sheedy. Порядок в таблице выбран для сравнения.';
+ $('result').textContent=mode?'При том же остатке первого слова на той же стороне листа после sh чаще идёт слово на q. Если дополнительно зафиксировать остаток второго слова, пригодных сравнений мало. В ZL получилось 12 пар в пользу связи и 15 в обратную сторону. Некоторые используют одно и то же место.':'Если вторая e меняет роль надстрочного знака на обратную, подсказку соседей следует перевернуть. При переносе между e и ee исходное правило даёт 56,6% на 1 770 местах, перевёрнутое — 43,4%. Соседи чаще подсказывают прежнее начало. Этот опыт отличается от сравнений в таблице ниже.';
+ update()
+}
+$('word').onclick=()=>change(0);$('next').onclick=()=>change(1);
+for (const [i,t] of ['c','s','one','two'].entries())$(t).onclick=()=>{if(i<2)x=i;else y=i%2;update()};
+img.onload=()=>{change(0);addEventListener('resize',update)};img.src='data:image/jpeg;base64,%%JPG%%';
+const pack=%%CARDS%%;
+let num=0,wins=0,tries=0,first=true,current,answered=false;
+function shuffle(){for(let i=pack.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[pack[i],pack[j]]=[pack[j],pack[i]]}}
+function qlabel(){ $('ncard').textContent='Пара '+(num+1)+' из '+pack.length+(tries?'  ·  Угадано '+wins+' из '+tries:'') }
+function ask(){
+ current=pack[num];first=Math.random()<.5;answered=false;
+ $('feedback').textContent='Лист '+current.page+' · Выберите одну запись.';
+ $('forward').disabled=true;$('forward').textContent=num+1===pack.length?'Новый круг':'Следующая пара →';qlabel();
+ for(let i=0;i<2;i++){
+  const t=$('q'+i),type=(first===(i===0))?'sh':'ch';
+  t.className=''; t.disabled=false;
+  t.innerHTML='<span>__</span>'+current[type].slice(2)+' '+current[type+'Next'];
+  t.onclick=()=>answer(i)
+ }
+}
+function answer(n){
+ if(answered)return;answered=true;tries++;const good=first===(n===0);wins+=Number(good);
+ for(let i=0;i<2;i++){
+  const t=$('q'+i),isSh=(first===(i===0)),type=isSh?'sh':'ch';
+  t.disabled=true;t.className=isSh?'found':'';
+  t.innerHTML=current[type]+' '+current[type+'Next']+'<small>'+(isSh?current.here:current.there)+'</small>'
+ }
+ $('feedback').textContent=(good?'Верно. ':'В этот раз sh в другой записи. ')+(Number(current.delta)>0?'После sh слово длиннее.':'Здесь после sh слово короче.')+' Под записью указаны строка и номер слова по ZL.';
+ $('forward').disabled=false;qlabel()
+}
+$('forward').onclick=()=>{num++;if(num===pack.length){shuffle();num=tries=wins=0}ask()};shuffle();ask();
+</script></html>

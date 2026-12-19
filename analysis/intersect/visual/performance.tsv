@@ -1,0 +1,10 @@
+mode	section	raw_correct	raw_decisions	voted_correct	pages
+ZL	B	88	95	19	19
+ZL	H	58	100	12	20
+ZL	all	146	195	31	39
+IT	B	84	95	17	19
+IT	H	59	100	10	20
+IT	all	143	195	27	39
+ZL+	B	81	95	17	19
+ZL+	H	56	100	10	20
+ZL+	all	137	195	27	39

@@ -1,0 +1,6 @@
+added_per_third	passed_of_200	correct_codes	tail_blocks	tail_rot	contrast	tail_phase	tail_phase_wrong
+0	0	0	46	117	1.0	1856	1856
+1	200	3	3	8	7.5	78	1679
+2	200	7	1	1	30.0	1	4513
+3	200	7	1	1	45.0	1	4513
+5	200	7	1	1	75.0	1	4513

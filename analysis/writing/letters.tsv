@@ -1,0 +1,31 @@
+id	hand	panel	glyph	ref	locator	x	y	w	h	oid	image	roi	geometry	refs
+H1k1	1	f47r	k	TA	139	507	1216	70	106	1006166	yletter_H1k1.jpg	https://collections.library.yale.edu/iiif/2/1006166/456,1190,172,158/full/0/default.jpg	456,1190,172,158	Y3 D22 TA
+H1k2	1	f47r	k	TA	140	889	834	64	106	1006166	yletter_H1k2.jpg	https://collections.library.yale.edu/iiif/2/1006166/835,808,172,158/full/0/default.jpg	835,808,172,158	Y3 D22 TA
+H1iin1	1	f47r	iin	TA	135	743	614	92	86	1006166	yletter_H1iin1.jpg	https://collections.library.yale.edu/iiif/2/1006166/703,578,172,158/full/0/default.jpg	703,578,172,158	Y3 D22 TA
+H1iin2	1	f47r	iin	TA	136	851	1250	106	80	1006166	yletter_H1iin2.jpg	https://collections.library.yale.edu/iiif/2/1006166/818,1211,172,158/full/0/default.jpg	818,1211,172,158	Y3 D22 TA
+H1f1	1	f2r	f	VG	f2r.8.w6	1286	2430	73	96	1006078	yletter_H1f1.jpg	https://collections.library.yale.edu/iiif/2/1006078/1236,2399,172,158/full/0/default.jpg	1236,2399,172,158	Y3 D22 VG VA VL
+H1f2	1	f8r	f	VG	f8r.4.w7	1700	1544	69	80	1006090	yletter_H1f2.jpg	https://collections.library.yale.edu/iiif/2/1006090/1648,1505,172,158/full/0/default.jpg	1648,1505,172,158	Y3 D22 VG VA VL
+H2k1	2	f26r	k	TA	870	1102	491	60	72	1006124	yletter_H2k1.jpg	https://collections.library.yale.edu/iiif/2/1006124/1046,448,172,158/full/0/default.jpg	1046,448,172,158	Y3 D22 TA
+H2k2	2	f26r	k	TA	871	1470	633	54	70	1006124	yletter_H2k2.jpg	https://collections.library.yale.edu/iiif/2/1006124/1411,589,172,158/full/0/default.jpg	1411,589,172,158	Y3 D22 TA
+H2iin1	2	f26r	iin	TA	862	2112	617	90	56	1006124	yletter_H2iin1.jpg	https://collections.library.yale.edu/iiif/2/1006124/2071,566,172,158/full/0/default.jpg	2071,566,172,158	Y3 D22 TA
+H2iin2	2	f26r	iin	TA	863	1832	679	90	64	1006124	yletter_H2iin2.jpg	https://collections.library.yale.edu/iiif/2/1006124/1791,632,172,158/full/0/default.jpg	1791,632,172,158	Y3 D22 TA
+H2f1	2	f26r	f	VG	f26r.1.w4	1052	406	72	80	1006124	yletter_H2f1.jpg	https://collections.library.yale.edu/iiif/2/1006124/1002,367,172,158/full/0/default.jpg	1002,367,172,158	Y3 D22 VG VA VL
+H2f2	2	f26r	f	VG	f26r.1.w8	2023	463	64	98	1006124	yletter_H2f2.jpg	https://collections.library.yale.edu/iiif/2/1006124/1969,433,172,158/full/0/default.jpg	1969,433,172,158	Y3 D22 VG VA VL
+H3k1	3	f58r	k	TA	1306	749	452	52	66	1006188	yletter_H3k1.jpg	https://collections.library.yale.edu/iiif/2/1006188/689,406,172,158/full/0/default.jpg	689,406,172,158	Y3 D22 TA
+H3k2	3	f58r	k	TA	1307	1667	1110	48	58	1006188	yletter_H3k2.jpg	https://collections.library.yale.edu/iiif/2/1006188/1605,1060,172,158/full/0/default.jpg	1605,1060,172,158	Y3 D22 TA
+H3iin1	3	f58r	iin	TA	1299	897	648	80	56	1006188	yletter_H3iin1.jpg	https://collections.library.yale.edu/iiif/2/1006188/851,597,172,158/full/0/default.jpg	851,597,172,158	Y3 D22 TA
+H3iin2	3	f58r	iin	TA	1300	1157	822	68	58	1006188	yletter_H3iin2.jpg	https://collections.library.yale.edu/iiif/2/1006188/1105,772,172,158/full/0/default.jpg	1105,772,172,158	Y3 D22 TA
+H3f1	3	f58r	f	VG	f58r.1.w2	882	294	66	78	1006188	yletter_H3f1.jpg	https://collections.library.yale.edu/iiif/2/1006188/829,254,172,158/full/0/default.jpg	829,254,172,158	Y3 D22 VG VA VL
+H3f2	3	f58r	f	VG	f58r.1.w3	1074	309	50	70	1006188	yletter_H3f2.jpg	https://collections.library.yale.edu/iiif/2/1006188/1013,265,172,158/full/0/default.jpg	1013,265,172,158	Y3 D22 VG VA VL
+H4k1	4	f67r1	k	TA	1168	1871	477	56	76	1006194	yletter_H4k1.jpg	https://collections.library.yale.edu/iiif/2/1006194/1813,436,172,158/full/0/default.jpg	1813,436,172,158	Y3 D22 TA
+H4k2	4	f67r1	k	TA	1184	1689	845	64	84	1006194	yletter_H4k2.jpg	https://collections.library.yale.edu/iiif/2/1006194/1635,808,172,158/full/0/default.jpg	1635,808,172,158	Y3 D22 TA
+H4iin1	4	f67r1	iin	TA	1161	605	435	100	60	1006194	yletter_H4iin1.jpg	https://collections.library.yale.edu/iiif/2/1006194/569,386,172,158/full/0/default.jpg	569,386,172,158	Y3 D22 TA
+H4iin2	4	f67r1	iin	TA	1162	1289	405	88	70	1006194	yletter_H4iin2.jpg	https://collections.library.yale.edu/iiif/2/1006194/1247,361,172,158/full/0/default.jpg	1247,361,172,158	Y3 D22 TA
+H4f1	4	f67r2	f	VG	f67r2.72.w6	3692	2700	82	56	1006194	yletter_H4f1.jpg	https://collections.library.yale.edu/iiif/2/1006194/3647,2649,172,158/full/0/default.jpg	3647,2649,172,158	Y3 D22 VG VA VL
+H4f2	4	f67r2	f	VG	f67r2.24.w2	3961	698	71	48	1006194	yletter_H4f2.jpg	https://collections.library.yale.edu/iiif/2/1006194/3910,643,172,158/full/0/default.jpg	3910,643,172,158	Y3 D22 VG VA VL
+H5k1	5	f66r	k	TA	511	1580	651	58	76	1006192	yletter_H5k1.jpg	https://collections.library.yale.edu/iiif/2/1006192/1523,610,172,158/full/0/default.jpg	1523,610,172,158	Y3 D22 TA
+H5k2	5	f66r	k	TA	512	1392	377	66	82	1006192	yletter_H5k2.jpg	https://collections.library.yale.edu/iiif/2/1006192/1339,339,172,158/full/0/default.jpg	1339,339,172,158	Y3 D22 TA
+H5iin1	5	f66r	iin	TA	492	426	321	88	54	1006192	yletter_H5iin1.jpg	https://collections.library.yale.edu/iiif/2/1006192/384,269,172,158/full/0/default.jpg	384,269,172,158	Y3 D22 TA
+H5iin2	5	f66r	iin	TA	493	2062	665	86	64	1006192	yletter_H5iin2.jpg	https://collections.library.yale.edu/iiif/2/1006192/2019,618,172,158/full/0/default.jpg	2019,618,172,158	Y3 D22 TA
+H5f1	5	f66r	f	VG	f66r.50.w5	1148	289	60	77	1006192	yletter_H5f1.jpg	https://collections.library.yale.edu/iiif/2/1006192/1092,248,172,158/full/0/default.jpg	1092,248,172,158	Y3 D22 VG VA VL
+H5f2	5	f48v	f	VG	f48v.1.w3	980	441	61	92	1006169	yletter_H5f2.jpg	https://collections.library.yale.edu/iiif/2/1006169/924,408,172,158/full/0/default.jpg	924,408,172,158	Y3 D22 VG VA VL

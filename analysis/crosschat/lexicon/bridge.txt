@@ -1,0 +1,28 @@
+ZL False 18 [('oldaiin', 'olkaiin'), ('oldain', 'olkain'), ('oldal', 'olkal'), ('oldam', 'olkam'), ('oldar', 'olkar'), ('oldeey', 'olkeey'), ('oldor', 'olkor'), ('oldy', 'olky'), ('chkaiin', 'chdaiin'), ('chkain', 'chdain'), ('chkaly', 'chdaly'), ('chkam', 'chdam'), ('chkar', 'chdar'), ('chkchy', 'chdchy'), ('chkeey', 'chdeey'), ('chkol', 'chdol'), ('chkor', 'chdor'), ('chky', 'chdy')]
+edges False 18 -0.01387 0.00225 0.834 vs same 13 5 -0.07424
+edges True 7 0.01245 0.00955 0.3883 vs same 6 2 -0.11737
+exact False 18 0.00144 0.00141 0.2158 vs same 13 8 0.00538
+exact True 7 0.00603 0.00085 0.0723 vs same 6 4 0.01179
+fake False 18 1.0 0.10989 0.0001 vs same 13 0 0.0
+fake True 7 1.0 0.28446 0.0066 vs same 6 0 0.0
+ZL True 11 [('oldaiin', 'olkaiin'), ('oldar', 'olkar'), ('oldor', 'olkor'), ('oldy', 'olky'), ('chkaiin', 'chdaiin'), ('chkain', 'chdain'), ('chkaly', 'chdaly'), ('chkar', 'chdar'), ('chkchy', 'chdchy'), ('chkor', 'chdor'), ('chky', 'chdy')]
+edges False 11 0.02602 -0.00329 0.2087 vs same 7 4 -0.00688
+edges True 5 0.05804 0.07441 0.832 vs same 5 3 -0.02937
+exact False 11 -0.00207 -0.00219 0.4391 vs same 7 4 0.00181
+exact True 5 -0.00197 -0.00376 0.3321 vs same 5 3 0.00353
+fake False 11 1.0 0.17948 0.0001 vs same 7 0 0.0
+fake True 5 1.0 0.39588 0.0762 vs same 5 0 0.0
+IT False 20 [('oldaiin', 'olkaiin'), ('oldaim', 'olkaim'), ('oldain', 'olkain'), ('oldal', 'olkal'), ('oldam', 'olkam'), ('oldar', 'olkar'), ('oldeey', 'olkeey'), ('oldor', 'olkor'), ('oldy', 'olky'), ('chkaiin', 'chdaiin'), ('chkain', 'chdain'), ('chkaly', 'chdaly'), ('chkam', 'chdam'), ('chkar', 'chdar'), ('chkchy', 'chdchy'), ('chkeey', 'chdeey'), ('chko', 'chdo'), ('chkol', 'chdol'), ('chkor', 'chdor'), ('chky', 'chdy')]
+edges False 20 -0.00822 -0.00273 0.5928 vs same 14 3 -0.11839
+edges True 7 -0.00201 0.00714 0.8156 vs same 6 1 -0.09468
+exact False 20 -6e-05 0.00065 0.3242 vs same 14 9 -0.01557
+exact True 7 0.0038 0.00057 0.0975 vs same 6 5 0.0076
+fake False 20 1.0 0.09994 0.0001 vs same 14 0 0.0
+fake True 7 1.0 0.28457 0.0087 vs same 6 0 0.0
+IT True 11 [('oldaiin', 'olkaiin'), ('oldam', 'olkam'), ('oldor', 'olkor'), ('oldy', 'olky'), ('chkaiin', 'chdaiin'), ('chkain', 'chdain'), ('chkaly', 'chdaly'), ('chkar', 'chdar'), ('chkchy', 'chdchy'), ('chkor', 'chdor'), ('chky', 'chdy')]
+edges False 11 -0.02147 -0.0121 0.6179 vs same 8 4 -0.05867
+edges True 4 0.01893 0.02615 0.6625 vs same 4 3 0.02088
+exact False 11 -0.00076 -0.00071 0.5092 vs same 8 6 6e-05
+exact True 4 0.00327 0.00156 0.3335 vs same 4 4 0.00596
+fake False 11 1.0 0.17889 0.0001 vs same 8 0 0.0
+fake True 4 1.0 0.5003 0.1628 vs same 4 0 0.0

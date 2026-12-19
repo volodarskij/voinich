@@ -1,0 +1,25 @@
+ed	units	direction	list	Pisces	Aries	Taurus	Gemini	Cancer	Leo	Virgo	Libra	Scorpio	Sagittarius	solution	incompatible	key
+ZL	simple	forward	signs	5056	8519	8158	3847	5381	4285	7811	8733	2426	76	0	scorpio sagittarius	
+ZL	simple	forward	months	2138	2561	9034	2976	3878	847	710	3401	669	1600	0	october nouember december	
+ZL	simple	forward	notes	4167	3698	4888	3680	2935	4142	2114	2386	1459	1476	0	septebr nouebre decebre	
+ZL	simple	back	signs	5219	8519	7994	3759	5339	4285	7811	8733	2350	38	0	scorpio sagittarius	
+ZL	simple	back	months	2138	2498	9034	3216	3768	936	710	3577	738	1634	0	october nouember december	
+ZL	simple	back	notes	4167	3698	4888	3680	2935	4142	2095	2289	1618	1620	0	septebr nouebre decebre	
+ZL	joined	forward	signs	3587	8239	6503	2868	4368	4070	10607	7214	1231	59	0	scorpio sagittarius	
+ZL	joined	forward	months	1008	3610	8130	4252	6104	752	1997	3186	338	1664	0	october nouember december	
+ZL	joined	forward	notes	5606	5308	7298	4817	4904	3887	6619	3267	1152	4412	0	augst nouebre decebre	
+ZL	joined	back	signs	3591	8239	6312	2733	4494	4070	10607	7214	1216	26	0	scorpio sagittarius	
+ZL	joined	back	months	1008	3238	8130	4340	6308	769	1997	3267	384	1788	0	october nouember december	
+ZL	joined	back	notes	5606	5308	7298	4817	4904	3887	6931	3186	1252	4155	0	septebr nouebre decebre	
+IT	simple	forward	signs	3215	6553	3963	2427	3122	3144	4910	4932	1439	17	0	scorpio sagittarius	
+IT	simple	forward	months	1460	1250	4311	920	1123	171	192	1148	354	417	0	october nouember december	
+IT	simple	forward	notes	2049	1750	2142	1703	803	1727	482	483	345	250	0	septebr octebre nouebre decebre	
+IT	simple	back	signs	3243	6553	3812	2444	3012	3144	4910	4932	1497	19	0	scorpio sagittarius	
+IT	simple	back	months	1460	1267	4311	885	1125	192	192	1189	380	437	0	october nouember december	
+IT	simple	back	notes	2049	1750	2142	1703	803	1727	508	459	371	251	0	octebre nouebre decebre	
+IT	joined	forward	signs	4520	9006	5981	5350	5570	4083	9942	6977	1578	62	0	scorpio sagittarius	
+IT	joined	forward	months	1358	3881	7558	7006	6908	845	2091	2661	425	1892	0	october nouember december	
+IT	joined	forward	notes	6168	5521	6831	6356	5404	3890	5536	2653	1516	4307	0	septebr octebre nouebre	
+IT	joined	back	signs	4420	9006	5860	5246	5468	4083	9942	6977	1597	32	0	scorpio sagittarius	
+IT	joined	back	months	1358	3213	7558	7124	6887	846	2091	2677	533	2180	0	october nouember december	
+IT	joined	back	notes	6168	5521	6831	6356	5404	3890	5545	2633	1605	4212	0	septebr nouebre decebre	

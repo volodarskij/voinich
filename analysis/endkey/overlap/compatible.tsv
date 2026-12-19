@@ -1,0 +1,62 @@
+id	starts	endings	one_pair	two_pairs	three_pairs	shared_insertions	max_other_nested
+1	ag,bib,dic,mitt,pet,pon,quaer,redd	am,ant,antur,at,atur,ebant,emus,enda,endi,endum,ens,ent,ere,eret,et,i,imus,it,ite,itur,unt,untur	3	0	0		0
+2	ag,bib,dic,mitt,quaer,redd,toll,trad	am,amus,ant,as,at,atur,e,emus,enda,ens,ent,entes,ere,eret,et,etur,i,it,ite,itur,unt,untur	3	1	0		0
+3	ag,bib,dic,mitt,quaer,redd,toll,trad	am,ant,antur,as,at,atur,e,emus,enda,ens,ent,entes,ere,eret,et,etur,i,it,ite,itur,unt,untur	3	1	0		0
+4	ag,bib,dic,mitt,quaer,redd,toll,trad	am,ant,as,at,atur,e,ebant,emus,enda,ens,ent,entes,ere,eret,et,etur,i,it,ite,itur,unt,untur	4	1	0		0
+5	ag,bib,dic,mitt,quaer,redd,toll,trad	am,ant,as,at,atur,e,emus,enda,endo,ens,ent,entes,ere,eret,et,etur,i,it,ite,itur,unt,untur	3	1	0		0
+6	ag,bib,dic,mitt,quaer,redd,toll,trad	am,ant,as,at,atur,e,emus,enda,endum,ens,ent,entes,ere,eret,et,etur,i,it,ite,itur,unt,untur	3	1	0		0
+7	ag,bib,dic,mitt,quaer,redd,toll,trad	am,ant,as,at,atur,e,emus,enda,ens,ent,entes,ere,eret,eretur,et,etur,i,it,ite,itur,unt,untur	4	3	1	er	1
+8	cur,d,excit,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur	2	0	0		0
+9	cur,d,excit,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,entur,et,etur,is	3	1	0		0
+10	cur,d,excit,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,atum,atur,atus,auit,entur,et,etur,is	3	1	0		0
+11	cur,d,excit,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ans,ant,antur,are,ari,at,ata,ate,ato,atum,atur,atus,auit,entur,et,etur,is	2	0	0		0
+12	cur,d,excit,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ans,ant,antur,are,ari,at,ata,atis,ato,atum,atur,atus,auit,entur,et,etur,is	3	1	0		0
+13	cur,d,excit,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,is	3	1	0		0
+14	cur,d,excit,iudic,leu,liber,mut,seru	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,is	3	1	0		0
+15	cur,d,excit,iudic,leu,liber,mut,seru	a,abo,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,is	3	1	0		0
+16	cur,d,inclin,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur	2	0	0		0
+17	cur,d,inclin,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,entur,et,etur,is	3	1	0		0
+18	cur,d,inclin,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,atum,atur,atus,auit,entur,et,etur,is	3	1	0		0
+19	cur,d,inclin,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ans,ant,antur,are,ari,at,ata,ate,ato,atum,atur,atus,auit,entur,et,etur,is	2	0	0		0
+20	cur,d,inclin,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ans,ant,antur,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,is	3	1	0		0
+21	cur,d,inclin,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ans,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,is	3	1	0		0
+22	cur,d,inclin,iudic,leu,liber,mut,seru	a,abit,abo,anda,andum,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,is	3	1	0		0
+23	cur,d,inclin,iudic,leu,liber,mut,seru	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,is	3	1	0		0
+24	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,is	3	1	0		0
+25	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,entur,et,etur,i,is	4	1	0		0
+26	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,entur,et,etur,is,o	4	3	1	at	1
+27	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,atum,atur,atus,auit,entur,et,etur,i,is	4	1	0		0
+28	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,atum,atur,atus,auit,entur,et,etur,is,o	3	1	0		0
+29	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,atum,atur,atus,entur,et,etur,i,is,o	4	1	0		0
+30	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,ato,atum,atur,atus,auit,entur,et,etur,i,is	3	0	0		0
+31	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,ato,atum,atur,atus,auit,entur,et,etur,is,o	3	1	0		0
+32	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,ato,atum,atur,atus,entur,et,etur,i,is,o	4	1	0		0
+33	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atum,atur,atus,auit,entur,et,etur,i,is,o	3	0	0		0
+34	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,atis,ato,atum,atur,atus,auit,entur,et,etur,i,is	4	1	0		0
+35	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,atis,ato,atum,atur,atus,auit,entur,et,etur,is,o	4	3	1	at	1
+36	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,atis,ato,atum,atur,atus,entur,et,etur,i,is,o	5	3	1	at	1
+37	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,atis,atum,atur,atus,auit,entur,et,etur,i,is,o	4	1	0		0
+38	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ans,ant,antur,are,ari,at,ata,ato,atum,atur,atus,auit,entur,et,etur,i,is,o	4	1	0		0
+39	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,i,is	4	1	0		0
+40	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,is,o	4	3	1	at	1
+41	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,entur,et,etur,i,is,o	5	3	1	at	1
+42	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ant,antur,are,ari,at,ata,ate,atis,atum,atur,atus,auit,entur,et,etur,i,is,o	4	1	0		0
+43	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ant,antur,are,ari,at,ata,ate,ato,atum,atur,atus,auit,entur,et,etur,i,is,o	4	1	0		0
+44	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,andum,ant,antur,are,ari,at,ata,atis,ato,atum,atur,atus,auit,entur,et,etur,i,is,o	5	3	1	at	1
+45	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,i,is	4	1	0		0
+46	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,is,o	4	3	1	at	1
+47	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,entur,et,etur,i,is,o	5	3	1	at	1
+48	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,ans,ant,antur,are,ari,at,ata,ate,atis,atum,atur,atus,auit,entur,et,etur,i,is,o	4	1	0		0
+49	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,ans,ant,antur,are,ari,at,ata,ate,ato,atum,atur,atus,auit,entur,et,etur,i,is,o	4	1	0		0
+50	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,ans,ant,antur,are,ari,at,ata,atis,ato,atum,atur,atus,auit,entur,et,etur,i,is,o	5	3	1	at	1
+51	cur,d,iudic,leu,liber,mut,seru,sicc	a,abit,anda,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,i,is,o	5	3	1	at	1
+52	cur,d,iudic,leu,liber,mut,seru,sicc	a,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,i,is	4	1	0		0
+53	cur,d,iudic,leu,liber,mut,seru,sicc	a,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,is,o	4	3	1	at	1
+54	cur,d,iudic,leu,liber,mut,seru,sicc	a,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,entur,et,etur,i,is,o	5	3	1	at	1
+55	cur,d,iudic,leu,liber,mut,seru,sicc	a,anda,andum,ans,ant,antur,are,ari,at,ata,ate,atis,atum,atur,atus,auit,entur,et,etur,i,is,o	4	1	0		0
+56	cur,d,iudic,leu,liber,mut,seru,sicc	a,anda,andum,ans,ant,antur,are,ari,at,ata,ate,ato,atum,atur,atus,auit,entur,et,etur,i,is,o	4	1	0		0
+57	cur,d,iudic,leu,liber,mut,seru,sicc	a,anda,andum,ans,ant,antur,are,ari,at,ata,atis,ato,atum,atur,atus,auit,entur,et,etur,i,is,o	5	3	1	at	1
+58	cur,d,iudic,leu,liber,mut,seru,sicc	a,anda,andum,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,i,is,o	5	3	1	at	1
+59	cur,d,iudic,leu,liber,mut,seru,sicc	a,anda,ans,ant,antur,are,ari,at,ata,ate,atis,ato,atum,atur,atus,auit,entur,et,etur,i,is,o	5	3	1	at	1
+60	d,excit,iudic,leu,liber,mut,seru,sicc	a,anda,andum,ans,ant,antur,are,ari,at,ata,atis,ato,atum,atur,atus,auit,ent,entur,et,etur,is,o	4	3	1	at	1
+61	d,iudic,leu,liber,mut,seru,sicc,uoc	a,anda,ans,ant,antur,are,ari,at,ata,ate,atis,atum,atur,atus,auit,ent,entur,et,etur,i,is,o	4	1	0		0

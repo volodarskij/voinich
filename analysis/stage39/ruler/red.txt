@@ -1,0 +1,4 @@
+iiif/red_top.jpg https://collections.library.yale.edu/iiif/2/1006194/2700,170,1750,670/full/180/default.jpg
+iiif/red_left.jpg https://collections.library.yale.edu/iiif/2/1006194/2510,480,500,1860/full/270/default.jpg
+iiif/red_bottom.jpg https://collections.library.yale.edu/iiif/2/1006194/2690,2060,2000,626/full/0/default.jpg
+iiif/red_right.jpg https://collections.library.yale.edu/iiif/2/1006194/4330,450,536,1900/full/90/default.jpg

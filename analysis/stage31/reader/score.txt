@@ -1,0 +1,9 @@
+homophones trials=8 declared=0 right_declared=0 forced_correct=0 pairs=10 bits=0.0 oracle=0.067 possible_bits=55.255
+lexicon trials=8 declared=0 right_declared=0 forced_correct=0 pairs=15 bits=23.92 oracle=1.258 possible_bits=55.255
+model trials=10 declared=0
+null trials=20 declared=0
+oblique trials=8 declared=8 right_declared=8 forced_correct=8 pairs=40 bits=54.264 oracle=0.392 possible_bits=55.255
+positions trials=10 declared=0
+real trials=40 declared=24 right_declared=24 forced_correct=24 pairs=145 bits=186.687 oracle=2.742 possible_bits=276.276
+separate trials=8 declared=8 right_declared=8 forced_correct=8 pairs=40 bits=54.226 oracle=0.067 possible_bits=55.255
+shared trials=8 declared=8 right_declared=8 forced_correct=8 pairs=40 bits=54.278 oracle=0.958 possible_bits=55.255

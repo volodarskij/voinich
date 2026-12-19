@@ -1,0 +1,7 @@
+mode	metric	observed	mean	min	max	ge	trials
+ZL	pairs3	203	163.99	128	221	2	499
+ZL	pairs4	1	2.002	0	6	436	499
+ZL	max_run	4	3.0341	2	5	83	499
+ZL	run4	1	0.1663	0	1	83	499
+ZL	ABCD	2	0.0862	0	2	1	499
+ZL	ABCDDE	1	0	0	0	0	499

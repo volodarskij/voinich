@@ -1,0 +1,45 @@
+reader 1 external dividers 10 [320.92, 340.51, 2.86, 26.78, 48.72, 136.51, 158.67, 179.82, 202.23, 224.42]
+0.5 axis of .27 227.663 median 21.83 max 30.07 ratio 1.38 edges [19, 20] distance .27 3.24 compatible [15, 16, 17, 18, 22, 23, 24, 25, 26, 27]
+0 axis of .27 228.045 median 21.42 max 28.32 ratio 1.32 edges [20, 21] distance .27 3.62 compatible [15, 16, 17, 18, 22, 23, 24, 25, 26, 27]
+1 axis of .27 227.49 median 20.11 max 32.69 ratio 1.63 edges [19, 20] distance .27 3.07 compatible [15, 18, 19, 22, 23, 24, 25, 26, 27]
+2 axis of .27 227.027 median 20.48 max 39.91 ratio 1.95 edges [19, 20] distance .27 2.6 compatible [15, 16, 18, 19, 22, 23, 24, 25, 26, 27]
+reader 2 external dividers 10 [320.85, 340.45, 2.86, 26.78, 48.78, 136.44, 158.9, 179.82, 202.4, 224.29]
+0.5 axis of .27 227.858 median 21.75 max 30.68 ratio 1.41 edges [19, 20] distance .27 3.56 compatible [15, 16, 17, 18, 19, 22, 23, 24, 25, 26, 27]
+0 axis of .27 228.814 median 21.42 max 28.49 ratio 1.33 edges [20, 21] distance .27 4.52 compatible [15, 16, 17, 18, 22, 23, 24, 25, 26, 27]
+1 axis of .27 227.423 median 20.52 max 32.83 ratio 1.6 edges [19, 20] distance .27 3.13 compatible [15, 18, 19, 22, 23, 24, 25, 26, 27]
+2 axis of .27 226.267 median 20.53 max 38.49 ratio 1.87 edges [19, 20] distance .27 1.97 compatible [15, 16, 18, 19, 22, 23, 24, 25, 26, 27]
+ZL
+f57v.1 L0 1 dairal [] first
+f58v.4 P0 5 dair,al ['qokal', 'qokaiin'] inside
+f66r.68 P0 10 dairal ['dolarshy', 'dor'] inside
+f67r1.6 Cc 1 dair.al ['cheol', 'dal'] first
+f67v1.27 Ro 3 dairal [] inside
+f77v.26 P0 1 dairol ['shedy', 'rchy'] first
+f86v6.36 P0 1 dairal ['daiin', 'qokar'] first
+f100v.15 P0 3 dair.ol ['cheol', 'qoolkeey'] inside
+f106r.23 P0 3 dair,al ['qokedy', 'shecphy'] inside
+f111r.52 P0 1 dair,al ['qokeey', 'qokaiin'] first
+f112r.10 P0 1 dair.al ['chedy', 'qodain'] first
+f115v.39 P0 1 dairal ['chain', 'ykeedy'] first
+[(('Cc', 'dair.al'), 1), (('L0', 'dairal'), 1), (('P0', 'dair,al'), 3), (('P0', 'dair.al'), 1), (('P0', 'dair.ol'), 1), (('P0', 'dairal'), 3), (('P0', 'dairol'), 1), (('Ro', 'dairal'), 1)]
+IT
+f57v.1 L0 1 dairol [] first
+f58v.4 P0 5 dairal ['qokal', 'qokaiin'] inside
+f66r.68 P0 10 dairal ['dolar', 'shy'] inside
+f67r1.6 Cc 1 dair.al ['cheol', 'dal'] first
+f67v1.27 Ro 3 dairal [] inside
+f77v.26 P0 1 dairol ['shedy', 'rchy'] first
+f82v.7 P0 1 dair.ol ['chedy', 'qotedy'] first
+f86v6.36 P0 1 dairal ['daiin', 'qokar'] first
+f100v.15 P0 3 dair.ol ['cheol', 'qoolkeey'] inside
+f106r.23 P0 3 dair.al ['qokedy', 'shecphy'] inside
+f106r.41 P0 1 dair.al ['sheod', 'shedy'] first
+f108v.48 P0 1 dair.al ['checthy', 'qol'] first
+f111r.52 P0 1 dair.al ['qokeey', 'qokaiin'] first
+f112r.10 P0 1 dair.al ['chedy', 'qodain'] first
+f115v.39 P0 1 dairal ['chain', 'ykeedy'] first
+[(('Cc', 'dair.al'), 1), (('L0', 'dairol'), 1), (('P0', 'dair.al'), 5), (('P0', 'dair.ol'), 2), (('P0', 'dairal'), 4), (('P0', 'dairol'), 1), (('Ro', 'dairal'), 1)]
+main next_step_deg [('298.724', '10.575'), ('106.556', '7.539'), ('356.794', '7.119'), ('114.095', '7.069')]
+main next_distance_samples [('298.724', '137.06'), ('210.495', '61.85'), ('319.173', '57.04'), ('313.944', '55.23')]
+split next_step_deg [('298.724', '10.575'), ('106.556', '7.539'), ('356.794', '7.119'), ('114.095', '7.069')]
+split next_distance_samples [('298.724', '137.06'), ('210.495', '61.85'), ('319.173', '57.04'), ('313.944', '55.23')]

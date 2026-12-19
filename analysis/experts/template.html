@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Четыре эксперта · Тетрадь T</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1d322f;--muted:#546762;--fine:#d6ded7;--green:#145944;--paper:#fffefa;--serif:Georgia,'Times New Roman',serif}
+body{margin:0;background:#f3f3ec;color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1120px,94%);margin:0 auto 34px}
+header{margin:24px 0 18px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px}
+h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(33px,4.7vw,58px)/1.1 var(--serif);letter-spacing:-.03em}
+h2{font-size:clamp(23px,2.4vw,30px);margin-bottom:10px}h3{font-size:15px}
+.meta{color:var(--green);font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin-bottom:8px}
+.intro{max-width:530px;font-size:16px;padding-bottom:3px}
+.box{background:var(--paper);border:1px solid var(--fine);border-radius:16px;padding:20px;min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.filters{display:grid;grid-template-columns:1fr 1fr 1.4fr 1.35fr 1fr;gap:12px;margin:0 0 16px}
+select,button{cursor:pointer;color:inherit;font:inherit;border:1px solid #becdc3;border-radius:8px;background:var(--paper);min-height:37px;padding:4px 10px}
+button:hover,select:hover{border-color:var(--green);background:#edf4ee}
+:focus-visible{outline:3px solid #a5511b;outline-offset:3px}
+label,small,.note,footer{font-size:14px;color:var(--muted)}
+select{width:100%;margin-top:4px;font-size:16px;color:var(--ink)}
+.twin{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:5px;margin-top:4px}
+.twin select{margin:0}button[disabled]{opacity:.36;cursor:default}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#ribbon{display:flex;flex-flow:row wrap;gap:13px 15px;padding:11px 0 14px}
+.word{display:flex;gap:3px;flex-wrap:wrap;max-width:100%}
+.e0{--fg:#075845;--bg:#c9ebda}.e1{--fg:#94451e;--bg:#f8dfc7}.e2{--fg:#354b87;--bg:#dfe6fe}.e3{--fg:#772e67;--bg:#f4d8ec}
+.chip,.badge{background:var(--bg);color:var(--fg);font-weight:600;border:1px solid transparent;text-align:center;border-radius:6px}
+.chip{display:flex;flex-direction:column;align-items:center;font:23px/1.06 var(--serif);padding:3px 1px;width:29px;min-height:45px}
+.chip span{font:600 11px/1.2 system-ui;margin-top:2px}.chip[aria-pressed=true]{background:var(--fg);color:white;box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--fg)}
+.badge{display:inline-block;min-width:28px;padding:2px 6px}
+#position{margin-bottom:5px}.mono{font:600 17px/1.4 monospace;overflow-wrap:anywhere}
+mark{background:#ffdf8b;padding:0 2px;border-radius:3px}
+#compare{overflow-x:auto}table{width:100%;font-size:15px;border-spacing:0;margin:12px 0}
+th,td{text-align:right;border-bottom:1px solid #e3e7e1;padding:8px 3px}
+th:first-child,td:first-child{text-align:left}th{font-size:13px;font-weight:500;color:var(--muted)}
+td{white-space:nowrap}td:first-child{white-space:normal}
+.meter{height:5px;background:#e6ebe7;margin-top:3px;border-radius:4px}
+.meter i{display:block;background:var(--fg);height:100%;border-radius:4px}
+.dots{padding:9px 0 0;border-top:1px solid var(--fine);margin-top:14px}
+.tag{display:inline-block;background:#e6eee6;color:#124935;border-radius:8px;padding:4px 8px;font-size:14px}
+.tone{color:var(--green);font-weight:650}
+#stats td:nth-child(2){font-weight:650}
+footer{padding:18px 4px}p+p{margin-top:9px}
+@media(max-width:850px){header,.grid{grid-template-columns:1fr}.intro{max-width:100%}.filters{grid-template-columns:1fr 1fr 1.6fr}.box{padding:16px}.chip{width:28px}}
+@media(max-width:530px){.filters{grid-template-columns:1fr 1fr;gap:7px}.filters label:nth-child(3){grid-column:span 2}.box{padding:13px}.chip{width:25px}table{font-size:13px}th{font-size:12px}.note,small,footer{font-size:13px}.badge{min-width:23px;padding:2px 4px}td,th{padding:7px 2px}}
+</style></head>
+<body><main>
+<header><div><div class="meta">Рукопись Войнича · Тетрадь T</div><h1>Четыре эксперта</h1></div>
+<p class="intro">Лишь в одном из трёх запусков слева направо разные эксперты лидировали по весу и по вкладу в прогноз начала, середины и конца слова. Измените запуск и проследите, как меняется распределение ролей на той же строке.</p></header>
+<section class="box">
+<div class="filters">
+<label>Транскрипция<select id="edition"><option>ZL</option><option>IT</option></select></label>
+<label>Сторона листа<select id="page"></select></label>
+<label>Строка<span class="twin"><button id="prev" aria-label="Предыдущая строка">‹</button><select id="line" aria-label="Строка"></select><button id="next" aria-label="Следующая строка">›</button></span></label>
+<label>Чтение<select id="way"><option value="fwd">Вправо →</option><option value="rev">Влево ←</option></select></label>
+<label>Запуск<select id="seed"><option>173</option><option>521</option><option>937</option></select></label>
+</div>
+<div class="flex"><h2 id="lineTitle"></h2><button id="reset">К примеру с qokaiin</button></div>
+<p class="note">Нажмите на знак. Цвет и цифра показывают эксперта с самым большим весом перед прогнозом. Сеть видела строку слитно. Пробелы показаны по транскрипции.</p>
+<div id="ribbon"></div>
+<div class="flex"><div id="position" aria-live="polite"></div><small id="seen"></small></div>
+<details class="dots"><summary style="cursor:pointer">Сравнить три запуска на выбранном слове</summary>
+<div id="compare"></div><small>На каждом шаге сеть знает все прошлые знаки из записи, включая те, где она ошиблась. Порядок знаков в таблице всегда как в транскрипции. Сравнивайте повторения внутри строки, поскольку номера экспертов в разных запусках могут означать разные роли.</small>
+</details>
+</section>
+<div class="grid">
+<section class="box"><div class="meta">01 · Один знак</div>
+<h2 id="forecast"></h2><p id="chance"></p>
+<table><thead><tr><th>№</th><th>Вес</th><th>Прогноз</th><th id="actual"></th><th>Без него<br>бит</th></tr></thead><tbody id="experts"></tbody></table>
+<p class="note">У каждого эксперта свой прогноз. Итоговая вероятность — взвешенная сумма. Последний столбец показывает изменение потери, если убрать эксперта и перераспределить его вес. Плюс означает ухудшение. Точка · означает конец строки.</p>
+</section>
+<section class="box"><div class="meta">02 · Вся тетрадь</div><h2>Кто за что отвечает</h2>
+<p id="who"></p><table><thead><tr><th>Место</th><th>Назначен</th><th>Лидер по весу</th><th>Чьё удаление<br>вреднее</th></tr></thead><tbody id="roles"></tbody></table>
+<p id="stable"></p><p class="note">Роли назначены по средним весам вне T. Остальные столбцы рассчитаны на T для слов от трёх знаков, кроме крайних слов строки. Номера экспертов локальны для каждого запуска.</p>
+</section>
+<section class="box"><div class="meta">03 · Пробелы</div><h2>Стыки рядом со знаком</h2>
+<p class="note">Вероятность пробела по двум направлениям и трём запускам вместе. Калибровка обучена на известных границах вне T.</p>
+<table><thead><tr><th>Стык</th><th>По записи</th><th>Окно<br>3 + 3</th><th>Веса</th><th>Вместе</th></tr></thead><tbody id="cuts"></tbody></table>
+<p class="note">Окно включает до трёх знаков с каждой стороны стыка. Сомнительную границу ZL при оценке учитываем как пробел.</p>
+<div class="dots" id="gapStats"></div>
+</section>
+<section class="box"><div class="meta">04 · Сравнение моделей</div>
+<h2>Предсказание знаков</h2><p class="note">Суммарная цена строк с учётом их завершения, делённая на число знаков. Меньше — лучше. Направление и транскрипция выбраны сверху.</p>
+<table><thead><tr><th>Модель</th><th>Бит на знак</th></tr></thead><tbody id="stats"></tbody></table>
+<p id="summary"></p><p class="note">Среднее по трём запускам. В строке с равными весами модель обучена с ними с нуля. Модель с одним выходом содержит на 16 параметров больше, чем смесь.</p>
+</section></div>
+<footer>Обе транскрипции описывают один источник. Границы слов здесь соответствуют разметке транскрибаторов. Позиция знака сама по себе не устанавливает морфему или значение слова. <br>MS 408 · Beinecke Rare Book and Manuscript Library, Yale University · ZL3b René Zandbergen и Gabriel Landini · IT2a Takeshi Takahashi.</footer>
+</main><script>
+"use strict";
+const data=@DATA@;
+const el=id=>document.getElementById(id),put=(id,val)=>el(id).innerHTML=val,
+val=id=>el(id).value,pct=(v,k=1)=>v>0&&v<.0005&&k===1?'&lt;0,1%':v<1&&v>.9995&&k===1?'&gt;99,9%':(100*v).toFixed(k).replace('.',',')+'%',num=(v,k=3)=>(+v).toFixed(k).replace('.',','),
+options=(id,ls,v)=>{el(id).replaceChildren(...ls.map(x=>new Option(x,x)));if(ls.includes(v))el(id).value=v},
+tr=xs=>'<tr>'+xs.map(x=>'<td>'+x+'</td>').join('')+'</tr>',
+badge=n=>'<span class="badge e'+(n-1)+'">'+n+'</span>',
+block=v=>new DataView(Uint8Array.from(atob(v),c=>c.charCodeAt(0)).buffer);
+let keys,letter=17,txt,gaps,letters,words,info,chars,edges;
+function reload(line='f103r.19'){
+    keys=Object.keys(data[val('edition')]);
+    if(!keys.includes(line))line=keys.find(k=>k.split('.')[0]===line.split('.')[0])||keys[0];
+    options('page',[...new Set(keys.map(k=>k.split('.')[0]))],line.split('.')[0]);
+    lines(line);
+}
+function lines(line){
+    options('line',keys.filter(k=>k.startsWith(val('page')+'.')),line);render();
+}
+function render(){
+    const ed=val('edition'),key=val('line'),dir=val('way'),seed=val('seed'),idx=keys.indexOf(key);
+    el('prev').disabled=idx<=0;el('next').disabled=idx===keys.length-1;
+    const row=data[ed][key];words=row[0].split(' ');txt=words.join('');gaps=block(row[2]);
+    info=block(row[3+(dir==='rev'?3:0)+el('seed').selectedIndex]);
+    letters=[];chars=[];edges={};
+    put('lineTitle',key+' · '+txt.length+' зн.');
+    el('ribbon').replaceChildren();
+    words.forEach((s,i)=>{
+        const word=document.createElement('span');word.className='word';
+        if(i)edges[chars.length]=row[1][i-1];
+        Array.from(s).forEach((ch,j)=>{
+            const k=chars.length;chars.push([s,i,j]);
+            const b=document.createElement('button'),g=weights(k),n=g.indexOf(Math.max(...g))+1;
+            b.className='chip e'+(n-1);b.innerHTML=ch+'<span>'+n+'</span>';
+            b.setAttribute('aria-label','Знак '+(k+1)+' · '+ch+' · эксперт '+n);
+            b.onclick=()=>select(k);
+            b.onkeydown=e=>{
+                if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+                    e.preventDefault();select(k+(e.key==='ArrowRight'?1:-1));letters[letter].focus();
+                }
+            };
+            letters.push(b);word.append(b);
+        });
+        el('ribbon').append(word);
+    });
+    const run=r=>r.ed===ed&&r.direction===dir,
+      test=r=>run(r)&&r.seed===seed,
+      map=data.chosen.filter(test),
+      score=data.classification.find(test),
+      acc=data.scores.filter(r=>run(r)&&r.seed==='mean'),
+      costs=k=>+acc.find(r=>r.method===k).bpc,
+      gap=(name,t='cuts')=>data[t].find(r=>r.ed===ed&&r.scope==='all'&&r.method===name);
+    const names={first:'Начало',inner:'Середина',last:'Конец'};
+    put('roles',map.map(r=>{
+        const w=data.roles.find(a=>test(a)&&a.role===r.role&&a.expert===r.most);
+        return tr([names[r.role],badge(r.chosen),badge(r.most)+' '+pct(w.weight),badge(r.worst_removed)]);
+    }).join(''));
+    put('who','Совпадают все три столбца для <b>'+map.filter(r=>r.both==='1').length+' из 3</b> позиций.');
+    put('stable','Точность по ведущему эксперту <b>'+pct(score.observed)+'</b>, при перемешивании на том же листе после того же знака <b>'+pct(score.expected)+'</b>. Все три позиции имеют равный вес.');
+    put('stats',[['moe','Смесь экспертов'],['dense','Один выход'],...(dir==='fwd'?[['fixed','Четыре равных веса'],['plain','Базовая модель']]:[]),['prev','Веса по предыдущему знаку¹']].map(([k,name])=>tr([name,num(costs(k),4)])).join(''));
+    put('summary','Цена смеси выше на <b>'+num(costs('moe')-costs('dense'),4)+'</b> бита на знак по сравнению с одним выходом.<br><small>¹ Замена весов уже обученной смеси.</small>');
+    put('gapStats','На всех стыках '+ed+' оценка F1 при пороге 50% растёт с <b>'+pct(gap('local3').f1,2)+'</b> для окна до <b>'+pct(gap('combined').f1,2)+'</b> в сочетании с весами. Окно с проекциями модели с одним выходом даёт <b>'+pct(gap('dense_projection_local3','cuts_control').f1,2)+'</b>.');
+    select(letter);
+}
+function weights(k){return [0,1,2,3].map(i=>info.getFloat32(32*k+4*i,true))}
+function select(k){
+    letter=k=Math.max(0,Math.min(txt.length-1,k));
+    letters.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===k)));
+    const [s,i,j]=chars[k],dir=val('way'),g=weights(k),norm=g.reduce((a,b)=>a+b);
+    const p=g.map((_,n)=>info.getFloat32(32*k+16+4*n,true)),
+          mean=m=>g.reduce((a,v,n)=>a+(n===m?0:v*p[n]),0)/(norm-(g[m]||0)),
+          prob=mean(-1),top=n=>data.abc[info.getUint8(32*txt.length+5*k+n)];
+    const spot=s.length===1?'единственный знак':j===0?'начало':j===s.length-1?'конец':'середина';
+    const r=data[val('edition')][val('line')];
+    const starts=[173,521,937].map((seed,m)=>{
+        const fv=block(r[3+(dir==='rev'?3:0)+m]);
+        let leaders='',best='';
+        for(let u=k-j;u<k-j+s.length;u++){
+            const gs=[0,1,2,3].map(h=>fv.getFloat32(32*u+4*h,true));
+            leaders+=gs.indexOf(Math.max(...gs))+1;
+            best+=data.abc[fv.getUint8(32*txt.length+5*u)];
+        }
+        const highlight=a=>a.slice(0,j)+'<mark>'+a[j]+'</mark>'+a.slice(j+1);
+        return tr([seed,highlight(leaders),highlight(best)]);
+    });
+    put('compare','<table><thead><tr><th>Запуск</th><th>Ведущие эксперты</th><th>Прогнозы</th></tr></thead><tbody style="font-family:monospace">'+starts.join('')+'</tbody></table>');
+    put('position','<b>№ '+(k+1)+'</b> &nbsp; <span class="mono">'+s.slice(0,j)+'<mark>'+s[j]+'</mark>'+s.slice(j+1)+'</span> · '+spot+(s.length<3||i===0||i===words.length-1?' · вне оценки ролей':''));
+    put('seen','До прогноза прочитано '+(dir==='fwd'?k:txt.length-k-1)+' зн. '+(dir==='fwd'?'слева':'справа'));
+    put('forecast','Записано «'+txt[k]+'», прогноз «'+top(0)+'»');
+    put('chance','Вероятность «'+txt[k]+'» у смеси <b>'+pct(prob,2)+'</b>.');
+    put('actual','Шанс «'+txt[k]+'»');
+    put('experts',g.map((v,n)=>{
+        const cost=Math.log2(prob/mean(n));
+        return tr([badge(n+1),pct(v/norm)+'<div class="meter e'+n+'"><i style="width:'+(v/norm*100)+'%"></i></div>',top(n+1),pct(p[n]),Math.abs(cost)<.0005?'≈ 0':(cost>0?'+':'')+num(cost)]);
+    }).join(''));
+    put('cuts',[k,k+1].filter(t=>t>0&&t<txt.length).map(t=>tr([t===k?'Слева':'Справа',edges[t]==='.'?'пробел':edges[t]===','?'сомнение':'слитно',...[0,1,2].map(n=>pct(gaps.getFloat32(12*(t-1)+4*n,true)))])).join(''));
+}
+el('edition').onchange=()=>reload(val('line'));
+el('page').onchange=()=>{letter=0;lines()};
+el('line').onchange=()=>{letter=0;render()};
+for(const k of ['way','seed'])el(k).onchange=render;
+for(const k of ['prev','next'])el(k).onclick=()=>{letter=0;reload(keys[keys.indexOf(val('line'))+(k==='prev'?-1:1)])};
+el('reset').onclick=()=>{letter=17;for(const k of ['edition','way','seed'])el(k).selectedIndex=0;reload()};
+reload();
+</script></body></html>

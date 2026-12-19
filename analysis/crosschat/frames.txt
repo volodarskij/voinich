@@ -1,0 +1,6 @@
+ZL split same 22 different 17 extendible 15 extended 0 shuffled varying mean 18.40 interval 12..24
+IT split same 25 different 31 extendible 30 extended 0 shuffled varying mean 23.83 interval 15..32
+agreed line pairs and triples 11 distinct frames 8
+ZL join same 16 different 11 extendible 11 extended 0 shuffled varying mean 12.97 interval 8..18
+IT join same 25 different 31 extendible 30 extended 0 shuffled varying mean 23.83 interval 15..32
+agreed line pairs and triples 8 distinct frames 7

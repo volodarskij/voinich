@@ -1,0 +1,75 @@
+book	frag	p	h	word	usable	overlap	count
+ZL	11	f88r	f90r2	ofaldo	0		0
+ZL	22	f88v	f94v		0		0
+ZL	25	f89r1	f57r	otoldy	1		0
+ZL	28	f89r1	f30r	otorain	1		0
+ZL	31	f89r1	f33r		0		0
+ZL	35	f89r2	f35v	saloiinsheol	0	chol daiin	1
+ZL	50	f89v2	f10v	okam	1	cthy daiin	1
+ZL	54	f89v2	f48v	chokam	1		0
+ZL	56	f89v2	f24r	dykaran	0		0
+ZL	61	f89v2	f48r	daseky	0		0
+ZL	80	f99r	f51r	oaro	1		0
+ZL	94	f99r	f96v	tolsasy	1		0
+ZL	95	f99v	f44r	otoldy	1		0
+ZL	110	f99v	f34v		0		0
+ZL	116	f100r	f96v	sochorcfhy	1		0
+ZL	133	f100v	f13v	opchor	1		0
+ZL	136	f100v	f90v2	ykchochdy	1		0
+ZL	150	f101r	f30v		0		0
+ZL	150	f101r	f55v		0		0
+ZL	155	f101r	f49r		0		0
+ZL	168	f101r	f4v		0		0
+ZL	188	f101v	f37r	otarar	0		0
+ZL	203	f102r1	f37v		0	chol daiin	1
+ZL	204	f102r1	f1v		0	chol daiin	1
+ZL	205	f102r2	f47v		0		0
+ZL	206	f102r2	f32v		0		0
+ZL	209	f102r2	f53r		0		0
+ZL	212	f102r2	f18v	koldarod	1	qokol daiin	1
+ZL	213	f102r2	f23r	odalydary	1		0
+ZL	225	f102v2	f36r	sarol	1		0
+ZL	240	f102v1	f19r	loralody	1		0
+ZL	8	f88r	f15v	okol	1		0
+ZL	40	f89r2	f87r	sodar	1		0
+ZL	113	f99v	f55r	doldam	1		0
+ZL	217	f102v2	f53r		0		0
+ZL	110	f99v	f90v1		0		0
+ZL	94	f99r	f17v	tolsasy	1		0
+IT	11	f88r	f90r2	ofaldo	0		0
+IT	22	f88v	f94v	dararda	0		0
+IT	25	f89r1	f57r	otoldy	1		0
+IT	28	f89r1	f30r	otorain	1		0
+IT	31	f89r1	f33r	sydarary	0		0
+IT	35	f89r2	f35v		0	daiin daiin | daiin dal	2
+IT	50	f89v2	f10v	okam	1	cthy daiin	1
+IT	54	f89v2	f48v	chokam	1		0
+IT	56	f89v2	f24r	dydariin	0		0
+IT	61	f89v2	f48r	dareky	0		0
+IT	80	f99r	f51r	oaro	1		0
+IT	94	f99r	f96v	tolsasy	1		0
+IT	95	f99v	f44r	otoldy	1	otol daiin	1
+IT	110	f99v	f34v		0		0
+IT	116	f100r	f96v	sochorcfhy	1		0
+IT	133	f100v	f13v	opchor	1		0
+IT	136	f100v	f90v2	ykchochdy	1		0
+IT	150	f101r	f30v		0		0
+IT	150	f101r	f55v		0		0
+IT	155	f101r	f49r		0	chol daiin	1
+IT	168	f101r	f4v		0		0
+IT	188	f101v	f37r	otorar	0		0
+IT	203	f102r1	f37v		0	chol daiin	1
+IT	204	f102r1	f1v		0	chol daiin	1
+IT	205	f102r2	f47v		0		0
+IT	206	f102r2	f32v		0		0
+IT	209	f102r2	f53r		0		0
+IT	212	f102r2	f18v	koldarod	1	qokol daiin	1
+IT	213	f102r2	f23r	odalydary	1		0
+IT	225	f102v2	f36r	sarol	1		0
+IT	240	f102v1	f19r	loralody	1		0
+IT	8	f88r	f15v	okol	1		0
+IT	40	f89r2	f87r	sodar	1		0
+IT	113	f99v	f55r	doldam	1		0
+IT	217	f102v2	f53r	okeos	0		0
+IT	110	f99v	f90v1		0		0
+IT	94	f99r	f17v	tolsasy	1		0

@@ -1,0 +1,26 @@
+page	id	ZL	IT	paragraph	kind	position	prev	glyph	prev_tier	tier	h	x	y	prev_left	prev_top	prev_bottom	prev_height	cohort	gap	from_x	to_x	gap45	gap75
+f75v	f75v.43.w1	pokain	pokain	1	leadP	2	p	o	T1	T1	22.0	507	2327	463	2230	2328	4.455	po	0.682	493	508	0.591	0.682
+f76v	f76v.16.w1	polshdal	polshdal	1	leadP	2	p	o	TA	T1	22.5	764	1471	703	1346	1461	5.111	po	0.267	759	765	0.222	0.267
+f77r	f77r.9.w1	poldarais		1	leadP	2	p	o	T1	T1	23.0	497	603	455	513	604	3.957	po	0.609	484	498	0.609	0.609
+f79r	f79r.7.w1	polchedy	polchedy	1	leadP	2	p	o	T1	T1	22.0	497	711	454	653	709	2.545	po	0.682	488	503	0.636	0.727
+f79r	f79r.13.w1	pshorol	pshorol	1	leadP	2	p	sh	T1	T6	21.0	517	1091	472	998	1084	4.095	missing	0.857	501	519	0.81	0.857
+f79r	f79r.21.w1	pol	pol	1	leadP	2	p	o	T1	T1	23.0	498	1584	449	1498	1585	3.783	po	0.478	488	499	0.478	0.522
+f79r	f79r.26.w1	polaiin	polaiin	1	leadP	2	p	o	T1	T1	22.0	508	1903	452	1827	1904	3.5	po	0.773	492	509	0.773	0.773
+f79r	f79r.31.w1	polshey		1	leadP	2	p	o	TA	TA	21.5	518	2235	460	2152	2226	3.442	po	1.256	495	522	1.256	1.256
+f79r	f79r.39.w1	polkeey	polkeey	1	leadP	2	p	o	TA	TA	24.0	497	2793	438	2713	2786	3.042	po	1.0	474	498	1.0	1.042
+f79v	f79v.1.w1	poldshedy	poldshedy	1	leadP	2	p	o	TA	TA	20.5	1144	418	1085	313	417	5.073	po	0.39	1132	1140	0.39	0.39
+f80v	f80v.7.w1	polshol	polshol	1	leadP	2	p	o	T1	T1	23.0	994	821	948	733	817	3.652	po	0.435	985	995	0.391	0.435
+f80v	f80v.23.w1	polteshol	polteshol	1	leadP	2	p	o	TA	TA	21.0	936	1862	884	1785	1859	3.524	po	0.667	923	937	0.238	0.667
+f80v	f80v.27.w1	pshol	pshol	1	leadP	2	p	sh	TA	T2	23.0	850	2159	817	2046	2138	4.0	missing	0.565	849	862	0.522	0.565
+f80v	f80v.30.w1	pol	pol	1	leadP	2	p	o	T1	T1	23.5	861	2301	812	2232	2300	2.894	po	0.979	839	862	0.936	1.021
+f80v	f80v.38.w1	polkedy		1	leadP	2	p	o	TA	TA	23.0	858	2777	815	2721	2775	2.348	po	0.478	848	859	0.348	0.565
+f81r	f81r.16.w5	opol	opol	1	innerP	3	p	o	T1	T1	23.0	1461	1756	1404	1671	1755	3.652	po	0.478	1452	1463	0.435	0.478
+f82r	f82r.11.w3	qopol	qopol	1	innerP	4	p	o	T1	T1	20.0	864	1289	826	1201	1271	3.5	po	nan			nan	nan
+f83r	f83r.1.w4	chepol	chepol	1	innerP	4	p	o	T1	T1	24.0	1425	342	1373	258	339	3.375	po	0.708	1409	1426	0.667	0.708
+f83r	f83r.9.w1	pchor	pchor	1	leadP	2	p	ch	T1	T6	21.5	448	875	407	797	878	3.767	missing	0.605	436	449	0.558	0.651
+f83v	f83v.11.w1	pchedar	pchedas	1	leadP	2	p	ch	TA	T2	23.0	706	1487	633	1374	1472	4.261	missing	nan			2.087	nan
+f84r	f84r.13.w11	opoly	opoly	1	innerP	3	p	o	T1	T1	15.5	2220	948	2160	881	950	4.452	po	1.484	2197	2220	1.484	1.484
+f84r	f84r.17.w12	qopor	qopor	1	innerP	4	p	o	T1	T1	19.0	2159	1136	2105	1061	1133	3.789	po	0.895	2143	2160	0.895	0.895
+f84r	f84r.20.w1	psholpchcfhdy		1	leadP	2	p	sh	TA	T2	21.0	314	1314	259	1206	1297	4.333	missing	nan			nan	nan
+f84v	f84v.7.w1	poiin	poiin	1	leadP	2	p	o	T1	T1	21.0	658	850	610	786	850	3.048	po	0.714	644	659	0.667	0.714
+f84v	f84v.21.w1	pcholshedy		1	leadP	2	p	ch	T2	T2	22.0	654	1725	578	1616	1725	4.955	missing	nan			nan	nan

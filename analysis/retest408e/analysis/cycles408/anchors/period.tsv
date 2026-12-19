@@ -1,0 +1,15 @@
+source	n	mode	shift	pairs	clear	equal	best
+ZL	68	circle	17	68	66	62	1
+ZL	68	line	17	51	50	48	1
+IT	69	circle	17	69	51	37	1
+IT	69	line	17	52	40	36	1
+V	68	circle	17	68	50	48	1
+V	68	line	17	51	38	37	1
+U	68	circle	17	68	50	46	1
+U	68	line	17	51	38	36	1
+GC	67	circle	17	67	67	38	1
+GC	67	line	17	50	50	28	1
+RF	67	circle	17	67	50	34	1
+RF	67	line	17	50	38	25	1
+agreed_linear	68	circle	17	68	44	42	1
+agreed_linear	68	line	17	51	34	33	1

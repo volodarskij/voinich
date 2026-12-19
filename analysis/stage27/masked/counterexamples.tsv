@@ -1,0 +1,104 @@
+page	mask	e	o	e_loci	o_loci	same_line
+f100v	chXy	chey	choy	f100v.16	f100v.21	
+f101r	chXkeey	chekeey	chokeey	f101r.1	f101r.2	
+f101v	chXy	chey	choy	f101v.25	f101v.20	
+f102v2	shXy	shey	shoy	f102v2.23	f102v2.32	
+f104r	chXdaiin	chedaiin	chodaiin	f104r.35	f104r.15	
+f104r	chXdy	chedy	chody	f104r.1,f104r.7,f104r.17,f104r.34,f104r.45	f104r.15	
+f104r	shXdy	shedy	shody	f104r.7	f104r.16,f104r.29	
+f104v	chXdaiin	chedaiin	chodaiin	f104v.4,f104v.9,f104v.24	f104v.23	
+f104v	chXdain	chedain	chodain	f104v.33,f104v.38	f104v.21	
+f104v	chXdar	chedar	chodar	f104v.13	f104v.26	
+f104v	chXdy	chedy	chody	f104v.3,f104v.4,f104v.6,f104v.7,f104v.8,f104v.15,f104v.25,f104v.37,f104v.38,f104v.42	f104v.28	
+f104v	lchXdy	lchedy	lchody	f104v.25	f104v.7	
+f105r	shXdy	shedy	shody	f105r.13	f105r.21	
+f105v	chXdaiin	chedaiin	chodaiin	f105v.4,f105v.18,f105v.34	f105v.16	
+f106r	chXdy	chedy	chody	f106r.2,f106r.14,f106r.20	f106r.33	
+f106r	opchXdy	opchedy	opchody	f106r.15,f106r.22	f106r.22	f106r.22
+f106v	chXdar	chedar	chodar	f106v.44	f106v.7	
+f106v	chXdy	chedy	chody	f106v.14,f106v.16,f106v.19,f106v.23,f106v.29,f106v.35,f106v.43,f106v.46	f106v.6,f106v.12	
+f106v	chXs	ches	chos	f106v.13,f106v.40	f106v.46	
+f106v	shXdy	shedy	shody	f106v.11,f106v.15,f106v.16,f106v.22,f106v.37,f106v.42	f106v.6,f106v.16,f106v.31,f106v.35	f106v.16
+f107r	chXdaiin	chedaiin	chodaiin	f107r.6	f107r.23	
+f107r	chXdy	chedy	chody	f107r.5,f107r.9,f107r.25,f107r.35,f107r.45	f107r.25	f107r.25
+f107v	chXdy	chedy	chody	f107v.2,f107v.31,f107v.35,f107v.37,f107v.46	f107v.1,f107v.48	
+f108v	shXdain	shedain	shodain	f108v.32,f108v.47	f108v.43	
+f111r	chXdy	chedy	chody	f111r.4,f111r.6,f111r.9,f111r.10,f111r.14,f111r.26,f111r.28,f111r.30,f111r.39,f111r.42,f111r.43,f111r.47	f111r.25,f111r.33	
+f111v	chXkain	chekain	chokain	f111v.31,f111v.47	f111v.40	
+f111v	shX	she	sho	f111v.17	f111v.8,f111v.12	
+f112r	chXdy	chedy	chody	f112r.4,f112r.9,f112r.10,f112r.18,f112r.26,f112r.30,f112r.33,f112r.35	f112r.18,f112r.42	f112r.18
+f112v	chXkain	chekain	chokain	f112v.21	f112v.46	
+f112v	chXol	cheol	chool	f112v.21,f112v.22,f112v.28,f112v.40	f112v.1	
+f112v	shXdy	shedy	shody	f112v.21,f112v.25,f112v.37	f112v.4	
+f113r	chXckhy	checkhy	chockhy	f113r.48	f113r.33	
+f113r	chXdaiin	chedaiin	chodaiin	f113r.17	f113r.12	
+f113r	chXdy	chedy	chody	f113r.1,f113r.5,f113r.16,f113r.32,f113r.43,f113r.44	f113r.9	
+f113r	chXs	ches	chos	f113r.6	f113r.7,f113r.8,f113r.46	
+f113r	chXtar	chetar	chotar	f113r.1	f113r.17	
+f113r	qopchXdy	qopchedy	qopchody	f113r.13	f113r.25	
+f113r	shXo	sheo	shoo	f113r.11	f113r.11	f113r.11
+f113v	chXdy	chedy	chody	f113v.29,f113v.35,f113v.48	f113v.20	
+f113v	shXdy	shedy	shody	f113v.13,f113v.17	f113v.30	
+f114r	chXdaiin	chedaiin	chodaiin	f114r.20	f114r.19,f114r.26,f114r.45	
+f114r	chXdal	chedal	chodal	f114r.33,f114r.43	f114r.27	
+f114r	chXdy	chedy	chody	f114r.4,f114r.5,f114r.6,f114r.16,f114r.25,f114r.29,f114r.33,f114r.44,f114r.45	f114r.9,f114r.12	
+f114r	chXs	ches	chos	f114r.23	f114r.24,f114r.40,f114r.43	
+f114v	chXdaiin	chedaiin	chodaiin	f114v.10	f114v.35	
+f114v	qotchXdy	qotchedy	qotchody	f114v.3,f114v.6,f114v.23	f114v.20	
+f114v	shXdy	shedy	shody	f114v.2,f114v.5,f114v.6,f114v.20	f114v.14	
+f115r	chXdar	chedar	chodar	f115r.5,f115r.6,f115r.7	f115r.16	
+f115r	chXdy	chedy	chody	f115r.3,f115r.7,f115r.11,f115r.15,f115r.20,f115r.22,f115r.23,f115r.32	f115r.6,f115r.15,f115r.23,f115r.36	f115r.15,f115r.23
+f115r	pchXdy	pchedy	pchody	f115r.26	f115r.19	
+f115r	shXdy	shedy	shody	f115r.2	f115r.44	
+f115v	chXdy	chedy	chody	f115v.10,f115v.28	f115v.9,f115v.45	
+f115v	chXky	cheky	choky	f115v.5	f115v.18	
+f17v	chXy	chey	choy	f17v.19,f17v.22	f17v.12	
+f17v	shX	she	sho	f17v.17	f17v.20	
+f1r	okchXy	okchey	okchoy	f1r.25	f1r.8	
+f1r	shX	she	sho	f1r.18	f1r.16	
+f1r	shXy	shey	shoy	f1r.15,f1r.22,f1r.23	f1r.13	
+f20v	chXcthy	checthy	chocthy	f20v.2	f20v.10	
+f29v	shX	she	sho	f29v.3	f29v.4,f29v.9	
+f30r	shX	she	sho	f30r.2	f30r.6	
+f30v	shX	she	sho	f30v.2	f30v.1,f30v.7,f30v.10	
+f32v	shX	she	sho	f32v.7	f32v.10,f32v.11	
+f33r	shXdy	shedy	shody	f33r.3	f33r.6	
+f33v	chXdy	chedy	chody	f33v.4	f33v.5	
+f34r	chXdy	chedy	chody	f34r.5,f34r.14	f34r.14	f34r.14
+f39v	chXdy	chedy	chody	f39v.11	f39v.4	
+f39v	shXdy	shedy	shody	f39v.7	f39v.6,f39v.9	
+f42r	chXtar	chetar	chotar	f42r.4	f42r.3	
+f42r	chXty	chety	choty	f42r.17	f42r.10,f42r.14	
+f43r	shXdy	shedy	shody	f43r.12	f43r.11	
+f43v	chXdy	chedy	chody	f43v.2,f43v.7,f43v.8,f43v.12,f43v.14	f43v.8	f43v.8
+f46r	chXdy	chedy	chody	f46r.7	f46r.8	
+f46v	chXdy	chedy	chody	f46v.3,f46v.5,f46v.7	f46v.6	
+f47r	chXy	chey	choy	f47r.6,f47r.10	f47r.8	
+f48v	chXdy	chedy	chody	f48v.3,f48v.6,f48v.10	f48v.3	f48v.3
+f48v	otchXdy	otchedy	otchody	f48v.9	f48v.2	
+f48v	shXdy	shedy	shody	f48v.7	f48v.9	
+f49v	chXky	cheky	choky	f49v.46	f49v.12,f49v.22	
+f50r	chXdy	chedy	chody	f50r.4	f50r.3	
+f50v	chXdy	chedy	chody	f50v.5	f50v.6	
+f54r	chXr	cher	chor	f54r.6	f54r.9,f54r.11	
+f56r	chXy	chey	choy	f56r.3,f56r.10,f56r.16	f56r.8	
+f58r	chXky	cheky	choky	f58r.24	f58r.16,f58r.23	
+f58v	chXky	cheky	choky	f58v.7,f58v.38	f58v.37	
+f66r	chXdy	chedy	chody	f66r.52,f66r.53,f66r.61,f66r.63	f66r.71,f66r.77	
+f66r	chXkeey	chekeey	chokeey	f66r.52	f66r.72	
+f66r	chXty	chety	choty	f66r.81	f66r.58	
+f66v	chXkal	chekal	chokal	f66v.4,f66v.12	f66v.5	
+f77r	shXdy	shedy	shody	f77r.11,f77r.14,f77r.15,f77r.16,f77r.21,f77r.25,f77r.27,f77r.34,f77r.38	f77r.40	
+f85r1	shXdaiin	shedaiin	shodaiin	f85r1.12	f85r1.23	
+f85r1	shXdy	shedy	shody	f85r1.1,f85r1.6	f85r1.13	
+f86v5	chXd	ched	chod	f86v5.17	f86v5.22	
+f86v5	chXdy	chedy	chody	f86v5.37	f86v5.32,f86v5.36	
+f86v5	shXdy	shedy	shody	f86v5.3,f86v5.10,f86v5.30	f86v5.26,f86v5.27,f86v5.29,f86v5.36	
+f86v6	chXdy	chedy	chody	f86v6.1,f86v6.2,f86v6.3,f86v6.6,f86v6.23,f86v6.26,f86v6.29	f86v6.8	
+f87r	shX	she	sho	f87r.6	f87r.10	
+f88v	chXckhy	checkhy	chockhy	f88v.25	f88v.18	
+f89v1	chXkaiin	chekaiin	chokaiin	f89v1.9	f89v1.18	
+f89v2	chXol	cheol	chool	f89v2.10	f89v2.22	
+f95v1	chXdy	chedy	chody	f95v1.3	f95v1.10	
+f95v1	tchXdy	tchedy	tchody	f95v1.4	f95v1.3	
+f95v2	shXdy	shedy	shody	f95v2.2	f95v2.1	

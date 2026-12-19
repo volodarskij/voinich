@@ -1,0 +1,136 @@
+pilot 30 folios Counter({'I': 9020, 'F': 2333, 'L': 1176, 'P': 259}) alpha 0.00625
+test 68 folios Counter({'I': 14473, 'F': 3529, 'L': 1896, 'P': 398})
+
+ ZL
+P all n 205 folios 60 g 24 p/f {'p': 187, 'f': 18} A=14.308 R=15.004 W=13.777 K=13.556 U=12.869 Z=14.049
+  A E=117.34 pAll=3.99e-46 pHalf=1.88e-07 max=82/205
+  training [('', 'A', 11353), ('', 'R', 601), ('', 'W', 95), ('', 'K', 81), ('', 'U', 149), ('', 'Z', 5496)]
+  alternative R E=24.04
+  alternative W E=22.69
+  alternative B E=83.20
+  first per folio g 9 E= 32.71 pAll=3.33e-11 pHalf=0.0872 max=35/60
+  using held-out interiors only E=116.32 pAll=5.79e-45 pHalf=2.84e-07 max=83/205
+  bootstrap (E-Y)/N A-all [+0.400,+0.503]
+  bootstrap (E-Y)/N A-half-adverse [+0.062,+0.163]
+  A-R +0.696 [+0.357,+0.986]
+  A-W -0.531 [-0.837,-0.239]
+  A-K -0.752 [-1.088,-0.454]
+  A-U -1.439 [-1.757,-1.059]
+  A-Z -0.259 [-0.550,+0.068]
+  U-K +0.688 [+0.212,+1.095]
+  U-R +2.135 [+1.631,+2.570]
+  U-W +0.908 [+0.423,+1.321]
+  U-Z +1.181 [+0.785,+1.542]
+P bench n 111 folios 48 g 15 p/f {'p': 100, 'f': 11} A=9.658 R=10.141 W=10.359 K=10.007 U=9.521 Z=9.877 D=15.708
+  A E= 45.19 pAll=2.54e-13 pHalf=0.998 max=81/111
+  D E= 41.33 pAll=4.57e-10 pHalf=0.986 max=86/111
+  training [('ch', 'A', 1951), ('ch', 'R', 95), ('ch', 'W', 60), ('ch', 'K', 26), ('ch', 'U', 46), ('ch', 'Z', 1351), ('ch', 'D', 11353), ('sh', 'A', 1089), ('sh', 'R', 36), ('sh', 'W', 6), ('sh', 'K', 20), ('sh', 'U', 12), ('sh', 'Z', 832), ('sh', 'D', 11353)]
+  alternative R E=3.08
+  alternative W E=4.72
+  alternative B E=21.69
+  first per folio g 7 E= 18.30 pAll=1.6e-05 pHalf=1 max=41/48
+  using held-out interiors only E= 45.10 pAll=2.56e-13 pHalf=0.997 max=83/111
+  bootstrap (E-Y)/N A-all [+0.204,+0.331]
+  bootstrap (E-Y)/N A-half-adverse [-0.121,-0.004]
+  A-R +0.482 [+0.139,+0.841]
+  A-W +0.701 [+0.374,+1.064]
+  A-K +0.349 [+0.021,+0.720]
+  A-U -0.137 [-0.463,+0.238]
+  A-Z +0.219 [-0.120,+0.602]
+  A-D +6.050 [+4.785,+7.203]
+  U-K +0.486 [+0.229,+0.732]
+  U-R +0.619 [+0.249,+0.949]
+  U-W +0.837 [+0.586,+1.064]
+  U-Z +0.356 [-0.153,+0.873]
+P o n 71 folios 35 g 8 p/f {'p': 65, 'f': 6} A=13.066 R=12.364 W=12.054 K=12.307 U=11.468 Z=11.978 D=13.671
+  A E= 52.00 pAll=1.17e-32 pHalf=2.78e-08 max=25/71
+  D E= 36.40 pAll=8.11e-15 pHalf=0.0456 max=39/71
+  training [('o', 'A', 2563), ('o', 'R', 58), ('o', 'W', 16), ('o', 'K', 17), ('o', 'U', 64), ('o', 'Z', 762), ('o', 'D', 11353)]
+  alternative R E=12.97
+  alternative W E=5.91
+  alternative B E=35.03
+  first per folio g 4 E= 26.42 pAll=1.42e-16 pHalf=4.37e-05 max=13/35
+  using held-out interiors only E= 52.33 pAll=1.56e-33 pHalf=8.16e-09 max=24/71
+  bootstrap (E-Y)/N A-all [+0.527,+0.705]
+  bootstrap (E-Y)/N A-half-adverse [+0.107,+0.287]
+  A-R -0.702 [-1.479,-0.167]
+  A-W -1.012 [-1.909,-0.399]
+  A-K -0.760 [-1.836,-0.014]
+  A-U -1.598 [-2.067,-1.083]
+  A-Z -1.089 [-1.524,-0.585]
+  A-D +0.605 [-0.567,+1.399]
+  U-K +0.839 [-0.106,+1.478]
+  U-R +0.896 [+0.108,+1.448]
+  U-W +0.586 [-0.253,+1.154]
+  U-Z +0.510 [-0.111,+1.168]
+P ol n 35 folios 13 g 5 p/f {'p': 31, 'f': 4} A=10.456 R=10.976 W=10.766 K=10.737 U=10.339 Z=10.354 M=11.083 D=10.662
+  A E= 19.16 pAll=4.85e-07 pHalf=0.0393 max=21/35
+  M E= 17.40 pAll=9.01e-06 pHalf=0.0963 max=23/35
+  D E= 16.35 pAll=1.69e-05 pHalf=0.433 max=27/35
+  training [('ol', 'A', 342), ('ol', 'R', 8), ('ol', 'W', 2), ('ol', 'K', 3), ('ol', 'U', 31), ('ol', 'Z', 173), ('ol', 'M', 497), ('ol', 'D', 11353)]
+  alternative R E=21.88
+  alternative W E=0.00
+  alternative B E=13.38
+  first per folio g 1 E=  6.33 pAll=0.00129 pHalf=0.152 max=11/13
+  using held-out interiors only E= 18.43 pAll=1.14e-06 pHalf=0.102 max=23/35
+  bootstrap (E-Y)/N A-all [+0.256,+0.507]
+  bootstrap (E-Y)/N A-half-adverse [-0.040,+0.216]
+  A-R +0.519 [-0.152,+0.960]
+  A-W +0.309 [-0.589,+0.878]
+  A-K +0.280 [-0.423,+0.758]
+  A-U -0.117 [-0.850,+0.483]
+  A-Z -0.103 [-1.095,+0.868]
+  A-M +0.626 [+0.154,+1.106]
+  A-D +0.205 [-0.592,+0.749]
+  U-K +0.398 [-0.070,+0.669]
+  U-R +0.637 [+0.076,+1.037]
+  U-W +0.427 [-0.183,+0.724]
+  U-Z +0.015 [-0.685,+0.782]
+L all n 22 folios 13 g 0 p/f {'p': 21, 'f': 1} A=10.353 R=10.078 W=9.822 K=9.541 U=9.353 Z=9.323
+  A E= 11.36 pAll=1.01e-08 pHalf=0.00302 max=10/22
+F all n 95 folios 37 g 9 p/f {'f': 35, 'p': 60} A=11.242 R=11.536 W=9.941 K=10.798 U=10.576 Z=10.822
+  A E= 50.56 pAll=1.02e-21 pHalf=0.00104 max=44/95
+I all n 27 folios 18 g 2 p/f {'p': 19, 'f': 8} A=10.876 R=10.833 W=9.658 K=10.241 U=10.594 Z=10.710
+  A E= 13.31 pAll=8.67e-07 pHalf=0.099 max=17/27
+test 68 folios Counter({'I': 13304, 'F': 3254, 'L': 1893, 'P': 397})
+
+ ZL joined
+P all n 204 folios 60 g 29 p/f {'p': 186, 'f': 18} A=15.191 R=15.944 W=14.610 K=14.386 U=13.733 Z=15.034
+  A E=120.45 pAll=3.43e-43 pHalf=2.21e-06 max=85/204
+P bench n 110 folios 48 g 20 p/f {'p': 99, 'f': 11} A=10.590 R=11.035 W=11.115 K=10.774 U=10.312 Z=10.930 D=16.490
+  A E= 48.63 pAll=1.92e-11 pHalf=1 max=83/110
+  D E= 44.46 pAll=2.13e-08 pHalf=0.999 max=89/110
+P o n 71 folios 35 g 8 p/f {'p': 65, 'f': 6} A=13.607 R=12.840 W=12.492 K=12.735 U=11.899 Z=12.485 D=14.096
+  A E= 53.10 pAll=9.14e-34 pHalf=3.52e-09 max=24/71
+  D E= 37.72 pAll=1.19e-15 pHalf=0.0148 max=37/71
+P ol n 35 folios 13 g 5 p/f {'p': 31, 'f': 4} A=10.456 R=10.976 W=10.766 K=10.737 U=10.339 Z=10.354 M=11.083 D=10.662
+  A E= 19.16 pAll=4.85e-07 pHalf=0.0393 max=21/35
+  M E= 17.40 pAll=9.01e-06 pHalf=0.0963 max=23/35
+  D E= 16.35 pAll=1.69e-05 pHalf=0.433 max=27/35
+L all n 22 folios 13 g 0 p/f {'p': 21, 'f': 1} A=10.596 R=10.365 W=10.065 K=9.853 U=9.508 Z=9.546
+  A E= 11.64 pAll=5.37e-09 pHalf=0.00161 max=9/22
+F all n 84 folios 35 g 10 p/f {'f': 33, 'p': 51} A=12.705 R=13.062 W=11.307 K=11.973 U=11.835 Z=12.347
+  A E= 48.06 pAll=2.18e-19 pHalf=0.00135 max=39/84
+I all n 23 folios 15 g 3 p/f {'p': 16, 'f': 7} A=12.283 R=12.346 W=11.126 K=11.739 U=12.052 Z=12.484
+  A E= 11.47 pAll=0.000103 pHalf=0.354 max=18/23
+test 68 folios Counter({'I': 14439, 'F': 3639, 'L': 1962, 'P': 433})
+
+ IT
+P all n 218 folios 60 g 24 p/f {'p': 197, 'f': 21} A=14.329 R=14.912 W=13.714 K=13.531 U=12.869 Z=13.908
+  A E=122.28 pAll=6.64e-49 pHalf=2.18e-07 max=88/218
+P bench n 120 folios 48 g 17 p/f {'p': 108, 'f': 12} A=10.237 R=10.551 W=10.715 K=10.525 U=9.994 Z=10.447 D=15.859
+  A E= 48.88 pAll=1.61e-13 pHalf=0.999 max=88/120
+  D E= 44.83 pAll=3.04e-10 pHalf=0.994 max=94/120
+P o n 74 folios 34 g 6 p/f {'p': 66, 'f': 8} A=12.708 R=11.964 W=11.754 K=12.058 U=11.106 Z=11.518 D=13.461
+  A E= 50.58 pAll=1.61e-34 pHalf=5.44e-08 max=26/74
+  D E= 34.98 pAll=5.59e-16 pHalf=0.0629 max=41/74
+P ol n 32 folios 13 g 4 p/f {'p': 27, 'f': 5} A=11.369 R=11.690 W=11.422 K=11.440 U=10.885 Z=11.034 M=12.082 D=11.304
+  A E= 17.42 pAll=5.39e-07 pHalf=0.036 max=19/32
+  M E= 15.82 pAll=8.61e-06 pHalf=0.0853 max=21/32
+  D E= 14.86 pAll=1.47e-05 pHalf=0.386 max=24/32
+L all n 20 folios 12 g 0 p/f {'p': 18, 'f': 2} A=10.344 R=10.278 W=9.835 K=9.605 U=9.499 Z=9.365
+  A E= 10.27 pAll=5.31e-08 pHalf=0.00506 max=9/20
+F all n 106 folios 39 g 10 p/f {'f': 37, 'p': 69} A=10.954 R=11.316 W=9.785 K=10.546 U=10.658 Z=10.595
+  A E= 55.97 pAll=9.38e-24 pHalf=0.00116 max=49/106
+I all n 24 folios 16 g 2 p/f {'p': 16, 'f': 8} A=10.742 R=11.098 W=9.594 K=10.020 U=10.179 Z=10.500
+  A E= 12.98 pAll=1.02e-06 pHalf=0.0688 max=15/24

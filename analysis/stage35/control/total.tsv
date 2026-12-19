@@ -1,0 +1,11 @@
+source	mode	n	min_templates	offered	correct	forced	alt
+german	plain	16	45	15	15	16	16
+german	random	16		9	7		
+german	style	16	45	5	11	8	9
+base	plain	16	7	12	8	8	5
+base	random	16		6	10		
+base	style	16	9	8	8	6	6
+base	real	1	39	1			
+all	plain	16	37	4	3	5	8
+all	random	16		0	16		
+all	style	16	39	3	13	4	6

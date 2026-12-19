@@ -1,0 +1,7 @@
+source	letters	syllable	variable	table	copy30	iid
+letters	30	0	0	0	0	0
+syllable	1	29	0	0	0	0
+variable	0	0	30	0	0	0
+table	0	0	0	30	0	0
+copy30	0	0	0	0	30	0
+iid	0	0	0	0	0	30

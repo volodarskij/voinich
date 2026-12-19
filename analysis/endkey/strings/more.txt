@@ -1,0 +1,11 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+rev values 1 T extensions [1, 0, 1, 0, 0, 0, 1, 0, 0, 0] keys [1, 0, 1, 0, 0, 0, 1, 0, 0, 0]
+distinct t, qotedy plus minimum extra clear forms X []
+distinct t, qotedy plus minimum extra clear forms e [(0, 2)]
+distinct t, qotedy plus minimum extra clear forms y []
+X values 17 T extensions [51, 34, 18, 1, 0, 0, 17, 0, 0, 0] keys [17, 15, 17, 1, 0, 0, 17, 0, 0, 0]
+e values 1 T extensions [327, 326, 1, 0, 1, 0, 1, 0, 1, 0] keys [1, 1, 1, 0, 1, 0, 1, 0, 1, 0]
+o values 16374 T extensions [923747, 907373, 18404, 13026, 887, 609, 13885, 8785, 356, 273] keys [16374, 8235, 5689, 1151, 362, 91, 5184, 741, 127, 44]
+skipX values 4254 T extensions [18438, 14184, 4822, 1371, 4, 0, 4203, 753, 4, 0] keys [4254, 1703, 3574, 472, 4, 0, 3470, 273, 4, 0]
+y values 14 T extensions [67, 53, 21, 7, 21, 7, 19, 5, 19, 5] keys [14, 8, 14, 5, 14, 5, 14, 3, 14, 3]

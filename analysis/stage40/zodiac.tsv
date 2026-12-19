@@ -1,0 +1,67 @@
+view	method	a	b	n	exclusive
+ZL	raw	f70v2	f70v1	2	daiir okey
+ZL	raw	f70v1	f71r	0	
+ZL	raw	f71r	f71v	0	
+ZL	raw	f71v	f72r1	2	chal okeodaly
+ZL	raw	f72r1	f72r2	0	
+ZL	raw	f72r2	f72r3	1	cheo
+ZL	raw	f72r3	f72v3	6	ches okeeey okeeol okeolaiin okeos otedar
+ZL	raw	f72v3	f72v2	1	okedy
+ZL	raw	f72v2	f72v1	1	otshedy
+ZL	raw	f72v1	f73r	2	alshey chdar
+ZL	raw	f73r	f73v	1	opaiin
+ZL	xor	f70v2	f70v1	1	okey
+ZL	xor	f70v1	f71r	0	
+ZL	xor	f71r	f71v	3	qokeo qoteey qoto
+ZL	xor	f71v	f72r1	3	chal okaiin oteodar
+ZL	xor	f72r1	f72r2	1	qokaiin
+ZL	xor	f72r2	f72r3	2	cheo otees
+ZL	xor	f72r3	f72v3	2	ches otedar
+ZL	xor	f72v3	f72v2	1	qokeey
+ZL	xor	f72v2	f72v1	1	otshedy
+ZL	xor	f72v1	f73r	2	alshey chdar
+ZL	xor	f73r	f73v	1	opaiin
+ZL	lossy	f70v2	f70v1	1	okey
+ZL	lossy	f70v1	f71r	0	
+ZL	lossy	f71r	f71v	0	
+ZL	lossy	f71v	f72r1	3	chal dar okeodaly
+ZL	lossy	f72r1	f72r2	0	
+ZL	lossy	f72r2	f72r3	1	cheo
+ZL	lossy	f72r3	f72v3	5	ches okeeey okeolaiin okeos otedar
+ZL	lossy	f72v3	f72v2	1	okedy
+ZL	lossy	f72v2	f72v1	1	otshedy
+ZL	lossy	f72v1	f73r	2	alshey chdar
+ZL	lossy	f73r	f73v	1	opaiin
+IT	raw	f70v2	f70v1	1	oteeody
+IT	raw	f70v1	f71r	0	
+IT	raw	f71r	f71v	1	okol
+IT	raw	f71v	f72r1	3	chal okeodaly otam
+IT	raw	f72r1	f72r2	0	
+IT	raw	f72r2	f72r3	0	
+IT	raw	f72r3	f72v3	3	okeeey okeeol okeos
+IT	raw	f72v3	f72v2	0	
+IT	raw	f72v2	f72v1	1	otshedy
+IT	raw	f72v1	f73r	2	alshey opar
+IT	raw	f73r	f73v	1	opaiin
+IT	xor	f70v2	f70v1	1	okey
+IT	xor	f70v1	f71r	0	
+IT	xor	f71r	f71v	1	qoteey
+IT	xor	f71v	f72r1	4	chal okaiin otam oteodar
+IT	xor	f72r1	f72r2	0	
+IT	xor	f72r2	f72r3	1	qotaiin
+IT	xor	f72r3	f72v3	0	
+IT	xor	f72v3	f72v2	0	
+IT	xor	f72v2	f72v1	1	otshedy
+IT	xor	f72v1	f73r	2	alshey opar
+IT	xor	f73r	f73v	1	opaiin
+IT	lossy	f70v2	f70v1	0	
+IT	lossy	f70v1	f71r	0	
+IT	lossy	f71r	f71v	1	okol
+IT	lossy	f71v	f72r1	3	chal okeodaly otam
+IT	lossy	f72r1	f72r2	0	
+IT	lossy	f72r2	f72r3	0	
+IT	lossy	f72r3	f72v3	2	okeeey okeos
+IT	lossy	f72v3	f72v2	0	
+IT	lossy	f72v2	f72v1	1	otshedy
+IT	lossy	f72v1	f73r	2	alshey opar
+IT	lossy	f73r	f73v	1	opaiin

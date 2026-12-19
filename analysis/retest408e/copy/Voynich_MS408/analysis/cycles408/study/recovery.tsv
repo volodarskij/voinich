@@ -1,0 +1,17 @@
+kind	list	condition	sizeL	sizeR	correct_train_cuts	cases	read	correct_cut	right_answer	true_cuts_alphabetic	full_key
+dense	signs	repeat	14	14	176	2	2	2	2	2	2
+dense	signs	recombine	14	14	176	2	2	2	2	2	2
+dense	signs	new_cell	14	14	176	14	0	0	0	0	14
+dense	signs	all	14	14	176	18	4	4	4	4	18
+dense	months	repeat	14	14	176	3	3	3	3	3	3
+dense	months	recombine	14	14	176	3	3	3	3	3	3
+dense	months	new_cell	14	14	176	12	4	4	0	0	12
+dense	months	all	14	14	176	18	10	10	6	6	18
+shaped	signs	repeat	60	60	148	2	2	2	2	2	2
+shaped	signs	recombine	60	60	148	2	2	2	2	2	2
+shaped	signs	new_cell	60	60	148	14	11	11	0	0	14
+shaped	signs	all	60	60	148	18	15	15	4	4	18
+shaped	months	repeat	61	61	148	3	3	3	3	3	3
+shaped	months	recombine	61	61	148	3	3	3	3	3	3
+shaped	months	new_cell	61	61	148	12	7	5	0	0	12
+shaped	months	all	61	61	148	18	13	11	6	6	18

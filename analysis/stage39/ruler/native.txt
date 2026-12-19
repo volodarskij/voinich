@@ -1,0 +1,8 @@
+iiif/east.jpg https://collections.library.yale.edu/iiif/2/1006194/4650,1190,255,620/510,/270/default.jpg
+iiif/north.jpg https://collections.library.yale.edu/iiif/2/1006194/3110,252,720,228/1440,/0/default.jpg
+iiif/southeast.jpg https://collections.library.yale.edu/iiif/2/1006194/4610,1720,280,400/840,/270/default.jpg
+iiif/south.jpg https://collections.library.yale.edu/iiif/2/1006194/3680,2500,530,250/1590,/180/default.jpg
+iiif/west.jpg https://collections.library.yale.edu/iiif/2/1006194/2470,1030,210,1010/210,/90/default.jpg
+iiif/southwest.jpg https://collections.library.yale.edu/iiif/2/1006194/2520,1900,380,445/760,/180/default.jpg
+iiif/northeast.jpg https://collections.library.yale.edu/iiif/2/1006194/4210,390,630,678/1260,/0/default.jpg
+iiif/northwest.jpg https://collections.library.yale.edu/iiif/2/1006194/2550,420,622,560/1244,/0/default.jpg

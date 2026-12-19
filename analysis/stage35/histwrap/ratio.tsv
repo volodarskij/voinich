@@ -1,0 +1,7 @@
+corpus	numerator	denominator	ratio	lo	hi
+expanded	wrap	in	0.688886	0.617619	0.75928
+expanded	same_seg	in	0.745012	0.676187	0.818057
+written	wrap	in	0.742534	0.665882	0.820624
+written	same_seg	in	0.767671	0.708443	0.829634
+ZL	wrap	in	0.036566	-0.060094	0.092549
+IT	wrap	in	0.052	-0.002044	0.10024

@@ -1,0 +1,19 @@
+version	side	shared
+ZL_split	left	daiin
+ZL_split	right	
+ZL_split	left2	
+ZL_split	right2	
+ZL_split	all	cheeo daiin qokaiin
+ZL_split	adjacent	aiin cheeo daiin dain qokaiin qotaiin yteedy
+ZL_join	left	daiin
+ZL_join	right	
+ZL_join	left2	
+ZL_join	right2	
+ZL_join	all	daiin qokaiin
+ZL_join	adjacent	aiin daiin dain qokaiin qotaiin yteedy
+IT_split	left	daiin
+IT_split	right	
+IT_split	left2	
+IT_split	right2	
+IT_split	all	daiin qokaiin
+IT_split	adjacent	aiin daiin dain qokaiin qokal qotaiin sheody sor yteedy

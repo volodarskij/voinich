@@ -1,0 +1,7440 @@
+page	word	stem	suffix
+f2r	al	al	
+f2r	an	an	
+f2r	chaiin	cha	iin
+f2r	chan	cha	n
+f2r	chcthy	chcth	y
+f2r	chety	che	ty
+f2r	chey	che	y
+f2r	chkar	chk	ar
+f2r	chokaiin	choka	iin
+f2r	chol	cho	l
+f2r	cholaiin	chola	iin
+f2r	chor	cho	r
+f2r	chtod	cht	od
+f2r	chy	chy	
+f2r	chyky	chy	ky
+f2r	ckholsy	ckhol	sy
+f2r	ckhor	ckho	r
+f2r	ckhy	ckhy	
+f2r	cphy	cphy	
+f2r	cthey	cthe	y
+f2r	cthor	ctho	r
+f2r	cthy	cthy	
+f2r	cto	ct	o
+f2r	d	d	
+f2r	daiildy	daii	ldy
+f2r	daiin	da	iin
+f2r	daiiny	daiin	y
+f2r	daiisol	daiisol	
+f2r	dain	da	in
+f2r	dal	da	l
+f2r	dalor	da	lor
+f2r	dals	da	ls
+f2r	dan	da	n
+f2r	dchol	dch	ol
+f2r	dchy	dch	y
+f2r	dkol	dk	ol
+f2r	dls	dl	s
+f2r	dorchory	dorchory	
+f2r	dy	dy	
+f2r	fodan	fodan	
+f2r	keol	ke	ol
+f2r	kol	ko	l
+f2r	kydain	kydain	
+f2r	kydainy	kydainy	
+f2r	okol	ok	ol
+f2r	olsaiin	olsa	iin
+f2r	olsheey	olsh	eey
+f2r	otchal	otch	al
+f2r	otochor	oto	chor
+f2r	qokey	qok	ey
+f2r	qotaiin	qota	iin
+f2r	qoy	qo	y
+f2r	s	s	
+f2r	saiin	sa	iin
+f2r	sal	sa	l
+f2r	shaiin	sha	iin
+f2r	shan	sha	n
+f2r	sheey	she	ey
+f2r	sheky	she	ky
+f2r	sho	sho	
+f2r	shodaiin	shoda	iin
+f2r	shol	sho	l
+f2r	shor	sho	r
+f2r	so	so	
+f2r	sor	so	r
+f2r	y	y	
+f2r	ychain	ych	ain
+f2r	ydy	yd	y
+f2r	ykeey	yk	eey
+f2r	ykody	yk	ody
+f2r	yksh	yksh	
+f2r	yky	yk	y
+f2r	yor	yo	r
+f2r	ypchaiin	ypchaiin	
+f2r	ypchol	yp	chol
+f2r	ytchaiin	ytchaiin	
+f2r	ytoldy	yto	ldy
+f1v	am	am	
+f1v	cfhar	cfhar	
+f1v	char	cha	r
+f1v	cheol	che	ol
+f1v	chey	che	y
+f1v	chodar	cho	dar
+f1v	chodo	chod	o
+f1v	chody	cho	dy
+f1v	choees	cho	ees
+f1v	chokeo	chok	eo
+f1v	chokody	chok	ody
+f1v	choky	cho	ky
+f1v	chol	cho	l
+f1v	chotchey	chot	chey
+f1v	chy	chy	
+f1v	chydaiin	chydaiin	
+f1v	ckhockhy	ckho	ckhy
+f1v	ckhy	ckhy	
+f1v	cphoal	cpho	al
+f1v	cthey	cthe	y
+f1v	ctho	ctho	
+f1v	cthol	ctho	l
+f1v	cthy	cthy	
+f1v	da	da	
+f1v	daiin	da	iin
+f1v	dair	da	ir
+f1v	dal	da	l
+f1v	dam	da	m
+f1v	dar	da	r
+f1v	dcho	dch	o
+f1v	dchor	dch	or
+f1v	dksheey	dksheey	
+f1v	do	do	
+f1v	dol	do	l
+f1v	dolchey	dol	chey
+f1v	dolo	dol	o
+f1v	kchsy	kch	sy
+f1v	kechy	ke	chy
+f1v	kol	ko	l
+f1v	kotchody	kotchody	
+f1v	ky	ky	
+f1v	l	l	
+f1v	lchiody	lchiody	
+f1v	lkody	lk	ody
+f1v	lol	lo	l
+f1v	o	o	
+f1v	ochy	och	y
+f1v	okal	ok	al
+f1v	okodar	oko	dar
+f1v	okol	ok	ol
+f1v	okolshol	okolshol	
+f1v	ol	ol	
+f1v	or	or	
+f1v	otoaiin	otoaiin	
+f1v	pol	po	l
+f1v	potoy	potoy	
+f1v	qo	qo	
+f1v	schody	sch	ody
+f1v	shol	sho	l
+f1v	shor	sho	r
+f1v	shoshy	sho	shy
+f1v	shy	shy	
+f1v	sochey	so	chey
+f1v	taor	ta	or
+f1v	tchey	tch	ey
+f1v	tcho	tch	o
+f1v	tody	to	dy
+f1v	ykol	yk	ol
+f1v	yteey	yt	eey
+f8r	aiin	ai	in
+f8r	al	al	
+f8r	cfhaiin	cfhaiin	
+f8r	cfhodar	cfhodar	
+f8r	cha	cha	
+f8r	chaiin	cha	iin
+f8r	chal	cha	l
+f8r	char	cha	r
+f8r	cheain	che	ain
+f8r	chean	chea	n
+f8r	cheeey	che	eey
+f8r	cheeody	chee	ody
+f8r	cheey	che	ey
+f8r	cheocthy	cheo	cthy
+f8r	cheodaiin	cheoda	iin
+f8r	chey	che	y
+f8r	chky	chk	y
+f8r	chl	chl	
+f8r	cho	cho	
+f8r	chodaiin	choda	iin
+f8r	chodar	cho	dar
+f8r	chody	cho	dy
+f8r	choety	choe	ty
+f8r	chof	chof	
+f8r	chofydy	chofydy	
+f8r	chol	cho	l
+f8r	cholal	chol	al
+f8r	choor	cho	or
+f8r	chopy	chop	y
+f8r	chor	cho	r
+f8r	chot	chot	
+f8r	choto	chot	o
+f8r	chotol	chot	ol
+f8r	choty	cho	ty
+f8r	chsey	chs	ey
+f8r	chy	chy	
+f8r	ckcheey	ckcheey	
+f8r	ckhol	ckho	l
+f8r	ckhy	ckhy	
+f8r	ckooaiin	ckooaiin	
+f8r	cky	ck	y
+f8r	cl	cl	
+f8r	cphol	cpho	l
+f8r	cthaiihar	cthaiihar	
+f8r	cthy	cthy	
+f8r	ctodaiin	ctodaiin	
+f8r	dai	dai	
+f8r	daiin	da	iin
+f8r	dain	da	in
+f8r	dairg	dair	g
+f8r	dam	da	m
+f8r	dar	da	r
+f8r	dchey	dch	ey
+f8r	dchol	dch	ol
+f8r	dchy	dch	y
+f8r	do	do	
+f8r	dol	do	l
+f8r	dsheey	dsh	eey
+f8r	dy	dy	
+f8r	kaiin	ka	iin
+f8r	kal	ka	l
+f8r	kam	ka	m
+f8r	kccs	kccs	
+f8r	kcheals	kcheals	
+f8r	kchoan	kchoan	
+f8r	kchy	kch	y
+f8r	kesey	kesey	
+f8r	koltoldy	koltoldy	
+f8r	kshey	ksh	ey
+f8r	ky	ky	
+f8r	lody	lo	dy
+f8r	o	o	
+f8r	ofchey	of	chey
+f8r	okar	ok	ar
+f8r	okche	okche	
+f8r	okchey	ok	chey
+f8r	oksheo	oksh	eo
+f8r	or	or	
+f8r	otariin	otar	iin
+f8r	otshal	otsh	al
+f8r	pcheey	pch	eey
+f8r	pchey	pch	ey
+f8r	pshol	psh	ol
+f8r	qo	qo	
+f8r	qokar	qo	kar
+f8r	qotor	qot	or
+f8r	r	r	
+f8r	rchealcham	rchealcham	
+f8r	sair	sa	ir
+f8r	scheaiin	scheaiin	
+f8r	scho	sch	o
+f8r	sh	sh	
+f8r	sheey	she	ey
+f8r	shesed	shesed	
+f8r	shey	she	y
+f8r	sho	sho	
+f8r	shokchy	shok	chy
+f8r	shol	sho	l
+f8r	sholdaiin	sholdaiin	
+f8r	shor	sho	r
+f8r	shotokody	shotokody	
+f8r	shy	shy	
+f8r	sol	so	l
+f8r	sy	sy	
+f8r	taiin	ta	iin
+f8r	tchody	tch	ody
+f8r	tchoep	tchoep	
+f8r	tchty	tch	ty
+f8r	teeodan	teeoda	n
+f8r	tosh	tosh	
+f8r	y	y	
+f8r	ychey	ych	ey
+f6r	al	al	
+f6r	chck	chck	
+f6r	chckhy	chckh	y
+f6r	cheoeees	cheoeees	
+f6r	cho	cho	
+f6r	choithy	choithy	
+f6r	chokaiin	choka	iin
+f6r	choky	cho	ky
+f6r	chol	cho	l
+f6r	cholor	cho	lor
+f6r	chopchol	chop	chol
+f6r	chor	cho	r
+f6r	chory	cho	ry
+f6r	chotols	choto	ls
+f6r	chy	chy	
+f6r	ckhaiin	ckha	iin
+f6r	ckham	ckha	m
+f6r	ckhor	ckho	r
+f6r	cphol	cpho	l
+f6r	cthaiin	ctha	iin
+f6r	ctheod	cthe	od
+f6r	cthom	ctho	m
+f6r	cthor	ctho	r
+f6r	cthy	cthy	
+f6r	daiin	da	iin
+f6r	dam	da	m
+f6r	dar	da	r
+f6r	foar	fo	ar
+f6r	foeear	foeear	
+f6r	kaiim	kaii	m
+f6r	kar	ka	r
+f6r	kshor	ksh	or
+f6r	od	od	
+f6r	odam	od	am
+f6r	okaiin	oka	iin
+f6r	okoiin	oko	iin
+f6r	okom	ok	om
+f6r	ol	ol	
+f6r	or	or	
+f6r	os	os	
+f6r	otaiin	ota	iin
+f6r	otcham	otch	am
+f6r	pchar	pch	ar
+f6r	qocthol	qocth	ol
+f6r	qodaiin	qoda	iin
+f6r	s	s	
+f6r	she	she	
+f6r	shees	she	es
+f6r	sheo	she	o
+f6r	sheol	she	ol
+f6r	sheor	she	or
+f6r	shol	sho	l
+f6r	shor	sho	r
+f6r	skaiiodar	skaiiodar	
+f6r	taiin	ta	iin
+f6r	tchor	tch	or
+f6r	y	y	
+f6r	yaiir	ya	iir
+f6r	ychar	ych	ar
+f6r	ychol	ych	ol
+f6r	ydaiin	yda	iin
+f6r	ykeor	yk	eor
+f6r	ysho	ysh	o
+f6r	ytaiin	yta	iin
+f6r	ytaly	yt	aly
+f6v	ain	ai	n
+f6v	ar	ar	
+f6v	chaies	chai	es
+f6v	chaiin	cha	iin
+f6v	chapchy	chapchy	
+f6v	char	cha	r
+f6v	chckhy	chckh	y
+f6v	chear	che	ar
+f6v	chekchoy	chekch	oy
+f6v	ches	che	s
+f6v	chockhy	cho	ckhy
+f6v	chocthhy	chocthhy	
+f6v	chodam	cho	dam
+f6v	chol	cho	l
+f6v	choldar	chol	dar
+f6v	chor	cho	r
+f6v	chy	chy	
+f6v	ckhal	ckha	l
+f6v	ckhy	ckhy	
+f6v	cthar	ctha	r
+f6v	ctho	ctho	
+f6v	cthodam	ctho	dam
+f6v	cthol	ctho	l
+f6v	cthom	ctho	m
+f6v	cthy	cthy	
+f6v	daiin	da	iin
+f6v	dair	da	ir
+f6v	dal	da	l
+f6v	dam	da	m
+f6v	dchor	dch	or
+f6v	dchy	dch	y
+f6v	dey	de	y
+f6v	dol	do	l
+f6v	doldom	dold	om
+f6v	dor	do	r
+f6v	dy	dy	
+f6v	ithor	ith	or
+f6v	kchdy	kch	dy
+f6v	kchey	kch	ey
+f6v	kchos	kch	os
+f6v	koary	koary	
+f6v	lor	lo	r
+f6v	m	m	
+f6v	ocholy	och	oly
+f6v	ochy	och	y
+f6v	octham	octh	am
+f6v	odaiiin	odai	iin
+f6v	oechockhy	oechockhy	
+f6v	oeeo	oe	eo
+f6v	oees	oe	es
+f6v	okchey	ok	chey
+f6v	okody	ok	ody
+f6v	okol	ok	ol
+f6v	okor	ok	or
+f6v	or	or	
+f6v	os	os	
+f6v	otam	ot	am
+f6v	otchy	ot	chy
+f6v	oty	ot	y
+f6v	qoair	qo	air
+f6v	qoekchar	qoekchar	
+f6v	qokam	qok	am
+f6v	qokchod	qokch	od
+f6v	qokom	qok	om
+f6v	qokor	qok	or
+f6v	qoor	qo	or
+f6v	rychos	rychos	
+f6v	s	s	
+f6v	sar	sa	r
+f6v	shckhy	shckh	y
+f6v	shocthol	shocth	ol
+f6v	shor	sho	r
+f6v	shy	shy	
+f6v	tchalody	tchalody	
+f6v	tchody	tch	ody
+f6v	y	y	
+f6v	ychear	ych	ear
+f6v	ycheor	ych	eor
+f6v	ychol	ych	ol
+f6v	ychor	ych	or
+f6v	ychos	ych	os
+f6v	yodaiin	yodaiin	
+f6v	ytchocthol	ytchocthol	
+f6v	ytchoy	ytch	oy
+f6v	ytody	yt	ody
+f5v	cheor	che	or
+f5v	cheotol	cheot	ol
+f5v	chodaiin	choda	iin
+f5v	chol	cho	l
+f5v	chols	cho	ls
+f5v	chor	cho	r
+f5v	chotaiin	chota	iin
+f5v	chots	chot	s
+f5v	cthor	ctho	r
+f5v	daiin	da	iin
+f5v	dain	da	in
+f5v	dairodg	dairod	g
+f5v	dal	da	l
+f5v	darchor	dar	chor
+f5v	dchol	dch	ol
+f5v	do	do	
+f5v	k	k	
+f5v	o	o	
+f5v	okch	okch	
+f5v	otaiin	ota	iin
+f5v	otchol	ot	chol
+f5v	otchor	ot	chor
+f5v	otol	ot	ol
+f5v	pshod	psh	od
+f5v	qotcho	qotch	o
+f5v	qotor	qot	or
+f5v	shees	she	es
+f5v	shokeeol	shoke	eol
+f5v	shol	sho	l
+f5v	taiin	ta	iin
+f5v	y	y	
+f5v	ychopordg	ychopordg	
+f5v	ykoiin	yko	iin
+f5v	ytchey	yt	chey
+f5v	ytoiiin	ytoiiin	
+f5v	ytor	yt	or
+f4r	aiin	ai	in
+f4r	chaiin	cha	iin
+f4r	chol	cho	l
+f4r	chom	cho	m
+f4r	chor	cho	r
+f4r	choraiin	chora	iin
+f4r	chpady	chpa	dy
+f4r	chy	chy	
+f4r	ckhochy	ckho	chy
+f4r	cphaiin	cpha	iin
+f4r	cpholdy	cpho	ldy
+f4r	cthey	cthe	y
+f4r	cthol	ctho	l
+f4r	cthom	ctho	m
+f4r	cthy	cthy	
+f4r	daiin	da	iin
+f4r	dchor	dch	or
+f4r	doiin	do	iin
+f4r	dy	dy	
+f4r	dytcheey	dytcheey	
+f4r	kodalchy	kodalchy	
+f4r	kor	ko	r
+f4r	odal	od	al
+f4r	okaiin	oka	iin
+f4r	ol	ol	
+f4r	otchol	ot	chol
+f4r	pydaiin	pyda	iin
+f4r	qotaiin	qota	iin
+f4r	qotchoiin	qotcho	iin
+f4r	qotchol	qot	chol
+f4r	qotchy	qot	chy
+f4r	qotey	qot	ey
+f4r	qoty	qo	ty
+f4r	shain	sha	in
+f4r	sheey	she	ey
+f4r	sheol	she	ol
+f4r	shol	sho	l
+f4r	shor	sho	r
+f4r	shtchy	sht	chy
+f4r	shyshol	shyshol	
+f4r	shytchy	shytchy	
+f4r	soiin	so	iin
+f4r	tchy	tch	y
+f4r	tydy	ty	dy
+f4r	ytoy	yt	oy
+f4r	yty	yt	y
+f3v	cfham	cfham	
+f3v	char	cha	r
+f3v	chckhol	chckh	ol
+f3v	chear	che	ar
+f3v	cheeykam	cheeykam	
+f3v	cheor	che	or
+f3v	chky	chk	y
+f3v	cho	cho	
+f3v	chodaiin	choda	iin
+f3v	chodair	chod	air
+f3v	chodaly	chod	aly
+f3v	chol	cho	l
+f3v	chom	cho	m
+f3v	chor	cho	r
+f3v	ckhol	ckho	l
+f3v	ckhy	ckhy	
+f3v	cphor	cpho	r
+f3v	cthal	ctha	l
+f3v	cthodoaly	cthodoaly	
+f3v	cthy	cthy	
+f3v	daiidy	daii	dy
+f3v	daiim	daii	m
+f3v	daiin	da	iin
+f3v	dain	da	in
+f3v	dar	da	r
+f3v	do	do	
+f3v	dol	do	l
+f3v	een	ee	n
+f3v	ees	ee	s
+f3v	eey	ee	y
+f3v	kcham	kch	am
+f3v	kcheol	kch	eol
+f3v	kchom	kch	om
+f3v	keam	ke	am
+f3v	koaiin	koaiin	
+f3v	kor	ko	r
+f3v	ochos	och	os
+f3v	oka	oka	
+f3v	okai	okai	
+f3v	okal	ok	al
+f3v	okary	oka	ry
+f3v	okeeor	oke	eor
+f3v	okeol	ok	eol
+f3v	okom	ok	om
+f3v	okor	ok	or
+f3v	oly	ol	y
+f3v	olytol	olytol	
+f3v	or	or	
+f3v	osh	osh	
+f3v	otchal	otch	al
+f3v	otcham	otch	am
+f3v	qodar	qo	dar
+f3v	qokchy	qok	chy
+f3v	qokshol	qoksh	ol
+f3v	qoteeol	qote	eol
+f3v	qotoy	qot	oy
+f3v	r	r	
+f3v	s	s	
+f3v	seees	seees	
+f3v	sha	sha	
+f3v	shar	sha	r
+f3v	sheam	she	am
+f3v	shkaiin	shka	iin
+f3v	sho	sho	
+f3v	shockho	shockh	o
+f3v	shol	sho	l
+f3v	tchor	tch	or
+f3v	y	y	
+f3v	ychear	ych	ear
+f3v	ykchy	yk	chy
+f3v	ykoaiin	ykoaiin	
+f3v	ytcheear	ytche	ear
+f3v	ytchy	yt	chy
+f3v	yty	yt	y
+f8v	ar	ar	
+f8v	chaiin	cha	iin
+f8v	chal	cha	l
+f8v	chan	cha	n
+f8v	char	cha	r
+f8v	chary	cha	ry
+f8v	chchotaiin	chchotaiin	
+f8v	chcky	chcky	
+f8v	cheain	che	ain
+f8v	cheal	che	al
+f8v	chean	chea	n
+f8v	chear	che	ar
+f8v	cheeky	chee	ky
+f8v	cheor	che	or
+f8v	chey	che	y
+f8v	cho	cho	
+f8v	chodey	chod	ey
+f8v	chokain	chok	ain
+f8v	chokchy	chok	chy
+f8v	chol	cho	l
+f8v	chor	cho	r
+f8v	chory	cho	ry
+f8v	chotain	chot	ain
+f8v	chykchy	chyk	chy
+f8v	ckham	ckha	m
+f8v	cpharom	cpharom	
+f8v	cthaiin	ctha	iin
+f8v	cthan	ctha	n
+f8v	cthar	ctha	r
+f8v	cthey	cthe	y
+f8v	cthol	ctho	l
+f8v	cthor	ctho	r
+f8v	cty	ct	y
+f8v	daiin	da	iin
+f8v	dain	da	in
+f8v	dal	da	l
+f8v	dar	da	r
+f8v	dchor	dch	or
+f8v	dol	do	l
+f8v	dolas	dolas	
+f8v	dshol	dsh	ol
+f8v	etaiin	etaiin	
+f8v	kaiin	ka	iin
+f8v	kchey	kch	ey
+f8v	kchol	kch	ol
+f8v	kchor	kch	or
+f8v	keoky	keo	ky
+f8v	kol	ko	l
+f8v	lokaiin	loka	iin
+f8v	oeesody	oeesody	
+f8v	okcholksh	okcholksh	
+f8v	okol	ok	ol
+f8v	oky	ok	y
+f8v	opcheaiin	opcheaiin	
+f8v	opydaiin	opydaiin	
+f8v	or	or	
+f8v	orchl	orch	l
+f8v	otaiin	ota	iin
+f8v	otchar	otch	ar
+f8v	oteey	ot	eey
+f8v	otol	ot	ol
+f8v	otorchy	otor	chy
+f8v	pchar	pch	ar
+f8v	pchy	pch	y
+f8v	qody	qo	dy
+f8v	raiin	ra	iin
+f8v	rol	ro	l
+f8v	ry	ry	
+f8v	saiin	sa	iin
+f8v	sar	sa	r
+f8v	satar	satar	
+f8v	scharchy	scharchy	
+f8v	shaiin	sha	iin
+f8v	shcthal	shcth	al
+f8v	sheaiin	shea	iin
+f8v	shealy	she	aly
+f8v	shear	she	ar
+f8v	shey	she	y
+f8v	sho	sho	
+f8v	shol	sho	l
+f8v	shor	sho	r
+f8v	sol	so	l
+f8v	sorain	sor	ain
+f8v	sy	sy	
+f8v	tchy	tch	y
+f8v	ytchy	yt	chy
+f3r	aiin	ai	in
+f3r	am	am	
+f3r	chag	cha	g
+f3r	chal	cha	l
+f3r	cham	cha	m
+f3r	cheody	che	ody
+f3r	cheol	che	ol
+f3r	cheor	che	or
+f3r	cho	cho	
+f3r	chol	cho	l
+f3r	cholcthom	cholcthom	
+f3r	chololy	chol	oly
+f3r	chom	cho	m
+f3r	chor	cho	r
+f3r	cthol	ctho	l
+f3r	cthom	ctho	m
+f3r	cthy	cthy	
+f3r	dago	dago	
+f3r	daiin	da	iin
+f3r	daimg	daimg	
+f3r	dair	da	ir
+f3r	dam	da	m
+f3r	damo	damo	
+f3r	ekshy	ek	shy
+f3r	ochor	och	or
+f3r	octhy	octh	y
+f3r	odaiin	oda	iin
+f3r	okadaiin	okadaiin	
+f3r	okeey	ok	eey
+f3r	okeom	oke	om
+f3r	okol	ok	ol
+f3r	oky	ok	y
+f3r	ol	ol	
+f3r	olchsy	olch	sy
+f3r	opchol	op	chol
+f3r	oporar	oporar	
+f3r	or	or	
+f3r	otaldam	otal	dam
+f3r	otchody	otch	ody
+f3r	otchol	ot	chol
+f3r	otchom	otch	om
+f3r	otchor	ot	chor
+f3r	oteol	ot	eol
+f3r	otolom	otol	om
+f3r	pcheol	pch	eol
+f3r	pcheoldom	pcheoldom	
+f3r	qo	qo	
+f3r	qocheor	qoch	eor
+f3r	qodaiin	qoda	iin
+f3r	qodair	qod	air
+f3r	qoeor	qo	eor
+f3r	qokchor	qok	chor
+f3r	qokeeodal	qokeeo	dal
+f3r	qokeey	qok	eey
+f3r	qokeom	qoke	om
+f3r	qokody	qok	ody
+f3r	qokol	qok	ol
+f3r	qokshey	qok	shey
+f3r	qopal	qop	al
+f3r	qopchor	qop	chor
+f3r	qopol	qop	ol
+f3r	qosaiin	qosaiin	
+f3r	qot	qot	
+f3r	qotcham	qotch	am
+f3r	qoteol	qot	eol
+f3r	qoty	qo	ty
+f3r	s	s	
+f3r	sam	sa	m
+f3r	schey	sch	ey
+f3r	schodam	scho	dam
+f3r	sheol	she	ol
+f3r	sheoldam	sheol	dam
+f3r	shey	she	y
+f3r	sho	sho	
+f3r	shodaiin	shoda	iin
+f3r	shol	sho	l
+f3r	shom	sho	m
+f3r	shor	sho	r
+f3r	soeom	soe	om
+f3r	soleeg	soleeg	
+f3r	sols	so	ls
+f3r	tsheoarom	tsheoarom	
+f3r	tsheos	tsh	eos
+f3r	ycheor	ych	eor
+f3r	ychtaiin	ychtaiin	
+f3r	ydar	yd	ar
+f3r	ysheor	ysh	eor
+f3r	yteody	yte	ody
+f2v	chan	cha	n
+f2v	chckom	chckom	
+f2v	chcthy	chcth	y
+f2v	cheaiin	chea	iin
+f2v	chees	che	es
+f2v	cheo	che	o
+f2v	cheol	che	ol
+f2v	cheor	che	or
+f2v	chodaiin	choda	iin
+f2v	chodain	chod	ain
+f2v	chody	cho	dy
+f2v	chokeos	chok	eos
+f2v	chokoishe	chokoishe	
+f2v	chol	cho	l
+f2v	cholo	chol	o
+f2v	chor	cho	r
+f2v	chotchey	chot	chey
+f2v	chr	chr	
+f2v	chty	cht	y
+f2v	chy	chy	
+f2v	daiiin	dai	iin
+f2v	daiin	da	iin
+f2v	dair	da	ir
+f2v	dolody	dol	ody
+f2v	dor	do	r
+f2v	kcho	kch	o
+f2v	kchor	kch	or
+f2v	kchy	kch	y
+f2v	keol	ke	ol
+f2v	kooiin	kooiin	
+f2v	loeees	loe	ees
+f2v	lshy	lsh	y
+f2v	o	o	
+f2v	odain	od	ain
+f2v	otaiin	ota	iin
+f2v	otchy	ot	chy
+f2v	pchor	pch	or
+f2v	qotcho	qotch	o
+f2v	qoteeey	qote	eey
+f2v	qoty	qo	ty
+f2v	s	s	
+f2v	shey	she	y
+f2v	sho	sho	
+f2v	shol	sho	l
+f2v	shty	sht	y
+f2v	shy	shy	
+f2v	tchor	tch	or
+f7r	chain	cha	in
+f7r	chald	chal	d
+f7r	charochy	charochy	
+f7r	chckhy	chckh	y
+f7r	cheodaiin	cheoda	iin
+f7r	cheody	che	ody
+f7r	chey	che	y
+f7r	chkoldy	chko	ldy
+f7r	cho	cho	
+f7r	choaiin	choaiin	
+f7r	chochy	cho	chy
+f7r	choiin	cho	iin
+f7r	chol	cho	l
+f7r	chor	cho	r
+f7r	chotchy	chot	chy
+f7r	choty	cho	ty
+f7r	cphey	cphe	y
+f7r	cthol	ctho	l
+f7r	daiin	da	iin
+f7r	dain	da	in
+f7r	dcheey	dch	eey
+f7r	dchey	dch	ey
+f7r	deeeese	deeeese	
+f7r	dold	dol	d
+f7r	dshoy	dsh	oy
+f7r	fchodaiin	fchodaiin	
+f7r	kchey	kch	ey
+f7r	kchod	kch	od
+f7r	kchos	kch	os
+f7r	keey	ke	ey
+f7r	keo	ke	o
+f7r	ksholo	ksholo	
+f7r	lochey	lo	chey
+f7r	oaiir	oa	iir
+f7r	odaiin	oda	iin
+f7r	oeeees	oee	ees
+f7r	okchey	ok	chey
+f7r	ol	ol	
+f7r	otaiin	ota	iin
+f7r	otchol	ot	chol
+f7r	otchor	ot	chor
+f7r	otchy	ot	chy
+f7r	qko	qk	o
+f7r	qokcho	qokch	o
+f7r	qokchy	qok	chy
+f7r	qokechy	qoke	chy
+f7r	qoos	qo	os
+f7r	qotchy	qot	chy
+f7r	qotoees	qoto	ees
+f7r	r	r	
+f7r	s	s	
+f7r	shckhy	shckh	y
+f7r	sheey	she	ey
+f7r	shey	she	y
+f7r	shody	sho	dy
+f7r	shol	sho	l
+f7r	shopchey	shopchey	
+f7r	shor	sho	r
+f7r	ychey	ych	ey
+f7r	ytcheey	ytch	eey
+f7v	aiin	ai	in
+f7v	chcphhy	chcphhy	
+f7v	cheeody	chee	ody
+f7v	cheey	che	ey
+f7v	cheol	che	ol
+f7v	chkeey	chk	eey
+f7v	cho	cho	
+f7v	chochy	cho	chy
+f7v	chokchy	chok	chy
+f7v	chorcheor	chorcheor	
+f7v	choschy	chos	chy
+f7v	cthd	cthd	
+f7v	cthol	ctho	l
+f7v	cthy	cthy	
+f7v	daiin	da	iin
+f7v	daiir	da	iir
+f7v	dain	da	in
+f7v	dair	da	ir
+f7v	dchodaiin	dchodaiin	
+f7v	deees	de	ees
+f7v	deol	de	ol
+f7v	dol	do	l
+f7v	dor	do	r
+f7v	dy	dy	
+f7v	dykchy	dyk	chy
+f7v	kcho	kch	o
+f7v	kchor	kch	or
+f7v	keeo	ke	eo
+f7v	kshy	ksh	y
+f7v	ky	ky	
+f7v	l	l	
+f7v	lshol	lsh	ol
+f7v	o	o	
+f7v	odaiin	oda	iin
+f7v	oeear	oe	ear
+f7v	oksho	oksh	o
+f7v	otshol	otsh	ol
+f7v	polyshy	polyshy	
+f7v	qokchy	qok	chy
+f7v	qoky	qo	ky
+f7v	qopchy	qop	chy
+f7v	qos	qo	s
+f7v	qotchey	qot	chey
+f7v	qotchy	qot	chy
+f7v	qoteeeo	qote	eeo
+f7v	r	r	
+f7v	sheod	she	od
+f7v	sheodaiin	sheodaiin	
+f7v	shey	she	y
+f7v	sho	sho	
+f7v	shol	sho	l
+f7v	tcheey	tch	eey
+f7v	tchody	tch	ody
+f7v	tey	te	y
+f7v	tshodody	tshodody	
+f7v	ty	ty	
+f4v	aram	ar	am
+f4v	chaiin	cha	iin
+f4v	char	cha	r
+f4v	chcthy	chcth	y
+f4v	cheog	cheo	g
+f4v	cheor	che	or
+f4v	cheory	cheo	ry
+f4v	chey	che	y
+f4v	choaiin	choaiin	
+f4v	chodain	chod	ain
+f4v	chokeody	choke	ody
+f4v	chokody	chok	ody
+f4v	chol	cho	l
+f4v	choldy	cho	ldy
+f4v	chopchy	chop	chy
+f4v	chor	cho	r
+f4v	choteol	chot	eol
+f4v	chtody	cht	ody
+f4v	chy	chy	
+f4v	cphody	cpho	dy
+f4v	cphydy	cphydy	
+f4v	cthey	cthe	y
+f4v	cthol	ctho	l
+f4v	cthory	ctho	ry
+f4v	cthy	cthy	
+f4v	cto	ct	o
+f4v	daiin	da	iin
+f4v	dlod	dl	od
+f4v	dolds	dold	s
+f4v	iiin	ii	in
+f4v	kcheor	kch	eor
+f4v	kchoy	kch	oy
+f4v	keey	ke	ey
+f4v	key	ke	y
+f4v	ksheo	ksh	eo
+f4v	o	o	
+f4v	ochody	och	ody
+f4v	ody	od	y
+f4v	okeody	oke	ody
+f4v	okeol	ok	eol
+f4v	ol	ol	
+f4v	otaiin	ota	iin
+f4v	otoiin	oto	iin
+f4v	otor	ot	or
+f4v	pchooiin	pchooiin	
+f4v	qocthy	qo	cthy
+f4v	qodaiin	qoda	iin
+f4v	qokey	qok	ey
+f4v	qooko	qooko	
+f4v	qotchoiin	qotcho	iin
+f4v	qotol	qot	ol
+f4v	qoty	qo	ty
+f4v	s	s	
+f4v	shaiin	sha	iin
+f4v	shar	sha	r
+f4v	sheeor	she	eor
+f4v	sheey	she	ey
+f4v	sheo	she	o
+f4v	shey	she	y
+f4v	shkchor	shk	chor
+f4v	sho	sho	
+f4v	shodaiin	shoda	iin
+f4v	shody	sho	dy
+f4v	shokchy	shok	chy
+f4v	shoky	sho	ky
+f4v	shor	sho	r
+f4v	shtaiin	shtaiin	
+f4v	torchy	tor	chy
+f4v	ytchoy	ytch	oy
+f5r	chan	cha	n
+f5r	cheo	che	o
+f5r	cheor	che	or
+f5r	chey	che	y
+f5r	chkoy	chk	oy
+f5r	chocthy	cho	cthy
+f5r	chody	cho	dy
+f5r	cholols	cholo	ls
+f5r	chy	chy	
+f5r	ckhoy	ckho	y
+f5r	cthey	cthe	y
+f5r	cthy	cthy	
+f5r	daiin	da	iin
+f5r	dkshy	dk	shy
+f5r	dy	dy	
+f5r	fchoy	fch	oy
+f5r	kchody	kch	ody
+f5r	kchy	kch	y
+f5r	keey	ke	ey
+f5r	oaiin	oa	iin
+f5r	oar	oa	r
+f5r	ochey	och	ey
+f5r	okey	ok	ey
+f5r	olsy	ol	sy
+f5r	otain	ot	ain
+f5r	otan	ota	n
+f5r	otchy	ot	chy
+f5r	otol	ot	ol
+f5r	qoaiin	qoa	iin
+f5r	qoeeey	qoe	eey
+f5r	qoeor	qo	eor
+f5r	qokaiin	qoka	iin
+f5r	qotcheo	qotch	eo
+f5r	qotchody	qotch	ody
+f5r	qotoeey	qoto	eey
+f5r	qoykeeey	qoykeeey	
+f5r	s	s	
+f5r	sheody	she	ody
+f5r	sho	sho	
+f5r	shodaiin	shoda	iin
+f5r	shody	sho	dy
+f5r	shotshy	shot	shy
+f5r	tchy	tch	y
+f10r	aiin	ai	in
+f10r	am	am	
+f10r	cfhy	cfhy	
+f10r	chaiin	cha	iin
+f10r	chair	cha	ir
+f10r	char	cha	r
+f10r	chcthy	chcth	y
+f10r	chocthy	cho	cthy
+f10r	chodaiin	choda	iin
+f10r	chol	cho	l
+f10r	cholor	cho	lor
+f10r	chopchal	chopch	al
+f10r	chor	cho	r
+f10r	chorchy	chor	chy
+f10r	chtchor	cht	chor
+f10r	chty	cht	y
+f10r	chy	chy	
+f10r	ckhy	ckhy	
+f10r	cth	cth	
+f10r	cthaiin	ctha	iin
+f10r	ctho	ctho	
+f10r	cthoor	ctho	or
+f10r	cthor	ctho	r
+f10r	cthy	cthy	
+f10r	cthyd	cthyd	
+f10r	daiin	da	iin
+f10r	dain	da	in
+f10r	dair	da	ir
+f10r	dar	da	r
+f10r	dchey	dch	ey
+f10r	dchy	dch	y
+f10r	dy	dy	
+f10r	etyd	etyd	
+f10r	kaiiin	kai	iin
+f10r	kchaiin	kcha	iin
+f10r	kom	ko	m
+f10r	o	o	
+f10r	octhody	octh	ody
+f10r	ody	od	y
+f10r	oky	ok	y
+f10r	or	or	
+f10r	os	os	
+f10r	osain	os	ain
+f10r	otar	ot	ar
+f10r	otol	ot	ol
+f10r	otor	ot	or
+f10r	otytchol	otytchol	
+f10r	oykchor	oykchor	
+f10r	pchocthy	pcho	cthy
+f10r	pchodol	pcho	dol
+f10r	qoctholy	qocth	oly
+f10r	qokchol	qok	chol
+f10r	qokchy	qok	chy
+f10r	qotchol	qot	chol
+f10r	qotchor	qot	chor
+f10r	qotchy	qot	chy
+f10r	qotor	qot	or
+f10r	qoty	qo	ty
+f10r	shor	sho	r
+f10r	shy	shy	
+f10r	sor	so	r
+f10r	taiin	ta	iin
+f10r	tchy	tch	y
+f10r	y	y	
+f10r	ycheor	ych	eor
+f10r	ypch	ypch	
+f10r	ytoiin	yto	iin
+f10r	yty	yt	y
+f13v	chey	che	y
+f13v	cho	cho	
+f13v	chodal	cho	dal
+f13v	choty	cho	ty
+f13v	chtoiin	chto	iin
+f13v	chy	chy	
+f13v	cphol	cpho	l
+f13v	cthody	ctho	dy
+f13v	cthor	ctho	r
+f13v	d	d	
+f13v	daiin	da	iin
+f13v	dain	da	in
+f13v	dairod	dair	od
+f13v	dal	da	l
+f13v	dchy	dch	y
+f13v	dy	dy	
+f13v	foldaiin	foldaiin	
+f13v	kald	kal	d
+f13v	kchey	kch	ey
+f13v	kchod	kch	od
+f13v	kchor	kch	or
+f13v	koair	ko	air
+f13v	l	l	
+f13v	o	o	
+f13v	octhos	octh	os
+f13v	okal	ok	al
+f13v	okchy	ok	chy
+f13v	oko	ok	o
+f13v	okos	ok	os
+f13v	okshy	ok	shy
+f13v	ol	ol	
+f13v	olcphy	olcphy	
+f13v	otal	ot	al
+f13v	otchol	ot	chol
+f13v	otchy	ot	chy
+f13v	otol	ot	ol
+f13v	oty	ot	y
+f13v	qocky	qocky	
+f13v	qocthy	qo	cthy
+f13v	qokchory	qokcho	ry
+f13v	qokchy	qok	chy
+f13v	qokod	qok	od
+f13v	qokol	qok	ol
+f13v	qoky	qo	ky
+f13v	qotyd	qoty	d
+f13v	s	s	
+f13v	sho	sho	
+f13v	shol	sho	l
+f13v	shon	sho	n
+f13v	shor	sho	r
+f13v	taiin	ta	iin
+f13v	tal	ta	l
+f13v	tchtod	tchtod	
+f13v	y	y	
+f13v	ykol	yk	ol
+f13v	ytal	yt	al
+f9v	ar	ar	
+f9v	cfhol	cfhol	
+f9v	chkaiin	chka	iin
+f9v	chody	cho	dy
+f9v	chol	cho	l
+f9v	chor	cho	r
+f9v	choy	cho	y
+f9v	chshoty	chshoty	
+f9v	chty	cht	y
+f9v	chy	chy	
+f9v	chyty	chy	ty
+f9v	ckhy	ckhy	
+f9v	cphol	cpho	l
+f9v	ctchy	ct	chy
+f9v	cthod	ctho	d
+f9v	cthor	ctho	r
+f9v	cthy	cthy	
+f9v	daiiin	dai	iin
+f9v	daiin	da	iin
+f9v	daim	dai	m
+f9v	daly	da	ly
+f9v	dary	da	ry
+f9v	dchor	dch	or
+f9v	dor	do	r
+f9v	dy	dy	
+f9v	fochor	fo	chor
+f9v	kaiin	ka	iin
+f9v	kchol	kch	ol
+f9v	ksheody	kshe	ody
+f9v	kyty	kyty	
+f9v	odol	od	ol
+f9v	oeees	oe	ees
+f9v	oky	ok	y
+f9v	olcfholy	olcfholy	
+f9v	oporody	oporody	
+f9v	opy	op	y
+f9v	otaiin	ota	iin
+f9v	otal	ot	al
+f9v	otchy	ot	chy
+f9v	otol	ot	ol
+f9v	oty	ot	y
+f9v	pchor	pch	or
+f9v	qo	qo	
+f9v	qoaiin	qoa	iin
+f9v	qofol	qof	ol
+f9v	qokaiin	qoka	iin
+f9v	qokcho	qokch	o
+f9v	qopchypcho	qopchypcho	
+f9v	qotor	qot	or
+f9v	rokyd	rokyd	
+f9v	shol	sho	l
+f9v	shor	sho	r
+f9v	soiin	so	iin
+f9v	tch	tch	
+f9v	toldy	to	ldy
+f9v	tor	to	r
+f9v	y	y	
+f9v	ychor	ych	or
+f9v	ykaiin	yka	iin
+f9v	ykey	yk	ey
+f9v	yko	yk	o
+f9v	ypcheey	ypch	eey
+f9v	ypchy	yp	chy
+f9v	ytey	yt	ey
+f9v	ytoldy	yto	ldy
+f16v	ch	ch	
+f16v	char	cha	r
+f16v	chcfhhy	chcfhhy	
+f16v	chckhy	chckh	y
+f16v	chcthody	chcth	ody
+f16v	chcthy	chcth	y
+f16v	chkar	chk	ar
+f16v	chkchy	chk	chy
+f16v	chody	cho	dy
+f16v	chokchy	chok	chy
+f16v	chol	cho	l
+f16v	chor	cho	r
+f16v	chotol	chot	ol
+f16v	choy	cho	y
+f16v	chpchey	chp	chey
+f16v	chpchol	chp	chol
+f16v	chy	chy	
+f16v	chypchy	chypchy	
+f16v	chyty	chy	ty
+f16v	cphod	cpho	d
+f16v	cthor	ctho	r
+f16v	daiin	da	iin
+f16v	dairin	dair	in
+f16v	dal	da	l
+f16v	dan	da	n
+f16v	dchol	dch	ol
+f16v	dshy	dsh	y
+f16v	dy	dy	
+f16v	kchy	kch	y
+f16v	koshet	koshet	
+f16v	ky	ky	
+f16v	oaorar	oaorar	
+f16v	okaiin	oka	iin
+f16v	okytaiin	okytaiin	
+f16v	otain	ot	ain
+f16v	otchor	ot	chor
+f16v	otor	ot	or
+f16v	oty	ot	y
+f16v	pchocthy	pcho	cthy
+f16v	pchocty	pchocty	
+f16v	pchroiin	pchroiin	
+f16v	qokchocthor	qokchocthor	
+f16v	qokchy	qok	chy
+f16v	qot	qot	
+f16v	qotchy	qot	chy
+f16v	qoty	qo	ty
+f16v	s	s	
+f16v	saiin	sa	iin
+f16v	sholo	shol	o
+f16v	shory	sho	ry
+f16v	sokar	so	kar
+f16v	sor	so	r
+f16v	sy	sy	
+f16v	ty	ty	
+f16v	y	y	
+f16v	ykchy	yk	chy
+f16v	yky	yk	y
+f16v	ytchor	yt	chor
+f16v	ytchy	yt	chy
+f10v	aiin	ai	in
+f10v	chckhan	chckh	an
+f10v	chcthor	chcth	or
+f10v	cheky	che	ky
+f10v	chodaiin	choda	iin
+f10v	choiin	cho	iin
+f10v	chol	cho	l
+f10v	chor	cho	r
+f10v	chy	chy	
+f10v	ckhy	ckhy	
+f10v	cthor	ctho	r
+f10v	cthy	cthy	
+f10v	daiin	da	iin
+f10v	dain	da	in
+f10v	dsho	dsh	o
+f10v	dy	dy	
+f10v	kchol	kch	ol
+f10v	ky	ky	
+f10v	ol	ol	
+f10v	otydy	oty	dy
+f10v	paiin	pa	iin
+f10v	pcheey	pch	eey
+f10v	qokchy	qok	chy
+f10v	qokol	qok	ol
+f10v	qot	qot	
+f10v	qotchey	qot	chey
+f10v	qotchy	qot	chy
+f10v	qotchytor	qotchytor	
+f10v	qotoiin	qoto	iin
+f10v	qotor	qot	or
+f10v	qoty	qo	ty
+f10v	sain	sa	in
+f10v	shcthhy	shcthhy	
+f10v	shcthy	shcth	y
+f10v	sheo	she	o
+f10v	sho	sho	
+f10v	shoiin	sho	iin
+f10v	ty	ty	
+f10v	ykeey	yk	eey
+f10v	ytey	yt	ey
+f10v	ytor	yt	or
+f9r	aiin	ai	in
+f9r	chaiin	cha	iin
+f9r	chcthod	chcth	od
+f9r	chdy	chd	y
+f9r	chey	che	y
+f9r	choctoy	choctoy	
+f9r	chodar	cho	dar
+f9r	chodykchy	chodykchy	
+f9r	chokcho	chokch	o
+f9r	chokoiin	choko	iin
+f9r	chol	cho	l
+f9r	choly	cho	ly
+f9r	chor	cho	r
+f9r	chy	chy	
+f9r	chyky	chy	ky
+f9r	cphy	cphy	
+f9r	cthey	cthe	y
+f9r	ctho	ctho	
+f9r	cthoaiin	cthoaiin	
+f9r	cthor	ctho	r
+f9r	cthy	cthy	
+f9r	d	d	
+f9r	daiin	da	iin
+f9r	dal	da	l
+f9r	dayty	dayty	
+f9r	dchy	dch	y
+f9r	dor	do	r
+f9r	dsholdy	dsho	ldy
+f9r	dy	dy	
+f9r	koraiin	koraiin	
+f9r	ocho	och	o
+f9r	odaiin	oda	iin
+f9r	okaiir	oka	iir
+f9r	okain	ok	ain
+f9r	okchody	okch	ody
+f9r	okoiin	oko	iin
+f9r	okor	ok	or
+f9r	or	or	
+f9r	orchey	or	chey
+f9r	ot	ot	
+f9r	otaiin	ota	iin
+f9r	otar	ot	ar
+f9r	otchol	ot	chol
+f9r	oykeey	oykeey	
+f9r	pshoain	psho	ain
+f9r	qokchy	qok	chy
+f9r	qotcho	qotch	o
+f9r	qotod	qot	od
+f9r	qotol	qot	ol
+f9r	ram	ra	m
+f9r	s	s	
+f9r	saiin	sa	iin
+f9r	sary	sa	ry
+f9r	shaiin	sha	iin
+f9r	shar	sha	r
+f9r	shol	sho	l
+f9r	shor	sho	r
+f9r	shy	shy	
+f9r	shydal	shydal	
+f9r	sor	so	r
+f9r	sy	sy	
+f9r	tchol	tch	ol
+f9r	tchy	tch	y
+f9r	toeoky	toeoky	
+f9r	toiin	to	iin
+f9r	tydlo	tydlo	
+f9r	ytaiin	yta	iin
+f9r	ytol	yt	ol
+f9r	ytor	yt	or
+f16r	aiin	ai	in
+f16r	cho	cho	
+f16r	choky	cho	ky
+f16r	chor	cho	r
+f16r	choty	cho	ty
+f16r	chs	chs	
+f16r	chy	chy	
+f16r	cthy	cthy	
+f16r	d	d	
+f16r	daiin	da	iin
+f16r	dal	da	l
+f16r	dalchy	dal	chy
+f16r	deeeod	dee	eod
+f16r	dl	dl	
+f16r	doal	do	al
+f16r	dor	do	r
+f16r	dy	dy	
+f16r	dyky	dy	ky
+f16r	fchol	fch	ol
+f16r	kch	kch	
+f16r	kchy	kch	y
+f16r	koiin	ko	iin
+f16r	kol	ko	l
+f16r	ky	ky	
+f16r	ody	od	y
+f16r	oeees	oe	ees
+f16r	oeesordy	oeesordy	
+f16r	okal	ok	al
+f16r	okchy	ok	chy
+f16r	opchy	op	chy
+f16r	orom	or	om
+f16r	oshaiin	oshaiin	
+f16r	otey	ot	ey
+f16r	otody	ot	ody
+f16r	otol	ot	ol
+f16r	pocheody	pocheody	
+f16r	qokol	qok	ol
+f16r	qoky	qo	ky
+f16r	qopchey	qop	chey
+f16r	qoy	qo	y
+f16r	s	s	
+f16r	saiin	sa	iin
+f16r	schy	sch	y
+f16r	shcthy	shcth	y
+f16r	sheal	she	al
+f16r	shey	she	y
+f16r	sho	sho	
+f16r	shocthy	sho	cthy
+f16r	shody	sho	dy
+f16r	shor	sho	r
+f16r	shotchy	shot	chy
+f16r	shtshy	sht	shy
+f16r	sokchy	sok	chy
+f16r	sykaiin	sykaiin	
+f16r	tchokyd	tchokyd	
+f16r	tchor	tch	or
+f16r	toaiin	toaiin	
+f16r	toror	tor	or
+f16r	ty	ty	
+f16r	y	y	
+f16r	ychy	ych	y
+f16r	ychykchy	ychykchy	
+f16r	ydain	yd	ain
+f16r	ydor	yd	or
+f16r	ykair	yk	air
+f16r	yky	yk	y
+f16r	ypchocfy	ypchocfy	
+f16r	ytaiin	yta	iin
+f13r	cfholdy	cfholdy	
+f13r	chckhy	chckh	y
+f13r	chol	cho	l
+f13r	chor	cho	r
+f13r	d	d	
+f13r	daiin	da	iin
+f13r	daldy	da	ldy
+f13r	dar	da	r
+f13r	dchg	dch	g
+f13r	dchol	dch	ol
+f13r	dchor	dch	or
+f13r	dchy	dch	y
+f13r	doaiin	doaiin	
+f13r	dol	do	l
+f13r	dor	do	r
+f13r	dpchy	dpchy	
+f13r	dy	dy	
+f13r	dypchy	dypchy	
+f13r	kchky	kch	ky
+f13r	kchol	kch	ol
+f13r	kchy	kch	y
+f13r	oeees	oe	ees
+f13r	oiin	oi	in
+f13r	okchal	okch	al
+f13r	okchey	ok	chey
+f13r	okchor	ok	chor
+f13r	okchy	ok	chy
+f13r	okorory	okorory	
+f13r	oldy	ol	dy
+f13r	opchor	op	chor
+f13r	opchy	op	chy
+f13r	otchol	ot	chol
+f13r	otchor	ot	chor
+f13r	qodchy	qod	chy
+f13r	qokchy	qok	chy
+f13r	qokhy	qokhy	
+f13r	qoky	qo	ky
+f13r	qopchy	qop	chy
+f13r	qotchol	qot	chol
+f13r	s	s	
+f13r	shaiin	sha	iin
+f13r	shey	she	y
+f13r	shkchy	shk	chy
+f13r	shochy	sho	chy
+f13r	shol	sho	l
+f13r	shorodo	shorodo	
+f13r	shy	shy	
+f13r	sotchy	sot	chy
+f13r	tchor	tch	or
+f13r	torchy	tor	chy
+f13r	torshor	torshor	
+f13r	tshy	tsh	y
+f13r	y	y	
+f13r	ydal	yd	al
+f13r	ykchy	yk	chy
+f13r	ykoly	yk	oly
+f13r	ykor	yk	or
+f13r	ytchy	yt	chy
+f13r	ytshy	yt	shy
+f14v	chckhy	chckh	y
+f14v	chcthy	chcth	y
+f14v	chky	chk	y
+f14v	cho	cho	
+f14v	chokchy	chok	chy
+f14v	chokshor	chokshor	
+f14v	choky	cho	ky
+f14v	chol	cho	l
+f14v	chy	chy	
+f14v	chytshy	chyt	shy
+f14v	ctholdg	cthold	g
+f14v	cthor	ctho	r
+f14v	cthy	cthy	
+f14v	d	d	
+f14v	daiin	da	iin
+f14v	dair	da	ir
+f14v	dam	da	m
+f14v	dardy	dar	dy
+f14v	darody	dar	ody
+f14v	dchckhy	dch	ckhy
+f14v	dchyd	dchy	d
+f14v	dol	do	l
+f14v	ds	ds	
+f14v	dshy	dsh	y
+f14v	dy	dy	
+f14v	dydy	dy	dy
+f14v	dykchy	dyk	chy
+f14v	dyoty	dyoty	
+f14v	dytchy	dyt	chy
+f14v	kchy	kch	y
+f14v	kol	ko	l
+f14v	ksho	ksh	o
+f14v	kshy	ksh	y
+f14v	ky	ky	
+f14v	n	n	
+f14v	o	o	
+f14v	odyd	odyd	
+f14v	okchor	ok	chor
+f14v	okshody	oksh	ody
+f14v	okshy	ok	shy
+f14v	otchy	ot	chy
+f14v	oty	ot	y
+f14v	otyshy	oty	shy
+f14v	oy	oy	
+f14v	pdychoiin	pdychoiin	
+f14v	qotchy	qot	chy
+f14v	qoty	qo	ty
+f14v	shokshor	shokshor	
+f14v	ty	ty	
+f14v	ychy	ych	y
+f14v	ydain	yd	ain
+f14v	yfodain	yfodain	
+f14v	ykaiin	yka	iin
+f14v	ykhhy	ykhhy	
+f14v	ykshy	yk	shy
+f14v	ypchor	yp	chor
+f14v	yty	yt	y
+f14v	ytychy	ytychy	
+f11v	arg	ar	g
+f11v	chckhy	chckh	y
+f11v	chold	chol	d
+f11v	choldy	cho	ldy
+f11v	chololcr	chololcr	
+f11v	chor	cho	r
+f11v	chyky	chy	ky
+f11v	cphar	cpha	r
+f11v	cthey	cthe	y
+f11v	ctho	ctho	
+f11v	cthor	ctho	r
+f11v	daiin	da	iin
+f11v	dain	da	in
+f11v	dam	da	m
+f11v	dan	da	n
+f11v	dchy	dch	y
+f11v	ddy	ddy	
+f11v	dor	do	r
+f11v	dy	dy	
+f11v	kchy	kch	y
+f11v	ksho	ksh	o
+f11v	oky	ok	y
+f11v	otchor	ot	chor
+f11v	poldchody	poldchody	
+f11v	qokchd	qokch	d
+f11v	qokchor	qok	chor
+f11v	qoky	qo	ky
+f11v	qot	qot	
+f11v	qoteey	qot	eey
+f11v	qoty	qo	ty
+f11v	s	s	
+f11v	shcphy	shcphy	
+f11v	shcthy	shcth	y
+f11v	shol	sho	l
+f11v	shordy	shor	dy
+f11v	shy	shy	
+f11v	soydy	soydy	
+f11v	tchey	tch	ey
+f11v	tchy	tch	y
+f11v	y	y	
+f11v	ycheor	ych	eor
+f11v	ykchy	yk	chy
+f15v	aiin	ai	in
+f15v	cheor	che	or
+f15v	chody	cho	dy
+f15v	choiin	cho	iin
+f15v	choky	cho	ky
+f15v	chol	cho	l
+f15v	chor	cho	r
+f15v	choty	cho	ty
+f15v	chy	chy	
+f15v	coy	coy	
+f15v	cthoiin	ctho	iin
+f15v	cthor	ctho	r
+f15v	cthy	cthy	
+f15v	daiin	da	iin
+f15v	dar	da	r
+f15v	doiin	do	iin
+f15v	dtchan	dtchan	
+f15v	kaiin	ka	iin
+f15v	kan	ka	n
+f15v	octhol	octh	ol
+f15v	oiin	oi	in
+f15v	okaiin	oka	iin
+f15v	okeor	ok	eor
+f15v	ol	ol	
+f15v	ols	ol	s
+f15v	opchordy	opchor	dy
+f15v	or	or	
+f15v	oro	or	o
+f15v	orshy	or	shy
+f15v	otchol	ot	chol
+f15v	otchor	ot	chor
+f15v	otchy	ot	chy
+f15v	oty	ot	y
+f15v	poror	por	or
+f15v	qokaiin	qoka	iin
+f15v	qokor	qok	or
+f15v	qoky	qo	ky
+f15v	qotchey	qot	chey
+f15v	qotchod	qotch	od
+f15v	r	r	
+f15v	s	s	
+f15v	sho	sho	
+f15v	shol	sho	l
+f15v	sol	so	l
+f15v	sor	so	r
+f15v	tor	to	r
+f15v	ytchor	yt	chor
+f15r	chaiin	cha	iin
+f15r	chckhhy	chckhhy	
+f15r	chdy	chd	y
+f15r	chl	chl	
+f15r	chodaiin	choda	iin
+f15r	chol	cho	l
+f15r	chor	cho	r
+f15r	choross	choross	
+f15r	chos	cho	s
+f15r	chtols	chto	ls
+f15r	chy	chy	
+f15r	ckhaiin	ckha	iin
+f15r	cthaiin	ctha	iin
+f15r	cthl	cthl	
+f15r	ctholy	ctho	ly
+f15r	cthy	cthy	
+f15r	daiin	da	iin
+f15r	dain	da	in
+f15r	daky	da	ky
+f15r	dchy	dch	y
+f15r	dolchds	dolchds	
+f15r	dom	do	m
+f15r	dor	do	r
+f15r	dy	dy	
+f15r	ithar	ith	ar
+f15r	kaiin	ka	iin
+f15r	kchy	kch	y
+f15r	keocthy	keo	cthy
+f15r	ko	ko	
+f15r	kol	ko	l
+f15r	koly	ko	ly
+f15r	octhain	octh	ain
+f15r	odaiin	oda	iin
+f15r	okaiin	oka	iin
+f15r	okear	ok	ear
+f15r	okor	ok	or
+f15r	okshy	ok	shy
+f15r	oly	ol	y
+f15r	otaiin	ota	iin
+f15r	otcho	otch	o
+f15r	otchor	ot	chor
+f15r	qokaiin	qoka	iin
+f15r	qokchor	qok	chor
+f15r	qotchor	qot	chor
+f15r	qotchy	qot	chy
+f15r	qotor	qot	or
+f15r	r	r	
+f15r	s	s	
+f15r	saiiin	sai	iin
+f15r	saiin	sa	iin
+f15r	sal	sa	l
+f15r	scheaiin	scheaiin	
+f15r	shan	sha	n
+f15r	sheey	she	ey
+f15r	shey	she	y
+f15r	shkaiin	shka	iin
+f15r	sho	sho	
+f15r	shocthy	sho	cthy
+f15r	shor	sho	r
+f15r	shoty	sho	ty
+f15r	shy	shy	
+f15r	sky	sk	y
+f15r	sol	so	l
+f15r	sy	sy	
+f15r	tchaly	tch	aly
+f15r	tcheor	tch	eor
+f15r	tol	to	l
+f15r	tshor	tsh	or
+f15r	tydy	ty	dy
+f15r	y	y	
+f15r	ychain	ych	ain
+f15r	ykshol	yksh	ol
+f15r	ytol	yt	ol
+f11r	cfhy	cfhy	
+f11r	chaiin	cha	iin
+f11r	chodl	chod	l
+f11r	chody	cho	dy
+f11r	chol	cho	l
+f11r	choty	cho	ty
+f11r	chy	chy	
+f11r	cphy	cphy	
+f11r	cthy	cthy	
+f11r	d	d	
+f11r	daiin	da	iin
+f11r	dain	da	in
+f11r	dair	da	ir
+f11r	dchol	dch	ol
+f11r	dky	dk	y
+f11r	dy	dy	
+f11r	kchol	kch	ol
+f11r	kchy	kch	y
+f11r	kshy	ksh	y
+f11r	odl	od	l
+f11r	okchol	ok	chol
+f11r	otol	ot	ol
+f11r	qodor	qod	or
+f11r	qotchy	qot	chy
+f11r	qoty	qo	ty
+f11r	s	s	
+f11r	schoal	scho	al
+f11r	shey	she	y
+f11r	shfydaiin	shfydaiin	
+f11r	shor	sho	r
+f11r	shoyty	shoyty	
+f11r	socthody	socthody	
+f11r	tchody	tch	ody
+f11r	tchol	tch	ol
+f11r	tshol	tsh	ol
+f11r	y	y	
+f11r	ykchor	yk	chor
+f11r	ykychy	ykychy	
+f11r	ytchoky	ytcho	ky
+f11r	ytchy	yt	chy
+f14r	chckhy	chckh	y
+f14r	cheos	che	os
+f14r	chey	che	y
+f14r	chod	cho	d
+f14r	chodalg	chodal	g
+f14r	chody	cho	dy
+f14r	chok	chok	
+f14r	choor	cho	or
+f14r	chopol	chop	ol
+f14r	chy	chy	
+f14r	da	da	
+f14r	daiin	da	iin
+f14r	dain	da	in
+f14r	dalo	dal	o
+f14r	dar	da	r
+f14r	dchokchy	dchokchy	
+f14r	dol	do	l
+f14r	dorody	dor	ody
+f14r	dy	dy	
+f14r	kchor	kch	or
+f14r	kchy	kch	y
+f14r	keor	ke	or
+f14r	koiin	ko	iin
+f14r	kol	ko	l
+f14r	o	o	
+f14r	ockhy	ockh	y
+f14r	oir	oi	r
+f14r	okchydy	okchydy	
+f14r	okol	ok	ol
+f14r	okor	ok	or
+f14r	olchy	ol	chy
+f14r	olol	ol	ol
+f14r	otcho	otch	o
+f14r	otchody	otch	ody
+f14r	pcho	pch	o
+f14r	qokchol	qok	chol
+f14r	qokchy	qok	chy
+f14r	qotchor	qot	chor
+f14r	qotchy	qot	chy
+f14r	qotolo	qotol	o
+f14r	qoty	qo	ty
+f14r	s	s	
+f14r	schol	sch	ol
+f14r	shey	she	y
+f14r	sho	sho	
+f14r	shoiin	sho	iin
+f14r	shor	sho	r
+f14r	shoty	sho	ty
+f14r	shy	shy	
+f14r	sodaiin	soda	iin
+f14r	sody	so	dy
+f14r	soiiin	soi	iin
+f14r	soshy	so	shy
+f14r	sy	sy	
+f14r	tchyky	tchyky	
+f14r	ty	ty	
+f14r	ychol	ych	ol
+f14r	ydaiin	yda	iin
+f14r	ykaiin	yka	iin
+f14r	ykeey	yk	eey
+f14r	ykeeyky	ykeeyky	
+f14r	ykeody	yke	ody
+f19r	chan	cha	n
+f19r	chckhy	chckh	y
+f19r	cho	cho	
+f19r	chol	cho	l
+f19r	choldy	cho	ldy
+f19r	chor	cho	r
+f19r	chordy	chor	dy
+f19r	cthar	ctha	r
+f19r	cthor	ctho	r
+f19r	cthyd	cthyd	
+f19r	daiin	da	iin
+f19r	daiinol	daiin	ol
+f19r	daky	da	ky
+f19r	dal	da	l
+f19r	dar	da	r
+f19r	dchydy	dchy	dy
+f19r	dor	do	r
+f19r	dorl	dor	l
+f19r	dshy	dsh	y
+f19r	dy	dy	
+f19r	dytchy	dyt	chy
+f19r	dyty	dy	ty
+f19r	kchor	kch	or
+f19r	kchy	kch	y
+f19r	ky	ky	
+f19r	octhor	octh	or
+f19r	or	or	
+f19r	os	os	
+f19r	oscheor	oscheor	
+f19r	otchy	ot	chy
+f19r	otytchy	otytchy	
+f19r	pchor	pch	or
+f19r	qodchy	qod	chy
+f19r	qokorar	qokorar	
+f19r	qoky	qo	ky
+f19r	qolody	qol	ody
+f19r	qotchor	qot	chor
+f19r	qotchy	qot	chy
+f19r	qotshy	qot	shy
+f19r	shdaiin	shda	iin
+f19r	shy	shy	
+f19r	tchy	tch	y
+f19r	tdaiin	tdaiin	
+f19r	y	y	
+f19r	ykchor	yk	chor
+f19r	yky	yk	y
+f19r	yshor	ysh	or
+f19r	ytchor	yt	chor
+f22v	chkoldy	chko	ldy
+f22v	chocthy	cho	cthy
+f22v	chol	cho	l
+f22v	chor	cho	r
+f22v	chory	cho	ry
+f22v	cthy	cthy	
+f22v	daiin	da	iin
+f22v	dam	da	m
+f22v	dor	do	r
+f22v	dory	do	ry
+f22v	dshor	dsh	or
+f22v	dy	dy	
+f22v	fshor	fshor	
+f22v	kaiin	ka	iin
+f22v	kcheor	kch	eor
+f22v	kchorl	kchorl	
+f22v	kchy	kch	y
+f22v	odaiin	oda	iin
+f22v	ofchar	ofch	ar
+f22v	okchain	okch	ain
+f22v	okshor	oksh	or
+f22v	oky	ok	y
+f22v	olshly	olsh	ly
+f22v	or	or	
+f22v	otaiin	ota	iin
+f22v	otam	ot	am
+f22v	otchaiin	otcha	iin
+f22v	otchy	ot	chy
+f22v	otchyky	otchyky	
+f22v	otdy	ot	dy
+f22v	oty	ot	y
+f22v	pysaiinor	pysaiinor	
+f22v	qokchol	qok	chol
+f22v	qokchy	qok	chy
+f22v	qokol	qok	ol
+f22v	qoky	qo	ky
+f22v	qotchy	qot	chy
+f22v	s	s	
+f22v	saiin	sa	iin
+f22v	sho	sho	
+f22v	shody	sho	dy
+f22v	shol	sho	l
+f22v	shotoly	shot	oly
+f22v	shoty	sho	ty
+f22v	shy	shy	
+f22v	sokaiin	sokaiin	
+f22v	sor	so	r
+f22v	tchol	tch	ol
+f22v	tchor	tch	or
+f22v	tchy	tch	y
+f22v	y	y	
+f22v	ychky	ych	ky
+f22v	ychor	ych	or
+f22v	ychy	ych	y
+f22v	ytaiin	yta	iin
+f22v	ytal	yt	al
+f22v	ytchol	yt	chol
+f17r	chckho	chckh	o
+f17r	chear	che	ar
+f17r	cheteg	chete	g
+f17r	cho	cho	
+f17r	chog	cho	g
+f17r	choky	cho	ky
+f17r	chol	cho	l
+f17r	choldshy	chold	shy
+f17r	chop	chop	
+f17r	chor	cho	r
+f17r	chotom	chot	om
+f17r	chy	chy	
+f17r	chypcham	chypcham	
+f17r	ckhody	ckho	dy
+f17r	cphaldy	cpha	ldy
+f17r	cphor	cpho	r
+f17r	cthar	ctha	r
+f17r	cthey	cthe	y
+f17r	cthy	cthy	
+f17r	daiiin	dai	iin
+f17r	dair	da	ir
+f17r	dar	da	r
+f17r	daram	dar	am
+f17r	dchchy	dch	chy
+f17r	dcheor	dch	eor
+f17r	dody	do	dy
+f17r	dor	do	r
+f17r	dychear	dychear	
+f17r	fshody	fshody	
+f17r	ksheo	ksh	eo
+f17r	mol	mol	
+f17r	o	o	
+f17r	ods	od	s
+f17r	okaiin	oka	iin
+f17r	okchom	okch	om
+f17r	okor	ok	or
+f17r	okshy	ok	shy
+f17r	olaiin	ola	iin
+f17r	oldckhy	old	ckhy
+f17r	opchordy	opchor	dy
+f17r	opydg	opydg	
+f17r	opydy	opydy	
+f17r	or	or	
+f17r	otchol	ot	chol
+f17r	otchy	ot	chy
+f17r	qodam	qo	dam
+f17r	qodar	qo	dar
+f17r	qodcthy	qod	cthy
+f17r	qody	qo	dy
+f17r	qof	qof	
+f17r	qokcheor	qokch	eor
+f17r	qokchy	qok	chy
+f17r	qokol	qok	ol
+f17r	qor	qo	r
+f17r	schar	sch	ar
+f17r	shol	sho	l
+f17r	shor	sho	r
+f17r	som	so	m
+f17r	soy	so	y
+f17r	tsho	tsh	o
+f17r	y	y	
+f17r	ychekchy	ychekchy	
+f17r	ychod	ych	od
+f17r	ydair	yd	air
+f17r	ydar	yd	ar
+f17r	ykchy	yk	chy
+f17r	ypaim	ypaim	
+f17r	ypchy	yp	chy
+f17r	ypod	yp	od
+f24v	cfarsa	cfarsa	
+f24v	chcphy	chcph	y
+f24v	chcth	chcth	
+f24v	chcthy	chcth	y
+f24v	chear	che	ar
+f24v	cheeodam	cheeo	dam
+f24v	cheol	che	ol
+f24v	cho	cho	
+f24v	chocfhey	chocfhey	
+f24v	chol	cho	l
+f24v	chor	cho	r
+f24v	choy	cho	y
+f24v	ckhor	ckho	r
+f24v	ctheod	cthe	od
+f24v	cto	ct	o
+f24v	daid	dai	d
+f24v	dar	da	r
+f24v	dchey	dch	ey
+f24v	dlos	dl	os
+f24v	do	do	
+f24v	dy	dy	
+f24v	foar	fo	ar
+f24v	k	k	
+f24v	kchod	kch	od
+f24v	keol	ke	ol
+f24v	kochky	kochky	
+f24v	ksho	ksh	o
+f24v	o	o	
+f24v	ochdy	och	dy
+f24v	ocphoraiin	ocphoraiin	
+f24v	odaiim	odaii	m
+f24v	odaiin	oda	iin
+f24v	odchees	odchees	
+f24v	odor	od	or
+f24v	oeeey	oe	eey
+f24v	oeor	oe	or
+f24v	oesearies	oesearies	
+f24v	ok	ok	
+f24v	okaiin	oka	iin
+f24v	okam	ok	am
+f24v	okchal	okch	al
+f24v	okcho	okch	o
+f24v	okchom	okch	om
+f24v	okodaiin	okodaiin	
+f24v	okoeor	oko	eor
+f24v	okol	ok	ol
+f24v	olom	ol	om
+f24v	om	om	
+f24v	opom	op	om
+f24v	opshody	opsh	ody
+f24v	or	or	
+f24v	oraiin	ora	iin
+f24v	oro	or	o
+f24v	otaiir	ota	iir
+f24v	otchol	ot	chol
+f24v	otchos	otch	os
+f24v	otol	ot	ol
+f24v	otolodal	otolo	dal
+f24v	qodom	qod	om
+f24v	r	r	
+f24v	sain	sa	in
+f24v	sh	sh	
+f24v	sho	sho	
+f24v	shod	sho	d
+f24v	shol	sho	l
+f24v	shy	shy	
+f24v	tchar	tch	ar
+f24v	tchodar	tcho	dar
+f24v	tochol	to	chol
+f24v	ycheol	ych	eol
+f24v	ychol	ych	ol
+f24v	ydaiin	yda	iin
+f24v	ydal	yd	al
+f24v	ydals	yda	ls
+f23r	alg	al	g
+f23r	ar	ar	
+f23r	chal	cha	l
+f23r	char	cha	r
+f23r	chk	chk	
+f23r	chkchy	chk	chy
+f23r	chol	cho	l
+f23r	chor	cho	r
+f23r	chy	chy	
+f23r	daiidal	daii	dal
+f23r	daiin	da	iin
+f23r	daiir	da	iir
+f23r	dain	da	in
+f23r	dairo	dair	o
+f23r	dal	da	l
+f23r	dalory	dalo	ry
+f23r	dam	da	m
+f23r	dar	da	r
+f23r	dchar	dch	ar
+f23r	dchey	dch	ey
+f23r	dol	do	l
+f23r	dy	dy	
+f23r	fcholdy	fcho	ldy
+f23r	g	g	
+f23r	kaiin	ka	iin
+f23r	kor	ko	r
+f23r	ldals	lda	ls
+f23r	lolchor	lol	chor
+f23r	odal	od	al
+f23r	ofchol	of	chol
+f23r	ok	ok	
+f23r	okaiin	oka	iin
+f23r	okaiir	oka	iir
+f23r	okar	ok	ar
+f23r	okchol	ok	chol
+f23r	okchy	ok	chy
+f23r	okol	ok	ol
+f23r	ol	ol	
+f23r	olchar	olch	ar
+f23r	olfchor	olfch	or
+f23r	olol	ol	ol
+f23r	ololdy	olo	ldy
+f23r	oly	ol	y
+f23r	opyaiin	opyaiin	
+f23r	otchald	otchald	
+f23r	otchol	ot	chol
+f23r	otchy	ot	chy
+f23r	oty	ot	y
+f23r	pydchdom	pydchdom	
+f23r	qoaiin	qoa	iin
+f23r	qokaiin	qoka	iin
+f23r	qokchol	qok	chol
+f23r	qokeees	qoke	ees
+f23r	qokeey	qok	eey
+f23r	qokol	qok	ol
+f23r	qokoldy	qoko	ldy
+f23r	qokshy	qok	shy
+f23r	r	r	
+f23r	s	s	
+f23r	shaiin	sha	iin
+f23r	shy	shy	
+f23r	to	to	
+f23r	tshol	tsh	ol
+f23r	y	y	
+f23r	ychor	ych	or
+f23r	yfchor	yf	chor
+f23r	yfchy	yf	chy
+f23r	ykaiil	ykaiil	
+f23r	ykain	yk	ain
+f23r	ykchy	yk	chy
+f23r	ykor	yk	or
+f23r	yky	yk	y
+f23r	ytcho	ytch	o
+f23r	yteain	yte	ain
+f23r	ytym	ytym	
+f18v	ar	ar	
+f18v	chkchy	chk	chy
+f18v	chod	cho	d
+f18v	chor	cho	r
+f18v	chy	chy	
+f18v	cphoy	cpho	y
+f18v	daiin	da	iin
+f18v	daiir	da	iir
+f18v	dair	da	ir
+f18v	dar	da	r
+f18v	daror	dar	or
+f18v	dchal	dch	al
+f18v	dchy	dch	y
+f18v	ddy	ddy	
+f18v	doky	do	ky
+f18v	dom	do	m
+f18v	dor	do	r
+f18v	dshy	dsh	y
+f18v	dy	dy	
+f18v	g	g	
+f18v	kchy	kch	y
+f18v	oaiin	oa	iin
+f18v	okchor	ok	chor
+f18v	okshy	ok	shy
+f18v	om	om	
+f18v	or	or	
+f18v	orshy	or	shy
+f18v	otchdal	otch	dal
+f18v	otchy	ot	chy
+f18v	qoeees	qoe	ees
+f18v	qokam	qok	am
+f18v	qokay	qoka	y
+f18v	qokchy	qok	chy
+f18v	qokeees	qoke	ees
+f18v	qokol	qok	ol
+f18v	qokshy	qok	shy
+f18v	qoky	qo	ky
+f18v	qol	qo	l
+f18v	qotchol	qot	chol
+f18v	qotchy	qot	chy
+f18v	qotor	qot	or
+f18v	s	s	
+f18v	sh	sh	
+f18v	shor	sho	r
+f18v	told	tol	d
+f18v	tolol	tol	ol
+f18v	ychoees	ycho	ees
+f18v	ychol	ych	ol
+f18v	ydl	yd	l
+f18v	ykam	yk	am
+f18v	ykar	yk	ar
+f18v	ykcho	ykch	o
+f18v	ykchy	yk	chy
+f18v	ykol	yk	ol
+f18v	ytdg	ytdg	
+f18v	ytol	yt	ol
+f18v	ytor	yt	or
+f18v	ytshy	yt	shy
+f20r	chaiin	cha	iin
+f20r	cheey	che	ey
+f20r	cheo	che	o
+f20r	cheody	che	ody
+f20r	chetody	chet	ody
+f20r	chey	che	y
+f20r	cho	cho	
+f20r	chod	cho	d
+f20r	chodaiin	choda	iin
+f20r	chodchy	chod	chy
+f20r	choees	cho	ees
+f20r	choiin	cho	iin
+f20r	chokoaiin	chokoaiin	
+f20r	chokoldy	choko	ldy
+f20r	choky	cho	ky
+f20r	chol	cho	l
+f20r	chopy	chop	y
+f20r	chor	cho	r
+f20r	choteol	chot	eol
+f20r	chotol	chot	ol
+f20r	chy	chy	
+f20r	cpy	cpy	
+f20r	cthey	cthe	y
+f20r	cthody	ctho	dy
+f20r	daiin	da	iin
+f20r	dar	da	r
+f20r	daral	dar	al
+f20r	dchaiin	dcha	iin
+f20r	dchod	dch	od
+f20r	dchor	dch	or
+f20r	dchy	dch	y
+f20r	dol	do	l
+f20r	ey	ey	
+f20r	fchodees	fchodees	
+f20r	kdchody	kdchody	
+f20r	lshod	lsh	od
+f20r	ochaiin	ochaiin	
+f20r	ocho	och	o
+f20r	ochoaiin	ochoaiin	
+f20r	ochol	och	ol
+f20r	odaiir	oda	iir
+f20r	ody	od	y
+f20r	okchor	ok	chor
+f20r	ol	ol	
+f20r	opchey	op	chey
+f20r	otaiin	ota	iin
+f20r	otchey	ot	chey
+f20r	otchy	ot	chy
+f20r	pchocthy	pcho	cthy
+f20r	pchodaiin	pchoda	iin
+f20r	qo	qo	
+f20r	qochy	qo	chy
+f20r	qocphy	qocph	y
+f20r	qokchey	qok	chey
+f20r	qotchey	qot	chey
+f20r	qotchol	qot	chol
+f20r	qotchy	qot	chy
+f20r	qoteeody	qotee	ody
+f20r	qoteey	qot	eey
+f20r	qotoeey	qoto	eey
+f20r	qotol	qot	ol
+f20r	r	r	
+f20r	schodain	schod	ain
+f20r	sho	sho	
+f20r	shody	sho	dy
+f20r	shoiin	sho	iin
+f20r	shol	sho	l
+f20r	shosaiin	shosaiin	
+f20r	sody	so	dy
+f20r	tcheodal	tcheo	dal
+f20r	tchey	tch	ey
+f20r	tchy	tch	y
+f20r	teey	te	ey
+f20r	toy	to	y
+f20r	tshey	tsh	ey
+f20r	ytchy	yt	chy
+f21r	chan	cha	n
+f21r	chcphy	chcph	y
+f21r	chcthy	chcth	y
+f21r	cheor	che	or
+f21r	chey	che	y
+f21r	chkaiin	chka	iin
+f21r	cho	cho	
+f21r	chol	cho	l
+f21r	chor	cho	r
+f21r	chosy	cho	sy
+f21r	chy	chy	
+f21r	cthain	ctha	in
+f21r	ctheey	cthe	ey
+f21r	cthey	cthe	y
+f21r	cthodaiin	cthoda	iin
+f21r	cthody	ctho	dy
+f21r	cthor	ctho	r
+f21r	cthy	cthy	
+f21r	dady	da	dy
+f21r	daiin	da	iin
+f21r	dchor	dch	or
+f21r	dy	dy	
+f21r	eeockhy	eeo	ckhy
+f21r	fcho	fch	o
+f21r	fychey	fychey	
+f21r	keey	ke	ey
+f21r	keor	ke	or
+f21r	kol	ko	l
+f21r	kshy	ksh	y
+f21r	ky	ky	
+f21r	l	l	
+f21r	o	o	
+f21r	ocphal	ocph	al
+f21r	okaiin	oka	iin
+f21r	okeoaiin	okeoaiin	
+f21r	oky	ok	y
+f21r	ol	ol	
+f21r	opsheas	opsheas	
+f21r	otaiin	ota	iin
+f21r	oteos	ot	eos
+f21r	otol	ot	ol
+f21r	otor	ot	or
+f21r	oty	ot	y
+f21r	otyky	oty	ky
+f21r	pchofychy	pchofychy	
+f21r	pchor	pch	or
+f21r	qocthey	qocth	ey
+f21r	qokchey	qok	chey
+f21r	qokeol	qok	eol
+f21r	qokoiin	qoko	iin
+f21r	qopcheody	qopche	ody
+f21r	qotaiin	qota	iin
+f21r	qotcheol	qotch	eol
+f21r	qotchol	qot	chol
+f21r	qoteeol	qote	eol
+f21r	qotol	qot	ol
+f21r	s	s	
+f21r	saiin	sa	iin
+f21r	sh	sh	
+f21r	sheaiin	shea	iin
+f21r	sheey	she	ey
+f21r	sheol	she	ol
+f21r	shey	she	y
+f21r	sho	sho	
+f21r	shody	sho	dy
+f21r	shoeor	sho	eor
+f21r	shol	sho	l
+f21r	shy	shy	
+f21r	tchol	tch	ol
+f21r	tolchory	tolchory	
+f21r	tolosheey	tolosheey	
+f21r	totchy	totchy	
+f21r	tshaiin	tshaiin	
+f21r	ty	ty	
+f21r	y	y	
+f21r	ykeey	yk	eey
+f21r	ypchey	yp	chey
+f21r	ysheol	ysh	eol
+f21r	yteol	yt	eol
+f18r	chckhol	chckh	ol
+f18r	chckhy	chckh	y
+f18r	chcthal	chcth	al
+f18r	chcthy	chcth	y
+f18r	chey	che	y
+f18r	chlol	chl	ol
+f18r	chokchy	chok	chy
+f18r	chol	cho	l
+f18r	chom	cho	m
+f18r	chor	cho	r
+f18r	chykald	chykald	
+f18r	chykchy	chyk	chy
+f18r	ckhol	ckho	l
+f18r	cthaiin	ctha	iin
+f18r	cthal	ctha	l
+f18r	cthol	ctho	l
+f18r	cthy	cthy	
+f18r	daiin	da	iin
+f18r	dain	da	in
+f18r	dair	da	ir
+f18r	dal	da	l
+f18r	dar	da	r
+f18r	darodcf	darodcf	
+f18r	dary	da	ry
+f18r	doldaiin	doldaiin	
+f18r	doldy	do	ldy
+f18r	dy	dy	
+f18r	g	g	
+f18r	kchor	kch	or
+f18r	octhor	octh	or
+f18r	okain	ok	ain
+f18r	okal	ok	al
+f18r	okchal	okch	al
+f18r	okeor	ok	eor
+f18r	okshal	oksh	al
+f18r	ol	ol	
+f18r	olody	ol	ody
+f18r	om	om	
+f18r	or	or	
+f18r	oshor	osh	or
+f18r	otshol	otsh	ol
+f18r	pdrairdy	pdrairdy	
+f18r	qokchol	qok	chol
+f18r	qokchor	qok	chor
+f18r	qokchy	qok	chy
+f18r	shaiin	sha	iin
+f18r	sholdy	sho	ldy
+f18r	shor	sho	r
+f18r	sotchaiin	sotchaiin	
+f18r	tchor	tch	or
+f18r	ychair	ych	air
+f18r	ychy	ych	y
+f18r	ydaiin	yda	iin
+f18r	ykchol	yk	chol
+f18r	yoar	yo	ar
+f18r	ytcharg	ytcharg	
+f18r	ytol	yt	ol
+f19v	chaiin	cha	iin
+f19v	chcthy	chcth	y
+f19v	chocthy	cho	cthy
+f19v	chol	cho	l
+f19v	chor	cho	r
+f19v	chpcheos	chpch	eos
+f19v	cthol	ctho	l
+f19v	cthor	ctho	r
+f19v	daiiin	dai	iin
+f19v	daiin	da	iin
+f19v	darom	dar	om
+f19v	dchol	dch	ol
+f19v	ddor	ddor	
+f19v	dom	do	m
+f19v	doty	do	ty
+f19v	kchol	kch	ol
+f19v	kchor	kch	or
+f19v	kchy	kch	y
+f19v	okchan	okch	an
+f19v	okchodshy	okchodshy	
+f19v	okchor	ok	chor
+f19v	oky	ok	y
+f19v	opchey	op	chey
+f19v	or	or	
+f19v	otaiin	ota	iin
+f19v	otam	ot	am
+f19v	otch	otch	
+f19v	otchy	ot	chy
+f19v	oty	ot	y
+f19v	pochaiin	pochaiin	
+f19v	py	py	
+f19v	qo	qo	
+f19v	qokchos	qokch	os
+f19v	qokchs	qokch	s
+f19v	qokchy	qok	chy
+f19v	qot	qot	
+f19v	qotchy	qot	chy
+f19v	qoteey	qot	eey
+f19v	qotol	qot	ol
+f19v	s	s	
+f19v	sor	so	r
+f19v	tchey	tch	ey
+f19v	toy	to	y
+f19v	y	y	
+f19v	ycho	ych	o
+f19v	ychor	ych	or
+f19v	ychoy	ych	oy
+f19v	yees	yees	
+f19v	ykchol	yk	chol
+f19v	ykchy	yk	chy
+f19v	ytaiin	yta	iin
+f19v	ytar	yt	ar
+f19v	ytch	ytch	
+f19v	ytchor	yt	chor
+f19v	ytol	yt	ol
+f19v	ytor	yt	or
+f24r	am	am	
+f24r	ar	ar	
+f24r	cfhar	cfha	r
+f24r	char	cha	r
+f24r	chckhaly	chckh	aly
+f24r	chcth	chcth	
+f24r	chees	che	es
+f24r	cheey	che	ey
+f24r	cheoiees	cheoiees	
+f24r	cheol	che	ol
+f24r	cheor	che	or
+f24r	chey	che	y
+f24r	cho	cho	
+f24r	chol	cho	l
+f24r	chor	cho	r
+f24r	chotaiin	chota	iin
+f24r	chtar	cht	ar
+f24r	ckham	ckha	m
+f24r	ckhy	ckhy	
+f24r	cthal	ctha	l
+f24r	cthar	ctha	r
+f24r	cthe	cthe	
+f24r	cthol	ctho	l
+f24r	cthor	ctho	r
+f24r	cthy	cthy	
+f24r	da	da	
+f24r	daiin	da	iin
+f24r	dal	da	l
+f24r	dam	da	m
+f24r	dol	do	l
+f24r	dy	dy	
+f24r	eeor	ee	or
+f24r	keom	ke	om
+f24r	kol	ko	l
+f24r	ockhoees	ockhoees	
+f24r	odaiin	oda	iin
+f24r	oeeeos	oee	eos
+f24r	oeees	oe	ees
+f24r	oees	oe	es
+f24r	okaiikhal	okaiikhal	
+f24r	okeal	ok	eal
+f24r	okeem	okee	m
+f24r	okol	ok	ol
+f24r	oky	ok	y
+f24r	ol	ol	
+f24r	om	om	
+f24r	opchar	opch	ar
+f24r	or	or	
+f24r	otacphy	otacphy	
+f24r	otal	ot	al
+f24r	otam	ot	am
+f24r	por	po	r
+f24r	qocthol	qocth	ol
+f24r	qod	qo	d
+f24r	qodaiikhy	qodaiikhy	
+f24r	qodar	qo	dar
+f24r	qodol	qod	ol
+f24r	qoear	qo	ear
+f24r	qokain	qok	ain
+f24r	qokchy	qok	chy
+f24r	qokeol	qok	eol
+f24r	qoky	qo	ky
+f24r	qor	qo	r
+f24r	qotaiin	qota	iin
+f24r	qotar	qot	ar
+f24r	qotchy	qot	chy
+f24r	r	r	
+f24r	s	s	
+f24r	sar	sa	r
+f24r	sham	sha	m
+f24r	she	she	
+f24r	shom	sho	m
+f24r	sshey	ssh	ey
+f24r	tod	to	d
+f24r	tol	to	l
+f24r	y	y	
+f24r	ycheol	ych	eol
+f24r	ychor	ych	or
+f24r	ycthar	ycthar	
+f24r	yol	yo	l
+f17v	aiin	ai	in
+f17v	chckhey	chckh	ey
+f17v	cheeol	che	eol
+f17v	cheeor	che	eor
+f17v	cheo	che	o
+f17v	cheor	che	or
+f17v	chey	che	y
+f17v	chkeey	chk	eey
+f17v	chkor	chk	or
+f17v	chockhol	chockh	ol
+f17v	chodaiin	choda	iin
+f17v	chol	cho	l
+f17v	cholchom	cholch	om
+f17v	choldaiin	cholda	iin
+f17v	choltaiin	choltaiin	
+f17v	chor	cho	r
+f17v	choy	cho	y
+f17v	chr	chr	
+f17v	ckhy	ckhy	
+f17v	cpheor	cphe	or
+f17v	cphol	cpho	l
+f17v	ctheey	cthe	ey
+f17v	ctheol	cthe	ol
+f17v	cthodal	ctho	dal
+f17v	cthol	ctho	l
+f17v	cthor	ctho	r
+f17v	cthy	cthy	
+f17v	d	d	
+f17v	daiin	da	iin
+f17v	daiir	da	iir
+f17v	dain	da	in
+f17v	dar	da	r
+f17v	dol	do	l
+f17v	dolcheey	dolche	ey
+f17v	dor	do	r
+f17v	dy	dy	
+f17v	eees	ee	es
+f17v	fchol	fch	ol
+f17v	kchar	kch	ar
+f17v	kchol	kch	ol
+f17v	kchor	kch	or
+f17v	keaiin	keaiin	
+f17v	keeor	ke	eor
+f17v	oal	oa	l
+f17v	odaiin	oda	iin
+f17v	odal	od	al
+f17v	oekor	oek	or
+f17v	okaiin	oka	iin
+f17v	okal	ok	al
+f17v	okar	ok	ar
+f17v	okcheol	okch	eol
+f17v	okeeol	oke	eol
+f17v	okeey	ok	eey
+f17v	okeol	ok	eol
+f17v	okeom	oke	om
+f17v	okeor	ok	eor
+f17v	okol	ok	ol
+f17v	ol	ol	
+f17v	olcheol	olch	eol
+f17v	oldaig	oldai	g
+f17v	oldaiin	olda	iin
+f17v	olo	ol	o
+f17v	olol	ol	ol
+f17v	opydaiin	opydaiin	
+f17v	or	or	
+f17v	os	os	
+f17v	otaiin	ota	iin
+f17v	otcheolom	otcheolom	
+f17v	oteol	ot	eol
+f17v	otor	ot	or
+f17v	oy	oy	
+f17v	oytor	oytor	
+f17v	pchodol	pchod	ol
+f17v	pchy	pch	y
+f17v	poiis	poiis	
+f17v	qoaiin	qoa	iin
+f17v	qoain	qo	ain
+f17v	qokcheo	qokch	eo
+f17v	qokeee	qokee	e
+f17v	qokeey	qok	eey
+f17v	qokoiir	qoko	iir
+f17v	qopchaiin	qopcha	iin
+f17v	r	r	
+f17v	s	s	
+f17v	she	she	
+f17v	shecthy	she	cthy
+f17v	sheol	she	ol
+f17v	sheor	she	or
+f17v	sho	sho	
+f17v	shol	sho	l
+f17v	sholor	sho	lor
+f17v	sor	so	r
+f17v	sy	sy	
+f17v	tchol	tch	ol
+f17v	tchory	tcho	ry
+f17v	ycheey	ych	eey
+f17v	ycheol	ych	eol
+f17v	ychol	ych	ol
+f17v	ychor	ych	or
+f17v	ykeey	yk	eey
+f17v	ykeor	yk	eor
+f21v	chaiin	cha	iin
+f21v	cho	cho	
+f21v	chodaiin	choda	iin
+f21v	chody	cho	dy
+f21v	chofchy	chof	chy
+f21v	chol	cho	l
+f21v	chor	cho	r
+f21v	chotchy	chot	chy
+f21v	chotshol	chotsh	ol
+f21v	choty	cho	ty
+f21v	chtol	cht	ol
+f21v	chty	cht	y
+f21v	ckholy	ckho	ly
+f21v	ctho	ctho	
+f21v	cthy	cthy	
+f21v	daiin	da	iin
+f21v	dait	dait	
+f21v	dal	da	l
+f21v	deey	de	ey
+f21v	kchochaiin	kchochaiin	
+f21v	keeees	kee	ees
+f21v	l	l	
+f21v	lchol	lch	ol
+f21v	odaiin	oda	iin
+f21v	oeeesoy	oeeesoy	
+f21v	oky	ok	y
+f21v	osho	osh	o
+f21v	otchy	ot	chy
+f21v	qofshey	qof	shey
+f21v	qokchy	qok	chy
+f21v	qotchy	qot	chy
+f21v	qotol	qot	ol
+f21v	s	s	
+f21v	shckhol	shckh	ol
+f21v	sheaiin	shea	iin
+f21v	shey	she	y
+f21v	sho	sho	
+f21v	tcho	tch	o
+f21v	tchol	tch	ol
+f21v	todaiin	toda	iin
+f21v	toldshy	toldshy	
+f21v	tsho	tsh	o
+f21v	ykcho	ykch	o
+f20v	aiin	ai	in
+f20v	ar	ar	
+f20v	char	cha	r
+f20v	chcphy	chcph	y
+f20v	chcthy	chcth	y
+f20v	checthy	che	cthy
+f20v	cheoikhy	cheoikhy	
+f20v	cheol	che	ol
+f20v	cheos	che	os
+f20v	chey	che	y
+f20v	cho	cho	
+f20v	chockhy	cho	ckhy
+f20v	chocthy	cho	cthy
+f20v	chodaiin	choda	iin
+f20v	choiin	cho	iin
+f20v	chol	cho	l
+f20v	choldy	cho	ldy
+f20v	chor	cho	r
+f20v	choraly	chor	aly
+f20v	chory	cho	ry
+f20v	chy	chy	
+f20v	cphy	cphy	
+f20v	cthy	cthy	
+f20v	d	d	
+f20v	daiin	da	iin
+f20v	doiiin	doi	iin
+f20v	dy	dy	
+f20v	ety	et	y
+f20v	faiis	faiis	
+f20v	folchol	fol	chol
+f20v	fshodchy	fshodchy	
+f20v	kchol	kch	ol
+f20v	keody	ke	ody
+f20v	okchy	ok	chy
+f20v	okoiin	oko	iin
+f20v	okoy	ok	oy
+f20v	opchy	op	chy
+f20v	opydy	opydy	
+f20v	or	or	
+f20v	otchy	ot	chy
+f20v	otol	ot	ol
+f20v	otor	ot	or
+f20v	oty	ot	y
+f20v	pofochey	pofochey	
+f20v	qopy	qop	y
+f20v	qotchy	qot	chy
+f20v	qoty	qo	ty
+f20v	s	s	
+f20v	shain	sha	in
+f20v	shd	shd	
+f20v	sheoy	she	oy
+f20v	sho	sho	
+f20v	shocthy	sho	cthy
+f20v	shokaiin	shoka	iin
+f20v	shol	sho	l
+f20v	shor	sho	r
+f20v	shos	sho	s
+f20v	shy	shy	
+f20v	soaiin	soaiin	
+f20v	sos	so	s
+f20v	tey	te	y
+f20v	tolshy	tol	shy
+f20v	tshol	tsh	ol
+f20v	ykchy	yk	chy
+f20v	ykoiin	yko	iin
+f22r	cfhy	cfhy	
+f22r	chdoly	chd	oly
+f22r	chey	che	y
+f22r	chocthy	cho	cthy
+f22r	chokshchy	chokshchy	
+f22r	choldchy	chold	chy
+f22r	chor	cho	r
+f22r	chotaiin	chota	iin
+f22r	ckhy	ckhy	
+f22r	cphal	cpha	l
+f22r	ctheo	cthe	o
+f22r	cthoiin	ctho	iin
+f22r	cthol	ctho	l
+f22r	ctholo	cthol	o
+f22r	ctholy	ctho	ly
+f22r	cthor	ctho	r
+f22r	cthy	cthy	
+f22r	daiin	da	iin
+f22r	dain	da	in
+f22r	dar	da	r
+f22r	dchol	dch	ol
+f22r	dchor	dch	or
+f22r	dol	do	l
+f22r	dom	do	m
+f22r	doroiin	doroiin	
+f22r	dpchy	dpchy	
+f22r	dsheor	dsh	eor
+f22r	dy	dy	
+f22r	dykaiin	dyka	iin
+f22r	fcholy	fch	oly
+f22r	kchol	kch	ol
+f22r	kchy	kch	y
+f22r	kor	ko	r
+f22r	o	o	
+f22r	ocphy	ocph	y
+f22r	odaiin	oda	iin
+f22r	odchaiin	odchaiin	
+f22r	ofchy	of	chy
+f22r	oiin	oi	in
+f22r	okaiin	oka	iin
+f22r	okain	ok	ain
+f22r	okchy	ok	chy
+f22r	okoly	ok	oly
+f22r	oky	ok	y
+f22r	ol	ol	
+f22r	oldam	ol	dam
+f22r	oldor	old	or
+f22r	olshy	ol	shy
+f22r	opchol	op	chol
+f22r	opchy	op	chy
+f22r	or	or	
+f22r	otchy	ot	chy
+f22r	otoldy	oto	ldy
+f22r	oty	ot	y
+f22r	pchaiin	pchaiin	
+f22r	pol	po	l
+f22r	qockhy	qo	ckhy
+f22r	qokchol	qok	chol
+f22r	qokchy	qok	chy
+f22r	qokol	qok	ol
+f22r	qoky	qo	ky
+f22r	r	r	
+f22r	s	s	
+f22r	schor	sch	or
+f22r	shain	sha	in
+f22r	shol	sho	l
+f22r	sy	sy	
+f22r	y	y	
+f22r	yckhody	yckhody	
+f22r	ydaiin	yda	iin
+f22r	ykol	yk	ol
+f22r	ypchol	yp	chol
+f22r	ytaiin	yta	iin
+f22r	yty	yt	y
+f23v	aiios	aii	os
+f23v	al	al	
+f23v	ar	ar	
+f23v	chal	cha	l
+f23v	chcphy	chcph	y
+f23v	chear	che	ar
+f23v	chees	che	es
+f23v	chol	cho	l
+f23v	chor	cho	r
+f23v	chy	chy	
+f23v	daiin	da	iin
+f23v	dain	da	in
+f23v	dair	da	ir
+f23v	dal	da	l
+f23v	dam	da	m
+f23v	dar	da	r
+f23v	dol	do	l
+f23v	dor	do	r
+f23v	doroiin	doroiin	
+f23v	dy	dy	
+f23v	eeeoly	eee	oly
+f23v	eees	ee	es
+f23v	g	g	
+f23v	kshol	ksh	ol
+f23v	l	l	
+f23v	o	o	
+f23v	oaldary	oaldary	
+f23v	odaiiily	odaiiily	
+f23v	oiin	oi	in
+f23v	okaiin	oka	iin
+f23v	okal	ok	al
+f23v	okchaldy	okcha	ldy
+f23v	okchey	ok	chey
+f23v	okeeor	oke	eor
+f23v	okeol	ok	eol
+f23v	okol	ok	ol
+f23v	ol	ol	
+f23v	oldar	ol	dar
+f23v	oloiir	olo	iir
+f23v	olol	ol	ol
+f23v	olols	olo	ls
+f23v	oloro	olor	o
+f23v	ols	ol	s
+f23v	olsar	ols	ar
+f23v	opchol	op	chol
+f23v	or	or	
+f23v	otchg	otch	g
+f23v	otchol	ot	chol
+f23v	otchor	ot	chor
+f23v	otol	ot	ol
+f23v	otor	ot	or
+f23v	otshor	otsh	or
+f23v	otshy	ot	shy
+f23v	podairol	podairol	
+f23v	qokaiin	qoka	iin
+f23v	qokchey	qok	chey
+f23v	qokol	qok	ol
+f23v	qokor	qok	or
+f23v	qotchar	qotch	ar
+f23v	qotcholg	qotcholg	
+f23v	qotcotor	qotcotor	
+f23v	qoto	qot	o
+f23v	s	s	
+f23v	shkshy	shk	shy
+f23v	sho	sho	
+f23v	shol	sho	l
+f23v	sholol	shol	ol
+f23v	shor	sho	r
+f23v	sol	so	l
+f23v	tshol	tsh	ol
+f23v	y	y	
+f23v	ycho	ych	o
+f23v	ylg	yl	g
+f30v	checkhy	che	ckhy
+f30v	cheoldy	cheo	ldy
+f30v	cheolsos	cheolsos	
+f30v	cheotol	cheot	ol
+f30v	chepchy	chep	chy
+f30v	chkol	chk	ol
+f30v	chocthey	chocth	ey
+f30v	chokcheey	chokch	eey
+f30v	chokeody	choke	ody
+f30v	chokeor	chok	eor
+f30v	chokol	chok	ol
+f30v	chor	cho	r
+f30v	chory	cho	ry
+f30v	chotchol	chot	chol
+f30v	choty	cho	ty
+f30v	chy	chy	
+f30v	cphey	cphe	y
+f30v	cphoaiin	cphoaiin	
+f30v	ctho	ctho	
+f30v	cthol	ctho	l
+f30v	ctholdy	ctho	ldy
+f30v	daiin	da	iin
+f30v	dain	da	in
+f30v	dair	da	ir
+f30v	dal	da	l
+f30v	doiin	do	iin
+f30v	kcho	kch	o
+f30v	kchor	kch	or
+f30v	kchydy	kchydy	
+f30v	keor	ke	or
+f30v	ol	ol	
+f30v	otcheor	otch	eor
+f30v	otchey	ot	chey
+f30v	oyshy	oy	shy
+f30v	qokeeor	qoke	eor
+f30v	qotchod	qotch	od
+f30v	qotchor	qot	chor
+f30v	she	she	
+f30v	sheaiin	shea	iin
+f30v	sheey	she	ey
+f30v	sheoldy	sheo	ldy
+f30v	sho	sho	
+f30v	shor	sho	r
+f30v	shosaiin	shosaiin	
+f30v	sol	so	l
+f30v	sos	so	s
+f30v	tcho	tch	o
+f30v	y	y	
+f30v	ytor	yt	or
+f28r	chakod	chakod	
+f28r	cho	cho	
+f28r	chocphy	chocphy	
+f28r	chodaiin	choda	iin
+f28r	choky	cho	ky
+f28r	chotchy	chot	chy
+f28r	choty	cho	ty
+f28r	chtol	cht	ol
+f28r	chy	chy	
+f28r	ctheol	cthe	ol
+f28r	cthody	ctho	dy
+f28r	cthol	ctho	l
+f28r	cty	ct	y
+f28r	daiin	da	iin
+f28r	dar	da	r
+f28r	dchar	dch	ar
+f28r	deaiin	deaiin	
+f28r	deey	de	ey
+f28r	dly	dl	y
+f28r	dol	do	l
+f28r	dsho	dsh	o
+f28r	dshor	dsh	or
+f28r	dy	dy	
+f28r	kam	ka	m
+f28r	kchoror	kchoror	
+f28r	kol	ko	l
+f28r	ldy	ld	y
+f28r	o	o	
+f28r	okchey	ok	chey
+f28r	okoy	ok	oy
+f28r	oksho	oksh	o
+f28r	opchol	op	chol
+f28r	oschotshl	oschotshl	
+f28r	otaiin	ota	iin
+f28r	otchol	ot	chol
+f28r	otcholchy	otcholchy	
+f28r	otchor	ot	chor
+f28r	otol	ot	ol
+f28r	otoldy	oto	ldy
+f28r	otor	ot	or
+f28r	otorchy	otor	chy
+f28r	pchodar	pcho	dar
+f28r	qo	qo	
+f28r	qodaiin	qoda	iin
+f28r	qokchol	qok	chol
+f28r	qokol	qok	ol
+f28r	qotchaiin	qotchaiin	
+f28r	qoty	qo	ty
+f28r	sho	sho	
+f28r	shockhy	sho	ckhy
+f28r	shocthy	shocth	y
+f28r	shod	sho	d
+f28r	shol	sho	l
+f28r	shor	sho	r
+f28r	tchodar	tcho	dar
+f28r	ytchol	yt	chol
+f28r	yteol	yt	eol
+f28v	am	am	
+f28v	chain	cha	in
+f28v	chan	cha	n
+f28v	chear	che	ar
+f28v	cheor	che	or
+f28v	chkaiin	chka	iin
+f28v	chl	chl	
+f28v	choiin	cho	iin
+f28v	chol	cho	l
+f28v	choly	cho	ly
+f28v	chor	cho	r
+f28v	chtshy	cht	shy
+f28v	chty	cht	y
+f28v	chy	chy	
+f28v	cthol	ctho	l
+f28v	cthor	ctho	r
+f28v	daiiin	dai	iin
+f28v	daiin	da	iin
+f28v	dain	da	in
+f28v	dair	da	ir
+f28v	dar	da	r
+f28v	dy	dy	
+f28v	kshol	ksh	ol
+f28v	o	o	
+f28v	oiir	oi	ir
+f28v	okain	ok	ain
+f28v	otol	ot	ol
+f28v	pchol	pch	ol
+f28v	pshoiiin	pshoiiin	
+f28v	qokchody	qokch	ody
+f28v	qokchol	qok	chol
+f28v	qooiiin	qooiiin	
+f28v	qotchey	qot	chey
+f28v	qotol	qot	ol
+f28v	qotshey	qot	shey
+f28v	qoty	qo	ty
+f28v	sheol	she	ol
+f28v	shepchy	shep	chy
+f28v	sho	sho	
+f28v	shoiin	sho	iin
+f28v	shor	sho	r
+f28v	shory	sho	ry
+f28v	sor	so	r
+f28v	tchy	tch	y
+f28v	tco	tco	
+f28v	tsho	tsh	o
+f28v	tshoiin	tsho	iin
+f28v	yk	yk	
+f28v	ykcholy	ykch	oly
+f31r	aiin	ai	in
+f31r	ar	ar	
+f31r	checkhey	checkh	ey
+f31r	checthy	checth	y
+f31r	cheda	cheda	
+f31r	chedaiin	cheda	iin
+f31r	chedy	che	dy
+f31r	cheey	che	ey
+f31r	chekey	chek	ey
+f31r	cheky	che	ky
+f31r	cheod	che	od
+f31r	cheol	che	ol
+f31r	chepakeo	chepakeo	
+f31r	chey	che	y
+f31r	chy	chy	
+f31r	daiin	da	iin
+f31r	daiir	da	iir
+f31r	dal	da	l
+f31r	dals	da	ls
+f31r	dar	da	r
+f31r	dcheey	dch	eey
+f31r	deey	de	ey
+f31r	kchy	kch	y
+f31r	keedey	keed	ey
+f31r	keeol	ke	eol
+f31r	keey	ke	ey
+f31r	ldy	ld	y
+f31r	lo	lo	
+f31r	okaiiin	okai	iin
+f31r	okedam	oke	dam
+f31r	okedy	ok	edy
+f31r	okeedy	oke	edy
+f31r	okeol	ok	eol
+f31r	olsheol	olsh	eol
+f31r	olsheor	olsh	eor
+f31r	or	or	
+f31r	otedy	ot	edy
+f31r	qef	qef	
+f31r	qoaiin	qoa	iin
+f31r	qoekedy	qoek	edy
+f31r	qofchedy	qofch	edy
+f31r	qokchy	qok	chy
+f31r	qokedy	qok	edy
+f31r	qokeedy	qoke	edy
+f31r	qokees	qok	ees
+f31r	qokeey	qok	eey
+f31r	qokeody	qoke	ody
+f31r	qokeor	qok	eor
+f31r	qokey	qok	ey
+f31r	qotar	qot	ar
+f31r	qotedy	qot	edy
+f31r	r	r	
+f31r	s	s	
+f31r	saiin	sa	iin
+f31r	shcthey	shcth	ey
+f31r	shedshey	shed	shey
+f31r	shedy	she	dy
+f31r	shee	shee	
+f31r	sheeo	she	eo
+f31r	sheeody	shee	ody
+f31r	sheey	she	ey
+f31r	shekeey	shek	eey
+f31r	sheol	she	ol
+f31r	shso	shs	o
+f31r	tol	to	l
+f31r	tshokeody	tshokeody	
+f31r	yches	ych	es
+f31r	ykedy	yk	edy
+f31r	ykeedar	ykee	dar
+f31r	ykeedy	yke	edy
+f31r	ykeey	yk	eey
+f31r	yshedair	yshedair	
+f27v	cheesg	cheesg	
+f27v	cheo	che	o
+f27v	chkar	chk	ar
+f27v	chl	chl	
+f27v	cho	cho	
+f27v	chodchy	chod	chy
+f27v	chof	chof	
+f27v	chol	cho	l
+f27v	chor	cho	r
+f27v	chotchy	chot	chy
+f27v	chschsy	chschsy	
+f27v	chy	chy	
+f27v	ctho	ctho	
+f27v	daidy	dai	dy
+f27v	dar	da	r
+f27v	dcar	dcar	
+f27v	dchd	dch	d
+f27v	dchokchy	dchokchy	
+f27v	dchy	dch	y
+f27v	do	do	
+f27v	dol	do	l
+f27v	dsho	dsh	o
+f27v	dshy	dsh	y
+f27v	etcheody	etcheody	
+f27v	kchey	kch	ey
+f27v	kchor	kch	or
+f27v	kchrrr	kchrrr	
+f27v	kchy	kch	y
+f27v	keeo	ke	eo
+f27v	kod	ko	d
+f27v	o	o	
+f27v	okcho	okch	o
+f27v	okchokshy	okchokshy	
+f27v	okeedy	oke	edy
+f27v	okshes	oksh	es
+f27v	oksho	oksh	o
+f27v	opchory	opcho	ry
+f27v	otchdy	ot	chdy
+f27v	otchy	ot	chy
+f27v	pochof	pochof	
+f27v	qoky	qo	ky
+f27v	sh	sh	
+f27v	shdy	shd	y
+f27v	shkol	shk	ol
+f27v	shld	shld	
+f27v	sho	sho	
+f27v	shol	sho	l
+f27v	shoykcho	shoykcho	
+f27v	shy	shy	
+f27v	soly	so	ly
+f27v	sotchdy	sot	chdy
+f27v	ytchar	ytch	ar
+f25v	chain	cha	in
+f25v	chkear	chk	ear
+f25v	chkey	chk	ey
+f25v	cho	cho	
+f25v	chokeey	chok	eey
+f25v	chol	cho	l
+f25v	chor	cho	r
+f25v	ckhear	ckhe	ar
+f25v	ckhey	ckhe	y
+f25v	ckhol	ckho	l
+f25v	cthor	ctho	r
+f25v	daiin	da	iin
+f25v	daiiol	daii	ol
+f25v	daiity	daii	ty
+f25v	dar	da	r
+f25v	dchor	dch	or
+f25v	deeaiir	deeaiir	
+f25v	dol	do	l
+f25v	dshey	dsh	ey
+f25v	dshor	dsh	or
+f25v	kchor	kch	or
+f25v	ky	ky	
+f25v	ochy	och	y
+f25v	okeeaiin	okeea	iin
+f25v	orchaiin	orchaiin	
+f25v	orcho	orch	o
+f25v	otchey	ot	chey
+f25v	poeeaiin	poeeaiin	
+f25v	qo	qo	
+f25v	qochol	qo	chol
+f25v	qofchor	qof	chor
+f25v	qokaiin	qoka	iin
+f25v	qokcho	qokch	o
+f25v	qopchey	qop	chey
+f25v	qotchy	qot	chy
+f25v	qotoral	qotoral	
+f25v	r	r	
+f25v	s	s	
+f25v	shckh	shckh	
+f25v	shol	sho	l
+f25v	shy	shy	
+f25v	sos	so	s
+f26v	aiin	ai	in
+f26v	air	ai	r
+f26v	alys	alys	
+f26v	ar	ar	
+f26v	chedy	che	dy
+f26v	cheeky	chee	ky
+f26v	cheeol	che	eol
+f26v	cheeos	che	eos
+f26v	chees	che	es
+f26v	chekaiin	cheka	iin
+f26v	chekedy	chek	edy
+f26v	cheky	che	ky
+f26v	cheody	che	ody
+f26v	cheoet	cheoet	
+f26v	cheos	che	os
+f26v	chey	che	y
+f26v	chkeeey	chke	eey
+f26v	chs	chs	
+f26v	chy	chy	
+f26v	daiiin	dai	iin
+f26v	dar	da	r
+f26v	deeol	de	eol
+f26v	deey	de	ey
+f26v	etedy	etedy	
+f26v	g	g	
+f26v	keody	ke	ody
+f26v	odaiiin	odai	iin
+f26v	odar	od	ar
+f26v	ofchdy	of	chdy
+f26v	ofchy	of	chy
+f26v	okchdy	ok	chdy
+f26v	okcheey	okch	eey
+f26v	okedor	oked	or
+f26v	okeeos	oke	eos
+f26v	okeo	ok	eo
+f26v	okeshy	oke	shy
+f26v	opar	op	ar
+f26v	opchedy	opch	edy
+f26v	or	or	
+f26v	oraiin	ora	iin
+f26v	ory	or	y
+f26v	otedy	ot	edy
+f26v	pchdar	pch	dar
+f26v	pchedar	pche	dar
+f26v	pchedy	pch	edy
+f26v	pcheety	pchee	ty
+f26v	peshy	peshy	
+f26v	qodary	qoda	ry
+f26v	qokedy	qok	edy
+f26v	qokes	qok	es
+f26v	qokody	qok	ody
+f26v	qopy	qop	y
+f26v	qotedy	qot	edy
+f26v	qoteedy	qote	edy
+f26v	s	s	
+f26v	sair	sa	ir
+f26v	saldy	sa	ldy
+f26v	sar	sa	r
+f26v	saraiir	sara	iir
+f26v	sches	sch	es
+f26v	shdy	shd	y
+f26v	shedy	she	dy
+f26v	sheey	she	ey
+f26v	shody	sho	dy
+f26v	tchedy	tch	edy
+f26v	todydy	todydy	
+f26v	toeedy	toeedy	
+f26v	y	y	
+f26v	ykey	yk	ey
+f26v	ypchdy	yp	chdy
+f26v	ypchedy	ypch	edy
+f26v	ysaiin	ysa	iin
+f26v	ysheey	ysh	eey
+f26v	ytedy	yt	edy
+f26v	yteedy	yte	edy
+f29r	aiin	ai	in
+f29r	chchoty	chchoty	
+f29r	cheecthy	cheecthy	
+f29r	cheod	che	od
+f29r	cheor	che	or
+f29r	chep	chep	
+f29r	chey	che	y
+f29r	cho	cho	
+f29r	chocthy	chocth	y
+f29r	choety	choe	ty
+f29r	chokshy	chok	shy
+f29r	choky	cho	ky
+f29r	chol	cho	l
+f29r	choly	cho	ly
+f29r	chor	cho	r
+f29r	chos	cho	s
+f29r	choty	cho	ty
+f29r	chy	chy	
+f29r	cthor	ctho	r
+f29r	cthy	cthy	
+f29r	daiin	da	iin
+f29r	dchor	dch	or
+f29r	dshe	dshe	
+f29r	dy	dy	
+f29r	kaiin	ka	iin
+f29r	kchaiin	kcha	iin
+f29r	kcheol	kch	eol
+f29r	kody	ko	dy
+f29r	kor	ko	r
+f29r	l	l	
+f29r	octy	octy	
+f29r	oky	ok	y
+f29r	oty	ot	y
+f29r	posaiin	posaiin	
+f29r	qokaiiin	qokai	iin
+f29r	qokaiin	qoka	iin
+f29r	qokchy	qok	chy
+f29r	qokshe	qokshe	
+f29r	qoos	qo	os
+f29r	qor	qo	r
+f29r	qotchy	qot	chy
+f29r	qoty	qo	ty
+f29r	she	she	
+f29r	shear	she	ar
+f29r	sheey	she	ey
+f29r	sheos	she	os
+f29r	shocthy	shocth	y
+f29r	shokchy	shok	chy
+f29r	shor	sho	r
+f29r	shos	sho	s
+f29r	shosheky	shosheky	
+f29r	shy	shy	
+f29r	teey	te	ey
+f29r	ty	ty	
+f29r	ychom	ych	om
+f29r	ykchy	yk	chy
+f32r	ar	ar	
+f32r	chckhol	chckh	ol
+f32r	chey	che	y
+f32r	choddal	chod	dal
+f32r	chokeol	chok	eol
+f32r	chol	cho	l
+f32r	chor	cho	r
+f32r	ckhy	ckhy	
+f32r	ctho	ctho	
+f32r	cthol	ctho	l
+f32r	cths	cths	
+f32r	cthy	cthy	
+f32r	daiin	da	iin
+f32r	daiiody	daii	ody
+f32r	dain	da	in
+f32r	dair	da	ir
+f32r	dal	da	l
+f32r	dam	da	m
+f32r	dan	da	n
+f32r	dary	da	ry
+f32r	dcheodain	dcheod	ain
+f32r	dchol	dch	ol
+f32r	dchor	dch	or
+f32r	dchoty	dcho	ty
+f32r	doiin	do	iin
+f32r	doiir	do	iir
+f32r	dol	do	l
+f32r	dshodar	dsho	dar
+f32r	dytchor	dyt	chor
+f32r	fchaiin	fchaiin	
+f32r	fcho	fch	o
+f32r	n	n	
+f32r	okchor	ok	chor
+f32r	okor	ok	or
+f32r	ol	ol	
+f32r	otcho	otch	o
+f32r	otchol	ot	chol
+f32r	otol	ot	ol
+f32r	oty	ot	y
+f32r	qo	qo	
+f32r	qokchor	qok	chor
+f32r	qokchy	qok	chy
+f32r	qopy	qop	y
+f32r	qot	qot	
+f32r	qotchol	qot	chol
+f32r	qotchy	qot	chy
+f32r	qotol	qot	ol
+f32r	rol	ro	l
+f32r	schey	sch	ey
+f32r	schor	sch	or
+f32r	sheor	she	or
+f32r	shey	she	y
+f32r	sho	sho	
+f32r	shodaiin	shoda	iin
+f32r	shos	sho	s
+f32r	shy	shy	
+f32r	shykeody	shykeody	
+f32r	soty	so	ty
+f32r	tcheychedy	tcheychedy	
+f32r	tchy	tch	y
+f32r	ytsho	ytsh	o
+f29v	chaiin	cha	iin
+f29v	chain	cha	in
+f29v	chetchy	chet	chy
+f29v	chey	che	y
+f29v	cho	cho	
+f29v	chocthy	chocth	y
+f29v	chokor	chok	or
+f29v	chol	cho	l
+f29v	cholody	chol	ody
+f29v	chor	cho	r
+f29v	chs	chs	
+f29v	chshy	chsh	y
+f29v	chy	chy	
+f29v	chyd	chy	d
+f29v	chykar	chy	kar
+f29v	chyt	chyt	
+f29v	cthod	ctho	d
+f29v	cthody	ctho	dy
+f29v	cthold	cthol	d
+f29v	cthy	cthy	
+f29v	ctos	ct	os
+f29v	daiin	da	iin
+f29v	dain	da	in
+f29v	dar	da	r
+f29v	dary	da	ry
+f29v	dchor	dch	or
+f29v	dol	do	l
+f29v	dy	dy	
+f29v	kchor	kch	or
+f29v	kooiin	kooiin	
+f29v	kor	ko	r
+f29v	ls	ls	
+f29v	oaiin	oa	iin
+f29v	octhy	octh	y
+f29v	odaiin	oda	iin
+f29v	okaiin	oka	iin
+f29v	ol	ol	
+f29v	oltchy	olt	chy
+f29v	otchey	ot	chey
+f29v	otey	ot	ey
+f29v	otody	ot	ody
+f29v	otol	ot	ol
+f29v	otshy	ot	shy
+f29v	qekeochor	qekeochor	
+f29v	qokoiin	qoko	iin
+f29v	qotcheaiin	qotcheaiin	
+f29v	qotcho	qotch	o
+f29v	qotchy	qot	chy
+f29v	s	s	
+f29v	shaiin	sha	iin
+f29v	shan	sha	n
+f29v	shdy	shd	y
+f29v	she	she	
+f29v	sheky	she	ky
+f29v	shey	she	y
+f29v	sho	sho	
+f29v	shody	sho	dy
+f29v	shor	sho	r
+f29v	shot	shot	
+f29v	shotchor	shot	chor
+f29v	shoty	sho	ty
+f29v	shy	shy	
+f29v	shytchy	shytchy	
+f29v	sy	sy	
+f29v	taiin	ta	iin
+f29v	tochon	tochon	
+f29v	y	y	
+f29v	ydaiin	yda	iin
+f29v	ykaiin	yka	iin
+f29v	ysho	ysh	o
+f29v	ytchor	yt	chor
+f32v	ar	ar	
+f32v	cfhy	cfhy	
+f32v	chaiin	cha	iin
+f32v	chckhy	chckh	y
+f32v	chey	che	y
+f32v	chocthy	chocth	y
+f32v	chofchody	chofch	ody
+f32v	chokchy	chok	chy
+f32v	chol	cho	l
+f32v	chor	cho	r
+f32v	chr	chr	
+f32v	chy	chy	
+f32v	cpho	cpho	
+f32v	cthaiin	ctha	iin
+f32v	ctho	ctho	
+f32v	cthol	ctho	l
+f32v	d	d	
+f32v	da	da	
+f32v	daiin	da	iin
+f32v	daiioam	daiioam	
+f32v	dain	da	in
+f32v	dchcthy	dchcthy	
+f32v	dchol	dch	ol
+f32v	dor	do	r
+f32v	dosg	dosg	
+f32v	dsho	dsh	o
+f32v	dy	dy	
+f32v	ka	ka	
+f32v	kaiin	ka	iin
+f32v	kchan	kch	an
+f32v	kcheodaiin	kcheodaiin	
+f32v	kechy	ke	chy
+f32v	keol	ke	ol
+f32v	ksho	ksh	o
+f32v	l	l	
+f32v	o	o	
+f32v	odan	od	an
+f32v	odar	od	ar
+f32v	ol	ol	
+f32v	or	or	
+f32v	otchol	ot	chol
+f32v	otchy	ot	chy
+f32v	otshcho	otshcho	
+f32v	qo	qo	
+f32v	qotaiin	qota	iin
+f32v	qotcho	qotch	o
+f32v	qotchy	qot	chy
+f32v	r	r	
+f32v	s	s	
+f32v	shal	sha	l
+f32v	shan	sha	n
+f32v	shckhy	shckh	y
+f32v	she	she	
+f32v	sheaiin	shea	iin
+f32v	sho	sho	
+f32v	shokey	shok	ey
+f32v	shor	sho	r
+f32v	shy	shy	
+f32v	skey	sk	ey
+f32v	teor	te	or
+f25r	chaiin	cha	iin
+f25r	chain	cha	in
+f25r	chan	cha	n
+f25r	cheesees	cheesees	
+f25r	chkain	chk	ain
+f25r	chor	cho	r
+f25r	chotaiin	chota	iin
+f25r	chotchy	chot	chy
+f25r	chsky	chs	ky
+f25r	cky	ck	y
+f25r	cpholdy	cpho	ldy
+f25r	cthain	ctha	in
+f25r	cthor	ctho	r
+f25r	daiin	da	iin
+f25r	dan	da	n
+f25r	dchain	dch	ain
+f25r	dchckhy	dch	ckhy
+f25r	fcholdy	fcho	ldy
+f25r	kchy	kch	y
+f25r	ocholdy	ocho	ldy
+f25r	okal	ok	al
+f25r	otor	ot	or
+f25r	qod	qo	d
+f25r	qotaiin	qota	iin
+f25r	qotchain	qotch	ain
+f25r	qotcheaiin	qotcheaiin	
+f25r	qotchy	qot	chy
+f25r	qotshy	qot	shy
+f25r	s	s	
+f25r	shair	sha	ir
+f25r	sheear	she	ear
+f25r	shocthy	shocth	y
+f25r	shody	sho	dy
+f25r	soshy	so	shy
+f25r	sy	sy	
+f25r	ytchey	yt	chey
+f31v	aiin	ai	in
+f31v	ain	ai	n
+f31v	al	al	
+f31v	alaiin	ala	iin
+f31v	als	al	s
+f31v	ar	ar	
+f31v	ary	ar	y
+f31v	cheam	che	am
+f31v	checfhy	checfhy	
+f31v	checkhy	che	ckhy
+f31v	checthy	checth	y
+f31v	chedal	che	dal
+f31v	chedar	che	dar
+f31v	chedy	che	dy
+f31v	chee	chee	
+f31v	cheef	cheef	
+f31v	cheeoy	chee	oy
+f31v	chefchol	chef	chol
+f31v	cheody	che	ody
+f31v	cheokar	cheo	kar
+f31v	cheor	che	or
+f31v	cheos	che	os
+f31v	ches	che	s
+f31v	chetchey	chet	chey
+f31v	chkaiin	chka	iin
+f31v	choar	cho	ar
+f31v	chol	cho	l
+f31v	ckheos	ckhe	os
+f31v	ckhey	ckhe	y
+f31v	cthedy	cthe	dy
+f31v	ctheey	cthe	ey
+f31v	daiin	da	iin
+f31v	dair	da	ir
+f31v	dar	da	r
+f31v	dy	dy	
+f31v	kar	ka	r
+f31v	keedy	ke	edy
+f31v	keeody	kee	ody
+f31v	keeol	ke	eol
+f31v	keo	ke	o
+f31v	kor	ko	r
+f31v	ksheey	ksh	eey
+f31v	lchey	lch	ey
+f31v	lkedy	lk	edy
+f31v	o	o	
+f31v	ockhedy	ockh	edy
+f31v	oeeeos	oee	eos
+f31v	okal	ok	al
+f31v	okam	ok	am
+f31v	okchey	ok	chey
+f31v	okear	ok	ear
+f31v	okechoked	okechoked	
+f31v	oked	ok	ed
+f31v	okedy	ok	edy
+f31v	okeedy	oke	edy
+f31v	okeeo	ok	eeo
+f31v	okees	ok	ees
+f31v	okeey	ok	eey
+f31v	okeo	ok	eo
+f31v	okeody	oke	ody
+f31v	okeol	ok	eol
+f31v	okeos	ok	eos
+f31v	okey	ok	ey
+f31v	okor	ok	or
+f31v	oky	ok	y
+f31v	olkeedam	olkee	dam
+f31v	opal	op	al
+f31v	or	or	
+f31v	oraiin	ora	iin
+f31v	otar	ot	ar
+f31v	otedy	ot	edy
+f31v	oteedy	ote	edy
+f31v	oteey	ot	eey
+f31v	pcheeody	pchee	ody
+f31v	podair	pod	air
+f31v	qoear	qo	ear
+f31v	qokedy	qok	edy
+f31v	qop	qop	
+f31v	qotolcheo	qotolch	eo
+f31v	r	r	
+f31v	s	s	
+f31v	saiin	sa	iin
+f31v	sair	sa	ir
+f31v	shedal	she	dal
+f31v	sheedy	she	edy
+f31v	sheo	she	o
+f31v	sheoeky	sheoe	ky
+f31v	ychekeeor	ychekeeor	
+f31v	ykaiin	yka	iin
+f31v	ykeeo	yk	eeo
+f31v	ykeos	yk	eos
+f31v	ytchos	ytch	os
+f31v	ytecheol	ytecheol	
+f27r	chals	cha	ls
+f27r	cham	cha	m
+f27r	char	cha	r
+f27r	chary	cha	ry
+f27r	chees	che	es
+f27r	cheokeey	cheok	eey
+f27r	chey	che	y
+f27r	chforaiin	chforaiin	
+f27r	chol	cho	l
+f27r	cholohaiin	cholohaiin	
+f27r	chols	cho	ls
+f27r	chor	cho	r
+f27r	chos	cho	s
+f27r	chy	chy	
+f27r	coain	coain	
+f27r	ctey	ct	ey
+f27r	cthey	cthe	y
+f27r	ctho	ctho	
+f27r	cthody	ctho	dy
+f27r	daiiin	dai	iin
+f27r	daiin	da	iin
+f27r	dain	da	in
+f27r	dair	da	ir
+f27r	dal	da	l
+f27r	dam	da	m
+f27r	dan	da	n
+f27r	dar	da	r
+f27r	dchey	dch	ey
+f27r	dchol	dch	ol
+f27r	dchy	dch	y
+f27r	dor	do	r
+f27r	ds	ds	
+f27r	dy	dy	
+f27r	kchal	kch	al
+f27r	kcheol	kch	eol
+f27r	kchey	kch	ey
+f27r	keeod	ke	eod
+f27r	keey	ke	ey
+f27r	keol	ke	ol
+f27r	ksor	ksor	
+f27r	ly	ly	
+f27r	otal	ot	al
+f27r	oty	ot	y
+f27r	qokey	qok	ey
+f27r	qotchey	qot	chey
+f27r	s	s	
+f27r	schey	sch	ey
+f27r	shes	she	s
+f27r	shey	she	y
+f27r	shod	sho	d
+f27r	shokyd	shokyd	
+f27r	shol	sho	l
+f27r	shotchey	shot	chey
+f27r	shoteo	shot	eo
+f27r	shy	shy	
+f27r	t	t	
+f27r	tchey	tch	ey
+f27r	tolg	tol	g
+f27r	y	y	
+f27r	ytchy	yt	chy
+f26r	adeeody	adeeody	
+f26r	aiin	ai	in
+f26r	ain	ai	n
+f26r	aldy	al	dy
+f26r	chckhy	chckh	y
+f26r	checthedy	checth	edy
+f26r	chedy	che	dy
+f26r	chedyfchy	chedyfchy	
+f26r	chekedy	chek	edy
+f26r	cheky	che	ky
+f26r	cheody	che	ody
+f26r	cheos	che	os
+f26r	chephdy	chephdy	
+f26r	chofo	chof	o
+f26r	chy	chy	
+f26r	chypchey	chypchey	
+f26r	cthedy	cthe	dy
+f26r	cthey	cthe	y
+f26r	daiin	da	iin
+f26r	dal	da	l
+f26r	dalchedy	dalch	edy
+f26r	dar	da	r
+f26r	dchdy	dch	dy
+f26r	dchey	dch	ey
+f26r	dy	dy	
+f26r	eedy	ee	dy
+f26r	ls	ls	
+f26r	oaiin	oa	iin
+f26r	odaiir	oda	iir
+f26r	odam	od	am
+f26r	ofshod	ofshod	
+f26r	ok	ok	
+f26r	okedy	ok	edy
+f26r	okeedy	oke	edy
+f26r	ol	ol	
+f26r	olchedy	olch	edy
+f26r	oloy	ol	oy
+f26r	otal	ot	al
+f26r	p	p	
+f26r	pcho	pch	o
+f26r	psheoky	psheo	ky
+f26r	qokedy	qok	edy
+f26r	qokeedy	qoke	edy
+f26r	qoteedar	qotee	dar
+f26r	qoy	qo	y
+f26r	rchedy	rch	edy
+f26r	s	s	
+f26r	saiin	sa	iin
+f26r	sar	sa	r
+f26r	sha	sha	
+f26r	shcthy	shcth	y
+f26r	shedy	she	dy
+f26r	sheey	she	ey
+f26r	sheo	she	o
+f26r	sheos	she	os
+f26r	shese	shese	
+f26r	tcheoshy	tcheo	shy
+f26r	y	y	
+f26r	ykecthey	ykecthey	
+f26r	ykeechy	ykee	chy
+f26r	ykeedy	yke	edy
+f26r	ypchedy	ypch	edy
+f26r	ypchseds	ypchseds	
+f26r	ytedy	yt	edy
+f30r	chaiin	cha	iin
+f30r	chain	cha	in
+f30r	chan	cha	n
+f30r	char	cha	r
+f30r	chcthey	chcth	ey
+f30r	chctho	chcth	o
+f30r	chear	che	ar
+f30r	cheey	che	ey
+f30r	cheky	che	ky
+f30r	cheoldain	cheoldain	
+f30r	cheor	che	or
+f30r	chesey	chesey	
+f30r	chey	che	y
+f30r	chkchean	chkchean	
+f30r	chkeaiin	chkeaiin	
+f30r	chkeey	chk	eey
+f30r	cho	cho	
+f30r	chodaiin	choda	iin
+f30r	chokchaiin	chokchaiin	
+f30r	choko	chok	o
+f30r	chol	cho	l
+f30r	chor	cho	r
+f30r	chorain	chor	ain
+f30r	chory	cho	ry
+f30r	chseeor	chseeor	
+f30r	chtchey	cht	chey
+f30r	ckhey	ckhe	y
+f30r	cthorchy	cthorchy	
+f30r	d	d	
+f30r	daiin	da	iin
+f30r	dar	da	r
+f30r	dcheey	dch	eey
+f30r	dcheo	dch	eo
+f30r	dchey	dch	ey
+f30r	dchor	dch	or
+f30r	dchorol	dchorol	
+f30r	deeey	de	eey
+f30r	dkeeor	dke	eor
+f30r	doiin	do	iin
+f30r	dor	do	r
+f30r	dy	dy	
+f30r	fcheody	fche	ody
+f30r	keeaiin	keeaiin	
+f30r	keem	kee	m
+f30r	keeodol	keeod	ol
+f30r	keeor	ke	eor
+f30r	keey	ke	ey
+f30r	ksho	ksh	o
+f30r	o	o	
+f30r	okeal	oke	al
+f30r	okeeesy	okeee	sy
+f30r	ol	ol	
+f30r	opchol	op	chol
+f30r	qochar	qoch	ar
+f30r	qokechy	qoke	chy
+f30r	qoko	qok	o
+f30r	qokochy	qoko	chy
+f30r	qop	qop	
+f30r	qor	qo	r
+f30r	qot	qot	
+f30r	qotchor	qot	chor
+f30r	qotchy	qot	chy
+f30r	r	r	
+f30r	raiin	ra	iin
+f30r	rchey	rch	ey
+f30r	rchody	rch	ody
+f30r	ro	ro	
+f30r	ry	ry	
+f30r	sain	sa	in
+f30r	scheo	sch	eo
+f30r	she	she	
+f30r	shey	she	y
+f30r	sho	sho	
+f30r	shorchey	shor	chey
+f30r	shy	shy	
+f30r	soin	so	in
+f30r	sor	so	r
+f30r	sy	sy	
+f30r	tchy	tch	y
+f30r	ychdain	ychdain	
+f30r	ychody	ych	ody
+f30r	ydey	yd	ey
+f36v	asy	asy	
+f36v	chety	che	ty
+f36v	chol	cho	l
+f36v	cphar	cpha	r
+f36v	cthor	ctho	r
+f36v	daiin	da	iin
+f36v	dchytchy	dchytchy	
+f36v	dom	do	m
+f36v	dy	dy	
+f36v	ky	ky	
+f36v	ochor	och	or
+f36v	otaiin	ota	iin
+f36v	otar	ot	ar
+f36v	otchaiin	otcha	iin
+f36v	pchar	pch	ar
+f36v	qoforom	qoforom	
+f36v	qopchor	qop	chor
+f36v	qotchor	qot	chor
+f36v	qotor	qot	or
+f36v	s	s	
+f36v	shoaiin	shoa	iin
+f36v	tchey	tch	ey
+f36v	ty	ty	
+f36v	y	y	
+f36v	ytar	yt	ar
+f36v	ytor	yt	or
+f35r	aiin	ai	in
+f35r	aldy	al	dy
+f35r	chaiin	cha	iin
+f35r	chan	cha	n
+f35r	char	cha	r
+f35r	chear	che	ar
+f35r	cheey	che	ey
+f35r	chetchaiin	chetchaiin	
+f35r	chiin	chiin	
+f35r	chl	chl	
+f35r	chochy	cho	chy
+f35r	chokaiin	choka	iin
+f35r	choky	cho	ky
+f35r	chol	cho	l
+f35r	choly	cho	ly
+f35r	choty	cho	ty
+f35r	chy	chy	
+f35r	ckhol	ckho	l
+f35r	ckhy	ckhy	
+f35r	cthaiin	ctha	iin
+f35r	cthey	cthe	y
+f35r	cthol	ctho	l
+f35r	cthory	ctho	ry
+f35r	daiin	da	iin
+f35r	dain	da	in
+f35r	dainl	dain	l
+f35r	dair	da	ir
+f35r	dal	da	l
+f35r	dchaiin	dcha	iin
+f35r	dy	dy	
+f35r	kaiin	ka	iin
+f35r	kchey	kch	ey
+f35r	koldy	ko	ldy
+f35r	ky	ky	
+f35r	l	l	
+f35r	lchal	lch	al
+f35r	lodaly	lod	aly
+f35r	lshy	lsh	y
+f35r	n	n	
+f35r	o	o	
+f35r	ochor	och	or
+f35r	olor	ol	or
+f35r	or	or	
+f35r	otchor	ot	chor
+f35r	oteey	ot	eey
+f35r	paiin	pa	iin
+f35r	qo	qo	
+f35r	qokchaiin	qokcha	iin
+f35r	qokeeaiin	qokeea	iin
+f35r	qokeey	qok	eey
+f35r	qokoiin	qoko	iin
+f35r	qotaiin	qota	iin
+f35r	qotchey	qot	chey
+f35r	qotchy	qot	chy
+f35r	r	r	
+f35r	s	s	
+f35r	schaiin	schaiin	
+f35r	scheey	sch	eey
+f35r	shet	shet	
+f35r	sho	sho	
+f35r	shol	sho	l
+f35r	shorchaiin	shorchaiin	
+f35r	shosaiin	shosaiin	
+f35r	taiin	ta	iin
+f35r	tcheey	tch	eey
+f35r	tchor	tch	or
+f35r	tchy	tch	y
+f35r	ytain	yt	ain
+f39v	aiin	ai	in
+f39v	ain	ai	n
+f39v	air	ai	r
+f39v	alaiin	ala	iin
+f39v	ald	al	d
+f39v	aly	al	y
+f39v	am	am	
+f39v	ar	ar	
+f39v	chckhy	chckh	y
+f39v	chd	chd	
+f39v	chdy	chd	y
+f39v	chedy	che	dy
+f39v	chek	chek	
+f39v	cheodal	cheo	dal
+f39v	cheor	che	or
+f39v	chl	chl	
+f39v	cho	cho	
+f39v	chodal	cho	dal
+f39v	chody	cho	dy
+f39v	chol	cho	l
+f39v	cholody	chol	ody
+f39v	chor	cho	r
+f39v	ckhcfhhy	ckhcfhhy	
+f39v	ckhol	ckho	l
+f39v	daiiin	dai	iin
+f39v	daiin	da	iin
+f39v	dain	da	in
+f39v	dal	da	l
+f39v	dalor	da	lor
+f39v	dar	da	r
+f39v	dolky	dol	ky
+f39v	dy	dy	
+f39v	fchody	fch	ody
+f39v	fchor	fch	or
+f39v	fdykain	fdykain	
+f39v	kain	ka	in
+f39v	kar	ka	r
+f39v	kchdy	kch	dy
+f39v	kor	ko	r
+f39v	kshy	ksh	y
+f39v	lchdy	lch	dy
+f39v	lkedy	lk	edy
+f39v	o	o	
+f39v	ockhedy	ockh	edy
+f39v	ockhy	ockh	y
+f39v	ody	od	y
+f39v	oekar	oe	kar
+f39v	ofchy	of	chy
+f39v	okaii	okaii	
+f39v	okaiin	oka	iin
+f39v	okain	ok	ain
+f39v	okal	ok	al
+f39v	okam	ok	am
+f39v	okar	ok	ar
+f39v	okchey	ok	chey
+f39v	okedy	ok	edy
+f39v	okeey	ok	eey
+f39v	okody	ok	ody
+f39v	ol	ol	
+f39v	olaiir	ola	iir
+f39v	olchef	olchef	
+f39v	olkaiin	olka	iin
+f39v	olkedaiin	olkedaiin	
+f39v	olky	ol	ky
+f39v	or	or	
+f39v	oraly	or	aly
+f39v	otal	ot	al
+f39v	otar	ot	ar
+f39v	otedy	ot	edy
+f39v	oto	ot	o
+f39v	paiin	pa	iin
+f39v	pardy	par	dy
+f39v	pdair	pd	air
+f39v	qokaiin	qoka	iin
+f39v	qokain	qok	ain
+f39v	qokar	qo	kar
+f39v	qokchy	qok	chy
+f39v	qokedy	qok	edy
+f39v	qoty	qo	ty
+f39v	qoykam	qoykam	
+f39v	r	r	
+f39v	saiin	sa	iin
+f39v	sarol	sar	ol
+f39v	shd	shd	
+f39v	shedy	she	dy
+f39v	sheedy	she	edy
+f39v	shek	shek	
+f39v	shekam	shek	am
+f39v	sheky	she	ky
+f39v	sheykaiiin	sheykaiiin	
+f39v	shky	shk	y
+f39v	shody	sho	dy
+f39v	shor	sho	r
+f39v	shy	shy	
+f39v	sor	so	r
+f39v	tar	ta	r
+f39v	y	y	
+f39v	ydam	yd	am
+f39v	ykar	yk	ar
+f39v	ykedy	yk	edy
+f39v	ykeedy	yke	edy
+f39v	yky	yk	y
+f39v	ytedykor	ytedykor	
+f39v	ytodaiin	ytodaiin	
+f37r	cfholdar	cfholdar	
+f37r	chey	che	y
+f37r	chkol	chk	ol
+f37r	chol	cho	l
+f37r	chorody	chor	ody
+f37r	chory	cho	ry
+f37r	chy	chy	
+f37r	ckhor	ckho	r
+f37r	ckhy	ckhy	
+f37r	cthol	ctho	l
+f37r	cthor	ctho	r
+f37r	daiin	da	iin
+f37r	daiir	da	iir
+f37r	dain	da	in
+f37r	dar	da	r
+f37r	dchol	dch	ol
+f37r	dchor	dch	or
+f37r	dy	dy	
+f37r	kchochor	kcho	chor
+f37r	koiin	ko	iin
+f37r	kol	ko	l
+f37r	kor	ko	r
+f37r	loldaiin	loldaiin	
+f37r	o	o	
+f37r	ofchor	of	chor
+f37r	okaiin	oka	iin
+f37r	okchor	ok	chor
+f37r	oky	ok	y
+f37r	otal	ot	al
+f37r	otcho	otch	o
+f37r	otod	ot	od
+f37r	otoly	ot	oly
+f37r	oty	ot	y
+f37r	pchotchy	pchotchy	
+f37r	qo	qo	
+f37r	qokaiin	qoka	iin
+f37r	qokchy	qok	chy
+f37r	qokor	qok	or
+f37r	qotchor	qot	chor
+f37r	qotchy	qot	chy
+f37r	qoto	qot	o
+f37r	qotomody	qotomody	
+f37r	qotor	qot	or
+f37r	qotordy	qotordy	
+f37r	shaiin	sha	iin
+f37r	sheor	she	or
+f37r	sho	sho	
+f37r	shol	sho	l
+f37r	shor	sho	r
+f37r	shy	shy	
+f37r	sor	so	r
+f37r	tchy	tch	y
+f37r	tocphol	tocphol	
+f37r	ychey	ych	ey
+f37r	yd	yd	
+f37r	ykaiin	yka	iin
+f37r	ykchody	ykch	ody
+f37r	ykoiin	yko	iin
+f37r	yky	yk	y
+f37r	ytaiin	yta	iin
+f37r	ytody	yt	ody
+f38r	aiin	ai	in
+f38r	chckh	chckh	
+f38r	chey	che	y
+f38r	chochor	cho	chor
+f38r	chockhy	cho	ckhy
+f38r	chodys	chodys	
+f38r	choiin	cho	iin
+f38r	chokokor	chokokor	
+f38r	chor	cho	r
+f38r	chy	chy	
+f38r	ckholdy	ckho	ldy
+f38r	cthar	ctha	r
+f38r	ctho	ctho	
+f38r	d	d	
+f38r	daiin	da	iin
+f38r	dain	da	in
+f38r	kain	ka	in
+f38r	kchol	kch	ol
+f38r	kor	ko	r
+f38r	kos	ko	s
+f38r	o	o	
+f38r	odaiin	oda	iin
+f38r	okaiin	oka	iin
+f38r	okoy	ok	oy
+f38r	okshey	ok	shey
+f38r	okshol	oksh	ol
+f38r	oky	ok	y
+f38r	oly	ol	y
+f38r	otaiin	ota	iin
+f38r	qo	qo	
+f38r	qokor	qok	or
+f38r	r	r	
+f38r	sho	sho	
+f38r	sy	sy	
+f38r	tolor	to	lor
+f38r	ychok	ychok	
+f38r	ysho	ysh	o
+f38r	ytoiin	yto	iin
+f35v	aiin	ai	in
+f35v	ar	ar	
+f35v	char	cha	r
+f35v	chckhor	chckh	or
+f35v	chcthaiin	chctha	iin
+f35v	chear	che	ar
+f35v	cheol	che	ol
+f35v	chkaly	chk	aly
+f35v	cho	cho	
+f35v	chocthy	cho	cthy
+f35v	chodaiin	choda	iin
+f35v	choiin	cho	iin
+f35v	chol	cho	l
+f35v	choly	cho	ly
+f35v	chor	cho	r
+f35v	chosar	chos	ar
+f35v	chotchy	chot	chy
+f35v	choty	cho	ty
+f35v	chyty	chy	ty
+f35v	ckhy	ckhy	
+f35v	co	co	
+f35v	cthy	cthy	
+f35v	d	d	
+f35v	daiin	da	iin
+f35v	dain	da	in
+f35v	dal	da	l
+f35v	dan	da	n
+f35v	dchaiin	dcha	iin
+f35v	dchokchy	dchokchy	
+f35v	dchold	dchol	d
+f35v	dchor	dch	or
+f35v	dchy	dch	y
+f35v	doiin	do	iin
+f35v	kchor	kch	or
+f35v	keol	ke	ol
+f35v	kol	ko	l
+f35v	ksho	ksh	o
+f35v	l	l	
+f35v	o	o	
+f35v	oaiin	oa	iin
+f35v	od	od	
+f35v	okcheey	okch	eey
+f35v	okchy	ok	chy
+f35v	okeey	ok	eey
+f35v	ol	ol	
+f35v	parchor	par	chor
+f35v	qokchaiin	qokcha	iin
+f35v	qotcheeaiin	qotcheeaiin	
+f35v	qotchy	qot	chy
+f35v	r	r	
+f35v	roaiin	roaiin	
+f35v	s	s	
+f35v	schokey	schokey	
+f35v	sho	sho	
+f35v	shol	sho	l
+f35v	shory	sho	ry
+f35v	shy	shy	
+f35v	sodaiin	soda	iin
+f35v	tar	ta	r
+f35v	tch	tch	
+f35v	tcheain	tche	ain
+f35v	tcheey	tch	eey
+f35v	tchey	tch	ey
+f35v	tcho	tch	o
+f35v	tchor	tch	or
+f35v	y	y	
+f35v	ydaiin	yda	iin
+f35v	ykol	yk	ol
+f35v	ytchy	yt	chy
+f35v	yty	yt	y
+f39r	ador	ador	
+f39r	aiiin	ai	iin
+f39r	aiin	ai	in
+f39r	aiir	ai	ir
+f39r	al	al	
+f39r	aly	al	y
+f39r	ar	ar	
+f39r	chcfhhy	chcfhhy	
+f39r	chckhdy	chckh	dy
+f39r	chckhy	chckh	y
+f39r	chdain	chd	ain
+f39r	chdam	chd	am
+f39r	chdar	chd	ar
+f39r	chdy	chd	y
+f39r	checkhy	che	ckhy
+f39r	chedy	che	dy
+f39r	cheepaiin	cheepaiin	
+f39r	chees	che	es
+f39r	cheey	che	ey
+f39r	chekaiin	cheka	iin
+f39r	chekl	chek	l
+f39r	cheky	che	ky
+f39r	cheol	che	ol
+f39r	ches	che	s
+f39r	chkeey	chk	eey
+f39r	chls	chl	s
+f39r	chol	cho	l
+f39r	cholal	chol	al
+f39r	chor	cho	r
+f39r	chshd	chshd	
+f39r	cphhofy	cphhofy	
+f39r	daiin	da	iin
+f39r	dair	da	ir
+f39r	daisog	daisog	
+f39r	dal	da	l
+f39r	dam	da	m
+f39r	dar	da	r
+f39r	darshed	darshed	
+f39r	dchdar	dch	dar
+f39r	dchdy	dch	dy
+f39r	dld	dl	d
+f39r	dold	dol	d
+f39r	dshdy	dsh	dy
+f39r	dy	dy	
+f39r	dyckhy	dy	ckhy
+f39r	dydy	dy	dy
+f39r	eee	ee	e
+f39r	eeedy	ee	edy
+f39r	fchedy	fch	edy
+f39r	kar	ka	r
+f39r	kchdy	kch	dy
+f39r	laiin	la	iin
+f39r	lchedy	lch	edy
+f39r	odal	od	al
+f39r	ofcheefar	ofcheefar	
+f39r	ofy	of	y
+f39r	okair	ok	air
+f39r	okalcheg	okalcheg	
+f39r	okam	ok	am
+f39r	oky	ok	y
+f39r	ol	ol	
+f39r	olaiin	ola	iin
+f39r	olchey	ol	chey
+f39r	olkaiin	olka	iin
+f39r	olor	ol	or
+f39r	opchekaiin	opchekaiin	
+f39r	or	or	
+f39r	orain	or	ain
+f39r	ordy	or	dy
+f39r	otal	ot	al
+f39r	otedy	ot	edy
+f39r	pchdaiin	pchda	iin
+f39r	pchdar	pch	dar
+f39r	qockhdy	qockh	dy
+f39r	qofchedy	qofch	edy
+f39r	qokaiin	qoka	iin
+f39r	qokalchdy	qokal	chdy
+f39r	qokaldar	qokal	dar
+f39r	qokam	qok	am
+f39r	qokedar	qoke	dar
+f39r	qokedy	qok	edy
+f39r	qokeedar	qokee	dar
+f39r	qolain	qol	ain
+f39r	qolkain	qolk	ain
+f39r	ry	ry	
+f39r	s	s	
+f39r	saiin	sa	iin
+f39r	shckhdchy	shckhdchy	
+f39r	shckhey	shckh	ey
+f39r	shckhy	shckh	y
+f39r	shdaiin	shda	iin
+f39r	shdalo	shdal	o
+f39r	she	she	
+f39r	shedy	she	dy
+f39r	shekshey	shek	shey
+f39r	sheolkedy	sheolk	edy
+f39r	shey	she	y
+f39r	shockhhy	shockhhy	
+f39r	shol	sho	l
+f39r	tchedy	tch	edy
+f39r	tedo	ted	o
+f39r	tedy	te	dy
+f39r	y	y	
+f39r	ydy	yd	y
+f39r	ykaiin	yka	iin
+f39r	ykal	yk	al
+f39r	ykeey	yk	eey
+f39r	ykeols	ykeo	ls
+f39r	ytor	yt	or
+f34v	aiin	ai	in
+f34v	air	ai	r
+f34v	ar	ar	
+f34v	char	cha	r
+f34v	chckhdy	chckh	dy
+f34v	chckhy	chckh	y
+f34v	chcthdy	chcth	dy
+f34v	chcthy	chcth	y
+f34v	chdaiin	chda	iin
+f34v	chdal	chd	al
+f34v	chdalchdy	chdal	chdy
+f34v	chdar	chd	ar
+f34v	chdy	chd	y
+f34v	chear	che	ar
+f34v	chechey	che	chey
+f34v	checkhy	che	ckhy
+f34v	chedain	ched	ain
+f34v	chedy	che	dy
+f34v	chefchy	chef	chy
+f34v	chekal	che	kal
+f34v	chekaly	chek	aly
+f34v	cheky	che	ky
+f34v	cheol	che	ol
+f34v	chey	che	y
+f34v	chkain	chk	ain
+f34v	choraiin	chora	iin
+f34v	chy	chy	
+f34v	ckhy	ckhy	
+f34v	cphy	cphy	
+f34v	daiin	da	iin
+f34v	dasam	dasam	
+f34v	dy	dy	
+f34v	dychedy	dych	edy
+f34v	dykey	dyk	ey
+f34v	kain	ka	in
+f34v	kair	ka	ir
+f34v	kal	ka	l
+f34v	kchdy	kch	dy
+f34v	kedaiiin	kedaiiin	
+f34v	kedy	ke	dy
+f34v	keedy	ke	edy
+f34v	loees	lo	ees
+f34v	lr	lr	
+f34v	lshaiir	lshaiir	
+f34v	lsheody	lshe	ody
+f34v	ody	od	y
+f34v	okal	ok	al
+f34v	okam	ok	am
+f34v	okchdy	ok	chdy
+f34v	okchy	ok	chy
+f34v	okedy	ok	edy
+f34v	okeedy	oke	edy
+f34v	okey	ok	ey
+f34v	ol	ol	
+f34v	olchdaiin	olchdaiin	
+f34v	olchdy	ol	chdy
+f34v	oldaiin	olda	iin
+f34v	oldam	ol	dam
+f34v	oldar	ol	dar
+f34v	or	or	
+f34v	otain	ot	ain
+f34v	otam	ot	am
+f34v	otar	ot	ar
+f34v	pchedar	pche	dar
+f34v	qokar	qo	kar
+f34v	qokchdy	qok	chdy
+f34v	qokchy	qok	chy
+f34v	qokedar	qoke	dar
+f34v	qokedy	qok	edy
+f34v	qokees	qok	ees
+f34v	qokeey	qok	eey
+f34v	qoldar	qol	dar
+f34v	qopchdy	qop	chdy
+f34v	s	s	
+f34v	shdy	shd	y
+f34v	shdydy	shdydy	
+f34v	shear	she	ar
+f34v	shedy	she	dy
+f34v	shor	sho	r
+f34v	shs	shs	
+f34v	spaiin	spaiin	
+f34v	tchdaiin	tchdaiin	
+f34v	tedy	te	dy
+f34v	tol	to	l
+f34v	ykar	yk	ar
+f34v	ypchdaiin	ypchdaiin	
+f34v	ypchdy	yp	chdy
+f34v	ysheos	ysh	eos
+f34v	yshos	ysh	os
+f34v	ytal	yt	al
+f37v	cheoky	cheo	ky
+f37v	chetchy	chet	chy
+f37v	chey	che	y
+f37v	chockahy	chockahy	
+f37v	chocthhy	chocthhy	
+f37v	choiin	cho	iin
+f37v	chol	cho	l
+f37v	chon	cho	n
+f37v	chopdain	chopdain	
+f37v	chor	cho	r
+f37v	choror	chor	or
+f37v	chotaiin	chota	iin
+f37v	cphaiin	cpha	iin
+f37v	cphorods	cphorods	
+f37v	cthol	ctho	l
+f37v	cthols	ctho	ls
+f37v	cthor	ctho	r
+f37v	daiiin	dai	iin
+f37v	daiin	da	iin
+f37v	daiinody	daiin	ody
+f37v	dain	da	in
+f37v	dchor	dch	or
+f37v	do	do	
+f37v	dor	do	r
+f37v	dshor	dsh	or
+f37v	dy	dy	
+f37v	dytory	dytory	
+f37v	koiin	ko	iin
+f37v	o	o	
+f37v	orchochor	orchochor	
+f37v	oshctho	oshctho	
+f37v	oty	ot	y
+f37v	oyteey	oyteey	
+f37v	qkaiin	qkaiin	
+f37v	qocthy	qo	cthy
+f37v	qokchon	qokcho	n
+f37v	qokoiiin	qokoi	iin
+f37v	qotal	qot	al
+f37v	qotchor	qot	chor
+f37v	qotoiin	qoto	iin
+f37v	qotol	qot	ol
+f37v	qotoldy	qoto	ldy
+f37v	qotor	qot	or
+f37v	s	s	
+f37v	saiin	sa	iin
+f37v	sheaiin	shea	iin
+f37v	sho	sho	
+f37v	shy	shy	
+f37v	soiiin	soi	iin
+f37v	soiin	so	iin
+f37v	sokchor	sok	chor
+f37v	sol	so	l
+f37v	sotoiiin	sotoiiin	
+f37v	todain	tod	ain
+f37v	tody	to	dy
+f37v	tom	to	m
+f37v	y	y	
+f37v	ykchon	ykcho	n
+f37v	ykeeols	ykeeo	ls
+f37v	ykol	yk	ol
+f37v	yokor	yokor	
+f37v	ytchor	yt	chor
+f37v	yto	yt	o
+f37v	ytoiin	yto	iin
+f33r	aiiin	ai	iin
+f33r	aiin	ai	in
+f33r	al	al	
+f33r	ar	ar	
+f33r	chdal	chd	al
+f33r	chechdaiin	chechdaiin	
+f33r	cheedy	che	edy
+f33r	cheekaiin	cheekaiin	
+f33r	chekar	che	kar
+f33r	chekeedy	cheke	edy
+f33r	chekey	chek	ey
+f33r	cheky	che	ky
+f33r	chkeey	chk	eey
+f33r	chos	cho	s
+f33r	cphody	cpho	dy
+f33r	daiin	da	iin
+f33r	dar	da	r
+f33r	dy	dy	
+f33r	far	far	
+f33r	kchedy	kch	edy
+f33r	kor	ko	r
+f33r	laiin	la	iin
+f33r	lfchdy	lf	chdy
+f33r	ody	od	y
+f33r	okaiin	oka	iin
+f33r	okain	ok	ain
+f33r	okal	ok	al
+f33r	okaldy	oka	ldy
+f33r	okeeey	oke	eey
+f33r	ol	ol	
+f33r	oldar	ol	dar
+f33r	or	or	
+f33r	otaiin	ota	iin
+f33r	otal	ot	al
+f33r	otar	ot	ar
+f33r	otardam	otar	dam
+f33r	otchedy	otch	edy
+f33r	otor	ot	or
+f33r	pair	pa	ir
+f33r	qofoikhdy	qofoikhdy	
+f33r	qokaldy	qoka	ldy
+f33r	qokar	qo	kar
+f33r	qokchy	qok	chy
+f33r	qokedy	qok	edy
+f33r	qotar	qot	ar
+f33r	s	s	
+f33r	saiin	sa	iin
+f33r	shedy	she	dy
+f33r	shekal	she	kal
+f33r	shepchdy	shep	chdy
+f33r	shody	sho	dy
+f33r	taiin	ta	iin
+f33r	tshdar	tsh	dar
+f33r	y	y	
+f33r	yfoldy	yfoldy	
+f33r	ytchedy	ytch	edy
+f33r	yteey	yt	eey
+f40r	a	a	
+f40r	aiin	ai	in
+f40r	aiir	ai	ir
+f40r	ain	ai	n
+f40r	aldydy	aldydy	
+f40r	am	am	
+f40r	ar	ar	
+f40r	cfhdy	cfhdy	
+f40r	chckhd	chckh	d
+f40r	chdy	chd	y
+f40r	chedy	che	dy
+f40r	chefal	chef	al
+f40r	chekaiin	cheka	iin
+f40r	chekody	chek	ody
+f40r	daiin	da	iin
+f40r	dain	da	in
+f40r	dal	da	l
+f40r	dar	da	r
+f40r	daram	dar	am
+f40r	dg	dg	
+f40r	eodar	eodar	
+f40r	k	k	
+f40r	kaiin	ka	iin
+f40r	kar	ka	r
+f40r	kcheo	kch	eo
+f40r	keeey	ke	eey
+f40r	ksheo	ksh	eo
+f40r	ky	ky	
+f40r	lokar	lo	kar
+f40r	lshedy	lsh	edy
+f40r	o	o	
+f40r	ody	od	y
+f40r	okaiin	oka	iin
+f40r	okair	ok	air
+f40r	okal	ok	al
+f40r	okam	ok	am
+f40r	okar	ok	ar
+f40r	okedy	ok	edy
+f40r	okol	ok	ol
+f40r	okolchy	okol	chy
+f40r	okoldy	oko	ldy
+f40r	oky	ok	y
+f40r	ol	ol	
+f40r	olaiin	ola	iin
+f40r	olcheey	olch	eey
+f40r	olkedy	olk	edy
+f40r	opches	opch	es
+f40r	or	or	
+f40r	oraiin	ora	iin
+f40r	ordaiin	ordaiin	
+f40r	ory	or	y
+f40r	otor	ot	or
+f40r	pchey	pch	ey
+f40r	qokal	qo	kal
+f40r	qokam	qok	am
+f40r	qokar	qo	kar
+f40r	qokchd	qokch	d
+f40r	qokol	qok	ol
+f40r	qoky	qo	ky
+f40r	ralos	ral	os
+f40r	saiin	sa	iin
+f40r	shdy	shd	y
+f40r	shok	shok	
+f40r	shy	shy	
+f40r	taiin	ta	iin
+f40r	toar	to	ar
+f40r	tor	to	r
+f40r	yaiin	ya	iin
+f40r	ycheey	ych	eey
+f40r	ychey	ych	ey
+f40r	ykaiin	yka	iin
+f40r	ykchey	yk	chey
+f40r	ykedy	yk	edy
+f33v	aiin	ai	in
+f33v	al	al	
+f33v	ar	ar	
+f33v	arl	ar	l
+f33v	cham	cha	m
+f33v	chckhy	chckh	y
+f33v	chdy	chd	y
+f33v	chdyshdy	chdyshdy	
+f33v	chedy	che	dy
+f33v	cheky	che	ky
+f33v	cheol	che	ol
+f33v	chey	che	y
+f33v	chody	cho	dy
+f33v	chor	cho	r
+f33v	chy	chy	
+f33v	ckhdy	ckhdy	
+f33v	cs	cs	
+f33v	cthey	cthe	y
+f33v	cthy	cthy	
+f33v	daiin	da	iin
+f33v	dain	da	in
+f33v	dal	da	l
+f33v	dam	da	m
+f33v	dar	da	r
+f33v	dodl	dod	l
+f33v	dols	do	ls
+f33v	dor	do	r
+f33v	dy	dy	
+f33v	dyky	dy	ky
+f33v	kam	ka	m
+f33v	kchdy	kch	dy
+f33v	keedy	ke	edy
+f33v	keey	ke	ey
+f33v	lcho	lch	o
+f33v	lodaiin	lodaiin	
+f33v	o	o	
+f33v	okaiin	oka	iin
+f33v	okain	ok	ain
+f33v	okaly	ok	aly
+f33v	okar	ok	ar
+f33v	okary	oka	ry
+f33v	okchy	ok	chy
+f33v	okedy	ok	edy
+f33v	okeedy	oke	edy
+f33v	oky	ok	y
+f33v	olaiin	ola	iin
+f33v	oldy	ol	dy
+f33v	oltedy	olt	edy
+f33v	or	or	
+f33v	orain	or	ain
+f33v	oram	or	am
+f33v	otal	ot	al
+f33v	otam	ot	am
+f33v	otody	ot	ody
+f33v	porar	por	ar
+f33v	qokar	qo	kar
+f33v	sar	sa	r
+f33v	shckhdy	shckh	dy
+f33v	shd	shd	
+f33v	shdy	shd	y
+f33v	sheey	she	ey
+f33v	shefchdy	shefchdy	
+f33v	sheky	she	ky
+f33v	shkair	shk	air
+f33v	shol	sho	l
+f33v	tar	ta	r
+f33v	tchdy	tch	dy
+f33v	tokar	to	kar
+f33v	tshdy	tsh	dy
+f33v	ty	ty	
+f33v	ycheo	ych	eo
+f33v	ydain	yd	ain
+f33v	ykar	yk	ar
+f33v	ykedy	yk	edy
+f33v	ytam	yt	am
+f40v	aiiin	ai	iin
+f40v	ain	ai	n
+f40v	air	ai	r
+f40v	aithy	aithy	
+f40v	am	am	
+f40v	ar	ar	
+f40v	arol	ar	ol
+f40v	chckhy	chckh	y
+f40v	chdy	chd	y
+f40v	chedy	che	dy
+f40v	chefaiin	chefaiin	
+f40v	chefain	chef	ain
+f40v	chkalykedy	chkalykedy	
+f40v	chodaiin	choda	iin
+f40v	ckhy	ckhy	
+f40v	daiin	da	iin
+f40v	dalor	da	lor
+f40v	dy	dy	
+f40v	faimy	faimy	
+f40v	kaiin	ka	iin
+f40v	kchedy	kch	edy
+f40v	kedy	ke	dy
+f40v	kor	ko	r
+f40v	lchey	lch	ey
+f40v	lor	lo	r
+f40v	o	o	
+f40v	okaiin	oka	iin
+f40v	okair	ok	air
+f40v	okal	ok	al
+f40v	okam	ok	am
+f40v	okar	ok	ar
+f40v	okary	oka	ry
+f40v	okees	ok	ees
+f40v	okeos	ok	eos
+f40v	ol	ol	
+f40v	oldy	ol	dy
+f40v	olfchedy	olfch	edy
+f40v	oly	ol	y
+f40v	or	or	
+f40v	oraiin	ora	iin
+f40v	otain	ot	ain
+f40v	pchdy	pch	dy
+f40v	pchedain	pched	ain
+f40v	pchody	pch	ody
+f40v	qody	qo	dy
+f40v	qoeedaiin	qoeeda	iin
+f40v	qokaiin	qoka	iin
+f40v	qokam	qok	am
+f40v	qokar	qo	kar
+f40v	qokchdy	qok	chdy
+f40v	qokchey	qok	chey
+f40v	qokedy	qok	edy
+f40v	qokeedy	qoke	edy
+f40v	qokees	qok	ees
+f40v	qokey	qok	ey
+f40v	qokol	qok	ol
+f40v	qoky	qo	ky
+f40v	r	r	
+f40v	s	s	
+f40v	saiin	sa	iin
+f40v	schedy	sch	edy
+f40v	sheod	she	od
+f40v	shody	sho	dy
+f40v	shol	sho	l
+f40v	solaiin	solaiin	
+f40v	taraiin	tara	iin
+f40v	tchedy	tch	edy
+f40v	tchkaiin	tchkaiin	
+f40v	tchy	tch	y
+f40v	tochey	to	chey
+f40v	todar	to	dar
+f40v	toees	to	ees
+f40v	ycheekeey	ycheekeey	
+f40v	yteey	yt	eey
+f36r	an	an	
+f36r	chaiin	cha	iin
+f36r	chcfhal	chcfh	al
+f36r	chol	cho	l
+f36r	chty	cht	y
+f36r	chy	chy	
+f36r	chytaroiin	chytaroiin	
+f36r	cphor	cpho	r
+f36r	cphy	cphy	
+f36r	cthol	ctho	l
+f36r	ctholy	ctho	ly
+f36r	cthor	ctho	r
+f36r	cthy	cthy	
+f36r	daiin	da	iin
+f36r	dain	da	in
+f36r	dair	da	ir
+f36r	dan	da	n
+f36r	dar	da	r
+f36r	dchy	dch	y
+f36r	dolsain	dolsain	
+f36r	dy	dy	
+f36r	fchom	fch	om
+f36r	kaiiin	kai	iin
+f36r	o	o	
+f36r	okaiin	oka	iin
+f36r	okchy	ok	chy
+f36r	okol	ok	ol
+f36r	oral	or	al
+f36r	otaro	otar	o
+f36r	podaiir	poda	iir
+f36r	qooldy	qoo	ldy
+f36r	qor	qo	r
+f36r	qorain	qor	ain
+f36r	qotaiin	qota	iin
+f36r	qotchy	qot	chy
+f36r	qotol	qot	ol
+f36r	qoypchol	qoypchol	
+f36r	r	r	
+f36r	s	s	
+f36r	shaiin	sha	iin
+f36r	shor	sho	r
+f36r	soiin	so	iin
+f36r	sold	sol	d
+f36r	som	so	m
+f36r	sy	sy	
+f36r	tchy	tch	y
+f36r	tor	to	r
+f36r	y	y	
+f36r	yd	yd	
+f36r	ytaiin	yta	iin
+f36r	ytchor	yt	chor
+f36r	ytodaly	ytodaly	
+f36r	ytorory	ytorory	
+f34r	aiiin	ai	iin
+f34r	aiin	ai	in
+f34r	aiir	ai	ir
+f34r	air	ai	r
+f34r	al	al	
+f34r	ar	ar	
+f34r	as	as	
+f34r	char	cha	r
+f34r	chckhy	chckh	y
+f34r	chct	chct	
+f34r	chcthedy	chcth	edy
+f34r	chd	chd	
+f34r	chdain	chd	ain
+f34r	chdal	chd	al
+f34r	chdaly	chd	aly
+f34r	chdy	chd	y
+f34r	checkhy	che	ckhy
+f34r	checthy	che	cthy
+f34r	chedy	che	dy
+f34r	chefalchhs	chefalchhs	
+f34r	chekar	che	kar
+f34r	chekey	chek	ey
+f34r	cheky	che	ky
+f34r	cheolchcthy	cheolch	cthy
+f34r	chesy	che	sy
+f34r	chetey	chet	ey
+f34r	chey	che	y
+f34r	chodar	cho	dar
+f34r	chody	cho	dy
+f34r	cholchedy	cholch	edy
+f34r	chor	cho	r
+f34r	chty	cht	y
+f34r	chyty	chy	ty
+f34r	cthdaly	cthdaly	
+f34r	daiin	da	iin
+f34r	dal	da	l
+f34r	daly	da	ly
+f34r	dam	da	m
+f34r	dar	da	r
+f34r	daram	dar	am
+f34r	dardy	dar	dy
+f34r	dody	do	dy
+f34r	fas	fas	
+f34r	kaldaiin	kaldaiin	
+f34r	kam	ka	m
+f34r	kar	ka	r
+f34r	kchy	kch	y
+f34r	kechdy	ke	chdy
+f34r	ked	ke	d
+f34r	l	l	
+f34r	lam	la	m
+f34r	lchey	lch	ey
+f34r	lor	lo	r
+f34r	o	o	
+f34r	ochey	och	ey
+f34r	octhedy	octh	edy
+f34r	ody	od	y
+f34r	okaiin	oka	iin
+f34r	okaly	ok	aly
+f34r	okedody	oked	ody
+f34r	okedy	ok	edy
+f34r	okes	ok	es
+f34r	okor	ok	or
+f34r	oky	ok	y
+f34r	ol	ol	
+f34r	olar	ol	ar
+f34r	olchckhy	olch	ckhy
+f34r	olchy	ol	chy
+f34r	oldam	ol	dam
+f34r	olk	olk	
+f34r	oll	ol	l
+f34r	ololdy	olo	ldy
+f34r	oltchedy	oltch	edy
+f34r	oltey	olt	ey
+f34r	oly	ol	y
+f34r	or	or	
+f34r	otchdy	ot	chdy
+f34r	otchedy	otch	edy
+f34r	otedy	ot	edy
+f34r	oteol	ot	eol
+f34r	otey	ot	ey
+f34r	pcheoepchy	pcheoepchy	
+f34r	qod	qo	d
+f34r	qokal	qo	kal
+f34r	qokar	qo	kar
+f34r	qokchdy	qok	chdy
+f34r	qokedy	qok	edy
+f34r	qokeey	qok	eey
+f34r	qoky	qo	ky
+f34r	qotedy	qot	edy
+f34r	qoteedy	qote	edy
+f34r	qotol	qot	ol
+f34r	s	s	
+f34r	sair	sa	ir
+f34r	sh	sh	
+f34r	shedy	she	dy
+f34r	shek	shek	
+f34r	sheody	she	ody
+f34r	shod	sho	d
+f34r	shy	shy	
+f34r	tcheo	tch	eo
+f34r	todaly	tod	aly
+f34r	tol	to	l
+f34r	ty	ty	
+f34r	y	y	
+f34r	yfody	yf	ody
+f34r	yk	yk	
+f34r	ykchdy	yk	chdy
+f34r	ykedy	yk	edy
+f34r	ykeed	yke	ed
+f34r	ykeo	yk	eo
+f34r	yl	yl	
+f34r	ys	ys	
+f34r	ytar	yt	ar
+f34r	ytedy	yt	edy
+f34r	ytey	yt	ey
+f38v	aiiin	ai	iin
+f38v	aiin	ai	in
+f38v	char	cha	r
+f38v	cheod	che	od
+f38v	chody	cho	dy
+f38v	choiin	cho	iin
+f38v	chokaiin	choka	iin
+f38v	chol	cho	l
+f38v	chor	cho	r
+f38v	chotey	chot	ey
+f38v	chshol	chshol	
+f38v	chy	chy	
+f38v	d	d	
+f38v	daiiin	dai	iin
+f38v	daiin	da	iin
+f38v	dain	da	in
+f38v	dair	da	ir
+f38v	daldy	da	ldy
+f38v	dody	do	dy
+f38v	keeey	ke	eey
+f38v	keey	ke	ey
+f38v	keor	ke	or
+f38v	key	ke	y
+f38v	kom	ko	m
+f38v	ldy	ld	y
+f38v	o	o	
+f38v	oiin	oi	in
+f38v	okchop	okchop	
+f38v	okeaiin	okea	iin
+f38v	okeey	ok	eey
+f38v	okey	ok	ey
+f38v	oky	ok	y
+f38v	or	or	
+f38v	oteeol	ote	eol
+f38v	oteol	ot	eol
+f38v	qokeey	qok	eey
+f38v	qol	qo	l
+f38v	qoty	qo	ty
+f38v	s	s	
+f38v	shey	she	y
+f38v	sho	sho	
+f38v	shotol	shot	ol
+f38v	tey	te	y
+f38v	tody	to	dy
+f46v	aiin	ai	in
+f46v	aiirchar	aiirchar	
+f46v	air	ai	r
+f46v	ar	ar	
+f46v	cham	cha	m
+f46v	chckhdy	chckh	dy
+f46v	chckhy	chckh	y
+f46v	chdal	chd	al
+f46v	chdody	chd	ody
+f46v	chdy	chd	y
+f46v	ched	che	d
+f46v	chedy	che	dy
+f46v	cheeky	chee	ky
+f46v	chockhdy	chockh	dy
+f46v	chody	cho	dy
+f46v	chotal	chot	al
+f46v	cthey	cthe	y
+f46v	cthy	cthy	
+f46v	daiin	da	iin
+f46v	dam	da	m
+f46v	dchedy	dch	edy
+f46v	dykaly	dyk	aly
+f46v	kaiir	ka	iir
+f46v	kedy	ke	dy
+f46v	keody	ke	ody
+f46v	lchedy	lch	edy
+f46v	lodaiin	loda	iin
+f46v	lshed	lsh	ed
+f46v	m	m	
+f46v	oepchol	oepchol	
+f46v	okalshdy	okal	shdy
+f46v	okaly	ok	aly
+f46v	okedy	ok	edy
+f46v	okeedy	oke	edy
+f46v	okey	ok	ey
+f46v	olaiin	ola	iin
+f46v	olar	ol	ar
+f46v	oldy	ol	dy
+f46v	opchedy	opch	edy
+f46v	otar	ot	ar
+f46v	otchdy	ot	chdy
+f46v	otedy	ot	edy
+f46v	oty	ot	y
+f46v	pody	po	dy
+f46v	qokaldy	qoka	ldy
+f46v	qokar	qo	kar
+f46v	qokedy	qok	edy
+f46v	qotedy	qot	edy
+f46v	qoty	qo	ty
+f46v	s	s	
+f46v	saim	sai	m
+f46v	shckhefy	shckhefy	
+f46v	shedy	she	dy
+f46v	sheedy	she	edy
+f46v	tar	ta	r
+f46v	tochsy	tochsy	
+f46v	tody	to	dy
+f46v	tor	to	r
+f46v	y	y	
+f46v	ydaiin	yda	iin
+f46v	yfchey	yf	chey
+f46v	ykchdy	yk	chdy
+f46v	ypdy	yp	dy
+f46v	ytair	yt	air
+f46v	ytchey	yt	chey
+f46v	ytedy	yt	edy
+f45r	chaiin	cha	iin
+f45r	chain	cha	in
+f45r	cham	cha	m
+f45r	char	cha	r
+f45r	chcthy	chcth	y
+f45r	cheol	che	ol
+f45r	chol	cho	l
+f45r	cthom	ctho	m
+f45r	cthy	cthy	
+f45r	daiin	da	iin
+f45r	dain	da	in
+f45r	dal	da	l
+f45r	daldaiin	dalda	iin
+f45r	daldy	da	ldy
+f45r	dalor	da	lor
+f45r	dar	da	r
+f45r	dary	da	ry
+f45r	dol	do	l
+f45r	dy	dy	
+f45r	kaiin	ka	iin
+f45r	kair	ka	ir
+f45r	kar	ka	r
+f45r	kchey	kch	ey
+f45r	kchol	kch	ol
+f45r	kol	ko	l
+f45r	l	l	
+f45r	laldan	laldan	
+f45r	lchar	lch	ar
+f45r	lor	lo	r
+f45r	ofchar	ofch	ar
+f45r	okaiin	oka	iin
+f45r	okchar	okch	ar
+f45r	okcho	okch	o
+f45r	oky	ok	y
+f45r	om	om	
+f45r	opchal	opch	al
+f45r	opchaldy	opcha	ldy
+f45r	or	or	
+f45r	otar	ot	ar
+f45r	otchar	otch	ar
+f45r	otshy	ot	shy
+f45r	oty	ot	y
+f45r	otydal	oty	dal
+f45r	pchor	pch	or
+f45r	pykydal	pykydal	
+f45r	qo	qo	
+f45r	qoaiin	qoa	iin
+f45r	qodaiin	qoda	iin
+f45r	qokaiin	qoka	iin
+f45r	qokchy	qok	chy
+f45r	qokol	qok	ol
+f45r	qoky	qo	ky
+f45r	qop	qop	
+f45r	qor	qo	r
+f45r	qotchol	qot	chol
+f45r	shaikhy	shaikhy	
+f45r	shar	sha	r
+f45r	shey	she	y
+f45r	sho	sho	
+f45r	shor	sho	r
+f45r	tchol	tch	ol
+f45r	tcholol	tcholol	
+f45r	ty	ty	
+f45r	y	y	
+f45r	ykaiin	yka	iin
+f45r	ykeey	yk	eey
+f45r	ykeol	yk	eol
+f45r	ykolody	ykol	ody
+f45r	yky	yk	y
+f45r	ypchor	yp	chor
+f45r	ytaiin	yta	iin
+f45r	ytchody	ytch	ody
+f41r	al	al	
+f41r	alshey	al	shey
+f41r	chckheody	chckhe	ody
+f41r	chckhy	chckh	y
+f41r	chdchy	chd	chy
+f41r	chedy	che	dy
+f41r	chees	che	es
+f41r	cheked	chek	ed
+f41r	chekedy	chek	edy
+f41r	chekeedy	cheke	edy
+f41r	chekol	chek	ol
+f41r	cheky	che	ky
+f41r	cheo	che	o
+f41r	chkedy	chk	edy
+f41r	chkeeod	chke	eod
+f41r	chpy	chp	y
+f41r	cthhy	cthhy	
+f41r	daiin	da	iin
+f41r	dair	da	ir
+f41r	dalain	dal	ain
+f41r	daly	da	ly
+f41r	dchdaldy	dchdaldy	
+f41r	dchedy	dch	edy
+f41r	dor	do	r
+f41r	dy	dy	
+f41r	kchdy	kch	dy
+f41r	kchey	kch	ey
+f41r	kesh	kesh	
+f41r	lchdy	lch	dy
+f41r	oked	ok	ed
+f41r	okedy	ok	edy
+f41r	opshes	opsh	es
+f41r	otal	ot	al
+f41r	otedy	ot	edy
+f41r	oteey	ot	eey
+f41r	parchdy	par	chdy
+f41r	polchedy	polch	edy
+f41r	pshey	psh	ey
+f41r	qekchdy	qek	chdy
+f41r	qodar	qo	dar
+f41r	qok	qok	
+f41r	qokal	qo	kal
+f41r	qokedy	qok	edy
+f41r	qokeedy	qoke	edy
+f41r	qokeey	qok	eey
+f41r	qokeg	qoke	g
+f41r	qokey	qok	ey
+f41r	qotchedy	qotch	edy
+f41r	qotchy	qot	chy
+f41r	sal	sa	l
+f41r	schdy	sch	dy
+f41r	seekeeey	seekeeey	
+f41r	shedey	shed	ey
+f41r	shedy	she	dy
+f41r	shekchy	shek	chy
+f41r	shepy	shepy	
+f41r	shkakeedy	shkakeedy	
+f41r	sshok	sshok	
+f41r	ychdykchdy	ychdykchdy	
+f41r	ykedy	yk	edy
+f41r	ykeedy	yke	edy
+f41r	ykeeo	yk	eeo
+f41r	ykeod	yk	eod
+f41r	ypchedpy	ypchedpy	
+f41r	ypchedy	ypch	edy
+f41r	ytcheeky	ytcheeky	
+f41r	ytedy	yt	edy
+f41r	yteedy	yte	edy
+f41r	ytey	yt	ey
+f43v	aiin	ai	in
+f43v	ain	ai	n
+f43v	air	ai	r
+f43v	aldar	al	dar
+f43v	amam	am	am
+f43v	ar	ar	
+f43v	araiin	ara	iin
+f43v	arodl	arod	l
+f43v	chckhy	chckh	y
+f43v	chcthdy	chcth	dy
+f43v	chcthy	chcth	y
+f43v	chdy	chd	y
+f43v	checkhy	che	ckhy
+f43v	chedal	che	dal
+f43v	chedy	che	dy
+f43v	chees	che	es
+f43v	cheetam	cheet	am
+f43v	chef	chef	
+f43v	chekcheey	chekch	eey
+f43v	cheky	che	ky
+f43v	cheody	che	ody
+f43v	chepy	chep	y
+f43v	cheskhy	cheskhy	
+f43v	chey	che	y
+f43v	chky	chk	y
+f43v	chocthy	cho	cthy
+f43v	chody	cho	dy
+f43v	choty	cho	ty
+f43v	chtey	cht	ey
+f43v	chy	chy	
+f43v	ckhedy	ckhe	dy
+f43v	cthey	cthe	y
+f43v	daiin	da	iin
+f43v	daldar	dal	dar
+f43v	dalorain	dalorain	
+f43v	dalteoshy	dalteoshy	
+f43v	dar	da	r
+f43v	dary	da	ry
+f43v	dshedy	dsh	edy
+f43v	dy	dy	
+f43v	dykeedain	dykeedain	
+f43v	eees	ee	es
+f43v	etaiin	etaiin	
+f43v	kaldy	ka	ldy
+f43v	kchdy	kch	dy
+f43v	kedy	ke	dy
+f43v	keody	ke	ody
+f43v	kol	ko	l
+f43v	lkeo	lk	eo
+f43v	ochedy	och	edy
+f43v	ockhy	ockh	y
+f43v	octhy	octh	y
+f43v	odain	od	ain
+f43v	ody	od	y
+f43v	okaldy	oka	ldy
+f43v	okam	ok	am
+f43v	okar	ok	ar
+f43v	okedal	oke	dal
+f43v	okedar	oke	dar
+f43v	okedy	ok	edy
+f43v	okeedy	oke	edy
+f43v	okeody	oke	ody
+f43v	oky	ok	y
+f43v	ol	ol	
+f43v	olkey	olk	ey
+f43v	oloaiin	oloaiin	
+f43v	olos	ol	os
+f43v	opolde	opolde	
+f43v	or	or	
+f43v	oralody	oral	ody
+f43v	ot	ot	
+f43v	otam	ot	am
+f43v	otas	ota	s
+f43v	otedol	oted	ol
+f43v	otedy	ot	edy
+f43v	oteod	ot	eod
+f43v	oteody	ote	ody
+f43v	oteol	ot	eol
+f43v	oteorom	oteorom	
+f43v	oteos	ot	eos
+f43v	otey	ot	ey
+f43v	oykeedy	oykeedy	
+f43v	pchdol	pchd	ol
+f43v	pchedy	pch	edy
+f43v	pdsairy	pdsairy	
+f43v	qocthedy	qocth	edy
+f43v	qody	qo	dy
+f43v	qokar	qo	kar
+f43v	qokchedy	qokch	edy
+f43v	qokeey	qok	eey
+f43v	qoky	qo	ky
+f43v	qolkeey	qolk	eey
+f43v	qot	qot	
+f43v	qotedy	qot	edy
+f43v	r	r	
+f43v	s	s	
+f43v	shecthy	she	cthy
+f43v	shedy	she	dy
+f43v	sheet	sheet	
+f43v	sheo	she	o
+f43v	sheody	she	ody
+f43v	shetcheodchs	shetcheodchs	
+f43v	shy	shy	
+f43v	tarchor	tar	chor
+f43v	taros	tar	os
+f43v	tedy	te	dy
+f43v	teedy	te	edy
+f43v	tody	to	dy
+f43v	tolkchdy	tolk	chdy
+f43v	yfor	yf	or
+f43v	ykaiin	yka	iin
+f43v	ykar	yk	ar
+f43v	ykeedy	yke	edy
+f43v	ykeody	yke	ody
+f43v	ypchey	yp	chey
+f43v	yshee	yshe	e
+f43v	ysheey	ysh	eey
+f43v	ytaiin	yta	iin
+f43v	yteedy	yte	edy
+f43v	yteey	yt	eey
+f43v	ytshedy	ytsh	edy
+f42v	aiin	ai	in
+f42v	am	am	
+f42v	aral	ar	al
+f42v	ary	ar	y
+f42v	chaiin	cha	iin
+f42v	char	cha	r
+f42v	chcthy	chcth	y
+f42v	cheaiin	chea	iin
+f42v	cheal	che	al
+f42v	checthhy	checthhy	
+f42v	chekchey	chek	chey
+f42v	chekeesshy	chekeesshy	
+f42v	cheotchar	cheotchar	
+f42v	chetaiin	cheta	iin
+f42v	chetan	chet	an
+f42v	chey	che	y
+f42v	chkchy	chk	chy
+f42v	chok	chok	
+f42v	chokeeo	chok	eeo
+f42v	chokeey	chok	eey
+f42v	chokey	chok	ey
+f42v	chol	cho	l
+f42v	choly	cho	ly
+f42v	chor	cho	r
+f42v	chotody	chot	ody
+f42v	chotol	chot	ol
+f42v	chtchy	cht	chy
+f42v	chy	chy	
+f42v	cpheo	cphe	o
+f42v	ctchy	ct	chy
+f42v	cthar	ctha	r
+f42v	cthy	cthy	
+f42v	cto	ct	o
+f42v	ctsees	ctsees	
+f42v	d	d	
+f42v	daiin	da	iin
+f42v	dain	da	in
+f42v	dan	da	n
+f42v	dg	dg	
+f42v	dl	dl	
+f42v	dshey	dsh	ey
+f42v	dy	dy	
+f42v	eold	eold	
+f42v	kchey	kch	ey
+f42v	kchol	kch	ol
+f42v	kchy	kch	y
+f42v	keeeyd	keeeyd	
+f42v	key	ke	y
+f42v	kol	ko	l
+f42v	o	o	
+f42v	odaiil	odaii	l
+f42v	okchey	ok	chey
+f42v	okeokear	okeokear	
+f42v	okey	ok	ey
+f42v	okol	ok	ol
+f42v	oky	ok	y
+f42v	ol	ol	
+f42v	olor	ol	or
+f42v	oteeaiin	oteeaiin	
+f42v	otol	ot	ol
+f42v	otoy	ot	oy
+f42v	posheor	posheor	
+f42v	qo	qo	
+f42v	qocho	qoch	o
+f42v	qokeey	qok	eey
+f42v	qokod	qok	od
+f42v	qotchy	qot	chy
+f42v	qoteey	qot	eey
+f42v	r	r	
+f42v	rchy	rch	y
+f42v	s	s	
+f42v	saiin	sa	iin
+f42v	sar	sa	r
+f42v	sarar	sar	ar
+f42v	schor	sch	or
+f42v	sheey	she	ey
+f42v	sheo	she	o
+f42v	shey	she	y
+f42v	sho	sho	
+f42v	shol	sho	l
+f42v	shols	sho	ls
+f42v	sodal	so	dal
+f42v	sy	sy	
+f42v	t	t	
+f42v	taiin	ta	iin
+f42v	tchey	tch	ey
+f42v	teaiin	teaiin	
+f42v	teor	te	or
+f42v	y	y	
+f42v	ykchy	yk	chy
+f44r	char	cha	r
+f44r	cheeky	chee	ky
+f44r	chody	cho	dy
+f44r	choky	cho	ky
+f44r	chol	cho	l
+f44r	chom	cho	m
+f44r	daiin	da	iin
+f44r	dam	da	m
+f44r	dar	da	r
+f44r	dchckhy	dch	ckhy
+f44r	dchy	dch	y
+f44r	dshor	dsh	or
+f44r	dy	dy	
+f44r	dyeees	dyeees	
+f44r	ekokeey	ekokeey	
+f44r	koees	ko	ees
+f44r	kshotol	kshotol	
+f44r	o	o	
+f44r	oair	oa	ir
+f44r	ofchey	of	chey
+f44r	okchey	ok	chey
+f44r	okchody	okch	ody
+f44r	okchy	ok	chy
+f44r	oky	ok	y
+f44r	ol	ol	
+f44r	opchey	op	chey
+f44r	oraiphy	oraiphy	
+f44r	otal	ot	al
+f44r	otchol	ot	chol
+f44r	otchy	ot	chy
+f44r	otoloaiin	otoloaiin	
+f44r	ototaykal	ototaykal	
+f44r	oyty	oy	ty
+f44r	pshy	psh	y
+f44r	qockhy	qo	ckhy
+f44r	qokchor	qok	chor
+f44r	qokchy	qok	chy
+f44r	qoky	qo	ky
+f44r	qokyd	qoky	d
+f44r	qopchy	qop	chy
+f44r	qotchy	qot	chy
+f44r	qoteey	qot	eey
+f44r	qoto	qot	o
+f44r	qotshy	qot	shy
+f44r	qykchey	qykchey	
+f44r	roiry	roi	ry
+f44r	sheey	she	ey
+f44r	shol	sho	l
+f44r	sholos	shol	os
+f44r	shy	shy	
+f44r	shysho	shysho	
+f44r	tchol	tch	ol
+f44r	toy	to	y
+f44r	tshodpy	tshodpy	
+f44r	ty	ty	
+f44r	y	y	
+f44r	ychor	ych	or
+f44r	ydsh	ydsh	
+f44r	ykchey	yk	chey
+f44r	ykchy	yk	chy
+f44r	ykol	yk	ol
+f44r	ypsholy	ypsholy	
+f44r	ytey	yt	ey
+f44r	ytsho	ytsh	o
+f43r	aiin	ai	in
+f43r	aiir	ai	ir
+f43r	ar	ar	
+f43r	arar	ar	ar
+f43r	chckhhhy	chckhhhy	
+f43r	chckhy	chckh	y
+f43r	chcphedy	chcph	edy
+f43r	chdy	chd	y
+f43r	checkhy	che	ckhy
+f43r	chedy	che	dy
+f43r	cheey	che	ey
+f43r	cheky	che	ky
+f43r	cheody	che	ody
+f43r	cheolkeepchy	cheolkeepchy	
+f43r	chety	che	ty
+f43r	chky	chk	y
+f43r	choetchy	choetchy	
+f43r	chokoraiin	chokoraiin	
+f43r	cholky	chol	ky
+f43r	choteey	chot	eey
+f43r	cphey	cphe	y
+f43r	daiin	da	iin
+f43r	dain	da	in
+f43r	dals	da	ls
+f43r	daly	da	ly
+f43r	dam	da	m
+f43r	dar	da	r
+f43r	daral	dar	al
+f43r	das	da	s
+f43r	dor	do	r
+f43r	dshedy	dsh	edy
+f43r	dy	dy	
+f43r	dydydy	dydydy	
+f43r	dyty	dy	ty
+f43r	eeody	ee	ody
+f43r	folor	fo	lor
+f43r	kaiin	ka	iin
+f43r	kalchdy	kal	chdy
+f43r	kar	ka	r
+f43r	kchedy	kch	edy
+f43r	kedar	ke	dar
+f43r	kedy	ke	dy
+f43r	kedydy	kedydy	
+f43r	kshdy	ksh	dy
+f43r	odain	od	ain
+f43r	odeeedy	odee	edy
+f43r	ody	od	y
+f43r	ofchtar	ofchtar	
+f43r	okaldy	oka	ldy
+f43r	okedy	ok	edy
+f43r	okeedy	oke	edy
+f43r	old	ol	d
+f43r	olky	ol	ky
+f43r	olor	ol	or
+f43r	opchdy	op	chdy
+f43r	otain	ot	ain
+f43r	otam	ot	am
+f43r	otary	ota	ry
+f43r	otchdy	ot	chdy
+f43r	otedy	ot	edy
+f43r	oteedy	ote	edy
+f43r	oteol	ot	eol
+f43r	otey	ot	ey
+f43r	otolol	otol	ol
+f43r	oty	ot	y
+f43r	pchdy	pch	dy
+f43r	pshdar	psh	dar
+f43r	pshesy	pshe	sy
+f43r	qeokeey	qeokeey	
+f43r	qockhhdy	qockhhdy	
+f43r	qoiiin	qoi	iin
+f43r	qokedy	qok	edy
+f43r	qokeedy	qoke	edy
+f43r	qokody	qok	ody
+f43r	qokol	qok	ol
+f43r	qosheckhey	qosheckhey	
+f43r	qotaly	qot	aly
+f43r	qotar	qot	ar
+f43r	qotedy	qot	edy
+f43r	qotody	qot	ody
+f43r	qotydy	qoty	dy
+f43r	saiin	sa	iin
+f43r	shd	shd	
+f43r	shdy	shd	y
+f43r	she	she	
+f43r	shed	she	d
+f43r	shedy	she	dy
+f43r	sheeeky	sheee	ky
+f43r	shekody	shek	ody
+f43r	shochol	sho	chol
+f43r	shocphhy	shocphhy	
+f43r	shodody	shod	ody
+f43r	shody	sho	dy
+f43r	shol	sho	l
+f43r	shy	shy	
+f43r	tam	ta	m
+f43r	tarodaiin	tarodaiin	
+f43r	tedy	te	dy
+f43r	tshed	tsh	ed
+f43r	ty	ty	
+f43r	y	y	
+f43r	yfchdy	yf	chdy
+f43r	ykam	yk	am
+f43r	ykar	yk	ar
+f43r	ykeody	yke	ody
+f43r	ykolor	yko	lor
+f43r	ypar	yp	ar
+f43r	ytchedy	ytch	edy
+f43r	ytedy	yt	edy
+f43r	yteedy	yte	edy
+f43r	yteody	yte	ody
+f43r	ytey	yt	ey
+f43r	ytol	yt	ol
+f43r	yty	yt	y
+f42r	chaiin	cha	iin
+f42r	chain	cha	in
+f42r	chal	cha	l
+f42r	cham	cha	m
+f42r	char	cha	r
+f42r	chdain	chd	ain
+f42r	cheam	che	am
+f42r	chees	che	es
+f42r	cheky	che	ky
+f42r	chetar	chet	ar
+f42r	chety	che	ty
+f42r	chkaiin	chka	iin
+f42r	chkchory	chkchory	
+f42r	cho	cho	
+f42r	chockhy	cho	ckhy
+f42r	chodaiin	choda	iin
+f42r	chody	cho	dy
+f42r	choeky	choe	ky
+f42r	chokaiin	choka	iin
+f42r	chokchy	chok	chy
+f42r	chol	cho	l
+f42r	chorain	chor	ain
+f42r	choro	chor	o
+f42r	chos	cho	s
+f42r	chot	chot	
+f42r	chotar	chot	ar
+f42r	chotor	chot	or
+f42r	choty	cho	ty
+f42r	chtshar	chtshar	
+f42r	chy	chy	
+f42r	ckhaiin	ckha	iin
+f42r	cthaiin	ctha	iin
+f42r	ctheey	cthe	ey
+f42r	ctho	ctho	
+f42r	cthochy	ctho	chy
+f42r	cthol	ctho	l
+f42r	cthor	ctho	r
+f42r	ctoiin	cto	iin
+f42r	cty	ct	y
+f42r	daiidy	daii	dy
+f42r	daiin	da	iin
+f42r	dain	da	in
+f42r	dal	da	l
+f42r	dam	da	m
+f42r	dar	da	r
+f42r	dcheey	dch	eey
+f42r	dcky	dcky	
+f42r	dol	do	l
+f42r	ety	et	y
+f42r	kary	ka	ry
+f42r	kchaiin	kcha	iin
+f42r	kchodan	kchodan	
+f42r	kshaiin	kshaiin	
+f42r	ksheo	ksh	eo
+f42r	kshes	ksh	es
+f42r	kshey	ksh	ey
+f42r	odan	od	an
+f42r	ofaiin	ofa	iin
+f42r	okol	ok	ol
+f42r	olchy	ol	chy
+f42r	os	os	
+f42r	otaiin	ota	iin
+f42r	otcheey	otch	eey
+f42r	otchol	ot	chol
+f42r	otchoty	otcho	ty
+f42r	otol	ot	ol
+f42r	otshaiin	otshaiin	
+f42r	pchear	pch	ear
+f42r	pcho	pch	o
+f42r	pydaiin	pyda	iin
+f42r	qody	qo	dy
+f42r	qokar	qo	kar
+f42r	qopor	qop	or
+f42r	qotor	qot	or
+f42r	r	r	
+f42r	s	s	
+f42r	shaiin	sha	iin
+f42r	shan	sha	n
+f42r	sheor	she	or
+f42r	sho	sho	
+f42r	shoky	sho	ky
+f42r	shol	sho	l
+f42r	sholy	sho	ly
+f42r	shor	sho	r
+f42r	shot	shot	
+f42r	shotaiin	shotaiin	
+f42r	shotol	shot	ol
+f42r	shy	shy	
+f42r	solkaiin	solka	iin
+f42r	toshy	to	shy
+f42r	tsh	tsh	
+f42r	y	y	
+f42r	yshol	ysh	ol
+f48r	aiin	ai	in
+f48r	al	al	
+f48r	alshey	al	shey
+f48r	ar	ar	
+f48r	ched	che	d
+f48r	cheockhy	cheo	ckhy
+f48r	cheody	che	ody
+f48r	chet	chet	
+f48r	chetedy	chet	edy
+f48r	cholkar	chol	kar
+f48r	chtaiin	chta	iin
+f48r	ckhy	ckhy	
+f48r	cthar	ctha	r
+f48r	ctheety	ctheety	
+f48r	daiin	da	iin
+f48r	dain	da	in
+f48r	dal	da	l
+f48r	dol	do	l
+f48r	kechodshey	kechodshey	
+f48r	kedy	ke	dy
+f48r	key	ke	y
+f48r	l	l	
+f48r	ldy	ld	y
+f48r	lkeedy	lke	edy
+f48r	lolkeol	lolkeol	
+f48r	lotal	lot	al
+f48r	o	o	
+f48r	octhey	octh	ey
+f48r	od	od	
+f48r	odal	od	al
+f48r	ody	od	y
+f48r	okain	ok	ain
+f48r	okam	ok	am
+f48r	okedy	ok	edy
+f48r	okeody	oke	ody
+f48r	olaiin	ola	iin
+f48r	olsheey	olsh	eey
+f48r	opaldy	opa	ldy
+f48r	opchety	opche	ty
+f48r	opchey	op	chey
+f48r	otaiin	ota	iin
+f48r	otal	ot	al
+f48r	otchdy	ot	chdy
+f48r	oteodaiin	oteoda	iin
+f48r	otolches	otolches	
+f48r	pshdaiin	pshdaiin	
+f48r	qoekaiin	qoekaiin	
+f48r	qokdy	qok	dy
+f48r	qokedy	qok	edy
+f48r	qokeol	qok	eol
+f48r	qotar	qot	ar
+f48r	qotedy	qot	edy
+f48r	qoteo	qot	eo
+f48r	qotol	qot	ol
+f48r	r	r	
+f48r	she	she	
+f48r	sheodaiin	sheodaiin	
+f48r	sheody	she	ody
+f48r	sheokeol	sheok	eol
+f48r	tedain	ted	ain
+f48r	tedy	te	dy
+f48r	teol	te	ol
+f48r	teoteey	teoteey	
+f48r	tocthy	to	cthy
+f48r	tolkeol	tolk	eol
+f48r	tshdy	tsh	dy
+f48r	ykeedy	yke	edy
+f48r	ykeeodam	ykeeo	dam
+f48r	ykeeody	ykee	ody
+f48r	ykeey	yk	eey
+f48r	ypchdy	yp	chdy
+f48r	ytchedy	ytch	edy
+f48r	ytedy	yt	edy
+f48r	yteedy	yte	edy
+f48r	yteeol	yte	eol
+f48r	yteey	yt	eey
+f47v	chaiin	cha	iin
+f47v	char	cha	r
+f47v	chdlety	chdlety	
+f47v	chdy	chd	y
+f47v	cheky	che	ky
+f47v	cheor	che	or
+f47v	cheotar	cheot	ar
+f47v	chety	che	ty
+f47v	chkchy	chk	chy
+f47v	cho	cho	
+f47v	chochy	cho	chy
+f47v	chodaly	chod	aly
+f47v	chody	cho	dy
+f47v	chol	cho	l
+f47v	cholsho	cholsho	
+f47v	chopchy	chop	chy
+f47v	chor	cho	r
+f47v	chory	cho	ry
+f47v	chotcho	chotch	o
+f47v	chy	chy	
+f47v	chyky	chy	ky
+f47v	cphy	cphy	
+f47v	ctchey	ct	chey
+f47v	cthy	cthy	
+f47v	daiidy	daii	dy
+f47v	daiin	da	iin
+f47v	daiiy	daii	y
+f47v	dain	da	in
+f47v	dair	da	ir
+f47v	dar	da	r
+f47v	dcheey	dch	eey
+f47v	dchy	dch	y
+f47v	dcthy	dcthy	
+f47v	dochod	dochod	
+f47v	dor	do	r
+f47v	dsheey	dsh	eey
+f47v	dsholy	dsh	oly
+f47v	dshy	dsh	y
+f47v	dy	dy	
+f47v	keechy	kee	chy
+f47v	keesy	kee	sy
+f47v	key	ke	y
+f47v	kol	ko	l
+f47v	ltchey	lt	chey
+f47v	ody	od	y
+f47v	otald	otal	d
+f47v	otchey	ot	chey
+f47v	otchol	ot	chol
+f47v	oteol	ot	eol
+f47v	pchodaiin	pchoda	iin
+f47v	psheot	psheot	
+f47v	qotcheey	qotch	eey
+f47v	qotol	qot	ol
+f47v	qoty	qo	ty
+f47v	saiin	sa	iin
+f47v	sal	sa	l
+f47v	sary	sa	ry
+f47v	shees	she	es
+f47v	sheey	she	ey
+f47v	sho	sho	
+f47v	shol	sho	l
+f47v	shy	shy	
+f47v	sy	sy	
+f47v	tcho	tch	o
+f47v	tchy	tch	y
+f41v	aiin	ai	in
+f41v	cfhekchdy	cfhekchdy	
+f41v	chdal	chd	al
+f41v	chedy	che	dy
+f41v	cheos	che	os
+f41v	chepchefy	chepchefy	
+f41v	choy	cho	y
+f41v	ckhdy	ckhdy	
+f41v	daiin	da	iin
+f41v	dam	da	m
+f41v	dar	da	r
+f41v	dshedy	dsh	edy
+f41v	keoy	ke	oy
+f41v	lkedy	lk	edy
+f41v	lkeeody	lkee	ody
+f41v	lkol	lk	ol
+f41v	ofchdy	of	chdy
+f41v	okal	ok	al
+f41v	okaly	ok	aly
+f41v	okedy	ok	edy
+f41v	okeey	ok	eey
+f41v	okeody	oke	ody
+f41v	okey	ok	ey
+f41v	ol	ol	
+f41v	olchey	ol	chey
+f41v	oleeol	ole	eol
+f41v	olkeeo	olk	eeo
+f41v	oly	ol	y
+f41v	or	or	
+f41v	orain	or	ain
+f41v	oteedy	ote	edy
+f41v	oteodar	oteo	dar
+f41v	oteody	ote	ody
+f41v	oteol	ot	eol
+f41v	pcheody	pche	ody
+f41v	qofcheepy	qofcheepy	
+f41v	qokal	qo	kal
+f41v	qokeedy	qoke	edy
+f41v	qokeody	qoke	ody
+f41v	qokol	qok	ol
+f41v	qotal	qot	al
+f41v	qoteol	qot	eol
+f41v	s	s	
+f41v	shdchdy	shd	chdy
+f41v	shekey	shek	ey
+f41v	sheols	sheo	ls
+f41v	tadaiin	tadaiin	
+f41v	tchey	tch	ey
+f41v	ycheos	ych	eos
+f41v	ykeeody	ykee	ody
+f41v	ykeeol	yke	eol
+f41v	ykeey	yk	eey
+f41v	ykeo	yk	eo
+f41v	ypchedy	ypch	edy
+f41v	yteedy	yte	edy
+f45v	aiin	ai	in
+f45v	cheg	che	g
+f45v	cheol	che	ol
+f45v	chey	che	y
+f45v	chko	chk	o
+f45v	choiin	cho	iin
+f45v	chol	cho	l
+f45v	chom	cho	m
+f45v	chor	cho	r
+f45v	chy	chy	
+f45v	cphor	cpho	r
+f45v	cthod	ctho	d
+f45v	cthy	cthy	
+f45v	daiin	da	iin
+f45v	dail	dai	l
+f45v	dain	da	in
+f45v	dair	da	ir
+f45v	dar	da	r
+f45v	dcholdy	dcho	ldy
+f45v	dod	do	d
+f45v	doiin	do	iin
+f45v	dol	do	l
+f45v	dshor	dsh	or
+f45v	dshy	dsh	y
+f45v	dy	dy	
+f45v	fsholom	fsholom	
+f45v	kchol	kch	ol
+f45v	kol	ko	l
+f45v	ky	ky	
+f45v	l	l	
+f45v	o	o	
+f45v	odal	od	al
+f45v	okchar	okch	ar
+f45v	okchol	ok	chol
+f45v	okchy	ok	chy
+f45v	okol	ok	ol
+f45v	oky	ok	y
+f45v	olald	olal	d
+f45v	opchaiin	opcha	iin
+f45v	or	or	
+f45v	otor	ot	or
+f45v	otshy	ot	shy
+f45v	oty	ot	y
+f45v	otytam	otyt	am
+f45v	pchom	pch	om
+f45v	py	py	
+f45v	qockhy	qo	ckhy
+f45v	qokchy	qok	chy
+f45v	qokcy	qokcy	
+f45v	qokom	qok	om
+f45v	qotol	qot	ol
+f45v	s	s	
+f45v	sa	sa	
+f45v	sho	sho	
+f45v	shor	sho	r
+f45v	shoto	shot	o
+f45v	shy	shy	
+f45v	sy	sy	
+f45v	tchtcho	tchtcho	
+f45v	tod	to	d
+f45v	tsholol	tsholol	
+f45v	tyol	tyol	
+f45v	ychor	ych	or
+f45v	yd	yd	
+f45v	ykar	yk	ar
+f45v	ykchom	ykch	om
+f45v	ykchy	yk	chy
+f45v	yksheor	yksh	eor
+f45v	ytchdy	yt	chdy
+f45v	ytchom	ytch	om
+f45v	ytchord	ytchord	
+f45v	ytchy	yt	chy
+f48v	aiin	ai	in
+f48v	ain	ai	n
+f48v	air	ai	r
+f48v	al	al	
+f48v	alchdy	al	chdy
+f48v	alchey	al	chey
+f48v	am	am	
+f48v	ar	ar	
+f48v	ary	ar	y
+f48v	chckhedy	chckh	edy
+f48v	chckhy	chckh	y
+f48v	chdor	chd	or
+f48v	chdy	chd	y
+f48v	chedy	che	dy
+f48v	chedyty	chedy	ty
+f48v	cheedls	cheed	ls
+f48v	cheky	che	ky
+f48v	chety	che	ty
+f48v	chey	che	y
+f48v	chkey	chk	ey
+f48v	chody	cho	dy
+f48v	choolkeey	choolkeey	
+f48v	chtol	cht	ol
+f48v	cpheeg	cphee	g
+f48v	cthdy	cthd	y
+f48v	cthey	cthe	y
+f48v	dain	da	in
+f48v	daly	da	ly
+f48v	dchedy	dch	edy
+f48v	dshedy	dsh	edy
+f48v	dy	dy	
+f48v	eeedy	ee	edy
+f48v	fchedy	fch	edy
+f48v	fcheodal	fcheodal	
+f48v	kaly	ka	ly
+f48v	kedy	ke	dy
+f48v	keody	ke	ody
+f48v	kor	ko	r
+f48v	lkeey	lk	eey
+f48v	lol	lo	l
+f48v	loldy	lo	ldy
+f48v	los	lo	s
+f48v	m	m	
+f48v	ok	ok	
+f48v	okain	ok	ain
+f48v	okal	ok	al
+f48v	okar	ok	ar
+f48v	okedy	ok	edy
+f48v	okeeor	oke	eor
+f48v	okeey	ok	eey
+f48v	ol	ol	
+f48v	oldy	ol	dy
+f48v	olkeeey	olke	eey
+f48v	oly	ol	y
+f48v	or	or	
+f48v	otal	ot	al
+f48v	otam	ot	am
+f48v	otar	ot	ar
+f48v	otchdy	ot	chdy
+f48v	otchedy	otch	edy
+f48v	otchody	otch	ody
+f48v	otedy	ot	edy
+f48v	oteed	ote	ed
+f48v	otees	ot	ees
+f48v	oteody	ote	ody
+f48v	otoldy	oto	ldy
+f48v	otoly	ot	oly
+f48v	otsh	otsh	
+f48v	pchedar	pche	dar
+f48v	pcheodchy	pcheod	chy
+f48v	qocthedy	qocth	edy
+f48v	qokain	qok	ain
+f48v	qokar	qo	kar
+f48v	shdy	shd	y
+f48v	shed	she	d
+f48v	shedy	she	dy
+f48v	shef	shef	
+f48v	shey	she	y
+f48v	shody	sho	dy
+f48v	taiin	ta	iin
+f48v	tam	ta	m
+f48v	tar	ta	r
+f48v	tchddy	tchd	dy
+f48v	tedy	te	dy
+f48v	teedy	te	edy
+f48v	tokar	to	kar
+f48v	tol	to	l
+f48v	tolkain	tolk	ain
+f48v	tor	to	r
+f48v	ty	ty	
+f48v	y	y	
+f48v	ykal	yk	al
+f48v	ykedy	yk	edy
+f48v	ykeedal	ykee	dal
+f48v	ykeedy	yke	edy
+f48v	ykeeedy	ykee	edy
+f48v	ykeol	yk	eol
+f48v	yotedy	yotedy	
+f48v	ypair	yp	air
+f48v	ypchedy	ypch	edy
+f48v	ytam	yt	am
+f48v	ytchedal	ytche	dal
+f48v	ytedy	yt	edy
+f48v	yteedy	yte	edy
+f44v	ar	ar	
+f44v	chaiin	cha	iin
+f44v	chcthy	chcth	y
+f44v	cheol	che	ol
+f44v	choky	cho	ky
+f44v	chol	cho	l
+f44v	chor	cho	r
+f44v	ckhy	ckhy	
+f44v	cphaiin	cpha	iin
+f44v	cthaiin	ctha	iin
+f44v	cthain	ctha	in
+f44v	cthal	ctha	l
+f44v	cthees	cthe	es
+f44v	ctho	ctho	
+f44v	cthol	ctho	l
+f44v	cthy	cthy	
+f44v	d	d	
+f44v	daiin	da	iin
+f44v	dair	da	ir
+f44v	dairl	dair	l
+f44v	daly	da	ly
+f44v	dol	do	l
+f44v	dshor	dsh	or
+f44v	dy	dy	
+f44v	kal	ka	l
+f44v	kchain	kch	ain
+f44v	keey	ke	ey
+f44v	l	l	
+f44v	lchor	lch	or
+f44v	lkeees	lke	ees
+f44v	lo	lo	
+f44v	lsho	lsh	o
+f44v	o	o	
+f44v	oain	oa	in
+f44v	odaiin	oda	iin
+f44v	okaiin	oka	iin
+f44v	okal	ok	al
+f44v	okchor	ok	chor
+f44v	ol	ol	
+f44v	ololy	ol	oly
+f44v	opchod	opch	od
+f44v	opy	op	y
+f44v	otal	ot	al
+f44v	otchol	ot	chol
+f44v	otchy	ot	chy
+f44v	otol	ot	ol
+f44v	otoldy	oto	ldy
+f44v	oty	ot	y
+f44v	qokchain	qokch	ain
+f44v	qokchy	qok	chy
+f44v	qotor	qot	or
+f44v	qotshol	qotsh	ol
+f44v	qotshy	qot	shy
+f44v	qoty	qo	ty
+f44v	shaiin	sha	iin
+f44v	shcthy	shcth	y
+f44v	shey	she	y
+f44v	shky	shk	y
+f44v	sho	sho	
+f44v	shol	sho	l
+f44v	shor	sho	r
+f44v	shorody	shor	ody
+f44v	tchaiin	tcha	iin
+f44v	tchy	tch	y
+f44v	teol	te	ol
+f44v	tol	to	l
+f44v	tsheody	tshe	ody
+f44v	tsho	tsh	o
+f44v	tshy	tsh	y
+f44v	y	y	
+f44v	ychey	ych	ey
+f44v	ykchor	yk	chor
+f44v	ykoda	ykoda	
+f44v	yokalod	yokalod	
+f44v	yolkol	yolkol	
+f44v	ytaiin	yta	iin
+f44v	ytchear	ytch	ear
+f46r	adoldy	adoldy	
+f46r	aiin	ai	in
+f46r	akaiin	aka	iin
+f46r	ar	ar	
+f46r	chckham	chckh	am
+f46r	chckhy	chckh	y
+f46r	chcthy	chcth	y
+f46r	chd	chd	
+f46r	chdalor	chda	lor
+f46r	chdam	chd	am
+f46r	chdy	chd	y
+f46r	chedy	che	dy
+f46r	chekal	che	kal
+f46r	cheol	che	ol
+f46r	cheos	che	os
+f46r	ches	che	s
+f46r	chety	che	ty
+f46r	chey	che	y
+f46r	chkal	chk	al
+f46r	chky	chk	y
+f46r	chody	cho	dy
+f46r	choky	cho	ky
+f46r	chol	cho	l
+f46r	chy	chy	
+f46r	cthdy	cthd	y
+f46r	cthy	cthy	
+f46r	daiin	da	iin
+f46r	dalocthhy	dalocthhy	
+f46r	dalshedy	dalsh	edy
+f46r	daly	da	ly
+f46r	dam	da	m
+f46r	dar	da	r
+f46r	dardam	dar	dam
+f46r	dsheol	dsh	eol
+f46r	dy	dy	
+f46r	dyfchdy	dyfchdy	
+f46r	dykedy	dyk	edy
+f46r	fchdy	fch	dy
+f46r	fchedy	fch	edy
+f46r	kal	ka	l
+f46r	kaldy	ka	ldy
+f46r	kar	ka	r
+f46r	karal	kar	al
+f46r	keedy	ke	edy
+f46r	kees	ke	es
+f46r	lain	la	in
+f46r	ldy	ld	y
+f46r	m	m	
+f46r	oifhedy	oifhedy	
+f46r	okal	ok	al
+f46r	okeedy	oke	edy
+f46r	okeey	ok	eey
+f46r	olaiir	ola	iir
+f46r	ols	ol	s
+f46r	opchedy	opch	edy
+f46r	opdarshdy	opdarshdy	
+f46r	otchealkar	otchealkar	
+f46r	otedy	ot	edy
+f46r	pchdair	pchd	air
+f46r	pcheocphy	pcheocphy	
+f46r	qokaiin	qoka	iin
+f46r	qokaldy	qoka	ldy
+f46r	qokam	qok	am
+f46r	qokar	qo	kar
+f46r	qokchdy	qok	chdy
+f46r	qokdy	qok	dy
+f46r	qokol	qok	ol
+f46r	qoor	qo	or
+f46r	qopchdy	qop	chdy
+f46r	qotedy	qot	edy
+f46r	qoteol	qot	eol
+f46r	qotsheod	qotsh	eod
+f46r	r	r	
+f46r	s	s	
+f46r	shd	shd	
+f46r	shdy	shd	y
+f46r	she	she	
+f46r	shear	she	ar
+f46r	sheckhy	she	ckhy
+f46r	shedy	she	dy
+f46r	shee	she	e
+f46r	sheedy	she	edy
+f46r	sheeoly	shee	oly
+f46r	sheet	sheet	
+f46r	shekeey	shek	eey
+f46r	sheky	she	ky
+f46r	sheo	she	o
+f46r	sheockhy	sheo	ckhy
+f46r	sheol	she	ol
+f46r	shep	shep	
+f46r	shey	she	y
+f46r	shky	shk	y
+f46r	shol	sho	l
+f46r	sholkshy	sholk	shy
+f46r	shor	sho	r
+f46r	shy	shy	
+f46r	sodaiin	soda	iin
+f46r	tchey	tch	ey
+f46r	techy	te	chy
+f46r	tedy	te	dy
+f46r	teoly	te	oly
+f46r	tshdy	tsh	dy
+f46r	tshedar	tshe	dar
+f46r	y	y	
+f46r	yfcheky	yfcheky	
+f46r	ykal	yk	al
+f46r	ykar	yk	ar
+f46r	ykey	yk	ey
+f46r	ypchedy	ypch	edy
+f46r	ytaly	yt	aly
+f46r	ytchdy	yt	chdy
+f46r	ytedy	yt	edy
+f46r	ytey	yt	ey
+f46r	yty	yt	y
+f47r	aiin	ai	in
+f47r	chaiin	cha	iin
+f47r	chdy	chd	y
+f47r	chey	che	y
+f47r	chokain	chok	ain
+f47r	chokchol	chok	chol
+f47r	chokolg	chokolg	
+f47r	chol	cho	l
+f47r	choldy	cho	ldy
+f47r	cholol	chol	ol
+f47r	chor	cho	r
+f47r	choy	cho	y
+f47r	chtchy	cht	chy
+f47r	chy	chy	
+f47r	ckhey	ckhe	y
+f47r	cphy	cphy	
+f47r	cthaiin	ctha	iin
+f47r	ctham	ctha	m
+f47r	cthey	cthe	y
+f47r	daiin	da	iin
+f47r	daiiny	daiin	y
+f47r	dain	da	in
+f47r	dair	da	ir
+f47r	dam	da	m
+f47r	dor	do	r
+f47r	dsho	dsh	o
+f47r	folr	fol	r
+f47r	kchdal	kch	dal
+f47r	kchor	kch	or
+f47r	keey	ke	ey
+f47r	kor	ko	r
+f47r	okaiin	oka	iin
+f47r	okal	ok	al
+f47r	okcho	okch	o
+f47r	olshey	ol	shey
+f47r	oly	ol	y
+f47r	otcho	otch	o
+f47r	otchy	ot	chy
+f47r	qokcheo	qokch	eo
+f47r	qoko	qok	o
+f47r	schesy	sche	sy
+f47r	sheaiin	shea	iin
+f47r	sho	sho	
+f47r	shokeey	shok	eey
+f47r	shol	sho	l
+f47r	shy	shy	
+f47r	so	so	
+f47r	tchod	tch	od
+f47r	tchol	tch	ol
+f47r	tor	to	r
+f53v	chckhey	chckh	ey
+f53v	chear	che	ar
+f53v	chkodal	chko	dal
+f53v	chol	cho	l
+f53v	choldam	chol	dam
+f53v	ckhol	ckho	l
+f53v	ctheody	cthe	ody
+f53v	cthody	ctho	dy
+f53v	cthol	ctho	l
+f53v	cthy	cthy	
+f53v	d	d	
+f53v	daiiin	dai	iin
+f53v	daiin	da	iin
+f53v	daiio	daii	o
+f53v	dain	da	in
+f53v	dam	da	m
+f53v	dchom	dch	om
+f53v	dchy	dch	y
+f53v	do	do	
+f53v	dockhy	do	ckhy
+f53v	dshey	dsh	ey
+f53v	epho	epho	
+f53v	kchy	kch	y
+f53v	kody	ko	dy
+f53v	kshody	ksh	ody
+f53v	ochoiky	ochoiky	
+f53v	octheody	octhe	ody
+f53v	odaiin	oda	iin
+f53v	okchor	ok	chor
+f53v	okeey	ok	eey
+f53v	oky	ok	y
+f53v	oltshey	olt	shey
+f53v	opod	op	od
+f53v	or	or	
+f53v	otoldy	oto	ldy
+f53v	otsho	otsh	o
+f53v	oty	ot	y
+f53v	qockhor	qockh	or
+f53v	qodal	qo	dal
+f53v	qodckhy	qod	ckhy
+f53v	qokol	qok	ol
+f53v	qopchy	qop	chy
+f53v	qotod	qot	od
+f53v	sheekol	sheek	ol
+f53v	sheetchy	sheet	chy
+f53v	sheey	she	ey
+f53v	sheod	she	od
+f53v	sheody	she	ody
+f53v	sheos	she	os
+f53v	shey	she	y
+f53v	shodaiin	shoda	iin
+f53v	shody	sho	dy
+f53v	shol	sho	l
+f53v	shom	sho	m
+f53v	todaiin	toda	iin
+f53v	tsheody	tshe	ody
+f53v	tshor	tsh	or
+f53v	ycheey	ych	eey
+f53v	ychocthy	ycho	cthy
+f53v	yckhodaiin	yckhodaiin	
+f53v	ydaiin	yda	iin
+f53v	ydam	yd	am
+f53v	ydy	yd	y
+f53v	ykcheody	ykche	ody
+f53v	ysheey	ysh	eey
+f53r	cfhy	cfhy	
+f53r	chain	cha	in
+f53r	chees	che	es
+f53r	cho	cho	
+f53r	chocthody	chocth	ody
+f53r	chod	cho	d
+f53r	chokan	chok	an
+f53r	chol	cho	l
+f53r	chos	cho	s
+f53r	chtor	cht	or
+f53r	cphodol	cphod	ol
+f53r	ctheees	cthe	ees
+f53r	cto	ct	o
+f53r	dain	da	in
+f53r	dal	da	l
+f53r	dar	da	r
+f53r	dol	do	l
+f53r	o	o	
+f53r	ocki	ocki	
+f53r	odor	od	or
+f53r	ody	od	y
+f53r	okod	ok	od
+f53r	oltsho	oltsho	
+f53r	oqoor	oqoor	
+f53r	orol	or	ol
+f53r	os	os	
+f53r	otchey	ot	chey
+f53r	otcho	otch	o
+f53r	otey	ot	ey
+f53r	otod	ot	od
+f53r	otol	ot	ol
+f53r	otos	ot	os
+f53r	oty	ot	y
+f53r	qokchod	qokch	od
+f53r	qokod	qok	od
+f53r	qot	qot	
+f53r	qotchol	qot	chol
+f53r	qoty	qo	ty
+f53r	qoy	qo	y
+f53r	s	s	
+f53r	she	she	
+f53r	sho	sho	
+f53r	sodar	so	dar
+f53r	tchy	tch	y
+f53r	toyd	toyd	
+f53r	y	y	
+f53r	ykchdy	yk	chdy
+f53r	ykchody	ykch	ody
+f53r	ykeeod	yke	eod
+f53r	ykeodar	ykeo	dar
+f53r	ykody	yk	ody
+f53r	yky	yk	y
+f53r	ytchodaiin	ytchodaiin	
+f54v	aiin	ai	in
+f54v	aim	ai	m
+f54v	al	al	
+f54v	alchy	al	chy
+f54v	aldam	al	dam
+f54v	am	am	
+f54v	ar	ar	
+f54v	cham	cha	m
+f54v	chckhy	chckh	y
+f54v	cheky	che	ky
+f54v	cheol	che	ol
+f54v	cheor	che	or
+f54v	chodoldy	chodo	ldy
+f54v	chody	cho	dy
+f54v	chol	cho	l
+f54v	chor	cho	r
+f54v	chpal	chp	al
+f54v	chy	chy	
+f54v	ckaiin	ckaiin	
+f54v	ckhey	ckhe	y
+f54v	cphaiin	cpha	iin
+f54v	cpheeain	cphee	ain
+f54v	cphey	cphe	y
+f54v	cthaildy	cthaildy	
+f54v	cthol	ctho	l
+f54v	d	d	
+f54v	daiin	da	iin
+f54v	daiino	daiin	o
+f54v	dal	da	l
+f54v	dar	da	r
+f54v	dcheain	dche	ain
+f54v	dol	do	l
+f54v	dy	dy	
+f54v	kol	ko	l
+f54v	oaiin	oa	iin
+f54v	okaiin	oka	iin
+f54v	okal	ok	al
+f54v	oky	ok	y
+f54v	oldaiin	olda	iin
+f54v	oloiin	olo	iin
+f54v	om	om	
+f54v	or	or	
+f54v	pcheodar	pcheo	dar
+f54v	qockhey	qockh	ey
+f54v	qockhy	qo	ckhy
+f54v	qoctheol	qocth	eol
+f54v	qocthy	qo	cthy
+f54v	qodaiin	qoda	iin
+f54v	qodaim	qodai	m
+f54v	qodal	qo	dal
+f54v	qokaiin	qoka	iin
+f54v	qokal	qo	kal
+f54v	qokam	qok	am
+f54v	qokar	qo	kar
+f54v	qokeey	qok	eey
+f54v	qotchy	qot	chy
+f54v	s	s	
+f54v	sheody	she	ody
+f54v	shocthy	sho	cthy
+f54v	tam	ta	m
+f54v	tar	ta	r
+f54v	tol	to	l
+f54v	y	y	
+f54v	yair	ya	ir
+f54v	yckhey	yckh	ey
+f54v	ydaiin	yda	iin
+f54v	ykar	yk	ar
+f54v	ykoldam	ykol	dam
+f54v	ypchal	ypch	al
+f54v	ytaiin	yta	iin
+f54v	ytal	yt	al
+f54v	ytam	yt	am
+f54v	yteal	yte	al
+f56v	aiin	ai	in
+f56v	cheo	che	o
+f56v	chey	che	y
+f56v	chokcho	chokch	o
+f56v	chokchol	chok	chol
+f56v	chokchy	chok	chy
+f56v	choky	cho	ky
+f56v	chol	cho	l
+f56v	chor	cho	r
+f56v	chorol	chor	ol
+f56v	choror	chor	or
+f56v	chotaiin	chota	iin
+f56v	chotchey	chot	chey
+f56v	choteeey	chote	eey
+f56v	chotor	chot	or
+f56v	ckchol	ck	chol
+f56v	ckhos	ckho	s
+f56v	cthar	ctha	r
+f56v	ctheey	cthe	ey
+f56v	d	d	
+f56v	daiin	da	iin
+f56v	dain	da	in
+f56v	dal	da	l
+f56v	dy	dy	
+f56v	eey	ee	y
+f56v	kaiin	ka	iin
+f56v	kcheey	kch	eey
+f56v	kcheeytain	kcheeytain	
+f56v	kcho	kch	o
+f56v	kchokchy	kchokchy	
+f56v	kchol	kch	ol
+f56v	kchy	kch	y
+f56v	keeol	ke	eol
+f56v	kol	ko	l
+f56v	ksho	ksh	o
+f56v	lkeey	lk	eey
+f56v	o	o	
+f56v	ochey	och	ey
+f56v	oky	ok	y
+f56v	ol	ol	
+f56v	otchol	ot	chol
+f56v	otchyd	otchyd	
+f56v	qokchey	qok	chey
+f56v	qokcho	qokch	o
+f56v	qokoiin	qoko	iin
+f56v	qotcheol	qotch	eol
+f56v	qotchey	qot	chey
+f56v	qoteees	qote	ees
+f56v	qoteey	qot	eey
+f56v	s	s	
+f56v	schy	sch	y
+f56v	sho	sho	
+f56v	shodshey	shod	shey
+f56v	shol	sho	l
+f56v	shor	sho	r
+f56v	shotchot	shotchot	
+f56v	shy	shy	
+f56v	t	t	
+f56v	tad	ta	d
+f56v	tchain	tch	ain
+f56v	tcheey	tch	eey
+f56v	y	y	
+f56v	ykchor	yk	chor
+f56v	ykor	yk	or
+f56v	ytol	yt	ol
+f50r	ald	al	d
+f50r	alol	al	ol
+f50r	ar	ar	
+f50r	ariin	ar	iin
+f50r	chckhy	chckh	y
+f50r	chedy	che	dy
+f50r	cheeor	che	eor
+f50r	chefchdy	chef	chdy
+f50r	chkaiin	chka	iin
+f50r	chky	chk	y
+f50r	chody	cho	dy
+f50r	daiiin	dai	iin
+f50r	daiin	da	iin
+f50r	dair	da	ir
+f50r	dar	da	r
+f50r	dariin	dar	iin
+f50r	darin	dar	in
+f50r	dy	dy	
+f50r	kaiin	ka	iin
+f50r	kar	ka	r
+f50r	kchdy	kch	dy
+f50r	kchedy	kch	edy
+f50r	keodaiin	keoda	iin
+f50r	laiin	la	iin
+f50r	o	o	
+f50r	ockhody	ockh	ody
+f50r	odam	od	am
+f50r	okain	ok	ain
+f50r	okal	ok	al
+f50r	okam	ok	am
+f50r	okar	ok	ar
+f50r	okchedy	okch	edy
+f50r	okeody	oke	ody
+f50r	oky	ok	y
+f50r	ol	ol	
+f50r	olfchedy	olfch	edy
+f50r	olkair	olk	air
+f50r	ols	ol	s
+f50r	opalke	opalke	
+f50r	opchey	op	chey
+f50r	or	or	
+f50r	orolkain	orolkain	
+f50r	orsheckhy	orsheckhy	
+f50r	otaiin	ota	iin
+f50r	otal	ot	al
+f50r	otchdy	ot	chdy
+f50r	pchdy	pch	dy
+f50r	psheor	psh	eor
+f50r	qokaiin	qoka	iin
+f50r	qokain	qok	ain
+f50r	qokas	qoka	s
+f50r	qokchdy	qok	chdy
+f50r	qokedy	qok	edy
+f50r	qoky	qo	ky
+f50r	qotal	qot	al
+f50r	qotor	qot	or
+f50r	she	she	
+f50r	shedain	shed	ain
+f50r	sheedy	she	edy
+f50r	sheekar	shee	kar
+f50r	shos	sho	s
+f50r	solkaiin	solka	iin
+f50r	solkchy	solk	chy
+f50r	sor	so	r
+f50r	taipar	taipar	
+f50r	tchdy	tch	dy
+f50r	todalain	todalain	
+f50r	tshol	tsh	ol
+f50r	y	y	
+f50r	yk	yk	
+f50r	ykaiin	yka	iin
+f50r	ykain	yk	ain
+f50r	ykeey	yk	eey
+f50r	ytchdy	yt	chdy
+f52r	cheey	che	ey
+f52r	chor	cho	r
+f52r	daiin	da	iin
+f52r	dals	da	ls
+f52r	dam	da	m
+f52r	dar	da	r
+f52r	dl	dl	
+f52r	do	do	
+f52r	dody	do	dy
+f52r	dor	do	r
+f52r	dy	dy	
+f52r	koldal	kol	dal
+f52r	kom	ko	m
+f52r	l	l	
+f52r	okchal	okch	al
+f52r	okchar	okch	ar
+f52r	okchol	ok	chol
+f52r	oky	ok	y
+f52r	or	or	
+f52r	otar	ot	ar
+f52r	otchol	ot	chol
+f52r	otchordy	otchordy	
+f52r	oteees	ote	ees
+f52r	oty	ot	y
+f52r	qockhom	qockh	om
+f52r	qodal	qo	dal
+f52r	qofy	qof	y
+f52r	qoky	qo	ky
+f52r	qotam	qot	am
+f52r	qotchy	qot	chy
+f52r	qoty	qo	ty
+f52r	s	s	
+f52r	shar	sha	r
+f52r	shedaiin	sheda	iin
+f52r	shey	she	y
+f52r	shodaim	shodaim	
+f52r	shopchy	shopchy	
+f52r	shor	sho	r
+f52r	tcham	tch	am
+f52r	tchody	tch	ody
+f52r	tchotshey	tchotshey	
+f52r	tdokchcfhy	tdokchcfhy	
+f52r	tol	to	l
+f52r	ychcthod	ychcthod	
+f52r	ycphko	ycphko	
+f52r	ykair	yk	air
+f52r	ykeey	yk	eey
+f52r	ykoldy	yko	ldy
+f52r	ypchy	yp	chy
+f52r	ytair	yt	air
+f52r	ytchdam	ytch	dam
+f52r	ytoldy	yto	ldy
+f52r	yty	yt	y
+f54r	aiin	ai	in
+f54r	air	ai	r
+f54r	al	al	
+f54r	cheey	che	ey
+f54r	cher	che	r
+f54r	chety	che	ty
+f54r	chey	che	y
+f54r	chocphy	chocphy	
+f54r	choek	choek	
+f54r	chokey	chok	ey
+f54r	chol	cho	l
+f54r	chom	cho	m
+f54r	chor	cho	r
+f54r	ckho	ckho	
+f54r	ckhol	ckho	l
+f54r	ckhos	ckho	s
+f54r	cthody	ctho	dy
+f54r	daiin	da	iin
+f54r	daiir	da	iir
+f54r	dam	da	m
+f54r	dar	da	r
+f54r	dol	do	l
+f54r	dom	do	m
+f54r	dor	do	r
+f54r	etchal	etchal	
+f54r	kcheor	kch	eor
+f54r	kodl	kod	l
+f54r	kol	ko	l
+f54r	koldy	ko	ldy
+f54r	ksheody	kshe	ody
+f54r	ldam	ld	am
+f54r	o	o	
+f54r	oaiin	oa	iin
+f54r	ockhol	ockh	ol
+f54r	okeam	oke	am
+f54r	okeodain	okeod	ain
+f54r	okol	ok	ol
+f54r	okor	ok	or
+f54r	oky	ok	y
+f54r	ol	ol	
+f54r	opcheol	opch	eol
+f54r	or	or	
+f54r	otchey	ot	chey
+f54r	podaiin	poda	iin
+f54r	qkchol	qk	chol
+f54r	qockhodal	qockho	dal
+f54r	qokor	qok	or
+f54r	qopchol	qop	chol
+f54r	s	s	
+f54r	sal	sa	l
+f54r	sar	sa	r
+f54r	sh	sh	
+f54r	she	she	
+f54r	sheekal	shee	kal
+f54r	sheey	she	ey
+f54r	sho	sho	
+f54r	shodal	sho	dal
+f54r	shofom	shofom	
+f54r	shokchy	shok	chy
+f54r	sockhody	sockhody	
+f54r	sol	so	l
+f54r	tor	to	r
+f54r	y	y	
+f54r	yor	yo	r
+f54r	ytchey	yt	chey
+f54r	ytchor	yt	chor
+f54r	ytodaiin	ytodaiin	
+f55r	aiin	ai	in
+f55r	ain	ai	n
+f55r	al	al	
+f55r	ar	ar	
+f55r	arod	ar	od
+f55r	char	cha	r
+f55r	chckhy	chckh	y
+f55r	chdolaiin	chdolaiin	
+f55r	chdy	chd	y
+f55r	chek	chek	
+f55r	cheky	che	ky
+f55r	chelal	chelal	
+f55r	chey	che	y
+f55r	chky	chk	y
+f55r	chody	cho	dy
+f55r	chol	cho	l
+f55r	ckhy	ckhy	
+f55r	cpheody	cphe	ody
+f55r	daiin	da	iin
+f55r	dain	da	in
+f55r	dair	da	ir
+f55r	dal	da	l
+f55r	dar	da	r
+f55r	darchd	darch	d
+f55r	dchykey	dchykey	
+f55r	dl	dl	
+f55r	dy	dy	
+f55r	kaiin	ka	iin
+f55r	kchoy	kch	oy
+f55r	kedy	ke	dy
+f55r	keedy	ke	edy
+f55r	kshdy	ksh	dy
+f55r	lchdal	lch	dal
+f55r	lkeedy	lke	edy
+f55r	o	o	
+f55r	oain	oa	in
+f55r	ockhy	ockh	y
+f55r	odaiin	oda	iin
+f55r	odas	oda	s
+f55r	oiiin	oi	iin
+f55r	okaiin	oka	iin
+f55r	okain	ok	ain
+f55r	okair	ok	air
+f55r	okal	ok	al
+f55r	okar	ok	ar
+f55r	okchd	okch	d
+f55r	okeey	ok	eey
+f55r	okol	ok	ol
+f55r	ol	ol	
+f55r	olkam	olk	am
+f55r	olkardam	olkardam	
+f55r	or	or	
+f55r	orol	or	ol
+f55r	os	os	
+f55r	otal	ot	al
+f55r	otaldiin	otald	iin
+f55r	otar	ot	ar
+f55r	otol	ot	ol
+f55r	pchtchdy	pchtchdy	
+f55r	podaiin	poda	iin
+f55r	qofair	qof	air
+f55r	qokaiin	qoka	iin
+f55r	qokal	qo	kal
+f55r	qokar	qo	kar
+f55r	qokchdy	qok	chdy
+f55r	qokeeody	qokee	ody
+f55r	qoko	qok	o
+f55r	qotchdy	qot	chdy
+f55r	r	r	
+f55r	s	s	
+f55r	shar	sha	r
+f55r	shdy	shd	y
+f55r	shekchy	shek	chy
+f55r	sho	sho	
+f55r	tchedar	tche	dar
+f55r	tcho	tch	o
+f55r	y	y	
+f55r	yk	yk	
+f55r	ykaiir	yka	iir
+f55r	ykair	yk	air
+f55r	ykar	yk	ar
+f52v	aiin	ai	in
+f52v	chckheey	chckh	eey
+f52v	chcphol	chcph	ol
+f52v	cheeor	che	eor
+f52v	cheokor	cheok	or
+f52v	cheol	che	ol
+f52v	chochar	choch	ar
+f52v	chol	cho	l
+f52v	chor	cho	r
+f52v	chteeor	chte	eor
+f52v	chy	chy	
+f52v	ckheeey	ckhe	eey
+f52v	ckheey	ckhe	ey
+f52v	ckheol	ckhe	ol
+f52v	ckhey	ckhe	y
+f52v	ckhol	ckho	l
+f52v	ckhy	ckhy	
+f52v	cphaiiin	cphaiiin	
+f52v	cpheodar	cpheo	dar
+f52v	ctheol	cthe	ol
+f52v	ctheor	cthe	or
+f52v	ctho	ctho	
+f52v	cthor	ctho	r
+f52v	cthy	cthy	
+f52v	daiig	daii	g
+f52v	daiin	da	iin
+f52v	daiir	da	iir
+f52v	dam	da	m
+f52v	dy	dy	
+f52v	ese	ese	
+f52v	kcholy	kch	oly
+f52v	kodaiin	kodaiin	
+f52v	kol	ko	l
+f52v	kor	ko	r
+f52v	odar	od	ar
+f52v	okaiiin	okai	iin
+f52v	ol	ol	
+f52v	oor	oor	
+f52v	otam	ot	am
+f52v	otcheor	otch	eor
+f52v	oty	ot	y
+f52v	pcheol	pch	eol
+f52v	pchor	pch	or
+f52v	qodaiin	qoda	iin
+f52v	qoekar	qoe	kar
+f52v	qokeey	qok	eey
+f52v	qokody	qok	ody
+f52v	qotodaiin	qotodaiin	
+f52v	s	s	
+f52v	sal	sa	l
+f52v	sarg	sar	g
+f52v	sheol	she	ol
+f52v	sholoiin	sholo	iin
+f52v	shor	sho	r
+f52v	shy	shy	
+f52v	sol	so	l
+f52v	tchor	tch	or
+f52v	ykchody	ykch	ody
+f52v	ytchey	yt	chey
+f52v	yteey	yt	eey
+f52v	ytol	yt	ol
+f52v	ytor	yt	or
+f55v	aiin	ai	in
+f55v	ain	ai	n
+f55v	al	al	
+f55v	aldy	al	dy
+f55v	am	am	
+f55v	ar	ar	
+f55v	chaiin	cha	iin
+f55v	chckhdy	chckh	dy
+f55v	chckhy	chckh	y
+f55v	chedy	che	dy
+f55v	cheeky	chee	ky
+f55v	cheky	che	ky
+f55v	cheoar	cheo	ar
+f55v	chey	che	y
+f55v	daiin	da	iin
+f55v	daiiny	daiin	y
+f55v	dary	da	ry
+f55v	dodyd	dodyd	
+f55v	kal	ka	l
+f55v	kar	ka	r
+f55v	kchdy	kch	dy
+f55v	kcheedchdy	kcheedchdy	
+f55v	keeyfar	keeyfar	
+f55v	oaiin	oa	iin
+f55v	ochedy	och	edy
+f55v	ody	od	y
+f55v	oedain	oedain	
+f55v	oeeed	oee	ed
+f55v	okaiin	oka	iin
+f55v	okal	ok	al
+f55v	okar	ok	ar
+f55v	okchd	okch	d
+f55v	okeedy	oke	edy
+f55v	okeody	oke	ody
+f55v	oky	ok	y
+f55v	ol	ol	
+f55v	oldy	ol	dy
+f55v	olkeechy	olkee	chy
+f55v	oltchy	olt	chy
+f55v	or	or	
+f55v	orain	or	ain
+f55v	os	os	
+f55v	otaky	ota	ky
+f55v	otam	ot	am
+f55v	otar	ot	ar
+f55v	otoldaiin	otoldaiin	
+f55v	pchal	pch	al
+f55v	qoaiin	qoa	iin
+f55v	qokaiin	qoka	iin
+f55v	qokain	qok	ain
+f55v	qokchy	qok	chy
+f55v	qokeeey	qoke	eey
+f55v	qol	qo	l
+f55v	qool	qo	ol
+f55v	s	s	
+f55v	sl	sl	
+f55v	talam	tal	am
+f55v	talody	tal	ody
+f55v	tar	ta	r
+f55v	y	y	
+f55v	ykaiin	yka	iin
+f55v	ykain	yk	ain
+f55v	ykair	yk	air
+f55v	ykaky	yka	ky
+f55v	ykan	yk	an
+f55v	ykar	yk	ar
+f55v	ytaiin	yta	iin
+f55v	yteey	yt	eey
+f50v	aiin	ai	in
+f50v	ain	ai	n
+f50v	ar	ar	
+f50v	chckhey	chckh	ey
+f50v	chckhy	chckh	y
+f50v	chdy	chd	y
+f50v	checkhy	che	ckhy
+f50v	chedy	che	dy
+f50v	cheey	che	ey
+f50v	chkedy	chk	edy
+f50v	chkeey	chk	eey
+f50v	chody	cho	dy
+f50v	choky	cho	ky
+f50v	chy	chy	
+f50v	daiin	da	iin
+f50v	dairam	dair	am
+f50v	dalol	da	lol
+f50v	dar	da	r
+f50v	dchedy	dch	edy
+f50v	do	do	
+f50v	echedy	echedy	
+f50v	fardam	fardam	
+f50v	kar	ka	r
+f50v	kchdy	kch	dy
+f50v	kedair	ked	air
+f50v	keody	ke	ody
+f50v	l	l	
+f50v	lchey	lch	ey
+f50v	ldar	ld	ar
+f50v	o	o	
+f50v	odaiin	oda	iin
+f50v	oeeey	oe	eey
+f50v	ofar	of	ar
+f50v	okaiin	oka	iin
+f50v	okain	ok	ain
+f50v	okair	ok	air
+f50v	okal	ok	al
+f50v	okar	ok	ar
+f50v	okchdy	ok	chdy
+f50v	okchey	ok	chey
+f50v	okedy	ok	edy
+f50v	okedyd	okedyd	
+f50v	okeedy	oke	edy
+f50v	oky	ok	y
+f50v	olaiin	ola	iin
+f50v	olchdy	ol	chdy
+f50v	olcheky	olche	ky
+f50v	olkaiin	olka	iin
+f50v	oloeedy	oloeedy	
+f50v	opchedy	opch	edy
+f50v	or	or	
+f50v	otaiin	ota	iin
+f50v	otar	ot	ar
+f50v	otor	ot	or
+f50v	pochedy	poch	edy
+f50v	qekaiin	qeka	iin
+f50v	qoain	qo	ain
+f50v	qodaiin	qoda	iin
+f50v	qokaly	qok	aly
+f50v	qokchdy	qok	chdy
+f50v	qokedy	qok	edy
+f50v	qokody	qok	ody
+f50v	qokol	qok	ol
+f50v	qotchdy	qot	chdy
+f50v	shckhy	shckh	y
+f50v	shedy	she	dy
+f50v	sheshy	she	shy
+f50v	shor	sho	r
+f50v	shotchdy	shot	chdy
+f50v	tair	ta	ir
+f50v	tchodain	tchod	ain
+f50v	tchy	tch	y
+f50v	tedaiin	teda	iin
+f50v	y	y	
+f50v	ykar	yk	ar
+f50v	ykchol	yk	chol
+f50v	ykchy	yk	chy
+f50v	ykeeey	yke	eey
+f50v	ykeeod	yke	eod
+f50v	ykor	yk	or
+f50v	ytsheod	ytsh	eod
+f51r	al	al	
+f51r	aldy	al	dy
+f51r	ar	ar	
+f51r	cheeal	chee	al
+f51r	cheeey	che	eey
+f51r	cheody	che	ody
+f51r	cheor	che	or
+f51r	chody	cho	dy
+f51r	chokaiin	choka	iin
+f51r	ckhal	ckha	l
+f51r	ckheey	ckhe	ey
+f51r	ckheody	ckhe	ody
+f51r	ckhey	ckhe	y
+f51r	ckhody	ckho	dy
+f51r	ckhol	ckho	l
+f51r	ckhy	ckhy	
+f51r	cpheo	cphe	o
+f51r	cphodal	cpho	dal
+f51r	daiiithy	daiiithy	
+f51r	daiin	da	iin
+f51r	daim	dai	m
+f51r	dal	da	l
+f51r	dam	da	m
+f51r	dcheodaiin	dcheodaiin	
+f51r	eeckhy	ee	ckhy
+f51r	kaiiidal	kaiiidal	
+f51r	kchey	kch	ey
+f51r	kcho	kch	o
+f51r	kol	ko	l
+f51r	oaiin	oa	iin
+f51r	odaiin	oda	iin
+f51r	okam	ok	am
+f51r	okeey	ok	eey
+f51r	okeor	ok	eor
+f51r	okol	ok	ol
+f51r	opchear	opch	ear
+f51r	or	or	
+f51r	oshol	osh	ol
+f51r	otal	ot	al
+f51r	otchey	ot	chey
+f51r	oty	ot	y
+f51r	otydy	oty	dy
+f51r	pchodal	pcho	dal
+f51r	qchodal	qchodal	
+f51r	qockhey	qockh	ey
+f51r	qodaiin	qoda	iin
+f51r	qody	qo	dy
+f51r	qoetam	qoet	am
+f51r	qokchy	qok	chy
+f51r	qokeol	qok	eol
+f51r	qokey	qok	ey
+f51r	qokol	qok	ol
+f51r	qoky	qo	ky
+f51r	qotal	qot	al
+f51r	qotchy	qot	chy
+f51r	s	s	
+f51r	shey	she	y
+f51r	shol	sho	l
+f51r	taiin	ta	iin
+f51r	tcheody	tche	ody
+f51r	tchodaiin	tchodaiin	
+f51r	tol	to	l
+f51r	tsholdchy	tsholdchy	
+f51r	ycho	ych	o
+f51r	ychos	ych	os
+f51r	ydchody	ydchody	
+f51r	ykald	ykal	d
+f51r	ykchodaiin	ykchodaiin	
+f51r	ykchol	yk	chol
+f51r	ykeoldy	ykeo	ldy
+f51r	yoees	yo	ees
+f51r	ypchedy	ypch	edy
+f51v	chckhey	chckh	ey
+f51v	cheodain	cheod	ain
+f51v	cheodar	cheo	dar
+f51v	cheol	che	ol
+f51v	chey	che	y
+f51v	cho	cho	
+f51v	chod	cho	d
+f51v	chodaiin	choda	iin
+f51v	chol	cho	l
+f51v	chy	chy	
+f51v	ckhey	ckhe	y
+f51v	ckhody	ckho	dy
+f51v	ckhol	ckho	l
+f51v	ctheody	cthe	ody
+f51v	cthy	cthy	
+f51v	daiin	da	iin
+f51v	dar	da	r
+f51v	dchol	dch	ol
+f51v	dscheey	dscheey	
+f51v	dshody	dsh	ody
+f51v	dy	dy	
+f51v	dykaiin	dyka	iin
+f51v	fold	fol	d
+f51v	kcholol	kcho	lol
+f51v	ochockhy	ocho	ckhy
+f51v	ody	od	y
+f51v	okor	ok	or
+f51v	olcheety	olchee	ty
+f51v	olkeeody	olkee	ody
+f51v	otaiin	ota	iin
+f51v	oteo	ot	eo
+f51v	poshody	poshody	
+f51v	qockhy	qo	ckhy
+f51v	qocphy	qocph	y
+f51v	qod	qo	d
+f51v	qodaiin	qoda	iin
+f51v	qodal	qo	dal
+f51v	qokal	qo	kal
+f51v	qokcheody	qokche	ody
+f51v	qokey	qok	ey
+f51v	qokodar	qoko	dar
+f51v	qokol	qok	ol
+f51v	qotaiin	qota	iin
+f51v	qotal	qot	al
+f51v	qotol	qot	ol
+f51v	r	r	
+f51v	s	s	
+f51v	saiin	sa	iin
+f51v	shain	sha	in
+f51v	sheey	she	ey
+f51v	sheo	she	o
+f51v	shodaiin	shoda	iin
+f51v	shodol	shod	ol
+f51v	shokog	shokog	
+f51v	tchody	tch	ody
+f51v	todaiin	toda	iin
+f51v	y	y	
+f51v	ycheoky	ycheo	ky
+f51v	ycthol	ycthol	
+f51v	ykeey	yk	eey
+f51v	ykeol	yk	eol
+f51v	ykhor	ykh	or
+f51v	ykol	yk	ol
+f51v	ytam	yt	am
+f51v	ytchody	ytch	ody
+f49r	chcthy	chcth	y
+f49r	cheet	cheet	
+f49r	cheey	che	ey
+f49r	cheo	che	o
+f49r	cheol	che	ol
+f49r	cheoraiin	cheoraiin	
+f49r	chey	che	y
+f49r	cho	cho	
+f49r	chods	chod	s
+f49r	chody	cho	dy
+f49r	choiin	cho	iin
+f49r	chokan	chok	an
+f49r	chokchol	chok	chol
+f49r	chol	cho	l
+f49r	choldaiin	cholda	iin
+f49r	chor	cho	r
+f49r	choroiin	choro	iin
+f49r	choshy	cho	shy
+f49r	chosory	chosory	
+f49r	chot	chot	
+f49r	chotcheol	chotch	eol
+f49r	chotchy	chot	chy
+f49r	chotshy	chot	shy
+f49r	chs	chs	
+f49r	chy	chy	
+f49r	cthodd	cthod	d
+f49r	daiin	da	iin
+f49r	dcheeey	dche	eey
+f49r	dcheo	dch	eo
+f49r	dchey	dch	ey
+f49r	dchodaiin	dchodaiin	
+f49r	dchol	dch	ol
+f49r	dchor	dch	or
+f49r	dodar	do	dar
+f49r	dor	do	r
+f49r	dsho	dsh	o
+f49r	dy	dy	
+f49r	ety	et	y
+f49r	kcho	kch	o
+f49r	kchy	kch	y
+f49r	keolchey	keol	chey
+f49r	kshey	ksh	ey
+f49r	ochol	och	ol
+f49r	od	od	
+f49r	ol	ol	
+f49r	olol	ol	ol
+f49r	opchor	op	chor
+f49r	or	or	
+f49r	oriin	or	iin
+f49r	otol	ot	ol
+f49r	oykeeey	oykeeey	
+f49r	podaiin	poda	iin
+f49r	pychol	pychol	
+f49r	qodain	qod	ain
+f49r	qokchy	qok	chy
+f49r	qokeor	qok	eor
+f49r	qolsor	qolsor	
+f49r	qopchar	qopch	ar
+f49r	qot	qot	
+f49r	qotan	qot	an
+f49r	qotcho	qotch	o
+f49r	qotchody	qotch	ody
+f49r	qotchol	qot	chol
+f49r	qotody	qot	ody
+f49r	qotor	qot	or
+f49r	r	r	
+f49r	sheor	she	or
+f49r	sheoty	sheo	ty
+f49r	sho	sho	
+f49r	shol	sho	l
+f49r	shoqoky	shoqoky	
+f49r	shor	sho	r
+f49r	shorpchor	shorpchor	
+f49r	shtchy	sht	chy
+f49r	shy	shy	
+f49r	tcheol	tch	eol
+f49r	teey	te	ey
+f49r	y	y	
+f49v	chaiin	cha	iin
+f49v	chain	cha	in
+f49v	chariin	char	iin
+f49v	chcfhhy	chcfhhy	
+f49v	chcthey	chcth	ey
+f49v	chctho	chcth	o
+f49v	chcthy	chcth	y
+f49v	cheey	che	ey
+f49v	cheky	che	ky
+f49v	cheo	che	o
+f49v	cheokchet	cheokchet	
+f49v	cheol	che	ol
+f49v	cheor	che	or
+f49v	ches	che	s
+f49v	chetcho	chetch	o
+f49v	chey	che	y
+f49v	chkalchy	chkalchy	
+f49v	cho	cho	
+f49v	chodaiin	choda	iin
+f49v	chokag	choka	g
+f49v	chokaiin	choka	iin
+f49v	chokaly	chok	aly
+f49v	chokchodaiin	chokchodaiin	
+f49v	chokchy	chok	chy
+f49v	chokeeodol	chokeeodol	
+f49v	chokeeody	chokee	ody
+f49v	chokeeoky	chokeeoky	
+f49v	chokeo	chok	eo
+f49v	chokoran	chokoran	
+f49v	choky	cho	ky
+f49v	chol	cho	l
+f49v	chor	cho	r
+f49v	chotchody	chotch	ody
+f49v	chotchy	chot	chy
+f49v	choteey	chot	eey
+f49v	chotshol	chotshol	
+f49v	choty	cho	ty
+f49v	chy	chy	
+f49v	ckhey	ckhe	y
+f49v	ckhy	ckhy	
+f49v	cphokchol	cphokchol	
+f49v	cthey	cthe	y
+f49v	cthol	ctho	l
+f49v	d	d	
+f49v	daiin	da	iin
+f49v	dain	da	in
+f49v	dal	da	l
+f49v	dam	da	m
+f49v	dan	da	n
+f49v	dar	da	r
+f49v	dcheol	dch	eol
+f49v	dcho	dch	o
+f49v	dchog	dcho	g
+f49v	dchol	dch	ol
+f49v	dchsy	dch	sy
+f49v	dl	dl	
+f49v	dls	dl	s
+f49v	dol	do	l
+f49v	dy	dy	
+f49v	fchochor	fcho	chor
+f49v	kcheol	kch	eol
+f49v	kcho	kch	o
+f49v	kchor	kch	or
+f49v	koddy	kod	dy
+f49v	kshardy	kshardy	
+f49v	ksheo	ksh	eo
+f49v	kshor	ksh	or
+f49v	oaiin	oa	iin
+f49v	ochokeey	ochokeey	
+f49v	ochor	och	or
+f49v	okchokol	okchokol	
+f49v	okeodsho	okeodsho	
+f49v	opcheodal	opcheo	dal
+f49v	otchodar	otcho	dar
+f49v	otol	ot	ol
+f49v	qokchod	qokch	od
+f49v	qokchy	qok	chy
+f49v	qokeaiin	qokea	iin
+f49v	qokeol	qok	eol
+f49v	qotchar	qotch	ar
+f49v	qotcheol	qotch	eol
+f49v	qotcho	qotch	o
+f49v	qoteees	qote	ees
+f49v	r	r	
+f49v	rcheey	rch	eey
+f49v	rchseesy	rchseesy	
+f49v	s	s	
+f49v	shckhy	shckh	y
+f49v	sheeod	she	eod
+f49v	sheo	she	o
+f49v	sho	sho	
+f49v	shocho	shocho	
+f49v	shodaiin	shoda	iin
+f49v	shol	sho	l
+f49v	sol	so	l
+f49v	tchol	tch	ol
+f49v	tchotchey	tchotchey	
+f49v	ykchokeo	ykchokeo	
+f56r	aiin	ai	in
+f56r	chdy	chd	y
+f56r	cheeckhody	cheeckhody	
+f56r	chey	che	y
+f56r	chkor	chk	or
+f56r	cho	cho	
+f56r	chochor	cho	chor
+f56r	chodaly	chod	aly
+f56r	chody	cho	dy
+f56r	chok	chok	
+f56r	chokcheo	chokch	eo
+f56r	chokchey	chok	chey
+f56r	chokchol	chok	chol
+f56r	chokchy	chok	chy
+f56r	chokeey	chok	eey
+f56r	chokor	chok	or
+f56r	choksy	chok	sy
+f56r	choky	cho	ky
+f56r	chol	cho	l
+f56r	choly	cho	ly
+f56r	chor	cho	r
+f56r	chorchy	chor	chy
+f56r	chos	cho	s
+f56r	chotchey	chot	chey
+f56r	chotol	chot	ol
+f56r	choty	cho	ty
+f56r	choy	cho	y
+f56r	chy	chy	
+f56r	chykey	chyk	ey
+f56r	ctho	ctho	
+f56r	cthol	ctho	l
+f56r	cthy	cthy	
+f56r	d	d	
+f56r	daiin	da	iin
+f56r	dal	da	l
+f56r	dchey	dch	ey
+f56r	dy	dy	
+f56r	esedy	esedy	
+f56r	kchal	kch	al
+f56r	kcheey	kch	eey
+f56r	kchey	kch	ey
+f56r	kchoar	kcho	ar
+f56r	kchol	kch	ol
+f56r	keey	ke	ey
+f56r	keol	ke	ol
+f56r	korchy	kor	chy
+f56r	okaiin	oka	iin
+f56r	okar	ok	ar
+f56r	okchy	ok	chy
+f56r	olchey	ol	chey
+f56r	otchey	ot	chey
+f56r	otchor	ot	chor
+f56r	otchy	ot	chy
+f56r	oty	ot	y
+f56r	qokcheey	qokch	eey
+f56r	qokeey	qok	eey
+f56r	qokokchy	qokokchy	
+f56r	qot	qot	
+f56r	qotchy	qot	chy
+f56r	r	r	
+f56r	s	s	
+f56r	schey	sch	ey
+f56r	schol	sch	ol
+f56r	sh	sh	
+f56r	sho	sho	
+f56r	shokaiin	shoka	iin
+f56r	shol	sho	l
+f56r	shy	shy	
+f56r	sotodan	sotodan	
+f56r	t	t	
+f56r	tcho	tch	o
+f56r	tchoky	tcho	ky
+f56r	tchol	tch	ol
+f56r	y	y	
+f56r	ychocphy	ychocphy	
+f56r	yt	yt	

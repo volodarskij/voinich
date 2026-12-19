@@ -1,0 +1,36 @@
+ZL3b-n.txt discovery main 8 74 70 cyclic (23, 12.616, 0.1592602) pair (23, 19.0, 0.46875)
+per page [('f70v2', 20, 9.716, 0.1631579), ('f70v1', 0, 0.5, 1.0), ('f71r', 2, 1.5, 0.48), ('f71v', 1, 0.9, 0.7)]
+counts [(16, 1, 0.2), (4, 0, 0.863), (1, 7, 5.963)]
+all exact [('f70v2.22', 'otar.am', 'f70v2.21', 'otar.am', 600, 587.2, 12.8)]
+ZL3b-n.txt discovery inner 7 69 65 cyclic (15, 12.211, 0.2446989) pair (15, 15.0, 0.6875)
+ZL3b-n.txt discovery reverse 8 74 70 cyclic (7, 13.363, 0.8910259) pair (7, 8.5, 0.75)
+ZL3b-n.txt discovery opposite 8 74 70 cyclic (8, 13.653, 0.8437183) pair (8, 11.5, 1.0)
+IT2a-n.txt discovery main 8 74 73 cyclic (15, 11.958, 0.2247924) pair (15, 18.5, 0.921875)
+per page [('f70v2', 10, 8.758, 0.3894737), ('f70v1', 0, 0.4, 1.0), ('f71r', 3, 1.7, 0.22), ('f71v', 2, 1.1, 0.3)]
+counts [(16, 0, 0.0), (4, 1, 1.179), (1, 11, 7.242)]
+all exact []
+IT2a-n.txt discovery inner 7 69 68 cyclic (33, 15.563, 0.0500358) pair (33, 25.5, 0.0625)
+IT2a-n.txt discovery reverse 8 74 73 cyclic (8, 12.679, 0.8860072) pair (8, 9.0, 0.671875)
+IT2a-n.txt discovery opposite 8 74 73 cyclic (9, 12.695, 0.8828248) pair (9, 12.5, 0.96875)
+ZL3b-n.txt test main 17 211 186 cyclic (64, 59.075, 0.3392803) pair (64, 62.5, 0.3778076)
+per page [('f72r1', 0, 0.4, 1.0), ('f72r2', 8, 8.6, 0.6518519), ('f72r3', 0, 1.011, 1.0), ('f72v3', 4, 4.583, 0.6388889), ('f72v2', 6, 7.306, 0.6296296), ('f72v1', 12, 11.55, 0.49), ('f73r', 9, 7.987, 0.44375), ('f73v', 25, 17.637, 0.2625)]
+counts [(16, 1, 0.375), (4, 5, 6.832), (1, 28, 25.748)]
+all exact [('f73v.12', 'ykeody', 'f73v.5', 'ykeody', 120, 599.6, 240.4), ('f73v.13', 'oteody', 'f73v.5', 'oteody', 180, 136.0, 44.0)]
+ZL3b-n.txt test inner 17 211 186 cyclic (36, 46.832, 0.7571924) pair (36, 33.5, 0.4116821)
+ZL3b-n.txt test reverse 17 211 186 cyclic (45, 54.646, 0.8200104) pair (45, 40.0, 0.1706122)
+ZL3b-n.txt test opposite 17 211 186 cyclic (62, 55.279, 0.2663058) pair (62, 58.0, 0.4018874)
+IT2a-n.txt test main 17 211 201 cyclic (55, 59.808, 0.6356882) pair (55, 54.5, 0.5)
+per page [('f72r1', 0, 0.4, 1.0), ('f72r2', 9, 9.911, 0.4888889), ('f72r3', 0, 0.429, 1.0), ('f72v3', 8, 5.861, 0.25), ('f72v2', 3, 5.944, 0.8240741), ('f72v1', 13, 11.15, 0.28), ('f73r', 10, 7.875, 0.3125), ('f73v', 12, 18.238, 0.7625)]
+counts [(16, 0, 0.299), (4, 7, 7.587), (1, 27, 24.68)]
+all exact [('f72r2.23', 'otal', 'f72r2.22', 'otal', 630, 209.8, 299.8), ('f73v.12', 'ykeody', 'f73v.5', 'ykeody', 120, 599.9, 240.1)]
+IT2a-n.txt test inner 17 211 201 cyclic (35, 48.697, 0.802692) pair (35, 37.0, 0.7167969)
+IT2a-n.txt test reverse 17 211 201 cyclic (60, 58.867, 0.4596922) pair (60, 54.5, 0.2093383)
+IT2a-n.txt test opposite 17 211 201 cyclic (62, 56.98, 0.3172728) pair (62, 61.0, 0.4776134)
+ZL test minus f73v (39, 41.437, 0.6576978) (39, 38.0, 0.4395752)
+power edit= 0 0.0 copies, cyclic, cyclic+pair [0.    0.036 0.016]
+power edit= 0 0.05 copies, cyclic, cyclic+pair [9.092 0.994 0.502]
+power edit= 0 0.1 copies, cyclic, cyclic+pair [18.348  1.     0.906]
+power edit= 0 0.2 copies, cyclic, cyclic+pair [37.522  1.     1.   ]
+power edit= 1 0.05 copies, cyclic, cyclic+pair [9.3   0.76  0.228]
+power edit= 1 0.1 copies, cyclic, cyclic+pair [18.174  0.988  0.536]
+power edit= 1 0.2 copies, cyclic, cyclic+pair [36.832  1.     0.926]

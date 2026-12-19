@@ -1,0 +1,3865 @@
+line	q	char	word	tail	rank	length	seedK	seedC	seedG	K	C	G
+f1r.1	A	f	fachys	?	1	10	?	0	?	010	111	1
+f1r.2	A	s	sory	y	2	11	?	?	?	01	01	011
+f1r.3	A	s	syaiir	n	3	9	?	?	?	00	11	11
+f1r.4	A	o	ooiin	a	4	9	?	?	?	11110		
+f1r.5	A	d	dair	n	5	6	?	?	?		0	1
+f1r.8	A	y	yshey	y	2	9	?	1	?	010	100000	1
+f1r.9	A	d	daiin	s	3	4	?	?	?		11	
+f1r.12	A	o	oksho	s	2	8	0	1	?	0110	11	0
+f1r.13	A	s	shoy	n	3	9	?	1	?	0	1	01
+f1r.14	A	d	dain	d	4	10	?	?	?	00	000	1
+f1r.15	A	d	daiin	d	5	10	?	?	?	000	101000	0
+f1r.16	A	s	sho	l	6	9	?	1	?	000	0110010	
+f1r.17	A	y	ycho	m	7	8	?	0	?	10	0011	11
+f1r.18	A	y	yto	y	8	8	1	?	?	0	111	0
+f1r.19	A	d	dchar	s	9	8	?	0	?	011	100	11
+f1r.20	A	s	shok	a	10	5	0	1	?		00	0
+f1r.22	A	c	cpho	y	1	10	?	?	?	01	1100110	
+f1r.25	A	y	ycheey	r	4	9	?	0	?	00000	0	
+f1v.1	A	k	kchsy	?	1	7	0	0	?	1	000	
+f1v.2	A	y	yteeay	m	2	8	1	?	?	00	0000	
+f1v.3	A	d	do	y	3	9	?	?	?	001	110	0001
+f1v.4	A	d	dol	l	4	6	?	?	?	00	000	
+f1v.5	A	p	potoy	y	1	9	1	?	?	11	1011	
+f1v.6	A	c	choky	y	2	10	0	0	?	0	01000	11
+f1v.7	A	q	qo	y	3	12	?	?	?	00	000	1
+f1v.8	A	o	okol	y	4	11	0	?	?	000	100000	1
+f1v.9	A	s	shor	n	5	11	?	1	?	001	01001	
+f1v.10	A	t	taor	y	6	7	1	?	?	1	00000	
+f2r.1	A	k	kydainy	?	1	6	0	?	?	1	000	0
+f2r.2	A	d	dorchory	y	2	6	?	0	?	0	01	11
+f2r.3	A	q	qotaiin	h	3	7	1	?	?		000	1
+f2r.4	A	c	chaindy	n	4	7	?	0	?	10	00	
+f2r.5	A	o	otochor	d	5	7	1	0	?	1	100	
+f2r.6	A	s	saiin	n	6	8	?	?	?	01	00	1
+f2r.7	A	s	shor	y	7	5	?	1	?		0	0
+f2r.8	A	k	kydain	n	1	9	0	?	?	0	1111	
+f2r.9	A	d	dlssho	y	2	10	?	1	?	0000	10	
+f2r.10	A	q	qoky	l	3	9	0	?	?	00	011	1
+f2r.11	A	y	ychain	n	4	9	?	0	?		011	0
+f2r.12	A	o	okol	r	5	11	0	?	?	10	00000	1
+f2r.13	A	s	sho	l	6	5	?	1	?	0	00	1
+f2v.1	A	k	kooiin	?	1	9	0	?	?	11	0001	
+f2v.2	A	k	kcho	y	2	9	0	0	?	011	01100	
+f2v.3	A	o	otchy	n	3	8	1	0	?		010000	1
+f2v.4	A	s	sho	n	4	4	?	1	?		000	
+f2v.5	A	k	kchor	n	1	9	0	0	?		1010	0
+f2v.6	A	d	dor	n	2	10	?	?	?	011	0000000	
+f2v.7	A	d	daiin	n	3	7	?	?	?	110	000000	
+f2v.8	A	c	chokoishe	n	4	5	0	1	?		000	
+f3r.1	A	t	tsheos	?	1	5	1	1	?		0	1
+f3r.2	A	y	ycheor	m	2	5	?	0	?	1	000	
+f3r.3	A	o	ochor	m	3	5	?	0	?		00	1
+f3r.4	A	s	schey	y	4	6	?	0	?		00000	
+f3r.5	A	q	qokol	o	5	5	0	?	?		00	1
+f3r.6	A	y	ychtaiin	l	6	5	1	0	?	1	0	1
+f3r.7	A	o	otchol	m	7	5	1	0	?		01	
+f3r.8	A	y	ysheor	o	8	5	?	1	?	0	00	
+f3r.9	A	s	sho	o	9	5	?	1	?	1	10	
+f3r.10	A	y	ydas	l	10	3	?	?	?		0	1
+f3r.11	A	p	pcheol	m	1	5	?	0	?		111	
+f3r.12	A	o	okadaiin	y	2	4	0	?	?	0	00	1
+f3r.13	A	q	qokeey	y	3	6	0	?	?	100	100	
+f3r.14	A	c	chor	y	4	4	?	0	?	00		
+f3r.15	A	t	tsheoarom	y	1	8	1	1	?	1	10000	
+f3r.16	A	o	oteol	r	2	9	1	?	?	000	001	
+f3r.17	A	s	soeom	g	3	6	?	?	?	010		
+f3r.18	A	p	pcheoldom	m	1	7	?	0	?	11	100	
+f3r.19	A	o	otchor	m	2	9	1	0	?	1	00	1
+f3r.20	A	y	ycheor	y	3	8	?	0	?	0	00	
+f3v.1	A	k	koaiin	?	1	8	0	?	?	10	1	0
+f3v.2	A	d	daiidy	y	2	7	?	?	?	1001	0	
+f3v.3	A	o	okom	r	3	7	0	?	?	00	0100	
+f3v.4	A	q	qodar	i	4	9	?	?	?	00	00	
+f3v.5	A	y	yeeear	n	5	5	?	?	?	1	0	0
+f3v.6	A	o	or	y	6	5	?	?	?	0	000	
+f3v.7	A	t	tchor	m	1	5	1	0	?	1	00	
+f3v.8	A	y	ykchy	s	2	5	0	0	?	000	000	
+f3v.9	A	y	ytcheear	a	3	5	1	0	?	0	0	11
+f3v.10	A	o	ochor	y	4	6	?	0	?	00	10	
+f3v.11	A	s	sho	y	5	6	?	1	?	1	1000	00
+f3v.12	A	o	osh	m	6	6	?	1	?	110	0000	
+f3v.13	A	s	shar	s	7	6	?	1	?	0010	100	1
+f3v.14	A	d	dain	y	8	3	?	?	?	1	1	
+f4r.1	A	k	kodalchy	?	1	9	0	0	?	11	0110	
+f4r.2	A	d	dchor	y	2	9	?	0	?	1	0110000	1
+f4r.3	A	o	otchol	m	3	7	1	0	?	1	0001	
+f4r.4	A	q	qotchol	n	4	6	1	0	?	10	0	1
+f4r.5	A	p	pydaiin	y	1	4	?	?	?	11	0	
+f4r.6	A	c	chor	y	2	4	?	0	?	11	100	
+f4r.7	A	q	qotaiin	y	3	4	1	?	?			11
+f4r.8	A	s	shor	m	4	5	?	1	?		11	1
+f4r.9	A	d	daiin	y	5	4	?	?	?	10	00	0
+f4r.10	A	o	odal	n	6	4	?	?	?		111	
+f4r.11	A	q	qotchoiin	n	7	3	1	0	?	1	1	
+f4r.12	A	s	soiin	y	8	3	?	?	?		00	
+f4r.13	A	d	daiin	n	9	2	?	?	?			1
+f4v.1	A	p	pchooiin	?	1	6	?	0	?	00	1000	
+f4v.2	A	o	ol	d	2	8	?	?	?	0	0010100	1
+f4v.3	A	s	sho	y	3	9	?	1	?		101	
+f4v.4	A	q	qokshy	m	4	6	0	1	?	1	00	11
+f4v.5	A	s	shor	n	5	7	?	1	?	111	1100	
+f4v.6	A	y	ytchoy	n	6	3	1	0	?	0	10	
+f4v.7	A	t	torchy	y	1	5	1	0	?	0	1010	
+f4v.8	A	o	olaen	y	2	6	?	?	?	1	01	11
+f4v.9	A	q	qooko	y	3	5	0	?	?	0	001	1
+f4v.10	A	o	otaiin	n	4	5	1	?	?	00	100	
+f4v.11	A	s	sho	y	5	6	?	1	?	011	011	
+f4v.12	A	q	qokoy	n	6	8	0	?	?	00	110	
+f4v.13	A	s	shody	y	7	6	?	1	?	01	001	
+f4v.14	A	o	ochody	y	8	3	?	0	?	01	00	
+f5r.1	A	k	kshody	?	1	9	0	1	?	00	0001	
+f5r.2	A	o	ochey	y	2	9	?	0	?	001	10	01
+f5r.3	A	q	qoaiin	l	3	10	?	?	?	1111	0000	1
+f5r.4	A	o	otain	y	4	6	1	?	?		1000	1
+f5r.5	A	t	tshy	y	1	8	1	1	?	1	10101	
+f5r.6	A	s	sho	n	2	9	?	1	?	01	0011	1
+f5r.7	A	q	qotoeey	y	3	5	1	?	?	00	001	
+f5v.1	A	k	kocheor	?	1	8	0	0	?	11	00100	
+f5v.2	A	d	dchol	n	2	8	?	0	?	11	000	1
+f5v.3	A	q	qotcho	g	3	9	1	0	?	11	00	
+f5v.4	A	q	qotor	o	4	9	1	?	?	1001	110	1
+f5v.5	A	s	shokeeol	n	5	8	0	1	?	111	00000	
+f5v.6	A	o	otol	n	6	3	1	?	?		0	
+f6r.1	A	f	foar	?	1	9	?	?	?	1	1000000	0
+f6r.2	A	d	daiin	m	2	8	?	?	?	01	0000	011
+f6r.3	A	p	poeear	s	3	8	?	?	?	0001	100	
+f6r.4	A	d	dar	r	4	8	?	?	?	1	01000	1
+f6r.5	A	t	tar	y	5	6	1	?	?	01	1	1
+f6r.6	A	o	or	m	6	7	?	?	?	0		01
+f6r.7	A	d	daiin	n	7	7	?	?	?	0	00	
+f6r.8	A	y	ychol	s	8	5	?	0	?		01	00
+f6r.9	A	d	dar	n	9	5	?	?	?	01	10	
+f6r.10	A	t	tchor	y	10	6	1	0	?		011	1
+f6r.11	A	y	ychar	d	11	4	?	0	?	0	00	
+f6r.12	A	o	or	n	12	5	?	?	?		10	11
+f6r.13	A	q	qocthol	y	13	3	?	?	1			1
+f6r.14	A	y	ysho	y	14	4	?	1	?	10		
+f6v.1	A	k	koar	?	1	11	0	?	?	01	100000	
+f6v.2	A	o	oees	y	2	9	?	?	?	00	0000000	0
+f6v.3	A	q	qoair	n	3	8	?	?	?	00	00000	000
+f6v.4	A	y	y	s	4	10	?	?	?	101	100	0
+f6v.5	A	d	dair	y	5	7	?	?	?	01	10	
+f6v.6	A	t	tchody	m	1	4	1	0	?		10	11
+f6v.7	A	y	ychos	s	2	5	?	0	?		0	1
+f6v.8	A	y	ychor	l	3	4	?	0	?	00	00	
+f6v.9	A	o	oeeo	m	4	5	?	?	?		0	1
+f6v.11	A	l	lor	y	6	5	?	?	?	1	0	1
+f6v.12	A	y	ytchos	y	7	4	1	0	?	0	1	1
+f6v.13	A	y	yodaiin	y	8	6	?	?	?		0	1
+f6v.14	A	q	qokor	r	9	4	0	?	?	1	00	1
+f6v.15	A	c	chockhy	y	10	6	?	0	0		0	
+f6v.16	A	o	ochy	r	11	4	?	0	?			111
+f6v.17	A	y	y	y	12	5	?	?	?		0	01
+f6v.18	A	y	ytcho	y	13	4	1	0	?		0	11
+f6v.19	A	o	ocholy	r	14	4	?	0	?	0	00	
+f6v.20	A	d	dchor	r	15	4	?	0	?	0	0	
+f6v.21	A	y	ycheor	n	16	3	?	0	?		0	1
+f7r.1	A	f	fchodaiin	?	1	7	?	0	?	0	101100	
+f7r.2	A	d	dcheey	y	2	8	?	0	?	001	10000	
+f7r.3	A	o	oeeees	y	3	6	?	?	?	11	01000	
+f7r.4	A	q	qokcho	d	4	7	0	0	?	0	0000	
+f7r.5	A	o	oaiir	n	5	2	?	?	?	1		
+f7r.6	A	k	ksholochey	n	1	5	0	0	?	101	000	
+f7r.7	A	d	dshoy	n	2	8	?	1	?	11	001100	1
+f7r.8	A	o	okchey	y	3	8	0	0	?	1001	0010	
+f7r.9	A	q	qokechy	n	4	7	0	0	?	0	001000	0
+f7r.10	A	s	schain	d	5	4	?	0	?		00	0
+f7v.1	A	p	polyshy	?	1	8	?	1	?	111	10011	
+f7v.2	A	c	chochy	y	2	9	?	0	?	0	0	1111
+f7v.3	A	q	qokchy	d	3	11	0	0	?	00001	00100	
+f7v.4	A	c	choteeen	y	4	9	1	0	?	0	00111	
+f7v.5	A	d	dchodaiin	l	5	4	?	0	?	11	000	
+f7v.6	A	k	kchor	y	1	7	0	0	?	0	11111	
+f7v.7	A	o	okshodeeen	s	2	9	0	1	?	1	0010	
+f7v.8	A	q	qoteeeo	n	3	7	1	?	?	110	0000	
+f7v.9	A	s	sho	n	4	9	?	1	?	00	00	
+f8r.1	A	p	pshol	?	1	9	?	1	?	1	010011	
+f8r.2	A	t	tchty	r	2	9	1	0	?	00	10100	
+f8r.3	A	c	chodar	l	3	7	?	0	?	0	10100	
+f8r.4	A	q	qotor	y	4	8	1	?	?		0010100	
+f8r.5	A	o	okchey	m	5	11	0	0	?	0001	0000	
+f8r.6	A	t	tosh	n	6	7	1	1	?	0011	0100	
+f8r.7	A	c	choto	l	7	4	1	0	?	0	00	
+f8r.9	A	t	tchoep	n	1	9	1	0	?		1000111	
+f8r.10	A	d	daiin	r	2	8	?	?	?	10	001	1
+f8r.11	A	s	shol	d	3	8	?	1	?	1111	0000	
+f8r.12	A	q	qochodaiin	n	4	3	?	0	?	101	10	
+f8r.14	A	c	ctho	l	1	9	?	?	1	0	101010	1
+f8r.15	A	d	dchey	l	2	10	?	0	?	01	00000	00
+f8r.16	A	y	ychey	y	3	8	?	0	?	000	000000	11
+f8r.17	A	c	chol	r	4	9	?	0	?	00	00000	
+f8r.18	A	o	okar	n	5	8	0	?	?		00000	
+f8r.19	A	s	sair	m	6	9	?	?	?	000	011	
+f8r.20	A	o	or	m	7	5	?	?	?	00	010	
+f8v.1	A	c	cthod	?	1	9	?	?	1	1	100	1
+f8v.2	A	s	shcthal	n	2	8	?	1	1	011	01100	
+f8v.3	A	q	qody	y	3	9	?	?	?		000101	
+f8v.4	A	d	dshol	r	4	8	?	1	?		1010	1
+f8v.5	A	c	chol	y	5	7	?	0	?	11	00	1
+f8v.6	A	d	daiin	r	6	7	?	?	?	10	00	1
+f8v.7	A	s	sho	r	7	7	?	1	?	01	010	1
+f8v.8	A	o	okchol	y	8	7	0	0	?	0	1000	1
+f8v.9	A	s	shol	n	9	6	?	1	?	0	00000	1
+f8v.10	A	s	scharchy	n	10	5	?	0	?	0	00	
+f8v.12	A	p	pchar	n	1	8	?	0	?	1	0100	
+f8v.13	A	k	kchor	n	2	7	0	0	?	1000011	000	
+f8v.14	A	s	shor	r	3	9	?	1	?	0001	100	10
+f8v.15	A	o	or	m	4	10	?	?	?	00	00000000	
+f8v.16	A	c	chor	y	5	8	?	0	?	1	00000	
+f8v.17	A	d	dain	n	6	3	?	?	?		0	
+f9r.1	B	t	tydlo	?	1	10	1	?	?		0011	11
+f9r.2	B	o	oykeey	y	2	9	0	?	?	10100	000	
+f9r.3	B	t	toiin	n	3	9	1	?	?	110	0	11
+f9r.4	B	y	yshy	m	4	9	?	1	?	0111	00011	1
+f9r.5	B	d	daiin	y	5	10	?	?	?	011	00110	1
+f9r.6	B	p	pshoain	y	1	8	?	1	?	0	110	1
+f9r.7	B	o	or	y	2	9	?	?	?	11110	000000	
+f9r.8	B	q	qotcho	n	3	10	1	0	?	000	01	11
+f9r.9	B	o	ocho	y	4	7	?	0	?	10	0000	1
+f9v.1	B	f	fochor	?	1	10	?	0	?		1001	
+f9v.2	B	d	dchor	n	2	11	?	0	?	010	000	1
+f9v.3	B	y	ykey	y	3	9	0	?	?	010	0	1
+f9v.4	B	y	ytey	n	4	7	1	?	?	10111	0	1
+f9v.5	B	p	pchor	y	1	9	?	0	?	111	000	
+f9v.6	B	o	odol	n	2	8	?	?	?	010	0100	1
+f9v.7	B	q	qochol	y	3	7	?	0	?	11	00	
+f9v.8	B	s	soiin	m	4	5	?	?	?	00	0	
+f9v.9	B	d	daiin	y	5	6	?	?	?	111	00	
+f9v.10	B	o	oty	y	6	5	1	?	?	001	000	
+f9v.11	B	y	ychor	y	7	4	?	0	?	100	01	
+f9v.12	B	c	chkaiin	n	8	3	0	0	?		0	0
+f10r.1	B	p	pchocthy	?	1	8	?	0	1	0	1000000	1
+f10r.2	B	d	dchey	m	2	10	?	0	?	11101	0000	1
+f10r.3	B	q	qotor	d	3	10	1	?	?	111	0000	1
+f10r.4	B	s	sor	y	4	10	?	?	?	1	0000	110
+f10r.5	B	q	qokchy	y	5	4	0	0	?	1	00	1
+f10r.6	B	y	ycheor	y	1	9	?	0	?	1	001	111
+f10r.7	B	d	dchy	y	2	9	?	0	?	001	00	1
+f10r.8	B	q	qotchor	m	3	8	1	0	?	1	0000	
+f10r.9	B	o	oykchor	r	4	7	0	0	?	0	1000	
+f10r.10	B	o	oqotar	n	5	6	1	?	?	11		1
+f10r.11	B	r	rotcho	n	6	7	1	0	?	111	1	1
+f10r.12	B	r	rodaiin	r	7	4	?	?	?	11	0	
+f10v.1	B	p	paiin	?	1	9	?	?	?	11	10	1
+f10v.2	B	d	dain	n	2	9	?	?	?	1	000	011
+f10v.3	B	d	dsho	n	3	6	?	1	?	101	00	
+f10v.4	B	q	qotchytor	y	1	7	1	0	?	11	101	1
+f10v.5	B	s	sho	n	2	8	?	1	?	01100	000	
+f10v.6	B	s	shoiin	y	3	7	?	1	?	110	010	1
+f10v.7	B	q	qokol	n	4	7	0	?	?	00	0000	0
+f11r.1	B	t	tshol	?	1	8	1	1	?	11	01101	
+f11r.2	B	s	socthody	y	2	9	?	?	1	01100	1000	
+f11r.3	B	q	qoty	n	3	10	1	?	?	01	0000	1
+f11r.4	B	d	dchol	d	4	5	?	0	?	0	00	
+f11r.5	B	t	tchol	n	1	10	1	0	?	0	1110	1
+f11r.6	B	o	odl	n	2	11	?	?	?	10	000	1
+f11r.7	B	q	qotchy	n	3	4	1	0	?	0	0	1
+f11v.1	B	p	poldchody	?	1	8	?	0	?	1	111	
+f11v.2	B	s	shol	y	2	9	?	1	?	0	0100	01
+f11v.3	B	o	otchor	y	3	10	1	0	?	0100	0000	
+f11v.4	B	q	qokchor	y	4	8	0	0	?	0011	0000	1
+f11v.6	B	s	soydy	n	5	8	?	?	?	11	01	1
+f11v.7	B	y	ycheor	g	6	5	?	0	?	0	10	1
+f13r.1	B	t	torshor	?	1	9	1	1	?		0101000	
+f13r.2	B	d	dchol	m	2	11	?	0	?	001	01010	
+f13r.3	B	s	s	y	3	11	?	?	?	0100	010100	
+f13r.4	B	q	qodchy	r	4	3	?	0	?	11	00	
+f13r.5	B	s	shorodo	r	1	9	?	1	?	101	110000	
+f13r.6	B	t	tchor	y	2	9	1	0	?	100	0000	0
+f13r.7	B	d	dchy	d	3	9	?	0	?	000	00	
+f13r.8	B	s	shochy	n	4	7	?	0	?	01000	000	
+f13r.9	B	o	oldy	n	5	7	?	?	?	00	100	
+f13r.10	B	s	sotchy	y	6	3	1	0	?	00	0	
+f13v.1	B	k	koair	?	1	7	0	?	?	11011	0000	1
+f13v.2	B	o	oko	s	2	6	0	?	?	011	000	
+f13v.3	B	q	qokchy	y	3	5	0	0	?	01	00	1
+f13v.4	B	o	ols	y	4	6	?	?	?	000	01	
+f13v.5	B	q	qoky	y	5	2	0	?	?			
+f13v.6	B	f	foldaiin	n	1	9	?	?	?	11	11	
+f13v.7	B	d	dain	d	2	8	?	?	?	0000	0001	
+f13v.8	B	o	otchy	n	3	9	1	0	?	0001	0	
+f13v.9	B	t	tchtod	n	4	9	1	0	?	111	01	11
+f13v.10	B	y	y	y	5	6	?	?	?	00	000	
+f14r.1	B	p	pchodaiin	?	1	5	?	0	?		01	
+f14r.2	B	o	o	n	2	7	?	?	?	0000	00	
+f14r.3	B	y	ydaiin	l	3	5	?	?	?	0	00	
+f14r.4	B	o	ochkchar	l	4	5	0	0	?	0	1	
+f14r.5	B	q	qokchol	y	5	4	0	0	?	1		
+f14r.6	B	y	ychol	o	6	5	?	0	?	0	0	0
+f14r.7	B	o	otcho	y	7	3	1	0	?		0	0
+f14r.8	B	s	soshy	y	1	6	?	1	?	0	010	
+f14r.9	B	s	sody	s	2	8	?	?	?	1101	0001	
+f14r.10	B	q	qotchor	y	3	9	1	0	?	10	0100	
+f14r.11	B	d	dchokchy	y	4	8	0	0	?	100	01	
+f14r.12	B	o	oeeen	y	5	7	?	?	?	110	0000	
+f14r.13	B	s	sodaiin	g	6	5	?	?	?	000	000	
+f14v.1	B	p	pdychoiin	?	1	8	?	0	?	10	10	
+f14v.2	B	o	okchor	n	2	10	0	0	?	1011	01000	1
+f14v.3	B	y	ychy	n	3	9	?	0	?	00100	000	1
+f14v.4	B	y	ytychy	y	4	7	1	0	?	00011	1111	
+f14v.5	B	o	okshy	s	5	8	0	1	?	0011	000	1
+f14v.6	B	q	qoty	y	6	8	1	?	?	00	00000	10
+f14v.7	B	o	oykshy	n	7	8	0	1	?	110	0001	
+f14v.8	B	c	chokshor	y	8	7	0	1	?	0	1	
+f14v.9	B	d	dykchy	m	9	3	0	0	?		0	10
+f15r.1	B	t	tshor	?	1	7	1	1	?	11	10101	
+f15r.2	B	o	otchor	n	2	6	1	0	?	000	01	
+f15r.3	B	q	qokaiin	y	3	6	0	?	?	11	00	1
+f15r.4	B	s	scheaiin	y	4	6	?	0	?		00	0
+f15r.5	B	q	qotchy	l	5	7	1	0	?		1	11
+f15r.6	B	d	dchy	y	6	5	?	0	?	000	0	
+f15r.7	B	d	daiin	r	7	5	?	?	?	00	11	11
+f15r.8	B	s	shocthy	y	8	6	?	1	1	10		1
+f15r.9	B	o	octhain	y	9	7	?	?	1	0	0	1
+f15r.10	B	y	ychain	y	10	5	?	0	?	0	010	0
+f15r.11	B	o	okaiin	s	11	6	0	?	?	1	000	
+f15r.12	B	q	qotor	s	12	6	1	?	?	1	1001	1
+f15r.13	B	y	ykshol	n	13	8	0	1	?	01	111	1
+f15r.14	B	o	otcho	y	14	8	1	0	?	01	00	1
+f15r.15	B	q	qotchor	m	15	4	1	0	?	00	00	
+f15v.1	B	p	poror	?	1	6	?	?	?	1	1000	
+f15v.3	B	c	cthor	r	3	5	?	?	1	000		
+f15v.4	B	d	doiin	n	4	5	?	?	?	001	010	
+f15v.5	B	o	otchor	d	5	6	1	0	?	1	000	1
+f15v.6	B	q	qotchey	s	6	6	1	0	?	101	00	
+f15v.7	B	c	coy	n	7	9	?	?	?	1	0100	
+f15v.8	B	y	ytchor	s	8	7	1	0	?	1	01	
+f15v.9	B	o	otcholocthol	n	9	5	1	0	1	0	000	
+f15v.10	B	s	sor	n	10	5	?	?	?	0	0	11
+f15v.11	B	s	soloiin	n	11	5	?	?	?		00	1
+f15v.12	B	d	daiin	y	12	4	?	?	?		00	1
+f16r.1	B	p	pocheody	?	1	10	?	0	?	0	0000	
+f16r.2	B	y	ychykchy	m	2	8	0	0	?	101	1	
+f16r.3	B	y	ydor	y	3	7	?	?	?	0000	100	
+f16r.5	B	t	tchor	r	1	8	1	0	?	010	00010	1
+f16r.6	B	o	oshaiin	y	2	6	?	1	?	01		
+f16r.7	B	d	daiin	n	3	7	?	?	?	00	00	
+f16r.8	B	s	shotchy	y	4	6	1	0	?	01	1	
+f16r.9	B	s	saiin	n	5	2	?	?	?	1		
+f16r.10	B	t	toror	n	1	6	1	?	?	0	000	
+f16r.11	B	s	sokchy	l	2	6	0	0	?	0100	0000	1
+f16r.12	B	d	dychokchy	y	3	5	0	0	?	110	11110	1
+f16r.13	B	q	qokchor	d	4	4	0	0	?		1	
+f16v.1	B	p	pchraiin	?	1	6	?	0	?	11	000000	
+f16v.2	B	y	ytchor	y	2	6	1	0	?	000	0001	1
+f16v.3	B	y	ykchy	y	3	7	0	0	?	1001	0001	
+f16v.4	B	d	dchol	t	4	5	?	0	?	1	00	1
+f16v.5	B	y	ytchy	l	5	6	1	0	?	11	0000	
+f16v.6	B	s	sor	n	6	6	?	?	?	010	000	
+f16v.7	B	p	pchocthy	n	1	5	?	0	1	1	0000	
+f16v.8	B	d	daiin	y	2	8	?	?	?	1	00001	1
+f16v.9	B	d	dshy	o	3	8	?	1	?	001	000	1
+f16v.10	B	q	qokchy	y	4	7	0	0	?	01	000	011
+f16v.11	B	o	okytaiin	y	5	3	1	?	?	0	00	
+f16v.12	B	d	daiin	n	6	4	?	?	?	01	0	
+f16v.13	B	s	sokar	y	7	2	0	?	?			
+f17r.1	C	f	fshody	?	1	9	?	1	?	1	000	0
+f17r.2	C	y	ydair	y	2	9	?	?	?	001	110	01
+f17r.3	C	c	chol	s	3	7	?	0	?	00	000	
+f17r.5	C	y	ychekchy	m	2	9	0	0	?		01	11
+f17r.6	C	t	tsho	y	3	4	1	1	?	00	000	
+f17r.7	C	k	ksheo	g	1	6	0	1	?	0	0010	
+f17r.8	C	d	dchchy	y	2	4	?	0	?	0	000	
+f17r.9	C	s	soy	y	3	5	?	?	?		000	0
+f17r.10	C	d	dar	m	4	6	?	?	?		01	
+f17r.11	C	o	otchol	l	5	5	1	0	?	0	0	1
+f17r.12	C	y	ychody	n	6	2	?	0	?	1	0	
+f17v.1	C	p	pchodol	?	1	5	?	0	?		00	
+f17v.2	C	y	ycheey	y	2	6	?	0	?	000		1
+f17v.3	C	o	oldaim	l	3	6	?	?	?	0	0	0
+f17v.4	C	k	kchor	l	4	5	0	0	?	0	00	
+f17v.5	C	y	ychol	y	5	6	?	0	?	1	000	0
+f17v.6	C	o	oekor	y	6	6	0	?	?	01		
+f17v.7	C	s	sor	d	7	7	?	?	?	0	00	
+f17v.8	C	q	qokeey	n	8	6	0	?	?	0	00	
+f17v.9	C	y	ycheol	y	9	5	?	0	?	01	100	
+f17v.10	C	o	oytor	l	10	5	1	?	?	000		
+f17v.11	C	q	qokcheo	m	11	4	0	0	?	0	0	1
+f17v.12	C	o	oy	l	12	6	?	?	?	0	000	0
+f17v.13	C	y	ykeor	r	13	6	0	?	?	0	0001	1
+f17v.14	C	o	olo	l	14	6	?	?	?	001	00	
+f17v.15	C	y	ychor	y	15	6	?	0	?	011	00	1
+f17v.16	C	o	okcheol	l	16	5	0	0	?	01	00	1
+f17v.17	C	q	qoain	m	17	6	?	?	?		10	1
+f17v.18	C	o	otor	r	18	8	1	?	?		000	
+f17v.19	C	d	dain	s	19	6	?	?	?		000	1
+f17v.20	C	y	ykeey	m	20	6	0	?	?	0	001	
+f17v.21	C	o	oal	n	21	7	?	?	?		111	1
+f17v.22	C	q	qokeee	n	22	7	0	?	?	0	00	11
+f17v.23	C	c	chkeey	y	23	4	0	0	?	00	0	
+f18r.1	C	p	pdrairdy	?	1	10	?	?	?	0	00	00
+f18r.2	C	o	otshol	l	2	8	1	1	?	000	00000	
+f18r.3	C	q	qokchor	n	3	8	0	0	?	01	00000	0
+f18r.4	C	c	chor	g	4	5	?	0	?	000	0	1
+f18r.5	C	t	tchor	n	1	6	1	0	?		100	11
+f18r.6	C	y	ychy	m	2	8	?	0	?	01	00	1
+f18r.7	C	o	oshor	l	3	6	?	1	?		11	1
+f18r.8	C	q	qokchor	n	4	5	0	0	?	0		0
+f18r.9	C	c	chol	y	5	4	?	0	?	00	010	1
+f18r.10	C	d	dar	d	6	5	?	?	?	0	10	
+f18r.11	C	s	sotchaiin	n	7	5	1	0	?	00	0000	
+f18r.12	C	y	ychair	g	8	5	?	0	?	0	0	11
+f18r.13	C	o	or	y	9	6	?	?	?	0	1	11
+f18v.1	C	t	told	?	1	7	1	?	?	111	11000	
+f18v.2	C	q	qoeees	g	2	9	?	?	?	000	1100	
+f18v.3	C	o	or	g	3	7	?	?	?	00000	1001	
+f18v.4	C	q	qotchy	m	4	6	1	0	?	000	00	
+f18v.5	C	r	r	r	5	8	?	?	?	001	0000	
+f18v.6	C	q	qotor	m	6	8	1	?	?	100	000	
+f18v.7	C	y	ychol	r	7	8	?	0	?	00	0	
+f18v.8	C	t	tolol	y	8	7	1	?	?	10	1	
+f18v.9	C	o	okchor	m	9	6	0	0	?	1010	00	
+f18v.10	C	y	yka	y	10	5	0	?	?	0	1	
+f19r.1	C	p	pchor	?	1	9	?	0	?	1110	01000	
+f19r.2	C	d	dshy	y	2	11	?	1	?	111	000000	
+f19r.3	C	o	oscheor	y	3	6	?	0	?	10	10	
+f19r.4	C	q	qokorar	y	4	5	0	?	?	0	010	0
+f19r.5	C	o	otchy	r	5	5	1	0	?	10	0	
+f19r.6	C	y	y	r	6	6	?	?	?	11	110	
+f19r.7	C	q	qokcho	n	7	6	0	0	?	0	0	1
+f19r.8	C	o	or	r	8	7	?	?	?	0	001	
+f19r.9	C	q	qotchor	y	9	6	1	0	?	10	001	
+f19r.10	C	d	daiin	n	10	5	?	?	?	0	000	1
+f19r.11	C	q	qotchy	y	11	4	1	0	?		0	1
+f19r.12	C	y	ykchor	d	12	4	0	0	?		0	
+f19r.13	C	o	osocthor	l	13	2	?	?	1	1	0	
+f19v.1	C	p	pochaiin	?	1	6	?	0	?	0	0000	1
+f19v.2	C	q	qokchy	y	2	6	0	0	?	000	000	
+f19v.3	C	o	otchy	m	3	6	1	0	?	11	0	
+f19v.4	C	y	ytch	n	4	5	1	0	?	1	0	1
+f19v.5	C	q	qotchy	n	5	5	1	0	?	111		
+f19v.6	C	y	ychoy	t	6	5	?	0	?	0	00	11
+f19v.7	C	y	ycho	s	7	4	?	0	?		0	1
+f19v.8	C	t	toy	r	1	6	1	?	?	10	000	
+f19v.9	C	y	ychor	m	2	7	?	0	?	010	00	
+f19v.10	C	d	daiin	r	3	6	?	?	?	00	00	
+f19v.11	C	q	qotol	n	4	6	1	?	?	01	0	1
+f19v.12	C	o	otch	m	5	6	1	0	?	01	01	
+f19v.13	C	y	yees	s	6	7	?	?	?	011111	00	
+f20r.1	C	k	kdchody	?	1	7	0	0	?	11	00000	
+f20r.2	C	c	chodey	n	2	7	?	0	?	11	0000	11
+f20r.3	C	q	qoteey	y	3	8	1	?	?	1	001000	
+f20r.4	C	o	ochol	l	4	4	?	0	?	11	0	
+f20r.5	C	p	pchocthy	y	1	7	?	0	1	0	0001	
+f20r.6	C	c	choees	r	2	8	?	0	?	01	0000	
+f20r.7	C	o	ocholshod	n	3	7	?	1	?	11	001	
+f20r.8	C	s	schodain	n	4	4	?	0	?		00	
+f20r.9	C	f	fchodees	y	1	6	?	0	?	100	1000	
+f20r.10	C	o	ochoaiin	y	2	8	?	0	?	101	00000	
+f20r.11	C	d	dchod	y	3	6	?	0	?	111	0100	
+f20r.12	C	s	shoiin	y	4	8	?	1	?	1111	0000	
+f20r.13	C	o	ochaiin	r	5	5	?	0	?	1	0000	
+f20v.1	C	f	faiis	?	1	10	?	?	?	0	1000	
+f20v.2	C	s	sos	y	2	10	?	?	?	011	000000	1
+f20v.3	C	o	okchy	y	3	10	0	0	?	0111	1010010	1
+f20v.4	C	s	sho	y	4	5	?	1	?		1	
+f20v.5	C	t	tshol	n	1	9	1	1	?	11	0111000	
+f20v.6	C	d	doiiin	y	2	8	?	?	?		00100	001
+f20v.7	C	s	shocthy	n	3	8	?	1	1	1	11	1
+f20v.8	C	s	shain	n	4	8	?	1	?		010	
+f20v.9	C	y	ykchy	s	5	9	0	0	?	01	001	1
+f20v.10	C	s	shokaiin	s	6	7	0	1	?	1	0000	1
+f20v.11	C	o	okoiin	y	7	5	0	?	?		00	
+f21r.1	C	p	pchor	?	1	7	?	0	?	1	0000	0
+f21r.2	C	s	saiin	n	2	9	?	?	?	011	0101	1
+f21r.3	C	q	qotol	n	3	9	1	?	?	00	10000	
+f21r.4	C	p	pchofychy	y	1	6	?	0	?	11	10	11
+f21r.5	C	y	ykeey	y	2	8	0	?	?	0110	000	
+f21r.6	C	d	dchor	n	3	9	?	0	?	00001	00	
+f21r.7	C	s	shoeor	y	4	6	?	1	?	0	0001	1
+f21r.8	C	f	fchokshy	y	1	7	0	1	?	11	00	1
+f21r.9	C	o	okaiin	y	2	8	0	?	?	10	1101	111
+f21r.10	C	t	totchy	s	3	9	1	0	?	001111	00	1
+f21r.11	C	s	shol	n	4	9	?	1	?	1101	010011	1
+f21r.12	C	y	ykeea	y	5	8	0	?	?	0	011000	
+f21v.1	C	t	toldshy	?	1	7	1	1	?		00111	00
+f21v.2	C	o	oeeesoy	y	2	8	?	?	?	01011	000000	
+f21v.3	C	q	qotol	n	3	9	1	?	?	01111	00000	
+f21v.4	C	s	sho	l	4	8	?	1	?	111	00000	
+f21v.5	C	o	osho	l	5	9	?	1	?	10	1	11
+f21v.6	C	s	sho	y	6	6	?	1	?	111	1010	
+f21v.7	C	y	ykcho	n	7	6	0	0	?	1	00001	
+f21v.8	C	c	cho	n	8	3	?	0	?	0	00	
+f22r.1	C	p	pol	?	1	11	?	?	?	10	10100	
+f22r.2	C	o	ol	y	2	11	?	?	?	001	10	10
+f22r.3	C	q	qokol	m	3	8	0	?	?	00	01	11
+f22r.4	C	p	pchaiin	n	1	9	?	0	?		000	
+f22r.5	C	o	ol	n	2	10	?	?	?	00	0000	
+f22r.6	C	y	y	y	3	3	?	?	?	0	010	1
+f22r.7	C	k	kchol	n	1	9	0	0	?	011	1100	
+f22r.8	C	d	dchor	l	2	9	?	0	?	101	000	11
+f22r.9	C	o	odaiin	r	3	5	?	?	?			11
+f22r.10	C	k	kchol	o	1	10	0	0	?	0	0000	1
+f22r.11	C	d	doiin	m	2	10	?	?	?	0011	00	0
+f22r.12	C	o	odchaiin	n	3	7	?	0	?	00	000	1
+f22r.13	C	d	dchor	n	4	4	?	0	?	00		0
+f22v.1	C	p	pysaiinor	?	1	8	?	?	?	011	001	
+f22v.2	C	d	daiin	d	2	7	?	?	?	0101	00010	
+f22v.3	C	q	qoky	y	3	7	0	?	?	011011	0000	1
+f22v.4	C	o	otchaiin	m	4	6	1	0	?	101	1	
+f22v.5	C	d	dor	n	5	3	?	?	?	0	0	
+f22v.6	C	f	fshor	n	1	4	?	1	?	11	10	
+f22v.7	C	y	ychor	n	2	4	?	0	?	0	000	
+f22v.8	C	q	qotchy	y	3	5	1	0	?	0		1
+f22v.9	C	o	okshor	m	4	6	0	1	?	11	10	
+f22v.10	C	q	qokchy	n	5	5	0	0	?	1		
+f22v.11	C	s	sokaiin	l	6	3	0	?	?	1		
+f22v.12	C	y	ychky	y	7	3	0	0	?			1
+f22v.13	C	o	okchain	y	8	3	0	0	?	01	01	
+f22v.14	C	q	qotchy	y	9	4	1	0	?		11	
+f22v.15	C	s	sho	n	10	5	?	1	?	0	00	11
+f23r.1	C	p	pydchdom	?	1	12	?	0	?	11	00010	
+f23r.2	C	t	to	l	2	11	1	?	?	010	00000	
+f23r.3	C	d	dchar	g	3	6	?	0	?	00		1
+f23r.4	C	q	qokoldy	g	1	10	0	?	?	0001	0000	
+f23r.5	C	y	ychor	d	2	11	?	0	?	01	000	
+f23r.6	C	t	tshol	n	1	11	1	1	?	00001	00	
+f23r.7	C	o	okar	s	2	11	0	?	?	00	0100	
+f23r.8	C	q	qokshy	g	3	10	0	1	?	000	000	
+f23r.9	C	o	okol	y	4	12	0	?	?	000	11	
+f23r.10	C	q	qok	l	5	10	0	?	?	0010	000	
+f23r.11	C	y	ykyka	n	6	2	0	?	?			
+f23v.1	C	p	podairol	?	1	9	?	?	?	11	1000	
+f23v.2	C	q	qoteotor	s	2	8	1	?	?	0011	000000	
+f23v.3	C	y	ycho	m	3	8	?	0	?	0001	0	
+f23v.4	C	o	okchey	m	4	6	0	0	?	1	10	
+f23v.5	C	d	dor	r	5	5	?	?	?		01	
+f23v.6	C	t	tshol	y	1	7	1	1	?	001	1111	
+f23v.7	C	o	otor	r	2	9	1	?	?	0	11	
+f23v.8	C	q	qokaiin	g	3	9	0	?	?	00	0	
+f23v.9	C	o	otshy	m	4	10	1	1	?	1	0	
+f23v.10	C	d	dor	g	5	7	?	?	?	01	010	1
+f23v.11	C	y	y	r	6	8	?	?	?	0	0	
+f23v.12	C	o	olaiior	s	7	3	?	?	?			
+f24r.1	C	p	porory	?	1	7	?	?	?		0010	
+f24r.2	C	q	qotaiin	r	2	5	1	?	?	000	0	
+f24r.3	C	y	y	y	3	6	?	?	?	01		110
+f24r.4	C	o	or	y	4	6	?	?	?		00	01
+f24r.5	C	q	qodar	a	5	6	?	?	?	0	00	11
+f24r.6	C	o	oeeeos	m	6	5	?	?	?	110		1
+f24r.7	C	q	qekar	y	7	6	0	?	?	1	00	1
+f24r.8	C	y	ychor	l	8	6	?	0	?	0		
+f24r.9	C	o	odaiin	l	9	5	?	?	?	0		0
+f24r.11	C	s	sar	y	11	5	?	?	?	00	00	
+f24r.12	C	q	qokchy	n	12	5	0	0	?	111	0	0
+f24r.13	C	o	oees	y	13	6	?	?	?		00	1
+f24r.14	C	q	qor	r	14	5	?	?	?		00	1
+f24r.15	C	o	ockhoees	l	15	5	?	?	0			
+f24r.16	C	s	sham	s	16	5	?	1	?	0		
+f24r.17	C	s	sshey	l	17	5	?	1	?	10	1	1
+f24r.18	C	y	y	y	18	6	?	?	?		000	
+f24r.19	C	y	yol	s	19	5	?	?	?	11	01	
+f24v.1	C	t	tchodar	?	1	8	1	0	?	00	0101	
+f24v.2	C	y	ydals	m	2	10	?	?	?	11100	100000	0
+f24v.3	C	o	octhol	o	3	5	?	?	1	0	00	1
+f24v.4	C	y	ydal	h	4	6	?	?	?	00	1	
+f24v.5	C	o	oeor	s	5	4	?	?	?	1	0	
+f24v.6	C	t	tochol	o	1	3	1	0	?		0	
+f24v.7	C	y	ycheol	r	2	4	?	0	?			
+f24v.8	C	k	kochky	m	3	4	0	0	?		01	1
+f24v.9	C	y	ychol	n	4	4	?	0	?		00	
+f24v.10	C	o	okoeos	m	5	4	0	?	?	0	0	0
+f24v.11	C	y	ydaiin	l	6	4	?	?	?	0	0	
+f24v.12	C	k	ksho	n	1	6	0	1	?	1000	100	
+f24v.13	C	o	oeeey	l	2	7	?	?	?	1	001	
+f24v.14	C	d	doiir	l	3	5	?	?	?	0	011	
+f24v.15	C	d	dchey	y	4	4	?	0	?	0	000	
+f24v.16	C	o	otchol	y	5	2	1	0	?			
+f25r.1	D	f	fcholdy	?	1	9	?	0	?	0	110	
+f25r.2	D	o	otor	y	2	10	1	?	?	0100	000011000	
+f25r.3	D	q	qotchy	n	3	9	1	0	?	1	10100	
+f25r.4	D	d	dchckhy	n	4	8	?	0	0	11	10000	11
+f25r.5	D	q	qotcheaiin	n	5	7	1	0	?	1	0	11
+f25r.6	D	o	okal	n	6	2	0	?	?	1	0	
+f25v.1	D	p	poeeaiin	?	1	8	?	?	?	01	1000	
+f25v.2	D	d	dchor	s	2	9	?	0	?	0	0	10
+f25v.3	D	o	orcho	n	3	8	?	0	?	01	0011	
+f25v.4	D	q	qokaiin	y	4	8	0	?	?	00	010	00
+f25v.5	D	d	dar	r	5	9	?	?	?	0	01100	
+f25v.6	D	q	qokcho	n	6	9	0	0	?	10	0000	
+f25v.7	D	o	oso	s	7	6	?	?	?	0	010	0
+f26r.1	D	p	psheoky	?	1	8	0	1	?		00000	
+f26r.2	D	d	dchey	y	2	9	?	0	?	01	00	11
+f26r.3	D	o	oaiin	r	3	11	?	?	?	10	101	1
+f26r.4	D	q	qokedy	s	4	10	0	?	?	1010	00	
+f26r.5	D	h	haiin	y	5	10	?	?	?	00	10	11
+f26r.6	D	r	rchedy	y	6	2	?	0	?	0		
+f26r.7	D	p	pcho	y	1	10	?	0	?	0	10100	
+f26r.8	D	d	daiin	s	2	10	?	?	?	010100	10	
+f26r.9	D	t	tcheo	y	3	11	1	0	?	0000	1000	0
+f26r.10	D	s	shese	y	4	5	?	1	?	1	10	
+f26v.1	D	p	pchedar	?	1	10	?	0	?	1	01001	
+f26v.2	D	s	saraiir	y	2	12	?	?	?	00110	00	
+f26v.3	D	p	pchdar	y	1	12	?	0	?	110	0000	0
+f26v.4	D	y	yckheody	g	2	10	?	?	0	0000	0	
+f26v.5	D	d	deeol	n	1	10	?	?	?	1011	000	
+f26v.6	D	t	toeedy	r	2	12	1	?	?	0001	1000000	
+f26v.7	D	p	pchedy	y	1	10	?	0	?	100	00001	
+f26v.8	D	t	teeedy	y	2	10	1	?	?	0000	000	
+f26v.9	D	y	ysheey	y	3	4	?	1	?	01	111	
+f27r.1	D	k	ksor	?	1	7	0	?	?	1	110110	
+f27r.2	D	d	dy	y	2	9	?	?	?	0	110	1
+f27r.3	D	c	chol	s	3	10	?	0	?	0	101100	
+f27r.4	D	q	qokey	m	4	8	0	?	?	0	00000	1
+f27r.5	D	d	dor	y	5	7	?	?	?		01	1
+f27r.6	D	c	chy	r	6	7	?	0	?	10	000010	
+f27r.7	D	k	kchey	y	1	8	0	0	?	0	000000	
+f27r.8	D	y	ytchy	m	2	8	1	0	?	11	0000	
+f27r.9	D	d	dchey	l	3	8	?	0	?	0111	1000	
+f27r.10	D	q	qotchey	m	4	7	1	0	?	1	100	
+f27r.11	D	c	chol	y	5	6	?	0	?	1	00	
+f27r.12	D	d	dain	n	6	5	?	?	?	01	00	1
+f27v.1	D	f	fochof	?	1	9	?	0	?	10	00110000	
+f27v.2	D	d	dchy	r	2	12	?	0	?	010	001101000	
+f27v.3	D	k	kchey	y	3	8	0	0	?	001	000100001	
+f27v.4	D	o	okcho	d	4	9	0	0	?	000	00001	
+f27v.5	D	q	qoky	m	5	6	0	?	?	001	10100	1
+f27v.6	D	d	dsho	l	6	5	?	1	?	001	0000	
+f27v.7	D	s	sho	y	7	7	?	1	?	01	1010000	
+f27v.8	D	o	okshes	y	8	2	0	1	?	00	01	
+f28r.1	D	p	pchodar	?	1	8	?	0	?	1	10000	
+f28r.2	D	o	otchor	y	2	9	1	0	?	110	000	11
+f28r.3	D	q	qotchaiin	y	3	7	1	0	?	11	11000	11
+f28r.4	D	c	choty	r	4	8	1	0	?	111101	0000	1
+f28r.5	D	o	oksho	y	5	8	0	1	?	100	0001	1
+f28r.6	D	q	qokchol	y	6	7	0	0	?	100	000	
+f28r.7	D	s	sho	m	7	8	?	1	?	11	111	01
+f28r.8	D	o	oschotshl	r	8	8	1	1	?	001	011	
+f28r.9	D	y	ytchol	n	9	4	1	0	?	1		
+f28v.1	D	k	kshol	?	1	8	0	1	?	1	10101	
+f28v.2	D	y	ykcholy	y	2	10	0	0	?	1010	000000	
+f28v.3	D	c	chor	o	3	4	?	0	?		000	
+f28v.4	D	t	tshoiin	n	1	10	1	1	?	111	00011	
+f28v.5	D	o	otol	y	2	8	1	?	?	011	00101	
+f28v.7	D	p	pchol	n	1	11	?	0	?	111	011001	
+f28v.8	D	o	okain	m	2	9	0	?	?	0	000	11
+f28v.9	D	s	sor	l	3	6	?	?	?		000	
+f29r.1	D	p	poraiin	?	1	9	?	?	?	111	10000	1
+f29r.2	D	d	dshe	y	2	10	?	1	?	010101	0000000	
+f29r.3	D	q	qokchy	y	3	7	0	0	?	10	0100	1
+f29r.4	D	c	chocthy	y	4	3	?	0	1		0	
+f29r.5	D	k	kcheol	s	1	8	0	0	?	11	0111	
+f29r.6	D	c	chokshy	y	2	6	0	1	?	0	111	1
+f29r.7	D	q	qokchy	n	3	7	0	0	?	00110	01000	
+f29r.8	D	s	shor	n	4	9	?	1	?	010	0111	1
+f29r.9	D	q	qokshe	y	5	6	0	1	?	0	000	
+f29v.1	D	k	kooiin	?	1	11	0	?	?	11	10010101	1
+f29v.2	D	q	qotcheaiin	n	2	8	1	0	?	1	0000	11
+f29v.3	D	c	chol	y	3	11	?	0	?	0111	0101	
+f29v.4	D	y	ysho	y	4	9	?	1	?	101110	1011	1
+f29v.5	D	t	tochon	n	1	6	1	0	?	1	011011	
+f29v.6	D	d	dchor	y	2	8	?	0	?		00101	1
+f29v.7	D	q	qotcho	y	3	9	1	0	?	000	0101	1
+f29v.8	D	o	otol	y	4	9	1	?	?	1	10000	11
+f29v.9	D	s	sho	l	5	8	?	1	?	00	00000	
+f29v.10	D	q	qokoiin	n	1	6	0	?	?	00	000	1
+f29v.11	D	d	daiin	r	2	6	?	?	?	111	00	1
+f29v.12	D	q	qekeochor	y	3	4	0	0	?	1	0	
+f30r.1	D	o	okchesy	?	1	10	0	0	?	1	01001001	
+f30r.2	D	y	ychody	y	2	10	?	0	?	0000	001011	
+f30r.3	D	c	chodaiin	y	3	8	?	0	?	0	0000	
+f30r.4	D	q	qokechy	m	4	6	0	0	?	01	000	
+f30r.5	D	c	choko	n	5	6	0	0	?	00	000	
+f30r.6	D	d	dchorol	y	6	9	?	0	?		1000	
+f30r.7	D	q	qor	y	7	3	?	?	?		00	1
+f30r.8	D	o	opchol	y	1	8	?	0	?	0	00000	
+f30r.9	D	d	dchey	y	2	7	?	0	?	00	00000	1
+f30r.10	D	c	chokchaiin	y	3	6	0	0	?	01	000000	1
+f30r.11	D	q	qotchor	y	4	9	1	0	?		0000	
+f30r.12	D	d	dcheey	n	5	8	?	0	?	0	000	00
+f30r.13	D	c	chodaiin	n	6	5	?	0	?	10	0001	
+f30v.1	D	c	cthscthain	?	1	7	?	?	1		1010011	1
+f30v.2	D	q	qotchor	n	2	10	1	0	?	00	01000	1
+f30v.3	D	c	chotchol	y	3	8	1	0	?	011	00	1
+f30v.4	D	o	otchey	y	4	6	1	0	?	1	000	0
+f30v.5	D	d	dain	n	5	5	?	?	?	101	100	
+f30v.6	D	q	qokeeor	y	6	4	0	?	?	00	00	
+f30v.7	D	c	chokchy	y	7	6	0	0	?	01	100	1
+f30v.8	D	o	oyshy	s	8	4	?	1	?	1	0	
+f30v.9	D	q	qotchor	y	9	5	1	0	?		010	
+f30v.10	D	s	sho	s	10	4	?	1	?	1	10	
+f30v.11	D	s	sol	n	11	4	?	?	?	00	000	
+f31r.1	D	k	keedey	?	1	6	0	?	?	00	010	
+f31r.2	D	d	dcheey	o	2	8	?	0	?	00	1	0
+f31r.3	D	q	qokeey	f	3	8	0	?	?	00	00	
+f31r.4	D	q	qotar	a	4	10	1	?	?	000	00	
+f31r.5	D	d	daiin	y	5	3	?	?	?	0	1	
+f31r.6	D	t	tshokeody	r	1	8	0	1	?	01	00	
+f31r.7	D	y	ykeedar	l	2	8	0	?	?	00	010	0
+f31r.8	D	s	shedy	y	3	7	?	1	?	00	0000	1
+f31r.9	D	d	daiir	y	4	4	?	?	?	0	11	1
+f31r.10	D	t	tol	l	1	8	1	?	?	0000	111	
+f31r.11	D	o	olsheol	y	2	9	?	1	?	00000	000	
+f31r.12	D	q	qoaiin	y	3	6	?	?	?	0	010	
+f31r.13	D	o	olsheor	r	4	5	?	1	?	000		
+f31r.14	D	s	saiir	s	5	5	?	?	?	0	0	
+f31r.15	D	y	yshedair	y	6	4	?	1	?	00	10	
+f31v.1	D	p	podair	?	1	10	?	?	?	11110	10	
+f31v.2	D	y	ytchos	s	2	9	1	0	?	0000	000	1
+f31v.3	D	y	ykeeo	y	3	11	0	?	?	000000	10	
+f31v.4	D	d	dair	y	4	10	?	?	?	00001	0	10
+f31v.5	D	y	ykeos	s	5	4	0	?	?		0	
+f31v.6	D	p	pcheeody	n	1	11	?	0	?	1	00001	
+f31v.7	D	o	olteedam	r	2	11	1	?	?	000000	0000	0
+f31v.8	D	y	yk	y	3	12	0	?	?	00000	0100000	1
+f31v.9	D	y	ytecheol	m	4	9	1	0	?	00010	1000	11
+f31v.10	D	d	dar	r	5	13	?	?	?	00001	0	
+f31v.11	D	s	saiin	n	6	8	?	?	?	0	00	0
+f32r.1	D	f	fchoiin	?	1	8	?	0	?	011	110	
+f32r.2	D	o	okor	y	2	7	0	?	?	01	0110	0
+f32r.3	D	q	qokchor	l	3	7	0	0	?		000	1
+f32r.4	D	s	schor	n	4	6	?	0	?	1	110	
+f32r.5	D	q	qotchy	l	5	3	1	0	?	0	0	
+f32r.6	D	f	fcho	n	1	3	?	0	?	1	00	
+f32r.7	D	o	otol	y	2	4	1	?	?			
+f32r.8	D	q	qoar	r	3	3	?	?	?			
+f32r.9	D	d	dytchor	m	4	2	1	0	?			
+f32r.10	D	d	dchor	y	5	3	?	0	?			1
+f32r.11	D	s	shos	n	6	3	?	1	?		0	0
+f32r.12	D	s	shodaiin	n	7	2	?	1	?	1		
+f32r.13	D	o	otcho	l	8	6	1	0	?			1
+f32r.14	D	s	schea	y	9	5	?	0	?	1	1	1
+f32r.15	D	q	qokchy	s	10	4	0	0	?	1		
+f32r.16	D	o	otchol	l	11	3	1	0	?	1	0	
+f32r.17	D	c	chokeol	y	12	2	0	0	?	1	0	
+f32r.18	D	d	doiin	y	13	3	?	?	?		11	
+f32r.19	D	d	dol	y	14	3	?	?	?		0	
+f32v.1	D	k	kcheodaiin	?	1	7	0	0	?	01	0000	
+f32v.2	D	d	daiin	y	2	9	?	?	?	11	000	
+f32v.3	D	s	shor	r	3	9	?	1	?	00	011	0
+f32v.4	D	o	or	a	4	10	?	?	?	1	000000	
+f32v.5	D	c	chokchy	n	5	9	0	0	?	0	100	
+f32v.6	D	o	okchan	g	6	4	0	0	?		010	1
+f32v.7	D	k	ksho	y	1	9	0	1	?	1	11101	0
+f32v.8	D	o	otchol	n	2	9	1	0	?	11	01	1
+f32v.9	D	q	qotchy	r	3	7	1	0	?	0	0	11
+f32v.10	D	s	sho	n	4	9	?	1	?	0	00	1
+f32v.11	D	o	ol	r	5	3	?	?	?		10	
+f33r.1	E	t	tshdar	?	1	9	1	1	?	1	11000	0
+f33r.2	E	y	ytchedy	n	2	10	1	0	?	00001111	0	
+f33r.3	E	l	loiin	m	3	11	?	?	?	00000	0100000	
+f33r.4	E	t	taiin	m	4	12	1	?	?	000	000	
+f33r.5	E	p	pair	s	5	13	?	?	?	1001001	01	
+f33r.6	E	y	yteey	m	6	8	1	?	?	10000	100	
+f33r.7	E	d	dar	l	7	9	?	?	?	000	00	
+f33v.1	E	t	tar	?	1	10	1	?	?	0	1	1
+f33v.2	E	k	kchdy	s	2	10	0	0	?	0111	00	
+f33v.3	E	d	dar	m	3	9	?	?	?	0000	0	00
+f33v.4	E	t	tokar	y	4	10	0	?	?	010	110	
+f33v.5	E	t	tchdy	n	5	13	1	0	?	0100	000	01
+f33v.6	E	y	ycheo	y	6	9	?	0	?	00	000	
+f33v.7	E	t	tshdy	y	1	10	1	1	?	10	101001	0
+f33v.8	E	d	darar	r	2	13	?	?	?	00000	100	
+f33v.9	E	s	sar	y	3	14	?	?	?	00	0110	0
+f33v.10	E	l	lchoar	y	4	7	?	0	?	00	0	
+f33v.11	E	t	tar	y	5	4	1	?	?	0		
+f34r.1	E	p	pcheoepchy	?	1	9	?	0	?	01	1	
+f34r.2	E	y	ytar	y	2	9	1	?	?	1101	100	1
+f34r.3	E	q	qotedy	y	3	11	1	?	?	11100	000	
+f34r.4	E	y	ytedy	m	4	10	1	?	?	11	01000	01
+f34r.5	E	q	qoteedy	y	5	10	1	?	?	0010	110	
+f34r.6	E	o	oteol	n	6	10	1	?	?	010	00000	
+f34r.7	E	q	qokedy	g	7	10	0	?	?	000	0000	
+f34r.8	E	s	shotchy	m	8	8	1	0	?	001	00	0
+f34r.9	E	y	ykchdy	m	9	9	0	0	?	1010	00	
+f34r.10	E	t	tcheo	y	1	5	1	0	?	1	000	0
+f34r.11	E	q	qokeey	s	2	8	0	?	?	0011	1000	1
+f34r.12	E	c	char	n	3	13	?	0	?	01000	00	0
+f34r.13	E	y	ykeo	m	4	11	0	?	?	000	0000	
+f34r.14	E	o	or	y	5	13	?	?	?	0000	0000	1
+f34r.15	E	s	sair	m	6	8	?	?	?	00000	0010000	1
+f34v.1	E	k	kschdy	?	1	10	0	0	?		0001010000	1
+f34v.2	E	t	tol	n	2	11	1	?	?	000	00000	00
+f34v.3	E	y	ytal	m	3	12	1	?	?	00	000000	10
+f34v.4	E	t	tchdaiin	m	4	10	1	0	?	001	0100	
+f34v.5	E	l	lshaiir	m	5	10	?	1	?	00000	100000	
+f34v.6	E	p	pchedar	y	1	10	?	0	?	00	00000	
+f34v.7	E	o	olchdaiin	n	2	12	?	0	?	000001	0000	
+f34v.8	E	y	ysheos	n	3	10	?	1	?	100	0000	
+f34v.9	E	l	lsheody	m	4	11	?	1	?	00000	0001	
+f34v.10	E	d	daiin	n	5	12	?	?	?	100000	00000	0
+f34v.11	E	y	yshos	m	6	7	?	1	?	00	1	
+f35r.1	E	c	cthoo	?	1	7	?	?	1	1	000	1
+f35r.2	E	q	qokeeaiin	y	2	4	0	?	?	01	00	
+f35r.3	E	d	dchaiin	n	3	5	?	0	?	11	0	11
+f35r.4	E	q	qotchy	y	4	6	1	0	?	1	100	0
+f35r.5	E	o	otchor	l	5	6	1	0	?	1	100	
+f35r.6	E	s	schaiin	r	6	4	?	0	?		00	
+f35r.7	E	s	shosaiin	n	7	3	?	1	?	10	00	
+f35r.8	E	q	qotchy	y	8	4	1	0	?	00		
+f35r.9	E	p	paiin	n	1	7	?	?	?		0010	
+f35r.10	E	o	o	n	2	9	?	?	?		0000	0
+f35r.11	E	s	shcheaiin	n	3	9	?	0	?		000	1
+f35r.12	E	o	olor	n	4	8	?	?	?	1001	000000	
+f35r.13	E	q	qokoiin	n	5	7	0	?	?	011	001	
+f35r.14	E	c	cthol	n	6	8	?	?	1	111	0001	
+f35r.15	E	o	ochor	n	7	5	?	0	?	1	0	
+f35v.1	E	p	par	?	1	5	?	?	?		00	1
+f35v.2	E	q	qotchy	r	2	4	1	0	?	101	00	
+f35v.3	E	d	dchor	y	3	4	?	0	?	11	00	
+f35v.4	E	y	ytchy	n	4	4	1	0	?	1	00	1
+f35v.5	E	d	dchokchy	y	5	3	0	0	?		00	10
+f35v.6	E	s	shol	r	6	4	?	1	?	10	0000	1
+f35v.7	E	t	tchotchor	n	7	6	1	0	?	0	11	
+f35v.8	E	o	oaiin	n	8	6	?	?	?	11	00000	
+f35v.9	E	q	qokchaiin	d	9	5	0	0	?	0	010	
+f35v.10	E	o	okcheey	n	10	3	0	0	?		01	
+f35v.11	E	q	qotcheeaiin	y	11	2	1	0	?		0	
+f35v.12	E	d	dchaiin	n	12	5	?	0	?			
+f35v.13	E	o	ol	s	13	5	?	?	?		00	
+f35v.14	E	t	tcheain	r	14	4	1	0	?	1	1	
+f35v.15	E	y	ykol	n	15	4	0	?	?	01	000	
+f35v.16	E	y	ydaiin	h	16	3	?	?	?	0		
+f35v.17	E	d	daiin	n	17	4	?	?	?	0	00	
+f35v.18	E	d	daiin	y	18	4	?	?	?	00	0	
+f35v.19	E	s	schokey	r	19	4	0	0	?	0	0	
+f35v.20	E	s	sodaiin	n	20	5	?	?	?		10	0
+f35v.21	E	d	doiin	n	21	3	?	?	?		00	
+f36r.1	E	p	pchafdan	?	1	8	?	0	?		01	1
+f36r.2	E	o	oral	r	2	9	?	?	?	1111	100	
+f36r.3	E	q	qotchy	r	3	5	1	0	?	1	0	
+f36r.4	E	p	podaiir	n	1	9	?	?	?		0000	
+f36r.5	E	d	daiin	r	2	10	?	?	?	1	000	1
+f36r.6	E	o	okaiin	n	3	7	0	?	?	0		1
+f36r.7	E	q	qotol	n	4	7	1	?	?	001	0	1
+f36r.8	E	y	ytchor	d	5	4	1	0	?		0	1
+f36r.9	E	y	ytodaly	d	6	3	1	?	?	1		
+f36v.1	E	p	pcharasy	?	1	8	?	0	?	11	100	0
+f36v.2	E	q	qotar	n	2	10	1	?	?	1111	000	0
+f36v.3	E	d	dchytchy	m	3	8	1	0	?	1111	00	
+f36v.4	E	q	qotchor	s	4	6	1	0	?	01		1
+f37r.1	E	t	tocphol	?	1	9	1	?	?	111	100	
+f37r.2	E	y	ykoiin	r	2	8	0	?	?	01101	01	1
+f37r.3	E	q	qoshy	n	3	7	?	1	?	00		10
+f37r.4	E	p	pchotchy	y	1	7	1	0	?		0	
+f37r.5	E	y	yky	d	2	5	0	?	?	0101	000	
+f37r.6	E	s	shor	y	3	6	?	1	?	01	100	
+f37r.7	E	s	sor	n	4	5	?	?	?	00	0	
+f37r.8	E	k	koiin	n	1	8	0	?	?	01	0111	
+f37r.9	E	y	ykchody	r	2	9	0	0	?	1011	000	
+f37r.10	E	q	qoto	n	3	8	1	?	?	00	00000	
+f37r.11	E	o	okchor	r	4	5	0	0	?			0
+f37v.1	E	k	kshody	?	1	5	0	1	?	1	0	1
+f37v.2	E	d	dor	l	2	6	?	?	?		000	1
+f37v.3	E	q	qokchon	n	3	5	0	0	?		10	
+f37v.4	E	d	dshor	y	4	4	?	1	?	1	1	
+f37v.5	E	d	dchor	n	5	4	?	0	?	10	0	
+f37v.6	E	y	yokor	n	6	4	0	?	?	11	0	
+f37v.7	E	q	qotchor	y	7	2	1	0	?			
+f37v.8	E	q	qotor	n	1	4	1	?	?	1	000	
+f37v.9	E	d	dor	n	2	5	?	?	?		01	
+f37v.10	E	s	soiin	n	3	5	?	?	?	11	10	
+f37v.11	E	q	qotoiin	m	4	4	1	?	?		0	1
+f37v.12	E	c	chor	n	5	4	?	0	?	1	11	
+f37v.14	E	t	todain	n	1	3	1	?	?			
+f37v.15	E	s	soiiin	s	2	4	?	?	?	0	0	
+f37v.16	E	q	qotor	n	3	3	1	?	?	1	0	
+f37v.17	E	s	sokchor	n	4	3	0	0	?	00		
+f37v.18	E	o	oyteey	s	5	4	1	?	?			
+f37v.19	E	d	daiin	y	6	4	?	?	?	01		
+f37v.20	E	y	ychockaey	n	7	4	0	0	?	0		
+f37v.21	E	o	oshctho	s	8	4	?	1	1			1
+f37v.22	E	q	qotol	s	9	3	1	?	?	1	0	1
+f37v.23	E	y	yto	y	10	3	1	?	?		0	
+f38r.1	E	t	tolor	?	1	7	1	?	?	000	001	0
+f38r.2	E	o	okseey	y	2	6	0	?	?	111	0	1
+f38r.3	E	q	qokor	r	3	5	0	?	?	01000	00	
+f38r.4	E	y	ychok	r	4	9	0	0	?	0	0000	0
+f38r.5	E	o	okor	y	5	7	0	?	?	0	00	10
+f38r.6	E	y	ysho	y	6	7	?	1	?	00	100	
+f38v.1	E	o	okchop	?	1	10	0	0	?	110	010	
+f38v.2	E	c	choiin	d	2	10	?	0	?	000	110	
+f38v.3	E	q	qokeey	m	3	9	0	?	?	000		
+f38v.4	E	o	okeey	s	4	8	0	?	?	0110	0	
+f38v.5	E	q	qoty	d	5	7	1	?	?	1	000	
+f38v.6	E	s	sho	y	6	8	?	1	?	001		
+f38v.7	E	d	daiin	n	7	9	?	?	?		0	
+f38v.8	E	o	o	y	8	5	?	?	?	0	0010	
+f39r.1	E	t	tedo	?	1	13	1	?	?	0	010101	
+f39r.2	E	o	olchey	y	2	10	?	0	?	0000	0110101	0
+f39r.3	E	q	qokalchdy	d	3	12	0	0	?	00	0010	00
+f39r.4	E	t	tohedy	y	4	11	1	?	?	0	0010000	0
+f39r.5	E	d	dchdy	g	5	3	?	0	?	0	0	
+f39r.6	E	p	pchdaiin	n	1	11	?	0	?	00	10100101	0
+f39r.7	E	d	dchdar	y	2	11	?	0	?	0	0000	0
+f39r.8	E	l	lchedy	n	3	10	?	0	?	000	10000	
+f39r.9	E	t	tchedy	m	4	5	1	0	?	0	11	
+f39r.10	E	p	pchdar	n	1	10	?	0	?	000	11	0
+f39r.11	E	d	dshdy	y	2	12	?	1	?	0000	00	
+f39r.12	E	t	tolchdaiin	n	3	10	1	0	?	0	000	0
+f39r.13	E	y	ytor	l	4	10	1	?	?	00011	0101	
+f39r.14	E	d	daiin	n	5	11	?	?	?	0010	1000	0
+f39r.15	E	q	qolkain	m	6	10	0	?	?		00	
+f39v.1	E	p	pdair	?	1	13	?	?	?	0000	0101	
+f39v.2	E	s	sor	y	2	13	?	?	?	010000	1000	
+f39v.3	E	d	daiin	y	3	10	?	?	?	00010	00	
+f39v.4	E	y	y	m	4	13	?	?	?	00000	0001	
+f39v.5	E	y	ytedykor	y	5	13	0	?	?	001001	10	0
+f39v.6	E	l	lkedy	y	6	9	0	?	?	00	0101	0
+f39v.7	E	p	pardy	y	1	8	?	?	?	00	11	
+f39v.8	E	o	oekar	r	2	11	0	?	?	00000	100	
+f39v.9	E	t	tar	n	3	12	1	?	?	00	0111	
+f39v.10	E	d	dar	r	4	11	?	?	?	000	0010	
+f39v.11	E	s	sarol	f	5	9	?	?	?	000	0100	0
+f39v.12	E	p	paiin	y	6	9	?	?	?	100	00	0
+f39v.13	E	d	dain	y	7	7	?	?	?	100	0	0
+f39v.14	E	t	tar	y	8	4	1	?	?	0	0	
+f40r.1	E	p	pchey	?	1	10	?	0	?	0000	10	
+f40r.2	E	q	qokar	n	2	10	0	?	?	000000	00	
+f40r.3	E	s	shy	s	3	10	?	1	?	010000	000	0
+f40r.4	E	o	or	m	4	10	?	?	?	000000	0	
+f40r.5	E	l	lokar	l	5	11	0	?	?	0000	00	
+f40r.6	E	t	tor	m	6	10	1	?	?	000	110	
+f40r.7	E	y	yaiin	n	7	4	?	?	?	00	00	
+f40r.8	E	k	ksheo	y	1	10	0	1	?	00	00	
+f40r.9	E	t	taiin	m	2	9	1	?	?	000		
+f40r.10	E	s	saiin	m	3	9	?	?	?	0000	000	
+f40r.11	E	t	toar	y	4	4	1	?	?	0		
+f40v.1	E	p	pchedain	?	1	3	?	0	?		0	
+f40v.2	E	t	todar	y	2	4	1	?	?	0		
+f40v.3	E	s	s	m	3	5	?	?	?	00		
+f40v.4	E	t	taraiin	m	4	3	1	?	?	0	0	0
+f40v.5	E	s	solaiin	y	5	4	?	?	?	0	0	0
+f40v.6	E	q	qoeed	y	6	5	?	?	?			
+f40v.7	E	s	shody	n	7	5	?	1	?	0	0	
+f40v.8	E	c	chodaiin	r	8	4	?	0	?	000	0	
+f40v.9	E	t	tchy	l	9	5	1	0	?	0	00	
+f40v.10	E	t	tchkaiin	l	10	4	0	0	?	10	0	
+f40v.11	E	s	schedy	n	11	5	?	0	?	01	0	
+f40v.12	E	y	ycheekeey	y	12	3	0	0	?	0		
+f40v.13	E	t	toees	n	1	7	1	?	?	00	000	
+f40v.14	E	s	saiin	n	2	10	?	?	?	0000	0000	
+f40v.15	E	q	qokchey	y	3	9	0	0	?	0	1	0
+f40v.16	E	s	shol	y	4	10	?	1	?	000010		
+f40v.17	E	t	tochey	m	5	8	1	0	?	000000		
+f40v.18	E	s	saiin	y	6	8	?	?	?	10000	0	0
+f41r.1	F	p	pchey	?	1	8	?	0	?	000100	101001	
+f41r.2	F	y	ykeeo	y	2	11	0	?	?	00000	1100	
+f41r.3	F	q	qok	y	3	10	0	?	?	000000	00100	
+f41r.4	F	c	chdchy	y	4	10	?	0	?	10111	0000	1
+f41r.5	F	q	qotchy	m	5	8	1	0	?	101	0000	
+f41r.6	F	s	shedey	n	1	9	?	1	?	0010	0000011	
+f41r.7	F	p	parchdy	y	2	9	?	0	?	0100000	000	
+f41r.8	F	d	dair	y	3	10	?	?	?	0000	0000	0
+f41r.9	F	q	qokeedy	m	4	10	0	?	?	0000	00000	0
+f41r.10	F	s	s	y	5	9	?	?	?	000000	1100	
+f41r.11	F	y	ykeod	g	6	4	0	?	?	000	00	
+f41v.2	F	p	pcheody	?	1	9	?	0	?	01	00000010	
+f41v.3	F	d	dshedy	r	2	13	?	1	?	1000000	010	
+f41v.4	F	q	qokeody	m	3	10	0	?	?	0000000	1	
+f41v.5	F	y	ycheos	s	4	11	?	0	?	111	00	
+f41v.6	F	t	todaiin	n	5	10	1	?	?	10101	0	
+f41v.7	F	y	ykeey	y	6	9	0	?	?	0000	0	0
+f41v.8	F	d	daiin	y	7	5	?	?	?	000	0	
+f42r.1	F	s	sho	?	1	5	?	1	?	1	000	11
+f42r.2	F	s	sol	r	2	6	?	?	?	001	001	
+f42r.3	F	t	toshy	y	3	5	1	1	?	11	0100	
+f42r.4	F	s	shor	l	4	5	?	1	?	11	00	1
+f42r.5	F	q	qokar	n	5	5	0	?	?	10	000	0
+f42r.7	F	p	pcho	y	1	6	?	0	?	01	01101	
+f42r.8	F	y	yshol	n	2	7	?	1	?	1	0110	1
+f42r.9	F	q	qotchor	y	3	5	1	0	?	100	0000	1
+f42r.10	F	c	choty	y	4	9	1	0	?	01	101	11
+f42r.11	F	q	qotor	n	5	9	1	?	?		0000	1
+f42r.12	F	d	dcheey	y	6	8	?	0	?	000	0100	
+f42r.13	F	q	qopor	l	7	9	?	?	?	1	11110	
+f42r.14	F	s	sho	m	8	7	?	1	?	01	1000	
+f42r.16	F	p	pydaiin	m	1	6	?	?	?	1	11101	
+f42r.17	F	s	shotol	y	2	6	1	1	?	100	10000	
+f42r.18	F	q	qody	n	3	7	?	?	?	10	0110	1
+f42r.19	F	o	otchoty	n	4	8	1	0	?	11	01	0
+f42r.20	F	s	shol	s	5	8	?	1	?	00	011000	
+f42r.21	F	s	shol	l	6	7	?	1	?	1	001	
+f42r.22	F	k	kchaiin	n	7	5	0	0	?		00	0
+f42v.1	F	t	tcho	?	1	9	1	0	?	11	10100	
+f42v.2	F	d	dshey	n	2	10	?	1	?	1011	0000	
+f42v.3	F	s	sho	n	3	9	?	1	?	1101	00000	1
+f42v.4	F	q	qotchy	y	4	8	1	0	?	000	000	
+f42v.5	F	c	chokeeor	d	5	7	0	0	?	101	000	
+f42v.6	F	o	okeokear	n	6	6	0	?	?	1	00	1
+f42v.7	F	c	chok	m	7	5	0	0	?	000	101	
+f42v.8	F	s	sodal	y	8	2	?	?	?			
+f42v.9	F	p	posheor	n	1	8	?	1	?	00	100010	
+f42v.10	F	s	schor	y	2	9	?	0	?	011	001000	
+f42v.11	F	q	qo	d	3	10	?	?	?	0011	001	
+f42v.12	F	c	chotcheey	d	4	8	1	0	?	101	0000	
+f42v.13	F	s	sho	y	5	8	?	1	?	10	0100	1
+f42v.14	F	q	qoteey	n	6	9	1	?	?	01	000	1
+f42v.15	F	c	chokey	l	7	3	0	0	?	0	0	
+f43r.1	F	t	tarodaiin	?	1	11	1	?	?	11	0001	
+f43r.2	F	y	yteody	r	2	13	1	?	?	11101	00	
+f43r.3	F	y	yty	s	3	14	1	?	?	110010	110	
+f43r.4	F	d	dasar	m	4	12	?	?	?	11001111	1000	
+f43r.5	F	y	ykor	m	5	11	0	?	?	0110111	100	
+f43r.6	F	k	kchedy	m	6	5	0	0	?	0	0000	
+f43r.7	F	p	pshesy	y	1	12	?	1	?	100010	10010	
+f43r.8	F	y	ytchedy	m	2	12	1	0	?	001	001101	
+f43r.9	F	d	dshedy	d	3	5	?	1	?	1	0	
+f43r.10	F	p	pshdar	n	1	11	?	1	?	101	100	0
+f43r.11	F	y	ytchedy	r	2	14	1	0	?	11110110	110110	
+f43r.12	F	d	dor	y	3	14	?	?	?	01000111	111	
+f43r.13	F	t	tshed	n	4	11	1	1	?	010	11100	00
+f43r.14	F	y	ykeody	y	5	7	0	?	?	10	0000	00
+f43v.1	F	p	pdsairy	?	1	11	?	?	?	1101	11	
+f43v.2	F	s	shedy	y	2	11	?	1	?	100000	000	10
+f43v.3	F	t	tody	r	3	12	1	?	?	110000	0000	1
+f43v.4	F	d	dshey	y	4	10	?	1	?	000	0000	10
+f43v.5	F	q	qokchedy	m	5	6	0	0	?	11	00	1
+f43v.6	F	t	tolkchdy	y	1	9	0	0	?	0001	110	
+f43v.7	F	y	ytshedy	n	2	10	1	1	?	0011111	00	1
+f43v.8	F	s	shetcheodchs	s	3	9	1	0	?	10	00010	
+f43v.9	F	y	yteedy	f	4	4	1	?	?			0
+f43v.10	F	t	tar	y	1	11	1	?	?	1	00000	
+f43v.11	F	y	y	r	2	13	?	?	?	11	1010001	01
+f43v.12	F	y	y	y	3	13	?	?	?	0101	100	1
+f43v.13	F	d	dshedy	n	4	10	?	1	?	100110	000	0
+f43v.14	F	d	dykeedain	m	5	9	0	?	?	0001	00000	
+f43v.15	F	o	oteod	m	6	9	1	?	?	00001	0	
+f43v.16	F	o	ol	s	7	7	?	?	?	10	0	
+f44r.1	F	t	tshodpy	?	1	6	1	1	?	01	11	
+f44r.2	F	y	ydsh	n	2	8	?	1	?	1000	000	
+f44r.3	F	o	oair	y	3	7	?	?	?	00011110	1	
+f44r.4	F	y	ychor	l	4	5	?	0	?	00	000	
+f44r.5	F	t	toy	m	1	8	1	?	?	101	11001	
+f44r.6	F	d	dshor	n	2	8	?	1	?	1011	01000	
+f44r.7	F	q	qotsh	r	3	6	1	1	?	11	110	
+f44r.8	F	p	pshy	m	1	8	?	1	?	0	00010	
+f44r.9	F	o	otchol	y	2	8	1	0	?	0100	000	0
+f44r.10	F	q	qokchor	d	3	8	0	0	?	01000	0000	
+f44r.11	F	y	ytsho	m	4	3	1	1	?	0	0	0
+f44v.1	F	t	tsho	?	1	9	1	1	?	11111	1011	1
+f44v.2	F	y	yolkol	y	2	9	0	?	?	011	0001	
+f44v.3	F	t	tol	r	3	7	1	?	?	01	01	111
+f44v.4	F	y	yokalod	y	1	9	0	?	?	01	1111100	
+f44v.5	F	o	oain	y	2	9	?	?	?	0111	1000	11
+f44v.6	F	t	tol	n	3	10	1	?	?	101011	00	
+f44v.7	F	o	oko	y	4	6	0	?	?	1	00	1
+f44v.8	F	t	tsheody	y	1	8	1	1	?	11	11	1
+f44v.9	F	d	dshor	l	2	7	?	1	?	0	0	101
+f44v.10	F	l	lsho	o	3	6	?	1	?	010	01	1
+f44v.11	F	o	okol	l	4	7	0	?	?	001	000	1
+f44v.12	F	y	ychey	l	5	6	?	0	?	1	00	111
+f44v.13	F	l	lchor	l	6	3	?	0	?		1	
+f45r.1	F	p	pykydal	?	1	9	0	?	?	01	110000	
+f45r.2	F	s	shor	r	2	10	?	1	?	0000	00	1
+f45r.3	F	q	qo	m	3	9	?	?	?	00	000	111
+f45r.4	F	l	lory	m	4	5	?	?	?	000	0	
+f45r.5	F	k	kolsho	m	1	8	0	1	?	0110	00010	
+f45r.6	F	o	otchar	n	2	8	1	0	?	0111	000	
+f45r.7	F	l	lchar	y	3	5	?	0	?	0		
+f45r.8	F	t	tchol	r	1	9	1	0	?	1		111
+f45r.9	F	d	dor	m	2	9	?	?	?	0110	00	
+f45r.10	F	o	okaiin	y	3	9	0	?	?	000	10	
+f45r.11	F	l	l	l	4	5	?	?	?	00	0	
+f45v.1	F	k	korary	?	1	10	0	?	?	000	001100	
+f45v.2	F	o	okol	d	2	10	0	?	?	000	0000	1
+f45v.3	F	q	qokchy	s	3	12	0	0	?	1100	00	1
+f45v.4	F	o	okchy	d	4	6	0	0	?		1	0
+f45v.5	F	q	qotol	y	1	9	1	?	?	01111	001	
+f45v.6	F	s	ss	m	2	9	?	?	?	011	00	
+f45v.7	F	t	tchtcho	g	3	6	1	0	?	011	010	
+f45v.8	F	y	ykcheor	m	1	7	0	0	?	1	10	
+f45v.9	F	y	ychor	r	2	7	?	0	?	00	00	1
+f45v.10	F	d	dshor	m	3	6	?	1	?	1011	110	
+f45v.11	F	o	or	d	4	5	?	?	?	1	000	
+f46r.1	F	p	pcheocphy	?	1	13	?	0	?	1101	0011	
+f46r.2	F	r	rodaiin	y	2	11	?	?	?	101	1101111	00
+f46r.3	F	d	daiin	y	3	13	?	?	?	000	10111	0
+f46r.4	F	t	tshedar	n	4	10	1	1	?	00000	000011	001
+f46r.5	F	o	okeedy	y	5	10	0	?	?	000111	110110	
+f46r.6	F	t	tedy	r	1	12	1	?	?	100	100100	
+f46r.8	F	d	dsheol	m	3	11	?	1	?	0	00110000	01
+f46r.9	F	t	tshdy	y	1	13	1	1	?	01001	101001	
+f46r.10	F	t	tchey	m	2	9	1	0	?	00	10011	
+f46r.11	F	p	pchdair	l	1	10	?	0	?		1110110	
+f46r.12	F	t	techy	y	2	12	1	0	?	00	1001100	000
+f46r.13	F	a	arakaiin	m	3	8	0	?	?	0	10	
+f46r.14	F	o	otshealkar	y	4	8	0	1	?	0000	1100	
+f46r.15	F	q	qokar	m	5	3	0	?	?	00	1	
+f46v.1	F	p	pody	?	1	12	?	?	?	1100	1100000	
+f46v.2	F	y	ytasr	n	2	14	1	?	?	1001101	0	
+f46v.3	F	y	ytchey	n	3	12	1	0	?	010011	001110	0
+f46v.4	F	y	ydaiin	m	4	12	?	?	?	100	000001	000
+f46v.5	F	l	lodaiin	y	5	13	?	?	?	0000	100	1
+f46v.6	F	t	tos	y	6	12	1	?	?	100	0010	1
+f46v.7	F	d	dchedy	m	7	7	?	0	?	0	0000	
+f47r.1	F	p	pchair	?	1	6	?	0	?		110	
+f47r.2	F	c	chokchol	y	2	6	0	0	?		000	
+f47r.3	F	d	dor	n	3	8	?	?	?	0	0000	0
+f47r.4	F	q	qokcheo	n	4	6	0	0	?	00	000	1
+f47r.5	F	d	dain	l	5	4	?	?	?	0	10	
+f47r.6	F	f	folr	g	1	10	?	?	?		0011100	
+f47r.7	F	s	schesy	l	2	8	?	0	?	0	00000	10
+f47r.8	F	s	shokeey	y	3	8	0	1	?	11	0001000	1
+f47r.9	F	q	qoko	m	4	9	0	?	?	0000	0000	
+f47r.10	F	s	shy	y	5	9	?	1	?	10111	0000	
+f47r.11	F	d	dsho	m	6	5	?	1	?			
+f47v.1	F	p	psheot	?	1	6	1	1	?		00100	
+f47v.2	F	d	dsheey	y	2	7	?	1	?	1	100	
+f47v.3	F	s	shol	y	3	7	?	1	?	110	0000	
+f47v.4	F	q	qotol	n	4	7	1	?	?	001	110	1
+f47v.5	F	d	dsholy	y	5	7	?	1	?		101	
+f47v.6	F	c	chody	y	6	5	?	0	?		000	
+f47v.7	F	p	pchodaiin	l	1	3	?	0	?			1
+f47v.8	F	d	daiin	y	2	4	?	?	?	1	00	
+f47v.9	F	q	qotcheea	l	3	5	1	0	?	1	000	
+f47v.10	F	c	chotcho	n	4	9	1	0	?	111	00000	
+f47v.11	F	o	oteey	r	5	9	1	?	?	00	000000	
+f47v.12	F	c	cho	y	6	8	?	0	?	00	000000	
+f47v.13	F	d	dshy	n	7	6	?	1	?	11	000	
+f47v.14	F	c	chol	d	8	2	?	0	?	1	0	
+f48r.1	F	p	pshdaiin	?	1	10	?	1	?	00	0011	0
+f48r.2	F	d	daiin	y	2	10	?	?	?	1011110	00100	0
+f48r.3	F	s	sheody	y	3	13	?	1	?	1111011	10	
+f48r.4	F	t	tolkeol	y	4	12	0	?	?	101110111	010	1
+f48r.5	F	y	ytchy	r	5	12	1	0	?	1000	010	011
+f48r.6	F	a	alshey	d	6	11	?	1	?	01011100	00	
+f48r.7	F	t	tocthy	y	7	10	1	?	1	0101000	0	
+f48v.1	F	p	pcheodchy	?	1	13	?	0	?	011	1010000	
+f48v.2	F	c	chey	y	2	10	?	0	?	11111010	0000	1
+f48v.3	F	a	alchey	y	3	13	?	0	?	00001	000	
+f48v.4	F	d	dchedy	m	4	12	?	0	?	11011111	010	
+f48v.5	F	l	lkeey	m	5	10	0	?	?	101101	1	1
+f48v.6	F	s	shdy	m	6	14	?	1	?	0011101	0	
+f48v.7	F	p	pchedar	m	1	10	?	0	?	11	00110	
+f48v.8	F	o	oteody	g	2	11	1	?	?	00010101	000	0
+f48v.9	F	t	tor	m	3	12	1	?	?	0101111	1000	
+f48v.10	F	t	tol	y	4	13	1	?	?	10110	000000	1
+f48v.11	F	y	y	y	5	8	?	?	?	001	00	0
+f49r.1	G	p	poshol	?	1	8	?	1	?	10	111010010	
+f49r.2	G	q	qotor	y	2	8	1	?	?	1	100010	
+f49r.3	G	d	dsho	n	3	7	?	1	?		000	
+f49r.4	G	k	ksho	n	1	4	0	1	?	1	01	
+f49r.5	G	c	chor	r	2	5	?	0	?	11	10	
+f49r.6	G	o	olor	n	3	5	?	?	?	1	1110	
+f49r.7	G	q	qokeor	n	4	4	0	?	?	01	00	
+f49r.8	G	c	chot	y	5	5	1	0	?	1	000	
+f49r.9	G	o	o	r	6	6	?	?	?	00	010	
+f49r.10	G	s	sho	n	7	6	?	1	?		0111	
+f49r.11	G	c	chotcheol	y	8	2	1	0	?		0	
+f49r.12	G	p	podaiin	l	1	5	?	?	?	0	000	1
+f49r.13	G	s	sod	y	2	6	?	?	?	1	00	1
+f49r.14	G	q	qo	d	3	6	?	?	?	01	111	
+f49r.15	G	o	ochol	n	4	5	?	0	?		000	
+f49r.16	G	q	qocho	n	5	4	?	0	?	1	000	
+f49r.17	G	o	olol	y	6	6	?	?	?	01	00000	
+f49r.18	G	s	sheor	y	7	6	?	1	?	11	00000	
+f49r.19	G	d	dcheo	y	8	6	?	0	?	000	00000	
+f49r.20	G	q	qotcho	n	9	6	1	0	?		00010	
+f49r.21	G	o	odchy	n	10	4	?	0	?	1	01	
+f49v.2	G	k	kshor	?	1	4	0	1	?	0	100	
+f49v.4	G	q	qokchy	y	2	4	0	0	?	0	01	1
+f49v.6	G	c	chotchy	y	3	4	1	0	?	0	0	11
+f49v.8	G	o	okeod	y	4	4	0	?	?	1	101	
+f49v.10	G	s	shol	m	5	3	?	1	?	1	10	
+f49v.12	G	q	qotchy	r	6	3	1	0	?	00	000	
+f49v.14	G	c	chotchy	y	7	3	1	0	?		0	
+f49v.16	G	q	qoteees	n	8	4	1	?	?		0	
+f49v.18	G	o	ochor	l	9	3	?	0	?	0	11	
+f49v.20	G	q	qo	l	10	4	?	?	?	0	11	0
+f49v.22	G	d	dchol	r	11	4	?	0	?	0	0	1
+f49v.24	G	o	ochokeey	y	12	5	0	0	?	0	0	0
+f49v.26	G	q	qokeol	m	13	6	0	?	?	010	000	
+f49v.28	G	f	fchochor	n	1	6	?	0	?	11	100000	
+f49v.30	G	d	dcho	y	2	7	?	0	?	00100	0000000	
+f49v.32	G	t	tchotchey	l	3	6	1	0	?	01	00000	
+f49v.34	G	s	shocho	g	4	4	?	0	?	1	10	
+f49v.36	G	q	qotcho	y	1	8	1	0	?	1	0000000	1
+f49v.38	G	c	chokeo	y	2	10	0	0	?	010	10000	
+f49v.40	G	o	oaiin	g	3	7	?	?	?	00	000100	
+f49v.42	G	q	qokeaiin	y	4	8	0	?	?	10	00000	
+f49v.44	G	c	chokaiin	n	5	9	0	0	?	1	00000	
+f49v.46	G	o	oaiin	y	6	9	?	?	?	00	00000	1
+f49v.48	G	q	qotcheol	s	7	7	1	0	?	0	00000	
+f49v.50	G	c	chol	d	8	6	?	0	?	0000	000000	
+f49v.52	G	y	ykchokeo	n	9	4	0	0	?		0	
+f50r.1	G	p	psheor	?	1	8	?	1	?	0	0000	
+f50r.2	G	s	sor	y	2	12	?	?	?	0000	11	00
+f50r.3	G	t	tshol	m	3	10	1	1	?	00000	10000	
+f50r.4	G	t	tchdy	m	4	10	1	0	?	0000	00	
+f50r.5	G	s	solkchy	r	5	11	0	0	?	000000	0000	0
+f50r.6	G	y	ykain	n	6	9	0	?	?	00100	00	
+f50r.7	G	t	todalain	y	7	10	1	?	?	101100	10	
+f50r.8	G	y	ykykaiin	n	8	8	0	?	?	01010	101	
+f50r.9	G	y	ytchdy	n	9	6	1	0	?	0000	0	
+f50r.10	G	s	solkaiin	m	10	5	0	?	?	00	00	0
+f50v.1	G	t	tchy	?	1	10	1	0	?	100	10001	
+f50v.2	G	t	tchodain	m	2	10	1	0	?	00100	100	
+f50v.3	G	p	pochedy	n	3	9	?	0	?	00000	01	00
+f50v.4	G	d	dar	l	4	10	?	?	?	001	00	0
+f50v.5	G	y	y	r	5	10	?	?	?	10000	00000	0
+f50v.6	G	d	daiin	d	6	10	?	?	?	00000010	000	
+f50v.7	G	t	tedaiin	y	7	10	1	?	?	00010	00	
+f50v.8	G	y	ykar	m	8	10	0	?	?	0100000	00	0
+f50v.9	G	y	ytsheod	d	9	8	1	1	?	0110	1100	
+f50v.10	G	d	dchedy	y	10	7	?	0	?	00	0	
+f50v.11	G	l	lchey	d	11	4	?	0	?	000	00	
+f51r.1	G	t	tcholdchy	?	1	4	1	0	?	1	000	
+f51r.2	G	d	dcheodaiin	y	2	4	?	0	?		0	00
+f51r.3	G	y	y	y	3	6	?	?	?	10	0	00
+f51r.4	G	d	daiin	y	4	6	?	?	?	0	00	10
+f51r.5	G	t	tcheody	y	5	5	1	0	?	1		00
+f51r.6	G	y	ychodaiin	n	6	5	?	0	?	000	00	
+f51r.7	G	y	ychosar	d	7	5	?	0	?	001	000	0
+f51r.8	G	o	oshol	l	8	6	?	1	?	01		00
+f51r.9	G	t	tol	y	9	7	1	?	?	1	0	
+f51r.10	G	y	ykchol	m	10	7	0	0	?	000	101	
+f51r.11	G	t	tchodaiin	m	11	5	1	0	?	0101		
+f51r.12	G	y	yoees	m	12	7	?	?	?	00	00	00
+f51r.13	G	o	oaiin	l	13	6	?	?	?	10	0	0
+f51r.14	G	d	daiiithy	y	14	7	1	?	?	0		
+f51r.15	G	q	qokol	m	15	7	0	?	?	1	0	0
+f51v.1	G	p	poshody	?	1	6	?	1	?	01	0	
+f51v.2	G	d	dshody	y	2	8	?	1	?	000	0	01
+f51v.3	G	t	tchody	y	3	8	1	0	?	11	000	10
+f51v.4	G	o	otaiin	m	4	8	1	?	?	110	01	
+f51v.5	G	t	todaiin	g	5	9	1	?	?	1001	1	0
+f51v.6	G	o	okor	y	6	8	0	?	?	0110	0	1
+f51v.7	G	q	qotol	n	7	9	1	?	?	01	00000	1
+f51v.8	G	o	olkeeody	y	8	5	0	?	?	00		
+f51v.9	G	d	daiin	l	9	4	?	?	?	1	10	0
+f51v.10	G	y	ykeol	l	10	4	0	?	?	0	1	
+f51v.11	G	y	ycheoky	d	11	4	0	0	?	0	10	
+f51v.12	G	o	ochockhy	y	12	3	?	0	0		0	0
+f51v.13	G	d	daiin	y	13	3	?	?	?		00	
+f52r.1	G	t	tdokchcfhy	?	1	9	0	0	?	0111	100	
+f52r.2	G	o	oty	y	2	10	1	?	?	10011	1	
+f52r.3	G	t	tchotshey	l	3	7	1	1	?	101101	00	
+f52r.4	G	l	l	y	4	9	?	?	?	0111	1000	1
+f52r.5	G	o	oky	d	5	8	0	?	?	00101	00010	
+f52r.6	G	d	daiin	m	6	8	?	?	?	010	1000	
+f52r.7	G	q	qokshy	o	7	9	0	1	?	10	10	0
+f52r.8	G	o	orcheey	m	8	8	?	0	?	0	100	
+f52v.1	G	p	pchor	?	1	7	?	0	?	110	000	
+f52v.2	G	y	ytchey	r	2	8	1	0	?	0	0100	1
+f52v.3	G	o	oor	m	3	8	?	?	?	111	00001	
+f52v.4	G	t	tchor	m	4	7	1	0	?		000	110
+f52v.5	G	y	yteey	y	5	6	1	?	?		0	1
+f52v.6	G	q	qotodaiin	g	6	4	1	?	?	10	0	1
+f52v.7	G	p	pcheol	y	1	4	?	0	?		1	1
+f52v.8	G	k	kodaiin	n	2	5	0	?	?	0		1
+f52v.9	G	d	daiin	l	3	5	?	?	?	0	0	0
+f52v.10	G	y	yokeey	n	4	5	0	?	?	0	0	
+f52v.11	G	d	daiin	n	5	5	?	?	?		1	0
+f52v.12	G	q	qoekar	l	6	4	0	?	?	0	0	00
+f52v.13	G	y	ykor	y	7	4	0	?	?	0		0
+f52v.14	G	o	odar	m	8	3	?	?	?	0	0	0
+f53r.1	G	k	kodam	?	1	3	0	?	?	1	0	1
+f53r.2	G	d	dol	y	2	4	?	?	?	1	01	
+f53r.3	G	s	shoar	y	3	3	?	1	?	0	0	
+f53r.4	G	y	ytchodaiin	y	4	4	1	0	?	010	0	
+f53r.5	G	o	okes	d	5	9	0	?	?	100111	00	
+f53r.6	G	y	ykeodar	y	6	9	0	?	?	00	000	0
+f53r.7	G	s	sodar	l	7	9	?	?	?	111000	0000	
+f53r.8	G	q	qotchol	y	8	8	1	0	?	111101	01	
+f53r.9	G	o	otol	d	9	7	1	?	?	1	00	1
+f53v.1	G	t	tshor	?	1	7	1	1	?	1	110	0
+f53v.2	G	o	okeey	y	2	8	0	?	?	0	1110	1
+f53v.3	G	y	ydaiin	o	3	7	?	?	?	1	0	01
+f53v.4	G	q	qokol	y	4	7	0	?	?	0	0	0
+f53v.5	G	y	ysheey	d	5	6	?	1	?		0	001
+f53v.6	G	o	ochoiky	y	6	6	0	0	?	0	1000	
+f53v.7	G	t	todaiin	m	7	6	1	?	?	11	10	
+f53v.8	G	s	sheey	n	8	6	?	1	?	011	11110	
+f53v.9	G	o	oc	d	9	7	?	?	?	1	111	1
+f53v.10	G	y	ychocthy	n	10	3	?	0	1		1	
+f53v.11	G	o	otsho	n	11	5	1	1	?	0	010	
+f53v.12	G	y	ycheey	l	12	5	?	0	?	000	0	
+f53v.13	G	y	ycthodaiin	m	13	2	?	?	1	1		
+f54r.1	G	p	podaiin	?	1	6	?	?	?		1000	
+f54r.2	G	y	ytodaiin	y	2	7	1	?	?	11	00	00
+f54r.3	G	d	daiir	r	3	10	?	?	?	101	00	1
+f54r.4	G	t	tor	m	4	8	1	?	?	001	1000	01
+f54r.5	G	s	sar	l	5	4	?	?	?	00	10	
+f54r.6	G	k	korare	y	1	9	0	?	?	0	10001	00
+f54r.7	G	d	dor	m	2	12	?	?	?	01	111001	
+f54r.8	G	t	toshey	m	3	9	1	1	?	0001	10	0
+f54r.9	G	o	o	l	4	13	?	?	?	0	010	0
+f54r.10	G	t	tor	n	5	12	1	?	?	0010	000	0
+f54r.11	G	d	daiin	y	6	12	?	?	?	0	0010	0
+f54r.12	G	y	yor	m	7	9	?	?	?	0	10	
+f54v.1	G	p	pcheodar	?	1	8	?	0	?	0	0	0
+f54v.2	G	d	dcheaiin	l	2	8	?	0	?		00	1
+f54v.3	G	y	yair	l	3	8	?	?	?	000	000	
+f54v.4	G	d	dar	m	4	8	?	?	?	00	00000	
+f54v.5	G	o	odaiin	y	5	7	?	?	?	10	0	
+f54v.6	G	t	tol	m	6	5	1	?	?	0	010	1
+f54v.7	G	d	daiin	y	7	6	?	?	?	1	10	1
+f54v.8	G	d	daiino	y	8	6	?	?	?	010		
+f54v.9	G	y	ydaiin	m	9	6	?	?	?	10		0
+f54v.10	G	k	kol	y	10	6	0	?	?	00	0	01
+f54v.11	G	o	oaiin	y	11	3	?	?	?	0		0
+f54v.12	G	t	tol	m	12	4	1	?	?		0	1
+f54v.13	G	y	ychol	s	13	3	?	0	?	0		0
+f54v.14	G	t	tar	y	14	4	1	?	?	1		1
+f54v.15	G	o	or	m	15	5	?	?	?	1	00	
+f54v.16	G	d	daiin	y	16	3	?	?	?		0	
+f55r.1	G	p	podaiin	?	1	9	?	?	?	0000	1000	
+f55r.2	G	o	okair	d	2	12	0	?	?	0000	0	
+f55r.3	G	y	ykaiir	l	3	10	0	?	?	00000	00000	0
+f55r.4	G	d	daiin	n	4	10	?	?	?	000	000	
+f55r.5	G	y	y	n	5	10	?	?	?	001000	0000	
+f55r.6	G	t	tcho	m	6	7	1	0	?	000	10	
+f55r.7	G	t	tchedor	y	1	7	1	0	?	00100	00100	
+f55r.8	G	d	dchykey	m	2	9	0	0	?	00	00	
+f55r.9	G	d	dain	y	3	11	?	?	?	00000	00	0
+f55r.10	G	d	dair	m	4	12	?	?	?	000	0	
+f55r.11	G	l	lchor	l	5	10	?	0	?	00011	01	
+f55r.12	G	o	oain	n	6	10	?	?	?	000	0	0
+f55r.13	G	l	lchdal	r	7	7	?	0	?	11	1	0
+f55v.1	G	k	kcheedchdy	?	1	6	0	0	?	1	0	0
+f55v.2	G	o	oeeed	d	2	6	?	?	?	1000		
+f55v.3	G	q	qokeeey	n	3	11	0	?	?	0	0	
+f55v.4	G	o	okar	m	4	8	0	?	?	00	000	0
+f55v.5	G	q	qokaiin	y	5	8	0	?	?	001	00	
+f55v.6	G	y	ykaiin	m	6	6	0	?	?	00	0	
+f55v.7	G	o	okchd	y	1	11	0	0	?	00	100	
+f55v.8	G	t	tor	y	2	9	1	?	?	00110	0	1
+f55v.9	G	y	ykaky	y	3	10	0	?	?	000010	00	
+f55v.10	G	o	oaiin	y	4	11	?	?	?	001100		
+f55v.11	G	y	ykaiin	l	5	10	0	?	?	001	000	
+f55v.12	G	d	daiin	n	6	9	?	?	?	001	00	
+f56r.1	G	o	otchal	?	1	10	1	0	?	11	0000000	
+f56r.2	G	c	chokchey	y	2	9	0	0	?	0010	000001	
+f56r.3	G	o	olchey	n	3	7	?	0	?	00000	00000	
+f56r.4	G	q	qotchor	y	4	7	1	0	?	000	00000	
+f56r.5	G	c	chochor	y	5	4	?	0	?		00	
+f56r.6	G	y	ykcho	n	6	6	0	0	?	0	0	
+f56r.7	G	s	sho	y	7	5	?	1	?	010	000	
+f56r.8	G	s	schol	l	8	4	?	0	?	0	000	0
+f56r.9	G	t	tchoky	y	1	4	0	0	?	011	01000	
+f56r.10	G	y	ytchor	l	2	6	1	0	?	1010	000	
+f56r.11	G	s	shy	n	3	6	?	1	?	00	000	1
+f56r.12	G	s	sh	r	4	4	?	1	?	000	000	
+f56r.13	G	o	okchy	y	5	3	0	0	?	00	000	
+f56r.14	G	s	schol	l	6	3	?	0	?	11	00	
+f56r.15	G	t	tchotchol	y	7	3	1	0	?		0	1
+f56r.16	G	q	qotchy	y	8	6	1	0	?	0	000	1
+f56r.17	G	c	chokeey	m	9	5	0	0	?	0	00	
+f56r.18	G	s	sho	y	10	4	?	1	?	001	000	
+f56r.19	G	o	otchey	n	11	3	1	0	?	0		
+f56v.1	G	k	kcheat	?	1	7	1	0	?	01	10100	
+f56v.2	G	s	shodshey	r	2	6	?	1	?	111		1
+f56v.3	G	o	ochey	r	3	7	?	0	?	11	0000	
+f56v.4	G	s	schy	l	4	6	?	0	?	11	0	
+f56v.5	G	q	qoteees	n	5	4	1	?	?	0	10	
+f56v.6	G	c	chokchol	n	6	3	0	0	?		0	0
+f56v.7	G	k	kchokchy	s	1	6	0	0	?	01	010	
+f56v.8	G	y	ykchor	d	2	5	0	0	?	0010	0000	
+f56v.9	G	s	shotchot	l	3	5	1	0	?	0000	000	
+f56v.10	G	o	ol	y	4	7	?	?	?	0011	0110	
+f56v.11	G	c	chotchey	y	5	5	1	0	?	001	000	
+f56v.12	G	q	qokchey	n	6	5	0	0	?	001	0	1
+f56v.13	G	y	ykor	n	7	6	0	?	?		011	
+f56v.14	G	c	chol	n	8	6	?	0	?	001	00000	
+f56v.15	G	o	otchol	r	9	5	1	0	?	1	000	
+f56v.16	G	s	sokchol	n	10	4	0	0	?		00	
+f57r.1	H	p	poeeo	?	1	10	?	?	?		01110	0
+f57r.2	H	d	daiir	m	2	11	?	?	?	110	0000101	00
+f57r.3	H	q	qykeeody	y	3	8	0	?	?	0000	01000	
+f57r.4	H	d	dchos	y	4	9	?	0	?	101	00000	11
+f57r.5	H	q	qokcho	s	5	3	0	0	?		0	
+f57r.6	H	t	tsheodal	m	1	9	1	1	?	000	000	01
+f57r.7	H	d	daiis	m	2	8	?	?	?	011010	1001	
+f57r.8	H	t	tair	m	3	8	1	?	?	00	10000	0
+f57r.9	H	o	odair	m	4	10	?	?	?		100	001
+f57r.10	H	q	qoctchey	y	5	8	1	0	?	001	10	1
+f57r.11	H	d	dshedy	y	6	3	?	1	?	1	0	
+f58r.1	H	k	kor	?	1	9	0	?	?	11	0100001	
+f58r.2	H	d	dshodal	m	2	9	?	1	?	1110	000	0
+f58r.3	H	y	ykechod	l	3	8	0	0	?	11111	001	
+f58r.4	H	d	dshor	s	4	9	?	1	?	1	01101	
+f58r.5	H	q	qor	m	5	11	?	?	?	111	0000	
+f58r.6	H	t	torchey	m	6	8	1	0	?	11101	000	
+f58r.7	H	s	saiin	m	7	10	?	?	?	01111	01100	
+f58r.8	H	t	toleeshal	y	8	10	1	1	?	1110	000	
+f58r.9	H	s	sholaiin	m	9	9	?	1	?	1	01	
+f58r.10	H	t	tal	m	10	12	1	?	?	1101	1000	
+f58r.11	H	q	qocphody	y	11	7	?	?	?	011	0	
+f58r.12	H	s	shoar	r	12	9	?	1	?	10	0001	
+f58r.13	H	y	ytar	r	13	10	1	?	?	0	100000	
+f58r.14	H	s	sharam	y	14	10	?	1	?	00100	0000	
+f58r.15	H	d	dy	l	15	7	?	?	?		001	
+f58r.16	H	t	typchey	y	1	10	1	0	?	110	11010	
+f58r.17	H	y	ysholshy	y	2	10	?	1	?	1001	00	
+f58r.18	H	d	darar	y	3	10	?	?	?	01	1000	
+f58r.19	H	t	todal	l	4	10	1	?	?	1010	000	
+f58r.20	H	y	ysheockhy	y	5	9	?	1	0	01		
+f58r.21	H	t	tcheos	m	6	10	1	0	?	01001	0100	
+f58r.22	H	d	dcholy	y	7	10	?	0	?	101	0000	
+f58r.23	H	s	shol	g	8	9	?	1	?	10010	0100	
+f58r.25	H	o	oar	r	10	7	?	?	?	0110	0	
+f58r.26	H	k	kshar	r	1	7	0	1	?	0	101	
+f58r.27	H	y	yteor	r	2	12	1	?	?	1111	010000	
+f58r.28	H	y	yshealkair	m	3	9	0	1	?	00	01	
+f58r.29	H	o	odalar	y	4	12	?	?	?		00000	
+f58r.30	H	y	ytor	y	5	10	1	?	?	001	0000	
+f58r.31	H	o	odshchol	y	6	9	?	0	?	100100	000	
+f58r.32	H	o	oqotaly	l	7	8	1	?	?	01010	00	
+f58r.33	H	s	schocthhy	y	8	8	?	0	1	0000	0	
+f58r.34	H	y	ys	y	9	8	?	?	?	00001	101	
+f58r.35	H	d	dtor	m	10	8	1	?	?	0	1111	01
+f58r.36	H	s	skaiin	m	11	7	0	?	?	0000	10011	01
+f58r.37	H	o	opolkeor	r	12	7	0	?	?	0	00000	
+f58r.38	H	s	sysheos	m	13	9	?	1	?	010010	0	
+f58r.39	H	d	dtshol	l	14	9	1	1	?	100	1	0
+f58r.40	H	y	yroleeey	m	15	8	?	?	?	100	01	
+f58r.41	H	d	dchol	m	16	5	?	0	?	00	00	
+f58v.1	H	t	tol	?	1	9	1	?	?	0	100	
+f58v.2	H	d	dair	n	2	12	?	?	?	11010	1	
+f58v.3	H	t	todal	y	3	10	1	?	?	1000	10	0
+f58v.4	H	o	or	m	4	11	?	?	?	0000000		
+f58v.5	H	f	faiir	l	5	9	?	?	?	110000	1	
+f58v.6	H	q	qokair	y	6	12	0	?	?	000	100	
+f58v.7	H	y	y	y	7	10	?	?	?	00010	010	
+f58v.8	H	t	taiin	y	8	11	1	?	?	01100		0
+f58v.9	H	s	salal	m	9	8	?	?	?	100	000	0
+f58v.10	H	y	ykair	y	10	10	0	?	?	010000	1	1
+f58v.11	H	t	tcholshol	y	11	9	1	1	?	10001	0	
+f58v.12	H	o	oreeey	s	12	10	?	?	?	001	0000	
+f58v.13	H	q	qoeear	y	13	10	?	?	?	010100	001	1
+f58v.14	H	s	shar	r	14	12	?	1	?	111	010	
+f58v.15	H	q	qotoiin	m	15	11	1	?	?	1101	00	
+f58v.16	H	y	ykaiin	m	16	9	0	?	?	0001	00	0
+f58v.17	H	d	daiin	l	17	10	?	?	?	0100	000	
+f58v.18	H	t	taiin	m	18	10	1	?	?	0	01	00
+f58v.19	H	o	okair	l	19	9	0	?	?	00000	00000	
+f58v.20	H	t	tolain	y	20	11	1	?	?	001010	000	
+f58v.21	H	o	olain	l	21	9	?	?	?	1101	1	
+f58v.23	H	p	pchshy	m	1	8	?	1	?	1000	1101	
+f58v.24	H	q	qokal	l	2	9	0	?	?	0000	00	
+f58v.25	H	q	qotain	y	3	9	1	?	?	0000010	1	
+f58v.26	H	y	ykaly	l	4	11	0	?	?	000000	1	
+f58v.27	H	q	qokar	m	5	12	0	?	?	000	00	
+f58v.28	H	y	ycheo	m	6	8	?	0	?	00100	1	0
+f58v.29	H	p	polal	y	1	9	?	?	?	00	0	00
+f58v.30	H	d	daiin	m	1	10	?	?	?	0000000	11	
+f58v.31	H	t	tcheor	m	2	10	1	0	?	000101	010	
+f58v.32	H	p	psheey	g	3	10	?	1	?	1000010	00	
+f58v.33	H	q	qoais	y	4	4	?	?	?		00	
+f58v.34	H	t	tolsheo	y	1	8	1	1	?	00	001	0
+f58v.35	H	d	daiin	y	2	10	?	?	?	1000	010	
+f58v.36	H	t	tcheody	s	3	8	1	0	?	00000	1	0
+f58v.37	H	o	olkeey	s	4	9	0	?	?	001100	000	
+f58v.38	H	y	ykeeody	r	5	9	0	?	?	0000000	0	
+f58v.39	H	o	oshor	y	6	6	?	1	?	00	11	
+f65v.1	H	c	cphy	?	1	8	?	?	?	1	0010	
+f65v.2	H	d	daiin	y	2	9	?	?	?	011	10	
+f65v.3	H	y	ytal	m	3	6	1	?	?	10	010	
+f65v.4	H	t	toeedy	y	1	7	1	?	?	110	110	
+f65v.5	H	d	dshedy	y	2	8	?	1	?	00000	100	0
+f65v.6	H	q	qo	y	3	7	?	?	?	10	01001	00
+f66r.50	H	p	pdaiin	?	1	9	?	?	?	10	00001000	
+f66r.51	H	r	rair	s	2	9	?	?	?	00000000	11	
+f66r.52	H	y	ykshedy	d	3	10	0	1	?	000	000000	10
+f66r.53	H	s	shdy	y	4	11	?	1	?	11010	000	
+f66r.54	H	q	qokeeody	r	5	8	0	?	?	0000000	1	
+f66r.55	H	y	ykeeody	y	6	8	0	?	?	000001	0000	1
+f66r.56	H	d	dsheol	n	7	3	?	1	?	0	1	
+f66r.57	H	t	tocpheey	n	1	9	1	?	?	00000	01	
+f66r.59	H	q	qocheky	l	3	10	0	0	?	110	110110	0
+f66r.60	H	s	shor	d	4	9	?	1	?	010	110000	
+f66r.61	H	q	qokchey	y	5	11	0	0	?	0010	010	
+f66r.62	H	o	ol	y	6	8	?	?	?	000	00	
+f66r.63	H	p	pchof	n	1	9	?	0	?	11	100	
+f66r.64	H	d	dalcheeeky	m	2	10	0	0	?	00	1001110	
+f66r.65	H	d	dar	l	3	11	?	?	?	00	10000	
+f66r.66	H	s	shor	y	4	7	?	1	?	00	111	
+f66r.67	H	p	psheody	s	1	9	?	1	?	0010	111	
+f66r.68	H	s	sair	r	2	13	?	?	?		01	
+f66r.69	H	t	tosheo	s	3	9	1	1	?	000000	0	
+f66r.70	H	t	todeeey	y	1	11	1	?	?	0000	011011	
+f66r.71	H	s	saiir	y	2	10	?	?	?	000	010100	1
+f66r.72	H	s	sshedy	y	3	10	?	1	?	1000	11000	1
+f66r.73	H	y	ysheeod	y	4	10	?	1	?	1100	01000	0
+f66r.74	H	y	ydaiin	r	5	9	?	?	?	11101	10001	
+f66r.75	H	t	tcheo	m	6	12	1	0	?	1011	1011	1
+f66r.76	H	d	daiin	l	7	9	?	?	?	0011	1010	11
+f66r.77	H	q	qokey	y	8	10	0	?	?	00000	0001	
+f66r.78	H	d	dor	y	9	9	?	?	?	0	11001	
+f66r.79	H	s	sheol	n	10	8	?	1	?	1001	000	
+f66r.80	H	d	daiin	y	11	9	?	?	?	1000	111	1
+f66r.81	H	l	lchey	r	12	5	?	0	?	010	011	0
+f66v.1	H	o	okeodof	?	1	8	0	?	?	1	1001	
+f66v.2	H	t	teodal	m	2	9	1	?	?	10001	0110	
+f66v.3	H	y	ytos	y	3	10	1	?	?	00010	10000	
+f66v.4	H	s	shokeshy	y	4	10	0	1	?	000	0110	0
+f66v.5	H	s	shdy	l	5	5	?	1	?	00	10	
+f66v.6	H	t	tchod	l	1	9	1	0	?	0	1100101	0
+f66v.7	H	q	qokeos	m	2	8	0	?	?	00111	100000	0
+f66v.8	H	d	dchekcsdy	y	3	8	0	0	?	000010	0000	
+f66v.9	H	p	pody	y	1	8	?	?	?	0	101000	
+f66v.10	H	d	dshol	l	2	10	?	1	?	0000100		
+f66v.11	H	y	yteeod	g	3	10	1	?	?	00110	10	
+f66v.12	H	q	qekar	a	4	10	0	?	?	000000	00000	0
+f66v.13	H	y	ydees	y	5	8	?	?	?	0001	110	
+f67r1.1	I	t	teeodaiin	?	1	8	1	?	?	1	11	
+f67r1.2	I	d	daiir	n	2	9	?	?	?	0011000	1	
+f67r1.3	I	y	ycheo	l	3	11	?	0	?	0	01	
+f67r1.4	I	c	cheodaiin	m	4	8	?	0	?	0	00	1
+f67r2.72	I	d	dar	?	1	12	?	?	?	0010	0	
+f67r2.73	I	s	sshey	y	2	9	?	1	?	00000	1000	
+f67r2.74	I	y	yshey	l	3	12	?	1	?	000	00	0
+f68r1.1	I	s	shokchy	?	1	9	0	0	?	1110	000000	1
+f68r1.2	I	t	tochso	l	2	9	1	0	?	10110	0000000	
+f68r1.3	I	y	ykor	d	3	8	0	?	?	00	100	0
+f68r1.4	I	d	dchor	m	4	2	?	0	?	0		
+f68r2.1	I	t	tsheeor	?	1	9	1	1	?	01	010100	1
+f68r2.2	I	d	dchy	y	2	8	?	0	?	0000	00000	
+f68r2.3	I	t	tcheos	m	3	7	1	0	?	10000	001000	
+f68r2.4	I	c	chor	r	4	8	?	0	?	0	000	00
+f68r2.5	I	k	kcheoey	l	5	5	0	0	?	00	000	
+f68v3.1	I	t	tchedy	?	1	12	1	0	?	01111	00100101011	
+f68v3.2	I	s	scseykcheol	y	2	14	0	0	?	11011	101001100	
+f68v3.3	I	s	sho	y	3	11	?	1	?	00111	00000	
+f68v3.4	I	d	dcheey	m	4	3	?	0	?		0	0
+f68v2.1	I	t	teeody	?	1	8	1	?	?	011	111110	11
+f68v2.2	I	d	dchaiin	y	2	9	?	0	?	001	1011	
+f68v2.3	I	q	qoeeey	y	3	9	?	?	?	0011	1101	1
+f68v2.4	I	o	okeey	m	4	9	0	?	?	01000	10100	
+f68v2.5	I	s	scheos	y	5	8	?	0	?	000	000	
+f69r.1	J	t	tcheeos	?	1	10	1	0	?	011	1011	
+f69r.2	J	d	daiin	r	2	10	?	?	?	0011	110100	1
+f69r.3	J	s	sheosaiin	m	3	8	?	1	?	110011	0000	
+f69r.4	J	y	ycheo	m	4	8	?	0	?	1010	0001	
+f75r.1	M	k	kchedy	?	1	8	0	0	?	00001	101	
+f75r.2	M	d	dain	y	2	8	?	?	?	00	11000	
+f75r.3	M	q	qokain	r	3	9	0	?	?	0010	001	
+f75r.4	M	d	dackhy	r	4	10	?	?	0	0000	111	
+f75r.5	M	s	shey	y	5	11	?	1	?	000	01	0
+f75r.6	M	p	pchey	y	6	9	?	0	?	000000	0	1
+f75r.7	M	p	pchedy	y	7	9	?	0	?	0100	1000	
+f75r.8	M	s	sor	y	8	8	?	?	?	100	0101	00
+f75r.9	M	q	qokchdy	y	9	9	0	0	?	000	000	10
+f75r.10	M	d	dshor	l	10	10	?	1	?	1011	0100	0
+f75r.11	M	q	qokeedy	y	11	10	0	?	?	00000	10	
+f75r.12	M	s	ssheckhy	m	12	12	?	1	0	00	1011	
+f75r.13	M	p	pchedy	y	13	8	?	0	?	000000	1	
+f75r.14	M	s	sain	y	14	11	?	?	?	00001	110	0
+f75r.15	M	s	sain	y	15	11	?	?	?	0000	010	
+f75r.16	M	d	dshedy	y	16	9	?	1	?	0010	101010	
+f75r.17	M	p	pchedar	y	17	9	?	0	?	00	101111	
+f75r.18	M	s	sol	m	18	9	?	?	?	1	110	
+f75r.19	M	q	qokshedy	y	19	8	0	1	?	010	11	
+f75r.20	M	r	ry	r	20	9	?	?	?	0	1001	
+f75r.21	M	o	oqekain	n	21	8	0	?	?		01	0
+f75r.22	M	o	odar	m	22	9	?	?	?	00	1010	
+f75r.23	M	p	pchey	r	23	8	?	0	?	0000	110	
+f75r.24	M	q	qokain	m	24	7	0	?	?	00	0	1
+f75r.25	M	s	saiin	l	25	8	?	?	?	00	110	0
+f75r.26	M	d	dain	m	26	8	?	?	?		1	
+f75r.27	M	p	pdalshor	y	1	11	?	1	?	11011	111	
+f75r.28	M	t	tchedy	l	2	13	1	0	?	00	0110	1
+f75r.29	M	d	dain	y	3	12	?	?	?	00001	000	
+f75r.30	M	q	qodaiin	n	4	12	?	?	?	0000000	0001	
+f75r.31	M	d	dshedy	m	5	9	?	1	?	0000	010	0
+f75r.32	M	p	polshy	y	1	10	?	1	?	00	1011	
+f75r.33	M	q	qokeey	y	2	8	0	?	?	01	100	1
+f75r.34	M	s	solkedy	m	3	9	0	?	?	011100		
+f75r.35	M	q	qokain	y	4	9	0	?	?	100	11	
+f75r.36	M	s	sol	y	5	9	?	?	?	00001		
+f75r.37	M	q	qokedy	y	6	7	0	?	?	1000	100	
+f75r.38	M	q	qokeedy	l	7	6	0	?	?	0000		
+f75r.39	M	y	yshedy	y	8	6	?	1	?	00010	0	
+f75r.40	M	d	dar	y	9	7	?	?	?	00	111	
+f75r.41	M	s	sokeedy	y	10	6	0	?	?	0100		
+f75r.42	M	d	dshedy	y	11	6	?	1	?	011		
+f75r.43	M	y	yshedy	r	12	7	?	1	?	0001	00	
+f75r.44	M	d	dchedy	y	13	11	?	0	?	001011	0	
+f75r.45	M	s	sshedy	y	14	10	?	1	?	0011110	1	0
+f75r.46	M	q	qokey	n	15	9	0	?	?	001	110	
+f75v.1	M	p	pchedar	?	1	9	?	0	?	011	0000	
+f75v.3	M	s	sor	m	2	11	?	?	?	0000	1000	00
+f75v.5	M	d	dl	m	3	12	?	?	?	001	101	01
+f75v.7	M	q	qokchdy	y	4	11	0	0	?	01111	000	
+f75v.10	M	q	qokeed	r	5	12	0	?	?	0010	0000	
+f75v.12	M	q	qokedy	y	6	13	0	?	?	0000	100	
+f75v.13	M	o	ocheain	y	7	11	?	0	?	0001111	011	
+f75v.14	M	q	qol	l	8	10	?	?	?	000010	101	0
+f75v.15	M	r	ral	y	9	11	?	?	?	00001	101	
+f75v.16	M	o	odchedy	o	10	9	?	0	?	0000	1111	
+f75v.17	M	s	sal	m	11	8	?	?	?	00	111	00
+f75v.38	M	t	tol	y	1	13	1	?	?	0001000	1001	
+f75v.39	M	q	qoqokeey	y	2	12	0	?	?	0000	110	
+f75v.40	M	d	dlshedy	n	3	13	?	1	?	00	101	
+f75v.41	M	s	sal	l	4	15	?	?	?	00	1111001	
+f75v.42	M	o	ol	o	5	6	?	?	?	00	110	
+f75v.43	M	p	pokain	r	1	13	0	?	?	00101	010	
+f75v.44	M	o	olshees	l	2	12	?	1	?	00	10000	0
+f75v.45	M	y	yshey	y	3	12	?	1	?	0000010	0	
+f75v.46	M	y	ychey	y	4	10	?	0	?	10001	110	00
+f75v.47	M	q	qokain	y	5	11	0	?	?	0000	111	
+f75v.48	M	q	qokeor	y	6	12	0	?	?	01	0100	0
+f75v.49	M	p	por	n	7	7	?	?	?	0	1010	
+f76r.1	M	p	potchokar	?	1	11	0	0	?		0100110	
+f76r.2	M	d	dshedy	?	2	12	?	1	?	1000	011	1
+f76r.3	M	y	yshey	y	3	13	?	1	?	00000111	110	
+f76r.5	M	q	qokedy	y	4	12	0	?	?	0010000	00000	
+f76r.6	M	s	solchedy	m	5	13	?	0	?	0000	0110	
+f76r.8	M	q	qoaiin	r	6	13	?	?	?	000000	0100	
+f76r.9	M	s	shed	y	7	14	?	1	?	0010	1000	0
+f76r.11	M	q	qotedshedy	y	8	12	1	1	?	101	0000	0
+f76r.12	M	s	sol	y	9	14	?	?	?	000	111	1
+f76r.13	M	q	qokeedy	y	10	12	0	?	?	00010	0010	100
+f76r.15	M	c	chor	r	11	14	?	0	?	00	10010	0
+f76r.16	M	q	qotes	y	12	11	1	?	?	0000110	0100	00
+f76r.17	M	c	chey	r	13	12	?	0	?	00000	01010	0
+f76r.19	M	d	dcheedy	o	14	11	?	0	?	0001	001110	
+f76r.20	M	d	dshedy	l	15	12	?	1	?	010	0000100	00
+f76r.21	M	q	qokchsdy	y	16	11	0	0	?	011	011	
+f76r.23	M	s	sheedy	d	17	13	?	1	?	000	000010	0
+f76r.24	M	d	dalshedy	y	18	12	?	1	?	00	1001	1
+f76r.25	M	q	qaloin	r	19	14	?	?	?	000	00000000	0
+f76r.26	M	s	shedal	y	20	13	?	1	?	000	10000	
+f76r.28	M	s	soin	y	21	13	?	?	?	001	100000	
+f76r.29	M	q	qokar	l	22	13	0	?	?	0000	11111	1
+f76r.30	M	d	darchey	y	23	12	?	0	?	0000	001010	1
+f76r.32	M	c	cheor	y	24	14	?	0	?	00	0101001	
+f76r.33	M	q	qokedy	y	25	14	0	?	?	000	1000011	0
+f76r.34	M	c	cheor	r	26	12	?	0	?	0	111110101	1
+f76r.35	M	s	saiin	y	27	12	?	?	?	001	1100000	110
+f76r.36	M	q	qokal	y	28	13	0	?	?	10	1101000	
+f76r.38	M	o	oteey	y	29	6	1	?	?	0	0010	
+f76r.39	M	p	polalchdy	l	1	10	?	0	?	00011	101101	
+f76r.40	M	q	qolchey	l	2	13	?	0	?	001	100100	0
+f76r.41	M	s	sain	y	3	13	?	?	?	001000	01100	0
+f76r.42	M	d	dain	l	4	12	?	?	?	11	010011	1
+f76r.43	M	s	sor	m	5	10	?	?	?	00	11000	
+f76r.44	M	p	poleedaran	y	1	11	?	?	?	100100	11	0
+f76r.45	M	y	ysheedy	y	2	12	?	1	?	000	1010	0
+f76r.46	M	d	doin	y	3	11	?	?	?	01001	1000	
+f76r.47	M	d	dain	n	4	10	?	?	?	10	0101	00
+f76r.48	M	s	saiin	y	5	10	?	?	?	0001100	11	0
+f76r.49	M	s	saiin	l	6	11	?	?	?	0000	10	
+f76r.50	M	f	fchedy	l	7	9	?	0	?	001	01	
+f76r.51	M	q	qkor	y	1	11	0	?	?	0	11000	
+f76r.52	M	o	olsheed	l	2	9	?	1	?	000001	11	
+f76r.53	M	s	saiin	n	3	11	?	?	?	10	100110	
+f76r.54	M	d	dal	l	4	10	?	?	?	0	00000	
+f76r.55	M	s	sain	y	5	10	?	?	?	00	110	1
+f76r.56	M	q	qokaiin	r	6	6	0	?	?	0	11	
+f76v.1	M	p	polarar	?	1	10	?	?	?	0100	0010	
+f76v.2	M	s	scsedy	s	2	11	?	?	?	001000	0101	
+f76v.3	M	d	dchedy	y	3	10	?	0	?	010010	00	
+f76v.4	M	s	solkeey	l	4	11	0	?	?	011	100000	1
+f76v.5	M	s	s	l	5	10	?	?	?	10100111	00	1
+f76v.6	M	q	qotees	g	6	10	1	?	?	001	0100	0
+f76v.7	M	d	doteey	y	7	11	1	?	?	0110100	00	
+f76v.8	M	q	qokeedy	a	8	11	0	?	?	0000	01	
+f76v.9	M	s	sheor	l	9	7	?	1	?		000	
+f76v.10	M	c	cphdor	y	1	10	?	?	?	11	1011011	
+f76v.11	M	c	cheor	y	2	10	?	0	?	00010	111	
+f76v.12	M	s	sol	m	3	12	?	?	?	10110	11000	1
+f76v.13	M	s	saiin	y	4	11	?	?	?	0111	110	
+f76v.14	M	q	qokeedy	o	5	10	0	?	?	1110	01	11
+f76v.15	M	t	tchedy	y	6	5	1	0	?		1000	1
+f76v.16	M	p	polshdal	y	1	8	?	1	?	1010	11011	
+f76v.17	M	s	sar	s	2	10	?	?	?	001000	1100	
+f76v.18	M	l	lshey	y	3	9	?	1	?	000	000	0
+f76v.19	M	o	or	y	4	11	?	?	?	110	1100001	000
+f76v.20	M	d	dol	y	5	11	?	?	?	1000	10101	0
+f76v.21	M	c	cthedy	m	6	10	?	?	1	101	000000	0
+f76v.22	M	s	sol	y	7	12	?	?	?	1110	100000	
+f76v.23	M	d	dchedy	y	8	10	?	0	?	0101	11001	
+f76v.24	M	q	qokeey	n	9	5	0	?	?		101	
+f76v.25	M	p	psheoldy	y	1	10	?	1	?	00	11100	
+f76v.26	M	d	dshol	m	2	10	?	1	?	010	000	00
+f76v.27	M	d	daiin	y	3	12	?	?	?	000	1000	00
+f76v.28	M	s	saiin	n	4	9	?	?	?	00	10010	00
+f76v.29	M	s	sar	y	5	11	?	?	?	000	10010	
+f76v.30	M	t	tchedy	y	6	11	1	0	?	1001	10010110	
+f76v.31	M	s	sair	n	7	10	?	?	?	0111011	1110	
+f76v.32	M	t	tain	y	8	10	1	?	?	10111	1000	0
+f76v.33	M	s	saiin	y	9	3	?	?	?	1	1	0
+f76v.34	M	s	sakaiin	y	1	9	0	?	?	0111	00	
+f76v.35	M	y	ychees	y	2	10	?	0	?	010	0100	
+f76v.36	M	d	daiin	r	3	6	?	?	?	110	01	
+f76v.37	M	q	qoeedy	y	1	11	?	?	?	0000	00001	
+f76v.38	M	s	saiin	y	2	12	?	?	?	00	010	
+f76v.39	M	s	sshey	l	3	11	?	1	?	0000	11	
+f76v.40	M	s	sol	y	4	11	?	?	?	00	11000	
+f76v.41	M	s	sol	n	5	9	?	?	?	0	1001	
+f77r.9	M	p	pol	?	1	10	?	?	?	00	0000	
+f77r.10	M	t	tol	y	2	11	1	?	?	11001	0100	
+f77r.11	M	q	qoteedy	l	3	9	1	?	?	001	10110	1
+f77r.12	M	s	solteedy	m	4	9	1	?	?	1	10110	
+f77r.13	M	q	qokeedy	d	5	9	0	?	?	10	11010	
+f77r.14	M	s	sokcheey	y	6	8	0	0	?	1001	11	
+f77r.15	M	q	qokeedy	y	7	9	0	?	?	1010	1110	
+f77r.16	M	s	sshedy	l	8	8	?	1	?	100	010	
+f77r.17	M	q	qoteedy	l	9	9	1	?	?	1010	11	
+f77r.18	M	d	daiin	l	10	10	?	?	?	1	01010	0
+f77r.19	M	q	qokeedy	n	11	9	0	?	?	0000	010	
+f77r.20	M	q	qotain	y	12	8	1	?	?	0101	110	
+f77r.21	M	c	chedaiin	y	13	8	?	0	?	000	101	
+f77r.22	M	q	qoteedy	y	14	10	1	?	?	00	0000	
+f77r.23	M	s	sheoky	y	15	8	0	1	?	000	0010	
+f77r.24	M	d	daiin	l	16	7	?	?	?		1010	
+f77r.25	M	o	otedy	y	1	8	1	?	?	00	110	
+f77r.26	M	q	qoteedy	r	2	6	1	?	?	000	00	1
+f77r.27	M	s	solchedy	y	3	6	?	0	?	0001	1	
+f77r.28	M	o	olchey	y	4	6	?	0	?	10	0	
+f77r.29	M	s	saiin	m	5	5	?	?	?	001	0	
+f77r.30	M	q	qokaiin	l	6	6	0	?	?	00	00	0
+f77r.31	M	q	qokain	l	7	6	0	?	?	0111	0	0
+f77r.32	M	q	qor	y	8	8	?	?	?	1	000	
+f77r.33	M	d	daiin	y	9	9	?	?	?	011	00	
+f77r.34	M	q	qokaiin	y	10	9	0	?	?	00	1000	0
+f77r.35	M	s	solkeey	n	11	8	0	?	?	000	0100	
+f77r.36	M	d	dshedy	y	12	8	?	1	?	100	0000	
+f77r.37	M	t	teeolain	y	13	7	1	?	?	10	0000	
+f77r.38	M	p	pol	y	1	9	?	?	?	01	101	
+f77r.39	M	o	olaiin	l	2	7	?	?	?	0	0111	0
+f77r.40	M	d	daiiin	n	3	8	?	?	?	011	11	
+f77r.41	M	d	daiin	y	4	8	?	?	?	11	100	
+f77r.42	M	q	qokeedy	l	5	7	0	?	?	1000		
+f77r.43	M	d	dchee	l	6	7	?	0	?	111	0	
+f77r.44	M	s	sheey	n	7	8	?	1	?	0	000	
+f77r.45	M	q	qokaiin	y	8	10	0	?	?		000	
+f77r.46	M	d	daiin	d	9	7	?	?	?	11	0010	
+f77r.47	M	y	ysheey	n	10	8	?	1	?	1		
+f77r.48	M	s	sodar	o	11	2	?	?	?	0		
+f77v.6	M	q	qetedy	?	1	11	1	?	?	1110	101	
+f77v.7	M	o	olshedy	l	2	11	?	1	?	00	1001010	
+f77v.8	M	q	qokeeey	y	3	10	0	?	?	00011	111	
+f77v.9	M	d	dcheol	y	4	12	?	0	?	00	10100010	
+f77v.10	M	t	tchedar	y	5	11	1	0	?	00	0101	0
+f77v.11	M	q	qockhy	l	6	11	?	?	0	00	01010	
+f77v.12	M	l	lchedy	y	7	11	?	0	?	000	10100	
+f77v.13	M	s	sor	m	8	12	?	?	?	000	101001	
+f77v.14	M	d	darcheedal	l	9	11	?	0	?		000	
+f77v.15	M	q	qol	r	10	3	?	?	?	0	1	
+f77v.16	M	t	tedal	y	1	8	1	?	?	0001	1	
+f77v.17	M	o	olchedy	y	2	7	?	0	?	00	10	
+f77v.18	M	q	qokaiin	l	3	7	0	?	?	000	1	
+f77v.19	M	q	qoraiin	y	4	7	?	?	?	0	100	
+f77v.20	M	d	daiin	l	5	7	?	?	?	000	01	
+f77v.21	M	q	qokal	y	6	7	0	?	?	10	010	
+f77v.22	M	d	dalohey	y	7	8	?	?	?	000	00	0
+f77v.23	M	q	qokal	r	8	10	0	?	?	0	010	
+f77v.24	M	d	daiin	l	9	8	?	?	?	0001	1	
+f77v.25	M	l	lchor	l	10	9	?	0	?	00	11	
+f77v.26	M	d	dairol	l	11	9	?	?	?	000	10100	0
+f77v.27	M	t	tshedy	l	12	9	1	1	?	000	0000	
+f77v.28	M	y	ychedy	l	13	5	?	0	?	00	10	
+f77v.29	M	t	tcho	y	1	11	1	0	?	1	01100	
+f77v.30	M	s	shey	y	2	9	?	1	?	00	100	
+f77v.31	M	q	qoar	y	3	8	?	?	?	011	1100	1
+f77v.32	M	y	ycheey	y	4	7	?	0	?	000	100	0
+f77v.33	M	q	qokaiin	l	5	9	0	?	?	001	00	
+f77v.34	M	s	solkchedy	n	6	8	0	0	?	100	1000	
+f77v.35	M	t	tchor	d	7	8	1	0	?	0000	11	
+f77v.36	M	q	qotchy	y	8	9	1	0	?	000	100	
+f77v.37	M	s	schedy	y	9	9	?	0	?	10	101	
+f77v.38	M	t	toldal	y	10	7	1	?	?	010	100	
+f77v.39	M	d	dcheol	y	11	9	?	0	?	0000	011	0
+f77v.40	M	q	qokeey	r	12	9	0	?	?	000	001	
+f77v.41	M	c	chedy	m	13	11	?	0	?	00	000	
+f77v.42	M	t	tcheey	y	14	7	1	0	?	0000	00	
+f78r.3	M	t	tshedor	?	1	7	1	1	?	000	10	
+f78r.4	M	q	qokeedy	y	2	7	0	?	?	0110	10	
+f78r.5	M	q	qckhedy	m	3	7	?	?	0	0000	00	
+f78r.6	M	y	yteedy	y	4	9	1	?	?	101	10	1
+f78r.7	M	q	qokal	r	5	9	0	?	?	100000		
+f78r.8	M	d	dshedy	m	6	8	?	1	?	00000	11	
+f78r.9	M	s	schedy	y	7	8	?	0	?	0001	00	0
+f78r.10	M	d	dshedy	y	8	8	?	1	?	01111		
+f78r.11	M	q	qoky	n	9	8	0	?	?	01110	11	0
+f78r.12	M	d	dor	r	10	8	?	?	?	00011	100	0
+f78r.13	M	q	qokedy	y	11	10	0	?	?	000011		
+f78r.14	M	s	sor	y	12	9	?	?	?	000	00	00
+f78r.15	M	d	dchckhedy	l	13	8	?	0	0	00000	0	
+f78r.16	M	q	qokol	n	14	6	0	?	?	10	0	
+f78r.17	M	s	soiin	y	15	5	?	?	?	0011	00	
+f78r.18	M	o	ol	y	16	6	?	?	?	00	0	
+f78r.19	M	y	y	n	17	6	?	?	?	00	00	
+f78r.20	M	s	sol	l	18	5	?	?	?	0	110	
+f78r.21	M	q	qchedy	y	19	4	?	0	?	000	0	
+f78r.22	M	y	yched	y	20	5	?	0	?	0	0	0
+f78r.23	M	s	sain	r	21	6	?	?	?	00	10	
+f78r.24	M	q	qokeedy	y	22	5	0	?	?	000		
+f78r.25	M	s	sokeedy	l	23	5	0	?	?	00		
+f78r.26	M	s	sol	n	24	8	?	?	?	0	1	
+f78r.27	M	d	daiin	l	25	4	?	?	?		0	0
+f78r.28	M	p	porain	y	1	9	?	?	?	00101	0000	
+f78r.29	M	s	s	y	2	12	?	?	?	00100	100	0
+f78r.30	M	q	qokeedy	l	3	9	0	?	?	0011	000	
+f78r.31	M	s	solkeedy	y	4	8	0	?	?	011	110	01
+f78r.32	M	q	qokedy	y	5	9	0	?	?	00000	0	0
+f78r.33	M	y	ytedy	y	6	9	1	?	?	00000	10	
+f78r.34	M	d	dshedy	y	7	8	?	1	?	0000	0	
+f78r.35	M	y	y	m	8	9	?	?	?	001	00	0
+f78r.36	M	q	qotchedy	y	9	8	1	0	?	0	00	0
+f78r.37	M	o	osal	r	10	7	?	?	?		1	
+f78r.38	M	s	sar	y	11	6	?	?	?	1	0	
+f78r.39	M	q	qotaiin	y	12	4	1	?	?	000		
+f78r.40	M	s	shedy	y	13	5	?	1	?	0	1	
+f78r.41	M	y	ykain	l	14	5	0	?	?	0	00	
+f78r.42	M	d	dain	y	15	4	?	?	?	01	0	
+f78r.43	M	l	lchedy	y	16	4	?	0	?	0	0	
+f78v.1	M	p	pykedy	?	1	9	0	?	?	00	0000	
+f78v.2	M	o	olshedy	y	2	11	?	1	?	0101	1	1
+f78v.3	M	q	qokedy	l	3	10	0	?	?	101	010	
+f78v.4	M	o	ol	m	4	10	?	?	?	000	0100	00
+f78v.5	M	q	qor	l	5	11	?	?	?	0000	00	
+f78v.6	M	e	ety	y	6	10	1	?	?	00000	1	
+f78v.7	M	o	otor	l	7	8	1	?	?	10011	11	
+f78v.8	M	q	qokedy	y	8	9	0	?	?	101000		
+f78v.9	M	y	ycheolk	n	9	9	0	0	?	0001	0	
+f78v.10	M	d	dshedy	l	10	8	?	1	?	000	1000	
+f78v.11	M	q	qol	y	11	10	?	?	?	000	000	1
+f78v.12	M	s	sheor	n	12	8	?	1	?	010	11	0
+f78v.13	M	d	dchokol	n	13	8	0	0	?	000	000	
+f78v.14	M	q	qolkeshdy	y	14	8	0	1	?	000	10	
+f78v.15	M	c	cheey	l	15	10	?	0	?	010	000	0
+f78v.16	M	l	lshey	r	16	9	?	1	?	000	10	
+f78v.17	M	q	qol	y	17	11	?	?	?	0	1000	
+f78v.18	M	c	chedy	y	18	9	?	0	?	01	11	00
+f78v.19	M	l	lchedy	r	19	7	?	0	?		011	
+f78v.20	M	q	qofcheol	n	1	8	?	0	?	00	000	
+f78v.21	M	c	chedy	r	2	8	?	0	?	101	111	
+f78v.22	M	o	okal	y	3	9	0	?	?	000	1100	
+f78v.23	M	q	qol	l	4	7	?	?	?	0100	011	
+f78v.24	M	y	ytaiin	y	5	9	1	?	?	00	111111	
+f78v.25	M	t	teeol	y	6	9	1	?	?	0	1011	0
+f78v.26	M	q	qokaiin	m	7	9	0	?	?	11	110	
+f78v.27	M	l	lol	y	8	11	?	?	?	010	110	
+f78v.28	M	o	olkain	n	9	10	0	?	?	001	10	1
+f78v.29	M	l	lchedy	d	10	11	?	0	?	1	001	
+f78v.30	M	s	sal	y	11	10	?	?	?	1010	11	
+f78v.31	M	s	sor	y	12	10	?	?	?	1110	011	
+f78v.32	M	l	lol	l	13	6	?	?	?	01	01	
+f79r.1	M	t	torain	?	1	10	1	?	?	011	101001	
+f79r.2	M	q	qoteedy	y	2	10	1	?	?	11	10111	
+f79r.3	M	y	yshealdy	y	3	9	?	1	?	10	10000	0
+f79r.4	M	t	teey	y	4	11	1	?	?	10000	1110	
+f79r.5	M	q	qokal	l	5	13	0	?	?		100010000	1
+f79r.6	M	s	shol	y	6	10	?	1	?	000	00	
+f79r.7	M	p	polchedy	y	1	10	?	0	?	00010	100	
+f79r.8	M	q	qokol	r	2	9	0	?	?	0000	01000	1
+f79r.9	M	s	saiin	o	3	9	?	?	?	0100	1110	
+f79r.10	M	q	qokshedy	m	4	8	0	1	?	00111	0100	
+f79r.11	M	s	shoikhy	s	5	9	0	1	?	1101	011010	1
+f79r.12	M	q	qokchy	y	6	6	0	0	?	11	01	
+f79r.13	M	p	pshorol	l	1	9	?	1	?	101	110	0
+f79r.14	M	s	saral	l	2	10	?	?	?	01	0000	0
+f79r.15	M	q	qokl	l	3	10	0	?	?	001	1010	
+f79r.16	M	s	shain	y	4	9	?	1	?	0100	1111	0
+f79r.17	M	q	qokaiin	m	5	11	0	?	?	1	110	
+f79r.18	M	s	solor	l	6	10	?	?	?	00111	10	
+f79r.19	M	s	sol	m	7	11	?	?	?	000	00111	
+f79r.20	M	y	y	y	8	7	?	?	?	01	100	1
+f79r.21	M	p	pol	r	1	10	?	?	?	1000	11011	
+f79r.22	M	l	lchey	y	2	11	?	0	?	1	101000	
+f79r.23	M	d	dar	y	3	10	?	?	?	101011	101	
+f79r.24	M	q	qokshedy	y	4	8	0	1	?	000110	0	
+f79r.25	M	c	cholchey	y	5	8	?	0	?	101	1110	1
+f79r.26	M	p	polaiin	y	1	8	?	?	?	1100	0001	
+f79r.27	M	q	qokeedy	y	2	10	0	?	?	0010	100	
+f79r.28	M	y	y	y	3	9	?	?	?	0111	100	
+f79r.29	M	l	lcheey	y	4	9	?	0	?	00	0000	
+f79r.30	M	y	yshedy	y	5	4	?	1	?	1	1	
+f79r.31	M	p	pol	r	1	9	?	?	?	100	11101	
+f79r.32	M	s	sol	l	2	10	?	?	?	10	010	
+f79r.33	M	d	daiin	l	3	8	?	?	?	1110	110	
+f79r.34	M	l	lcheol	l	4	6	?	0	?	0111	01	
+f79r.35	M	p	pol	y	1	8	?	?	?	1101	010	
+f79r.36	M	s	sol	l	2	10	?	?	?	0	10111	
+f79r.37	M	l	lcheol	y	3	9	?	0	?	00	1110	
+f79r.38	M	p	pol	n	4	4	?	?	?	00	1	
+f79r.39	M	p	polkeey	y	1	7	0	?	?	01000	11	
+f79r.40	M	y	y	l	2	8	?	?	?	01110	10100	0
+f79r.41	M	q	qokain	y	3	9	0	?	?	110	100	
+f79r.42	M	s	sain	y	4	8	?	?	?	000	000	
+f79r.43	M	y	y	y	5	10	?	?	?	000	1000	
+f79r.44	M	o	ody	y	6	5	?	?	?	0	0	
+f79v.1	M	p	poldshedy	?	1	7	?	1	?	0111		
+f79v.2	M	q	qoteedy	l	2	7	1	?	?	010	0110	
+f79v.3	M	d	dol	y	3	8	?	?	?	00001	101	
+f79v.4	M	q	qokeedy	m	4	8	0	?	?	010	000	
+f79v.5	M	q	qolkeedy	y	5	8	0	?	?	0101	0	
+f79v.6	M	y	ycheckhey	m	6	9	?	0	0	01	001	
+f79v.7	M	q	qokshey	m	7	7	0	1	?	0000	0	
+f79v.8	M	y	ychedy	y	8	8	?	0	?	10101	1	
+f79v.9	M	s	sor	l	9	6	?	?	?	00	10	
+f79v.10	M	p	pchedy	l	1	7	?	0	?	000	100	0
+f79v.11	M	o	olcheey	y	2	8	?	0	?	0010	00	0
+f79v.12	M	p	pshdy	m	1	8	?	1	?	010110	0	
+f79v.13	M	d	dain	y	2	9	?	?	?	1000	10	1
+f79v.14	M	q	qokeey	r	3	9	0	?	?	00000	10	
+f79v.15	M	y	yteedy	y	4	8	1	?	?	000010	0	
+f79v.16	M	d	dol	n	5	9	?	?	?	0000	11	
+f79v.17	M	q	qol	y	6	10	?	?	?	0001	100	
+f79v.18	M	q	qokain	m	7	9	0	?	?	01100	110	
+f79v.19	M	y	ykail	y	8	10	0	?	?	0000	110	
+f79v.20	M	d	dchedy	m	9	10	?	0	?	10001	011	
+f79v.21	M	d	dshey	y	10	9	?	1	?	001	111	1
+f79v.22	M	t	tshey	r	11	4	1	1	?	0		
+f79v.23	M	t	tolkey	n	1	8	0	?	?	00000		
+f79v.24	M	y	ycheear	y	2	10	?	0	?	1010	00	
+f79v.25	M	q	qokeey	l	3	9	0	?	?	1101	11	
+f79v.26	M	y	ykeedy	l	4	9	0	?	?	001011		
+f79v.27	M	o	odchey	y	5	6	?	0	?	0010		
+f79v.28	M	p	pchey	y	1	8	?	0	?	001010	101	
+f79v.29	M	d	dain	y	2	11	?	?	?	0011111	100	
+f79v.30	M	q	qokain	y	3	9	0	?	?	00001010	1	
+f79v.31	M	y	yshees	y	4	9	?	1	?	00011		
+f79v.32	M	o	olkeey	n	5	10	0	?	?	0	00	0
+f79v.33	M	p	por	r	1	12	?	?	?	11100	10	
+f79v.34	M	y	ykeeey	l	2	9	0	?	?	0011	1011	
+f79v.35	M	q	qor	y	3	11	?	?	?	01110	00	
+f79v.36	M	y	ysheey	n	4	5	?	1	?	1	1111	
+f79v.37	M	p	pol	y	1	9	?	?	?	000010	100	
+f79v.38	M	o	olkeeey	y	2	8	0	?	?	0000	11	0
+f79v.39	M	q	qokeedy	g	3	10	0	?	?	01	10	1
+f79v.40	M	q	qokees	y	4	10	0	?	?	00000	1	
+f79v.41	M	y	yshedy	l	5	8	?	1	?	000	0	
+f79v.42	M	o	okchedy	n	6	6	0	0	?	00	10	
+f80r.11	M	p	pdol	?	1	10	?	?	?	0001	1001	1
+f80r.12	M	d	dykshy	y	2	10	0	1	?	1010010	00	0
+f80r.13	M	t	tchedy	r	3	11	1	0	?	10010000	000	
+f80r.14	M	s	solkain	m	4	12	0	?	?	001111	10000	10
+f80r.15	M	q	qokedy	l	5	10	0	?	?	00011	00000	00
+f80r.16	M	s	solchedy	y	6	11	?	0	?	0000101	010	1
+f80r.17	M	s	solky	y	7	13	0	?	?	000010000	111101	0
+f80r.18	M	p	paiin	y	1	11	?	?	?	0100100	1011	11
+f80r.19	M	d	dcheol	m	2	11	?	0	?	0110000	1000	11
+f80r.20	M	q	qoteedy	y	3	11	1	?	?	00110	0011	0
+f80r.21	M	s	shedy	m	4	11	?	1	?	011111	1010	001
+f80r.22	M	q	qokeedy	y	5	12	0	?	?	000000	111	1
+f80r.23	M	y	yshey	l	6	14	?	1	?	01010	110	1
+f80r.24	M	l	lol	s	7	13	?	?	?	1110	0010	0
+f80r.25	M	d	dar	r	8	13	?	?	?	001	1010	1
+f80r.26	M	l	lchol	y	9	11	?	0	?	101010	1000	1
+f80r.27	M	l	lol	y	10	10	?	?	?	100	10	1
+f80r.28	M	p	pcheolkal	r	1	10	0	0	?	011001	0010	
+f80r.29	M	o	okchey	y	2	10	0	0	?	000	01	
+f80r.30	M	d	dshedy	y	3	9	?	1	?	000	011	1
+f80r.31	M	q	qokal	l	4	8	0	?	?	000	00	1
+f80r.32	M	s	solchey	y	5	8	?	0	?	0000	01	0
+f80r.33	M	s	solchey	l	6	8	?	0	?	00100	1	1
+f80r.34	M	c	cthcthey	l	1	10	?	?	1	0000	0100	0
+f80r.35	M	o	olkeey	y	2	11	0	?	?	00100	1111	
+f80r.36	M	q	qokeey	y	3	11	0	?	?	11000	0111	0
+f80r.37	M	s	sol	m	4	12	?	?	?	010101	01	
+f80r.38	M	s	sor	m	5	12	?	?	?	0111011000	001	
+f80r.39	M	q	qokeedy	l	6	8	0	?	?	0110	11	
+f80r.40	M	t	torolshsdy	s	1	7	1	1	?	10	0101	1
+f80r.41	M	t	tolkain	y	2	8	0	?	?	10	010	0
+f80r.42	M	y	ycheeytal	y	3	7	1	0	?	000	00	11
+f80r.43	M	s	sor	l	4	8	?	?	?	000	101	000
+f80r.44	M	q	qokain	y	5	7	0	?	?	000	100	01
+f80r.45	M	o	okain	r	6	8	0	?	?	0101	100	
+f80r.46	M	q	qokain	m	7	7	0	?	?	00	01	
+f80r.47	M	p	polchy	s	1	9	?	0	?	00000	0	
+f80r.48	M	s	sal	l	2	10	?	?	?	1100	10100	
+f80r.49	M	t	tain	m	3	11	1	?	?	00000	001	
+f80r.50	M	l	lol	r	4	9	?	?	?	10100	0110	
+f80r.51	M	t	talkl	y	5	11	0	?	?	110	00	
+f80r.52	M	s	sol	m	6	11	?	?	?	1000	100	
+f80r.53	M	l	lol	n	7	7	?	?	?	01	000	
+f80v.1	M	p	pcheedy	?	1	7	?	0	?	011	00	
+f80v.2	M	t	tshedy	y	2	8	1	1	?	1010	0	0
+f80v.3	M	s	schedy	y	3	7	?	0	?	010	001	1
+f80v.4	M	q	qokedy	l	4	8	0	?	?	001	01	
+f80v.5	M	o	okeedy	y	5	8	0	?	?	0101	01	0
+f80v.6	M	t	tcheol	l	6	9	1	0	?	00010	010	
+f80v.7	M	p	polshol	y	1	8	?	1	?	10101	01100	
+f80v.8	M	o	olteedy	y	2	9	1	?	?	00001	1100	
+f80v.9	M	t	tchdy	y	3	11	1	0	?	11100	00	11
+f80v.10	M	s	sol	y	4	9	?	?	?	001	1111	11
+f80v.11	M	t	tol	l	5	9	1	?	?	001	1010	0
+f80v.12	M	y	ycheol	l	6	9	?	0	?	0000	101	1
+f80v.13	M	l	lor	l	7	6	?	?	?	0	0	
+f80v.14	M	t	tshedy	y	1	9	1	1	?	0011	110	
+f80v.15	M	q	qotaiin	r	2	11	1	?	?	1111	000	
+f80v.16	M	c	cheol	l	3	11	?	0	?	0110011		
+f80v.17	M	s	solcheol	l	4	7	?	0	?	0010	100	1
+f80v.18	M	y	ychedy	r	5	6	?	0	?	000		
+f80v.19	M	p	psheoldy	n	1	7	?	1	?	0001	1	
+f80v.20	M	y	ysheey	y	2	9	?	1	?	00	01	
+f80v.21	M	t	tor	n	3	9	1	?	?	00001	0	
+f80v.22	M	d	dchedy	m	4	8	?	0	?	0	011	
+f80v.23	M	p	polteshol	y	1	9	1	1	?	1100	1111	
+f80v.24	M	y	yshedy	y	2	10	?	1	?	001110	0	
+f80v.25	M	l	lshedy	n	3	10	?	1	?	1001	000	1
+f80v.26	M	q	qoty	r	4	8	1	?	?	1	00010	
+f80v.27	M	p	pshol	y	1	10	?	1	?	000101	11	
+f80v.28	M	o	olcheol	y	2	11	?	0	?	00000	0	
+f80v.29	M	q	qokain	y	3	5	0	?	?	000		
+f80v.30	M	p	pol	l	1	9	?	?	?	00000	1	0
+f80v.31	M	q	qol	y	2	8	?	?	?	000	01	
+f80v.32	M	s	solkain	n	3	9	0	?	?	0000	11	
+f80v.33	M	q	qokeedy	y	4	8	0	?	?	00001	10	1
+f80v.34	M	d	dol	m	5	9	?	?	?	0	11101	11
+f80v.35	M	t	tol	y	6	12	1	?	?	10000	1	
+f80v.36	M	s	soin	y	7	10	?	?	?	0	11110	
+f80v.37	M	p	polshdy	y	8	4	?	1	?	00	10	
+f80v.38	M	p	pol	y	1	10	?	?	?	0010	1000	01
+f80v.39	M	s	sol	l	2	10	?	?	?	001	0000	0
+f80v.40	M	q	qokain	l	3	10	0	?	?	11	00000	
+f80v.41	M	t	tor	y	4	10	1	?	?	0100	100	00
+f80v.42	M	p	pol	l	5	11	?	?	?	00	110	
+f80v.43	M	s	sor	l	6	8	?	?	?	000	1111	
+f80v.44	M	q	qokal	y	7	2	0	?	?			
+f81r.1	M	p	polchey	?	1	7	?	0	?	0	1001	
+f81r.2	M	d	dchey	y	2	8	?	0	?	010	1000	
+f81r.3	M	q	qotey	y	3	7	1	?	?	00	001	
+f81r.4	M	d	dchedy	y	4	7	?	0	?	00	0	1
+f81r.5	M	q	qol	l	5	9	?	?	?	0	0	
+f81r.6	M	s	sar	n	6	7	?	?	?	10	1	
+f81r.7	M	d	dshees	l	7	5	?	1	?	010	0	1
+f81r.8	M	p	pchedy	n	8	6	?	0	?	0111		
+f81r.9	M	q	qoteesy	y	9	4	1	?	?	10	0	
+f81r.10	M	c	chol	y	10	6	?	0	?	11	0	
+f81r.11	M	o	olsheol	y	11	4	?	1	?	01	1	0
+f81r.12	M	y	ychedy	y	12	6	?	0	?	10	1	
+f81r.13	M	d	dchol	y	13	7	?	0	?	11	100	
+f81r.14	M	q	qokechedy	y	14	6	0	0	?		1	
+f81r.15	M	s	sain	y	15	5	?	?	?	01	0	
+f81r.16	M	p	polchdy	y	1	6	?	0	?	0	00	
+f81r.17	M	y	ychecthy	y	2	6	?	0	1	00	10	
+f81r.18	M	o	osheedy	r	3	6	?	1	?	0	11	
+f81r.19	M	q	qokedy	r	4	5	0	?	?	1	10	
+f81r.20	M	q	qopchedy	m	5	7	?	0	?	0	0	
+f81r.21	M	d	dshedy	y	6	7	?	1	?	0011	1	
+f81r.22	M	q	qotal	l	7	9	1	?	?		00	
+f81r.23	M	c	chey	y	8	6	?	0	?	0	100	0
+f81r.24	M	p	parody	y	1	7	?	?	?	11	10	
+f81r.25	M	s	sar	y	2	8	?	?	?	100	10	
+f81r.26	M	p	pchedy	y	3	7	?	0	?	01	11	1
+f81r.27	M	s	sal	s	4	6	?	?	?	000	00	
+f81r.28	M	q	qokesdy	y	5	7	0	?	?	011	000	
+f81r.29	M	y	y	l	6	8	?	?	?	10	1100	1
+f81r.30	M	l	l	l	7	7	?	?	?	0000	11	
+f81r.31	M	s	sol	y	8	11	?	?	?	0	10110	
+f81v.1	M	p	par	?	1	12	?	?	?	0000	11011	
+f81v.2	M	q	qokedy	y	2	12	0	?	?	00000		
+f81v.3	M	s	saiin	l	3	9	?	?	?	0000	10	
+f81v.4	M	q	qokaiin	y	4	10	0	?	?	000	00	0
+f81v.5	M	o	okaiin	y	5	9	0	?	?	10000	0	0
+f81v.6	M	q	qokain	r	6	10	0	?	?	000	00	
+f81v.7	M	o	olor	y	7	9	?	?	?	0	100	00
+f81v.8	M	y	ykol	l	8	10	0	?	?	00	11	
+f81v.9	M	y	yar	y	9	8	?	?	?	00	00	0
+f81v.10	M	p	polshy	y	1	8	?	1	?	10101	11	
+f81v.11	M	o	oshey	m	2	10	?	1	?	00000000	01	
+f81v.12	M	q	qol	d	3	9	?	?	?	01101	010	
+f81v.13	M	y	ykecsey	y	4	10	0	?	?	110100	0	
+f81v.14	M	d	dshedy	l	5	8	?	1	?	00000	00	
+f81v.15	M	q	qokal	y	6	9	0	?	?	1	01100	1
+f81v.16	M	l	lor	y	7	10	?	?	?		101100	
+f81v.17	M	s	sshkchdy	y	8	9	0	0	?	0	0101	0
+f81v.18	M	q	qokchdy	l	9	10	0	0	?	0000	0010	0
+f81v.19	M	s	solkeey	y	10	10	0	?	?	000	110	0
+f81v.20	M	q	qocthey	y	11	8	?	?	1	00111	001	
+f81v.21	M	l	lsho	n	12	9	?	1	?	001	1100	
+f81v.22	M	q	qokal	r	13	9	0	?	?	11	010	
+f81v.23	M	s	shol	r	14	10	?	1	?	0000	010	1
+f81v.24	M	y	ytey	y	15	10	1	?	?	0001	000	
+f81v.25	M	o	oshedy	y	16	11	?	1	?	110	1010000	
+f81v.26	M	o	ol	y	17	10	?	?	?	10000	001	
+f81v.27	M	d	dsheol	l	18	7	?	1	?	010	010	0
+f82r.1	M	q	qocseedy	?	1	8	?	?	?	00	101	0
+f82r.2	M	d	dchedy	y	2	8	?	0	?	000	000	0
+f82r.3	M	q	qokeey	d	3	6	0	?	?	000	00	00
+f82r.4	M	q	qokaiin	n	4	8	0	?	?	0100	01	10
+f82r.5	M	s	sol	y	5	8	?	?	?	00010	00	1
+f82r.6	M	s	sor	l	6	9	?	?	?	001	11110	0
+f82r.7	M	d	dshedy	l	7	9	?	1	?	1000	110	
+f82r.8	M	q	qokeey	y	8	9	0	?	?	0011	1000	
+f82r.9	M	s	sshol	r	9	7	?	1	?	000	1000	1
+f82r.11	M	k	kolchdy	n	1	8	0	0	?	0110	000	
+f82r.12	M	o	otedy	m	2	9	1	?	?	00	000	0
+f82r.13	M	t	tcheol	y	3	9	1	0	?	01	0000	
+f82r.14	M	r	rolchy	l	4	8	?	0	?	0000	00	
+f82r.15	M	t	tedy	y	5	10	1	?	?	0000	000	
+f82r.16	M	q	qokeedy	y	6	10	0	?	?	01	000	
+f82r.17	M	d	dshedy	m	7	8	?	1	?	10010	00	
+f82r.18	M	p	polched	y	8	10	?	0	?	100	110	
+f82r.20	M	p	posalshy	y	1	9	?	1	?	000	111	
+f82r.21	M	d	daiin	y	2	10	?	?	?	000	0100	
+f82r.22	M	q	qokaiin	l	3	9	0	?	?	000	011	0
+f82r.23	M	c	cheey	y	4	9	?	0	?	00	000	1
+f82r.24	M	q	qokeedy	r	5	10	0	?	?	0000	0	
+f82r.25	M	d	dol	y	6	10	?	?	?		11101	0
+f82r.26	M	t	tshey	y	7	9	1	1	?	0100	000	
+f82r.27	M	p	pchedy	y	8	8	?	0	?	010	110	
+f82r.28	M	q	qokoiin	y	9	9	0	?	?	0110	100	1
+f82r.29	M	d	dcheey	y	10	9	?	0	?	00111	0000	
+f82r.30	M	q	qoteey	y	11	9	1	?	?	100	011	
+f82r.31	M	c	cheol	m	12	9	?	0	?	10	10000	
+f82r.32	M	t	teoiin	d	13	10	1	?	?		100010	00
+f82r.33	M	s	sain	n	14	6	?	?	?	0	000	
+f82v.5	M	t	tokol	?	1	9	0	?	?	0011	011	
+f82v.6	M	q	qokedy	y	2	11	0	?	?	1110	1110	
+f82v.7	M	d	dair	m	3	11	?	?	?	111100	00	
+f82v.8	M	q	qokain	o	4	10	0	?	?	1000	10000	
+f82v.9	M	s	solshedy	y	5	9	?	1	?	0110	0111	0
+f82v.10	M	q	qotey	y	6	7	1	?	?	0001	101	
+f82v.11	M	p	pcheol	y	1	11	?	0	?	0001	010	
+f82v.12	M	d	dal	l	2	11	?	?	?	001100	100	1
+f82v.13	M	t	tchedy	y	3	8	1	0	?	0000	000	100
+f82v.14	M	d	dolchedy	y	4	7	?	0	?		001	
+f82v.15	M	t	tar	y	1	10	1	?	?	001	10001	0
+f82v.16	M	q	qokedy	l	2	10	0	?	?	000	00100	
+f82v.17	M	o	orain	m	3	11	?	?	?	00011	10000	
+f82v.18	M	y	ykeedy	y	4	10	0	?	?	00000000	0	
+f82v.19	M	q	qokol	y	5	10	0	?	?	11	000000	0
+f82v.20	M	t	tolsheol	s	1	7	1	1	?	000	11	
+f82v.21	M	d	dain	y	2	9	?	?	?	0000010	0	
+f82v.22	M	q	qokain	y	3	8	0	?	?	010	0110	0
+f82v.23	M	y	yshedy	y	4	7	?	1	?	101	01	
+f82v.24	M	d	dshedy	l	5	8	?	1	?	0011	01	
+f82v.25	M	q	qok	l	6	8	0	?	?	01110	10010	
+f82v.26	M	s	saiin	l	7	9	?	?	?	000	1011	
+f82v.27	M	q	qokain	n	8	6	0	?	?	00	101	
+f82v.28	M	t	tchal	y	1	8	1	0	?	00001	1011	
+f82v.29	M	d	daiin	y	2	8	?	?	?	00001	010	
+f82v.30	M	p	pol	r	3	10	?	?	?	00	010	
+f82v.31	M	q	qokeey	r	4	8	0	?	?	0010	011	
+f82v.32	M	s	sar	y	5	6	?	?	?	0	0	
+f82v.33	M	q	qody	n	1	10	?	?	?	10001	10001	
+f82v.34	M	y	yckhey	l	2	9	?	?	0	0010010	0	
+f82v.35	M	c	cthor	n	3	10	?	?	1	001100	0	
+f82v.36	M	s	saiin	m	4	8	?	?	?	0001	110	1
+f82v.37	M	s	sol	d	5	10	?	?	?	000	00000	00
+f82v.38	M	p	pcheol	r	6	4	?	0	?	0	11	
+f83r.1	M	t	tchedy	?	1	7	1	0	?		00010	
+f83r.2	M	s	sol	y	2	11	?	?	?	01	010100	
+f83r.3	M	o	olkeedy	r	3	10	0	?	?	1001	0000	
+f83r.4	M	q	qokshedy	r	4	9	0	1	?	0010	00110	
+f83r.5	M	d	dsheey	y	5	10	?	1	?	1100	0010	0
+f83r.6	M	s	schedy	o	6	9	?	0	?	0000	00000	
+f83r.7	M	s	solshed	y	7	9	?	1	?	0011	11	
+f83r.8	M	p	pchedal	y	8	6	?	0	?	10	1000	1
+f83r.9	M	p	pchor	y	1	9	?	0	?	000	01011	
+f83r.10	M	o	olkeey	y	2	12	0	?	?	00	000	1
+f83r.11	M	s	sor	m	3	10	?	?	?	0000	10110	1
+f83r.12	M	q	qockhol	o	4	9	?	?	0	100000	1	00
+f83r.13	M	s	solcheol	l	5	9	?	0	?	110	100	
+f83r.14	M	q	qokchedy	r	6	10	0	0	?	000	1101	1
+f83r.15	M	s	saiin	y	7	9	?	?	?	11	1101000	11
+f83r.16	M	t	tchedy	y	8	8	1	0	?	00	000000	1
+f83r.17	M	d	dcheo	r	9	7	?	0	?	0011	1100	0
+f83r.18	M	p	pdal	y	1	10	?	?	?	110	111111	
+f83r.19	M	s	sor	y	2	11	?	?	?	1	101110	0
+f83r.20	M	s	solkeedy	y	3	9	0	?	?	100100	0	
+f83r.21	M	s	solkeedy	n	4	10	0	?	?	01000	000	0
+f83r.22	M	s	schedair	r	5	9	?	0	?	10111	000	
+f83r.23	M	t	tchedy	y	6	9	1	0	?	1001	1110	11
+f83r.24	M	s	soiiin	y	7	6	?	?	?	11	001	1
+f83v.1	M	p	poldaky	?	1	9	0	?	?	111	001000	
+f83v.2	M	d	dol	y	2	10	?	?	?	0101	1100	1
+f83v.3	M	q	qotain	r	3	10	1	?	?	0101	011	1
+f83v.4	M	d	dain	y	4	10	?	?	?	1100	11	
+f83v.5	M	q	qokal	y	5	10	0	?	?	1100	1001	
+f83v.6	M	c	chedy	n	6	11	?	0	?	11000	010010	
+f83v.7	M	q	qokeey	l	7	10	0	?	?	100000	01	
+f83v.8	M	r	rolkeedy	l	8	5	0	?	?	000	00	
+f83v.11	M	p	pchedas	y	1	10	?	0	?	00000	11011	
+f83v.12	M	d	daiin	g	2	11	?	?	?	000	101	0
+f83v.13	M	q	qol	l	3	13	?	?	?	00	000000	0
+f83v.14	M	s	salched	l	4	10	?	0	?	0	100001	
+f83v.15	M	q	qotaiin	y	5	10	1	?	?	000	01000	
+f83v.16	M	d	daiin	y	6	10	?	?	?	0000	100	0
+f83v.17	M	q	qotaiin	l	7	9	1	?	?	0000	0100	
+f83v.18	M	s	solkeedy	y	8	8	0	?	?	00000	0	
+f83v.19	M	q	qolchedy	y	9	9	?	0	?	1000	000	00
+f83v.20	M	t	tocthey	y	10	8	1	?	1	1	00110	00
+f83v.21	M	q	qokeed	l	1	7	0	?	?	000	111	
+f83v.22	M	c	char	y	2	7	?	0	?	000	010	0
+f83v.23	M	q	qol	s	3	7	?	?	?	0	0110	00
+f83v.24	M	o	ol	y	4	7	?	?	?	00	011	
+f83v.25	M	y	y	r	5	8	?	?	?	100	101	
+f83v.26	M	s	sal	y	6	7	?	?	?	00	0110	
+f83v.27	M	d	dsheol	y	7	6	?	1	?	00	010	
+f83v.28	M	q	qol	s	8	8	?	?	?	0	101	
+f83v.29	M	o	ol	m	9	7	?	?	?	1	01011	
+f83v.30	M	q	qokaiin	y	10	6	0	?	?	011	00	
+f83v.31	M	o	oyshey	s	11	5	?	1	?	01	0	
+f83v.32	M	q	qol	y	12	6	?	?	?	0	11	
+f83v.33	M	s	shey	l	13	4	?	1	?		0	1
+f84r.13	M	k	kal	?	1	11	0	?	?	011001	011	
+f84r.14	M	t	tol	y	2	14	1	?	?	10	1001	00
+f84r.15	M	q	qokeey	y	3	13	0	?	?	00000	100	
+f84r.16	M	t	tor	y	4	10	1	?	?	100	1011	0
+f84r.17	M	p	pchol	y	1	14	?	0	?	11100010		
+f84r.18	M	o	otchy	y	2	13	1	0	?	00	1110000	000
+f84r.19	M	q	qokey	l	3	8	0	?	?	0010	10	
+f84r.20	M	p	pshol	y	1	12	?	1	?	000	0100	011
+f84r.21	M	q	qokaiin	m	2	11	0	?	?	000110	000011	
+f84r.22	M	q	qotchsdy	y	3	13	1	0	?	000001	100	
+f84r.23	M	d	dar	r	4	13	?	?	?	011	11101	1
+f84r.24	M	p	pol	r	5	12	?	?	?	1000100	110000	0
+f84r.25	M	p	pchedy	n	6	12	?	0	?	1111101	001	1
+f84r.26	M	q	qotol	m	7	8	1	?	?	100	110	11
+f84r.27	M	p	palchd	y	1	10	?	0	?	00	010	1
+f84r.28	M	s	sor	y	2	12	?	?	?	000	010	0
+f84r.29	M	q	qokeedy	n	3	11	0	?	?	001	0000	01
+f84r.30	M	d	dchdy	r	4	12	?	0	?	0010	00011	0
+f84r.31	M	y	ykchdar	m	5	12	0	0	?	0000	110	
+f84r.32	M	q	qotar	n	6	12	1	?	?	110111	10	0
+f84r.33	M	s	shol	y	7	12	?	1	?	1101000	010	
+f84r.34	M	d	dshey	y	8	12	?	1	?	11	1100	00
+f84r.35	M	q	qokal	y	9	9	0	?	?	1	01	0
+f84r.36	M	s	shey	o	1	14	?	1	?	0000	1100	
+f84v.3	M	k	kor	?	1	6	0	?	?	111	1	
+f84v.4	M	o	oteey	l	2	7	1	?	?	0010	0	
+f84v.5	M	q	qokeey	l	3	7	0	?	?	100	1	
+f84v.6	M	y	ykeedy	y	4	5	0	?	?	000	1	
+f84v.7	M	p	poiin	y	5	7	?	?	?	00000		
+f84v.8	M	q	qokedy	y	6	6	0	?	?	0000	1	
+f84v.9	M	c	cseol	y	7	6	?	?	?	000	00	
+f84v.10	M	q	qoteed	y	8	7	1	?	?	100	1	
+f84v.11	M	c	csedy	m	9	9	?	?	?		00	0
+f84v.12	M	q	qokees	n	10	9	0	?	?	01001	1	
+f84v.13	M	s	shedol	m	11	10	?	1	?	011000	00	0
+f84v.14	M	d	dshey	y	12	13	?	1	?	01000	00	
+f84v.15	M	q	qokshedy	n	13	10	0	1	?	00000	00	1
+f84v.16	M	s	soiiin	m	14	13	?	?	?	0000	011	
+f84v.17	M	q	qokeey	y	15	11	0	?	?	10000	0100	
+f84v.18	M	d	dsheey	y	16	11	?	1	?	000000	11	0
+f84v.19	M	s	solkes	y	17	12	0	?	?	0000100	11011	
+f84v.20	M	t	tolshy	y	18	5	1	1	?	000	1	
+f84v.21	M	p	pchol	y	1	10	?	0	?	100	11000	
+f84v.22	M	o	oshey	s	2	11	?	1	?	1000000	101	
+f84v.23	M	q	qokeey	y	3	7	0	?	?	100	1	1
+f84v.24	M	y	ycheey	r	4	6	?	0	?	00	0	
+f84v.25	M	q	qokaiin	y	5	6	0	?	?	00	00	
+f84v.26	M	o	ol	y	6	6	?	?	?	01	10	
+f84v.27	M	y	y	y	7	6	?	?	?	00	10	
+f84v.28	M	d	dal	l	8	6	?	?	?	0	11	
+f84v.29	M	s	soin	n	9	6	?	?	?	00	1	
+f84v.30	M	q	qokey	y	10	6	0	?	?	0000		
+f84v.31	M	c	cheel	y	11	7	?	0	?	11	00	0
+f84v.32	M	q	qokedy	y	12	7	0	?	?	001	10	
+f84v.33	M	s	shedy	r	13	8	?	1	?	0000	010	
+f84v.34	M	q	qokain	y	14	11	0	?	?	0	00000	
+f84v.35	M	s	shor	y	15	10	?	1	?	0100	110	
+f84v.36	M	q	qokey	l	16	11	0	?	?	0000	111	
+f84v.37	M	c	chckhy	r	17	9	?	0	0	0000	1	
+f84v.38	M	q	qokchey	s	18	8	0	0	?	001	0	
+f84v.39	M	l	lshedy	l	19	9	?	1	?	0	0011	0
+f84v.40	M	y	yteedar	y	20	8	1	?	?	00000	0	
+f84v.41	M	s	sor	n	21	6	?	?	?	101	0	
+f85r1.1	N	p	pdsheody	?	1	11	?	1	?	1	1101011	
+f85r1.2	N	y	yoiin	y	2	11	?	?	?	10011	0100	10
+f85r1.3	N	t	tarar	m	3	11	1	?	?	101011	0000	
+f85r1.4	N	o	odeedaiin	m	4	10	?	?	?	000111	000110	
+f85r1.5	N	t	tchedy	s	5	10	1	0	?	000011	010	
+f85r1.6	N	r	rorain	m	6	7	?	?	?	0	1001	
+f85r1.7	N	p	pchedy	y	1	10	?	0	?	010	101000	
+f85r1.8	N	d	daiin	o	2	11	?	?	?	101	000001	0
+f85r1.9	N	t	tsheed	m	3	10	1	1	?	011	01100	
+f85r1.10	N	d	dair	r	4	4	?	?	?	00	000	
+f85r1.11	N	p	pdar	y	1	12	?	?	?	0	100011	
+f85r1.12	N	t	tdain	m	2	11	1	?	?	001	01	
+f85r1.13	N	r	rsheodor	m	3	12	?	1	?	0001	1	1
+f85r1.14	N	d	daror	y	4	11	?	?	?	011	10	
+f85r1.15	N	q	qokeeodain	n	5	12	0	?	?	000000	010	
+f85r1.16	N	s	shoiin	y	6	4	?	1	?	00	0	
+f85r1.17	N	p	polky	y	1	11	0	?	?	01	111011	
+f85r1.18	N	o	olkeey	m	2	10	0	?	?	1010	000110	1
+f85r1.20	N	p	pcheoy	m	1	10	?	0	?	0110	11000	
+f85r1.21	N	d	daiin	y	2	11	?	?	?	011	0000	1
+f85r1.22	N	y	ydair	y	3	6	?	?	?	10	00	
+f85r1.23	N	p	pchdaiin	y	1	11	?	0	?	11	111001	
+f85r1.24	N	t	tedair	m	2	10	1	?	?	00000	00100	
+f85r1.25	N	s	schedaiir	y	3	5	?	0	?	100	00	1
+f85r1.26	N	p	pchdairor	y	1	10	?	0	?		110000	
+f85r1.27	N	y	ychedy	n	2	9	?	0	?	11000	11	
+f85r1.28	N	k	kchedar	d	1	11	0	0	?	10011	000	
+f85r1.29	N	o	oees	y	2	11	?	?	?	0010110	000	
+f85r1.30	N	d	dorchdy	m	3	10	?	0	?	00111	0000	1
+f85r1.31	N	p	podaiin	m	1	10	?	?	?	0	100100	
+f85r1.32	N	y	ytor	y	2	11	1	?	?	1110	01000	
+f85r1.33	N	r	raraiiin	m	3	11	?	?	?	11110	1	
+f85r1.34	N	y	ysheedy	y	4	9	?	1	?	0001011	1001	
+f86v4.5	N	p	pchsodar	?	1	9	?	0	?	00		
+f86v4.6	N	y	ycseol	m	2	13	?	?	?	10	111	0
+f86v4.7	N	t	tol	y	3	11	1	?	?	000	10	
+f86v4.8	N	d	dain	l	1	11	?	?	?	0100	101	00
+f86v6.1	N	p	pchey	?	1	12	?	0	?	11	0000	
+f86v6.2	N	o	ochody	y	2	12	?	0	?	1000	000000000	
+f86v6.3	N	q	qolchy	m	3	12	?	0	?	0001	000000	
+f86v6.4	N	d	dshor	n	4	12	?	1	?	0100	11100	
+f86v6.5	N	t	tar	m	5	12	1	?	?	010100	0010	
+f86v6.6	N	d	daiin	r	6	11	?	?	?	0100	1011	
+f86v6.7	N	q	qokaiin	r	7	13	0	?	?	00	010	
+f86v6.8	N	y	ykaiin	y	8	11	0	?	?	100	00000	
+f86v6.9	N	d	dshor	m	9	11	?	1	?	0011	10	
+f86v6.10	N	s	sarar	n	10	10	?	?	?	00	1	0
+f86v6.11	N	q	qokaiin	?	11	11	0	?	?	0010	000	
+f86v6.12	N	y	ykeealar	r	12	4	0	?	?	0100		
+f86v6.13	N	c	ctholcthy	y	1	9	?	?	1	0	0000	
+f86v6.14	N	y	ykchy	y	2	12	0	0	?	00000	000	
+f86v6.15	N	s	shol	n	3	10	?	1	?	100	11000	0
+f86v6.16	N	t	taiin	y	4	10	1	?	?	00110000	0	
+f86v6.17	N	p	par	n	5	13	?	?	?	10	10	0
+f86v6.18	N	y	ytaiin	m	6	12	1	?	?	110011	00	
+f86v6.19	N	p	pol	m	7	7	?	?	?	00	1000	
+f86v6.20	N	p	pdaiin	r	1	10	?	?	?	10	01	
+f86v6.21	N	o	oreeey	y	2	12	?	?	?	0111111	1	
+f86v6.22	N	l	lshechy	y	3	10	?	0	?	10011110	10	
+f86v6.23	N	q	qokar	m	4	13	0	?	?	01000	00	
+f86v6.24	N	c	chey	r	5	13	?	0	?	0101110	0010	
+f86v6.25	N	y	yteedy	y	6	9	1	?	?	00000	0	
+f86v6.26	N	s	saiin	m	7	11	?	?	?	00011	110000	1
+f86v6.27	N	a	alshdr	m	8	12	?	1	?	00100	111101	
+f86v6.28	N	q	qokaiin	y	9	12	0	?	?	0010111	0111	
+f86v6.29	N	d	dchedy	y	10	10	?	0	?	010	0101	1
+f86v6.30	N	p	polkchy	n	1	9	0	0	?	1	10000	
+f86v6.31	N	d	dair	y	2	10	?	?	?	0000011	000	
+f86v6.32	N	q	qokeey	m	3	10	0	?	?	00100	000	
+f86v6.33	N	d	dar	m	4	12	?	?	?	000001	0011	
+f86v6.34	N	s	sor	g	5	13	?	?	?	10	1	
+f86v6.35	N	s	sas	n	6	12	?	?	?	1110101	0	
+f86v6.36	N	d	dairal	l	7	9	?	?	?	01000	0	1
+f86v6.37	N	l	lshar	n	8	11	?	1	?	011000		1
+f86v6.38	N	p	poiin	o	9	10	?	?	?	1010001		0
+f86v6.39	N	y	yaiin	m	10	11	?	?	?	1000110	0	
+f86v6.40	N	d	daiin	m	11	11	?	?	?	10101000	110	1
+f86v6.41	N	q	qokaiin	y	12	9	0	?	?	110111	01	1
+f86v6.42	N	o	otaiin	y	13	10	1	?	?	0111010	0	
+f86v6.43	N	q	qokaiin	n	14	9	0	?	?	110100	0000	1
+f86v6.44	N	s	shor	n	15	9	?	1	?	00000	00	
+f86v6.45	N	p	paiin	y	16	8	?	?	?	110010	110	
+f86v5.1	N	p	pshdal	?	1	12	?	1	?	001	0101	
+f86v5.2	N	l	losair	y	2	12	?	?	?	1001111	110	
+f86v5.3	N	s	shedy	m	3	9	?	1	?	0000111	010	
+f86v5.4	N	y	ypchery	n	4	11	?	0	?	01110	10	
+f86v5.5	N	d	daiin	m	5	11	?	?	?	111010	10	1
+f86v5.6	N	o	olkeedy	y	6	7	0	?	?	1111	11	
+f86v5.7	N	p	pdaiin	n	1	9	?	?	?	110	01010	
+f86v5.8	N	o	octhal	y	2	12	?	?	1	1111	11100	0
+f86v5.9	N	l	lkaiin	g	3	11	0	?	?	100010	0	
+f86v5.10	N	y	ykar	m	4	11	0	?	?	000011	110	
+f86v5.11	N	t	taral	m	5	10	1	?	?	00110	0	1
+f86v5.12	N	p	poraiiindy	m	1	11	?	?	?	11	1110	
+f86v5.13	N	d	daiin	d	2	11	?	?	?	11111	1	1
+f86v5.14	N	q	qoar	n	3	11	?	?	?	0101	0	
+f86v5.15	N	y	ykar	y	4	12	0	?	?	0000	0	
+f86v5.16	N	d	dcheytain	y	5	7	1	0	?	0000001		
+f86v5.17	N	o	ockhedy	m	6	8	?	?	0	10110	01	
+f86v5.18	N	p	poldaiin	m	1	11	?	?	?	11011	10	
+f86v5.19	N	y	ycheeytydaiin	n	2	9	1	0	?	001110	0110	0
+f86v5.20	N	y	ychor	y	3	10	?	0	?	110111		
+f86v5.21	N	o	oar	m	4	11	?	?	?	0110110		
+f86v5.22	N	y	ykaiin	y	5	9	0	?	?	001010	0	
+f86v5.23	N	y	ykaiin	n	6	10	0	?	?	000	010	
+f86v5.24	N	o	oar	y	7	9	?	?	?	000101	00	0
+f86v5.25	N	s	sair	n	8	6	?	?	?	00	1	
+f86v5.26	N	p	pochor	y	1	11	?	0	?		111011	
+f86v5.27	N	p	pchor	y	2	11	?	0	?	101	010	
+f86v5.28	N	o	odaiin	m	3	10	?	?	?	0101111		
+f86v5.29	N	y	ysheoar	r	4	9	?	1	?	1001111	100	
+f86v5.30	N	o	odaiin	r	5	9	?	?	?	1100	000101	
+f86v5.31	N	t	tol	y	6	10	1	?	?	011110	001	
+f86v5.32	N	d	dshey	r	7	12	?	1	?	111	0100	
+f86v5.33	N	q	qokeey	n	8	10	0	?	?	00011	0	
+f86v5.34	N	o	oteey	m	9	9	1	?	?	111	010	
+f86v5.35	N	y	ychey	n	10	10	?	0	?	1110	10	
+f86v5.36	N	s	shody	m	11	9	?	1	?	1101110	0	
+f86v5.37	N	d	dchol	m	12	8	?	0	?	110	00	
+f86v5.38	N	s	sol	m	13	8	?	?	?	0101	1001	
+f86v3.15	N	t	tshdcsey	?	1	7	1	1	?	0	110	
+f86v3.16	N	d	dcheody	y	2	6	?	0	?	000	100	
+f86v3.17	N	d	dsheody	y	3	6	?	1	?	0	0	
+f86v3.18	N	p	pchedaiin	r	1	7	?	0	?	00	00011	
+f86v3.19	N	d	dchey	m	2	11	?	0	?	10001	00000	
+f86v3.20	N	l	lshodair	y	3	9	?	1	?	000	0000	1
+f86v3.21	N	d	dshedy	y	4	9	?	1	?	0101101	101001	
+f86v3.22	N	y	ytchdy	m	5	5	1	0	?		1	
+f87r.1	O	p	poalshsal	?	1	5	?	1	?	1	10	
+f87r.2	O	d	dcheeckhos	n	2	6	?	0	0	111	0	10
+f87r.3	O	t	tchos	y	3	8	1	0	?	1000	10	1
+f87r.4	O	s	soraiin	y	4	7	?	?	?	0	00	001
+f87r.5	O	d	daiin	r	5	8	?	?	?		00	1001
+f87r.6	O	t	tos	r	6	8	1	?	?	00	1011	
+f87r.7	O	y	yteeodal	n	7	6	1	?	?	000	010	
+f87r.8	O	s	sol	l	8	6	?	?	?	0	1000	
+f87r.9	O	s	sor	y	9	5	?	?	?	1	10	1
+f87r.10	O	s	sho	n	10	5	?	1	?	1	0	11
+f87r.11	O	p	psheodshy	y	1	6	?	1	?		11	
+f87r.12	O	y	ysheees	y	2	5	?	1	?	1111	000	0
+f87r.13	O	k	keor	y	3	6	0	?	?	1	10	0
+f87r.14	O	d	daiin	n	4	7	?	?	?	00	10	1
+f87r.15	O	s	shos	m	5	7	?	1	?		00	00
+f87r.16	O	y	yteeos	n	6	3	1	?	?		00	
+f87v.1	O	p	pcheey	?	1	8	?	0	?	1	1000	
+f87v.2	O	s	schey	r	2	6	?	0	?	0	0	111
+f87v.3	O	y	ycheockhy	h	3	5	?	0	0	011		1
+f87v.4	O	d	dcheecthey	s	4	4	?	0	1	00		1
+f87v.5	O	y	ycheey	y	5	6	?	0	?	0	0	0
+f87v.6	O	d	dcheos	m	6	5	?	0	?	1	10	1
+f87v.7	O	q	qotechoep	y	7	5	1	0	?	00	0	1
+f87v.8	O	s	shoeey	g	8	6	?	1	?	1	1	11
+f87v.9	O	t	techol	l	9	3	1	0	?	1	0	
+f87v.10	O	o	opcheey	l	1	5	?	0	?		000	10
+f87v.11	O	k	kchor	l	2	6	0	0	?	00	0	
+f87v.12	O	y	ytcheo	m	3	8	1	0	?		000	0
+f87v.13	O	k	ksheol	n	4	7	0	1	?	0		
+f87v.14	O	s	san	m	5	7	?	?	?	01		
+f87v.15	O	y	yksho	g	6	6	0	1	?			
+f87v.16	O	s	saiin	m	7	2	?	?	?			1
+f88r.7	O	d	dorsheoy	?	1	8	?	1	?		1100	100
+f88r.8	O	s	sal	d	2	11	?	?	?	0000	101	
+f88r.9	O	o	oain	m	3	11	?	?	?	100	00	
+f88r.10	O	q	qokeol	y	4	9	0	?	?		00000	
+f88r.11	O	y	yokeody	m	5	7	0	?	?	0	001	
+f88r.18	O	k	koaiphhy	m	1	8	0	?	?	1	000	
+f88r.19	O	d	dchey	y	2	8	?	0	?	0000	00	0
+f88r.20	O	d	dsheol	l	3	9	?	1	?	01	000	
+f88r.21	O	t	teol	s	4	9	1	?	?	00	01111	
+f88r.22	O	y	ychey	g	5	6	?	0	?	0	0000	
+f88r.26	O	p	poeeas	l	1	7	?	?	?	000	1	1
+f88r.27	O	q	qokol	y	2	9	0	?	?	00	000	
+f88r.28	O	y	ykar	l	3	10	0	?	?		0001	0
+f88r.29	O	k	kor	y	4	9	0	?	?	000	00000	
+f88r.30	O	y	ykeeey	l	5	7	0	?	?	101	00000	
+f88r.31	O	d	dar	l	6	6	?	?	?	0	000	
+f88v.6	O	t	teodal	?	1	8	1	?	?	00	0110	0
+f88v.7	O	d	dshor	n	2	9	?	1	?	00000	100	
+f88v.8	O	q	qoaiin	m	3	9	?	?	?	000	00000	0
+f88v.9	O	c	choeey	m	4	8	?	0	?	00	000	
+f88v.10	O	d	dar	l	5	4	?	?	?	0	00	
+f88v.15	O	k	kosholda	y	1	8	0	1	?	101		
+f88v.16	O	y	ysheod	n	2	9	?	1	?	000	1100	
+f88v.17	O	q	qokeey	l	3	8	0	?	?	0100	00	0
+f88v.18	O	y	ykeeor	y	4	8	0	?	?	1111	0000	0
+f88v.19	O	o	odoiin	m	5	9	?	?	?	01	100	1
+f88v.20	O	s	sqokeo	y	6	6	0	?	?	1	000	0
+f88v.21	O	t	toairshy	y	1	8	1	1	?	100	000	
+f88v.22	O	d	dairo	n	2	9	?	?	?	010	10	
+f88v.23	O	t	tol	n	3	9	1	?	?	000	100	
+f88v.24	O	d	daiin	d	4	8	?	?	?	000	111	
+f88v.25	O	y	ykeey	r	5	8	0	?	?	1	1000	00
+f88v.26	O	s	saiin	y	6	4	?	?	?	0	001	
+f89r1.6	O	q	qoar	?	1	10	?	?	?	00	10011	
+f89r1.7	O	d	dshody	n	2	9	?	1	?	0	000	10
+f89r1.8	O	q	qokeol	l	3	9	0	?	?	0	0000	1
+f89r1.9	O	y	yshor	m	4	8	?	1	?	00	0	0
+f89r1.10	O	t	tdain	y	5	10	1	?	?	00	0000	0
+f89r1.15	O	t	tcheol	n	1	8	1	0	?		10	
+f89r1.16	O	o	om	m	2	12	?	?	?	00	100000	
+f89r1.17	O	q	qeaiin	y	3	9	?	?	?	100	0	
+f89r1.18	O	d	dals	m	4	7	?	?	?		0	
+f89r1.19	O	p	pshol	l	1	10	?	1	?	0	101	
+f89r1.20	O	d	daim	y	2	9	?	?	?	01	0000	
+f89r1.21	O	t	taiin	m	3	10	1	?	?	1001	10000	
+f89r1.22	O	y	ysheeo	n	4	10	?	1	?	11	1100	0
+f89r1.23	O	d	dain	l	5	6	?	?	?	1	000	
+f89r2.6	O	q	qokcheody	?	1	15	0	0	?	00	000010	0
+f89r2.7	O	c	chos	m	2	16	?	0	?	10	00000000000	0
+f89r2.8	O	t	toy	g	3	15	1	?	?	000	0000	
+f89r2.12	O	p	porechol	y	1	17	?	0	?	11110	110000	
+f89r2.13	O	d	daiin	r	2	18	?	?	?	000000	0010000	
+f89r2.14	O	t	tos	l	3	18	1	?	?	0000000	0000	00
+f89r2.15	O	y	ycheo	y	4	11	?	0	?	000	1	000
+f89r2.22	O	k	kolches	y	1	13	0	0	?	001	11001101	
+f89r2.23	O	d	daiin	y	2	16	?	?	?	00000000	0000	
+f89r2.24	O	y	yokeeol	y	3	14	0	?	?	00000001	000	
+f89r2.25	O	d	doiin	s	4	17	?	?	?	000	10000	
+f89r2.26	O	s	scheor	m	5	16	?	0	?	00000	00000	1
+f89r2.27	O	q	qokol	y	6	18	0	?	?	000	000000	
+f89r2.28	O	o	o	n	7	16	?	?	?	00	0	
+f89v2.7	O	k	kosar	?	1	16	0	?	?	011	100	
+f89v2.8	O	d	daiin	m	2	16	?	?	?	001100	00	00
+f89v2.9	O	y	yched	r	3	15	?	0	?	0	0000000	
+f89v2.10	O	d	dair	y	4	11	?	?	?	0	000000	
+f89v2.15	O	s	sor	m	1	10	?	?	?	1011	1001	
+f89v2.16	O	o	octhos	n	2	13	?	?	1	0000		
+f89v2.18	O	q	qokor	n	4	12	0	?	?	0	0000	11
+f89v2.19	O	t	toar	s	1	12	1	?	?	0001	1111	
+f89v2.20	O	d	dol	n	2	15	?	?	?	000011	01110	
+f89v2.21	O	d	dar	l	3	14	?	?	?	0000000	1	0
+f89v2.22	O	o	ockhody	m	4	12	?	?	0	01	0000	1
+f89v1.5	O	k	koldal	?	1	9	0	?	?		0	1
+f89v1.6	O	d	dor	y	2	10	?	?	?	011	10	101
+f89v1.7	O	q	qokey	l	3	10	0	?	?		0100	1
+f89v1.8	O	s	shockhey	y	4	9	?	1	0	0010	000	
+f89v1.9	O	t	tocheo	r	5	10	1	0	?	0000	000	1
+f89v1.10	O	t	tor	n	6	11	1	?	?	001	1000	1
+f89v1.11	O	o	osheokaiin	m	7	9	0	1	?	00	10	
+f89v1.12	O	q	qokar	r	8	2	0	?	?			
+f89v1.13	O	t	tosheo	n	1	10	1	1	?	00	0110	
+f89v1.14	O	y	ykeey	y	2	11	0	?	?	0000	100	
+f89v1.15	O	d	dcheocy	y	3	10	?	0	?	0101	00	1
+f89v1.16	O	q	qokaiin	y	4	9	0	?	?	0010	00	0
+f89v1.17	O	s	sal	g	5	11	?	?	?	00	11010	0
+f89v1.18	O	q	qokol	y	6	10	0	?	?	00	000	
+f89v1.19	O	s	sar	n	7	10	?	?	?	1000	00	011
+f89v1.20	O	s	sol	y	8	7	?	?	?	00	000	
+f90r1.1	O	p	poleeol	?	1	5	?	?	?	00	00	1
+f90r1.2	O	y	yshol	m	2	6	?	1	?	110	10	
+f90r1.3	O	d	dair	a	3	7	?	?	?	0000	11	
+f90r1.4	O	t	tol	y	4	8	1	?	?	00	0000000	0
+f90r1.5	O	y	ytor	l	5	11	1	?	?	00	01010	0
+f90r1.6	O	t	tol	y	6	9	1	?	?	10010	01001	
+f90r1.7	O	d	dol	y	7	10	?	?	?	000100	0010	1
+f90r1.8	O	k	kor	d	8	10	0	?	?	00000	10	
+f90r2.1	O	t	toealchs	?	1	6	1	0	?	001	11	
+f90r2.2	O	s	saiin	y	2	10	?	?	?	0	00	000
+f90r2.3	O	d	dsheeor	s	3	10	?	1	?	000	0	1
+f90r2.4	O	a	al	r	4	10	?	?	?	00	0	
+f90r2.5	O	y	ychor	s	5	9	?	0	?	0	0	0
+f90r2.6	O	d	daiin	n	6	4	?	?	?	00		
+f90v2.1	O	c	cphdaithy	?	1	9	1	?	?		0111	
+f90v2.2	O	p	podchey	s	2	11	?	0	?	000	0	1
+f90v2.3	O	s	saiin	m	3	10	?	?	?	010	110010	
+f90v2.4	O	t	tchos	m	4	4	1	0	?	10		
+f90v2.5	O	t	tcheody	y	1	9	1	0	?		00101	
+f90v2.6	O	s	sal	r	2	11	?	?	?	000	1100	
+f90v2.7	O	s	shey	y	3	10	?	1	?	111	111100	
+f90v2.8	O	t	teeos	y	4	5	1	?	?	001	0	
+f90v1.1	O	p	pcheor	?	1	10	?	0	?	10	0011100	0
+f90v1.2	O	t	tshor	y	2	10	1	1	?	00	10	11
+f90v1.3	O	d	doiin	y	3	12	?	?	?	11	100	0
+f90v1.4	O	k	kos	y	4	10	0	?	?	00	1000	01
+f90v1.5	O	d	dcheey	y	5	10	?	0	?	00100	01	1
+f90v1.6	O	s	shctheo	s	6	4	?	1	1	0	1	
+f90v1.7	O	k	ksheodal	n	1	7	0	1	?	100111	1011	
+f90v1.8	O	d	daiin	y	2	9	?	?	?	010	0000	1
+f90v1.9	O	s	sheor	m	3	10	?	1	?	00001		
+f90v1.10	O	y	ykeeor	n	4	9	0	?	?	0100	000	
+f90v1.11	O	d	deeocthey	n	5	5	?	?	1	01	11	
+f93r.1	Q	k	kodshol	?	1	8	0	1	?	101	101	1
+f93r.2	Q	y	ycham	r	2	11	?	0	?	11	001011	11
+f93r.3	Q	d	dsho	l	3	10	?	1	?	11	000000	
+f93r.4	Q	s	sol	d	4	7	?	?	?	10110	10100	
+f93r.5	Q	o	ol	g	5	7	?	?	?	01	00	
+f93r.6	Q	t	tor	n	6	7	1	?	?	1	001	
+f93r.7	Q	s	shor	s	7	5	?	1	?		10	
+f93r.8	Q	l	lor	s	8	4	?	?	?		10	
+f93r.9	Q	s	shodam	r	9	4	?	1	?	0	0	10
+f93r.10	Q	y	ychor	l	10	5	?	0	?	0	00	0
+f93r.11	Q	o	okeol	y	11	6	0	?	?	1	1	
+f93r.12	Q	q	qokor	l	12	4	0	?	?	0	101	
+f93r.13	Q	s	shodaiin	m	13	4	?	1	?	10	00	
+f93r.14	Q	y	ychey	s	14	4	?	0	?	0	00	0
+f93r.15	Q	o	ochol	s	15	4	?	0	?		10	
+f93r.16	Q	c	choshy	m	16	3	?	1	?	0	0	0
+f93r.17	Q	t	tcheo	s	17	5	1	0	?		00	1
+f93r.18	Q	o	olkees	y	18	3	0	?	?		11	
+f93r.19	Q	t	tchor	y	19	4	1	0	?	0	11	
+f93r.20	Q	y	ychockhy	y	20	3	?	0	0			1
+f93r.21	Q	d	dol	s	21	4	?	?	?		11	1
+f93r.22	Q	k	kchor	y	22	4	0	0	?	0	0	1
+f93r.23	Q	o	oain	n	23	4	?	?	?	01	1	
+f93r.24	Q	y	ychocthy	s	24	3	?	0	1	11	0	
+f93r.25	Q	y	ysaiin	s	25	3	?	?	?	1	01	
+f93r.26	Q	o	ocheodaiin	y	26	3	?	0	?	1	0	
+f93r.27	Q	q	qokor	r	27	4	0	?	?		0	0
+f93r.28	Q	y	ychor	y	28	5	?	0	?		0	
+f93r.29	Q	d	dain	s	29	4	?	?	?	0	0	11
+f93r.30	Q	s	shodaiin	m	30	3	?	1	?	0	0	1
+f93r.31	Q	o	ol	l	31	4	?	?	?		00	1
+f93r.32	Q	d	dol	d	32	3	?	?	?	0	00	
+f93v.1	Q	p	possheody	?	1	9	?	1	?	11	10001	
+f93v.2	Q	y	yteeody	n	2	9	1	?	?	1110	0	11
+f93v.3	Q	d	dchos	g	3	10	?	0	?	0110	00	0
+f93v.4	Q	s	sol	l	4	10	?	?	?	0010	11000000	
+f93v.5	Q	t	tshoky	r	5	9	0	1	?	11	000	10
+f93v.7	Q	o	oees	m	7	8	?	?	?	0010	001	01
+f93v.8	Q	d	dcho	m	8	10	?	0	?	100	01001	1
+f93v.9	Q	o	odeeeeodl	o	9	10	?	?	?	001	01000	1
+f93v.10	Q	y	ychol	r	10	4	?	0	?		00	0
+f94r.1	Q	t	tchedy	?	1	9	1	0	?	01	010	
+f94r.2	Q	d	dor	r	2	11	?	?	?	000010	0	
+f94r.3	Q	t	todal	n	3	10	1	?	?	000100	010	
+f94r.4	Q	s	shor	y	4	11	?	1	?	0000	00000	
+f94r.5	Q	d	daiin	m	5	9	?	?	?	0000100	0	
+f94r.6	Q	s	saiin	o	6	10	?	?	?	0110	00000	0
+f94r.7	Q	p	pchedar	f	7	10	?	0	?	00	0	
+f94r.8	Q	y	yty	m	8	9	1	?	?	0000	00	
+f94v.1	Q	t	tshedy	?	1	8	1	1	?	0001	0000	
+f94v.2	Q	o	ol	n	2	9	?	?	?	1101101		
+f94v.3	Q	y	yshedy	n	3	9	?	1	?	1101	0	
+f94v.4	Q	d	dchdy	m	4	7	?	0	?	11000	000	
+f94v.5	Q	t	tedain	y	1	8	1	?	?	0001	010000	
+f94v.6	Q	y	ycheeo	m	2	10	?	0	?	0111111	00	
+f94v.7	Q	t	toky	y	3	3	0	?	?	0	1	
+f94v.8	Q	p	pchedaiin	n	1	9	?	0	?	11	100	1
+f94v.9	Q	y	ytar	r	2	11	1	?	?	0001	10	
+f94v.10	Q	o	ol	y	3	12	?	?	?	0111	001	
+f94v.11	Q	t	todaiin	r	4	10	1	?	?	01000	100	1
+f94v.12	Q	d	daiin	y	5	5	?	?	?	0	000	10
+f95r1.1	Q	k	kshdor	?	1	9	0	1	?	01	001	
+f95r1.2	Q	o	ol	n	2	12	?	?	?	00010	00100	
+f95r1.3	Q	t	teodaiin	n	3	8	1	?	?	00000	0000	
+f95r1.4	Q	y	ycheey	n	4	11	?	0	?	000000	0000	
+f95r1.5	Q	y	ytar	y	5	5	1	?	?	10	01	
+f95r1.6	Q	t	tchdor	y	1	10	1	0	?	0010	00001	1
+f95r1.7	Q	y	ykchedy	y	2	9	0	0	?	00010	10000000	
+f95r1.8	Q	o	olkor	m	3	10	0	?	?	000	00000	
+f95r1.9	Q	t	tchdy	d	4	10	1	0	?	110001	000	
+f95r1.10	Q	d	daiin	r	5	9	?	?	?	000	00	00
+f95r1.11	Q	y	ykaiin	s	6	10	0	?	?	000	000	0
+f95r2.1	Q	k	kshedy	?	1	8	0	1	?		0000	0
+f95r2.2	Q	d	daiin	l	2	10	?	?	?	011100	1000	0
+f95r2.3	Q	t	todaiin	m	3	10	1	?	?	0010	000	0
+f95r2.4	Q	d	daiin	m	4	6	?	?	?	10	10	0
+f95r2.5	Q	t	tshod	y	1	9	1	1	?	000	0010	
+f95r2.6	Q	y	y	y	2	11	?	?	?	01000	100	
+f95r2.7	Q	d	dshedy	y	3	9	?	1	?	100011		
+f95r2.8	Q	t	tedy	m	4	9	1	?	?	0001	00100	1
+f95r2.9	Q	p	poiin	m	5	7	?	?	?	0000	10	
+f95v2.1	Q	t	tchody	?	1	9	1	0	?	11	101	
+f95v2.2	Q	s	sol	n	2	11	?	?	?	11010	1000	
+f95v2.3	Q	a	arcsy	y	3	11	?	?	?	100010	10	0
+f95v2.4	Q	d	daiin	y	4	10	?	?	?	00000	11	
+f95v2.5	Q	t	tar	s	5	9	1	?	?	0010	01	
+f95v2.6	Q	d	dain	r	6	8	?	?	?	00	01	
+f95v2.7	Q	q	qokeey	y	7	6	0	?	?	011	0	
+f95v1.1	Q	t	tolteedy	?	1	9	1	?	?	000	10111	1
+f95v1.2	Q	o	okshy	d	2	11	0	1	?	100110110	110	
+f95v1.3	Q	t	tchody	m	3	11	1	0	?	0001	0100	1
+f95v1.4	Q	t	tchedy	l	4	10	1	0	?	01010101	11110	
+f95v1.5	Q	o	otal	y	5	4	1	?	?		10	
+f95v1.6	Q	t	tshdol	y	1	10	1	1	?	001	10110010	
+f95v1.7	Q	d	dshey	m	2	11	?	1	?	00111001	000	
+f95v1.8	Q	d	dchody	y	3	8	?	0	?	100	1000	
+f95v1.9	Q	t	tshey	y	1	10	1	1	?	1000000	110	
+f95v1.10	Q	s	sain	y	2	7	?	?	?	001	1000	
+f95v1.11	Q	p	pshedar	n	1	10	?	1	?	010110	11011	
+f95v1.12	Q	s	sho	n	2	11	?	1	?	10101	10100	1
+f95v1.13	Q	l	lshee	l	3	5	?	1	?	01	0	1
+f96r.1	Q	t	tor	?	1	7	1	?	?		010	0
+f96r.2	Q	y	ytol	r	2	7	1	?	?	1100	1	1
+f96r.3	Q	t	toaiin	y	3	7	1	?	?	01	00	10
+f96r.4	Q	o	or	y	4	8	?	?	?	00	0000010	0
+f96r.5	Q	d	daiin	y	5	7	?	?	?	100	01	1
+f96r.6	Q	l	lor	l	6	7	?	?	?		000	01
+f96r.7	Q	o	oiir	r	7	7	?	?	?	0	00	0010
+f96r.8	Q	y	ykeor	y	8	6	0	?	?	0	010	
+f96r.9	Q	t	todar	n	1	6	1	?	?	0	1100	1
+f96r.10	Q	o	otcho	y	2	6	1	0	?	11	1100	10
+f96r.11	Q	t	teol	y	3	7	1	?	?	00	0100	
+f96r.12	Q	d	dcheor	y	4	8	?	0	?		0000	
+f96r.13	Q	o	oteeo	y	5	3	1	?	?	1	10	
+f96v.1	Q	p	psheoas	?	1	7	?	1	?		11	
+f96v.2	Q	y	ytear	d	2	7	1	?	?	11	000	
+f96v.3	Q	d	dcheoteos	m	3	7	1	0	?	1	00	11
+f96v.4	Q	d	dsheos	n	4	5	?	1	?	1	1	11
+f96v.5	Q	t	tockhy	y	5	5	1	?	0	0	0	10
+f96v.6	Q	y	yteeody	y	6	4	1	?	?	1	0	
+f96v.7	Q	s	sheodal	y	7	4	?	1	?	1	0	
+f96v.8	Q	y	ycheey	l	8	4	?	0	?			0
+f96v.9	Q	e	eol	s	9	4	?	?	?		0	0
+f96v.10	Q	c	ctheor	n	10	4	?	?	1		0	0
+f96v.11	Q	s	sar	y	11	4	?	?	?		0	01
+f96v.12	Q	s	sosar	h	12	3	?	?	?	0	0	
+f96v.13	Q	s	soy	n	13	3	?	?	?		0	
+f99r.15	S	p	pcheody	?	1	9	?	0	?	11	1	
+f99r.16	S	r	raroshy	r	2	11	?	1	?	00	11111	00
+f99r.17	S	d	dcheor	y	3	10	?	0	?	00	000	00
+f99r.18	S	q	qokeor	y	4	10	0	?	?	00	000	00
+f99r.28	S	k	kodaiin	y	1	9	0	?	?	0101	0011	
+f99r.29	S	d	dsheol	l	2	10	?	1	?	0000		0010
+f99r.30	S	t	tol	d	3	9	1	?	?	0000000	00	
+f99r.31	S	c	chees	d	4	7	?	0	?	0110	1	
+f99r.41	S	t	tsheeor	l	1	10	1	1	?	010	0000	01
+f99r.42	S	s	sol	y	2	10	?	?	?	00	110000	1
+f99r.43	S	d	daiin	m	3	11	?	?	?	000	001	0
+f99r.44	S	q	qokey	s	4	10	0	?	?	000	000	00
+f99r.47	S	t	tol	a	1	3	1	?	?	0		1
+f99r.48	S	y	ykeol	y	2	10	0	?	?	00	000	0
+f99r.49	S	o	okeeey	r	3	9	0	?	?	0000		
+f99r.50	S	q	qokeeo	l	4	9	0	?	?	00000	1	
+f99r.51	S	y	yshain	l	5	9	?	1	?	0001	11	1
+f99r.52	S	y	ychor	h	6	6	?	0	?			
+f99v.10	S	s	sol	?	1	10	?	?	?	001	0	00
+f99v.11	S	o	okoiin	n	2	8	0	?	?	100001	00	
+f99v.12	S	q	qokeo	n	3	9	0	?	?	01110	00	0
+f99v.13	S	o	okoraiin	n	4	5	0	?	?	00	1	1
+f99v.21	S	d	doror	m	1	10	?	?	?	0011	1	
+f99v.22	S	d	doiin	l	2	10	?	?	?	100000		1
+f99v.23	S	q	qokeey	n	3	9	0	?	?	00000	0010	
+f99v.24	S	s	shokeeey	m	4	7	0	1	?	000	01	
+f99v.32	S	q	qoteeoy	y	1	9	1	?	?	00000	00	
+f99v.33	S	d	dol	l	2	10	?	?	?	000000	0	0
+f99v.34	S	y	yoiin	y	3	12	?	?	?	00	1	0
+f99v.35	S	o	ol	m	4	6	?	?	?	00	00	
+f99v.37	S	o	oteol	n	1	6	1	?	?	000		1
+f99v.38	S	o	olcheey	y	2	6	?	0	?	00000	1	
+f99v.39	S	d	dor	y	3	6	?	?	?	000	10	0
+f99v.40	S	o	or	l	4	7	?	?	?	000		
+f99v.41	S	q	qockhol	y	5	7	?	?	0	0	1	
+f99v.42	S	o	olsheol	m	6	8	?	1	?	00000		
+f99v.43	S	y	ychol	y	7	2	?	0	?	0		
+f100r.12	S	p	pcheol	?	1	10	?	0	?	1	11010	011
+f100r.13	S	d	dsheor	s	2	9	?	1	?	010	1	1
+f100r.14	S	s	shor	l	3	10	?	1	?	0101010	00	
+f100r.15	S	d	dcheor	o	4	7	?	0	?	00	100	
+f100r.22	S	f	folshody	n	1	9	?	1	?	1	0001	
+f100r.23	S	s	soiin	y	2	12	?	?	?	00	011001	00
+f100r.24	S	s	saiichor	m	3	10	?	0	?	0	11010	0
+f100r.25	S	s	sheor	n	4	10	?	1	?	000	00000	10
+f100r.26	S	y	yaiin	l	5	10	?	?	?	000	000000	
+f100r.27	S	c	chol	l	6	5	?	0	?	1	0000	0
+f100v.14	S	c	cthdeecthy	?	1	9	?	?	1	110	10	0
+f100v.15	S	s	sor	o	2	10	?	?	?	001	00000	
+f100v.16	S	y	ykeeol	s	3	10	0	?	?	000	0010	
+f100v.17	S	c	chockhey	y	4	8	?	0	0	0001	00000	1
+f100v.18	S	t	tocheo	y	5	10	1	0	?	0	0010	0
+f100v.19	S	s	sain	l	6	8	?	?	?	00	000000	0100
+f100v.20	S	y	ycheoky	n	7	8	0	0	?	000	1000	0
+f100v.21	S	s	soral	r	8	10	?	?	?	000	000	
+f100v.22	S	d	daiin	y	9	3	?	?	?	0	00	
+f101r.1	S	p	pcheol	?	1	22	?	0	?	1000	011100000000	0001
+f101r.2	S	d	dol	m	2	23	?	?	?	00000000001	0000010	1
+f101r.3	S	e	etolctheol	n	1	24	1	?	1	01010111	111011110	1
+f101r.4	S	y	ycheeo	m	2	21	?	0	?	000101000	111100	10
+f101r.5	S	d	daiin	n	3	25	?	?	?	0000110	0000000101	1
+f101r.6	S	o	okeeol	m	4	16	0	?	?	001	111101100010	0
+f101r.7	S	c	cphoar	r	1	20	?	?	?	11100	000111000	0
+f101r.8	S	o	olaiin	y	2	25	?	?	?	11000000	00010010	
+f101r.9	S	d	daiin	r	3	23	?	?	?	0001000001	000010000	
+f101r.10	S	k	kor	y	4	10	0	?	?	100	0101	
+f101v.19	S	t	tolchor	?	1	19	1	0	?	10	011000	
+f101v.20	S	o	or	n	2	26	?	?	?	0000	001000	1
+f101v.21	S	y	ycheor	r	3	13	?	0	?	00	000	
+f101v.22	S	k	kshar	y	1	22	0	1	?	010001	11	110
+f101v.23	S	o	oaiin	y	2	26	?	?	?	0000000	000	0
+f101v.24	S	t	teeal	r	3	17	1	?	?	0000	10000000	1
+f101v.25	S	d	daiin	y	1	20	?	?	?	10001	0000010	000110
+f101v.26	S	o	olaiin	r	2	22	?	?	?	00000	00100101	11
+f101v.27	S	s	sol	y	3	21	?	?	?	000	0010000	01
+f102r1.3	S	p	polaiin	?	1	7	?	?	?	11	11	1
+f102r1.4	S	d	dsheody	n	2	8	?	1	?	0000	00	1
+f102r1.5	S	y	ytol	n	3	10	1	?	?	000	110	
+f102r1.6	S	d	daiin	n	4	4	?	?	?	00		
+f102r1.8	S	p	pshodaiin	n	1	8	?	1	?	11	00	
+f102r1.9	S	d	daiin	y	2	8	?	?	?	0100	111	
+f102r1.10	S	y	ycheol	y	3	9	?	0	?	0	100	1
+f102r1.11	S	d	dcheo	y	4	8	?	0	?	00	11	00
+f102r1.13	S	t	teesody	l	1	8	1	?	?	000	011	
+f102r1.14	S	d	doeey	y	2	10	?	?	?	0010	10	
+f102r1.15	S	o	or	n	3	10	?	?	?	0000	01	
+f102r1.16	S	d	ddor	m	4	9	?	?	?	00	0	
+f102r1.17	S	y	ydar	r	5	6	?	?	?		0	0
+f102r2.2	S	l	lsais	?	1	7	?	?	?		00	
+f102r2.3	S	y	ycheor	y	2	6	?	0	?	0	1	
+f102r2.4	S	d	daiin	m	3	8	?	?	?	0	0	0
+f102r2.5	S	t	tor	m	4	8	1	?	?	10	1000	
+f102r2.6	S	d	daiin	y	5	8	?	?	?	0001	0	0
+f102r2.8	S	k	kolor	y	1	9	0	?	?	0	111	
+f102r2.9	S	d	dor	y	2	9	?	?	?	0000	10	0
+f102r2.10	S	s	shockhy	d	3	9	?	1	0	0	0	01
+f102r2.11	S	k	kockhas	y	4	11	0	?	0	00000	10	1
+f102r2.12	S	y	ytchy	y	5	8	1	0	?	00	0	00
+f102r2.16	S	c	cthol	y	1	8	?	?	1	001	00	11
+f102r2.17	S	y	ykeockhey	y	2	10	0	?	0	00000	00	0
+f102r2.18	S	o	okol	y	3	11	0	?	?	000	111	0
+f102r2.19	S	q	qokeod	y	4	10	0	?	?	00000	00	0
+f102r2.20	S	y	ykeey	y	5	7	0	?	?	00	000	
+f102v2.17	S	p	podeesho	?	1	7	?	1	?	1000	1010	0
+f102v2.18	S	o	ocheos	d	2	7	?	0	?	000	01	
+f102v2.19	S	d	dcheo	o	3	9	?	0	?	00	0	
+f102v2.20	S	q	qekeor	n	4	12	0	?	?	00001	001	0
+f102v2.21	S	y	ycheey	?	5	13	?	0	?	0001	00	
+f102v2.22	S	d	doin	s	6	13	?	?	?	000	0010	0
+f102v2.23	S	o	oteo	s	7	6	1	?	?	00	1	
+f102v2.30	S	p	pydaeey	y	1	9	?	?	?	010	01	
+f102v2.31	S	o	oldeey	r	2	9	?	?	?	000	110	0
+f102v2.32	S	d	dar	y	3	12	?	?	?	00	0110	
+f102v2.33	S	q	qokeor	y	4	11	0	?	?	00	100	
+f102v2.34	S	s	sor	n	5	9	?	?	?	0000	11	01
+f102v2.35	S	y	ychor	l	6	10	?	0	?	0000	1110	
+f102v2.36	S	o	okeeor	n	7	9	0	?	?	00000	00	
+f102v2.37	S	t	tchor	r	1	11	1	0	?	000	0	1
+f102v2.38	S	d	dor	r	2	10	?	?	?	0000	001	0
+f102v2.39	S	y	yotaiin	n	3	4	1	?	?	0	00	
+f102v1.7	S	p	poaiin	?	1	9	?	?	?	1	0111	001
+f102v1.8	S	d	daisn	y	2	9	?	?	?	000	000	0
+f102v1.9	S	t	teody	y	3	10	1	?	?	001	100	00
+f102v1.10	S	k	kochor	r	4	10	0	0	?	000	001	
+f102v1.11	S	s	sol	y	5	10	?	?	?	00	00000	
+f102v1.12	S	y	ycheol	y	6	8	?	0	?	0	01000	0
+f102v1.13	S	t	toiin	n	1	10	1	?	?	00	00	
+f102v1.14	S	c	chor	m	2	5	?	0	?	100	0	0
+f102v1.19	S	f	fodaiin	y	1	8	?	?	?	010	1	0
+f102v1.20	S	s	soiin	y	2	9	?	?	?	0010	11	
+f102v1.21	S	q	qoeeody	m	3	9	?	?	?	00	000	
+f102v1.22	S	y	ykchody	m	4	8	0	0	?	010	0000	
+f102v1.23	S	k	ksheody	y	5	8	0	1	?	00	1100	0
+f102v1.24	S	y	ysaiin	a	6	4	?	?	?		0	0
+f103r.1	T	p	pchedal	?	1	13	?	0	?	11110	100111	
+f103r.2	T	d	dain	y	2	15	?	?	?	0010	1001000	
+f103r.3	T	y	yshdain	y	3	14	?	1	?	010010	1000000	0
+f103r.4	T	y	ychedy	m	4	9	?	0	?	00001	00	
+f103r.5	T	p	pocharal	y	1	12	?	0	?	010000010	111	
+f103r.6	T	o	ocheey	y	2	12	?	0	?	00001	111	1
+f103r.7	T	s	sain	m	3	8	?	?	?	00	0111	
+f103r.8	T	d	daroal	y	1	14	?	?	?	000110	00000	
+f103r.9	T	o	oteeos	o	2	14	1	?	?	000110	0111	
+f103r.10	T	d	daiin	m	3	13	?	?	?	001111	00111	
+f103r.11	T	d	dar	n	4	13	?	?	?	11010000	101	
+f103r.12	T	o	oain	y	5	9	?	?	?	1001	111	0
+f103r.13	T	p	podar	y	1	12	?	?	?	100010	10001	0
+f103r.14	T	o	okain	l	2	13	0	?	?	00000	100100	1
+f103r.15	T	q	qotedy	y	3	5	1	?	?	010	11	
+f103r.16	T	d	dshol	n	1	11	?	1	?	00110	101001	
+f103r.17	T	s	sar	y	2	10	?	?	?	00001	10	0
+f103r.18	T	p	polchedy	n	1	10	?	0	?	0010001	011	1
+f103r.19	T	o	okaiin	s	2	12	0	?	?	001000	010	
+f103r.20	T	y	ychain	r	3	7	?	0	?	00	111	0
+f103r.21	T	p	pcheam	r	1	12	?	0	?	00100000	00	
+f103r.22	T	d	dalshy	r	2	11	?	1	?	0011	111000	01
+f103r.23	T	d	daiin	y	3	5	?	?	?		1001	00
+f103r.24	T	t	tchoky	l	1	12	0	0	?	0011110	101	1
+f103r.25	T	d	dar	y	2	12	?	?	?	00001	1000	0
+f103r.26	T	o	oteedy	l	3	7	1	?	?	011	0101	
+f103r.27	T	q	qokechy	s	1	11	0	0	?	000001000	100	
+f103r.28	T	d	deshedy	y	2	11	?	1	?	000010	000	
+f103r.29	T	q	qokechchy	y	3	6	0	0	?	00	1000	
+f103r.30	T	p	pcholkchdy	y	1	9	0	0	?	0010	1100010	0
+f103r.31	T	s	soiin	y	2	11	?	?	?	00001	011100	0
+f103r.32	T	o	okeey	y	3	8	0	?	?	0011	111	1
+f103r.33	T	q	qokeey	n	1	10	0	?	?	0011	00101	0
+f103r.34	T	s	sheod	y	2	3	?	1	?		10	
+f103r.35	T	q	qokeear	n	1	10	0	?	?	000	00110	
+f103r.36	T	o	okool	g	2	8	0	?	?	00010	01	
+f103r.37	T	p	pchedy	y	1	9	?	0	?	0000000	1011	
+f103r.38	T	o	otechedy	y	2	9	1	0	?	0000	1001	100
+f103r.39	T	y	ykeedy	y	3	6	0	?	?	011	11	
+f103r.40	T	q	qokeey	y	1	11	0	?	?	1111	1111	0
+f103r.41	T	c	cheol	m	2	11	?	0	?	1111000	1111	
+f103r.42	T	t	tshey	l	3	4	1	1	?		1010	
+f103r.43	T	t	tar	l	1	11	1	?	?	10000	011111	
+f103r.44	T	o	odeeey	n	2	5	?	?	?	01	111	
+f103r.45	T	q	qokeedy	y	1	9	0	?	?	01101	110	
+f103r.46	T	c	chol	y	2	11	?	0	?	0000	0010	
+f103r.47	T	s	ssheey	n	3	6	?	1	?	00	00	
+f103r.48	T	p	polarar	n	1	9	?	?	?	10000	11000	
+f103r.49	T	o	okeey	m	2	13	0	?	?	000	111	
+f103r.50	T	s	ssheey	m	3	10	?	1	?	0001	1000	
+f103r.51	T	s	saiin	n	4	4	?	?	?	0	010	
+f103r.52	T	p	pchedal	n	1	10	?	0	?	100101	000	
+f103r.53	T	s	sshey	y	2	10	?	1	?	000001	100	
+f103r.54	T	d	dshey	y	3	5	?	1	?	101	0	
+f103v.1	T	p	pol	?	1	12	?	?	?	000001	01	
+f103v.2	T	d	daiin	l	2	11	?	?	?	00111	11100	0
+f103v.3	T	q	qok	r	3	12	0	?	?	01000	0001	1
+f103v.4	T	y	y	n	4	8	?	?	?	00010	0	
+f103v.5	T	p	pcheor	y	1	10	?	0	?	0000010	0100	
+f103v.6	T	d	doin	y	2	11	?	?	?	0000	10110	
+f103v.7	T	d	daiin	m	3	12	?	?	?	1000	100110	
+f103v.8	T	s	sain	y	4	6	?	?	?	00	110	
+f103v.9	T	p	pchal	y	1	11	?	0	?	00110	110100	
+f103v.10	T	o	or	r	2	12	?	?	?	00111	011	
+f103v.11	T	q	qokeedy	y	3	5	0	?	?	000	11	
+f103v.12	T	s	sal	d	1	12	?	?	?	00	111001	
+f103v.13	T	d	dain	m	2	11	?	?	?	1100	1111	
+f103v.14	T	t	teeol	y	1	12	1	?	?	001011	1111	
+f103v.15	T	t	tchedal	m	2	11	1	0	?	1111	100000	
+f103v.16	T	d	doiin	y	3	7	?	?	?	0010	1011	
+f103v.17	T	q	qokeedy	y	1	11	0	?	?	11001	0100	
+f103v.18	T	y	yshear	y	2	10	?	1	?	10	000	0
+f103v.19	T	d	daiin	l	3	7	?	?	?	00	0000	
+f103v.20	T	p	pol	r	1	11	?	?	?	1001010	011	
+f103v.21	T	t	tokain	n	2	10	0	?	?	0100111	111	
+f103v.22	T	o	olshey	l	3	9	?	1	?	0100	111	
+f103v.23	T	y	ycheody	y	4	13	?	0	?	11101	0	
+f103v.24	T	y	ykeey	y	5	12	0	?	?	01110	0	
+f103v.25	T	s	sain	n	6	10	?	?	?	0011111		
+f103v.26	T	y	yteey	m	7	6	1	?	?	0111	11	
+f103v.27	T	p	pcheody	n	1	8	?	0	?	01111	0	
+f103v.28	T	d	daiin	y	2	12	?	?	?	0100	0110	00
+f103v.29	T	o	olcheey	y	3	8	?	0	?	00	0010	1
+f103v.30	T	p	pchear	y	1	10	?	0	?	01	00000	
+f103v.31	T	o	okeey	r	2	11	0	?	?	00	000	00
+f103v.32	T	q	qokeeey	y	3	7	0	?	?	100	0010	
+f103v.33	T	y	yshey	m	1	10	?	1	?	00001	0100	
+f103v.34	T	d	daiin	y	2	10	?	?	?	001	101010	0
+f103v.35	T	q	qol	y	3	10	?	?	?	001101	1110	0
+f103v.36	T	s	saiin	y	4	5	?	?	?	0	111	
+f103v.37	T	o	ol	y	1	11	?	?	?	0001	111110	
+f103v.38	T	o	oteey	r	2	7	1	?	?	0	00000	
+f103v.39	T	p	polshor	y	1	10	?	1	?	0001	10110	
+f103v.40	T	y	yteey	y	2	10	1	?	?	00	1110	0
+f103v.41	T	d	daiin	n	3	12	?	?	?	11	111110	
+f103v.42	T	y	yshey	s	4	7	?	1	?	0	100	
+f103v.43	T	o	orain	y	1	9	?	?	?	010	011000	00
+f103v.44	T	q	qkain	y	2	11	0	?	?	001	101	0
+f103v.45	T	o	okey	o	3	10	0	?	?	01	0011	00
+f103v.46	T	t	tain	y	4	9	1	?	?	0	1000	0
+f104r.1	T	p	pchdar	?	1	11	?	0	?	1	0000100	
+f104r.2	T	o	oar	n	2	11	?	?	?	111	0000	1
+f104r.3	T	d	daiir	m	3	12	?	?	?	101111100	0	1
+f104r.4	T	o	ol	m	4	7	?	?	?	0	100	
+f104r.5	T	k	kchdal	y	1	12	0	0	?	1	10000	
+f104r.6	T	y	ycheeody	d	2	11	?	0	?	00111	000	0
+f104r.7	T	d	dchodees	m	3	11	?	0	?	100	1010	
+f104r.8	T	o	olsheedy	m	4	10	?	1	?	0000001	0	
+f104r.9	T	y	ycheeoy	r	5	5	?	0	?	00	00	
+f104r.10	T	t	tol	m	1	12	1	?	?	0101	00100	1
+f104r.11	T	o	otodchy	r	2	8	1	0	?	00100	10	
+f104r.12	T	t	tshdol	y	1	11	1	1	?	10111	00	1
+f104r.13	T	o	olcheol	m	2	10	?	0	?	00000	0000	
+f104r.14	T	d	daiin	y	3	11	?	?	?	0101	0000	
+f104r.15	T	s	sor	l	4	9	?	?	?	01000	0000	
+f104r.16	T	o	ocheoithey	n	1	9	1	0	?	0111	0011	1
+f104r.17	T	y	ykeeshedy	y	2	9	0	1	?	0100111	000	
+f104r.18	T	d	dcheeokeody	y	3	7	0	0	?	010	01	0
+f104r.19	T	t	toaiin	y	1	12	1	?	?	110001	01001	
+f104r.20	T	d	dsheoy	d	2	12	?	1	?	000	0000	1
+f104r.21	T	d	dsheedy	m	3	5	?	1	?	00	000	
+f104r.22	T	t	tshedar	n	1	12	1	1	?	001	01000000	0
+f104r.23	T	o	ol	m	2	14	?	?	?	000010	100000	0
+f104r.24	T	d	daiin	l	3	9	?	?	?	1000000	000	
+f104r.25	T	s	sar	m	4	11	?	?	?	01	000	000
+f104r.26	T	s	shar	m	5	4	?	1	?	0	11	
+f104r.27	T	p	pchedar	y	1	11	?	0	?	010	0	
+f104r.28	T	o	olcheear	n	2	12	?	0	?	01	01000	
+f104r.29	T	y	ysheo	m	3	9	?	1	?	11	100	
+f104r.30	T	o	okeeo	y	1	10	0	?	?	000001	000	
+f104r.31	T	q	qokeeo	n	2	10	0	?	?	00100	1000000	
+f104r.32	T	y	ysheeody	m	3	11	?	1	?	101000	1010100	
+f104r.33	T	o	okchechy	d	4	10	0	0	?	00000	00000	
+f104r.34	T	p	pchol	y	1	11	?	0	?	0000101	1100	
+f104r.35	T	y	yshoiin	?	2	8	?	1	?		00000	
+f104r.36	T	p	psheody	y	1	10	?	1	?	111100	0100	
+f104r.37	T	o	okaiin	m	2	10	0	?	?	001001	0	
+f104r.38	T	o	okaiin	r	3	5	0	?	?	001	0000	
+f104r.39	T	p	pcholor	y	1	11	?	0	?	011	000	
+f104r.40	T	o	olkeeos	o	2	11	0	?	?	01	00	11
+f104r.41	T	q	qoteey	n	3	10	1	?	?	010010		0
+f104r.42	T	y	y	r	4	3	?	?	?	0	10	
+f104r.43	T	t	tsheodl	r	1	10	1	1	?	0000101	000	
+f104r.44	T	o	okcheochy	l	2	10	0	0	?	00010	00	
+f104r.45	T	d	daiin	m	3	11	?	?	?	1011	00	
+f104v.1	T	p	pchdoiin	?	1	12	?	0	?	10	00000	
+f104v.2	T	y	ychedaiin	m	2	10	?	0	?	11011	00	0
+f104v.3	T	s	shod	m	3	12	?	1	?	1001	00	0
+f104v.4	T	q	qoteedy	l	4	11	1	?	?	0110	000000	
+f104v.5	T	d	dcheol	y	5	5	?	0	?		00	
+f104v.6	T	s	solchd	l	1	13	?	0	?	0001	1100100	
+f104v.7	T	o	o	y	2	11	?	?	?	0	00000000	
+f104v.8	T	t	tchodls	l	1	12	1	0	?	01101	00000	
+f104v.9	T	y	ycheo	o	2	12	?	0	?	10011	0000	
+f104v.10	T	s	shol	l	3	11	?	1	?	011110	0000	
+f104v.11	T	y	ycheedy	y	4	9	?	0	?	000100	000	1
+f104v.12	T	p	polchechy	n	1	13	?	0	?	1111111	000000	
+f104v.13	T	y	ycheol	m	2	11	?	0	?	01011	000000	
+f104v.14	T	y	ytchedy	n	3	7	1	0	?	00	010	
+f104v.15	T	t	tolkshey	l	1	11	0	1	?	001111	000000000	1
+f104v.16	T	d	dcheedy	m	2	12	?	0	?	000	000000	01
+f104v.17	T	y	ycheechy	m	3	11	?	0	?	10011	00000010	
+f104v.18	T	d	dcheeoy	l	4	7	?	0	?	00011	00	
+f104v.19	T	p	pcheor	n	1	13	?	0	?	01010	00001100100	
+f104v.20	T	o	or	l	2	12	?	?	?	01101	10000000	
+f104v.21	T	y	yshor	m	3	6	?	1	?	000	1100	
+f104v.22	T	y	ytchedy	n	1	10	1	0	?	010011	0000010	
+f104v.23	T	t	tchey	l	2	11	1	0	?	011	0000	0
+f104v.24	T	y	ykoiin	l	3	11	0	?	?	10	00000	0
+f104v.25	T	d	dsheey	y	4	11	?	1	?	00	0000	1
+f104v.26	T	y	ysheor	y	5	5	?	1	?		0000	
+f104v.27	T	p	pchoror	s	1	13	?	0	?	0	111100100	
+f104v.28	T	o	olsho	l	2	9	?	1	?	00	00000	
+f104v.29	T	k	kche	y	1	11	0	0	?	0001	10000000	
+f104v.30	T	y	ycheol	m	2	12	?	0	?	0100	0100	
+f104v.31	T	y	ycheoraiin	m	3	8	?	0	?	00	010	1
+f104v.32	T	p	pchedy	y	1	12	?	0	?	0	00000	
+f104v.33	T	y	yteeey	m	2	14	1	?	?	0001	000	
+f104v.34	T	y	ycheo	y	3	8	?	0	?	01000	000	
+f104v.35	T	p	psheodar	o	1	10	?	1	?	111001	101	
+f104v.36	T	s	sar	m	2	6	?	?	?	00	10	
+f104v.37	T	p	posairy	n	1	13	?	?	?	10	010010	
+f104v.38	T	o	okechey	m	2	13	0	0	?	100	000000	
+f104v.39	T	y	ysheey	m	3	15	?	1	?	0000	0100	
+f104v.40	T	q	qokeeey	d	4	7	0	?	?	000	00	
+f104v.41	T	t	tchedy	y	1	10	1	0	?	1101111	000	
+f104v.42	T	o	oteedchey	n	2	11	1	0	?	111	001000	
+f104v.43	T	c	chey	y	3	10	?	0	?	0000010		0
+f104v.44	T	d	daiin	m	4	7	?	?	?	0000	00	
+f105r.1	T	p	paiin	?	1	11	?	?	?	00	000	
+f105r.2	T	d	dshees	y	2	13	?	1	?	10	00000	
+f105r.3	T	o	olshey	y	3	12	?	1	?	011100	000	
+f105r.4	T	y	ykaiin	l	4	11	0	?	?	001011	0	
+f105r.5	T	d	doiin	m	5	9	?	?	?	1111	00	0
+f105r.6	T	p	por	y	1	10	?	?	?	110	101	
+f105r.7	T	y	ysheeody	y	2	10	?	1	?	000	1	
+f105r.8	T	s	sheey	y	3	11	?	1	?	0001	00	
+f105r.9	T	o	oeeolchy	l	4	4	?	0	?	000	0	
+f105r.11	T	p	pdar	y	1	11	?	?	?	110	10000	
+f105r.12	T	y	yaiir	n	2	11	?	?	?	101110	0000	
+f105r.13	T	d	dyteey	y	3	10	1	?	?	0011	0010	
+f105r.14	T	k	kesoar	t	1	11	0	?	?	0000	101	0
+f105r.15	T	l	lksheey	y	2	12	0	1	?	00001	1	
+f105r.16	T	y	yteody	l	3	7	1	?	?	11		
+f105r.17	T	l	lteedy	l	1	11	1	?	?	000000	110	
+f105r.18	T	s	sheoy	y	2	12	?	1	?	01111	0000	
+f105r.19	T	d	dsechey	y	3	10	?	0	?	1001	0	
+f105r.20	T	s	saiin	l	4	13	?	?	?	1001	0	
+f105r.21	T	y	ycheo	m	5	11	?	0	?	000100	100	
+f105r.22	T	o	olkchokeedy	m	6	11	0	0	?	100		
+f105r.23	T	d	dchees	s	7	4	?	0	?		000	
+f105r.24	T	p	pcheor	y	1	13	?	0	?	00	010	0
+f105r.25	T	d	deeedy	m	2	6	?	?	?	0	00	1
+f105r.26	T	p	pdal	s	1	12	?	?	?	00	101000	
+f105r.27	T	d	dair	y	2	7	?	?	?		00	
+f105r.28	T	p	pchsed	y	1	11	?	0	?	100	100	
+f105r.29	T	o	oees	y	2	11	?	?	?	0010	000	0
+f105r.30	T	o	oleedar	m	3	9	?	?	?	11000	00	
+f105r.31	T	k	kodeey	y	1	13	0	?	?	00000	000	
+f105r.32	T	y	ycheochy	y	2	11	?	0	?	0001	00	
+f105r.33	T	o	okeeodair	m	3	9	0	?	?	1011100		
+f105r.34	T	d	dor	d	4	11	?	?	?	0000	0	
+f105r.35	T	y	ypchedy	m	1	13	?	0	?	000100	00	
+f105r.36	T	d	dyteey	y	2	11	1	?	?	11111111	0	
+f105v.1	T	p	polairy	?	1	9	?	?	?	0	0000	
+f105v.2	T	y	ysheod	y	2	12	?	1	?	0010111	1000	
+f105v.3	T	d	dshedy	r	3	11	?	1	?	1010011	0	
+f105v.4	T	o	olkeeol	n	4	8	0	?	?	00	000	
+f105v.5	T	p	pchedal	n	1	10	?	0	?	00	0000	
+f105v.6	T	d	dcheo	m	2	13	?	0	?	111	0	0
+f105v.7	T	y	ycheeo	g	3	7	?	0	?	0100	0	
+f105v.8	T	f	fodal	r	1	11	?	?	?	00	010000	
+f105v.9	T	l	lcheey	r	2	13	?	0	?	0110	00	0
+f105v.10	T	y	ykeey	m	3	14	0	?	?	0000	00	
+f105v.11	T	r	roees	m	4	12	?	?	?	010	01	00
+f105v.12	T	y	ysheedy	y	5	12	?	1	?	0001111		
+f105v.13	T	s	saiin	m	6	8	?	?	?	01000	00	
+f105v.14	T	p	pchedaiin	l	1	10	?	0	?	0001	0000	0
+f105v.15	T	y	ycheey	y	2	12	?	0	?	00110	000	
+f105v.16	T	d	daiin	r	3	12	?	?	?	001	000	
+f105v.17	T	o	olr	m	4	8	?	?	?	000	0	
+f105v.18	T	p	pchor	n	1	10	?	0	?	00010	0000	
+f105v.19	T	y	ycheey	m	2	11	?	0	?	10100	00	
+f105v.20	T	p	porair	m	1	12	?	?	?	110	000000	
+f105v.21	T	y	ykeeo	m	2	9	0	?	?	01000	10	
+f105v.22	T	d	daiin	m	3	6	?	?	?	0	000	
+f105v.23	T	t	tcholkaiin	y	1	10	0	0	?	00	010	
+f105v.24	T	a	alcheey	m	2	8	?	0	?	0110	0	0
+f105v.25	T	k	kchdaldy	n	1	11	0	0	?	1	000	
+f105v.26	T	l	lkl	l	2	12	0	?	?	11100	100	
+f105v.27	T	s	sheoe	y	3	10	?	1	?	01001	00	
+f105v.28	T	o	oeoar	y	4	6	?	?	?	1		
+f105v.29	T	t	tdol	n	1	11	1	?	?	1100	10	
+f105v.30	T	d	dchedy	m	2	12	?	0	?	011101	0	
+f105v.31	T	y	ychtaiis	y	3	9	1	0	?	101	00	
+f105v.32	T	p	poar	n	1	11	?	?	?	001		
+f105v.33	T	l	lsheody	y	2	12	?	1	?	111100		
+f105v.34	T	s	sheeo	l	3	11	?	1	?	00100	00	
+f105v.35	T	d	doee	n	4	11	?	?	?	00110	00001	
+f105v.36	T	l	laiin	d	5	10	?	?	?	011	100	0
+f105v.37	T	y	yshey	y	6	12	?	1	?	0010	1001	0
+f105v.38	T	c	cheody	y	7	4	?	0	?	0	1	
+f106r.1	T	p	pshdar	?	1	11	?	1	?	10010111	110101	
+f106r.2	T	s	shedchy	y	2	12	?	0	?	11011	00100000	
+f106r.3	T	d	dshes	d	3	5	?	1	?	01	0000	
+f106r.4	T	p	pcheo	s	1	12	?	0	?	0000	001000	
+f106r.5	T	y	ysheor	m	2	12	?	1	?	00000	000	0
+f106r.6	T	s	shor	m	3	11	?	1	?	010000	1000	
+f106r.7	T	o	olched	y	4	7	?	0	?	00	010	
+f106r.8	T	p	porarchy	s	1	10	?	0	?	011110	1	
+f106r.9	T	y	ychor	m	2	7	?	0	?	00	0000	
+f106r.10	T	p	pshoair	r	1	9	?	1	?	0000110	100	
+f106r.11	T	s	sar	y	2	12	?	?	?	00000	00000	
+f106r.12	T	o	okeey	g	3	5	0	?	?	00	00	
+f106r.13	T	p	pcheol	y	1	12	?	0	?	0101	1100	
+f106r.14	T	y	ychol	l	2	8	?	0	?	0110	000	
+f106r.15	T	p	podaroar	r	1	9	?	?	?	1110	0100000	
+f106r.16	T	s	sain	m	2	12	?	?	?	0001	000	
+f106r.17	T	y	yochor	m	3	7	?	0	?	0	10	0
+f106r.18	T	k	kshed	r	1	11	0	1	?	010011	110000	
+f106r.19	T	o	otchedy	y	2	10	1	0	?	000011	1000	
+f106r.20	T	y	ytaiin	y	3	10	1	?	?	000	01000	
+f106r.21	T	o	olkeedy	n	4	6	0	?	?	000	000	
+f106r.22	T	t	tshodair	n	1	10	1	1	?	00	0000	
+f106r.23	T	y	ychedy	y	2	10	?	0	?	001	10	0
+f106r.24	T	p	podshedy	r	1	9	?	1	?	001010	0000000	
+f106r.25	T	s	soraiin	m	2	11	?	?	?	0000	00110	
+f106r.26	T	y	ycheeo	n	3	2	?	0	?	0		
+f106r.27	T	t	tcheoko	y	1	10	0	0	?	000	10000	
+f106r.28	T	o	okaiin	y	2	12	0	?	?	00	000000	
+f106r.30	T	y	ycheeo	l	3	12	?	0	?	000	0111	
+f106r.31	T	y	yshar	m	4	6	?	1	?	00	00	
+f106r.32	T	p	poral	n	1	10	?	?	?	00101	1000	0
+f106r.33	T	y	ycheol	y	2	9	?	0	?	0000	010	
+f106r.34	T	t	tcheorsho	y	1	10	1	1	?	01	100000	
+f106r.35	T	o	okaiin	n	2	5	0	?	?	00	000	
+f106r.36	T	p	psheodalo	y	1	10	?	1	?	1101	111	
+f106r.37	T	t	tchodaiin	y	2	3	1	0	?	1	00	
+f106r.38	T	p	pshodaiin	y	1	9	?	1	?	111	0110100	
+f106r.39	T	y	ycheool	l	2	11	?	0	?	00	00000	
+f106r.40	T	s	shaiin	l	3	11	?	1	?	000	11100	
+f106r.41	T	d	dair	y	4	8	?	?	?		110001	
+f106r.42	T	p	pcheodar	y	1	10	?	0	?	00111	110101	
+f106r.43	T	d	daiiral	r	2	11	?	?	?	100101	100	
+f106r.44	T	d	dshedy	s	3	10	?	1	?	111110	0000	
+f106r.45	T	y	ysheedal	m	4	9	?	1	?	00100000	0	
+f106r.46	T	s	sotchdaiin	l	5	9	1	0	?	10000	10	
+f106r.47	T	y	ycheoar	l	6	6	?	0	?	0000	00	
+f106v.1	T	f	fsheda	?	1	12	?	1	?	1100	00	
+f106v.2	T	d	daiin	r	2	13	?	?	?	11000	100110	
+f106v.3	T	y	yshedaiin	y	3	12	?	1	?	011	100000	0
+f106v.4	T	y	ycheoto	y	4	8	1	0	?	0	10000	1
+f106v.5	T	t	tshoar	m	1	12	1	1	?	01	10000	1
+f106v.6	T	d	daiin	y	2	10	?	?	?	000100	101101	
+f106v.7	T	s	soy	o	3	12	?	?	?	001	110110	
+f106v.8	T	o	oraiin	r	4	5	?	?	?	1	0	
+f106v.9	T	t	tshodaiin	n	1	11	1	1	?	0010	110001	
+f106v.10	T	y	ysheody	m	2	7	?	1	?	111	00	
+f106v.11	T	t	tchdys	y	1	12	1	0	?	101110	010101	
+f106v.12	T	y	ycheey	m	2	11	?	0	?	100011	0000	
+f106v.13	T	o	olkeeal	m	3	12	0	?	?	0100	00101	
+f106v.14	T	s	schedy	m	4	7	?	0	?	0	010	
+f106v.15	T	k	kcheo	m	1	11	0	0	?	010100	101010	
+f106v.16	T	s	sarar	y	2	11	?	?	?	01111	010100	
+f106v.17	T	s	salar	m	3	5	?	?	?	0	10	
+f106v.18	T	p	pshodalos	l	1	10	?	1	?	0001	11011	
+f106v.19	T	d	dar	y	2	9	?	?	?	111	10	
+f106v.20	T	p	polchs	n	1	9	?	0	?	00000	101110	
+f106v.21	T	y	ycheo	n	2	7	?	0	?	000	0010	
+f106v.22	T	t	tshod	y	1	10	1	1	?	00000	011111	
+f106v.23	T	o	olkalol	m	2	11	0	?	?	0100	10000	
+f106v.24	T	s	saraiin	n	3	10	?	?	?	000	10000	
+f106v.25	T	s	sar	y	4	6	?	?	?	0	1010	
+f106v.26	T	t	tar	l	1	12	1	?	?	0001	10010000	
+f106v.27	T	o	olcheo	y	2	7	?	0	?	10	11	
+f106v.28	T	p	psheody	r	1	11	?	1	?	00111101	10	
+f106v.29	T	y	ycheey	y	2	11	?	0	?	1111	00000	
+f106v.30	T	o	otaiin	m	3	9	1	?	?	0010010	01	
+f106v.31	T	s	sheeey	y	4	5	?	1	?	0	100	
+f106v.32	T	t	tolos	m	1	11	1	?	?	00	1100	
+f106v.33	T	c	choaiin	m	2	8	?	0	?	1	000	
+f106v.34	T	p	pchodaiin	y	1	12	?	0	?	00111	010	1
+f106v.35	T	s	shody	m	2	11	?	1	?	00000	100100	00
+f106v.36	T	s	sol	l	3	4	?	?	?	00	10	
+f106v.37	T	p	pyoaly	n	1	12	?	?	?	01	00110	
+f106v.38	T	o	okcheody	r	2	10	0	0	?	0100001	00	
+f106v.39	T	q	qokaiin	y	3	4	0	?	?	01	0	
+f106v.40	T	k	ko	l	1	11	0	?	?	010	100000	
+f106v.41	T	o	otedy	r	2	9	1	?	?	010111	00	
+f106v.42	T	p	pychal	y	1	11	?	0	?	100100	1000	
+f106v.43	T	c	chedy	y	2	12	?	0	?	000000	000	1
+f106v.44	T	c	cthey	y	3	12	?	?	1	0001111	000	
+f106v.45	T	y	ysoir	y	4	11	?	?	?	01111	000	
+f106v.46	T	y	ytar	y	5	11	1	?	?	00000	00000	
+f106v.47	T	d	dcheoain	s	6	2	?	0	?	0	1	
+f107r.1	T	p	pchdlar	?	1	10	?	0	?	00101111	10	
+f107r.2	T	d	dchey	r	2	13	?	0	?	1101	100	0
+f107r.3	T	o	olcheey	r	3	8	?	0	?	0100	10	
+f107r.4	T	t	teeody	n	1	12	1	?	?	10111000	0000	
+f107r.5	T	o	olkchedy	y	2	10	0	0	?	1100000	0000	
+f107r.6	T	o	okcheey	r	3	11	0	0	?	011101	0000	
+f107r.7	T	y	ytaiin	m	4	6	1	?	?	1001	0000	0
+f107r.8	T	t	torshor	y	1	10	1	1	?	1000000	1	
+f107r.9	T	o	okoiin	y	2	11	0	?	?	100000	100000	
+f107r.10	T	y	yteedy	n	3	11	1	?	?	000	0100	
+f107r.11	T	c	cheeo	m	4	12	?	0	?	0100001	0	
+f107r.12	T	y	ychol	m	5	5	?	0	?		0	
+f107r.13	T	p	polchls	l	1	10	?	0	?	0011	10111	
+f107r.14	T	c	cthedy	l	2	12	?	?	1	1101	10000	
+f107r.15	T	y	ychol	n	3	10	?	0	?	100	011	0
+f107r.16	T	t	tolshosor	l	1	10	1	1	?	01101	01	
+f107r.17	T	s	sair	m	2	4	?	?	?		00	
+f107r.18	T	p	poalosy	y	1	11	?	?	?	10	1101	
+f107r.19	T	o	oaiin	l	2	12	?	?	?	0	1000	
+f107r.20	T	t	tcheol	y	3	2	1	0	?	0	0	
+f107r.21	T	t	taror	y	1	11	1	?	?	0010000	1	
+f107r.22	T	y	yksheol	n	2	11	0	1	?	00100	11	
+f107r.23	T	c	chodaiin	y	3	3	?	0	?		10	
+f107r.24	T	p	pal	n	1	12	?	?	?	0000000	000	
+f107r.25	T	y	ycheain	y	2	11	?	0	?	0000	000000	
+f107r.26	T	o	olcheor	m	3	8	?	0	?	010	1000	
+f107r.27	T	p	podar	y	1	10	?	?	?	010	00000	
+f107r.28	T	k	kar	l	2	12	0	?	?	10000	00100	
+f107r.29	T	o	olkeeo	l	3	4	0	?	?	0	1	
+f107r.30	T	p	pair	l	1	10	?	?	?	000000	10	
+f107r.31	T	d	daiin	y	2	13	?	?	?	0000	101100	
+f107r.33	T	y	yaiin	y	4	11	?	?	?	000000	00000	
+f107r.34	T	p	pairar	l	1	11	?	?	?	011011	0	
+f107r.35	T	d	daiin	m	2	11	?	?	?	00010	100	
+f107r.36	T	d	dar	m	3	12	?	?	?	000000	00000	
+f107r.37	T	y	ychkl	r	4	5	0	0	?	00	00	0
+f107r.38	T	p	poaral	n	1	9	?	?	?	1101	0000	
+f107r.39	T	t	tair	y	2	12	1	?	?	000	000000	
+f107r.40	T	l	lolkaiin	y	3	10	0	?	?	000100	00	
+f107r.41	T	q	qokain	l	4	6	0	?	?	011		0
+f107r.42	T	p	pcholky	m	1	11	0	0	?	010010	00	
+f107r.43	T	o	okeear	m	2	10	0	?	?	100111	1000	
+f107r.44	T	y	ycheodain	m	3	4	?	0	?	000		
+f107r.45	T	t	todky	n	1	11	0	?	?	000011	00	0
+f107r.46	T	s	sar	m	2	12	?	?	?	011010	00	
+f107r.47	T	o	okain	l	3	5	0	?	?		0	
+f107r.48	T	f	faiiral	l	1	12	?	?	?	0010011011	0	
+f107r.49	T	o	o	m	2	10	?	?	?	00100111	000	
+f107r.50	T	c	chain	y	3	12	?	0	?	011101	000	
+f107r.51	T	s	sar	r	4	10	?	?	?	11101	000	
+f107v.1	T	k	kaisar	?	1	11	0	?	?	01001001	0000	
+f107v.2	T	d	daiin	y	2	13	?	?	?	001110	00	0
+f107v.3	T	s	sain	l	3	13	?	?	?	000010	10	
+f107v.4	T	d	dain	y	4	7	?	?	?	00010	001	1
+f107v.5	T	t	tol	n	1	11	1	?	?	11111	10000	0
+f107v.6	T	p	paiin	m	2	11	?	?	?	000010000		
+f107v.7	T	t	taiin	y	3	4	1	?	?	0	00	0
+f107v.8	T	p	polcheolkain	n	1	9	0	0	?	0000111	0	
+f107v.9	T	s	saiin	m	2	11	?	?	?	000000011	1	
+f107v.10	T	s	shodaiin	y	3	7	?	1	?	0001	101	
+f107v.11	T	t	tshedy	y	1	10	1	1	?	0000111	1000	
+f107v.12	T	q	qokeey	y	2	11	0	?	?	000101	0010	
+f107v.13	T	y	ycheey	m	3	10	?	0	?	0010100	1	0
+f107v.14	T	d	daiin	m	4	10	?	?	?	0000000	100	
+f107v.15	T	s	solain	l	5	9	?	?	?	0000011	00	1
+f107v.16	T	p	parair	y	1	10	?	?	?	0010100	0	
+f107v.17	T	s	saiin	y	2	11	?	?	?	000000	000	0
+f107v.18	T	q	qokain	m	3	10	0	?	?	000010	000	
+f107v.19	T	s	soral	l	4	6	?	?	?	000	00	
+f107v.20	T	p	palar	n	1	10	?	?	?	00000	0000	
+f107v.21	T	t	taiin	m	2	13	1	?	?	0000011	00	
+f107v.22	T	d	dor	l	3	6	?	?	?	0	00	
+f107v.23	T	p	palchar	r	1	10	?	0	?	0000110	000	
+f107v.24	T	d	dain	y	2	5	?	?	?	00	0	
+f107v.25	T	k	kaolkar	n	1	12	0	?	?	0000110	00	
+f107v.26	T	o	oraiin	m	2	11	?	?	?	00100	10	
+f107v.27	T	d	dal	y	3	11	?	?	?	00000100	01110	
+f107v.28	T	y	ycheor	m	4	4	?	0	?		00	
+f107v.29	T	t	tolkeeedy	n	1	9	0	?	?	000111	001	1
+f107v.30	T	o	okain	m	2	11	0	?	?	0010000	00	
+f107v.31	T	s	sokod	y	3	7	0	?	?	000	00	
+f107v.32	T	t	toy	y	1	9	1	?	?	0011000	0	
+f107v.33	T	o	orain	m	2	10	?	?	?	000	00	
+f107v.34	T	d	dyair	y	3	6	?	?	?	0	001	
+f107v.35	T	p	polchedy	y	1	10	?	0	?	00000	010	1
+f107v.36	T	t	tol	l	2	10	1	?	?	0000	001	
+f107v.37	T	p	poraiin	n	1	10	?	?	?	000001	00	
+f107v.38	T	d	dain	y	2	9	?	?	?	00000110	00	
+f107v.39	T	o	okain	n	3	10	0	?	?	000	00	
+f107v.40	T	c	chokeey	y	4	6	0	0	?	00		
+f107v.41	T	p	pokar	y	1	11	0	?	?	00010000	00	
+f107v.42	T	o	orain	n	2	3	?	?	?	0		
+f107v.43	T	p	pol	n	1	11	?	?	?	000000	0000	0
+f107v.44	T	k	kaiech	y	2	6	0	0	?	00		
+f107v.45	T	p	porain	y	1	10	?	?	?	000000	010	
+f107v.46	T	s	soain	l	2	12	?	?	?	01100	00	
+f107v.47	T	y	ycheey	n	3	10	?	0	?	0010000		
+f107v.48	T	o	oteedy	n	4	11	1	?	?	00011	000	
+f107v.49	T	y	ycheo	l	5	8	?	0	?	00	00	
+f108r.1	T	t	teodeear	?	1	10	1	?	?	10010	000	
+f108r.2	T	q	qokeedy	y	2	11	0	?	?	001110	00100	0
+f108r.3	T	c	cheodchy	y	3	11	?	0	?	10100100	00	0
+f108r.4	T	y	ychedaiin	l	4	7	?	0	?	010	1001	
+f108r.5	T	t	tchokedy	y	1	11	0	0	?	100011	010000	
+f108r.6	T	o	ol	l	2	13	?	?	?	0000110	0100	
+f108r.7	T	o	okchey	y	3	11	0	0	?	000000	000000	
+f108r.8	T	p	pochedy	y	1	12	?	0	?	0000001	11000	
+f108r.9	T	c	cthey	m	2	12	?	?	1	00110	00	0
+f108r.10	T	t	taiin	y	3	11	1	?	?	011100001	10	
+f108r.11	T	t	teodeey	y	1	12	1	?	?	011001	0	
+f108r.12	T	t	tshey	y	2	11	1	1	?	00000	000	
+f108r.13	T	y	ykeey	m	3	5	0	?	?			
+f108r.14	T	p	polchal	n	1	11	?	0	?	0001	11001	
+f108r.15	T	o	orain	d	2	11	?	?	?	000	0000	0
+f108r.16	T	s	saithy	n	3	6	1	?	?	0	0	0
+f108r.17	T	f	fcheokair	n	1	10	0	0	?	0001	000	
+f108r.18	T	o	okeedy	m	2	10	0	?	?	000000	00	
+f108r.19	T	d	dchedy	y	3	11	?	0	?	000011	1000	
+f108r.20	T	d	dain	m	4	7	?	?	?	000	000	
+f108r.21	T	q	qolshy	y	1	10	?	1	?	000110	110	
+f108r.22	T	d	dcheol	m	2	12	?	0	?	0100	110	
+f108r.23	T	y	ykeeol	m	3	4	0	?	?	0	00	
+f108r.24	T	f	folaiin	n	1	12	?	?	?	0001010	100	
+f108r.25	T	y	ycheeor	n	2	12	?	0	?	000	0000	
+f108r.26	T	d	dair	l	3	11	?	?	?	00100110	00	
+f108r.27	T	y	ychedain	y	4	10	?	0	?	00000	000	
+f108r.28	T	s	sain	y	5	5	?	?	?	000		
+f108r.29	T	p	polchedy	n	1	9	?	0	?	00011101	0	
+f108r.30	T	y	ykeol	m	2	8	0	?	?	0000	000	
+f108r.31	T	k	keol	n	1	10	0	?	?	00011000	1	
+f108r.32	T	y	ykedar	l	2	12	0	?	?	001011	01	
+f108r.33	T	s	solkedy	d	3	10	0	?	?	0000000	000	
+f108r.34	T	y	ycheol	r	4	4	?	0	?	00	0	0
+f108r.35	T	p	pychory	n	1	10	?	0	?	00	0010000	
+f108r.36	T	o	okechy	y	2	9	0	0	?	0001	0000	
+f108r.37	T	t	tchedy	y	1	12	1	0	?	0000000	000	
+f108r.38	T	d	dcheeody	m	2	6	?	0	?	01	00	
+f108r.39	T	p	porol	y	1	11	?	?	?	10111110	01	
+f108r.40	T	o	okar	y	2	11	0	?	?	00000	000	0
+f108r.41	T	s	sheedain	m	1	10	?	1	?	0010000	010	
+f108r.42	T	o	okeey	y	2	10	0	?	?	000001	00	
+f108r.43	T	o	olkeoy	s	3	11	0	?	?	0000	00	0
+f108r.44	T	y	ychey	m	4	6	?	0	?	01	000	
+f108r.45	T	d	dain	y	1	11	?	?	?	000000	100	0
+f108r.46	T	y	yteedy	l	2	10	1	?	?	001000	00	
+f108r.47	T	y	yched	l	3	11	?	0	?	00100	010	0
+f108r.48	T	p	pcheedy	m	1	11	?	0	?	0001000	0	
+f108r.49	T	o	oteedy	y	2	10	1	?	?	0000000	00	
+f108r.50	T	q	qokeedy	y	3	10	0	?	?	00000	000	
+f108v.1	T	p	pchedal	?	1	12	?	0	?	0100111	0	
+f108v.2	T	d	daiin	l	2	11	?	?	?	001000	100	0
+f108v.3	T	s	ssheedal	m	3	10	?	1	?	0000011	00	
+f108v.4	T	d	dchedy	l	4	8	?	0	?	0110	1	
+f108v.5	T	p	polaiin	y	1	10	?	?	?	0010000	0	
+f108v.6	T	o	oeeedain	m	2	10	?	?	?	010000	00	
+f108v.7	T	p	pchedaiin	?	1	11	?	0	?	01000101		
+f108v.8	T	y	ysheedy	m	2	10	?	1	?	01000011	0	
+f108v.9	T	q	qokeeo	y	3	10	0	?	?	000	00100	1
+f108v.10	T	o	ol	y	4	12	?	?	?	0001	0110	01
+f108v.11	T	s	sain	m	5	10	?	?	?	000001	011	
+f108v.12	T	t	tshedky	y	1	12	0	1	?	0100001	111	0
+f108v.13	T	d	daiin	m	2	11	?	?	?	000000	00	0
+f108v.14	T	q	qokeey	r	3	8	0	?	?	0	00	
+f108v.15	T	p	pcheor	y	1	9	?	0	?	00001	111	
+f108v.16	T	o	okeey	y	2	11	0	?	?	00001001	110	
+f108v.17	T	q	qokeey	n	3	11	0	?	?	001001	0101	
+f108v.18	T	o	okeey	m	4	12	0	?	?	0000	00	
+f108v.19	T	q	qokeeol	m	5	3	0	?	?		00	
+f108v.20	T	p	polkeedal	m	1	10	0	?	?	01111	1001	
+f108v.21	T	d	daiin	l	2	11	?	?	?	000111	10000	
+f108v.22	T	d	daiin	d	3	12	?	?	?	01	11110	
+f108v.23	T	q	qokeeor	l	4	12	0	?	?	0011	0000	10
+f108v.24	T	d	daiin	y	5	12	?	?	?	0010	0010	0
+f108v.25	T	s	sheeol	m	6	12	?	1	?	00000	00	1
+f108v.26	T	s	sair	l	7	14	?	?	?	0000	010	
+f108v.27	T	s	sal	s	8	13	?	?	?	00000	000	
+f108v.28	T	p	pororaiin	m	1	13	?	?	?	0010	110	
+f108v.29	T	d	dar	l	2	7	?	?	?	0	0000	
+f108v.30	T	p	pol	m	1	12	?	?	?	0001111	101	
+f108v.31	T	o	ol	y	2	11	?	?	?	0011000	010	0
+f108v.32	T	d	dain	m	3	10	?	?	?	00010	1100	
+f108v.33	T	s	sain	m	4	12	?	?	?	01000	0010	
+f108v.34	T	t	tol	y	1	12	1	?	?	0110000	10000	
+f108v.35	T	d	daiin	y	2	10	?	?	?	00001	00100	
+f108v.36	T	d	daiin	m	3	14	?	?	?	0001	100000	
+f108v.37	T	s	sain	s	4	11	?	?	?	0000	11111	0
+f108v.38	T	d	dsheol	m	5	10	?	1	?	0000011	01	0
+f108v.39	T	s	sain	m	6	14	?	?	?	01	00000	
+f108v.40	T	d	daiin	l	7	10	?	?	?	00010011	1	
+f108v.41	T	d	dshedy	n	8	11	?	1	?	100011	01110	0
+f108v.42	T	y	ycheain	n	9	10	?	0	?	000001	000	
+f108v.43	T	s	shodain	y	10	9	?	1	?	10010	010000	
+f108v.44	T	y	yshey	m	11	13	?	1	?	0010	111100	
+f108v.45	T	s	sheol	g	12	11	?	1	?	00000	1011	
+f108v.46	T	s	saiin	l	13	12	?	?	?	000000	100	
+f108v.47	T	y	ycheey	l	14	10	?	0	?	000000	100	
+f108v.48	T	d	dair	y	15	11	?	?	?	000	0001	10
+f108v.49	T	s	saiin	y	16	12	?	?	?	000000	0000	0
+f108v.50	T	d	dsheey	m	17	12	?	1	?	1100100	000	0
+f108v.51	T	s	ssheodain	y	18	11	?	1	?	0000000	100	
+f108v.52	T	s	saiin	r	19	11	?	?	?	00000	0000	
+f111r.1	T	k	kcholchdar	?	1	11	0	0	?	10	100011111	
+f111r.2	T	d	doiin	y	2	12	?	?	?	000011	11100	1
+f111r.3	T	d	dsheedy	m	3	11	?	1	?	000000	0000	0
+f111r.4	T	s	saiin	m	4	13	?	?	?	10000	010	1
+f111r.5	T	s	saiin	l	5	7	?	?	?	0001	11100	
+f111r.6	T	d	dain	n	1	13	?	?	?	000101	101000	
+f111r.7	T	s	sshedy	y	2	13	?	1	?	01011	0001	1
+f111r.8	T	d	daiin	m	3	12	?	?	?	001001	00010	0
+f111r.9	T	y	ycheeodain	y	4	12	?	0	?	00001	0000	
+f111r.10	T	y	ykeedaiin	m	5	12	0	?	?	00001	1100	
+f111r.11	T	d	dshey	y	6	13	?	1	?	00100	0110	
+f111r.12	T	d	dsheeo	m	7	11	?	1	?	010101	0110	
+f111r.13	T	q	qosheo	m	8	15	?	1	?	01	010100	
+f111r.14	T	d	dchedar	n	9	12	?	0	?	10111	01000	
+f111r.15	T	s	sheeodar	y	10	12	?	1	?	11111	1100	
+f111r.16	T	d	dched	m	11	12	?	0	?	001111010	11111	
+f111r.17	T	o	otes	y	12	12	1	?	?	1000101	01000	
+f111r.18	T	d	daiin	m	13	12	?	?	?	101000	10000	1
+f111r.19	T	s	saiin	d	14	11	?	?	?	0000011	0000	1
+f111r.20	T	q	qokeey	y	15	13	0	?	?	010000	0000	1
+f111r.21	T	d	daiin	m	16	16	?	?	?	011011	10010	
+f111r.22	T	s	ssheo	y	17	12	?	1	?	0100000	000	01
+f111r.23	T	d	dshey	y	18	10	?	1	?	00000000	111100	0
+f111r.24	T	s	sain	y	19	14	?	?	?	00010	0000000	0
+f111r.25	T	s	so	m	20	13	?	?	?	01000	100	
+f111r.26	T	s	soaiin	y	21	11	?	?	?	11001	1010	1
+f111r.27	T	d	dar	n	22	13	?	?	?	0010010	1000	
+f111r.28	T	q	qokeeol	l	23	12	0	?	?	000011	10110	
+f111r.29	T	s	salkeedy	m	24	13	0	?	?	000001	000	0
+f111r.30	T	q	qockhedy	d	25	11	?	?	0	011000	00000	
+f111r.31	T	s	sheotchedy	n	26	9	1	0	?	000000	11100	1
+f111r.32	T	d	dsheeoteey	y	27	9	1	1	?	0011100	0000	
+f111r.33	T	q	qoeeeo	y	28	13	?	?	?	00000	000	
+f111r.34	T	t	teo	l	29	13	1	?	?	00000001		
+f111r.35	T	y	ychedl	s	30	5	?	0	?			
+f111r.36	T	p	polal	m	1	10	?	?	?	0	10000000	
+f111r.37	T	d	dain	l	2	12	?	?	?	00000001	000	0
+f111r.38	T	d	dched	y	3	12	?	0	?	001001	000	1
+f111r.39	T	s	saiin	n	4	10	?	?	?	010000	010000	0
+f111r.40	T	s	saiin	r	5	12	?	?	?	001000100		
+f111r.41	T	y	ycheey	l	6	10	?	0	?	00001	000	
+f111r.42	T	q	qokeol	l	7	11	0	?	?	000100	00000	
+f111r.43	T	o	okeedy	m	8	5	0	?	?	000	0	
+f111r.44	T	p	pchedar	y	1	11	?	0	?	10010011	110	
+f111r.45	T	o	o	y	2	14	?	?	?	010000000	0	0
+f111r.46	T	y	y	y	3	13	?	?	?	01000	0000	
+f111r.47	T	s	sheedy	m	4	9	?	1	?	010	100	
+f111r.48	T	p	poeokeey	y	1	10	0	?	?	010	100000	10
+f111r.49	T	d	dcheey	m	2	11	?	0	?	0000000	0	0
+f111r.50	T	o	okeey	l	3	10	0	?	?	000000	00000	00
+f111r.51	T	p	polkeeo	l	1	13	0	?	?	00000	1000	
+f111r.52	T	d	dair	y	2	12	?	?	?	000	1100	00
+f111r.53	T	y	yshe	m	3	11	?	1	?	0000	11010	1
+f111r.54	T	t	tair	n	4	6	1	?	?	010	0	0
+f111v.1	T	k	koshey	?	1	10	0	1	?	00000	001010	0
+f111v.2	T	s	sheekeey	y	2	11	0	1	?	000000	01000	1
+f111v.3	T	d	dain	y	3	12	?	?	?	110111	0100	1
+f111v.4	T	d	daiin	m	4	11	?	?	?	010100	0010	
+f111v.5	T	q	qokeed	m	5	12	0	?	?	100001	01	
+f111v.6	T	o	okeeo	l	6	14	0	?	?	0100010	000	
+f111v.7	T	q	qokeechey	m	7	12	0	0	?	010010	000	
+f111v.8	T	s	sho	l	8	12	?	1	?	10000	000000	10
+f111v.9	T	l	lshey	m	9	11	?	1	?	00000000	10	
+f111v.10	T	s	soiin	m	10	13	?	?	?	001	110101	1
+f111v.11	T	y	ylcheey	y	11	10	?	0	?	11001	11010	
+f111v.12	T	q	qear	g	12	12	?	?	?	0001	1010111	00
+f111v.13	T	s	sheaiin	r	13	12	?	1	?	001011	00010	0
+f111v.14	T	q	qocheol	d	14	12	?	0	?	01000	010	
+f111v.15	T	r	rain	m	15	15	?	?	?	1001011	1000	
+f111v.16	T	q	qokain	s	16	13	0	?	?	0011	1001	0
+f111v.17	T	s	solkain	m	17	12	0	?	?	0001	110001	0
+f111v.18	T	t	tair	n	18	14	1	?	?	0010	1011	
+f111v.19	T	q	qokaiin	n	19	11	0	?	?	10000	01010	1
+f111v.20	T	s	shain	n	20	11	?	1	?	011101	1011	1
+f111v.21	T	s	sair	r	21	15	?	?	?	0000	0010	
+f111v.22	T	s	saiin	m	22	12	?	?	?	10000	010000	
+f111v.23	T	q	qokaiin	y	23	11	0	?	?	0000	10000	00
+f111v.24	T	c	cheodain	m	24	11	?	0	?	01000	00100	01
+f111v.25	T	t	tair	m	25	4	1	?	?	0	010	
+f111v.26	T	p	polanar	y	1	10	?	?	?	00001	100000	
+f111v.27	T	o	ol	r	2	14	?	?	?	10100	1110100	
+f111v.28	T	q	qorchain	o	3	4	?	0	?	00	0	
+f111v.29	T	p	polkiin	n	1	10	0	?	?	101	010000	
+f111v.30	T	s	shokar	y	2	11	0	1	?	000001100	100	
+f111v.31	T	p	pochey	y	3	12	?	0	?	1000	00000	
+f111v.32	T	t	tar	m	4	13	1	?	?	1000	0000000	
+f111v.33	T	y	ysheal	n	5	10	?	1	?	00	1000	
+f111v.34	T	p	polar	r	1	11	?	?	?	01011111	00	
+f111v.35	T	o	oain	m	2	12	?	?	?	0001000	00110	1
+f111v.36	T	s	shain	y	3	10	?	1	?	00	0	
+f111v.37	T	p	polchey	r	1	11	?	0	?	0000101	110	
+f111v.38	T	y	ycheey	l	2	10	?	0	?	11000	000	0
+f111v.39	T	d	dsheey	y	3	11	?	1	?	0000	000100	1
+f111v.40	T	y	ykeeey	y	4	9	0	?	?	0000	00010	000
+f111v.41	T	o	oteey	l	5	10	1	?	?	101001	000	1
+f111v.42	T	c	cheeo	l	6	11	?	0	?	00001	00000	
+f111v.43	T	y	ycheo	m	7	11	?	0	?	000011	10100	
+f111v.44	T	d	dain	m	8	5	?	?	?	1	0	
+f111v.45	T	p	pol	r	1	11	?	?	?	000	1001100	
+f111v.46	T	s	sol	y	2	11	?	?	?	00001	0000	01
+f111v.47	T	s	sain	y	3	10	?	?	?	0100	00000	0
+f111v.48	T	p	psalar	r	1	11	?	?	?	00100	000000	
+f111v.49	T	s	sory	y	2	11	?	?	?	00000	00010	
+f111v.50	T	s	shaiin	y	3	12	?	1	?	0001	00	
+f111v.51	T	s	sain	r	4	7	?	?	?	001	0000	00
+f112r.1	T	f	folchey	?	1	9	?	0	?	001	0	
+f112r.2	T	s	saiin	y	2	8	?	?	?	011	0	
+f112r.3	T	o	or	r	3	8	?	?	?	1111	00	
+f112r.4	T	q	qokeedy	s	4	7	0	?	?	0111	00	
+f112r.5	T	o	otair	m	5	9	1	?	?	01101		
+f112r.6	T	c	chedal	y	6	7	?	0	?	10001		
+f112r.7	T	t	taiin	m	7	8	1	?	?	01001		
+f112r.8	T	s	sairor	m	8	8	?	?	?	110	00	
+f112r.9	T	s	saiin	g	9	9	?	?	?	00100	00	
+f112r.10	T	d	dair	y	10	5	?	?	?		0	
+f112r.11	T	t	tchedy	m	1	8	1	0	?	101001	0	
+f112r.12	T	d	dchedy	r	2	9	?	0	?	10111	00	
+f112r.13	T	s	sor	r	3	10	?	?	?	0011	000	1
+f112r.14	T	s	soar	y	4	7	?	?	?	100	0	
+f112r.15	T	p	poar	y	1	8	?	?	?	100	00	1
+f112r.16	T	s	solol	y	1	9	?	?	?	0001	10	
+f112r.17	T	q	qoeeean	d	2	11	?	?	?	001	1000	
+f112r.18	T	s	saiin	m	3	10	?	?	?	00	00000	
+f112r.19	T	p	polchdy	m	1	10	?	0	?	10000	1	
+f112r.20	T	q	qoaiin	m	2	11	?	?	?	000	0	
+f112r.21	T	s	solkeedy	y	3	9	0	?	?	01	0	1
+f112r.22	T	d	daichy	y	4	3	?	0	?		0	
+f112r.23	T	q	qoain	l	1	10	?	?	?	111	000	1
+f112r.24	T	c	cheeteey	y	2	10	1	0	?	10000011		
+f112r.25	T	t	tedain	o	3	11	1	?	?	00010	100000	1
+f112r.26	T	t	tockhy	y	4	3	1	?	0		00	
+f112r.27	T	p	pcholkeedy	m	1	8	0	0	?	00001	00001	
+f112r.28	T	y	ysheedy	y	2	8	?	1	?	00011	1001	0
+f112r.29	T	s	sar	m	3	11	?	?	?	0010	100	
+f112r.30	T	t	tar	y	4	9	1	?	?	000	0000	
+f112r.31	T	p	poir	m	1	10	?	?	?	0011010	0	
+f112r.32	T	s	sor	y	2	13	?	?	?	001	100	
+f112r.33	T	s	sarol	m	3	7	?	?	?	00	0101	0
+f112r.34	T	p	pairar	l	1	9	?	?	?	0010	100	
+f112r.35	T	s	sain	y	2	11	?	?	?	00010	00	
+f112r.36	T	s	sain	y	3	6	?	?	?	0	00	0
+f112r.37	T	p	pom	m	1	10	?	?	?	000000100	1	
+f112r.38	T	s	sar	y	2	9	?	?	?	0001000		
+f112r.39	T	p	palkeedy	y	3	9	0	?	?	1010	1	
+f112r.40	T	s	sain	m	4	10	?	?	?	00000001	00	
+f112r.41	T	y	yshesy	l	5	9	?	1	?	00000	00000	
+f112r.42	T	p	polar	y	6	9	?	?	?	00111	10	
+f112r.43	T	y	yteeo	p	7	10	1	?	?	011	01	
+f112r.44	T	s	sar	g	8	10	?	?	?	000000	00	
+f112r.45	T	y	yar	y	9	11	?	?	?	01010000	1	
+f112v.1	T	k	keeoal	?	1	10	0	?	?	11	00	
+f112v.2	T	o	oar	m	2	9	?	?	?	000001	1	
+f112v.3	T	q	qokeeor	n	3	10	0	?	?	001	11	
+f112v.4	T	s	shody	m	4	9	?	1	?	10000		
+f112v.5	T	s	sain	m	5	9	?	?	?	0100	00	
+f112v.6	T	s	saiin	y	6	5	?	?	?	00	0	
+f112v.7	T	p	pcheokeey	y	1	7	0	0	?	011	0	
+f112v.8	T	o	ocheor	y	2	9	?	0	?	0100100	0	
+f112v.9	T	s	soaiin	n	3	8	?	?	?	01000	000	
+f112v.10	T	d	dain	y	4	4	?	?	?	0	10	
+f112v.11	T	t	tchor	r	1	10	1	0	?	100	00	
+f112v.12	T	d	daiin	y	2	9	?	?	?	01011	10	
+f112v.13	T	d	dcheoty	y	3	9	1	0	?	101	0000	
+f112v.14	T	s	sain	m	4	7	?	?	?	00	0	
+f112v.15	T	p	pchodain	n	1	9	?	0	?	00000	1	
+f112v.16	T	s	saiin	m	2	9	?	?	?	01000	100	
+f112v.17	T	d	daiin	y	3	8	?	?	?	001	00000	
+f112v.18	T	s	saiin	l	4	10	?	?	?	0001	0	
+f112v.19	T	s	sarain	m	5	9	?	?	?	1	0	
+f112v.20	T	p	pchoraiin	r	1	8	?	0	?	001	00	1
+f112v.21	T	s	saiin	l	2	10	?	?	?	00000	0001	
+f112v.22	T	s	soiin	n	3	6	?	?	?	01	000	
+f112v.23	T	y	ycheol	n	1	9	?	0	?	0001	001	
+f112v.24	T	s	soiin	n	2	9	?	?	?	010	000	0
+f112v.25	T	p	pchdaiin	y	1	10	?	0	?	1000	100	
+f112v.26	T	y	ychedal	y	2	7	?	0	?	01	0000	00
+f112v.27	T	p	pchodain	s	1	10	?	0	?	100001		
+f112v.28	T	s	shey	y	2	11	?	1	?	000000	0	
+f112v.29	T	s	sheey	m	3	7	?	1	?	00	01	
+f112v.30	T	p	polor	y	1	10	?	?	?	000	1100	
+f112v.31	T	t	tar	y	2	5	1	?	?	01		
+f112v.32	T	t	tchedor	r	1	10	1	0	?	010	10000	
+f112v.33	T	o	or	y	2	10	?	?	?	000010	0000	
+f112v.34	T	s	saiin	l	3	8	?	?	?	000	00000	00
+f112v.35	T	p	pched	m	4	6	?	0	?	00	100	0
+f112v.36	T	t	tchede	y	1	10	1	0	?	000001	100	
+f112v.37	T	t	teedal	m	2	11	1	?	?	10000	10	
+f112v.38	T	s	sa	m	3	12	?	?	?	010	00000	
+f112v.39	T	t	teodarody	n	1	9	1	?	?	01111	000	1
+f112v.40	T	y	y	d	2	11	?	?	?	0	000001000	0
+f112v.41	T	y	ykeedain	n	3	4	0	?	?		00	0
+f112v.42	T	p	poly	l	1	10	?	?	?	0011010	1001001	
+f112v.43	T	o	ooeeor	y	2	12	?	?	?	0010	00000	
+f112v.44	T	q	qokchal	m	3	9	0	0	?	01101	00	
+f112v.45	T	y	ycheey	y	4	11	?	0	?	00110	0000	1
+f112v.46	T	y	ykeey	m	5	11	0	?	?	0000	000000	
+f112v.47	T	e	eotar	y	6	9	1	?	?	01		
+f113r.1	T	p	pchesfchy	?	1	11	?	0	?	1110	0000000	
+f113r.2	T	d	dar	y	2	15	?	?	?	0101000	0000	0
+f113r.3	T	s	shchs	l	3	5	?	0	?	1	0	
+f113r.4	T	k	kcheeos	y	1	11	0	0	?	00010	1000	0
+f113r.5	T	y	ycheeckhy	g	2	12	?	0	0	0010	0010000	0
+f113r.6	T	s	sor	y	3	16	?	?	?	111000	000010	
+f113r.7	T	c	chos	l	4	8	?	0	?	0000	100	
+f113r.8	T	p	pchosos	n	1	12	?	0	?	000001	0001000	
+f113r.9	T	d	dchos	l	2	12	?	0	?	10001	00000	
+f113r.10	T	p	pcheody	n	1	12	?	0	?	0011111	000110	
+f113r.11	T	d	daiin	y	2	13	?	?	?	00000	00001100	
+f113r.12	T	y	yshoain	m	3	8	?	1	?	01	100	
+f113r.13	T	f	folchor	n	1	11	?	0	?	1000001	0000000	
+f113r.14	T	y	ycheo	o	2	12	?	0	?	000000	001000000	
+f113r.15	T	c	chol	l	3	5	?	0	?		00	
+f113r.16	T	p	pcheoor	n	1	11	?	0	?	000	100000	
+f113r.17	T	d	dor	r	2	12	?	?	?	000010	11000000	
+f113r.18	T	y	ycheod	m	3	11	?	0	?	00000	000000	
+f113r.19	T	y	yhal	y	4	5	?	?	?		000	0
+f113r.20	T	k	kshoraiin	l	1	11	0	1	?	01001	1000	0
+f113r.21	T	o	oiin	y	2	10	?	?	?	100	1101011	0
+f113r.22	T	t	tchoar	y	1	10	1	0	?	010000	1000010	
+f113r.23	T	y	ykeoeshy	m	2	11	0	1	?	0000000	000000	01
+f113r.24	T	d	dair	n	3	7	?	?	?		000	
+f113r.25	T	p	pchodair	y	1	10	?	0	?	100	1000000110	
+f113r.26	T	t	tol	y	2	10	1	?	?	0010	010000	
+f113r.27	T	t	tchol	y	1	12	1	0	?	01100	011010010	
+f113r.28	T	s	sar	m	2	13	?	?	?	0100	000000	
+f113r.29	T	y	ysheeoaiin	r	3	9	?	1	?	0100011	00000	
+f113r.30	T	f	folchear	y	1	11	?	0	?	1001100	1110100	
+f113r.31	T	y	ytaiin	y	2	12	1	?	?	000000	011000	00
+f113r.32	T	s	shodaiin	y	3	11	?	1	?	0010101	1010	1
+f113r.33	T	y	ykeeor	l	4	5	0	?	?	0	000	0
+f113r.34	T	p	palshsar	y	1	10	?	1	?	101	1110100	
+f113r.35	T	y	yshs	y	2	12	?	1	?	000110	100	0
+f113r.36	T	d	dcheey	n	3	3	?	0	?		11	
+f113r.37	T	t	tshedy	n	1	10	1	1	?	001	1100000	
+f113r.38	T	d	daiin	l	2	7	?	?	?	10	101	
+f113r.39	T	p	pcheockhy	n	1	11	?	0	0	0000	0101	
+f113r.40	T	t	tarar	y	2	11	1	?	?	011	000010	111
+f113r.41	T	d	dsheo	m	3	10	?	1	?	01000	001	
+f113r.42	T	p	pcheodaiin	y	1	10	?	0	?	00110	1000000	
+f113r.43	T	y	ykcheor	l	2	14	0	0	?	00	0000	
+f113r.44	T	c	cheeky	m	3	4	0	0	?	00	0	
+f113r.45	T	t	tchodairos	n	1	11	1	0	?	11111	00011	
+f113r.46	T	o	oaiin	y	2	12	?	?	?	000000	0000	
+f113r.47	T	y	y	l	3	11	?	?	?	000000	10000	
+f113r.48	T	t	tchoarorshy	m	4	9	1	1	?	0000	101000	00
+f113r.49	T	s	sain	s	5	12	?	?	?	000001	00000	
+f113r.50	T	t	tchedy	l	6	10	1	0	?	001001	000	
+f113r.51	T	y	ykeeol	y	7	7	0	?	?	0000		
+f113v.1	T	f	folorarom	?	1	11	?	?	?	1110000	0000	
+f113v.2	T	t	teoar	y	2	14	1	?	?	1110010	0000	
+f113v.3	T	s	sar	r	3	7	?	?	?	100	0	
+f113v.4	T	f	fchoctheody	m	1	11	?	0	1	0101111	0001	
+f113v.5	T	d	dcheos	y	2	13	?	0	?	111010111	00	
+f113v.6	T	t	tcheolchy	l	3	4	1	0	?		000	0
+f113v.7	T	f	fcheshd	n	1	12	?	1	?	101111	010	0
+f113v.8	T	y	ycheody	l	2	11	?	0	?	010001110	0010	0
+f113v.9	T	d	dair	y	3	7	?	?	?	000	0000	0
+f113v.10	T	p	polaiin	y	1	16	?	?	?	110001	00	
+f113v.11	T	o	or	o	2	13	?	?	?	101111000	100	
+f113v.12	T	s	solchedy	m	3	5	?	0	?	1	10	
+f113v.13	T	p	poraiin	r	1	12	?	?	?	100111	1000	
+f113v.14	T	d	dar	r	2	12	?	?	?	10000	1010	1
+f113v.16	T	d	daiin	m	4	11	?	?	?	000000	0010	
+f113v.17	T	s	saraiin	r	5	8	?	?	?	001	10	1
+f113v.18	T	p	pychdar	r	1	10	?	0	?	110000	0100010	01
+f113v.19	T	d	daiin	m	2	10	?	?	?	000000	000	10
+f113v.20	T	l	lkaiin	m	3	7	0	?	?	11	000	0
+f113v.21	T	p	polaiin	n	1	11	?	?	?	11110001	00000	
+f113v.22	T	o	okaiin	o	2	11	0	?	?	000001	00	
+f113v.23	T	y	ykaiin	y	3	13	0	?	?	00000010	00	
+f113v.24	T	o	olkeey	l	4	4	0	?	?		00	
+f113v.25	T	t	tokary	s	1	12	0	?	?	00101	0001	1
+f113v.26	T	o	okiin	m	2	13	0	?	?	011111111	00	
+f113v.27	T	y	ycheeol	y	3	3	?	0	?	0	0	
+f113v.28	T	p	paiir	y	1	12	?	?	?	10010	100	
+f113v.29	T	y	ykeeol	y	2	12	0	?	?	0000	0	1
+f113v.30	T	y	ysheey	d	3	12	?	1	?	0101	10	
+f113v.31	T	d	daiiin	m	4	10	?	?	?	10011	0100	0
+f113v.32	T	s	sheol	l	5	8	?	1	?	000	0	
+f113v.33	T	p	polsaisy	r	1	10	?	?	?	100000	000	
+f113v.34	T	d	daiin	r	2	9	?	?	?	00010	000000	0
+f113v.35	T	q	qokaiin	m	3	5	0	?	?	1	0	
+f113v.36	T	o	ofaral	n	1	9	?	?	?	00010111	1001	
+f113v.37	T	q	qol	m	2	7	?	?	?	10	0	
+f113v.38	T	p	pcholky	n	1	10	0	0	?	1001111	011	
+f113v.39	T	o	osheol	l	2	11	?	1	?	11001	000	1
+f113v.40	T	o	oraiin	r	3	11	?	?	?	01100	0	
+f113v.41	T	d	dair	n	4	6	?	?	?	0	0	
+f113v.42	T	p	pol	y	1	12	?	?	?	01110	0	
+f113v.43	T	y	ycheol	l	2	12	?	0	?	00100	00	
+f113v.44	T	d	daiin	s	3	6	?	?	?	101	0	
+f113v.45	T	p	polaiin	n	1	10	?	?	?	0001	100	
+f113v.46	T	o	olkaiin	m	2	5	0	?	?		00	
+f113v.47	T	p	polaiin	y	1	11	?	?	?	00110	1110	
+f113v.48	T	y	ycheol	y	2	11	?	0	?	00000	010	
+f113v.49	T	y	yshey	y	3	10	?	1	?	11010010	0	
+f114r.1	T	t	tchedol	?	1	9	1	0	?	10110	0	
+f114r.2	T	d	deedar	l	2	11	?	?	?	10000	0	
+f114r.4	T	f	fdeechdy	d	1	10	?	0	?	0	000010	
+f114r.5	T	l	laiin	l	2	12	?	?	?	000	0000000	
+f114r.6	T	q	qoeedy	y	3	11	?	?	?	0000	0000	
+f114r.7	T	c	cheol	y	4	8	?	0	?	00	00000	
+f114r.8	T	f	fchey	n	5	10	?	0	?	00101	0000	
+f114r.9	T	d	dcheod	y	6	13	?	0	?	00	0000	
+f114r.10	T	q	qokeedy	d	7	5	0	?	?		000	
+f114r.11	T	d	dalchy	s	1	11	?	0	?	0001	10000	
+f114r.12	T	y	ykcheshd	o	2	12	0	1	?	010110	100	
+f114r.13	T	q	qokchedy	m	3	3	0	0	?			1
+f114r.14	T	s	solpchd	y	1	11	?	0	?		0	1
+f114r.15	T	q	qoedy	y	2	14	?	?	?	110000	000	
+f114r.16	T	c	cheoal	l	3	13	?	0	?	01101	100000	
+f114r.17	T	q	qokeedain	y	4	10	0	?	?	00010	0000	10
+f114r.18	T	l	lcheos	d	5	7	?	0	?	0	0	
+f114r.19	T	p	pairody	n	1	12	?	?	?	1	100000	
+f114r.20	T	s	sair	y	2	13	?	?	?	1111	0000	
+f114r.21	T	l	lcheey	l	3	4	?	0	?	0	00	
+f114r.22	T	t	tchedair	r	4	9	1	0	?	00	1000	
+f114r.23	T	o	orcheo	y	5	9	?	0	?	10	0	
+f114r.24	T	t	tchedaiin	s	1	13	1	0	?	1	0000000	
+f114r.25	T	o	oaiil	r	2	14	?	?	?	00001	000	
+f114r.26	T	y	ycheeodaiin	y	3	10	?	0	?	00000	00	
+f114r.27	T	c	cheeo	m	4	7	?	0	?	0	100	
+f114r.28	T	p	pchedairs	y	1	11	?	0	?	10011	00	
+f114r.29	T	c	chol	m	2	14	?	0	?	00011	000100	
+f114r.30	T	y	ychedar	y	3	13	?	0	?	000000		
+f114r.31	T	s	sain	m	4	7	?	?	?	010	0	
+f114r.32	T	t	tcheodaiin	n	1	10	1	0	?	0110111	0000	
+f114r.33	T	d	daiin	r	2	14	?	?	?	11	000	
+f114r.35	T	p	pcheos	y	1	12	?	0	?	0010010	10100	
+f114r.36	T	y	ychedar	r	2	9	?	0	?	010010	0	
+f114r.37	T	o	odar	r	3	13	?	?	?	10001	100	
+f114r.38	T	q	qoeedy	n	4	8	?	?	?	0	000	
+f114r.39	T	t	todaiin	l	1	9	1	?	?	101	00000	
+f114r.40	T	y	yteedy	r	2	10	1	?	?	1011111	000	
+f114r.41	T	o	oshey	y	3	10	?	1	?	11001	10	
+f114r.42	T	p	poedair	n	1	10	?	?	?	11111	000	
+f114r.43	T	y	ycheedy	y	2	11	?	0	?	111	0000	
+f114r.44	T	y	ydaiin	n	3	12	?	?	?	0010	0000	
+f114r.45	T	d	dain	n	4	7	?	?	?	1	00000	1
+f114v.1	T	p	pchdol	?	1	10	?	0	?	11	0000	
+f114v.2	T	d	dshedal	n	2	11	?	1	?	1111	000010	
+f114v.3	T	o	oeos	l	3	12	?	?	?	111111	00000	
+f114v.4	T	q	qokedy	l	4	10	0	?	?	11100	000	1
+f114v.5	T	c	chedy	y	5	5	?	0	?	00	01	
+f114v.6	T	t	tedcheo	y	1	10	1	0	?	11	00010	1
+f114v.7	T	y	ytedshedy	y	2	10	1	1	?	100	0000100	
+f114v.8	T	p	pchedchdy	y	3	9	?	0	?	10011	00	
+f114v.9	T	s	soes	n	4	11	?	?	?	00101	010	0
+f114v.10	T	o	olkees	y	5	7	0	?	?	1	0000	1
+f114v.11	T	t	tchedy	y	1	10	1	0	?	11111	0001	
+f114v.12	T	o	ochedy	m	2	11	?	0	?	1111	0000	
+f114v.13	T	s	sheedy	m	3	4	?	1	?	1	0	1
+f114v.14	T	t	tsheodar	n	1	9	1	1	?	01	000010	0
+f114v.15	T	o	ochedain	s	2	11	?	0	?	00010	00000	
+f114v.16	T	y	ytchedy	y	3	12	1	0	?	00	000000	
+f114v.17	T	s	sheoal	m	4	6	?	1	?	0	000	
+f114v.18	T	d	dorkcheky	y	1	10	0	0	?	1101	0101	
+f114v.19	T	o	oshsodaiin	?	2	3	?	1	?	11	0	
+f114v.20	T	t	tshedain	r	1	10	1	1	?	100	010000	
+f114v.21	T	d	dair	y	2	10	?	?	?	0101	00000	
+f114v.22	T	y	ychedar	l	3	8	?	0	?	01010	1000	00
+f114v.23	T	p	pshedy	y	1	8	?	1	?	01111	0000	
+f114v.24	T	o	olkaiin	y	2	9	0	?	?	1101	01	
+f114v.25	T	s	sor	m	3	6	?	?	?	1100	0	
+f114v.26	T	p	pcheodal	y	1	8	?	0	?	11	00000	1
+f114v.27	T	o	osheeo	y	2	10	?	1	?	0010001	0000	
+f114v.28	T	t	tchedy	y	3	7	1	0	?	11	1000	
+f114v.29	T	p	pchdair	m	1	9	?	0	?	1	100000	
+f114v.30	T	y	ycheey	m	2	10	?	0	?	111111	00	
+f114v.31	T	o	olaiin	n	3	9	?	?	?	1000111	000	
+f114v.32	T	y	ycheol	r	4	5	?	0	?	1	001	
+f114v.33	T	k	kaiin	n	1	9	0	?	?	1000	110	1
+f114v.34	T	o	olkeechy	y	2	10	0	0	?	11	00	11
+f114v.35	T	y	yshey	r	3	7	?	1	?	0100	00	0
+f114v.36	T	t	tshey	m	1	10	1	1	?	0110	100	
+f114v.37	T	d	dcheey	m	2	10	?	0	?	01101	00	
+f114v.38	T	o	oteeo	y	3	8	1	?	?	011110	0	
+f114v.39	T	q	qoleechedy	r	4	9	?	0	?	001011	00	
+f114v.40	T	e	eeo	m	5	10	?	?	?	11111	00	
+f114v.41	T	y	yaiin	m	6	9	?	?	?	00101	00	
+f115r.1	T	f	fshdar	?	1	9	?	1	?	1111	00000	
+f115r.2	T	d	dcheeos	y	2	11	?	0	?	0000000	1000	
+f115r.3	T	q	qolcheol	y	3	9	?	0	?		000	0
+f115r.4	T	d	dchedain	o	1	11	?	0	?	00011	000001	
+f115r.5	T	y	ycheedy	r	2	11	?	0	?	01001	0100	
+f115r.6	T	c	cheockhdy	o	3	11	?	0	0	10001	000000	
+f115r.7	T	d	darchedy	d	4	7	?	0	?	11	00010	
+f115r.8	T	k	kcheor	r	1	13	0	0	?	101	000	
+f115r.9	T	d	dchedaiin	m	2	9	?	0	?	101	000	
+f115r.10	T	t	tchedy	y	1	10	1	0	?	0000110	00000	
+f115r.11	T	d	daiin	r	2	12	?	?	?	00110	0000000	
+f115r.12	T	d	dsheo	y	3	7	?	1	?	00	000	
+f115r.13	T	t	tchedy	y	1	9	1	0	?	0011	00000	
+f115r.14	T	y	ycheeo	y	2	13	?	0	?	0110	00000	
+f115r.15	T	y	ycheo	m	3	12	?	0	?	00110	0000	1
+f115r.16	T	d	dshedy	m	4	11	?	1	?	111111	100000	1
+f115r.17	T	q	qol	d	5	11	?	?	?	10110	00000	1
+f115r.18	T	c	cheol	n	6	6	?	0	?	000	00000	
+f115r.19	T	p	pcheodain	y	1	10	?	0	?	011	00000000	
+f115r.20	T	l	lcheod	m	2	13	?	0	?	0000	0000001	0
+f115r.21	T	y	yches	y	3	10	?	0	?		000	0
+f115r.22	T	p	psheody	y	1	12	?	1	?	1000	010000000	
+f115r.23	T	d	dchey	m	2	12	?	0	?	000000	00000	0
+f115r.24	T	d	dcheol	y	3	14	?	0	?	001	000	
+f115r.25	T	y	y	y	4	7	?	?	?	10	00000	
+f115r.26	T	k	ksheoary	y	1	11	0	1	?	111	00010	
+f115r.27	T	y	ysheeo	m	2	12	?	1	?	00010	000110	
+f115r.28	T	c	cheo	m	3	7	?	0	?		000	
+f115r.29	T	f	fshedy	s	1	9	?	1	?	00	1000100	
+f115r.30	T	d	dsheodar	o	2	10	?	1	?	0001	100000	
+f115r.31	T	s	shod	l	3	11	?	1	?	010	00000	
+f115r.32	T	s	sor	d	4	11	?	?	?	00011	0000	
+f115r.33	T	y	ycheey	y	5	10	?	0	?	100000	000000	0
+f115r.34	T	c	cheeo	n	6	5	?	0	?	000	0	
+f115r.35	T	p	posheos	y	1	12	?	1	?	01	0100000	
+f115r.36	T	d	dain	y	2	8	?	?	?	0	001	
+f115r.37	T	s	sorols	l	1	10	?	?	?	0000	0100100	
+f115r.38	T	d	dor	r	2	12	?	?	?	11001	000101	
+f115r.39	T	y	ychey	y	3	5	?	0	?	00	0	
+f115r.40	T	p	paiinody	r	1	10	?	?	?	0000	00010	
+f115r.41	T	d	dar	n	2	5	?	?	?	0	0000	
+f115r.42	T	t	tcheodl	r	1	10	1	0	?	00001	001000	
+f115r.43	T	d	dcheo	y	2	10	?	0	?	1001	100000	
+f115r.44	T	d	dcheor	y	3	11	?	0	?	01110	101	
+f115r.45	T	y	y	y	4	5	?	?	?	00	00	
+f115v.1	T	t	tchedor	?	1	11	1	0	?	111111	0	
+f115v.2	T	y	ykeeochody	m	2	10	0	0	?	010000	0000	
+f115v.3	T	d	dsheol	m	3	9	?	1	?	0011100	01000	
+f115v.4	T	y	ykcheodain	m	4	10	0	0	?	011110	000000	
+f115v.5	T	d	dair	y	5	6	?	?	?	011	00	
+f115v.6	T	p	pchody	d	1	10	?	0	?	01010	001	
+f115v.7	T	d	dchedy	l	2	10	?	0	?	10001	1000	
+f115v.8	T	t	tchosos	m	1	10	1	0	?	11100	1000000	
+f115v.9	T	y	ychees	m	2	10	?	0	?	10110	0000000	
+f115v.10	T	s	saiin	r	3	7	?	?	?	01	1100	
+f115v.11	T	t	tchdor	y	1	10	1	0	?	00111	10000000	
+f115v.12	T	y	ysheed	m	2	4	?	1	?	0	00	
+f115v.13	T	p	pchdarody	n	1	11	?	0	?	110	00000	
+f115v.14	T	o	okeeokain	l	2	9	0	?	?	0000	100	00
+f115v.15	T	s	saiin	n	3	11	?	?	?	101	0000	
+f115v.16	T	d	dain	m	4	12	?	?	?	11000000	10	
+f115v.17	T	o	okain	d	5	5	0	?	?	01	00	
+f115v.18	T	p	pchodain	y	1	8	?	0	?	101	0000000	
+f115v.19	T	y	yshedy	y	2	10	?	1	?	01010	00	
+f115v.20	T	y	ysheey	m	3	8	?	1	?	1011	00	
+f115v.21	T	t	tshedy	y	1	10	1	1	?	0000	11000	
+f115v.22	T	s	soiin	y	2	9	?	?	?	01001	10	
+f115v.23	T	l	lshes	y	3	6	?	1	?	11	1010	
+f115v.24	T	p	pcheo	y	1	10	?	0	?	11	000000000	
+f115v.25	T	y	ykees	m	2	10	0	?	?	0100	000	1
+f115v.26	T	d	dcheedy	r	3	11	?	0	?	00000	000	
+f115v.27	T	o	olain	r	4	11	?	?	?	011001	00000	
+f115v.28	T	y	ychey	m	5	7	?	0	?		00000	
+f115v.29	T	p	polor	y	1	11	?	?	?	10110	101110	
+f115v.30	T	y	ycheedaiin	m	2	8	?	0	?	010	000	
+f115v.31	T	p	pchdair	y	1	10	?	0	?	110	0010010	
+f115v.32	T	y	ykchedy	y	2	9	0	0	?	001	010000	1
+f115v.33	T	y	ychedal	n	3	5	?	0	?	1	0000	1
+f115v.34	T	t	taiin	y	1	10	1	?	?	01000	101010	0
+f115v.35	T	s	shos	y	2	11	?	1	?	000	1000000	1
+f115v.36	T	y	ytar	m	3	4	1	?	?	10	0	
+f115v.37	T	t	tshar	y	1	8	1	1	?	00100	1100	0
+f115v.38	T	o	oiiin	y	2	10	?	?	?	100	00001	
+f115v.39	T	d	dairal	m	3	9	?	?	?	000000	00	
+f115v.40	T	y	ycheealkaiin	r	4	7	0	0	?	00	1000	
+f115v.41	T	d	dcheodl	y	1	8	?	0	?	011	1001000	
+f115v.42	T	y	yair	r	2	11	?	?	?	100000	1000	
+f115v.43	T	y	ysheo	m	3	9	?	1	?	0100000	0010	
+f115v.44	T	o	ototar	y	4	9	1	?	?	0001	10000	
+f115v.45	T	y	ykchedain	y	5	5	0	0	?	0	00	
+f116r.1	T	k	kchdpy	?	1	11	0	0	?	01	1111	
+f116r.2	T	o	oain	m	2	14	?	?	?	00000	010	
+f116r.3	T	d	dain	m	3	9	?	?	?	1	0111	1
+f116r.4	T	p	padar	y	1	11	?	?	?	0011	1100	0
+f116r.5	T	d	dain	y	2	13	?	?	?	010111	100	
+f116r.6	T	s	sain	y	3	9	?	?	?	1011	000	
+f116r.7	T	p	pchol	y	1	11	?	0	?	1101101111	0	
+f116r.8	T	d	dar	y	2	10	?	?	?	100111	00	
+f116r.9	T	q	qokeey	y	3	6	0	?	?	0000	0	
+f116r.10	T	c	chdain	n	1	11	?	0	?	01	01110	0
+f116r.11	T	o	ol	m	2	11	?	?	?	10100	1100	
+f116r.12	T	q	qoain	s	3	13	?	?	?	0011	000	
+f116r.13	T	s	sar	m	4	11	?	?	?	11101010	01101	
+f116r.14	T	s	sain	m	5	7	?	?	?		000	
+f116r.15	T	p	pchoetal	y	1	12	1	0	?	111000	1	
+f116r.16	T	d	dar	y	2	12	?	?	?	1111	0101	1
+f116r.17	T	d	dain	m	3	8	?	?	?	000	00	
+f116r.18	T	p	pcharalor	y	1	12	?	0	?	01111	0	
+f116r.19	T	p	porchey	y	2	12	?	0	?	11111	100	1
+f116r.20	T	c	chol	n	3	14	?	0	?	010011	00	
+f116r.21	T	s	sairol	m	4	12	?	?	?	0011	10010	01
+f116r.22	T	d	dol	y	5	12	?	?	?	00101	110010	1
+f116r.23	T	d	dain	g	6	13	?	?	?	1001	0110	
+f116r.24	T	q	qokedy	m	7	11	0	?	?	010000	0100	1
+f116r.25	T	c	chol	m	8	12	?	0	?	00001	1110	0
+f116r.26	T	y	ytchey	m	9	10	1	0	?	01101	0100	0
+f116r.27	T	d	daiin	m	10	12	?	?	?	000	010011	0
+f116r.28	T	c	cheol	m	11	11	?	0	?	0101	0111100	1
+f116r.29	T	c	cthan	d	12	13	?	?	1	000	01000	
+f116r.30	T	s	saraiin	y	13	8	?	?	?	000	10	1
+f116r.31	T	p	pchallarar	y	1	11	?	0	?	0	00100	0
+f116r.32	T	o	olkeey	r	2	12	0	?	?	01	11010	
+f116r.33	T	s	soraiin	y	3	11	?	?	?	000	1101	
+f116r.34	T	q	qokain	g	4	10	0	?	?	0000	1101	0
+f116r.35	T	s	shedy	m	5	10	?	1	?	0000	01	10
+f116r.36	T	q	qokeey	r	6	11	0	?	?	000	101	01
+f116r.37	T	p	pairain	n	7	11	?	?	?	0000	100101	
+f116r.38	T	d	daiin	m	8	11	?	?	?	00000	10101	
+f116r.39	T	q	qokain	y	9	12	0	?	?	0000	01	
+f116r.40	T	d	dsheey	m	10	10	?	1	?	00	1110000	0
+f116r.41	T	d	dlar	y	11	10	?	?	?	00	111100	0
+f116r.42	T	q	qo	n	12	10	?	?	?	00000	111110	0
+f116r.43	T	o	os	m	13	13	?	?	?	110	101	
+f116r.44	T	s	syokeedy	m	14	10	0	?	?	000	1000	0
+f116r.45	T	o	odaiin	m	15	5	?	?	?	0	10	
+f116r.46	T	o	oqokain	y	1	11	0	?	?	000100	11	
+f116r.47	T	o	osain	y	2	9	?	?	?	000000	1000	0
+f116r.48	T	s	sykar	y	3	12	0	?	?	0011	00	
+f116r.49	T	s	sosar	y	4	12	?	?	?	000	100	
+f116r.50	T	s	sodal	n	5	7	?	?	?		000	10

@@ -1,0 +1,16 @@
+768c7073eed4873b21cc0b1fbd44f43814cb205815e36c01fb3f341fb3a99b6a  ../stage39/iv.py
+37b329e206dc34cbd7bfe3d71c1b2601892da3a1cccfd0753ea3ec37fc0ad685  ../stage39/morph/experiment.py
+0f316d0fbd19101bdf1d7dcce34879451dc19c3fffe716e5f8c9a5bd0a6b81e7  ../stage39/morph/heldout.tsv
+81f38cc329553e13c66189d769ff32e2faf7fc500bc8d9135ed6e4acb841eab6  ../stage38/ink/pairs_full.tsv
+768c7073eed4873b21cc0b1fbd44f43814cb205815e36c01fb3f341fb3a99b6a  ../stage38/iv.py
+66f19860bf9c975151bda21e75e67573376020432fbf1eea318a9362ab83a217  ../stage38/source.py
+3ac2e49ce1685ac55c11ceebc51a644255c6fa969db680ba986dcdf587db01b3  ../memory/sequence/IT/events.tsv
+5f665fbff19045a13e093827a2dcc2704387261caa78ab170ce94732f7daf4dc  ../memory/sequence/IT/inputs.npz
+c2cf278687f833414ae21a8fd66b486703c11ec4a986e8d42abd54a7a9ee952b  ../memory/sequence/IT/base.npz
+83ba30f35fdb01e86b477f4e930bc6f53aabedc13a7fbee1eb2942496ddf295b  ../memory/sequence/ZL/events.tsv
+90d3038bfc346bd63284656b093c387db16569dcbd0cbbd002afbeb80cddbe4b  ../memory/sequence/ZL/inputs.npz
+89ff23d20c83c25e23746692c4fec4f70be8afb17dcc3e86ab01d17f66e31b4c  ../memory/sequence/ZL/base.npz
+bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc  ../../data/ZL3b-n.txt
+7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5  ../stage27/IT2a-n.txt
+ab1a2a3d9d559a04412c9c694636c92eedcbcd67dcf467a6bf56312b5af59fc6  ../stage30/refs/explorer.zip
+54ebccd7957de871801b38ffac863debb15e921ba79c5af55e2962d806d55982  ../stage39/morph/transfer.py

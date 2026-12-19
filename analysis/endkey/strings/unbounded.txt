@@ -1,0 +1,12 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+bases with five 94737 groups, at least two starts 9603
+counts up to swaps of K,T or E,EE, except the QOK+EEODY witness Counter({'20_free': 113578, '28_anyAR_AI': 113578, '28_linked': 113578, '20_inject': 88477, '28_inject': 88477, '28_inject_qokeeody': 10, '28_anyAR_AI_qokeeody': 5})
+20_free a d ede ole ba re mu s
+20_inject a d ede ole ba re mu s
+28_anyAR_AI a d ede ole ba re mu s
+28_linked a d ede ole ba re mu s b am amini
+28_inject a d ede ole ba re mu s b am amini
+28_anyAR_AI_qokeeody de n a o ta taba ti s
+28_inject_qokeeody de n a o taba ta ti s t abam abamus
+distinct ordered sets of endings with injective values 300 [(('ba', 'n', 'ti', 's'), 7922), (('ba', 're', 'n', 't'), 6761), (('ba', 're', 'ti', 's'), 5896), (('ba', 're', 'mu', 's'), 5895), (('n', 're', 'ti', 's'), 5723), (('ba', 're', 'n', 'tur'), 5312), (('ba', 're', 'ri', 's'), 3697), (('ba', 'bi', 'ti', 's'), 1686), (('ba', 'bi', 'mu', 's'), 1684), (('bi', 'n', 'ti', 's'), 1612)]

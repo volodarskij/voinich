@@ -1,0 +1,11 @@
+case	tag	phrase	prefix	match	suffix	joined	length	sha256	GC
+f77r	f77r.14	qoteedy qokaiin shedy qokeedy qotedy	qoteedy q	okaiin shedy qokeedy qotedy		okaiinshedyqokeedyqotedy	24	b0b38b72c4129d75e254c8a3059e2789dac52ea1c0fb3950efdc19bacc854050	4okC89.4oham.5c89.4ohcc89.4okc79
+f77r	f77r.27	qokain okaiin shedy qokeedy qotedy	qokain 	okaiin shedy qokeedy qotedy		okaiinshedyqokeedyqotedy	24	b0b38b72c4129d75e254c8a3059e2789dac52ea1c0fb3950efdc19bacc854050	4ohan.oham.2c89.4ohcc89.4okc89
+f84r	f84r.31	olkedy qokedy qoky chedy	olkedy q	okedy qoky chedy		okedyqokychedy	14	0fc1fbc6dd384d0054f0e943bb3dcdf72aa66fcef3175f2e12e864a6d7b3b7a9	oehc79.4ohc79.4oh9.1c79
+f84r	f84r.36	ykar okedy qoky chedy	ykar 	okedy qoky chedy		okedyqokychedy	14	0fc1fbc6dd384d0054f0e943bb3dcdf72aa66fcef3175f2e12e864a6d7b3b7a9	9hay.ohc89.4oh9.1c89
+f23v	f23v.6	shkshy okol daiin	shkshy 	okol daiin		okoldaiin	9	4315157a958ee5835054925db47a8cf2ad6a33c1a6ad2082fe74acc2bea77134	2h29.ohoe.8am
+f23v	f23v.7	shol qokol daiin	shol q	okol daiin		okoldaiin	9	4315157a958ee5835054925db47a8cf2ad6a33c1a6ad2082fe74acc2bea77134	2oe.4ohoe.8am
+split	f79v.8	okedy tedyol sheedy qokeey	ok	edy tedyol sheedy qokeey		edytedyolsheedyqokeey	21	d8e2c1be5e3b251d2ff9268912cbe2151c30ee4f56b9d6fb0c84bb34223c4bd7	ohc89.kc79oe.2cc7(.4ohC9
+split	f81r.12	ychedy tedy ol sheedy qokeey	ych	edy tedy ol sheedy qokeey		edytedyolsheedyqokeey	21	d8e2c1be5e3b251d2ff9268912cbe2151c30ee4f56b9d6fb0c84bb34223c4bd7	9,1c89.kc89.oe.2cc89.4ohC9
+cross	f83r.6	olchedy qokaiin chedy qokeedy lchedy	olc	hedy qokaiin chedy qokeedy l	chedy	hedyqokaiinchedyqokeedyl	24	463c2d599a6c9724fbb39a41d9f50a9e976b3cf8cc817e0790563c6ae5ba119a	oe1c89.4oham.1c89.4ohC89.e1c89
+cross	f107v.35	shedy qokaiin chedy qokeedy lol	s	hedy qokaiin chedy qokeedy l	ol	hedyqokaiinchedyqokeedyl	24	463c2d599a6c9724fbb39a41d9f50a9e976b3cf8cc817e0790563c6ae5ba119a	2c89.4oham.1c89.4ohC79.eoe

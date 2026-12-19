@@ -1,0 +1,1597 @@
+page	line	q	lang	opening	initial	loc	gi	unit	word	prefix	label	joined	loop	agree	sign	next_word	head	C	K	next_gi
+f1r	f1r.1	A	A	1	0	f1r.1.w5	17	1	shol	sh	1	0	0	1	o	shory	sh	sh		
+f1r	f1r.11	A	A	1	0	f1r.11.w6	300	3	shoshy	shosh	1	0	0	1	y	cphodal	cph			
+f1r	f1r.12	A	A	0	0	f1r.12.w2	314	2	kshoy	ksh	1	0	0	1	o	otairin	o	sh	t	333
+f1r	f1r.12	A	A	0	0	f1r.12.w6	333	1	shodain	sh	1	0	0	1	o	sckhey	s			
+f1r	f1r.13	A	A	0	1	f1r.13.w1	348	1	shoy	sh	1	0	0	1	o	ckhey	ckh	sh	k	374
+f1r	f1r.13	A	A	0	0	f1r.13.w7	374	1	sho	sh	1	0	0	0	o	oldain	o			
+f1r	f1r.15	A	A	0	0	f1r.15.w6	439	1	shey	sh	1	0	0	1	e	kol	k	ch	k	
+f1r	f1r.16	A	A	0	1	f1r.16.w1	457	1	sho	sh	1	0	0	1	o	chol	ch	ch	k	
+f1r	f1r.16	A	A	0	0	f1r.16.w4	468	2	kshy	ksh	2	1	0	1	y	kchy	k	ch	k	
+f1r	f1r.16	A	A	0	0	f1r.16.w9	483	1	sho	sh	1	0	0	1	o	koeam	k		k	
+f1r	f1r.18	A	A	0	0	f1r.18.w4	535	4	kodshey	kodsh	1	0	0	1	e	cphealy	cph			
+f1r	f1r.22	A	A	1	0	f1r.22.w5	637	2	tshodeesy	tsh	1	0	0	1	o	shey	sh	sh		
+f1r	f1r.23	A	A	0	0	f1r.23.w6	678	1	shear	sh	1	0	0	1	e	kaiin	k	sh	k	690
+f1r	f1r.23	A	A	0	0	f1r.23.w9	690	1	shey	sh	1	0	0	1	e	cthar	cth			
+f1r	f1r.24	A	A	0	0	f1r.24.w4	705	1	shoaiin	sh	1	0	0	1	o	okol	o		k	
+f1v	f1v.5	A	A	1	0	f1v.5.w2	117	1	shol	sh	1	0	0	1	o	dair	d			
+f1v	f1v.6	A	A	0	0	f1v.6.w5	159	1	shol	sh	1	0	0	1	o	okal	o		k	
+f1v	f1v.8	A	A	0	1	f1v.8.w1	229	5	okolshol	okolsh	1	0	0	0	o	kol	k		k	
+f1v	f1v.9	A	A	0	1	f1v.9.w1	262	1	shor	sh	1	0	0	1	o	okol	o	ch	k	
+f1v	f1v.9	A	A	0	0	f1v.9.w7	280	1	shol	sh	1	0	0	1	o	dchor	d	ch		
+f2r	f2r.2	A	A	0	0	f2r.2.w4	46	1	shor	sh	1	0	0	1	o	cthy	cth		t	
+f2r	f2r.5	A	A	0	0	f2r.5.w3	113	1	shodaiin	sh	1	0	0	1	o					
+f2r	f2r.8	A	A	1	0	f2r.8.w7	210	3	yksh	yksh	1	0	0	1	$	olsheey	o	sh		213
+f2r	f2r.8	A	A	1	0	f2r.8.w8	213	3	olsheey	olsh	1	0	0	1	e	daiildy	d			
+f2r	f2r.9	A	A	0	0	f2r.9.w2	227	1	sho	sh	1	0	0	0	o	kol	k	sh	k	232
+f2r	f2r.9	A	A	0	0	f2r.9.w4	232	1	sheey	sh	1	0	0	1	e	qokey	q		k	
+f2r	f2r.10	A	A	0	0	f2r.10.w3	276	1	shol	sh	1	0	0	1	o	sheky	sh	sh	k	
+f2r	f2r.11	A	A	0	0	f2r.11.w5	320	1	shan	sh	1	0	0	1	a	dan	d			
+f2r	f2r.11	A	A	0	0	f2r.11.w8	333	1	sheey	sh	1	0	0	1	e	ckhor	ckh			
+f2v	f2v.2	A	A	0	0	f2v.2.w3	40	1	sho	sh	1	0	0	1	o	shol	sh	sh	t	42
+f2v	f2v.2	A	A	0	0	f2v.2.w4	42	1	shol	sh	1	0	0	1	o	qotcho	q	ch	t	
+f2v	f2v.4	A	A	0	1	f2v.4.w1	99	1	sho	sh	1	0	0	1	o	cholo	ch	ch		
+f2v	f2v.5	A	A	1	0	f2v.5.w2	120	1	shy	sh	1	0	0	1	y	daiiin	d	ch	k	
+f2v	f2v.5	A	A	1	0	f2v.5.w6	134	1	shey	sh	1	0	0	1	e	dor	d			
+f3r	f3r.8	A	A	0	1	f3r.8.w1	140	2	ysheor	ysh	1	0	0	1	e	chor	ch	ch	k	
+f3r	f3r.9	A	A	0	0	f3r.9.w3	162	1	sheoldam	sh	3	0	1	1	e	otchody	o	ch	t	
+f3r	f3r.11	A	A	1	0	f3r.11.w4	199	1	sheol	sh	1	0	0	1	e	shey	sh	sh		
+f3r	f3r.13	A	A	0	0	f3r.13.w5	252	4	qokshey	qoksh	1	0	0	0	e	cheody	ch	ch		
+f3r	f3r.16	A	A	0	0	f3r.16.w5	330	3	ekshy	eksh	2	1	0	1	y	qokeom	q		k	
+f3r	f3r.18	A	A	1	0	f3r.18.w2	390	1	shodaiin	sh	1	0	0	1	o	qopchor	q	ch		
+f3v	f3v.13	A	A	0	0	f3v.13.w2	292	1	shkaiin	sh	1	0	0	1	k	qokchy	q	ch	k	
+f4r	f4r.2	A	A	0	0	f4r.2.w3	46	1	shol	sh	1	0	0	1	o	cthol	cth	sh	t	52
+f4r	f4r.2	A	A	0	0	f4r.2.w5	52	1	shtchy	sh	2	1	0	1	t	chaiin	ch	ch	t	
+f4r	f4r.8	A	A	0	1	f4r.8.w1	179	1	shor	sh	2	1	0	1	o	shol	sh	sh		
+f4v	f4v.2	A	A	0	0	f4v.2.w6	43	1	sheo	sh	1	0	0	1	e	cheory	ch	ch		
+f4v	f4v.3	A	A	0	0	f4v.3.w4	65	1	shaiin	sh	1	0	0	1	a	daiin	d			
+f4v	f4v.5	A	A	0	1	f4v.5.w1	116	1	shor	sh	1	0	0	1	o	sheey	sh	sh	t	119
+f4v	f4v.5	A	A	0	0	f4v.5.w2	119	1	sheey	sh	1	0	0	1	e	cto	c	sh	t	132
+f4v	f4v.5	A	A	0	0	f4v.5.w5	132	1	shey	sh	1	0	0	1	e	qotchoiin	q	ch	t	
+f4v	f4v.6	A	A	0	0	f4v.6.w2	154	1	shokchy	sh	1	0	0	1	o	cphody	cph	ch	k	
+f4v	f4v.8	A	A	0	0	f4v.8.w4	197	1	sho	sh	1	0	0	1	o	otor	o		t	
+f4v	f4v.11	A	A	0	1	f4v.11.w1	257	1	sho	sh	1	0	0	1	o	kcheor	k	ch	k	
+f5r	f5r.5	A	A	1	0	f5r.5.w5	150	1	sho	sh	1	0	0	1	o	qotcheo	q	ch	t	
+f5r	f5r.6	A	A	0	0	f5r.6.w8	200	1	shotshy	sh	1	0	0	1	o	dy	d	sh	t	203
+f5r	f5r.6	A	A	0	0	f5r.6.w8	203	4	shotshy	shotsh	1	0	0	1	y	dy	d			
+f5v	f5v.1	A	A	1	0	f5v.1.w6	15	2	pshod	psh	1	0	0	1	o	chols	ch	ch	t	
+f5v	f5v.4	A	A	0	0	f5v.4.w5	133	1	shol	sh	1	0	0	1	o					
+f5v	f5v.5	A	A	0	1	f5v.5.w1	153	1	shokeeol	sh	1	0	0	1	o	chor	ch	ch	k	
+f6r	f6r.1	A	A	1	0	f6r.1.w3	5	1	shol	sh	1	0	0	1	o	cholor	ch	ch	k	
+f6r	f6r.5	A	A	0	0	f6r.5.w3	135	1	shees	sh	1	0	0	1	e	ytaly	y		t	
+f6r	f6r.8	A	A	0	0	f6r.8.w4	216	1	sheo	sh	1	0	0	1	e	ckhaiin	ckh			
+f6r	f6r.12	A	A	0	0	f6r.12.w2	289	1	shol	sh	2	1	0	1	o	cthom	cth	ch		
+f6v	f6v.1	A	A	1	0	f6v.1.w5	18	1	shor	sh	1	0	0	1	o	chapchy	ch	ch	t	
+f6v	f6v.4	A	A	0	0	f6v.4.w2	112	1	shckhy	sh	1	0	0	1	ckh	ytchoy	y	ch	t	
+f6v	f6v.12	A	A	0	0	f6v.12.w2	272	1	shy	sh	2	1	0	1	y	qokam	q		k	
+f7r	f7r.2	A	A	0	0	f7r.2.w4	43	1	shor	sh	1	0	0	1	o	dold	d			
+f7r	f7r.6	A	A	1	1	f7r.6.w1	143	2	ksholo	ksh	1	0	0	0	o					
+f7r	f7r.7	A	A	0	0	f7r.7.w6	193	1	shody	sh	1	0	0	1	o	shol	sh	sh	t	
+f7r	f7r.9	A	A	0	0	f7r.9.w6	260	1	shckhy	sh	1	0	0	1	ckh	chochy	ch	ch	k	
+f7v	f7v.3	A	A	0	0	f7v.3.w4	85	2	kshy	ksh	1	0	0	1	y	ky	k	ch	k	
+f7v	f7v.4	A	A	0	0	f7v.4.w7	132	1	shol	sh	1	0	0	1	o	deees	d			
+f7v	f7v.9	A	A	0	1	f7v.9.w1	278	1	sho	sh	1	0	0	1	o	keeo	k	ch	k	
+f8r	f8r.1	A	A	1	0	f8r.1.w3	9	3	otshal	otsh	1	0	0	1	a	chopy	ch	ch		
+f8r	f8r.1	A	A	1	0	f8r.1.w7	23	1	shy	sh	1	0	0	1	y	cfhodar	cfh	sh		
+f8r	f8r.3	A	A	0	0	f8r.3.w5	77	1	shokchy	sh	1	0	0	1	o	chor	ch	ch	k	
+f8r	f8r.4	A	A	0	0	f8r.4.w4	98	1	sheey	sh	1	0	0	1	e					
+f8r	f8r.6	A	A	0	1	f8r.6.w1	159	3	tosh	tosh	1	0	0	1	$	ckcheey	c	ch	k	
+f8r	f8r.9	A	A	1	0	f8r.9.w6	236	2	dsheey	dsh	1	0	0	1	e	sholdaiin	sh	sh		
+f8r	f8r.11	A	A	0	1	f8r.11.w1	287	1	shol	sh	1	0	0	1	o	cheodaiin	ch	ch		
+f8r	f8r.14	A	A	1	0	f8r.14.w3	364	1	shol	sh	1	0	0	1	o	chofydy	ch	ch		
+f8r	f8r.20	A	A	0	0	f8r.20.w4	580	1	shey	sh	1	0	0	1	e	o	o		k	
+f8v	f8v.2	A	A	0	0	f8v.2.w5	61	1	shor	sh	1	0	0	1	o	chykchy	ch	ch	k	
+f8v	f8v.3	A	A	0	0	f8v.3.w6	96	1	shol	sh	1	0	0	1	o	chaiin	ch	ch		
+f8v	f8v.3	A	A	0	0	f8v.3.w8	104	1	shaiin	sh	1	0	0	1	a	dolas	d			
+f8v	f8v.4	A	A	0	1	f8v.4.w1	115	2	dshol	dsh	1	0	0	1	o	shol	sh	sh		118
+f8v	f8v.4	A	A	0	0	f8v.4.w2	118	1	shol	sh	1	0	0	1	o					
+f8v	f8v.7	A	A	0	0	f8v.7.w4	206	1	shey	sh	3	0	1	1	e	cthar	cth	ch	t	
+f8v	f8v.8	A	A	0	1	f8v.8.w1	226	7	okcholksh	okcholksh	1	0	0	0	$					
+f8v	f8v.14	A	A	0	0	f8v.14.w4	379	1	shol	sh	1	0	0	1	o	kol	k	ch	k	
+f9r	f9r.4	B	A	0	0	f9r.4.w5	125	1	shaiin	sh	1	0	0	1	a	otar	o		t	
+f9r	f9r.5	B	A	0	0	f9r.5.w6	166	1	shol	sh	1	0	0	1	o	dsholdy	d	sh		170
+f9r	f9r.5	B	A	0	0	f9r.5.w7	170	2	dsholdy	dsh	1	0	0	1	o					
+f9r	f9r.6	B	A	1	0	f9r.6.w5	211	1	shar	sh	1	0	0	1	a					
+f9v	f9v.1	B	A	1	0	f9v.1.w4	15	1	shor	sh	1	0	0	1	o	daiin	d	ch		
+f9v	f9v.11	B	A	0	0	f9v.11.w2	321	2	chshoty	chsh	1	0	0	1	o	oky	o		t	
+f10r	f10r.1	B	A	1	0	f10r.1.w2	5	1	shor	sh	1	0	0	1	o	octhody	o	ch		
+f10r	f10r.6	B	A	1	0	f10r.6.w9	190	1	shy	sh	1	0	0	1	y					
+f10r	f10r.9	B	A	0	0	f10r.9.w2	265	1	shor	sh	1	0	0	1	o	chor	ch	ch	k	
+f10v	f10v.4	B	A	1	0	f10v.4.w2	104	1	shoiin	sh	1	0	0	1	o	daiin	d	ch	t	
+f10v	f10v.4	B	A	1	0	f10v.4.w5	120	1	shcthhy	sh	1	0	0	0	cth	ytor	y		t	
+f10v	f10v.6	B	A	0	1	f10v.6.w1	169	1	shoiin	sh	1	0	0	1	o	chor	ch	ch	t	
+f11r	f11r.1	B	A	1	1	f11r.1.w1	1	2	tshol	tsh	1	0	0	1	o	schoal	s	ch	t	
+f11r	f11r.2	B	A	0	0	f11r.2.w4	47	2	kshy	ksh	1	0	0	1	y	daiin	d	ch	t	
+f11r	f11r.5	B	A	1	0	f11r.5.w2	131	1	shor	sh	1	0	0	1	o	shor	sh	sh	k	
+f11v	f11v.1	B	A	1	0	f11v.1.w2	8	1	shcphy	sh	1	0	0	1	cph	shordy	sh	sh	t	
+f11v	f11v.2	B	A	0	1	f11v.2.w1	30	1	shol	sh	1	0	0	1	o	dy	d	ch		
+f11v	f11v.7	B	A	0	0	f11v.7.w2	161	2	ksho	ksh	1	0	0	1	o	dor	d			
+f13r	f13r.1	B	A	1	0	f13r.1.w3	10	1	shol	sh	1	0	0	1	o	dy	d	ch		
+f13r	f13r.1	B	A	1	0	f13r.1.w6	20	1	shol	sh	1	0	0	1	o	opchor	o	ch		
+f13r	f13r.2	B	A	0	0	f13r.2.w4	46	1	shkchy	sh	1	0	0	1	k	ydal	y	ch	k	
+f13r	f13r.2	B	A	0	0	f13r.2.w6	54	1	shy	sh	1	0	0	1	y	ykchy	y	ch	k	
+f13r	f13r.3	B	A	0	0	f13r.3.w4	78	1	shaiin	sh	1	0	0	1	a	oeees	o	ch	k	
+f13r	f13r.5	B	A	1	0	f13r.5.w2	129	1	shy	sh	1	0	0	1	y	tshy	t	sh	t	132
+f13r	f13r.5	B	A	1	0	f13r.5.w3	132	2	tshy	tsh	2	1	0	1	y	kchol	k	ch	k	
+f13r	f13r.9	B	A	0	0	f13r.9.w2	258	1	shey	sh	1	0	0	1	e	chol	ch	ch		
+f13v	f13v.4	B	A	0	0	f13v.4.w7	93	3	okshy	oksh	1	0	0	1	y	qocky	q		k	
+f13v	f13v.6	B	A	1	0	f13v.6.w6	129	1	shor	sh	1	0	0	1	o	qotyd	q		t	
+f13v	f13v.7	B	A	0	0	f13v.7.w7	172	1	shon	sh	1	0	0	0	o					
+f13v	f13v.9	B	A	0	0	f13v.9.w8	231	1	sho	sh	1	0	0	1	o	qocthy	q			
+f14r	f14r.1	B	A	1	0	f14r.1.w4	13	1	shoiin	sh	3	0	1	1	o	daiin	d			
+f14r	f14r.8	B	A	1	1	f14r.8.w1	148	3	soshy	sosh	1	0	0	1	y					
+f14r	f14r.8	B	A	1	0	f14r.8.w3	154	1	shor	sh	1	0	0	1	o	cheos	ch	ch	k	
+f14r	f14r.9	B	A	0	0	f14r.9.w7	194	1	sho	sh	1	0	0	0	o	ty	t		t	
+f14r	f14r.10	B	A	0	0	f14r.10.w3	209	1	shoty	sh	1	0	0	1	o	chody	ch	ch	t	
+f14v	f14v.1	B	A	1	0	f14v.1.w3	18	4	otyshy	otysh	1	0	0	1	y	dy	d	ch	k	
+f14v	f14v.4	B	A	0	0	f14v.4.w2	113	2	ksho	ksh	2	1	0	1	o	ykshy	y	sh	k	
+f14v	f14v.8	B	A	0	0	f14v.8.w3	249	3	okshody	oksh	1	0	0	1	o	daiin	d			
+f15r	f15r.1	B	A	1	1	f15r.1.w1	1	2	tshor	tsh	1	0	0	1	o	shey	sh	sh	t	
+f15r	f15r.1	B	A	1	0	f15r.1.w4	12	1	shy	sh	1	0	0	1	y	chtols	ch	ch	t	
+f15r	f15r.1	B	A	1	0	f15r.1.w6	19	1	shey	sh	1	0	0	1	e	daiin	d			
+f15r	f15r.2	B	A	0	0	f15r.2.w5	45	1	shy	sh	1	0	0	1	y	koly	k		k	
+f15r	f15r.5	B	A	0	0	f15r.5.w3	110	1	shor	sh	1	0	0	1	o	cthy	cth			
+f15r	f15r.7	B	A	0	0	f15r.7.w2	152	1	shkaiin	sh	1	0	0	1	k	cthy	cth		k	
+f15r	f15r.10	B	A	0	0	f15r.10.w3	224	3	okshy	oksh	1	0	0	1	y					
+f15r	f15r.12	B	A	0	0	f15r.12.w6	283	1	shan	sh	1	0	0	1	a					
+f15r	f15r.13	B	A	0	0	f15r.13.w3	294	1	sheey	sh	1	0	0	1	e	cthy	cth			
+f15r	f15r.13	B	A	0	0	f15r.13.w7	307	1	shor	sh	1	0	0	1	o					
+f15r	f15r.13	B	A	0	0	f15r.13.w8	310	1	shoty	sh	1	0	0	1	o				t	
+f15v	f15v.1	B	A	1	0	f15v.1.w2	7	3	orshy	orsh	1	0	0	1	y	choiin	ch	ch	t	
+f15v	f15v.7	B	A	0	0	f15v.7.w3	146	1	sho	sh	1	0	0	1	o					
+f15v	f15v.8	B	A	0	0	f15v.8.w6	177	1	shol	sh	1	0	0	1	o	daiin	d			
+f16r	f16r.2	B	A	0	0	f16r.2.w4	57	1	shor	sh	2	1	0	1	o	ody	o		t	
+f16r	f16r.3	B	A	0	0	f16r.3.w2	83	1	sheal	sh	1	0	0	1	e	okchy	o	ch	k	
+f16r	f16r.6	B	A	0	1	f16r.6.w1	146	2	oshaiin	osh	1	0	0	1	a	dyky	d		k	
+f16r	f16r.12	B	A	0	0	f16r.12.w5	310	1	shtshy	sh	2	1	0	1	t	sho	sh	sh	t	312
+f16r	f16r.12	B	A	0	0	f16r.12.w5	312	3	shtshy	shtsh	1	0	0	1	y	sho	sh	sh	t	314
+f16r	f16r.12	B	A	0	0	f16r.12.w6	314	1	sho	sh	1	0	0	1	o	tchokyd	t	ch	t	
+f16v	f16v.2	B	A	0	0	f16v.2.w6	50	1	shory	sh	1	0	0	1	o					
+f16v	f16v.9	B	A	0	1	f16v.9.w1	193	2	dshy	dsh	2	1	0	1	y	okaiin	o	ch	k	
+f17r	f17r.2	C	A	0	0	f17r.2.w3	53	3	okshy	oksh	1	0	0	1	y	qodar	q	ch	t	
+f17r	f17r.5	C	A	0	0	f17r.5.w4	153	1	shor	sh	1	0	0	1	o	cphor	cph			
+f17v	f17v.9	C	A	0	0	f17v.9.w2	208	1	shol	sh	1	0	0	1	o	kchol	k	ch	k	
+f17v	f17v.13	C	A	0	0	f17v.13.w6	308	1	sheol	sh	1	0	0	1	e					
+f17v	f17v.17	C	A	0	0	f17v.17.w3	395	1	she	sh	1	0	0	1	e	dol	d	ch		
+f17v	f17v.20	C	A	0	0	f17v.20.w5	475	1	sho	sh	1	0	0	1	o	odaiin	o			
+f17v	f17v.21	C	A	0	0	f17v.21.w3	490	1	sholor	sh	1	0	0	1	o	or	o	sh		
+f18r	f18r.2	C	A	0	1	f18r.2.w1	41	3	otshol	otsh	1	0	0	1	o	qokchol	q	ch	k	
+f18r	f18r.9	C	A	0	0	f18r.9.w3	241	3	okshal	oksh	1	0	0	1	a	chykald	ch	ch	k	
+f18r	f18r.13	C	A	0	0	f18r.13.w2	313	1	shaiin	sh	1	0	0	1	a					
+f18v	f18v.1	C	A	1	0	f18v.1.w2	4	1	shor	sh	2	1	0	0	o	ytshy	y	sh	t	
+f18v	f18v.2	C	A	0	0	f18v.2.w5	46	3	okshy	oksh	1	0	0	1	y	qokchy	q	ch	k	
+f18v	f18v.3	C	A	0	1	f18v.3.w1	62	3	orshy	orsh	2	1	0	0	y	qoky	q	ch	k	
+f19r	f19r.1	C	A	1	0	f19r.1.w3	12	4	qotshy	qotsh	1	0	0	1	y	dy	d	ch	t	
+f19r	f19r.6	C	A	0	1	f19r.6.w1	136	2	yshor	ysh	1	0	0	0	o	shy	sh	sh	t	139
+f19r	f19r.6	C	A	0	0	f19r.6.w2	139	1	shy	sh	1	0	0	1	y	daiin	d	ch	t	
+f19r	f19r.8	C	A	0	0	f19r.8.w7	195	1	shy	sh	2	1	0	1	y					
+f20r	f20r.3	C	A	0	0	f20r.3.w4	84	1	sho	sh	1	0	0	1	o	qochy	q	ch	t	
+f20r	f20r.7	C	A	0	0	f20r.7.w7	216	1	shol	sh	1	0	0	1	o	otaiin	o		t	
+f20r	f20r.12	C	A	0	1	f20r.12.w1	347	1	shoiin	sh	1	0	0	1	o	cheody	ch	ch	t	
+f20v	f20v.3	C	A	0	0	f20v.3.w8	107	4	tolshy	tolsh	1	0	0	0	y	qotchy	q	ch	t	
+f20v	f20v.4	C	A	0	1	f20v.4.w1	114	1	sho	sh	1	0	0	1	o	or	o	sh		
+f20v	f20v.8	C	A	0	1	f20v.8.w1	229	1	shain	sh	1	0	0	1	a	choraly	ch	ch		
+f21r	f21r.7	C	A	0	0	f21r.7.w6	247	1	shy	sh	1	0	0	1	y					
+f21r	f21r.9	C	A	0	0	f21r.9.w5	303	1	sh	sh	1	0	0	0	$					
+f21r	f21r.11	C	A	0	0	f21r.11.w7	373	1	shey	sh	2	1	0	1	e	yteol	y	sh	t	381
+f21r	f21r.11	C	A	0	0	f21r.11.w9	381	1	shody	sh	1	0	0	1	o					
+f21v	f21v.6	C	A	0	0	f21v.6.w2	174	2	tsho	tsh	1	0	0	1	o	chotshol	ch	ch	t	
+f22r	f22r.1	C	A	1	0	f22r.1.w2	5	3	olshy	olsh	1	0	0	1	y	fcholy	f	ch	t	
+f22r	f22r.2	C	A	0	0	f22r.2.w3	46	1	shol	sh	1	0	0	1	o	o	o	ch	k	
+f22r	f22r.7	C	A	1	0	f22r.7.w2	210	1	shol	sh	2	1	0	1	o	dsheor	d	sh		214
+f22r	f22r.7	C	A	1	0	f22r.7.w3	214	2	dsheor	dsh	1	0	0	1	e					
+f22v	f22v.1	C	A	1	0	f22v.1.w7	27	1	shy	sh	1	0	0	1	y					
+f22v	f22v.9	C	A	0	0	f22v.9.w2	197	1	shody	sh	1	0	0	1	o	chol	ch	ch	t	
+f22v	f22v.13	C	A	0	0	f22v.13.w3	271	1	shotoly	sh	1	0	0	1	o				t	
+f23r	f23r.7	C	A	0	0	f23r.7.w3	265	1	shaiin	sh	1	0	0	1	a	qokchol	q	ch	k	
+f23r	f23r.8	C	A	0	1	f23r.8.w1	304	4	qokshy	qoksh	1	0	0	1	y	char	ch	ch	k	
+f23v	f23v.6	C	A	1	1	f23v.6.w1	172	2	tshol	tsh	1	0	0	1	o	shor	sh	sh	k	
+f23v	f23v.7	C	A	0	0	f23v.7.w3	209	1	sho	sh	1	0	0	1	o	shol	sh	sh	k	
+f24r	f24r.17	C	A	0	1	f24r.17.w1	334	2	sshey	ssh	3	0	1	1	e	otam	o	sh	t	341
+f24r	f24r.17	C	A	0	0	f24r.17.w3	341	1	sham	sh	3	0	1	1	a					
+f24r	f24r.19	C	A	0	0	f24r.19.w4	376	1	shom	sh	1	0	0	1	o	otacphy	o		t	
+f24v	f24v.4	C	A	0	0	f24v.4.w2	110	1	sh	sh	1	0	0	1	$	okol	o		k	
+f24v	f24v.8	C	A	0	0	f24v.8.w3	187	1	shol	sh	1	0	0	1	o	sain	s			
+f25r	f25r.1	D	A	1	0	f25r.1.w2	8	3	soshy	sosh	2	1	0	1	y	daiin	d	sh	k	18
+f25r	f25r.1	D	A	1	0	f25r.1.w5	18	1	shody	sh	1	0	0	1	o	daiin	d			
+f25r	f25r.2	D	A	0	0	f25r.2.w5	56	1	shair	sh	1	0	0	1	a	qod	q			
+f25v	f25v.3	D	A	0	0	f25v.3.w8	102	2	dshey	dsh	1	0	0	1	e	daiity	d		t	
+f26r	f26r.1	D	B	1	1	f26r.1.w1	1	2	psheoky	psh	2	1	0	1	e	odaiir	o		k	
+f26r	f26r.1	D	B	1	0	f26r.1.w4	17	3	ofshod	ofsh	2	1	0	0	o	chypchey	ch	ch		
+f26r	f26r.3	D	B	0	0	f26r.3.w2	91	1	shcthy	sh	2	1	0	1	cth	cthedy	cth			
+f27r	f27r.1	D	A	1	0	f27r.1.w2	4	1	shey	sh	1	0	0	1	e	shoteo	sh	sh	t	7
+f27r	f27r.1	D	A	1	0	f27r.1.w3	7	1	shoteo	sh	2	1	0	1	o	chforaiin	ch	ch	t	
+f27r	f27r.1	D	A	1	0	f27r.1.w5	20	1	shy	sh	1	0	0	1	y					
+f27r	f27r.1	D	A	1	0	f27r.1.w6	22	1	shod	sh	1	0	0	1	o	chary	ch	ch		
+f27r	f27r.6	D	A	0	0	f27r.6.w6	162	1	shy	sh	1	0	0	1	y	kchal	k	ch	k	
+f27r	f27r.9	D	A	0	0	f27r.9.w3	233	1	shotchey	sh	1	0	0	0	o	chol	ch	ch	t	
+f27v	f27v.1	D	A	1	0	f27v.1.w4	10	1	sho	sh	1	0	0	1	o	soly	s	sh	t	
+f27v	f27v.3	D	A	0	0	f27v.3.w4	86	2	dsho	dsh	1	0	0	1	o	dcar	d	ch	t	
+f27v	f27v.3	D	A	0	0	f27v.3.w8	104	1	shld	sh	1	0	0	1	l					
+f27v	f27v.4	D	A	0	0	f27v.4.w8	129	3	oksho	oksh	1	0	0	1	o	do	d			
+f27v	f27v.5	D	A	0	0	f27v.5.w6	153	1	shkol	sh	1	0	0	1	k				k	
+f28r	f28r.1	D	A	1	0	f28r.1.w2	6	1	shod	sh	1	0	0	1	o	chocphy	ch	ch		
+f28r	f28r.3	D	A	0	0	f28r.3.w5	86	1	shor	sh	1	0	0	1	o					
+f28r	f28r.5	D	A	0	1	f28r.5.w1	134	3	oksho	oksh	1	0	0	1	o	otorchy	o	ch	t	
+f28r	f28r.7	D	A	0	0	f28r.7.w3	207	1	shockhy	sh	1	0	0	1	o	shocthy	sh	sh	t	211
+f28r	f28r.7	D	A	0	0	f28r.7.w4	211	1	shocthy	sh	1	0	0	1	o	otoldy	o		t	
+f28r	f28r.8	D	A	0	0	f28r.8.w6	256	1	shol	sh	1	0	0	1	o	dsho	d	sh	t	260
+f28r	f28r.8	D	A	0	0	f28r.8.w7	260	2	dsho	dsh	1	0	0	1	o	otaiin	o		t	
+f28v	f28v.5	D	A	0	0	f28v.5.w7	157	4	qotshey	qotsh	1	0	0	1	e	daiiin	d			
+f28v	f28v.7	D	A	1	0	f28v.7.w4	189	2	tsho	tsh	1	0	0	1	o	daiin	d	sh		196
+f28v	f28v.7	D	A	1	0	f28v.7.w6	196	1	sho	sh	1	0	0	1	o					
+f28v	f28v.7	D	A	1	0	f28v.7.w9	205	3	chtshy	chtsh	1	0	0	1	y	dair	d			
+f29r	f29r.2	D	A	0	1	f29r.2.w1	36	2	dshe	dsh	2	1	0	1	e	ykchy	y	ch	k	
+f29r	f29r.3	D	A	0	0	f29r.3.w4	82	1	shear	sh	1	0	0	1	e	cthor	cth			
+f29r	f29r.5	D	A	1	0	f29r.5.w3	117	1	sheos	sh	1	0	0	1	e	sheey	sh	sh	t	
+f29r	f29r.6	D	A	0	0	f29r.6.w3	147	1	shor	sh	1	0	0	1	o	shor	sh	sh		
+f29r	f29r.8	D	A	0	1	f29r.8.w1	200	1	shor	sh	1	0	0	1	o	chor	ch	ch	k	
+f29r	f29r.8	D	A	0	0	f29r.8.w4	212	1	shy	sh	3	0	1	1	y	qoty	q		t	
+f29v	f29v.1	D	A	1	0	f29v.1.w2	6	1	shor	sh	1	0	0	1	o	chetchy	ch	ch	t	
+f29v	f29v.1	D	A	1	0	f29v.1.w6	18	1	shytchy	sh	1	0	0	1	y	cthy	cth	ch	t	
+f29v	f29v.1	D	A	1	0	f29v.1.w8	25	1	shy	sh	1	0	0	1	y					
+f29v	f29v.4	D	A	0	1	f29v.4.w1	108	2	ysho	ysh	1	0	0	1	o	otshy	o	sh	t	
+f29v	f29v.5	D	A	1	0	f29v.5.w5	159	2	chshy	chsh	2	1	0	1	y					
+f29v	f29v.6	D	A	0	0	f29v.6.w4	175	1	shaiin	sh	1	0	0	1	a	cthod	cth			
+f29v	f29v.7	D	A	0	0	f29v.7.w6	214	1	shdy	sh	1	0	0	1	d					
+f29v	f29v.8	D	A	0	0	f29v.8.w2	229	1	shotchor	sh	1	0	0	0	o	cholody	ch	ch	t	
+f29v	f29v.9	D	A	0	1	f29v.9.w1	258	1	sho	sh	1	0	0	1	o	chokor	ch	ch	k	
+f30r	f30r.1	D	A	1	0	f30r.1.w3	10	1	shorchey	sh	1	0	0	1	o	fcheody	f	ch	t	
+f30r	f30r.1	D	A	1	0	f30r.1.w5	22	1	shey	sh	1	0	0	1	e	tchy	t	ch	t	
+f30r	f30r.2	D	A	0	0	f30r.2.w4	50	2	ksho	ksh	1	0	0	1	o	keeor	k	ch	k	
+f30r	f30r.6	D	A	0	0	f30r.6.w2	182	1	sho	sh	1	0	0	1	o	chor	ch	ch		
+f30v	f30v.1	D	A	1	0	f30v.1.w4	22	1	sho	sh	1	0	0	1	o	chepchy	ch	ch		
+f30v	f30v.2	D	A	0	0	f30v.2.w3	46	1	she	sh	1	0	0	1	e	kchor	k	ch	k	
+f31v	f31v.6	D	B	1	0	f31v.6.w10	247	1	sheo	sh	1	0	0	1	e	otar	o		t	
+f32r	f32r.2	D	A	0	0	f32r.2.w3	45	1	sheor	sh	1	0	0	1	e	ckhy	ckh			
+f32r	f32r.4	D	A	0	0	f32r.4.w3	107	3	ytsho	ytsh	1	0	0	1	o	dain	d			
+f32r	f32r.14	D	A	0	0	f32r.14.w3	240	1	shey	sh	3	0	1	1	e	daiin	d			
+f32v	f32v.3	D	A	0	0	f32v.3.w4	83	2	dsho	dsh	1	0	0	1	o	dain	d			
+f32v	f32v.5	D	A	0	0	f32v.5.w3	143	1	shy	sh	1	0	0	1	y	chor	ch	ch	k	
+f32v	f32v.7	D	A	1	0	f32v.7.w4	190	1	sheaiin	sh	1	0	0	1	e	otshcho	o	sh	t	
+f32v	f32v.10	D	A	0	1	f32v.10.w1	281	1	sho	sh	1	0	0	1	o	keol	k	ch	k	
+f33r	f33r.3	E	B	0	0	f33r.3.w5	119	1	shedy	sh	1	0	0	1	e	chdal	ch	ch	k	
+f33r	f33r.5	E	B	0	0	f33r.5.w11	242	1	shekal	sh	2	1	0	1	e	qokar	q		k	
+f33r	f33r.6	E	B	0	0	f33r.6.w2	261	1	shody	sh	1	0	0	1	o	kchedy	k	ch	k	
+f33v	f33v.7	E	B	1	0	f33v.7.w2	219	1	shefchdy	sh	1	0	0	1	e	shckhdy	sh	ch	t	
+f34r	f34r.4	E	B	0	0	f34r.4.w5	142	1	shy	sh	1	0	0	1	y	chckhy	ch	ch		
+f34v	f34v.6	E	B	1	0	f34v.6.w2	252	1	shear	sh	1	0	0	0	e	qokchdy	q	ch	k	
+f35r	f35r.5	E	A	0	0	f35r.5.w2	105	1	sho	sh	1	0	0	1	o	tcheey	t	ch	t	
+f35v	f35v.7	E	A	0	0	f35v.7.w3	107	1	shol	sh	1	0	0	1	o	sho	sh	sh		
+f35v	f35v.10	E	A	0	0	f35v.10.w3	173	1	shory	sh	1	0	0	1	o					
+f35v	f35v.14	E	A	0	0	f35v.14.w2	233	1	shy	sh	1	0	0	1	y	tar	t		t	
+f36r	f36r.2	E	A	0	0	f36r.2.w2	40	1	shor	sh	1	0	0	1	o	ytaiin	y	ch	t	
+f37r	f37r.3	E	A	0	0	f37r.3.w2	80	1	shy	sh	1	0	0	0	y	qokaiin	q		k	
+f37r	f37r.6	E	A	0	0	f37r.6.w2	155	1	shol	sh	1	0	0	1	o	qokchy	q	ch	k	
+f37r	f37r.8	E	A	1	0	f37r.8.w7	229	1	sheor	sh	1	0	0	1	e	dar	d			
+f37v	f37v.4	E	A	0	0	f37v.4.w3	76	2	dshor	dsh	1	0	0	1	o	daiin	d			
+f37v	f37v.12	E	A	0	0	f37v.12.w3	217	1	sheaiin	sh	1	0	0	1	e	do	d		t	
+f37v	f37v.21	E	A	0	1	f37v.21.w1	371	2	oshctho	osh	2	1	0	1	cth	do	d			
+f38r	f38r.1	E	A	1	0	f38r.1.w5	19	3	okshol	oksh	1	0	0	1	o	oly	o		k	
+f38r	f38r.2	E	A	0	1	f38r.2.w1	30	3	okshey	oksh	2	1	0	0	e	chodys	ch	ch		
+f38r	f38r.6	E	A	0	1	f38r.6.w1	143	2	ysho	ysh	1	0	0	1	o	sho	sh	sh	k	
+f38v	f38v.6	E	A	0	1	f38v.6.w1	170	1	sho	sh	2	1	0	1	o	keeey	k		k	
+f39r	f39r.9	E	B	0	0	f39r.9.w2	358	1	shol	sh	2	1	0	1	o	odal	o	sh	k	
+f39r	f39r.10	E	B	1	0	f39r.10.w2	383	1	shedy	sh	1	0	0	1	e	ar	a	sh	k	
+f39v	f39v.6	E	B	0	0	f39v.6.w9	282	1	shody	sh	1	0	0	1	o					
+f39v	f39v.9	E	B	0	0	f39v.9.w12	400	2	kshy	ksh	1	0	0	1	y	or	o			
+f41r	f41r.6	F	B	1	1	f41r.6.w1	225	1	shedey	sh	1	0	0	1	e	polchedy	p	ch	k	
+f41r	f41r.6	F	B	1	0	f41r.6.w8	266	1	shepy	sh	1	0	0	1	e	shedy	sh	sh		
+f41v	f41v.2	F	B	1	0	f41v.2.w7	46	1	shdchdy	sh	1	0	0	1	d	qotal	q	ch	t	
+f41v	f41v.3	F	B	0	0	f41v.3.w5	73	1	shekey	sh	1	0	0	1	e	okedy	o		k	
+f42r	f42r.3	F	A	0	1	f42r.3.w1	59	3	toshy	tosh	1	0	0	1	y	chtshar	ch	ch	t	
+f42r	f42r.8	F	A	0	0	f42r.8.w4	165	1	shor	sh	1	0	0	1	o	shol	sh	sh	t	168
+f42r	f42r.8	F	A	0	0	f42r.8.w5	168	1	shol	sh	1	0	0	1	o	ety	e	ch	t	
+f42r	f42r.12	F	A	0	0	f42r.12.w3	276	1	shol	sh	1	0	0	1	o	chokaiin	ch	ch	k	
+f42r	f42r.13	F	A	0	0	f42r.13.w2	307	1	shol	sh	1	0	0	1	o	shot	sh	sh	t	310
+f42r	f42r.13	F	A	0	0	f42r.13.w3	310	1	shot	sh	1	0	0	1	o	shol	sh	sh	t	313
+f42r	f42r.13	F	A	0	0	f42r.13.w4	313	1	shol	sh	1	0	0	1	o	shol	sh	sh		
+f42r	f42r.14	F	A	0	1	f42r.14.w1	333	1	sho	sh	1	0	0	1	o					
+f42r	f42r.16	F	A	1	0	f42r.16.w2	387	1	sheor	sh	1	0	0	1	e	shaiin	sh	sh	t	391
+f42r	f42r.16	F	A	1	0	f42r.16.w3	391	1	shaiin	sh	1	0	0	1	a	tsh	t	sh	t	397
+f42r	f42r.16	F	A	1	0	f42r.16.w4	397	2	tsh	tsh	1	0	0	1	$	olchy	o	ch		
+f42r	f42r.18	F	A	0	0	f42r.18.w5	451	2	kshes	ksh	1	0	0	1	e	chorain	ch	ch		
+f42r	f42r.19	F	A	0	0	f42r.19.w4	474	1	sho	sh	1	0	0	1	o					
+f42r	f42r.20	F	A	0	1	f42r.20.w1	487	1	shol	sh	1	0	0	1	o	chol	ch	ch	k	
+f42r	f42r.20	F	A	0	0	f42r.20.w3	493	1	shoky	sh	1	0	0	1	o	okol	o	sh	k	501
+f42r	f42r.20	F	A	0	0	f42r.20.w5	501	1	sho	sh	1	0	0	1	o	chol	ch	ch		
+f42v	f42v.9	F	A	1	1	f42v.9.w1	224	3	posheor	posh	1	0	0	1	e	sho	sh	sh	k	
+f42v	f42v.10	F	A	0	0	f42v.10.w4	263	1	shol	sh	1	0	0	1	o	olor	o	ch		
+f42v	f42v.11	F	A	0	0	f42v.11.w9	312	1	shey	sh	1	0	0	1	e	teaiin	t		t	
+f43r	f43r.5	F	B	0	0	f43r.5.w3	215	1	shekody	sh	1	0	0	1	e	qotody	q	ch	k	
+f43r	f43r.8	F	B	0	0	f43r.8.w9	376	1	shy	sh	2	1	0	1	y	ykolor	y		k	
+f43r	f43r.10	F	B	1	0	f43r.10.w2	421	1	shed	sh	1	0	0	1	e	ody	o	ch	t	
+f43v	f43v.2	F	B	0	1	f43v.2.w1	52	1	shedy	sh	2	1	0	1	e	octhy	o	ch	t	
+f43v	f43v.11	F	B	0	0	f43v.11.w7	442	1	sheo	sh	2	1	0	1	e	qody	q	ch	t	
+f44r	f44r.2	F	A	0	1	f44r.2.w1	37	3	ydsh	ydsh	1	0	0	1	$	dyeees	d			
+f44r	f44r.3	F	A	0	0	f44r.3.w3	78	2	kshotol	ksh	2	1	0	1	o	otal	o		t	
+f44r	f44r.6	F	A	0	1	f44r.6.w1	156	2	dshor	dsh	1	0	0	1	o	y	y			
+f44r	f44r.6	F	A	0	0	f44r.6.w4	164	1	shy	sh	1	0	0	1	y	o	o			
+f44r	f44r.7	F	A	0	0	f44r.7.w3	193	1	shol	sh	1	0	0	1	o	qotshy	q	sh	t	
+f44v	f44v.1	F	A	1	1	f44v.1.w1	1	2	tsho	tsh	1	0	0	1	o	qotshy	q	sh	t	6
+f44v	f44v.1	F	A	1	0	f44v.1.w2	6	4	qotshy	qotsh	1	0	0	1	y	cthol	cth	ch	t	
+f44v	f44v.1	F	A	1	0	f44v.1.w9	28	4	qotshol	qotsh	1	0	0	1	o	otoldy	o		t	
+f44v	f44v.2	F	A	0	0	f44v.2.w7	68	1	shol	sh	1	0	0	1	o	qotor	q		t	
+f44v	f44v.3	F	A	0	0	f44v.3.w3	86	1	shcthy	sh	1	0	0	1	cth	otol	o		t	
+f44v	f44v.4	F	A	1	0	f44v.4.w6	126	1	sho	sh	1	0	0	1	o	y	y			
+f44v	f44v.5	F	A	0	0	f44v.5.w2	144	1	shol	sh	1	0	0	1	o	cthy	cth	ch	k	
+f44v	f44v.8	F	A	1	1	f44v.8.w1	243	2	tsheody	tsh	1	0	0	1	e	cthaiin	cth	sh		259
+f44v	f44v.8	F	A	1	0	f44v.8.w4	259	1	shol	sh	1	0	0	1	o	shey	sh	sh		262
+f44v	f44v.8	F	A	1	0	f44v.8.w5	262	1	shey	sh	1	0	0	1	e	cthy	cth			
+f44v	f44v.10	F	A	0	0	f44v.10.w3	306	2	tshy	tsh	1	0	0	1	y	cphaiin	cph		k	
+f44v	f44v.13	F	A	0	0	f44v.13.w2	370	1	shol	sh	1	0	0	0	o	dairl	d			
+f45r	f45r.1	F	A	1	0	f45r.1.w4	16	1	shey	sh	1	0	0	1	e	qop	q	ch		
+f45r	f45r.2	F	A	0	1	f45r.2.w1	40	1	shor	sh	1	0	0	1	o	cthy	cth	ch	k	
+f45r	f45r.10	F	A	0	0	f45r.10.w2	306	1	shar	sh	1	0	0	1	a	yky	y	ch	k	
+f45v	f45v.1	F	A	1	0	f45v.1.w5	16	2	fsholom	fsh	2	1	0	1	o	shor	sh	sh	k	21
+f45v	f45v.1	F	A	1	0	f45v.1.w6	21	1	shor	sh	1	0	0	1	o	ykchy	y	ch	k	
+f45v	f45v.5	F	A	1	0	f45v.5.w6	157	1	shoto	sh	1	0	0	1	o	dol	d		t	
+f45v	f45v.7	F	A	0	0	f45v.7.w3	211	2	dshy	dsh	1	0	0	1	y	o	o			
+f45v	f45v.8	F	A	0	1	f45v.8.w1	225	3	yksheor	yksh	1	0	0	0	e	odal	o	sh		
+f45v	f45v.10	F	A	0	1	f45v.10.w1	274	2	dshor	dsh	1	0	0	1	o	otshy	o	sh	t	279
+f45v	f45v.10	F	A	0	0	f45v.10.w2	279	3	otshy	otsh	1	0	0	1	y	oky	o	sh	k	285
+f45v	f45v.10	F	A	0	0	f45v.10.w4	285	2	tsholol	tsh	1	0	0	1	o					
+f46r	f46r.1	F	B	1	0	f46r.1.w8	35	1	shee	sh	1	0	0	1	e	qoteol	q	sh	t	
+f46r	f46r.2	F	B	0	0	f46r.2.w9	94	1	sheet	sh	1	0	0	0	e	shedy	sh	sh	t	98
+f46r	f46r.2	F	B	0	0	f46r.2.w10	98	1	shedy	sh	1	0	0	1	e					
+f46r	f46r.3	F	B	0	0	f46r.3.w6	135	1	she	sh	1	0	0	1	e	dalshedy	d	sh	k	
+f46r	f46r.7	F	B	0	0	f46r.7.w2	321	1	shol	sh	1	0	0	1	o	qokaiin	q	ch	k	
+f46r	f46r.8	F	B	0	0	f46r.8.w4	378	1	shy	sh	1	0	0	1	y	shdy	sh	sh	k	
+f46r	f46r.9	F	B	1	0	f46r.9.w2	405	1	shdy	sh	1	0	0	1	d	fchedy	f	ch	k	
+f46r	f46r.10	F	B	0	0	f46r.10.w2	458	1	shy	sh	3	0	1	1	y	chkal	ch	ch	k	
+f47r	f47r.1	F	A	1	0	f47r.1.w3	8	1	sheaiin	sh	1	0	0	1	e	shol	sh	sh		
+f47r	f47r.5	F	A	0	0	f47r.5.w2	113	3	olshey	olsh	1	0	0	0	e	chokolg	ch	ch	k	
+f47r	f47r.6	F	A	1	0	f47r.6.w8	144	1	shol	sh	1	0	0	1	o	chdy	ch	ch		
+f47r	f47r.8	F	A	0	1	f47r.8.w1	187	1	shokeey	sh	1	0	0	1	o	chy	ch	ch	k	
+f47v	f47v.2	F	A	0	0	f47v.2.w2	31	1	shy	sh	1	0	0	1	y	cphy	cph	ch	t	
+f47v	f47v.3	F	A	0	1	f47v.3.w1	55	1	shol	sh	1	0	0	1	o	char	ch	ch	t	
+f47v	f47v.4	F	A	0	0	f47v.4.w2	88	1	sheey	sh	1	0	0	1	e	kol	k	sh	k	95
+f47v	f47v.4	F	A	0	0	f47v.4.w4	95	1	sho	sh	1	0	0	1	o	keechy	k	ch	k	
+f48r	f48r.1	F	B	1	0	f48r.1.w6	24	1	sheodaiin	sh	2	1	0	1	e	sheokeol	sh	sh	k	32
+f48r	f48r.1	F	B	1	0	f48r.1.w7	32	1	sheokeol	sh	1	0	0	1	e	ykeeody	y		k	
+f48r	f48r.3	F	B	0	0	f48r.3.w2	117	1	she	sh	1	0	0	1	e	teoteey	t		t	
+f48r	f48r.4	F	B	0	0	f48r.4.w9	210	2	tshdy	tsh	3	0	1	1	d	chetedy	ch	ch	t	
+f48v	f48v.5	F	B	0	0	f48v.5.w4	223	1	shed	sh	1	0	0	1	e	qokar	q		k	
+f48v	f48v.6	F	B	0	1	f48v.6.w1	253	1	shdy	sh	2	1	0	1	d	qokain	q		k	
+f48v	f48v.7	F	B	1	0	f48v.7.w8	330	1	shedy	sh	1	0	0	1	e	otedy	o	ch	t	
+f48v	f48v.9	F	B	0	0	f48v.9.w2	403	1	shody	sh	1	0	0	1	o	okal	o		k	
+f49r	f49r.1	G	A	1	0	f49r.1.w5	13	1	shtchy	sh	1	0	0	1	t	shorpchor	sh	ch	t	
+f49r	f49r.9	G	A	0	0	f49r.9.w3	204	2	kshey	ksh	1	0	0	1	e	choroiin	ch	ch		
+f49r	f49r.14	G	A	0	0	f49r.14.w3	291	1	shor	sh	1	0	0	1	o	sheor	sh	sh	t	
+f49v	f49v.2	G	A	1	0	f49v.2.w2	5	1	shol	sh	1	0	0	1	o	cphokchol	cph	ch	k	
+f49v	f49v.4	G	A	0	0	f49v.4.w3	30	1	sho	sh	1	0	0	1	o	ckhy	ckh			
+f49v	f49v.34	G	A	0	0	f49v.34.w3	352	1	sheo	sh	1	0	0	1	e	choty	ch	ch	t	
+f49v	f49v.38	G	A	0	0	f49v.38.w2	397	1	sho	sh	3	0	1	1	o	cheor	ch	ch	k	
+f51r	f51r.8	G	A	0	1	f51r.8.w1	174	2	oshol	osh	1	0	0	1	o	odaiin	o			
+f51r	f51r.10	G	A	0	0	f51r.10.w3	240	1	shey	sh	1	0	0	1	e	qokeol	q	ch	k	
+f51v	f51v.5	G	A	0	0	f51v.5.w4	162	1	shodol	sh	1	0	0	1	o	qockhy	q			
+f51v	f51v.9	G	A	0	0	f51v.9.w3	299	1	shain	sh	1	0	0	1	a	kcholol	k	ch	k	
+f52r	f52r.1	G	A	1	0	f52r.1.w4	16	1	shar	sh	1	0	0	1	a	qofy	q			
+f52r	f52r.2	G	A	0	0	f52r.2.w2	46	1	shor	sh	1	0	0	1	o	ykoldy	y		k	
+f52r	f52r.5	G	A	0	0	f52r.5.w5	164	1	shor	sh	1	0	0	1	o	tol	t		t	
+f52r	f52r.7	G	A	0	0	f52r.7.w4	233	1	shodaim	sh	1	0	0	1	o	tcham	t	ch	t	
+f52v	f52v.3	G	A	0	0	f52v.3.w7	86	1	sheol	sh	1	0	0	1	e	otam	o		t	
+f53r	f53r.8	G	A	0	0	f53r.8.w5	195	4	oltsho	oltsh	1	0	0	1	o	cto	c		t	
+f53v	f53v.1	G	A	1	0	f53v.1.w5	19	4	oltshey	oltsh	1	0	0	1	e	daiin	d	ch		
+f53v	f53v.2	G	A	0	0	f53v.2.w5	51	1	shol	sh	1	0	0	1	o	cthy	cth	ch		
+f53v	f53v.5	G	A	0	1	f53v.5.w1	119	2	ysheey	ysh	1	0	0	1	e	ckhol	ckh	ch		
+f53v	f53v.6	G	A	0	0	f53v.6.w2	150	2	dshey	dsh	1	0	0	1	e	chol	ch	ch	k	
+f53v	f53v.7	G	A	0	0	f53v.7.w2	176	1	shodaiin	sh	1	0	0	1	o					
+f53v	f53v.8	G	A	0	1	f53v.8.w1	202	1	sheey	sh	1	0	0	1	e	kshody	k	sh	k	
+f53v	f53v.9	G	A	0	0	f53v.9.w2	238	1	shody	sh	1	0	0	1	o	qodal	q	sh		
+f53v	f53v.9	G	A	0	0	f53v.9.w6	255	1	shodaiin	sh	1	0	0	1	o					
+f53v	f53v.10	G	A	0	0	f53v.10.w3	272	1	shodaiin	sh	1	0	0	1	o					
+f54r	f54r.1	G	A	1	0	f54r.1.w2	7	1	shodal	sh	2	1	0	1	o	qopchol	q	ch		
+f54r	f54r.4	G	A	0	0	f54r.4.w3	107	1	shokchy	sh	1	0	0	1	o	kol	k	ch	k	
+f54r	f54r.7	G	A	0	0	f54r.7.w3	184	1	sheey	sh	1	0	0	1	e	ksheody	k	sh	k	189
+f54r	f54r.7	G	A	0	0	f54r.7.w4	189	2	ksheody	ksh	2	1	0	1	e	sho	sh	sh	t	
+f54v	f54v.6	G	A	0	0	f54v.6.w3	168	1	shocthy	sh	1	0	0	1	o	qodaiin	q			
+f54v	f54v.7	G	A	0	0	f54v.7.w2	190	1	sheody	sh	2	1	0	1	e	qoctheol	q	ch	t	
+f55r	f55r.1	G	B	1	0	f55r.1.w2	7	1	shekchy	sh	1	0	0	1	e	qofair	q	ch	k	
+f55r	f55r.6	G	B	0	0	f55r.6.w3	218	1	sho	sh	1	0	0	1	o					
+f55r	f55r.11	G	B	0	0	f55r.11.w8	423	1	shdy	sh	1	0	0	1	d	otal	o		t	
+f56r	f56r.7	G	A	0	1	f56r.7.w1	166	1	sho	sh	1	0	0	1	o	kchol	k	ch	k	
+f56r	f56r.11	G	A	0	1	f56r.11.w1	248	1	shy	sh	1	0	0	1	y					
+f56r	f56r.12	G	A	0	1	f56r.12.w1	271	1	sh	sh	1	0	0	1	$	cho	ch	ch	k	
+f56r	f56r.18	G	A	0	1	f56r.18.w1	369	1	sho	sh	1	0	0	1	o	chokchy	ch	ch	k	
+f56v	f56v.2	G	A	0	1	f56v.2.w1	33	1	shodshey	sh	1	0	0	1	o			sh		36
+f56v	f56v.2	G	A	0	1	f56v.2.w1	36	4	shodshey	shodsh	1	0	0	1	e					
+f56v	f56v.10	G	A	0	0	f56v.10.w3	224	2	ksho	ksh	1	0	0	1	o	shy	sh	sh	t	
+f58v	f58v.10	H	A	0	0	f58v.10.w2	445	1	shey	sh	1	0	0	1	e	key	k		k	
+f58v	f58v.11	H	A	0	0	f58v.11.w2	492	1	shol	sh	1	0	0	0	o	tor	t		t	
+f58v	f58v.14	H	A	0	0	f58v.14.w6	639	1	sho	sh	1	0	0	1	o	qotal	q	ch	t	
+f58v	f58v.18	H	A	0	0	f58v.18.w3	801	1	sheal	sh	1	0	0	1	e	qockhy	q		k	
+f58v	f58v.19	H	A	0	0	f58v.19.w3	846	1	sheoldy	sh	1	0	0	0	e	qokor	q	ch	k	
+f58v	f58v.23	H	A	1	1	f58v.23.w1	987	3	pchshy	pchsh	1	0	0	1	y	sheoltey	sh	sh	t	
+f58v	f58v.23	H	A	1	0	f58v.23.w4	1005	1	sheolkeal	sh	1	0	0	1	e	qokar	q		k	
+f58v	f58v.26	H	A	0	0	f58v.26.w10	1165	1	shekar	sh	1	0	0	1	e	qokair	q		k	
+f58v	f58v.31	H	A	0	0	f58v.31.w7	1378	1	shol	sh	1	0	0	1	o	qokain	q	ch	k	
+f58v	f58v.35	H	A	0	0	f58v.35.w8	1526	1	sheo	sh	1	0	0	1	e	daly	d	ch		
+f75r	f75r.1	M	B	1	0	f75r.1.w4	19	1	shyk	sh	1	0	0	0	y				k	
+f75r	f75r.2	M	B	0	0	f75r.2.w2	39	1	shey	sh	1	0	0	1	e	ly	l			
+f75r	f75r.4	M	B	0	0	f75r.4.w4	126	2	lshey	lsh	2	1	0	1	e	kal	k	sh	k	134
+f75r	f75r.4	M	B	0	0	f75r.4.w7	134	1	shey	sh	2	1	0	1	e	ok	o	sh	k	139
+f75r	f75r.4	M	B	0	0	f75r.4.w9	139	1	shey	sh	1	0	0	1	e	qokeedy	q		k	
+f75r	f75r.5	M	B	0	1	f75r.5.w1	149	1	shey	sh	1	0	0	1	e					
+f75r	f75r.7	M	B	0	0	f75r.7.w2	232	4	qokshdy	qoksh	2	1	0	1	d					
+f75r	f75r.8	M	B	0	0	f75r.8.w4	276	2	dsheckhy	dsh	1	0	0	1	e	qokain	q	ch	k	
+f75r	f75r.8	M	B	0	0	f75r.8.w7	290	2	lshedy	lsh	2	1	0	1	e	okeedy	o		k	
+f75r	f75r.10	M	B	0	1	f75r.10.w1	341	2	dshor	dsh	1	0	0	1	o	qotar	q	ch	t	
+f75r	f75r.10	M	B	0	0	f75r.10.w4	352	1	shey	sh	2	1	0	1	e	qokain	q	ch	k	
+f75r	f75r.11	M	B	0	0	f75r.11.w8	413	1	shedy	sh	1	0	0	1	e	dor	d	ch	k	
+f75r	f75r.12	M	B	0	1	f75r.12.w1	426	2	ssheckhy	ssh	1	0	0	1	e	qokal	q		k	
+f75r	f75r.12	M	B	0	0	f75r.12.w4	438	1	shey	sh	1	0	0	1	e	r	r	ch		
+f75r	f75r.12	M	B	0	0	f75r.12.w10	455	3	olshedy	olsh	1	0	0	0	e	qoky	q		k	
+f75r	f75r.14	M	B	0	0	f75r.14.w3	518	4	keishy	keish	1	0	0	0	y	qokain	q		k	
+f75r	f75r.14	M	B	0	0	f75r.14.w6	530	3	olshedy	olsh	1	0	0	1	e	qokain	q	ch	k	
+f75r	f75r.16	M	B	0	1	f75r.16.w1	603	2	dshedy	dsh	2	1	0	1	e	qokar	q	sh	k	
+f75r	f75r.16	M	B	0	0	f75r.16.w5	619	1	shokain	sh	1	0	0	1	o	chy	ch	ch	k	
+f75r	f75r.16	M	B	0	0	f75r.16.w7	629	3	okshedy	oksh	2	1	0	0	e	qokain	q	ch	k	
+f75r	f75r.17	M	B	0	0	f75r.17.w3	655	2	lshedary	lsh	2	1	0	1	e					
+f75r	f75r.17	M	B	0	0	f75r.17.w5	664	1	shal	sh	1	0	0	1	a					
+f75r	f75r.18	M	B	0	0	f75r.18.w2	684	1	sheedy	sh	2	1	0	1	e	qol	q	sh		692
+f75r	f75r.18	M	B	0	0	f75r.18.w4	692	1	shedy	sh	2	1	0	1	e	qol	q			
+f75r	f75r.19	M	B	0	1	f75r.19.w1	716	4	qokshedy	qoksh	2	1	0	1	e	qol	q			
+f75r	f75r.19	M	B	0	0	f75r.19.w3	723	1	shey	sh	1	0	0	1	e	qoky	q		k	
+f75r	f75r.19	M	B	0	0	f75r.19.w5	730	1	shey	sh	1	0	0	1	e	ithey	i		t	
+f75r	f75r.20	M	B	0	0	f75r.20.w8	768	1	shey	sh	1	0	0	1	e	qokain	q		k	
+f75r	f75r.21	M	B	0	0	f75r.21.w5	794	2	ysheor	ysh	1	0	0	1	e	ol	o			
+f75r	f75r.22	M	B	0	0	f75r.22.w2	809	1	shey	sh	1	0	0	1	e	qokain	q	ch	k	
+f75r	f75r.22	M	B	0	0	f75r.22.w6	824	1	shey	sh	1	0	0	1	e	kar	k	ch	k	
+f75r	f75r.25	M	B	0	0	f75r.25.w2	908	1	shckhy	sh	1	0	0	1	ckh	qokeedy	q	sh	k	
+f75r	f75r.26	M	B	0	0	f75r.26.w3	943	1	sheol	sh	2	1	0	1	e	dain	d			
+f75r	f75r.27	M	B	1	1	f75r.27.w1	967	5	pdalshor	pdalsh	2	1	0	1	o	shtol	sh	sh	t	
+f75r	f75r.27	M	B	1	0	f75r.27.w4	979	2	pshar	psh	2	1	0	1	a	shedy	sh	sh	k	982
+f75r	f75r.27	M	B	1	0	f75r.27.w5	982	1	shedy	sh	1	0	0	1	e	okaldy	o		k	
+f75r	f75r.28	M	B	0	0	f75r.28.w6	1034	1	shecthy	sh	1	0	0	1	e	qol	q			
+f75r	f75r.28	M	B	0	0	f75r.28.w9	1042	1	sheedy	sh	1	0	0	1	e	qokeedy	q	ch	k	
+f75r	f75r.30	M	B	0	0	f75r.30.w12	1160	1	shedy	sh	1	0	0	1	e	okar	o		k	
+f75r	f75r.31	M	B	0	1	f75r.31.w1	1173	2	dshedy	dsh	1	0	0	1	e	qokey	q	ch	k	
+f75r	f75r.32	M	B	1	1	f75r.32.w1	1216	4	polshy	polsh	2	1	0	1	y	dal	d	sh	k	1221
+f75r	f75r.32	M	B	1	0	f75r.32.w3	1221	1	shedy	sh	3	1	1	1	e	qokain	q	ch	k	
+f75r	f75r.32	M	B	1	0	f75r.32.w7	1238	1	shedy	sh	2	1	0	1	e	qotar	q	sh	t	1247
+f75r	f75r.32	M	B	1	0	f75r.32.w9	1247	1	shedy	sh	1	0	0	1	e	ldy	l			
+f75r	f75r.33	M	B	0	0	f75r.33.w3	1261	1	shedy	sh	2	1	0	0	e	qo	q			
+f75r	f75r.35	M	B	0	0	f75r.35.w6	1353	1	shedy	sh	2	1	0	1	e					
+f75r	f75r.37	M	B	0	0	f75r.37.w3	1411	1	sheety	sh	2	1	0	1	e	qokedy	q	ch	t	
+f75r	f75r.40	M	B	0	0	f75r.40.w2	1513	1	shedy	sh	2	1	0	1	e	qokain	q	sh	k	
+f75r	f75r.42	M	B	0	1	f75r.42.w1	1574	2	dshedy	dsh	1	0	0	1	e	qokedy	q		k	
+f75r	f75r.45	M	B	0	1	f75r.45.w1	1691	2	sshedy	ssh	2	1	0	1	e	shckhy	sh	sh	k	1695
+f75r	f75r.45	M	B	0	0	f75r.45.w2	1695	1	shckhy	sh	2	1	0	1	ckh	qokey	q		k	
+f75v	f75v.3	M	B	0	0	f75v.3.w2	51	1	sheky	sh	1	0	0	1	e	qokain	q	ch	k	
+f75v	f75v.5	M	B	0	0	f75v.5.w8	121	1	shedy	sh	1	0	0	1	e	qoteedy	q		t	
+f75v	f75v.13	M	B	0	0	f75v.13.w5	309	1	sheeky	sh	3	1	1	1	e	qoky	q		k	
+f75v	f75v.13	M	B	0	0	f75v.13.w7	319	2	sshedy	ssh	1	0	0	1	e	tedy	t		t	
+f75v	f75v.14	M	B	0	0	f75v.14.w2	344	1	sheckhy	sh	2	1	0	1	e	qokedy	q		k	
+f75v	f75v.14	M	B	0	0	f75v.14.w9	379	3	olshty	olsh	2	1	0	1	t	qokydy	q		t	
+f75v	f75v.15	M	B	0	0	f75v.15.w5	405	3	olshed	olsh	2	1	0	1	e	qokaly	q		k	
+f75v	f75v.16	M	B	0	0	f75v.16.w2	446	4	qolshdy	qolsh	3	0	1	1	d	shokshdy	sh	sh	k	
+f75v	f75v.16	M	B	0	0	f75v.16.w3	452	4	shokshdy	shoksh	2	1	0	1	d	qokain	q		k	
+f75v	f75v.17	M	B	0	0	f75v.17.w5	502	1	sheckhy	sh	2	1	0	1	e	ld	l			
+f75v	f75v.17	M	B	0	0	f75v.17.w9	516	2	lshedy	lsh	2	1	0	1	e					
+f75v	f75v.39	M	B	0	0	f75v.39.w4	679	1	sheedy	sh	1	0	0	1	e	qokeor	q	sh	k	
+f75v	f75v.40	M	B	0	0	f75v.40.w7	739	1	sheedy	sh	2	1	0	1	e	cheey	ch	ch		
+f75v	f75v.41	M	B	0	0	f75v.41.w4	780	1	shey	sh	2	1	0	1	e	qoin	q			
+f75v	f75v.41	M	B	0	0	f75v.41.w7	789	1	shey	sh	2	1	0	1	e	ol	o	sh	k	794
+f75v	f75v.41	M	B	0	0	f75v.41.w9	794	1	shey	sh	2	1	0	1	e	qoky	q		k	
+f75v	f75v.41	M	B	0	0	f75v.41.w15	812	1	sheolo	sh	1	0	0	1	e					
+f75v	f75v.42	M	B	0	0	f75v.42.w3	819	1	sheey	sh	2	1	0	1	e	qolshey	q	sh	k	826
+f75v	f75v.42	M	B	0	0	f75v.42.w4	826	4	qolshey	qolsh	1	0	0	1	e	qokain	q	ch	k	
+f75v	f75v.43	M	B	1	0	f75v.43.w5	867	4	solshey	solsh	2	1	0	0	e	qokeey	q	ch	k	
+f75v	f75v.44	M	B	0	1	f75v.44.w1	901	3	olshees	olsh	1	0	0	1	e	ol	o			
+f75v	f75v.46	M	B	0	0	f75v.46.w3	1015	1	sheckhy	sh	1	0	0	1	e	qokedy	q	sh	k	1032
+f75v	f75v.46	M	B	0	0	f75v.46.w6	1032	2	lsheckhy	lsh	2	1	0	1	e	qokain	q	ch	k	
+f75v	f75v.47	M	B	0	0	f75v.47.w2	1062	3	olshey	olsh	1	0	0	1	e	qokain	q	sh	k	1076
+f75v	f75v.47	M	B	0	0	f75v.47.w6	1076	1	shedy	sh	2	1	0	1	e	qokedy	q	sh	k	1100
+f75v	f75v.47	M	B	0	0	f75v.47.w10	1100	3	olshedy	olsh	1	0	0	1	e	oldy	o			
+f75v	f75v.48	M	B	0	0	f75v.48.w3	1118	1	shckhy	sh	1	0	0	1	ckh	dol	d	ch	k	
+f75v	f75v.49	M	B	0	0	f75v.49.w2	1162	1	shey	sh	2	1	0	1	e	okain	o	ch	k	
+f75v	f75v.49	M	B	0	0	f75v.49.w5	1177	4	qolsheol	qolsh	2	1	0	0	e	olchedy	o	ch		
+f76r	f76r.1	M	B	1	0	f76r.1.w3	14	3	opshdy	opsh	1	0	0	1	d	qolp	q	ch		
+f76r	f76r.1	M	B	1	0	f76r.1.w7	30	3	opshey	opsh	1	0	0	1	e	qofshy	q	sh		36
+f76r	f76r.1	M	B	1	0	f76r.1.w8	36	4	qofshy	qofsh	1	0	0	1	y	opchdy	o	ch		
+f76r	f76r.2	M	B	0	1	f76r.2.w1	51	2	dshedy	dsh	1	0	0	1	e	qotddyar	q	ch	t	
+f76r	f76r.2	M	B	0	0	f76r.2.w8	84	1	shedy	sh	1	0	0	1	e	qol	q	sh		94
+f76r	f76r.2	M	B	0	0	f76r.2.w11	94	1	sheals	sh	1	0	0	0	e					
+f76r	f76r.3	M	B	0	0	f76r.3.w6	131	1	shky	sh	1	0	0	1	k	qotedy	q	sh	k	145
+f76r	f76r.3	M	B	0	0	f76r.3.w9	145	1	shol	sh	1	0	0	1	o					
+f76r	f76r.6	M	B	0	0	f76r.6.w8	261	1	sheey	sh	2	1	0	1	e	okees	o	ch	k	
+f76r	f76r.8	M	B	0	0	f76r.8.w6	311	1	shedy	sh	1	0	0	1	e	chey	ch	ch	k	
+f76r	f76r.9	M	B	0	1	f76r.9.w1	345	1	shed	sh	3	0	1	1	e	al	a			
+f76r	f76r.9	M	B	0	0	f76r.9.w3	350	1	shckhy	sh	1	0	0	1	ckh					
+f76r	f76r.11	M	B	0	1	f76r.11.w1	404	6	qotedshedy	qotedsh	2	1	0	1	e	qorain	q	ch	t	
+f76r	f76r.12	M	B	0	0	f76r.12.w4	470	1	shdy	sh	2	1	0	1	d	qa	q	sh	k	493
+f76r	f76r.12	M	B	0	0	f76r.12.w12	493	1	shedy	sh	2	1	0	1	e	qokeor	q		k	
+f76r	f76r.13	M	B	0	0	f76r.13.w6	534	1	sheckhey	sh	2	1	0	1	e	okeedy	o		k	
+f76r	f76r.16	M	B	0	0	f76r.16.w3	627	1	shckhy	sh	1	0	0	1	ckh	qokeey	q	ch	k	
+f76r	f76r.17	M	B	0	0	f76r.17.w3	678	1	shey	sh	1	0	0	1	e	qeeey	q	ch	k	
+f76r	f76r.19	M	B	0	0	f76r.19.w7	761	1	shedy	sh	2	1	0	1	e	shedy	sh	sh	t	
+f76r	f76r.19	M	B	0	0	f76r.19.w9	770	2	lshedy	lsh	2	1	0	1	e	qolchedy	q	ch	t	
+f76r	f76r.20	M	B	0	1	f76r.20.w1	788	2	dshedy	dsh	2	1	0	1	e	qo	q	ch	k	
+f76r	f76r.20	M	B	0	0	f76r.20.w9	823	1	shckhy	sh	2	1	0	1	ckh	lchar	l	ch	k	
+f76r	f76r.21	M	B	0	0	f76r.21.w11	882	1	shedy	sh	2	1	0	1	e	oleeed	o			
+f76r	f76r.23	M	B	0	0	f76r.23.w10	929	1	shedy	sh	2	1	0	1	e	olaiin	o	ch		
+f76r	f76r.26	M	B	0	1	f76r.26.w1	1062	1	shedal	sh	1	0	0	1	e	shey	sh	sh	k	
+f76r	f76r.28	M	B	0	0	f76r.28.w2	1126	1	sheey	sh	1	0	0	1	e	chear	ch	ch		
+f76r	f76r.29	M	B	0	0	f76r.29.w2	1183	1	shedy	sh	2	1	0	1	e	shedy	sh	sh	k	1187
+f76r	f76r.29	M	B	0	0	f76r.29.w3	1187	1	shedy	sh	2	1	0	1	e	qokar	q	sh	k	1196
+f76r	f76r.29	M	B	0	0	f76r.29.w5	1196	1	shedy	sh	1	0	0	1	e	qokain	q	sh	k	1209
+f76r	f76r.29	M	B	0	0	f76r.29.w8	1209	1	shey	sh	1	0	0	1	e	lshcthy	l	sh	k	
+f76r	f76r.30	M	B	0	0	f76r.30.w3	1245	1	shcthy	sh	1	0	0	1	cth	chedy	ch	ch	k	
+f76r	f76r.30	M	B	0	0	f76r.30.w8	1266	1	sheeky	sh	1	0	0	1	e	qokain	q	ch	k	
+f76r	f76r.32	M	B	0	0	f76r.32.w7	1311	4	dalshedy	dalsh	2	1	0	0	e	qokaiin	q		k	
+f76r	f76r.33	M	B	0	0	f76r.33.w4	1355	1	shedy	sh	1	0	0	1	e	qopchey	q	ch		
+f76r	f76r.33	M	B	0	0	f76r.33.w15	1389	1	sheey	sh	1	0	0	1	e	dar	d			
+f76r	f76r.34	M	B	0	0	f76r.34.w6	1418	1	shey	sh	2	1	0	1	e	shedy	sh	sh		
+f76r	f76r.34	M	B	0	0	f76r.34.w9	1430	1	shlches	sh	2	1	0	1	l	shcthy	sh	ch		
+f76r	f76r.36	M	B	0	0	f76r.36.w2	1498	1	shedy	sh	2	1	0	1	e	sheol	sh	sh		1502
+f76r	f76r.36	M	B	0	0	f76r.36.w3	1502	1	sheol	sh	2	1	0	1	e	cheol	ch	ch		
+f76r	f76r.38	M	B	0	0	f76r.38.w4	1560	3	olsheol	olsh	2	1	0	1	e	qokal	q	ch	k	
+f76r	f76r.39	M	B	1	0	f76r.39.w2	1581	2	pshedy	psh	3	0	1	1	e	opchedy	o	ch	k	
+f76r	f76r.39	M	B	1	0	f76r.39.w5	1598	3	yksheol	yksh	1	0	0	1	e	qokeedy	q		k	
+f76r	f76r.39	M	B	1	0	f76r.39.w9	1618	3	chpsheedy	chpsh	1	0	0	1	e	ytal	y		t	
+f76r	f76r.41	M	B	0	0	f76r.41.w6	1702	1	shckhy	sh	2	1	0	1	ckh	otedy	o	sh	t	
+f76r	f76r.42	M	B	0	0	f76r.42.w9	1770	1	shedy	sh	2	1	0	1	e	dy	d	sh	t	1776
+f76r	f76r.42	M	B	0	0	f76r.42.w11	1776	1	shecthy	sh	2	1	0	1	e	otalam	o		t	
+f76r	f76r.43	M	B	0	0	f76r.43.w5	1802	1	sheeoldy	sh	2	1	0	1	e	chol	ch	ch		
+f76r	f76r.44	M	B	1	0	f76r.44.w2	1835	1	shckhy	sh	1	0	0	1	ckh	qoty	q		t	
+f76r	f76r.45	M	B	0	0	f76r.45.w2	1881	1	shedy	sh	1	0	0	0	e	qo	q	sh	k	1894
+f76r	f76r.45	M	B	0	0	f76r.45.w6	1894	1	shey	sh	1	0	0	1	e	qokaiin	q	ch	k	
+f76r	f76r.46	M	B	0	0	f76r.46.w2	1930	1	shear	sh	1	0	0	1	e	okedy	o	ch	k	
+f76r	f76r.47	M	B	0	0	f76r.47.w5	1986	1	sheey	sh	1	0	0	1	e	qockhey	q	ch	t	
+f76r	f76r.47	M	B	0	0	f76r.47.w8	2001	1	sheey	sh	1	0	0	1	e	otedy	o		t	
+f76r	f76r.48	M	B	0	0	f76r.48.w9	2058	1	shedy	sh	1	0	0	1	e	qokal	q		k	
+f76r	f76r.50	M	B	0	0	f76r.50.w5	2122	1	shdy	sh	1	0	0	1	d	olkedy	o		k	
+f76r	f76r.51	M	B	1	0	f76r.51.w2	2150	1	shedy	sh	1	0	0	1	e	shey	sh	sh	k	
+f76r	f76r.52	M	B	0	0	f76r.52.w8	2234	1	shedy	sh	1	0	0	1	e	otain	o		t	
+f76r	f76r.53	M	B	0	0	f76r.53.w3	2251	1	shedy	sh	1	0	0	1	e	ol	o	ch	t	
+f76r	f76r.53	M	B	0	0	f76r.53.w9	2276	2	dshdy	dsh	1	0	0	0	d	okal	o	ch	k	
+f76r	f76r.55	M	B	0	0	f76r.55.w6	2352	4	solshey	solsh	1	0	0	1	e	okeedy	o	ch	k	
+f76r	f76r.56	M	B	0	0	f76r.56.w6	2401	1	shdy	sh	1	0	0	1	d					
+f76v	f76v.2	M	B	0	1	f76v.2.w1	56	2	sshedy	ssh	1	0	0	0	e	keedy	k	ch	k	
+f76v	f76v.2	M	B	0	0	f76v.2.w6	83	1	shedy	sh	3	1	1	1	e	chedy	ch	ch	k	
+f76v	f76v.2	M	B	0	0	f76v.2.w10	101	1	shey	sh	2	1	0	1	e	qoyky	q		k	
+f76v	f76v.4	M	B	0	0	f76v.4.w3	173	1	shecthy	sh	3	0	1	1	e	daiin	d	ch	k	
+f76v	f76v.6	M	B	0	0	f76v.6.w6	288	1	sheor	sh	1	0	0	1	e	aiin	a		t	
+f76v	f76v.8	M	B	0	0	f76v.8.w4	384	1	sheedy	sh	1	0	0	1	e	qokeedy	q	ch	k	
+f76v	f76v.9	M	B	0	1	f76v.9.w1	422	1	sheor	sh	2	1	0	1	e	chey	ch	ch		
+f76v	f76v.10	M	B	1	0	f76v.10.w2	448	1	shedal	sh	1	0	0	1	e	qopchdy	q	ch	t	
+f76v	f76v.10	M	B	1	0	f76v.10.w8	480	1	shecphy	sh	3	0	1	1	e	daiin	d			
+f76v	f76v.11	M	B	0	0	f76v.11.w2	495	1	sheedy	sh	2	1	0	1	e	daiin	d	sh	k	530
+f76v	f76v.11	M	B	0	0	f76v.11.w8	530	1	shedy	sh	2	1	0	1	e	qokedy	q	sh	k	540
+f76v	f76v.11	M	B	0	0	f76v.11.w10	540	1	shedam	sh	2	1	0	1	e					
+f76v	f76v.12	M	B	0	1	f76v.12.w1	548	4	solsheol	solsh	1	0	0	0	e	sheey	sh	sh	t	
+f76v	f76v.13	M	B	0	0	f76v.13.w4	615	1	sheedy	sh	2	1	0	1	e	okeeedy	o	ch	k	
+f76v	f76v.14	M	B	0	0	f76v.14.w8	696	1	shcthedy	sh	3	0	1	1	cth	qoeekeedy	q		k	
+f76v	f76v.15	M	B	0	0	f76v.15.w2	721	2	lsheedy	lsh	2	1	0	1	e	chedal	ch	ch		
+f76v	f76v.16	M	B	1	0	f76v.16.w3	756	3	opshedal	opsh	1	0	0	1	e	qokedy	q	sh	k	767
+f76v	f76v.16	M	B	1	0	f76v.16.w5	767	1	shedy	sh	1	0	0	1	e	fschedal	f	ch	t	
+f76v	f76v.17	M	B	0	0	f76v.17.w4	810	1	sheolol	sh	1	0	0	1	e	otedy	o	ch	t	
+f76v	f76v.18	M	B	0	1	f76v.18.w1	849	2	lshey	lsh	2	1	0	1	e	qockhedy	q	ch	k	
+f76v	f76v.19	M	B	0	0	f76v.19.w3	902	1	sheey	sh	2	1	0	1	e	otar	o	sh	t	
+f76v	f76v.20	M	B	0	0	f76v.20.w6	964	2	lshedy	lsh	1	0	0	1	e	qokeedy	q	ch	k	
+f76v	f76v.20	M	B	0	0	f76v.20.w10	987	1	shl	sh	2	1	0	1	l					
+f76v	f76v.22	M	B	0	0	f76v.22.w2	1046	1	shey	sh	2	1	0	1	e	qotedy	q	ch	t	
+f76v	f76v.23	M	B	0	0	f76v.23.w5	1116	1	shedy	sh	2	1	0	1	e	shedy	sh	sh		1120
+f76v	f76v.23	M	B	0	0	f76v.23.w6	1120	1	shedy	sh	2	1	0	1	e	chedy	ch	ch		
+f76v	f76v.24	M	B	0	0	f76v.24.w2	1151	2	lsheey	lsh	2	1	0	1	e	dal	d	ch		
+f76v	f76v.25	M	B	1	1	f76v.25.w1	1169	2	psheoldy	psh	1	0	0	1	e	opalshedy	o	sh	k	1179
+f76v	f76v.25	M	B	1	0	f76v.25.w2	1179	5	opalshedy	opalsh	2	1	0	1	e	qokshedy	q	sh	k	
+f76v	f76v.25	M	B	1	0	f76v.25.w6	1199	1	shey	sh	2	1	0	1	e	opchedy	o	ch		
+f76v	f76v.26	M	B	0	1	f76v.26.w1	1218	2	dshol	dsh	2	1	0	1	o	qokaiin	q	ch	k	
+f76v	f76v.27	M	B	0	0	f76v.27.w2	1267	1	shckhey	sh	2	1	0	0	ckh	qokeedy	q	ch	k	
+f76v	f76v.28	M	B	0	0	f76v.28.w2	1309	1	sheckhy	sh	1	0	0	1	e	cheolchey	ch	ch	k	
+f76v	f76v.29	M	B	0	0	f76v.29.w2	1348	1	sheedy	sh	2	1	0	1	e	qokeedy	q	ch	k	
+f76v	f76v.29	M	B	0	0	f76v.29.w7	1375	1	shees	sh	1	0	0	1	e	al	a			
+f76v	f76v.30	M	B	0	0	f76v.30.w8	1427	1	sheky	sh	1	0	0	1	e	shtal	sh	sh	k	
+f76v	f76v.31	M	B	0	0	f76v.31.w3	1456	1	shets	sh	1	0	0	1	e	aiiin	a	sh	t	1465
+f76v	f76v.31	M	B	0	0	f76v.31.w5	1465	1	shety	sh	2	1	0	1	e	otey	o	ch	t	
+f76v	f76v.33	M	B	0	0	f76v.33.w3	1550	1	shckhedy	sh	1	0	0	1	ckh					
+f76v	f76v.39	M	B	0	0	f76v.39.w2	1777	2	lshedy	lsh	1	0	0	1	e	qokaiin	q	sh	k	
+f76v	f76v.40	M	B	0	0	f76v.40.w5	1834	1	shedy	sh	2	1	0	1	e	chey	ch	ch	k	
+f76v	f76v.41	M	B	0	0	f76v.41.w2	1865	1	shey	sh	2	1	0	1	e	chedy	ch	ch	k	
+f76v	f76v.41	M	B	0	0	f76v.41.w9	1890	1	shedy	sh	2	1	0	1	e					
+f77r	f77r.10	M	B	0	0	f77r.10.w3	97	1	shey	sh	1	0	0	1	e	qotaiin	q	ch	t	
+f77r	f77r.11	M	B	0	0	f77r.11.w5	156	1	shedy	sh	2	1	0	1	e	shcthey	sh	sh	k	
+f77r	f77r.13	M	B	0	0	f77r.13.w7	256	2	lsheedy	lsh	1	0	0	1	e	qokedy	q	ch	k	
+f77r	f77r.14	M	B	0	0	f77r.14.w3	287	1	sheeol	sh	1	0	0	1	e	qoteedy	q	sh	t	
+f77r	f77r.15	M	B	0	0	f77r.15.w4	339	1	shedy	sh	1	0	0	1	e	qokaiin	q	sh	k	
+f77r	f77r.16	M	B	0	0	f77r.16.w5	393	1	shedy	sh	2	1	0	1	e	qolcheedy	q	ch	k	
+f77r	f77r.17	M	B	0	0	f77r.17.w4	435	1	sheed	sh	2	1	0	1	e	qeey	q	sh	t	448
+f77r	f77r.17	M	B	0	0	f77r.17.w7	448	1	sheety	sh	1	0	0	1	e	qokeedy	q		t	
+f77r	f77r.18	M	B	0	0	f77r.18.w3	474	2	lshey	lsh	1	0	0	1	e	qo	q			
+f77r	f77r.18	M	B	0	0	f77r.18.w8	486	1	sheckhedy	sh	1	0	0	1	e	qol	q	ch	t	
+f77r	f77r.21	M	B	0	0	f77r.21.w2	609	1	shedy	sh	1	0	0	1	e	qokeedy	q	ch	k	
+f77r	f77r.21	M	B	0	0	f77r.21.w7	636	1	shear	sh	1	0	0	1	e	olaiiny	o			
+f77r	f77r.23	M	B	0	0	f77r.23.w5	710	3	olshedy	olsh	2	1	0	1	e	qokeedy	q	ch	k	
+f77r	f77r.24	M	B	0	0	f77r.24.w6	750	1	shear	sh	1	0	0	1	e	qolchy	q	ch		
+f77r	f77r.25	M	B	1	0	f77r.25.w5	778	1	shedar	sh	1	0	0	1	e	dal	d			
+f77r	f77r.27	M	B	0	0	f77r.27.w4	849	1	shedy	sh	1	0	0	1	e	qokeedy	q		k	
+f77r	f77r.34	M	B	0	0	f77r.34.w2	1070	1	shedy	sh	1	0	0	1	e	chedy	ch	ch	k	
+f77r	f77r.35	M	B	0	0	f77r.35.w5	1131	1	sheedy	sh	1	0	0	1	e	qokaiin	q	ch	k	
+f77r	f77r.36	M	B	0	1	f77r.36.w1	1156	2	dshedy	dsh	1	0	0	1	e	pchedy	p	ch	t	
+f77r	f77r.38	M	B	1	0	f77r.38.w2	1238	1	shedy	sh	1	0	0	1	e	qoeedy	q	ch	k	
+f77r	f77r.38	M	B	1	0	f77r.38.w8	1268	1	shedy	sh	1	0	0	1	e	qol	q			
+f77r	f77r.41	M	B	0	0	f77r.41.w2	1356	1	sh	sh	1	0	0	1	$	qolchey	q	ch	t	
+f77r	f77r.44	M	B	0	1	f77r.44.w1	1461	1	sheey	sh	1	0	0	1	e	qepchedy	q	ch	k	
+f77v	f77v.6	M	B	1	0	f77v.6.w2	44	1	shedy	sh	1	0	0	1	e	qotol	q	ch	t	
+f77v	f77v.6	M	B	1	0	f77v.6.w7	66	4	qopshedy	qopsh	1	0	0	1	e	qotedy	q		t	
+f77v	f77v.7	M	B	0	1	f77v.7.w1	93	3	olshedy	olsh	1	0	0	1	e	qolsheedy	q	sh		100
+f77v	f77v.7	M	B	0	0	f77v.7.w2	100	4	qolsheedy	qolsh	1	0	0	1	e	qy	q			
+f77v	f77v.7	M	B	0	0	f77v.7.w9	129	1	shdal	sh	1	0	0	1	d	chedy	ch	ch	k	
+f77v	f77v.8	M	B	0	0	f77v.8.w2	149	1	shedy	sh	1	0	0	1	e	qokeedy	q	sh	k	174
+f77v	f77v.8	M	B	0	0	f77v.8.w6	174	2	rsheedy	rsh	1	0	0	1	e	taiiin	t	sh	t	185
+f77v	f77v.8	M	B	0	0	f77v.8.w8	185	1	sheol	sh	1	0	0	1	e	teedy	t		t	
+f77v	f77v.9	M	B	0	0	f77v.9.w2	203	2	kshey	ksh	2	1	0	1	e	qolchshy	q	ch		
+f77v	f77v.9	M	B	0	0	f77v.9.w3	210	5	qolchshy	qolchsh	2	1	0	0	y	cheol	ch	ch		
+f77v	f77v.10	M	B	0	0	f77v.10.w5	261	1	shedy	sh	1	0	0	1	e	qokal	q	ch	k	
+f77v	f77v.12	M	B	0	0	f77v.12.w7	366	1	shedy	sh	1	0	0	1	e	chedy	ch	ch		
+f77v	f77v.13	M	B	0	0	f77v.13.w2	386	1	sheol	sh	2	1	0	1	e	chdy	ch	ch	k	
+f77v	f77v.13	M	B	0	0	f77v.13.w6	403	1	shedy	sh	1	0	0	1	e	chedy	ch	ch	k	
+f77v	f77v.13	M	B	0	0	f77v.13.w11	426	2	lshedy	lsh	1	0	0	1	e	dal	d			
+f77v	f77v.16	M	B	1	0	f77v.16.w4	508	1	shedy	sh	1	0	0	1	e	qokedy	q		k	
+f77v	f77v.17	M	B	0	0	f77v.17.w3	542	1	shedy	sh	1	0	0	1	e	qokchedy	q	ch	k	
+f77v	f77v.18	M	B	0	0	f77v.18.w2	575	1	sheol	sh	1	0	0	1	e	ekedy	e		k	
+f77v	f77v.24	M	B	0	0	f77v.24.w2	777	1	sheekey	sh	1	0	0	1	e	qokeedy	q		k	
+f77v	f77v.26	M	B	0	0	f77v.26.w2	863	1	shedy	sh	1	0	0	1	e	rchy	r	ch	k	
+f77v	f77v.27	M	B	0	1	f77v.27.w1	897	2	tshedy	tsh	1	0	0	1	e	qokain	q	ch	k	
+f77v	f77v.29	M	B	1	0	f77v.29.w2	971	2	lshedy	lsh	1	0	0	1	e	daly	d	sh		
+f77v	f77v.31	M	B	0	0	f77v.31.w2	1051	1	shedy	sh	1	0	0	1	e	qokaiin	q	sh	k	1062
+f77v	f77v.31	M	B	0	0	f77v.31.w4	1062	1	shcthy	sh	1	0	0	1	cth	qotedy	q	ch	t	
+f77v	f77v.34	M	B	0	0	f77v.34.w2	1167	1	shar	sh	1	0	0	1	a	ytal	y	ch	t	
+f77v	f77v.35	M	B	0	0	f77v.35.w5	1217	1	sheol	sh	1	0	0	1	e	qokeedy	q		k	
+f77v	f77v.37	M	B	0	0	f77v.37.w8	1319	1	shey	sh	3	0	1	1	e					
+f77v	f77v.38	M	B	0	0	f77v.38.w2	1328	1	shedy	sh	2	1	0	1	e	qokedy	q	ch	k	
+f77v	f77v.39	M	B	0	0	f77v.39.w6	1392	1	shedy	sh	1	0	0	1	e	sholdy	sh	sh	t	1396
+f77v	f77v.39	M	B	0	0	f77v.39.w7	1396	1	sholdy	sh	1	0	0	1	o	qotal	q		t	
+f78r	f78r.3	M	B	1	1	f78r.3.w1	14	2	tshedor	tsh	1	0	0	1	e	shedy	sh	sh	k	19
+f78r	f78r.3	M	B	1	0	f78r.3.w2	19	1	shedy	sh	3	0	1	1	e	qopchedy	q	ch	k	
+f78r	f78r.4	M	B	0	0	f78r.4.w3	59	1	shedy	sh	3	0	1	1	e	tchedy	t	ch	t	
+f78r	f78r.8	M	B	0	1	f78r.8.w1	195	2	dshedy	dsh	1	0	0	1	e	qokedy	q	sh	k	215
+f78r	f78r.8	M	B	0	0	f78r.8.w5	215	1	shedy	sh	1	0	0	1	e	ykedy	y	sh	k	
+f78r	f78r.10	M	B	0	1	f78r.10.w1	270	2	dshedy	dsh	1	0	0	1	e	deedy	d		k	
+f78r	f78r.12	M	B	0	0	f78r.12.w2	350	1	shekedy	sh	2	1	0	1	e	qokol	q	ch	k	
+f78r	f78r.23	M	B	0	0	f78r.23.w2	656	1	sheor	sh	1	0	0	1	e	olkchdy	o	ch	k	
+f78r	f78r.26	M	B	0	0	f78r.26.w2	735	1	shey	sh	1	0	0	1	e	kary	k		k	
+f78r	f78r.29	M	B	0	1	f78r.29.w1	822	2	ssheky	ssh	1	0	0	0	e	ol	o		k	
+f78r	f78r.31	M	B	0	0	f78r.31.w2	911	1	sheckhy	sh	2	1	0	1	e	qokedy	q		k	
+f78r	f78r.34	M	B	0	1	f78r.34.w1	1028	2	dshedy	dsh	2	1	0	1	e	qokeedy	q	ch	k	
+f78r	f78r.40	M	B	0	0	f78r.40.w3	1218	1	shedy	sh	2	1	0	1	e	qokaiin	q		k	
+f78v	f78v.2	M	B	0	1	f78v.2.w1	47	3	olshedy	olsh	1	0	0	1	e	qokedy	q	sh	k	58
+f78v	f78v.2	M	B	0	0	f78v.2.w3	58	2	rshedy	rsh	2	1	0	1	e	cthdy	cth		t	
+f78v	f78v.4	M	B	0	0	f78v.4.w3	138	2	lshdy	lsh	3	0	1	1	d	lcheckhy	l	ch	k	
+f78v	f78v.10	M	B	0	1	f78v.10.w1	392	2	dshedy	dsh	1	0	0	1	e	qokedy	q		k	
+f78v	f78v.12	M	B	0	1	f78v.12.w1	469	1	sheor	sh	1	0	0	1	e	ol	o	sh	k	482
+f78v	f78v.12	M	B	0	0	f78v.12.w4	482	1	shckhy	sh	2	1	0	1	ckh	otaly	o	sh	t	
+f78v	f78v.14	M	B	0	0	f78v.14.w3	556	1	shedy	sh	1	0	0	1	e	olkedy	o		k	
+f78v	f78v.17	M	B	0	0	f78v.17.w2	662	1	sheedy	sh	2	1	0	1	e	qol	q	ch	k	
+f78v	f78v.19	M	B	0	0	f78v.19.w6	749	1	shedaldy	sh	1	0	0	1	e	orain	o			
+f78v	f78v.21	M	B	0	0	f78v.21.w7	829	1	shedy	sh	1	0	0	1	e	yteedy	y		t	
+f78v	f78v.22	M	B	0	0	f78v.22.w2	843	1	shey	sh	1	0	0	1	e	ol	o	sh	k	848
+f78v	f78v.22	M	B	0	0	f78v.22.w4	848	1	shedy	sh	2	1	0	1	e	okal	o	ch	k	
+f78v	f78v.24	M	B	0	0	f78v.24.w2	920	1	shedy	sh	2	1	0	1	e	ol	o	sh	k	926
+f78v	f78v.24	M	B	0	0	f78v.24.w4	926	1	sheedy	sh	1	0	0	1	e	olshdy	o	sh	k	933
+f78v	f78v.24	M	B	0	0	f78v.24.w5	933	3	olshdy	olsh	2	1	0	1	d	shey	sh	sh	k	936
+f78v	f78v.24	M	B	0	0	f78v.24.w6	936	1	shey	sh	2	1	0	1	e	kshdy	k	sh	k	940
+f78v	f78v.24	M	B	0	0	f78v.24.w7	940	2	kshdy	ksh	1	0	0	1	d	shol	sh	sh	k	
+f78v	f78v.25	M	B	0	0	f78v.25.w9	983	1	sham	sh	1	0	0	1	a					
+f78v	f78v.26	M	B	0	0	f78v.26.w6	1007	1	shedy	sh	1	0	0	1	e	sol	s	ch	t	
+f78v	f78v.27	M	B	0	0	f78v.27.w3	1031	1	shr	sh	1	0	0	1	r	r	r	sh	t	
+f78v	f78v.28	M	B	0	0	f78v.28.w2	1067	1	shey	sh	1	0	0	1	e	qokey	q	ch	k	
+f78v	f78v.30	M	B	0	0	f78v.30.w2	1137	1	shol	sh	1	0	0	1	o	sain	s	sh	t	1144
+f78v	f78v.30	M	B	0	0	f78v.30.w4	1144	1	sheety	sh	1	0	0	1	e	or	o		t	
+f78v	f78v.31	M	B	0	0	f78v.31.w8	1202	3	olshdy	olsh	1	0	0	1	d	sholkal	sh	sh	k	
+f78v	f78v.32	M	B	0	0	f78v.32.w3	1218	1	sheol	sh	1	0	0	1	e	dy	d		k	
+f79r	f79r.1	M	B	1	0	f79r.1.w5	16	1	shek	sh	1	0	0	1	e	otarpchdy	o	ch	k	
+f79r	f79r.4	M	B	0	0	f79r.4.w5	146	1	sheekeey	sh	1	0	0	1	e	qokeey	q	sh	k	
+f79r	f79r.7	M	B	1	0	f79r.7.w3	270	1	shey	sh	1	0	0	1	e	qokl	q	ch	k	
+f79r	f79r.8	M	B	0	0	f79r.8.w4	316	1	shed	sh	1	0	0	1	e	ykchedy	y	ch	k	
+f79r	f79r.9	M	B	0	0	f79r.9.w2	346	1	shedy	sh	1	0	0	1	e	psheedy	p	sh	k	
+f79r	f79r.9	M	B	0	0	f79r.9.w5	361	1	sheol	sh	2	1	0	1	e	qolchey	q	ch	t	
+f79r	f79r.10	M	B	0	1	f79r.10.w1	388	4	qokshedy	qoksh	2	1	0	1	e	qokain	q	ch	k	
+f79r	f79r.10	M	B	0	0	f79r.10.w5	406	1	sheeol	sh	1	0	0	1	e	qotecry	q	ch	t	
+f79r	f79r.11	M	B	0	0	f79r.11.w3	439	2	tshey	tsh	1	0	0	1	e	dshdy	d	sh		443
+f79r	f79r.11	M	B	0	0	f79r.11.w4	443	2	dshdy	dsh	3	0	1	1	d					
+f79r	f79r.12	M	B	0	0	f79r.12.w4	480	1	shedy	sh	1	0	0	1	e	qotaiin	q		t	
+f79r	f79r.13	M	B	1	0	f79r.13.w3	506	4	qotshdy	qotsh	1	0	0	1	d	qokaldy	q	ch	k	
+f79r	f79r.15	M	B	0	0	f79r.15.w2	580	1	shey	sh	2	1	0	1	e	qokal	q	ch	k	
+f79r	f79r.15	M	B	0	0	f79r.15.w10	607	1	sheol	sh	1	0	0	1	e	lchey	l	ch		
+f79r	f79r.16	M	B	0	0	f79r.16.w2	619	1	shckhy	sh	2	1	0	1	ckh	qoly	q	sh	k	627
+f79r	f79r.16	M	B	0	0	f79r.16.w4	627	2	kshedy	ksh	2	1	0	1	e	otal	o	sh	t	
+f79r	f79r.16	M	B	0	0	f79r.16.w8	645	1	shey	sh	1	0	0	1	e	qokam	q		k	
+f79r	f79r.20	M	B	0	0	f79r.20.w2	778	1	shal	sh	1	0	0	1	a	y	y			
+f79r	f79r.21	M	B	1	0	f79r.21.w2	806	1	shar	sh	2	1	0	1	a	sharpchey	sh	sh	t	
+f79r	f79r.21	M	B	1	0	f79r.21.w4	818	3	otshey	otsh	2	1	0	1	e	okaos	o	sh	k	832
+f79r	f79r.21	M	B	1	0	f79r.21.w7	832	3	okshey	oksh	1	0	0	1	e	dalkeeeyry	d		k	
+f79r	f79r.22	M	B	0	0	f79r.22.w6	868	1	shey	sh	2	1	0	1	e	qofchey	q	ch		
+f79r	f79r.23	M	B	0	0	f79r.23.w2	891	1	shear	sh	1	0	0	1	e	qotaiin	q	ch	t	
+f79r	f79r.24	M	B	0	1	f79r.24.w1	935	4	qokshedy	qoksh	1	0	0	1	e	qolkeey	q	ch	k	
+f79r	f79r.25	M	B	0	0	f79r.25.w2	985	4	qotshy	qotsh	2	1	0	1	y	qol	q			
+f79r	f79r.25	M	B	0	0	f79r.25.w6	998	1	shedy	sh	2	1	0	1	e	oteey	o	ch	t	
+f79r	f79r.26	M	B	1	0	f79r.26.w7	1049	1	shol	sh	1	0	0	1	o	ory	o			
+f79r	f79r.27	M	B	0	0	f79r.27.w2	1062	1	sheey	sh	1	0	0	1	e	kas	k	ch	k	
+f79r	f79r.31	M	B	1	0	f79r.31.w3	1205	1	sheol	sh	1	0	0	1	e	ykeey	y	ch	k	
+f79r	f79r.33	M	B	0	0	f79r.33.w2	1277	1	shedy	sh	1	0	0	1	e	qotshedy	q	sh	t	
+f79r	f79r.34	M	B	0	0	f79r.34.w4	1327	1	sheey	sh	2	1	0	1	e	teol	t		t	
+f79r	f79r.35	M	B	1	0	f79r.35.w2	1348	1	shedy	sh	1	0	0	1	e	qoteedy	q	ch	t	
+f79r	f79r.36	M	B	0	0	f79r.36.w2	1379	1	sheeol	sh	1	0	0	1	e	ol	o	ch		
+f79r	f79r.38	M	B	0	0	f79r.38.w3	1454	1	sheol	sh	1	0	0	1	e	qokeey	q		k	
+f79v	f79v.2	M	B	0	0	f79v.2.w6	68	1	shey	sh	1	0	0	1	e	qorchedy	q	ch		
+f79v	f79v.3	M	B	0	0	f79v.3.w4	95	1	sheedy	sh	2	1	0	0	e	qokshedy	q	sh	k	103
+f79v	f79v.3	M	B	0	0	f79v.3.w5	103	4	qokshedy	qoksh	1	0	0	1	e	qokeedy	q		k	
+f79v	f79v.7	M	B	0	1	f79v.7.w1	244	4	qokshey	qoksh	2	1	0	1	e	qokeedy	q		k	
+f79v	f79v.9	M	B	0	0	f79v.9.w3	328	1	sheey	sh	2	1	0	1	e	qokeedy	q	ch	k	
+f79v	f79v.12	M	B	1	1	f79v.12.w1	427	2	pshdy	psh	2	1	0	1	d	ofchdy	o	ch	k	
+f79v	f79v.14	M	B	0	0	f79v.14.w5	535	1	sheedy	sh	2	1	0	1	e	qokeedy	q	ch	k	
+f79v	f79v.17	M	B	0	0	f79v.17.w2	649	1	sheey	sh	2	1	0	1	e	chol	ch	ch	k	
+f79v	f79v.18	M	B	0	0	f79v.18.w2	693	1	sheey	sh	3	0	1	1	e	qokeey	q	ch	k	
+f79v	f79v.20	M	B	0	0	f79v.20.w9	814	1	shey	sh	2	1	0	1	e	qoly	q			
+f79v	f79v.21	M	B	0	0	f79v.21.w6	846	3	otshdy	otsh	1	0	0	1	d	dain	d			
+f79v	f79v.28	M	B	1	0	f79v.28.w2	1087	2	ksheol	ksh	3	0	1	1	e	qokain	q	ch	k	
+f79v	f79v.30	M	B	0	0	f79v.30.w2	1180	1	sheeky	sh	1	0	0	1	e	okar	o		k	
+f79v	f79v.33	M	B	1	0	f79v.33.w7	1313	2	oshey	osh	1	0	0	1	e	qoky	q		k	
+f79v	f79v.37	M	B	1	0	f79v.37.w9	1480	4	okeshdy	okesh	1	0	0	0	d					
+f79v	f79v.38	M	B	0	0	f79v.38.w4	1502	1	shedy	sh	1	0	0	1	e	qokeey	q	sh	k	1517
+f79v	f79v.38	M	B	0	0	f79v.38.w7	1517	1	sheckhdy	sh	1	0	0	1	e	dag	d			
+f79v	f79v.39	M	B	0	0	f79v.39.w3	1537	1	sheey	sh	1	0	0	1	e	or	o	ch	t	
+f79v	f79v.42	M	B	0	0	f79v.42.w3	1664	1	sheky	sh	2	1	0	1	e	chedy	ch	ch	k	
+f80r	f80r.14	M	B	0	0	f80r.14.w2	223	1	shl	sh	2	1	0	1	l	lky	l	ch	k	
+f80r	f80r.17	M	B	0	0	f80r.17.w4	387	1	shkeol	sh	1	0	0	1	k	qokar	q	sh	k	397
+f80r	f80r.17	M	B	0	0	f80r.17.w6	397	1	sheky	sh	1	0	0	1	e	chetain	ch	ch	k	
+f80r	f80r.18	M	B	0	0	f80r.18.w2	436	1	sheol	sh	2	1	0	1	e	qokain	q	ch	k	
+f80r	f80r.18	M	B	0	0	f80r.18.w7	462	1	shcthy	sh	3	0	1	1	cth	qotol	q	sh	t	470
+f80r	f80r.18	M	B	0	0	f80r.18.w9	470	1	shecthy	sh	1	0	0	1	e	qokain	q		k	
+f80r	f80r.19	M	B	0	0	f80r.19.w2	490	1	shedy	sh	2	1	0	1	e					
+f80r	f80r.20	M	B	0	0	f80r.20.w8	574	1	shedy	sh	2	1	0	1	e	qokair	q	sh	k	584
+f80r	f80r.20	M	B	0	0	f80r.20.w10	584	1	shey	sh	1	0	0	1	e	dalom	d			
+f80r	f80r.21	M	B	0	1	f80r.21.w1	592	1	shedy	sh	1	0	0	1	e	qokey	q	sh	k	
+f80r	f80r.22	M	B	0	0	f80r.22.w3	649	1	shecthy	sh	1	0	0	1	e	qokalkeol	q	sh	k	
+f80r	f80r.23	M	B	0	0	f80r.23.w7	712	1	shcthy	sh	2	1	0	1	cth	pchey	p	ch		
+f80r	f80r.25	M	B	0	0	f80r.25.w2	788	1	sheal	sh	2	1	0	1	e	cheeky	ch	ch	k	
+f80r	f80r.26	M	B	0	0	f80r.26.w3	844	1	shecthy	sh	1	0	0	1	e	otedy	o	ch	t	
+f80r	f80r.30	M	B	0	0	f80r.30.w5	1043	1	shedy	sh	1	0	0	1	e	okaiin	o	sh	k	1053
+f80r	f80r.30	M	B	0	0	f80r.30.w7	1053	1	shey	sh	1	0	0	1	e	dainol	d			
+f80r	f80r.33	M	B	0	0	f80r.33.w7	1164	1	shecthy	sh	1	0	0	1	e	ol	o			
+f80r	f80r.35	M	B	0	0	f80r.35.w5	1238	1	shedy	sh	1	0	0	1	e	qol	q	sh	k	1245
+f80r	f80r.35	M	B	0	0	f80r.35.w7	1245	1	shedy	sh	2	1	0	1	e	qokain	q	sh	k	
+f80r	f80r.36	M	B	0	0	f80r.36.w7	1306	1	sheckhy	sh	2	1	0	1	e	qolshey	q	sh	k	
+f80r	f80r.37	M	B	0	0	f80r.37.w10	1371	1	shey	sh	1	0	0	1	e	qotor	q		t	
+f80r	f80r.39	M	B	0	0	f80r.39.w5	1456	1	shedy	sh	1	0	0	1	e	ykeey	y		k	
+f80r	f80r.40	M	B	1	0	f80r.40.w5	1499	1	shcthy	sh	1	0	0	1	cth	qokedy	q		k	
+f80r	f80r.41	M	B	0	0	f80r.41.w6	1534	1	shedy	sh	1	0	0	1	e	checkhy	ch	ch		
+f80r	f80r.43	M	B	0	0	f80r.43.w2	1586	1	sheckhy	sh	2	1	0	1	e	qokar	q	ch	k	
+f80r	f80r.44	M	B	0	0	f80r.44.w2	1622	1	shckhy	sh	1	0	0	1	ckh	qokolkain	q	ch	k	
+f80r	f80r.45	M	B	0	0	f80r.45.w2	1656	1	shedy	sh	1	0	0	1	e	qokan	q	ch	k	
+f80r	f80r.48	M	B	0	0	f80r.48.w2	1770	1	shy	sh	1	0	0	1	y	loiin	l	ch	t	
+f80r	f80r.49	M	B	0	0	f80r.49.w8	1830	1	shees	sh	2	1	0	1	e	okaiin	o		k	
+f80r	f80r.50	M	B	0	0	f80r.50.w4	1860	1	shety	sh	1	0	0	1	e	okaiiin	o	sh	t	
+f80r	f80r.52	M	B	0	0	f80r.52.w3	1938	1	shey	sh	1	0	0	1	e	qoklcheey	q	ch	k	
+f80v	f80v.2	M	B	0	1	f80v.2.w1	41	2	tshedy	tsh	1	0	0	1	e	qotedy	q	ch	t	
+f80v	f80v.6	M	B	0	0	f80v.6.w5	209	1	shedy	sh	2	1	0	1	e	qokaiin	q	ch	k	
+f80v	f80v.7	M	B	1	1	f80v.7.w1	237	4	polshol	polsh	1	0	0	1	o	tchey	t	ch	t	
+f80v	f80v.7	M	B	1	0	f80v.7.w4	249	1	shedy	sh	2	1	0	1	e	qotshey	q	sh	t	
+f80v	f80v.14	M	B	1	1	f80v.14.w1	502	2	tshedy	tsh	1	0	0	1	e	qokain	q	sh	k	
+f80v	f80v.14	M	B	1	0	f80v.14.w6	528	4	qopshedy	qopsh	2	1	0	1	e	qoty	q	ch	t	
+f80v	f80v.17	M	B	0	0	f80v.17.w3	650	1	shecthy	sh	2	1	0	1	e	qokal	q	ch	k	
+f80v	f80v.22	M	B	0	0	f80v.22.w7	841	1	shedy	sh	1	0	0	1	e	lshedy	l	sh		
+f80v	f80v.27	M	B	1	0	f80v.27.w9	1049	1	shal	sh	1	0	0	1	a	qoty	q		t	
+f80v	f80v.32	M	B	0	0	f80v.32.w9	1241	1	shedy	sh	1	0	0	1	e					
+f80v	f80v.41	M	B	0	0	f80v.41.w4	1553	1	shckhy	sh	1	0	0	1	ckh	lkol	l	ch	k	
+f80v	f80v.43	M	B	0	0	f80v.43.w4	1631	1	shar	sh	1	0	0	1	a	okshey	o	sh	k	
+f81r	f81r.1	M	B	1	0	f81r.1.w3	12	1	shol	sh	1	0	0	1	o	opchedy	o	ch		
+f81r	f81r.1	M	B	1	0	f81r.1.w6	30	3	ofshdy	ofsh	2	1	0	1	d	oly	o			
+f81r	f81r.6	M	B	0	0	f81r.6.w5	165	1	shor	sh	2	1	0	1	o	qokeey	q		k	
+f81r	f81r.12	M	B	0	0	f81r.12.w4	308	1	sheedy	sh	2	1	0	1	e	qokeey	q		k	
+f81r	f81r.13	M	B	0	0	f81r.13.w2	327	1	shedy	sh	1	0	0	1	e	qotedy	q	ch	t	
+f81r	f81r.18	M	B	0	1	f81r.18.w1	467	2	osheedy	osh	2	1	0	1	e	shedy	sh	sh	k	472
+f81r	f81r.18	M	B	0	0	f81r.18.w2	472	1	shedy	sh	1	0	0	1	e	ol	o	sh	k	478
+f81r	f81r.18	M	B	0	0	f81r.18.w4	478	1	shedy	sh	2	1	0	1	e	okeedy	o		k	
+f81r	f81r.21	M	B	0	1	f81r.21.w1	553	2	dshedy	dsh	2	1	0	1	e	qokal	q	sh	k	575
+f81r	f81r.21	M	B	0	0	f81r.21.w5	575	3	olshey	olsh	1	0	0	1	e	otey	o		t	
+f81r	f81r.23	M	B	0	0	f81r.23.w3	624	1	sheckhy	sh	1	0	0	1	e	soiin	s	ch		
+f81r	f81r.25	M	B	0	0	f81r.25.w2	673	1	shedy	sh	1	0	0	1	e	qol	q			
+f81r	f81r.26	M	B	0	0	f81r.26.w5	718	1	sheor	sh	2	1	0	1	e	shedy	sh	sh		722
+f81r	f81r.26	M	B	0	0	f81r.26.w6	722	1	shedy	sh	1	0	0	1	e	qcthdys	q			
+f81r	f81r.29	M	B	0	0	f81r.29.w2	792	1	sheedy	sh	1	0	0	1	e	shy	sh	sh		797
+f81r	f81r.29	M	B	0	0	f81r.29.w3	797	1	shy	sh	1	0	0	1	y	chey	ch	ch		
+f81r	f81r.30	M	B	0	0	f81r.30.w2	820	1	shedy	sh	1	0	0	1	e	qokedy	q		k	
+f81r	f81r.31	M	B	0	0	f81r.31.w6	869	1	shy	sh	1	0	0	1	y	olkedy	o	ch	k	
+f81v	f81v.3	M	B	0	0	f81v.3.w6	116	1	shek	sh	3	1	1	1	e	chdy	ch	ch	k	
+f81v	f81v.19	M	B	0	0	f81v.19.w5	758	1	shckhy	sh	2	1	0	0	ckh					
+f81v	f81v.21	M	B	0	1	f81v.21.w1	823	2	lsho	lsh	1	0	0	1	o	qokey	q	sh	k	
+f81v	f81v.23	M	B	0	1	f81v.23.w1	901	1	shol	sh	1	0	0	1	o					
+f82r	f82r.6	M	B	0	0	f82r.6.w4	205	1	shedaiin	sh	1	0	0	1	e	sheckhy	sh	sh	k	
+f82r	f82r.6	M	B	0	0	f82r.6.w7	220	1	sheky	sh	1	0	0	1	e	qotaiin	q	ch	k	
+f82r	f82r.22	M	B	0	0	f82r.22.w3	851	1	sheey	sh	2	1	0	1	e	qokaiin	q	sh	k	
+f82v	f82v.5	M	B	1	0	f82v.5.w5	51	1	shol	sh	1	0	0	1	o	qotal	q		t	
+f82v	f82v.9	M	B	0	0	f82v.9.w6	245	1	shey	sh	1	0	0	1	e	teeol	t		t	
+f82v	f82v.10	M	B	0	0	f82v.10.w3	275	1	shoky	sh	2	1	0	1	o	qokal	q	ch	k	
+f82v	f82v.11	M	B	1	0	f82v.11.w7	324	1	shedy	sh	1	0	0	1	e	pchdy	p	ch	t	
+f82v	f82v.12	M	B	0	0	f82v.12.w2	347	1	shol	sh	1	0	0	1	o	dar	d			
+f82v	f82v.16	M	B	0	0	f82v.16.w5	523	1	shes	sh	1	0	0	1	e	qokchey	q	ch	k	
+f82v	f82v.28	M	B	1	0	f82v.28.w3	1023	1	sheeky	sh	2	1	0	1	e	qolchey	q	ch	k	
+f82v	f82v.29	M	B	0	0	f82v.29.w4	1066	1	shedy	sh	1	0	0	1	e	qokaiin	q	ch	k	
+f82v	f82v.33	M	B	1	0	f82v.33.w2	1213	1	shar	sh	1	0	0	1	a	aithy	a	ch	t	
+f82v	f82v.33	M	B	1	0	f82v.33.w9	1247	1	shty	sh	1	0	0	1	t	oral	o		t	
+f83r	f83r.1	M	B	1	0	f83r.1.w6	28	1	shedy	sh	1	0	0	1	e	qopchedy	q	ch		
+f83r	f83r.4	M	B	0	1	f83r.4.w1	134	4	qokshedy	qoksh	1	0	0	1	e	chedy	ch	ch	k	
+f83r	f83r.4	M	B	0	0	f83r.4.w7	163	1	shedy	sh	1	0	0	1	e	qekaiin	q	ch	k	
+f83r	f83r.17	M	B	0	0	f83r.17.w3	730	1	shckhey	sh	1	0	0	1	ckh	ytaiin	y	sh	t	
+f83r	f83r.18	M	B	1	0	f83r.18.w4	766	1	shedy	sh	2	1	0	1	e	opshedy	o	sh	t	
+f83r	f83r.18	M	B	1	0	f83r.18.w6	778	3	otshdy	otsh	1	0	0	1	d	qokedol	q	sh	k	
+f83v	f83v.21	M	B	1	0	f83v.21.w4	896	1	sheol	sh	1	0	0	1	e	olkeedy	o		k	
+f83v	f83v.24	M	B	0	0	f83v.24.w6	1001	1	shldy	sh	1	0	0	1	l	lor	l			
+f83v	f83v.26	M	B	0	0	f83v.26.w3	1043	1	shey	sh	1	0	0	1	e	qokar	q	sh	k	
+f84r	f84r.21	M	B	0	0	f84r.21.w11	509	3	otshedy	otsh	1	0	0	1	e	qokey	q		k	
+f84r	f84r.24	M	B	0	0	f84r.24.w6	661	1	shey	sh	2	1	0	1	e	qokar	q		k	
+f84r	f84r.36	M	B	1	1	f84r.36.w1	1232	1	shey	sh	1	0	0	1	e	dar	d	sh		1238
+f84r	f84r.36	M	B	1	0	f84r.36.w3	1238	1	shey	sh	1	0	0	1	e	dain	d	sh		
+f84v	f84v.21	M	B	1	0	f84v.21.w2	757	1	shtol	sh	2	1	0	0	t	okedy	o	ch	t	
+f84v	f84v.22	M	B	0	0	f84v.22.w4	808	1	shey	sh	1	0	0	1	e	qokedy	q	ch	k	
+f84v	f84v.35	M	B	0	1	f84v.35.w1	1192	1	shor	sh	1	0	0	1	o	ol	o	sh	k	
+f87r	f87r.1	O	A	1	1	f87r.1.w1	4	5	poalshsal	poalsh	2	1	0	1	s	shocphor	sh	sh	t	
+f87r	f87r.6	O	A	0	0	f87r.6.w7	191	1	shkeody	sh	1	0	0	1	k	soraiin	s		k	
+f87r	f87r.7	O	A	0	0	f87r.7.w5	220	1	shy	sh	1	0	0	1	y					
+f87r	f87r.8	O	A	0	1	f87r.8.w1	237	4	solsheor	solsh	1	0	0	0	e	ysaiin	y	ch	k	
+f87r	f87r.10	O	A	0	1	f87r.10.w1	285	1	sho	sh	1	0	0	1	o	cthos	cth	ch	t	
+f87r	f87r.11	O	A	1	0	f87r.11.w3	315	1	shee	sh	1	0	0	1	e	saldal	s	sh		
+f87r	f87r.13	O	A	0	0	f87r.13.w3	366	1	shody	sh	1	0	0	1	o	qoeeeety	q		t	
+f87v	f87v.6	O	A	0	0	f87v.6.w2	138	1	shey	sh	1	0	0	1	e	solchiyd	s	ch		
+f87v	f87v.8	O	A	0	1	f87v.8.w1	183	1	shoeey	sh	1	0	0	1	o	cthey	cth			
+f88r	f88r.7	O	A	1	0	f88r.7.w6	56	1	sholfchor	sh	3	0	1	1	o	dal	d	ch		
+f88r	f88r.8	O	A	0	0	f88r.8.w2	73	1	sheom	sh	1	0	0	1	e	keol	k		k	
+f88r	f88r.8	O	A	0	0	f88r.8.w5	85	1	shekor	sh	1	0	0	1	e	qokor	q		k	
+f88r	f88r.21	O	A	0	0	f88r.21.w3	378	3	olsheody	olsh	1	0	0	1	e	qokeol	q	sh	k	389
+f88r	f88r.21	O	A	0	0	f88r.21.w5	389	1	shoikhy	sh	1	0	0	1	o	ol	o	sh	k	
+f88r	f88r.21	O	A	0	0	f88r.21.w8	402	1	sheoldg	sh	1	0	0	0	e					
+f88r	f88r.28	O	A	0	0	f88r.28.w8	545	1	shear	sh	2	1	0	1	e	ar	a			
+f88v	f88v.7	O	A	0	1	f88v.7.w1	73	2	dshor	dsh	1	0	0	1	o	shor	sh	sh	k	76
+f88v	f88v.7	O	A	0	0	f88v.7.w2	76	1	shor	sh	1	0	0	1	o	qokeody	q		k	
+f88v	f88v.24	O	A	0	0	f88v.24.w2	620	1	sheor	sh	1	0	0	1	e	sheedy	sh	sh	k	
+f88v	f88v.24	O	A	0	0	f88v.24.w5	634	1	shoikhy	sh	1	0	0	1	o	qokeody	q		k	
+f89r1	f89r1.6	O	A	1	0	f89r1.6.w2	35	1	shar	sh	1	0	0	1	a	qopcholy	q	ch	k	
+f89r1	f89r1.7	O	A	0	1	f89r1.7.w1	77	2	dshody	dsh	1	0	0	1	o	qocthy	q	ch	k	
+f89r1	f89r1.19	O	A	1	0	f89r1.19.w6	444	1	sheyr	sh	3	0	1	0	e	qokair	q		k	
+f89r1	f89r1.22	O	A	0	0	f89r1.22.w6	561	1	sheody	sh	1	0	0	1	e	qotol	q	ch	t	
+f89r2	f89r2.12	O	A	1	0	f89r2.12.w7	303	1	shor	sh	1	0	0	1	o	oldaiin	o	ch	t	
+f89r2	f89r2.22	O	A	1	0	f89r2.22.w4	587	1	sheey	sh	1	0	0	1	e	opcheor	o	ch	k	
+f89r2	f89r2.22	O	A	1	0	f89r2.22.w7	603	1	shody	sh	1	0	0	1	o	sholdy	sh	sh	k	
+f89v2	f89v2.19	O	A	1	0	f89v2.19.w7	522	2	psheoepoain	psh	1	0	0	1	e	daiin	d		k	
+f89v2	f89v2.20	O	A	0	0	f89v2.20.w5	578	1	shy	sh	1	0	0	1	y	daiin	d	sh	k	
+f89v2	f89v2.20	O	A	0	0	f89v2.20.w12	612	1	sheody	sh	1	0	0	1	e	qoko	q	ch	k	
+f89v1	f89v1.7	O	A	0	0	f89v1.7.w7	136	1	shear	sh	2	1	0	0	e	s	s			
+f89v1	f89v1.8	O	A	0	1	f89v1.8.w1	153	1	shockhey	sh	1	0	0	1	o	orarol	o	ch	k	
+f89v1	f89v1.11	O	A	0	0	f89v1.11.w5	297	1	shodain	sh	1	0	0	1	o	qokar	q	ch	k	
+f89v1	f89v1.13	O	A	1	0	f89v1.13.w3	346	1	shekey	sh	1	0	0	1	e	or	o		k	
+f89v1	f89v1.13	O	A	1	0	f89v1.13.w5	353	1	shos	sh	1	0	0	0	o	oiir	o	ch	k	
+f89v1	f89v1.14	O	A	0	0	f89v1.14.w4	394	1	shoky	sh	2	1	0	1	o	okol	o	ch	k	
+f90r1	f90r1.2	O	A	0	1	f90r1.2.w1	27	2	yshol	ysh	1	0	0	1	o	tor	t	sh	t	
+f90r1	f90r1.6	O	A	0	0	f90r1.6.w9	207	4	dolshy	dolsh	1	0	0	1	y					
+f90r1	f90r1.7	O	A	0	0	f90r1.7.w5	224	1	shko	sh	1	0	0	1	k	qokol	q	ch	k	
+f90r2	f90r2.1	O	A	1	0	f90r2.1.w3	12	1	sheo	sh	1	0	0	1	e	qoekeey	q		k	
+f90v2	f90v2.3	O	A	0	0	f90v2.3.w3	99	1	sheey	sh	2	1	0	1	e	keeos	k	ch	k	
+f90v2	f90v2.5	O	A	1	0	f90v2.5.w8	182	1	sheol	sh	1	0	0	1	e	qodar	q			
+f90v2	f90v2.6	O	A	0	0	f90v2.6.w3	198	1	shey	sh	1	0	0	1	e	qokeey	q	ch	k	
+f90v1	f90v1.2	O	A	0	0	f90v1.2.w2	51	3	olsheod	olsh	1	0	0	1	e	qodaiin	q		k	
+f90v1	f90v1.3	O	A	0	0	f90v1.3.w2	97	1	shody	sh	1	0	0	1	o	cfheos	cfh	ch		
+f90v1	f90v1.4	O	A	0	0	f90v1.4.w2	138	1	sheor	sh	1	0	0	1	e	chockhor	ch	ch	k	
+f90v1	f90v1.11	O	A	0	0	f90v1.11.w3	424	1	sheol	sh	3	0	1	1	e					
+f93r	f93r.2	Q	A	0	0	f93r.2.w10	85	5	ofchoshy	ofchosh	1	0	0	1	y	cthoshol	cth	sh		
+f93r	f93r.3	Q	A	0	1	f93r.3.w1	93	2	dsho	dsh	1	0	0	1	o	dal	d	ch	t	
+f93r	f93r.6	Q	A	0	0	f93r.6.w7	210	1	sheoees	sh	1	0	0	1	e					
+f93r	f93r.7	Q	A	0	1	f93r.7.w1	216	1	shor	sh	1	0	0	1	o	shol	sh	sh		
+f93r	f93r.9	Q	A	0	1	f93r.9.w1	255	1	shodam	sh	1	0	0	1	o	okcheody	o	ch	k	
+f93r	f93r.12	Q	A	0	0	f93r.12.w2	319	1	shey	sh	1	0	0	1	e	okcheor	o	ch	k	
+f93r	f93r.15	Q	A	0	0	f93r.15.w2	370	1	shodal	sh	2	1	0	1	o	dol	d	ch		
+f93r	f93r.16	Q	A	0	1	f93r.16.w1	386	3	choshy	chosh	1	0	0	1	y	qokor	q	ch	k	
+f93r	f93r.19	Q	A	0	0	f93r.19.w2	431	1	shol	sh	1	0	0	1	o	r	r	sh	k	435
+f93r	f93r.19	Q	A	0	0	f93r.19.w4	435	1	sheoky	sh	1	0	0	1	e				k	
+f93r	f93r.21	Q	A	0	0	f93r.21.w4	463	1	shcthy	sh	1	0	0	1	cth					
+f93r	f93r.23	Q	A	0	0	f93r.23.w3	490	1	shody	sh	1	0	0	1	o	teols	t		t	
+f93r	f93r.30	Q	A	0	1	f93r.30.w1	591	1	shodaiin	sh	1	0	0	1	o	qokcho	q	ch	k	
+f93v	f93v.1	Q	A	1	0	f93v.1.w3	16	3	qoshocphy	qosh	1	0	0	1	o	opchody	o	ch		
+f93v	f93v.1	Q	A	1	0	f93v.1.w9	42	1	shodaiin	sh	1	0	0	1	o					
+f93v	f93v.4	Q	A	0	0	f93v.4.w2	139	1	shol	sh	1	0	0	1	o	shdchy	sh	sh	k	142
+f93v	f93v.4	Q	A	0	0	f93v.4.w3	142	1	shdchy	sh	1	0	0	1	d	qokchol	q	ch	k	
+f93v	f93v.5	Q	A	0	1	f93v.5.w1	176	2	tshoky	tsh	1	0	0	1	o	cthody	cth	ch	k	
+f93v	f93v.7	Q	A	0	0	f93v.7.w7	283	1	shodain	sh	1	0	0	1	o	qokeeam	q		k	
+f93v	f93v.9	Q	A	0	0	f93v.9.w3	358	3	oksho	oksh	1	0	0	1	o	chody	ch	ch	k	
+f94r	f94r.4	Q	B	0	1	f94r.4.w1	147	1	shor	sh	2	1	0	1	o	olkeedy	o		k	
+f94v	f94v.1	Q	B	1	1	f94v.1.w1	1	2	tshedy	tsh	2	1	0	1	e	chedar	ch	ch	k	
+f94v	f94v.5	Q	B	1	0	f94v.5.w3	161	4	qokshd	qoksh	1	0	0	1	d	okchdy	o	ch	k	
+f94v	f94v.10	Q	B	0	0	f94v.10.w5	343	1	shy	sh	1	0	0	1	y	tararain	t		t	
+f94v	f94v.11	Q	B	0	0	f94v.11.w2	378	1	shcthhy	sh	1	0	0	1	cth	qokar	q	ch	k	
+f95r1	f95r1.1	Q	B	1	0	f95r1.1.w6	28	3	opshol	opsh	2	1	0	1	o	qokaiin	q		k	
+f95r1	f95r1.2	Q	B	0	0	f95r1.2.w5	61	1	shdy	sh	1	0	0	1	d	qokaiin	q	ch	k	
+f95r1	f95r1.7	Q	B	0	0	f95r1.7.w2	254	1	sheky	sh	2	1	0	1	e	chekar	ch	ch	k	
+f95r2	f95r2.1	Q	B	1	1	f95r2.1.w1	1	2	kshedy	ksh	1	0	0	1	e	or	o	ch		
+f95r2	f95r2.4	Q	B	0	0	f95r2.4.w2	130	1	shody	sh	2	1	0	1	o	tor	t	ch	t	
+f95r2	f95r2.5	Q	B	1	0	f95r2.5.w7	175	4	dalshdy	dalsh	1	0	0	1	d	qopchdy	q	ch	k	
+f95r2	f95r2.6	Q	B	0	0	f95r2.6.w4	196	1	shol	sh	1	0	0	1	o	qotar	q	ch	t	
+f95r2	f95r2.8	Q	B	0	0	f95r2.8.w6	293	1	shdy	sh	1	0	0	1	d	qokchdy	q	ch	k	
+f95v2	f95v2.2	Q	B	0	0	f95v2.2.w2	52	1	shedy	sh	1	0	0	1	e	qotchey	q	ch	t	
+f95v2	f95v2.3	Q	B	0	0	f95v2.3.w2	106	1	shekoiin	sh	1	0	0	0	e	okar	o	ch	k	
+f95v2	f95v2.4	Q	B	0	0	f95v2.4.w5	161	1	shekydy	sh	2	1	0	1	e	dain	d		k	
+f95v2	f95v2.6	Q	B	0	0	f95v2.6.w4	240	1	shedain	sh	2	1	0	1	e	olaiin	o			
+f95v1	f95v1.1	Q	B	1	0	f95v1.1.w5	34	1	shoyfar	sh	1	0	0	1	o	okshy	o	sh	k	42
+f95v1	f95v1.1	Q	B	1	0	f95v1.1.w6	42	3	okshy	oksh	1	0	0	1	y	okain	o	sh	k	
+f95v1	f95v1.4	Q	B	0	0	f95v1.4.w4	163	1	shekshey	sh	1	0	0	1	e	otaldy	o	sh	k	166
+f95v1	f95v1.4	Q	B	0	0	f95v1.4.w4	166	4	shekshey	sheksh	2	1	0	1	e	otaldy	o	sh	t	177
+f95v1	f95v1.4	Q	B	0	0	f95v1.4.w6	177	3	okshey	oksh	2	1	0	1	e	ytshedy	y	sh	t	
+f95v1	f95v1.6	Q	B	1	1	f95v1.6.w1	216	2	tshdal	tsh	1	0	0	0	d	qokshy	q	sh	k	
+f95v1	f95v1.6	Q	B	1	0	f95v1.6.w4	229	1	shedy	sh	1	0	0	1	e	dkshey	d	sh	k	235
+f95v1	f95v1.6	Q	B	1	0	f95v1.6.w5	235	3	dkshey	dksh	2	1	0	1	e	chefar	ch	ch	t	
+f95v1	f95v1.6	Q	B	1	0	f95v1.6.w9	250	1	shedar	sh	1	0	0	1	e	chdam	ch	ch		
+f95v1	f95v1.8	Q	B	0	0	f95v1.8.w2	311	1	sheos	sh	1	0	0	1	e	qodaiin	q	ch	t	
+f95v1	f95v1.10	Q	B	0	0	f95v1.10.w2	398	1	sheyk	sh	1	0	0	1	e	chody	ch	ch	k	
+f95v1	f95v1.11	Q	B	1	1	f95v1.11.w1	431	2	pshedar	psh	1	0	0	1	e	shedy	sh	sh	k	436
+f95v1	f95v1.11	Q	B	1	0	f95v1.11.w2	436	1	shedy	sh	1	0	0	1	e	kshedy	k	sh	k	441
+f95v1	f95v1.11	Q	B	1	0	f95v1.11.w3	441	2	kshedy	ksh	1	0	0	1	e	qotches	q	ch	t	
+f95v1	f95v1.11	Q	B	1	0	f95v1.11.w9	470	2	tshes	tsh	2	1	0	1	e	qokain	q		k	
+f95v1	f95v1.12	Q	B	0	1	f95v1.12.w1	482	4	shotshey	shotsh	1	0	0	0	e	s	s			
+f95v1	f95v1.12	Q	B	0	0	f95v1.12.w7	506	1	shcthy	sh	1	0	0	1	cth	dolkchy	d	ch	k	
+f96r	f96r.5	Q	A	0	0	f96r.5.w5	150	1	sheor	sh	1	0	0	1	e	qokeol	q		k	
+f96r	f96r.8	Q	A	0	0	f96r.8.w3	226	1	sheol	sh	1	0	0	1	e	qokeeey	q	ch	k	
+f96r	f96r.9	Q	A	0	0	f96r.9.w4	257	1	shokocfhy	sh	1	0	0	1	o	chopcho	ch	ch	k	
+f96r	f96r.11	Q	A	0	0	f96r.11.w3	310	1	shodol	sh	1	0	0	1	o	qokchod	q	ch	k	
+f96v	f96v.4	Q	A	0	1	f96v.4.w1	111	2	dsheos	dsh	1	0	0	1	e	sheey	sh	sh	t	115
+f96v	f96v.4	Q	A	0	0	f96v.4.w2	115	1	sheey	sh	1	0	0	1	e	teocthey	t		t	
+f96v	f96v.7	Q	A	0	1	f96v.7.w1	176	1	sheodal	sh	1	0	0	1	e	choraryctol	ch	ch	t	
+f99r	f99r.16	S	A	0	1	f99r.16.w1	113	5	saroshy	sarosh	1	0	0	0	y	shor	sh	sh		115
+f99r	f99r.16	S	A	0	0	f99r.16.w2	115	1	shor	sh	1	0	0	1	o	s	s			
+f99r	f99r.16	S	A	0	0	f99r.16.w4	119	1	shor	sh	1	0	0	0	o	sheol	sh	sh	k	122
+f99r	f99r.16	S	A	0	0	f99r.16.w5	122	1	sheol	sh	1	0	0	1	e	kolsheol	k	sh	k	129
+f99r	f99r.16	S	A	0	0	f99r.16.w6	129	4	kolsheol	kolsh	1	0	0	0	e	qoeol	q	sh	k	
+f99r	f99r.28	S	A	1	0	f99r.28.w8	311	1	sheol	sh	1	0	0	1	e	oteoefol	o		t	
+f99r	f99r.29	S	A	0	1	f99r.29.w1	324	2	dsheol	dsh	1	0	0	1	e	ckhey	ckh		k	
+f99r	f99r.31	S	A	0	0	f99r.31.w4	426	1	sheol	sh	1	0	0	1	e					
+f99r	f99r.41	S	A	1	1	f99r.41.w1	488	2	tsheeor	tsh	1	0	0	1	e	cpheol	cph	ch	k	
+f99r	f99r.43	S	A	0	0	f99r.43.w6	600	1	sheey	sh	1	0	0	1	e	keody	k		k	
+f99r	f99r.51	S	A	0	1	f99r.51.w1	815	2	yshaiin	ysh	2	1	0	0	a	ykhey	y		k	
+f99v	f99v.21	S	A	1	0	f99v.21.w7	283	1	shey	sh	3	0	1	1	e	ols	o			
+f99v	f99v.34	S	A	0	0	f99v.34.w7	604	3	olshy	olsh	1	0	0	1	y	qokeeor	q		k	
+f99v	f99v.39	S	A	0	0	f99v.39.w2	727	1	shol	sh	1	0	0	1	o	okchey	o	ch	k	
+f99v	f99v.41	S	A	0	0	f99v.41.w3	793	1	shody	sh	2	1	0	1	o	qokol	q		k	
+f100r	f100r.15	S	A	0	0	f100r.15.w2	224	1	shol	sh	1	0	0	1	o	qokeeol	q	ch	k	
+f100r	f100r.22	S	A	1	0	f100r.22.w7	317	1	shey	sh	1	0	0	1	e	aseso	a			
+f100r	f100r.23	S	A	0	0	f100r.23.w5	343	1	shol	sh	1	0	0	1	o	qockhol	q	ch	k	
+f100r	f100r.23	S	A	0	0	f100r.23.w9	357	1	sho	sh	1	0	0	1	o	keey	k	ch	k	
+f100r	f100r.24	S	A	0	0	f100r.24.w2	381	1	sheor	sh	1	0	0	1	e	qockhody	q		k	
+f100r	f100r.24	S	A	0	0	f100r.24.w7	405	4	cholsheody	cholsh	1	0	0	0	e	sai	s	ch		
+f100r	f100r.25	S	A	0	1	f100r.25.w1	422	1	sheor	sh	1	0	0	1	e	qkeeody	q	ch	k	
+f100v	f100v.14	S	A	1	0	f100v.14.w2	83	1	sheocphy	sh	1	0	0	1	e	qoteody	q	ch	t	
+f100v	f100v.20	S	A	0	0	f100v.20.w2	328	1	shokeesy	sh	1	0	0	1	o	qokeey	q	ch	k	
+f101r	f101r.2	S	A	0	0	f101r.2.w20	160	1	shey	sh	1	0	0	1	e	teol	t	ch	t	
+f101r	f101r.3	S	A	1	0	f101r.3.w4	197	1	sheol	sh	3	0	1	1	e	qokol	q	sh	k	
+f101r	f101r.3	S	A	1	0	f101r.3.w17	247	1	sheor	sh	1	0	0	1	e	qotoiir	q	sh	t	262
+f101r	f101r.3	S	A	1	0	f101r.3.w20	262	1	sheey	sh	1	0	0	1	e	s	s			
+f101r	f101r.4	S	A	0	0	f101r.4.w3	288	1	sheeol	sh	1	0	0	1	e	daiin	d	sh	k	
+f101r	f101r.5	S	A	0	0	f101r.5.w23	465	1	sheol	sh	1	0	0	1	e	okeol	o	ch	k	
+f101r	f101r.6	S	A	0	0	f101r.6.w2	491	1	sho	sh	2	1	0	1	o	shody	sh	sh	k	
+f101r	f101r.10	S	A	0	0	f101r.10.w4	874	1	sho	sh	1	0	0	0	o	odor	o	ch	k	
+f101r	f101r.10	S	A	0	0	f101r.10.w15	911	1	sha	sh	1	0	0	0	a	olcheeol	o	ch	k	
+f101v	f101v.20	S	A	0	0	f101v.20.w12	213	1	sheeol	sh	1	0	0	1	e	qokol	q		k	
+f102r1	f102r1.4	S	A	0	1	f102r1.4.w1	60	2	dsheody	dsh	2	1	0	1	e	okeeoy	o		k	
+f102r1	f102r1.8	S	A	1	1	f102r1.8.w1	185	2	pshodaiin	psh	1	0	0	1	o	qoorar	q	ch		
+f102r1	f102r1.9	S	A	0	0	f102r1.9.w2	234	3	orsheoldy	orsh	1	0	0	1	e	qokeol	q		k	
+f102r1	f102r1.10	S	A	0	0	f102r1.10.w2	277	1	sholdy	sh	1	0	0	1	o	chol	ch	ch	k	
+f102r1	f102r1.11	S	A	0	0	f102r1.11.w4	325	1	sheey	sh	1	0	0	1	e	okeody	o	sh	k	343
+f102r1	f102r1.11	S	A	0	0	f102r1.11.w7	343	1	shockhey	sh	1	0	0	1	o	oleeol	o			
+f102r1	f102r1.13	S	A	1	0	f102r1.13.w5	385	3	okshey	oksh	1	0	0	1	e	qokeol	q	sh	k	394
+f102r1	f102r1.13	S	A	1	0	f102r1.13.w7	394	1	sheofolckhhy	sh	1	0	0	0	e					
+f102r2	f102r2.8	S	A	1	0	f102r2.8.w4	187	1	shey	sh	1	0	0	1	e	opolkod	o	sh	k	202
+f102r2	f102r2.8	S	A	1	0	f102r2.8.w7	202	1	sheo	sh	1	0	0	1	e	qoeol	q	sh		
+f102r2	f102r2.9	S	A	0	0	f102r2.9.w5	232	1	sheoy	sh	1	0	0	1	e					
+f102r2	f102r2.10	S	A	0	1	f102r2.10.w1	257	1	shockhy	sh	1	0	0	1	o	qockhey	q	ch	k	
+f102r2	f102r2.18	S	A	0	0	f102r2.18.w2	497	1	shey	sh	1	0	0	1	e	qockhey	q	sh	k	
+f102v2	f102v2.22	S	A	0	0	f102v2.22.w8	309	1	sheey	sh	2	1	0	1	e	qockhy	q		k	
+f102v2	f102v2.31	S	A	0	0	f102v2.31.w5	460	1	sheshe	sh	1	0	0	0	e	oeeor	o	sh	k	462
+f102v2	f102v2.31	S	A	0	0	f102v2.31.w5	462	3	sheshe	shesh	2	1	0	0	e	oeeor	o	ch	k	
+f102v2	f102v2.32	S	A	0	0	f102v2.32.w3	493	1	shoar	sh	1	0	0	0	o	okeol	o	sh	k	502
+f102v2	f102v2.32	S	A	0	0	f102v2.32.w5	502	1	shoy	sh	3	0	1	1	o	s	s	ch	k	
+f102v2	f102v2.33	S	A	0	0	f102v2.33.w2	531	1	sho	sh	1	0	0	1	o					
+f102v2	f102v2.38	S	A	0	0	f102v2.38.w7	757	1	sho	sh	1	0	0	1	o	ykeey	y		k	
+f102v1	f102v1.7	S	A	1	0	f102v1.7.w6	63	1	shockhsy	sh	1	0	0	1	o	sheocthy	sh	sh	k	68
+f102v1	f102v1.7	S	A	1	0	f102v1.7.w7	68	1	sheocthy	sh	1	0	0	0	e	qokeody	q		k	
+f102v1	f102v1.10	S	A	0	0	f102v1.10.w8	194	1	shey	sh	1	0	0	1	e	qokey	q		k	
+f102v1	f102v1.20	S	A	0	0	f102v1.20.w2	430	1	shey	sh	2	1	0	1	e	qokeey	q	sh	k	
+f103r	f103r.3	T	B	0	1	f103r.3.w1	120	2	yshdain	ysh	2	1	0	1	d	sheek	sh	sh	k	
+f103r	f103r.5	T	B	1	0	f103r.5.w3	232	1	shedy	sh	2	1	0	1	e	oteey	o	sh	t	
+f103r	f103r.5	T	B	1	0	f103r.5.w9	261	1	shedy	sh	1	0	0	0	e					
+f103r	f103r.6	T	B	0	0	f103r.6.w8	316	1	shcthy	sh	3	0	1	1	cth	qotedy	q		t	
+f103r	f103r.7	T	B	0	0	f103r.7.w3	351	1	shs	sh	1	0	0	0	s	olshedy	o	sh	k	
+f103r	f103r.7	T	B	0	0	f103r.7.w9	379	1	shedy	sh	2	1	0	0	e					
+f103r	f103r.10	T	B	0	0	f103r.10.w10	546	1	shedy	sh	1	0	0	1	e	teolshy	t	sh	t	554
+f103r	f103r.10	T	B	0	0	f103r.10.w11	554	5	teolshy	teolsh	1	0	0	1	y	oteedy	o		t	
+f103r	f103r.11	T	B	0	0	f103r.11.w4	584	4	lolshedy	lolsh	1	0	0	0	e	okain	o	ch	k	
+f103r	f103r.12	T	B	0	0	f103r.12.w3	633	1	shckhy	sh	1	0	0	1	ckh	oteey	o		t	
+f103r	f103r.13	T	B	1	0	f103r.13.w2	669	1	sheor	sh	3	0	1	1	e	qotedy	q	ch	t	
+f103r	f103r.13	T	B	1	0	f103r.13.w10	708	2	tshdy	tsh	2	1	0	1	d	dal	d			
+f103r	f103r.14	T	B	0	0	f103r.14.w2	724	1	shekain	sh	2	1	0	1	e	chedy	ch	ch	k	
+f103r	f103r.14	T	B	0	0	f103r.14.w6	745	1	shey	sh	2	1	0	1	e	lol	l			
+f103r	f103r.16	T	B	1	0	f103r.16.w7	826	1	shcfhedy	sh	2	1	0	0	cfh	opcheol	o	ch	t	
+f103r	f103r.17	T	B	0	0	f103r.17.w2	853	1	shey	sh	1	0	0	1	e	qokey	q		k	
+f103r	f103r.18	T	B	1	0	f103r.18.w8	937	6	qokalshedy	qokalsh	1	0	0	1	e	oteys	o		t	
+f103r	f103r.19	T	B	0	0	f103r.19.w4	958	1	shey	sh	1	0	0	1	e	qokaiin	q	ch	k	
+f103r	f103r.20	T	B	0	0	f103r.20.w2	1005	1	shckhy	sh	3	0	1	1	ckh	qokaiin	q	sh	k	
+f103r	f103r.23	T	B	0	0	f103r.23.w5	1160	1	shol	sh	2	1	0	1	o					
+f103r	f103r.24	T	B	1	0	f103r.24.w3	1173	1	shedy	sh	2	1	0	1	e	qokal	q	ch	k	
+f103r	f103r.24	T	B	1	0	f103r.24.w8	1197	1	shcthy	sh	1	0	0	1	cth	otey	o		t	
+f103r	f103r.26	T	B	0	0	f103r.26.w4	1285	1	shey	sh	2	1	0	1	e	olcheedar	o	ch	t	
+f103r	f103r.26	T	B	0	0	f103r.26.w6	1296	1	shey	sh	2	1	0	1	e	lotor	l		t	
+f103r	f103r.28	T	B	0	1	f103r.28.w1	1366	3	deshedy	desh	1	0	0	1	e	qokeeey	q	ch	k	
+f103r	f103r.29	T	B	0	0	f103r.29.w2	1428	1	shokeey	sh	1	0	0	1	o	qochey	q	ch	k	
+f103r	f103r.30	T	B	1	0	f103r.30.w2	1460	1	sheckhy	sh	2	1	0	1	e	qokey	q	sh	k	1475
+f103r	f103r.30	T	B	1	0	f103r.30.w5	1475	1	shedy	sh	2	1	0	1	e	chpchy	ch	ch	t	
+f103r	f103r.30	T	B	1	0	f103r.30.w8	1495	7	oteeykshy	oteeyksh	2	1	0	1	y	chdaly	ch	ch		
+f103r	f103r.31	T	B	0	0	f103r.31.w8	1532	1	shdar	sh	1	0	0	1	d	shchdy	sh	sh	k	
+f103r	f103r.32	T	B	0	0	f103r.32.w2	1554	1	shedy	sh	1	0	0	1	e	qokedy	q	sh	k	
+f103r	f103r.32	T	B	0	0	f103r.32.w7	1578	1	shcthy	sh	1	0	0	1	cth	oraiin	o			
+f103r	f103r.33	T	B	1	0	f103r.33.w4	1602	1	shckhy	sh	1	0	0	1	ckh	choldy	ch	ch	k	
+f103r	f103r.33	T	B	1	0	f103r.33.w11	1632	1	shedy	sh	2	1	0	0	e					
+f103r	f103r.34	T	B	0	1	f103r.34.w1	1636	1	sheod	sh	2	1	0	1	e	oshey	o	sh		1641
+f103r	f103r.34	T	B	0	0	f103r.34.w2	1641	2	oshey	osh	2	1	0	1	e	cheedalaiin	ch	ch		
+f103r	f103r.36	T	B	0	0	f103r.36.w6	1732	1	shdy	sh	2	1	0	1	d	otey	o		t	
+f103r	f103r.37	T	B	1	0	f103r.37.w9	1791	1	shalky	sh	1	0	0	1	a				k	
+f103r	f103r.38	T	B	0	0	f103r.38.w8	1832	1	shedy	sh	2	1	0	1	e	okeey	o		k	
+f103r	f103r.39	T	B	0	0	f103r.39.w3	1854	2	lsheey	lsh	2	1	0	1	e	qotal	q	sh	t	
+f103r	f103r.40	T	B	1	0	f103r.40.w2	1878	1	sheeol	sh	2	1	0	1	e	shckhy	sh	sh		1883
+f103r	f103r.40	T	B	1	0	f103r.40.w3	1883	1	shckhy	sh	2	1	0	1	ckh	sheol	sh	sh		
+f103r	f103r.40	T	B	1	0	f103r.40.w5	1890	1	shodyol	sh	2	1	0	0	o					
+f103r	f103r.41	T	B	0	0	f103r.41.w7	1949	1	sho	sh	2	1	0	0	o	keeo	k		k	
+f103r	f103r.42	T	B	0	1	f103r.42.w1	1975	2	tshey	tsh	2	1	0	1	e	sheol	sh	sh		1978
+f103r	f103r.42	T	B	0	0	f103r.42.w2	1978	1	sheol	sh	2	1	0	1	e	cheolshy	ch	ch		
+f103r	f103r.43	T	B	1	0	f103r.43.w6	2011	1	sheal	sh	2	1	0	1	e	qokal	q	sh	k	2020
+f103r	f103r.43	T	B	1	0	f103r.43.w8	2020	1	sheedy	sh	2	1	0	1	e	okeshedy	o	sh	k	2028
+f103r	f103r.43	T	B	1	0	f103r.43.w9	2028	4	okeshedy	okesh	2	1	0	1	e	shokey	sh	sh	k	
+f103r	f103r.44	T	B	0	0	f103r.44.w3	2056	1	shey	sh	2	1	0	1	e	sheal	sh	sh	t	2059
+f103r	f103r.44	T	B	0	0	f103r.44.w4	2059	1	sheal	sh	2	1	0	1	e	otshedy	o	sh	t	2065
+f103r	f103r.44	T	B	0	0	f103r.44.w5	2065	3	otshedy	otsh	2	1	0	1	e					
+f103r	f103r.45	T	B	1	0	f103r.45.w3	2083	1	shol	sh	2	1	0	1	o	shedar	sh	sh	t	2086
+f103r	f103r.45	T	B	1	0	f103r.45.w4	2086	1	shedar	sh	2	1	0	1	e	chedy	ch	ch	t	
+f103r	f103r.48	T	B	1	0	f103r.48.w2	2212	2	lshedy	lsh	2	1	0	1	e	qotolaiin	q	sh	t	2237
+f103r	f103r.48	T	B	1	0	f103r.48.w6	2237	1	shkchy	sh	2	1	0	1	k	opchealol	o	ch	k	
+f103r	f103r.49	T	B	0	0	f103r.49.w6	2268	1	sheed	sh	2	1	0	1	e	qokeey	q	sh	k	2278
+f103r	f103r.49	T	B	0	0	f103r.49.w8	2278	1	sheol	sh	2	1	0	1	e	qokeedy	q	sh	k	2289
+f103r	f103r.49	T	B	0	0	f103r.49.w10	2289	1	shedy	sh	2	1	0	1	e	qoky	q		k	
+f103r	f103r.50	T	B	0	0	f103r.50.w3	2313	1	shey	sh	1	0	0	0	e	qol	q	ch	k	
+f103r	f103r.53	T	B	0	1	f103r.53.w1	2428	2	sshey	ssh	2	1	0	1	e	qokedy	q	sh	k	
+f103r	f103r.54	T	B	0	1	f103r.54.w1	2479	2	dsheey	dsh	2	1	0	0	e	qoteeey	q	ch	t	
+f103v	f103v.1	T	B	1	0	f103v.1.w11	50	1	shedy	sh	1	0	0	1	e	dal	d			
+f103v	f103v.2	T	B	0	0	f103v.2.w4	70	1	shedy	sh	1	0	0	1	e	qokeedy	q	sh	k	87
+f103v	f103v.2	T	B	0	0	f103v.2.w7	87	1	shey	sh	1	0	0	1	e	qoty	q	ch	t	
+f103v	f103v.5	T	B	1	0	f103v.5.w4	209	4	qokshdy	qoksh	2	1	0	1	d	qokaiin	q	ch	k	
+f103v	f103v.6	T	B	0	0	f103v.6.w6	272	2	lshor	lsh	1	0	0	1	o	qoky	q	sh	k	
+f103v	f103v.7	T	B	0	0	f103v.7.w2	304	1	shey	sh	2	1	0	1	e	chol	ch	ch	t	
+f103v	f103v.7	T	B	0	0	f103v.7.w8	330	1	shedy	sh	2	1	0	1	e	shedy	sh	sh	k	
+f103v	f103v.8	T	B	0	0	f103v.8.w3	362	3	olsheey	olsh	1	0	0	1	e	dair	d	ch	k	
+f103v	f103v.9	T	B	1	0	f103v.9.w2	385	1	shal	sh	1	0	0	1	a	shorchdy	sh	sh	k	388
+f103v	f103v.9	T	B	1	0	f103v.9.w3	388	1	shorchdy	sh	1	0	0	1	o	okeor	o	ch	k	
+f103v	f103v.9	T	B	1	0	f103v.9.w6	405	1	shedy	sh	1	0	0	1	e	pchedy	p	ch	t	
+f103v	f103v.10	T	B	0	0	f103v.10.w3	443	6	qokeeshy	qokeesh	2	1	0	1	y					
+f103v	f103v.11	T	B	0	0	f103v.11.w5	510	1	shed	sh	1	0	0	1	e					
+f103v	f103v.12	T	B	1	0	f103v.12.w3	520	1	shedy	sh	2	1	0	1	e	okeedy	o		k	
+f103v	f103v.12	T	B	1	0	f103v.12.w8	539	1	shedy	sh	1	0	0	1	e	pchor	p	ch		
+f103v	f103v.12	T	B	1	0	f103v.12.w12	555	1	sheedy	sh	1	0	0	1	e	opalam	o			
+f103v	f103v.13	T	B	0	0	f103v.13.w11	610	3	olshey	olsh	2	1	0	1	e					
+f103v	f103v.14	T	B	1	0	f103v.14.w2	618	1	sheol	sh	2	1	0	1	e	sho	sh	sh	k	
+f103v	f103v.14	T	B	1	0	f103v.14.w5	631	1	shedy	sh	2	1	0	1	e	qokey	q	sh	k	
+f103v	f103v.16	T	B	0	0	f103v.16.w2	725	1	sheekchy	sh	1	0	0	1	e	okeeshy	o	ch	k	
+f103v	f103v.16	T	B	0	0	f103v.16.w3	735	5	okeeshy	okeesh	2	1	0	1	y	qol	q	sh	t	740
+f103v	f103v.16	T	B	0	0	f103v.16.w5	740	1	shedy	sh	2	1	0	1	e	otain	o		t	
+f103v	f103v.17	T	B	1	0	f103v.17.w6	783	1	shedy	sh	1	0	0	1	e	qokal	q		k	
+f103v	f103v.18	T	B	0	1	f103v.18.w1	808	2	yshear	ysh	1	0	0	1	e	ol	o	ch	t	
+f103v	f103v.20	T	B	1	0	f103v.20.w5	910	1	shaikhy	sh	1	0	0	1	a	oteal	o	sh	k	
+f103v	f103v.21	T	B	0	0	f103v.21.w2	953	1	shal	sh	1	0	0	1	a	qokeed	q	sh	k	968
+f103v	f103v.21	T	B	0	0	f103v.21.w5	968	1	sheoky	sh	1	0	0	1	e	shaikhhy	sh	sh	k	973
+f103v	f103v.21	T	B	0	0	f103v.21.w6	973	1	shaikhhy	sh	1	0	0	1	a	tar	t		k	
+f103v	f103v.22	T	B	0	1	f103v.22.w1	996	3	olshey	olsh	2	1	0	1	e	qokshy	q	sh	k	
+f103v	f103v.22	T	B	0	0	f103v.22.w7	1032	1	shedy	sh	1	0	0	1	e	qokey	q		k	
+f103v	f103v.26	T	B	0	0	f103v.26.w3	1194	1	sheety	sh	1	0	0	1	e	oteey	o	sh	t	1205
+f103v	f103v.26	T	B	0	0	f103v.26.w5	1205	2	lshedy	lsh	1	0	0	1	e	oteaiin	o		t	
+f103v	f103v.28	T	B	0	0	f103v.28.w4	1281	1	shckhy	sh	2	1	0	1	ckh	otealshey	o	sh	t	
+f103v	f103v.29	T	B	0	0	f103v.29.w4	1329	1	sho	sh	1	0	0	1	o	chcthy	ch	ch		
+f103v	f103v.33	T	B	1	0	f103v.33.w8	1513	1	shdpchy	sh	1	0	0	1	d	opchey	o	ch		
+f103v	f103v.34	T	B	0	0	f103v.34.w6	1543	1	shey	sh	1	0	0	0	e	qokaiin	q	ch	k	
+f103v	f103v.35	T	B	0	0	f103v.35.w2	1573	1	shey	sh	2	1	0	1	e	ykeey	y	sh	k	
+f103v	f103v.35	T	B	0	0	f103v.35.w6	1590	1	sheckhy	sh	1	0	0	1	e	chtain	ch	ch	t	
+f103v	f103v.36	T	B	0	0	f103v.36.w4	1627	2	oshey	osh	1	0	0	1	e	olshedy	o	sh		
+f103v	f103v.37	T	B	1	1	f103v.37.w1	1638	3	olshey	olsh	1	0	0	0	e	qokain	q		k	
+f103v	f103v.37	T	B	1	0	f103v.37.w6	1659	2	lsheok	lsh	1	0	0	1	e	shdy	sh	sh	k	
+f103v	f103v.39	T	B	1	1	f103v.39.w1	1706	4	polshor	polsh	1	0	0	1	o	keeolshey	k	sh	k	1714
+f103v	f103v.39	T	B	1	0	f103v.39.w2	1714	6	keeolshey	keeolsh	1	0	0	1	e	okey	o	ch	k	
+f103v	f103v.39	T	B	1	0	f103v.39.w5	1727	1	shol	sh	1	0	0	1	o	okeedar	o	sh	k	
+f103v	f103v.40	T	B	0	0	f103v.40.w2	1756	1	sheal	sh	2	1	0	1	e	shey	sh	sh	k	1760
+f103v	f103v.40	T	B	0	0	f103v.40.w3	1760	1	shey	sh	3	1	1	1	e	qoain	q	sh	k	
+f103v	f103v.41	T	B	0	0	f103v.41.w2	1798	1	shey	sh	2	1	0	1	e	l	l			
+f103v	f103v.41	T	B	0	0	f103v.41.w4	1802	1	shey	sh	2	1	0	0	e	lshey	l	sh		
+f103v	f103v.41	T	B	0	0	f103v.41.w10	1822	1	shedy	sh	2	1	0	1	e	ithy	i	ch	t	
+f103v	f103v.42	T	B	0	1	f103v.42.w1	1838	2	yshey	ysh	2	1	0	1	e	sheykain	sh	sh	k	1841
+f103v	f103v.42	T	B	0	0	f103v.42.w2	1841	1	sheykain	sh	2	1	0	0	e	chey	ch	ch	k	
+f103v	f103v.43	T	B	1	0	f103v.43.w4	1879	1	shckhy	sh	1	0	0	1	ckh	shtal	sh	sh	t	1882
+f103v	f103v.43	T	B	1	0	f103v.43.w5	1882	1	shtal	sh	1	0	0	1	t				t	
+f103v	f103v.44	T	B	0	0	f103v.44.w2	1909	1	shey	sh	2	1	0	1	e	ar	a	ch	k	
+f103v	f103v.44	T	B	0	0	f103v.44.w8	1926	1	shedy	sh	1	0	0	1	e	qokeory	q		k	
+f103v	f103v.45	T	B	0	0	f103v.45.w6	1965	1	shckhy	sh	1	0	0	1	ckh	sheckhy	sh	sh		1968
+f103v	f103v.45	T	B	0	0	f103v.45.w7	1968	1	sheckhy	sh	1	0	0	1	e					
+f103v	f103v.46	T	B	0	0	f103v.46.w2	1988	1	shol	sh	2	1	0	1	o	qokain	q	ch	k	
+f104r	f104r.1	T	B	1	0	f104r.1.w7	31	1	shedaiin	sh	1	0	0	1	e	oteeochey	o	ch	t	
+f104r	f104r.4	T	B	0	0	f104r.4.w3	178	1	sheedy	sh	1	0	0	1	e	qokeedy	q	ch	k	
+f104r	f104r.5	T	B	1	0	f104r.5.w3	226	3	qoshedy	qosh	1	0	0	1	e	ol	o	ch		
+f104r	f104r.7	T	B	0	0	f104r.7.w2	326	1	sheos	sh	1	0	0	1	e	odaiin	o	ch	t	
+f104r	f104r.7	T	B	0	0	f104r.7.w6	348	1	shedy	sh	1	0	0	1	e	chedy	ch	ch	k	
+f104r	f104r.10	T	B	1	0	f104r.10.w8	478	1	shdy	sh	1	0	0	1	d	qokchd	q	ch	k	
+f104r	f104r.11	T	B	0	0	f104r.11.w5	526	1	shodar	sh	1	0	0	0	o	cheey	ch	ch	k	
+f104r	f104r.16	T	B	1	0	f104r.16.w7	783	1	sh	sh	1	0	0	0	$					
+f104r	f104r.17	T	B	0	1	f104r.17.w1	801	5	ykeeshedy	ykeesh	1	0	0	1	e	olkeeody	o	ch	k	
+f104r	f104r.18	T	B	0	0	f104r.18.w6	886	6	otalkshedy	otalksh	1	0	0	0	e					
+f104r	f104r.19	T	B	1	0	f104r.19.w4	904	1	shd	sh	1	0	0	1	d	qotar	q	ch	t	
+f104r	f104r.20	T	B	0	1	f104r.20.w1	947	2	dsheoy	dsh	1	0	0	1	e	qocthey	q	ch	k	
+f104r	f104r.21	T	B	0	1	f104r.21.w1	999	2	dsheedy	dsh	1	0	0	1	e	qokaiin	q	ch	k	
+f104r	f104r.23	T	B	0	0	f104r.23.w2	1082	1	sheockhey	sh	2	1	0	0	e	chol	ch	ch		
+f104r	f104r.29	T	B	0	1	f104r.29.w1	1361	2	ysheodaiin	ysh	1	0	0	0	e	shody	sh	sh	t	1369
+f104r	f104r.29	T	B	0	0	f104r.29.w2	1369	1	shody	sh	1	0	0	1	o	yteedy	y	ch	t	
+f104r	f104r.32	T	B	0	0	f104r.32.w3	1535	3	okshey	oksh	2	1	0	1	e	otechshy	o	ch	t	
+f104r	f104r.32	T	B	0	0	f104r.32.w4	1542	5	otechshy	otechsh	1	0	0	1	y	cheol	ch	ch	k	
+f104r	f104r.34	T	B	1	0	f104r.34.w3	1646	5	qokeshedy	qokesh	1	0	0	1	e	qokal	q	ch	k	
+f104r	f104r.35	T	B	0	1	f104r.35.w1	1693	2	yshoiin	ysh	1	0	0	1	o	qocheol	q	ch		
+f104r	f104r.36	T	B	1	1	f104r.36.w1	1732	2	psheody	psh	1	0	0	1	e	qotar	q	ch	t	
+f104r	f104r.36	T	B	1	0	f104r.36.w5	1756	4	qotsheod	qotsh	1	0	0	1	e	qotechy	q	ch	t	
+f104v	f104v.3	T	B	0	1	f104v.3.w1	118	1	shod	sh	1	0	0	1	o	chedy	ch	ch	t	
+f104v	f104v.6	T	B	1	0	f104v.6.w3	268	1	sheol	sh	1	0	0	1	e	qokchy	q	ch	k	
+f104v	f104v.10	T	B	0	1	f104v.10.w1	483	1	shol	sh	2	1	0	1	o	cheedy	ch	ch	k	
+f104v	f104v.15	T	B	1	1	f104v.15.w1	752	5	tolkshey	tolksh	2	1	0	1	e	chocthy	ch	ch	k	
+f104v	f104v.19	T	B	1	0	f104v.19.w6	987	1	sheedy	sh	1	0	0	1	e	qokchy	q	ch	k	
+f104v	f104v.19	T	B	1	0	f104v.19.w9	1003	1	sho	sh	2	1	0	1	o	fchor	f	ch	k	
+f104v	f104v.20	T	B	0	0	f104v.20.w2	1023	1	sheeo	sh	1	0	0	1	e	lcheedy	l	ch	k	
+f104v	f104v.21	T	B	0	0	f104v.21.w2	1084	1	sheedy	sh	2	1	0	1	e	qokaiin	q	sh	k	1096
+f104v	f104v.21	T	B	0	0	f104v.21.w4	1096	1	shokchey	sh	3	1	1	1	o	qokeey	q	ch	k	
+f104v	f104v.22	T	B	1	0	f104v.22.w9	1154	1	sheor	sh	1	0	0	0	e	ytaiin	y	ch	t	
+f104v	f104v.25	T	B	0	1	f104v.25.w1	1284	2	dsheey	dsh	2	1	0	1	e	qoykeey	q	ch	k	
+f104v	f104v.26	T	B	0	1	f104v.26.w1	1338	2	ysheor	ysh	1	0	0	1	e	sheey	sh	sh		
+f104v	f104v.27	T	B	1	0	f104v.27.w3	1371	1	sheol	sh	1	0	0	1	e	sheol	sh	sh	k	1375
+f104v	f104v.27	T	B	1	0	f104v.27.w4	1375	1	sheol	sh	1	0	0	1	e	sheol	sh	sh	k	1379
+f104v	f104v.27	T	B	1	0	f104v.27.w5	1379	1	sheol	sh	1	0	0	1	e	qokchedy	q	ch	k	
+f104v	f104v.27	T	B	1	0	f104v.27.w8	1394	1	sho	sh	1	0	0	1	o					
+f104v	f104v.28	T	B	0	1	f104v.28.w1	1413	3	olsho	olsh	2	1	0	1	o					
+f104v	f104v.29	T	B	1	0	f104v.29.w2	1462	1	shodaiin	sh	1	0	0	1	o	qokeey	q	ch	k	
+f104v	f104v.31	T	B	0	0	f104v.31.w5	1587	1	sheody	sh	2	1	0	1	e	qokair	q	ch	k	
+f104v	f104v.35	T	B	1	0	f104v.35.w2	1781	1	sheedy	sh	1	0	0	1	e	qotchedar	q	ch	t	
+f104v	f104v.35	T	B	1	0	f104v.35.w7	1815	1	sheody	sh	1	0	0	1	e	qokedy	q		k	
+f104v	f104v.36	T	B	0	0	f104v.36.w3	1842	1	sheos	sh	3	0	1	1	e	qoiiin	q	ch	k	
+f104v	f104v.37	T	B	1	0	f104v.37.w4	1886	1	shoefcheey	sh	1	0	0	1	o			ch		
+f104v	f104v.37	T	B	1	0	f104v.37.w9	1907	1	shey	sh	2	1	0	1	e	qopcheey	q	ch		
+f104v	f104v.39	T	B	0	0	f104v.39.w8	2007	1	shey	sh	1	0	0	1	e	cheey	ch	ch	k	
+f104v	f104v.42	T	B	0	0	f104v.42.w6	2156	1	sheey	sh	1	0	0	1	e	teeeo	t	ch	t	
+f105r	f105r.2	T	B	0	1	f105r.2.w1	58	2	dshees	dsh	1	0	0	1	e	yey	y	ch	t	
+f105r	f105r.7	T	B	0	1	f105r.7.w1	330	2	ysheeody	ysh	2	1	0	1	e	ykeeos	y	sh	k	
+f105r	f105r.8	T	B	0	1	f105r.8.w1	384	1	sheey	sh	1	0	0	1	e	oleeey	o			
+f105r	f105r.11	T	B	1	0	f105r.11.w3	486	1	shedy	sh	1	0	0	0	e	otcheos	o	ch	t	
+f105r	f105r.14	T	B	1	0	f105r.14.w6	668	1	shckhy	sh	1	0	0	1	ckh	oekeody	o	ch	k	
+f105r	f105r.14	T	B	1	0	f105r.14.w11	695	1	sheo	sh	1	0	0	0	e					
+f105r	f105r.15	T	B	0	0	f105r.15.w10	748	1	shod	sh	1	0	0	1	o	daiin	d			
+f105r	f105r.17	T	B	1	0	f105r.17.w3	808	1	sheokedy	sh	1	0	0	0	e	qokedy	q	sh	k	821
+f105r	f105r.17	T	B	1	0	f105r.17.w5	821	1	shol	sh	2	1	0	1	o	kol	k	ch	k	
+f105r	f105r.21	T	B	0	0	f105r.21.w8	1067	1	shody	sh	2	1	0	1	o	chedy	ch	ch	k	
+f105r	f105r.24	T	B	1	0	f105r.24.w9	1206	1	sheo	sh	1	0	0	1	e	pcheey	p	ch		
+f105r	f105r.26	T	B	1	0	f105r.26.w2	1265	1	sheey	sh	1	0	0	1	e	yqopchy	y	ch	k	
+f105r	f105r.28	T	B	1	0	f105r.28.w2	1346	1	sheefy	sh	1	0	0	1	e	opchey	o	ch	t	
+f105v	f105v.2	T	B	0	1	f105v.2.w1	60	2	ysheod	ysh	1	0	0	1	e	ykeeedy	y	sh	k	73
+f105v	f105v.2	T	B	0	0	f105v.2.w3	73	3	keshed	kesh	1	0	0	1	e	qodaiin	q	ch	t	
+f105v	f105v.3	T	B	0	1	f105v.3.w1	118	2	dshedy	dsh	3	1	1	1	e	qoedaiin	q	ch	t	
+f105v	f105v.23	T	B	1	0	f105v.23.w6	1163	1	shees	sh	1	0	0	1	e	qopdaiin	q			
+f105v	f105v.26	T	B	0	0	f105v.26.w2	1296	1	sheeodees	sh	1	0	0	1	e	otaiin	o	ch	t	
+f105v	f105v.27	T	B	0	1	f105v.27.w1	1347	1	sheoe	sh	1	0	0	1	e					
+f105v	f105v.34	T	B	0	1	f105v.34.w1	1690	1	sheeo	sh	2	1	0	1	e	daiin	d	ch	k	
+f105v	f105v.35	T	B	0	0	f105v.35.w12	1795	4	kaishd	kaish	1	0	0	1	d					
+f105v	f105v.37	T	B	0	1	f105v.37.w1	1851	2	yshey	ysh	1	0	0	1	e	ckhy	ckh	sh	k	
+f105v	f105v.38	T	B	0	0	f105v.38.w4	1913	3	okshey	oksh	1	0	0	1	e					
+f106r	f106r.2	T	B	0	0	f106r.2.w4	74	3	otshes	otsh	3	1	1	1	e	okcho	o	ch	k	
+f106r	f106r.3	T	B	0	1	f106r.3.w1	111	2	dshes	dsh	1	0	0	1	e	lchedy	l	ch	k	
+f106r	f106r.4	T	B	1	0	f106r.4.w7	171	1	sholfchdy	sh	2	1	0	0	o	cheeky	ch	ch	k	
+f106r	f106r.6	T	B	0	1	f106r.6.w1	245	1	shor	sh	1	0	0	1	o	sheor	sh	sh	k	248
+f106r	f106r.6	T	B	0	0	f106r.6.w2	248	1	sheor	sh	1	0	0	1	e	orkchsd	o	ch	k	
+f106r	f106r.8	T	B	1	0	f106r.8.w5	355	1	shedy	sh	1	0	0	1	e	oteedy	o		t	
+f106r	f106r.13	T	B	1	0	f106r.13.w2	568	1	sheokaiin	sh	1	0	0	1	e	otey	o	sh	k	
+f106r	f106r.17	T	B	0	0	f106r.17.w2	773	2	lshedy	lsh	1	0	0	1	e	qockhey	q	ch	k	
+f106r	f106r.18	T	B	1	1	f106r.18.w1	802	2	kshed	ksh	2	1	0	1	e	dsheol	d	sh	k	
+f106r	f106r.18	T	B	1	0	f106r.18.w7	834	1	sheopchy	sh	1	0	0	1	e	qopchy	q	ch	t	
+f106r	f106r.20	T	B	0	0	f106r.20.w4	936	1	shaiin	sh	1	0	0	1	a	qokeedy	q		k	
+f106r	f106r.22	T	B	1	1	f106r.22.w1	1012	2	tshodair	tsh	2	1	0	1	o	olkeees	o	ch	k	
+f106r	f106r.23	T	B	0	0	f106r.23.w6	1092	1	shecphy	sh	2	1	0	1	e	qokchy	q	ch	k	
+f106r	f106r.27	T	B	1	0	f106r.27.w2	1237	3	lkshedy	lksh	1	0	0	1	e	qokaiin	q	ch	k	
+f106r	f106r.30	T	B	0	0	f106r.30.w5	1398	1	sheo	sh	1	0	0	0	e					
+f106r	f106r.30	T	B	0	0	f106r.30.w8	1406	1	shor	sh	2	1	0	1	o	sar	s	sh		
+f106r	f106r.32	T	B	1	0	f106r.32.w2	1460	1	sho	sh	1	0	0	1	o					
+f106r	f106r.33	T	B	0	0	f106r.33.w3	1518	1	sheody	sh	1	0	0	1	e	chody	ch	ch	k	
+f106r	f106r.34	T	B	1	1	f106r.34.w1	1555	6	tcheorsho	tcheorsh	1	0	0	1	o	lkshey	l	sh	k	
+f106r	f106r.36	T	B	1	0	f106r.36.w3	1635	1	sheodal	sh	1	0	0	1	e	qotedy	q		t	
+f106r	f106r.36	T	B	1	0	f106r.36.w8	1662	1	shdy	sh	1	0	0	1	d	otaiin	o	sh	t	1671
+f106r	f106r.36	T	B	1	0	f106r.36.w10	1671	1	shedy	sh	1	0	0	1	e					
+f106r	f106r.40	T	B	0	0	f106r.40.w4	1804	1	sheey	sh	1	0	0	1	e	lkaiin	l	sh	k	
+f106r	f106r.41	T	B	0	0	f106r.41.w2	1849	3	alsheod	alsh	2	1	0	0	e	shedy	sh	sh		1853
+f106r	f106r.41	T	B	0	0	f106r.41.w3	1853	1	shedy	sh	2	1	0	1	e	cholchedy	ch	ch		
+f106r	f106r.41	T	B	0	0	f106r.41.w6	1868	1	shory	sh	2	1	0	1	o					
+f106r	f106r.42	T	B	1	0	f106r.42.w2	1879	1	shol	sh	3	0	1	1	o					
+f106r	f106r.43	T	B	0	0	f106r.43.w2	1929	1	sheol	sh	1	0	0	1	e	daiin	d	ch	t	
+f106r	f106r.44	T	B	0	1	f106r.44.w1	1976	2	dshedy	dsh	1	0	0	1	e	qoteey	q	ch	t	
+f106r	f106r.46	T	B	0	0	f106r.46.w2	2084	1	shodaiin	sh	1	0	0	1	o	otedy	o	ch	t	
+f106v	f106v.2	T	B	0	0	f106v.2.w10	92	1	shed	sh	3	0	1	1	e	sheo	sh	sh		95
+f106v	f106v.2	T	B	0	0	f106v.2.w11	95	1	sheo	sh	1	0	0	1	e					
+f106v	f106v.3	T	B	0	0	f106v.3.w2	117	1	shckhy	sh	2	1	0	1	ckh	cheokchy	ch	ch	k	
+f106v	f106v.5	T	B	1	1	f106v.5.w1	196	2	tshoar	tsh	2	1	0	1	o	oeey	o	sh	k	
+f106v	f106v.6	T	B	0	0	f106v.6.w4	267	1	sheody	sh	1	0	0	1	e	olkaiin	o	sh	k	
+f106v	f106v.7	T	B	0	0	f106v.7.w7	327	1	shokaiin	sh	2	1	0	1	o	qotaiin	q	ch	k	
+f106v	f106v.9	T	B	1	0	f106v.9.w2	390	1	sholkair	sh	1	0	0	1	o	orainkar	o		k	
+f106v	f106v.9	T	B	1	0	f106v.9.w5	409	1	shtchy	sh	1	0	0	1	t	qopchdy	q	ch	t	
+f106v	f106v.9	T	B	1	0	f106v.9.w9	431	1	shear	sh	1	0	0	0	e					
+f106v	f106v.11	T	B	1	0	f106v.11.w11	527	1	sham	sh	2	1	0	1	a					
+f106v	f106v.13	T	B	0	0	f106v.13.w7	615	1	shsy	sh	2	1	0	1	s	lchey	l	ch	k	
+f106v	f106v.15	T	B	1	0	f106v.15.w2	674	1	shedy	sh	1	0	0	1	e	qofchdy	q	ch	t	
+f106v	f106v.15	T	B	1	0	f106v.15.w4	686	3	otshedy	otsh	1	0	0	1	e	qokchdy	q	ch	k	
+f106v	f106v.15	T	B	1	0	f106v.15.w6	699	4	qotshdy	qotsh	1	0	0	1	d	qokchdy	q	ch	k	
+f106v	f106v.18	T	B	1	1	f106v.18.w1	798	2	pshodalos	psh	2	1	0	1	o	qokshdy	q	sh	k	
+f106v	f106v.18	T	B	1	0	f106v.18.w3	814	4	qokshy	qoksh	2	1	0	1	y	opchdy	o	ch	k	
+f106v	f106v.18	T	B	1	0	f106v.18.w5	824	4	qokshd	qoksh	1	0	0	1	d	ar	a	sh	t	828
+f106v	f106v.18	T	B	1	0	f106v.18.w7	828	1	shdar	sh	1	0	0	1	d	oeedy	o		t	
+f106v	f106v.19	T	B	0	1	f106v.19.w1	851	4	darshy	darsh	2	1	0	0	y	otaiin	o	ch	t	
+f106v	f106v.22	T	B	1	0	f106v.22.w4	994	3	okshy	oksh	2	1	0	1	y	qokar	q	sh	k	
+f106v	f106v.23	T	B	0	0	f106v.23.w3	1033	1	shar	sh	2	1	0	0	a	chor	ch	ch	k	
+f106v	f106v.25	T	B	0	0	f106v.25.w2	1135	1	sheol	sh	2	1	0	1	e	chol	ch	ch	k	
+f106v	f106v.25	T	B	0	0	f106v.25.w4	1142	1	shar	sh	2	1	0	1	a	chol	ch	ch	k	
+f106v	f106v.26	T	B	1	0	f106v.26.w3	1161	2	kshdain	ksh	2	1	0	1	d	okal	o	ch	k	
+f106v	f106v.27	T	B	0	0	f106v.27.w3	1212	1	sheotal	sh	2	1	0	1	e	shoor	sh	sh	t	
+f106v	f106v.31	T	B	0	0	f106v.31.w2	1404	1	shody	sh	1	0	0	1	o	chosaiin	ch	ch		
+f106v	f106v.35	T	B	0	0	f106v.35.w2	1564	1	shockhy	sh	1	0	0	1	o	qokeey	q	ch	k	
+f106v	f106v.35	T	B	0	0	f106v.35.w7	1585	1	shdy	sh	1	0	0	1	d	kchedy	k	ch	k	
+f106v	f106v.37	T	B	1	0	f106v.37.w7	1662	1	shcphoor	sh	2	1	0	1	cph	shedy	sh	sh	t	1667
+f106v	f106v.37	T	B	1	0	f106v.37.w8	1667	1	shedy	sh	1	0	0	1	e	otedar	o	ch	t	
+f106v	f106v.42	T	B	1	0	f106v.42.w3	1870	1	shedy	sh	2	1	0	1	e	qoteedy	q	ch	t	
+f106v	f106v.43	T	B	0	0	f106v.43.w5	1940	1	sheey	sh	1	0	0	0	e	qokaiin	q		k	
+f107r	f107r.8	T	B	1	1	f107r.8.w1	367	4	torshor	torsh	2	1	0	1	o	sheeey	sh	sh	t	370
+f107r	f107r.8	T	B	1	0	f107r.8.w2	370	1	sheeey	sh	1	0	0	1	e	oteeol	o		t	
+f107r	f107r.9	T	B	0	0	f107r.9.w2	427	1	sheey	sh	1	0	0	1	e	tcheol	t	ch	t	
+f107r	f107r.13	T	B	1	0	f107r.13.w7	633	2	pshedaiin	psh	1	0	0	1	e	otodal	o	sh	t	646
+f107r	f107r.13	T	B	1	0	f107r.13.w9	646	1	shedy	sh	2	1	0	1	e	otaral	o		t	
+f107r	f107r.14	T	B	0	0	f107r.14.w2	661	2	lshedy	lsh	2	1	0	1	e	cheolchear	ch	ch		
+f107r	f107r.15	T	B	0	0	f107r.15.w7	734	1	sheky	sh	1	0	0	1	e	okeeey	o		k	
+f107r	f107r.16	T	B	0	1	f107r.16.w1	757	4	tolshoror	tolsh	1	0	0	0	o	olkeedy	o	ch	k	
+f107r	f107r.16	T	B	0	0	f107r.16.w7	793	1	shey	sh	1	0	0	1	e	kair	k		k	
+f107r	f107r.18	T	B	1	0	f107r.18.w6	846	3	arsheey	arsh	1	0	0	0	e	fol	f	ch	k	
+f107r	f107r.18	T	B	1	0	f107r.18.w9	858	1	sheey	sh	1	0	0	1	e	opolkaiin	o		k	
+f107r	f107r.21	T	B	1	0	f107r.21.w6	968	1	shaiin	sh	2	1	0	1	a	qokeol	q		k	
+f107r	f107r.28	T	B	0	0	f107r.28.w5	1288	1	sheees	sh	1	0	0	1	e	aiin	a	ch	t	
+f107r	f107r.30	T	B	1	0	f107r.30.w3	1354	1	shalkaiin	sh	1	0	0	1	a	kairy	k	ch	k	
+f107r	f107r.31	T	B	0	0	f107r.31.w5	1414	1	sheykal	sh	2	1	0	1	e	shy	sh	sh	k	
+f107r	f107r.32	T	B	0	0	f107r.32.w2	1451	1	shy	sh	1	0	0	1	y	qokaiin	q		k	
+f107r	f107r.43	T	B	0	0	f107r.43.w4	1954	1	sheody	sh	1	0	0	1	e	ykchedy	y	ch	k	
+f107v	f107v.3	T	B	0	0	f107v.3.w5	129	1	shol	sh	2	1	0	1	o	kal	k		k	
+f107v	f107v.5	T	B	1	0	f107v.5.w2	207	1	sheockhedy	sh	1	0	0	1	e	qotol	q	ch	t	
+f107v	f107v.10	T	B	0	1	f107v.10.w1	451	1	shodaiin	sh	1	0	0	1	o	shey	sh	sh	k	458
+f107v	f107v.10	T	B	0	0	f107v.10.w2	458	1	shey	sh	1	0	0	1	e	qokair	q	ch	k	
+f107v	f107v.10	T	B	0	0	f107v.10.w7	484	1	shedy	sh	1	0	0	1	e					
+f107v	f107v.11	T	B	1	1	f107v.11.w1	489	2	tshedy	tsh	1	0	0	1	e	okal	o	sh	k	497
+f107v	f107v.11	T	B	1	0	f107v.11.w3	497	1	shedy	sh	2	1	0	1	e	qokchey	q	ch	k	
+f107v	f107v.13	T	B	0	0	f107v.13.w8	631	1	shocky	sh	1	0	0	0	o	qokaiin	q		k	
+f107v	f107v.14	T	B	0	0	f107v.14.w2	653	1	shaiin	sh	1	0	0	1	a	okaiin	o	ch	k	
+f107v	f107v.27	T	B	0	0	f107v.27.w4	1250	4	qokshy	qoksh	1	0	0	1	y	okol	o	sh	k	1258
+f107v	f107v.27	T	B	0	0	f107v.27.w6	1258	3	lkshedy	lksh	1	0	0	1	e	taraiin	t	sh	t	
+f107v	f107v.29	T	B	1	0	f107v.29.w6	1343	5	qotyshey	qotysh	1	0	0	1	e	qcthhy	q		t	
+f107v	f107v.35	T	B	1	0	f107v.35.w6	1596	1	shedy	sh	1	0	0	1	e	qokaiin	q	ch	k	
+f107v	f107v.36	T	B	0	0	f107v.36.w4	1632	1	sheol	sh	1	0	0	1	e	qokaiin	q		k	
+f107v	f107v.45	T	B	1	0	f107v.45.w6	2026	1	shedy	sh	1	0	0	1	e	okeeolkcheey	o	ch	k	
+f108r	f108r.4	T	B	0	0	f108r.4.w6	202	1	sheeky	sh	1	0	0	1	e				k	
+f108r	f108r.6	T	B	0	0	f108r.6.w7	293	1	sheoky	sh	1	0	0	1	e	otedy	o	ch	k	
+f108r	f108r.8	T	B	1	0	f108r.8.w3	381	1	shokeedar	sh	1	0	0	1	o	al	a	ch	k	
+f108r	f108r.14	T	B	1	0	f108r.14.w2	676	1	shol	sh	2	1	0	1	o	qokar	q	sh	k	
+f108r	f108r.14	T	B	1	0	f108r.14.w9	707	1	shor	sh	2	1	0	1	o	qokaiin	q		k	
+f108r	f108r.19	T	B	0	0	f108r.19.w3	919	1	shchy	sh	1	0	0	1	ch	okol	o	ch	k	
+f108r	f108r.21	T	B	1	1	f108r.21.w1	990	4	qolshy	qolsh	2	1	0	1	y	qoeedy	q	sh	k	1003
+f108r	f108r.21	T	B	1	0	f108r.21.w3	1003	6	lkealshedy	lkealsh	2	1	0	0	e	shokal	sh	sh	k	
+f108r	f108r.22	T	B	0	0	f108r.22.w2	1045	1	shol	sh	2	1	0	1	o	dal	d	sh	k	1064
+f108r	f108r.22	T	B	0	0	f108r.22.w7	1064	1	shedy	sh	1	0	0	1	e	qokey	q	ch	k	
+f108r	f108r.32	T	B	0	0	f108r.32.w9	1550	1	shol	sh	1	0	0	1	o	alodar	a			
+f108r	f108r.39	T	B	1	0	f108r.39.w9	1855	1	sho	sh	2	1	0	1	o					
+f108r	f108r.41	T	B	0	1	f108r.41.w1	1928	1	sheedain	sh	1	0	0	1	e	qokeedy	q	ch	k	
+f108r	f108r.45	T	B	1	0	f108r.45.w2	2119	1	sheckhy	sh	2	1	0	1	e	okeey	o	ch	k	
+f108r	f108r.47	T	B	0	0	f108r.47.w4	2234	1	sheol	sh	1	0	0	1	e	okedy	o	ch	k	
+f108v	f108v.2	T	B	0	0	f108v.2.w2	61	1	shal	sh	1	0	0	1	a	qokedy	q		k	
+f108v	f108v.3	T	B	0	1	f108v.3.w1	115	2	ssheedal	ssh	2	1	0	1	e	ol	o	ch	k	
+f108v	f108v.4	T	B	0	0	f108v.4.w2	177	1	shedy	sh	2	1	0	1	e	qokeed	q		k	
+f108v	f108v.8	T	B	0	1	f108v.8.w1	388	2	ysheedy	ysh	1	0	0	1	e	okeedy	o	ch	k	
+f108v	f108v.9	T	B	0	0	f108v.9.w6	470	1	sheed	sh	2	1	0	1	e	lchedy	l	ch		
+f108v	f108v.10	T	B	0	0	f108v.10.w4	508	1	shckhaiin	sh	2	1	0	1	ckh	okeal	o		k	
+f108v	f108v.11	T	B	0	0	f108v.11.w10	587	4	oteshy	otesh	2	1	0	1	y	shedy	sh	sh		
+f108v	f108v.12	T	B	1	0	f108v.12.w2	604	1	sheckhy	sh	2	1	0	1	e	akey	a	sh	k	612
+f108v	f108v.12	T	B	1	0	f108v.12.w4	612	1	sheey	sh	2	1	0	1	e	teeody	t	sh	t	
+f108v	f108v.15	T	B	1	0	f108v.15.w3	759	1	sheey	sh	1	0	0	1	e	qokeey	q		k	
+f108v	f108v.16	T	B	0	0	f108v.16.w2	811	2	lshey	lsh	1	0	0	1	e	qokeeal	q	sh	k	841
+f108v	f108v.16	T	B	0	0	f108v.16.w8	841	1	sholkeedy	sh	2	1	0	1	o	chedy	ch	ch	k	
+f108v	f108v.17	T	B	0	0	f108v.17.w5	886	1	sheol	sh	2	1	0	1	e	tedy	t	ch	t	
+f108v	f108v.17	T	B	0	0	f108v.17.w8	904	5	qokeshdy	qokesh	2	1	0	1	d	kedar	k		k	
+f108v	f108v.20	T	B	1	0	f108v.20.w7	1034	3	otshedy	otsh	2	1	0	1	e	qotey	q		t	
+f108v	f108v.21	T	B	0	0	f108v.21.w2	1055	1	shol	sh	2	1	0	1	o	olkeeey	o	ch	k	
+f108v	f108v.22	T	B	0	0	f108v.22.w2	1114	1	shey	sh	2	1	0	1	e	sheey	sh	sh		1117
+f108v	f108v.22	T	B	0	0	f108v.22.w3	1117	1	sheey	sh	2	1	0	1	e	dain	d			
+f108v	f108v.22	T	B	0	0	f108v.22.w8	1139	1	shey	sh	2	1	0	1	e					
+f108v	f108v.26	T	B	0	0	f108v.26.w4	1344	1	shedy	sh	2	1	0	1	e	qokeeey	q	ch	k	
+f108v	f108v.28	T	B	0	0	f108v.28.w3	1449	1	shedy	sh	2	1	0	1	e	qokey	q	sh	k	1484
+f108v	f108v.28	T	B	0	0	f108v.28.w11	1484	1	sheey	sh	2	1	0	1	e	chol	ch	ch	t	
+f108v	f108v.30	T	B	1	1	f108v.30.w1	1527	4	polshedaiin	polsh	1	0	0	0	e	qokeoy	q	ch	k	
+f108v	f108v.31	T	B	0	0	f108v.31.w3	1593	1	shed	sh	2	1	0	1	e	qokedy	q	ch	k	
+f108v	f108v.32	T	B	0	0	f108v.32.w6	1674	1	shedy	sh	2	1	0	1	e	chedar	ch	ch	t	
+f108v	f108v.33	T	B	0	0	f108v.33.w5	1711	1	shed	sh	3	0	1	1	e	qokeedy	q	ch	k	
+f108v	f108v.34	T	B	0	1	f108v.34.w1	1759	4	tolshey	tolsh	2	1	0	0	e	ochey	o	ch	k	
+f108v	f108v.35	T	B	0	0	f108v.35.w4	1827	1	sholkeedy	sh	1	0	0	1	o	qokeedy	q	ch	k	
+f108v	f108v.37	T	B	0	0	f108v.37.w2	1927	1	sheor	sh	2	1	0	1	e	sheey	sh	sh	k	
+f108v	f108v.37	T	B	0	0	f108v.37.w7	1949	1	shey	sh	2	1	0	1	e	lkain	l	sh	k	1957
+f108v	f108v.37	T	B	0	0	f108v.37.w9	1957	1	shedy	sh	2	1	0	1	e	qokain	q		k	
+f108v	f108v.38	T	B	0	0	f108v.38.w7	2007	1	sheckhy	sh	2	1	0	1	e	lkedy	l		k	
+f108v	f108v.40	T	B	0	0	f108v.40.w2	2083	1	sheeal	sh	2	1	0	1	e	qokeedy	q		k	
+f108v	f108v.41	T	B	0	1	f108v.41.w1	2139	2	dshedy	dsh	1	0	0	1	e					
+f108v	f108v.41	T	B	0	0	f108v.41.w4	2152	1	sheeky	sh	1	0	0	1	e	lsheedain	l	sh	k	
+f108v	f108v.43	T	B	0	0	f108v.43.w3	2258	1	shedy	sh	1	0	0	1	e	rcheetey	r	ch	t	
+f108v	f108v.44	T	B	0	0	f108v.44.w2	2304	1	shey	sh	2	1	0	0	e	qol	q	ch		
+f108v	f108v.44	T	B	0	0	f108v.44.w11	2342	1	sheey	sh	2	1	0	1	e					
+f108v	f108v.45	T	B	0	1	f108v.45.w1	2359	1	sheol	sh	1	0	0	1	e	shedy	sh	sh	k	
+f108v	f108v.45	T	B	0	0	f108v.45.w5	2378	1	sheal	sh	2	1	0	1	e	qokeedy	q	sh	k	
+f108v	f108v.46	T	B	0	0	f108v.46.w2	2420	1	sheeain	sh	1	0	0	1	e	qkain	q	ch	k	
+f108v	f108v.50	T	B	0	1	f108v.50.w1	2642	2	dsheey	dsh	2	1	0	1	e	oteey	o	ch	t	
+f108v	f108v.51	T	B	0	1	f108v.51.w1	2701	2	ssheodain	ssh	1	0	0	1	e	qokeeo	q	sh	k	
+f111r	f111r.1	T	B	1	0	f111r.1.w2	8	1	shar	sh	2	1	0	1	a	aiip	a	ch	t	
+f111r	f111r.1	T	B	1	0	f111r.1.w5	27	6	chetalshy	chetalsh	2	1	0	1	y	sheek	sh	sh	k	
+f111r	f111r.1	T	B	1	0	f111r.1.w7	33	1	shear	sh	1	0	0	1	e	shey	sh	sh		37
+f111r	f111r.1	T	B	1	0	f111r.1.w8	37	1	shey	sh	2	1	0	1	e	ror	r	sh		45
+f111r	f111r.1	T	B	1	0	f111r.1.w11	45	1	shey	sh	2	1	0	1	e					
+f111r	f111r.2	T	B	0	0	f111r.2.w2	53	1	sheeky	sh	1	0	0	1	e	okeey	o	sh	k	
+f111r	f111r.2	T	B	0	0	f111r.2.w9	86	1	shedy	sh	2	1	0	1	e	chcthy	ch	ch	t	
+f111r	f111r.4	T	B	0	0	f111r.4.w9	200	1	shedy	sh	2	1	0	0	e	chctchy	ch	ch	t	
+f111r	f111r.5	T	B	0	0	f111r.5.w2	226	1	sheekshy	sh	1	0	0	1	e	ol	o	sh	k	
+f111r	f111r.5	T	B	0	0	f111r.5.w4	234	1	shedy	sh	2	1	0	1	e	chokchey	ch	ch	k	
+f111r	f111r.6	T	B	1	0	f111r.6.w2	257	1	shedy	sh	2	1	0	1	e	qoky	q	ch	k	
+f111r	f111r.6	T	B	1	0	f111r.6.w6	272	1	shed	sh	2	1	0	1	e	olchedy	o	ch	k	
+f111r	f111r.7	T	B	0	1	f111r.7.w1	313	2	sshedy	ssh	1	0	0	1	e	qokeey	q	ch	k	
+f111r	f111r.7	T	B	0	0	f111r.7.w7	342	1	sheeol	sh	2	1	0	1	e	qokeody	q		k	
+f111r	f111r.8	T	B	0	0	f111r.8.w9	414	3	otshedy	otsh	2	1	0	1	e	lkeeol	l	ch	k	
+f111r	f111r.10	T	B	0	0	f111r.10.w2	505	1	shekain	sh	2	1	0	1	e	shedy	sh	sh	k	
+f111r	f111r.11	T	B	0	1	f111r.11.w1	564	2	dshey	dsh	1	0	0	1	e	lkeedy	l	ch	k	
+f111r	f111r.12	T	B	0	1	f111r.12.w1	625	2	dsheeo	dsh	1	0	0	1	e	qokeedy	q	ch	k	
+f111r	f111r.12	T	B	0	0	f111r.12.w10	675	1	shedam	sh	1	0	0	1	e	cheam	ch	ch		
+f111r	f111r.13	T	B	0	0	f111r.13.w10	718	1	shey	sh	3	1	1	1	e	arain	a	ch	t	
+f111r	f111r.15	T	B	0	1	f111r.15.w1	802	1	sheeodar	sh	2	1	0	1	e	aiin	a	sh	t	813
+f111r	f111r.15	T	B	0	0	f111r.15.w3	813	1	sheey	sh	1	0	0	1	e	shey	sh	sh	t	817
+f111r	f111r.15	T	B	0	0	f111r.15.w4	817	1	shey	sh	2	1	0	1	e	oteody	o	ch	t	
+f111r	f111r.16	T	B	0	1	f111r.16.w1	863	5	dchedshey	dchedsh	2	1	0	0	e	qokeedy	q	sh	k	881
+f111r	f111r.16	T	B	0	0	f111r.16.w4	881	1	shet	sh	2	1	0	1	e				t	
+f111r	f111r.16	T	B	0	0	f111r.16.w9	903	1	sheedy	sh	2	1	0	1	e	shtar	sh	sh	t	908
+f111r	f111r.16	T	B	0	0	f111r.16.w10	908	1	shtar	sh	2	1	0	1	t	keedy	k		t	
+f111r	f111r.17	T	B	0	0	f111r.17.w3	926	2	lshedy	lsh	2	1	0	1	e	qoteedy	q	ch	t	
+f111r	f111r.21	T	B	0	0	f111r.21.w15	1210	1	sheet	sh	2	1	0	1	e	ar	a		t	
+f111r	f111r.23	T	B	0	1	f111r.23.w1	1287	2	dshey	dsh	1	0	0	1	e	sheeckhy	sh	sh	k	1290
+f111r	f111r.23	T	B	0	0	f111r.23.w2	1290	1	sheeckhy	sh	2	1	0	1	e	qokeshey	q	sh	k	
+f111r	f111r.23	T	B	0	0	f111r.23.w4	1305	4	keeshody	keesh	1	0	0	1	o	qokeey	q	sh	k	
+f111r	f111r.25	T	B	0	0	f111r.25.w2	1405	1	sheor	sh	1	0	0	1	e	okeedy	o		k	
+f111r	f111r.26	T	B	0	0	f111r.26.w8	1503	1	shedain	sh	1	0	0	1	e	l	l	ch	k	
+f111r	f111r.27	T	B	0	0	f111r.27.w2	1534	1	sheod	sh	2	1	0	1	e	qokeey	q	ch	k	
+f111r	f111r.28	T	B	0	0	f111r.28.w2	1601	1	shedy	sh	2	1	0	1	e	qokeod	q	ch	k	
+f111r	f111r.28	T	B	0	0	f111r.28.w6	1624	1	shekeey	sh	1	0	0	1	e	qotees	q		k	
+f111r	f111r.31	T	B	0	1	f111r.31.w1	1768	1	sheotchedy	sh	2	1	0	1	e	shedain	sh	ch	t	
+f111r	f111r.31	T	B	0	0	f111r.31.w2	1776	1	shedain	sh	2	1	0	1	e	shkeyqokeaiin	sh	sh	k	1782
+f111r	f111r.31	T	B	0	0	f111r.31.w3	1782	1	shkeyqokeaiin	sh	1	0	0	0	k	shkeody	sh	sh	k	1794
+f111r	f111r.31	T	B	0	0	f111r.31.w4	1794	1	shkeody	sh	1	0	0	1	k	qokeey	q	ch	k	
+f111r	f111r.32	T	B	0	1	f111r.32.w1	1822	2	dsheeoteey	dsh	2	1	0	1	e	qokeeo	q		t	
+f111r	f111r.36	T	B	1	0	f111r.36.w2	2013	1	shedal	sh	2	1	0	1	e	pchedy	p	ch	k	
+f111r	f111r.39	T	B	0	0	f111r.39.w5	2198	1	shok	sh	2	1	0	1	o	qokechdy	q	ch	k	
+f111r	f111r.44	T	B	1	0	f111r.44.w5	2455	1	sheo	sh	1	0	0	1	e	teolkedain	t	sh	t	
+f111r	f111r.46	T	B	0	0	f111r.46.w6	2573	5	okeeshey	okeesh	2	1	0	0	e	chey	ch	ch	k	
+f111r	f111r.47	T	B	0	1	f111r.47.w1	2600	1	sheedy	sh	1	0	0	1	e	qokeey	q	sh	k	2611
+f111r	f111r.47	T	B	0	0	f111r.47.w3	2611	1	sheey	sh	2	1	0	1	e	qoteedy	q	ch	t	
+f111r	f111r.48	T	B	1	0	f111r.48.w4	2662	1	shecthy	sh	2	1	0	1	e	qokeedy	q	ch	k	
+f111r	f111r.53	T	B	0	1	f111r.53.w1	2906	2	yshe	ysh	1	0	0	1	e	aiin	a	sh	k	
+f111r	f111r.53	T	B	0	0	f111r.53.w4	2917	1	shkeey	sh	2	1	0	1	k				k	
+f111v	f111v.1	T	B	1	0	f111v.1.w9	46	1	shedy	sh	1	0	0	1	e	ralchy	r	ch		
+f111v	f111v.2	T	B	0	1	f111v.2.w1	55	1	sheekeey	sh	1	0	0	1	e	cheol	ch	ch	k	
+f111v	f111v.4	T	B	0	0	f111v.4.w6	195	2	lshedy	lsh	2	1	0	0	e	qotedy	q	ch	t	
+f111v	f111v.8	T	B	0	1	f111v.8.w1	409	1	sho	sh	1	0	0	1	o	otchey	o	ch	t	
+f111v	f111v.9	T	B	0	1	f111v.9.w1	458	2	lshey	lsh	1	0	0	1	e	shedal	sh	sh	k	
+f111v	f111v.10	T	B	0	0	f111v.10.w8	539	1	shey	sh	1	0	0	1	e	qokain	q	ch	k	
+f111v	f111v.11	T	B	0	0	f111v.11.w3	570	1	shear	sh	1	0	0	1	e	aiin	a			
+f111v	f111v.11	T	B	0	0	f111v.11.w10	606	1	shedaitain	sh	1	0	0	1	e	shalg	sh	sh	t	
+f111v	f111v.12	T	B	0	0	f111v.12.w7	646	1	sho	sh	2	1	0	1	o	lchal	l	ch		
+f111v	f111v.12	T	B	0	0	f111v.12.w11	661	2	kshartar	ksh	1	0	0	0	a				t	
+f111v	f111v.13	T	B	0	0	f111v.13.w8	701	1	shal	sh	2	1	0	1	a	lchdal	l	ch		
+f111v	f111v.14	T	B	0	0	f111v.14.w6	740	1	shedy	sh	2	1	0	1	e	qotaiin	q	ch	t	
+f111v	f111v.16	T	B	0	0	f111v.16.w2	836	1	sheol	sh	2	1	0	1	e	qokain	q	sh	k	
+f111v	f111v.16	T	B	0	0	f111v.16.w9	866	1	shedy	sh	2	1	0	1	e	otain	o		t	
+f111v	f111v.17	T	B	0	0	f111v.17.w4	900	1	sheey	sh	2	1	0	1	e	qokain	q	ch	k	
+f111v	f111v.17	T	B	0	0	f111v.17.w11	928	1	she	sh	1	0	0	1	e	otain	o		t	
+f111v	f111v.18	T	B	0	0	f111v.18.w2	939	1	shedy	sh	1	0	0	1	e	qoeedaiin	q		k	
+f111v	f111v.18	T	B	0	0	f111v.18.w7	966	1	shey	sh	1	0	0	1	e	otain	o		t	
+f111v	f111v.19	T	B	0	0	f111v.19.w5	1010	1	shey	sh	2	1	0	1	e	qokain	q	ch	k	
+f111v	f111v.19	T	B	0	0	f111v.19.w8	1022	1	shcthey	sh	1	0	0	1	cth	qoky	q	ch	k	
+f111v	f111v.20	T	B	0	1	f111v.20.w1	1039	1	shain	sh	1	0	0	1	a	qokal	q	sh	k	1048
+f111v	f111v.20	T	B	0	0	f111v.20.w3	1048	1	shar	sh	1	0	0	1	a	qoteal	q	ch	t	
+f111v	f111v.20	T	B	0	0	f111v.20.w9	1079	4	qokshedy	qoksh	2	1	0	1	e	qotain	q		t	
+f111v	f111v.23	T	B	0	0	f111v.23.w2	1212	1	sheckhy	sh	1	0	0	1	e	qokar	q	ch	k	
+f111v	f111v.24	T	B	0	0	f111v.24.w7	1291	1	shckhy	sh	2	1	0	1	ckh	qokl	q	ch	k	
+f111v	f111v.29	T	B	1	0	f111v.29.w4	1479	1	shedy	sh	1	0	0	1	e	pchedy	p	ch	k	
+f111v	f111v.30	T	B	0	1	f111v.30.w1	1514	1	shokar	sh	1	0	0	1	o	okeokain	o	sh	k	1527
+f111v	f111v.30	T	B	0	0	f111v.30.w3	1527	1	sheekain	sh	2	1	0	1	e	qokain	q	ch	k	
+f111v	f111v.33	T	B	0	0	f111v.33.w6	1688	1	sheain	sh	2	1	0	0	e					
+f111v	f111v.35	T	B	0	0	f111v.35.w6	1788	2	lshekain	lsh	2	1	0	1	e	qotal	q	sh	k	
+f111v	f111v.36	T	B	0	1	f111v.36.w1	1820	1	shain	sh	2	1	0	1	a	okaiin	o	ch	k	
+f111v	f111v.37	T	B	1	0	f111v.37.w2	1864	5	lkarshar	lkarsh	1	0	0	1	a	ykain	y	sh	k	1878
+f111v	f111v.37	T	B	1	0	f111v.37.w5	1878	1	shalky	sh	1	0	0	0	a	dy	d		k	
+f111v	f111v.39	T	B	0	1	f111v.39.w1	1957	2	dsheey	dsh	1	0	0	1	e	qokal	q	ch	k	
+f111v	f111v.39	T	B	0	0	f111v.39.w8	1988	1	shey	sh	1	0	0	1	e	qokain	q	ch	k	
+f111v	f111v.40	T	B	0	0	f111v.40.w6	2029	1	sheckhedy	sh	1	0	0	1	e	qokeey	q	ch	k	
+f111v	f111v.43	T	B	0	0	f111v.43.w3	2166	1	sheeky	sh	2	1	0	1	e	chokeal	ch	ch	k	
+f111v	f111v.43	T	B	0	0	f111v.43.w5	2177	1	sheekar	sh	2	1	0	1	e	okaiin	o	ch	k	
+f111v	f111v.45	T	B	1	0	f111v.45.w3	2249	1	sheal	sh	1	0	0	1	e	pchedain	p	ch	k	
+f111v	f111v.45	T	B	1	0	f111v.45.w7	2272	3	okshey	oksh	1	0	0	1	e	opchedy	o	ch	k	
+f111v	f111v.49	T	B	0	0	f111v.49.w6	2464	1	sheey	sh	1	0	0	1	e	qokain	q	ch	k	
+f112r	f112r.16	T	B	0	0	f112r.16.w3	563	1	shol	sh	1	0	0	1	o	qokeey	q		k	
+f112r	f112r.27	T	B	1	0	f112r.27.w8	1027	1	shty	sh	1	0	0	1	t				t	
+f112r	f112r.28	T	B	0	1	f112r.28.w1	1031	2	ysheedy	ysh	1	0	0	1	e	sheokeedy	sh	sh	k	1036
+f112r	f112r.28	T	B	0	0	f112r.28.w2	1036	1	sheokeedy	sh	1	0	0	1	e	qokeedy	q	ch	k	
+f112r	f112r.29	T	B	0	0	f112r.29.w3	1086	3	olshedy	olsh	1	0	0	1	e	chokeey	ch	ch	k	
+f112r	f112r.32	T	B	0	0	f112r.32.w8	1233	1	shedy	sh	1	0	0	0	e	okeechy	o	ch	k	
+f112r	f112r.39	T	B	1	0	f112r.39.w7	1548	1	sheody	sh	1	0	0	1	e	yteokar	y		t	
+f112r	f112r.43	T	B	0	0	f112r.43.w10	1741	1	sheor	sh	1	0	0	1	e	oteeg	o		t	
+f112v	f112v.4	T	B	0	1	f112v.4.w1	128	1	shody	sh	1	0	0	1	o	qo	q		t	
+f112v	f112v.15	T	B	1	0	f112v.15.w6	596	1	sheey	sh	1	0	0	1	e	qokedar	q		k	
+f112v	f112v.21	T	B	0	0	f112v.21.w8	873	1	shedy	sh	2	1	0	1	e	qokeol	q		k	
+f112v	f112v.28	T	B	0	1	f112v.28.w1	1162	1	shey	sh	2	1	0	1	e	keedal	k	ch	k	
+f112v	f112v.35	T	B	0	0	f112v.35.w2	1484	1	shedain	sh	1	0	0	1	e	qokaiin	q	ch	k	
+f112v	f112v.40	T	B	0	0	f112v.40.w6	1729	1	shchy	sh	1	0	0	1	ch	daiin	d	ch	k	
+f112v	f112v.42	T	B	1	0	f112v.42.w5	1796	4	chotshe	chotsh	2	1	0	1	e	otechy	o	ch	t	
+f113r	f113r.4	T	B	1	0	f113r.4.w3	152	1	shoaiin	sh	2	1	0	1	o	cheeody	ch	ch	k	
+f113r	f113r.6	T	B	0	0	f113r.6.w11	296	1	sheey	sh	1	0	0	1	e	kchol	k	ch	k	
+f113r	f113r.10	T	B	1	0	f113r.10.w8	497	1	sheodaiin	sh	1	0	0	1	e	qoteoar	q	ch	t	
+f113r	f113r.11	T	B	0	0	f113r.11.w8	559	1	shoo	sh	1	0	0	1	o	keeeol	k	ch	k	
+f113r	f113r.17	T	B	0	0	f113r.17.w2	826	1	shar	sh	2	1	0	1	a	shol	sh	sh	k	829
+f113r	f113r.17	T	B	0	0	f113r.17.w3	829	1	shol	sh	1	0	0	1	o	qokeey	q		k	
+f113r	f113r.20	T	B	1	0	f113r.20.w3	977	1	shoteol	sh	1	0	0	1	o	lklcheol	l	ch	t	
+f113r	f113r.22	T	B	1	0	f113r.22.w8	1107	1	sheor	sh	1	0	0	1	e	qokchy	q	ch	k	
+f113r	f113r.23	T	B	0	1	f113r.23.w1	1126	6	ykeoeshy	ykeoesh	1	0	0	1	y	qokaiin	q	ch	k	
+f113r	f113r.25	T	B	1	0	f113r.25.w2	1213	1	shotedy	sh	1	0	0	1	o	qopchody	q	ch	t	
+f113r	f113r.25	T	B	1	0	f113r.25.w8	1248	1	shedy	sh	1	0	0	1	e	qokchey	q	ch	k	
+f113r	f113r.27	T	B	1	0	f113r.27.w11	1350	1	sheoky	sh	1	0	0	1	e	lpchedy	l	ch	k	
+f113r	f113r.30	T	B	1	0	f113r.30.w3	1489	2	lshedy	lsh	1	0	0	1	e	lkshedy	l	sh	k	1495
+f113r	f113r.30	T	B	1	0	f113r.30.w4	1495	3	lkshedy	lksh	1	0	0	1	e	sheeeky	sh	sh	k	
+f113r	f113r.30	T	B	1	0	f113r.30.w9	1516	1	shkchedy	sh	1	0	0	1	k	qokchd	q	ch	k	
+f113r	f113r.31	T	B	0	0	f113r.31.w5	1549	1	shal	sh	3	1	1	1	a	shckhy	sh	sh	k	
+f113r	f113r.32	T	B	0	1	f113r.32.w1	1581	1	shodaiin	sh	1	0	0	1	o	shkaiin	sh	sh	k	1588
+f113r	f113r.32	T	B	0	0	f113r.32.w2	1588	1	shkaiin	sh	1	0	0	1	k	chcthal	ch	ch	k	
+f113r	f113r.34	T	B	1	1	f113r.34.w1	1664	4	palshsar	palsh	1	0	0	1	s	lshdaiin	l	sh	t	1669
+f113r	f113r.34	T	B	1	0	f113r.34.w2	1669	2	lshdaiin	lsh	1	0	0	1	d	otshsaiin	o	sh	t	
+f113r	f113r.34	T	B	1	0	f113r.34.w4	1683	1	shocfhy	sh	2	1	0	1	o	qopchear	q	ch	k	
+f113r	f113r.37	T	B	1	1	f113r.37.w1	1795	2	tshedy	tsh	2	1	0	1	e	qokaiin	q	sh	k	1806
+f113r	f113r.37	T	B	1	0	f113r.37.w3	1806	1	shedar	sh	1	0	0	1	e	sheocphy	sh	sh	k	1811
+f113r	f113r.37	T	B	1	0	f113r.37.w4	1811	1	sheocphy	sh	2	1	0	1	e	okchdy	o	ch	k	
+f113r	f113r.39	T	B	1	0	f113r.39.w4	1897	4	qofsheeey	qofsh	1	0	0	1	e	lkeody	l	ch	k	
+f113r	f113r.39	T	B	1	0	f113r.39.w8	1920	1	shed	sh	1	0	0	0	e					
+f113r	f113r.40	T	B	0	0	f113r.40.w9	1980	1	shee	sh	1	0	0	1	e	qo	q			
+f113r	f113r.41	T	B	0	0	f113r.41.w8	2028	1	sheey	sh	1	0	0	1	e	qoees	q			
+f113r	f113r.45	T	B	1	0	f113r.45.w9	2209	1	sheol	sh	1	0	0	1	e	qotody	q		t	
+f113r	f113r.47	T	B	0	0	f113r.47.w2	2281	1	sheol	sh	1	0	0	1	e	keechey	k	ch	k	
+f113r	f113r.48	T	B	0	0	f113r.48.w4	2350	1	shey	sh	3	1	1	1	e	chckhhy	ch	ch	k	
+f113v	f113v.4	T	B	1	0	f113v.4.w11	224	4	aroshy	arosh	1	0	0	1	y					
+f113v	f113v.7	T	B	1	1	f113v.7.w1	327	4	fcheshd	fchesh	1	0	0	1	d					
+f113v	f113v.7	T	B	1	0	f113v.7.w6	355	1	shockhol	sh	2	1	0	1	o	opchedy	o	ch	t	
+f113v	f113v.8	T	B	0	0	f113v.8.w7	419	1	sheckhy	sh	1	0	0	1	e	qokchedy	q	ch	k	
+f113v	f113v.12	T	B	0	0	f113v.12.w2	605	3	otsheody	otsh	1	0	0	1	e	arl	a	ch		
+f113v	f113v.13	T	B	1	0	f113v.13.w5	639	1	shedy	sh	2	1	0	1	e	qokchedy	q	ch	k	
+f113v	f113v.14	T	B	0	0	f113v.14.w3	686	1	sheey	sh	2	1	0	1	e	qotaiin	q	ch	t	
+f113v	f113v.17	T	B	0	0	f113v.17.w2	851	1	shedy	sh	2	1	0	1	e	lcheey	l	ch	k	
+f113v	f113v.18	T	B	1	0	f113v.18.w3	900	3	otshedy	otsh	1	0	0	1	e	tcheepchey	t	ch	t	
+f113v	f113v.25	T	B	1	0	f113v.25.w11	1262	3	opshedy	opsh	1	0	0	1	e	qotam	q		t	
+f113v	f113v.30	T	B	0	1	f113v.30.w1	1457	2	ysheey	ysh	1	0	0	1	e	qoeey	q		k	
+f113v	f113v.31	T	B	0	0	f113v.31.w4	1524	1	shek	sh	1	0	0	1	e	lchedy	l	ch	k	
+f113v	f113v.32	T	B	0	1	f113v.32.w1	1562	1	sheo	sh	1	0	0	0	e					
+f113v	f113v.36	T	B	1	0	f113v.36.w5	1749	2	tshedy	tsh	1	0	0	1	e	qokeedy	q	ch	k	
+f113v	f113v.36	T	B	1	0	f113v.36.w10	1771	2	tsho	tsh	1	0	0	1	o	lteam	l		t	
+f113v	f113v.38	T	B	1	0	f113v.38.w6	1840	1	sheedy	sh	1	0	0	1	e	oteey	o	sh	t	1859
+f113v	f113v.38	T	B	1	0	f113v.38.w9	1859	5	otorsheey	otorsh	1	0	0	1	e	qoteal	q		t	
+f113v	f113v.45	T	B	1	0	f113v.45.w3	2143	1	shear	sh	1	0	0	1	e	okeeeody	o		k	
+f113v	f113v.47	T	B	1	0	f113v.47.w2	2212	2	ksheeol	ksh	1	0	0	1	e	lkaiin	l	sh	k	2227
+f113v	f113v.47	T	B	1	0	f113v.47.w5	2227	1	shey	sh	1	0	0	1	e	qotain	q		t	
+f114r	f114r.4	T	B	1	0	f114r.4.w8	156	1	shedy	sh	1	0	0	1	e	podair	p	ch		
+f114r	f114r.16	T	B	0	0	f114r.16.w2	740	1	sheedo	sh	1	0	0	1	e	l	l			
+f114r	f114r.29	T	B	0	0	f114r.29.w11	1467	1	shol	sh	2	1	0	1	o	chedy	ch	ch	t	
+f114r	f114r.35	T	B	1	0	f114r.35.w4	1749	1	sheo	sh	1	0	0	1	e					
+f114r	f114r.37	T	B	0	0	f114r.37.w4	1859	3	otshedy	otsh	1	0	0	1	e	okaiin	o	ch	k	
+f114r	f114r.41	T	B	0	1	f114r.41.w1	2055	2	oshey	osh	1	0	0	1	e	daiin	d	sh	t	
+f114v	f114v.7	T	B	0	1	f114v.7.w1	306	5	ytedshedy	ytedsh	1	0	0	1	e	otaiin	o	ch	t	
+f114v	f114v.7	T	B	0	0	f114v.7.w9	343	1	shod	sh	1	0	0	1	o	chokchedy	ch	ch	k	
+f114v	f114v.9	T	B	0	0	f114v.9.w9	453	1	sheedy	sh	1	0	0	1	e	qotal	q	ch	t	
+f114v	f114v.11	T	B	1	0	f114v.11.w8	548	1	shedain	sh	1	0	0	1	e	pol	p		t	
+f114v	f114v.13	T	B	0	1	f114v.13.w1	613	1	sheedy	sh	1	0	0	1	e	qoteeo	q		t	
+f114v	f114v.14	T	B	1	0	f114v.14.w7	669	1	shody	sh	1	0	0	1	o	qotaiin	q	ch	t	
+f114v	f114v.17	T	B	0	1	f114v.17.w1	790	1	sheoal	sh	1	0	0	1	e	chos	ch	ch		
+f114v	f114v.18	T	B	1	0	f114v.18.w6	851	6	qokalsheody	qokalsh	1	0	0	0	e	choypshedy	ch	ch	t	
+f114v	f114v.18	T	B	1	0	f114v.18.w7	860	5	choypshedy	choypsh	1	0	0	1	e	qoto	q		t	
+f114v	f114v.20	T	B	1	1	f114v.20.w1	894	2	tshedain	tsh	1	0	0	1	e	qotchody	q	ch	t	
+f114v	f114v.20	T	B	1	0	f114v.20.w4	912	1	shedy	sh	1	0	0	1	e	qokchedy	q	ch	k	
+f114v	f114v.23	T	B	1	1	f114v.23.w1	1042	2	pshedy	psh	1	0	0	1	e	qopcheos	q	ch	k	
+f114v	f114v.24	T	B	0	0	f114v.24.w5	1118	1	sheoeed	sh	1	0	0	1	e	qodeedy	q		t	
+f114v	f114v.28	T	B	0	0	f114v.28.w2	1278	1	shdo	sh	1	0	0	1	d	qotched	q	ch	t	
+f114v	f114v.32	T	B	0	0	f114v.32.w6	1477	1	sheeodain	sh	2	1	0	1	e					
+f114v	f114v.33	T	B	1	0	f114v.33.w4	1499	1	sheol	sh	1	0	0	1	e	qoteey	q	ch	t	
+f114v	f114v.35	T	B	0	1	f114v.35.w1	1582	2	yshey	ysh	1	0	0	1	e	kair	k	ch	k	
+f114v	f114v.36	T	B	1	1	f114v.36.w1	1619	2	tshey	tsh	1	0	0	1	e	oidal	o	sh	k	1629
+f114v	f114v.36	T	B	1	0	f114v.36.w4	1629	1	shoko	sh	1	0	0	1	o	otchey	o	ch	k	
+f115r	f115r.7	T	B	0	0	f115r.7.w6	359	1	shey	sh	1	0	0	1	e	otain	o	ch	t	
+f115r	f115r.12	T	B	0	1	f115r.12.w1	594	2	dsheo	dsh	1	0	0	1	e	qokeedaiin	q	ch	k	
+f115r	f115r.16	T	B	0	1	f115r.16.w1	796	2	dshedy	dsh	1	0	0	1	e	qotshedy	q	sh	t	803
+f115r	f115r.16	T	B	0	0	f115r.16.w2	803	4	qotshedy	qotsh	1	0	0	1	e	dar	d	ch	t	
+f115r	f115r.20	T	B	0	0	f115r.20.w14	1055	1	shey	sh	1	0	0	1	e					
+f115r	f115r.22	T	B	1	1	f115r.22.w1	1097	2	psheody	psh	1	0	0	1	e	chsho	ch	ch	t	
+f115r	f115r.22	T	B	1	0	f115r.22.w2	1103	2	chsho	chsh	2	1	0	1	o	tchdy	t	ch	t	
+f115r	f115r.26	T	B	1	0	f115r.26.w9	1333	1	sheol	sh	1	0	0	1	e	pchedy	p	ch		
+f115r	f115r.27	T	B	0	0	f115r.27.w7	1374	5	kchedshedy	kchedsh	1	0	0	0	e	qokaiin	q	sh	k	
+f115r	f115r.29	T	B	1	1	f115r.29.w1	1437	2	fshedy	fsh	1	0	0	1	e	shdalky	sh	sh	k	1441
+f115r	f115r.29	T	B	1	0	f115r.29.w2	1441	1	shdalky	sh	1	0	0	1	d	cheedar	ch	ch	k	
+f115r	f115r.31	T	B	0	1	f115r.31.w1	1537	1	shod	sh	1	0	0	1	o	ykaiin	y	ch	k	
+f115r	f115r.35	T	B	1	1	f115r.35.w1	1726	3	posheos	posh	1	0	0	1	e	aral	a	ch	k	
+f115r	f115r.36	T	B	0	0	f115r.36.w6	1796	1	sheey	sh	1	0	0	1	e	dar	d			
+f115r	f115r.37	T	B	1	0	f115r.37.w6	1836	3	chkshy	chksh	1	0	0	1	y	qos	q	ch	k	
+f115r	f115r.43	T	B	0	0	f115r.43.w3	2059	1	sheol	sh	1	0	0	1	e	qotchedy	q	ch	t	
+f115r	f115r.44	T	B	0	0	f115r.44.w2	2107	1	shedar	sh	1	0	0	1	e	qoor	q	ch	k	
+f115r	f115r.44	T	B	0	0	f115r.44.w5	2120	1	shody	sh	1	0	0	1	o	qokain	q		k	
+f115v	f115v.6	T	B	1	0	f115v.6.w7	279	1	shed	sh	1	0	0	1	e	oteody	o		t	
+f115v	f115v.7	T	B	0	0	f115v.7.w5	318	1	shedy	sh	1	0	0	1	e	okor	o	ch	k	
+f115v	f115v.8	T	B	1	0	f115v.8.w2	352	1	sheol	sh	1	0	0	1	e	qotchs	q	ch	t	
+f115v	f115v.12	T	B	0	1	f115v.12.w1	536	2	ysheed	ysh	1	0	0	1	e	lchedy	l	ch	k	
+f115v	f115v.21	T	B	1	0	f115v.21.w2	930	1	sheolkeedy	sh	1	0	0	1	e	lkeeshdy	l	sh	k	943
+f115v	f115v.21	T	B	1	0	f115v.21.w3	943	5	lkeeshdy	lkeesh	1	0	0	1	d	cheeo	ch	ch	k	
+f115v	f115v.22	T	B	0	0	f115v.22.w2	983	1	shedain	sh	1	0	0	1	e	qokeedy	q	ch	k	
+f115v	f115v.23	T	B	0	0	f115v.23.w5	1049	1	shdy	sh	1	0	0	1	d	lchedy	l	ch		
+f115v	f115v.29	T	B	1	0	f115v.29.w8	1315	1	sheot	sh	1	0	0	1	e	shedy	sh	sh	t	
+f115v	f115v.31	T	B	1	0	f115v.31.w5	1398	1	sheey	sh	1	0	0	1	e	qotain	q	ch	t	
+f115v	f115v.34	T	B	1	0	f115v.34.w8	1537	1	shedy	sh	1	0	0	1	e	qokar	q	ch	k	
+f115v	f115v.35	T	B	0	1	f115v.35.w1	1549	1	shos	sh	1	0	0	1	o	shee	sh	sh	k	
+f115v	f115v.37	T	B	1	0	f115v.37.w2	1617	1	shor	sh	1	0	0	1	o	shckhhy	sh	sh	k	1620
+f115v	f115v.37	T	B	1	0	f115v.37.w3	1620	1	shckhhy	sh	1	0	0	1	ckh	olkeeo	o	ch	k	
+f115v	f115v.41	T	B	1	0	f115v.41.w2	1795	1	sheo	sh	2	1	0	1	e					
+f115v	f115v.43	T	B	0	0	f115v.43.w4	1907	3	lkshedy	lksh	1	0	0	1	e	qokar	q	ch	k	
+f115v	f115v.44	T	B	0	0	f115v.44.w2	1936	1	sheey	sh	1	0	0	1	e	qokey	q	ch	k	
+f116r	f116r.2	T	B	0	0	f116r.2.w6	72	1	shy	sh	1	0	0	1	y	lar	l	ch	k	
+f116r	f116r.3	T	B	0	0	f116r.3.w3	110	2	lshey	lsh	2	1	0	1	e	cthy	cth	sh	t	116
+f116r	f116r.3	T	B	0	0	f116r.3.w5	116	2	lshedy	lsh	1	0	0	1	e	oteor	o	sh	t	
+f116r	f116r.4	T	B	1	0	f116r.4.w2	139	1	shey	sh	1	0	0	1	e	osheeky	o	sh	k	143
+f116r	f116r.4	T	B	1	0	f116r.4.w3	143	2	osheeky	osh	1	0	0	1	e	qol	q	ch	k	
+f116r	f116r.5	T	B	0	0	f116r.5.w2	189	1	sheed	sh	2	1	0	1	e	qokchdy	q	ch	k	
+f116r	f116r.10	T	B	1	0	f116r.10.w4	427	1	shedy	sh	1	0	0	1	e	qokeedy	q	sh	k	
+f116r	f116r.10	T	B	1	0	f116r.10.w8	445	1	sheedy	sh	1	0	0	1	e	cphol	cph			
+f116r	f116r.11	T	B	0	0	f116r.11.w5	483	6	okeolshy	okeolsh	1	0	0	0	y	qotain	q	ch	t	
+f116r	f116r.15	T	B	1	0	f116r.15.w12	695	1	shdy	sh	1	0	0	1	d					
+f116r	f116r.16	T	B	0	0	f116r.16.w7	721	1	shcthy	sh	1	0	0	1	cth	qotey	q		t	
+f116r	f116r.22	T	B	0	0	f116r.22.w3	1000	1	shekchy	sh	1	0	0	1	e	qokain	q	ch	k	
+f116r	f116r.22	T	B	0	0	f116r.22.w8	1026	1	shcthy	sh	2	1	0	1	cth	oteey	o	ch	t	
+f116r	f116r.23	T	B	0	0	f116r.23.w4	1058	1	shedy	sh	2	1	0	1	e	qokal	q	sh	k	
+f116r	f116r.24	T	B	0	0	f116r.24.w5	1113	1	shedy	sh	1	0	0	1	e	qokeey	q	ch	k	
+f116r	f116r.26	T	B	0	0	f116r.26.w4	1210	1	shechol	sh	1	0	0	1	e	qotey	q	ch	t	
+f116r	f116r.27	T	B	0	0	f116r.27.w4	1256	2	lshedy	lsh	1	0	0	1	e	orain	o	ch	k	
+f116r	f116r.27	T	B	0	0	f116r.27.w10	1281	2	lshedy	lsh	1	0	0	1	e	qoky	q		k	
+f116r	f116r.28	T	B	0	0	f116r.28.w4	1305	1	sheal	sh	1	0	0	1	e	lshalshy	l	sh	t	
+f116r	f116r.28	T	B	0	0	f116r.28.w6	1320	6	qotalshy	qotalsh	1	0	0	1	y	cthedy	cth			
+f116r	f116r.29	T	B	0	0	f116r.29.w4	1357	2	lshey	lsh	1	0	0	1	e	chl	ch	ch		
+f116r	f116r.31	T	B	1	0	f116r.31.w7	1462	1	shfy	sh	1	0	0	1	f	ches	ch	ch	k	
+f116r	f116r.32	T	B	0	0	f116r.32.w6	1500	1	shey	sh	1	0	0	1	e	ol	o	ch	k	
+f116r	f116r.34	T	B	0	0	f116r.34.w4	1589	1	shek	sh	2	1	0	1	e	okain	o		k	
+f116r	f116r.34	T	B	0	0	f116r.34.w8	1599	1	shey	sh	2	1	0	0	e	qolchey	q	ch	k	
+f116r	f116r.35	T	B	0	0	f116r.35.w9	1661	1	shckhy	sh	1	0	0	1	ckh	qorar	q			
+f116r	f116r.37	T	B	0	0	f116r.37.w2	1722	1	sheek	sh	1	0	0	0	e				k	
+f116r	f116r.37	T	B	0	0	f116r.37.w13	1764	1	sham	sh	1	0	0	1	a					
+f116r	f116r.40	T	B	0	1	f116r.40.w1	1868	2	dsheey	dsh	1	0	0	1	e	shey	sh	sh	k	1872
+f116r	f116r.40	T	B	0	0	f116r.40.w2	1872	1	shey	sh	1	0	0	1	e	qokey	q	sh	k	
+f116r	f116r.40	T	B	0	0	f116r.40.w6	1889	1	shckhy	sh	2	1	0	1	ckh	chery	ch	ch		
+f116r	f116r.41	T	B	0	0	f116r.41.w2	1913	1	shar	sh	1	0	0	1	a	shar	sh	sh	k	
+f116r	f116r.42	T	B	0	0	f116r.42.w3	1957	1	sheckhy	sh	1	0	0	1	e	qokain	q	sh	k	1967
+f116r	f116r.42	T	B	0	0	f116r.42.w5	1967	1	shekain	sh	2	1	0	1	e	shkain	sh	sh	k	1973
+f116r	f116r.42	T	B	0	0	f116r.42.w6	1973	1	shkain	sh	2	1	0	1	k	shedy	sh	sh	k	1978
+f116r	f116r.42	T	B	0	0	f116r.42.w7	1978	1	shedy	sh	2	1	0	1	e	shey	sh	sh	k	1982
+f116r	f116r.42	T	B	0	0	f116r.42.w8	1982	1	shey	sh	1	0	0	1	e	qokan	q	ch	k	
+f116r	f116r.44	T	B	0	0	f116r.44.w4	2049	1	shckhy	sh	2	1	0	1	ckh	ol	o	ch	k	
+f116r	f116r.46	T	B	1	0	f116r.46.w3	2108	1	shey	sh	2	1	0	1	e	qokar	q	sh	k	

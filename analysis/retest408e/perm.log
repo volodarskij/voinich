@@ -1,0 +1,142 @@
+2.9.1+cpu 2.2.4
+HiGHS 1.12.0
+2.10.03
+>>>    1s trials
+IT joined forward notes @0 28 1524503 t=1.23114
+IT joined forward notes @9 0 1553248 t=6.95996
+IT joined forward notes @49 0 2089124 t=34.64
+IT joined forward notes found 37 / 200, time 145.095
+IT joined forward signs @0 0 24683 t=0.109978
+IT joined forward signs @9 0 38436 t=0.363043
+IT joined forward signs @49 0 54569 t=1.55498
+IT joined forward signs found 0 / 200, time 5.94782
+IT joined forward months @0 0 16722 t=0.179172
+IT joined forward months @9 0 7861 t=0.524967
+IT joined forward months @49 0 15271 t=2.40909
+IT joined forward months found 0 / 200, time 9.50558
+IT joined back notes @0 0 1091924 t=1.00007
+IT joined back notes @9 0 1346772 t=5.88341
+IT joined back notes @49 0 1462863 t=30.119
+IT joined back notes found 20 / 200, time 124.601
+IT joined back signs @0 0 23495 t=0.104065
+IT joined back signs @9 0 39713 t=0.281176
+IT joined back signs @49 0 55208 t=1.18472
+IT joined back signs found 0 / 200, time 4.38241
+IT joined back months @0 0 16286 t=0.17032
+IT joined back months @9 0 7961 t=0.477029
+IT joined back months @49 0 11917 t=2.19296
+IT joined back months found 0 / 200, time 8.76406
+IT simple forward notes @0 0 1860250 t=1.83889
+IT simple forward notes @9 0 1699239 t=9.82723
+IT simple forward notes @49 0 2769290 t=46.079
+IT simple forward notes found 0 / 200, time 199.348
+IT simple forward signs @0 0 39894 t=0.269887
+IT simple forward signs @9 0 34925 t=0.759913
+IT simple forward signs @49 0 48602 t=2.72831
+IT simple forward signs found 0 / 200, time 9.89715
+IT simple forward months @0 0 22267 t=0.296215
+IT simple forward months @9 0 16713 t=0.945595
+IT simple forward months @49 0 22739 t=4.05035
+IT simple forward months found 0 / 200, time 16.5355
+IT simple back notes @0 0 1247275 t=1.45516
+IT simple back notes @9 0 1308522 t=8.23724
+IT simple back notes @49 0 1882438 t=37.6475
+IT simple back notes found 0 / 200, time 156.489
+IT simple back signs @0 0 39841 t=0.160251
+IT simple back signs @9 0 34467 t=0.432374
+IT simple back signs @49 0 47013 t=1.7212
+IT simple back signs found 0 / 200, time 6.60838
+IT simple back months @0 0 20850 t=0.274426
+IT simple back months @9 0 17579 t=0.814963
+IT simple back months @49 0 20018 t=3.77298
+IT simple back months found 0 / 200, time 15.9803
+ZL joined forward notes @0 0 1083478 t=0.85605
+ZL joined forward notes @9 0 1014751 t=4.13779
+ZL joined forward notes @49 0 1181928 t=19.1547
+ZL joined forward notes found 29 / 200, time 87.1513
+ZL joined forward signs @0 0 9440 t=1.58982
+ZL joined forward signs @9 0 21951 t=1.71525
+ZL joined forward signs @49 0 38481 t=2.47528
+ZL joined forward signs found 0 / 200, time 5.09592
+ZL joined forward months @0 0 8683 t=0.263783
+ZL joined forward months @9 0 5120 t=0.46275
+ZL joined forward months @49 0 8917 t=1.816
+ZL joined forward months found 0 / 200, time 6.8059
+ZL joined back notes @0 0 595450 t=0.69772
+ZL joined back notes @9 0 894331 t=4.10343
+ZL joined back notes @49 0 893826 t=19.3103
+ZL joined back notes found 15 / 200, time 73.8585
+ZL joined back signs @0 0 8787 t=0.0813458
+ZL joined back signs @9 0 20286 t=0.19843
+ZL joined back signs @49 0 38655 t=0.720259
+ZL joined back signs found 0 / 200, time 2.8206
+ZL joined back months @0 0 8631 t=0.154179
+ZL joined back months @9 0 5015 t=0.310189
+ZL joined back months @49 0 6974 t=1.35376
+ZL joined back months found 0 / 200, time 5.41352
+ZL simple forward notes @0 0 1740673 t=1.68671
+ZL simple forward notes @9 0 1539041 t=10.0969
+ZL simple forward notes @49 0 2226993 t=40.9313
+ZL simple forward notes found 0 / 200, time 164.668
+ZL simple forward signs @0 0 35342 t=0.12303
+ZL simple forward signs @9 0 35728 t=0.37662
+ZL simple forward signs @49 0 41213 t=1.57549
+ZL simple forward signs found 0 / 200, time 6.05855
+ZL simple forward months @0 0 22936 t=0.247174
+ZL simple forward months @9 0 14810 t=0.737861
+ZL simple forward months @49 0 21929 t=3.44186
+ZL simple forward months found 0 / 200, time 14.2411
+ZL simple back notes @0 0 1084506 t=1.23786
+ZL simple back notes @9 0 1068061 t=6.72591
+ZL simple back notes @49 0 1392811 t=30.324
+ZL simple back notes found 0 / 200, time 126.353
+ZL simple back signs @0 0 36641 t=0.134728
+ZL simple back signs @9 0 32962 t=0.363816
+ZL simple back signs @49 0 39866 t=1.52364
+ZL simple back signs found 0 / 200, time 5.93755
+ZL simple back months @0 0 19818 t=0.232074
+ZL simple back months @9 0 15069 t=0.716483
+ZL simple back months @49 0 17537 t=3.1511
+ZL simple back months found 0 / 200, time 13.2075
+>>> 1218s spellings
+10 False 288 4
+12 False 4 0
+10 True 4 0
+('IT', 'joined', 'forward', 'm0100', 'line', 28, 0, 0)
+('IT', 'joined', 'forward', 'm0100', 'circle', 28, 0, 0)
+('ZL', 'joined', 'forward', 'm0000', 'line', 264, 0, 0)
+('ZL', 'joined', 'forward', 'm0000', 'circle', 268, 0, 0)
+>>> 1365s morekeys
+solving False [853, 2992, 474, 745, 2933, 1573, 2408, 3007, 2289, 2824]
+tuples 264 distinct 260
+solving True [882, 3016, 477, 749, 2962, 1592, 2463, 3052, 2349, 2941]
+tuples 268 distinct 264
+>>> 1424s centers
+>>> 1424s local_points
+>>> 1424s optical
+model 0.0001 BA hand 5 0.9437043631238144
+('ridge', 'main', 316, 108, 82, 208, 194, np.float64(0.8459757834757835))
+('ridge', 'all', 320, 109, 82, 211, 197, np.float64(0.8429714335405887))
+('ridge', 'before_d', 30, 0, 0, 30, 28, '-')
+('ridge', 'matching', 72, 36, 27, 36, 30, np.float64(0.7916666666666667))
+('knn', 'main', 316, 108, 82, 208, 202, np.float64(0.8652065527065527))
+('knn', 'all', 320, 109, 82, 211, 205, np.float64(0.8619287795121527))
+('knn', 'before_d', 30, 0, 0, 30, 29, '-')
+('knn', 'matching', 72, 36, 25, 36, 34, np.float64(0.8194444444444444))
+('notch', 'main', 316, 108, 60, 208, 196, np.float64(0.7489316239316239))
+('notch', 'all', 320, 109, 60, 211, 199, np.float64(0.7467933388408192))
+('notch', 'before_d', 30, 0, 0, 30, 30, '-')
+('notch', 'matching', 72, 36, 21, 36, 32, np.float64(0.7361111111111112))
+train 24694 [    0  8053  5297 10688     0   656]
+>>> 1452s local_shape
+>>> 1454s local_check
+>>> 1457s endshape
+>>> 1461s sensor
+(5, 159, 28, 28) (5, 162, 28, 28)
+1 [0.68001888 0.82218312 0.86800172]
+4 [0.68318132 0.82718956 0.87211545]
+6 [0.67166332 0.81712363 0.86662051]
+7 [0.64965478 0.78316856 0.83467399]
+15 [0.62950565 0.73395685 0.80619696]
+>>> 1462s nnshape
+3 31601 sec 12.9

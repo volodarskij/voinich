@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Где поставить пробел · Бейнеке MS 408</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--text:#242b28;--cool:#205f57;--soft:#dfebe4;--muted:#58635f;--line:#d7d9cf;--warm:#8d431a;--paper:#f8f7f2}
+body{margin:0;background:var(--paper);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+main{width:min(1060px,93%);margin:0 auto;padding:32px 0}
+a{color:var(--cool);text-underline-offset:.2em}
+.hdr,.nav,.readings,.tabs{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+h1,h2,p,figure{margin:0}
+h1{font:400 clamp(32px,5vw,58px)/1.16 Georgia,serif;letter-spacing:-.03em;margin:19px 0 10px}
+h2{font-size:19px;font-weight:600}
+p{max-width:76ch}
+.hdr,.by,footer{font-size:13px;color:var(--muted)}
+.hdr{padding-bottom:12px;border-bottom:1px solid var(--line);font-weight:550}
+.nav{margin:28px 0 16px}
+button,select{font:inherit;background:#fff;color:inherit;border:1px solid #bec5bb;border-radius:8px;min-height:44px;padding:7px 13px;cursor:pointer}
+button:hover,select:hover{border-color:var(--cool)}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c97733;outline-offset:3px}
+select{max-width:100%;width:18em}
+.board{display:grid;grid-template-columns:1.55fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;gap:28px}
+figure,.data{min-width:0}
+.plate{position:relative;overflow:hidden;aspect-ratio:2;background:#e6d9c0;border-radius:10px}
+.plate img{position:absolute;left:50%;top:50%;transform-origin:0 0;max-width:none;display:block}
+figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:9px 0 14px;font-size:13px;color:var(--muted)}
+figcaption button{font-size:14px}
+code,.mono{font-family:ui-monospace,monospace}
+code{font-size:1.05em}
+.readings{border-top:1px solid var(--line);padding:11px 0;gap:8px}
+.readings code{font-size:20px;line-height:1.3}
+.readings span{color:var(--muted);font-size:14px}
+.note{font-size:15px;margin-top:8px}
+.status{color:var(--cool);font-size:15px;font-weight:600}
+.status.bad{color:var(--warm)}
+.by{margin-top:5px}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;font-variant-numeric:tabular-nums;margin:12px 0}
+th{font-size:12px;color:var(--muted);font-weight:550}
+td,th{border-bottom:1px solid var(--line);padding:8px 5px}
+td:first-child,th:first-child{text-align:left}
+tr.best{background:var(--soft)}
+tr.best td:first-child{font-weight:bold;color:var(--cool)}
+.match{font-size:11px;font-weight:600;white-space:nowrap;display:block}
+.match.bad{color:var(--warm)}
+details{margin-top:20px;max-width:82ch}
+details summary{cursor:pointer;color:var(--cool);font-weight:600}
+details p{margin:12px 0;font-size:15px}
+footer{padding-top:16px;margin-top:26px;border-top:1px solid var(--line)}
+footer p+p{margin-top:8px}
+@media(max-width:800px){.board{grid-template-columns:1fr;gap:17px}.nav{justify-content:flex-start}.nav select{width:100%}main{padding-top:16px}.hdr{gap:4px}td,th{padding:7px 4px}}
+@media(max-width:410px){.nav button{padding:6px 9px}.nav{gap:7px}.readings code{font-size:17px}td{font-size:13px}th{font-size:11px}}
+</style></head>
+<body><main>
+<header class="hdr"><span>Библиотека Бейнеке · MS 408</span><a href="gemini.html">Два раза okaly · Близнецы</a></header>
+<h1>Где поставить пробел?</h1>
+<p>Во всех этих подписях Зандберген и Ландини (ZL) записали одну группу. Такахаси (IT) увидел две. Если заранее знать, что разрыв один, можно попробовать найти его по другим тетрадям.</p>
+<nav class="nav" aria-label="Выбор подписи">
+<select id="pick" aria-label="Лист и подпись"></select>
+<div class="tabs"><button id="prev">← Назад</button><button id="next">Дальше →</button></div>
+<span id="count" class="by"></span>
+</nav>
+<div class="board">
+<figure>
+<div class="plate"><img id="photo" alt="Фрагмент рукописи"></div>
+<figcaption><a id="raw" target="_blank" rel="noopener">Весь снимок Йеля ↗</a><button type="button" id="zoom">Больше окружения</button></figcaption>
+<div id="present" aria-live="polite">
+<div class="readings"><span>Запись ZL</span><code id="zl"></code></div>
+<div class="readings"><span>Прогноз по другим тетрадям</span><code id="guess"></code></div>
+<div class="readings"><span>Запись Такахаси</span><code id="it"></code></div>
+<div class="status" id="outcome"></div></div>
+<p class="by" id="source"></p>
+</figure>
+<section class="data">
+<h2>Все варианты разрыва</h2>
+<p class="by" id="hold"></p>
+<table><thead><tr><th>Вариант</th><th>С пробелом</th><th>Слитно</th></tr></thead><tbody id="choices"></tbody></table>
+<p class="note">Для каждого стыка считаем, сколько раз эти два знака разделены пробелом и сколько раз стоят вплотную. К обоим числам добавляем ½. Чем больше отношение первого числа ко второму, тем выше оценка.</p></section>
+</div>
+<details open><summary>Когда правило помогает</summary>
+<p>Для 15 из 19 подписей предложенное место совпало с IT без ничьей. В одном случае подошли два равноправных места, в трёх выбран другой вариант. <a href="#f70v2.11">Удачный выбор</a> · <a href="#f70v2.13">Ошибка на том же листе</a> · <a href="#f101v.12">Неоднозначный разрыв</a></p>
+<p>Среди 7 624 групп обычного текста, где мы заранее не сообщили, есть ли разрыв, простое правило предложило 935 делений. В 57 случаях оно в точности воспроизвело дополнительный пробел IT. В восьми Такахаси делил иначе, в 870 оставил группу целой. Поэтому мы сохраняем обе записи.</p>
+</details>
+<details><summary>Как проверить результат</summary>
+<p>Буквы EVA — условные обозначения начертаний. В кадре нужная подпись находится около центра. Круговые подписи повёрнуты для удобства чтения. Для сравнения с пергаменным листом можно открыть полную фотографию. Принадлежность надписи соседнему предмету не установлена.</p>
+<p>Прогноз для каждой подписи использует обычные строки P0 в ZL, без всей её тетради. Выборка известна из предыдущих исследований. 19 мест соответствуют 18 разным последовательностям. Согласие с записью IT показывает, где один исследователь поместил пробел. Чтение на языке оригинала остаётся неизвестным.</p>
+<p><a href="candidates.tsv">Подсчёты всех стыков</a> · <a href="breaks.tsv">Все предложения</a> · <a href="scans.tsv">Координаты</a> · <a href="README.md">Воспроизведение</a></p>
+</details>
+<footer>
+<p>Снимки <a href="https://collections.library.yale.edu/catalog/2002046">Yale University, Beinecke Rare Book and Manuscript Library, MS 408</a>. Без изменения файлов. Транслитерации <a href="https://www.voynich.nu/transcr.html">ZL3b и IT2a</a>.</p>
+<p>Привязка по <a href="https://simoneresearch.com/research/voynich/explorer/data/">Voynich Explorer</a> с уточнением части центров и поворотов. Simone Systems Research, <a href="https://ryanallen.com/voynich/glyph-map.html">Ryan Allen и соавторы</a>. Производные координаты по <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="../stage30/refs/NOTICE.md">Атрибуция и ограничения</a>.</p>
+</footer></main>
+<script>
+const data=/*CASES*/;
+const $=s=>document.getElementById(s);
+let current=0,wide=false;
+const photo=$('photo');
+data.forEach((v,i)=>$('pick').add(new Option((i+1)+' · '+v.address+' — '+v.zl,i)));
+function position(){
+  const v=data[current],scale=photo.parentNode.clientWidth/(wide?820:411);
+  photo.style.transform='scale('+scale+') rotate('+(-v.angle)+'deg) translate('+(-v.cx)+'px,'+(-v.cy)+'px)';
+}
+function view(i){
+  current=(i+data.length)%data.length;
+  const v=data[current];
+  $('pick').value=current;
+  $('count').textContent=(current+1)+' из '+data.length;
+  photo.src=v.path;photo.alt='Подпись '+v.address+' в центре кадра';
+  $('raw').href=v.url;$('raw').textContent=v.address+' · Снимок Йеля ↗';
+  $('zl').textContent=v.zl;$('guess').textContent=v.guess;$('it').textContent=v.it;
+  $('hold').textContent='Частоты в ZL без тетради '+v.quire;
+  const exact=v.matches==='1',none=v.matches==='0';
+  $('outcome').textContent=exact?'Разрыв совпал с IT':none?'В IT разрыв в другом месте':'Два равных варианта, один совпал с IT';
+  $('outcome').className='status'+(exact?'':' bad');
+  $('source').textContent=v.manual?'Центр кадра уточнён вручную по снимку.':'Центр кадра по разметке Voynich Explorer.';
+  $('choices').replaceChildren();
+  v.scores.forEach(([a,b],n)=>{
+    const text=v.zl.slice(0,n+1)+' '+v.zl.slice(n+1);
+    const top=v.guess.split(' / ').includes(text),ref=v.it===text;
+    const row=$('choices').insertRow();if(top)row.className='best';
+    const name=row.insertCell();
+    name.appendChild(document.createElement('code')).textContent=text;
+    if(top||ref){
+      const badge=name.appendChild(document.createElement('span'));badge.className='match'+(!top?' bad':'');
+      badge.textContent=top&&ref?'прогноз и IT':top?'прогноз':'IT';
+    }
+    row.insertCell().textContent=a.toLocaleString('ru');row.insertCell().textContent=b.toLocaleString('ru');
+  });
+  position();
+}
+function route(){view(Math.max(0,data.findIndex(v=>v.address===location.hash.slice(1))))}
+function go(i){location.hash=data[(i+data.length)%data.length].address}
+$('prev').onclick=()=>go(current-1);
+$('next').onclick=()=>go(current+1);
+$('pick').onchange=e=>go(Number(e.target.value));
+$('zoom').onclick=()=>{wide=!wide;position();$('zoom').textContent=wide?'Приблизить':'Больше окружения'};
+window.addEventListener('hashchange',route);
+new ResizeObserver(position).observe(photo.parentNode);route();
+</script></body></html>

@@ -1,0 +1,52 @@
+['d', 'a', 'r', 'o', 'n', 'e', 'ch', 'y', 'l', 'f', 's', 'p', 't']
+target {'edition': 'ZL', 'test': 'direct', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 'n s y o t e l ch p f', 'score': 0.622222, 'freq': 'o y e n ch l s t f p', 'fscore': 0.844444}
+at least 236 of 344 median 0.666667 pages 137
+target {'edition': 'ZL', 'test': 'reverse', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 'n e s o y l t ch p f', 'score': 0.711111, 'freq': 'o y e n ch l s t f p', 'fscore': 0.844444}
+at least 112 of 344 median 0.666667 pages 137
+target {'edition': 'ZL', 'test': 'two', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 'n s y o ch l t e', 'score': 0.544444, 'freq': 'o y n l s e ch t', 'fscore': 0.655556}
+at least 91 of 124 median 0.588889 pages 84
+target {'edition': 'IT', 'test': 'direct', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 'n s o t e y l ch p f', 'score': 0.644444, 'freq': 'o y n e ch l s t p f', 'fscore': 0.844444}
+at least 212 of 342 median 0.666667 pages 136
+target {'edition': 'IT', 'test': 'reverse', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 'n e s o y t l ch p f', 'score': 0.688889, 'freq': 'o y n e ch l s t p f', 'fscore': 0.844444}
+at least 138 of 342 median 0.655556 pages 136
+target {'edition': 'IT', 'test': 'two', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 'n s o y ch l t e', 'score': 0.566667, 'freq': 'o y n l s ch t e', 'fscore': 0.611111}
+at least 81 of 125 median 0.588889 pages 85
+spatial 13 2490 640 100 high fixed group False geomean pixels 325.44 perm 343.28 p=0.26523
+spatial 13 2490 640 100 high fixed group True geomean pixels 325.44 perm 308.51 p=0.76210
+spatial 10 2490 640 100 high fixed group False geomean pixels 373.49 perm 371.98 p=0.51711
+spatial 10 2490 640 100 high fixed group True geomean pixels 373.49 perm 333.24 p=0.94506
+greedy ['y', 's', 'o', 'e', 'n', 'l', 't', 'ch', 'p', 'f'] 0.0018
+500 controls with log jitter sigma=.15 423 median 0.0051
+['d', 'a', 'r', 'o', 'ch', 'y', 'l', 'f', 's', 'p', 't']
+target {'edition': 'ZL', 'test': 'direct', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 's y o t l ch p f', 'score': 0.535714, 'freq': 'o y ch l s t f p', 'fscore': 0.857143}
+at least 339 of 344 median 0.678571 pages 137
+target {'edition': 'ZL', 'test': 'reverse', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 's o y l t ch p f', 'score': 0.607143, 'freq': 'o y ch l s t f p', 'fscore': 0.857143}
+at least 295 of 344 median 0.696429 pages 137
+target {'edition': 'ZL', 'test': 'two', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 's y o ch l t', 'score': 0.553571, 'freq': 'o y l s ch t', 'fscore': 0.660714}
+at least 102 of 124 median 0.625 pages 84
+target {'edition': 'IT', 'test': 'direct', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 's o t y l ch p f', 'score': 0.535714, 'freq': 'o y ch l s t p f', 'fscore': 0.821429}
+at least 336 of 342 median 0.6875 pages 136
+target {'edition': 'IT', 'test': 'reverse', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 's o y t l ch p f', 'score': 0.571429, 'freq': 'o y ch l s t p f', 'fscore': 0.821429}
+at least 324 of 342 median 0.678571 pages 136
+target {'edition': 'IT', 'test': 'two', 'page': 'f1r', 'locus': 'f1r.3', 'word': 8, 'w': 'daraiin', 'order': 's o y ch l t', 'score': 0.589286, 'freq': 'o y l s ch t', 'fscore': 0.660714}
+at least 92 of 125 median 0.625 pages 85
+spatial 11 2490 640 100 high fixed group False geomean pixels 326.16 perm 356.78 p=0.15874
+spatial 11 2490 640 100 high fixed group True geomean pixels 326.16 perm 316.35 p=0.67183
+spatial 8 2490 640 100 high fixed group False geomean pixels 387.74 perm 396.92 p=0.40511
+spatial 8 2490 640 100 high fixed group True geomean pixels 387.74 perm 354.81 p=0.87898
+spatial 10 2440 600 90 high fixed group False geomean pixels 339.24 perm 320.45 p=0.70461
+spatial 10 2440 600 90 high fixed group True geomean pixels 339.24 perm 292.12 p=0.93290
+spatial 10 2440 600 110 high fixed group False geomean pixels 307.84 perm 325.28 p=0.30645
+spatial 10 2440 600 110 high fixed group True geomean pixels 307.84 perm 284.69 p=0.82126
+spatial 10 2440 680 90 high fixed group False geomean pixels 336.94 perm 318.46 p=0.70541
+spatial 10 2440 680 90 high fixed group True geomean pixels 336.94 perm 285.14 p=0.96108
+spatial 10 2440 680 110 high fixed group False geomean pixels 275.68 perm 317.79 p=0.10872
+spatial 10 2440 680 110 high fixed group True geomean pixels 275.68 perm 276.30 p=0.49845
+spatial 10 2540 600 90 high fixed group False geomean pixels 422.91 perm 419.91 p=0.53485
+spatial 10 2540 600 90 high fixed group True geomean pixels 422.91 perm 387.27 p=0.93382
+spatial 10 2540 600 110 high fixed group False geomean pixels 402.78 perm 422.98 p=0.26075
+spatial 10 2540 600 110 high fixed group True geomean pixels 402.78 perm 378.06 p=0.88700
+spatial 10 2540 680 90 high fixed group False geomean pixels 417.70 perm 417.64 p=0.49409
+spatial 10 2540 680 90 high fixed group True geomean pixels 417.70 perm 380.56 p=0.94730
+spatial 10 2540 680 110 high fixed group False geomean pixels 372.61 perm 418.83 p=0.06320
+spatial 10 2540 680 110 high fixed group True geomean pixels 372.61 perm 373.93 p=0.47875

@@ -1,0 +1,31 @@
+ed	pg	query	order	flat	any	definite_edges	exact_groups	loci
+ZL	f116v	aror sheey	same	arorsheey	1	1	0	f104r.28
+ZL	f116v	aror sheey	swapped	sheeyaror	0	0	0	
+ZL	f116v	aror sheey	mirror	sheeyorar	2	2	0	f76r.55 f112v.3
+ZL	f116v	oror sheey	same	ororsheey	0	0	0	
+ZL	f116v	oror sheey	swapped	sheeyoror	1	1	0	f79v.39
+ZL	f66r	otcheo daiin	same	otcheodaiin	2	1	0	f5r.5 f114v.21
+ZL	f66r	otcheo daiin	swapped	daiinotcheo	0	0	0	
+ZL	f66r	otcheo chty	same	otcheochty	0	0	0	
+ZL	f66r	otcheo chty	swapped	chtyotcheo	0	0	0	
+ZL	f17r	oteeeon oiil	same	oteeeonoiil	0	0	0	
+ZL	f17r	oteeeon oiil	swapped	oiiloteeeon	0	0	0	
+ZL	f17r	oteeeol aim	same	oteeeolaim	0	0	0	
+ZL	f17r	oteeeol aim	swapped	aimoteeeol	0	0	0	
+ZL	f17r	otaiol oim	same	otaioloim	0	0	0	
+ZL	f17r	otaiol oim	swapped	oimotaiol	0	0	0	
+IT	f116v	aror sheey	same	arorsheey	1	1	0	f104r.28
+IT	f116v	aror sheey	swapped	sheeyaror	0	0	0	
+IT	f116v	aror sheey	mirror	sheeyorar	1	1	0	f112v.3
+IT	f116v	oror sheey	same	ororsheey	0	0	0	
+IT	f116v	oror sheey	swapped	sheeyoror	2	2	0	f76r.55 f79v.39
+IT	f66r	otcheo daiin	same	otcheodaiin	2	1	0	f5r.5 f114v.21
+IT	f66r	otcheo daiin	swapped	daiinotcheo	0	0	0	
+IT	f66r	otcheo chty	same	otcheochty	0	0	0	
+IT	f66r	otcheo chty	swapped	chtyotcheo	0	0	0	
+IT	f17r	oteeeon oiil	same	oteeeonoiil	0	0	0	
+IT	f17r	oteeeon oiil	swapped	oiiloteeeon	0	0	0	
+IT	f17r	oteeeol aim	same	oteeeolaim	0	0	0	
+IT	f17r	oteeeol aim	swapped	aimoteeeol	0	0	0	
+IT	f17r	otaiol oim	same	otaioloim	0	0	0	
+IT	f17r	otaiol oim	swapped	oimotaiol	0	0	0	

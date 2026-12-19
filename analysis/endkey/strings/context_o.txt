@@ -1,0 +1,20 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+oriented starts, unoriented e ee 227156
+ee_twice relaxed 0 eight distinct 0
+each_its_own relaxed 44 eight distinct 28
+shared_qok_key relaxed 34 eight distinct 28
+shared_qok relaxed 36 eight distinct 30
+plus_ok relaxed 24 eight distinct 18
+plus_qot relaxed 24 eight distinct 18
+all_28 relaxed 24 eight distinct 18
+attested_28 relaxed 0 eight distinct 0
+medieval_28 relaxed 0 eight distinct 0
+plus_eo_eeo_X relaxed 0 eight distinct 0
+plus_eo_eeo_O relaxed 0 eight distinct 0
+plus_one_eo_X relaxed 0 eight distinct 0
+plus_one_eo_O relaxed 0 eight distinct 0
+plus_eoy_X relaxed 0 eight distinct 0
+plus_ed relaxed 0 eight distinct 0
+survival on new forms [('qokeeo', 0), ('okeeo', 0), ('qoteeo', 0), ('oteeo', 0), ('qokeed', 0), ('okeed', 0), ('qoteed', 0), ('oteed', 0), ('keedy', 18), ('ykeey', 12), ('qoeey', 0), ('qoeedy', 0), ('keey', 14), ('kedy', 18), ('qokeeo_X', 0), ('okeeo_X', 0), ('qoteeo_X', 0), ('oteeo_X', 0)]
+insertions 2 [('n', 26), ('ba', 10)]

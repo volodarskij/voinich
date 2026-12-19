@@ -1,0 +1,2340 @@
+set	id	raw	EVA	units	length	ways	n_readings	readings	single
+paper	f70v2.2#1	otalalg	otalalg	otalalg	7	0	0		
+paper	f70v2.3#1	ykary	ykary	ykary	5	1	1	it	
+paper	f70v2.5#1	oty	oty	oty	3	1	1	ut	p
+paper	f70v2.6#1	oky.ody	oky	oky	3	1	1	et	p
+paper	f70v2.6#2	oky.ody	ody	ody	3	2	2	di tt	
+paper	f70v2.7#1	oty.ar	oty	oty	3	1	1	ut	p
+paper	f70v2.7#2	oty.ar	ar	ar	2	0	0		e
+paper	f70v2.8#1	okala	okala	okala	5	0	0		
+paper	f70v2.9#1	otody	otody	otody	5	1	1	um	
+paper	f70v2.10#1	otald	otald	otald	5	0	0		
+paper	f70v2.11#1	otaldar	otaldar	otaldar	7	0	0		
+paper	f70v2.12#1	okody	okody	okody	5	1	1	em	
+paper	f70v2.13#1	opysam	opysam	opysam	6	0	0		
+paper	f70v2.14#1	ch{ckhh}y	chy	Cy	2	1	1	et	
+paper	f70v2.15#1	otaly	otaly	otaly	5	1	1	ua	
+paper	f70v2.16#1	otal.arar	otal	otal	4	1	1	un	l
+paper	f70v2.16#2	otal.arar	arar	arar	4	1	1	ts	
+paper	f70v2.17#1	otaldy	otaldy	otaldy	6	0	0		
+paper	f70v2.18#1	okeoly	okeoly	okeoly	6	1	1	ep	
+paper	f70v2.19#1	okydy	okydy	okydy	5	0	0		
+paper	f70v2.20#1	okee[s:r]	okees	okees	5	1	1	et	
+paper	f70v2.22#1	otar.am	otar	otar	4	1	1	us	m
+paper	f70v2.22#2	otar.am	am	am	2	0	0		o
+paper	f70v2.23#1	otar,al	otar	otar	4	1	1	us	m
+paper	f70v2.23#2	otar,al	al	al	2	0	0		o
+paper	f70v2.24#1	otalar	otalar	otalar	6	0	0		
+paper	f70v2.25#1	otalam	otalam	otalam	6	0	0		
+paper	f70v2.26#1	dolaram	dolaram	dolaram	7	0	0		
+paper	f70v2.27#1	okaram	okaram	okaram	6	0	0		
+paper	f70v2.28#1	oteosal	oteosal	oteosal	7	0	0		
+paper	f70v2.29#1	salols	salols	salols	6	1	1	iq	
+paper	f70v2.30#1	okaldal	okaldal	okaldal	7	0	0		
+paper	f70v2.31#1	ykolaiin	ykolaiin	ykolaiin	8	0	0		
+paper	f70v2.33#1	otolal	otolal	otolal	6	0	0		
+paper	f70v1.2#1	otalchy.tar.am.dy	otalchy	otalCy	6	0	0		
+paper	f70v1.2#2	otalchy.tar.am.dy	tar	tar	3	1	1	rs	
+paper	f70v1.2#3	otalchy.tar.am.dy	am	am	2	0	0		o
+paper	f70v1.2#4	otalchy.tar.am.dy	dy	dy	2	1	1	mt	n
+paper	f70v1.3#1	opchey.sal	opchey	opCey	5	1	1	ne	
+paper	f70v1.3#2	opchey.sal	sal	sal	3	1	1	mn	
+paper	f70v1.4#1	otakaizan	otakaizan	otakaizan	9	0	0		
+paper	f70v1.5#1	okalal	okalal	okalal	6	0	0		
+paper	f70v1.6#1	otaly	otaly	otaly	5	1	1	ua	
+paper	f70v1.7#1	oalcheg	oalcheg	oalCeg	6	0	0		
+paper	f70v1.8#1	otchodals	otchodals	otCodals	8	0	0		
+paper	f70v1.9#1	okolshy	okolshy	okolSy	6	0	0		
+paper	f70v1.10#1	otshshdy	otshshdy	otSSdy	6	0	0		
+paper	f70v1.11#1	otal.ypsharal	otal	otal	4	1	1	un	l
+paper	f70v1.11#2	otal.ypsharal	ypsharal	ypSaral	7	0	0		
+paper	f70v1.13#1	okoly	okoly	okoly	5	1	1	ed	
+paper	f70v1.14#1	otalaiin	otalaiin	otalaiin	8	0	0		
+paper	f70v1.15#1	oteo.alals.araly	oteo	oteo	4	1	1	uu	
+paper	f70v1.15#2	oteo.alals.araly	alals	alals	5	1	1	aq	
+paper	f70v1.15#3	oteo.alals.araly	araly	araly	5	1	1	ta	
+paper	f70v1.16#1	oteoeey.otal.okealar	oteoeey	oteoeey	7	0	0		
+paper	f70v1.16#2	oteoeey.otal.okealar	otal	otal	4	1	1	un	l
+paper	f70v1.16#3	oteoeey.otal.okealar	okealar	okealar	7	0	0		
+paper	f70v1.17#1	otear.araydy	otear	otear	5	1	1	ue	
+paper	f70v1.17#2	otear.araydy	araydy	araydy	6	0	0		
+paper	f71r.2#1	oteos.arar	oteos	oteos	5	1	1	uo	
+paper	f71r.2#2	oteos.arar	arar	arar	4	1	1	ts	
+paper	f71r.3#1	okldam	okldam	okldam	6	0	0		
+paper	f71r.4#1	oteoaldy	oteoaldy	oteoaldy	8	0	0		
+paper	f71r.5#1	oteolar	oteolar	oteolar	7	0	0		
+paper	f71r.6#1	okeoaly	okeoaly	okeoaly	7	0	0		
+paper	f71r.7#1	otaleky	otaleky	otaleky	7	0	0		
+paper	f71r.8#1	otalsar	otalsar	otalsar	7	0	0		
+paper	f71r.9#1	cheary	cheary	Ceary	5	0	0		
+paper	f71r.10#1	oteotey.rary	oteotey	oteotey	7	0	0		
+paper	f71r.10#2	oteotey.rary	rary	rary	4	1	1	ot	
+paper	f71r.11#1	otalaly	otalaly	otalaly	7	0	0		
+paper	f71r.13#1	otolchdy	otolchdy	otolCdy	7	0	0		
+paper	f71r.14#1	otoloaram	otoloaram	otoloaram	9	0	0		
+paper	f71r.15#1	oteeol	oteeol	oteeol	6	1	1	uu	
+paper	f71r.16#1	otolchd	otolchd	otolCd	6	0	0		
+paper	f71r.17#1	otaldar	otaldar	otaldar	7	0	0		
+paper	f71v.2#1	char.arom	char	Car	3	1	1	es	
+paper	f71v.2#2	char.arom	arom	arom	4	1	1	tt	
+paper	f71v.3#1	chfaly	chfaly	Cfaly	5	0	0		
+paper	f71v.4#1	okolar	okolar	okolar	6	0	0		
+paper	f71v.5#1	otchody	otchody	otCody	6	1	1	rm	
+paper	f71v.6#1	alcphy	alcphy	alPy	4	0	0		
+paper	f71v.7#1	otaiin	otaiin	otaiin	6	1	1	ua	t
+paper	f71v.8#1	okaraiin	okaraiin	okaraiin	8	0	0		
+paper	f71v.9#1	otar.ar,aly	otar	otar	4	1	1	us	m
+paper	f71v.9#2	otar.ar,aly	ar	ar	2	0	0		e
+paper	f71v.9#3	otar.ar,aly	aly	aly	3	1	1	at	
+paper	f71v.10#1	opalar.am.dan	opalar	opalar	6	0	0		
+paper	f71v.10#2	opalar.am.dan	am	am	2	0	0		o
+paper	f71v.10#3	opalar.am.dan	dan	dan	3	1	1	ms	
+paper	f71v.11#1	opalor.ar	opalor	opalor	6	0	0		
+paper	f71v.11#2	opalor.ar	ar	ar	2	0	0		e
+paper	f71v.13#1	ofa{if}om	ofaom	ofaom	5	0	0		
+paper	f71v.14#1	otalody	otalody	otalody	7	0	0		
+paper	f71v.15#1	otalaiin	otalaiin	otalaiin	8	0	0		
+paper	f71v.16#1	otar.sh[a:o]r	otar	otar	4	1	1	us	m
+paper	f71v.16#2	otar.sh[a:o]r	shar	Sar	3	1	1	as	g
+paper	f71v.17#1	sholshdy	sholshdy	SolSdy	6	0	0		
+paper	f72r1.2#1	oshod[a:o]dy	oshodady	oSodady	7	0	0		
+paper	f72r1.3#1	chdaiirdainy	chdaiirdainy	Cdaiirdainy	11	0	0		
+paper	f72r1.4#1	oaiin,ar,ary	oaiin	oaiin	5	1	1	da	
+paper	f72r1.4#2	oaiin,ar,ary	ar	ar	2	0	0		e
+paper	f72r1.4#3	oaiin,ar,ary	ary	ary	3	1	1	tt	
+paper	f72r1.5#1	okalam	okalam	okalam	6	0	0		
+paper	f72r1.6#1	ytalshdy	ytalshdy	ytalSdy	7	0	0		
+paper	f72r1.7#1	char.alif	char	Car	3	1	1	es	
+paper	f72r1.7#2	char.alif	alif	alif	4	0	0		
+paper	f72r1.8#1	otaraldy	otaraldy	otaraldy	8	0	0		
+paper	f72r1.9#1	otaiin.otain	otaiin	otaiin	6	1	1	ua	t
+paper	f72r1.9#2	otaiin.otain	otain	otain	5	1	1	ue	u
+paper	f72r1.10#1	otalef,ys.ainam	otalef	otalef	6	0	0		
+paper	f72r1.10#2	otalef,ys.ainam	ys	ys	2	1	1	cr	
+paper	f72r1.10#3	otalef,ys.ainam	ainam	ainam	5	0	0		
+paper	f72r1.11#1	ochol,sharam	ochol	oCol	4	1	1	ce	
+paper	f72r1.11#2	ochol,sharam	sharam	Saram	5	0	0		
+paper	f72r1.13#1	ofaralar	ofaralar	ofaralar	8	0	0		
+paper	f72r1.14#1	otchoshy	otchoshy	otCoSy	6	0	0		
+paper	f72r1.15#1	otchdal	otchdal	otCdal	6	1	1	ra	
+paper	f72r1.16#1	okeey.ary	okeey	okeey	5	1	1	eu	s
+paper	f72r1.16#2	okeey.ary	ary	ary	3	1	1	tt	
+paper	f72r1.17#1	otainy	otainy	otainy	6	0	0		
+paper	f72r2.1#1	ofchdamy	ofchdamy	ofCdamy	7	0	0		
+paper	f72r2.2#1	oklairdy	oklairdy	oklairdy	8	0	0		
+paper	f72r2.3#1	okaram	okaram	okaram	6	0	0		
+paper	f72r2.4#1	okairy	okairy	okairy	6	0	0		
+paper	f72r2.5#1	okealar	okealar	okealar	7	0	0		
+paper	f72r2.7#1	otaraldy	otaraldy	otaraldy	8	0	0		
+paper	f72r2.8#1	okalar	okalar	okalar	6	0	0		
+paper	f72r2.9#1	okal	okal	okal	4	1	1	en	l
+paper	f72r2.10#1	okaly	okaly	okaly	5	1	1	ea	
+paper	f72r2.11#1	okal	okal	okal	4	1	1	en	l
+paper	f72r2.12#1	okeey.ary	okeey	okeey	5	1	1	eu	s
+paper	f72r2.12#2	okeey.ary	ary	ary	3	1	1	tt	
+paper	f72r2.13#1	oteeary	oteeary	oteeary	7	0	0		
+paper	f72r2.14#1	otair,dy	otair	otair	5	1	1	ua	
+paper	f72r2.14#2	otair,dy	dy	dy	2	1	1	mt	n
+paper	f72r2.15#1	okaircham	okaircham	okairCam	8	0	0		
+paper	f72r2.16#1	okeal	okeal	okeal	5	1	1	eu	
+paper	f72r2.17#1	otar{cr}	otar	otar	4	1	1	us	m
+paper	f72r2.18#1	okaly	okaly	okaly	5	1	1	ea	
+paper	f72r2.19#1	orary	orary	orary	5	1	1	st	
+paper	f72r2.20#1	okyd	okyd	okyd	4	0	0		
+paper	f72r2.21#1	otolam	otolam	otolam	6	0	0		
+paper	f72r2.23#1	otal	otal	otal	4	1	1	un	l
+paper	f72r2.24#1	ralal	ralal	ralal	5	0	0		
+paper	f72r2.25#1	okam	okam	okam	4	1	1	et	
+paper	f72r2.26#1	otalshy	otalshy	otalSy	6	0	0		
+paper	f72r2.27#1	okaldy	okaldy	okaldy	6	0	0		
+paper	f72r2.28#1	chosar	chosar	Cosar	5	0	0		
+paper	f72r2.29#1	otam	otam	otam	4	1	1	ut	
+paper	f72r2.30#1	ainaly	ainaly	ainaly	6	0	0		
+paper	f72r2.31#1	okarcham	okarcham	okarCam	7	0	0		
+paper	f72r3.2#1	olkalaiin	olkalaiin	olkalaiin	9	0	0		
+paper	f72r3.3#1	olalsy	olalsy	olalsy	6	1	1	ez	
+paper	f72r3.4#1	oraiinam	oraiinam	oraiinam	8	0	0		
+paper	f72r3.5#1	osarsheeeo	osarsheeeo	osarSeeeo	9	0	0		
+paper	f72r3.7#1	opoiiin[o:?]in.al,[ch:a]es	opoiiinoin	opoiiinoin	10	0	0		
+paper	f72r3.7#2	opoiiin[o:?]in.al,[ch:a]es	al	al	2	0	0		o
+paper	f72r3.7#3	opoiiin[o:?]in.al,[ch:a]es	ches	Ces	3	1	1	el	
+paper	f72r3.8#1	ypaiin.alaly	ypaiin	ypaiin	6	0	0		
+paper	f72r3.8#2	ypaiin.alaly	alaly	alaly	5	1	1	aa	
+paper	f72r3.9#1	oteey,daiin	oteey	oteey	5	1	1	uu	s
+paper	f72r3.9#2	oteey,daiin	daiin	daiin	5	2	2	ma vq	n
+paper	f72r3.10#1	oeeodaiin	oeeodaiin	oeeodaiin	9	0	0		
+paper	f72r3.11#1	ofsholdy	ofsholdy	ofSoldy	7	0	0		
+paper	f72r3.12#1	opoeey.okaiin	opoeey	opoeey	6	0	0		
+paper	f72r3.12#2	opoeey.okaiin	okaiin	okaiin	6	1	1	ea	t
+paper	f72r3.13#1	ykolairol	ykolairol	ykolairol	9	0	0		
+paper	f72r3.15#1	oralkam	oralkam	oralkam	7	0	0		
+paper	f72r3.16#1	ytairal	ytairal	ytairal	7	0	0		
+paper	f72r3.17#1	oeee[s:r]aiin	oeeesaiin	oeeesaiin	9	0	0		
+paper	f72r3.18#1	ory	ory	ory	3	2	2	dy st	
+paper	f72r3.19#1	ochey,fydy	ochey	oCey	4	1	1	ce	
+paper	f72r3.19#2	ochey,fydy	fydy	fydy	4	0	0		
+paper	f72r3.20#2	of???.o.eeesaly	o	o	1	0	0		
+paper	f72r3.20#3	of???.o.eeesaly	eeesaly	eeesaly	7	0	0		
+paper	f72r3.21#1	ykaraiin.airal	ykaraiin	ykaraiin	8	0	0		
+paper	f72r3.21#2	ykaraiin.airal	airal	airal	5	1	1	qn	
+paper	f72r3.22#1	okalar	okalar	okalar	6	0	0		
+paper	f72r3.23#1	orara	orara	orara	5	0	0		
+paper	f72r3.24#1	olaiin.ola{ikh}y	olaiin	olaiin	6	1	1	ea	
+paper	f72r3.24#2	olaiin.ola{ikh}y	olay	olay	4	0	0		
+paper	f72r3.25#1	olfsheoral	olfsheoral	olfSeoral	9	0	0		
+paper	f72r3.27#1	opalal	opalal	opalal	6	0	0		
+paper	f72r3.28#1	yfary	yfary	yfary	5	0	0		
+paper	f72r3.29#1	oraiiral	oraiiral	oraiiral	8	0	0		
+paper	f72r3.30#1	ytoar.shar	ytoar	ytoar	5	0	0		
+paper	f72r3.30#2	ytoar.shar	shar	Sar	3	1	1	as	g
+paper	f72r3.31#1	octho	octho	oTo	3	1	1	bi	
+paper	f72r3.32#1	aral	aral	aral	4	1	1	tn	
+paper	f72r3.33#1	oletal	oletal	oletal	6	0	0		
+paper	f72v3.2#1	ocham	ocham	oCam	4	1	1	ct	
+paper	f72v3.3#1	orchey	orchey	orCey	5	1	1	ge	
+paper	f72v3.4#1	okam	okam	okam	4	1	1	et	
+paper	f72v3.5#1	okey	okey	okey	4	1	1	ee	v
+paper	f72v3.6#1	otcheody	otcheody	otCeody	7	1	1	ri	
+paper	f72v3.7#1	okyeeshy	okyeeshy	okyeeSy	7	0	0		
+paper	f72v3.8#1	[{c'y}:??]ofaiin	ofaiin	ofaiin	6	1	1	qa	
+paper	f72v3.9#1	okaly	okaly	okaly	5	1	1	ea	
+paper	f72v3.10#1	ot[o:a]ly	otoly	otoly	5	1	1	ud	
+paper	f72v3.11#1	ofalals	ofalals	ofalals	7	0	0		
+paper	f72v3.12#1	sheeos.o{cfhh}y	sheeos	Seeos	5	1	1	ad	
+paper	f72v3.12#2	sheeos.o{cfhh}y	oy	oy	2	1	1	dt	
+paper	f72v3.13#1	daiin,chepy	daiin	daiin	5	2	2	ma vq	n
+paper	f72v3.13#2	daiin,chepy	chepy	Cepy	4	0	0		
+paper	f72v3.14#1	oteey.deeal	oteey	oteey	5	1	1	uu	s
+paper	f72v3.14#2	oteey.deeal	deeal	deeal	5	1	1	mm	
+paper	f72v3.15#1	chealpy	chealpy	Cealpy	6	0	0		
+paper	f72v3.16#1	okeeol	okeeol	okeeol	6	1	1	eu	
+paper	f72v3.17#1	okaly	okaly	okaly	5	1	1	ea	
+paper	f72v3.18#1	okaldy	okaldy	okaldy	6	0	0		
+paper	f72v3.19#1	okeolyd	okeolyd	okeolyd	7	0	0		
+paper	f72v3.21#1	choleey	choleey	Coleey	6	0	0		
+paper	f72v3.22#1	oky	oky	oky	3	1	1	et	p
+paper	f72v3.23#1	ch{cthh}y	chy	Cy	2	1	1	et	
+paper	f72v3.24#1	laly	laly	laly	4	1	1	ma	
+paper	f72v3.25#1	oeedy	oeedy	oeedy	5	1	1	dr	
+paper	f72v3.26#1	odairan	odairan	odairan	7	0	0		
+paper	f72v3.27#1	okary	okary	okary	5	1	1	et	
+paper	f72v3.28#1	oeesaiin	oeesaiin	oeesaiin	8	0	0		
+paper	f72v3.29#1	oteesed	oteesed	oteesed	7	0	0		
+paper	f72v3.30#1	opal	opal	opal	4	1	1	un	
+paper	f72v3.31#1	otaly	otaly	otaly	5	1	1	ua	
+paper	f72v3.32#1	otaly,yty	otaly	otaly	5	1	1	ua	
+paper	f72v3.32#2	otaly,yty	yty	yty	3	1	1	at	
+paper	f72v2.2#1	oeedey	oeedey	oeedey	6	0	0		
+paper	f72v2.3#1	oeeodaiin	oeeodaiin	oeeodaiin	9	0	0		
+paper	f72v2.4#1	okeoram	okeoram	okeoram	7	0	0		
+paper	f72v2.5#1	air,aim	air	air	3	0	0		o
+paper	f72v2.5#2	air,aim	aim	aim	3	0	0		
+paper	f72v2.6#1	oshesy	oshesy	oSesy	5	1	1	fc	
+paper	f72v2.7#1	oke[a:o]ry	okeary	okeary	6	0	0		
+paper	f72v2.8#1	cheoetey	cheoetey	Ceoetey	7	0	0		
+paper	f72v2.9#1	cheol[d:?]y	cheoldy	Ceoldy	6	0	0		
+paper	f72v2.10#1	sheoeky	sheoeky	Seoeky	6	0	0		
+paper	f72v2.11#1	oteodar	oteodar	oteodar	7	0	0		
+paper	f72v2.12#1	ofchdysd	ofchdysd	ofCdysd	7	0	0		
+paper	f72v2.13#1	oteoyd	oteoyd	oteoyd	6	0	0		
+paper	f72v2.14#1	yteody	yteody	yteody	6	1	1	ai	
+paper	f72v2.15#1	okeody	okeody	okeody	6	1	1	ei	
+paper	f72v2.16#1	okeoldy	okeoldy	okeoldy	7	0	0		
+paper	f72v2.17#1	ykeeor	ykeeor	ykeeor	6	1	1	ir	
+paper	f72v2.18#1	opaiina[m:r]	opaiinam	opaiinam	8	0	0		
+paper	f72v2.19#1	cheoldy	cheoldy	Ceoldy	6	0	0		
+paper	f72v2.21#1	okaiin[:y]	okaiin	okaiin	6	1	1	ea	t
+paper	f72v2.22#1	ockhol	ockhol	oKol	4	1	1	le	
+paper	f72v2.23#1	oeedy	oeedy	oeedy	5	1	1	dr	
+paper	f72v2.24#1	opalg	opalg	opalg	5	0	0		
+paper	f72v2.25#1	okeeom	okeeom	okeeom	6	0	0		
+paper	f72v2.26#1	olkar	olkar	olkar	5	1	1	us	m
+paper	f72v2.27#1	oeedaly	oeedaly	oeedaly	7	0	0		
+paper	f72v2.28#1	cheosy	cheosy	Ceosy	5	0	0		
+paper	f72v2.29#1	ofcheay	ofcheay	ofCeay	6	0	0		
+paper	f72v2.30#1	yteedy	yteedy	yteedy	6	1	1	ar	
+paper	f72v2.31#1	o[n:r]aiin	onaiin	onaiin	6	0	0		
+paper	f72v2.32#1	okeorar	okeorar	okeorar	7	0	0		
+paper	f72v1.2#1	oeeoty	oeeoty	oeeoty	6	0	0		
+paper	f72v1.3#1	octhy	octhy	oTy	3	1	1	bt	
+paper	f72v1.4#1	oteoly	oteoly	oteoly	6	1	1	up	
+paper	f72v1.5#1	okeoly	okeoly	okeoly	6	1	1	ep	
+paper	f72v1.6#1	oeees	oeees	oeees	5	1	1	dn	
+paper	f72v1.7#1	o{cfh'h}y	oy	oy	2	1	1	dt	
+paper	f72v1.8#1	oees	oees	oees	4	1	1	dt	
+paper	f72v1.9#1	okeeoly	okeeoly	okeeoly	7	0	0		
+paper	f72v1.10#1	odal	odal	odal	4	2	2	da tn	
+paper	f72v1.11#1	aiinod	aiinod	aiinod	6	0	0		
+paper	f72v1.13#1	oteod	oteod	oteod	5	1	1	un	
+paper	f72v1.14#1	yteod	yteod	yteod	5	1	1	an	
+paper	f72v1.16#1	okal	okal	okal	4	1	1	en	l
+paper	f72v1.17#1	ytaly	ytaly	ytaly	5	1	1	aa	
+paper	f72v1.18#1	oeeeos	oeeeos	oeeeos	6	1	1	dx	
+paper	f72v1.19#1	oteofy	oteofy	oteofy	6	0	0		
+paper	f72v1.20#1	cheoepy	cheoepy	Ceoepy	6	0	0		
+paper	f72v1.21#1	ykeedy	ykeedy	ykeedy	6	1	1	ir	
+paper	f72v1.23#1	oeeoly	oeeoly	oeeoly	6	0	0		
+paper	f72v1.24#1	okydy	okydy	okydy	5	0	0		
+paper	f72v1.25#1	okeey	okeey	okeey	5	1	1	eu	s
+paper	f72v1.26#1	oiiny	oiiny	oiiny	5	1	1	ht	
+paper	f72v1.27#1	oeey	oeey	oeey	4	1	1	du	
+paper	f72v1.28#1	okedy	okedy	okedy	5	1	1	ee	c
+paper	f72v1.29#1	ypaim	ypaim	ypaim	5	0	0		
+paper	f72v1.30#1	okalair	okalair	okalair	7	0	0		
+paper	f72v1.31#1	oeeody	oeeody	oeeody	6	1	1	dd	
+paper	f72v1.32#1	okeol	okeol	okeol	5	1	1	ea	
+paper	f73r.1#1	otaly	otaly	otaly	5	1	1	ua	
+paper	f73r.2#1	chockhy	chockhy	CoKy	4	0	0		
+paper	f73r.3#1	otedy	otedy	otedy	5	1	1	ue	i
+paper	f73r.4#1	yteeody	yteeody	yteeody	7	1	1	ad	
+paper	f73r.6#1	otaly	otaly	otaly	5	1	1	ua	
+paper	f73r.7#1	okeody	okeody	okeody	6	1	1	ei	
+paper	f73r.8#1	oteedyl	oteedyl	oteedyl	7	0	0		
+paper	f73r.9#1	[y:o]keedy	ykeedy	ykeedy	6	1	1	ir	
+paper	f73r.10#1	okeey	okeey	okeey	5	1	1	eu	s
+paper	f73r.11#1	okeedy	okeedy	okeedy	6	1	1	er	r
+paper	f73r.12#1	ykeeory	ykeeory	ykeeory	7	0	0		
+paper	f73r.13#1	oteeosy	oteeosy	oteeosy	7	0	0		
+paper	f73r.14#1	shekal	shekal	Sekal	5	0	0		
+paper	f73r.15#1	oteedyy	oteedyy	oteedyy	7	0	0		
+paper	f73r.16#1	oked[a:o]l	okedal	okedal	6	1	1	es	
+paper	f73r.17#1	chdy	chdy	Cdy	3	1	1	ei	a
+paper	f73r.18#1	dalshey	dalshey	dalSey	6	0	0		
+paper	f73r.19#1	opaiin	opaiin	opaiin	6	1	1	ua	
+paper	f73r.20#1	okeos	okeos	okeos	5	1	1	eo	
+paper	f73r.21#1	otey	otey	otey	4	1	1	ue	v
+paper	f73r.23#1	okary	okary	okary	5	1	1	et	
+paper	f73r.24#1	okeeody	okeeody	okeeody	7	1	1	ed	
+paper	f73r.25#1	oyteedy	oyteedy	oyteedy	7	0	0		
+paper	f73r.26#1	oky	oky	oky	3	1	1	et	p
+paper	f73r.27#1	chefy	chefy	Cefy	4	0	0		
+paper	f73r.28#1	otal	otal	otal	4	1	1	un	l
+paper	f73r.29#1	chek	chek	Cek	3	0	0		
+paper	f73r.30#1	ar	ar	ar	2	0	0		e
+paper	f73r.31#1	kar	kar	kar	3	1	1	is	
+paper	f73r.32#1	okeeos	okeeos	okeeos	6	1	1	ed	
+paper	f73v.1#1	okol	okol	okol	4	1	1	ee	q
+paper	f73v.2#1	oteody	oteody	oteody	6	1	1	ui	
+paper	f73v.3#1	oteedy	oteedy	oteedy	6	1	1	ur	r
+paper	f73v.4#1	eeeody	eeeody	eeeody	6	0	0		
+paper	f73v.6#1	okeody	okeody	okeody	6	1	1	ei	
+paper	f73v.7#1	sheol	sheol	Seol	4	1	1	aa	r
+paper	f73v.8#1	odees	odees	odees	5	1	1	tt	
+paper	f73v.9#1	ee[r:n]y	eery	eery	4	0	0		
+paper	f73v.10#1	okeor	okeor	okeor	5	1	1	ei	
+paper	f73v.11#1	ofals	ofals	ofals	5	1	1	qq	
+paper	f73v.12#1	ykeody	ykeody	ykeody	6	1	1	ii	
+paper	f73v.13#1	oteody	oteody	oteody	6	1	1	ui	
+paper	f73v.14#1	ypaiin	ypaiin	ypaiin	6	0	0		
+paper	f73v.15#1	yfaiin,y	yfaiin	yfaiin	6	0	0		
+paper	f73v.15#2	yfaiin,y	y	y	1	0	0		o
+paper	f73v.16#1	ofcheesy	ofcheesy	ofCeesy	7	1	1	pl	
+paper	f73v.17#1	oraiiny	oraiiny	oraiiny	7	0	0		
+paper	f73v.18#1	ykeeody	ykeeody	ykeeody	7	1	1	id	
+paper	f73v.19#1	okeos	okeos	okeos	5	1	1	eo	
+paper	f73v.20#1	ykeear	ykeear	ykeear	6	1	1	ir	
+paper	f73v.21#1	qokeoly	qokeoly	qokeoly	7	1	1	tp	
+paper	f73v.23#1	otedy	otedy	otedy	5	1	1	ue	i
+paper	f73v.24#1	eeed	eeed	eeed	4	0	0		
+paper	f73v.25#1	oky	oky	oky	3	1	1	et	p
+paper	f73v.27#1	okal	okal	okal	4	1	1	en	l
+paper	f73v.28#1	ykey	ykey	ykey	4	1	1	ie	
+paper	f73v.29#1	ykeee	ykeee	ykeee	5	0	0		
+paper	f73v.30#1	okeod	okeod	okeod	5	1	1	en	
+paper	f73v.31#1	ykey	ykey	ykey	4	1	1	ie	
+paper	f73v.32#1	ypal	ypal	ypal	4	0	0		
+plainZL	f70v2.2#1	otalalg	otalalg	otalalg	7	0	0		
+plainZL	f70v2.3#1	ykary	ykary	ykary	5	1	1	it	
+plainZL	f70v2.5#1	oty	oty	oty	3	1	1	ut	p
+plainZL	f70v2.6#1	oky.ody	oky	oky	3	1	1	et	p
+plainZL	f70v2.6#2	oky.ody	ody	ody	3	2	2	di tt	
+plainZL	f70v2.7#1	oty.ar	oty	oty	3	1	1	ut	p
+plainZL	f70v2.7#2	oty.ar	ar	ar	2	0	0		e
+plainZL	f70v2.8#1	okala	okala	okala	5	0	0		
+plainZL	f70v2.9#1	otody	otody	otody	5	1	1	um	
+plainZL	f70v2.10#1	otald	otald	otald	5	0	0		
+plainZL	f70v2.11#1	otaldar	otaldar	otaldar	7	0	0		
+plainZL	f70v2.12#1	okody	okody	okody	5	1	1	em	
+plainZL	f70v2.13#1	opysam	opysam	opysam	6	0	0		
+plainZL	f70v2.14#1	ch{ckhh}y	chckhhy	CKhy	4	0	0		
+plainZL	f70v2.15#1	otaly	otaly	otaly	5	1	1	ua	
+plainZL	f70v2.16#1	otal.arar	otal	otal	4	1	1	un	l
+plainZL	f70v2.16#2	otal.arar	arar	arar	4	1	1	ts	
+plainZL	f70v2.17#1	otaldy	otaldy	otaldy	6	0	0		
+plainZL	f70v2.18#1	okeoly	okeoly	okeoly	6	1	1	ep	
+plainZL	f70v2.19#1	okydy	okydy	okydy	5	0	0		
+plainZL	f70v2.22#1	otar.am	otar	otar	4	1	1	us	m
+plainZL	f70v2.22#2	otar.am	am	am	2	0	0		o
+plainZL	f70v2.23#1	otar,al	otar	otar	4	1	1	us	m
+plainZL	f70v2.23#2	otar,al	al	al	2	0	0		o
+plainZL	f70v2.24#1	otalar	otalar	otalar	6	0	0		
+plainZL	f70v2.25#1	otalam	otalam	otalam	6	0	0		
+plainZL	f70v2.26#1	dolaram	dolaram	dolaram	7	0	0		
+plainZL	f70v2.27#1	okaram	okaram	okaram	6	0	0		
+plainZL	f70v2.28#1	oteosal	oteosal	oteosal	7	0	0		
+plainZL	f70v2.29#1	salols	salols	salols	6	1	1	iq	
+plainZL	f70v2.30#1	okaldal	okaldal	okaldal	7	0	0		
+plainZL	f70v2.31#1	ykolaiin	ykolaiin	ykolaiin	8	0	0		
+plainZL	f70v2.33#1	otolal	otolal	otolal	6	0	0		
+plainZL	f70v1.2#1	otalchy.tar.am.dy	otalchy	otalCy	6	0	0		
+plainZL	f70v1.2#2	otalchy.tar.am.dy	tar	tar	3	1	1	rs	
+plainZL	f70v1.2#3	otalchy.tar.am.dy	am	am	2	0	0		o
+plainZL	f70v1.2#4	otalchy.tar.am.dy	dy	dy	2	1	1	mt	n
+plainZL	f70v1.3#1	opchey.sal	opchey	opCey	5	1	1	ne	
+plainZL	f70v1.3#2	opchey.sal	sal	sal	3	1	1	mn	
+plainZL	f70v1.4#1	otakaizan	otakaizan	otakaizan	9	0	0		
+plainZL	f70v1.5#1	okalal	okalal	okalal	6	0	0		
+plainZL	f70v1.6#1	otaly	otaly	otaly	5	1	1	ua	
+plainZL	f70v1.7#1	oalcheg	oalcheg	oalCeg	6	0	0		
+plainZL	f70v1.8#1	otchodals	otchodals	otCodals	8	0	0		
+plainZL	f70v1.9#1	okolshy	okolshy	okolSy	6	0	0		
+plainZL	f70v1.10#1	otshshdy	otshshdy	otSSdy	6	0	0		
+plainZL	f70v1.11#1	otal.ypsharal	otal	otal	4	1	1	un	l
+plainZL	f70v1.11#2	otal.ypsharal	ypsharal	ypSaral	7	0	0		
+plainZL	f70v1.13#1	okoly	okoly	okoly	5	1	1	ed	
+plainZL	f70v1.14#1	otalaiin	otalaiin	otalaiin	8	0	0		
+plainZL	f70v1.15#1	oteo.alals.araly	oteo	oteo	4	1	1	uu	
+plainZL	f70v1.15#2	oteo.alals.araly	alals	alals	5	1	1	aq	
+plainZL	f70v1.15#3	oteo.alals.araly	araly	araly	5	1	1	ta	
+plainZL	f70v1.16#1	oteoeey.otal.okealar	oteoeey	oteoeey	7	0	0		
+plainZL	f70v1.16#2	oteoeey.otal.okealar	otal	otal	4	1	1	un	l
+plainZL	f70v1.16#3	oteoeey.otal.okealar	okealar	okealar	7	0	0		
+plainZL	f70v1.17#1	otear.araydy	otear	otear	5	1	1	ue	
+plainZL	f70v1.17#2	otear.araydy	araydy	araydy	6	0	0		
+plainZL	f71r.2#1	oteos.arar	oteos	oteos	5	1	1	uo	
+plainZL	f71r.2#2	oteos.arar	arar	arar	4	1	1	ts	
+plainZL	f71r.3#1	okldam	okldam	okldam	6	0	0		
+plainZL	f71r.4#1	oteoaldy	oteoaldy	oteoaldy	8	0	0		
+plainZL	f71r.5#1	oteolar	oteolar	oteolar	7	0	0		
+plainZL	f71r.6#1	okeoaly	okeoaly	okeoaly	7	0	0		
+plainZL	f71r.7#1	otaleky	otaleky	otaleky	7	0	0		
+plainZL	f71r.8#1	otalsar	otalsar	otalsar	7	0	0		
+plainZL	f71r.9#1	cheary	cheary	Ceary	5	0	0		
+plainZL	f71r.10#1	oteotey.rary	oteotey	oteotey	7	0	0		
+plainZL	f71r.10#2	oteotey.rary	rary	rary	4	1	1	ot	
+plainZL	f71r.11#1	otalaly	otalaly	otalaly	7	0	0		
+plainZL	f71r.13#1	otolchdy	otolchdy	otolCdy	7	0	0		
+plainZL	f71r.14#1	otoloaram	otoloaram	otoloaram	9	0	0		
+plainZL	f71r.15#1	oteeol	oteeol	oteeol	6	1	1	uu	
+plainZL	f71r.16#1	otolchd	otolchd	otolCd	6	0	0		
+plainZL	f71r.17#1	otaldar	otaldar	otaldar	7	0	0		
+plainZL	f71v.2#1	char.arom	char	Car	3	1	1	es	
+plainZL	f71v.2#2	char.arom	arom	arom	4	1	1	tt	
+plainZL	f71v.3#1	chfaly	chfaly	Cfaly	5	0	0		
+plainZL	f71v.4#1	okolar	okolar	okolar	6	0	0		
+plainZL	f71v.5#1	otchody	otchody	otCody	6	1	1	rm	
+plainZL	f71v.6#1	alcphy	alcphy	alPy	4	0	0		
+plainZL	f71v.7#1	otaiin	otaiin	otaiin	6	1	1	ua	t
+plainZL	f71v.8#1	okaraiin	okaraiin	okaraiin	8	0	0		
+plainZL	f71v.9#1	otar.ar,aly	otar	otar	4	1	1	us	m
+plainZL	f71v.9#2	otar.ar,aly	ar	ar	2	0	0		e
+plainZL	f71v.9#3	otar.ar,aly	aly	aly	3	1	1	at	
+plainZL	f71v.10#1	opalar.am.dan	opalar	opalar	6	0	0		
+plainZL	f71v.10#2	opalar.am.dan	am	am	2	0	0		o
+plainZL	f71v.10#3	opalar.am.dan	dan	dan	3	1	1	ms	
+plainZL	f71v.11#1	opalor.ar	opalor	opalor	6	0	0		
+plainZL	f71v.11#2	opalor.ar	ar	ar	2	0	0		e
+plainZL	f71v.13#1	ofa{if}om	ofaifom	ofaifom	7	0	0		
+plainZL	f71v.14#1	otalody	otalody	otalody	7	0	0		
+plainZL	f71v.15#1	otalaiin	otalaiin	otalaiin	8	0	0		
+plainZL	f71v.16#1	otar.sh[a:o]r	otar	otar	4	1	1	us	m
+plainZL	f71v.17#1	sholshdy	sholshdy	SolSdy	6	0	0		
+plainZL	f72r1.3#1	chdaiirdainy	chdaiirdainy	Cdaiirdainy	11	0	0		
+plainZL	f72r1.4#1	oaiin,ar,ary	oaiin	oaiin	5	1	1	da	
+plainZL	f72r1.4#2	oaiin,ar,ary	ar	ar	2	0	0		e
+plainZL	f72r1.4#3	oaiin,ar,ary	ary	ary	3	1	1	tt	
+plainZL	f72r1.5#1	okalam	okalam	okalam	6	0	0		
+plainZL	f72r1.6#1	ytalshdy	ytalshdy	ytalSdy	7	0	0		
+plainZL	f72r1.7#1	char.alif	char	Car	3	1	1	es	
+plainZL	f72r1.7#2	char.alif	alif	alif	4	0	0		
+plainZL	f72r1.8#1	otaraldy	otaraldy	otaraldy	8	0	0		
+plainZL	f72r1.9#1	otaiin.otain	otaiin	otaiin	6	1	1	ua	t
+plainZL	f72r1.9#2	otaiin.otain	otain	otain	5	1	1	ue	u
+plainZL	f72r1.10#1	otalef,ys.ainam	otalef	otalef	6	0	0		
+plainZL	f72r1.10#2	otalef,ys.ainam	ys	ys	2	1	1	cr	
+plainZL	f72r1.10#3	otalef,ys.ainam	ainam	ainam	5	0	0		
+plainZL	f72r1.11#1	ochol,sharam	ochol	oCol	4	1	1	ce	
+plainZL	f72r1.11#2	ochol,sharam	sharam	Saram	5	0	0		
+plainZL	f72r1.13#1	ofaralar	ofaralar	ofaralar	8	0	0		
+plainZL	f72r1.14#1	otchoshy	otchoshy	otCoSy	6	0	0		
+plainZL	f72r1.15#1	otchdal	otchdal	otCdal	6	1	1	ra	
+plainZL	f72r1.16#1	okeey.ary	okeey	okeey	5	1	1	eu	s
+plainZL	f72r1.16#2	okeey.ary	ary	ary	3	1	1	tt	
+plainZL	f72r1.17#1	otainy	otainy	otainy	6	0	0		
+plainZL	f72r2.1#1	ofchdamy	ofchdamy	ofCdamy	7	0	0		
+plainZL	f72r2.2#1	oklairdy	oklairdy	oklairdy	8	0	0		
+plainZL	f72r2.3#1	okaram	okaram	okaram	6	0	0		
+plainZL	f72r2.4#1	okairy	okairy	okairy	6	0	0		
+plainZL	f72r2.5#1	okealar	okealar	okealar	7	0	0		
+plainZL	f72r2.7#1	otaraldy	otaraldy	otaraldy	8	0	0		
+plainZL	f72r2.8#1	okalar	okalar	okalar	6	0	0		
+plainZL	f72r2.9#1	okal	okal	okal	4	1	1	en	l
+plainZL	f72r2.10#1	okaly	okaly	okaly	5	1	1	ea	
+plainZL	f72r2.11#1	okal	okal	okal	4	1	1	en	l
+plainZL	f72r2.12#1	okeey.ary	okeey	okeey	5	1	1	eu	s
+plainZL	f72r2.12#2	okeey.ary	ary	ary	3	1	1	tt	
+plainZL	f72r2.13#1	oteeary	oteeary	oteeary	7	0	0		
+plainZL	f72r2.14#1	otair,dy	otair	otair	5	1	1	ua	
+plainZL	f72r2.14#2	otair,dy	dy	dy	2	1	1	mt	n
+plainZL	f72r2.15#1	okaircham	okaircham	okairCam	8	0	0		
+plainZL	f72r2.16#1	okeal	okeal	okeal	5	1	1	eu	
+plainZL	f72r2.17#1	otar{cr}	otarcr	otarcr	6	0	0		
+plainZL	f72r2.18#1	okaly	okaly	okaly	5	1	1	ea	
+plainZL	f72r2.19#1	orary	orary	orary	5	1	1	st	
+plainZL	f72r2.20#1	okyd	okyd	okyd	4	0	0		
+plainZL	f72r2.21#1	otolam	otolam	otolam	6	0	0		
+plainZL	f72r2.23#1	otal	otal	otal	4	1	1	un	l
+plainZL	f72r2.24#1	ralal	ralal	ralal	5	0	0		
+plainZL	f72r2.25#1	okam	okam	okam	4	1	1	et	
+plainZL	f72r2.26#1	otalshy	otalshy	otalSy	6	0	0		
+plainZL	f72r2.27#1	okaldy	okaldy	okaldy	6	0	0		
+plainZL	f72r2.28#1	chosar	chosar	Cosar	5	0	0		
+plainZL	f72r2.29#1	otam	otam	otam	4	1	1	ut	
+plainZL	f72r2.30#1	ainaly	ainaly	ainaly	6	0	0		
+plainZL	f72r2.31#1	okarcham	okarcham	okarCam	7	0	0		
+plainZL	f72r3.2#1	olkalaiin	olkalaiin	olkalaiin	9	0	0		
+plainZL	f72r3.3#1	olalsy	olalsy	olalsy	6	1	1	ez	
+plainZL	f72r3.4#1	oraiinam	oraiinam	oraiinam	8	0	0		
+plainZL	f72r3.5#1	osarsheeeo	osarsheeeo	osarSeeeo	9	0	0		
+plainZL	f72r3.7#2	opoiiin[o:?]in.al,[ch:a]es	al	al	2	0	0		o
+plainZL	f72r3.8#1	ypaiin.alaly	ypaiin	ypaiin	6	0	0		
+plainZL	f72r3.8#2	ypaiin.alaly	alaly	alaly	5	1	1	aa	
+plainZL	f72r3.9#1	oteey,daiin	oteey	oteey	5	1	1	uu	s
+plainZL	f72r3.9#2	oteey,daiin	daiin	daiin	5	2	2	ma vq	n
+plainZL	f72r3.10#1	oeeodaiin	oeeodaiin	oeeodaiin	9	0	0		
+plainZL	f72r3.11#1	ofsholdy	ofsholdy	ofSoldy	7	0	0		
+plainZL	f72r3.12#1	opoeey.okaiin	opoeey	opoeey	6	0	0		
+plainZL	f72r3.12#2	opoeey.okaiin	okaiin	okaiin	6	1	1	ea	t
+plainZL	f72r3.13#1	ykolairol	ykolairol	ykolairol	9	0	0		
+plainZL	f72r3.15#1	oralkam	oralkam	oralkam	7	0	0		
+plainZL	f72r3.16#1	ytairal	ytairal	ytairal	7	0	0		
+plainZL	f72r3.18#1	ory	ory	ory	3	2	2	dy st	
+plainZL	f72r3.19#1	ochey,fydy	ochey	oCey	4	1	1	ce	
+plainZL	f72r3.19#2	ochey,fydy	fydy	fydy	4	0	0		
+plainZL	f72r3.20#2	of???.o.eeesaly	o	o	1	0	0		
+plainZL	f72r3.20#3	of???.o.eeesaly	eeesaly	eeesaly	7	0	0		
+plainZL	f72r3.21#1	ykaraiin.airal	ykaraiin	ykaraiin	8	0	0		
+plainZL	f72r3.21#2	ykaraiin.airal	airal	airal	5	1	1	qn	
+plainZL	f72r3.22#1	okalar	okalar	okalar	6	0	0		
+plainZL	f72r3.23#1	orara	orara	orara	5	0	0		
+plainZL	f72r3.24#1	olaiin.ola{ikh}y	olaiin	olaiin	6	1	1	ea	
+plainZL	f72r3.24#2	olaiin.ola{ikh}y	olaikhy	olaikhy	7	0	0		
+plainZL	f72r3.25#1	olfsheoral	olfsheoral	olfSeoral	9	0	0		
+plainZL	f72r3.27#1	opalal	opalal	opalal	6	0	0		
+plainZL	f72r3.28#1	yfary	yfary	yfary	5	0	0		
+plainZL	f72r3.29#1	oraiiral	oraiiral	oraiiral	8	0	0		
+plainZL	f72r3.30#1	ytoar.shar	ytoar	ytoar	5	0	0		
+plainZL	f72r3.30#2	ytoar.shar	shar	Sar	3	1	1	as	g
+plainZL	f72r3.31#1	octho	octho	oTo	3	1	1	bi	
+plainZL	f72r3.32#1	aral	aral	aral	4	1	1	tn	
+plainZL	f72r3.33#1	oletal	oletal	oletal	6	0	0		
+plainZL	f72v3.2#1	ocham	ocham	oCam	4	1	1	ct	
+plainZL	f72v3.3#1	orchey	orchey	orCey	5	1	1	ge	
+plainZL	f72v3.4#1	okam	okam	okam	4	1	1	et	
+plainZL	f72v3.5#1	okey	okey	okey	4	1	1	ee	v
+plainZL	f72v3.6#1	otcheody	otcheody	otCeody	7	1	1	ri	
+plainZL	f72v3.7#1	okyeeshy	okyeeshy	okyeeSy	7	0	0		
+plainZL	f72v3.9#1	okaly	okaly	okaly	5	1	1	ea	
+plainZL	f72v3.11#1	ofalals	ofalals	ofalals	7	0	0		
+plainZL	f72v3.12#1	sheeos.o{cfhh}y	sheeos	Seeos	5	1	1	ad	
+plainZL	f72v3.12#2	sheeos.o{cfhh}y	ocfhhy	oFhy	4	0	0		
+plainZL	f72v3.13#1	daiin,chepy	daiin	daiin	5	2	2	ma vq	n
+plainZL	f72v3.13#2	daiin,chepy	chepy	Cepy	4	0	0		
+plainZL	f72v3.14#1	oteey.deeal	oteey	oteey	5	1	1	uu	s
+plainZL	f72v3.14#2	oteey.deeal	deeal	deeal	5	1	1	mm	
+plainZL	f72v3.15#1	chealpy	chealpy	Cealpy	6	0	0		
+plainZL	f72v3.16#1	okeeol	okeeol	okeeol	6	1	1	eu	
+plainZL	f72v3.17#1	okaly	okaly	okaly	5	1	1	ea	
+plainZL	f72v3.18#1	okaldy	okaldy	okaldy	6	0	0		
+plainZL	f72v3.19#1	okeolyd	okeolyd	okeolyd	7	0	0		
+plainZL	f72v3.21#1	choleey	choleey	Coleey	6	0	0		
+plainZL	f72v3.22#1	oky	oky	oky	3	1	1	et	p
+plainZL	f72v3.23#1	ch{cthh}y	chcthhy	CThy	4	0	0		
+plainZL	f72v3.24#1	laly	laly	laly	4	1	1	ma	
+plainZL	f72v3.25#1	oeedy	oeedy	oeedy	5	1	1	dr	
+plainZL	f72v3.26#1	odairan	odairan	odairan	7	0	0		
+plainZL	f72v3.27#1	okary	okary	okary	5	1	1	et	
+plainZL	f72v3.28#1	oeesaiin	oeesaiin	oeesaiin	8	0	0		
+plainZL	f72v3.29#1	oteesed	oteesed	oteesed	7	0	0		
+plainZL	f72v3.30#1	opal	opal	opal	4	1	1	un	
+plainZL	f72v3.31#1	otaly	otaly	otaly	5	1	1	ua	
+plainZL	f72v3.32#1	otaly,yty	otaly	otaly	5	1	1	ua	
+plainZL	f72v3.32#2	otaly,yty	yty	yty	3	1	1	at	
+plainZL	f72v2.2#1	oeedey	oeedey	oeedey	6	0	0		
+plainZL	f72v2.3#1	oeeodaiin	oeeodaiin	oeeodaiin	9	0	0		
+plainZL	f72v2.4#1	okeoram	okeoram	okeoram	7	0	0		
+plainZL	f72v2.5#1	air,aim	air	air	3	0	0		o
+plainZL	f72v2.5#2	air,aim	aim	aim	3	0	0		
+plainZL	f72v2.6#1	oshesy	oshesy	oSesy	5	1	1	fc	
+plainZL	f72v2.8#1	cheoetey	cheoetey	Ceoetey	7	0	0		
+plainZL	f72v2.10#1	sheoeky	sheoeky	Seoeky	6	0	0		
+plainZL	f72v2.11#1	oteodar	oteodar	oteodar	7	0	0		
+plainZL	f72v2.12#1	ofchdysd	ofchdysd	ofCdysd	7	0	0		
+plainZL	f72v2.13#1	oteoyd	oteoyd	oteoyd	6	0	0		
+plainZL	f72v2.14#1	yteody	yteody	yteody	6	1	1	ai	
+plainZL	f72v2.15#1	okeody	okeody	okeody	6	1	1	ei	
+plainZL	f72v2.16#1	okeoldy	okeoldy	okeoldy	7	0	0		
+plainZL	f72v2.17#1	ykeeor	ykeeor	ykeeor	6	1	1	ir	
+plainZL	f72v2.19#1	cheoldy	cheoldy	Ceoldy	6	0	0		
+plainZL	f72v2.22#1	ockhol	ockhol	oKol	4	1	1	le	
+plainZL	f72v2.23#1	oeedy	oeedy	oeedy	5	1	1	dr	
+plainZL	f72v2.24#1	opalg	opalg	opalg	5	0	0		
+plainZL	f72v2.25#1	okeeom	okeeom	okeeom	6	0	0		
+plainZL	f72v2.26#1	olkar	olkar	olkar	5	1	1	us	m
+plainZL	f72v2.27#1	oeedaly	oeedaly	oeedaly	7	0	0		
+plainZL	f72v2.28#1	cheosy	cheosy	Ceosy	5	0	0		
+plainZL	f72v2.29#1	ofcheay	ofcheay	ofCeay	6	0	0		
+plainZL	f72v2.30#1	yteedy	yteedy	yteedy	6	1	1	ar	
+plainZL	f72v2.32#1	okeorar	okeorar	okeorar	7	0	0		
+plainZL	f72v1.2#1	oeeoty	oeeoty	oeeoty	6	0	0		
+plainZL	f72v1.3#1	octhy	octhy	oTy	3	1	1	bt	
+plainZL	f72v1.4#1	oteoly	oteoly	oteoly	6	1	1	up	
+plainZL	f72v1.5#1	okeoly	okeoly	okeoly	6	1	1	ep	
+plainZL	f72v1.6#1	oeees	oeees	oeees	5	1	1	dn	
+plainZL	f72v1.8#1	oees	oees	oees	4	1	1	dt	
+plainZL	f72v1.9#1	okeeoly	okeeoly	okeeoly	7	0	0		
+plainZL	f72v1.10#1	odal	odal	odal	4	2	2	da tn	
+plainZL	f72v1.11#1	aiinod	aiinod	aiinod	6	0	0		
+plainZL	f72v1.13#1	oteod	oteod	oteod	5	1	1	un	
+plainZL	f72v1.14#1	yteod	yteod	yteod	5	1	1	an	
+plainZL	f72v1.16#1	okal	okal	okal	4	1	1	en	l
+plainZL	f72v1.17#1	ytaly	ytaly	ytaly	5	1	1	aa	
+plainZL	f72v1.18#1	oeeeos	oeeeos	oeeeos	6	1	1	dx	
+plainZL	f72v1.19#1	oteofy	oteofy	oteofy	6	0	0		
+plainZL	f72v1.20#1	cheoepy	cheoepy	Ceoepy	6	0	0		
+plainZL	f72v1.21#1	ykeedy	ykeedy	ykeedy	6	1	1	ir	
+plainZL	f72v1.23#1	oeeoly	oeeoly	oeeoly	6	0	0		
+plainZL	f72v1.24#1	okydy	okydy	okydy	5	0	0		
+plainZL	f72v1.25#1	okeey	okeey	okeey	5	1	1	eu	s
+plainZL	f72v1.26#1	oiiny	oiiny	oiiny	5	1	1	ht	
+plainZL	f72v1.27#1	oeey	oeey	oeey	4	1	1	du	
+plainZL	f72v1.28#1	okedy	okedy	okedy	5	1	1	ee	c
+plainZL	f72v1.29#1	ypaim	ypaim	ypaim	5	0	0		
+plainZL	f72v1.30#1	okalair	okalair	okalair	7	0	0		
+plainZL	f72v1.31#1	oeeody	oeeody	oeeody	6	1	1	dd	
+plainZL	f72v1.32#1	okeol	okeol	okeol	5	1	1	ea	
+plainZL	f73r.1#1	otaly	otaly	otaly	5	1	1	ua	
+plainZL	f73r.2#1	chockhy	chockhy	CoKy	4	0	0		
+plainZL	f73r.3#1	otedy	otedy	otedy	5	1	1	ue	i
+plainZL	f73r.4#1	yteeody	yteeody	yteeody	7	1	1	ad	
+plainZL	f73r.6#1	otaly	otaly	otaly	5	1	1	ua	
+plainZL	f73r.7#1	okeody	okeody	okeody	6	1	1	ei	
+plainZL	f73r.8#1	oteedyl	oteedyl	oteedyl	7	0	0		
+plainZL	f73r.10#1	okeey	okeey	okeey	5	1	1	eu	s
+plainZL	f73r.11#1	okeedy	okeedy	okeedy	6	1	1	er	r
+plainZL	f73r.12#1	ykeeory	ykeeory	ykeeory	7	0	0		
+plainZL	f73r.13#1	oteeosy	oteeosy	oteeosy	7	0	0		
+plainZL	f73r.14#1	shekal	shekal	Sekal	5	0	0		
+plainZL	f73r.15#1	oteedyy	oteedyy	oteedyy	7	0	0		
+plainZL	f73r.17#1	chdy	chdy	Cdy	3	1	1	ei	a
+plainZL	f73r.18#1	dalshey	dalshey	dalSey	6	0	0		
+plainZL	f73r.19#1	opaiin	opaiin	opaiin	6	1	1	ua	
+plainZL	f73r.20#1	okeos	okeos	okeos	5	1	1	eo	
+plainZL	f73r.21#1	otey	otey	otey	4	1	1	ue	v
+plainZL	f73r.23#1	okary	okary	okary	5	1	1	et	
+plainZL	f73r.24#1	okeeody	okeeody	okeeody	7	1	1	ed	
+plainZL	f73r.25#1	oyteedy	oyteedy	oyteedy	7	0	0		
+plainZL	f73r.26#1	oky	oky	oky	3	1	1	et	p
+plainZL	f73r.27#1	chefy	chefy	Cefy	4	0	0		
+plainZL	f73r.28#1	otal	otal	otal	4	1	1	un	l
+plainZL	f73r.29#1	chek	chek	Cek	3	0	0		
+plainZL	f73r.30#1	ar	ar	ar	2	0	0		e
+plainZL	f73r.31#1	kar	kar	kar	3	1	1	is	
+plainZL	f73r.32#1	okeeos	okeeos	okeeos	6	1	1	ed	
+plainZL	f73v.1#1	okol	okol	okol	4	1	1	ee	q
+plainZL	f73v.2#1	oteody	oteody	oteody	6	1	1	ui	
+plainZL	f73v.3#1	oteedy	oteedy	oteedy	6	1	1	ur	r
+plainZL	f73v.4#1	eeeody	eeeody	eeeody	6	0	0		
+plainZL	f73v.6#1	okeody	okeody	okeody	6	1	1	ei	
+plainZL	f73v.7#1	sheol	sheol	Seol	4	1	1	aa	r
+plainZL	f73v.8#1	odees	odees	odees	5	1	1	tt	
+plainZL	f73v.10#1	okeor	okeor	okeor	5	1	1	ei	
+plainZL	f73v.11#1	ofals	ofals	ofals	5	1	1	qq	
+plainZL	f73v.12#1	ykeody	ykeody	ykeody	6	1	1	ii	
+plainZL	f73v.13#1	oteody	oteody	oteody	6	1	1	ui	
+plainZL	f73v.14#1	ypaiin	ypaiin	ypaiin	6	0	0		
+plainZL	f73v.15#1	yfaiin,y	yfaiin	yfaiin	6	0	0		
+plainZL	f73v.15#2	yfaiin,y	y	y	1	0	0		o
+plainZL	f73v.16#1	ofcheesy	ofcheesy	ofCeesy	7	1	1	pl	
+plainZL	f73v.17#1	oraiiny	oraiiny	oraiiny	7	0	0		
+plainZL	f73v.18#1	ykeeody	ykeeody	ykeeody	7	1	1	id	
+plainZL	f73v.19#1	okeos	okeos	okeos	5	1	1	eo	
+plainZL	f73v.20#1	ykeear	ykeear	ykeear	6	1	1	ir	
+plainZL	f73v.21#1	qokeoly	qokeoly	qokeoly	7	1	1	tp	
+plainZL	f73v.23#1	otedy	otedy	otedy	5	1	1	ue	i
+plainZL	f73v.24#1	eeed	eeed	eeed	4	0	0		
+plainZL	f73v.25#1	oky	oky	oky	3	1	1	et	p
+plainZL	f73v.27#1	okal	okal	okal	4	1	1	en	l
+plainZL	f73v.28#1	ykey	ykey	ykey	4	1	1	ie	
+plainZL	f73v.29#1	ykeee	ykeee	ykeee	5	0	0		
+plainZL	f73v.30#1	okeod	okeod	okeod	5	1	1	en	
+plainZL	f73v.31#1	ykey	ykey	ykey	4	1	1	ie	
+plainZL	f73v.32#1	ypal	ypal	ypal	4	0	0		
+ZL	f70v2.2	otalalg	otalalg	otalalg	7	0	0		
+ZL	f70v2.3	ykary	ykary	ykary	5	1	1	it	
+ZL	f70v2.5	oty	oty	oty	3	1	1	ut	p
+ZL	f70v2.6	oky.ody	okyody	okyody	6	0	0		
+ZL	f70v2.7	oty.ar	otyar	otyar	5	0	0		
+ZL	f70v2.8	okala	okala	okala	5	0	0		
+ZL	f70v2.9	otody	otody	otody	5	1	1	um	
+ZL	f70v2.10	otald	otald	otald	5	0	0		
+ZL	f70v2.11	otaldar	otaldar	otaldar	7	0	0		
+ZL	f70v2.12	okody	okody	okody	5	1	1	em	
+ZL	f70v2.13	opysam	opysam	opysam	6	0	0		
+ZL	f70v2.14	ch{ckhh}y	chckhhy	CKhy	4	0	0		
+ZL	f70v2.15	otaly	otaly	otaly	5	1	1	ua	
+ZL	f70v2.16	otal.arar	otalarar	otalarar	8	0	0		
+ZL	f70v2.17	otaldy	otaldy	otaldy	6	0	0		
+ZL	f70v2.18	okeoly	okeoly	okeoly	6	1	1	ep	
+ZL	f70v2.19	okydy	okydy	okydy	5	0	0		
+ZL	f70v2.22	otar.am	otaram	otaram	6	0	0		
+ZL	f70v2.23	otar,al	otaral	otaral	6	0	0		
+ZL	f70v2.24	otalar	otalar	otalar	6	0	0		
+ZL	f70v2.25	otalam	otalam	otalam	6	0	0		
+ZL	f70v2.26	dolaram	dolaram	dolaram	7	0	0		
+ZL	f70v2.27	okaram	okaram	okaram	6	0	0		
+ZL	f70v2.28	oteosal	oteosal	oteosal	7	0	0		
+ZL	f70v2.29	salols	salols	salols	6	1	1	iq	
+ZL	f70v2.30	okaldal	okaldal	okaldal	7	0	0		
+ZL	f70v2.31	ykolaiin	ykolaiin	ykolaiin	8	0	0		
+ZL	f70v2.33	otolal	otolal	otolal	6	0	0		
+ZL	f70v1.2	otalchy.tar.am.dy	otalchytaramdy	otalCytaramdy	13	0	0		
+ZL	f70v1.3	opchey.sal	opcheysal	opCeysal	8	0	0		
+ZL	f70v1.4	otakaizan	otakaizan	otakaizan	9	0	0		
+ZL	f70v1.5	okalal	okalal	okalal	6	0	0		
+ZL	f70v1.6	otaly	otaly	otaly	5	1	1	ua	
+ZL	f70v1.7	oalcheg	oalcheg	oalCeg	6	0	0		
+ZL	f70v1.8	otchodals	otchodals	otCodals	8	0	0		
+ZL	f70v1.9	okolshy	okolshy	okolSy	6	0	0		
+ZL	f70v1.10	otshshdy	otshshdy	otSSdy	6	0	0		
+ZL	f70v1.11	otal.ypsharal	otalypsharal	otalypSaral	11	0	0		
+ZL	f70v1.13	okoly	okoly	okoly	5	1	1	ed	
+ZL	f70v1.14	otalaiin	otalaiin	otalaiin	8	0	0		
+ZL	f70v1.15	oteo.alals.araly	oteoalalsaraly	oteoalalsaraly	14	0	0		
+ZL	f70v1.16	oteoeey.otal.okealar	oteoeeyotalokealar	oteoeeyotalokealar	18	0	0		
+ZL	f70v1.17	otear.araydy	oteararaydy	oteararaydy	11	0	0		
+ZL	f71r.2	oteos.arar	oteosarar	oteosarar	9	0	0		
+ZL	f71r.3	okldam	okldam	okldam	6	0	0		
+ZL	f71r.4	oteoaldy	oteoaldy	oteoaldy	8	0	0		
+ZL	f71r.5	oteolar	oteolar	oteolar	7	0	0		
+ZL	f71r.6	okeoaly	okeoaly	okeoaly	7	0	0		
+ZL	f71r.7	otaleky	otaleky	otaleky	7	0	0		
+ZL	f71r.8	otalsar	otalsar	otalsar	7	0	0		
+ZL	f71r.9	cheary	cheary	Ceary	5	0	0		
+ZL	f71r.10	oteotey.rary	oteoteyrary	oteoteyrary	11	0	0		
+ZL	f71r.11	otalaly	otalaly	otalaly	7	0	0		
+ZL	f71r.13	otolchdy	otolchdy	otolCdy	7	0	0		
+ZL	f71r.14	otoloaram	otoloaram	otoloaram	9	0	0		
+ZL	f71r.15	oteeol	oteeol	oteeol	6	1	1	uu	
+ZL	f71r.16	otolchd	otolchd	otolCd	6	0	0		
+ZL	f71r.17	otaldar	otaldar	otaldar	7	0	0		
+ZL	f71v.2	char.arom	chararom	Cararom	7	0	0		
+ZL	f71v.3	chfaly	chfaly	Cfaly	5	0	0		
+ZL	f71v.4	okolar	okolar	okolar	6	0	0		
+ZL	f71v.5	otchody	otchody	otCody	6	1	1	rm	
+ZL	f71v.6	alcphy	alcphy	alPy	4	0	0		
+ZL	f71v.7	otaiin	otaiin	otaiin	6	1	1	ua	t
+ZL	f71v.8	okaraiin	okaraiin	okaraiin	8	0	0		
+ZL	f71v.9	otar.ar,aly	otararaly	otararaly	9	0	0		
+ZL	f71v.10	opalar.am.dan	opalaramdan	opalaramdan	11	0	0		
+ZL	f71v.11	opalor.ar	opalorar	opalorar	8	0	0		
+ZL	f71v.13	ofa{if}om	ofaifom	ofaifom	7	0	0		
+ZL	f71v.14	otalody	otalody	otalody	7	0	0		
+ZL	f71v.15	otalaiin	otalaiin	otalaiin	8	0	0		
+ZL	f71v.17	sholshdy	sholshdy	SolSdy	6	0	0		
+ZL	f72r1.3	chdaiirdainy	chdaiirdainy	Cdaiirdainy	11	0	0		
+ZL	f72r1.4	oaiin,ar,ary	oaiinarary	oaiinarary	10	0	0		
+ZL	f72r1.5	okalam	okalam	okalam	6	0	0		
+ZL	f72r1.6	ytalshdy	ytalshdy	ytalSdy	7	0	0		
+ZL	f72r1.7	char.alif	charalif	Caralif	7	0	0		
+ZL	f72r1.8	otaraldy	otaraldy	otaraldy	8	0	0		
+ZL	f72r1.9	otaiin.otain	otaiinotain	otaiinotain	11	0	0		
+ZL	f72r1.10	otalef,ys.ainam	otalefysainam	otalefysainam	13	0	0		
+ZL	f72r1.11	ochol,sharam	ocholsharam	oColSaram	9	0	0		
+ZL	f72r1.13	ofaralar	ofaralar	ofaralar	8	0	0		
+ZL	f72r1.14	otchoshy	otchoshy	otCoSy	6	0	0		
+ZL	f72r1.15	otchdal	otchdal	otCdal	6	1	1	ra	
+ZL	f72r1.16	okeey.ary	okeeyary	okeeyary	8	0	0		
+ZL	f72r1.17	otainy	otainy	otainy	6	0	0		
+ZL	f72r2.1	ofchdamy	ofchdamy	ofCdamy	7	0	0		
+ZL	f72r2.2	oklairdy	oklairdy	oklairdy	8	0	0		
+ZL	f72r2.3	okaram	okaram	okaram	6	0	0		
+ZL	f72r2.4	okairy	okairy	okairy	6	0	0		
+ZL	f72r2.5	okealar	okealar	okealar	7	0	0		
+ZL	f72r2.7	otaraldy	otaraldy	otaraldy	8	0	0		
+ZL	f72r2.8	okalar	okalar	okalar	6	0	0		
+ZL	f72r2.9	okal	okal	okal	4	1	1	en	l
+ZL	f72r2.10	okaly	okaly	okaly	5	1	1	ea	
+ZL	f72r2.11	okal	okal	okal	4	1	1	en	l
+ZL	f72r2.12	okeey.ary	okeeyary	okeeyary	8	0	0		
+ZL	f72r2.13	oteeary	oteeary	oteeary	7	0	0		
+ZL	f72r2.14	otair,dy	otairdy	otairdy	7	0	0		
+ZL	f72r2.15	okaircham	okaircham	okairCam	8	0	0		
+ZL	f72r2.16	okeal	okeal	okeal	5	1	1	eu	
+ZL	f72r2.17	otar{cr}	otarcr	otarcr	6	0	0		
+ZL	f72r2.18	okaly	okaly	okaly	5	1	1	ea	
+ZL	f72r2.19	orary	orary	orary	5	1	1	st	
+ZL	f72r2.20	okyd	okyd	okyd	4	0	0		
+ZL	f72r2.21	otolam	otolam	otolam	6	0	0		
+ZL	f72r2.23	otal	otal	otal	4	1	1	un	l
+ZL	f72r2.24	ralal	ralal	ralal	5	0	0		
+ZL	f72r2.25	okam	okam	okam	4	1	1	et	
+ZL	f72r2.26	otalshy	otalshy	otalSy	6	0	0		
+ZL	f72r2.27	okaldy	okaldy	okaldy	6	0	0		
+ZL	f72r2.28	chosar	chosar	Cosar	5	0	0		
+ZL	f72r2.29	otam	otam	otam	4	1	1	ut	
+ZL	f72r2.30	ainaly	ainaly	ainaly	6	0	0		
+ZL	f72r2.31	okarcham	okarcham	okarCam	7	0	0		
+ZL	f72r3.2	olkalaiin	olkalaiin	olkalaiin	9	0	0		
+ZL	f72r3.3	olalsy	olalsy	olalsy	6	1	1	ez	
+ZL	f72r3.4	oraiinam	oraiinam	oraiinam	8	0	0		
+ZL	f72r3.5	osarsheeeo	osarsheeeo	osarSeeeo	9	0	0		
+ZL	f72r3.8	ypaiin.alaly	ypaiinalaly	ypaiinalaly	11	0	0		
+ZL	f72r3.9	oteey,daiin	oteeydaiin	oteeydaiin	10	0	0		
+ZL	f72r3.10	oeeodaiin	oeeodaiin	oeeodaiin	9	0	0		
+ZL	f72r3.11	ofsholdy	ofsholdy	ofSoldy	7	0	0		
+ZL	f72r3.12	opoeey.okaiin	opoeeyokaiin	opoeeyokaiin	12	0	0		
+ZL	f72r3.13	ykolairol	ykolairol	ykolairol	9	0	0		
+ZL	f72r3.15	oralkam	oralkam	oralkam	7	0	0		
+ZL	f72r3.16	ytairal	ytairal	ytairal	7	0	0		
+ZL	f72r3.18	ory	ory	ory	3	2	2	dy st	
+ZL	f72r3.19	ochey,fydy	ocheyfydy	oCeyfydy	8	0	0		
+ZL	f72r3.21	ykaraiin.airal	ykaraiinairal	ykaraiinairal	13	0	0		
+ZL	f72r3.22	okalar	okalar	okalar	6	0	0		
+ZL	f72r3.23	orara	orara	orara	5	0	0		
+ZL	f72r3.24	olaiin.ola{ikh}y	olaiinolaikhy	olaiinolaikhy	13	0	0		
+ZL	f72r3.25	olfsheoral	olfsheoral	olfSeoral	9	0	0		
+ZL	f72r3.27	opalal	opalal	opalal	6	0	0		
+ZL	f72r3.28	yfary	yfary	yfary	5	0	0		
+ZL	f72r3.29	oraiiral	oraiiral	oraiiral	8	0	0		
+ZL	f72r3.30	ytoar.shar	ytoarshar	ytoarSar	8	0	0		
+ZL	f72r3.31	octho	octho	oTo	3	1	1	bi	
+ZL	f72r3.32	aral	aral	aral	4	1	1	tn	
+ZL	f72r3.33	oletal	oletal	oletal	6	0	0		
+ZL	f72v3.2	ocham	ocham	oCam	4	1	1	ct	
+ZL	f72v3.3	orchey	orchey	orCey	5	1	1	ge	
+ZL	f72v3.4	okam	okam	okam	4	1	1	et	
+ZL	f72v3.5	okey	okey	okey	4	1	1	ee	v
+ZL	f72v3.6	otcheody	otcheody	otCeody	7	1	1	ri	
+ZL	f72v3.7	okyeeshy	okyeeshy	okyeeSy	7	0	0		
+ZL	f72v3.9	okaly	okaly	okaly	5	1	1	ea	
+ZL	f72v3.11	ofalals	ofalals	ofalals	7	0	0		
+ZL	f72v3.12	sheeos.o{cfhh}y	sheeosocfhhy	SeeosoFhy	9	0	0		
+ZL	f72v3.13	daiin,chepy	daiinchepy	daiinCepy	9	0	0		
+ZL	f72v3.14	oteey.deeal	oteeydeeal	oteeydeeal	10	0	0		
+ZL	f72v3.15	chealpy	chealpy	Cealpy	6	0	0		
+ZL	f72v3.16	okeeol	okeeol	okeeol	6	1	1	eu	
+ZL	f72v3.17	okaly	okaly	okaly	5	1	1	ea	
+ZL	f72v3.18	okaldy	okaldy	okaldy	6	0	0		
+ZL	f72v3.19	okeolyd	okeolyd	okeolyd	7	0	0		
+ZL	f72v3.21	choleey	choleey	Coleey	6	0	0		
+ZL	f72v3.22	oky	oky	oky	3	1	1	et	p
+ZL	f72v3.23	ch{cthh}y	chcthhy	CThy	4	0	0		
+ZL	f72v3.24	laly	laly	laly	4	1	1	ma	
+ZL	f72v3.25	oeedy	oeedy	oeedy	5	1	1	dr	
+ZL	f72v3.26	odairan	odairan	odairan	7	0	0		
+ZL	f72v3.27	okary	okary	okary	5	1	1	et	
+ZL	f72v3.28	oeesaiin	oeesaiin	oeesaiin	8	0	0		
+ZL	f72v3.29	oteesed	oteesed	oteesed	7	0	0		
+ZL	f72v3.30	opal	opal	opal	4	1	1	un	
+ZL	f72v3.31	otaly	otaly	otaly	5	1	1	ua	
+ZL	f72v3.32	otaly,yty	otalyyty	otalyyty	8	0	0		
+ZL	f72v2.2	oeedey	oeedey	oeedey	6	0	0		
+ZL	f72v2.3	oeeodaiin	oeeodaiin	oeeodaiin	9	0	0		
+ZL	f72v2.4	okeoram	okeoram	okeoram	7	0	0		
+ZL	f72v2.5	air,aim	airaim	airaim	6	1	1	qo	
+ZL	f72v2.6	oshesy	oshesy	oSesy	5	1	1	fc	
+ZL	f72v2.8	cheoetey	cheoetey	Ceoetey	7	0	0		
+ZL	f72v2.10	sheoeky	sheoeky	Seoeky	6	0	0		
+ZL	f72v2.11	oteodar	oteodar	oteodar	7	0	0		
+ZL	f72v2.12	ofchdysd	ofchdysd	ofCdysd	7	0	0		
+ZL	f72v2.13	oteoyd	oteoyd	oteoyd	6	0	0		
+ZL	f72v2.14	yteody	yteody	yteody	6	1	1	ai	
+ZL	f72v2.15	okeody	okeody	okeody	6	1	1	ei	
+ZL	f72v2.16	okeoldy	okeoldy	okeoldy	7	0	0		
+ZL	f72v2.17	ykeeor	ykeeor	ykeeor	6	1	1	ir	
+ZL	f72v2.19	cheoldy	cheoldy	Ceoldy	6	0	0		
+ZL	f72v2.22	ockhol	ockhol	oKol	4	1	1	le	
+ZL	f72v2.23	oeedy	oeedy	oeedy	5	1	1	dr	
+ZL	f72v2.24	opalg	opalg	opalg	5	0	0		
+ZL	f72v2.25	okeeom	okeeom	okeeom	6	0	0		
+ZL	f72v2.26	olkar	olkar	olkar	5	1	1	us	m
+ZL	f72v2.27	oeedaly	oeedaly	oeedaly	7	0	0		
+ZL	f72v2.28	cheosy	cheosy	Ceosy	5	0	0		
+ZL	f72v2.29	ofcheay	ofcheay	ofCeay	6	0	0		
+ZL	f72v2.30	yteedy	yteedy	yteedy	6	1	1	ar	
+ZL	f72v2.32	okeorar	okeorar	okeorar	7	0	0		
+ZL	f72v1.2	oeeoty	oeeoty	oeeoty	6	0	0		
+ZL	f72v1.3	octhy	octhy	oTy	3	1	1	bt	
+ZL	f72v1.4	oteoly	oteoly	oteoly	6	1	1	up	
+ZL	f72v1.5	okeoly	okeoly	okeoly	6	1	1	ep	
+ZL	f72v1.6	oeees	oeees	oeees	5	1	1	dn	
+ZL	f72v1.8	oees	oees	oees	4	1	1	dt	
+ZL	f72v1.9	okeeoly	okeeoly	okeeoly	7	0	0		
+ZL	f72v1.10	odal	odal	odal	4	2	2	da tn	
+ZL	f72v1.11	aiinod	aiinod	aiinod	6	0	0		
+ZL	f72v1.13	oteod	oteod	oteod	5	1	1	un	
+ZL	f72v1.14	yteod	yteod	yteod	5	1	1	an	
+ZL	f72v1.16	okal	okal	okal	4	1	1	en	l
+ZL	f72v1.17	ytaly	ytaly	ytaly	5	1	1	aa	
+ZL	f72v1.18	oeeeos	oeeeos	oeeeos	6	1	1	dx	
+ZL	f72v1.19	oteofy	oteofy	oteofy	6	0	0		
+ZL	f72v1.20	cheoepy	cheoepy	Ceoepy	6	0	0		
+ZL	f72v1.21	ykeedy	ykeedy	ykeedy	6	1	1	ir	
+ZL	f72v1.23	oeeoly	oeeoly	oeeoly	6	0	0		
+ZL	f72v1.24	okydy	okydy	okydy	5	0	0		
+ZL	f72v1.25	okeey	okeey	okeey	5	1	1	eu	s
+ZL	f72v1.26	oiiny	oiiny	oiiny	5	1	1	ht	
+ZL	f72v1.27	oeey	oeey	oeey	4	1	1	du	
+ZL	f72v1.28	okedy	okedy	okedy	5	1	1	ee	c
+ZL	f72v1.29	ypaim	ypaim	ypaim	5	0	0		
+ZL	f72v1.30	okalair	okalair	okalair	7	0	0		
+ZL	f72v1.31	oeeody	oeeody	oeeody	6	1	1	dd	
+ZL	f72v1.32	okeol	okeol	okeol	5	1	1	ea	
+ZL	f73r.1	otaly	otaly	otaly	5	1	1	ua	
+ZL	f73r.2	chockhy	chockhy	CoKy	4	0	0		
+ZL	f73r.3	otedy	otedy	otedy	5	1	1	ue	i
+ZL	f73r.4	yteeody	yteeody	yteeody	7	1	1	ad	
+ZL	f73r.6	otaly	otaly	otaly	5	1	1	ua	
+ZL	f73r.7	okeody	okeody	okeody	6	1	1	ei	
+ZL	f73r.8	oteedyl	oteedyl	oteedyl	7	0	0		
+ZL	f73r.10	okeey	okeey	okeey	5	1	1	eu	s
+ZL	f73r.11	okeedy	okeedy	okeedy	6	1	1	er	r
+ZL	f73r.12	ykeeory	ykeeory	ykeeory	7	0	0		
+ZL	f73r.13	oteeosy	oteeosy	oteeosy	7	0	0		
+ZL	f73r.14	shekal	shekal	Sekal	5	0	0		
+ZL	f73r.15	oteedyy	oteedyy	oteedyy	7	0	0		
+ZL	f73r.17	chdy	chdy	Cdy	3	1	1	ei	a
+ZL	f73r.18	dalshey	dalshey	dalSey	6	0	0		
+ZL	f73r.19	opaiin	opaiin	opaiin	6	1	1	ua	
+ZL	f73r.20	okeos	okeos	okeos	5	1	1	eo	
+ZL	f73r.21	otey	otey	otey	4	1	1	ue	v
+ZL	f73r.23	okary	okary	okary	5	1	1	et	
+ZL	f73r.24	okeeody	okeeody	okeeody	7	1	1	ed	
+ZL	f73r.25	oyteedy	oyteedy	oyteedy	7	0	0		
+ZL	f73r.26	oky	oky	oky	3	1	1	et	p
+ZL	f73r.27	chefy	chefy	Cefy	4	0	0		
+ZL	f73r.28	otal	otal	otal	4	1	1	un	l
+ZL	f73r.29	chek	chek	Cek	3	0	0		
+ZL	f73r.30	ar	ar	ar	2	0	0		e
+ZL	f73r.31	kar	kar	kar	3	1	1	is	
+ZL	f73r.32	okeeos	okeeos	okeeos	6	1	1	ed	
+ZL	f73v.1	okol	okol	okol	4	1	1	ee	q
+ZL	f73v.2	oteody	oteody	oteody	6	1	1	ui	
+ZL	f73v.3	oteedy	oteedy	oteedy	6	1	1	ur	r
+ZL	f73v.4	eeeody	eeeody	eeeody	6	0	0		
+ZL	f73v.6	okeody	okeody	okeody	6	1	1	ei	
+ZL	f73v.7	sheol	sheol	Seol	4	1	1	aa	r
+ZL	f73v.8	odees	odees	odees	5	1	1	tt	
+ZL	f73v.10	okeor	okeor	okeor	5	1	1	ei	
+ZL	f73v.11	ofals	ofals	ofals	5	1	1	qq	
+ZL	f73v.12	ykeody	ykeody	ykeody	6	1	1	ii	
+ZL	f73v.13	oteody	oteody	oteody	6	1	1	ui	
+ZL	f73v.14	ypaiin	ypaiin	ypaiin	6	0	0		
+ZL	f73v.15	yfaiin,y	yfaiiny	yfaiiny	7	0	0		
+ZL	f73v.16	ofcheesy	ofcheesy	ofCeesy	7	1	1	pl	
+ZL	f73v.17	oraiiny	oraiiny	oraiiny	7	0	0		
+ZL	f73v.18	ykeeody	ykeeody	ykeeody	7	1	1	id	
+ZL	f73v.19	okeos	okeos	okeos	5	1	1	eo	
+ZL	f73v.20	ykeear	ykeear	ykeear	6	1	1	ir	
+ZL	f73v.21	qokeoly	qokeoly	qokeoly	7	1	1	tp	
+ZL	f73v.23	otedy	otedy	otedy	5	1	1	ue	i
+ZL	f73v.24	eeed	eeed	eeed	4	0	0		
+ZL	f73v.25	oky	oky	oky	3	1	1	et	p
+ZL	f73v.27	okal	okal	okal	4	1	1	en	l
+ZL	f73v.28	ykey	ykey	ykey	4	1	1	ie	
+ZL	f73v.29	ykeee	ykeee	ykeee	5	0	0		
+ZL	f73v.30	okeod	okeod	okeod	5	1	1	en	
+ZL	f73v.31	ykey	ykey	ykey	4	1	1	ie	
+ZL	f73v.32	ypal	ypal	ypal	4	0	0		
+paperIT	f70v2.2#1	otalalg	otalalg	otalalg	7	0	0		
+paperIT	f70v2.3#1	okasy	okasy	okasy	5	0	0		
+paperIT	f70v2.4#1	otar	otar	otar	4	1	1	us	m
+paperIT	f70v2.5#1	oty	oty	oty	3	1	1	ut	p
+paperIT	f70v2.6#1	oky.ody	oky	oky	3	1	1	et	p
+paperIT	f70v2.6#2	oky.ody	ody	ody	3	2	2	di tt	
+paperIT	f70v2.7#1	oty.or	oty	oty	3	1	1	ut	p
+paperIT	f70v2.7#2	oty.or	or	or	2	1	1	dc	a
+paperIT	f70v2.8#1	okaly	okaly	okaly	5	1	1	ea	
+paperIT	f70v2.9#1	otody	otody	otody	5	1	1	um	
+paperIT	f70v2.10#1	otald	otald	otald	5	0	0		
+paperIT	f70v2.11#1	otal.dar	otal	otal	4	1	1	un	l
+paperIT	f70v2.11#2	otal.dar	dar	dar	3	2	2	ms vc	e
+paperIT	f70v2.12#1	okody	okody	okody	5	1	1	em	
+paperIT	f70v2.13#1	opys.am	opys	opys	4	0	0		
+paperIT	f70v2.13#2	opys.am	am	am	2	0	0		o
+paperIT	f70v2.14#1	chckhhy	chckhhy	CKhy	4	0	0		
+paperIT	f70v2.15#1	otaly	otaly	otaly	5	1	1	ua	
+paperIT	f70v2.16#1	otal.rar	otal	otal	4	1	1	un	l
+paperIT	f70v2.16#2	otal.rar	rar	rar	3	1	1	os	
+paperIT	f70v2.17#1	otal.dy	otal	otal	4	1	1	un	l
+paperIT	f70v2.17#2	otal.dy	dy	dy	2	1	1	mt	n
+paperIT	f70v2.18#1	okeoly	okeoly	okeoly	6	1	1	ep	
+paperIT	f70v2.19#1	okydy	okydy	okydy	5	0	0		
+paperIT	f70v2.20#1	okees	okees	okees	5	1	1	et	
+paperIT	f70v2.22#1	sar.am	sar	sar	3	1	1	ms	c
+paperIT	f70v2.22#2	sar.am	am	am	2	0	0		o
+paperIT	f70v2.23#1	otaral	otaral	otaral	6	0	0		
+paperIT	f70v2.24#1	otalar	otalar	otalar	6	0	0		
+paperIT	f70v2.25#1	otalam	otalam	otalam	6	0	0		
+paperIT	f70v2.26#1	dolaram	dolaram	dolaram	7	0	0		
+paperIT	f70v2.27#1	okaram	okaram	okaram	6	0	0		
+paperIT	f70v2.28#1	oteosal	oteosal	oteosal	7	0	0		
+paperIT	f70v2.29#1	salols	salols	salols	6	1	1	iq	
+paperIT	f70v2.30#1	okaldal	okaldal	okaldal	7	0	0		
+paperIT	f70v2.31#1	ykolaiin	ykolaiin	ykolaiin	8	0	0		
+paperIT	f70v2.33#1	otylal	otylal	otylal	6	0	0		
+paperIT	f70v1.2#1	otalchy.tar.am.dy	otalchy	otalCy	6	0	0		
+paperIT	f70v1.2#2	otalchy.tar.am.dy	tar	tar	3	1	1	rs	
+paperIT	f70v1.2#3	otalchy.tar.am.dy	am	am	2	0	0		o
+paperIT	f70v1.2#4	otalchy.tar.am.dy	dy	dy	2	1	1	mt	n
+paperIT	f70v1.3#1	opchey.sal	opchey	opCey	5	1	1	ne	
+paperIT	f70v1.3#2	opchey.sal	sal	sal	3	1	1	mn	
+paperIT	f70v1.4#1	otokaiman	otokaiman	otokaiman	9	0	0		
+paperIT	f70v1.5#1	okalal	okalal	okalal	6	0	0		
+paperIT	f70v1.6#1	otyly	otyly	otyly	5	0	0		
+paperIT	f70v1.7#1	oalcheg	oalcheg	oalCeg	6	0	0		
+paperIT	f70v1.8#1	otchodals	otchodals	otCodals	8	0	0		
+paperIT	f70v1.9#1	okolshy	okolshy	okolSy	6	0	0		
+paperIT	f70v1.10#1	otshshdy	otshshdy	otSSdy	6	0	0		
+paperIT	f70v1.11#1	otol.ypsharal	otol	otol	4	1	1	ue	q
+paperIT	f70v1.11#2	otol.ypsharal	ypsharal	ypSaral	7	0	0		
+paperIT	f70v1.13#1	okoly	okoly	okoly	5	1	1	ed	
+paperIT	f70v1.14#1	otolaiin	otolaiin	otolaiin	8	0	0		
+paperIT	f70v1.15#1	oteo.alols.asaly	oteo	oteo	4	1	1	uu	
+paperIT	f70v1.15#2	oteo.alols.asaly	alols	alols	5	1	1	aq	
+paperIT	f70v1.15#3	oteo.alols.asaly	asaly	asaly	5	0	0		
+paperIT	f70v1.16#1	oteoeey.otal.okeal.ar	oteoeey	oteoeey	7	0	0		
+paperIT	f70v1.16#2	oteoeey.otal.okeal.ar	otal	otal	4	1	1	un	l
+paperIT	f70v1.16#3	oteoeey.otal.okeal.ar	okeal	okeal	5	1	1	eu	
+paperIT	f70v1.16#4	oteoeey.otal.okeal.ar	ar	ar	2	0	0		e
+paperIT	f70v1.17#1	oteas.araydy	oteas	oteas	5	0	0		
+paperIT	f70v1.17#2	oteas.araydy	araydy	araydy	6	0	0		
+paperIT	f71r.2#1	oteos.arar	oteos	oteos	5	1	1	uo	
+paperIT	f71r.2#2	oteos.arar	arar	arar	4	1	1	ts	
+paperIT	f71r.3#1	okldam	okldam	okldam	6	0	0		
+paperIT	f71r.4#1	oteoaldy	oteoaldy	oteoaldy	8	0	0		
+paperIT	f71r.5#1	oteolar	oteolar	oteolar	7	0	0		
+paperIT	f71r.6#1	okeoaly	okeoaly	okeoaly	7	0	0		
+paperIT	f71r.7#1	otaleky	otaleky	otaleky	7	0	0		
+paperIT	f71r.8#1	otalsar	otalsar	otalsar	7	0	0		
+paperIT	f71r.9#1	chsary	chsary	Csary	5	0	0		
+paperIT	f71r.10#1	oteotey.sary	oteotey	oteotey	7	0	0		
+paperIT	f71r.10#2	oteotey.sary	sary	sary	4	2	2	mt vt	
+paperIT	f71r.11#1	otalaly	otalaly	otalaly	7	0	0		
+paperIT	f71r.13#1	otol.chdy	otol	otol	4	1	1	ue	q
+paperIT	f71r.13#2	otol.chdy	chdy	Cdy	3	1	1	ei	a
+paperIT	f71r.14#1	otoloaram	otoloaram	otoloaram	9	0	0		
+paperIT	f71r.15#1	oteeol	oteeol	oteeol	6	1	1	uu	
+paperIT	f71r.16#1	otolchd	otolchd	otolCd	6	0	0		
+paperIT	f71r.17#1	otal.dar	otal	otal	4	1	1	un	l
+paperIT	f71r.17#2	otal.dar	dar	dar	3	2	2	ms vc	e
+paperIT	f71v.2#1	char.orom	char	Car	3	1	1	es	
+paperIT	f71v.2#2	char.orom	orom	orom	4	1	1	st	
+paperIT	f71v.3#1	chfaly	chfaly	Cfaly	5	0	0		
+paperIT	f71v.4#1	okolar	okolar	okolar	6	0	0		
+paperIT	f71v.5#1	otchody	otchody	otCody	6	1	1	rm	
+paperIT	f71v.6#1	olcphy	olcphy	olPy	4	0	0		
+paperIT	f71v.7#1	otaiin	otaiin	otaiin	6	1	1	ua	t
+paperIT	f71v.8#1	okaraiin	okaraiin	okaraiin	8	0	0		
+paperIT	f71v.9#1	okar.ar.aly	okar	okar	4	1	1	es	m
+paperIT	f71v.9#2	okar.ar.aly	ar	ar	2	0	0		e
+paperIT	f71v.9#3	okar.ar.aly	aly	aly	3	1	1	at	
+paperIT	f71v.10#1	opalar.am.dan	opalar	opalar	6	0	0		
+paperIT	f71v.10#2	opalar.am.dan	am	am	2	0	0		o
+paperIT	f71v.10#3	opalar.am.dan	dan	dan	3	1	1	ms	
+paperIT	f71v.11#1	opalor.ar	opalor	opalor	6	0	0		
+paperIT	f71v.11#2	opalor.ar	ar	ar	2	0	0		e
+paperIT	f71v.13#1	ofacfom	ofacfom	ofacfom	7	0	0		
+paperIT	f71v.14#1	otalody	otalody	otalody	7	0	0		
+paperIT	f71v.15#1	otalaiin	otalaiin	otalaiin	8	0	0		
+paperIT	f71v.16#1	otar.shor	otar	otar	4	1	1	us	m
+paperIT	f71v.16#2	otar.shor	shor	Sor	3	1	1	ao	v
+paperIT	f71v.17#1	sholshdy	sholshdy	SolSdy	6	0	0		
+paperIT	f72r1.2#1	oshodody	oshodody	oSodody	7	0	0		
+paperIT	f72r1.3#1	chdaiirsainy	chdaiirsainy	Cdaiirsainy	11	0	0		
+paperIT	f72r1.4#1	oaiin.ar.ary	oaiin	oaiin	5	1	1	da	
+paperIT	f72r1.4#2	oaiin.ar.ary	ar	ar	2	0	0		e
+paperIT	f72r1.4#3	oaiin.ar.ary	ary	ary	3	1	1	tt	
+paperIT	f72r1.5#1	okalam	okalam	okalam	6	0	0		
+paperIT	f72r1.6#1	ytal.shda	ytal	ytal	4	1	1	an	
+paperIT	f72r1.6#2	ytal.shda	shda	Sda	3	0	0		
+paperIT	f72r1.7#1	char.alf	char	Car	3	1	1	es	
+paperIT	f72r1.7#2	char.alf	alf	alf	3	0	0		
+paperIT	f72r1.8#1	otaraldy	otaraldy	otaraldy	8	0	0		
+paperIT	f72r1.9#1	otaiin.otain	otaiin	otaiin	6	1	1	ua	t
+paperIT	f72r1.9#2	otaiin.otain	otain	otain	5	1	1	ue	u
+paperIT	f72r1.10#1	otalef.as.ainam	otalef	otalef	6	0	0		
+paperIT	f72r1.10#2	otalef.as.ainam	as	as	2	0	0		
+paperIT	f72r1.10#3	otalef.as.ainam	ainam	ainam	5	0	0		
+paperIT	f72r1.11#1	ochol.charam	ochol	oCol	4	1	1	ce	
+paperIT	f72r1.11#2	ochol.charam	charam	Caram	5	0	0		
+paperIT	f72r1.13#1	ofaralar	ofaralar	ofaralar	8	0	0		
+paperIT	f72r1.14#1	otchoshy	otchoshy	otCoSy	6	0	0		
+paperIT	f72r1.15#1	otchdal	otchdal	otCdal	6	1	1	ra	
+paperIT	f72r1.16#1	okeey.ary	okeey	okeey	5	1	1	eu	s
+paperIT	f72r1.16#2	okeey.ary	ary	ary	3	1	1	tt	
+paperIT	f72r1.17#1	otainy	otainy	otainy	6	0	0		
+paperIT	f72r2.1#1	ofchdady	ofchdady	ofCdady	7	0	0		
+paperIT	f72r2.2#1	oklairdy	oklairdy	oklairdy	8	0	0		
+paperIT	f72r2.3#1	okaram	okaram	okaram	6	0	0		
+paperIT	f72r2.4#1	okairy	okairy	okairy	6	0	0		
+paperIT	f72r2.5#1	okeolar	okeolar	okeolar	7	0	0		
+paperIT	f72r2.7#1	otaraldy	otaraldy	otaraldy	8	0	0		
+paperIT	f72r2.8#1	okalar	okalar	okalar	6	0	0		
+paperIT	f72r2.9#1	okal	okal	okal	4	1	1	en	l
+paperIT	f72r2.10#1	okaly	okaly	okaly	5	1	1	ea	
+paperIT	f72r2.11#1	okal	okal	okal	4	1	1	en	l
+paperIT	f72r2.12#1	okeey.ary	okeey	okeey	5	1	1	eu	s
+paperIT	f72r2.12#2	okeey.ary	ary	ary	3	1	1	tt	
+paperIT	f72r2.13#1	oteeary	oteeary	oteeary	7	0	0		
+paperIT	f72r2.14#1	otair.dy	otair	otair	5	1	1	ua	
+paperIT	f72r2.14#2	otair.dy	dy	dy	2	1	1	mt	n
+paperIT	f72r2.15#1	okaircham	okaircham	okairCam	8	0	0		
+paperIT	f72r2.16#1	okeal	okeal	okeal	5	1	1	eu	
+paperIT	f72r2.17#1	otarar	otarar	otarar	6	0	0		
+paperIT	f72r2.18#1	okaly	okaly	okaly	5	1	1	ea	
+paperIT	f72r2.19#1	orary	orary	orary	5	1	1	st	
+paperIT	f72r2.20#1	okyd	okyd	okyd	4	0	0		
+paperIT	f72r2.21#1	otolam	otolam	otolam	6	0	0		
+paperIT	f72r2.23#1	otal	otal	otal	4	1	1	un	l
+paperIT	f72r2.24#1	salal	salal	salal	5	1	1	in	
+paperIT	f72r2.25#1	okam	okam	okam	4	1	1	et	
+paperIT	f72r2.26#1	otalshy	otalshy	otalSy	6	0	0		
+paperIT	f72r2.27#1	okaldy	okaldy	okaldy	6	0	0		
+paperIT	f72r2.28#1	chosar	chosar	Cosar	5	0	0		
+paperIT	f72r2.29#1	otam	otam	otam	4	1	1	ut	
+paperIT	f72r2.30#1	ainaly	ainaly	ainaly	6	0	0		
+paperIT	f72r2.31#1	okar.cham	okar	okar	4	1	1	es	m
+paperIT	f72r2.31#2	okar.cham	cham	Cam	3	1	1	et	
+paperIT	f72r3.2#1	olkalaiin	olkalaiin	olkalaiin	9	0	0		
+paperIT	f72r3.3#1	olalsy	olalsy	olalsy	6	1	1	ez	
+paperIT	f72r3.4#1	or.aiin.am	or	or	2	1	1	dc	a
+paperIT	f72r3.4#2	or.aiin.am	aiin	aiin	4	0	0		o
+paperIT	f72r3.4#3	or.aiin.am	am	am	2	0	0		o
+paperIT	f72r3.5#1	os.as.sheeen	os	os	2	1	1	dr	
+paperIT	f72r3.5#2	os.as.sheeen	as	as	2	0	0		
+paperIT	f72r3.5#3	os.as.sheeen	sheeen	Seeen	5	0	0		
+paperIT	f72r3.6#1	otosaiin	otosaiin	otosaiin	8	0	0		
+paperIT	f72r3.7#1	opoiisooin.al.aes	opoiisooin	opoiisooin	10	0	0		
+paperIT	f72r3.7#2	opoiisooin.al.aes	al	al	2	0	0		o
+paperIT	f72r3.7#3	opoiisooin.al.aes	aes	aes	3	0	0		
+paperIT	f72r3.8#1	ypaiin.aloly	ypaiin	ypaiin	6	0	0		
+paperIT	f72r3.8#2	ypaiin.aloly	aloly	aloly	5	1	1	ad	
+paperIT	f72r3.9#1	oteey.daiin	oteey	oteey	5	1	1	uu	s
+paperIT	f72r3.9#2	oteey.daiin	daiin	daiin	5	2	2	ma vq	n
+paperIT	f72r3.10#1	oeeeodaiin	oeeeodaiin	oeeeodaiin	10	0	0		
+paperIT	f72r3.11#1	ofsholdy	ofsholdy	ofSoldy	7	0	0		
+paperIT	f72r3.12#1	opoeey.okaiin	opoeey	opoeey	6	0	0		
+paperIT	f72r3.12#2	opoeey.okaiin	okaiin	okaiin	6	1	1	ea	t
+paperIT	f72r3.13#1	ykolairol	ykolairol	ykolairol	9	0	0		
+paperIT	f72r3.15#1	or.alkam	or	or	2	1	1	dc	a
+paperIT	f72r3.15#2	or.alkam	alkam	alkam	5	0	0		
+paperIT	f72r3.16#1	ytairal	ytairal	ytairal	7	0	0		
+paperIT	f72r3.17#1	oeees.aiin	oeees	oeees	5	1	1	dn	
+paperIT	f72r3.17#2	oeees.aiin	aiin	aiin	4	0	0		o
+paperIT	f72r3.18#1	ory	ory	ory	3	2	2	dy st	
+paperIT	f72r3.19#1	ochey.fydy	ochey	oCey	4	1	1	ce	
+paperIT	f72r3.19#2	ochey.fydy	fydy	fydy	4	0	0		
+paperIT	f72r3.20#1	ofais.o.seesaly	ofais	ofais	5	1	1	qp	
+paperIT	f72r3.20#2	ofais.o.seesaly	o	o	1	0	0		
+paperIT	f72r3.20#3	ofais.o.seesaly	seesaly	seesaly	7	0	0		
+paperIT	f72r3.21#1	ykairaiin.oiral	ykairaiin	ykairaiin	9	0	0		
+paperIT	f72r3.21#2	ykairaiin.oiral	oiral	oiral	5	0	0		
+paperIT	f72r3.22#1	okalar	okalar	okalar	6	0	0		
+paperIT	f72r3.23#1	orara	orara	orara	5	0	0		
+paperIT	f72r3.24#1	oeaiin.olaikhy	oeaiin	oeaiin	6	1	1	dh	
+paperIT	f72r3.24#2	oeaiin.olaikhy	olaikhy	olaikhy	7	0	0		
+paperIT	f72r3.25#1	olfsheoral	olfsheoral	olfSeoral	9	0	0		
+paperIT	f72r3.27#1	opalal	opalal	opalal	6	0	0		
+paperIT	f72r3.28#1	yfary	yfary	yfary	5	0	0		
+paperIT	f72r3.29#1	osaiisal	osaiisal	osaiisal	8	0	0		
+paperIT	f72r3.30#1	ytoar.shor	ytoar	ytoar	5	0	0		
+paperIT	f72r3.30#2	ytoar.shor	shor	Sor	3	1	1	ao	v
+paperIT	f72r3.31#1	octho	octho	oTo	3	1	1	bi	
+paperIT	f72r3.32#1	oral	oral	oral	4	1	1	sn	
+paperIT	f72r3.33#1	oletal	oletal	oletal	6	0	0		
+paperIT	f72v3.2#1	ogeom	ogeom	ogeom	5	0	0		
+paperIT	f72v3.3#1	oreeey	oreeey	oreeey	6	1	1	sc	
+paperIT	f72v3.4#1	okam	okam	okam	4	1	1	et	
+paperIT	f72v3.5#1	okey	okey	okey	4	1	1	ee	v
+paperIT	f72v3.6#1	oteeeody	oteeeody	oteeeody	8	1	1	ud	
+paperIT	f72v3.7#1	okyeeshy	okyeeshy	okyeeSy	7	0	0		
+paperIT	f72v3.9#1	okoly	okoly	okoly	5	1	1	ed	
+paperIT	f72v3.10#1	otoly	otoly	otoly	5	1	1	ud	
+paperIT	f72v3.11#1	ofalals	ofalals	ofalals	7	0	0		
+paperIT	f72v3.12#1	reeeos.ocfhey	reeeos	reeeos	6	1	1	ox	
+paperIT	f72v3.12#2	reeeos.ocfhey	ocfhey	oFey	4	0	0		
+paperIT	f72v3.13#1	daiin.chcpy	daiin	daiin	5	2	2	ma vq	n
+paperIT	f72v3.13#2	daiin.chcpy	chcpy	Ccpy	4	0	0		
+paperIT	f72v3.14#1	oteey.dchyr	oteey	oteey	5	1	1	uu	s
+paperIT	f72v3.14#2	oteey.dchyr	dchyr	dCyr	4	1	1	py	
+paperIT	f72v3.15#1	cheolpy	cheolpy	Ceolpy	6	0	0		
+paperIT	f72v3.16#1	okeeol	okeeol	okeeol	6	1	1	eu	
+paperIT	f72v3.17#1	okaly	okaly	okaly	5	1	1	ea	
+paperIT	f72v3.18#1	okaldy	okaldy	okaldy	6	0	0		
+paperIT	f72v3.21#1	sholeey	sholeey	Soleey	6	0	0		
+paperIT	f72v3.22#1	oky	oky	oky	3	1	1	et	p
+paperIT	f72v3.23#1	chcthhy	chcthhy	CThy	4	0	0		
+paperIT	f72v3.24#1	loly	loly	loly	4	1	1	md	
+paperIT	f72v3.25#1	oeemy	oeemy	oeemy	5	0	0		
+paperIT	f72v3.26#1	odair.an	odair	odair	5	2	2	do ta	
+paperIT	f72v3.26#2	odair.an	an	an	2	0	0		
+paperIT	f72v3.27#1	okary	okary	okary	5	1	1	et	
+paperIT	f72v3.28#1	oecs.aiin	oecs	oecs	4	0	0		
+paperIT	f72v3.28#2	oecs.aiin	aiin	aiin	4	0	0		o
+paperIT	f72v3.29#1	oteesod	oteesod	oteesod	7	0	0		
+paperIT	f72v3.30#1	epal	epal	epal	4	0	0		
+paperIT	f72v3.31#1	otaly	otaly	otaly	5	1	1	ua	
+paperIT	f72v3.32#1	otoly.yty	otoly	otoly	5	1	1	ud	
+paperIT	f72v3.32#2	otoly.yty	yty	yty	3	1	1	at	
+paperIT	f72v2.2#1	oeedey	oeedey	oeedey	6	0	0		
+paperIT	f72v2.3#1	oeeo.daiin	oeeo	oeeo	4	1	1	ds	
+paperIT	f72v2.3#2	oeeo.daiin	daiin	daiin	5	2	2	ma vq	n
+paperIT	f72v2.4#1	okeoram	okeoram	okeoram	7	0	0		
+paperIT	f72v2.5#1	airolm	airolm	airolm	6	0	0		
+paperIT	f72v2.6#1	oshesy	oshesy	oSesy	5	1	1	fc	
+paperIT	f72v2.7#1	okeory	okeory	okeory	6	1	1	ey	
+paperIT	f72v2.8#1	cheoekcy	cheoekcy	Ceoekcy	7	0	0		
+paperIT	f72v2.9#1	eeoeety	eeoeety	eeoeety	7	0	0		
+paperIT	f72v2.10#1	sheoeky	sheoeky	Seoeky	6	0	0		
+paperIT	f72v2.11#1	oteodar	oteodar	oteodar	7	0	0		
+paperIT	f72v2.12#1	ofchdysd	ofchdysd	ofCdysd	7	0	0		
+paperIT	f72v2.13#1	oeeod	oeeod	oeeod	5	1	1	dp	
+paperIT	f72v2.14#1	yteody	yteody	yteody	6	1	1	ai	
+paperIT	f72v2.15#1	okeody	okeody	okeody	6	1	1	ei	
+paperIT	f72v2.16#1	okeoldy	okeoldy	okeoldy	7	0	0		
+paperIT	f72v2.17#1	ykeeol	ykeeol	ykeeol	6	1	1	iu	
+paperIT	f72v2.18#1	opaiinar	opaiinar	opaiinar	8	0	0		
+paperIT	f72v2.19#1	eeeoloy	eeeoloy	eeeoloy	7	0	0		
+paperIT	f72v2.21#1	okaiin	okaiin	okaiin	6	1	1	ea	t
+paperIT	f72v2.22#1	oekeol	oekeol	oekeol	6	0	0		
+paperIT	f72v2.23#1	oeedy	oeedy	oeedy	5	1	1	dr	
+paperIT	f72v2.24#1	opalg	opalg	opalg	5	0	0		
+paperIT	f72v2.25#1	okeeom	okeeom	okeeom	6	0	0		
+paperIT	f72v2.26#1	olkar	olkar	olkar	5	1	1	us	m
+paperIT	f72v2.27#1	oeedaly	oeedaly	oeedaly	7	0	0		
+paperIT	f72v2.28#1	cheos.sh?s	cheos	Ceos	4	1	1	eo	
+paperIT	f72v2.29#1	ofcheay	ofcheay	ofCeay	6	0	0		
+paperIT	f72v2.30#1	yteedy	yteedy	yteedy	6	1	1	ar	
+paperIT	f72v2.31#1	oraiin	oraiin	oraiin	6	1	1	sa	
+paperIT	f72v2.32#1	okeo.rar	okeo	okeo	4	1	1	eu	
+paperIT	f72v2.32#2	okeo.rar	rar	rar	3	1	1	os	
+paperIT	f72v1.2#1	oeeoty	oeeoty	oeeoty	6	0	0		
+paperIT	f72v1.3#1	octhy	octhy	oTy	3	1	1	bt	
+paperIT	f72v1.4#1	oteoly	oteoly	oteoly	6	1	1	up	
+paperIT	f72v1.5#1	okeoly	okeoly	okeoly	6	1	1	ep	
+paperIT	f72v1.6#1	oeees	oeees	oeees	5	1	1	dn	
+paperIT	f72v1.7#1	ocfshy	ocfshy	ocfSy	5	0	0		
+paperIT	f72v1.8#1	oees	oees	oees	4	1	1	dt	
+paperIT	f72v1.9#1	okeeoly	okeeoly	okeeoly	7	0	0		
+paperIT	f72v1.10#1	odal	odal	odal	4	2	2	da tn	
+paperIT	f72v1.11#1	aiinod	aiinod	aiinod	6	0	0		
+paperIT	f72v1.12#1	odody	odody	odody	5	1	1	tm	
+paperIT	f72v1.13#1	oteod	oteod	oteod	5	1	1	un	
+paperIT	f72v1.14#1	yteod	yteod	yteod	5	1	1	an	
+paperIT	f72v1.15#1	okchedy	okchedy	okCedy	6	1	1	ne	h
+paperIT	f72v1.16#1	okyl	okyl	okyl	4	1	1	ey	
+paperIT	f72v1.17#1	ytaly	ytaly	ytaly	5	1	1	aa	
+paperIT	f72v1.18#1	ocheos	ocheos	oCeos	5	1	1	co	
+paperIT	f72v1.19#1	oteofy	oteofy	oteofy	6	0	0		
+paperIT	f72v1.20#1	cheoepy	cheoepy	Ceoepy	6	0	0		
+paperIT	f72v1.21#1	ykeedy	ykeedy	ykeedy	6	1	1	ir	
+paperIT	f72v1.23#1	oeeoly	oeeoly	oeeoly	6	0	0		
+paperIT	f72v1.24#1	okady	okady	okady	5	1	1	ez	
+paperIT	f72v1.25#1	okeey	okeey	okeey	5	1	1	eu	s
+paperIT	f72v1.26#1	oiiny	oiiny	oiiny	5	1	1	ht	
+paperIT	f72v1.27#1	oeey	oeey	oeey	4	1	1	du	
+paperIT	f72v1.28#1	okedy	okedy	okedy	5	1	1	ee	c
+paperIT	f72v1.29#1	ypain	ypain	ypain	5	0	0		
+paperIT	f72v1.30#1	okalair	okalair	okalair	7	0	0		
+paperIT	f72v1.31#1	oeeody	oeeody	oeeody	6	1	1	dd	
+paperIT	f72v1.32#1	okeol	okeol	okeol	5	1	1	ea	
+paperIT	f73r.1#1	otoly	otoly	otoly	5	1	1	ud	
+paperIT	f73r.2#1	chockhy	chockhy	CoKy	4	0	0		
+paperIT	f73r.3#1	okedy	okedy	okedy	5	1	1	ee	c
+paperIT	f73r.4#1	yteeody	yteeody	yteeody	7	1	1	ad	
+paperIT	f73r.6#1	otaly	otaly	otaly	5	1	1	ua	
+paperIT	f73r.7#1	okeody	okeody	okeody	6	1	1	ei	
+paperIT	f73r.8#1	oteedyl	oteedyl	oteedyl	7	0	0		
+paperIT	f73r.9#1	okesdy	okesdy	okesdy	6	0	0		
+paperIT	f73r.10#1	okery	okery	okery	5	1	1	ex	
+paperIT	f73r.11#1	oksedy	oksedy	oksedy	6	0	0		
+paperIT	f73r.12#1	ykeeory	ykeeory	ykeeory	7	0	0		
+paperIT	f73r.13#1	oteeosy	oteeosy	oteeosy	7	0	0		
+paperIT	f73r.14#1	shekal	shekal	Sekal	5	0	0		
+paperIT	f73r.15#1	oteedyg	oteedyg	oteedyg	7	0	0		
+paperIT	f73r.16#1	okedal	okedal	okedal	6	1	1	es	
+paperIT	f73r.17#1	chdy	chdy	Cdy	3	1	1	ei	a
+paperIT	f73r.18#1	dalshey	dalshey	dalSey	6	0	0		
+paperIT	f73r.19#1	opaiin	opaiin	opaiin	6	1	1	ua	
+paperIT	f73r.20#1	okeos	okeos	okeos	5	1	1	eo	
+paperIT	f73r.21#1	otey	otey	otey	4	1	1	ue	v
+paperIT	f73r.23#1	okary	okary	okary	5	1	1	et	
+paperIT	f73r.25#1	ootady	ootady	ootady	6	0	0		
+paperIT	f73r.26#1	oky	oky	oky	3	1	1	et	p
+paperIT	f73r.27#1	chefy	chefy	Cefy	4	0	0		
+paperIT	f73r.28#1	otal	otal	otal	4	1	1	un	l
+paperIT	f73r.29#1	shek	shek	Sek	3	0	0		
+paperIT	f73r.30#1	ar	ar	ar	2	0	0		e
+paperIT	f73r.31#1	kar	kar	kar	3	1	1	is	
+paperIT	f73r.32#1	okeos	okeos	okeos	5	1	1	eo	
+paperIT	f73v.1#1	okol	okol	okol	4	1	1	ee	q
+paperIT	f73v.2#1	oteody	oteody	oteody	6	1	1	ui	
+paperIT	f73v.3#1	oteody	oteody	oteody	6	1	1	ui	
+paperIT	f73v.4#1	cheody	cheody	Ceody	5	1	1	ei	
+paperIT	f73v.6#1	okeody	okeody	okeody	6	1	1	ei	
+paperIT	f73v.7#1	sheol	sheol	Seol	4	1	1	aa	r
+paperIT	f73v.8#1	odees	odees	odees	5	1	1	tt	
+paperIT	f73v.9#1	ecsy	ecsy	ecsy	4	0	0		
+paperIT	f73v.10#1	ykeor	ykeor	ykeor	5	1	1	ii	
+paperIT	f73v.11#1	opals	opals	opals	5	1	1	uq	
+paperIT	f73v.12#1	ykeody	ykeody	ykeody	6	1	1	ii	
+paperIT	f73v.13#1	okeody	okeody	okeody	6	1	1	ei	
+paperIT	f73v.14#1	ypaiin	ypaiin	ypaiin	6	0	0		
+paperIT	f73v.15#1	yfaiin.y	yfaiin	yfaiin	6	0	0		
+paperIT	f73v.15#2	yfaiin.y	y	y	1	0	0		o
+paperIT	f73v.16#1	ofcheesy	ofcheesy	ofCeesy	7	1	1	pl	
+paperIT	f73v.17#1	oraiiny	oraiiny	oraiiny	7	0	0		
+paperIT	f73v.18#1	ykeeody	ykeeody	ykeeody	7	1	1	id	
+paperIT	f73v.19#1	okeos	okeos	okeos	5	1	1	eo	
+paperIT	f73v.20#1	ykeear	ykeear	ykeear	6	1	1	ir	
+paperIT	f73v.21#1	qokeoly	qokeoly	qokeoly	7	1	1	tp	
+paperIT	f73v.23#1	otedy	otedy	otedy	5	1	1	ue	i
+paperIT	f73v.24#1	ched	ched	Ced	3	1	1	ea	
+paperIT	f73v.25#1	oky	oky	oky	3	1	1	et	p
+paperIT	f73v.26#1	oiair	oiair	oiair	5	0	0		
+paperIT	f73v.27#1	okal	okal	okal	4	1	1	en	l
+paperIT	f73v.28#1	ykey	ykey	ykey	4	1	1	ie	
+paperIT	f73v.29#1	ykeeo	ykeeo	ykeeo	5	1	1	is	
+paperIT	f73v.30#1	okeod	okeod	okeod	5	1	1	en	
+paperIT	f73v.31#1	ykey	ykey	ykey	4	1	1	ie	
+paperIT	f73v.32#1	ypal	ypal	ypal	4	0	0		
+plainIT	f70v2.2#1	otalalg	otalalg	otalalg	7	0	0		
+plainIT	f70v2.3#1	okasy	okasy	okasy	5	0	0		
+plainIT	f70v2.4#1	otar	otar	otar	4	1	1	us	m
+plainIT	f70v2.5#1	oty	oty	oty	3	1	1	ut	p
+plainIT	f70v2.6#1	oky.ody	oky	oky	3	1	1	et	p
+plainIT	f70v2.6#2	oky.ody	ody	ody	3	2	2	di tt	
+plainIT	f70v2.7#1	oty.or	oty	oty	3	1	1	ut	p
+plainIT	f70v2.7#2	oty.or	or	or	2	1	1	dc	a
+plainIT	f70v2.8#1	okaly	okaly	okaly	5	1	1	ea	
+plainIT	f70v2.9#1	otody	otody	otody	5	1	1	um	
+plainIT	f70v2.10#1	otald	otald	otald	5	0	0		
+plainIT	f70v2.11#1	otal.dar	otal	otal	4	1	1	un	l
+plainIT	f70v2.11#2	otal.dar	dar	dar	3	2	2	ms vc	e
+plainIT	f70v2.12#1	okody	okody	okody	5	1	1	em	
+plainIT	f70v2.13#1	opys.am	opys	opys	4	0	0		
+plainIT	f70v2.13#2	opys.am	am	am	2	0	0		o
+plainIT	f70v2.14#1	chckhhy	chckhhy	CKhy	4	0	0		
+plainIT	f70v2.15#1	otaly	otaly	otaly	5	1	1	ua	
+plainIT	f70v2.16#1	otal.rar	otal	otal	4	1	1	un	l
+plainIT	f70v2.16#2	otal.rar	rar	rar	3	1	1	os	
+plainIT	f70v2.17#1	otal.dy	otal	otal	4	1	1	un	l
+plainIT	f70v2.17#2	otal.dy	dy	dy	2	1	1	mt	n
+plainIT	f70v2.18#1	okeoly	okeoly	okeoly	6	1	1	ep	
+plainIT	f70v2.19#1	okydy	okydy	okydy	5	0	0		
+plainIT	f70v2.20#1	okees	okees	okees	5	1	1	et	
+plainIT	f70v2.22#1	sar.am	sar	sar	3	1	1	ms	c
+plainIT	f70v2.22#2	sar.am	am	am	2	0	0		o
+plainIT	f70v2.23#1	otaral	otaral	otaral	6	0	0		
+plainIT	f70v2.24#1	otalar	otalar	otalar	6	0	0		
+plainIT	f70v2.25#1	otalam	otalam	otalam	6	0	0		
+plainIT	f70v2.26#1	dolaram	dolaram	dolaram	7	0	0		
+plainIT	f70v2.27#1	okaram	okaram	okaram	6	0	0		
+plainIT	f70v2.28#1	oteosal	oteosal	oteosal	7	0	0		
+plainIT	f70v2.29#1	salols	salols	salols	6	1	1	iq	
+plainIT	f70v2.30#1	okaldal	okaldal	okaldal	7	0	0		
+plainIT	f70v2.31#1	ykolaiin	ykolaiin	ykolaiin	8	0	0		
+plainIT	f70v2.33#1	otylal	otylal	otylal	6	0	0		
+plainIT	f70v1.2#1	otalchy.tar.am.dy	otalchy	otalCy	6	0	0		
+plainIT	f70v1.2#2	otalchy.tar.am.dy	tar	tar	3	1	1	rs	
+plainIT	f70v1.2#3	otalchy.tar.am.dy	am	am	2	0	0		o
+plainIT	f70v1.2#4	otalchy.tar.am.dy	dy	dy	2	1	1	mt	n
+plainIT	f70v1.3#1	opchey.sal	opchey	opCey	5	1	1	ne	
+plainIT	f70v1.3#2	opchey.sal	sal	sal	3	1	1	mn	
+plainIT	f70v1.4#1	otokaiman	otokaiman	otokaiman	9	0	0		
+plainIT	f70v1.5#1	okalal	okalal	okalal	6	0	0		
+plainIT	f70v1.6#1	otyly	otyly	otyly	5	0	0		
+plainIT	f70v1.7#1	oalcheg	oalcheg	oalCeg	6	0	0		
+plainIT	f70v1.8#1	otchodals	otchodals	otCodals	8	0	0		
+plainIT	f70v1.9#1	okolshy	okolshy	okolSy	6	0	0		
+plainIT	f70v1.10#1	otshshdy	otshshdy	otSSdy	6	0	0		
+plainIT	f70v1.11#1	otol.ypsharal	otol	otol	4	1	1	ue	q
+plainIT	f70v1.11#2	otol.ypsharal	ypsharal	ypSaral	7	0	0		
+plainIT	f70v1.13#1	okoly	okoly	okoly	5	1	1	ed	
+plainIT	f70v1.14#1	otolaiin	otolaiin	otolaiin	8	0	0		
+plainIT	f70v1.15#1	oteo.alols.asaly	oteo	oteo	4	1	1	uu	
+plainIT	f70v1.15#2	oteo.alols.asaly	alols	alols	5	1	1	aq	
+plainIT	f70v1.15#3	oteo.alols.asaly	asaly	asaly	5	0	0		
+plainIT	f70v1.16#1	oteoeey.otal.okeal.ar	oteoeey	oteoeey	7	0	0		
+plainIT	f70v1.16#2	oteoeey.otal.okeal.ar	otal	otal	4	1	1	un	l
+plainIT	f70v1.16#3	oteoeey.otal.okeal.ar	okeal	okeal	5	1	1	eu	
+plainIT	f70v1.16#4	oteoeey.otal.okeal.ar	ar	ar	2	0	0		e
+plainIT	f70v1.17#1	oteas.araydy	oteas	oteas	5	0	0		
+plainIT	f70v1.17#2	oteas.araydy	araydy	araydy	6	0	0		
+plainIT	f71r.2#1	oteos.arar	oteos	oteos	5	1	1	uo	
+plainIT	f71r.2#2	oteos.arar	arar	arar	4	1	1	ts	
+plainIT	f71r.3#1	okldam	okldam	okldam	6	0	0		
+plainIT	f71r.4#1	oteoaldy	oteoaldy	oteoaldy	8	0	0		
+plainIT	f71r.5#1	oteolar	oteolar	oteolar	7	0	0		
+plainIT	f71r.6#1	okeoaly	okeoaly	okeoaly	7	0	0		
+plainIT	f71r.7#1	otaleky	otaleky	otaleky	7	0	0		
+plainIT	f71r.8#1	otalsar	otalsar	otalsar	7	0	0		
+plainIT	f71r.9#1	chsary	chsary	Csary	5	0	0		
+plainIT	f71r.10#1	oteotey.sary	oteotey	oteotey	7	0	0		
+plainIT	f71r.10#2	oteotey.sary	sary	sary	4	2	2	mt vt	
+plainIT	f71r.11#1	otalaly	otalaly	otalaly	7	0	0		
+plainIT	f71r.13#1	otol.chdy	otol	otol	4	1	1	ue	q
+plainIT	f71r.13#2	otol.chdy	chdy	Cdy	3	1	1	ei	a
+plainIT	f71r.14#1	otoloaram	otoloaram	otoloaram	9	0	0		
+plainIT	f71r.15#1	oteeol	oteeol	oteeol	6	1	1	uu	
+plainIT	f71r.16#1	otolchd	otolchd	otolCd	6	0	0		
+plainIT	f71r.17#1	otal.dar	otal	otal	4	1	1	un	l
+plainIT	f71r.17#2	otal.dar	dar	dar	3	2	2	ms vc	e
+plainIT	f71v.2#1	char.orom	char	Car	3	1	1	es	
+plainIT	f71v.2#2	char.orom	orom	orom	4	1	1	st	
+plainIT	f71v.3#1	chfaly	chfaly	Cfaly	5	0	0		
+plainIT	f71v.4#1	okolar	okolar	okolar	6	0	0		
+plainIT	f71v.5#1	otchody	otchody	otCody	6	1	1	rm	
+plainIT	f71v.6#1	olcphy	olcphy	olPy	4	0	0		
+plainIT	f71v.7#1	otaiin	otaiin	otaiin	6	1	1	ua	t
+plainIT	f71v.8#1	okaraiin	okaraiin	okaraiin	8	0	0		
+plainIT	f71v.9#1	okar.ar.aly	okar	okar	4	1	1	es	m
+plainIT	f71v.9#2	okar.ar.aly	ar	ar	2	0	0		e
+plainIT	f71v.9#3	okar.ar.aly	aly	aly	3	1	1	at	
+plainIT	f71v.10#1	opalar.am.dan	opalar	opalar	6	0	0		
+plainIT	f71v.10#2	opalar.am.dan	am	am	2	0	0		o
+plainIT	f71v.10#3	opalar.am.dan	dan	dan	3	1	1	ms	
+plainIT	f71v.11#1	opalor.ar	opalor	opalor	6	0	0		
+plainIT	f71v.11#2	opalor.ar	ar	ar	2	0	0		e
+plainIT	f71v.13#1	ofacfom	ofacfom	ofacfom	7	0	0		
+plainIT	f71v.14#1	otalody	otalody	otalody	7	0	0		
+plainIT	f71v.15#1	otalaiin	otalaiin	otalaiin	8	0	0		
+plainIT	f71v.16#1	otar.shor	otar	otar	4	1	1	us	m
+plainIT	f71v.16#2	otar.shor	shor	Sor	3	1	1	ao	v
+plainIT	f71v.17#1	sholshdy	sholshdy	SolSdy	6	0	0		
+plainIT	f72r1.2#1	oshodody	oshodody	oSodody	7	0	0		
+plainIT	f72r1.3#1	chdaiirsainy	chdaiirsainy	Cdaiirsainy	11	0	0		
+plainIT	f72r1.4#1	oaiin.ar.ary	oaiin	oaiin	5	1	1	da	
+plainIT	f72r1.4#2	oaiin.ar.ary	ar	ar	2	0	0		e
+plainIT	f72r1.4#3	oaiin.ar.ary	ary	ary	3	1	1	tt	
+plainIT	f72r1.5#1	okalam	okalam	okalam	6	0	0		
+plainIT	f72r1.6#1	ytal.shda	ytal	ytal	4	1	1	an	
+plainIT	f72r1.6#2	ytal.shda	shda	Sda	3	0	0		
+plainIT	f72r1.7#1	char.alf	char	Car	3	1	1	es	
+plainIT	f72r1.7#2	char.alf	alf	alf	3	0	0		
+plainIT	f72r1.8#1	otaraldy	otaraldy	otaraldy	8	0	0		
+plainIT	f72r1.9#1	otaiin.otain	otaiin	otaiin	6	1	1	ua	t
+plainIT	f72r1.9#2	otaiin.otain	otain	otain	5	1	1	ue	u
+plainIT	f72r1.10#1	otalef.as.ainam	otalef	otalef	6	0	0		
+plainIT	f72r1.10#2	otalef.as.ainam	as	as	2	0	0		
+plainIT	f72r1.10#3	otalef.as.ainam	ainam	ainam	5	0	0		
+plainIT	f72r1.11#1	ochol.charam	ochol	oCol	4	1	1	ce	
+plainIT	f72r1.11#2	ochol.charam	charam	Caram	5	0	0		
+plainIT	f72r1.13#1	ofaralar	ofaralar	ofaralar	8	0	0		
+plainIT	f72r1.14#1	otchoshy	otchoshy	otCoSy	6	0	0		
+plainIT	f72r1.15#1	otchdal	otchdal	otCdal	6	1	1	ra	
+plainIT	f72r1.16#1	okeey.ary	okeey	okeey	5	1	1	eu	s
+plainIT	f72r1.16#2	okeey.ary	ary	ary	3	1	1	tt	
+plainIT	f72r1.17#1	otainy	otainy	otainy	6	0	0		
+plainIT	f72r2.1#1	ofchdady	ofchdady	ofCdady	7	0	0		
+plainIT	f72r2.2#1	oklairdy	oklairdy	oklairdy	8	0	0		
+plainIT	f72r2.3#1	okaram	okaram	okaram	6	0	0		
+plainIT	f72r2.4#1	okairy	okairy	okairy	6	0	0		
+plainIT	f72r2.5#1	okeolar	okeolar	okeolar	7	0	0		
+plainIT	f72r2.7#1	otaraldy	otaraldy	otaraldy	8	0	0		
+plainIT	f72r2.8#1	okalar	okalar	okalar	6	0	0		
+plainIT	f72r2.9#1	okal	okal	okal	4	1	1	en	l
+plainIT	f72r2.10#1	okaly	okaly	okaly	5	1	1	ea	
+plainIT	f72r2.11#1	okal	okal	okal	4	1	1	en	l
+plainIT	f72r2.12#1	okeey.ary	okeey	okeey	5	1	1	eu	s
+plainIT	f72r2.12#2	okeey.ary	ary	ary	3	1	1	tt	
+plainIT	f72r2.13#1	oteeary	oteeary	oteeary	7	0	0		
+plainIT	f72r2.14#1	otair.dy	otair	otair	5	1	1	ua	
+plainIT	f72r2.14#2	otair.dy	dy	dy	2	1	1	mt	n
+plainIT	f72r2.15#1	okaircham	okaircham	okairCam	8	0	0		
+plainIT	f72r2.16#1	okeal	okeal	okeal	5	1	1	eu	
+plainIT	f72r2.17#1	otarar	otarar	otarar	6	0	0		
+plainIT	f72r2.18#1	okaly	okaly	okaly	5	1	1	ea	
+plainIT	f72r2.19#1	orary	orary	orary	5	1	1	st	
+plainIT	f72r2.20#1	okyd	okyd	okyd	4	0	0		
+plainIT	f72r2.21#1	otolam	otolam	otolam	6	0	0		
+plainIT	f72r2.23#1	otal	otal	otal	4	1	1	un	l
+plainIT	f72r2.24#1	salal	salal	salal	5	1	1	in	
+plainIT	f72r2.25#1	okam	okam	okam	4	1	1	et	
+plainIT	f72r2.26#1	otalshy	otalshy	otalSy	6	0	0		
+plainIT	f72r2.27#1	okaldy	okaldy	okaldy	6	0	0		
+plainIT	f72r2.28#1	chosar	chosar	Cosar	5	0	0		
+plainIT	f72r2.29#1	otam	otam	otam	4	1	1	ut	
+plainIT	f72r2.30#1	ainaly	ainaly	ainaly	6	0	0		
+plainIT	f72r2.31#1	okar.cham	okar	okar	4	1	1	es	m
+plainIT	f72r2.31#2	okar.cham	cham	Cam	3	1	1	et	
+plainIT	f72r3.2#1	olkalaiin	olkalaiin	olkalaiin	9	0	0		
+plainIT	f72r3.3#1	olalsy	olalsy	olalsy	6	1	1	ez	
+plainIT	f72r3.4#1	or.aiin.am	or	or	2	1	1	dc	a
+plainIT	f72r3.4#2	or.aiin.am	aiin	aiin	4	0	0		o
+plainIT	f72r3.4#3	or.aiin.am	am	am	2	0	0		o
+plainIT	f72r3.5#1	os.as.sheeen	os	os	2	1	1	dr	
+plainIT	f72r3.5#2	os.as.sheeen	as	as	2	0	0		
+plainIT	f72r3.5#3	os.as.sheeen	sheeen	Seeen	5	0	0		
+plainIT	f72r3.6#1	otosaiin	otosaiin	otosaiin	8	0	0		
+plainIT	f72r3.7#1	opoiisooin.al.aes	opoiisooin	opoiisooin	10	0	0		
+plainIT	f72r3.7#2	opoiisooin.al.aes	al	al	2	0	0		o
+plainIT	f72r3.7#3	opoiisooin.al.aes	aes	aes	3	0	0		
+plainIT	f72r3.8#1	ypaiin.aloly	ypaiin	ypaiin	6	0	0		
+plainIT	f72r3.8#2	ypaiin.aloly	aloly	aloly	5	1	1	ad	
+plainIT	f72r3.9#1	oteey.daiin	oteey	oteey	5	1	1	uu	s
+plainIT	f72r3.9#2	oteey.daiin	daiin	daiin	5	2	2	ma vq	n
+plainIT	f72r3.10#1	oeeeodaiin	oeeeodaiin	oeeeodaiin	10	0	0		
+plainIT	f72r3.11#1	ofsholdy	ofsholdy	ofSoldy	7	0	0		
+plainIT	f72r3.12#1	opoeey.okaiin	opoeey	opoeey	6	0	0		
+plainIT	f72r3.12#2	opoeey.okaiin	okaiin	okaiin	6	1	1	ea	t
+plainIT	f72r3.13#1	ykolairol	ykolairol	ykolairol	9	0	0		
+plainIT	f72r3.15#1	or.alkam	or	or	2	1	1	dc	a
+plainIT	f72r3.15#2	or.alkam	alkam	alkam	5	0	0		
+plainIT	f72r3.16#1	ytairal	ytairal	ytairal	7	0	0		
+plainIT	f72r3.17#1	oeees.aiin	oeees	oeees	5	1	1	dn	
+plainIT	f72r3.17#2	oeees.aiin	aiin	aiin	4	0	0		o
+plainIT	f72r3.18#1	ory	ory	ory	3	2	2	dy st	
+plainIT	f72r3.19#1	ochey.fydy	ochey	oCey	4	1	1	ce	
+plainIT	f72r3.19#2	ochey.fydy	fydy	fydy	4	0	0		
+plainIT	f72r3.20#1	ofais.o.seesaly	ofais	ofais	5	1	1	qp	
+plainIT	f72r3.20#2	ofais.o.seesaly	o	o	1	0	0		
+plainIT	f72r3.20#3	ofais.o.seesaly	seesaly	seesaly	7	0	0		
+plainIT	f72r3.21#1	ykairaiin.oiral	ykairaiin	ykairaiin	9	0	0		
+plainIT	f72r3.21#2	ykairaiin.oiral	oiral	oiral	5	0	0		
+plainIT	f72r3.22#1	okalar	okalar	okalar	6	0	0		
+plainIT	f72r3.23#1	orara	orara	orara	5	0	0		
+plainIT	f72r3.24#1	oeaiin.olaikhy	oeaiin	oeaiin	6	1	1	dh	
+plainIT	f72r3.24#2	oeaiin.olaikhy	olaikhy	olaikhy	7	0	0		
+plainIT	f72r3.25#1	olfsheoral	olfsheoral	olfSeoral	9	0	0		
+plainIT	f72r3.27#1	opalal	opalal	opalal	6	0	0		
+plainIT	f72r3.28#1	yfary	yfary	yfary	5	0	0		
+plainIT	f72r3.29#1	osaiisal	osaiisal	osaiisal	8	0	0		
+plainIT	f72r3.30#1	ytoar.shor	ytoar	ytoar	5	0	0		
+plainIT	f72r3.30#2	ytoar.shor	shor	Sor	3	1	1	ao	v
+plainIT	f72r3.31#1	octho	octho	oTo	3	1	1	bi	
+plainIT	f72r3.32#1	oral	oral	oral	4	1	1	sn	
+plainIT	f72r3.33#1	oletal	oletal	oletal	6	0	0		
+plainIT	f72v3.2#1	ogeom	ogeom	ogeom	5	0	0		
+plainIT	f72v3.3#1	oreeey	oreeey	oreeey	6	1	1	sc	
+plainIT	f72v3.4#1	okam	okam	okam	4	1	1	et	
+plainIT	f72v3.5#1	okey	okey	okey	4	1	1	ee	v
+plainIT	f72v3.6#1	oteeeody	oteeeody	oteeeody	8	1	1	ud	
+plainIT	f72v3.7#1	okyeeshy	okyeeshy	okyeeSy	7	0	0		
+plainIT	f72v3.9#1	okoly	okoly	okoly	5	1	1	ed	
+plainIT	f72v3.10#1	otoly	otoly	otoly	5	1	1	ud	
+plainIT	f72v3.11#1	ofalals	ofalals	ofalals	7	0	0		
+plainIT	f72v3.12#1	reeeos.ocfhey	reeeos	reeeos	6	1	1	ox	
+plainIT	f72v3.12#2	reeeos.ocfhey	ocfhey	oFey	4	0	0		
+plainIT	f72v3.13#1	daiin.chcpy	daiin	daiin	5	2	2	ma vq	n
+plainIT	f72v3.13#2	daiin.chcpy	chcpy	Ccpy	4	0	0		
+plainIT	f72v3.14#1	oteey.dchyr	oteey	oteey	5	1	1	uu	s
+plainIT	f72v3.14#2	oteey.dchyr	dchyr	dCyr	4	1	1	py	
+plainIT	f72v3.15#1	cheolpy	cheolpy	Ceolpy	6	0	0		
+plainIT	f72v3.16#1	okeeol	okeeol	okeeol	6	1	1	eu	
+plainIT	f72v3.17#1	okaly	okaly	okaly	5	1	1	ea	
+plainIT	f72v3.18#1	okaldy	okaldy	okaldy	6	0	0		
+plainIT	f72v3.21#1	sholeey	sholeey	Soleey	6	0	0		
+plainIT	f72v3.22#1	oky	oky	oky	3	1	1	et	p
+plainIT	f72v3.23#1	chcthhy	chcthhy	CThy	4	0	0		
+plainIT	f72v3.24#1	loly	loly	loly	4	1	1	md	
+plainIT	f72v3.25#1	oeemy	oeemy	oeemy	5	0	0		
+plainIT	f72v3.26#1	odair.an	odair	odair	5	2	2	do ta	
+plainIT	f72v3.26#2	odair.an	an	an	2	0	0		
+plainIT	f72v3.27#1	okary	okary	okary	5	1	1	et	
+plainIT	f72v3.28#1	oecs.aiin	oecs	oecs	4	0	0		
+plainIT	f72v3.28#2	oecs.aiin	aiin	aiin	4	0	0		o
+plainIT	f72v3.29#1	oteesod	oteesod	oteesod	7	0	0		
+plainIT	f72v3.30#1	epal	epal	epal	4	0	0		
+plainIT	f72v3.31#1	otaly	otaly	otaly	5	1	1	ua	
+plainIT	f72v3.32#1	otoly.yty	otoly	otoly	5	1	1	ud	
+plainIT	f72v3.32#2	otoly.yty	yty	yty	3	1	1	at	
+plainIT	f72v2.2#1	oeedey	oeedey	oeedey	6	0	0		
+plainIT	f72v2.3#1	oeeo.daiin	oeeo	oeeo	4	1	1	ds	
+plainIT	f72v2.3#2	oeeo.daiin	daiin	daiin	5	2	2	ma vq	n
+plainIT	f72v2.4#1	okeoram	okeoram	okeoram	7	0	0		
+plainIT	f72v2.5#1	airolm	airolm	airolm	6	0	0		
+plainIT	f72v2.6#1	oshesy	oshesy	oSesy	5	1	1	fc	
+plainIT	f72v2.7#1	okeory	okeory	okeory	6	1	1	ey	
+plainIT	f72v2.8#1	cheoekcy	cheoekcy	Ceoekcy	7	0	0		
+plainIT	f72v2.9#1	eeoeety	eeoeety	eeoeety	7	0	0		
+plainIT	f72v2.10#1	sheoeky	sheoeky	Seoeky	6	0	0		
+plainIT	f72v2.11#1	oteodar	oteodar	oteodar	7	0	0		
+plainIT	f72v2.12#1	ofchdysd	ofchdysd	ofCdysd	7	0	0		
+plainIT	f72v2.13#1	oeeod	oeeod	oeeod	5	1	1	dp	
+plainIT	f72v2.14#1	yteody	yteody	yteody	6	1	1	ai	
+plainIT	f72v2.15#1	okeody	okeody	okeody	6	1	1	ei	
+plainIT	f72v2.16#1	okeoldy	okeoldy	okeoldy	7	0	0		
+plainIT	f72v2.17#1	ykeeol	ykeeol	ykeeol	6	1	1	iu	
+plainIT	f72v2.18#1	opaiinar	opaiinar	opaiinar	8	0	0		
+plainIT	f72v2.19#1	eeeoloy	eeeoloy	eeeoloy	7	0	0		
+plainIT	f72v2.21#1	okaiin	okaiin	okaiin	6	1	1	ea	t
+plainIT	f72v2.22#1	oekeol	oekeol	oekeol	6	0	0		
+plainIT	f72v2.23#1	oeedy	oeedy	oeedy	5	1	1	dr	
+plainIT	f72v2.24#1	opalg	opalg	opalg	5	0	0		
+plainIT	f72v2.25#1	okeeom	okeeom	okeeom	6	0	0		
+plainIT	f72v2.26#1	olkar	olkar	olkar	5	1	1	us	m
+plainIT	f72v2.27#1	oeedaly	oeedaly	oeedaly	7	0	0		
+plainIT	f72v2.28#1	cheos.sh?s	cheos	Ceos	4	1	1	eo	
+plainIT	f72v2.29#1	ofcheay	ofcheay	ofCeay	6	0	0		
+plainIT	f72v2.30#1	yteedy	yteedy	yteedy	6	1	1	ar	
+plainIT	f72v2.31#1	oraiin	oraiin	oraiin	6	1	1	sa	
+plainIT	f72v2.32#1	okeo.rar	okeo	okeo	4	1	1	eu	
+plainIT	f72v2.32#2	okeo.rar	rar	rar	3	1	1	os	
+plainIT	f72v1.2#1	oeeoty	oeeoty	oeeoty	6	0	0		
+plainIT	f72v1.3#1	octhy	octhy	oTy	3	1	1	bt	
+plainIT	f72v1.4#1	oteoly	oteoly	oteoly	6	1	1	up	
+plainIT	f72v1.5#1	okeoly	okeoly	okeoly	6	1	1	ep	
+plainIT	f72v1.6#1	oeees	oeees	oeees	5	1	1	dn	
+plainIT	f72v1.7#1	ocfshy	ocfshy	ocfSy	5	0	0		
+plainIT	f72v1.8#1	oees	oees	oees	4	1	1	dt	
+plainIT	f72v1.9#1	okeeoly	okeeoly	okeeoly	7	0	0		
+plainIT	f72v1.10#1	odal	odal	odal	4	2	2	da tn	
+plainIT	f72v1.11#1	aiinod	aiinod	aiinod	6	0	0		
+plainIT	f72v1.12#1	odody	odody	odody	5	1	1	tm	
+plainIT	f72v1.13#1	oteod	oteod	oteod	5	1	1	un	
+plainIT	f72v1.14#1	yteod	yteod	yteod	5	1	1	an	
+plainIT	f72v1.15#1	okchedy	okchedy	okCedy	6	1	1	ne	h
+plainIT	f72v1.16#1	okyl	okyl	okyl	4	1	1	ey	
+plainIT	f72v1.17#1	ytaly	ytaly	ytaly	5	1	1	aa	
+plainIT	f72v1.18#1	ocheos	ocheos	oCeos	5	1	1	co	
+plainIT	f72v1.19#1	oteofy	oteofy	oteofy	6	0	0		
+plainIT	f72v1.20#1	cheoepy	cheoepy	Ceoepy	6	0	0		
+plainIT	f72v1.21#1	ykeedy	ykeedy	ykeedy	6	1	1	ir	
+plainIT	f72v1.23#1	oeeoly	oeeoly	oeeoly	6	0	0		
+plainIT	f72v1.24#1	okady	okady	okady	5	1	1	ez	
+plainIT	f72v1.25#1	okeey	okeey	okeey	5	1	1	eu	s
+plainIT	f72v1.26#1	oiiny	oiiny	oiiny	5	1	1	ht	
+plainIT	f72v1.27#1	oeey	oeey	oeey	4	1	1	du	
+plainIT	f72v1.28#1	okedy	okedy	okedy	5	1	1	ee	c
+plainIT	f72v1.29#1	ypain	ypain	ypain	5	0	0		
+plainIT	f72v1.30#1	okalair	okalair	okalair	7	0	0		
+plainIT	f72v1.31#1	oeeody	oeeody	oeeody	6	1	1	dd	
+plainIT	f72v1.32#1	okeol	okeol	okeol	5	1	1	ea	
+plainIT	f73r.1#1	otoly	otoly	otoly	5	1	1	ud	
+plainIT	f73r.2#1	chockhy	chockhy	CoKy	4	0	0		
+plainIT	f73r.3#1	okedy	okedy	okedy	5	1	1	ee	c
+plainIT	f73r.4#1	yteeody	yteeody	yteeody	7	1	1	ad	
+plainIT	f73r.6#1	otaly	otaly	otaly	5	1	1	ua	
+plainIT	f73r.7#1	okeody	okeody	okeody	6	1	1	ei	
+plainIT	f73r.8#1	oteedyl	oteedyl	oteedyl	7	0	0		
+plainIT	f73r.9#1	okesdy	okesdy	okesdy	6	0	0		
+plainIT	f73r.10#1	okery	okery	okery	5	1	1	ex	
+plainIT	f73r.11#1	oksedy	oksedy	oksedy	6	0	0		
+plainIT	f73r.12#1	ykeeory	ykeeory	ykeeory	7	0	0		
+plainIT	f73r.13#1	oteeosy	oteeosy	oteeosy	7	0	0		
+plainIT	f73r.14#1	shekal	shekal	Sekal	5	0	0		
+plainIT	f73r.15#1	oteedyg	oteedyg	oteedyg	7	0	0		
+plainIT	f73r.16#1	okedal	okedal	okedal	6	1	1	es	
+plainIT	f73r.17#1	chdy	chdy	Cdy	3	1	1	ei	a
+plainIT	f73r.18#1	dalshey	dalshey	dalSey	6	0	0		
+plainIT	f73r.19#1	opaiin	opaiin	opaiin	6	1	1	ua	
+plainIT	f73r.20#1	okeos	okeos	okeos	5	1	1	eo	
+plainIT	f73r.21#1	otey	otey	otey	4	1	1	ue	v
+plainIT	f73r.23#1	okary	okary	okary	5	1	1	et	
+plainIT	f73r.25#1	ootady	ootady	ootady	6	0	0		
+plainIT	f73r.26#1	oky	oky	oky	3	1	1	et	p
+plainIT	f73r.27#1	chefy	chefy	Cefy	4	0	0		
+plainIT	f73r.28#1	otal	otal	otal	4	1	1	un	l
+plainIT	f73r.29#1	shek	shek	Sek	3	0	0		
+plainIT	f73r.30#1	ar	ar	ar	2	0	0		e
+plainIT	f73r.31#1	kar	kar	kar	3	1	1	is	
+plainIT	f73r.32#1	okeos	okeos	okeos	5	1	1	eo	
+plainIT	f73v.1#1	okol	okol	okol	4	1	1	ee	q
+plainIT	f73v.2#1	oteody	oteody	oteody	6	1	1	ui	
+plainIT	f73v.3#1	oteody	oteody	oteody	6	1	1	ui	
+plainIT	f73v.4#1	cheody	cheody	Ceody	5	1	1	ei	
+plainIT	f73v.6#1	okeody	okeody	okeody	6	1	1	ei	
+plainIT	f73v.7#1	sheol	sheol	Seol	4	1	1	aa	r
+plainIT	f73v.8#1	odees	odees	odees	5	1	1	tt	
+plainIT	f73v.9#1	ecsy	ecsy	ecsy	4	0	0		
+plainIT	f73v.10#1	ykeor	ykeor	ykeor	5	1	1	ii	
+plainIT	f73v.11#1	opals	opals	opals	5	1	1	uq	
+plainIT	f73v.12#1	ykeody	ykeody	ykeody	6	1	1	ii	
+plainIT	f73v.13#1	okeody	okeody	okeody	6	1	1	ei	
+plainIT	f73v.14#1	ypaiin	ypaiin	ypaiin	6	0	0		
+plainIT	f73v.15#1	yfaiin.y	yfaiin	yfaiin	6	0	0		
+plainIT	f73v.15#2	yfaiin.y	y	y	1	0	0		o
+plainIT	f73v.16#1	ofcheesy	ofcheesy	ofCeesy	7	1	1	pl	
+plainIT	f73v.17#1	oraiiny	oraiiny	oraiiny	7	0	0		
+plainIT	f73v.18#1	ykeeody	ykeeody	ykeeody	7	1	1	id	
+plainIT	f73v.19#1	okeos	okeos	okeos	5	1	1	eo	
+plainIT	f73v.20#1	ykeear	ykeear	ykeear	6	1	1	ir	
+plainIT	f73v.21#1	qokeoly	qokeoly	qokeoly	7	1	1	tp	
+plainIT	f73v.23#1	otedy	otedy	otedy	5	1	1	ue	i
+plainIT	f73v.24#1	ched	ched	Ced	3	1	1	ea	
+plainIT	f73v.25#1	oky	oky	oky	3	1	1	et	p
+plainIT	f73v.26#1	oiair	oiair	oiair	5	0	0		
+plainIT	f73v.27#1	okal	okal	okal	4	1	1	en	l
+plainIT	f73v.28#1	ykey	ykey	ykey	4	1	1	ie	
+plainIT	f73v.29#1	ykeeo	ykeeo	ykeeo	5	1	1	is	
+plainIT	f73v.30#1	okeod	okeod	okeod	5	1	1	en	
+plainIT	f73v.31#1	ykey	ykey	ykey	4	1	1	ie	
+plainIT	f73v.32#1	ypal	ypal	ypal	4	0	0		
+IT	f70v2.2	otalalg	otalalg	otalalg	7	0	0		
+IT	f70v2.3	okasy	okasy	okasy	5	0	0		
+IT	f70v2.4	otar	otar	otar	4	1	1	us	m
+IT	f70v2.5	oty	oty	oty	3	1	1	ut	p
+IT	f70v2.6	oky.ody	okyody	okyody	6	0	0		
+IT	f70v2.7	oty.or	otyor	otyor	5	0	0		
+IT	f70v2.8	okaly	okaly	okaly	5	1	1	ea	
+IT	f70v2.9	otody	otody	otody	5	1	1	um	
+IT	f70v2.10	otald	otald	otald	5	0	0		
+IT	f70v2.11	otal.dar	otaldar	otaldar	7	0	0		
+IT	f70v2.12	okody	okody	okody	5	1	1	em	
+IT	f70v2.13	opys.am	opysam	opysam	6	0	0		
+IT	f70v2.14	chckhhy	chckhhy	CKhy	4	0	0		
+IT	f70v2.15	otaly	otaly	otaly	5	1	1	ua	
+IT	f70v2.16	otal.rar	otalrar	otalrar	7	0	0		
+IT	f70v2.17	otal.dy	otaldy	otaldy	6	0	0		
+IT	f70v2.18	okeoly	okeoly	okeoly	6	1	1	ep	
+IT	f70v2.19	okydy	okydy	okydy	5	0	0		
+IT	f70v2.20	okees	okees	okees	5	1	1	et	
+IT	f70v2.22	sar.am	saram	saram	5	1	1	vt	
+IT	f70v2.23	otaral	otaral	otaral	6	0	0		
+IT	f70v2.24	otalar	otalar	otalar	6	0	0		
+IT	f70v2.25	otalam	otalam	otalam	6	0	0		
+IT	f70v2.26	dolaram	dolaram	dolaram	7	0	0		
+IT	f70v2.27	okaram	okaram	okaram	6	0	0		
+IT	f70v2.28	oteosal	oteosal	oteosal	7	0	0		
+IT	f70v2.29	salols	salols	salols	6	1	1	iq	
+IT	f70v2.30	okaldal	okaldal	okaldal	7	0	0		
+IT	f70v2.31	ykolaiin	ykolaiin	ykolaiin	8	0	0		
+IT	f70v2.33	otylal	otylal	otylal	6	0	0		
+IT	f70v1.2	otalchy.tar.am.dy	otalchytaramdy	otalCytaramdy	13	0	0		
+IT	f70v1.3	opchey.sal	opcheysal	opCeysal	8	0	0		
+IT	f70v1.4	otokaiman	otokaiman	otokaiman	9	0	0		
+IT	f70v1.5	okalal	okalal	okalal	6	0	0		
+IT	f70v1.6	otyly	otyly	otyly	5	0	0		
+IT	f70v1.7	oalcheg	oalcheg	oalCeg	6	0	0		
+IT	f70v1.8	otchodals	otchodals	otCodals	8	0	0		
+IT	f70v1.9	okolshy	okolshy	okolSy	6	0	0		
+IT	f70v1.10	otshshdy	otshshdy	otSSdy	6	0	0		
+IT	f70v1.11	otol.ypsharal	otolypsharal	otolypSaral	11	0	0		
+IT	f70v1.13	okoly	okoly	okoly	5	1	1	ed	
+IT	f70v1.14	otolaiin	otolaiin	otolaiin	8	0	0		
+IT	f70v1.15	oteo.alols.asaly	oteoalolsasaly	oteoalolsasaly	14	0	0		
+IT	f70v1.16	oteoeey.otal.okeal.ar	oteoeeyotalokealar	oteoeeyotalokealar	18	0	0		
+IT	f70v1.17	oteas.araydy	oteasaraydy	oteasaraydy	11	0	0		
+IT	f71r.2	oteos.arar	oteosarar	oteosarar	9	0	0		
+IT	f71r.3	okldam	okldam	okldam	6	0	0		
+IT	f71r.4	oteoaldy	oteoaldy	oteoaldy	8	0	0		
+IT	f71r.5	oteolar	oteolar	oteolar	7	0	0		
+IT	f71r.6	okeoaly	okeoaly	okeoaly	7	0	0		
+IT	f71r.7	otaleky	otaleky	otaleky	7	0	0		
+IT	f71r.8	otalsar	otalsar	otalsar	7	0	0		
+IT	f71r.9	chsary	chsary	Csary	5	0	0		
+IT	f71r.10	oteotey.sary	oteoteysary	oteoteysary	11	0	0		
+IT	f71r.11	otalaly	otalaly	otalaly	7	0	0		
+IT	f71r.13	otol.chdy	otolchdy	otolCdy	7	0	0		
+IT	f71r.14	otoloaram	otoloaram	otoloaram	9	0	0		
+IT	f71r.15	oteeol	oteeol	oteeol	6	1	1	uu	
+IT	f71r.16	otolchd	otolchd	otolCd	6	0	0		
+IT	f71r.17	otal.dar	otaldar	otaldar	7	0	0		
+IT	f71v.2	char.orom	charorom	Carorom	7	0	0		
+IT	f71v.3	chfaly	chfaly	Cfaly	5	0	0		
+IT	f71v.4	okolar	okolar	okolar	6	0	0		
+IT	f71v.5	otchody	otchody	otCody	6	1	1	rm	
+IT	f71v.6	olcphy	olcphy	olPy	4	0	0		
+IT	f71v.7	otaiin	otaiin	otaiin	6	1	1	ua	t
+IT	f71v.8	okaraiin	okaraiin	okaraiin	8	0	0		
+IT	f71v.9	okar.ar.aly	okararaly	okararaly	9	0	0		
+IT	f71v.10	opalar.am.dan	opalaramdan	opalaramdan	11	0	0		
+IT	f71v.11	opalor.ar	opalorar	opalorar	8	0	0		
+IT	f71v.13	ofacfom	ofacfom	ofacfom	7	0	0		
+IT	f71v.14	otalody	otalody	otalody	7	0	0		
+IT	f71v.15	otalaiin	otalaiin	otalaiin	8	0	0		
+IT	f71v.16	otar.shor	otarshor	otarSor	7	0	0		
+IT	f71v.17	sholshdy	sholshdy	SolSdy	6	0	0		
+IT	f72r1.2	oshodody	oshodody	oSodody	7	0	0		
+IT	f72r1.3	chdaiirsainy	chdaiirsainy	Cdaiirsainy	11	0	0		
+IT	f72r1.4	oaiin.ar.ary	oaiinarary	oaiinarary	10	0	0		
+IT	f72r1.5	okalam	okalam	okalam	6	0	0		
+IT	f72r1.6	ytal.shda	ytalshda	ytalSda	7	0	0		
+IT	f72r1.7	char.alf	charalf	Caralf	6	0	0		
+IT	f72r1.8	otaraldy	otaraldy	otaraldy	8	0	0		
+IT	f72r1.9	otaiin.otain	otaiinotain	otaiinotain	11	0	0		
+IT	f72r1.10	otalef.as.ainam	otalefasainam	otalefasainam	13	0	0		
+IT	f72r1.11	ochol.charam	ocholcharam	oColCaram	9	0	0		
+IT	f72r1.13	ofaralar	ofaralar	ofaralar	8	0	0		
+IT	f72r1.14	otchoshy	otchoshy	otCoSy	6	0	0		
+IT	f72r1.15	otchdal	otchdal	otCdal	6	1	1	ra	
+IT	f72r1.16	okeey.ary	okeeyary	okeeyary	8	0	0		
+IT	f72r1.17	otainy	otainy	otainy	6	0	0		
+IT	f72r2.1	ofchdady	ofchdady	ofCdady	7	0	0		
+IT	f72r2.2	oklairdy	oklairdy	oklairdy	8	0	0		
+IT	f72r2.3	okaram	okaram	okaram	6	0	0		
+IT	f72r2.4	okairy	okairy	okairy	6	0	0		
+IT	f72r2.5	okeolar	okeolar	okeolar	7	0	0		
+IT	f72r2.7	otaraldy	otaraldy	otaraldy	8	0	0		
+IT	f72r2.8	okalar	okalar	okalar	6	0	0		
+IT	f72r2.9	okal	okal	okal	4	1	1	en	l
+IT	f72r2.10	okaly	okaly	okaly	5	1	1	ea	
+IT	f72r2.11	okal	okal	okal	4	1	1	en	l
+IT	f72r2.12	okeey.ary	okeeyary	okeeyary	8	0	0		
+IT	f72r2.13	oteeary	oteeary	oteeary	7	0	0		
+IT	f72r2.14	otair.dy	otairdy	otairdy	7	0	0		
+IT	f72r2.15	okaircham	okaircham	okairCam	8	0	0		
+IT	f72r2.16	okeal	okeal	okeal	5	1	1	eu	
+IT	f72r2.17	otarar	otarar	otarar	6	0	0		
+IT	f72r2.18	okaly	okaly	okaly	5	1	1	ea	
+IT	f72r2.19	orary	orary	orary	5	1	1	st	
+IT	f72r2.20	okyd	okyd	okyd	4	0	0		
+IT	f72r2.21	otolam	otolam	otolam	6	0	0		
+IT	f72r2.23	otal	otal	otal	4	1	1	un	l
+IT	f72r2.24	salal	salal	salal	5	1	1	in	
+IT	f72r2.25	okam	okam	okam	4	1	1	et	
+IT	f72r2.26	otalshy	otalshy	otalSy	6	0	0		
+IT	f72r2.27	okaldy	okaldy	okaldy	6	0	0		
+IT	f72r2.28	chosar	chosar	Cosar	5	0	0		
+IT	f72r2.29	otam	otam	otam	4	1	1	ut	
+IT	f72r2.30	ainaly	ainaly	ainaly	6	0	0		
+IT	f72r2.31	okar.cham	okarcham	okarCam	7	0	0		
+IT	f72r3.2	olkalaiin	olkalaiin	olkalaiin	9	0	0		
+IT	f72r3.3	olalsy	olalsy	olalsy	6	1	1	ez	
+IT	f72r3.4	or.aiin.am	oraiinam	oraiinam	8	0	0		
+IT	f72r3.5	os.as.sheeen	osassheeen	osasSeeen	9	0	0		
+IT	f72r3.6	otosaiin	otosaiin	otosaiin	8	0	0		
+IT	f72r3.7	opoiisooin.al.aes	opoiisooinalaes	opoiisooinalaes	15	0	0		
+IT	f72r3.8	ypaiin.aloly	ypaiinaloly	ypaiinaloly	11	0	0		
+IT	f72r3.9	oteey.daiin	oteeydaiin	oteeydaiin	10	0	0		
+IT	f72r3.10	oeeeodaiin	oeeeodaiin	oeeeodaiin	10	0	0		
+IT	f72r3.11	ofsholdy	ofsholdy	ofSoldy	7	0	0		
+IT	f72r3.12	opoeey.okaiin	opoeeyokaiin	opoeeyokaiin	12	0	0		
+IT	f72r3.13	ykolairol	ykolairol	ykolairol	9	0	0		
+IT	f72r3.15	or.alkam	oralkam	oralkam	7	0	0		
+IT	f72r3.16	ytairal	ytairal	ytairal	7	0	0		
+IT	f72r3.17	oeees.aiin	oeeesaiin	oeeesaiin	9	0	0		
+IT	f72r3.18	ory	ory	ory	3	2	2	dy st	
+IT	f72r3.19	ochey.fydy	ocheyfydy	oCeyfydy	8	0	0		
+IT	f72r3.20	ofais.o.seesaly	ofaisoseesaly	ofaisoseesaly	13	0	0		
+IT	f72r3.21	ykairaiin.oiral	ykairaiinoiral	ykairaiinoiral	14	0	0		
+IT	f72r3.22	okalar	okalar	okalar	6	0	0		
+IT	f72r3.23	orara	orara	orara	5	0	0		
+IT	f72r3.24	oeaiin.olaikhy	oeaiinolaikhy	oeaiinolaikhy	13	0	0		
+IT	f72r3.25	olfsheoral	olfsheoral	olfSeoral	9	0	0		
+IT	f72r3.27	opalal	opalal	opalal	6	0	0		
+IT	f72r3.28	yfary	yfary	yfary	5	0	0		
+IT	f72r3.29	osaiisal	osaiisal	osaiisal	8	0	0		
+IT	f72r3.30	ytoar.shor	ytoarshor	ytoarSor	8	0	0		
+IT	f72r3.31	octho	octho	oTo	3	1	1	bi	
+IT	f72r3.32	oral	oral	oral	4	1	1	sn	
+IT	f72r3.33	oletal	oletal	oletal	6	0	0		
+IT	f72v3.2	ogeom	ogeom	ogeom	5	0	0		
+IT	f72v3.3	oreeey	oreeey	oreeey	6	1	1	sc	
+IT	f72v3.4	okam	okam	okam	4	1	1	et	
+IT	f72v3.5	okey	okey	okey	4	1	1	ee	v
+IT	f72v3.6	oteeeody	oteeeody	oteeeody	8	1	1	ud	
+IT	f72v3.7	okyeeshy	okyeeshy	okyeeSy	7	0	0		
+IT	f72v3.9	okoly	okoly	okoly	5	1	1	ed	
+IT	f72v3.10	otoly	otoly	otoly	5	1	1	ud	
+IT	f72v3.11	ofalals	ofalals	ofalals	7	0	0		
+IT	f72v3.12	reeeos.ocfhey	reeeosocfhey	reeeosoFey	10	0	0		
+IT	f72v3.13	daiin.chcpy	daiinchcpy	daiinCcpy	9	0	0		
+IT	f72v3.14	oteey.dchyr	oteeydchyr	oteeydCyr	9	0	0		
+IT	f72v3.15	cheolpy	cheolpy	Ceolpy	6	0	0		
+IT	f72v3.16	okeeol	okeeol	okeeol	6	1	1	eu	
+IT	f72v3.17	okaly	okaly	okaly	5	1	1	ea	
+IT	f72v3.18	okaldy	okaldy	okaldy	6	0	0		
+IT	f72v3.21	sholeey	sholeey	Soleey	6	0	0		
+IT	f72v3.22	oky	oky	oky	3	1	1	et	p
+IT	f72v3.23	chcthhy	chcthhy	CThy	4	0	0		
+IT	f72v3.24	loly	loly	loly	4	1	1	md	
+IT	f72v3.25	oeemy	oeemy	oeemy	5	0	0		
+IT	f72v3.26	odair.an	odairan	odairan	7	0	0		
+IT	f72v3.27	okary	okary	okary	5	1	1	et	
+IT	f72v3.28	oecs.aiin	oecsaiin	oecsaiin	8	0	0		
+IT	f72v3.29	oteesod	oteesod	oteesod	7	0	0		
+IT	f72v3.30	epal	epal	epal	4	0	0		
+IT	f72v3.31	otaly	otaly	otaly	5	1	1	ua	
+IT	f72v3.32	otoly.yty	otolyyty	otolyyty	8	0	0		
+IT	f72v2.2	oeedey	oeedey	oeedey	6	0	0		
+IT	f72v2.3	oeeo.daiin	oeeodaiin	oeeodaiin	9	0	0		
+IT	f72v2.4	okeoram	okeoram	okeoram	7	0	0		
+IT	f72v2.5	airolm	airolm	airolm	6	0	0		
+IT	f72v2.6	oshesy	oshesy	oSesy	5	1	1	fc	
+IT	f72v2.7	okeory	okeory	okeory	6	1	1	ey	
+IT	f72v2.8	cheoekcy	cheoekcy	Ceoekcy	7	0	0		
+IT	f72v2.9	eeoeety	eeoeety	eeoeety	7	0	0		
+IT	f72v2.10	sheoeky	sheoeky	Seoeky	6	0	0		
+IT	f72v2.11	oteodar	oteodar	oteodar	7	0	0		
+IT	f72v2.12	ofchdysd	ofchdysd	ofCdysd	7	0	0		
+IT	f72v2.13	oeeod	oeeod	oeeod	5	1	1	dp	
+IT	f72v2.14	yteody	yteody	yteody	6	1	1	ai	
+IT	f72v2.15	okeody	okeody	okeody	6	1	1	ei	
+IT	f72v2.16	okeoldy	okeoldy	okeoldy	7	0	0		
+IT	f72v2.17	ykeeol	ykeeol	ykeeol	6	1	1	iu	
+IT	f72v2.18	opaiinar	opaiinar	opaiinar	8	0	0		
+IT	f72v2.19	eeeoloy	eeeoloy	eeeoloy	7	0	0		
+IT	f72v2.21	okaiin	okaiin	okaiin	6	1	1	ea	t
+IT	f72v2.22	oekeol	oekeol	oekeol	6	0	0		
+IT	f72v2.23	oeedy	oeedy	oeedy	5	1	1	dr	
+IT	f72v2.24	opalg	opalg	opalg	5	0	0		
+IT	f72v2.25	okeeom	okeeom	okeeom	6	0	0		
+IT	f72v2.26	olkar	olkar	olkar	5	1	1	us	m
+IT	f72v2.27	oeedaly	oeedaly	oeedaly	7	0	0		
+IT	f72v2.29	ofcheay	ofcheay	ofCeay	6	0	0		
+IT	f72v2.30	yteedy	yteedy	yteedy	6	1	1	ar	
+IT	f72v2.31	oraiin	oraiin	oraiin	6	1	1	sa	
+IT	f72v2.32	okeo.rar	okeorar	okeorar	7	0	0		
+IT	f72v1.2	oeeoty	oeeoty	oeeoty	6	0	0		
+IT	f72v1.3	octhy	octhy	oTy	3	1	1	bt	
+IT	f72v1.4	oteoly	oteoly	oteoly	6	1	1	up	
+IT	f72v1.5	okeoly	okeoly	okeoly	6	1	1	ep	
+IT	f72v1.6	oeees	oeees	oeees	5	1	1	dn	
+IT	f72v1.7	ocfshy	ocfshy	ocfSy	5	0	0		
+IT	f72v1.8	oees	oees	oees	4	1	1	dt	
+IT	f72v1.9	okeeoly	okeeoly	okeeoly	7	0	0		
+IT	f72v1.10	odal	odal	odal	4	2	2	da tn	
+IT	f72v1.11	aiinod	aiinod	aiinod	6	0	0		
+IT	f72v1.12	odody	odody	odody	5	1	1	tm	
+IT	f72v1.13	oteod	oteod	oteod	5	1	1	un	
+IT	f72v1.14	yteod	yteod	yteod	5	1	1	an	
+IT	f72v1.15	okchedy	okchedy	okCedy	6	1	1	ne	h
+IT	f72v1.16	okyl	okyl	okyl	4	1	1	ey	
+IT	f72v1.17	ytaly	ytaly	ytaly	5	1	1	aa	
+IT	f72v1.18	ocheos	ocheos	oCeos	5	1	1	co	
+IT	f72v1.19	oteofy	oteofy	oteofy	6	0	0		
+IT	f72v1.20	cheoepy	cheoepy	Ceoepy	6	0	0		
+IT	f72v1.21	ykeedy	ykeedy	ykeedy	6	1	1	ir	
+IT	f72v1.23	oeeoly	oeeoly	oeeoly	6	0	0		
+IT	f72v1.24	okady	okady	okady	5	1	1	ez	
+IT	f72v1.25	okeey	okeey	okeey	5	1	1	eu	s
+IT	f72v1.26	oiiny	oiiny	oiiny	5	1	1	ht	
+IT	f72v1.27	oeey	oeey	oeey	4	1	1	du	
+IT	f72v1.28	okedy	okedy	okedy	5	1	1	ee	c
+IT	f72v1.29	ypain	ypain	ypain	5	0	0		
+IT	f72v1.30	okalair	okalair	okalair	7	0	0		
+IT	f72v1.31	oeeody	oeeody	oeeody	6	1	1	dd	
+IT	f72v1.32	okeol	okeol	okeol	5	1	1	ea	
+IT	f73r.1	otoly	otoly	otoly	5	1	1	ud	
+IT	f73r.2	chockhy	chockhy	CoKy	4	0	0		
+IT	f73r.3	okedy	okedy	okedy	5	1	1	ee	c
+IT	f73r.4	yteeody	yteeody	yteeody	7	1	1	ad	
+IT	f73r.6	otaly	otaly	otaly	5	1	1	ua	
+IT	f73r.7	okeody	okeody	okeody	6	1	1	ei	
+IT	f73r.8	oteedyl	oteedyl	oteedyl	7	0	0		
+IT	f73r.9	okesdy	okesdy	okesdy	6	0	0		
+IT	f73r.10	okery	okery	okery	5	1	1	ex	
+IT	f73r.11	oksedy	oksedy	oksedy	6	0	0		
+IT	f73r.12	ykeeory	ykeeory	ykeeory	7	0	0		
+IT	f73r.13	oteeosy	oteeosy	oteeosy	7	0	0		
+IT	f73r.14	shekal	shekal	Sekal	5	0	0		
+IT	f73r.15	oteedyg	oteedyg	oteedyg	7	0	0		
+IT	f73r.16	okedal	okedal	okedal	6	1	1	es	
+IT	f73r.17	chdy	chdy	Cdy	3	1	1	ei	a
+IT	f73r.18	dalshey	dalshey	dalSey	6	0	0		
+IT	f73r.19	opaiin	opaiin	opaiin	6	1	1	ua	
+IT	f73r.20	okeos	okeos	okeos	5	1	1	eo	
+IT	f73r.21	otey	otey	otey	4	1	1	ue	v
+IT	f73r.23	okary	okary	okary	5	1	1	et	
+IT	f73r.25	ootady	ootady	ootady	6	0	0		
+IT	f73r.26	oky	oky	oky	3	1	1	et	p
+IT	f73r.27	chefy	chefy	Cefy	4	0	0		
+IT	f73r.28	otal	otal	otal	4	1	1	un	l
+IT	f73r.29	shek	shek	Sek	3	0	0		
+IT	f73r.30	ar	ar	ar	2	0	0		e
+IT	f73r.31	kar	kar	kar	3	1	1	is	
+IT	f73r.32	okeos	okeos	okeos	5	1	1	eo	
+IT	f73v.1	okol	okol	okol	4	1	1	ee	q
+IT	f73v.2	oteody	oteody	oteody	6	1	1	ui	
+IT	f73v.3	oteody	oteody	oteody	6	1	1	ui	
+IT	f73v.4	cheody	cheody	Ceody	5	1	1	ei	
+IT	f73v.6	okeody	okeody	okeody	6	1	1	ei	
+IT	f73v.7	sheol	sheol	Seol	4	1	1	aa	r
+IT	f73v.8	odees	odees	odees	5	1	1	tt	
+IT	f73v.9	ecsy	ecsy	ecsy	4	0	0		
+IT	f73v.10	ykeor	ykeor	ykeor	5	1	1	ii	
+IT	f73v.11	opals	opals	opals	5	1	1	uq	
+IT	f73v.12	ykeody	ykeody	ykeody	6	1	1	ii	
+IT	f73v.13	okeody	okeody	okeody	6	1	1	ei	
+IT	f73v.14	ypaiin	ypaiin	ypaiin	6	0	0		
+IT	f73v.15	yfaiin.y	yfaiiny	yfaiiny	7	0	0		
+IT	f73v.16	ofcheesy	ofcheesy	ofCeesy	7	1	1	pl	
+IT	f73v.17	oraiiny	oraiiny	oraiiny	7	0	0		
+IT	f73v.18	ykeeody	ykeeody	ykeeody	7	1	1	id	
+IT	f73v.19	okeos	okeos	okeos	5	1	1	eo	
+IT	f73v.20	ykeear	ykeear	ykeear	6	1	1	ir	
+IT	f73v.21	qokeoly	qokeoly	qokeoly	7	1	1	tp	
+IT	f73v.23	otedy	otedy	otedy	5	1	1	ue	i
+IT	f73v.24	ched	ched	Ced	3	1	1	ea	
+IT	f73v.25	oky	oky	oky	3	1	1	et	p
+IT	f73v.26	oiair	oiair	oiair	5	0	0		
+IT	f73v.27	okal	okal	okal	4	1	1	en	l
+IT	f73v.28	ykey	ykey	ykey	4	1	1	ie	
+IT	f73v.29	ykeeo	ykeeo	ykeeo	5	1	1	is	
+IT	f73v.30	okeod	okeod	okeod	5	1	1	en	
+IT	f73v.31	ykey	ykey	ykey	4	1	1	ie	
+IT	f73v.32	ypal	ypal	ypal	4	0	0		
+agree	f70v2.2	otalalg	otalalg	otalalg	7	0	0		
+agree	f70v2.5	oty	oty	oty	3	1	1	ut	p
+agree	f70v2.6	oky.ody	okyody	okyody	6	0	0		
+agree	f70v2.9	otody	otody	otody	5	1	1	um	
+agree	f70v2.10	otald	otald	otald	5	0	0		
+agree	f70v2.11	otaldar	otaldar	otaldar	7	0	0		
+agree	f70v2.12	okody	okody	okody	5	1	1	em	
+agree	f70v2.13	opysam	opysam	opysam	6	0	0		
+agree	f70v2.14	ch{ckhh}y	chckhhy	CKhy	4	0	0		
+agree	f70v2.15	otaly	otaly	otaly	5	1	1	ua	
+agree	f70v2.17	otaldy	otaldy	otaldy	6	0	0		
+agree	f70v2.18	okeoly	okeoly	okeoly	6	1	1	ep	
+agree	f70v2.19	okydy	okydy	okydy	5	0	0		
+agree	f70v2.23	otar,al	otaral	otaral	6	0	0		
+agree	f70v2.24	otalar	otalar	otalar	6	0	0		
+agree	f70v2.25	otalam	otalam	otalam	6	0	0		
+agree	f70v2.26	dolaram	dolaram	dolaram	7	0	0		
+agree	f70v2.27	okaram	okaram	okaram	6	0	0		
+agree	f70v2.28	oteosal	oteosal	oteosal	7	0	0		
+agree	f70v2.29	salols	salols	salols	6	1	1	iq	
+agree	f70v2.30	okaldal	okaldal	okaldal	7	0	0		
+agree	f70v2.31	ykolaiin	ykolaiin	ykolaiin	8	0	0		
+agree	f70v1.2	otalchy.tar.am.dy	otalchytaramdy	otalCytaramdy	13	0	0		
+agree	f70v1.3	opchey.sal	opcheysal	opCeysal	8	0	0		
+agree	f70v1.5	okalal	okalal	okalal	6	0	0		
+agree	f70v1.7	oalcheg	oalcheg	oalCeg	6	0	0		
+agree	f70v1.8	otchodals	otchodals	otCodals	8	0	0		
+agree	f70v1.9	okolshy	okolshy	okolSy	6	0	0		
+agree	f70v1.10	otshshdy	otshshdy	otSSdy	6	0	0		
+agree	f70v1.13	okoly	okoly	okoly	5	1	1	ed	
+agree	f70v1.16	oteoeey.otal.okealar	oteoeeyotalokealar	oteoeeyotalokealar	18	0	0		
+agree	f71r.2	oteos.arar	oteosarar	oteosarar	9	0	0		
+agree	f71r.3	okldam	okldam	okldam	6	0	0		
+agree	f71r.4	oteoaldy	oteoaldy	oteoaldy	8	0	0		
+agree	f71r.5	oteolar	oteolar	oteolar	7	0	0		
+agree	f71r.6	okeoaly	okeoaly	okeoaly	7	0	0		
+agree	f71r.7	otaleky	otaleky	otaleky	7	0	0		
+agree	f71r.8	otalsar	otalsar	otalsar	7	0	0		
+agree	f71r.11	otalaly	otalaly	otalaly	7	0	0		
+agree	f71r.13	otolchdy	otolchdy	otolCdy	7	0	0		
+agree	f71r.14	otoloaram	otoloaram	otoloaram	9	0	0		
+agree	f71r.15	oteeol	oteeol	oteeol	6	1	1	uu	
+agree	f71r.16	otolchd	otolchd	otolCd	6	0	0		
+agree	f71r.17	otaldar	otaldar	otaldar	7	0	0		
+agree	f71v.3	chfaly	chfaly	Cfaly	5	0	0		
+agree	f71v.4	okolar	okolar	okolar	6	0	0		
+agree	f71v.5	otchody	otchody	otCody	6	1	1	rm	
+agree	f71v.7	otaiin	otaiin	otaiin	6	1	1	ua	t
+agree	f71v.8	okaraiin	okaraiin	okaraiin	8	0	0		
+agree	f71v.10	opalar.am.dan	opalaramdan	opalaramdan	11	0	0		
+agree	f71v.11	opalor.ar	opalorar	opalorar	8	0	0		
+agree	f71v.14	otalody	otalody	otalody	7	0	0		
+agree	f71v.15	otalaiin	otalaiin	otalaiin	8	0	0		
+agree	f71v.17	sholshdy	sholshdy	SolSdy	6	0	0		
+agree	f72r1.4	oaiin,ar,ary	oaiinarary	oaiinarary	10	0	0		
+agree	f72r1.5	okalam	okalam	okalam	6	0	0		
+agree	f72r1.8	otaraldy	otaraldy	otaraldy	8	0	0		
+agree	f72r1.9	otaiin.otain	otaiinotain	otaiinotain	11	0	0		
+agree	f72r1.13	ofaralar	ofaralar	ofaralar	8	0	0		
+agree	f72r1.14	otchoshy	otchoshy	otCoSy	6	0	0		
+agree	f72r1.15	otchdal	otchdal	otCdal	6	1	1	ra	
+agree	f72r1.16	okeey.ary	okeeyary	okeeyary	8	0	0		
+agree	f72r1.17	otainy	otainy	otainy	6	0	0		
+agree	f72r2.2	oklairdy	oklairdy	oklairdy	8	0	0		
+agree	f72r2.3	okaram	okaram	okaram	6	0	0		
+agree	f72r2.4	okairy	okairy	okairy	6	0	0		
+agree	f72r2.7	otaraldy	otaraldy	otaraldy	8	0	0		
+agree	f72r2.8	okalar	okalar	okalar	6	0	0		
+agree	f72r2.9	okal	okal	okal	4	1	1	en	l
+agree	f72r2.10	okaly	okaly	okaly	5	1	1	ea	
+agree	f72r2.11	okal	okal	okal	4	1	1	en	l
+agree	f72r2.12	okeey.ary	okeeyary	okeeyary	8	0	0		
+agree	f72r2.13	oteeary	oteeary	oteeary	7	0	0		
+agree	f72r2.14	otair,dy	otairdy	otairdy	7	0	0		
+agree	f72r2.15	okaircham	okaircham	okairCam	8	0	0		
+agree	f72r2.16	okeal	okeal	okeal	5	1	1	eu	
+agree	f72r2.18	okaly	okaly	okaly	5	1	1	ea	
+agree	f72r2.19	orary	orary	orary	5	1	1	st	
+agree	f72r2.20	okyd	okyd	okyd	4	0	0		
+agree	f72r2.21	otolam	otolam	otolam	6	0	0		
+agree	f72r2.23	otal	otal	otal	4	1	1	un	l
+agree	f72r2.25	okam	okam	okam	4	1	1	et	
+agree	f72r2.26	otalshy	otalshy	otalSy	6	0	0		
+agree	f72r2.27	okaldy	okaldy	okaldy	6	0	0		
+agree	f72r2.28	chosar	chosar	Cosar	5	0	0		
+agree	f72r2.29	otam	otam	otam	4	1	1	ut	
+agree	f72r2.30	ainaly	ainaly	ainaly	6	0	0		
+agree	f72r2.31	okarcham	okarcham	okarCam	7	0	0		
+agree	f72r3.2	olkalaiin	olkalaiin	olkalaiin	9	0	0		
+agree	f72r3.3	olalsy	olalsy	olalsy	6	1	1	ez	
+agree	f72r3.4	oraiinam	oraiinam	oraiinam	8	0	0		
+agree	f72r3.9	oteey,daiin	oteeydaiin	oteeydaiin	10	0	0		
+agree	f72r3.11	ofsholdy	ofsholdy	ofSoldy	7	0	0		
+agree	f72r3.12	opoeey.okaiin	opoeeyokaiin	opoeeyokaiin	12	0	0		
+agree	f72r3.13	ykolairol	ykolairol	ykolairol	9	0	0		
+agree	f72r3.15	oralkam	oralkam	oralkam	7	0	0		
+agree	f72r3.16	ytairal	ytairal	ytairal	7	0	0		
+agree	f72r3.18	ory	ory	ory	3	2	2	dy st	
+agree	f72r3.19	ochey,fydy	ocheyfydy	oCeyfydy	8	0	0		
+agree	f72r3.22	okalar	okalar	okalar	6	0	0		
+agree	f72r3.23	orara	orara	orara	5	0	0		
+agree	f72r3.25	olfsheoral	olfsheoral	olfSeoral	9	0	0		
+agree	f72r3.27	opalal	opalal	opalal	6	0	0		
+agree	f72r3.28	yfary	yfary	yfary	5	0	0		
+agree	f72r3.31	octho	octho	oTo	3	1	1	bi	
+agree	f72r3.33	oletal	oletal	oletal	6	0	0		
+agree	f72v3.4	okam	okam	okam	4	1	1	et	
+agree	f72v3.5	okey	okey	okey	4	1	1	ee	v
+agree	f72v3.7	okyeeshy	okyeeshy	okyeeSy	7	0	0		
+agree	f72v3.11	ofalals	ofalals	ofalals	7	0	0		
+agree	f72v3.16	okeeol	okeeol	okeeol	6	1	1	eu	
+agree	f72v3.17	okaly	okaly	okaly	5	1	1	ea	
+agree	f72v3.18	okaldy	okaldy	okaldy	6	0	0		
+agree	f72v3.22	oky	oky	oky	3	1	1	et	p
+agree	f72v3.23	ch{cthh}y	chcthhy	CThy	4	0	0		
+agree	f72v3.26	odairan	odairan	odairan	7	0	0		
+agree	f72v3.27	okary	okary	okary	5	1	1	et	
+agree	f72v3.31	otaly	otaly	otaly	5	1	1	ua	
+agree	f72v2.2	oeedey	oeedey	oeedey	6	0	0		
+agree	f72v2.3	oeeodaiin	oeeodaiin	oeeodaiin	9	0	0		
+agree	f72v2.4	okeoram	okeoram	okeoram	7	0	0		
+agree	f72v2.6	oshesy	oshesy	oSesy	5	1	1	fc	
+agree	f72v2.10	sheoeky	sheoeky	Seoeky	6	0	0		
+agree	f72v2.11	oteodar	oteodar	oteodar	7	0	0		
+agree	f72v2.12	ofchdysd	ofchdysd	ofCdysd	7	0	0		
+agree	f72v2.14	yteody	yteody	yteody	6	1	1	ai	
+agree	f72v2.15	okeody	okeody	okeody	6	1	1	ei	
+agree	f72v2.16	okeoldy	okeoldy	okeoldy	7	0	0		
+agree	f72v2.23	oeedy	oeedy	oeedy	5	1	1	dr	
+agree	f72v2.24	opalg	opalg	opalg	5	0	0		
+agree	f72v2.25	okeeom	okeeom	okeeom	6	0	0		
+agree	f72v2.26	olkar	olkar	olkar	5	1	1	us	m
+agree	f72v2.27	oeedaly	oeedaly	oeedaly	7	0	0		
+agree	f72v2.29	ofcheay	ofcheay	ofCeay	6	0	0		
+agree	f72v2.30	yteedy	yteedy	yteedy	6	1	1	ar	
+agree	f72v2.32	okeorar	okeorar	okeorar	7	0	0		
+agree	f72v1.2	oeeoty	oeeoty	oeeoty	6	0	0		
+agree	f72v1.3	octhy	octhy	oTy	3	1	1	bt	
+agree	f72v1.4	oteoly	oteoly	oteoly	6	1	1	up	
+agree	f72v1.5	okeoly	okeoly	okeoly	6	1	1	ep	
+agree	f72v1.6	oeees	oeees	oeees	5	1	1	dn	
+agree	f72v1.8	oees	oees	oees	4	1	1	dt	
+agree	f72v1.9	okeeoly	okeeoly	okeeoly	7	0	0		
+agree	f72v1.10	odal	odal	odal	4	2	2	da tn	
+agree	f72v1.11	aiinod	aiinod	aiinod	6	0	0		
+agree	f72v1.13	oteod	oteod	oteod	5	1	1	un	
+agree	f72v1.14	yteod	yteod	yteod	5	1	1	an	
+agree	f72v1.17	ytaly	ytaly	ytaly	5	1	1	aa	
+agree	f72v1.19	oteofy	oteofy	oteofy	6	0	0		
+agree	f72v1.20	cheoepy	cheoepy	Ceoepy	6	0	0		
+agree	f72v1.21	ykeedy	ykeedy	ykeedy	6	1	1	ir	
+agree	f72v1.23	oeeoly	oeeoly	oeeoly	6	0	0		
+agree	f72v1.25	okeey	okeey	okeey	5	1	1	eu	s
+agree	f72v1.26	oiiny	oiiny	oiiny	5	1	1	ht	
+agree	f72v1.27	oeey	oeey	oeey	4	1	1	du	
+agree	f72v1.28	okedy	okedy	okedy	5	1	1	ee	c
+agree	f72v1.30	okalair	okalair	okalair	7	0	0		
+agree	f72v1.31	oeeody	oeeody	oeeody	6	1	1	dd	
+agree	f72v1.32	okeol	okeol	okeol	5	1	1	ea	
+agree	f73r.2	chockhy	chockhy	CoKy	4	0	0		
+agree	f73r.4	yteeody	yteeody	yteeody	7	1	1	ad	
+agree	f73r.6	otaly	otaly	otaly	5	1	1	ua	
+agree	f73r.7	okeody	okeody	okeody	6	1	1	ei	
+agree	f73r.8	oteedyl	oteedyl	oteedyl	7	0	0		
+agree	f73r.12	ykeeory	ykeeory	ykeeory	7	0	0		
+agree	f73r.13	oteeosy	oteeosy	oteeosy	7	0	0		
+agree	f73r.14	shekal	shekal	Sekal	5	0	0		
+agree	f73r.17	chdy	chdy	Cdy	3	1	1	ei	a
+agree	f73r.18	dalshey	dalshey	dalSey	6	0	0		
+agree	f73r.19	opaiin	opaiin	opaiin	6	1	1	ua	
+agree	f73r.20	okeos	okeos	okeos	5	1	1	eo	
+agree	f73r.21	otey	otey	otey	4	1	1	ue	v
+agree	f73r.23	okary	okary	okary	5	1	1	et	
+agree	f73r.26	oky	oky	oky	3	1	1	et	p
+agree	f73r.27	chefy	chefy	Cefy	4	0	0		
+agree	f73r.28	otal	otal	otal	4	1	1	un	l
+agree	f73r.30	ar	ar	ar	2	0	0		e
+agree	f73r.31	kar	kar	kar	3	1	1	is	
+agree	f73v.1	okol	okol	okol	4	1	1	ee	q
+agree	f73v.2	oteody	oteody	oteody	6	1	1	ui	
+agree	f73v.6	okeody	okeody	okeody	6	1	1	ei	
+agree	f73v.7	sheol	sheol	Seol	4	1	1	aa	r
+agree	f73v.8	odees	odees	odees	5	1	1	tt	
+agree	f73v.12	ykeody	ykeody	ykeody	6	1	1	ii	
+agree	f73v.14	ypaiin	ypaiin	ypaiin	6	0	0		
+agree	f73v.15	yfaiin,y	yfaiiny	yfaiiny	7	0	0		
+agree	f73v.16	ofcheesy	ofcheesy	ofCeesy	7	1	1	pl	
+agree	f73v.17	oraiiny	oraiiny	oraiiny	7	0	0		
+agree	f73v.18	ykeeody	ykeeody	ykeeody	7	1	1	id	
+agree	f73v.19	okeos	okeos	okeos	5	1	1	eo	
+agree	f73v.20	ykeear	ykeear	ykeear	6	1	1	ir	
+agree	f73v.21	qokeoly	qokeoly	qokeoly	7	1	1	tp	
+agree	f73v.23	otedy	otedy	otedy	5	1	1	ue	i
+agree	f73v.25	oky	oky	oky	3	1	1	et	p
+agree	f73v.27	okal	okal	okal	4	1	1	en	l
+agree	f73v.28	ykey	ykey	ykey	4	1	1	ie	
+agree	f73v.30	okeod	okeod	okeod	5	1	1	en	
+agree	f73v.31	ykey	ykey	ykey	4	1	1	ie	
+agree	f73v.32	ypal	ypal	ypal	4	0	0		
+one	f70v2.2	otalalg	otalalg	otalalg	7	0	0		
+one	f70v2.5	oty	oty	oty	3	1	1	ut	p
+one	f70v2.9	otody	otody	otody	5	1	1	um	
+one	f70v2.10	otald	otald	otald	5	0	0		
+one	f70v2.12	okody	okody	okody	5	1	1	em	
+one	f70v2.14	ch{ckhh}y	chckhhy	CKhy	4	0	0		
+one	f70v2.15	otaly	otaly	otaly	5	1	1	ua	
+one	f70v2.18	okeoly	okeoly	okeoly	6	1	1	ep	
+one	f70v2.19	okydy	okydy	okydy	5	0	0		
+one	f70v2.24	otalar	otalar	otalar	6	0	0		
+one	f70v2.25	otalam	otalam	otalam	6	0	0		
+one	f70v2.26	dolaram	dolaram	dolaram	7	0	0		
+one	f70v2.27	okaram	okaram	okaram	6	0	0		
+one	f70v2.28	oteosal	oteosal	oteosal	7	0	0		
+one	f70v2.29	salols	salols	salols	6	1	1	iq	
+one	f70v2.30	okaldal	okaldal	okaldal	7	0	0		
+one	f70v2.31	ykolaiin	ykolaiin	ykolaiin	8	0	0		
+one	f70v1.5	okalal	okalal	okalal	6	0	0		
+one	f70v1.7	oalcheg	oalcheg	oalCeg	6	0	0		
+one	f70v1.8	otchodals	otchodals	otCodals	8	0	0		
+one	f70v1.9	okolshy	okolshy	okolSy	6	0	0		
+one	f70v1.10	otshshdy	otshshdy	otSSdy	6	0	0		
+one	f70v1.13	okoly	okoly	okoly	5	1	1	ed	
+one	f71r.3	okldam	okldam	okldam	6	0	0		
+one	f71r.4	oteoaldy	oteoaldy	oteoaldy	8	0	0		
+one	f71r.5	oteolar	oteolar	oteolar	7	0	0		
+one	f71r.6	okeoaly	okeoaly	okeoaly	7	0	0		
+one	f71r.7	otaleky	otaleky	otaleky	7	0	0		
+one	f71r.8	otalsar	otalsar	otalsar	7	0	0		
+one	f71r.11	otalaly	otalaly	otalaly	7	0	0		
+one	f71r.14	otoloaram	otoloaram	otoloaram	9	0	0		
+one	f71r.15	oteeol	oteeol	oteeol	6	1	1	uu	
+one	f71r.16	otolchd	otolchd	otolCd	6	0	0		
+one	f71v.3	chfaly	chfaly	Cfaly	5	0	0		
+one	f71v.4	okolar	okolar	okolar	6	0	0		
+one	f71v.5	otchody	otchody	otCody	6	1	1	rm	
+one	f71v.7	otaiin	otaiin	otaiin	6	1	1	ua	t
+one	f71v.8	okaraiin	okaraiin	okaraiin	8	0	0		
+one	f71v.14	otalody	otalody	otalody	7	0	0		
+one	f71v.15	otalaiin	otalaiin	otalaiin	8	0	0		
+one	f71v.17	sholshdy	sholshdy	SolSdy	6	0	0		
+one	f72r1.5	okalam	okalam	okalam	6	0	0		
+one	f72r1.8	otaraldy	otaraldy	otaraldy	8	0	0		
+one	f72r1.13	ofaralar	ofaralar	ofaralar	8	0	0		
+one	f72r1.14	otchoshy	otchoshy	otCoSy	6	0	0		
+one	f72r1.15	otchdal	otchdal	otCdal	6	1	1	ra	
+one	f72r1.17	otainy	otainy	otainy	6	0	0		
+one	f72r2.2	oklairdy	oklairdy	oklairdy	8	0	0		
+one	f72r2.3	okaram	okaram	okaram	6	0	0		
+one	f72r2.4	okairy	okairy	okairy	6	0	0		
+one	f72r2.7	otaraldy	otaraldy	otaraldy	8	0	0		
+one	f72r2.8	okalar	okalar	okalar	6	0	0		
+one	f72r2.9	okal	okal	okal	4	1	1	en	l
+one	f72r2.10	okaly	okaly	okaly	5	1	1	ea	
+one	f72r2.11	okal	okal	okal	4	1	1	en	l
+one	f72r2.13	oteeary	oteeary	oteeary	7	0	0		
+one	f72r2.15	okaircham	okaircham	okairCam	8	0	0		
+one	f72r2.16	okeal	okeal	okeal	5	1	1	eu	
+one	f72r2.18	okaly	okaly	okaly	5	1	1	ea	
+one	f72r2.19	orary	orary	orary	5	1	1	st	
+one	f72r2.20	okyd	okyd	okyd	4	0	0		
+one	f72r2.21	otolam	otolam	otolam	6	0	0		
+one	f72r2.23	otal	otal	otal	4	1	1	un	l
+one	f72r2.25	okam	okam	okam	4	1	1	et	
+one	f72r2.26	otalshy	otalshy	otalSy	6	0	0		
+one	f72r2.27	okaldy	okaldy	okaldy	6	0	0		
+one	f72r2.28	chosar	chosar	Cosar	5	0	0		
+one	f72r2.29	otam	otam	otam	4	1	1	ut	
+one	f72r2.30	ainaly	ainaly	ainaly	6	0	0		
+one	f72r3.2	olkalaiin	olkalaiin	olkalaiin	9	0	0		
+one	f72r3.3	olalsy	olalsy	olalsy	6	1	1	ez	
+one	f72r3.11	ofsholdy	ofsholdy	ofSoldy	7	0	0		
+one	f72r3.13	ykolairol	ykolairol	ykolairol	9	0	0		
+one	f72r3.16	ytairal	ytairal	ytairal	7	0	0		
+one	f72r3.18	ory	ory	ory	3	2	2	dy st	
+one	f72r3.22	okalar	okalar	okalar	6	0	0		
+one	f72r3.23	orara	orara	orara	5	0	0		
+one	f72r3.25	olfsheoral	olfsheoral	olfSeoral	9	0	0		
+one	f72r3.27	opalal	opalal	opalal	6	0	0		
+one	f72r3.28	yfary	yfary	yfary	5	0	0		
+one	f72r3.31	octho	octho	oTo	3	1	1	bi	
+one	f72r3.33	oletal	oletal	oletal	6	0	0		
+one	f72v3.4	okam	okam	okam	4	1	1	et	
+one	f72v3.5	okey	okey	okey	4	1	1	ee	v
+one	f72v3.7	okyeeshy	okyeeshy	okyeeSy	7	0	0		
+one	f72v3.11	ofalals	ofalals	ofalals	7	0	0		
+one	f72v3.16	okeeol	okeeol	okeeol	6	1	1	eu	
+one	f72v3.17	okaly	okaly	okaly	5	1	1	ea	
+one	f72v3.18	okaldy	okaldy	okaldy	6	0	0		
+one	f72v3.22	oky	oky	oky	3	1	1	et	p
+one	f72v3.23	ch{cthh}y	chcthhy	CThy	4	0	0		
+one	f72v3.27	okary	okary	okary	5	1	1	et	
+one	f72v3.31	otaly	otaly	otaly	5	1	1	ua	
+one	f72v2.2	oeedey	oeedey	oeedey	6	0	0		
+one	f72v2.4	okeoram	okeoram	okeoram	7	0	0		
+one	f72v2.6	oshesy	oshesy	oSesy	5	1	1	fc	
+one	f72v2.10	sheoeky	sheoeky	Seoeky	6	0	0		
+one	f72v2.11	oteodar	oteodar	oteodar	7	0	0		
+one	f72v2.12	ofchdysd	ofchdysd	ofCdysd	7	0	0		
+one	f72v2.14	yteody	yteody	yteody	6	1	1	ai	
+one	f72v2.15	okeody	okeody	okeody	6	1	1	ei	
+one	f72v2.16	okeoldy	okeoldy	okeoldy	7	0	0		
+one	f72v2.23	oeedy	oeedy	oeedy	5	1	1	dr	
+one	f72v2.24	opalg	opalg	opalg	5	0	0		
+one	f72v2.25	okeeom	okeeom	okeeom	6	0	0		
+one	f72v2.26	olkar	olkar	olkar	5	1	1	us	m
+one	f72v2.27	oeedaly	oeedaly	oeedaly	7	0	0		
+one	f72v2.29	ofcheay	ofcheay	ofCeay	6	0	0		
+one	f72v2.30	yteedy	yteedy	yteedy	6	1	1	ar	
+one	f72v1.2	oeeoty	oeeoty	oeeoty	6	0	0		
+one	f72v1.3	octhy	octhy	oTy	3	1	1	bt	
+one	f72v1.4	oteoly	oteoly	oteoly	6	1	1	up	
+one	f72v1.5	okeoly	okeoly	okeoly	6	1	1	ep	
+one	f72v1.6	oeees	oeees	oeees	5	1	1	dn	
+one	f72v1.8	oees	oees	oees	4	1	1	dt	
+one	f72v1.9	okeeoly	okeeoly	okeeoly	7	0	0		
+one	f72v1.10	odal	odal	odal	4	2	2	da tn	
+one	f72v1.11	aiinod	aiinod	aiinod	6	0	0		
+one	f72v1.13	oteod	oteod	oteod	5	1	1	un	
+one	f72v1.14	yteod	yteod	yteod	5	1	1	an	
+one	f72v1.17	ytaly	ytaly	ytaly	5	1	1	aa	
+one	f72v1.19	oteofy	oteofy	oteofy	6	0	0		
+one	f72v1.20	cheoepy	cheoepy	Ceoepy	6	0	0		
+one	f72v1.21	ykeedy	ykeedy	ykeedy	6	1	1	ir	
+one	f72v1.23	oeeoly	oeeoly	oeeoly	6	0	0		
+one	f72v1.25	okeey	okeey	okeey	5	1	1	eu	s
+one	f72v1.26	oiiny	oiiny	oiiny	5	1	1	ht	
+one	f72v1.27	oeey	oeey	oeey	4	1	1	du	
+one	f72v1.28	okedy	okedy	okedy	5	1	1	ee	c
+one	f72v1.30	okalair	okalair	okalair	7	0	0		
+one	f72v1.31	oeeody	oeeody	oeeody	6	1	1	dd	
+one	f72v1.32	okeol	okeol	okeol	5	1	1	ea	
+one	f73r.2	chockhy	chockhy	CoKy	4	0	0		
+one	f73r.4	yteeody	yteeody	yteeody	7	1	1	ad	
+one	f73r.6	otaly	otaly	otaly	5	1	1	ua	
+one	f73r.7	okeody	okeody	okeody	6	1	1	ei	
+one	f73r.8	oteedyl	oteedyl	oteedyl	7	0	0		
+one	f73r.12	ykeeory	ykeeory	ykeeory	7	0	0		
+one	f73r.13	oteeosy	oteeosy	oteeosy	7	0	0		
+one	f73r.14	shekal	shekal	Sekal	5	0	0		
+one	f73r.17	chdy	chdy	Cdy	3	1	1	ei	a
+one	f73r.18	dalshey	dalshey	dalSey	6	0	0		
+one	f73r.19	opaiin	opaiin	opaiin	6	1	1	ua	
+one	f73r.20	okeos	okeos	okeos	5	1	1	eo	
+one	f73r.21	otey	otey	otey	4	1	1	ue	v
+one	f73r.23	okary	okary	okary	5	1	1	et	
+one	f73r.26	oky	oky	oky	3	1	1	et	p
+one	f73r.27	chefy	chefy	Cefy	4	0	0		
+one	f73r.28	otal	otal	otal	4	1	1	un	l
+one	f73r.30	ar	ar	ar	2	0	0		e
+one	f73r.31	kar	kar	kar	3	1	1	is	
+one	f73v.1	okol	okol	okol	4	1	1	ee	q
+one	f73v.2	oteody	oteody	oteody	6	1	1	ui	
+one	f73v.6	okeody	okeody	okeody	6	1	1	ei	
+one	f73v.7	sheol	sheol	Seol	4	1	1	aa	r
+one	f73v.8	odees	odees	odees	5	1	1	tt	
+one	f73v.12	ykeody	ykeody	ykeody	6	1	1	ii	
+one	f73v.14	ypaiin	ypaiin	ypaiin	6	0	0		
+one	f73v.16	ofcheesy	ofcheesy	ofCeesy	7	1	1	pl	
+one	f73v.17	oraiiny	oraiiny	oraiiny	7	0	0		
+one	f73v.18	ykeeody	ykeeody	ykeeody	7	1	1	id	
+one	f73v.19	okeos	okeos	okeos	5	1	1	eo	
+one	f73v.20	ykeear	ykeear	ykeear	6	1	1	ir	
+one	f73v.21	qokeoly	qokeoly	qokeoly	7	1	1	tp	
+one	f73v.23	otedy	otedy	otedy	5	1	1	ue	i
+one	f73v.25	oky	oky	oky	3	1	1	et	p
+one	f73v.27	okal	okal	okal	4	1	1	en	l
+one	f73v.28	ykey	ykey	ykey	4	1	1	ie	
+one	f73v.30	okeod	okeod	okeod	5	1	1	en	
+one	f73v.31	ykey	ykey	ykey	4	1	1	ie	
+one	f73v.32	ypal	ypal	ypal	4	0	0		

@@ -1,0 +1,7 @@
+minimum	family	tested	yes	no	discrepancies
+0	unrelated	2500	597	1903	0
+0	feasible	2500	2500	0	0
+0	perturbed	2500	824	1676	0
+1	unrelated	2500	246	2254	0
+1	feasible	2500	2500	0	0
+1	perturbed	2500	559	1941	0

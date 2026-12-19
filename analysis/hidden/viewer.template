@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Войнич · Как прочитать сообщение</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#242b28;background:#f4f2eb;font:16px/1.48 system-ui,sans-serif}
+main{width:min(1070px,94%);margin:30px auto}h1{font:normal clamp(34px,4vw,48px)/1.1 Georgia,serif;margin:8px 0 12px;letter-spacing:-.03em}
+h2{font-size:17px;margin:0}p{margin:0 0 8px}.tag{font-weight:680;letter-spacing:1.75px;font-size:12px;color:#226251;text-transform:uppercase}
+.note,footer{font-size:14px;color:#535d58}.flex,.tabs,.bar,header{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bar,header{justify-content:space-between}.tabs{gap:4px;padding:4px;border-radius:10px;background:#e6e5dc}
+button,select{font:inherit;background:#fdfbf5;border:1px solid #c9cabe;color:#29322c;border-radius:8px;cursor:pointer;padding:9px 12px;min-height:42px}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b27226}button:hover{background:#e5eadf}
+.tabs button{border:0;background:transparent;font-size:14px}.tabs .on{background:#245d4e;color:white}
+.ctrl{display:grid;grid-template-columns:125px 1.2fr 1fr 1fr;gap:12px;margin:19px 0}
+.ctrl label,#fake label{display:grid;font-size:13px;color:#495850;font-weight:510;gap:4px;min-width:0}select{font-size:16px;width:100%;min-width:0}
+.block{padding:18px 22px;border:1px solid #dcdacb;background:#fffcf6;border-radius:12px;margin:14px 0}
+#out{background:#e2ede6;border-color:#cddacf}#out.fail{background:#f5e8d8;border-color:#e3d6c6}
+#out h2,#falseText{font:normal 30px Georgia,serif;margin-bottom:6px;overflow-wrap:anywhere}
+#stamp{font-size:14px;font-weight:650;color:#135b46}#out.fail #stamp{color:#8e5020}
+#hex{display:flex;flex-wrap:wrap;gap:4px;margin:13px 0}
+.byte{font:15px ui-monospace,monospace;text-align:center;background:#e9e9df;color:#65675f;border-radius:5px;padding:5px 6px}
+.sz{background:#eadbad;color:#443919}.letter{background:#d9ebe4;color:#204e3f}.crc{background:#d5deef;color:#304560}
+.key{border-radius:4px;padding:0 5px 1px 5px}.word{font:21px/1.6 Georgia,serif}
+.line{display:grid;grid-template-columns:27px 1fr;gap:5px;padding:4px 0;border-top:1px solid #eeeae0}
+.line:nth-child(5n+1){border-top:1px solid #c6bda8;margin-top:8px;padding-top:9px}
+.idx{font-size:12px;color:#747669;margin-top:7px}.w{display:inline;padding:0;font:inherit;color:#2d3934;border:none;border-radius:4px;background:none;min-height:auto;overflow-wrap:anywhere}
+.w.off{color:#919489}.w.active{background:#f1dba5;color:#573908}
+.ink{color:#006750;font-weight:600}.ink.one{color:#995221}.w:hover{background:#eee7d4}
+#text,#real{max-height:350px;overflow:auto;overscroll-behavior:contain}
+input{accent-color:#286052;width:100%;cursor:pointer;margin:8px 0 14px}#status{font-size:14px;font-weight:640}
+#hint{margin-top:8px;font-size:14px;color:#305644}
+details{margin:16px 0;font-size:14px}summary{cursor:pointer;color:#285d4f;font-weight:600;margin-bottom:8px}
+#fake .block{background:#f7e9d8}#fake label{max-width:320px;margin:16px 0}
+#real{font:19px/1.65 Georgia,serif}footer{margin-top:22px;border-top:1px solid #dcdacb;padding-top:14px}
+[hidden]{display:none!important}
+@media(max-width:800px){.ctrl{grid-template-columns:1fr 1fr}.word{font-size:19px}main{margin:16px auto}}
+@media(max-width:510px){.block{padding:12px}.ctrl{gap:8px}.tabs{width:100%;justify-content:space-between}.tabs button{padding:7px 5px;font-size:13px}select{font-size:14px;padding:8px 3px}#out h2{font-size:26px}.byte{padding:4px;font-size:14px}.line{grid-template-columns:21px 1fr}.word{font-size:18px}button{font-size:13px}.note{font-size:13px}}
+@media(max-width:390px){.ctrl{grid-template-columns: minmax(0,0.75fr) minmax(0,1.25fr)}.tabs button{font-size:12px}.ctrl select{font-size:13px}}
+</style></head>
+<body><main>
+<header><div class="tag">MS 408 · Эксперимент с текстом</div>
+<nav class="tabs"><button class="on" id="showLab">Искусственные записи</button><button id="showFake">Ложное чтение</button></nav></header>
+<h1 id="heading">Как прочитать сообщение</h1>
+<section id="lab">
+<p>Каждую из 64 фраз записали четырьмя способами. У каждой есть контрольная страница без сообщения. Попробуйте поменять способ чтения или ключ.</p>
+<div class="ctrl">
+<label>Номер фразы<select id="group"></select></label>
+<label>Страница<select id="version"><option value="parity">Чётность</option><option value="interval">Интервал</option><option value="parity_pad">Чётность с маской</option><option value="interval_pad">Интервал с маской</option><option value="none">Контроль</option></select></label>
+<label>Способ чтения<select id="method"><option value="parity">Чётность</option><option value="interval">Интервал</option></select></label>
+<label>Ключ<select id="key"><option value="no">Без маски</option><option value="yes">Своя маска</option><option value="other">Чужая маска</option></select></label>
+</div>
+<div class="bar"><span class="note" id="meta"></span><button id="proper">Применить правило автора</button></div>
+<div class="block" id="out" aria-live="polite">
+<div class="bar"><h2 id="answer"></h2><span id="stamp"></span></div>
+<div class="note" id="reason"></div></div>
+<div class="block">
+<div class="bar"><h2>Сколько слов прочитано</h2><span id="status"></span></div>
+<input type="range" min="0" max="300" step="1" value="300" id="count" aria-label="Прочитано слов">
+<div class="bar"><div class="flex"><button id="first">С начала</button><button id="plus">+ 1 слово</button><button id="all">Вся страница</button></div>
+<div class="note" id="known"></div></div>
+<div id="hex"></div>
+<div class="note">Байты в шестнадцатеричном виде · <span class="key sz">Длина</span> <span class="key letter">Фраза UTF-8</span> <span class="key crc">CRC32</span> <span class="key byte">Хвост</span></div>
+</div>
+<div class="block">
+<div class="bar"><h2>Искусственная страница</h2><span class="note">Щелчок по слову останавливает чтение на нём</span></div>
+<div id="hint"></div><div id="text"></div>
+</div>
+<details><summary>Как работает проверка</summary><p>Чётность первых букв берётся по их номеру в ряду <b>oeaydiklrtnqshcpfmg</b> с нуля. Восемь слов дают один байт. При интервальном чтении каждый знак и окончание слова сужают область возможных чисел. В файл встроены границы, рассчитанные сетью для знаков на этих страницах. Браузер вычисляет общие биты, применяет выбранную маску и сверяет CRC32. Текст ответа не хранится в явном виде.</p><p>Один байт сообщает длину фразы, за ней идут четыре байта проверки. Остаток до 35 байтов заполнен случайными битами. После восстановления всех нужных байтов пакет уже можно проверить. У контрольной страницы нет заданного сообщения. Для неё правило автора запускает интервальное чтение без ключа.</p></details>
+</section>
+<section id="fake" hidden>
+<p><strong>Обе фразы придуманы для демонстрации.</strong> Здесь один и тот же подлинный фрагмент рукописи. Для каждого желаемого ответа мы специально подобрали собственную маску уже после выбора текста.</p>
+<label>Вариант проверки<select id="fakeKey"><option value="-1">Без маски</option><option value="0">Подобранная маска 1</option><option value="1">Подобранная маска 2</option></select></label>
+<div class="block"><div class="tag">Искусственный ответ</div><h2 id="falseText"></h2><p id="falseWhy"></p></div>
+<p>Применён тот же тест длины, кодировки и CRC32. Если маску можно подбирать по желаемому ответу, совпадение не доказывает правильность чтения.</p>
+<div class="block"><h2>ZL · от f1r.1.w1 до f1v.9.w11</h2><p class="note">Первые 280 читаемых слов абзацного текста в порядке транскрипции. Пропущенные места исключены.</p><div id="real"></div></div>
+</section>
+<footer>Все примеры на первой вкладке сгенерированы компьютером. Вторая вкладка показывает подлинную транскрипцию и два намеренно ложных чтения. Модель использует ZL3b, René Zandbergen и Gabriel Landini. Рукопись Beinecke Rare Book and Manuscript Library, Yale University, MS 408. Файл работает без сети.</footer>
+</main>
+<script>
+const data=INSERT_DATA
+const alphabet='oeaydiklrtnqshcpfmg', $=id=>document.getElementById(id)
+const group=()=>Number($('group').value),version=()=>$('version').value
+const current=()=>data.study[group()][version()]
+const parity=words=>words.slice(0,280).map(w=>alphabet.indexOf(w[0])%2).join('')
+const hex=(n,l)=>n.toString(16).padStart(l,'0')
+function raw(r,n,method){
+ if(method==='parity')return parity(r.words.slice(0,n))
+ let low=0n,high=1n<<512n,stops=0
+ for(let j=0;j<n;j++)stops+=r.words[j].length+1
+ const a=r.cuts
+ for(let i=0;i<Math.min(stops*3,a.length);i+=3){
+   const size=high-low,total=BigInt(a[i+2])
+   high=low+size*BigInt(a[i+1])/total
+   low+=size*BigInt(a[i])/total
+ }
+ const bad=low^(high-1n)
+ const valid=bad===0n?512:512-bad.toString(2).length
+ return low.toString(2).padStart(512,'0').slice(0,Math.min(valid,280))
+}
+function crc32(xs){
+ let v=0xffffffff
+ for(const x of xs){v^=x;for(let i=0;i<8;i++)v=(v>>>1)^((v&1)?0xedb88320:0)}
+ return (v^0xffffffff)>>>0
+}
+function examine(bits,key){
+ let a=[]
+ for(let i=0;i+8<=bits.length;i+=8){
+  const pos=i/4
+  a.push(parseInt(bits.slice(i,i+8),2)^(key?parseInt(key.slice(pos,pos+2),16):0))
+ }
+ const size=a[0]
+ if(!a.length)return {a,error:'Для чтения длины нужен первый полный байт.',wait:true}
+ if(size<1||size>30)return {a,error:'Первый байт задаёт длину '+size+'. Допустимо от 1 до 30 байтов.'}
+ if(a.length<size+5)return {a,size,wait:true,error:'Длина в байтах — '+size+'. До конца проверки осталось битов — '+(8*(size+5)-bits.length)+'.'}
+ const msg=a.slice(1,1+size),sum=crc32(msg),expected=a.slice(1+size,5+size).map(x=>hex(x,2)).join('')
+ if(expected!==hex(sum,8))return {a,size,error:'Контрольная сумма из записи '+expected+', а у полученных байтов '+hex(sum,8)+'.'}
+ try{return {a,size,txt:new TextDecoder('utf-8',{fatal:true}).decode(new Uint8Array(msg)),crc:expected}}
+ catch(e){return {a,size,error:'Полученные байты не читаются как UTF-8.'}}
+}
+function update(){
+ const n=+$('count').value,r=current(),method=$('method').value
+ const key=$('key').value, pad=key==='no'?null:key==='yes'?r.pad:data.study[(group()+1)%64][version()].pad
+ const bits=raw(r,n,method),res=examine(bits,pad)
+ 
+ $('known').textContent='Восстановлено битов пакета — '+bits.length+' из 280'
+ $('status').textContent=n+' из 300'
+ $('out').classList.toggle('fail',!res.txt)
+ $('answer').textContent=res.txt|| (res.wait?'Чтение продолжается':'Чтение отклонено')
+ $('reason').textContent=res.error||'Длина и кодировка прошли проверку. Контрольная сумма '+res.crc+'.'
+ $('stamp').textContent=res.txt?'CRC32 совпала':res.wait?'Недостаточно данных':'Нет подтверждённой фразы'
+ $('hex').replaceChildren()
+ for(let j=0;j<35;j++){
+  const span=document.createElement('span')
+  span.className='byte '+(j===0?'sz':j<=res.size?'letter':j<=res.size+4?'crc':'')
+  span.textContent=j<res.a.length?hex(res.a[j],2):'··'
+  $('hex').append(span)
+ }
+ $('hint').textContent=method==='parity'?'Первые буквы дают 0 при чётном номере и 1 при нечётном. Первые восемь бит — '+bits.slice(0,8).padEnd(8,'·')+'.':'Каждый знак и конец слова уточняют число. Чем менее ожидаем знак, тем больше информации он обычно даёт.'
+ document.querySelectorAll('.w').forEach((w,i)=>{w.classList.toggle('active',i===n-1);w.classList.toggle('off',i>=n)})
+}
+function showPage(){
+ const r=current()
+ $('meta').textContent='Группа '+r.lang+' · страница '+r.id
+ $('text').replaceChildren()
+ for(let j=0;j<30;j++){
+   const line=document.createElement('div'),num=document.createElement('span'),box=document.createElement('div')
+   line.className='line';num.className='idx';num.textContent=j+1;box.className='word'
+   for(let i=0;i<10;i++){
+     const ix=10*j+i,w=r.words[ix],button=document.createElement('button')
+     button.className='w'
+     if($('method').value==='parity'&&ix<280){
+       const mark=document.createElement('span'),v=alphabet.indexOf(w[0])%2
+       mark.className='ink'+(v?' one':'');mark.textContent=w[0];button.append(mark,w.slice(1));button.title='Бит '+v
+     }else button.textContent=w
+     button.onclick=()=>{$('count').value=ix+1;update()}
+     box.append(button,' ')
+   }
+   line.append(num,box);$('text').append(line)
+ }
+ $('text').scrollTop=0;update()
+}
+function proper(){
+ $('method').value=version().startsWith('parity')?'parity':'interval'
+ $('key').value=version().endsWith('_pad')?'yes':'no'
+ $('count').value=300;showPage()
+}
+function fake(){
+ const k=+$('fakeKey').value,ans=examine(parity(data.original),k<0?null:data.keys[k])
+ $('falseText').textContent=ans.txt||'Чтение отклонено'
+ $('falseWhy').textContent=ans.error||'CRC32 совпала, потому что маску подогнали и под фразу, и под её контрольную сумму. Это вымышленное чтение.'
+}
+function mode(demo){
+ $('showLab').classList.toggle('on',!demo);$('showFake').classList.toggle('on',demo)
+ $('lab').hidden=demo;$('fake').hidden=!demo;$('heading').textContent=demo?'Почему одного совпадения мало':'Как прочитать сообщение'
+}
+for(let j=0;j<64;j++)$('group').add(new Option(String(j+1).padStart(2,'0'),j))
+$('showLab').onclick=()=>mode(false);$('showFake').onclick=()=>mode(true)
+$('version').onchange=proper;$('group').onchange=proper;$('proper').onclick=proper
+$('first').onclick=()=>{$('count').value=0;update()};$('plus').onclick=()=>{$('count').value=1+Number($('count').value);update()}
+$('all').onclick=()=>{$('count').value=300;update()}
+$('method').onchange=showPage;$('key').onchange=update;$('count').oninput=update
+$('fakeKey').onchange=fake;$('real').textContent=data.original.join(' ');proper();fake()
+</script></body></html>

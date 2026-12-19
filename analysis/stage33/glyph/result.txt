@@ -1,0 +1,19 @@
+1 01 exam654 ? a 0.82
+1 04 exam1082 - o 0.98
+1 10 exam1022 o o 0.98
+1 17 exam932 - o 0.99
+1 19 exam1014 - o 0.72
+1 29 exam968 a a 0.68
+1 37 exam697 o o 0.98
+1 40 exam1628 - o 0.99
+1 Counter({('a', 'a'): 21, ('o', 'o'): 10, ('a', 'o'): 2}) accuracy 31 33
+2 01 exam654 ? a 0.95
+2 04 exam1082 - o 0.99
+2 10 exam1022 o o 0.97
+2 17 exam932 - o 0.99
+2 19 exam1014 - o 0.65
+2 29 exam968 a a 0.88
+2 37 exam697 o o 0.99
+2 40 exam1628 - o 0.99
+2 Counter({('a', 'a'): 23, ('o', 'o'): 10}) accuracy 33 33
+differences [('30', 'f116r.2.w8', 'a'), ('31', 'f116r.2.w12', 'a')]

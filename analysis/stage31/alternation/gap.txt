@@ -1,0 +1,10 @@
+ZL pages 2 quires 2 t and k Counter({('mid', False): 4, ('line', True): 3, ('mid', True): 2, ('gap', True): 1, ('gap', False): 1})
+mid tail control False mixed 0 gap t 1 expected 1.0 sd 0.0 p 1.0
+mid tail control True mixed 0 gap t 1 expected 1.0 sd 0.0 p 1.0
+line tail control False mixed 1 gap t 1 expected 1.7494749474947495 sd 0.433 p 0.2506
+line tail control True mixed 0 gap t 1 expected 1.0 sd 0.0 p 1.0
+IT pages 2 quires 2 t and k Counter({('mid', False): 5, ('line', True): 3, ('mid', True): 2, ('gap', True): 1, ('gap', False): 1})
+mid tail control False mixed 0 gap t 1 expected 1.0 sd 0.0 p 1.0
+mid tail control True mixed 0 gap t 1 expected 1.0 sd 0.0 p 1.0
+line tail control False mixed 1 gap t 1 expected 1.7494749474947495 sd 0.433 p 0.2506
+line tail control True mixed 0 gap t 1 expected 1.0 sd 0.0 p 1.0

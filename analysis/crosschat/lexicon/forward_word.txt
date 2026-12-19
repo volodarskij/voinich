@@ -1,0 +1,16 @@
+ZL False 10732 {'pos': 275, 'page': 353, 'last': 370, 'control': 360, 'local': 361, 'both': 364}
+ZL True 8971 {'pos': 200, 'page': 229, 'last': 232, 'control': 227, 'local': 213, 'both': 216}
+last local False [0.00452 0.00813 0.01202] 64 97
+last local True [-0.01494 -0.0117  -0.0079 ] 31 97
+control both False [0.0039  0.00683 0.01025] 69 97
+control both True [-0.01422 -0.01135 -0.00809] 30 97
+last both False [0.00467 0.00893 0.01361] 63 97
+last both True [-0.0147  -0.01065 -0.00598] 36 97
+IT False 15259 {'pos': 348, 'page': 481, 'last': 475, 'control': 479, 'local': 477, 'both': 484}
+IT True 12876 {'pos': 247, 'page': 314, 'last': 303, 'control': 308, 'local': 285, 'both': 291}
+last local False [0.00595 0.00887 0.01209] 76 98
+last local True [-0.01381 -0.01122 -0.00845] 35 98
+control both False [0.00546 0.00787 0.01074] 75 98
+control both True [-0.01313 -0.01079 -0.00813] 29 98
+last both False [0.00609 0.0095  0.0134 ] 71 98
+last both True [-0.01365 -0.01052 -0.00717] 35 98

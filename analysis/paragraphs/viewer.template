@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Войнич · Память абзацев</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f2eb;color:#222f33;font:16px/1.48 system-ui,sans-serif}
+main{width:min(1120px,94%);margin:28px auto 50px}
+header,.row,.tools,.pager,.status{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,.tools{justify-content:space-between}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(38px,5.1vw,60px)/1.08 Georgia,serif;letter-spacing:-.03em;margin:13px 0}
+h2{font-size:19px;line-height:1.28}h3{font-weight:550;font-size:15px}
+.tag{color:#24625c;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:1.45px}
+.summary{font-size:17px;max-width:820px}.muted,summary,footer{font-size:14px;color:#51605e}
+a,summary{color:#165b52}summary{cursor:pointer;font-weight:600}details{margin-top:14px}details p{font-size:15px;margin-top:8px;max-width:860px}
+button,select{font:inherit;color:inherit;background:#fffef9;border:1px solid #c9cac1;cursor:pointer;min-height:42px;padding:8px 13px;border-radius:8px}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #b75d1d;outline-offset:3px}
+button:hover,select:hover{border-color:#1a675d}button:disabled{opacity:.42;cursor:default}
+.tools{margin:22px 0 15px}.pager{gap:7px}.pager button{font-size:20px;line-height:1}.pager select{font-weight:620}
+.panel,article{background:#fffef9;border:1px solid #dedcd2;border-radius:13px;padding:19px 22px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0;color:#465551;font-size:14px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.mark{background:var(--col);color:white;display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:5px;font-weight:650;font-style:normal}
+.s1{--col:#11685f}.s2{--col:#66508e}.s3{--col:#9c4a26}.s4{--col:#335e8c}
+.track{display:grid;grid-template-columns:37px minmax(0,1fr);align-items:center;gap:12px;margin:9px 0}
+.lane{display:flex;gap:6px;flex-wrap:wrap}.lane button{padding:4px;line-height:1.1;min-width:39px;border-radius:7px;border:1px solid var(--col);background:var(--col);color:white;font-size:17px;font-weight:700;position:relative}
+.lane small{display:block;font-size:10px;font-weight:500;letter-spacing:.3px;margin-bottom:3px;opacity:.92}
+.lane .chosen{outline:2px solid #202f32;outline-offset:2px}
+.lane .unpaired{background:#fffef9;color:var(--col);border:1px dashed var(--col)}
+.lane button:hover{box-shadow:0 0 0 2px #cfcaaa}
+#hint{margin-top:15px}#msg{font-weight:640;color:#20564c}
+.status{margin:16px 0}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+article{min-width:0}.subtitle{font-size:14px;color:#51605e;margin:6px 0 12px}
+.key{color:var(--col);font-size:18px;font-weight:640}
+.stathead,.bars{display:grid;grid-template-columns:76px repeat(4,minmax(0,1fr));gap:6px;align-items:center;text-align:center;margin:7px 0}
+.stathead{font-size:13px}.bars{font-size:14px;font-variant-numeric:tabular-nums}.bars>span:first-child{text-align:left}
+.meter{height:6px;border-radius:5px;overflow:hidden;background:#e8e7df;margin:4px auto 1px}
+.meter div{height:100%;background:var(--col)}
+.views{margin:12px 0;border-top:1px solid #e1e2d9;padding-top:10px}
+.paper{border-top:1px solid #deded5;margin-top:13px;padding-top:10px;font:19px/1.52 Georgia,serif;color:#314042;max-height:335px;overflow:auto;overflow-wrap:anywhere}
+.paper p{margin:2px 0}.empty{padding:22px 0;font-size:15px;color:#6b625a}
+footer{padding-top:15px;border-top:1px solid #d6d4ca;margin-top:18px}
+@media(max-width:850px){.compare{grid-template-columns:1fr}.panel,article{padding:16px}.lane button{min-width:34px}.summary{font-size:16px}}
+@media(max-width:530px){main{margin:16px auto 38px}.track{grid-template-columns:25px minmax(0,1fr);gap:8px}.lane{gap:6px}.lane button{min-width:30px;font-size:15px}.legend{gap:9px}.panel,article{padding:13px}.status{gap:6px}.bars{font-size:12px}.bars,.stathead{grid-template-columns:58px repeat(4,minmax(0,1fr));gap:3px}select,button{padding:7px 9px;font-size:14px}.paper{font-size:18px}.tag{font-size:11px}}
+@media(max-width:410px){.pager{display:grid;grid-template-columns:minmax(0,1.15fr) 34px minmax(0,1fr) 34px;gap:4px;width:100%}.pager button,.pager select{padding:5px 3px;min-width:0}.pager select{font-size:13px}}
+</style></head>
+<body><main>
+<header><div class="tag">MS 408 · Исследование текста</div><div class="muted">203 страницы и панели · 660 пар абзацев</div></header>
+<h1>Память абзацев</h1>
+<p class="summary">У каждого абзаца модель оценивает четыре возможных состояния. Сравните, как меняется её прогноз после чтения и где две транскрипции расходятся.</p>
+<div class="tools">
+<div class="pager">
+<select id="quire" aria-label="Тетрадь"></select>
+<button id="prev" aria-label="Предыдущая страница">←</button>
+<select id="page" aria-label="Страница"></select>
+<button id="next" aria-label="Следующая страница">→</button>
+</div><div class="muted" id="meta"></div></div>
+<section class="panel">
+<div class="row"><h2>Последовательность состояний</h2><strong id="agree"></strong></div>
+<div class="legend"><span>Состояния</span><i class="mark s1">1</i><i class="mark s2">2</i><i class="mark s3">3</i><i class="mark s4">4</i><span>Большая цифра — состояние, малая — номер абзаца.</span></div>
+<div class="track"><b>ZL</b><div class="lane" id="ZL"></div></div>
+<div class="track"><b>IT</b><div class="lane" id="IT"></div></div>
+<p class="muted" id="hint">Выберите абзац в любом ряду. Обводка показывает сопоставленную пару. Пунктир означает, что надёжной пары нет. Нумерация абзацев может различаться.</p>
+</section>
+<div class="status"><span id="msg" aria-live="polite"></span><span class="muted" id="note"></span></div>
+<div class="compare"><article id="cardZL"></article><article id="cardIT"></article></div>
+<details><summary>Как понимать состояния и вероятности</summary>
+<p>Состояние описывает, как модель меняет частоты знаков в течение одного абзаца. Четыре варианта заданы для опыта. Это условные номера без перевода и закреплённого смысла. Состояние может меняться от запуска к запуску.</p>
+<p>«До» показывает прогноз по предыдущим абзацам этой страницы. После чтения текущего абзаца модель перераспределяет вероятности. Следующие абзацы скрыты. Номер состояния выбирается по максимальной вероятности после чтения. Проценты отражают уверенность модели при заданных параметрах.</p>
+<p>Для каждой из четырёх групп отложенных тетрадей модели обучены отдельно. Метки IT сопоставлены с ZL внутри группы по выученным поправкам к частотам знаков. Между разными группами одинаковые номера не обозначают одно и то же. Три знака в карточке получили самые большие прибавки к логитам в выбранном состоянии. Точка · означает окончание слова.</p>
+<p>Показатель выигрыша сравнивает цену абзаца с вариантом, где передаётся только информация о позиции и стиле. Положительное число означает улучшение. На первом абзаце память пуста. Многоточие в транскрипции обозначает пропуск или неуверенное чтение.</p>
+</details>
+<footer>Транскрипции ZL3b — René Zandbergen и Gabriel Landini, IT2a — Takeshi Takahashi. Рукопись Beinecke Rare Book and Manuscript Library, Yale University, MS 408. Данные и результаты встроены в файл.</footer>
+</main><script>
+const pages=INSERT_DATA
+const $=s=>document.getElementById(s)
+const all=Object.keys(pages), names=['T','MA','GFDON','CEBHSQIJ']
+const fmt=(n,d=1)=>Number(n).toFixed(d).replace('.',',')
+const cur=()=>pages[$('page').value]
+const status=(n)=>n>0?'+'+fmt(n,2):fmt(n,2)
+const elt=(tag,text,cls='')=>{let e=document.createElement(tag);e.className=cls;e.textContent=text;return e}
+function card(ed,r,num){
+ const box=$('card'+ed)
+ box.replaceChildren()
+ const title=elt('div','','row')
+ title.append(elt('h2',ed+(r?' · Абзац '+num:'')))
+ box.append(title)
+ if(!r){box.append(elt('p','В этой транскрипции границы или строки отличаются. Для сравнения выберите абзац со сплошной заливкой.','empty'));return}
+ title.append(elt('span','Состояние '+r.label,'key s'+r.label))
+ box.append(elt('p',r.first+(r.first==r.last?'':' — '+r.last)+' · Слов '+r.words,'subtitle'))
+ const heading=elt('div','','stathead');heading.append(elt('span',''))
+ for(let i=1;i<=4;i++)heading.append(elt('b',String(i),'key s'+i))
+ box.append(heading)
+ for(let field of ['prior','post']){
+  const bar=elt('div','','bars');bar.append(elt('span',field=='prior'?'До':'После'))
+  r[field].forEach((value,i)=>{
+   let cell=elt('div',fmt(value*100)+'%','s'+(i+1)),meter=elt('div','','meter'),fill=elt('div','')
+   fill.style.width=value*100+'%';meter.append(fill);cell.append(meter);bar.append(cell)
+  })
+  box.append(bar)
+ }
+ const detail=elt('div','','muted views')
+ detail.append(elt('div','Три знака с наибольшей прибавкой — '+r.fav.split('').join(', ')))
+ detail.append(elt('div','Запусков с этой меткой — '+r.votes+' из 3.'))
+ detail.append(elt('div',num==1?'Начало страницы, память пуста.':'Выигрыш от памяти в битах за абзац — '+status(r.gain)))
+ box.append(detail)
+ const text=elt('div','','paper')
+ r.text.forEach(l=>text.append(elt('p',l)))
+ box.append(text)
+}
+function inspect(ed,num){
+ const p=cur(),r=p[ed][num-1],other=ed=='ZL'?'IT':'ZL'
+ const pair=p[other][r.match-1]
+ for(const name of ['ZL','IT']){
+   const n=name==ed?num:r.match
+   Array.from($(name).children).forEach((b,j)=>{
+    b.classList.toggle('chosen',j+1==n)
+    b.setAttribute('aria-pressed',j+1==n?'true':'false')
+   })
+   card(name,p[name][n-1],n)
+ }
+ $('msg').textContent=!pair?'Нет строгой пары':pair.label==r.label?'Метки совпали':'Метки различаются'
+ $('note').textContent='Номера условны внутри группы '+names[p.f]+'. Они не обозначают значения слов.'
+}
+function show(){
+ const p=cur(),s=$('page')
+ $('prev').disabled=s.selectedIndex<=0;$('next').disabled=s.selectedIndex>=s.options.length-1
+ $('meta').textContent='Тетрадь '+p.q+' · Стиль '+(p.lang=='-'?'не указан':p.lang)+' · Группа проверки '+names[p.f]
+ $('agree').textContent=p.n?'Совпадений '+p.matches+' из '+p.n:'Нет строгих пар'
+ for(const ed of ['ZL','IT']){
+  $(ed).replaceChildren()
+  p[ed].forEach((r,j)=>{
+   const b=elt('button','','s'+r.label+(r.match?'':' unpaired'))
+   b.append(elt('small',String(j+1).padStart(2,'0')),document.createTextNode(r.label))
+   b.title=ed+', абзац '+(j+1)+', состояние '+r.label+', '+fmt(100*r.post[r.label-1])+'%'
+   b.setAttribute('aria-label',b.title);b.onclick=()=>inspect(ed,j+1);$(ed).append(b)
+  })
+ }
+ inspect('ZL',1)
+}
+function listPages(id){
+ const keys=all.filter(x=>!$('quire').value||pages[x].q==$('quire').value)
+ $('page').replaceChildren(...keys.map(k=>new Option(k,k)))
+ if(keys.includes(id))$('page').value=id
+ show()
+}
+$('quire').add(new Option('Все тетради',''))
+for(let q of [...new Set(all.map(x=>pages[x].q))].sort())$('quire').add(new Option('Тетрадь '+q,q))
+$('quire').onchange=()=>listPages()
+$('page').onchange=show
+$('prev').onclick=()=>{$('page').selectedIndex--;show()}
+$('next').onclick=()=>{$('page').selectedIndex++;show()}
+listPages('f103r')
+</script></body></html>

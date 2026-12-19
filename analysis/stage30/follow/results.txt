@@ -1,0 +1,16 @@
+ZL
+f53r.7 sodar.otos.qoy.tchy.otey.chos.okod<->ykchody.qok[ch:ee]y
+f87r.4 soraiin.qockhos.cheodor.ckheokey.chcthody.s.odar
+f89r2.16 korainy
+f89r2.17 sodar
+f93r.8 lor,sheeody.chodaiin.s.odar
+H 1569 both [('f9v.12', 'chor', 'chkaiin', 'chor'), ('f13r.9', 'oldy', 'oldy', 'daldy'), ('f29v.8', 'otol', 'otol', 'dol'), ('f87r.4', 'sodar', 'soraiin', 'odar'), ('f87v.8', 'sheol', 'shoeey', 'sheol')]
+!H 2316 both [('f104r.44', 'okam', 'okcheochy', 'okam'), ('f104v.38', 'okam', 'okechey', 'okam'), ('f111r.6', 'dary', 'dain', 'dary')]
+IT
+f53r.7 sodar.otos.qoy.tchy.otey.chos.okod<->ykchody.qokchy
+f87r.4 soraiin.qockhos.cheodor.ckheokey.chcthody.s.odar
+f89r2.16 korain.y
+f89r2.17 sodar
+f93r.8 lor.sheeody.chodaiin.sodar
+H 1569 both [('f13r.9', 'oldy', 'oldy', 'daldy'), ('f29v.8', 'otol', 'otol', 'dol'), ('f87r.4', 'sodar', 'soraiin', 'odar'), ('f87v.8', 'sheol', 'shoeey', 'sheol')]
+!H 2315 both [('f104r.44', 'okam', 'okcheochy', 'okam'), ('f104v.38', 'okam', 'okechey', 'okam'), ('f111r.6', 'dary', 'dain', 'dary')]

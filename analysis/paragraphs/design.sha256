@@ -1,0 +1,14 @@
+6a4906072780c4297ea7c9910554e66441f88618916a990b984248d37d3f4120  PLAN.md
+38b00ff8a8d80049a175eb309f6f4f8e47db4fefcc9a6cf6fc722489c22badb8  ../reverse/corpus.py
+23925921fcf799c65a08f1e8ba33ee85433e858c8e41c08b7b3be9163a7faad8  ../reverse/neural/model.py
+8d6ceb45e9b4b5320e9f21ecf579f2c53b025f4a064f72ca35c6f076c7dc841e  ../reverse/neural/weights/ZL_0.pt
+b23f0ee718ed03a6015e73fb5c5d52a22995ff08dc283aa975914c812a332f73  ../reverse/neural/weights/ZL_1.pt
+2c8ca58c3f27cc28f64883f7842229b0e8d2686942781f593ef1cabda5efbbaf  ../reverse/neural/weights/ZL_2.pt
+faef73cfaf73642900c5ec633e68c37f394788092390d67db33dc0669688b87e  ../reverse/neural/weights/ZL_3.pt
+83d4dbb9e50e3dc6fb8729978c3806dc9873aa0a30c71f17fdc06190ec11b87e  ../reverse/neural/weights/IT_0.pt
+76979b947f96719a838f1737d0004f859a6e2b87f54e9ad4a74895d8ee793ce6  ../reverse/neural/weights/IT_1.pt
+637b8db04049f28e97a71a43c4f5e1c3c224cc85351a1fd37ae1479cdf3aa11a  ../reverse/neural/weights/IT_2.pt
+c730f816056bfea9c6a53f74e3e0a7c57714c4bc557b022cbe2ce221f7f92643  ../reverse/neural/weights/IT_3.pt
+4a80ccdf716516cd8b0fc718d3a560abd018b5b88b5765a48dfd9c3792e216f2  ../stage30/iv.py
+7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5  ../stage27/IT2a-n.txt
+bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc  ../../data/ZL3b-n.txt

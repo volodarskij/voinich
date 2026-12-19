@@ -1,0 +1,11 @@
+source	kind	n	match	review	reject	photos
+pilot	all	12	11	1	0	2
+pilot	D	1	1	0	0	1
+pilot	R	3	3	0	0	1
+pilot	Q	4	3	1	0	1
+pilot	Y	4	4	0	0	2
+other	all	181	0	17	164	95
+other	D	58	0	6	52	41
+other	R	43	0	5	38	34
+other	Q	40	0	0	40	29
+other	Y	40	0	6	34	27

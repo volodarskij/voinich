@@ -1,0 +1,1003 @@
+book	hand	key	n	p	quire	sheet	herbal	bifolia	pharma
+ZL	all	daiin okaiin	4	0	1	1	f22r f40v f4r f55r	C3 E1 A4 G2	
+ZL	1	daiin okaiin	2	0	1	1	f22r f4r	C3 A4	
+ZL	all	chol chol	13	2	6	4	f15v f17v f29v f42r f42v f44v f45r f47r f47v f54r f56v f8v f9v	B2 C1 D4 F2 F2 F4 F4 F2 F2 G3 G1 A1 B1	f101r f102r1
+ZL	1	chol chol	13	2	6	4	f15v f17v f29v f42r f42v f44v f45r f47r f47v f54r f56v f8v f9v	B2 C1 D4 F2 F2 F4 F4 F2 F2 G3 G1 A1 B1	f101r f102r1
+ZL	all	sho chol	2	0	1	1	f42r f54r	F2 G3	
+ZL	1	sho chol	2	0	1	1	f42r f54r	F2 G3	
+ZL	all	chol dain	3	0	2	2	f18r f47r f47v	C2 F2 F2	
+ZL	1	chol dain	3	0	2	2	f18r f47r f47v	C2 F2 F2	
+ZL	all	okol daiin	2	0	1	1	f23v f6v	C2 A3	
+ZL	1	okol daiin	2	0	1	1	f23v f6v	C2 A3	
+ZL	all	cthol daiin	4	1	1	1	f18r f37v f49v f4r	C2 E4 G1 A4	f89v1
+ZL	1	cthol daiin	4	1	1	1	f18r f37v f49v f4r	C2 E4 G1 A4	f89v1
+ZL	all	chey keey	2	1	1	1	f21r f56r	C4 G1	f102v2
+ZL	1	chey keey	2	1	1	1	f21r f56r	C4 G1	f102v2
+ZL	all	dair dam	2	0	1	1	f14v f1v	B3 A1	
+ZL	1	dair dam	2	0	1	1	f14v f1v	B3 A1	
+ZL	all	dar chey	4	0	1	1	f17v f1v f26v f43v	C1 A1 D2 F3	
+ZL	1	dar chey	2	0	1	1	f17v f1v	C1 A1	
+ZL	all	choky chol	2	0	1	1	f1v f44r	A1 F4	
+ZL	1	choky chol	2	0	1	1	f1v f44r	A1 F4	
+ZL	all	chol ctho	2	0	1	1	f1v f52v	A1 G4	
+ZL	1	chol ctho	2	0	1	1	f1v f52v	A1 G4	
+ZL	all	chy cthy	3	0	2	1	f14v f1v f4v	B3 A1 A4	
+ZL	1	chy cthy	3	0	2	1	f14v f1v f4v	B3 A1 A4	
+ZL	all	chol cthol	6	0	3	2	f17v f1v f3r f54v f6v f93r	C1 A1 A3 G3 A3 Q1	
+ZL	1	chol cthol	6	0	3	2	f17v f1v f3r f54v f6v f93r	C1 A1 A3 G3 A3 Q1	
+ZL	all	chody chol	2	0	1	1	f1v f54v	A1 G3	
+ZL	1	chody chol	2	0	1	1	f1v f54v	A1 G3	
+ZL	all	chol daiin	22	3	4	4	f10r f10v f15r f15v f1v f20v f21r f21v f24r f25v f28v f32v f35v f36v f37r f37v f3r f47r f49v f54r f56v f96r	B2 B2 B2 B2 A1 C4 C4 C4 C1 D1 D4 D1 E3 E4 E4 E4 A3 F2 G1 G3 G1 Q1	f100r f102r1 f89r2
+ZL	1	chol daiin	22	3	4	4	f10r f10v f15r f15v f1v f20v f21r f21v f24r f25v f28v f32v f35v f36v f37r f37v f3r f47r f49v f54r f56v f96r	B2 B2 B2 B2 A1 C4 C4 C4 C1 D1 D4 D1 E3 E4 E4 E4 A3 F2 G1 G3 G1 Q1	f100r f102r1 f89r2
+ZL	all	shor okol	2	0	2	2	f1v f8v	A1 A1	
+ZL	1	shor okol	2	0	2	2	f1v f8v	A1 A1	
+ZL	all	chol dol	4	2	1	1	f13r f1v f20r f32r	B4 A1 C4 D1	f101r f88r
+ZL	1	chol dol	4	2	1	1	f13r f1v f20r f32r	B4 A1 C4 D1	f101r f88r
+ZL	all	shor cthy	4	0	2	1	f15r f2r f45r f9r	B2 A2 F4 B1	
+ZL	1	shor cthy	4	0	2	1	f15r f2r f45r f9r	B2 A2 F4 B1	
+ZL	all	chor chy	5	0	2	1	f10r f29v f2r f49r f52v	B2 D4 A2 G1 G4	
+ZL	1	chor chy	5	0	2	1	f10r f29v f2r f49r f52v	B2 D4 A2 G1 G4	
+ZL	all	dchy cthy	2	0	1	1	f2r f35v	A2 E3	
+ZL	1	dchy cthy	2	0	1	1	f2r f35v	A2 E3	
+ZL	all	chy chor	2	0	1	1	f20v f2r	C4 A2	
+ZL	1	chy chor	2	0	1	1	f20v f2r	C4 A2	
+ZL	all	chor cthor	2	0	1	1	f16v f2r	B1 A2	
+ZL	1	chor cthor	2	0	1	1	f16v f2r	B1 A2	
+ZL	all	ykeey chey	2	0	1	1	f2r f51v	A2 G3	
+ZL	1	ykeey chey	2	0	1	1	f2r f51v	A2 G3	
+ZL	all	chey daiin	3	1	1	1	f2r f31r f56v	A2 D2 G1	f89r2
+ZL	1	chey daiin	2	1	1	1	f2r f56v	A2 G1	f89r2
+ZL	all	daiin chcthy	5	0	2	1	f14v f16v f2r f49r f94v	B3 B1 A2 G1 Q2	
+ZL	1	daiin chcthy	4	0	2	1	f14v f16v f2r f49r	B3 B1 A2 G1	
+ZL	all	sho shol	2	1	1	1	f23v f2v	C2 A2	f101r
+ZL	1	sho shol	2	1	1	1	f23v f2v	C2 A2	f101r
+ZL	all	chor daiin	9	0	4	3	f19r f19v f22r f23r f25v f2v f45v f49v f7r	C3 C3 C3 C2 D1 A2 F4 G1 A2	
+ZL	1	chor daiin	9	0	4	3	f19r f19v f22r f23r f25v f2v f45v f49v f7r	C3 C3 C3 C2 D1 A2 F4 G1 A2	
+ZL	all	chol chody	4	0	1	1	f15v f2v f47v f49r	B2 A2 F2 G1	
+ZL	1	chol chody	4	0	1	1	f15v f2v f47v f49r	B2 A2 F2 G1	
+ZL	all	dor chol	3	1	1	1	f2v f37v f47r	A2 E4 F2	f101r
+ZL	1	dor chol	3	1	1	1	f2v f37v f47r	A2 E4 F2	f101r
+ZL	all	chol chor	7	0	3	2	f15v f16v f2v f42v f47r f49v f9v	B2 B1 A2 F2 F2 G1 B1	
+ZL	1	chol chor	7	0	3	2	f15v f16v f2v f42v f47r f49v f9v	B2 B1 A2 F2 F2 G1 B1	
+ZL	all	chor chol	6	1	2	1	f16v f21r f28v f2v f32v f3r	B1 C4 D4 A2 D1 A3	f100r
+ZL	1	chor chol	6	1	2	1	f16v f21r f28v f2v f32v f3r	B1 C4 D4 A2 D1 A3	f100r
+ZL	all	cheol chol	4	1	2	1	f20v f24v f2v f49v	C4 C1 A2 G1	f88r
+ZL	1	cheol chol	4	1	2	1	f20v f24v f2v f49v	C4 C1 A2 G1	f88r
+ZL	all	ycheor chor	2	0	2	2	f3r f6v	A3 A3	
+ZL	1	ycheor chor	2	0	2	2	f3r f6v	A3 A3	
+ZL	all	daiin cthy	11	0	4	2	f11r f15r f15v f22v f29r f32r f3r f44v f45v f51v f9v	B3 B2 B2 C3 D4 D1 A3 F4 F4 G3 B1	
+ZL	1	daiin cthy	11	0	4	2	f11r f15r f15v f22v f29r f32r f3r f44v f45v f51v f9v	B3 B2 B2 C3 D4 D1 A3 F4 F4 G3 B1	
+ZL	all	chor cthom	2	0	2	2	f3r f6v	A3 A3	
+ZL	1	chor cthom	2	0	2	2	f3r f6v	A3 A3	
+ZL	all	chol oky	2	0	1	1	f19v f3r	C3 A3	
+ZL	1	chol oky	2	0	1	1	f19v f3r	C3 A3	
+ZL	all	sheol shey	2	0	1	1	f3r f90v2	A3 O1	
+ZL	1	sheol shey	2	0	1	1	f3r f90v2	A3 O1	
+ZL	all	qokol daiin	4	2	3	2	f18v f22v f23v f3r	C2 C3 C2 A3	f102r2 f89v1
+ZL	1	qokol daiin	4	2	3	2	f18v f22v f23v f3r	C2 C3 C2 A3	f102r2 f89v1
+ZL	all	chor cthy	3	1	3	3	f3r f3v f6r	A3 A3 A3	f89v2
+ZL	1	chor cthy	3	1	3	3	f3r f3v f6r	A3 A3 A3	f89v2
+ZL	all	chol shol	4	0	2	2	f21r f3v f42r f47r	C4 A3 F2 F2	
+ZL	1	chol shol	4	0	2	2	f21r f3v f42r f47r	C4 A3 F2 F2	
+ZL	all	doiin chor	2	0	1	1	f35v f4r	E3 A4	
+ZL	1	doiin chor	2	0	1	1	f35v f4r	E3 A4	
+ZL	all	shol shol	3	1	2	2	f42r f47r f4r	F2 F2 A4	f100r
+ZL	1	shol shol	3	1	2	2	f42r f47r f4r	F2 F2 A4	f100r
+ZL	all	otchol chol	2	0	1	1	f4r f56v	A4 G1	
+ZL	1	otchol chol	2	0	1	1	f4r f56v	A4 G1	
+ZL	all	chol chy	6	0	2	2	f27r f28v f47r f4r f9r f9v	D3 D4 F2 A4 B1 B1	
+ZL	1	chol chy	6	0	2	2	f27r f28v f47r f4r f9r f9v	D3 D4 F2 A4 B1 B1	
+ZL	all	chy chaiin	3	0	1	1	f35r f47r f4r	E3 F2 A4	
+ZL	1	chy chaiin	3	0	1	1	f35r f47r f4r	E3 F2 A4	
+ZL	all	yty daiin	2	0	1	1	f10r f4r	B2 A4	
+ZL	1	yty daiin	2	0	1	1	f10r f4r	B2 A4	
+ZL	all	okaiin cthy	3	0	1	1	f29v f44v f4r	D4 F4 A4	
+ZL	1	okaiin cthy	3	0	1	1	f29v f44v f4r	D4 F4 A4	
+ZL	all	shor shol	4	0	1	1	f37r f42r f4r f93r	E4 F2 A4 Q1	
+ZL	1	shor shol	4	0	1	1	f37r f42r f4r f93r	E4 F2 A4 Q1	
+ZL	all	shol cthy	3	0	1	1	f44v f4r f53v	F4 A4 G4	
+ZL	1	shol cthy	3	0	1	1	f44v f4r f53v	F4 A4 G4	
+ZL	all	daiin cthey	2	0	2	2	f4r f4v	A4 A4	
+ZL	1	daiin cthey	2	0	2	2	f4r f4v	A4 A4	
+ZL	all	sho sho	2	0	1	1	f24v f4v	C1 A4	
+ZL	1	sho sho	2	0	1	1	f24v f4v	C1 A4	
+ZL	all	chaiin shaiin	3	0	2	1	f29v f4v f8v	D4 A4 A1	
+ZL	1	chaiin shaiin	3	0	2	1	f29v f4v f8v	D4 A4 A1	
+ZL	all	daiin qodaiin	2	0	2	1	f4v f6r	A4 A3	
+ZL	1	daiin qodaiin	2	0	2	1	f4v f6r	A4 A3	
+ZL	all	chor cthol	2	0	1	1	f32r f4v	D1 A4	
+ZL	1	chor cthol	2	0	1	1	f32r f4v	D1 A4	
+ZL	all	sho otor	2	0	1	1	f28r f4v	D4 A4	
+ZL	1	sho otor	2	0	1	1	f28r f4v	D4 A4	
+ZL	all	qokaiin sho	2	0	1	1	f37r f5r	E4 A4	
+ZL	1	qokaiin sho	2	0	1	1	f37r f5r	E4 A4	
+ZL	all	chy daiin	5	0	2	1	f20v f30v f32v f49v f5r	C4 D3 D1 G1 A4	
+ZL	1	chy daiin	5	0	2	1	f20v f30v f32v f49v f5r	C4 D3 D1 G1 A4	
+ZL	all	sho cheor	2	0	1	1	f49v f5r	G1 A4	
+ZL	1	sho cheor	2	0	1	1	f49v f5r	G1 A4	
+ZL	all	cheor chor	2	0	1	1	f28v f5v	D4 A4	
+ZL	1	cheor chor	2	0	1	1	f28v f5v	D4 A4	
+ZL	all	daiin daiin	6	1	3	3	f19v f21v f25r f25v f32v f5v	C3 C4 D1 D1 D1 A4	f89r2
+ZL	1	daiin daiin	6	1	3	3	f19v f21v f25r f25v f32v f5v	C3 C4 D1 D1 D1 A4	f89r2
+ZL	all	otchor daiin	2	0	1	1	f35r f5v	E3 A4	
+ZL	1	otchor daiin	2	0	1	1	f35r f5v	E3 A4	
+ZL	all	daiin cthor	7	0	3	2	f10v f14v f15v f19r f19v f36v f5v	B2 B3 B2 C3 C3 E4 A4	
+ZL	1	daiin cthor	7	0	3	2	f10v f14v f15v f19r f19v f36v f5v	B2 B3 B2 C3 C3 E4 A4	
+ZL	all	otchol daiin	3	0	1	1	f32v f44v f5v	D1 F4 A4	
+ZL	1	otchol daiin	3	0	1	1	f32v f44v f5v	D1 F4 A4	
+ZL	all	daiin dal	3	1	2	1	f21v f23r f5v	C4 C2 A4	f89r2
+ZL	1	daiin dal	3	1	2	1	f21v f23r f5v	C4 C2 A4	f89r2
+ZL	all	otol chol	7	0	2	2	f10r f20v f21r f28v f53r f5v f8v	B2 C4 C4 D4 G4 A4 A1	
+ZL	1	otol chol	7	0	2	2	f10r f20v f21r f28v f53r f5v f8v	B2 C4 C4 D4 G4 A4 A1	
+ZL	all	daiin chckhy	5	0	2	1	f19r f32v f6r f7r f95r1	C3 D1 A3 A2 Q2	
+ZL	1	daiin chckhy	4	0	2	1	f19r f32v f6r f7r	C3 D1 A3 A2	
+ZL	all	chor chor	6	0	2	1	f15v f20r f35v f56r f6r f8r	B2 C4 E3 G1 A3 A1	
+ZL	1	chor chor	6	0	2	1	f15v f20r f35v f56r f6r f8r	B2 C4 E3 G1 A3 A1	
+ZL	all	chor kar	2	0	1	1	f39r f6r	E2 A3	
+ZL	all	chol okaiin	2	0	1	1	f54v f6r	G3 A3	
+ZL	1	chol okaiin	2	0	1	1	f54v f6r	G3 A3	
+ZL	all	chor chckhy	2	0	1	1	f6v f95r2	A3 Q2	
+ZL	all	daiin cthol	6	1	2	1	f22r f28v f30v f56r f6v f7v	C3 D4 D3 G1 A3 A2	f89v1
+ZL	1	daiin cthol	6	1	2	1	f22r f28v f30v f56r f6v f7v	C3 D4 D3 G1 A3 A2	f89v1
+ZL	all	ychor chor	2	0	1	1	f22v f6v	C3 A3	
+ZL	1	ychor chor	2	0	1	1	f22v f6v	C3 A3	
+ZL	all	dal chor	2	1	1	1	f19r f6v	C3 A3	f89r1
+ZL	1	dal chor	2	1	1	1	f19r f6v	C3 A3	f89r1
+ZL	all	cthol chol	4	0	1	1	f32r f35r f42r f7r	D1 E3 F2 A2	
+ZL	1	cthol chol	4	0	1	1	f32r f35r f42r f7r	D1 E3 F2 A2	
+ZL	all	choty dain	2	0	1	1	f11r f7r	B3 A2	
+ZL	1	choty dain	2	0	1	1	f11r f7r	B3 A2	
+ZL	all	shey tchody	2	0	1	1	f11r f7v	B3 A2	
+ZL	1	shey tchody	2	0	1	1	f11r f7v	B3 A2	
+ZL	all	cthy daiin	5	1	3	3	f10v f20v f21r f21v f7v	B2 C4 C4 C4 A2	f89v2
+ZL	1	cthy daiin	5	1	3	3	f10v f20v f21r f21v f7v	B2 C4 C4 C4 A2	f89v2
+ZL	all	daiin qoky	2	0	1	1	f50r f7v	G2 A2	
+ZL	all	dor cheey	2	0	1	1	f43r f7v	F3 A2	
+ZL	all	chor sheey	3	0	1	1	f21r f30v f8r	C4 D3 A1	
+ZL	1	chor sheey	3	0	1	1	f21r f30v f8r	C4 D3 A1	
+ZL	all	chy dam	2	0	1	1	f52v f8r	G4 A1	
+ZL	1	chy dam	2	0	1	1	f52v f8r	G4 A1	
+ZL	all	sho chey	2	0	1	1	f42v f8r	F2 A1	
+ZL	1	sho chey	2	0	1	1	f42v f8r	F2 A1	
+ZL	all	chey kshey	2	0	1	1	f49r f8r	G1 A1	
+ZL	1	chey kshey	2	0	1	1	f49r f8r	G1 A1	
+ZL	all	daiin chor	6	1	2	2	f19v f22r f30v f39v f8r f9r	C3 C3 D3 E2 A1 B1	f89v2
+ZL	1	daiin chor	5	1	2	2	f19v f22r f30v f8r f9r	C3 C3 D3 A1 B1	f89v2
+ZL	all	sol shol	2	0	1	1	f8v f93v	A1 Q1	
+ZL	1	sol shol	2	0	1	1	f8v f93v	A1 Q1	
+ZL	all	chol dar	2	0	1	1	f46r f8v	F3 A1	
+ZL	all	kaiin dain	2	0	1	1	f32v f8v	D1 A1	
+ZL	1	kaiin dain	2	0	1	1	f32v f8v	D1 A1	
+ZL	all	sho kchol	2	0	1	1	f56r f8v	G1 A1	
+ZL	1	sho kchol	2	0	1	1	f56r f8v	G1 A1	
+ZL	all	chol cthaiin	2	0	1	1	f35r f8v	E3 A1	
+ZL	1	chol cthaiin	2	0	1	1	f35r f8v	E3 A1	
+ZL	all	chol cthor	2	0	1	1	f37v f8v	E4 A1	
+ZL	1	chol cthor	2	0	1	1	f37v f8v	E4 A1	
+ZL	all	char cheeky	2	0	1	1	f44r f8v	F4 A1	
+ZL	1	char cheeky	2	0	1	1	f44r f8v	F4 A1	
+ZL	all	shor daiin	4	0	3	2	f28v f29r f32v f9v	D4 D4 D1 B1	
+ZL	1	shor daiin	4	0	3	2	f28v f29r f32v f9v	D4 D4 D1 B1	
+ZL	all	cthor chol	3	0	2	1	f15v f19r f9v	B2 C3 B1	
+ZL	1	cthor chol	3	0	2	1	f15v f19r f9v	B2 C3 B1	
+ZL	all	ykaiin daiin	2	0	1	1	f55v f9v	G2 B1	
+ZL	all	cthor otol	2	0	1	1	f42r f9v	F2 B1	
+ZL	1	cthor otol	2	0	1	1	f42r f9v	F2 B1	
+ZL	all	daiin chy	4	1	2	2	f20r f20v f47v f9v	C4 C4 F2 B1	f89r2
+ZL	1	daiin chy	4	1	2	2	f20r f20v f47v f9v	C4 C4 F2 B1	f89r2
+ZL	all	chy tor	2	0	2	1	f15v f9v	B2 B1	
+ZL	1	chy tor	2	0	2	1	f15v f9v	B2 B1	
+ZL	all	kchol chol	2	0	1	1	f56v f9v	G1 B1	
+ZL	1	kchol chol	2	0	1	1	f56v f9v	G1 B1	
+ZL	all	tchy daiin	3	0	2	1	f10r f35r f36r	B2 E3 E4	
+ZL	1	tchy daiin	3	0	2	1	f10r f35r f36r	B2 E3 E4	
+ZL	all	chaiin chcthy	2	0	1	1	f10r f44v	B2 F4	
+ZL	1	chaiin chcthy	2	0	1	1	f10r f44v	B2 F4	
+ZL	all	chcthy ctho	2	0	1	1	f10r f44v	B2 F4	
+ZL	1	chcthy ctho	2	0	1	1	f10r f44v	B2 F4	
+ZL	all	chol cthy	5	0	3	2	f10r f11r f15r f29v f56r	B2 B3 B2 D4 G1	
+ZL	1	chol cthy	5	0	3	2	f10r f11r f15r f29v f56r	B2 B3 B2 D4 G1	
+ZL	all	cthy chor	2	0	1	1	f10r f17r	B2 C1	
+ZL	1	cthy chor	2	0	1	1	f10r f17r	B2 C1	
+ZL	all	chy taiin	2	0	1	1	f10r f35r	B2 E3	
+ZL	1	chy taiin	2	0	1	1	f10r f35r	B2 E3	
+ZL	all	qotchor chor	2	0	1	1	f10r f30v	B2 D3	
+ZL	1	qotchor chor	2	0	1	1	f10r f30v	B2 D3	
+ZL	all	chor otol	2	0	1	1	f10r f44v	B2 F4	
+ZL	1	chor otol	2	0	1	1	f10r f44v	B2 F4	
+ZL	all	daiin dar	3	1	1	1	f10r f20r f39r	B2 C4 E2	f89v1
+ZL	1	daiin dar	2	1	1	1	f10r f20r	B2 C4	f89v1
+ZL	all	shor chor	2	0	1	1	f10r f29r	B2 D4	
+ZL	1	shor chor	2	0	1	1	f10r f29r	B2 D4	
+ZL	all	daiin qotchy	2	0	2	2	f10r f10v	B2 B2	
+ZL	1	daiin qotchy	2	0	2	2	f10r f10v	B2 B2	
+ZL	all	qotchy qotor	2	0	2	2	f10r f10v	B2 B2	
+ZL	1	qotchy qotor	2	0	2	2	f10r f10v	B2 B2	
+ZL	all	qoty daiin	2	0	1	1	f10v f38v	B2 E3	
+ZL	1	qoty daiin	2	0	1	1	f10v f38v	B2 E3	
+ZL	all	dain daiin	4	0	2	2	f10v f32r f32v f37r	B2 D1 D1 E4	
+ZL	1	dain daiin	4	0	2	2	f10v f32r f32v f37r	B2 D1 D1 E4	
+ZL	all	daiin ckhy	2	1	1	1	f10v f37r	B2 E4	f99r
+ZL	1	daiin ckhy	2	1	1	1	f10v f37r	B2 E4	f99r
+ZL	all	shoiin daiin	2	0	2	1	f10v f14r	B2 B3	
+ZL	1	shoiin daiin	2	0	2	1	f10v f14r	B2 B3	
+ZL	all	ykeey daiin	3	0	1	1	f10v f21r f39r	B2 C4 E2	
+ZL	1	ykeey daiin	2	0	1	1	f10v f21r	B2 C4	
+ZL	all	qotor chol	2	0	1	1	f10v f36v	B2 E4	
+ZL	1	qotor chol	2	0	1	1	f10v f36v	B2 E4	
+ZL	all	daiin qokchy	3	0	2	1	f10v f18r f22r	B2 C2 C3	
+ZL	1	daiin qokchy	3	0	2	1	f10v f18r f22r	B2 C2 C3	
+ZL	all	daiin dain	7	0	3	2	f10v f14r f35r f35v f37v f42r f49v	B2 B3 E3 E3 E4 F2 G1	
+ZL	1	daiin dain	7	0	3	2	f10v f14r f35r f35v f37v f42r f49v	B2 B3 E3 E3 E4 F2 G1	
+ZL	all	kchol daiin	2	0	1	1	f11r f45r	B3 F4	
+ZL	1	kchol daiin	2	0	1	1	f11r f45r	B3 F4	
+ZL	all	chy kchy	3	0	2	2	f11r f14r f42v	B3 B3 F2	
+ZL	1	chy kchy	3	0	2	2	f11r f14r f42v	B3 B3 F2	
+ZL	all	shor shor	3	0	1	1	f11r f29r f49r	B3 D4 G1	
+ZL	1	shor shor	3	0	1	1	f11r f29r f49r	B3 D4 G1	
+ZL	all	daiin dam	5	1	2	1	f11v f22v f23r f32r f34r	B3 C3 C2 D1 E2	f89r1
+ZL	1	daiin dam	4	1	2	1	f11v f22v f23r f32r	B3 C3 C2 D1	f89r1
+ZL	all	dchy qoky	2	0	2	1	f11v f13r	B3 B4	
+ZL	1	dchy qoky	2	0	2	1	f11v f13r	B3 B4	
+ZL	all	cthor shy	2	0	1	1	f11v f21r	B3 C4	
+ZL	1	cthor shy	2	0	1	1	f11v f21r	B3 C4	
+ZL	all	dor daiin	2	0	1	1	f13r f49r	B4 G1	
+ZL	1	dor daiin	2	0	1	1	f13r f49r	B4 G1	
+ZL	all	qoky daiin	2	1	1	1	f13v f19r	B4 C3	f101r
+ZL	1	qoky daiin	2	1	1	1	f13v f19r	B4 C3	f101r
+ZL	all	oty shor	2	0	1	1	f13v f52r	B4 G4	
+ZL	1	oty shor	2	0	1	1	f13v f52r	B4 G4	
+ZL	all	kchor daiin	2	0	1	1	f14r f29v	B3 D4	
+ZL	1	kchor daiin	2	0	1	1	f14r f29v	B3 D4	
+ZL	all	shy daiin	5	1	2	1	f14r f19r f25v f29v f37r	B3 C3 D1 D4 E4	f89v2
+ZL	1	shy daiin	5	1	2	1	f14r f19r f25v f29v f37r	B3 C3 D1 D4 E4	f89v2
+ZL	all	qokchol dar	2	0	1	1	f14r f23r	B3 C2	
+ZL	1	qokchol dar	2	0	1	1	f14r f23r	B3 C2	
+ZL	all	dar qoty	2	0	1	1	f14r f53r	B3 G4	
+ZL	1	dar qoty	2	0	1	1	f14r f53r	B3 G4	
+ZL	all	oty chy	2	0	1	1	f14v f29r	B3 D4	
+ZL	1	oty chy	2	0	1	1	f14v f29r	B3 D4	
+ZL	all	cthor oty	2	0	1	1	f14v f52v	B3 G4	
+ZL	1	cthor oty	2	0	1	1	f14v f52v	B3 G4	
+ZL	all	shey daiin	3	1	1	1	f15r f32r f66v	B2 D1 H1	f101r
+ZL	1	shey daiin	2	1	1	1	f15r f32r	B2 D1	f101r
+ZL	all	daiin chol	6	1	2	1	f15r f16v f24r f38v f49v f54v	B2 B1 C1 E3 G1 G3	f89r2
+ZL	1	daiin chol	6	1	2	1	f15r f16v f24r f38v f49v f54v	B2 B1 C1 E3 G1 G3	f89r2
+ZL	all	sheey cthy	2	0	1	1	f15r f21r	B2 C4	
+ZL	1	sheey cthy	2	0	1	1	f15r f21r	B2 C4	
+ZL	all	cthy dain	2	0	1	1	f15r f45r	B2 F4	
+ZL	1	cthy dain	2	0	1	1	f15r f45r	B2 F4	
+ZL	all	chaiin chy	2	0	1	1	f15r f35r	B2 E3	
+ZL	1	chaiin chy	2	0	1	1	f15r f35r	B2 E3	
+ZL	all	daiin qokor	2	0	1	1	f15v f90r2	B2 O1	
+ZL	1	daiin qokor	2	0	1	1	f15v f90r2	B2 O1	
+ZL	all	choty kaiin	2	0	1	1	f15v f29r	B2 D4	
+ZL	1	choty kaiin	2	0	1	1	f15v f29r	B2 D4	
+ZL	all	shol daiin	8	0	2	2	f15v f20v f22v f25v f42r f47r f56v f93r	B2 C4 C3 D1 F2 F2 G1 Q1	
+ZL	1	shol daiin	8	0	2	2	f15v f20v f22v f25v f42r f47r f56v f93r	B2 C4 C3 D1 F2 F2 G1 Q1	
+ZL	all	cheor chol	2	0	1	1	f15v f17v	B2 C1	
+ZL	1	cheor chol	2	0	1	1	f15v f17v	B2 C1	
+ZL	all	otol daiin	4	1	2	1	f16r f42v f44v f49r	B1 F2 F4 G1	f99v
+ZL	1	otol daiin	4	1	2	1	f16r f42v f44v f49r	B1 F2 F4 G1	f99v
+ZL	all	qoty chy	3	0	1	1	f16v f20v f28v	B1 C4 D4	
+ZL	1	qoty chy	3	0	1	1	f16v f20v f28v	B1 C4 D4	
+ZL	all	okaiin okaiin	3	0	2	2	f16v f33r f40r	B1 E1 E1	
+ZL	all	okaiin chol	2	1	1	1	f16v f17r	B1 C1	f88r
+ZL	1	okaiin chol	2	1	1	1	f16v f17r	B1 C1	f88r
+ZL	all	chckhy otain	2	0	1	1	f16v f95r2	B1 Q2	
+ZL	all	dor otchol	2	0	1	1	f17r f47v	C1 F2	
+ZL	1	dor otchol	2	0	1	1	f17r f47v	C1 F2	
+ZL	all	shol qokol	3	0	2	1	f17r f23v f43r	C1 C2 F3	
+ZL	1	shol qokol	2	0	2	1	f17r f23v	C1 C2	
+ZL	all	chol daiiin	2	0	1	1	f17r f27r	C1 D3	
+ZL	1	chol daiiin	2	0	1	1	f17r f27r	C1 D3	
+ZL	all	ychol chol	2	0	2	2	f17v f24v	C1 C1	
+ZL	1	ychol chol	2	0	2	2	f17v f24v	C1 C1	
+ZL	all	ychor cthy	2	0	1	1	f17v f45v	C1 F4	
+ZL	1	ychor cthy	2	0	1	1	f17v f45v	C1 F4	
+ZL	all	chol dor	2	0	2	1	f17v f19r	C1 C3	
+ZL	1	chol dor	2	0	2	1	f17v f19r	C1 C3	
+ZL	all	qokchor chor	2	0	1	1	f18r f32r	C2 D1	
+ZL	1	qokchor chor	2	0	1	1	f18r f32r	C2 D1	
+ZL	all	shaiin cthy	2	0	1	1	f18r f36r	C2 E4	
+ZL	1	shaiin cthy	2	0	1	1	f18r f36r	C2 E4	
+ZL	all	okal dar	2	0	1	1	f18r f94v	C2 Q2	
+ZL	all	kchy qotchol	2	0	1	1	f18v f49r	C2 G1	
+ZL	1	kchy qotchol	2	0	1	1	f18v f49r	C2 G1	
+ZL	all	chor otchy	2	0	1	1	f18v f56r	C2 G1	
+ZL	1	chor otchy	2	0	1	1	f18v f56r	C2 G1	
+ZL	all	qotchy qokchy	4	0	2	1	f18v f21v f32r f44r	C2 C4 D1 F4	
+ZL	1	qotchy qokchy	4	0	2	1	f18v f21v f32r f44r	C2 C4 D1 F4	
+ZL	all	chckhy shy	2	0	1	1	f19r f46r	C3 F3	
+ZL	all	otchy tchy	2	0	2	1	f19r f20r	C3 C4	
+ZL	1	otchy tchy	2	0	2	1	f19r f20r	C3 C4	
+ZL	all	qotol daiin	2	0	2	1	f19v f21v	C3 C4	
+ZL	1	qotol daiin	2	0	2	1	f19v f21v	C3 C4	
+ZL	all	qoteey daiin	3	0	2	1	f19v f20r f56v	C3 C4 G1	
+ZL	1	qoteey daiin	3	0	2	1	f19v f20r f56v	C3 C4 G1	
+ZL	all	oky chor	2	0	1	1	f19v f52r	C3 G4	
+ZL	1	oky chor	2	0	1	1	f19v f52r	C3 G4	
+ZL	all	okchor daiin	2	0	1	1	f19v f37r	C3 E4	
+ZL	1	okchor daiin	2	0	1	1	f19v f37r	C3 E4	
+ZL	all	cheey daiin	3	0	1	1	f20r f35r f49v	C4 E3 G1	
+ZL	1	cheey daiin	3	0	1	1	f20r f35r f49v	C4 E3 G1	
+ZL	all	chy choiin	2	0	1	1	f20r f28v	C4 D4	
+ZL	1	chy choiin	2	0	1	1	f20r f28v	C4 D4	
+ZL	all	dol shol	2	0	1	1	f20r f93r	C4 Q1	
+ZL	1	dol shol	2	0	1	1	f20r f93r	C4 Q1	
+ZL	all	kchol shol	3	0	2	1	f20v f22r f56r	C4 C3 G1	
+ZL	1	kchol shol	3	0	2	1	f20v f22r f56r	C4 C3 G1	
+ZL	all	aiin shol	2	0	1	1	f20v f47r	C4 F2	
+ZL	1	aiin shol	2	0	1	1	f20v f47r	C4 F2	
+ZL	all	sho cthy	2	0	2	1	f20v f22v	C4 C3	
+ZL	1	sho cthy	2	0	2	1	f20v f22v	C4 C3	
+ZL	all	cthy chol	2	0	1	1	f20v f45v	C4 F4	
+ZL	1	cthy chol	2	0	1	1	f20v f45v	C4 F4	
+ZL	all	chor ety	2	0	1	1	f20v f49r	C4 G1	
+ZL	1	chor ety	2	0	1	1	f20v f49r	C4 G1	
+ZL	all	daiin cthain	2	0	1	1	f21r f25r	C4 D1	
+ZL	1	daiin cthain	2	0	1	1	f21r f25r	C4 D1	
+ZL	all	shol chol	3	0	1	1	f21r f42r f56v	C4 F2 G1	
+ZL	1	shol chol	3	0	1	1	f21r f42r f56v	C4 F2 G1	
+ZL	all	shol tchol	2	0	1	1	f21r f49v	C4 G1	
+ZL	1	shol tchol	2	0	1	1	f21r f49v	C4 G1	
+ZL	all	daiin chkaiin	2	0	1	1	f21r f28v	C4 D4	
+ZL	1	daiin chkaiin	2	0	1	1	f21r f28v	C4 D4	
+ZL	all	odaiin shey	2	0	1	1	f21v f57r	C4 H1	
+ZL	all	okaiin cthor	2	0	1	1	f22r f36r	C3 E4	
+ZL	1	okaiin cthor	2	0	1	1	f22r f36r	C3 E4	
+ZL	all	cthor dain	2	0	1	1	f22r f28v	C3 D4	
+ZL	1	cthor dain	2	0	1	1	f22r f28v	C3 D4	
+ZL	all	qokol dykaiin	2	0	1	1	f22r f51v	C3 G3	
+ZL	1	qokol dykaiin	2	0	1	1	f22r f51v	C3 G3	
+ZL	all	qokchy dar	2	0	1	1	f22r f39v	C3 E2	
+ZL	all	dchol daiin	2	0	1	1	f22r f37r	C3 E4	
+ZL	1	dchol daiin	2	0	1	1	f22r f37r	C3 E4	
+ZL	all	sor shy	2	0	1	1	f22v f39v	C3 E2	
+ZL	all	qokchy daiin	2	0	1	1	f22v f32r	C3 D1	
+ZL	1	qokchy daiin	2	0	1	1	f22v f32r	C3 D1	
+ZL	all	kaiin daiin	2	0	1	1	f23r f35r	C2 E3	
+ZL	1	kaiin daiin	2	0	1	1	f23r f35r	C2 E3	
+ZL	all	dol dain	2	0	1	1	f23r f53r	C2 G4	
+ZL	1	dol dain	2	0	1	1	f23r f53r	C2 G4	
+ZL	all	cheol daiin	2	1	1	1	f24r f39r	C1 E2	f102v1
+ZL	all	daiin chain	2	0	1	1	f25r f49v	D1 G1	
+ZL	1	daiin chain	2	0	1	1	f25r f49v	D1 G1	
+ZL	all	ckhey daiin	3	0	2	1	f25v f30r f49v	D1 D3 G1	
+ZL	1	ckhey daiin	3	0	2	1	f25v f30r f49v	D1 D3 G1	
+ZL	all	chedy ytedy	3	0	2	2	f26r f26v f48v	D2 D2 F1	
+ZL	all	qokeedy qokedy	2	0	1	1	f26r f41r	D2 F1	
+ZL	all	air shedy	2	0	1	1	f26v f34v	D2 E2	
+ZL	all	ofchdy otedy	2	0	1	1	f26v f95v2	D2 Q2	
+ZL	all	keol chol	2	0	1	1	f27r f35v	D3 E3	
+ZL	1	keol chol	2	0	1	1	f27r f35v	D3 E3	
+ZL	all	chy shol	2	0	1	1	f27r f42v	D3 F2	
+ZL	1	chy shol	2	0	1	1	f27r f42v	D3 F2	
+ZL	all	daiin chey	3	0	2	1	f27r f32v f34r	D3 D1 E2	
+ZL	1	daiin chey	2	0	2	1	f27r f32v	D3 D1	
+ZL	all	chy dchy	2	0	1	1	f27r f36r	D3 E4	
+ZL	1	chy dchy	2	0	1	1	f27r f36r	D3 E4	
+ZL	all	shy dchy	2	0	1	1	f27v f35v	D3 E3	
+ZL	1	shy dchy	2	0	1	1	f27v f35v	D3 E3	
+ZL	all	cthol shor	2	0	1	1	f28r f42r	D4 F2	
+ZL	1	cthol shor	2	0	1	1	f28r f42r	D4 F2	
+ZL	all	kol daiin	2	0	1	1	f28r f35v	D4 E3	
+ZL	1	kol daiin	2	0	1	1	f28r f35v	D4 E3	
+ZL	all	daiin sho	2	0	1	1	f28v f55r	D4 G2	
+ZL	all	chey kor	2	1	1	1	f29r f37r	D4 E4	f102v2
+ZL	1	chey kor	2	1	1	1	f29r f37r	D4 E4	f102v2
+ZL	all	chol chaiin	2	0	1	1	f29v f49v	D4 G1	
+ZL	1	chol chaiin	2	0	1	1	f29v f49v	D4 G1	
+ZL	all	qop char	2	0	1	1	f30r f45r	D3 F4	
+ZL	1	qop char	2	0	1	1	f30r f45r	D3 F4	
+ZL	all	chor cheky	2	1	1	1	f30r f54v	D3 G3	f89r2
+ZL	1	chor cheky	2	1	1	1	f30r f54v	D3 G3	f89r2
+ZL	all	aiin dal	3	0	2	2	f31r f39r f39v	D2 E2 E2	
+ZL	all	shedy qokedy	2	0	1	1	f31r f46v	D2 F3	
+ZL	all	chedy daiin	3	0	2	1	f31r f34v f40v	D2 E2 E1	
+ZL	all	chedy okeey	2	0	1	1	f31v f41v	D2 F1	
+ZL	all	cheky qokedy	2	0	2	1	f33r f39r	E1 E2	
+ZL	all	aiin okal	3	0	2	2	f33r f55r f55v	E1 G2 G2	
+ZL	all	dar chos	2	0	1	1	f33r f90r1	E1 O1	
+ZL	all	dar chckhy	2	0	1	1	f33v f55r	E1 G2	
+ZL	all	okar chdy	2	0	1	1	f33v f56r	E1 G1	
+ZL	all	chdy chdy	3	0	2	2	f33v f95r1 f95r2	E1 Q2 Q2	
+ZL	all	okar okedy	2	0	2	2	f33v f40r	E1 E1	
+ZL	all	dar aiin	3	1	2	1	f33v f39r f43r	E1 E2 F3	f89v2
+ZL	all	qokedy dal	2	0	2	2	f34r f39v	E2 E2	
+ZL	all	chckhy chdal	2	0	1	1	f34r f46v	E2 F3	
+ZL	all	daiin otam	2	0	1	1	f34v f55v	E2 G2	
+ZL	all	chedy qokar	2	0	1	1	f34v f46r	E2 F3	
+ZL	all	qokedy chdy	2	0	1	1	f34v f46v	E2 F3	
+ZL	all	daiin chdy	2	0	1	1	f34v f47r	E2 F2	
+ZL	all	okedy okam	2	0	1	1	f34v f48r	E2 F1	
+ZL	all	chochy daiin	2	0	1	1	f35r f47v	E3 F2	
+ZL	1	chochy daiin	2	0	1	1	f35r f47v	E3 F2	
+ZL	all	aiin qotchy	2	0	1	1	f35r f54v	E3 G3	
+ZL	1	aiin qotchy	2	0	1	1	f35r f54v	E3 G3	
+ZL	all	tchor shol	2	0	1	1	f35v f93r	E3 Q1	
+ZL	1	tchor shol	2	0	1	1	f35v f93r	E3 Q1	
+ZL	all	shor sheor	2	0	1	1	f37r f49r	E4 G1	
+ZL	1	shor sheor	2	0	1	1	f37r f49r	E4 G1	
+ZL	all	daiin chotaiin	2	0	1	1	f37v f56v	E4 G1	
+ZL	1	daiin chotaiin	2	0	1	1	f37v f56v	E4 G1	
+ZL	all	keey daiin	2	0	1	1	f38v f56r	E3 G1	
+ZL	1	keey daiin	2	0	1	1	f38v f56r	E3 G1	
+ZL	all	aiin qokeey	2	0	1	1	f38v f42v	E3 F2	
+ZL	1	aiin qokeey	2	0	1	1	f38v f42v	E3 F2	
+ZL	all	shey qokaiin	2	0	1	1	f39r f94v	E2 Q2	
+ZL	all	daiin shckhy	2	0	1	1	f39r f49v	E2 G1	
+ZL	all	daiin chedy	4	0	1	1	f39r f46v f55v f57r	E2 F3 G2 H1	
+ZL	all	chdam qokam	2	0	1	1	f39r f46r	E2 F3	
+ZL	all	chody cheor	2	1	1	1	f39v f47v	E2 F2	f89v2
+ZL	all	aiin okaiin	2	0	1	1	f39v f55v	E2 G2	
+ZL	all	shody okal	2	0	1	1	f39v f48v	E2 F1	
+ZL	all	qokar okar	3	0	1	1	f40r f55r f95r2	E1 G2 Q2	
+ZL	all	okedy dar	2	0	1	1	f40r f43r	E1 F3	
+ZL	all	dain okaiin	2	0	1	1	f40r f47r	E1 F2	
+ZL	all	okaiin chckhy	3	0	1	1	f40v f55r f95r1	E1 G2 Q2	
+ZL	all	chckhy okal	2	0	1	1	f40v f95v2	E1 Q2	
+ZL	all	okal okair	2	0	1	1	f40v f94r	E1 Q2	
+ZL	all	chody daiin	3	0	2	1	f42r f43v f87r	F2 F3 O1	
+ZL	1	chody daiin	2	0	1	1	f42r f87r	F2 O1	
+ZL	all	daiin shol	3	0	2	1	f42r f44v f87r	F2 F4 O1	
+ZL	1	daiin shol	3	0	2	1	f42r f44v f87r	F2 F4 O1	
+ZL	all	ody shy	2	0	2	1	f43r f47v	F3 F2	
+ZL	all	chedy daly	2	0	2	1	f43r f48v	F3 F1	
+ZL	all	daiin qokedy	2	0	2	2	f43r f46v	F3 F3	
+ZL	all	otedy chedy	2	0	2	2	f43v f46r	F3 F3	
+ZL	all	chdy okedy	2	0	2	2	f43v f46v	F3 F3	
+ZL	all	daiin sheody	2	0	1	1	f43v f54v	F3 G3	
+ZL	all	chedy okeedy	2	0	2	2	f43v f46v	F3 F3	
+ZL	all	qoky chey	2	0	1	1	f43v f95r1	F3 Q2	
+ZL	all	qoky qotchy	2	0	1	1	f44r f52r	F4 G4	
+ZL	1	qoky qotchy	2	0	1	1	f44r f52r	F4 G4	
+ZL	all	okal chol	3	0	2	1	f44v f47r f55r	F4 F2 G2	
+ZL	1	okal chol	2	0	2	1	f44v f47r	F4 F2	
+ZL	all	chol choky	2	1	1	1	f44v f56v	F4 G1	f102r2
+ZL	1	chol choky	2	1	1	1	f44v f56v	F4 G1	f102r2
+ZL	all	dar oty	2	0	1	1	f45v f52r	F4 G4	
+ZL	1	dar oty	2	0	1	1	f45v f52r	F4 G4	
+ZL	all	chckhy daiin	2	0	1	1	f46r f95r1	F3 Q2	
+ZL	all	daiin shor	2	0	1	1	f46r f52v	F3 G4	
+ZL	all	chekal chckhy	2	0	1	1	f46r f66v	F3 H1	
+ZL	all	qokar chcthy	2	0	1	1	f46r f95r1	F3 Q2	
+ZL	all	cheol okal	2	0	1	1	f46r f95r2	F3 Q2	
+ZL	all	lchedy chedy	2	0	1	1	f46v f95r1	F3 Q2	
+ZL	all	tar chedy	2	0	1	1	f48v f55v	F1 G2	
+ZL	all	daiin choky	2	0	2	1	f49v f50v	G1 G2	
+ZL	all	choky qotchdy	2	0	1	1	f50v f94r	G2 Q2	
+ZL	all	chdy qokar	2	0	1	1	f55r f95r2	G2 Q2	
+ZL	all	chckhy dal	2	0	1	1	f55r f66v	G2 H1	
+ZL	all	chedy qokaiin	2	0	1	1	f55v f95r1	G2 Q2	
+ZL	all	chedy dal	2	0	1	1	f57r f94r	H1 Q2	
+ZL	all	sheol qodar	2	0	2	2	f90r1 f90v2	O1 O1	
+ZL	1	sheol qodar	2	0	2	2	f90r1 f90v2	O1 O1	
+ZL	all	daiin shody	2	0	1	1	f90v1 f95r2	O1 Q2	
+ZL	all	chckhy okaiin	2	0	2	2	f94v f95r1	Q2 Q2	
+IT	all	daiin otaiin	2	1	1	1	f22r f36v	C3 E4	f101r
+IT	1	daiin otaiin	2	1	1	1	f22r f36v	C3 E4	f101r
+IT	all	chol chol	12	2	6	4	f15v f17v f29v f42r f42v f44v f45r f47r f47v f54r f56v f8v	B2 C1 D4 F2 F2 F4 F4 F2 F2 G3 G1 A1	f101r f102r1
+IT	1	chol chol	12	2	6	4	f15v f17v f29v f42r f42v f44v f45r f47r f47v f54r f56v f8v	B2 C1 D4 F2 F2 F4 F4 F2 F2 G3 G1 A1	f101r f102r1
+IT	all	sho chol	2	0	1	1	f42r f54r	F2 G3	
+IT	1	sho chol	2	0	1	1	f42r f54r	F2 G3	
+IT	all	chol dain	2	0	2	2	f47r f47v	F2 F2	
+IT	1	chol dain	2	0	2	2	f47r f47v	F2 F2	
+IT	all	okol daiin	2	0	1	1	f23v f6v	C2 A3	
+IT	1	okol daiin	2	0	1	1	f23v f6v	C2 A3	
+IT	all	cthol daiin	4	1	1	1	f18r f37v f49v f4r	C2 E4 G1 A4	f89v1
+IT	1	cthol daiin	4	1	1	1	f18r f37v f49v f4r	C2 E4 G1 A4	f89v1
+IT	all	dair dam	2	0	1	1	f14v f1v	B3 A1	
+IT	1	dair dam	2	0	1	1	f14v f1v	B3 A1	
+IT	all	dar chey	4	0	1	1	f17v f1v f26v f43v	C1 A1 D2 F3	
+IT	1	dar chey	2	0	1	1	f17v f1v	C1 A1	
+IT	all	choky chol	2	0	1	1	f1v f44r	A1 F4	
+IT	1	choky chol	2	0	1	1	f1v f44r	A1 F4	
+IT	all	chol cthol	7	0	3	2	f17v f1v f23v f3r f54v f6v f93r	C1 A1 C2 A3 G3 A3 Q1	
+IT	1	chol cthol	7	0	3	2	f17v f1v f23v f3r f54v f6v f93r	C1 A1 C2 A3 G3 A3 Q1	
+IT	all	chy cthy	3	0	2	1	f14v f1v f4v	B3 A1 A4	
+IT	1	chy cthy	3	0	2	1	f14v f1v f4v	B3 A1 A4	
+IT	all	shol kol	2	1	2	2	f1v f8v	A1 A1	f99r
+IT	1	shol kol	2	1	2	2	f1v f8v	A1 A1	f99r
+IT	all	chody chol	2	0	1	1	f1v f54v	A1 G3	
+IT	1	chody chol	2	0	1	1	f1v f54v	A1 G3	
+IT	all	chol daiin	27	3	5	4	f10r f10v f14v f15r f15v f19v f1v f20v f21r f21v f24r f25v f28v f2v f32v f35v f36v f37r f37v f3r f47r f49r f49v f51v f54r f56v f96r	B2 B2 B3 B2 B2 C3 A1 C4 C4 C4 C1 D1 D4 A2 D1 E3 E4 E4 E4 A3 F2 G1 G1 G3 G3 G1 Q1	f100r f101r f102r1
+IT	1	chol daiin	27	3	5	4	f10r f10v f14v f15r f15v f19v f1v f20v f21r f21v f24r f25v f28v f2v f32v f35v f36v f37r f37v f3r f47r f49r f49v f51v f54r f56v f96r	B2 B2 B3 B2 B2 C3 A1 C4 C4 C4 C1 D1 D4 A2 D1 E3 E4 E4 E4 A3 F2 G1 G1 G3 G3 G1 Q1	f100r f101r f102r1
+IT	all	shor okol	2	0	2	2	f1v f8v	A1 A1	
+IT	1	shor okol	2	0	2	2	f1v f8v	A1 A1	
+IT	all	okol chol	2	1	1	1	f1v f44v	A1 F4	f100v
+IT	1	okol chol	2	1	1	1	f1v f44v	A1 F4	f100v
+IT	all	chol dol	4	1	1	1	f13r f1v f20r f32r	B4 A1 C4 D1	f88r
+IT	1	chol dol	4	1	1	1	f13r f1v f20r f32r	B4 A1 C4 D1	f88r
+IT	all	shor cthy	4	0	2	1	f15r f2r f45r f9r	B2 A2 F4 B1	
+IT	1	shor cthy	4	0	2	1	f15r f2r f45r f9r	B2 A2 F4 B1	
+IT	all	chor chy	5	0	2	2	f10r f29v f2r f49r f56r	B2 D4 A2 G1 G1	
+IT	1	chor chy	5	0	2	2	f10r f29v f2r f49r f56r	B2 D4 A2 G1 G1	
+IT	all	dchy cthy	2	0	1	1	f2r f35v	A2 E3	
+IT	1	dchy cthy	2	0	1	1	f2r f35v	A2 E3	
+IT	all	chy chor	2	0	1	1	f20v f2r	C4 A2	
+IT	1	chy chor	2	0	1	1	f20v f2r	C4 A2	
+IT	all	chor cthor	3	0	1	1	f16v f18r f2r	B1 C2 A2	
+IT	1	chor cthor	3	0	1	1	f16v f18r f2r	B1 C2 A2	
+IT	all	sho ykeey	2	1	1	1	f10v f2r	B2 A2	f102v2
+IT	1	sho ykeey	2	1	1	1	f10v f2r	B2 A2	f102v2
+IT	all	ykeey chey	2	0	1	1	f2r f51v	A2 G3	
+IT	1	ykeey chey	2	0	1	1	f2r f51v	A2 G3	
+IT	all	chey daiin	2	1	1	1	f2r f31r	A2 D2	f89r2
+IT	all	daiin chcthy	5	0	2	1	f14v f16v f2r f49r f94v	B3 B1 A2 G1 Q2	
+IT	1	daiin chcthy	4	0	2	1	f14v f16v f2r f49r	B3 B1 A2 G1	
+IT	all	sho shol	3	1	1	1	f23v f2v f56v	C2 A2 G1	f101r
+IT	1	sho shol	3	1	1	1	f23v f2v f56v	C2 A2 G1	f101r
+IT	all	chor daiin	9	0	4	3	f19r f19v f22r f23r f25v f2v f37v f45v f7r	C3 C3 C3 C2 D1 A2 E4 F4 A2	
+IT	1	chor daiin	9	0	4	3	f19r f19v f22r f23r f25v f2v f37v f45v f7r	C3 C3 C3 C2 D1 A2 E4 F4 A2	
+IT	all	chol chody	4	0	1	1	f15v f2v f47v f49r	B2 A2 F2 G1	
+IT	1	chol chody	4	0	1	1	f15v f2v f47v f49r	B2 A2 F2 G1	
+IT	all	dor chol	3	1	1	1	f2v f37v f47r	A2 E4 F2	f101r
+IT	1	dor chol	3	1	1	1	f2v f37v f47r	A2 E4 F2	f101r
+IT	all	chol chor	7	0	3	2	f15v f16v f2v f42v f47r f49v f9v	B2 B1 A2 F2 F2 G1 B1	
+IT	1	chol chor	7	0	3	2	f15v f16v f2v f42v f47r f49v f9v	B2 B1 A2 F2 F2 G1 B1	
+IT	all	chor chol	7	1	3	1	f16v f21r f27r f28v f2v f32v f3r	B1 C4 D3 D4 A2 D1 A3	f100r
+IT	1	chor chol	7	1	3	1	f16v f21r f27r f28v f2v f32v f3r	B1 C4 D3 D4 A2 D1 A3	f100r
+IT	all	daiin otchor	2	0	2	1	f2v f5v	A2 A4	
+IT	1	daiin otchor	2	0	2	1	f2v f5v	A2 A4	
+IT	all	cheol chol	6	1	3	2	f20v f24r f24v f2v f49v f90v1	C4 C1 C1 A2 G1 O1	f88r
+IT	1	cheol chol	6	1	3	2	f20v f24r f24v f2v f49v f90v1	C4 C1 C1 A2 G1 O1	f88r
+IT	all	ycheor chor	2	0	2	2	f3r f6v	A3 A3	
+IT	1	ycheor chor	2	0	2	2	f3r f6v	A3 A3	
+IT	all	daiin cthy	11	0	4	2	f11r f15r f15v f22v f29r f32r f3r f44v f45v f51v f9v	B3 B2 B2 C3 D4 D1 A3 F4 F4 G3 B1	
+IT	1	daiin cthy	11	0	4	2	f11r f15r f15v f22v f29r f32r f3r f44v f45v f51v f9v	B3 B2 B2 C3 D4 D1 A3 F4 F4 G3 B1	
+IT	all	chor cthom	2	0	2	2	f3r f6v	A3 A3	
+IT	1	chor cthom	2	0	2	2	f3r f6v	A3 A3	
+IT	all	otal dam	2	0	1	1	f3r f41r	A3 F1	
+IT	all	chol oky	2	0	1	1	f19v f3r	C3 A3	
+IT	1	chol oky	2	0	1	1	f19v f3r	C3 A3	
+IT	all	sheol shey	2	0	1	1	f3r f90v2	A3 O1	
+IT	1	sheol shey	2	0	1	1	f3r f90v2	A3 O1	
+IT	all	qot shey	2	0	1	1	f32r f3r	D1 A3	
+IT	1	qot shey	2	0	1	1	f32r f3r	D1 A3	
+IT	all	qokol daiin	5	2	3	2	f18v f22v f23v f3r f53v	C2 C3 C2 A3 G4	f102r2 f89v1
+IT	1	qokol daiin	5	2	3	2	f18v f22v f23v f3r f53v	C2 C3 C2 A3 G4	f102r2 f89v1
+IT	all	chor cthy	3	1	3	3	f3r f3v f6r	A3 A3 A3	f89v2
+IT	1	chor cthy	3	1	3	3	f3r f3v f6r	A3 A3 A3	f89v2
+IT	all	dol dar	2	0	1	1	f28r f3v	D4 A3	
+IT	1	dol dar	2	0	1	1	f28r f3v	D4 A3	
+IT	all	chol shol	5	0	2	2	f21r f3v f42r f47r f4r	C4 A3 F2 F2 A4	
+IT	1	chol shol	5	0	2	2	f21r f3v f42r f47r f4r	C4 A3 F2 F2 A4	
+IT	all	doiin chor	2	0	1	1	f35v f4r	E3 A4	
+IT	1	doiin chor	2	0	1	1	f35v f4r	E3 A4	
+IT	all	dchor chol	2	0	1	1	f29v f4r	D4 A4	
+IT	1	dchor chol	2	0	1	1	f29v f4r	D4 A4	
+IT	all	otchol chol	2	0	1	1	f4r f56v	A4 G1	
+IT	1	otchol chol	2	0	1	1	f4r f56v	A4 G1	
+IT	all	chol chy	4	1	1	1	f28v f47r f4r f9v	D4 F2 A4 B1	f101r
+IT	1	chol chy	4	1	1	1	f28v f47r f4r f9v	D4 F2 A4 B1	f101r
+IT	all	chy chaiin	3	0	1	1	f35r f47r f4r	E3 F2 A4	
+IT	1	chy chaiin	3	0	1	1	f35r f47r f4r	E3 F2 A4	
+IT	all	yty daiin	2	0	1	1	f10r f4r	B2 A4	
+IT	1	yty daiin	2	0	1	1	f10r f4r	B2 A4	
+IT	all	daiin okaiin	3	0	1	1	f40v f4r f55r	E1 A4 G2	
+IT	all	okaiin cthy	3	0	1	1	f29v f44v f4r	D4 F4 A4	
+IT	1	okaiin cthy	3	0	1	1	f29v f44v f4r	D4 F4 A4	
+IT	all	shor shol	5	0	1	1	f37r f42r f49r f4r f93r	E4 F2 G1 A4 Q1	
+IT	1	shor shol	5	0	1	1	f37r f42r f49r f4r f93r	E4 F2 G1 A4 Q1	
+IT	all	shol shol	3	1	2	2	f42r f47r f4r	F2 F2 A4	f100r
+IT	1	shol shol	3	1	2	2	f42r f47r f4r	F2 F2 A4	f100r
+IT	all	shol cthy	3	0	1	1	f44v f4r f53v	F4 A4 G4	
+IT	1	shol cthy	3	0	1	1	f44v f4r f53v	F4 A4 G4	
+IT	all	daiin cthey	2	0	2	2	f4r f4v	A4 A4	
+IT	1	daiin cthey	2	0	2	2	f4r f4v	A4 A4	
+IT	all	sho sho	3	0	1	1	f24v f27v f4v	C1 D3 A4	
+IT	1	sho sho	3	0	1	1	f24v f27v f4v	C1 D3 A4	
+IT	all	chaiin shaiin	3	0	2	1	f29v f4v f8v	D4 A4 A1	
+IT	1	chaiin shaiin	3	0	2	1	f29v f4v f8v	D4 A4 A1	
+IT	all	daiin qodaiin	2	0	2	1	f4v f6r	A4 A3	
+IT	1	daiin qodaiin	2	0	2	1	f4v f6r	A4 A3	
+IT	all	chor cthol	2	0	1	1	f32r f4v	D1 A4	
+IT	1	chor cthol	2	0	1	1	f32r f4v	D1 A4	
+IT	all	sho otor	2	0	1	1	f28r f4v	D4 A4	
+IT	1	sho otor	2	0	1	1	f28r f4v	D4 A4	
+IT	all	qotol daiin	3	0	2	1	f19v f21v f4v	C3 C4 A4	
+IT	1	qotol daiin	3	0	2	1	f19v f21v f4v	C3 C4 A4	
+IT	all	qokaiin sho	2	0	1	1	f37r f5r	E4 A4	
+IT	1	qokaiin sho	2	0	1	1	f37r f5r	E4 A4	
+IT	all	chy daiin	6	0	2	1	f20v f30v f32v f37r f49v f5r	C4 D3 D1 E4 G1 A4	
+IT	1	chy daiin	6	0	2	1	f20v f30v f32v f37r f49v f5r	C4 D3 D1 E4 G1 A4	
+IT	all	cho cthy	3	0	1	1	f20v f29v f5r	C4 D4 A4	
+IT	1	cho cthy	3	0	1	1	f20v f29v f5r	C4 D4 A4	
+IT	all	cthy otchy	2	0	1	1	f14v f5r	B3 A4	
+IT	1	cthy otchy	2	0	1	1	f14v f5r	B3 A4	
+IT	all	sho cheor	2	0	1	1	f49v f5r	G1 A4	
+IT	1	sho cheor	2	0	1	1	f49v f5r	G1 A4	
+IT	all	cheor chey	2	1	1	1	f30r f5r	D3 A4	f89v2
+IT	1	cheor chey	2	1	1	1	f30r f5r	D3 A4	f89v2
+IT	all	daiin daiin	10	2	3	3	f19v f21v f25r f25v f32v f35v f37v f47r f53v f5v	C3 C4 D1 D1 D1 E3 E4 F2 G4 A4	f100r f89r2
+IT	1	daiin daiin	10	2	3	3	f19v f21v f25r f25v f32v f35v f37v f47r f53v f5v	C3 C4 D1 D1 D1 E3 E4 F2 G4 A4	f100r f89r2
+IT	all	shol daiin	10	0	2	2	f15v f20v f22v f25v f42r f47r f56v f5v f8r f93r	B2 C4 C3 D1 F2 F2 G1 A4 A1 Q1	
+IT	1	shol daiin	10	0	2	2	f15v f20v f22v f25v f42r f47r f56v f5v f8r f93r	B2 C4 C3 D1 F2 F2 G1 A4 A1 Q1	
+IT	all	daiin cthor	7	0	3	2	f10v f14v f15v f19r f19v f36v f5v	B2 B3 B2 C3 C3 E4 A4	
+IT	1	daiin cthor	7	0	3	2	f10v f14v f15v f19r f19v f36v f5v	B2 B3 B2 C3 C3 E4 A4	
+IT	all	otchol daiin	3	0	1	1	f32v f44v f5v	D1 F4 A4	
+IT	1	otchol daiin	3	0	1	1	f32v f44v f5v	D1 F4 A4	
+IT	all	daiin dal	5	2	2	1	f21v f23r f35v f43r f5v	C4 C2 E3 F3 A4	f89r1 f89r2
+IT	1	daiin dal	4	2	2	1	f21v f23r f35v f5v	C4 C2 E3 A4	f89r1 f89r2
+IT	all	otol chol	7	0	2	2	f10r f20v f21r f28v f53r f5v f8v	B2 C4 C4 D4 G4 A4 A1	
+IT	1	otol chol	7	0	2	2	f10r f20v f21r f28v f53r f5v f8v	B2 C4 C4 D4 G4 A4 A1	
+IT	all	cphol chor	2	0	1	1	f20v f6r	C4 A3	
+IT	1	cphol chor	2	0	1	1	f20v f6r	C4 A3	
+IT	all	daiin chckhy	5	0	2	1	f19r f32v f6r f7r f95r1	C3 D1 A3 A2 Q2	
+IT	1	daiin chckhy	4	0	2	1	f19r f32v f6r f7r	C3 D1 A3 A2	
+IT	all	chor chor	5	1	2	1	f15v f20r f35v f6r f8r	B2 C4 E3 A3 A1	f89v2
+IT	1	chor chor	5	1	2	1	f15v f20r f35v f6r f8r	B2 C4 E3 A3 A1	f89v2
+IT	all	chor kar	2	0	1	1	f39r f6r	E2 A3	
+IT	all	chol okaiin	2	0	1	1	f54v f6r	G3 A3	
+IT	1	chol okaiin	2	0	1	1	f54v f6r	G3 A3	
+IT	all	qodaiin cthy	2	0	1	1	f45r f6r	F4 A3	
+IT	1	qodaiin cthy	2	0	1	1	f45r f6r	F4 A3	
+IT	all	chor chckhy	3	0	1	1	f18r f6v f95r2	C2 A3 Q2	
+IT	1	chor chckhy	2	0	1	1	f18r f6v	C2 A3	
+IT	all	daiin cthol	6	1	2	1	f22r f28v f30v f56r f6v f7v	C3 D4 D3 G1 A3 A2	f89v1
+IT	1	daiin cthol	6	1	2	1	f22r f28v f30v f56r f6v f7v	C3 D4 D3 G1 A3 A2	f89v1
+IT	all	ychor chor	2	0	1	1	f22v f6v	C3 A3	
+IT	1	ychor chor	2	0	1	1	f22v f6v	C3 A3	
+IT	all	dal chor	2	1	1	1	f19r f6v	C3 A3	f89r1
+IT	1	dal chor	2	1	1	1	f19r f6v	C3 A3	f89r1
+IT	all	cthol chol	4	0	1	1	f32r f35r f42r f7r	D1 E3 F2 A2	
+IT	1	cthol chol	4	0	1	1	f32r f35r f42r f7r	D1 E3 F2 A2	
+IT	all	choty dain	2	0	1	1	f11r f7r	B3 A2	
+IT	1	choty dain	2	0	1	1	f11r f7r	B3 A2	
+IT	all	shey tchody	2	0	1	1	f11r f7v	B3 A2	
+IT	1	shey tchody	2	0	1	1	f11r f7v	B3 A2	
+IT	all	cthy daiin	5	1	3	3	f10v f20v f21r f21v f7v	B2 C4 C4 C4 A2	f89v2
+IT	1	cthy daiin	5	1	3	3	f10v f20v f21r f21v f7v	B2 C4 C4 C4 A2	f89v2
+IT	all	daiin qoky	2	0	1	1	f50r f7v	G2 A2	
+IT	all	dor cheey	2	1	1	1	f43r f7v	F3 A2	f102v2
+IT	all	okchor daiin	4	0	1	1	f19v f37r f53v f7v	C3 E4 G4 A2	
+IT	1	okchor daiin	4	0	1	1	f19v f37r f53v f7v	C3 E4 G4 A2	
+IT	all	qotor chor	2	0	1	1	f18v f8r	C2 A1	
+IT	1	qotor chor	2	0	1	1	f18v f8r	C2 A1	
+IT	all	chor sheey	3	0	1	1	f21r f30v f8r	C4 D3 A1	
+IT	1	chor sheey	3	0	1	1	f21r f30v f8r	C4 D3 A1	
+IT	all	chy taiin	3	0	1	1	f10r f35r f8r	B2 E3 A1	
+IT	1	chy taiin	3	0	1	1	f10r f35r f8r	B2 E3 A1	
+IT	all	daiin shor	3	0	1	1	f46r f52v f8r	F3 G4 A1	
+IT	1	daiin shor	2	0	1	1	f52v f8r	G4 A1	
+IT	all	sho chey	2	0	1	1	f42v f8r	F2 A1	
+IT	1	sho chey	2	0	1	1	f42v f8r	F2 A1	
+IT	all	chey kshey	2	0	1	1	f49r f8r	G1 A1	
+IT	1	chey kshey	2	0	1	1	f49r f8r	G1 A1	
+IT	all	qokar chl	2	0	1	1	f39v f8r	E2 A1	
+IT	all	daiin chor	6	0	2	2	f19v f22r f30v f39v f8r f9r	C3 C3 D3 E2 A1 B1	
+IT	1	daiin chor	5	0	2	2	f19v f22r f30v f8r f9r	C3 C3 D3 A1 B1	
+IT	all	sol shol	2	0	1	1	f8v f93v	A1 Q1	
+IT	1	sol shol	2	0	1	1	f8v f93v	A1 Q1	
+IT	all	chol dar	2	0	1	1	f46r f8v	F3 A1	
+IT	all	kaiin dain	2	0	1	1	f32v f8v	D1 A1	
+IT	1	kaiin dain	2	0	1	1	f32v f8v	D1 A1	
+IT	all	sho kchol	3	0	1	1	f20v f56r f8v	C4 G1 A1	
+IT	1	sho kchol	3	0	1	1	f20v f56r f8v	C4 G1 A1	
+IT	all	chol cthaiin	2	0	1	1	f35r f8v	E3 A1	
+IT	1	chol cthaiin	2	0	1	1	f35r f8v	E3 A1	
+IT	all	chol cthor	2	0	1	1	f37v f8v	E4 A1	
+IT	1	chol cthor	2	0	1	1	f37v f8v	E4 A1	
+IT	all	okor chey	2	0	1	1	f38r f9r	E3 B1	
+IT	1	okor chey	2	0	1	1	f38r f9r	E3 B1	
+IT	all	shor daiin	4	0	3	2	f28v f29r f32v f9v	D4 D4 D1 B1	
+IT	1	shor daiin	4	0	3	2	f28v f29r f32v f9v	D4 D4 D1 B1	
+IT	all	cthor chol	4	0	2	1	f15v f17v f19r f9v	B2 C1 C3 B1	
+IT	1	cthor chol	4	0	2	1	f15v f17v f19r f9v	B2 C1 C3 B1	
+IT	all	ykaiin daiin	3	0	1	1	f23r f55v f9v	C2 G2 B1	
+IT	1	ykaiin daiin	2	0	1	1	f23r f9v	C2 B1	
+IT	all	otaiin oky	2	0	1	1	f50v f9v	G2 B1	
+IT	all	cthor otol	2	0	1	1	f42r f9v	F2 B1	
+IT	1	cthor otol	2	0	1	1	f42r f9v	F2 B1	
+IT	all	daiin chy	4	1	2	2	f20r f20v f47v f9v	C4 C4 F2 B1	f89r2
+IT	1	daiin chy	4	1	2	2	f20r f20v f47v f9v	C4 C4 F2 B1	f89r2
+IT	all	chy tor	2	0	2	1	f15v f9v	B2 B1	
+IT	1	chy tor	2	0	2	1	f15v f9v	B2 B1	
+IT	all	kchol chol	2	0	1	1	f56v f9v	G1 B1	
+IT	1	kchol chol	2	0	1	1	f56v f9v	G1 B1	
+IT	all	otchy daiin	2	0	2	1	f10r f13v	B2 B4	
+IT	1	otchy daiin	2	0	2	1	f10r f13v	B2 B4	
+IT	all	chaiin chcthy	2	0	1	1	f10r f44v	B2 F4	
+IT	1	chaiin chcthy	2	0	1	1	f10r f44v	B2 F4	
+IT	all	chcthy ctho	2	0	1	1	f10r f44v	B2 F4	
+IT	1	chcthy ctho	2	0	1	1	f10r f44v	B2 F4	
+IT	all	chol cthy	5	0	3	2	f10r f11r f15r f29v f56r	B2 B3 B2 D4 G1	
+IT	1	chol cthy	5	0	3	2	f10r f11r f15r f29v f56r	B2 B3 B2 D4 G1	
+IT	all	cthy chor	2	0	1	1	f10r f17r	B2 C1	
+IT	1	cthy chor	2	0	1	1	f10r f17r	B2 C1	
+IT	all	qotchor chor	3	0	1	1	f10r f30v f56r	B2 D3 G1	
+IT	1	qotchor chor	3	0	1	1	f10r f30v f56r	B2 D3 G1	
+IT	all	daiin dar	3	1	1	1	f10r f20r f39r	B2 C4 E2	f89v1
+IT	1	daiin dar	2	1	1	1	f10r f20r	B2 C4	f89v1
+IT	all	shor chor	2	0	1	1	f10r f29r	B2 D4	
+IT	1	shor chor	2	0	1	1	f10r f29r	B2 D4	
+IT	all	daiin qotchy	2	0	2	2	f10r f10v	B2 B2	
+IT	1	daiin qotchy	2	0	2	2	f10r f10v	B2 B2	
+IT	all	qotchy qotor	2	0	2	2	f10r f10v	B2 B2	
+IT	1	qotchy qotor	2	0	2	2	f10r f10v	B2 B2	
+IT	all	qoty daiin	2	0	1	1	f10v f38v	B2 E3	
+IT	1	qoty daiin	2	0	1	1	f10v f38v	B2 E3	
+IT	all	dain daiin	3	0	2	2	f10v f32r f32v	B2 D1 D1	
+IT	1	dain daiin	3	0	2	2	f10v f32r f32v	B2 D1 D1	
+IT	all	daiin ckhy	2	1	1	1	f10v f37r	B2 E4	f99r
+IT	1	daiin ckhy	2	1	1	1	f10v f37r	B2 E4	f99r
+IT	all	shoiin daiin	2	0	2	1	f10v f14r	B2 B3	
+IT	1	shoiin daiin	2	0	2	1	f10v f14r	B2 B3	
+IT	all	ykeey daiin	3	0	1	1	f10v f21r f39r	B2 C4 E2	
+IT	1	ykeey daiin	2	0	1	1	f10v f21r	B2 C4	
+IT	all	cheky daiin	2	0	1	1	f10v f55v	B2 G2	
+IT	all	daiin dain	6	0	2	1	f10v f14r f35v f37v f42r f49v	B2 B3 E3 E4 F2 G1	
+IT	1	daiin dain	6	0	2	1	f10v f14r f35v f37v f42r f49v	B2 B3 E3 E4 F2 G1	
+IT	all	kchol daiin	2	0	1	1	f11r f45r	B3 F4	
+IT	1	kchol daiin	2	0	1	1	f11r f45r	B3 F4	
+IT	all	chy kchy	6	0	4	2	f11r f14r f16r f16v f25r f42v	B3 B3 B1 B1 D1 F2	
+IT	1	chy kchy	6	0	4	2	f11r f14r f16r f16v f25r f42v	B3 B3 B1 B1 D1 F2	
+IT	all	shor shor	3	0	1	1	f11r f29r f49r	B3 D4 G1	
+IT	1	shor shor	3	0	1	1	f11r f29r f49r	B3 D4 G1	
+IT	all	dair chody	2	0	1	1	f11r f46v	B3 F3	
+IT	all	daiin dam	5	1	2	1	f11v f22v f23r f32r f34r	B3 C3 C2 D1 E2	f89r1
+IT	1	daiin dam	4	1	2	1	f11v f22v f23r f32r	B3 C3 C2 D1	f89r1
+IT	all	oky chol	3	0	1	1	f11v f29r f42v	B3 D4 F2	
+IT	1	oky chol	3	0	1	1	f11v f29r f42v	B3 D4 F2	
+IT	all	dchy qoky	2	0	2	1	f11v f13r	B3 B4	
+IT	1	dchy qoky	2	0	2	1	f11v f13r	B3 B4	
+IT	all	cthor shy	2	0	1	1	f11v f21r	B3 C4	
+IT	1	cthor shy	2	0	1	1	f11v f21r	B3 C4	
+IT	all	dor daiin	2	0	1	1	f13r f49r	B4 G1	
+IT	1	dor daiin	2	0	1	1	f13r f49r	B4 G1	
+IT	all	qoky daiin	2	1	1	1	f13v f19r	B4 C3	f101r
+IT	1	qoky daiin	2	1	1	1	f13v f19r	B4 C3	f101r
+IT	all	oty shor	2	0	1	1	f13v f52r	B4 G4	
+IT	1	oty shor	2	0	1	1	f13v f52r	B4 G4	
+IT	all	kchor daiin	2	0	1	1	f14r f29v	B3 D4	
+IT	1	kchor daiin	2	0	1	1	f14r f29v	B3 D4	
+IT	all	shy daiin	4	0	2	1	f14r f19r f25v f29v	B3 C3 D1 D4	
+IT	1	shy daiin	4	0	2	1	f14r f19r f25v f29v	B3 C3 D1 D4	
+IT	all	qokchol dar	2	0	1	1	f14r f23r	B3 C2	
+IT	1	qokchol dar	2	0	1	1	f14r f23r	B3 C2	
+IT	all	dar qoty	2	0	1	1	f14r f53r	B3 G4	
+IT	1	dar qoty	2	0	1	1	f14r f53r	B3 G4	
+IT	all	chey teor	2	0	1	1	f14r f42v	B3 F2	
+IT	1	chey teor	2	0	1	1	f14r f42v	B3 F2	
+IT	all	qotchy daiin	2	0	1	1	f14v f35r	B3 E3	
+IT	1	qotchy daiin	2	0	1	1	f14v f35r	B3 E3	
+IT	all	cthor oty	2	0	1	1	f14v f52v	B3 G4	
+IT	1	cthor oty	2	0	1	1	f14v f52v	B3 G4	
+IT	all	tshor shey	2	0	1	1	f15r f53v	B2 G4	
+IT	1	tshor shey	2	0	1	1	f15r f53v	B2 G4	
+IT	all	daiin chol	7	0	2	1	f15r f16v f24r f38v f42r f49v f54v	B2 B1 C1 E3 F2 G1 G3	
+IT	1	daiin chol	7	0	2	1	f15r f16v f24r f38v f42r f49v f54v	B2 B1 C1 E3 F2 G1 G3	
+IT	all	sheey cthy	2	0	1	1	f15r f21r	B2 C4	
+IT	1	sheey cthy	2	0	1	1	f15r f21r	B2 C4	
+IT	all	cthy dain	2	0	1	1	f15r f45r	B2 F4	
+IT	1	cthy dain	2	0	1	1	f15r f45r	B2 F4	
+IT	all	chaiin chy	2	0	1	1	f15r f35r	B2 E3	
+IT	1	chaiin chy	2	0	1	1	f15r f35r	B2 E3	
+IT	all	daiin qokor	3	0	1	1	f15v f19v f90r2	B2 C3 O1	
+IT	1	daiin qokor	3	0	1	1	f15v f19v f90r2	B2 C3 O1	
+IT	all	choty kaiin	2	0	1	1	f15v f29r	B2 D4	
+IT	1	choty kaiin	2	0	1	1	f15v f29r	B2 D4	
+IT	all	cheor chol	2	0	1	1	f15v f17v	B2 C1	
+IT	1	cheor chol	2	0	1	1	f15v f17v	B2 C1	
+IT	all	otol daiin	6	1	3	2	f16r f42v f44r f44v f49r f55v	B1 F2 F4 F4 G1 G2	f99v
+IT	1	otol daiin	5	1	3	2	f16r f42v f44r f44v f49r	B1 F2 F4 F4 G1	f99v
+IT	all	qoty chy	3	0	1	1	f16v f20v f28v	B1 C4 D4	
+IT	1	qoty chy	3	0	1	1	f16v f20v f28v	B1 C4 D4	
+IT	all	okaiin okaiin	3	0	2	2	f16v f33r f40r	B1 E1 E1	
+IT	all	okaiin chol	2	1	1	1	f16v f17r	B1 C1	f88r
+IT	1	okaiin chol	2	1	1	1	f16v f17r	B1 C1	f88r
+IT	all	chckhy otain	2	0	1	1	f16v f95r2	B1 Q2	
+IT	all	dor otchol	2	0	1	1	f17r f47v	C1 F2	
+IT	1	dor otchol	2	0	1	1	f17r f47v	C1 F2	
+IT	all	shol qokol	3	0	2	1	f17r f23v f43r	C1 C2 F3	
+IT	1	shol qokol	2	0	2	1	f17r f23v	C1 C2	
+IT	all	chol daiiin	2	0	1	1	f17r f27r	C1 D3	
+IT	1	chol daiiin	2	0	1	1	f17r f27r	C1 D3	
+IT	all	ychol chol	2	0	2	2	f17v f24v	C1 C1	
+IT	1	ychol chol	2	0	2	2	f17v f24v	C1 C1	
+IT	all	ychor cthy	2	0	1	1	f17v f45v	C1 F4	
+IT	1	ychor cthy	2	0	1	1	f17v f45v	C1 F4	
+IT	all	chol dor	2	0	2	1	f17v f19r	C1 C3	
+IT	1	chol dor	2	0	2	1	f17v f19r	C1 C3	
+IT	all	qokchor chor	2	0	1	1	f18r f32r	C2 D1	
+IT	1	qokchor chor	2	0	1	1	f18r f32r	C2 D1	
+IT	all	shaiin cthy	2	0	1	1	f18r f36r	C2 E4	
+IT	1	shaiin cthy	2	0	1	1	f18r f36r	C2 E4	
+IT	all	daiin qokchy	2	0	2	1	f18r f22r	C2 C3	
+IT	1	daiin qokchy	2	0	2	1	f18r f22r	C2 C3	
+IT	all	cthar cthal	2	0	2	1	f18r f24r	C2 C1	
+IT	1	cthar cthal	2	0	2	1	f18r f24r	C2 C1	
+IT	all	okal dar	2	0	1	1	f18r f94v	C2 Q2	
+IT	all	kchy qotchol	2	0	1	1	f18v f49r	C2 G1	
+IT	1	kchy qotchol	2	0	1	1	f18v f49r	C2 G1	
+IT	all	qotchy qokchy	4	0	2	1	f18v f21v f32r f44r	C2 C4 D1 F4	
+IT	1	qotchy qokchy	4	0	2	1	f18v f21v f32r f44r	C2 C4 D1 F4	
+IT	all	chckhy shy	2	0	1	1	f19r f46r	C3 F3	
+IT	all	otchy tchy	2	0	2	1	f19r f20r	C3 C4	
+IT	1	otchy tchy	2	0	2	1	f19r f20r	C3 C4	
+IT	all	shor shy	2	0	1	1	f19r f49r	C3 G1	
+IT	1	shor shy	2	0	1	1	f19r f49r	C3 G1	
+IT	all	qoteey daiin	3	0	2	1	f19v f20r f56v	C3 C4 G1	
+IT	1	qoteey daiin	3	0	2	1	f19v f20r f56v	C3 C4 G1	
+IT	all	oky chor	2	0	1	1	f19v f52r	C3 G4	
+IT	1	oky chor	2	0	1	1	f19v f52r	C3 G4	
+IT	all	cheey daiin	3	0	1	1	f20r f35r f49v	C4 E3 G1	
+IT	1	cheey daiin	3	0	1	1	f20r f35r f49v	C4 E3 G1	
+IT	all	chy choiin	2	0	1	1	f20r f28v	C4 D4	
+IT	1	chy choiin	2	0	1	1	f20r f28v	C4 D4	
+IT	all	dol shol	2	0	1	1	f20r f93r	C4 Q1	
+IT	1	dol shol	2	0	1	1	f20r f93r	C4 Q1	
+IT	all	kchol shol	3	0	2	1	f20v f22r f56r	C4 C3 G1	
+IT	1	kchol shol	3	0	2	1	f20v f22r f56r	C4 C3 G1	
+IT	all	aiin shol	2	0	1	1	f20v f47r	C4 F2	
+IT	1	aiin shol	2	0	1	1	f20v f47r	C4 F2	
+IT	all	sho cthy	4	0	3	2	f20v f21v f22v f49v	C4 C4 C3 G1	
+IT	1	sho cthy	4	0	3	2	f20v f21v f22v f49v	C4 C4 C3 G1	
+IT	all	cthy chol	2	0	1	1	f20v f45v	C4 F4	
+IT	1	cthy chol	2	0	1	1	f20v f45v	C4 F4	
+IT	all	chor ety	2	0	1	1	f20v f49r	C4 G1	
+IT	1	chor ety	2	0	1	1	f20v f49r	C4 G1	
+IT	all	saiin chcphy	2	0	1	1	f21r f39r	C4 E2	
+IT	all	chey keey	2	1	1	1	f21r f56r	C4 G1	f102v2
+IT	1	chey keey	2	1	1	1	f21r f56r	C4 G1	f102v2
+IT	all	daiin cthain	2	0	1	1	f21r f25r	C4 D1	
+IT	1	daiin cthain	2	0	1	1	f21r f25r	C4 D1	
+IT	all	shol chol	3	0	1	1	f21r f42r f56v	C4 F2 G1	
+IT	1	shol chol	3	0	1	1	f21r f42r f56v	C4 F2 G1	
+IT	all	shol tchol	2	0	1	1	f21r f49v	C4 G1	
+IT	1	shol tchol	2	0	1	1	f21r f49v	C4 G1	
+IT	all	daiin chkaiin	2	0	1	1	f21r f28v	C4 D4	
+IT	1	daiin chkaiin	2	0	1	1	f21r f28v	C4 D4	
+IT	all	odaiin shey	2	0	1	1	f21v f57r	C4 H1	
+IT	all	cthor dain	2	0	1	1	f22r f28v	C3 D4	
+IT	1	cthor dain	2	0	1	1	f22r f28v	C3 D4	
+IT	all	qokol dykaiin	2	0	1	1	f22r f51v	C3 G3	
+IT	1	qokol dykaiin	2	0	1	1	f22r f51v	C3 G3	
+IT	all	qokchy dar	2	0	1	1	f22r f39v	C3 E2	
+IT	all	dchol daiin	2	0	1	1	f22r f37r	C3 E4	
+IT	1	dchol daiin	2	0	1	1	f22r f37r	C3 E4	
+IT	all	sor shy	2	0	1	1	f22v f39v	C3 E2	
+IT	all	daiin ykaiin	2	0	1	1	f22v f29v	C3 D4	
+IT	1	daiin ykaiin	2	0	1	1	f22v f29v	C3 D4	
+IT	all	odaiin ytaiin	2	0	1	1	f22v f54v	C3 G3	
+IT	1	odaiin ytaiin	2	0	1	1	f22v f54v	C3 G3	
+IT	all	qokchy daiin	2	0	1	1	f22v f32r	C3 D1	
+IT	1	qokchy daiin	2	0	1	1	f22v f32r	C3 D1	
+IT	all	daiin ctho	2	0	1	1	f23r f32v	C2 D1	
+IT	1	daiin ctho	2	0	1	1	f23r f32v	C2 D1	
+IT	all	dol dain	2	0	1	1	f23r f53r	C2 G4	
+IT	1	dol dain	2	0	1	1	f23r f53r	C2 G4	
+IT	all	chear shor	2	0	1	1	f23v f35r	C2 E3	
+IT	1	chear shor	2	0	1	1	f23v f35r	C2 E3	
+IT	all	tol chol	2	0	1	1	f24r f54v	C1 G3	
+IT	1	tol chol	2	0	1	1	f24r f54v	C1 G3	
+IT	all	sho chy	2	0	2	2	f25r f32v	D1 D1	
+IT	1	sho chy	2	0	2	2	f25r f32v	D1 D1	
+IT	all	daiin chain	2	0	1	1	f25r f49v	D1 G1	
+IT	1	daiin chain	2	0	1	1	f25r f49v	D1 G1	
+IT	all	ckhey daiin	3	0	2	1	f25v f30r f49v	D1 D3 G1	
+IT	1	ckhey daiin	3	0	2	1	f25v f30r f49v	D1 D3 G1	
+IT	all	cho daiin	2	0	1	1	f25v f93r	D1 Q1	
+IT	1	cho daiin	2	0	1	1	f25v f93r	D1 Q1	
+IT	all	daiin shckhy	2	0	1	1	f25v f39r	D1 E2	
+IT	all	chedy ytedy	3	0	2	2	f26r f26v f48v	D2 D2 F1	
+IT	all	qokeedy qokedy	2	0	1	1	f26r f41r	D2 F1	
+IT	all	ofchdy otedy	2	0	1	1	f26v f95v2	D2 Q2	
+IT	all	shol dain	2	0	1	1	f27r f42r	D3 F2	
+IT	1	shol dain	2	0	1	1	f27r f42r	D3 F2	
+IT	all	daiin chey	3	0	2	1	f27r f32v f34r	D3 D1 E2	
+IT	1	daiin chey	2	0	2	1	f27r f32v	D3 D1	
+IT	all	chy dchy	2	0	1	1	f27r f36r	D3 E4	
+IT	1	chy dchy	2	0	1	1	f27r f36r	D3 E4	
+IT	all	chol chaiin	3	0	2	1	f27r f29v f49v	D3 D4 G1	
+IT	1	chol chaiin	3	0	2	1	f27r f29v f49v	D3 D4 G1	
+IT	all	shy dchy	2	0	1	1	f27v f35v	D3 E3	
+IT	1	shy dchy	2	0	1	1	f27v f35v	D3 E3	
+IT	all	cthol shor	2	0	1	1	f28r f42r	D4 F2	
+IT	1	cthol shor	2	0	1	1	f28r f42r	D4 F2	
+IT	all	kol daiin	2	0	1	1	f28r f35v	D4 E3	
+IT	1	kol daiin	2	0	1	1	f28r f35v	D4 E3	
+IT	all	daiin sho	2	0	1	1	f28v f55r	D4 G2	
+IT	all	chor sho	2	0	1	1	f29r f37v	D4 E4	
+IT	1	chor sho	2	0	1	1	f29r f37v	D4 E4	
+IT	all	chey kor	2	1	1	1	f29r f37r	D4 E4	f102v2
+IT	1	chey kor	2	1	1	1	f29r f37r	D4 E4	f102v2
+IT	all	chor cheky	2	1	1	1	f30r f54v	D3 G3	f89r2
+IT	1	chor cheky	2	1	1	1	f30r f54v	D3 G3	f89r2
+IT	all	daiin qokeey	2	1	1	1	f31r f38v	D2 E3	f89r1
+IT	all	aiin dal	3	0	2	2	f31r f39r f39v	D2 E2 E2	
+IT	all	shedy qokedy	2	0	1	1	f31r f46v	D2 F3	
+IT	all	chedy daiin	2	0	1	1	f31r f34v	D2 E2	
+IT	all	chedy okeey	2	0	1	1	f31v f41v	D2 F1	
+IT	all	ckhy dal	2	0	1	1	f32r f48r	D1 F1	
+IT	all	ctho daiin	2	0	2	2	f32r f32v	D1 D1	
+IT	1	ctho daiin	2	0	2	2	f32r f32v	D1 D1	
+IT	all	shey daiin	2	0	1	1	f32r f66v	D1 H1	
+IT	all	cheky qokedy	2	0	2	1	f33r f39r	E1 E2	
+IT	all	aiin okal	3	0	2	2	f33r f55r f55v	E1 G2 G2	
+IT	all	okar chdy	2	0	1	1	f33v f56r	E1 G1	
+IT	all	chdy chdy	3	0	2	2	f33v f95r1 f95r2	E1 Q2 Q2	
+IT	all	okar okedy	2	0	2	2	f33v f40r	E1 E1	
+IT	all	dar aiin	3	1	2	1	f33v f39r f43r	E1 E2 F3	f89v2
+IT	all	dar chd	2	0	1	1	f34r f55r	E2 G2	
+IT	all	qokedy dal	2	0	2	2	f34r f39v	E2 E2	
+IT	all	chckhy chdal	2	0	1	1	f34r f46v	E2 F3	
+IT	all	daiin otam	2	0	1	1	f34v f55v	E2 G2	
+IT	all	chedy qokar	2	0	1	1	f34v f46r	E2 F3	
+IT	all	chey keedy	2	0	1	1	f34v f55r	E2 G2	
+IT	all	chedy qokedy	2	0	1	1	f34v f41r	E2 F1	
+IT	all	qokedy chdy	2	0	1	1	f34v f46v	E2 F3	
+IT	all	daiin chdy	2	0	1	1	f34v f47r	E2 F2	
+IT	all	chdy kain	2	0	1	1	f34v f95v2	E2 Q2	
+IT	all	okedy okam	2	0	1	1	f34v f48r	E2 F1	
+IT	all	chochy daiin	2	0	1	1	f35r f47v	E3 F2	
+IT	1	chochy daiin	2	0	1	1	f35r f47v	E3 F2	
+IT	all	aiin qotchy	2	0	1	1	f35r f54v	E3 G3	
+IT	1	aiin qotchy	2	0	1	1	f35r f54v	E3 G3	
+IT	all	shy tar	2	0	1	1	f35v f94v	E3 Q2	
+IT	all	okeey daiin	3	2	2	2	f35v f38v f53v	E3 E3 G4	f101r f99r
+IT	1	okeey daiin	3	2	2	2	f35v f38v f53v	E3 E3 G4	f101r f99r
+IT	all	shor sheor	2	0	1	1	f37r f49r	E4 G1	
+IT	1	shor sheor	2	0	1	1	f37r f49r	E4 G1	
+IT	all	daiin chotaiin	2	0	1	1	f37v f56v	E4 G1	
+IT	1	daiin chotaiin	2	0	1	1	f37v f56v	E4 G1	
+IT	all	otaiin otaiin	2	1	1	1	f38r f50v	E3 G2	f101r
+IT	all	chey kain	2	0	1	1	f38r f95r1	E3 Q2	
+IT	all	keey daiin	2	0	1	1	f38v f56r	E3 G1	
+IT	1	keey daiin	2	0	1	1	f38v f56r	E3 G1	
+IT	all	chckhy saiin	2	0	1	1	f39r f55r	E2 G2	
+IT	all	shey qokaiin	2	0	1	1	f39r f94v	E2 Q2	
+IT	all	daiin chedy	4	0	1	1	f39r f46v f55v f57r	E2 F3 G2 H1	
+IT	all	daiin otal	2	0	1	1	f39r f66v	E2 H1	
+IT	all	chdam qokam	2	0	1	1	f39r f46r	E2 F3	
+IT	all	shy kor	2	0	1	1	f39v f52v	E2 G4	
+IT	all	chody cheor	2	1	1	1	f39v f47v	E2 F2	f89v2
+IT	all	cheor aiin	2	0	1	1	f39v f96v	E2 Q1	
+IT	all	aiin okaiin	2	0	1	1	f39v f55v	E2 G2	
+IT	all	shody okal	2	0	1	1	f39v f48v	E2 F1	
+IT	all	okal shdy	2	0	2	1	f39v f40r	E2 E1	
+IT	all	qokar okar	3	0	1	1	f40r f55r f95r2	E1 G2 Q2	
+IT	all	okedy dar	2	0	1	1	f40r f43r	E1 F3	
+IT	all	dain okaiin	2	0	1	1	f40r f47r	E1 F2	
+IT	all	okaiin chckhy	3	0	1	1	f40v f55r f95r1	E1 G2 Q2	
+IT	all	chckhy okal	2	0	1	1	f40v f95v2	E1 Q2	
+IT	all	okal okair	2	0	1	1	f40v f94r	E1 Q2	
+IT	all	chody daiin	2	0	2	1	f42r f43v	F2 F3	
+IT	all	ody shy	2	0	2	1	f43r f47v	F3 F2	
+IT	all	chedy daly	2	0	2	1	f43r f48v	F3 F1	
+IT	all	daiin qokedy	2	0	2	2	f43r f46v	F3 F3	
+IT	all	otedy chedy	2	0	2	2	f43v f46r	F3 F3	
+IT	all	chdy okedy	2	0	2	2	f43v f46v	F3 F3	
+IT	all	daiin sheody	2	0	1	1	f43v f54v	F3 G3	
+IT	all	chedy okeedy	2	0	2	2	f43v f46v	F3 F3	
+IT	all	qoky qotchy	2	0	1	1	f44r f52r	F4 G4	
+IT	1	qoky qotchy	2	0	1	1	f44r f52r	F4 G4	
+IT	all	chol dam	3	1	2	1	f44r f53v f54r	F4 G4 G3	f89v1
+IT	1	chol dam	3	1	2	1	f44r f53v f54r	F4 G4 G3	f89v1
+IT	all	daiin shol	2	0	1	1	f44v f87r	F4 O1	
+IT	1	daiin shol	2	0	1	1	f44v f87r	F4 O1	
+IT	all	chol choky	2	1	1	1	f44v f56v	F4 G1	f102r2
+IT	1	chol choky	2	1	1	1	f44v f56v	F4 G1	f102r2
+IT	all	dar oty	2	0	1	1	f45v f52r	F4 G4	
+IT	1	dar oty	2	0	1	1	f45v f52r	F4 G4	
+IT	all	chckhy daiin	2	0	1	1	f46r f95r1	F3 Q2	
+IT	all	chekal chckhy	2	0	1	1	f46r f66v	F3 H1	
+IT	all	okal chol	2	1	1	1	f47r f55r	F2 G2	f101r
+IT	all	chy chy	2	0	1	1	f47v f56r	F2 G1	
+IT	1	chy chy	2	0	1	1	f47v f56r	F2 G1	
+IT	all	chol kar	2	0	1	1	f48r f94r	F1 Q2	
+IT	all	ytar chedy	2	0	1	1	f48v f95r1	F1 Q2	
+IT	all	daiin choky	2	0	2	1	f49v f50v	G1 G2	
+IT	all	choky qotchdy	2	0	1	1	f50v f94r	G2 Q2	
+IT	all	qodaiin ckhey	2	0	2	1	f51r f52v	G3 G4	
+IT	1	qodaiin ckhey	2	0	2	1	f51r f52v	G3 G4	
+IT	all	dor shey	2	0	2	1	f51r f52r	G3 G4	
+IT	1	dor shey	2	0	2	1	f51r f52r	G3 G4	
+IT	all	dar chor	2	0	1	1	f54v f87r	G3 O1	
+IT	1	dar chor	2	0	1	1	f54v f87r	G3 O1	
+IT	all	chdy qokar	2	0	1	1	f55r f95r2	G2 Q2	
+IT	all	chedy dal	2	0	1	1	f57r f94r	H1 Q2	
+IT	all	sheol qodar	2	0	2	2	f90r1 f90v2	O1 O1	
+IT	1	sheol qodar	2	0	2	2	f90r1 f90v2	O1 O1	
+IT	all	chckhy okaiin	2	0	2	2	f94v f95r1	Q2 Q2	

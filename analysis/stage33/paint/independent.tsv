@@ -1,0 +1,5 @@
+site	type	cue	observed_match	n_match_control	predicted_match_by_type	correct_by_type	correct_by_cue
+leaf	leaf	G	1	9	1	1	1
+stem	stem	R	0	0	0	1	0
+fork	root	R	1	3	0	0	1
+stripe	root	R	0	3	0	1	0

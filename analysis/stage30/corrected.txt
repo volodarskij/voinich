@@ -1,0 +1,16 @@
+
+corrected ZL train 52 test 91 rows and pairs training [(4, 14), (0, 0), (4, 11), (4, 10), (4, 10)] test [(2, 12), (2, 8), (3, 16), (10, 65), (8, 54)]
+text total 0.42183 p 0.80260 nearby p 0.57590 per trait [0.3    0.5    0.3667 0.4529 0.4896] null 95% [0.3354 0.6624]
+geom total 0.47151 p 0.63110 nearby p 0.32110 per trait [0.4143 0.5    0.4786 0.4483 0.5164] null 95% [0.336  0.6674]
+right total 0.57934 p 0.24210 nearby p 0.57580 per trait [0.7143 0.5    0.7262 0.4108 0.5454] null 95% [0.2932 0.7098]
+density ZL O {'n': 16, 'pos': 11, 'neg': 5, 'tie': 0, 'avg': 0.3271651672351373, 'p': 0.1050567626953125}
+density ZL S {'n': 11, 'pos': 5, 'neg': 6, 'tie': 0, 'avg': -0.04699549769201022, 'p': 0.7255859375}
+doldam {'p': 'f99v', 'C': 'f99v.25', 'A': 'f99v.26', 'B': 'f99v.31', 'nLf': 6, 'C_text': 'darolaly', 'A_text': 'okechy', 'B_text': 'doldam', 'xA': 824.0, 'xB': 2576.0, 'widthA': 156, 'widthB': 164, 'T': 0, 'Lc_before': True, 'H': 2, 'Lc_minus_meanLf': 2.833333333333333, 'otherLf_minus_firstLf': -1, 'T_all': 0, 'single': True, 'D': 0.09380863039399623, 'W_A': 168, 'W_B': 192, 'width_change': 8, 'per_EVA_reduction': -1.3333333333333321, 'x_change': 1752.0}
+
+corrected IT train 54 test 93 rows and pairs training [(4, 14), (0, 0), (4, 11), (4, 11), (4, 10)] test [(2, 12), (2, 8), (3, 16), (10, 68), (8, 55)]
+text total 0.41675 p 0.82440 nearby p 0.50510 per trait [0.3    0.5    0.3667 0.4629 0.4542] null 95% [0.33   0.6646]
+geom total 0.46689 p 0.65030 nearby p 0.31860 per trait [0.3429 0.5    0.5452 0.43   0.5164] null 95% [0.3362 0.6573]
+right total 0.56892 p 0.26180 nearby p 0.51370 per trait [0.7143 0.5    0.7262 0.3775 0.5266] null 95% [0.2889 0.7067]
+density IT O {'n': 18, 'pos': 13, 'neg': 5, 'tie': 0, 'avg': 0.27896691086873066, 'p': 0.048126220703125}
+density IT S {'n': 11, 'pos': 5, 'neg': 6, 'tie': 0, 'avg': -0.05261874042865502, 'p': 0.7255859375}
+doldam {'p': 'f99v', 'C': 'f99v.25', 'A': 'f99v.26', 'B': 'f99v.31', 'nLf': 6, 'C_text': 'darolaly', 'A_text': 'okechy', 'B_text': 'doldam', 'xA': 824.0, 'xB': 2576.0, 'widthA': 156, 'widthB': 164, 'T': 0, 'Lc_before': True, 'H': 2, 'Lc_minus_meanLf': 2.833333333333333, 'otherLf_minus_firstLf': -1, 'T_all': 0, 'single': True, 'D': 0.09380863039399623, 'W_A': 168, 'W_B': 192, 'width_change': 8, 'per_EVA_reduction': -1.3333333333333321, 'x_change': 1752.0}

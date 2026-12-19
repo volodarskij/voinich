@@ -1,0 +1,72 @@
+all4 r 249 r 233 in 3 iin 1 l 12   
+all4 in 169 r 10 in 154 iin 5 l 0   
+all4 iin 337 r 0 in 21 iin 316 l 0   
+all4 l 215 r 17 in 3 iin 1 l 194   
+all4 m 82 r 57 in 13 iin 0 l 12 r 22 in 4 iin 0 l 5 r 8 in 1 iin 0 l 1 r 45 in 8 iin 0 l 7
+all5 r 249 r 228 in 3 iin 1 l 12 m 5   
+all5 in 169 r 8 in 153 iin 5 l 0 m 3   
+all5 iin 337 r 0 in 21 iin 316 l 0 m 0   
+all5 l 215 r 17 in 3 iin 1 l 192 m 2   
+all5 m 82 r 5 in 0 iin 0 l 4 m 73 r 2 in 0 iin 0 l 1 m 28 r 1 in 0 iin 0 l 0 m 9 r 4 in 0 iin 0 l 3 m 53
+three r 249 r 245 in 3 iin 1   
+three in 169 r 10 in 154 iin 5   
+three iin 337 r 0 in 21 iin 316   
+three m 82 r 69 in 13 iin 0 r 27 in 4 iin 0 r 9 in 1 iin 0 r 52 in 8 iin 0
+rd r 283 r 278 iin 5   
+rd iin 376 r 1 iin 375   
+rd m 102 r 101 iin 1 r 42 iin 1 r 17 iin 0 r 67 iin 0
+pairs in 169 in 162 iin 7   
+pairs iin 337 in 21 iin 316   
+pairs m 82 in 81 iin 1 in 31 iin 0 in 10 iin 0 in 59 iin 1
+sm_rn r 283 r 251 n 32   
+sm_rn n 547 r 11 n 536   
+sm_rn m 102 r 94 n 8 r 38 n 5 r 13 n 4 r 61 n 6
+sm_rm r 283 r 198 m 85   
+sm_rm m 102 r 46 m 56 r 22 m 21 r 11 m 6 r 26 m 41
+sm_all r 283 r 223 n 26 l 34   
+sm_all n 547 r 8 n 522 l 17   
+sm_all l 227 r 43 n 55 l 129   
+sm_all m 102 r 75 n 7 l 20 r 30 n 4 l 9 r 11 n 3 l 3 r 47 n 5 l 15
+sm_own r 283 r 168 n 22 l 27 m 66   
+sm_own n 547 r 3 n 519 l 15 m 10   
+sm_own l 227 r 31 n 55 l 123 m 18   
+sm_own m 102 r 36 n 4 l 13 m 49 r 15 n 3 l 7 m 18 r 6 n 2 l 3 m 6 r 19 n 3 l 8 m 37
+md_rn r 283 r 262 n 21   
+md_rn n 547 r 11 n 536   
+md_rn m 102 r 94 n 8 r 39 n 4 r 14 n 3 r 60 n 7
+md_rm r 283 r 249 m 34   
+md_rm m 102 r 26 m 76 r 14 m 29 r 6 m 11 r 17 m 50
+md_all r 283 r 250 n 15 l 18   
+md_all n 547 r 9 n 524 l 14   
+md_all l 227 r 21 n 57 l 149   
+md_all m 102 r 65 n 5 l 32 r 27 n 3 l 13 r 8 n 3 l 6 r 47 n 4 l 16
+md_own r 283 r 229 n 14 l 13 m 27   
+md_own n 547 r 6 n 516 l 11 m 14   
+md_own l 227 r 18 n 53 l 139 m 17   
+md_own m 102 r 18 n 4 l 9 m 71 r 9 n 3 l 5 m 26 r 3 n 3 l 1 m 10 r 13 n 3 l 4 m 47
+lg_rn r 283 r 260 n 23   
+lg_rn n 547 r 15 n 532   
+lg_rn m 102 r 54 n 48 r 22 n 21 r 8 n 9 r 38 n 29
+lg_rm r 283 r 272 m 11   
+lg_rm m 102 r 12 m 90 r 6 m 37 r 3 m 14 r 7 m 60
+lg_all r 283 r 257 n 20 l 6   
+lg_all n 547 r 13 n 509 l 25   
+lg_all l 227 r 11 n 44 l 172   
+lg_all m 102 r 34 n 39 l 29 r 14 n 17 l 12 r 5 n 8 l 4 r 24 n 23 l 20
+lg_own r 283 r 255 n 17 l 6 m 5   
+lg_own n 547 r 13 n 504 l 24 m 6   
+lg_own l 227 r 10 n 29 l 167 m 21   
+lg_own m 102 r 7 n 7 l 6 m 82 r 3 n 5 l 3 m 32 r 2 n 3 l 1 m 11 r 3 n 6 l 6 m 52
+top_rn r 283 r 219 n 64   
+top_rn n 547 r 85 n 462   
+top_rn m 102 r 43 n 59 r 20 n 23 r 8 n 9 r 25 n 42
+top_rm r 283 r 237 m 46   
+top_rm m 102 r 27 m 75 r 15 m 28 r 5 m 12 r 15 m 52
+top_all r 283 r 215 n 57 l 11   
+top_all n 547 r 80 n 411 l 56   
+top_all l 227 r 4 n 42 l 181   
+top_all m 102 r 40 n 54 l 8 r 19 n 21 l 3 r 8 n 8 l 1 r 24 n 38 l 5
+top_own r 283 r 200 n 44 l 11 m 28   
+top_own n 547 r 77 n 388 l 54 m 28   
+top_own l 227 r 2 n 34 l 181 m 10   
+top_own m 102 r 16 n 18 l 5 m 63 r 9 n 10 l 2 m 22 r 4 n 3 l 1 m 9 r 6 n 14 l 4 m 43

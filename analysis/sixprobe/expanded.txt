@@ -1,0 +1,10 @@
+forms 54825
+six keys 11 also qokeey 1 readings [('dicat', 1), ('marcs', 2), ('parts', 5), ('quacum', 3)]
+seven ['dicant', 'dicent', 'ierant', 'dicunt', 'dierum', 'dicet', 'dicat'] [('a', 'u'), ('d', 'n'), ('e', 'e'), ('ee', 'a'), ('iin', 'm'), ('k', 'c'), ('o', 'i'), ('q', 'd'), ('r', 'nt'), ('t', 'er'), ('y', 't')]
+additional 41 of 350 types, 705 of 2349 tokens
+misses [('ar', 'unt', 127), ('qokaiin', 'dicum', 102), ('okaiin', 'icum', 86), ('okeey', 'icat', 80), ('otaiin', 'ierum', 67), ('oteey', 'ierat', 52), ('otedy', 'ierent', 48), ('okeedy', 'icant', 39)]
+best 50 [['tokens', 1632, 22, 'l', 'is', 's', 'it', 'b', 'ar,chey,qokaiin,shedy,okaiin,okeey,qokain,otaiin,cheey,chol,okain,oteey,otedy,otain,otal,cheol,lchedy,lkaiin,okal,okeedy,qokal,okar,cheo,dar,chdy,raiin,dain,chckhy'], ['types', 1594, 23, 'r', 's', 'l', 'is', 'b', 'chedy,ar,chey,qokaiin,okaiin,okeey,qokain,otaiin,cheey,shey,okain,oteey,otedy,otain,otal,lchedy,sheey,lkaiin,okal,okeedy,qokal,okar,dar,chdy,raiin,dain,chckhy']]
+max stems for 4 linked, 5 linked, 5th independent 65 13 47
+max distinct eody after 5th independent, target 13 / 14 14
+survivors 24 merged 20
+max rows among survivors {'eo': 14, 'eeo': 0, 'eed': 0, 'eeody': 0}

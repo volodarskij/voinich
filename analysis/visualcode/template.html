@@ -1,0 +1,31 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Войнич · Рисунок и запись</title>
+<style>
+*{box-sizing:border-box}body{max-width:1250px;margin:2vw auto;padding:0 3vw;background:#f6f3eb;color:#213b39;font:16px/1.45 system-ui}h1{font:36px Georgia;margin:15px 0}nav{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}select,button{background:white;border:1px solid #c8c3b4;border-radius:6px;padding:7px;font:inherit;color:inherit;cursor:pointer}main{display:grid;grid-template-columns:1.55fr 1fr;gap:18px}article,aside{background:white;padding:16px;border-radius:10px}#sheet{position:relative;margin:auto}img{width:100%;display:block}svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}h2{font:25px Georgia;margin:4px 0 10px}small,a{color:#4a6669}#graph{display:grid;grid-template-columns:repeat(8,1fr);gap:2px;max-width:240px;margin:10px 0}i{aspect-ratio:1;border:1px solid #e6e2d6}p{margin:10px 0}#dots{display:flex;gap:4px;flex-wrap:wrap}#dots button{border:2px solid #913b2f;width:20px;height:20px;border-radius:50%;padding:0}table{width:100%;text-align:left}td,th{border-bottom:1px solid #eee;padding:4px}@media(max-width:750px){main{grid-template-columns:1fr}}
+</style>
+<h1>Войнич · Рисунок и запись</h1>
+<nav><select aria-label="Страница"></select><button onclick="go('f10r')">Растение</button><button onclick="go('f113v')">f113v</button><button onclick="go('f114r')">f114r</button><select aria-label="Разметка"><option>Скан</option><option>Рисунок</option><option>Краска</option><option>Центры звёзд</option></select></nav>
+<main><article><div id="sheet"><img alt="Скан рукописи"><svg></svg></div><a target="_blank" rel="noopener">Оригинал в библиотеке Йеля</a></article>
+<aside><h2></h2><section></section><div id="dots"></div><p id="measure"></p><hr>
+<select aria-label="Цвет"><option>Красный</option><option>Зелёный</option><option>Синий</option><option>Тёмный</option></select>
+<div id="graph"></div><small>Сетка 8 × 8 по границам размеченных зон. Серый — без измерения. Наведите на ячейку для точной доли.</small><p id="areas"></p><h2>Выбор начального знака</h2><table></table><small>Доли q перед o и d перед a со сглаживанием. В скобках число позиций.</small></aside></main>
+<script>
+const data=DATA_HERE,[page,layer,color]=document.querySelectorAll('select'),get=x=>document.querySelector(x);
+page.replaceChildren(...Object.keys(data).map(p=>new Option(p)));
+function go(p){page.value=p;layer.selectedIndex=data[p].stars.length?3:0;draw()}
+function draw(){
+let p=page.value,r=data[p],m=layer.selectedIndex,k=color.selectedIndex,svg=get('svg'),s=r.lab;
+get('img').src=r.src;get('#sheet').style.maxWidth=(75*r.w/r.h)+'vh';get('a').href=r.url+'/full/full/0/default.jpg';
+svg.setAttribute('viewBox','0 0 '+r.w+' '+r.h);
+svg.innerHTML=m==3?r.stars.map(t=>'<circle cx="'+t[3]+'" cy="'+t[4]+'" r="41" fill="none" stroke="#0099c7" stroke-width="6"/>').join(''):r.boxes.filter(t=>t[0]==['','drawing','paint'][m]).map(([,x,y,u,v])=>'<rect x="'+x+'" y="'+y+'" width="'+(u-x)+'" height="'+(v-y)+'" fill="none" stroke="'+(m==1?'#0964c2':'#cd2f44')+'" stroke-width="5"/>').join('');
+get('h2').textContent=p+' · '+(r.stars.length?r.stars.length+' звёзд':s[0]?'Ботаника':'Области изображения');
+let flag=x=>x=='?'?'?':x=='1'?'да':'нет';
+get('section').textContent=s[0]?'Головки на побегах — '+(s[1]=='2'?'2 и более':s[1])+'. Синие — '+flag(s[2])+', красные — '+flag(s[3])+'. Боковые листья в три яруса — '+flag(s[4])+'. Разветвлённый корень — '+flag(s[5])+'. Оценок — '+s[0]+'. ? означает неопределённость.':r.stars.length?'Заливка сверху вниз. Выберите звезду для просмотра записи.':'Ручной разметки объектов нет.';
+get('#dots').replaceChildren();get('#measure').textContent='';
+r.stars.forEach((t,i)=>{let b=document.createElement('button');b.style.background=t[2]?'#913b2f':'white';b.title='Звезда '+(i+1);b.onclick=()=>{layer.selectedIndex=3;draw();get('svg').children[i].setAttribute('stroke','#ef361e');get('#measure').textContent='Звезда '+(i+1)+' · строка P0 № '+t[0]+' · RGB '+t.slice(5).join(' / ')};get('#dots').append(b)});
+let tone=['177,49,39','16,115,74','40,83,165','31,35,39'][k];
+get('#graph').innerHTML=r.cells.map(a=>'<i title="'+(a[0]?(100*a[k+1]/a[0]).toFixed(2)+'%':'нет данных')+'" style="background:'+(a[0]?'rgba('+tone+','+Math.sqrt(a[k+1]/a[0])+')':'#d7d7d7')+'"></i>').join('');
+get('#areas').textContent=r.color[k]===null?'Нет размеченных зон.':'В размеченных зонах — '+(r.color[k]*100).toFixed(2)+'%. Прямоугольников — '+r.boxes.length+'.';
+get('table').innerHTML='<tr><th>Чтение</th><th>Q</th><th>D</th></tr>'+r.text.map((a,i)=>'<tr><td>'+['ZL','IT'][i]+'</td>'+[0,1].map(j=>'<td>'+(+a[j]?(100*a[4+j]).toFixed(1)+'% ('+a[j]+')':'—')+'</td>').join('')+'</tr>').join('');
+}
+page.onchange=()=>go(page.value);layer.onchange=color.onchange=draw;go('f113v')
+</script></html>

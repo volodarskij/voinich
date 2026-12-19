@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>29 букв на f108r · Проверка чтения рукописи Войнича</title>
+<style>
+:root{--ink:#1c302c;--soft:#59675f;--green:#006554;--deep:#06483c;--red:#a8391b;--line:#d3d9d2;--paper:#fbfaf5;--white:#fffefa;--bright:#e3f0e8;--rust:#ffe5d9;--mono:'Liberation Mono',Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 Arial,sans-serif}
+main{width:min(calc(100% - 60px),1130px);margin:0 auto;padding:24px 0 42px}
+h1,h2,.num{font-family:Georgia,'Times New Roman',serif;font-weight:normal;line-height:1.13}
+h1{font-size:clamp(36px,4.35vw,58px);letter-spacing:-.032em;margin:19px 0 8px}h2{font-size:clamp(25px,2.4vw,32px);letter-spacing:-.015em;margin:0 0 10px}
+p{margin:8px 0 12px;max-width:85ch}a{color:var(--deep);text-decoration-color:#8ca59c;text-underline-offset:3px}
+nav,.heading,.bar,.tools,.legend,.settings,.setting,.sources{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+nav,.heading,.bar{justify-content:space-between}nav{border-bottom:1px solid #aeb8ac;padding-bottom:12px}
+nav span,.caps{font-size:12px;line-height:1.4;letter-spacing:.13em;text-transform:uppercase;font-weight:bold;color:var(--deep)}
+nav a,figcaption,.mini,footer{font-size:14px;color:var(--soft)}nav a,.mini a{color:var(--green)}
+.intro{font-size:18px;line-height:1.43;margin-bottom:19px}
+button,select{font:inherit;cursor:pointer;color:var(--ink)}button,select,.setting{border:1px solid #b9c9bf;background:var(--white);border-radius:5px;padding:7px 12px}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #bb7600;outline-offset:3px}
+.setting{font-size:14px;cursor:pointer;gap:6px;padding:6px 9px}.setting input{accent-color:var(--green);width:16px;height:16px;margin:0}
+.btns{display:inline-flex;gap:0}.btns button{border-radius:0;font-size:14px;padding:7px 13px}.btns button+button{border-left:0}.btns button:first-child{border-radius:5px 0 0 5px}.btns button:last-child{border-radius:0 5px 5px 0}
+button[aria-pressed=true]{color:white;background:var(--deep);border-color:var(--deep)}
+figure{margin:0}svg{display:block;width:100%;height:auto}.scan{border-radius:5px;overflow:hidden;background:#e6dbc5}
+figcaption{display:flex;gap:10px 24px;flex-wrap:wrap;justify-content:space-between;margin-top:8px;line-height:1.35}
+.content{padding-top:19px;margin:17px 0 0;border-top:1px solid var(--line)}
+.reading{display:grid;grid-template-columns:1fr minmax(185px,24%);gap:12px 32px;align-items:start;margin:15px 0}
+.summary{display:grid;grid-template-columns:min-content auto;gap:13px;align-items:center;margin-bottom:8px}
+.num{font-size:54px;color:var(--deep);font-variant-numeric:lining-nums tabular-nums}
+#verdict{max-width:64ch;line-height:1.4}
+.zoom{padding-top:6px}.zoom svg{background:#e2d7bf;border-radius:4px}#location{font-size:14px;line-height:1.42;margin-top:6px}
+#display{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:start;padding:5px 0 10px}
+.bundle{display:flex;gap:1px;border-bottom:1px solid #b6c1b6}.unit{border-radius:3px;padding:3px 0;background:none;color:var(--soft);border:0;width:1.13em;font:clamp(16px,1.8vw,22px)/1.4 var(--mono);position:relative}
+.unit b,.unit span,.unit i{display:block;font-weight:normal;font-style:normal}.unit b{color:var(--green);font-weight:bold}.unit i{color:#4b5047;border-top:1px solid #dfe1d5}
+.unit.err{background:var(--rust)}.unit.err b,.bad,td strong.bad{color:var(--red)}.unit.later{background:#edeee8}.unit.later b{font-weight:normal;color:var(--soft)}
+.unit.sel{outline:2px solid #995327;outline-offset:0;z-index:1}.unit:hover{outline:2px solid #597c6c;outline-offset:0;z-index:2}
+.settings{gap:7px;margin:9px 0}.tools{font-size:14px;gap:8px}.tools label{display:flex;align-items:center;gap:7px}.tools select{max-width:100%;padding:6px}
+.legend{color:var(--soft);font-size:14px;gap:3px 12px}.legend b{color:var(--green)}.legend em{font-style:normal;color:var(--red)}
+code,.mono{font-family:var(--mono)}code{font-size:.96em}.key{display:flex;flex-wrap:wrap;gap:6px 14px;font:16px/1.45 var(--mono);color:var(--green)}
+#reason{max-width:none;color:var(--deep);background:var(--bright);border-radius:4px;padding:11px 14px;font-size:15px}
+details{border-top:1px solid var(--line);margin:17px 0}summary{cursor:pointer;padding:14px 0 4px;color:var(--deep);font-size:17px;font-weight:bold}
+.scroller{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--soft);font-weight:normal}tbody td:nth-child(n+2){font-family:var(--mono)}.muted,del{color:#81786c}
+td strong{color:var(--green)}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px 35px}.twocol p{margin:2px 0 4px}
+footer{padding-top:15px;border-top:1px solid var(--line);margin-top:19px}footer p{max-width:none}
+@media(max-width:850px){.reading,.twocol{grid-template-columns:1fr}.zoom{display:flex;gap:12px;align-items:center}.zoom svg{width:min(43%,254px);flex-shrink:0}.reading{gap:5px}.unit{font-size:18px}}
+@media(max-width:580px){main{width:calc(100% - 28px);padding-top:13px}.intro{font-size:16px}.heading{align-items:flex-start;gap:4px}.tools{align-items:flex-start}.tools label{display:block}.tools select{margin-top:3px;display:block}.num{font-size:44px}.summary{gap:9px;font-size:15px}.scroller>.scan{min-width:730px}#display{gap:10px}.unit{width:1.15em;font-size:17px}.setting{font-size:13px}.twocol{gap:20px}footer{font-size:13px}}
+</style></head>
+<body><main>
+<nav><span>Beinecke MS 408 &nbsp; / &nbsp; f108r &nbsp; / &nbsp; строки 46–49</span><a href="read.html">Другие совпадения →</a></nav>
+<h1>Почему обрывается «Sanctus»</h1>
+<p class="intro">При разбивке IT совпали 29 латинских букв. На 30-й тот же знак должен был бы означать сразу две буквы. Здесь можно проверить каждую из них и изменить спорные пробелы.</p>
+<figure>
+<div class="scroller"><div class="scan"><svg id="image" viewBox="150 2795 2230 385" role="img" aria-label="Рукопись Войнича, лист 108 лицевой, строки 46–49. Начало чтения справа в пятой группе строки 49.">
+<image href="../stage38/cache/f108r.jpg" width="2641" height="3787"/>
+<g fill="#173f34" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" stroke="#f8efd9" stroke-width="3" paint-order="stroke"><text x="192" y="2913">46</text><text x="192" y="2981">47</text><text x="192" y="3055">48</text><text x="192" y="3129">49</text></g>
+<g id="highlights"></g>
+</svg></div></div>
+<figcaption><span>Зелёный треугольник отмечает начало. Рамка следует за выбранным знаком.</span>
+<span><a href="materials/inspect.html">Увеличения</a> · <a href="../stage38/cache/f108r.jpg">Весь снимок</a> · <a href="../stage61/reader.html#f108r.49">Транскрипции</a></span></figcaption>
+</figure>
+<section class="content">
+<div class="heading"><h2>Проверить подстановку</h2>
+<div class="btns" id="presets"><button data-set="101" title="Транскрипция Такэси Такахаси">IT</button><button data-set="000" title="Транскрипция Зандбергена и Ландини">ZL</button><button data-set="110" title="ZL со склеенными сомнительными пробелами">ZL+</button></div></div>
+<div class="tools">
+<label>Как читать <select id="method">
+<option value="paired">Строки парами</option><option value="all">Все соседние строки</option><option value="direct">Без удаления знаков</option><option value="keep_excess">Оставить группы без пары</option>
+</select></label>
+<label>С чем сравнить <select id="ref"><option value="mass">Месса, Sanctus</option><option value="book">Откровение 4, стих 8</option></select></label>
+</div>
+<div class="settings"><span class="mini">Считать одним словом</span>
+<label class="setting"><input type="checkbox" class="merge" id="g1" checked>46 · qokeed + y</label>
+<label class="setting"><input type="checkbox" class="merge" id="g2">47 · ched + al</label>
+<label class="setting"><input type="checkbox" class="merge" id="g3" checked>48 · qokeo + l</label></div>
+<div class="reading">
+<div><div class="summary" aria-live="polite"><div class="num" id="count"></div><div id="verdict"></div></div>
+<div class="legend"><span>Сверху вниз</span><span>знаки EVA</span><b>чтение по ключу</b><span>образец</span><em>первая ошибка</em></div>
+<div id="display"></div>
+<div class="mini">Нажмите букву, чтобы найти её на снимке. Пробелы показаны по образцу. Знак «?» означает, что замены нет.</div></div>
+<div class="zoom"><svg id="zoom" viewBox="1900 2820 250 155" role="img" aria-label="Увеличенный фрагмент с выбранным знаком"><image href="../stage38/cache/f108r.jpg" width="2641" height="3787"/><g id="box"></g></svg><div id="location"></div></div>
+</div>
+<div class="key" id="key"></div>
+<p id="reason"></p>
+<label class="setting" style="display:inline-flex"><input id="modified" type="checkbox">Пробная правка на строке 47, заменить ched на shed</label>
+<p class="mini">Обе транскрипции дают здесь <code>ched</code>. Пробная правка и добавление <code>s → E</code> подогнаны к ожидаемому слову. Этот результат отдельно помечен.</p>
+</section>
+<details open><summary>Что именно остаётся от каждой группы</summary>
+<p id="how"></p>
+<div class="scroller"><table><thead><tr><th>Строка · место</th><th>Сверху</th><th>На строке</th><th>С конца</th><th>По ключу</th></tr></thead><tbody id="matrix"></tbody></table></div>
+<p class="mini">В таблице показаны группы от начальной до двух следующих за первым расхождением. Зачёркнут общий конец. Первое <code>o</code> при обратном чтении <code>qokeo</code> остаётся за пределами выбранного отрывка.</p></details>
+<section class="content twocol">
+<div><h2>Откуда взялись три повтора</h2>
+<p>Прочитав <code>qokeedy</code> с конца, получаем <code>ydeekoq</code>. По таблице это <code>TUSSANC</code>. Если поставить границу на три буквы дальше, сложится <code>SANCTUS</code>. Два одинаковых слова и их соседи дают три таких отрезка.</p>
+<p>В рукописи 19 пар соседних <code>qokeedy</code>. Две из них вместе с краями соседей позволяют получить три <code>SANCTUS</code>. Только на f108r в том же порядке следом выходит <code>DOM</code>.</p></div>
+<div><h2>Где проверка не проходит</h2>
+<p>На других листах с этим ключом и тем же правилом совпало не более 17 букв подряд из 173 308 вариантов песнопений и их начал. Это снова часть повтора. На f77r для чтения <code>…NCTUS DEUS SANCTUS…</code> приходится дополнить ключ. Дальше требуется <code>FORTIS</code>, а получаются буквы <code>DO</code>.</p>
+<p>Ключ не даёт связной латыни на всём тексте. Для короткой вставки остаются необъяснёнными место старта, переход через звезду между абзацами и обрыв внутри <code>ch</code>.</p></div>
+</section>
+<details id="mirror"><summary>Почему это же слово получается в обе стороны</summary>
+<p>Шесть разных букв в семи позициях. Крайние совпадают. Если развернуть строку и поменять в таблице A с U и N с T, получится прежнее слово.</p>
+<div class="scroller"><table><thead><tr><th>Направление</th><th>В рукописи</th><th>Знаки e k o q y d</th><th>Результат</th></tr></thead>
+<tbody><tr><td>←</td><td>ekoqyde</td><td>S A N C T U</td><td>SANCTUS</td></tr>
+<tr><td>→</td><td>edyqoke</td><td>S U T C N A</td><td>SANCTUS</td></tr></tbody></table></div>
+<p>В прямом направлении при пробелах ZL и втором ключе получается <code>SER<span class="bad">T</span>PHIM SANCTUS SANCTUS SANCTUS</code>. В <a href="https://cantusdatabase.org/chant/705726/">антифоне 003592</a> перед повтором стоит <code>SERAPHIM</code>, за ним <code>PROCLAMANT</code>. Здесь после повтора уже получается T вместо P.</p>
+<p>В банке из 20,25 млн букв есть 134 позиции с тремя подряд одинаковыми отрезками вида <code>ABCDEFA</code>, где у шести разных знаков разные значения. Во всех случаях записано SANCTUS. Крайняя буква в схеме повторяет первую. Считать два направления независимыми подтверждениями нельзя.</p>
+<p><a href="chant/mirror.tsv">Обе таблицы и продолжения</a> · <a href="chant/tripled.tsv">Все места в книгах</a></p></details>
+<div class="content"><p class="sources"><a href="chant/spacings.tsv">Все разбивки</a><a href="chant/trace.tsv">Адреса знаков</a><a href="chant/maxima.tsv">Независимые отрывки</a><a href="chant/latin.tsv">Проверка языка</a><a href="chant/single.tsv">Одна ошибка</a><a href="read.html">Другие ключи</a></p></div>
+<footer>
+<p>Снимок <a href="https://collections.library.yale.edu/catalog/2002046">Beinecke Rare Book and Manuscript Library, Yale University, MS 408</a>. Транскрипции Зандбергена и Ландини и Такэси Такахаси. Координаты ориентировочные, из <a href="https://simoneresearch.com/research/voynich/explorer/">Voynich Explorer</a> Simone Systems Research и <a href="https://ryanallen.com/voynich/glyph-map.html">карты Райана Аллена</a>. Отдельные элементы EVA могут делить одну рамку. Разметка переработана для показа соответствий. <a href="../stage30/refs/NOTICE.md">Авторы и CC BY 4.0</a>.</p>
+<p>Тексты для сверки взяты из <a href="https://la.wikisource.org/wiki/Vulgata_Clementina/Apocalypsis#Caput_4">Откровения 4, стих 8</a> и <a href="https://cantusdatabase.org/chant/702201/">Cantus 509504.1</a>. Набор <a href="https://github.com/dact-chant/CantusCorpus/releases/tag/v1.0">DACT, CantusCorpus 1.0</a> использован по CC BY-NC-SA 4.0. В латыни сведены пары u/v и i/j.</p>
+</footer></main>
+<script>
+/*MODEL*/
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const checks=Array.from(document.querySelectorAll('.merge'));
+let state;
+function show(j) {
+  const pos=state.current[j],b=pos.box,cx=(b[0]+b[2])/2,cy=(b[1]+b[3])/2;
+  for(let n of document.querySelectorAll('.unit'))n.classList.toggle('sel',Number(n.dataset.index)===j);
+  const color=j===state.conflict?'#aa341c':'#006956';
+  const frame=(pad,w)=>'<rect x="'+(b[0]-pad)+'" y="'+(b[1]-pad)+'" width="'+(b[2]-b[0]+2*pad)+'" height="'+(b[3]-b[1]+2*pad)+'" stroke="'+color+'" stroke-width="'+w+'" rx="3" fill="none"/>';
+  el('zoom').setAttribute('viewBox',[cx-121,cy-68,242,136].join(' '));
+  el('box').innerHTML=frame(5,1.9);
+  const start=state.current[0].box,x=(start[0]+start[2])/2,y=start[3]+3;
+  el('highlights').innerHTML=frame(6,5)+'<path d="M'+x+' '+y+'l-15 32h30Z" stroke="#fff9ee" stroke-width="2.5" fill="#006956"/>';
+  el('location').innerHTML='<b>Буква '+(j+1)+' · '+pos.c+' → '+pos.value.toUpperCase()+'</b><br>Строка '+pos.n+', группа '+pos.label.split('.')[1]+', знак '+pos.label.split('.')[2]+'. Образец требует '+state.target[j].toUpperCase()+'.'+(pos.orig!==pos.c?' На снимке в EVA стоит c.':'');
+}
+function table() {
+  let on=false,extra=0,stopped=false,rows=[];
+  for (const z of state.trace) {
+    if(z.isStart)on=true;
+    if(!on)continue;
+    const text=items=>items.map(a=>a[0]).join('');
+    let used=z.part.slice().reverse();
+    if(z.isStart)used=used.slice(1);
+    const word=used.map(a=>el('modified').checked&&a[2]==='47.9.1'?'s':a[0]).join('');
+    const translated=Array.from(word,c=>(state.key[c]||'?').toUpperCase()).join('');
+    let lower=text(z.lower);
+    if(z.noPair)lower='<span class="muted">'+lower+'</span>';
+    else if(z.common)lower=text(z.part)+'<del>'+text(z.lower.slice(-z.common))+'</del>';
+    const mismatch=used.some(c=>c[2]===state.current[state.conflict].id);
+    rows.push('<tr><td>'+z.line+' · '+z.col+'</td><td>'+(el('method').value==='direct'?'—':text(z.upper)||'—')+'</td><td>'+lower+'</td><td>'+(z.noPair?'без пары':word||'∅')+'</td><td><strong class="'+(mismatch?'bad':'')+'">'+(translated||'—')+'</strong></td></tr>');
+    if(stopped&&++extra>=2)break;
+    stopped=stopped||mismatch;
+  }
+  el('matrix').innerHTML=rows.join('');
+}
+function update() {
+  const mask=checks.map(c=>Number(c.checked)).join(''),method=el('method').value,ref=el('ref').value,changed=el('modified').checked;
+  document.querySelectorAll('[data-set]').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.set===mask)));
+  state=decode(data,mask,method,ref,changed);
+  const n=state.conflict,v=state.sequence[n].toUpperCase(),expected=state.target[n].toUpperCase();
+  el('count').textContent=n;
+  const text=v==='?'?'Знак <code>'+state.current[n].c+'</code> не определён, а буква '+expected+' уже закреплена за другим знаком.':'В позиции '+(n+1)+' выходит <b class="bad">'+v+'</b>, требуется <b>'+expected+'</b>.';
+  el('verdict').innerHTML='<b>'+(changed?'Пробная правка. ':'')+'Совпало подряд '+n+' '+(n===34||n===32||n===24?'буквы':'букв')+'.</b> '+text;
+  el('key').innerHTML=Object.entries(state.key).map(([a,b])=>'<span>'+a+'→'+b.toUpperCase()+'</span>').join('');
+  let j=0,h='';
+  for(const s of data.targets[ref].split(' ')) {
+    if(j>=Math.max(n+6,35))break;
+    h+='<div class="bundle">';
+    for(const c of s){
+      const a=state.current[j];
+      if(!a)break;
+      h+='<button type="button" class="unit '+(j===n?'err':j>n?'later':'')+'" data-index="'+j+'" aria-label="Буква '+(j+1)+', '+a.c+' даёт '+a.value+', ожидается '+c+'"><span>'+a.c+'</span><b>'+a.value.toUpperCase()+'</b><i>'+c.toUpperCase()+'</i></button>';j++;
+    }
+    h+='</div>';
+  }
+  el('display').innerHTML=h;
+  el('display').querySelectorAll('button').forEach(b=>b.onclick=()=>show(Number(b.dataset.index)));
+  const why={
+    paired:'Разбиваем строки на пары 46 с 47 и 48 с 49. Нумерацию мест ведём слева. Если группам в нижней строке не хватает пары, они пропускаются. Группы с общим окончанием теряют внизу это окончание.',
+    keep_excess:'Сравниваем те же пары, но сохраняем нижние группы без верхнего соседа. После DOMIN остаётся keam.',
+    all:'Для каждой строки берём соседнюю сверху. За строкой 49 идёт 48. У каждого слова убираем общее окончание, группы без пары пропускаем.',
+    direct:'Читаем все группы с конца. Ни один знак после начала не удаляется.'
+  };
+  el('how').textContent=why[method]+' Начинаем с e в пятой группе строки 49. Читаем справа налево, в том числе внутри групп.';
+  let reason=n===29?'В DOMINUS знак c уже означает O. В следующем слове тот же c снова даёт O. Даже если объявить его E, это разрушит первое слово.':
+    n===26?(method==='all'?'После DOMIN появляется y, уже прочитанное как T в SANCTUS. До конца DOMINUS требовалось US.':'После DOMIN идёт m из keam. Для окончания US потребовалось бы вторично назначить U, хотя это уже значение d.'):
+    n===24?'Если ничего не убирать, за DOM сразу идёт y со значением T. Чтобы получить IN, нужно вычеркнуть общую часть eedy у двух первых групп.':
+    'Это пробная правка. В обеих транскрипциях стоит ched. После её изменения продолжение снова расходится с образцом.';
+  if(changed&&n<29)reason+=' Правка в 47-й строке эту ошибку не исправляет.';
+  el('reason').textContent=reason;
+  table();show(n);
+}
+for (const node of document.querySelectorAll('select,input'))node.onchange=update;
+for (const b of document.querySelectorAll('[data-set]'))b.onclick=()=>{checks.forEach((v,j)=>v.checked=b.dataset.set[j]==='1');update()};
+update();
+</script></body></html>

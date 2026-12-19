@@ -1,0 +1,77 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{font-family:"Liberation Serif","Times New Roman",serif;color:#172e32;background:#fff}
+.page{width:210mm;height:296.8mm;break-after:page;position:relative;padding:13mm 16.7mm 12mm;display:flex;flex-direction:column;justify-content:space-between}
+.page:last-child{break-after:auto}
+header,footer{font:10.4px/1.25 "Liberation Sans",Arial,sans-serif;display:flex;justify-content:space-between;align-items:center;color:#476361}
+header{border-bottom:1px solid #b9c9c4;padding-bottom:9px;color:#0a5e50;font-size:12px;letter-spacing:.025em}
+header span{font-weight:bold;letter-spacing:.14em;color:#994722}
+footer{padding-top:8px;border-top:1px solid #c9d4cd;letter-spacing:.025em}
+footer b{font-size:11.5px}
+main{flex:1;min-height:0;padding:19px 0 16px;box-sizing:border-box}
+.inner{font-size:17.2px;line-height:1.34}
+h1,h3{font-weight:500;line-height:1.06;text-wrap:pretty;letter-spacing:-.02em;color:#113e3a;break-after:avoid}
+h1{font-size:35px;margin:0 0 .50em}
+h3{font-size:1.36em;color:#123e3b;margin:.85em 0 .35em}
+a{color:#006257;text-decoration:none}
+a sup{vertical-align:1px;display:inline;font:700 .62em/1 "Liberation Sans",Arial,sans-serif;letter-spacing:.015em;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+p{margin:0 0 .64em}
+ol,ul{padding-left:1.2em;margin:0 0 .65em}
+li{margin:0 0 .40em}
+li::marker{color:#9a4123;font-weight:bold}
+strong{color:#0e3938}
+table{width:100%;border-collapse:collapse;font: .835em/1.3 "Liberation Sans",Arial,sans-serif;text-align:left;margin:.7em 0 .9em;font-variant-numeric:tabular-nums}
+th,td{padding:.49em .53em;vertical-align:top;border-bottom:1px solid #d6dfdb}
+th{background:#deebe4;color:#164b44}
+tr:nth-child(even){background:#f5f6f1}
+table a sup{font-size:.77em}
+figure{margin:.75em 0 .95em}
+.strip{display:grid;gap:8px}
+.strip.joined{gap:0;max-width:401px;margin:auto}
+.frame{display:flex;align-items:center;justify-content:center;overflow:hidden;background:#f0ede6}
+.frame img{width:100%;height:100%;object-fit:contain}
+.it{font:11.4px/1.2 "Liberation Mono",monospace;text-align:center;padding:5px 0 0;color:#7e3a25}
+figcaption{font:12.5px/1.36 "Liberation Sans",Arial,sans-serif;color:#546365;margin-top:6px;max-width:99%}
+.bars{background:#f3f6f0;padding:13px 15px}
+.line{display:grid;grid-template-columns:125px 1fr 106px;gap:12px;align-items:center;font:13px/1.45 "Liberation Sans",Arial,sans-serif;margin:4px 0}
+.line>div{height:11px;background:#dce7de;position:relative}
+.line>div>b{display:block;height:11px;background:#156959}
+.line>div>b.brown{background:#a95531}
+.dates{margin:0 104px 6px 123px;display:flex;justify-content:space-between;font:11px "Liberation Sans",Arial,sans-serif}
+.cover{background:#f6f5ee}
+.cover main{padding-top:58px}
+.cover h1{font-size:62px;letter-spacing:-.032em;margin-bottom:16px}
+.cover .subtitle,.cover .coverline{color:#504e40;font:21px/1.4 "Liberation Sans",Arial,sans-serif}
+.front{margin-top:42px}
+.front img{display:block;max-width:100%;height:auto}
+.cover .coverline{margin-top:70px;font-size:17px;border-left:3px solid #a34a25;padding-left:17px}
+.toc a{display:grid;grid-template-columns:40px 1fr 33px;gap:12px;align-items:baseline;color:#183636;text-decoration:none;border-bottom:1px solid #e0e5df;padding:7px 0;font:17px/1.22 "Liberation Sans",Arial,sans-serif}
+.toc a span:first-child,.toc b{font:14px "Liberation Mono",monospace;color:#8f4529}
+.toc b{text-align:right;font-size:14px;color:#12534c}
+.side{font:14px/1.45 "Liberation Sans",Arial,sans-serif;padding:15px 19px;margin:21px 0 0;background:#eaf1ea}
+.coll{font-size:14.2px}
+.coll td,.coll th{padding:5.5px 9px}
+.fold{display:inline-block;min-width:65px;font-family:"Liberation Mono",monospace;font-size:.95em}
+s{color:#9d4b28;text-decoration-thickness:1.4px}
+.labgrid{display:grid;grid-template-columns:1fr 1fr;gap:19px 14px;padding-top:8px}
+.labrow{display:flex;align-items:center;gap:13px;border:1px solid #d9e0db;border-radius:4px;padding:8px;font:14px/1.3 "Liberation Sans",Arial,sans-serif}
+.labrow strong{display:inline-block;padding-bottom:6px}
+.labrow a{font-size:12px;line-height:1.7}
+.labpic{position:relative;width:170px}
+.labpic img{display:block;width:100%;height:auto}
+.labpic i{position:absolute;border:1.3px solid #8e2f1e;box-shadow:0 0 0 .55px white,inset 0 0 0 .55px white}
+.eds{font-size:13px;text-align:right}
+.eds td,.eds th{padding:3.3px 6px}
+.eds td:first-child,.eds th:first-child{text-align:left;font-weight:bold}
+.eds .core:nth-child(n){background:#f4e3d3}
+.refs{display:grid;gap:9px}
+.ref{padding-bottom:9px;border-bottom:1px solid #dce5dc;font: .82em/1.32 "Liberation Sans",Arial,sans-serif;display:grid;grid-template-columns:68px 1fr}
+.ref b{font:14px "Liberation Mono",monospace;color:#924226}
+.ref strong{font-size:1.04em}
+.works h1{font-size:30px}
+.page#pg16 .inner,.page#pg18 .inner{line-height:1.28}
+#pg16 h1,#pg18 h1{font-size:31px}
+#pg16 ul li{margin-bottom:.31em}
+#pg16 .inner p{margin-bottom:.56em}
+#pg16 table td,#pg16 table th{padding:.37em .55em}

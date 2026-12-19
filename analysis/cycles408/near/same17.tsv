@@ -1,0 +1,341 @@
+edition	mode	start	direction	first	second	left	right	common	overlap
+ZL	first	13	1	16	24	c	o		0
+ZL	first	13	-1	27	19	o	p		0
+ZL	first	14	1	17	25	y	o		0
+ZL	first	14	-1	28	20	o	d		0
+ZL	first	15	1	18	26	k	o		0
+ZL	first	15	-1	29	21	o	y		0
+ZL	first	16	1	19	27	p	o		0
+ZL	first	16	-1	13	22	o	o	o	1
+ZL	first	17	1	20	28	d	o		0
+ZL	first	17	-1	14	23	o	y		0
+ZL	first	18	1	21	29	y	o		0
+ZL	first	18	-1	15	24	o	o	o	1
+ZL	first	19	1	22	13	o	o	o	1
+ZL	first	19	-1	16	25	c	o		0
+ZL	first	20	1	23	14	y	o		0
+ZL	first	20	-1	17	26	y	o		0
+ZL	first	21	1	24	15	o	o	o	1
+ZL	first	21	-1	18	27	k	o		0
+ZL	first	22	1	25	16	o	c		0
+ZL	first	22	-1	19	28	p	o		0
+ZL	first	23	1	26	17	o	y		0
+ZL	first	23	-1	20	29	d	o		0
+ZL	first	24	1	27	18	o	k		0
+ZL	first	24	-1	21	13	y	o		0
+ZL	first	25	1	28	19	o	p		0
+ZL	first	25	-1	22	14	o	o	o	1
+ZL	first	26	1	29	20	o	d		0
+ZL	first	26	-1	23	15	y	o		0
+ZL	first	27	1	13	21	o	y		0
+ZL	first	27	-1	24	16	o	c		0
+ZL	first	28	1	14	22	o	o	o	1
+ZL	first	28	-1	25	17	o	y		0
+ZL	first	29	1	15	23	o	y		0
+ZL	first	29	-1	26	18	o	k		0
+ZL	last	13	1	16	24	y	s		0
+ZL	last	13	-1	27	19	l	y		0
+ZL	last	14	1	17	25	y	n		0
+ZL	last	14	-1	28	20	l	g		0
+ZL	last	15	1	18	26	y	y	y	1
+ZL	last	15	-1	29	21	y	y	y	1
+ZL	last	16	1	19	27	y	l		0
+ZL	last	16	-1	13	22	y	y	y	1
+ZL	last	17	1	20	28	g	l		0
+ZL	last	17	-1	14	23	y	s		0
+ZL	last	18	1	21	29	y	y	y	1
+ZL	last	18	-1	15	24	y	s		0
+ZL	last	19	1	22	13	y	y	y	1
+ZL	last	19	-1	16	25	y	n		0
+ZL	last	20	1	23	14	s	y		0
+ZL	last	20	-1	17	26	y	y	y	1
+ZL	last	21	1	24	15	s	y		0
+ZL	last	21	-1	18	27	y	l		0
+ZL	last	22	1	25	16	n	y		0
+ZL	last	22	-1	19	28	y	l		0
+ZL	last	23	1	26	17	y	y	y	1
+ZL	last	23	-1	20	29	g	y		0
+ZL	last	24	1	27	18	l	y		0
+ZL	last	24	-1	21	13	y	y	y	1
+ZL	last	25	1	28	19	l	y		0
+ZL	last	25	-1	22	14	y	y	y	1
+ZL	last	26	1	29	20	y	g		0
+ZL	last	26	-1	23	15	s	y		0
+ZL	last	27	1	13	21	y	y	y	1
+ZL	last	27	-1	24	16	s	y		0
+ZL	last	28	1	14	22	y	y	y	1
+ZL	last	28	-1	25	17	n	y		0
+ZL	last	29	1	15	23	y	s		0
+ZL	last	29	-1	26	18	y	y	y	1
+ZL	left	13	1	16	24	cc	okc	c	1
+ZL	left	13	-1	27	19	osd	pood	do	1
+ZL	left	14	1	17	25	ykdo	osqd	do	1
+ZL	left	14	-1	28	20	ooa	dqeo	o	1
+ZL	left	15	1	18	26	kck	ooo		0
+ZL	left	15	-1	29	21	oa	ycdyo	o	1
+ZL	left	16	1	19	27	pood	osd	do	1
+ZL	left	16	-1	13	22	ood	occc	o	1
+ZL	left	17	1	20	28	dqeo	ooa	o	1
+ZL	left	17	-1	14	23	occ	yqos	o	1
+ZL	left	18	1	21	29	ycdyo	oa	o	1
+ZL	left	18	-1	15	24	oo	okc	o	1
+ZL	left	19	1	22	13	occc	ood	o	1
+ZL	left	19	-1	16	25	cc	osqd		0
+ZL	left	20	1	23	14	yqos	occ	o	1
+ZL	left	20	-1	17	26	ykdo	ooo	o	1
+ZL	left	21	1	24	15	okc	oo	o	1
+ZL	left	21	-1	18	27	kck	osd		0
+ZL	left	22	1	25	16	osqd	cc		0
+ZL	left	22	-1	19	28	pood	ooa	o	1
+ZL	left	23	1	26	17	ooo	ykdo	o	1
+ZL	left	23	-1	20	29	dqeo	oa	o	1
+ZL	left	24	1	27	18	osd	kck		0
+ZL	left	24	-1	21	13	ycdyo	ood	do	1
+ZL	left	25	1	28	19	ooa	pood	o	1
+ZL	left	25	-1	22	14	occc	occ	co	1
+ZL	left	26	1	29	20	oa	dqeo	o	1
+ZL	left	26	-1	23	15	yqos	oo	o	1
+ZL	left	27	1	13	21	ood	ycdyo	do	1
+ZL	left	27	-1	24	16	okc	cc	c	1
+ZL	left	28	1	14	22	occ	occc	co	1
+ZL	left	28	-1	25	17	osqd	ykdo	do	1
+ZL	left	29	1	15	23	oo	yqos	o	1
+ZL	left	29	-1	26	18	ooo	kck		0
+ZL	right	13	1	16	24	yy	yys	y	1
+ZL	right	13	-1	27	19	nil	nhyy	n	1
+ZL	right	14	1	17	25	yyry	ryrn	ry	1
+ZL	right	14	-1	28	20	yrl	sysg	y	1
+ZL	right	15	1	18	26	yyy	syy	y	1
+ZL	right	15	-1	29	21	ry	oongy	y	1
+ZL	right	16	1	19	27	nhyy	nil	n	1
+ZL	right	16	-1	13	22	lyy	yoyy	y	1
+ZL	right	17	1	20	28	sysg	yrl	y	1
+ZL	right	17	-1	14	23	yyy	yyys	y	1
+ZL	right	18	1	21	29	oongy	ry	y	1
+ZL	right	18	-1	15	24	ry	yys	y	1
+ZL	right	19	1	22	13	yoyy	lyy	y	1
+ZL	right	19	-1	16	25	yy	ryrn	y	1
+ZL	right	20	1	23	14	yyys	yyy	y	1
+ZL	right	20	-1	17	26	yyry	syy	y	1
+ZL	right	21	1	24	15	yys	ry	y	1
+ZL	right	21	-1	18	27	yyy	nil		0
+ZL	right	22	1	25	16	ryrn	yy	y	1
+ZL	right	22	-1	19	28	nhyy	yrl	y	1
+ZL	right	23	1	26	17	syy	yyry	y	1
+ZL	right	23	-1	20	29	sysg	ry	y	1
+ZL	right	24	1	27	18	nil	yyy		0
+ZL	right	24	-1	21	13	oongy	lyy	y	1
+ZL	right	25	1	28	19	yrl	nhyy	y	1
+ZL	right	25	-1	22	14	yoyy	yyy	y	1
+ZL	right	26	1	29	20	ry	sysg	y	1
+ZL	right	26	-1	23	15	yyys	ry	y	1
+ZL	right	27	1	13	21	lyy	oongy	y	1
+ZL	right	27	-1	24	16	yys	yy	y	1
+ZL	right	28	1	14	22	yyy	yoyy	y	1
+ZL	right	28	-1	25	17	ryrn	yyry	ry	1
+ZL	right	29	1	15	23	ry	yyys	y	1
+ZL	right	29	-1	26	18	syy	yyy	y	1
+ZL	all	13	1	16	24	chockheychockhy	osheeykeeodycheedals	cehkoy	1
+ZL	all	13	-1	27	19	okeeodaiinsaiidairal	pchodaiinotchoekeeydy	adeikno	1
+ZL	all	14	1	17	25	yteeeykeeochydairockey	okarsheyqokche?rdaiiin	acdehikory	1
+ZL	all	14	-1	28	20	oksheeodyoraral	dcheeosqokeeeodyeeisolcheeg	dehklosy	1
+ZL	all	15	1	18	26	keecheychykoldy	oeeesote?yokeey	ekoy	1
+ZL	all	15	-1	29	21	olararoky	ykeeocheodaiinypchegoty	akoy	1
+ZL	all	16	1	19	27	pchodaiinotchoekeeydy	okeeodaiinsaiidairal	adeikno	1
+ZL	all	16	-1	13	22	otorkeolorsheeydary	opcheeychsocheeychedaly	adehlosy	1
+ZL	all	17	1	20	28	dcheeosqokeeeodyeeisolcheeg	oksheeodyoraral	dehklosy	1
+ZL	all	17	-1	14	23	okecheycheodycheky	ykeeeyqokeeyolokeeys	ekoy	1
+ZL	all	18	1	21	29	ykeeocheodaiinypchegoty	olararoky	akoy	1
+ZL	all	18	-1	15	24	otechodorodcheey	osheeykeeodycheedals	cdehoy	1
+ZL	all	19	1	22	13	opcheeychsocheeychedaly	otorkeolorsheeydary	adehlosy	1
+ZL	all	19	-1	16	25	chockheychockhy	okarsheyqokche?rdaiiin	cehkoy	1
+ZL	all	20	1	23	14	ykeeeyqokeeyolokeeys	okecheycheodycheky	ekoy	1
+ZL	all	20	-1	17	26	yteeeykeeochydairockey	oeeesote?yokeey	ekoty	1
+ZL	all	21	1	24	15	osheeykeeodycheedals	otechodorodcheey	cdehoy	1
+ZL	all	21	-1	18	27	keecheychykoldy	okeeodaiinsaiidairal	deklo	1
+ZL	all	22	1	25	16	okarsheyqokche?rdaiiin	chockheychockhy	cehkoy	1
+ZL	all	22	-1	19	28	pchodaiinotchoekeeydy	oksheeodyoraral	adehkoy	1
+ZL	all	23	1	26	17	oeeesote?yokeey	yteeeykeeochydairockey	ekoty	1
+ZL	all	23	-1	20	29	dcheeosqokeeeodyeeisolcheeg	olararoky	kloy	1
+ZL	all	24	1	27	18	okeeodaiinsaiidairal	keecheychykoldy	deklo	1
+ZL	all	24	-1	21	13	ykeeocheodaiinypchegoty	otorkeolorsheeydary	adehkoty	1
+ZL	all	25	1	28	19	oksheeodyoraral	pchodaiinotchoekeeydy	adehkoy	1
+ZL	all	25	-1	22	14	opcheeychsocheeychedaly	okecheycheodycheky	cdehoy	1
+ZL	all	26	1	29	20	olararoky	dcheeosqokeeeodyeeisolcheeg	kloy	1
+ZL	all	26	-1	23	15	ykeeeyqokeeyolokeeys	otechodorodcheey	eoy	1
+ZL	all	27	1	13	21	otorkeolorsheeydary	ykeeocheodaiinypchegoty	adehkoty	1
+ZL	all	27	-1	24	16	osheeykeeodycheedals	chockheychockhy	cehkoy	1
+ZL	all	28	1	14	22	okecheycheodycheky	opcheeychsocheeychedaly	cdehoy	1
+ZL	all	28	-1	25	17	okarsheyqokche?rdaiiin	yteeeykeeochydairockey	acdehikory	1
+ZL	all	29	1	15	23	otechodorodcheey	ykeeeyqokeeyolokeeys	eoy	1
+ZL	all	29	-1	26	18	oeeesote?yokeey	keecheychykoldy	ekoy	1
+IT	first	13	1	16	24	c	o		0
+IT	first	13	-1	27	19	o	p		0
+IT	first	14	1	17	25	y	o		0
+IT	first	14	-1	28	20	o	d		0
+IT	first	15	1	18	26	k	o		0
+IT	first	15	-1	29	21	o	y		0
+IT	first	16	1	19	27	p	o		0
+IT	first	16	-1	13	22	o	o	o	1
+IT	first	17	1	20	28	d	o		0
+IT	first	17	-1	14	23	o	y		0
+IT	first	18	1	21	29	y	o		0
+IT	first	18	-1	15	24	o	o	o	1
+IT	first	19	1	22	13	o	o	o	1
+IT	first	19	-1	16	25	c	o		0
+IT	first	20	1	23	14	y	o		0
+IT	first	20	-1	17	26	y	o		0
+IT	first	21	1	24	15	o	o	o	1
+IT	first	21	-1	18	27	k	o		0
+IT	first	22	1	25	16	o	c		0
+IT	first	22	-1	19	28	p	o		0
+IT	first	23	1	26	17	o	y		0
+IT	first	23	-1	20	29	d	o		0
+IT	first	24	1	27	18	o	k		0
+IT	first	24	-1	21	13	y	o		0
+IT	first	25	1	28	19	o	p		0
+IT	first	25	-1	22	14	o	o	o	1
+IT	first	26	1	29	20	o	d		0
+IT	first	26	-1	23	15	y	o		0
+IT	first	27	1	13	21	o	y		0
+IT	first	27	-1	24	16	o	c		0
+IT	first	28	1	14	22	o	o	o	1
+IT	first	28	-1	25	17	o	y		0
+IT	first	29	1	15	23	o	y		0
+IT	first	29	-1	26	18	o	k		0
+IT	last	13	1	16	24	y	s		0
+IT	last	13	-1	27	19	l	y		0
+IT	last	14	1	17	25	y	r		0
+IT	last	14	-1	28	20	l	r		0
+IT	last	15	1	18	26	y	y	y	1
+IT	last	15	-1	29	21	a	y		0
+IT	last	16	1	19	27	y	l		0
+IT	last	16	-1	13	22	y	y	y	1
+IT	last	17	1	20	28	r	l		0
+IT	last	17	-1	14	23	y	r		0
+IT	last	18	1	21	29	y	a		0
+IT	last	18	-1	15	24	y	s		0
+IT	last	19	1	22	13	y	y	y	1
+IT	last	19	-1	16	25	y	r		0
+IT	last	20	1	23	14	r	y		0
+IT	last	20	-1	17	26	y	y	y	1
+IT	last	21	1	24	15	s	y		0
+IT	last	21	-1	18	27	y	l		0
+IT	last	22	1	25	16	r	y		0
+IT	last	22	-1	19	28	y	l		0
+IT	last	23	1	26	17	y	y	y	1
+IT	last	23	-1	20	29	r	a		0
+IT	last	24	1	27	18	l	y		0
+IT	last	24	-1	21	13	y	y	y	1
+IT	last	25	1	28	19	l	y		0
+IT	last	25	-1	22	14	y	y	y	1
+IT	last	26	1	29	20	a	r		0
+IT	last	26	-1	23	15	r	y		0
+IT	last	27	1	13	21	y	y	y	1
+IT	last	27	-1	24	16	s	y		0
+IT	last	28	1	14	22	y	y	y	1
+IT	last	28	-1	25	17	r	y		0
+IT	last	29	1	15	23	y	r		0
+IT	last	29	-1	26	18	y	y	y	1
+IT	left	13	1	16	24	cc	okcd	c	1
+IT	left	13	-1	27	19	osd	poo	o	1
+IT	left	14	1	17	25	ykdo	osqd	do	1
+IT	left	14	-1	28	20	ooa	dqeo	o	1
+IT	left	15	1	18	26	kck	ooo		0
+IT	left	15	-1	29	21	oa	ycdyo	o	1
+IT	left	16	1	19	27	poo	osd	o	1
+IT	left	16	-1	13	22	oocd	occc	co	1
+IT	left	17	1	20	28	dqeo	ooa	o	1
+IT	left	17	-1	14	23	oc?	yqc	c	1
+IT	left	18	1	21	29	ycdyo	oa	o	1
+IT	left	18	-1	15	24	oo	okcd	o	1
+IT	left	19	1	22	13	occc	oocd	co	1
+IT	left	19	-1	16	25	cc	osqd		0
+IT	left	20	1	23	14	yqc	oc?	c	1
+IT	left	20	-1	17	26	ykdo	ooo	o	1
+IT	left	21	1	24	15	okcd	oo	o	1
+IT	left	21	-1	18	27	kck	osd		0
+IT	left	22	1	25	16	osqd	cc		0
+IT	left	22	-1	19	28	poo	ooa	o	1
+IT	left	23	1	26	17	ooo	ykdo	o	1
+IT	left	23	-1	20	29	dqeo	oa	o	1
+IT	left	24	1	27	18	osd	kck		0
+IT	left	24	-1	21	13	ycdyo	oocd	cdo	1
+IT	left	25	1	28	19	ooa	poo	o	1
+IT	left	25	-1	22	14	occc	oc?	co	1
+IT	left	26	1	29	20	oa	dqeo	o	1
+IT	left	26	-1	23	15	yqc	oo		0
+IT	left	27	1	13	21	oocd	ycdyo	cdo	1
+IT	left	27	-1	24	16	okcd	cc	c	1
+IT	left	28	1	14	22	oc?	occc	co	1
+IT	left	28	-1	25	17	osqd	ykdo	do	1
+IT	left	29	1	15	23	oo	yqc		0
+IT	left	29	-1	26	18	ooo	kck		0
+IT	right	13	1	16	24	yy	yyes	y	1
+IT	right	13	-1	27	19	nnl	shy		0
+IT	right	14	1	17	25	yyry	ryrr	ry	1
+IT	right	14	-1	28	20	arl	sysr	r	1
+IT	right	15	1	18	26	yyy	syy	y	1
+IT	right	15	-1	29	21	ra	oongy		0
+IT	right	16	1	19	27	shy	nnl		0
+IT	right	16	-1	13	22	lryy	yoyy	y	1
+IT	right	17	1	20	28	sysr	arl	r	1
+IT	right	17	-1	14	23	yyy	yyr	y	1
+IT	right	18	1	21	29	oongy	ra		0
+IT	right	18	-1	15	24	ry	yyes	y	1
+IT	right	19	1	22	13	yoyy	lryy	y	1
+IT	right	19	-1	16	25	yy	ryrr	y	1
+IT	right	20	1	23	14	yyr	yyy	y	1
+IT	right	20	-1	17	26	yyry	syy	y	1
+IT	right	21	1	24	15	yyes	ry	y	1
+IT	right	21	-1	18	27	yyy	nnl		0
+IT	right	22	1	25	16	ryrr	yy	y	1
+IT	right	22	-1	19	28	shy	arl		0
+IT	right	23	1	26	17	syy	yyry	y	1
+IT	right	23	-1	20	29	sysr	ra	r	1
+IT	right	24	1	27	18	nnl	yyy		0
+IT	right	24	-1	21	13	oongy	lryy	y	1
+IT	right	25	1	28	19	arl	shy		0
+IT	right	25	-1	22	14	yoyy	yyy	y	1
+IT	right	26	1	29	20	ra	sysr	r	1
+IT	right	26	-1	23	15	yyr	ry	ry	1
+IT	right	27	1	13	21	lryy	oongy	y	1
+IT	right	27	-1	24	16	yyes	yy	y	1
+IT	right	28	1	14	22	yyy	yoyy	y	1
+IT	right	28	-1	25	17	ryrr	yyry	ry	1
+IT	right	29	1	15	23	ry	yyr	ry	1
+IT	right	29	-1	26	18	syy	yyy	y	1
+IT	all	13	1	16	24	chockhdycheockhy	osheeykeeodychedals	cdehkoy	1
+IT	all	13	-1	27	19	okeeodaiinsiiindairal	pchodaisotchoekaody	adeikos	1
+IT	all	14	1	17	25	ytchoykchochydairoekey	okorsheyqokcheordoiir	cdehikory	1
+IT	all	14	-1	28	20	oksheeodaoraral	dcheeosqokiiiodyeeesoloesdr	dehklors	1
+IT	all	15	1	18	26	kchcseychykoldy	oeeesotechyokeey	cehkosy	1
+IT	all	15	-1	29	21	olararoka	ykoocheodaiinypchegoty	ako	1
+IT	all	16	1	19	27	pchodaisotchoekaody	okeeodaiinsiiindairal	adeikos	1
+IT	all	16	-1	13	22	otorkeolorcheeydary	opcheeychsocheeychedaly	acdehloy	1
+IT	all	17	1	20	28	dcheeosqokiiiodyeeesoloesdr	oksheeodaoraral	dehklors	1
+IT	all	17	-1	14	23	okecheycheody?eoky	ykeeeyqokeeychokeear	cehkoy	1
+IT	all	18	1	21	29	ykoocheodaiinypchegoty	olararoka	ako	1
+IT	all	18	-1	15	24	otechodorodreeey	osheeykeeodychedals	cdehoy	1
+IT	all	19	1	22	13	opcheeychsocheeychedaly	otorkeolorcheeydary	acdehloy	1
+IT	all	19	-1	16	25	chockhdycheockhy	okorsheyqokcheordoiir	cdehkoy	1
+IT	all	20	1	23	14	ykeeeyqokeeychokeear	okecheycheody?eoky	cehkoy	1
+IT	all	20	-1	17	26	ytchoykchochydairoekey	oeeesotechyokeey	cehkoty	1
+IT	all	21	1	24	15	osheeykeeodychedals	otechodorodreeey	cdehoy	1
+IT	all	21	-1	18	27	kchcseychykoldy	okeeodaiinsiiindairal	deklos	1
+IT	all	22	1	25	16	okorsheyqokcheordoiir	chockhdycheockhy	cdehkoy	1
+IT	all	22	-1	19	28	pchodaisotchoekaody	oksheeodaoraral	adehkos	1
+IT	all	23	1	26	17	oeeesotechyokeey	ytchoykchochydairoekey	cehkoty	1
+IT	all	23	-1	20	29	dcheeosqokiiiodyeeesoloesdr	olararoka	klor	1
+IT	all	24	1	27	18	okeeodaiinsiiindairal	kchcseychykoldy	deklos	1
+IT	all	24	-1	21	13	ykoocheodaiinypchegoty	otorkeolorcheeydary	acdehkoty	1
+IT	all	25	1	28	19	oksheeodaoraral	pchodaisotchoekaody	adehkos	1
+IT	all	25	-1	22	14	opcheeychsocheeychedaly	okecheycheody?eoky	cdehoy	1
+IT	all	26	1	29	20	olararoka	dcheeosqokiiiodyeeesoloesdr	klor	1
+IT	all	26	-1	23	15	ykeeeyqokeeychokeear	otechodorodreeey	cehory	1
+IT	all	27	1	13	21	otorkeolorcheeydary	ykoocheodaiinypchegoty	acdehkoty	1
+IT	all	27	-1	24	16	osheeykeeodychedals	chockhdycheockhy	cdehkoy	1
+IT	all	28	1	14	22	okecheycheody?eoky	opcheeychsocheeychedaly	cdehoy	1
+IT	all	28	-1	25	17	okorsheyqokcheordoiir	ytchoykchochydairoekey	cdehikory	1
+IT	all	29	1	15	23	otechodorodreeey	ykeeeyqokeeychokeear	cehory	1
+IT	all	29	-1	26	18	oeeesotechyokeey	kchcseychykoldy	cehkosy	1

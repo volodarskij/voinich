@@ -1,0 +1,14 @@
+test zl 2794 147 36
+forms 6987 d Counter({'aiin': 541, 'ar': 197, 'ain': 150, 'al': 136, 'air': 59, 'am': 49}) end-d Counter({'aiin': 93, 'am': 32, 'al': 28, 'ar': 22, 'ain': 17, 'air': 5})
+horizontal True aiin/am by non-n/n [[65, 12], [22, 5]]
+horizontal False aiin/am by non-n/n [[174, 30], [205, 59]]
+test fine 2794 147 36
+forms 6987 d Counter({'aiin': 541, 'ar': 197, 'ain': 150, 'al': 136, 'air': 59, 'am': 49}) end-d Counter({'aiin': 93, 'am': 32, 'al': 28, 'ar': 22, 'ain': 17, 'air': 5})
+test join 2794 147 36
+forms 6633 d Counter({'aiin': 507, 'ar': 169, 'ain': 136, 'al': 105, 'air': 50, 'am': 41}) end-d Counter({'aiin': 84, 'am': 27, 'al': 26, 'ar': 18, 'ain': 17, 'air': 4})
+horizontal True aiin/am by non-n/n [[65, 12], [22, 5]]
+horizontal False aiin/am by non-n/n [[199, 35], [229, 63]]
+test it 2793 147 36
+forms 7066 d Counter({'aiin': 549, 'ar': 200, 'ain': 147, 'al': 137, 'air': 63, 'am': 53}) end-d Counter({'aiin': 94, 'am': 36, 'al': 30, 'ar': 24, 'ain': 20, 'air': 4})
+horizontal True aiin/am by non-n/n [[79, 12], [31, 5]]
+horizontal False aiin/am by non-n/n [[211, 35], [248, 63]]

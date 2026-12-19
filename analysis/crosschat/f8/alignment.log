@@ -1,0 +1,33 @@
+ZL 143 115 [108, 117, 130] [6, 29, 102]
+ZL 0 108 6
+ZL 1 8 22
+ZL 2 12 72
+ZL 3 15 15
+ZL False 6 detection [0.38 1.  ]
+ZL False 12 detection [0.95 1.  ]
+ZL False 24 detection [1. 1.]
+ZL True 6 detection [0.575 1.   ]
+ZL True 12 detection [0.96 1.  ]
+ZL True 24 detection [1. 1.]
+IT 138 116 [106, 115, 128] [6, 29, 103]
+IT 0 106 6
+IT 1 8 22
+IT 2 12 73
+IT 3 12 15
+IT False 6 detection [0.475 1.   ]
+IT False 12 detection [0.98 1.  ]
+IT False 24 detection [1. 1.]
+IT True 6 detection [0.575 1.   ]
+IT True 12 detection [0.935 1.   ]
+IT True 24 detection [1. 1.]
+ZLjoin 136 114 [103, 112, 125] [6, 29, 101]
+ZLjoin 0 103 6
+ZLjoin 1 8 22
+ZLjoin 2 12 71
+ZLjoin 3 13 15
+ZLjoin False 6 detection [0.62 1.  ]
+ZLjoin False 12 detection [0.99 1.  ]
+ZLjoin False 24 detection [1. 1.]
+ZLjoin True 6 detection [0.625 1.   ]
+ZLjoin True 12 detection [0.96 1.  ]
+ZLjoin True 24 detection [1. 1.]

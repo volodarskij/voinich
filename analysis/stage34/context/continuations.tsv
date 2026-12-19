@@ -1,0 +1,906 @@
+version	where	head	tail	following	prefix	distance	best_in_para	free_distance
+ZL_split	f103r.10@28	daiin	chtyykeescheg	oloainokeolch	0	11	chealokeeyshe	7
+ZL_split	f103r.16@3	shdaiin	chtyykeescheg		0		edyqokeeychck	8
+ZL_split	f103r.23@25	daiin	chtyykeescheg	sheckhylchedy	0	9	alqokeedyshed	9
+ZL_split	f103v.1@8	daiin	chtyykeescheg	okeedaky	0		keeylkeesolqo	8
+ZL_split	f103v.2@13	daiin	chtyykeescheg	sheyqokalshed	0	8	keeylkeesolqo	8
+ZL_split	f103v.7@22	daiin	chtyykeescheg	sheycholcheyo	0	9	cheyoteeylkee	7
+ZL_split	f103v.16@25	daiin	chtyykeescheg	sheekchyokees	0	11	chyokeeshyqol	7
+ZL_split	f103v.19@22	daiin	chtyykeescheg	cheylkeeychal	2	5	cheylkeeychal	5
+ZL_split	f103v.28@11	daiin	chtyykeescheg	checkhyykeeys	2	9	ckhyykeeyshck	6
+ZL_split	f103v.31@19	daiin	chtyykeescheg	chckhysarolai	2	11	cheyqoteychok	7
+ZL_split	f103v.34@11	daiin	chtyykeescheg	sheeyolcheyqo	0	10	sheyykeeyokee	6
+ZL_split	f103v.41@21	daiin	chtyykeescheg	sheylsheylshe	0	9	chdyyteeyshea	5
+ZL_split	f104r.1@7	shedaiin	chtyykeescheg	oteeocheyqopc	0	11	cheedaiincheo	8
+ZL_split	f104r.2@15	cheedaiin	chtyykeescheg	cheodarsaiinc	2	11	aiinoteeochey	8
+ZL_split	f104r.4@43	qodaiin	chtyykeescheg	qodaiinchry	0		aiinoteeochey	8
+ZL_split	f104r.4@44	qodaiin	chtyykeescheg	chry	2		aiinoteeochey	8
+ZL_split	f104r.7@27	odaiin	chtyykeescheg	otchedyqodain	0	12	chdyotainched	7
+ZL_split	f104r.14@22	daiin	chtyykeescheg	choaiinqokech	2	11	aiinolkeechey	8
+ZL_split	f104r.15@33	chodaiin	chtyykeescheg	chodyokarotol	2	10	aiinolkeechey	8
+ZL_split	f104r.15@39	cheodaiin	chtyykeescheg		0		aiinolkeechey	8
+ZL_split	f104r.24@26	daiin	chtyykeescheg	charqotalokec	2	10	chdyokeedallk	7
+ZL_split	f104r.25@39	qodaiin	chtyykeescheg	chckhycheckhd	2	9	chdyokeedallk	7
+ZL_split	f104r.27@8	daiin	chtyykeescheg	arqekeeeyqopa	0	11	hodyyteedyche	7
+ZL_split	f104r.29@27	ysheodaiin	chtyykeescheg	shodyyteedych	0	8	hodyyteedyche	7
+ZL_split	f104r.30@5	lkeodaiin	chtyykeescheg	qokeeolkeeeey	0	11	chechyqokchee	8
+ZL_split	f104r.35@14	chedaiin	chtyykeescheg	qodalcheychol	0	10	cheycholcheol	8
+ZL_split	f104r.44@14	qoeedaiin	chtyykeescheg	qokeeyarcheol	0	10	chdypchedyqok	9
+ZL_split	f104r.45@22	daiin	chtyykeescheg	olcheeolsaiin	0	12	chycheeyqoeed	8
+ZL_split	f104v.1@10	cheodaiin	chtyykeescheg	cheekaindamyc	2	11	chdoiinopchee	8
+ZL_split	f104v.2@13	ychedaiin	chtyykeescheg	qoteedchockhy	0	11	chdoiinopchee	8
+ZL_split	f104v.2@17	ydaiin	chtyykeescheg	qokamdyotarar	0	13	chdoiinopchee	8
+ZL_split	f104v.3@26	odaiin	chtyykeescheg	okeolockheych	0	11	chdoiinopchee	8
+ZL_split	f104v.3@32	oeedaiin	chtyykeescheg	ol	0		chdoiinopchee	8
+ZL_split	f104v.4@36	chedaiin	chtyykeescheg	chokarqotolqo	2	11	chdoiinopchee	8
+ZL_split	f104v.9@20	chedaiin	chtyykeescheg	qotarchedyqot	0	11	airykeedychot	8
+ZL_split	f104v.11@44	daiin	chtyykeescheg		0		airykeedychot	8
+ZL_split	f104v.23@17	qodaiin	chtyykeescheg	chodaiinchckh	2	10	chockhedyched	7
+ZL_split	f104v.23@18	chodaiin	chtyykeescheg	chckhdydairar	2	11	chockhedyched	7
+ZL_split	f104v.24@31	chedaiin	chtyykeescheg	otorqokararyd	0	13	eyqoykeeylche	7
+ZL_split	f104v.25@38	qokedaiin	chtyykeescheg	archcthydaiin	0	12	chockhedyched	7
+ZL_split	f104v.25@41	daiin	chtyykeescheg	cheeysairolai	2	10	chockhedyched	7
+ZL_split	f104v.26@49	qodaiin	chtyykeescheg	chodarchochs	2		chockhedyched	7
+ZL_split	f104v.28@19	daiin	chtyykeescheg	chodyqodaiinc	2	10	cheeyqokeechy	7
+ZL_split	f104v.28@21	qodaiin	chtyykeescheg	cheody	2		cheeyqokeechy	7
+ZL_split	f104v.29@2	shodaiin	chtyykeescheg	qokeeycheokch	0	10	chdylcheolche	7
+ZL_split	f104v.36@16	qokcheodaiin	chtyykeescheg		0		sheedyqotched	9
+ZL_split	f104v.44@34	daiin	chtyykeescheg	ycheeocheyoke	0	10	cheyokeeeyqok	7
+ZL_split	f105r.4@39	odaiin	chtyykeescheg	okareeeodaiin	0	12	chdyqodorches	7
+ZL_split	f105r.4@41	eeeodaiin	chtyykeescheg	yteeyochedy	0		chdyqodorches	7
+ZL_split	f105r.5@48	daiin	chtyykeescheg	yteedyyteeeod	0	11	chdyqodorches	7
+ZL_split	f105r.15@23	daiin	chtyykeescheg	aralyteodyote	0	11	hyoekeodycheo	8
+ZL_split	f105r.17@9	daiin	chtyykeescheg	okedy	0		chedyokeeeych	7
+ZL_split	f105r.18@14	daiin	chtyykeescheg	alchedyokeeey	0	9	chedyokeeeych	7
+ZL_split	f105r.18@18	chdaiin	chtyykeescheg	otedycheotyot	0	11	chdydsecheyot	8
+ZL_split	f105r.19@32	odaiin	chtyykeescheg	aiiralsaiinch	0	13	chedyokeeeych	7
+ZL_split	f105r.24@12	daiin	chtyykeescheg	damdeeedycheo	0	9	cheodkedyched	6
+ZL_split	f105r.28@8	odaiin	chtyykeescheg	aiiropairkech	0	13	chedyoeesolke	7
+ZL_split	f105r.29@21	odaiin	chtyykeescheg	ypchedyytamol	0	12	chedyoeesolke	7
+ZL_split	f105r.32@16	daiin	chtyykeescheg	qkairolkcheyd	0	11	chokyycheochy	7
+ZL_split	f105r.34@40	odaiin	chtyykeescheg	yklaloeesalar	0	10	chokyycheochy	7
+ZL_split	f105r.36@14	otedaiin	chtyykeescheg	otarolchedyte	0	12	chedytedqotar	9
+ZL_split	f105r.37@25	chedaiin	chtyykeescheg	otairotaly	0		chedytedqotar	9
+ZL_split	f105v.1@6	opchedaiin	chtyykeescheg	dairodyypched	0	10	arolkeeolched	8
+ZL_split	f105v.2@13	qodaiin	chtyykeescheg	oteodairorchk	0	12	arolkeeolched	8
+ZL_split	f105v.3@23	qoedaiin	chtyykeescheg	ytoiinokairqo	0	13	arolkeeolched	8
+ZL_split	f105v.4@40	chedaiin	chtyykeescheg		0		chedoteedyqot	9
+ZL_split	f105v.5@3	daiin	chtyykeescheg	chedydaiinoka	2	10	chedalqopchdy	9
+ZL_split	f105v.5@5	daiin	chtyykeescheg	okaildyopched	0	10	chdydaiinched	7
+ZL_split	f105v.5@7	opchedaiin	chtyykeescheg		0		chdydaiinched	7
+ZL_split	f105v.9@15	daiin	chtyykeescheg	okairyotchedy	0	11	amykeeykycheo	8
+ZL_split	f105v.9@20	daiin	chtyykeescheg	orrail	0		amykeeykycheo	8
+ZL_split	f105v.14@1	pchedaiin	chtyykeescheg	chckhdyqokaii	2	11	chdorkalchedy	8
+ZL_split	f105v.15@21	daiin	chtyykeescheg	oraiinrdaiinc	0	13	chdorkalchedy	8
+ZL_split	f105v.16@24	daiin	chtyykeescheg	cheeydalchlok	2	9	chdorkalchedy	8
+ZL_split	f105v.16@33	chodaiin	chtyykeescheg	otaiinopaiimo	0	13	chdorkalchedy	8
+ZL_split	f105v.18@2	chedaiin	chtyykeescheg	okaiincholkal	0	13	eeylkaiirchee	9
+ZL_split	f105v.21@17	daiin	chtyykeescheg	qoekeeykeodyq	0	12	cheodaiinched	8
+ZL_split	f105v.22@23	daiin	chtyykeescheg	cheodaiinched	2	8	cheodaiinched	8
+ZL_split	f105v.22@24	cheodaiin	chtyykeescheg	chedalairokai	2	11	chdychedainot	9
+ZL_split	f105v.23@7	qopdaiin	chtyykeescheg		0		heollkolfched	9
+ZL_split	f105v.24@15	daiin	chtyykeescheg	ckheollkolfch	1	10	heollkolfched	9
+ZL_split	f105v.27@30	daiin	chtyykeescheg	oteedykolkair	0	12	chedyqotoroee	9
+ZL_split	f105v.29@10	daiin	chtyykeescheg	opairamdchedy	0	11	chedycheeyqok	9
+ZL_split	f105v.31@32	daiin	chtyykeescheg		0		chedycheeyqok	9
+ZL_split	f105v.32@2	keeodaiin	chtyykeescheg	qoairaraiphhe	0	12	chdysheeeyoka	8
+ZL_split	f105v.34@25	daiin	chtyykeescheg	chsdqokeeeyda	2	9	chdysheeeyoka	8
+ZL_split	f105v.34@31	chedaiin	chtyykeescheg	olkallkldaind	0	13	chdysheeeyoka	8
+ZL_split	f105v.35@41	odaiin	chtyykeescheg	chedyotaiinal	2	10	chdysheeeyoka	8
+ZL_split	f105v.36@55	chdaiin	chtyykeescheg	ockhhyysheyck	0	9	chdysheeeyoka	8
+ZL_split	f106r.16@18	daiin	chtyykeescheg	chedarokolota	2	11	chorsholtched	8
+ZL_split	f106r.37@11	tchodaiin	chtyykeescheg	tcheodlchy	0		hdyotaiinshed	10
+ZL_split	f106r.38@1	pshodaiin	chtyykeescheg	opchyshoteeod	0	12	cheyyteeyshol	6
+ZL_split	f106r.43@13	daiin	chtyykeescheg	otedyqokainok	0	12	cheedylolyche	8
+ZL_split	f106r.46@43	sotchdaiin	chtyykeescheg	shodaiinotedy	0	12	cheedylolyche	8
+ZL_split	f106r.46@44	shodaiin	chtyykeescheg	otedyqokeedyq	0	11	cheedylolyche	8
+ZL_split	f106v.1@4	oteodaiin	chtyykeescheg	chopchyotairk	2	11	chcthyokainch	8
+ZL_split	f106v.2@12	daiin	chtyykeescheg	alsheeodarych	0	12	chcthyokainch	8
+ZL_split	f106v.3@25	yshedaiin	chtyykeescheg	shckhycheokch	0	10	chcthyokainch	8
+ZL_split	f106v.6@13	daiin	chtyykeescheg	shodykchedysh	0	10	chedyopchedqo	9
+ZL_split	f106v.9@1	tshodaiin	chtyykeescheg	sholkairorain	0	12	amysheodycheo	9
+ZL_split	f106v.10@14	qodaiin	chtyykeescheg	ytainychdyolt	0	13	amysheodycheo	9
+ZL_split	f106v.17@24	qodaiin	chtyykeescheg	chodal	2		chdyqotarshed	8
+ZL_split	f106v.21@13	lchdaiin	chtyykeescheg	osaiinokalshe	0	11	cheolkaiinche	8
+ZL_split	f106v.24@27	chdaiin	chtyykeescheg	chdalairodlch	2	11	chdycholchedy	8
+ZL_split	f106v.27@13	odaiin	chtyykeescheg	sheotalshoorq	0	12	chedyksharcho	8
+ZL_split	f106v.32@10	ypodaiin	chtyykeescheg	saramchoaiino	0	13	cheyolaiinche	8
+ZL_split	f106v.34@1	pchodaiin	chtyykeescheg	kcheeoralkysh	0	12	chedyshdykche	8
+ZL_split	f106v.37@6	qodaiin	chtyykeescheg	shcphoorshedy	0	10	chedyodrokche	8
+ZL_split	f106v.42@6	okedaiin	chtyykeescheg	otedyodaiinch	0	12	chedyokeeeych	7
+ZL_split	f106v.42@8	odaiin	chtyykeescheg	chdychykeedyl	2	8	chedyokeeeych	7
+ZL_split	f107r.6@28	chedaiin	chtyykeescheg		0		chedychokched	7
+ZL_split	f107r.10@29	cheedaiin	chtyykeescheg	cheysairalomc	2	10	chdykchedyche	7
+ZL_split	f107r.13@7	pshedaiin	chtyykeescheg	otodalshedyot	0	12	cheolqeeoyshe	8
+ZL_split	f107r.19@22	cheodaiin	chtyykeescheg	aldytcheolkch	0	11	cheeodyokeeey	9
+ZL_split	f107r.22@15	daiin	chtyykeescheg	qotalallshedy	0	10	aiinokeeolkai	10
+ZL_split	f107r.23@23	chodaiin	chtyykeescheg	sharchodaiin	0		aiinokeeolkai	10
+ZL_split	f107r.23@25	chodaiin	chtyykeescheg		0		aiinokeeolkai	10
+ZL_split	f107r.31@11	daiin	chtyykeescheg	sheolchdyokai	0	12	chdyokaiinshe	8
+ZL_split	f107r.35@12	daiin	chtyykeescheg	shllkeeollche	0	8	cheorkeeychai	6
+ZL_split	f107r.43@14	daiin	chtyykeescheg	sheodyykchedy	0	9	chyokeeytaina	8
+ZL_split	f107r.46@14	qodaiin	chtyykeescheg	qokaiinolcheo	0	10	cheeylolloeey	9
+ZL_split	f107v.2@12	daiin	chtyykeescheg	dckhyoldaiinc	0	12	chodyotalchee	7
+ZL_split	f107v.2@15	daiin	chtyykeescheg	chkalqokedyot	2	11	chodyotalchee	7
+ZL_split	f107v.5@7	tedaiin	chtyykeescheg	opchedyqopchd	0	10	aldytaiincheo	9
+ZL_split	f107v.10@22	shodaiin	chtyykeescheg	sheyqokairqok	0	11	cheolkainqoka	10
+ZL_split	f107v.14@32	daiin	chtyykeescheg	shaiinokaiinq	0	12	fhyqokeeylche	7
+ZL_split	f107v.33@12	qodaiin	chtyykeescheg	odainaiinokai	0	13	cheylkchylche	7
+ZL_split	f107v.39@28	odaiin	chtyykeescheg	okaiinychokee	0	12	cheyqokcheyqo	9
+ZL_split	f107v.47@28	daiin	chtyykeescheg	yokeeyodainot	0	12	cheyqokeeyych	7
+ZL_split	f108r.4@33	ychedaiin	chtyykeescheg	shkychdyoteeo	0	10	chetyokeeolyo	7
+ZL_split	f108r.10@32	qokeeodaiin	chtyykeescheg	okeytyody	0		eolykeedychek	7
+ZL_split	f108r.13@61	odaiin	chtyykeescheg		0		eolykeedychek	7
+ZL_split	f108r.16@26	daiin	chtyykeescheg	daldaiin	0		cheyqokeeyche	5
+ZL_split	f108r.16@28	daiin	chtyykeescheg		0		cheyqokeeyche	5
+ZL_split	f108r.17@2	okedaiin	chtyykeescheg	chedyqokeedok	2	9	cheyqokeedych	7
+ZL_split	f108r.18@13	daiin	chtyykeescheg	ykchedyqokolc	0	12	cheyqokeedych	7
+ZL_split	f108r.41@29	daiin	chtyykeescheg	chedykeedalas	2	7	cheykeeedchol	6
+ZL_split	f108v.2@13	daiin	chtyykeescheg	shalqokedy	0		edylkeedyched	7
+ZL_split	f108v.7@1	pchedaiin	chtyykeescheg	okedyotedallk	0	11	chedylkeedych	7
+ZL_split	f108v.10@36	leedaiin	chtyykeescheg	shckhaiinokea	0	11	chedylkeedych	7
+ZL_split	f108v.13@13	daiin	chtyykeescheg	cheolqokeeyqo	2	10	ckhyakeysheey	7
+ZL_split	f108v.20@4	lotedaiin	chtyykeescheg	otedyopchedai	0	11	chekeekcheckh	7
+ZL_split	f108v.20@6	opchedaiin	chtyykeescheg	otshedyqoteyr	0	12	chekeekcheckh	7
+ZL_split	f108v.21@12	daiin	chtyykeescheg	shololkeeeylk	0	10	chekeekcheckh	7
+ZL_split	f108v.22@24	daiin	chtyykeescheg	sheysheeydain	0	9	chekeekcheckh	7
+ZL_split	f108v.23@40	daiin	chtyykeescheg	checthalcheek	2	9	chekeekcheckh	7
+ZL_split	f108v.24@47	daiin	chtyykeescheg	chekeekcheckh	2	7	chekeekcheckh	7
+ZL_split	f108v.24@55	daiin	chtyykeescheg	tcharokeedaii	0	9	chekeekcheckh	7
+ZL_split	f108v.24@57	okeedaiin	chtyykeescheg	oramsheeoloke	0	11	chekeekcheckh	7
+ZL_split	f108v.30@1	polshedaiin	chtyykeescheg	qokeoykeolcho	0	9	cheolkeedyche	6
+ZL_split	f108v.35@57	daiin	chtyykeescheg	chedylchedysh	2	10	cheolkeedyche	6
+ZL_split	f108v.36@67	daiin	chtyykeescheg	shechyqokedyq	0	12	cheolkeedyche	6
+ZL_split	f108v.39@109	chedaiin	chtyykeescheg	oteeychedyrld	0	11	cheolkeedyche	6
+ZL_split	f108v.40@113	daiin	chtyykeescheg	sheealqokeedy	0	12	cheolkeedyche	6
+ZL_split	f108v.52@254	daiin	chtyykeescheg	okeeyqokeeyol	0	11	cheolkeedyche	6
+ZL_split	f111r.2@12	daiin	chtyykeescheg	sheekyokeeyok	0	10	chepchedychet	7
+ZL_split	f111r.4@38	daiin	chtyykeescheg	okedalchedyqo	0	12	chepchedychet	7
+ZL_split	f111r.8@27	daiin	chtyykeescheg	ochedaindaiin	0	12	cheyokeeochra	5
+ZL_split	f111r.8@30	daiin	chtyykeescheg	cheedyqokeeyq	2	10	cheyokeeochra	5
+ZL_split	f111r.10@50	ykeedaiin	chtyykeescheg	shekainshedyq	0	11	cheyokeeochra	5
+ZL_split	f111r.11@66	oteedaiin	chtyykeescheg	sheedyaraikhy	0	11	cheyokeeochra	5
+ZL_split	f111r.11@72	daiin	chtyykeescheg	daramdsheeoqo	0	13	cheyokeeochra	5
+ZL_split	f111r.13@98	cheodaiin	chtyykeescheg	dchedaroteeyl	0	12	cheyokeeochra	5
+ZL_split	f111r.15@118	daiin	chtyykeescheg	oteolotedarta	0	12	cheyokeeochra	5
+ZL_split	f111r.18@146	daiin	chtyykeescheg	shectheyoteod	0	11	cheyokeeochra	5
+ZL_split	f111r.21@184	daiin	chtyykeescheg	okarainteeyot	0	13	cheyokeeochra	5
+ZL_split	f111r.25@253	odaiin	chtyykeescheg	chodysoaiinsh	2	10	cheyokeeochra	5
+ZL_split	f111r.26@257	oteodaiin	chtyykeescheg	chedyotedarai	2	9	cheyokeeochra	5
+ZL_split	f111r.26@266	qoteedaiin	chtyykeescheg	darsheodqokee	0	12	cheyokeeochra	5
+ZL_split	f111r.27@275	daiin	chtyykeescheg	chedarchedyte	2	10	cheyokeeochra	5
+ZL_split	f111r.38@27	daiin	chtyykeescheg	alokeeykeched	0	9	chdyokechedyc	7
+ZL_split	f111r.41@67	daiin	chtyykeescheg	otaralqokeol	0		chdyokechedyc	7
+ZL_split	f111v.4@34	daiin	chtyykeescheg	cheychokedair	2	10	cheolkedychet	6
+ZL_split	f111v.6@67	oteedaiin	chtyykeescheg	asalkeedymqok	0	11	cheolkedychet	6
+ZL_split	f111v.18@210	qoeedaiin	chtyykeescheg	okain	0		cheolkedychet	6
+ZL_split	f111v.23@279	daiin	chtyykeescheg	lamcheodainqo	0	13	cheolkedychet	6
+ZL_split	f111v.43@68	daiin	chtyykeescheg	sheekychokeal	0	11	chdyykeeeylka	6
+ZL_split	f112v.5@43	daiin	chtyykeescheg	otalchearoked	0	11	edyokaiinchee	9
+ZL_split	f112v.12@11	daiin	chtyykeescheg	alolkeedainot	0	11	ainqokeedyche	8
+ZL_split	f112v.13@24	daiin	chtyykeescheg	chedalchedyqo	2	11	ainqokeedyche	8
+ZL_split	f112v.14@34	chedaiin	chtyykeescheg		0		chedydaiinche	8
+ZL_split	f112v.17@19	daiin	chtyykeescheg		0		chykeedychdai	7
+ZL_split	f112v.17@24	chdaiin	chtyykeescheg	cheedyqokaino	2	11	cheyqokeedyqo	8
+ZL_split	f112v.23@6	cheedaiin	chtyykeescheg	sheedyqokeedy	0	11	checkheycheck	7
+ZL_split	f112v.24@17	cheedaiin	chtyykeescheg	cheedypchdaii	2	11	checkheycheck	7
+ZL_split	f112v.25@19	pchdaiin	chtyykeescheg	shedyotaiinch	0	11	checkheycheck	7
+ZL_split	f112v.33@17	chedaiin	chtyykeescheg	okeeedyotaiin	0	13	aiinokeesched	6
+ZL_split	f112v.34@23	chedaiin	chtyykeescheg	checkhylkeedy	2	10	aiinokeesched	6
+ZL_split	f112v.37@16	qokedaiin	chtyykeescheg	arqokaiinchol	0	11	chdyqokeedych	7
+ZL_split	f112v.40@16	daiin	chtyykeescheg	cheolorokainc	2	11	ckhycheolchal	8
+ZL_split	f112v.40@20	daiin	chtyykeescheg	ykeedancheckh	0	10	chydaiincheol	8
+ZL_split	f113r.1@5	qopchedaiin	chtyykeescheg	oteeyotylkchy	0	11	orlalkeeosche	7
+ZL_split	f113r.9@18	cheodaiin	chtyykeescheg		0		cheyqokarchos	8
+ZL_split	f113r.10@8	sheodaiin	chtyykeescheg	qoteoarotamot	0	12	cheyokecheeyc	7
+ZL_split	f113r.11@13	daiin	chtyykeescheg	cholcheyokech	2	10	cheyokecheeyc	7
+ZL_split	f113r.12@33	chodaiin	chtyykeescheg	otamchosaiin	0		cheyokecheeyc	7
+ZL_split	f113r.17@18	chedaiin	chtyykeescheg	qokychokainch	0	11	chedyyhalchee	7
+ZL_split	f113r.22@2	sheeodaiin	chtyykeescheg	chkaiinotchod	2	9	chckheylkchey	8
+ZL_split	f113r.25@5	kchdaiin	chtyykeescheg	chpchshdyrair	2	11	charlkeeodyot	8
+ZL_split	f113r.28@19	daiin	chtyykeescheg	cheeeorainota	2	11	cholkaiincheo	8
+ZL_split	f113r.32@25	shodaiin	chtyykeescheg	shkaiinchctha	0	11	otalykeeorche	7
+ZL_split	f113r.34@2	lshdaiin	chtyykeescheg	otshsaiinshoc	0	12	aindcheeysheo	9
+ZL_split	f113r.38@11	daiin	chtyykeescheg	sheorqoteeyda	0	12	chdypcheodyop	9
+ZL_split	f113r.38@14	daiin	chtyykeescheg	okchedy	0		chdypcheodyop	9
+ZL_split	f113r.39@6	kcheodaiin	chtyykeescheg	porshedqopoee	0	12	cheyokainshee	7
+ZL_split	f113r.42@1	pcheodaiin	chtyykeescheg	sholkeechyara	0	9	cheylkaramche	7
+ZL_split	f113v.5@15	otodaiin	chtyykeescheg	qokeeyrcheeyq	0	10	chedyqokechyo	8
+ZL_split	f113v.15@30	otcheedaiin	chtyykeescheg	oltchdy	0		chllkeeylkaii	9
+ZL_split	f113v.16@38	daiin	chtyykeescheg	chllkeeylkaii	2	9	chllkeeylkaii	9
+ZL_split	f113v.19@11	daiin	chtyykeescheg	qokeeodyqokar	0	13	cheylkylkches	6
+ZL_split	f113v.34@11	daiin	chtyykeescheg	cheaiinokchey	2	8	chckheycheara	8
+ZL_split	f113v.37@19	daiin	chtyykeescheg		0		chedytsholtea	9
+ZL_split	f113v.44@26	daiin	chtyykeescheg	chealotainoka	2	11	cheolkeeylkee	7
+ZL_split	f114r.4@2	opchedaiin	chtyykeescheg	ypchedyodalyc	0	12	chdyqoeedyokc	8
+ZL_split	f114r.5@15	daiin	chtyykeescheg		0		chdyqoeedyokc	8
+ZL_split	f114r.6@27	daiin	chtyykeescheg	ykeedyokeeedy	0	11	chdyqoeedyokc	8
+ZL_split	f114r.6@31	chdaiin	chtyykeescheg	ykardarycheol	0	11	chdyqoeedyokc	8
+ZL_split	f114r.7@39	qodaiin	chtyykeescheg	okchedaiincha	0	11	chdyqoeedyokc	8
+ZL_split	f114r.7@40	okchedaiin	chtyykeescheg	chain	2		chdyqoeedyokc	8
+ZL_split	f114r.8@4	qokeedaiin	chtyykeescheg	otairarokched	0	10	cheydamokched	7
+ZL_split	f114r.9@12	qodaiin	chtyykeescheg	daiincheykald	0	12	cheydamokched	7
+ZL_split	f114r.9@13	daiin	chtyykeescheg	cheykaldodych	2	10	cheydamokched	7
+ZL_split	f114r.9@20	daiin	chtyykeescheg	daroaroroldqo	0	13	cheydamokched	7
+ZL_split	f114r.10@24	chdodaiin	chtyykeescheg	qoedeeychdaii	0	11	cheydamokched	7
+ZL_split	f114r.10@26	chdaiin	chtyykeescheg	chedalos	2		cheydamokched	7
+ZL_split	f114r.11@3	qoedaiin	chtyykeescheg	dolorshedyqok	0	12	tedyykeeeyteo	7
+ZL_split	f114r.13@25	daiin	chtyykeescheg	octhdy	0		tedyykeeeyteo	7
+ZL_split	f114r.14@8	opdaiin	chtyykeescheg	opdairodyopda	0	13	chedyqokchedy	8
+ZL_split	f114r.17@43	qokeeodaiin	chtyykeescheg	daiinoetedaka	0	12	chedyqokchedy	8
+ZL_split	f114r.17@44	daiin	chtyykeescheg	oetedakaiinot	0	12	chedyqokchedy	8
+ZL_split	f114r.18@55	qodaiin	chtyykeescheg	daildain	0		chedyqokchedy	8
+ZL_split	f114r.19@7	daiin	chtyykeescheg	ofchedaiincho	0	11	arotysairched	9
+ZL_split	f114r.19@8	ofchedaiin	chtyykeescheg	chodaiinopair	2	11	arotysairched	9
+ZL_split	f114r.19@9	chodaiin	chtyykeescheg	opairdarotysa	0	13	arotysairched	9
+ZL_split	f114r.20@14	chedaiin	chtyykeescheg	dalchdydaiidy	0	13	chdydchedydol	9
+ZL_split	f114r.20@18	chedaiin	chtyykeescheg	oteedyqotedai	0	13	arotysairched	9
+ZL_split	f114r.22@2	shodaiin	chtyykeescheg	dairkchedyqop	0	12	chdyrodeedyqc	9
+ZL_split	f114r.22@7	pdaiin	chtyykeescheg	qokairolchdyr	0	12	chdyrodeedyqc	9
+ZL_split	f114r.23@16	qokedaiin	chtyykeescheg	oeainalsainch	0	13	chdyrodeedyqc	9
+ZL_split	f114r.24@1	tchedaiin	chtyykeescheg	oldalchorchpc	0	11	cheyqokeedych	7
+ZL_split	f114r.25@19	qokodaiin	chtyykeescheg	cheeykaisaiyo	2	8	cheyqokeedych	7
+ZL_split	f114r.26@28	ycheeodaiin	chtyykeescheg	olkaiirqokaii	0	13	cheyqokeedych	7
+ZL_split	f114r.26@31	chodaiin	chtyykeescheg	okarolkaiinok	0	13	cheyqokeedych	7
+ZL_split	f114r.27@39	daiin	chtyykeescheg	sheedyqodaiin	0	12	cheyqokeedych	7
+ZL_split	f114r.27@41	qodaiin	chtyykeescheg	ksamchodalolc	0	13	cheyqokeedych	7
+ZL_split	f114r.28@6	opdaiin	chtyykeescheg	otoldairchdyt	0	11	eedykeedychee	7
+ZL_split	f114r.30@31	oeedaiin	chtyykeescheg	qoaiinykedyok	0	12	eedykeedychee	7
+ZL_split	f114r.32@1	tcheodaiin	chtyykeescheg	chaiinqokaiin	2	11	aiinykarchdar	10
+ZL_split	f114r.33@11	daiin	chtyykeescheg	oteedaiinsaii	0	13	cheodaiinchai	9
+ZL_split	f114r.33@18	odaiin	chtyykeescheg	chedal	2		cheodaiinchai	9
+ZL_split	f114r.36@18	ykeodaiin	chtyykeescheg	qoeedaiinqoka	0	13	chedlkedokchd	8
+ZL_split	f114r.36@19	qoeedaiin	chtyykeescheg	qokalsainotch	0	13	chedlkedokchd	8
+ZL_split	f114r.39@1	todaiin	chtyykeescheg	cheoltchedaii	2	11	charyteedyqot	8
+ZL_split	f114r.39@2	cheoltchedaiin	chtyykeescheg	daiinokarqoee	0	12	charyteedyqot	8
+ZL_split	f114r.39@3	daiin	chtyykeescheg	okarqoeedain	0		charyteedyqot	8
+ZL_split	f114r.40@12	qoedaiin	chtyykeescheg	qokchedyteedy	0	11	charyteedyqot	8
+ZL_split	f114r.41@21	daiin	chtyykeescheg	sheodyqotyche	0	9	charyteedyqot	8
+ZL_split	f114r.42@3	qodaiin	chtyykeescheg	otaiinqotarqo	0	13	chdyqotarcheo	7
+ZL_split	f114r.43@12	qoodaiin	chtyykeescheg	daiiralchedal	0	12	chdyqotarcheo	7
+ZL_split	f114r.44@22	ydaiin	chtyykeescheg	chedyqoalchee	2	7	chdyqotarcheo	7
+ZL_split	f114r.45@36	chodaiin	chtyykeescheg	otainchdarche	0	11	chdyqotarcheo	7
+ZL_split	f114v.1@10	daiin	chtyykeescheg	dshedalqoteod	0	13	chddolqotched	8
+ZL_split	f114v.3@32	lchdaiin	chtyykeescheg	dalqokedycheo	0	8	chddolqotched	8
+ZL_split	f114v.4@41	daiin	chtyykeescheg	chedaiinokych	2	11	chddolqotched	8
+ZL_split	f114v.4@42	chedaiin	chtyykeescheg	okychedyqokee	0	11	chddolqotched	8
+ZL_split	f114v.7@18	chedaiin	chtyykeescheg	shodchokchedy	0	10	airyytedshedy	8
+ZL_split	f114v.8@4	chdaiin	chtyykeescheg	qokedychedain	0	11	chedyolkeesch	6
+ZL_split	f114v.10@22	chedaiin	chtyykeescheg	qotaiinolched	0	9	iinqokedyched	8
+ZL_split	f114v.10@24	olchedaiin	chtyykeescheg	chedaindainch	2	11	chedyolkeesch	6
+ZL_split	f114v.11@5	tedaiin	chtyykeescheg	chepchedotols	2	10	chctychedalda	9
+ZL_split	f114v.12@15	daiin	chtyykeescheg	ytarotchedyqo	0	12	chdyqotedyted	8
+ZL_split	f114v.16@27	chdaiin	chtyykeescheg	chdalqokaiinc	2	11	chedyqoolchey	7
+ZL_split	f114v.20@6	daiin	chtyykeescheg	qofchdarchdor	0	12	chodyqokolshe	8
+ZL_split	f114v.21@14	chdaiin	chtyykeescheg	qokedyotcheod	0	11	chodyqokolshe	8
+ZL_split	f114v.21@16	otcheodaiin	chtyykeescheg	qokchdyotedal	0	12	chodyqokolshe	8
+ZL_split	f114v.35@26	chodaiin	chtyykeescheg	olkaim	0		cthysoteycheo	7
+ZL_split	f114v.38@24	okedaiin	chtyykeescheg	otaiinqotchey	0	10	inotameeocheo	8
+ZL_split	f114v.39@36	daiin	chtyykeescheg	okaiinchotyod	0	13	inotameeocheo	8
+ZL_split	f114v.39@39	odaiin	chtyykeescheg	otameeocheoy	0		cheeyolcheoda	9
+ZL_split	f114v.40@49	daiin	chtyykeescheg	oteeyteeedydm	0	10	inotameeocheo	8
+ZL_split	f115r.9@15	dchedaiin	chtyykeescheg	qoteeedyqokee	0	11	orarcheorcheo	9
+ZL_split	f115r.10@6	chedaiin	chtyykeescheg	dairqotchedyq	0	12	chedycholched	7
+ZL_split	f115r.11@11	daiin	chtyykeescheg	chedycholched	2	7	chedycholched	7
+ZL_split	f115r.12@24	qokeedaiin	chtyykeescheg	qokechdyqodai	0	13	chedycholched	7
+ZL_split	f115r.12@26	qodaiin	chtyykeescheg	orcholorochey	0	10	chedycholched	7
+ZL_split	f115r.17@50	daiin	chtyykeescheg	daiincheocthy	0	11	cheyokeedainc	7
+ZL_split	f115r.17@51	daiin	chtyykeescheg	cheocthydolke	2	11	cheyokeedainc	7
+ZL_split	f115r.21@31	rodaiin	chtyykeescheg	cheockhyoeeod	2	10	chedyramlcheo	7
+ZL_split	f115r.31@26	daiin	chtyykeescheg	qopol	0		chetylaiinche	7
+ZL_split	f115r.35@10	odaiin	chtyykeescheg	chcphydydaiin	2	11	cheeyqoekchod	7
+ZL_split	f115r.36@13	daiin	chtyykeescheg	cheeyqoekchod	2	7	cheeyqoekchod	7
+ZL_split	f115r.38@20	daiin	chtyykeescheg	shedyqotyyche	0	9	cheykeeyqodai	8
+ZL_split	f115v.2@17	chodaiin	chtyykeescheg	qokchdychdaro	0	13	inomykeeochod	7
+ZL_split	f115v.6@2	odaiin	chtyykeescheg	chcphyqokchda	2	9	cheoorolkched	8
+ZL_split	f115v.9@12	chdaiin	chtyykeescheg	chotaincholke	2	10	chedyoteeoche	6
+ZL_split	f115v.11@3	chodaiin	chtyykeescheg	chkolchkcholq	2	10	chedylkchedys	9
+ZL_split	f115v.14@21	ldaiin	chtyykeescheg	saiincholqota	0	13	cheykeeylchor	6
+ZL_split	f115v.30@13	ycheedaiin	chtyykeescheg	olchlorlkched	0	10	sheysheotshed	8
+ZL_split	f115v.31@8	rodaiin	chtyykeescheg	opchepyshokch	0	10	chedyokarched	7
+ZL_split	f115v.32@19	teeodaiin	chtyykeescheg	ychedalqotchy	0	10	chedyokarched	7
+ZL_split	f115v.45@39	chedaiin	chtyykeescheg	chodyqokaiind	2	10	chdylkshedyqo	9
+ZL_split	f116r.15@6	daiin	chtyykeescheg	okeedyqokydar	0	13	cheyqokeeyoke	7
+ZL_split	f116r.27@115	daiin	chtyykeescheg	cheyqokeylshe	2	7	cheylkeeyshea	5
+ZL_split	f116r.38@82	daiin	chtyykeescheg	qokeeylsheyqo	0	11	cheyqokylshed	7
+ZL_join	f103r.10@26	daiin	chtyykeescheg	oloainokeolch	0	11	chealokeeyshe	7
+ZL_join	f103r.16@3	shdaiin	chtyykeescheg		0		edyqokeeychck	8
+ZL_join	f103r.23@25	daiin	chtyykeescheg	sheckhylchedy	0	9	alqokeedyshed	9
+ZL_join	f103v.1@7	daiin	chtyykeescheg	okeedaky	0		keeylkeesolqo	8
+ZL_join	f103v.2@12	daiin	chtyykeescheg	sheyqokalshed	0	8	keeylkeesolqo	8
+ZL_join	f103v.7@22	daiin	chtyykeescheg	sheycholcheyo	0	9	cheyoteeylkee	7
+ZL_join	f103v.16@23	daiin	chtyykeescheg	sheekchyokees	0	11	chyokeeshyqol	7
+ZL_join	f103v.19@21	daiin	chtyykeescheg	cheylkeeychal	2	5	cheylkeeychal	5
+ZL_join	f103v.28@11	daiin	chtyykeescheg	checkhyykeeys	2	9	ckhyykeeyshck	6
+ZL_join	f103v.31@18	daiin	chtyykeescheg	chckhysarolai	2	11	cheyqoteychok	7
+ZL_join	f103v.34@11	daiin	chtyykeescheg	sheeyolcheyqo	0	10	sheyykeeyokee	6
+ZL_join	f103v.41@20	daiin	chtyykeescheg	sheylsheylshe	0	9	chdyyteeyshea	5
+ZL_join	f104r.1@7	shedaiin	chtyykeescheg	oteeocheyqopc	0	11	cheedaiincheo	8
+ZL_join	f104r.2@14	cheedaiin	chtyykeescheg	cheodarsaiinc	2	11	aiinoteeochey	8
+ZL_join	f104r.4@38	qodaiin	chtyykeescheg	qodaiinchry	0		aiinoteeochey	8
+ZL_join	f104r.4@39	qodaiin	chtyykeescheg	chry	2		aiinoteeochey	8
+ZL_join	f104r.7@26	odaiin	chtyykeescheg	otchedyqodain	0	12	chdyotainched	7
+ZL_join	f104r.14@20	daiin	chtyykeescheg	choaiinqokech	2	11	aiinolkeechey	8
+ZL_join	f104r.15@30	chodaiin	chtyykeescheg	chodyokarotol	2	10	aiinolkeechey	8
+ZL_join	f104r.15@36	cheodaiin	chtyykeescheg		0		aiinolkeechey	8
+ZL_join	f104r.24@24	daiin	chtyykeescheg	charqotalokec	2	10	chdyokeedallk	7
+ZL_join	f104r.25@36	qodaiin	chtyykeescheg	chckhycheckhd	2	9	chdyokeedallk	7
+ZL_join	f104r.27@8	daiin	chtyykeescheg	arqekeeeyqopa	0	11	hodyyteedyche	7
+ZL_join	f104r.29@24	ysheodaiin	chtyykeescheg	shodyyteedych	0	8	hodyyteedyche	7
+ZL_join	f104r.30@3	lkeodaiin	chtyykeescheg	qokeeolkeeeey	0	11	chechyqokchee	8
+ZL_join	f104r.35@13	chedaiin	chtyykeescheg	qodalcheychol	0	10	cheycholcheol	8
+ZL_join	f104r.44@12	qoeedaiin	chtyykeescheg	qokeeyarcheol	0	10	chdypchedyqok	9
+ZL_join	f104r.45@20	daiin	chtyykeescheg	olcheeolsaiin	0	12	chycheeyqoeed	8
+ZL_join	f104v.1@9	cheodaiin	chtyykeescheg	cheekaindamyc	2	11	chdoiinopchee	8
+ZL_join	f104v.2@12	ychedaiin	chtyykeescheg	qoteedchockhy	0	11	chdoiinopchee	8
+ZL_join	f104v.2@16	ydaiin	chtyykeescheg	qokamdyotarar	0	13	chdoiinopchee	8
+ZL_join	f104v.3@24	odaiin	chtyykeescheg	okeolockheych	0	11	chdoiinopchee	8
+ZL_join	f104v.3@30	oeedaiin	chtyykeescheg	ol	0		chdoiinopchee	8
+ZL_join	f104v.4@34	chedaiin	chtyykeescheg	chokarqotolqo	2	11	chdoiinopchee	8
+ZL_join	f104v.9@20	chedaiin	chtyykeescheg	qotarchedyqot	0	11	airykeedychot	8
+ZL_join	f104v.11@44	daiin	chtyykeescheg		0		airykeedychot	8
+ZL_join	f104v.23@16	qodaiin	chtyykeescheg	chodaiinchckh	2	10	chockhedyched	7
+ZL_join	f104v.23@17	chodaiin	chtyykeescheg	chckhdydairar	2	11	chockhedyched	7
+ZL_join	f104v.24@29	chedaiin	chtyykeescheg	otorqokararyd	0	13	eyqoykeeylche	7
+ZL_join	f104v.25@35	qokedaiin	chtyykeescheg	archcthydaiin	0	12	chockhedyched	7
+ZL_join	f104v.26@44	qodaiin	chtyykeescheg	chodarchochs	2		chockhedyched	7
+ZL_join	f104v.28@18	daiin	chtyykeescheg	chodyqodaiinc	2	10	cheeyqokeechy	7
+ZL_join	f104v.28@20	qodaiin	chtyykeescheg	cheody	2		cheeyqokeechy	7
+ZL_join	f104v.29@2	shodaiin	chtyykeescheg	qokeeycheokch	0	10	chdylcheolche	7
+ZL_join	f104v.36@15	qokcheodaiin	chtyykeescheg		0		sheedyqotched	9
+ZL_join	f104v.44@31	daiin	chtyykeescheg	ycheeocheyoke	0	10	cheyokeeeyqok	7
+ZL_join	f105r.4@37	odaiin	chtyykeescheg	okareeeodaiin	0	12	chdyqodorches	7
+ZL_join	f105r.4@39	eeeodaiin	chtyykeescheg	yteeyochedy	0		chdyqodorches	7
+ZL_join	f105r.5@46	daiin	chtyykeescheg	yteedyyteeeod	0	11	chdyqodorches	7
+ZL_join	f105r.15@21	daiin	chtyykeescheg	aralyteodyote	0	11	hyoekeodycheo	8
+ZL_join	f105r.17@9	daiin	chtyykeescheg	okedy	0		chedyokeeeych	7
+ZL_join	f105r.18@14	daiin	chtyykeescheg	alchedyokeeey	0	9	chedyokeeeych	7
+ZL_join	f105r.18@17	chdaiin	chtyykeescheg	otedycheotyot	0	11	chdydsecheyot	8
+ZL_join	f105r.19@31	odaiin	chtyykeescheg	aiiralsaiinch	0	13	chedyokeeeych	7
+ZL_join	f105r.24@11	daiin	chtyykeescheg	damdeeedycheo	0	9	cheodkedyched	6
+ZL_join	f105r.28@8	odaiin	chtyykeescheg	aiiropairkech	0	13	chedyoeesolke	7
+ZL_join	f105r.29@20	odaiin	chtyykeescheg	ypchedyytamol	0	12	chedyoeesolke	7
+ZL_join	f105r.32@15	daiin	chtyykeescheg	qkairolkcheyd	0	11	chokyycheochy	7
+ZL_join	f105r.34@37	odaiin	chtyykeescheg	yklaloeesalar	0	10	chokyycheochy	7
+ZL_join	f105r.36@14	otedaiin	chtyykeescheg	otarolchedyte	0	12	chedytedqotar	9
+ZL_join	f105r.37@25	chedaiin	chtyykeescheg	otairotaly	0		chedytedqotar	9
+ZL_join	f105v.1@6	opchedaiin	chtyykeescheg	dairodyypched	0	10	arolkeeolched	8
+ZL_join	f105v.2@13	qodaiin	chtyykeescheg	oteodairorchk	0	12	arolkeeolched	8
+ZL_join	f105v.3@22	qoedaiin	chtyykeescheg	ytoiinokairqo	0	13	arolkeeolched	8
+ZL_join	f105v.4@39	chedaiin	chtyykeescheg		0		chedoteedyqot	9
+ZL_join	f105v.5@3	daiin	chtyykeescheg	chedydaiinoka	2	10	chedalqopchdy	9
+ZL_join	f105v.5@5	daiin	chtyykeescheg	okaildyopched	0	10	chdydaiinched	7
+ZL_join	f105v.5@7	opchedaiin	chtyykeescheg		0		chdydaiinched	7
+ZL_join	f105v.9@15	daiin	chtyykeescheg	okairyotchedy	0	11	airokeeslkchd	9
+ZL_join	f105v.9@20	daiin	chtyykeescheg	orrail	0		airokeeslkchd	9
+ZL_join	f105v.14@1	pchedaiin	chtyykeescheg	chckhdyqokaii	2	11	chdorkalchedy	8
+ZL_join	f105v.15@19	daiin	chtyykeescheg	oraiinrdaiinc	0	13	chdorkalchedy	8
+ZL_join	f105v.16@22	daiin	chtyykeescheg	cheeydalchlok	2	9	chdorkalchedy	8
+ZL_join	f105v.16@31	chodaiin	chtyykeescheg	otaiinopaiimo	0	13	chdorkalchedy	8
+ZL_join	f105v.18@2	chedaiin	chtyykeescheg	okaiincholkal	0	13	eeylkaiirchee	9
+ZL_join	f105v.21@15	cheotdaiin	chtyykeescheg	qoekeeykeodyq	0	12	cheodaiinched	8
+ZL_join	f105v.22@20	daiin	chtyykeescheg	cheodaiinched	2	8	cheodaiinched	8
+ZL_join	f105v.22@21	cheodaiin	chtyykeescheg	chedalairokai	2	11	chdychedainot	9
+ZL_join	f105v.23@6	qopdaiin	chtyykeescheg		0		heollkolfched	9
+ZL_join	f105v.24@13	otodaiin	chtyykeescheg	ckheollkolfch	1	10	heollkolfched	9
+ZL_join	f105v.27@28	daiin	chtyykeescheg	oteedykolkair	0	12	chedyqotoroee	9
+ZL_join	f105v.29@8	daiin	chtyykeescheg	opairamdchedy	0	11	chedycheeyqok	9
+ZL_join	f105v.31@29	daiin	chtyykeescheg		0		chedycheeyqok	9
+ZL_join	f105v.32@2	keeodaiin	chtyykeescheg	qoairaraiphhe	0	12	chdysheeeyoka	8
+ZL_join	f105v.34@24	daiin	chtyykeescheg	chsdqokeeeyda	2	9	chdysheeeyoka	8
+ZL_join	f105v.34@30	chedaiin	chtyykeescheg	olkallkldaind	0	13	chdysheeeyoka	8
+ZL_join	f105v.35@39	odaiin	chtyykeescheg	chedyotaiinal	2	10	chdysheeeyoka	8
+ZL_join	f105v.36@51	chdaiin	chtyykeescheg	ockhhyysheyck	0	9	chdysheeeyoka	8
+ZL_join	f106r.16@16	daiin	chtyykeescheg	chedarokolota	2	11	chorsholtched	8
+ZL_join	f106r.37@10	tchodaiin	chtyykeescheg	tcheodlchy	0		hdyotaiinshed	10
+ZL_join	f106r.38@1	pshodaiin	chtyykeescheg	opchyshoteeod	0	12	cheyyteeyshol	6
+ZL_join	f106r.43@11	daiin	chtyykeescheg	otedyqokainok	0	12	cheedylolyche	8
+ZL_join	f106r.44@25	chlchdaiin	chtyykeescheg	otyotairotaii	0	12	cheedylolyche	8
+ZL_join	f106r.46@38	sotchdaiin	chtyykeescheg	shodaiinotedy	0	12	cheedylolyche	8
+ZL_join	f106r.46@39	shodaiin	chtyykeescheg	otedyqokeedyq	0	11	cheedylolyche	8
+ZL_join	f106v.1@4	oteodaiin	chtyykeescheg	chopchyotairk	2	11	chcthyokainch	8
+ZL_join	f106v.2@12	daiin	chtyykeescheg	alsheeodarych	0	12	chcthyokainch	8
+ZL_join	f106v.3@21	yshedaiin	chtyykeescheg	shckhycheokch	0	10	chcthyokainch	8
+ZL_join	f106v.6@11	daiin	chtyykeescheg	shodykchedysh	0	10	chedyopchedqo	9
+ZL_join	f106v.9@1	tshodaiin	chtyykeescheg	sholkairorain	0	12	amysheodycheo	9
+ZL_join	f106v.10@12	qodaiin	chtyykeescheg	ytainychdyolt	0	13	amysheodycheo	9
+ZL_join	f106v.17@24	qodaiin	chtyykeescheg	chodal	2		chdyqotarshed	8
+ZL_join	f106v.21@11	cheolchdaiin	chtyykeescheg	osaiinokalshe	0	11	charainycheol	9
+ZL_join	f106v.24@25	chdaiin	chtyykeescheg	chdalairodlch	2	11	chdycholchedy	8
+ZL_join	f106v.27@13	odaiin	chtyykeescheg	sheotalshoorq	0	12	chedyksharcho	8
+ZL_join	f106v.32@10	ypodaiin	chtyykeescheg	saramchoaiino	0	13	cheyolaiinche	8
+ZL_join	f106v.34@1	pchodaiin	chtyykeescheg	kcheeoralkysh	0	12	chedyshdykche	8
+ZL_join	f106v.37@5	qodaiin	chtyykeescheg	shcphoorshedy	0	10	chedyodrokche	8
+ZL_join	f106v.42@5	okedaiin	chtyykeescheg	otedyodaiinch	0	12	chedyokeeeych	7
+ZL_join	f106v.42@7	odaiin	chtyykeescheg	chdychykeedyl	2	8	chedyokeeeych	7
+ZL_join	f107r.6@27	chedaiin	chtyykeescheg		0		chedychokched	7
+ZL_join	f107r.10@25	cheedaiin	chtyykeescheg	cheysairalomc	2	10	chdykchedyche	7
+ZL_join	f107r.13@6	pshedaiin	chtyykeescheg	otodalshedyot	0	12	cheolqeeoyshe	8
+ZL_join	f107r.19@19	cheodaiin	chtyykeescheg	aldytcheolkch	0	11	cheeodyokeeey	9
+ZL_join	f107r.22@13	daiin	chtyykeescheg	qotalallshedy	0	10	aiinokeeolkai	10
+ZL_join	f107r.23@21	chodaiin	chtyykeescheg	sharchodaiin	0		aiinokeeolkai	10
+ZL_join	f107r.23@23	chodaiin	chtyykeescheg		0		aiinokeeolkai	10
+ZL_join	f107r.31@11	daiin	chtyykeescheg	sheolchdyokai	0	12	chdyokaiinshe	8
+ZL_join	f107r.35@11	daiin	chtyykeescheg	shllkeeollche	0	8	cheorkeeychai	6
+ZL_join	f107r.43@14	daiin	chtyykeescheg	sheodyykchedy	0	9	chyokeeytaina	8
+ZL_join	f107r.46@13	qodaiin	chtyykeescheg	qokaiinolcheo	0	10	cheeylolloeey	9
+ZL_join	f107v.2@11	daiin	chtyykeescheg	dckhyoldaiinc	0	12	chodyotalchee	7
+ZL_join	f107v.2@13	oldaiin	chtyykeescheg	chkalqokedyot	2	11	chodyotalchee	7
+ZL_join	f107v.5@6	tedaiin	chtyykeescheg	opchedyqopchd	0	10	aldytaiincheo	9
+ZL_join	f107v.10@18	shodaiin	chtyykeescheg	sheyqokairqok	0	11	cheolkainqoka	10
+ZL_join	f107v.14@31	daiin	chtyykeescheg	shaiinokaiinq	0	12	fhyqokeeylche	7
+ZL_join	f107v.33@12	qodaiin	chtyykeescheg	odainaiinokai	0	13	cheylkchylche	7
+ZL_join	f107v.39@25	odaiin	chtyykeescheg	okaiinychokee	0	12	cheyqokcheyqo	9
+ZL_join	f107v.47@27	daiin	chtyykeescheg	yokeeyodainot	0	12	cheyqokeeyych	7
+ZL_join	f108r.4@30	ychedaiin	chtyykeescheg	shkychdyoteeo	0	10	chetyokeeolyo	7
+ZL_join	f108r.10@31	qokeeodaiin	chtyykeescheg	okeytyody	0		eolykeedychek	7
+ZL_join	f108r.13@58	arailodaiin	chtyykeescheg		0		eolykeedychek	7
+ZL_join	f108r.16@25	daiin	chtyykeescheg	daldaiin	0		cheyqokeeyche	5
+ZL_join	f108r.16@26	daldaiin	chtyykeescheg		0		cheyqokeeyche	5
+ZL_join	f108r.17@2	okedaiin	chtyykeescheg	chedyqokeedok	2	9	cheyqokeedych	7
+ZL_join	f108r.18@13	daiin	chtyykeescheg	ykchedyqokolc	0	12	cheyqokeedych	7
+ZL_join	f108r.41@26	daiin	chtyykeescheg	chedykeedalas	2	7	cheykeeedchol	6
+ZL_join	f108v.2@12	daiin	chtyykeescheg	shalqokedy	0		edylkeedyched	7
+ZL_join	f108v.7@1	pchedaiin	chtyykeescheg	okedyotedallk	0	11	chedylkeedych	7
+ZL_join	f108v.10@33	leedaiin	chtyykeescheg	shckhaiinokea	0	11	chedylkeedych	7
+ZL_join	f108v.13@12	daiin	chtyykeescheg	cheolqokeeyqo	2	10	ckhyakeysheey	7
+ZL_join	f108v.20@3	lotedaiin	chtyykeescheg	otedyopchedai	0	11	chekeekcheckh	7
+ZL_join	f108v.20@5	opchedaiin	chtyykeescheg	otshedyqoteyr	0	12	chekeekcheckh	7
+ZL_join	f108v.21@9	daiin	chtyykeescheg	shololkeeeylk	0	10	chekeekcheckh	7
+ZL_join	f108v.22@20	daiin	chtyykeescheg	sheysheeydain	0	9	chekeekcheckh	7
+ZL_join	f108v.23@34	daiin	chtyykeescheg	checthalcheek	2	9	chekeekcheckh	7
+ZL_join	f108v.24@40	daiin	chtyykeescheg	chekeekcheckh	2	7	chekeekcheckh	7
+ZL_join	f108v.24@48	daiin	chtyykeescheg	tcharokeedaii	0	9	chekeekcheckh	7
+ZL_join	f108v.24@50	okeedaiin	chtyykeescheg	oramsheeoloke	0	11	chekeekcheckh	7
+ZL_join	f108v.30@1	polshedaiin	chtyykeescheg	qokeoykeolcho	0	9	cheolkeedyche	6
+ZL_join	f108v.35@53	daiin	chtyykeescheg	chedylchedysh	2	10	cheolkeedyche	6
+ZL_join	f108v.36@63	daiin	chtyykeescheg	shechyqokedyq	0	12	cheolkeedyche	6
+ZL_join	f108v.39@104	chedaiin	chtyykeescheg	oteeychedyrld	0	11	cheolkeedyche	6
+ZL_join	f108v.40@107	daiin	chtyykeescheg	sheealqokeedy	0	12	cheolkeedyche	6
+ZL_join	f108v.52@238	daiin	chtyykeescheg	okeeyqokeeyol	0	11	cheolkeedyche	6
+ZL_join	f111r.4@37	daiin	chtyykeescheg	okedalchedyqo	0	12	chepchedychet	7
+ZL_join	f111r.8@24	daiin	chtyykeescheg	ochedaindaiin	0	12	cheyokeeochra	5
+ZL_join	f111r.8@27	daiin	chtyykeescheg	cheedyqokeeyq	2	10	cheyokeeochra	5
+ZL_join	f111r.10@47	ykeedaiin	chtyykeescheg	shekainshedyq	0	11	cheyokeeochra	5
+ZL_join	f111r.11@63	oteedaiin	chtyykeescheg	sheedyaraikhy	0	11	cheyokeeochra	5
+ZL_join	f111r.11@69	daiin	chtyykeescheg	daramdsheeoqo	0	13	cheyokeeochra	5
+ZL_join	f111r.13@94	cheodaiin	chtyykeescheg	dchedaroteeyl	0	12	cheyokeeochra	5
+ZL_join	f111r.15@114	daiin	chtyykeescheg	oteolotedarta	0	12	cheyokeeochra	5
+ZL_join	f111r.18@141	daiin	chtyykeescheg	shectheyoteod	0	11	cheyokeeochra	5
+ZL_join	f111r.21@176	daiin	chtyykeescheg	okarainteeyot	0	13	cheyokeeochra	5
+ZL_join	f111r.25@232	odaiin	chtyykeescheg	chodysoaiinsh	2	10	cheyokeeochra	5
+ZL_join	f111r.26@236	oteodaiin	chtyykeescheg	chedyotedarai	2	9	cheyokeeochra	5
+ZL_join	f111r.26@244	qoteedaiin	chtyykeescheg	darsheodqokee	0	12	cheyokeeochra	5
+ZL_join	f111r.27@253	daiin	chtyykeescheg	chedarchedyte	2	10	cheyokeeochra	5
+ZL_join	f111r.38@23	daiin	chtyykeescheg	alokeeykeched	0	9	chdyokechedyc	7
+ZL_join	f111r.41@59	daiin	chtyykeescheg	otaralqokeol	0		chdyokechedyc	7
+ZL_join	f111v.4@32	daiin	chtyykeescheg	cheychokedair	2	10	cheolkedychet	6
+ZL_join	f111v.6@64	oteedaiin	chtyykeescheg	asalkeedymqok	0	11	cheolkedychet	6
+ZL_join	f111v.18@189	qoeedaiin	chtyykeescheg	okain	0		cheolkedychet	6
+ZL_join	f111v.23@257	daiin	chtyykeescheg	lamcheodainqo	0	13	cheolkedychet	6
+ZL_join	f111v.43@59	ycheodaiin	chtyykeescheg	sheekychokeal	0	11	chdyykeeeylka	6
+ZL_join	f112r.18@30	dalchdaiin	chtyykeescheg	okalchodyched	0	10	heolkeearchee	7
+ZL_join	f112v.5@40	daiin	chtyykeescheg	otalchearoked	0	11	edyokaiinchee	9
+ZL_join	f112v.12@11	daiin	chtyykeescheg	alolkeedainot	0	11	ainqokeedyche	8
+ZL_join	f112v.13@23	daiin	chtyykeescheg	chedalchedyqo	2	11	ainqokeedyche	8
+ZL_join	f112v.14@33	chedaiin	chtyykeescheg		0		chedydaiinche	8
+ZL_join	f112v.17@19	daiin	chtyykeescheg		0		chykeedychdai	7
+ZL_join	f112v.17@23	chdaiin	chtyykeescheg	cheedyqokaino	2	11	cheyqokeedyqo	8
+ZL_join	f112v.23@5	cheedaiin	chtyykeescheg	sheedyqokeedy	0	11	checkheycheck	7
+ZL_join	f112v.24@16	cheedaiin	chtyykeescheg	cheedypchdaii	2	11	checkheycheck	7
+ZL_join	f112v.25@18	pchdaiin	chtyykeescheg	shedyotaiinch	0	11	checkheycheck	7
+ZL_join	f112v.33@14	chedaiin	chtyykeescheg	okeeedyotaiin	0	13	aiinokeesched	6
+ZL_join	f112v.34@20	chedaiin	chtyykeescheg	checkhylkeedy	2	10	aiinokeesched	6
+ZL_join	f112v.37@16	qokedaiin	chtyykeescheg	arqokaiinchol	0	11	chdyqokeedych	7
+ZL_join	f112v.40@15	daiin	chtyykeescheg	cheolorokainc	2	11	ckhycheolchal	8
+ZL_join	f112v.40@19	daiin	chtyykeescheg	ykeedancheckh	0	10	chydaiincheol	8
+ZL_join	f113r.1@5	qopchedaiin	chtyykeescheg	oteeyotylkchy	0	11	orlalkeeosche	7
+ZL_join	f113r.9@17	cheodaiin	chtyykeescheg		0		cheyqokarchos	8
+ZL_join	f113r.10@8	sheodaiin	chtyykeescheg	qoteoarotamot	0	12	cheyokecheeyc	7
+ZL_join	f113r.11@13	daiin	chtyykeescheg	cholcheyokech	2	10	cheyokecheeyc	7
+ZL_join	f113r.12@30	chodaiin	chtyykeescheg	otamchosaiin	0		cheyokecheeyc	7
+ZL_join	f113r.17@17	chedaiin	chtyykeescheg	qokychokainch	0	11	chedyyhalchee	7
+ZL_join	f113r.22@2	sheeodaiin	chtyykeescheg	chkaiinotchod	2	9	chckheylkchey	8
+ZL_join	f113r.25@5	kchdaiin	chtyykeescheg	chpchshdyrair	2	11	charlkeeodyot	8
+ZL_join	f113r.28@18	daiin	chtyykeescheg	cheeeorainota	2	11	cholkaiincheo	8
+ZL_join	f113r.32@24	shodaiin	chtyykeescheg	shkaiinchctha	0	11	otalykeeorche	7
+ZL_join	f113r.34@2	lshdaiin	chtyykeescheg	otshsaiinshoc	0	12	aindcheeysheo	9
+ZL_join	f113r.38@11	daiin	chtyykeescheg	sheorqoteeyda	0	12	chdypcheodyop	9
+ZL_join	f113r.38@14	daiin	chtyykeescheg	okchedy	0		chdypcheodyop	9
+ZL_join	f113r.39@5	kcheodaiin	chtyykeescheg	porshedqopoee	0	12	cheyokainshee	7
+ZL_join	f113r.42@1	pcheodaiin	chtyykeescheg	sholkeechyara	0	9	cheylkaramche	7
+ZL_join	f113v.5@15	otodaiin	chtyykeescheg	qokeeyrcheeyq	0	10	chedyqokechyo	8
+ZL_join	f113v.15@27	otcheedaiin	chtyykeescheg	oltchdy	0		chllkeeylkaii	9
+ZL_join	f113v.16@35	daiin	chtyykeescheg	chllkeeylkaii	2	9	chllkeeylkaii	9
+ZL_join	f113v.19@11	daiin	chtyykeescheg	qokeeodyqokar	0	13	cheylkylkches	6
+ZL_join	f113v.34@11	daiin	chtyykeescheg	cheaiinokchey	2	8	chckheycheara	8
+ZL_join	f113v.37@16	ydaiin	chtyykeescheg		0		chedytsholtea	9
+ZL_join	f113v.44@21	daiin	chtyykeescheg	chealotainoka	2	11	cheolkeeylkee	7
+ZL_join	f114r.4@2	opchedaiin	chtyykeescheg	ypchedyodalyc	0	12	chdyqoeedyokc	8
+ZL_join	f114r.5@15	daiin	chtyykeescheg		0		chdyqoeedyokc	8
+ZL_join	f114r.6@26	daiin	chtyykeescheg	ykeedyokeeedy	0	11	chdyqoeedyokc	8
+ZL_join	f114r.6@30	chdaiin	chtyykeescheg	ykardarycheol	0	11	chdyqoeedyokc	8
+ZL_join	f114r.7@37	qodaiin	chtyykeescheg	okchedaiincha	0	11	chdyqoeedyokc	8
+ZL_join	f114r.7@38	okchedaiin	chtyykeescheg	chain	2		chdyqoeedyokc	8
+ZL_join	f114r.8@3	qokeedaiin	chtyykeescheg	otairarokched	0	10	cheydamokched	7
+ZL_join	f114r.9@11	qodaiin	chtyykeescheg	daiincheykald	0	12	cheydamokched	7
+ZL_join	f114r.9@12	daiin	chtyykeescheg	cheykaldodych	2	10	cheydamokched	7
+ZL_join	f114r.9@18	daiin	chtyykeescheg	daroaroroldqo	0	13	cheydamokched	7
+ZL_join	f114r.10@22	chdodaiin	chtyykeescheg	qoedeeychdaii	0	11	cheydamokched	7
+ZL_join	f114r.10@24	chdaiin	chtyykeescheg	chedalos	2		cheydamokched	7
+ZL_join	f114r.11@3	qoedaiin	chtyykeescheg	dolorshedyqok	0	12	tedyykeeeyteo	7
+ZL_join	f114r.13@24	daiin	chtyykeescheg	octhdy	0		tedyykeeeyteo	7
+ZL_join	f114r.14@8	opdaiin	chtyykeescheg	opdairodyopda	0	13	chedyqokchedy	8
+ZL_join	f114r.17@37	qokeeodaiin	chtyykeescheg	daiinoetedaka	0	12	chedyqokchedy	8
+ZL_join	f114r.17@38	daiin	chtyykeescheg	oetedakaiinot	0	12	chedyqokchedy	8
+ZL_join	f114r.18@49	qodaiin	chtyykeescheg	daildain	0		chedyqokchedy	8
+ZL_join	f114r.19@7	daiin	chtyykeescheg	ofchedaiincho	0	11	arotysairched	9
+ZL_join	f114r.19@8	ofchedaiin	chtyykeescheg	chodaiinopair	2	11	arotysairched	9
+ZL_join	f114r.19@9	chodaiin	chtyykeescheg	opairdarotysa	0	13	arotysairched	9
+ZL_join	f114r.20@12	sairchedaiin	chtyykeescheg	dalchdydaiidy	0	13	chdydchedydol	9
+ZL_join	f114r.20@16	chedaiin	chtyykeescheg	oteedyqotedai	0	13	arotysairched	9
+ZL_join	f114r.20@18	qotedaiin	chtyykeescheg	otarotedydoro	0	12	arotysairched	9
+ZL_join	f114r.22@2	shodaiin	chtyykeescheg	dairkchedyqop	0	12	chdyrodeedyqc	9
+ZL_join	f114r.22@6	chdypdaiin	chtyykeescheg	qokairolchdyr	0	12	chdyrodeedyqc	9
+ZL_join	f114r.23@13	qokedaiin	chtyykeescheg	oeainalsainch	0	13	chdyrodeedyqc	9
+ZL_join	f114r.24@1	tchedaiin	chtyykeescheg	oldalchorchpc	0	11	cheyqokeedych	7
+ZL_join	f114r.25@17	qokodaiin	chtyykeescheg	cheeykaisaiyo	2	8	cheyqokeedych	7
+ZL_join	f114r.26@24	ycheeodaiin	chtyykeescheg	olkaiirqokaii	0	13	cheyqokeedych	7
+ZL_join	f114r.26@27	chodaiin	chtyykeescheg	okarolkaiinok	0	13	cheyqokeedych	7
+ZL_join	f114r.27@34	cheeodaiin	chtyykeescheg	sheedyqodaiin	0	12	cheyqokeedych	7
+ZL_join	f114r.27@36	qodaiin	chtyykeescheg	ksamchodalolc	0	13	cheyqokeedych	7
+ZL_join	f114r.28@5	opdaiin	chtyykeescheg	otoldairchdyt	0	11	eedykeedychee	7
+ZL_join	f114r.30@26	oeedaiin	chtyykeescheg	qoaiinykedyok	0	12	eedykeedychee	7
+ZL_join	f114r.32@1	tcheodaiin	chtyykeescheg	chaiinqokaiin	2	11	aiinykarchdar	10
+ZL_join	f114r.33@11	daiin	chtyykeescheg	oteedaiinsaii	0	13	cheodaiinchai	9
+ZL_join	f114r.33@12	oteedaiin	chtyykeescheg	saiinyteeyaii	0	11	cheodaiinchai	9
+ZL_join	f114r.33@16	alodaiin	chtyykeescheg	chedal	2		cheodaiinchai	9
+ZL_join	f114r.36@15	ykeodaiin	chtyykeescheg	qoeedaiinqoka	0	13	chedlkedokchd	8
+ZL_join	f114r.36@16	qoeedaiin	chtyykeescheg	qokalsainotch	0	13	chedlkedokchd	8
+ZL_join	f114r.39@1	todaiin	chtyykeescheg	cheoltchedaii	2	11	charyteedyqot	8
+ZL_join	f114r.39@2	cheoltchedaiin	chtyykeescheg	daiinokarqoee	0	12	charyteedyqot	8
+ZL_join	f114r.39@3	daiin	chtyykeescheg	okarqoeedain	0		charyteedyqot	8
+ZL_join	f114r.40@12	qoedaiin	chtyykeescheg	qokchedyteedy	0	11	charyteedyqot	8
+ZL_join	f114r.41@21	daiin	chtyykeescheg	sheodyqotyche	0	9	charyteedyqot	8
+ZL_join	f114r.42@3	qodaiin	chtyykeescheg	otaiinqotarqo	0	13	chdyqotarcheo	7
+ZL_join	f114r.43@12	qoodaiin	chtyykeescheg	daiiralchedal	0	12	chdyqotarcheo	7
+ZL_join	f114r.44@21	ydaiin	chtyykeescheg	chedyqoalchee	2	7	chdyqotarcheo	7
+ZL_join	f114r.45@35	chodaiin	chtyykeescheg	otainchdarche	0	11	chdyqotarcheo	7
+ZL_join	f114v.1@10	daiin	chtyykeescheg	dshedalqoteod	0	13	chddolqotched	8
+ZL_join	f114v.3@32	lchdaiin	chtyykeescheg	dalqokedycheo	0	8	chddolqotched	8
+ZL_join	f114v.4@41	daiin	chtyykeescheg	chedaiinokych	2	11	chddolqotched	8
+ZL_join	f114v.4@42	chedaiin	chtyykeescheg	okychedyqokee	0	11	chddolqotched	8
+ZL_join	f114v.7@18	chedaiin	chtyykeescheg	shodchokchedy	0	10	airyytedshedy	8
+ZL_join	f114v.8@4	chdaiin	chtyykeescheg	qokedychedain	0	11	chedyolkeesch	6
+ZL_join	f114v.10@22	chedaiin	chtyykeescheg	qotaiinolched	0	9	iinqokedyched	8
+ZL_join	f114v.10@24	olchedaiin	chtyykeescheg	chedaindainch	2	11	chedyolkeesch	6
+ZL_join	f114v.11@5	tedaiin	chtyykeescheg	chepchedotols	2	10	chctychedalda	9
+ZL_join	f114v.12@15	daiin	chtyykeescheg	ytarotchedyqo	0	12	chdyqotedyted	8
+ZL_join	f114v.16@26	chdaiin	chtyykeescheg	chdalqokaiinc	2	11	chedyqoolchey	7
+ZL_join	f114v.20@6	daiin	chtyykeescheg	qofchdarchdor	0	12	chodyqokolshe	8
+ZL_join	f114v.21@14	chdaiin	chtyykeescheg	qokedyotcheod	0	11	chodyqokolshe	8
+ZL_join	f114v.21@16	otcheodaiin	chtyykeescheg	qokchdyotedal	0	12	chodyqokolshe	8
+ZL_join	f114v.35@25	chodaiin	chtyykeescheg	olkaim	0		cthysoteycheo	7
+ZL_join	f114v.38@22	okedaiin	chtyykeescheg	otaiinqotchey	0	10	inotameeocheo	8
+ZL_join	f114v.39@32	oteodaiin	chtyykeescheg	okaiinchotyod	0	13	inotameeocheo	8
+ZL_join	f114v.39@35	odaiin	chtyykeescheg	otameeocheoy	0		cheeyolcheoda	9
+ZL_join	f114v.40@43	daiin	chtyykeescheg	oteeyteeedydm	0	10	inotameeocheo	8
+ZL_join	f115r.9@14	dchedaiin	chtyykeescheg	qoteeedyqokee	0	11	orarcheorcheo	9
+ZL_join	f115r.10@5	chedaiin	chtyykeescheg	dairqotchedyq	0	12	chedycholched	7
+ZL_join	f115r.11@10	daiin	chtyykeescheg	chedycholched	2	7	chedycholched	7
+ZL_join	f115r.12@23	qokeedaiin	chtyykeescheg	qokechdyqodai	0	13	chedycholched	7
+ZL_join	f115r.12@25	qodaiin	chtyykeescheg	orcholorochey	0	10	chedycholched	7
+ZL_join	f115r.17@46	daiin	chtyykeescheg	daiincheocthy	0	11	cheyokeedainc	7
+ZL_join	f115r.17@47	daiin	chtyykeescheg	cheocthydolke	2	11	cheyokeedainc	7
+ZL_join	f115r.21@28	rodaiin	chtyykeescheg	cheockhyoeeod	2	10	chedyramlcheo	7
+ZL_join	f115r.31@25	daiin	chtyykeescheg	qopol	0		chetylaiinche	7
+ZL_join	f115r.35@9	alodaiin	chtyykeescheg	chcphydydaiin	2	11	cheeyqoekchod	7
+ZL_join	f115r.36@12	daiin	chtyykeescheg	cheeyqoekchod	2	7	cheeyqoekchod	7
+ZL_join	f115r.38@20	daiin	chtyykeescheg	shedyqotyyche	0	9	cheykeeyqodai	8
+ZL_join	f115v.2@16	chodaiin	chtyykeescheg	qokchdychdaro	0	13	inomykeeochod	7
+ZL_join	f115v.6@2	odaiin	chtyykeescheg	chcphyqokchda	2	9	cheoorolkched	8
+ZL_join	f115v.9@11	chdaiin	chtyykeescheg	chotaincholke	2	10	chedyoteeoche	6
+ZL_join	f115v.11@3	chodaiin	chtyykeescheg	chkolchkcholq	2	10	chedylkchedys	9
+ZL_join	f115v.14@20	ldaiin	chtyykeescheg	saiincholqota	0	13	cheykeeylchor	6
+ZL_join	f115v.30@11	ycheedaiin	chtyykeescheg	olchlorlkched	0	10	sheysheotshed	8
+ZL_join	f115v.31@8	rodaiin	chtyykeescheg	opchepyshokch	0	10	chedyokarched	7
+ZL_join	f115v.32@19	teeodaiin	chtyykeescheg	ychedalqotchy	0	10	chedyokarched	7
+ZL_join	f115v.45@34	ykchedaiin	chtyykeescheg	chodyqokaiind	2	10	chdylkshedyqo	9
+ZL_join	f116r.15@6	daiin	chtyykeescheg	okeedyqokydar	0	13	cheyqokeeyoke	7
+ZL_join	f116r.27@107	daiin	chtyykeescheg	cheyqokeylshe	2	7	cheylkeeyshea	5
+ZL_join	f116r.38@76	daiin	chtyykeescheg	qokeeylsheyqo	0	11	cheyqokylshed	7
+IT_split	f103r.10@29	daiin	chtyykchscheg	oloainokeolch	0	12	cheyofcholteo	7
+IT_split	f103r.16@3	sedaiin	chtyykchscheg	cheeyrarokeey	2	9	cheeyrarokeey	9
+IT_split	f103r.23@24	daiin	chtyykchscheg	sheckhylchedy	0	9	chcthycheparo	8
+IT_split	f103v.1@8	daiin	chtyykchscheg	okeedakyqotea	0	12	chcthychorqot	8
+IT_split	f103v.2@13	daiin	chtyykchscheg	sheeyqokalshe	0	9	chcthychorqot	8
+IT_split	f103v.7@22	daiin	chtyykchscheg	sheycholcheyo	0	8	sheeydairchek	8
+IT_split	f103v.19@22	daiin	chtyykchscheg	cheylkeeychal	2	7	cheylkeeychal	7
+IT_split	f103v.28@9	daiin	chtyykchscheg	checkhyykeeys	2	10	cheylkchdysho	7
+IT_split	f103v.31@18	daiin	chtyykchscheg	chckhysarolai	2	11	chedyfchedeyr	8
+IT_split	f103v.34@11	daiin	chtyykchscheg	sheeyolcheyqo	0	10	sheyykeeyokee	8
+IT_split	f103v.41@21	daiin	chtyykchscheg	sheylsheylshe	0	10	chdyyteeyshea	7
+IT_split	f104r.1@7	shedaiin	chtyykchscheg	oteeocheyqopc	0	11	cheodaiincheo	8
+IT_split	f104r.2@15	cheodaiin	chtyykchscheg	cheodarsaiinc	2	11	cphedyqopched	8
+IT_split	f104r.4@39	qodaiin	chtyykchscheg	qodaiiinchry	0		cheodaiincheo	8
+IT_split	f104r.7@26	odaiin	chtyykchscheg	otchedyqodain	0	12	chdyqodycheeo	8
+IT_split	f104r.14@22	daiin	chtyykchscheg	choaiinqokech	2	11	chyqotalcheol	8
+IT_split	f104r.15@34	chodaiin	chtyykchscheg	chodyokarotol	2	10	chdydaiinchoa	8
+IT_split	f104r.15@41	cheodaiin	chtyykchscheg		0		chdydaiinchoa	8
+IT_split	f104r.24@27	daiin	chtyykchscheg	charqotalokec	2	10	chckhycheckhd	8
+IT_split	f104r.25@39	qodaiin	chtyykchscheg	chckhycheckhd	2	8	chckhycheckhd	8
+IT_split	f104r.27@8	daiin	chtyykchscheg	arqekeeeyqopa	0	13	chyorcharchee	6
+IT_split	f104r.29@25	daiin	chtyykchscheg	shodyyteedych	0	10	chyorcharchee	6
+IT_split	f104r.30@4	lkeodaiin	chtyykchscheg	qokeeolkechey	0	10	chdokchechyqo	7
+IT_split	f104r.35@14	chedaiin	chtyykchscheg	qodalcheychol	0	10	cheycholcheol	7
+IT_split	f104r.44@13	qoeedaiin	chtyykchscheg	qokeeyarcheol	0	11	chedyykchdypc	7
+IT_split	f104r.45@21	daiin	chtyykchscheg	olcheeolsaiin	0	12	chedyykchdypc	7
+IT_split	f104v.1@10	cheodaiin	chtyykchscheg	cheekaindamyc	2	11	chdoiinopchee	8
+IT_split	f104v.2@13	ychedaiin	chtyykchscheg	qoteedchockhy	0	9	chdoiinopchee	8
+IT_split	f104v.2@17	ydaiin	chtyykchscheg	qokamdyotarar	0	13	chdoiinopchee	8
+IT_split	f104v.3@26	odaiin	chtyykchscheg	okeolockhhych	0	11	chdoiinopchee	8
+IT_split	f104v.3@32	oeedaiin	chtyykchscheg	oldlqoteedych	0	13	chdoiinopchee	8
+IT_split	f104v.4@36	chedaiin	chtyykchscheg	chokarqotolqo	2	11	chdoiinopchee	8
+IT_split	f104v.9@20	chedaiin	chtyykchscheg	qotarchedqoty	0	11	ctheyykchedor	7
+IT_split	f104v.11@44	daiin	chtyykchscheg		0		ctheyykchedor	7
+IT_split	f104v.23@15	qodaiin	chtyykchscheg	chodaiinchckh	2	10	chedyqokchedy	8
+IT_split	f104v.23@16	chodaiin	chtyykchscheg	chckhdydairar	2	11	chedyqokchedy	8
+IT_split	f104v.24@29	chedaiin	chtyykchscheg	otorqokararyd	0	13	chedyqokchedy	8
+IT_split	f104v.25@36	qokedaiin	chtyykchscheg	orchcthydaiin	0	12	chedyqokchedy	8
+IT_split	f104v.25@38	daiin	chtyykchscheg	cheeysairolai	2	10	chedyqokchedy	8
+IT_split	f104v.26@46	qodaiin	chtyykchscheg	chodarchochs	2		chedyqokchedy	8
+IT_split	f104v.28@19	daiin	chtyykchscheg	chodyqodaiinc	2	10	chedychdorsho	9
+IT_split	f104v.28@21	qodaiin	chtyykchscheg	cheody	2		chyqokchydaii	8
+IT_split	f104v.29@2	shodaiin	chtyykchscheg	qokeeycheokch	0	11	chdylcheolche	7
+IT_split	f104v.36@16	qokcheodaiin	chtyykchscheg		0		sheedyqotched	9
+IT_split	f104v.43@29	qoteodaiin	chtyykchscheg	okainoromdaii	0	13	chedycheykeee	8
+IT_split	f104v.44@32	daiin	chtyykchscheg	ycheeocheyoke	0	10	chedycheykeee	8
+IT_split	f105r.4@39	odaiin	chtyykchscheg	okareeeodaiin	0	13	chdyqodosches	6
+IT_split	f105r.4@41	eeeodaiin	chtyykchscheg	yteeyochedyqo	0	10	chdyqodosches	6
+IT_split	f105r.15@22	daiin	chtyykchscheg	aralyteodyote	0	12	hyoekeodycheo	9
+IT_split	f105r.17@9	daiin	chtyykchscheg	okedyqlkysheo	0	10	odeeychefchey	8
+IT_split	f105r.18@14	daiin	chtyykchscheg	alchedyokeeey	0	11	odeeychefchey	8
+IT_split	f105r.18@18	chdaiin	chtyykchscheg	otedycheotyot	0	11	odeeychefchey	8
+IT_split	f105r.19@32	odaiin	chtyykchscheg	aiiralsaiinch	0	13	odeeychefchey	8
+IT_split	f105r.24@12	daiin	chtyykchscheg	damdeeedycheo	0	10	cheodkedyched	7
+IT_split	f105r.29@20	odaiin	chtyykchscheg	ypchedyykamol	0	11	chedyykamolee	8
+IT_split	f105r.32@16	daiin	chtyykchscheg	ykairolkcheyd	0	11	chokyycheochy	7
+IT_split	f105r.34@38	odaiin	chtyykchscheg	yklaloeesalar	0	12	chokyycheochy	7
+IT_split	f105r.36@15	otedaiin	chtyykchscheg	otarolchedyte	0	11	chedyokaiirop	10
+IT_split	f105r.37@2	chedaiin	chtyykchscheg	otairotaly	0			
+IT_split	f105v.1@6	opchedaiin	chtyykchscheg	dairodyypched	0	10	cheeyykaiinol	9
+IT_split	f105v.2@13	qodaiin	chtyykchscheg	oteodairorchk	0	12	chedyopchedai	9
+IT_split	f105v.3@23	qoedaiin	chtyykchscheg	ytoiinokairqo	0	13	chedyopchedai	9
+IT_split	f105v.4@40	chedaiin	chtyykchscheg		0		chedyopchedai	9
+IT_split	f105v.5@3	daiin	chtyykchscheg	chedydaiinoka	2	10	chedaiinopche	9
+IT_split	f105v.5@5	daiin	chtyykchscheg	okaildyopched	0	10	chdydaiinched	7
+IT_split	f105v.5@7	opchedaiin	chtyykchscheg	opcheoolkeedy	0	13	chdydaiinched	7
+IT_split	f105v.9@15	daiin	chtyykchscheg	okairyotchedy	0	11	chedypchedyop	8
+IT_split	f105v.9@20	daiin	chtyykchscheg	orrainookamyk	0	13	chedypchedyop	8
+IT_split	f105v.14@1	pchedaiin	chtyykchscheg	chckhdyqokaii	2	11	chdoskalchedy	8
+IT_split	f105v.15@20	daiin	chtyykchscheg	oraiinrdaiinc	0	13	chdoskalchedy	8
+IT_split	f105v.16@23	daiin	chtyykchscheg	cheeydalchlok	2	9	chdoskalchedy	8
+IT_split	f105v.16@32	chodaiin	chtyykchscheg	otaiinopaiimo	0	13	chdoskalchedy	8
+IT_split	f105v.18@2	chedaiin	chtyykchscheg	okaiincholkal	0	11	chdyqopchsdop	8
+IT_split	f105v.21@17	cheotdaiin	chtyykchscheg	qoekeeykeodyq	0	13	cheodaiinched	8
+IT_split	f105v.22@22	daiin	chtyykchscheg	cheodaiinched	2	8	cheodaiinched	8
+IT_split	f105v.22@23	cheodaiin	chtyykchscheg	chedalairokai	2	11	cheoypchedyka	8
+IT_split	f105v.23@7	qopdaiin	chtyykchscheg	chodralkeeypa	2	11	heollkolfched	9
+IT_split	f105v.24@15	daiin	chtyykchscheg	ckheollkolfch	1	10	heollkolfched	9
+IT_split	f105v.27@29	daiin	chtyykchscheg	oteedykolkair	0	12	chedyqotoroee	9
+IT_split	f105v.29@10	daiin	chtyykchscheg	opairamdchedy	0	11	chedycheeyqok	9
+IT_split	f105v.31@32	daiin	chtyykchscheg		0		chedycheeyqok	9
+IT_split	f105v.32@3	daiin	chtyykchscheg	qoairaraiphhe	0	12	sheyckhysheoq	8
+IT_split	f105v.34@25	daiin	chtyykchscheg	chsdqokeeeyda	2	11	sheyckhysheoq	8
+IT_split	f105v.34@31	chedaiin	chtyykchscheg	olkallkldaind	0	13	sheyckhysheoq	8
+IT_split	f105v.35@41	odaiin	chtyykchscheg	chedyotaiinal	2	10	sheyckhysheoq	8
+IT_split	f105v.36@54	chdaiin	chtyykchscheg	ockhhyysheyck	0	10	sheyckhysheoq	8
+IT_split	f106r.13@11	daiin	chtyykchscheg	opalycholokai	0	11	cheeydolchedy	8
+IT_split	f106r.16@17	daiin	chtyykchscheg	chedarokolota	2	11	chorsholtched	8
+IT_split	f106r.37@11	tchodaiin	chtyykchscheg	tcheodlchy	0		hdyotaiinshed	10
+IT_split	f106r.38@1	pshodaiin	chtyykchscheg	opchyshoteeod	0	11	shedycholched	7
+IT_split	f106r.43@13	daiin	chtyykchscheg	otedyqokainak	0	12	chealolchlchd	8
+IT_split	f106r.46@41	sotchdaiin	chtyykchscheg	shodaiinotedy	0	12	chealolchlchd	8
+IT_split	f106r.46@42	shodaiin	chtyykchscheg	otedyqokeedyq	0	12	chealolchlchd	8
+IT_split	f106v.1@5	daiin	chtyykchscheg	chopchyotairk	2	11	chcthyokainch	8
+IT_split	f106v.2@13	daiin	chtyykchscheg	alsheeodarych	0	12	chcthyokainch	8
+IT_split	f106v.3@26	yshedaiin	chtyykchscheg	shckhycheokch	0	10	chcthyokainch	8
+IT_split	f106v.6@13	daiin	chtyykchscheg	shodykchedysh	0	8	hodykchedyshe	8
+IT_split	f106v.9@1	tshodaiin	chtyykchscheg	sholkairorain	0	12	chdyqopchylol	9
+IT_split	f106v.10@15	qodaiin	chtyykchscheg	ytainychdyolt	0	11	chdyqopchylol	9
+IT_split	f106v.17@26	qedaiin	chtyykchscheg	chodal	2		chdyqotarshed	8
+IT_split	f106v.21@12	cheolchdaiin	chtyykchscheg	osaiinokalshe	0	11	charaiinycheo	8
+IT_split	f106v.24@26	chdaiin	chtyykchscheg	chdalairodlch	2	11	chdycholchedy	7
+IT_split	f106v.27@14	odaiin	chtyykchscheg	sheotalshoorq	0	12	chedyksharcho	7
+IT_split	f106v.32@10	ypodaiin	chtyykchscheg	saramchoaiino	0	12	cheyolaiinche	8
+IT_split	f106v.34@1	pchodaiin	chtyykchscheg	kcheeoralkysh	0	12	hdykchedyched	7
+IT_split	f106v.37@6	qodaiin	chtyykchscheg	shcphoorshedy	0	10	chedyodrokche	8
+IT_split	f106v.42@5	okedaiin	chtyykchscheg	otedyodaiinch	0	12	cheyokalcheyk	7
+IT_split	f106v.42@7	odaiin	chtyykchscheg	chdychykeedyl	2	9	cheyokalcheyk	7
+IT_split	f107r.6@26	daiin	chtyykchscheg	aroteeylteeyc	0	13	chedychokched	6
+IT_split	f107r.6@30	chedaiin	chtyykchscheg	okcheyotaiina	0	12	chedychokched	6
+IT_split	f107r.10@29	cheedaiin	chtyykchscheg	cheysairalomc	2	10	chdykchedyche	6
+IT_split	f107r.13@7	pshedaiin	chtyykchscheg	otodalshedyot	0	12	hedycheolchea	8
+IT_split	f107r.19@22	cheodaiin	chtyykchscheg	aldytcheolkch	0	11	cholaldycheeo	9
+IT_split	f107r.22@15	daiin	chtyykchscheg	qotalallshedy	0	10	aiinyksheolok	10
+IT_split	f107r.23@23	chodaiin	chtyykchscheg	sharchodaiin	0		aiinyksheolok	10
+IT_split	f107r.23@25	chodaiin	chtyykchscheg		0		aiinyksheolok	10
+IT_split	f107r.31@11	daiin	chtyykchscheg	sheolchdyokai	0	11	alkyyaiinchek	8
+IT_split	f107r.35@12	daiin	chtyykchscheg	shllkeeollche	0	10	cheorkeeychai	8
+IT_split	f107r.43@14	daiin	chtyykchscheg	sheodyykchedy	0	9	cheypaichyoke	8
+IT_split	f107r.46@14	qodaiin	chtyykchscheg	qokaiinolcheo	0	10	cheeylolloeey	9
+IT_split	f107v.2@12	daiin	chtyykchscheg	dckhyoldaiinc	0	12	chodyotalchee	7
+IT_split	f107v.2@15	daiin	chtyykchscheg	chkalqokedyot	2	11	chodyotalchee	7
+IT_split	f107v.5@7	tedaiin	chtyykchscheg	opchedyqopchd	0	10	cheockhychain	8
+IT_split	f107v.10@21	shodaiin	chtyykchscheg	sheyqokairqok	0	11	cheolkainqoka	10
+IT_split	f107v.14@32	daiin	chtyykchscheg	shaiinokaiinq	0	12	shedyokalshed	8
+IT_split	f107v.33@12	qodaiin	chtyykchscheg	odainaiinokai	0	13	cheylkeeylche	7
+IT_split	f107v.39@27	odaiin	chtyykchscheg	okaiinychokee	0	11	cheyqokcheyqo	8
+IT_split	f107v.47@29	daiin	chtyykchscheg	yokoeyodainot	0	13	chedykedyqote	9
+IT_split	f108r.4@33	ychedaiin	chtyykchscheg	shkychdyoteeo	0	10	chdyqodycheod	8
+IT_split	f108r.10@33	daiin	chtyykchscheg	okeytyody	0		chedyokedylke	9
+IT_split	f108r.13@28	odaiin	chtyykchscheg		0		sheyokcheydai	8
+IT_split	f108r.16@26	daiin	chtyykchscheg	daldaiin	0		cheyqokeeyche	7
+IT_split	f108r.16@28	daiin	chtyykchscheg		0		cheyqokeeyche	7
+IT_split	f108r.17@2	okedaiin	chtyykchscheg	chedyqokeedok	2	10	chedyqokolche	8
+IT_split	f108r.18@13	daiin	chtyykchscheg	ykchedyqokolc	0	12	chedyqokolche	8
+IT_split	f108r.41@6	daiin	chtyykchscheg	chedykeedalar	2	9	cheyokarchara	8
+IT_split	f108v.2@13	daiin	chtyykchscheg	shalqokedyqoe	0	11	aiinokamsshee	9
+IT_split	f108v.7@1	pchedaiin	chtyykchscheg	okedyotedallk	0	12	aithychectham	8
+IT_split	f108v.10@34	leedaiin	chtyykchscheg	shckhaiinokea	0	11	aithychectham	8
+IT_split	f108v.13@13	daiin	chtyykchscheg	cheolqokeeyqo	2	11	ckhyakeysheey	8
+IT_split	f108v.20@4	lotedaiin	chtyykchscheg	otedyopchedai	0	11	chedarcheykec	8
+IT_split	f108v.20@6	opchedaiin	chtyykchscheg	otshedyqoteyr	0	12	chedarcheykec	8
+IT_split	f108v.21@11	daiin	chtyykchscheg	shololkeeeylk	0	12	chedarcheykec	8
+IT_split	f108v.22@22	daiin	chtyykchscheg	sheysheeydain	0	11	chedarcheykec	8
+IT_split	f108v.22@30	cheeedaiin	chtyykchscheg	oloeeedyotaii	0	13	chedarcheykec	8
+IT_split	f108v.23@39	daiin	chtyykchscheg	checthalcheek	2	9	chedarcheykec	8
+IT_split	f108v.24@46	daiin	chtyykchscheg	chekeekcheckh	2	8	chedarcheykec	8
+IT_split	f108v.24@54	daiin	chtyykchscheg	tcharokeedaii	0	11	chedarcheykec	8
+IT_split	f108v.24@56	okeedaiin	chtyykchscheg	oramsheeoloke	0	13	chedarcheykec	8
+IT_split	f108v.30@2	shedaiin	chtyykchscheg	qokeoykeolcho	0	10	cheylchsshedq	6
+IT_split	f108v.35@13	daiin	chtyykchscheg	chedylchedysh	2	8	cheolkeolched	7
+IT_split	f108v.36@23	daiin	chtyykchscheg	shechyqokedyq	0	12	cheolkeolched	7
+IT_split	f108v.40@72	daiin	chtyykchscheg	sheealqokeedy	0	12	cheolkeolched	7
+IT_split	f108v.52@212	daiin	chtyykchscheg	okeeyqokeey	0		cheolkeolched	7
+IT_split	f111r.4@38	daiin	chtyykchscheg	okedalchedyqo	0	11	shedychokchey	7
+IT_split	f111r.8@27	daiin	chtyykchscheg	ochedaindaiin	0	12	chedycholshee	7
+IT_split	f111r.8@30	daiin	chtyykchscheg	cheedyqokeeyq	2	11	chedycholshee	7
+IT_split	f111r.10@51	ykeedaiin	chtyykchscheg	shekainshedyq	0	11	chedycholshee	7
+IT_split	f111r.11@73	daiin	chtyykchscheg	daramdsheeoqo	0	12	chedycholshee	7
+IT_split	f111r.13@101	daiin	chtyykchscheg	dchedaroteeyl	0	12	chedycholshee	7
+IT_split	f111r.15@121	daiin	chtyykchscheg	oteolotedarta	0	13	chedycholshee	7
+IT_split	f111r.18@150	daiin	chtyykchscheg	shectheyoteod	0	12	chedycholshee	7
+IT_split	f111r.21@186	daiin	chtyykchscheg	okarainteeyot	0	13	chedycholshee	7
+IT_split	f111r.25@249	odaiin	chtyykchscheg	chodysoaiinsh	2	10	chedycholshee	7
+IT_split	f111r.26@253	oteodaiin	chtyykchscheg	chedyotedarai	2	10	chedycholshee	7
+IT_split	f111r.26@261	qoteedaiin	chtyykchscheg	darsheodqokee	0	12	chedycholshee	7
+IT_split	f111r.27@270	daiin	chtyykchscheg	chedarchedyte	2	9	chedycholshee	7
+IT_split	f111r.38@24	daiin	chtyykchscheg	alokeeykeched	0	10	chedychcthedy	7
+IT_split	f111r.41@65	daiin	chtyykchscheg	otaralqokeolq	0	13	chedychcthedy	7
+IT_split	f111v.4@34	daiin	chtyykchscheg	cheychokedair	2	10	chedylkainche	7
+IT_split	f111v.18@207	qochdaiin	chtyykchscheg	okainsheeykai	0	13	chedylkainche	7
+IT_split	f111v.23@277	daiin	chtyykchscheg	lomcheodainqo	0	13	chedylkainche	7
+IT_split	f111v.43@64	daiin	chtyykchscheg	sheekychokeal	0	10	chdyykeeeylka	8
+IT_split	f112v.5@42	daiin	chtyykchscheg	otalchearoked	0	11	edyokaiinchee	9
+IT_split	f112v.12@11	daiin	chtyykchscheg	alolkeedainot	0	13	chedydaiinche	8
+IT_split	f112v.13@24	daiin	chtyykchscheg	chedalchedyqo	2	9	cheotyoyotche	8
+IT_split	f112v.14@34	chedaiin	chtyykchscheg	alain	0		chedydaiinche	8
+IT_split	f112v.17@19	daiin	chtyykchscheg	cheeircheedyc	2	9	cheedychykeed	8
+IT_split	f112v.17@23	chdaiin	chtyykchscheg	cheedyqokaino	2	11	cheedychykeed	8
+IT_split	f112v.23@6	cheedaiin	chtyykchscheg	sheedyqokeedy	0	12	cheedaiinched	8
+IT_split	f112v.24@17	cheedaiin	chtyykchscheg	chedy	2		chedainolchee	8
+IT_split	f112v.25@1	pchdaiin	chtyykchscheg	shedyotaiinch	0	11	chedalcheckhe	7
+IT_split	f112v.33@16	chedaiin	chtyykchscheg	okeeedyotaiin	0	13	cheeykaropche	7
+IT_split	f112v.34@22	chedaiin	chtyykchscheg	checkhylkeedy	2	10	cheeykaropche	7
+IT_split	f112v.37@16	qokedaiin	chtyykchscheg	arqokaiinchol	0	11	cheyalchedych	8
+IT_split	f112v.40@16	daiin	chtyykchscheg	cheolorokainc	2	11	chedychckhych	8
+IT_split	f112v.40@20	daiin	chtyykchscheg	ykeedaincheck	0	11	chedychckhych	8
+IT_split	f113r.1@5	qopchedaiin	chtyykchscheg	oteeyotylkchy	0	11	yotylkchychod	6
+IT_split	f113r.9@20	daiin	chtyykchscheg	chkylechodych	2	8	chyrchsychyke	7
+IT_split	f113r.10@8	sheodaiin	chtyykchscheg	qoteoorotomot	0	12	cheoarchykche	7
+IT_split	f113r.11@13	daiin	chtyykchscheg	cholcheyokech	2	10	cheoarchykche	7
+IT_split	f113r.12@31	chodaiin	chtyykchscheg	otamchosaiin	0		cheoarchykche	7
+IT_split	f113r.17@17	chedaiin	chtyykchscheg	qokychokainch	0	11	chedyyhalchee	7
+IT_split	f113r.22@2	sheeodaiin	chtyykchscheg	chkaiinotchod	2	9	chckheylkchey	8
+IT_split	f113r.25@5	kchdaiin	chtyykchscheg	chpchshdyrair	2	11	chedylchodcha	7
+IT_split	f113r.28@18	daiin	chtyykchscheg	cheeeorainoti	2	11	cholkaiincheo	8
+IT_split	f113r.32@24	shodaiin	chtyykchscheg	shkaiinchctha	0	10	chartarshkche	8
+IT_split	f113r.34@2	lshdaiin	chtyykchscheg	otshsaiinshoc	0	12	dyldyyshsshee	8
+IT_split	f113r.38@11	daiin	chtyykchscheg	sheorqoteeyda	0	12	hyokchdypcheo	7
+IT_split	f113r.38@14	daiin	chtyykchscheg	okchedysheosa	0	11	hyokchdypcheo	7
+IT_split	f113r.39@5	kcheodaiin	chtyykchscheg	porsheedqopoe	0	13	cheyokainshee	7
+IT_split	f113r.42@1	pcheodaiin	chtyykchscheg	sholkeechyora	0	11	cheylkaramche	7
+IT_split	f113v.5@15	otodaiin	chtyykchscheg	qokeeyrchchyq	0	9	cheolchylcheo	7
+IT_split	f113v.6@28	cheodoiidaiin	chtyykchscheg		0		cheolchylcheo	7
+IT_split	f113v.15@29	otcheedaiin	chtyykchscheg	oltchdypcheol	0	10	cheolkcheorra	8
+IT_split	f113v.16@37	daiin	chtyykchscheg	chllkeeylkaii	2	11	cheolkcheorra	8
+IT_split	f113v.19@11	daiin	chtyykchscheg	qokeeodyqokar	0	13	cheylkylkches	6
+IT_split	f113v.34@11	daiin	chtyykchscheg	cheaiinokchey	2	8	aiinokcheyche	8
+IT_split	f113v.37@16	ydaiin	chtyykchscheg		0		chedytsholtea	8
+IT_split	f113v.44@25	daiin	chtyykchscheg	chealotainoka	2	11	cheolkeeylkee	9
+IT_split	f114r.4@2	opchedaiin	chtyykchscheg	ypchedyodalyc	0	12	chedydkchsaii	7
+IT_split	f114r.5@15	daiin	chtyykchscheg	dchdaseedolch	0	11	chedydkchsaii	7
+IT_split	f114r.6@27	daiin	chtyykchscheg	ykeedyokeeedy	0	13	chedydkchsaii	7
+IT_split	f114r.6@31	chdaiin	chtyykchscheg	ykardarycheol	0	11	chedydkchsaii	7
+IT_split	f114r.7@39	qodaiin	chtyykchscheg	okchedaiincha	0	11	chedydkchsaii	7
+IT_split	f114r.7@40	okchedaiin	chtyykchscheg	chainfcheydam	2	9	chedydkchsaii	7
+IT_split	f114r.8@45	qokeedaiin	chtyykchscheg	otairarokched	0	10	chedydkchsaii	7
+IT_split	f114r.9@53	qodaiin	chtyykchscheg	daiincheykald	0	12	chedydkchsaii	7
+IT_split	f114r.9@54	daiin	chtyykchscheg	cheykaldodych	2	10	chedydkchsaii	7
+IT_split	f114r.9@61	daiin	chtyykchscheg	daroaroroldqo	0	13	chedydkchsaii	7
+IT_split	f114r.10@66	chdodaiin	chtyykchscheg	qoedeeychdaii	0	12	chedydkchsaii	7
+IT_split	f114r.10@68	chdaiin	chtyykchscheg	chedalos	2		chedydkchsaii	7
+IT_split	f114r.11@3	qoedaiin	chtyykchscheg	dolorshedyqok	0	13	ailoykcheshdo	8
+IT_split	f114r.13@25	daiin	chtyykchscheg	octhdy	0		ailoykcheshdo	8
+IT_split	f114r.14@8	opdaiin	chtyykchscheg	opdairodyopda	0	13	chedychckhdlc	8
+IT_split	f114r.17@42	qokeeodaiin	chtyykchscheg	daiinocthdaka	0	12	chedychckhdlc	8
+IT_split	f114r.17@43	daiin	chtyykchscheg	octhdakaiinot	0	12	chedychckhdlc	8
+IT_split	f114r.18@54	qodaiin	chtyykchscheg	daildain	0		chedychckhdlc	8
+IT_split	f114r.19@7	daiin	chtyykchscheg	ofchedaiincho	0	11	cheeylchedolc	8
+IT_split	f114r.19@8	ofchedaiin	chtyykchscheg	chodaiinopair	2	11	cheeylchedolc	8
+IT_split	f114r.19@9	chodaiin	chtyykchscheg	opairdarotysa	0	13	cheeylchedolc	8
+IT_split	f114r.20@14	chedaiin	chtyykchscheg	dalchdydaiidy	0	13	cheeylchedolc	8
+IT_split	f114r.20@18	chedaiin	chtyykchscheg	oteedyqotedai	0	13	cheeylchedolc	8
+IT_split	f114r.22@31	shodaiin	chtyykchscheg	dairkchedyqop	0	11	cheeylchedolc	8
+IT_split	f114r.22@35	chdypdaiin	chtyykchscheg	qokairolchdyr	0	12	cheeylchedolc	8
+IT_split	f114r.23@42	qokedaiin	chtyykchscheg	oeainalsainch	0	13	cheeylchedolc	8
+IT_split	f114r.24@1	tchedaiin	chtyykchscheg	oldalchorchpe	0	10	cheeykaisaiyo	8
+IT_split	f114r.25@19	qokodaiin	chtyykchscheg	cheeykaisaiyo	2	8	cheeykaisaiyo	8
+IT_split	f114r.26@28	ycheeodaiin	chtyykchscheg	olkaiirqokaii	0	13	cheeykaisaiyo	8
+IT_split	f114r.26@31	chodaiin	chtyykchscheg	okarolkaiinok	0	13	cheeykaisaiyo	8
+IT_split	f114r.27@39	daiin	chtyykchscheg	sheedyqodaiin	0	12	cheeykaisaiyo	8
+IT_split	f114r.27@41	qodaiin	chtyykchscheg	ksamchodalolc	0	13	cheeykaisaiyo	8
+IT_split	f114r.28@6	opdaiin	chtyykchscheg	otoldairchdyt	0	11	chchekycheode	8
+IT_split	f114r.30@30	oeedaiin	chtyykchscheg	qoaiinykedyok	0	13	chchekycheode	8
+IT_split	f114r.32@1	tcheodaiin	chtyykchscheg	chaiinqokaiin	2	11	ainqotchochdy	9
+IT_split	f114r.33@11	daiin	chtyykchscheg	oteedaiinsaii	0	13	ainqotchochdy	9
+IT_split	f114r.33@18	odaiin	chtyykchscheg	chedalodainai	2	11	ainqotchochdy	9
+IT_split	f114r.36@16	ykeodaiin	chtyykchscheg	qoeedaiinqoka	0	13	rotalkaryched	8
+IT_split	f114r.36@17	qoeedaiin	chtyykchscheg	qokalsainotch	0	13	rotalkaryched	8
+IT_split	f114r.39@1	todaiin	chtyykchscheg	cheoltchedaii	2	9	chedyqetchary	9
+IT_split	f114r.39@2	cheoltchedaiin	chtyykchscheg	daiinokarqoee	0	12	chedyqetchary	9
+IT_split	f114r.39@3	daiin	chtyykchscheg	okarqoeedainy	0	13	chedyqetchary	9
+IT_split	f114r.40@12	qoedaiin	chtyykchscheg	qokchedyteedy	0	12	chedyqetchary	9
+IT_split	f114r.41@21	daiin	chtyykchscheg	sheodyqotyche	0	9	chedyqetchary	9
+IT_split	f114r.42@3	qodaiin	chtyykchscheg	otaiinqotarqo	0	13	chdyqotarcheo	7
+IT_split	f114r.43@12	qeoodaiin	chtyykchscheg	daiiralchedal	0	12	chdyqotarcheo	7
+IT_split	f114r.44@22	ydaiin	chtyykchscheg	chedyqoalchee	2	7	chdyqotarcheo	7
+IT_split	f114r.45@36	chodaiin	chtyykchscheg	otainchdarche	0	9	chdyqotarcheo	7
+IT_split	f114v.1@10	daiin	chtyykchscheg	dshedalqoteod	0	13	chddolqotched	8
+IT_split	f114v.4@41	daiin	chtyykchscheg	chedainokyche	2	9	chddolqotched	8
+IT_split	f114v.8@24	chdaiin	chtyykchscheg	qokedychedain	0	11	chedypchedchd	7
+IT_split	f114v.10@42	chedaiin	chtyykchscheg	qotaiinolched	0	9	chedypchedchd	7
+IT_split	f114v.10@44	olchedaiin	chtyykchscheg	chedaindainch	2	11	chedypchedchd	7
+IT_split	f114v.11@5	tedaiin	chtyykchscheg	chepchedotols	2	11	aiinchctyched	9
+IT_split	f114v.12@15	daiin	chtyykchscheg	ytarotchedyqo	0	11	aiinchctyched	9
+IT_split	f114v.16@27	chdaiin	chtyykchscheg	chdalqokaiinc	2	11	chedychcphedy	7
+IT_split	f114v.19@11	oshsodaiin	chtyykchscheg	chotainqotar	2		chekycheoaiin	9
+IT_split	f114v.20@6	daiin	chtyykchscheg	qofchdarchdor	0	12	cheeochychdai	8
+IT_split	f114v.21@14	chdaiin	chtyykchscheg	qokedyotcheod	0	11	cheychockhyol	8
+IT_split	f114v.21@16	otcheodaiin	chtyykchscheg	qokchdyotedal	0	12	cheeochychdai	8
+IT_split	f114v.35@25	chodaiin	chtyykchscheg	olkaim	0		cthysoteycheo	8
+IT_split	f114v.38@22	okedaiin	chtyykchscheg	otaiinqotchey	0	10	chedyokecheok	8
+IT_split	f114v.39@33	daiin	chtyykchscheg	okaiinchotyod	0	11	chedyokecheok	8
+IT_split	f114v.39@36	odaiin	chtyykchscheg	otameeocheoyo	0	11	chedyokecheok	8
+IT_split	f114v.40@44	daiin	chtyykchscheg	oteeyteeedydm	0	12	chedyokecheok	8
+IT_split	f115r.9@14	dchedaiin	chtyykchscheg	qoteeedyqokee	0	11	cheorarcheorc	10
+IT_split	f115r.10@6	chedaiin	chtyykchscheg	dairqotchedyq	0	12	chedycholched	6
+IT_split	f115r.11@11	daiin	chtyykchscheg	chedycholched	2	6	chedycholched	6
+IT_split	f115r.12@26	qodaiin	chtyykchscheg	orcholorochey	0	10	chedycholched	6
+IT_split	f115r.17@49	daiin	chtyykchscheg	daiincheocthy	0	11	cheeyokchokee	7
+IT_split	f115r.17@50	daiin	chtyykchscheg	cheocthydolke	2	11	cheeyokchokee	7
+IT_split	f115r.21@31	rodaiin	chtyykchscheg	cheockhyoeead	2	9	chedychockhyc	7
+IT_split	f115r.31@25	daiin	chtyykchscheg	qopolqokairor	0	13	chetylaiinche	7
+IT_split	f115r.35@10	odaiin	chtyykchscheg	chcfhydydainc	2	11	chaiinshkched	7
+IT_split	f115r.38@20	daiin	chtyykchscheg	sheeyqotyyche	0	9	qotyycheykeey	8
+IT_split	f115v.2@17	chodaiin	chtyykchscheg	qokchdychdaro	0	11	chdyokchedamy	7
+IT_split	f115v.6@2	odaiin	chtyykchscheg	chcphyqokchda	2	9	cheoorolkched	8
+IT_split	f115v.9@12	chdaiin	chtyykchscheg	chotaincholke	2	8	chedyoteeoche	8
+IT_split	f115v.11@4	chodaiin	chtyykchscheg	chkolchkcholq	2	8	chedylkchedys	8
+IT_split	f115v.30@12	ycheedaiin	chtyykchscheg	olchlorlkched	0	10	chedyrchedaro	8
+IT_split	f115v.32@19	teeodaiin	chtyykchscheg	ychedalqotchy	0	10	chddychcthedy	7
+IT_split	f116r.15@6	daiin	chtyykchscheg	okeedyqokydar	0	13	chedyshcthyqo	9
+IT_split	f116r.27@109	daiin	chtyykchscheg	cheyqokeylshe	2	8	chcthyotyshed	7
+IT_split	f116r.38@77	daiin	chtyykchscheg	qokeeylsheyqo	0	12	cheyqokylshed	7
+IT_split	f116r.45@153	odaiin	chtyykchscheg	sheyqokasalee	0	9	cheyqokylshed	7

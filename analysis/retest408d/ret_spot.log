@@ -1,0 +1,57 @@
+>>>    0s spot/pilot
+base scores [(187, 1, np.int64(52), 0.652), (187, 2, np.int64(1), 0.821), (187, 3, np.int64(2), 0.748), (187, 4, np.int64(5), 0.717), (192, 1, np.int64(2), 0.753)]
+base pilot [32, np.int64(1), np.float32(0.7532782), np.float64(0.6506615281105042), 7, 14, np.int64(0), np.int64(16), np.int64(26)] 4.0 sec
+small scores [(187, 1, np.int64(113), 0.664), (187, 2, np.int64(1), 0.816), (187, 3, np.int64(3), 0.749), (187, 4, np.int64(6), 0.731), (192, 1, np.int64(8), 0.746)]
+small pilot [32, np.int64(1), np.float32(0.7463005), np.float64(0.7157443463802338), 9, 20, np.int64(0), np.int64(20), np.int64(30)] 7.6 sec
+large scores [(187, 1, np.int64(20), 0.65), (187, 2, np.int64(1), 0.816), (187, 3, np.int64(3), 0.721), (187, 4, np.int64(2), 0.724), (192, 1, np.int64(1), 0.763)]
+large pilot [32, np.int64(1), np.float32(0.7631192), np.float64(0.6232002973556519), 5, 10, np.int64(0), np.int64(17), np.int64(24)] 3.3 sec
+narrow scores [(187, 1, np.int64(8), 0.668), (187, 2, np.int64(1), 0.83), (187, 3, np.int64(3), 0.755), (187, 4, np.int64(2), 0.763), (192, 1, np.int64(1), 0.797)]
+narrow pilot [32, np.int64(1), np.float32(0.7965093), np.float64(0.6618993580341339), 2, 9, np.int64(0), np.int64(20), np.int64(27)] 5.5 sec
+clip scores [(187, 1, np.int64(13), 0.677), (187, 2, np.int64(1), 0.795), (187, 3, np.int64(2), 0.737), (187, 4, np.int64(5), 0.693), (192, 1, np.int64(2), 0.757)]
+clip pilot [32, np.int64(1), np.float32(0.75729513), np.float64(0.6497290730476379), 5, 12, np.int64(0), np.int64(16), np.int64(27)] 4.1 sec
+>>>   28s spot/sweep
+10 photos in 13.3 seconds 2400 matches
+20 photos in 22.5 seconds 4800 matches
+30 photos in 33.8 seconds 7200 matches
+40 photos in 43.4 seconds 9600 matches
+50 photos in 53.9 seconds 12000 matches
+60 photos in 64.4 seconds 14400 matches
+70 photos in 74.9 seconds 16800 matches
+80 photos in 85.4 seconds 19200 matches
+90 photos in 96.1 seconds 21600 matches
+100 photos in 106.7 seconds 24000 matches
+110 photos in 117.6 seconds 26400 matches
+120 photos in 137.0 seconds 28800 matches
+130 photos in 149.7 seconds 31200 matches
+140 photos in 160.6 seconds 33600 matches
+150 photos in 170.9 seconds 36000 matches
+160 photos in 194.4 seconds 38400 matches
+170 photos in 206.1 seconds 40800 matches
+180 photos in 222.5 seconds 43200 matches
+190 photos in 237.5 seconds 45600 matches
+200 photos in 252.1 seconds 48000 matches
+202 photos in 257.8 seconds 48480 matches
+['narrow', 0, 0.796509, 202, 8080, 2, 2, np.float32(0.80601054), 103]
+['narrow', 1, 0.796509, 202, 8080, 0, 0, np.float32(0.73749745), 275]
+['large', 0, 0.763119, 202, 8080, 13, 12, np.float32(0.8275466), 184]
+['large', 1, 0.763119, 202, 8080, 0, 0, np.float32(0.74783325), 170]
+['base', 0, 0.753278, 202, 8080, 149, 77, np.float32(0.83553267), 91]
+['base', 1, 0.753278, 202, 8080, 6, 6, np.float32(0.79333895), 132]
+>>>  293s spot/power
+40 positions in 10.3 s
+80 positions in 12.7 s
+120 positions in 14.5 s
+160 positions in 18.8 s
+200 positions in 25.0 s
+240 positions in 30.1 s
+280 positions in 34.0 s
+320 positions in 39.0 s
+360 positions in 41.6 s
+368 positions in 42.3 s
+[['previous', 'full', 'narrow', 'all', 128, 16, 19, 107, np.int64(99), 19, 19, 0], ['new', 'full', 'narrow', 'all', 240, '', 39, 195, np.int64(176), 39, 39, 0], ['new', 'scale', 'narrow', 'all', 240, '', 29, 179, np.int64(158), 29, 29, 0], ['new', 'pale', 'narrow', 'all', 240, '', 13, 145, np.int64(125), 13, 13, 0], ['new', 'reverse', 'narrow', 'all', 240, '', 0, 92, np.int64(19), 0, 0, 0], ['new', 'mirror', 'narrow', 'all', 240, '', 0, 35, np.int64(7), 0, 0, 19], ['new', 'zero', 'narrow', 'all', 240, '', 0, 0, np.int64(0), 0, 0, 0]]
+>>>  336s spot/pick
+141 cards
+>>>  337s spot/tail
+>>>  337s spot/grade
+>>>  337s spot/coverage
+Finished in 338.5 s

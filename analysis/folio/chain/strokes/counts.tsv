@@ -1,0 +1,7 @@
+form	split	N	pages	stable_marks	separate	separate_pages	joined	joined_pages	absent	absent_pages	other	loop	loop_pages
+ch	all	7325	186	32	21	17	11	9	5887	186	1406	2	2
+ch	even	3537	92	13	9	7	4	4	2858	92	666	1	1
+ch	odd	3788	94	19	12	10	7	5	3029	94	740	1	1
+sh	all	2816	184	1625	1170	172	455	92	132	75	1059	49	36
+sh	even	1293	91	741	540	82	201	44	69	38	483	26	18
+sh	odd	1523	93	884	630	90	254	48	63	37	576	23	18

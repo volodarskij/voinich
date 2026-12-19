@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Войнич · Повторы под лупой</title>
+<style>
+:root{color-scheme:light;--bg:#f7f6f1;--ink:#172e31;--sub:#506264;--line:#c8d1c9;--paper:#fffefa;--teal:#08665d;--teal-soft:#e0efea;--warm:#994621;--warm-soft:#fbe8d9;--focus:#3d66b8;--font:Inter,"Segoe UI",system-ui,sans-serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.53 var(--font);font-variant-numeric:tabular-nums}
+a,button,input,select{touch-action:manipulation}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+a{color:var(--teal);text-underline-offset:3px}
+button{border:1px solid var(--line);border-radius:8px;background:var(--paper);min-height:39px;padding:7px 13px;font-weight:550;line-height:1.28}
+button:hover,a:hover{color:var(--teal);border-color:var(--teal)}
+button[aria-pressed=true]{color:var(--paper);background:var(--teal);border-color:var(--teal)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[hidden]{display:none!important}
+p,h1,h2,h3,figure{margin:0}
+b,strong,th{font-weight:650}
+p+p{margin-top:10px}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.06;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(34px,4.1vw,53px);margin-bottom:13px}
+h2{font-size:clamp(25px,2.4vw,36px);margin-bottom:12px}
+h3{font-size:18px;font-weight:650;margin-bottom:8px;line-height:1.32}
+code,.mono,.id,.letters{font-family:var(--mono)}
+code{font-size:.96em;color:var(--teal)}
+.muted,figcaption,.sm{font-size:14px;color:var(--sub)}
+.shell{max-width:1132px;margin:0 auto;padding:0 30px}
+header{border-bottom:1px solid var(--line);background:var(--paper)}
+header .shell,.rack,.tools,.lead,.baseline,.segments,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header .shell{justify-content:space-between;min-height:70px;padding-top:12px;padding-bottom:12px;gap:8px}
+.brand{font:25px/1.06 var(--serif);font-weight:600;letter-spacing:-.8px}
+.brand span{color:var(--warm);font-style:italic;font-weight:400}
+nav{gap:4px}
+nav a{font-size:14px;color:var(--sub);padding:8px 11px;text-decoration:none;border-radius:6px;white-space:nowrap;font-weight:550}
+nav a[aria-current=page]{background:var(--teal-soft);color:var(--teal)}
+main{padding-top:31px;padding-bottom:36px}
+.lead{align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:23px}
+.lead>div{max-width:840px}
+.lead p{max-width:820px;color:var(--sub);font-size:17px}
+.eyebrow,.id{color:var(--teal);font-size:13px;font-weight:600}
+.eyebrow{letter-spacing:1.7px;text-transform:uppercase;display:block;margin-bottom:9px}
+.panel{padding:21px 24px;border:1px solid var(--line);background:var(--paper);border-radius:14px}
+.tools,.rack{justify-content:space-between}
+.tools{margin-bottom:18px;gap:9px}
+.tools:last-child{margin-bottom:0}
+.segments{gap:6px;font-size:14px}
+.rack{gap:8px}
+.switch{display:inline-flex;align-items:center;gap:8px;min-height:32px;font-size:14px;color:var(--sub);cursor:pointer}
+input[type=checkbox]{accent-color:var(--teal);width:18px;height:18px;margin:0}
+select,input[type=text]{min-height:40px;padding:8px 12px;border:1px solid var(--line);background:var(--paper);border-radius:8px;max-width:100%;font-size:16px}
+.label{font-size:14px;font-weight:600;margin-right:5px}
+.grid2,.story,.loupe,.lab,.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.story{grid-template-columns:1.16fr 1fr;align-items:start;gap:30px}
+.story>*{min-width:0}
+.sub{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.below{margin-top:18px}
+.scan{display:block;width:100%;position:relative;overflow:hidden;background:#d4be9e;isolation:isolate;border-radius:6px}
+button.scan{padding:0;border:0;min-height:0;cursor:zoom-in}
+.scan img{position:absolute;height:auto;max-width:none;display:block;user-select:none;pointer-events:none}
+.hl,.spot,.tick{position:absolute;pointer-events:none}
+.hl{border:2px solid #00615a;background:#3adecd13;box-shadow:0 0 0 1px #fff9;border-radius:4px}
+.hl.focus{border-color:#9c3818;background:#ffb0711c;box-shadow:0 0 0 1px #fff8,0 0 0 9999px #28180414}
+.hl.dim{box-shadow:inset 0 -3px #027166;border:0;border-radius:0;background:transparent}
+.tick{height:5px;border-radius:2px;background:#a52e13;box-shadow:0 0 0 1px #fff8}
+.spot{display:grid;place-items:center;transform:translate(-50%,-50%);height:22px;width:22px;font:600 13px/1 var(--font);border-radius:50%;background:#055d53;color:white;box-shadow:0 0 0 1.5px #fff9}
+.nodraw .hl,.nodraw .tick,.nodraw .spot{display:none}
+figcaption{margin-top:8px}
+.id{font-weight:600;white-space:nowrap}
+.reading+.reading{padding-top:15px;margin-top:16px;border-top:1px solid var(--line)}
+.reading .rack{margin-bottom:8px}
+.strip{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:7px;margin-top:7px}
+.strip button,.token{font-family:var(--mono);letter-spacing:-.02em;font-weight:500;min-width:0;overflow-wrap:anywhere}
+.strip button{padding:5px 1px;font-size:clamp(12px,1.58vw,18px);background:#f3f5ef;color:var(--ink);border-color:transparent;min-height:38px}
+.strip button.different{color:var(--warm);background:var(--warm-soft);font-weight:600}
+.strip button[aria-pressed=true]{border-color:var(--teal);box-shadow:inset 0 -2px var(--teal);background:var(--teal-soft);color:var(--teal)}
+.strip button.different[aria-pressed=true]{border-color:var(--warm);box-shadow:inset 0 -2px var(--warm);background:var(--warm-soft);color:var(--warm)}
+.note{border-left:3px solid var(--teal);padding:3px 0 3px 16px}
+.note.warning{border-left-color:var(--warm)}
+.status{font-size:14px;font-weight:600;color:var(--teal);background:var(--teal-soft);border-radius:6px;padding:4px 9px}
+.status.bad{color:var(--warm);background:var(--warm-soft)}
+.loupe{align-items:center;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:24px;padding-top:18px}
+.loupe>.grid2{gap:10px}
+.loupe figcaption{font-size:14px}
+.loupe .tick{height:4px}
+.hash{font:13px var(--mono);color:var(--sub);overflow-wrap:anywhere}
+details{border-top:1px solid var(--line);margin-top:21px;padding-top:12px}
+summary{cursor:pointer;font-size:15px;font-weight:560}
+details p{font-size:14px;color:var(--sub);max-width:85ch;margin-top:10px}
+details .hash{margin-top:4px}
+p.long{max-width:90ch}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;border-bottom:1px solid var(--line);padding:9px 10px 9px 0;vertical-align:middle}
+th{font-size:13px;line-height:1.3;color:var(--sub)}
+td:last-child,th:last-child{padding-right:0}
+tr.current td{background:var(--teal-soft)}
+td.num,th.num{text-align:right}
+tr:last-child td{border-bottom:0}
+.rowbutton{display:block;width:100%;text-align:left;background:none;border:0;min-height:30px;padding:2px 6px;font-size:15px;font-family:var(--mono);font-weight:500}
+.rowbutton[aria-pressed=true]{color:var(--teal);background:none;font-weight:bold}
+.jump{cursor:pointer}
+.jump:hover{background:#e8f4ee}
+.relation{color:var(--teal);font-weight:650}
+.orange{color:var(--warm)}
+.statrow{display:grid;grid-template-columns:minmax(0,1fr) 98px;gap:7px;align-items:center;margin-top:15px}
+.meter{height:11px;width:100%;background:#e7eae3;border-radius:3px;overflow:hidden;margin-top:5px}
+.meter span{display:block;height:100%;background:var(--teal)}
+.secondary .meter span{background:#829795}
+.number{font-size:26px;font-family:var(--serif);font-weight:500;text-align:right}
+.lens{max-width:770px;margin:auto}
+.lens .scan{margin:0 auto}
+.stars{max-width:850px;margin:0 auto}
+.stars .rack{margin-bottom:7px}
+.stars .id{font-size:15px}
+.stars figure{min-width:0}
+.plateTitle{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin:9px 0}
+.stars .scan:not(.context){max-width:350px;margin:auto}
+.lab{align-items:start;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:28px}
+.lab label{display:block;margin-bottom:5px}
+.lab input[type=text]{width:100%;font-size:21px;font-family:var(--mono);letter-spacing:.045em}
+.letters{display:flex;gap:5px;flex-wrap:wrap;line-height:1.25}
+.letters span{min-width:26px;display:grid;place-items:center;padding:4px 6px;background:#edf0e9;border-radius:4px;font-size:21px}
+.letters .known{background:var(--teal-soft);color:var(--teal)}
+.letters .conflict{background:var(--warm-soft);color:var(--warm)}
+.translation{padding-top:12px}
+.keyline{display:flex;flex-wrap:wrap;gap:6px}
+.token{display:inline-flex;flex-direction:column;align-items:center;gap:3px;font-size:14px;padding:6px 9px;background:var(--teal-soft);color:var(--teal);border-radius:6px}
+.token strong{font-size:20px}
+.token.highlight{background:var(--warm-soft);color:var(--warm)}
+.token.unknown{background:#eff1ec;color:var(--sub)}
+.error{color:var(--warm);font-weight:550}
+#corpusLookup{overflow-wrap:anywhere}
+#corpusLookup:empty{display:none}
+#corpusLookup details{font-size:14px;margin-top:8px}
+#corpusLookup summary{color:var(--teal);cursor:pointer}
+#corpusLookup li+li{margin-top:5px}
+#corpusLookup ol{padding-left:22px}
+.foot{padding:19px 0 32px;border-top:1px solid var(--line)}
+.foot p{font-size:13px;line-height:1.6;color:var(--sub)}
+dialog{background:var(--paper);color:var(--ink);border:0;border-radius:14px;width:min(1440px,96vw);max-width:96vw;padding:16px 21px 20px;max-height:96vh;overscroll-behavior:contain}
+dialog::backdrop{background:#061a1cbd}
+dialog .rack{margin:0 0 14px}
+dialog .scan{border-radius:2px}
+dialog .spot{width:29px;height:29px;font-size:16px}
+dialog .scroller{overflow:auto;max-height:73vh}
+dialog #zoomp{min-width:100%}
+dialog .tight{max-width:700px}
+@media(min-width:1040px){
+  .reading{display:grid;grid-template-columns:117px minmax(0,1fr);column-gap:13px}
+  .reading .rack{flex-direction:column;align-items:start;justify-content:center;gap:7px;margin:0}
+  .reading .hash{font-size:12px}
+  .reading .rack small{display:block;color:var(--sub);font-size:13px;font-weight:400}
+}
+@media(max-width:850px){
+  header .shell{justify-content:center;flex-direction:column}
+  nav{justify-content:center}
+  .shell{padding-left:18px;padding-right:18px}
+  .story,.lab,.twocol{grid-template-columns:minmax(0,1fr);gap:18px}
+  .panel{padding:15px}
+  .loupe{grid-template-columns:minmax(0,1fr);gap:16px}
+  .loupe>.grid2{max-width:540px}
+  .lead p{font-size:16px}
+  .ticker{width:100%}
+  button{min-height:42px}
+  .rowbutton{min-height:39px}
+}
+@media(max-width:550px){
+  .shell{padding-left:12px;padding-right:12px}
+  header .shell{gap:5px}
+  .brand{font-size:23px}
+  nav{gap:3px}
+  nav a{font-size:13px;padding:7px 8px}
+  main{padding-top:23px}
+  .lead{margin-bottom:16px}
+  .lead p{font-size:15px}
+  .panel{padding:12px 10px;border-radius:10px}
+  .segments{font-size:13px;gap:5px}
+  .segments button{padding:7px 9px}
+  .strip{gap:3px}
+  .strip button{font-size:clamp(10px,2.9vw,13px);min-height:44px;letter-spacing:-.05em;padding:3px 0}
+  .grid2{gap:10px}
+  .stars.grid2{grid-template-columns:1fr}
+  .stars .scan:not(.context){max-width:295px}
+  .stars figure+figure{border-top:1px solid var(--line);padding-top:9px}
+  .sm,figcaption,.hash{font-size:13px}
+  .reading .hash{font-size:12px}
+  .token{font-size:13px}
+  th,td{font-size:14px;padding-right:6px}
+  .spot{width:19px;height:19px;font-size:12px}
+  .foot p{font-size:12.5px}
+  .note{padding-left:11px}
+  .statrow{grid-template-columns:1fr 78px}
+  dialog{padding:12px}
+}
+.gapline{margin:8px 0;font:clamp(14px,2.4vw,23px)/1.6 var(--mono);letter-spacing:-.02em;color:var(--sub);overflow-wrap:anywhere}
+.gapline mark{background:var(--teal-soft);color:#07574f;border-radius:4px;padding-block:2px}
+.gapline b{color:var(--warm);background:var(--warm-soft)}
+.smallcode{display:block;font:15px/1.6 var(--mono);color:var(--sub);overflow-wrap:anywhere}
+.ballot{display:grid;grid-template-columns:repeat(auto-fit,minmax(27px,1fr));gap:5px;margin:12px 0}
+.ballot button{padding:0;min-height:30px;font-size:13px;border:1px solid transparent;border-radius:5px;background:var(--teal-soft);color:var(--teal)}
+.ballot button.miss{background:var(--warm-soft);color:var(--warm)}
+.ballot button[aria-pressed=true]{border-color:currentColor;box-shadow:inset 0 0 0 1px currentColor}
+.caseExample{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px}
+.caseExample p{font-size:14px}
+.caseExample code{display:block;font-size:clamp(14px,2vw,18px);overflow-wrap:anywhere}
+.gapMeasures{display:flex;align-items:flex-start;gap:28px;flex-wrap:wrap;margin:15px 0}
+.gapMeasures b{font:400 32px var(--serif);color:var(--teal);display:block}
+.gapMeasures div{font-size:14px}
+#gapState{margin-top:16px}
+.ruleFoot{font-size:15px}
+@media print{body{background:white}header,button:not(.scan,.rowbutton),.tools,.switch,dialog,.foot{display:none}figure,.panel{break-inside:avoid}.panel{padding:0;border:0}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="shell">
+<div class="brand">Войнич <span>под лупой</span></div>
+<nav aria-label="Разделы">
+<a href="#compare">Повторы</a><a href="#joins">Пробелы</a><a href="#labels">Подписи</a><a href="#q">Начало q</a><a href="#stars">Звёзды</a><a href="#key">Проверить ключ</a>
+</nav>
+</div></header>
+<div class="shell">
+<main id="main"><noscript>Для сравнения по снимкам включите JavaScript. Таблицы с примерами есть и в файлах отчёта.</noscript></main>
+<footer class="foot">
+<p>Beinecke Rare Book and Manuscript Library, Yale University · <a href="https://collections.library.yale.edu/catalog/2002046" target="_blank" rel="noopener">MS 408</a>. Десять исходных снимков встроены в файл. Нажмите на снимок, чтобы увеличить его.</p>
+<p>Транскрипции Зандбергена и Ландини (ZL), Такэси Такахаси (IT) и Глена Кластона (GC) · <a href="https://www.voynich.nu/transcr.html" target="_blank" rel="noopener">системы записи</a>. Координаты Voynich Explorer, Simone Systems Research, <a href="https://ryanallen.com/voynich/glyph-map.html" target="_blank" rel="noopener">Ryan Allen, Voynich glyph map</a> (ryanallen.com/voynich), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Также The Voynichese Project, Л. Розанова и А. Темерев. Окна просмотра, проверочные метки и расчёты добавлены для этого сравнения.</p>
+<p><a href="README.md">Ход проверки</a> · <a href="../sha_repeats/index.html">Полный поиск SHA по рукописи</a> · <a href="../stage30/refs/NOTICE.md">Источники координат</a></p>
+</footer></div>
+<dialog id="zoom"><div class="rack"><strong id="zoomTitle"></strong><button type="button" id="closeZoom">Закрыть ×</button></div>
+<div class="tools"><label class="switch"><input type="checkbox" id="zoomMarks" checked>Разметка</label>
+<label class="switch"><input type="checkbox" id="zoomDeep">Ещё крупнее</label><a id="zoomSource" target="_blank" rel="noopener">Оригинал в Йеле ↗</a></div>
+<div class="scroller"><div id="zoomp"></div></div></dialog>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+'use strict'
+const $=q=>document.querySelector(q), $$=q=>Array.from(document.querySelectorAll(q))
+const data=JSON.parse($('#data').textContent)
+$('#data').remove()
+const main=$('#main')
+const fmt=x=>Number(x).toLocaleString('ru-RU',{maximumFractionDigits:2})
+const pct=(x,y)=>(100*x/y).toLocaleString('ru-RU',{minimumFractionDigits:1,maximumFractionDigits:1})+'%'
+function header(section,title,desc){return '<div class="lead"><div><span class="eyebrow">MS 408 &nbsp; / &nbsp; '+section+'</span><h1>'+title+'</h1><p>'+desc+'</p></div></div>'}
+function choices(id,items,selected,label){
+ return '<div role="group" class="segments" aria-label="'+label+'" id="'+id+'">'+items.map(([v,title])=>'<button type="button" value="'+v+'" aria-pressed="'+(v===selected)+'">'+title+'</button>').join('')+'</div>'
+}
+function select(id,fn){
+ const host=$('#'+id)
+ host.addEventListener('click',ev=>{
+   const el=ev.target.closest('button')
+   if(!el)return
+   host.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===el)))
+   fn(el.value)
+ })
+}
+function drawToggle(){return '<label class="switch"><input id="marks" type="checkbox" checked>Разметка снимка</label>'}
+function wireToggle(){const el=$('#marks');if(el)el.addEventListener('change',()=>main.classList.toggle('nodraw',!el.checked))}
+const urls={}
+function photoURL(id){
+ if(urls[id])return urls[id]
+ const p=data.photos[id]
+ const bytes=Uint8Array.from(atob(p.source.split(',')[1]),c=>c.charCodeAt(0))
+ urls[id]=URL.createObjectURL(new Blob([bytes],{type:'image/jpeg'}))
+ delete p.source
+ return urls[id]
+}
+let images={}
+let index=0
+function area(p,crop,highlights,points=[]){
+ const src=data.photos[p]
+ const [x,y,w,h]=crop
+ const place=(a,b)=>'left:'+((a-x)*100/w)+'%;top:'+((b-y)*100/h)+'%;'
+ let s='<img src="'+photoURL(p)+'" width="'+src.width+'" height="'+src.height+'" alt="" draggable="false" style="'+place(0,0)+'width:'+(src.width/w*100)+'%">'
+ for(const [box,kind] of highlights){
+  const [a,b,u,v]=box
+  if(kind==='e')s+='<i class="tick" style="'+place(a,v+1)+'width:'+((u-a)*100/w)+'%"></i>'
+  else s+='<i class="hl '+(kind||'')+'" style="'+place(a,b)+'width:'+((u-a)*100/w)+'%;height:'+((v-b)*100/h)+'%"></i>'
+ }
+ points.forEach(([a,b],j)=>{s+='<span class="spot" aria-hidden="true" style="'+place(a,b)+'">'+(j+1)+'</span>'})
+ return s
+}
+function scan(p,crop,marks,label,points=[],extra=''){
+ const i=++index
+ images[i]={p,crop,marks,label,points}
+ return '<button class="scan '+extra+'" type="button" aria-label="Увеличить. '+label+'" data-view="'+i+'" style="aspect-ratio:'+crop[2]+'/'+crop[3]+'">'+area(p,crop,marks,points)+'</button>'
+}
+let current
+function showZoom(){
+ const {p,crop,marks,label,points}=current
+ const z=$('#zoomp')
+ const host=$('#zoom')
+ $('#zoomTitle').textContent=label
+ $('#zoomSource').href=data.photos[p].url
+ z.classList.toggle('nodraw',!$('#zoomMarks').checked)
+ const w=crop[2],h=crop[3]
+ const base=Math.min(host.clientWidth-45,Math.max(300,(window.innerHeight*.66)*w/h))
+ const width=$('#zoomDeep').checked?Math.max(w*1.35,base*1.8):base
+ z.innerHTML='<div class="scan" style="margin:auto;width:'+width+'px;aspect-ratio:'+w+'/'+h+'">'+area(p,crop,marks,points)+'</div>'
+ const scroll=$('#zoom .scroller')
+ scroll.scrollLeft=(scroll.scrollWidth-scroll.clientWidth)/2
+ scroll.scrollTop=(scroll.scrollHeight-scroll.clientHeight)/2
+}
+main.addEventListener('click',ev=>{
+ const el=ev.target.closest('[data-view]')
+ if(!el)return
+ current=images[el.dataset.view]
+ $('#zoomDeep').checked=false
+ $('#zoomMarks').checked=!main.classList.contains('nodraw')
+ $('#zoom').showModal()
+ showZoom()
+})
+$('#closeZoom').onclick=()=>$('#zoom').close()
+$('#zoomMarks').onchange=showZoom
+$('#zoomDeep').onchange=showZoom
+$('#zoom').addEventListener('click',e=>{if(e.target===$('#zoom')&&e.offsetX<0)$('#zoom').close()})
+function resetImages(){images={};index=0}
+function comparison(){
+ let mode='eva',pair='near',focus=3
+ main.innerHTML=header('01 · Сравнение строк','Одна дуга меняет повтор','На листе 84r два фрагмента расходятся одной дугой. Выберите группу в любой строке, чтобы увеличить оба написания и сверить их с транскрипцией.')+
+ '<div class="tools">'+choices('pair',[['near','Две строки на f84r'],['exact','Повтор между f75v и f84r']],pair,'Сравнить фрагменты')+drawToggle()+'</div>'+
+ '<section class="panel"><div class="tools">'+choices('mode',[['eva','EVA'],['collapse','Считать ee за e'],['gc','Voynich 101']],mode,'Система записи')+'<span role="status" id="equal" class="status"></span></div>'+
+ '<div id="strips"></div><div class="loupe" id="lens"></div><details id="hashes"><summary>Полные SHA-256 и строки для проверки</summary><div id="hashText"></div></details></section>'+
+ '<div class="story sub"><div><h2>Что обнаруживает SHA</h2><p>Одинаковые записи получают одинаковый отпечаток. Мы также сверяем исходный текст символ за символом. Сходство чисел SHA не показывает сходства рисунков или их смысла.</p><p><a href="#joins">Что изменится, если убрать пробелы →</a></p></div><div id="meaning" class="note"></div></div>'
+ function refresh(){
+  resetImages()
+  const rows=data.compare[pair]
+  const a=rows[0].styles[mode],b=rows[1].styles[mode]
+  const matching=a.key===b.key
+  const difference=a.words.map((s,k)=>s!==b.words[k])
+  const n=difference.filter(Boolean).length
+  $('#equal').className='status'+(matching?'':' bad')
+  $('#equal').textContent=matching?'SHA совпадает':'SHA различается · '+n+(n===1?' группа':' группы')
+  $('#strips').innerHTML=rows.map((r,j)=>{
+   const u=r.styles[mode]
+   const hl=r.src.map((v,k)=>[v.box,k===focus?'focus':'dim'])
+   return '<div class="reading"><div class="rack"><span class="id">'+r.tag+' <small>группы '+r.first+'–'+r.last+'</small></span><span class="hash">'+u.sha.slice(0,10)+'…</span></div>'+
+    '<div>'+scan(r.page,r.crop,hl,r.tag+', группы '+r.first+'–'+r.last)+'<div class="strip" style="--n:'+r.src.length+'">'+u.words.map((w,k)=>
+    '<button type="button" class="'+(difference[k]?'different':'')+'" data-cell="'+k+'" data-row="'+j+'" aria-pressed="'+(k===focus)+'" aria-label="'+r.tag+', группа '+(r.first+k)+', '+w+'">'+w+'</button>').join('')+'</div></div></div>'
+  }).join('')
+  const detail=pair==='near'?
+   {eva:'Четвёртая группа меняется с <code>qokedy</code> на <code>qokeedy</code>. Красными отметками под строкой выделены дуги <code>e</code>.',collapse:'После сокращения каждой серии <code>e</code> обе строки дают один код. При этом исчезает и различие между третьей и четвёртой группами в первой строке.',gc:'В записи Глена Кластона различаются третья и четвёртая группы. Его алфавит отдельно передаёт некоторые варианты начертаний. Запятая в <code>4oh,c79</code> сохранена.'}:
+   {eva:'Зандберген и Ландини и отдельно Такахаси одинаково передали четыре группы в обоих местах. Дальше строки расходятся. Обе страницы принадлежат одному двойному листу M1.',collapse:'После сокращения <code>e</code> две последние группы становятся одинаковыми. Исходная четырёхгруппная запись уже совпадала и без этой замены.',gc:'В алфавите Кластона первая группа совпадает, три следующие различаются. Сравнение буквенной строки зависит от разрешения, с которым читатель передаёт штрихи.'}
+  $('#lens').innerHTML='<div class="grid2">'+rows.map(r=>{
+    const v=r.src[focus],w=v.box
+    const width=Math.max(150,w[2]-w[0]+38)
+    const ht=Math.max(width*.5,w[3]-w[1]+24)
+    const layer=v.letters.filter(e=>e[0]==='e').map(e=>[e[1],'e'])
+    return '<figure>'+scan(r.page,[(w[0]+w[2]-width)/2,(w[1]+w[3]-ht)/2,width,ht],layer,v.id+', '+v.text)+
+    '<figcaption>'+r.tag+' · <code>'+r.styles[mode].words[focus]+'</code></figcaption></figure>'
+  }).join('')+'</div><div><h3>Группа '+(focus+1)+' из '+a.words.length+'</h3><p class="sm">'+detail[mode]+'</p></div>'
+  $('#hashText').innerHTML='<p>Вход в SHA-256 — UTF-8. Между группами один обычный пробел, без знака конца строки. Регистр и запятые внутри группы сохраняются.</p>'+
+    rows.map(r=>'<p><b>'+r.tag+'</b> · <code>'+r.styles[mode].key+'</code></p><div class="hash">'+r.styles[mode].sha+'</div>').join('')
+  $('#meaning').innerHTML=pair==='near'?'<h3>Один случай на всю выборку</h3><p>При сведении серий <code>e</code> к одному знаку в абзацах найдена одна пара из пяти групп в разных строках без разрыва рисунком. Обе строки здесь. Заранее приписывать второй дуге звук или число пока нельзя.</p>':'<h3>Повтор продолжается на f84r</h3><p>Сразу после четвёртой группы идёт ещё одно <code>qokeedy</code>. Два одинаковых знака подряд позволяют проверить любой <a href="#key">предложенный ключ</a>.</p>'
+  $('h1').textContent=pair==='near'?'Одна дуга меняет повтор':'Четыре одинаковые группы на двух страницах'
+  $('.lead p').textContent=pair==='near'?'Два фрагмента на f84r расходятся одной дугой в записи EVA. Выберите группу в любой строке, чтобы увеличить оба написания.':'Сравните тот же фрагмент в двух алфавитах. Нажмите на группу, чтобы увидеть исходные штрихи крупнее.'
+ }
+ select('mode',value=>{mode=value;refresh()})
+ select('pair',value=>{pair=value;focus=3;refresh()})
+ $('#strips').addEventListener('click',ev=>{
+  const b=ev.target.closest('[data-cell]')
+  if(!b)return
+  const j=b.dataset.row
+  focus=Number(b.dataset.cell)
+  refresh()
+  $('[data-row="'+j+'"][data-cell="'+focus+'"]').focus({preventScroll:true})
+ })
+ wireToggle()
+ refresh()
+}
+function labels(){
+ let which='f99r',i=4
+ main.innerHTML=header('03 · Подписи и абзацы','Два написания друг под другом','На f99r слово из последней строки встречается ещё раз возле рисунка. Семь коротких подписей можно сравнить со словами над ними.')+
+ '<div class="tools">'+choices('cases',[['f99r','f99r · Над корнем'],['f75v','f75v · У бассейна'],['f84r','f84r · Над фигурами']],which,'Снимки')+drawToggle()+'</div><div id="plates"></div>'
+ function labelPhoto(){
+  resetImages()
+  const t=data.columns[i]
+  const zoomBox=t.labelBox
+  const other=t.proseBox
+  const x=(zoomBox[0]+zoomBox[2]+other[0]+other[2])/4-270
+  const marks=[[other,''],[zoomBox,'focus']]
+  $('#example').innerHTML='<div class="plateTitle"><span class="id">f99r.18 · Абзац</span><code>'+t.word+'</code></div>'+
+   scan('f99r',[x,970,540,332],marks,t.label+' и '+t.prose)+
+   '<div class="plateTitle"><span class="id orange">'+t.label+' · Подпись</span><code class="orange">'+t.text+'</code></div>'+
+   '<p class="sm" role="status">'+(t.distance==='0'?'Все знаки совпали. В обеих записях Кластона тоже стоит <code>ohcoe9</code>.':t.distance==='1'?'В EVA здесь одна замена. На месте <code>d</code> в слове сверху в подписи стоит <code>k</code>.':'Эти слова расходятся в нескольких знаках.')+'</p>'
+  $('#whole').innerHTML=scan('f99r',[370,947,2115,606],marks,'f99r · Конец абзаца и ряд миниатюр')
+  $$('#rlist tr').forEach((row,n)=>{
+   row.classList.toggle('current',i===n)
+   row.querySelector('button').setAttribute('aria-pressed',String(i===n))
+  })
+ }
+ function show(){
+  resetImages()
+  const p=data.places
+  if(which==='f99r'){
+    $('h1').textContent='Два написания друг под другом'
+    $('.lead p').textContent='На f99r слово из последней строки повторяется у рисунка. Выберите подпись в таблице и сравните со словом над ней.'
+    $('#plates').innerHTML='<section class="panel story"><div id="example"></div><div><h3>Семь читаемых подписей</h3><table><thead><tr><th>Подпись</th><th>Над ней</th><th class="num">Правок</th></tr></thead><tbody id="rlist">'+data.columns.map((r,j)=>'<tr data-r="'+j+'" class="jump"><td><button type="button" class="rowbutton" aria-pressed="'+(i===j)+'">'+r.text+'</button></td><td class="mono">'+r.word+'</td><td class="num">'+r.distance+'</td></tr>').join('')+'</tbody></table><p class="sm below">Одна правка — вставка, замена или удаление знака EVA. Пропущена неуверенная подпись f99r.22.</p></div></section>'+
+     '<figure class="below"><div id="whole"></div><figcaption>Сверху слово в абзаце, ниже подпись в ряду рисунков. Каждую пару составили по ближайшему центру слова по горизонтали.</figcaption></figure>'+
+     '<div class="story sub"><div><h2>Название или повтор по соседству?</h2><p>Сам рисунок не показывает, в каком направлении переписали слово и было ли копирование вообще. На двух зодиакальных кругах тоже есть <code>okeoly</code>.</p></div><div class="note"><h3>В других местах</h3><p>Среди 198 согласованных подписей с координатами это единственный точный повтор в пределах 75 пикселей по горизонтали и 155 по вертикали. У большинства подписей так близко нет подходящей строки.</p></div></div>'
+    $('#rlist').onclick=ev=>{
+      const r=ev.target.closest('tr')
+      if(!r)return
+      i=Number(r.dataset.r);labelPhoto()
+    }
+    labelPhoto()
+    return
+  }
+  const left=which==='f75v'
+  $('h1').textContent=left?'Две формы в одном столбце':'Две подписи в строке 25'
+  $('.lead p').textContent=left?'У воды три короткие строки. Верхняя и нижняя встречаются подряд в абзаце выше на том же листе. Между ними в столбце есть ещё одна запись.':'Подписи f84r.4 и .8 стоят над разными парами фигур. Оба слова появляются в таком же порядке в абзаце ниже.'
+  const m=left?p.m1column:p.m1label, t=left?p.m1pair:p.m1text
+  const first=left?'otedy':'okedy',second=left?'qotedy':'otedy'
+  const img=(crop,boxes,title)=>scan(which,crop,[[boxes[0],''],[boxes[1],'focus']],title)
+  $('#plates').innerHTML='<section class="panel"><div class="story"><figure>'+
+   img(left?[440,2785,800,540]:[545,300,1085,510],m,left?'f75v.54 и f75v.56':'f84r.4 и f84r.8')+
+   '<figcaption>'+(left?'f75v.54 и .56 · Между ними стоит <code>oteey</code>.':'f84r.4 и .8 · Над двумя парами фигур видны струи воды.')+'</figcaption></figure>'+
+   '<div><h3>В абзаце '+(left?'f75v.7':'f84r.25')+'</h3>'+
+   img(left?[1788,500,629,190]:[1772,1436,548,198],t,left?'f75v.7 · группы 9 и 10':'f84r.25 · группы 10 и 11')+
+   '<div class="letters below"><code>'+first+'</code> <code class="orange">'+second+'</code></div>'+
+   '<p class="sm below">'+(left?'В транскрипции Кластона у рисунка и в строке те же два чтения <code>okc89</code> и <code>4okc89</code>. Рамки у рисунка указаны вручную.':'В ZL перед <code>okedy</code> запятая, то есть неуверенный пробел. IT делит в этом же месте. У Кластона есть расхождение <code>ohc69</code> и <code>ohc89</code>.')+'</p></div></div>'+
+   (left?'':'<div class="below"><label class="switch"><input id="merge" type="checkbox">Склеить неуверенный пробел перед okedy</label><p class="mono" id="mergeText" aria-live="polite">ol · <b class="relation">okedy otedy</b> · ram</p></div>')+'</section>'+
+   '<div class="story sub"><div><h2>Насколько это редко</h2><p>Оба примера относятся к одному двойному листу M1. На остальных восьми сторонах раздела с подходящими подписями других соседних совпадений такого вида нет.</p></div>'+
+   '<div class="note"><h3>Зависимость от выборки</h3><p>Из 47 подписей на <code>o</code> в 15 случаях то же слово есть в собственном тексте. Перестановка наборов между десятью сторонами даёт в среднем 11. Если менять только близкие по объёму страницы, среднее растёт до 12,5.</p></div></div>'
+  if(!left)$('#merge').onchange=ev=>{$('#mergeText').innerHTML=ev.target.checked?'<span class="orange">olokedy</span> · otedy · ram':'ol · <b class="relation">okedy otedy</b> · ram'}
+ }
+ select('cases',value=>{which=value;show()})
+ wireToggle()
+ show()
+}
+function joinsPage(){
+ const records=data.gaps.pairs,items=data.gaps.matched,ink=data.gaps.ink
+ const details={
+  f77r:['Два конца строк · f77r','Две строки заканчиваются одинаково','Обе строки заканчиваются одинаковыми 24 знаками EVA. Перед этой цепочкой в строке 14 есть q. В строке 27 она начинается сразу с o.',
+  'Первые знаки в рамках — <b>q</b> после <code>qoteedy</code> и <b>o</b> после <code>qokain</code>. В первом случае повтор начинается внутри группы. В Voynich 101 те же начала, но у Кластона есть различия в последующих знаках.'],
+  cross:['Два других листа','24 знака между f83r и f107v','Второй максимальный повтор соединяет два разных двойных листа. У краёв совпадают части групп, посередине — три группы целиком.',
+  'В рамках три целые группы. По краям присоединяются <code>hedy</code> слева и <code>l</code> справа. В EVA средняя часть одинакова. У Кластона в третьей целой группе стоят разные знаки 8 и 7.'],
+  split:['Один пробел','Где кончается tedy','Здесь совпадает 21 знак. В одном месте читатели выделили одну группу tedyol, в другом разбили её на две. На снимках видна разница в ширине промежутка между y и o.',
+  'Между рамками <code>y</code> и <code>o</code> на f79v всего 4 пикселя, на f81r их 28. При измерении светлой полосы на самом снимке получается 6 и 31. Кластон тоже ставит разделитель лишь во втором месте.'],
+  f84r:['Проверка · f84r','Перед qoky chedy','На одной странице в двух строках совпадает продолжение из двух целых групп. На девятом месте в обеих строках стоит одна основа. Появлению q снова предшествует y.',
+  'На f84r.31 перед <code>qokedy</code> стоит <code>olkedy</code>. На f84r.36 перед <code>okedy</code> стоит <code>ykar</code>. Вторая строка начинается с нового абзаца. В ZL слева от ykar сомнительный пробел.'],
+  f23v:['Исключение · f23v','Когда правило ошибается','Две соседние строки заканчивают фрагмент перед рисунком одинаковым daiin. Здесь q стоит в противоположном месте. Это исключение видно во всех трёх транскрипциях.',
+  'На f23v.6 после <code>shkshy</code> написано <code>okol</code>. На f23v.7 после <code>shol</code> — <code>qokol</code>. В записи Кластона оба продолжения совпадают даже с более подробным разделением начертаний.']
+ }
+ let name='f77r',mode='space'
+ main.innerHTML=header('02 · Повторы без пробелов',details[name][1],details[name][2])+
+  '<div class="tools">'+choices('gapcase',Object.entries(details).map(([v,d])=>[v,d[0]]),name,'Пара мест')+drawToggle()+'</div>'+
+  '<section class="panel"><div class="tools">'+choices('gapmode',[['space','С пробелами'],['raw','Склеить'],['old','Voynich 101']],mode,'Показ записи')+'<span class="status" id="gapLength"></span></div>'+
+  '<div id="gapViews"></div><div class="note below" id="gapNote"></div><details><summary>Что сверено по SHA-256</summary><p>Зелёным в EVA отмечена общая последовательность. В хеш входит только она, без пробелов, в кодировке UTF-8. Каждый результат проверен прямым сравнением. В записи Кластона показан весь фрагмент другим алфавитом.</p><div id="gapHash"></div></details></section>'+
+  '<div class="story sub"><div><h2>Если спрятать q</h2><p>С листа 77 взяли подсказку и убрали обе его стороны из проверки. На остальных страницах выбрали пары с той же основой и одним одинаковым словом справа. В паре только один вариант с q и только у одного соседа слева есть конечное y.</p>'+
+  '<p><b>38 раз из 43</b> вариант с q стоял после y. Ниже можно выбрать любую пару. Рыжим отмечены пять исключений.</p>'+
+  '<div class="ballot" id="ballot" role="group" aria-label="Проверенные пары">'+items.map((r,j)=>'<button type="button" class="'+(r.rule_correct==='0'?'miss':'')+'" title="'+r.page+'" aria-label="Пара '+(j+1)+' на '+r.page+'" data-j="'+j+'">'+(j+1)+'</button>').join('')+'</div><div id="example" class="caseExample" aria-live="polite"></div>'+
+  '<p class="sm below">Это отбор случаев с двумя разными ответами. Некоторые места участвуют в нескольких парах. В 33 наборах с общей основой и продолжением были доступны оба ответа и оба окончания слева. <a href="#q">Проверить прогноз на отдельных словах →</a></p></div>'+
+  '<div><h2>С какой стороны промежуток</h2><p>Собрали подряд идущие <code>yqo</code> независимо от пробелов в ZL. Вне листа 77 удалось измерить оба просвета на '+fmt(ink.n)+' участках.</p>'+
+  '<div class="gapMeasures"><div><b>'+ink.before_q+' пкс</b>между y и q</div><div><b>'+ink.after_q+' пкс</b>между q и o</div></div>'+
+  '<p>Здесь показаны медианы. Просвет перед q оказался шире в '+fmt(ink.left_longer)+' случаях. Больший просвет справа был в '+ink.right_longer+', равенство — в '+ink.ties+'. Графически q примыкает к o. Смысл такой записи пока неизвестен.</p>'+
+  '<p class="sm">На оригинале считали самую длинную полосу светлых столбцов между центрами знаков. Видимый контакт штрихов не доказывает непрерывное движение пера. На 355 участках с тремя рамками T1 надёжно измерить просветы не удалось.</p>'+
+  '<p class="sm"><a href="GAPS.md">Методика, исключения и другие пороги</a></p></div></div>'
+ function show(j){
+  const r=items[j]
+  $$('#ballot button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.j)===j)))
+  $('#example').innerHTML='<div class="rack"><span class="id">№ '+(j+1)+' · '+r.page+'</span><b class="'+(r.rule_correct==='0'?'orange':'')+'">'+(r.rule_correct==='0'?'Исключение':'Совпало')+'</b></div>'+
+    ['y','other'].map(s=>'<p><span class="sm">'+r['id_'+s]+'</span><code>'+r['prev_'+s]+' <b class="orange">'+r['group_'+s]+'</b> '+r.tail+'</code></p>').join('')
+ }
+ $('#ballot').onclick=e=>{const el=e.target.closest('button');if(el)show(Number(el.dataset.j))}
+ function draw(){
+  const record=records[name],d=details[name]
+  resetImages()
+  $('h1').textContent=d[1]
+  $('.lead p').textContent=d[2]
+  $('#gapLength').textContent=mode==='old'?'Чтение Кластона':'Общая часть в EVA · '+record.key.length
+  $('#gapViews').innerHTML=record.views.map(r=>{
+    const trim=s=>mode==='raw'?s.replaceAll(' ',''):s
+    const pre=r.left.endsWith(' q')?trim(r.left.slice(0,-1))+'<b>q</b>':trim(r.left)
+    const text=mode==='old'?r.old:pre+'<mark>'+trim(r.hit)+'</mark>'+trim(r.right)
+    const marks=r.boxes.map(b=>[b,'dim']).concat([[r.highlight,'focus']])
+    return '<div class="reading"><div class="rack"><span class="id">'+r.tag+'</span><span class="hash">'+(mode==='old'?'GC':record.sha.slice(0,12)+'…')+'</span></div>'+
+      '<div>'+scan(r.page,r.crop,marks,r.tag+' · '+d[1])+'<div class="gapline">'+text+'</div></div></div>'
+  }).join('')
+  $('#gapNote').innerHTML='<p>'+d[3]+'</p>'
+  $('#gapHash').innerHTML='<p><code>'+record.key+'</code></p><p class="hash">'+record.sha+'</p>'
+  if(name==='f23v'||name==='f84r')show(items.findIndex(r=>r.page===name&&r.tail===(name==='f84r'?'qoky':'daiin')))
+ }
+ select('gapcase',v=>{name=v;draw()})
+ select('gapmode',v=>{mode=v;draw()})
+ wireToggle()
+ show(items.findIndex(r=>r.page==='f84r'&&r.tail==='qoky'))
+ draw()
+}
+function qPage(){
+ let mode='ZL'
+ main.innerHTML=header('04 · Влияние предыдущего слова','Когда появляется начальное q','В середине строки одна и та же основа с большей вероятностью начинается с q после слова на y. Особенно хорошо это видно у okedy и okeedy.')+
+ '<div class="tools">'+choices('reading',[['ZL','ZL'],['IT','IT'],['ZL+','ZL без спорных пробелов']],mode,'Транскрипция')+'</div>'+
+ '<section class="panel"><div class="story" id="qchart" aria-live="polite"></div></section>'+
+ '<div class="story sub"><div><h2>Почему правило нельзя читать буквально</h2><p>В f84r.18 у Такахаси дважды записано <code>shedy</code>. После него один раз стоит <code>qokedy</code>, другой раз <code>okedy</code>. В ZL первое <code>shedy</code> слито с <code>ol</code>.</p></div>'+
+ '<figure>'+scan('f84r',[410,1086,803,155],data.places.exceptions.map((b,k)=>[b,k%2?'focus':'dim']),'f84r.18 · Различие qokedy и okedy')+
+ '<figcaption><code>ol shedy <b class="orange">qokedy</b> shedy <b class="orange">okedy</b></code> · IT</figcaption></figure></div>'+
+ '<div class="sub"><h3>А вторую e можно угадать?</h3><p class="long">Для пары <code>qokedy</code> и <code>qokeedy</code> в ZL даже с дополнительными признаками соседей верны 252 из 482 прогнозов. Если везде ответить <code>qokeedy</code>, совпадут 257. Дополнительная дуга пока остаётся необъяснённой.</p><p><a href="#joins">Где q примыкает к o на снимках →</a></p></div>'
+ function bar(label,n,total,second){
+  return '<div class="statrow '+(second?'secondary':'')+'"><div><div class="rack"><span>'+label+'</span><span class="sm">'+fmt(n)+' из '+fmt(total)+'</span></div><div class="meter"><span style="width:'+(100*n/total)+'%"></span></div></div><div class="number">'+pct(n,total)+'</div></div>'
+ }
+ function refresh(){
+  const s=data.family.find(r=>r.mode===mode),t=data.prediction.find(r=>r.mode===mode)
+  $('#qchart').innerHTML='<div><h3>Доля форм с q перед okedy и okeedy</h3>'+bar('После y',s.q_y,s.after_y,false)+bar('После других знаков',s.q_other,s.after_other,true)+
+   '<p class="sm below">Здесь учитываются только середины строк с уверенными пробелами и читаемыми соседями. При сравнении внутри одной основы на той же странице отношение шансов равно '+fmt(s.odds_MH)+'.</p></div>'+
+   '<div><h3>Прогноз q в отложенной тетради</h3>'+bar('С последним y слева',t.correct_y,t.n,false)+bar('Без этой подсказки',t.correct0,t.n,true)+
+   '<p class="sm below">Взяты все основы от четырёх букв на o, засвидетельствованные в подписях. Модель знает саму основу, длину, положение в строке, начало абзаца и язык Кюрье. Каждая тетрадь исключалась из обучения по очереди.</p></div>'
+ }
+ select('reading',v=>{mode=v;refresh()})
+ refresh()
+}
+function starsPage(){
+ const groups={
+  okal:['f72r2.9','f72r2.11'],
+  'okeey ary':['f72r1.16','f72r2.12'],
+  otaraldy:['f72r1.8','f72r2.7']
+ }
+ const desc={
+  okal:'Два одинаковых слова на одном круге, между ними всего одна подпись. Оба способа подсчёта дают семь концов у первой звезды и восемь у второй.',
+  'okeey ary':'Две согласованные подписи в двух разных кольцах. На обеих звёздах можно насчитать восемь концов. Один из лучей на втором рисунке проходит под рукой.',
+  otaraldy:'У первой звезды при первом просмотре был пропущен верхний луч. Увеличение и проверка по контуру дают восемь слева и семь справа.'
+ }
+ let key='okal',context=false
+ main.innerHTML=header('05 · Подписи на кругах','Одинаковая подпись, разные звёзды',desc[key])+
+ '<div class="tools">'+choices('starlabel',Object.keys(groups).map(k=>[k,k]),key,'Сравнить подписи')+drawToggle()+'</div>'+
+ '<section class="panel"><div class="tools"><h3 id="starName" class="mono">okal</h3>'+choices('starView',[['count','Кончики лучей'],['context','Рисунок с подписью']],'count','Масштаб скана')+'</div>'+
+ '<div class="grid2 stars" id="pairStars"></div></section>'+
+ '<div class="story sub"><div><h2>Проверка на остальных парах</h2><p>Для сравнения подписи поворачивали относительно изображений в каждом кольце. Учитывалась обычная частота числа лучей в двух кольцах. Уже виденная пара <code>okeey ary</code> исключена.</p>'+
+ '<p class="sm">Автоматический счётчик совпал с исходной визуальной оценкой в 31 из 35 отложенных случаев. Он использовал те же сканы и центры. <a href="STARS_RESULTS.md">Разметка, поправки и все проверки</a>.</p></div>'+
+ '<div><table><thead><tr><th>Подсчёт</th><th class="num">Поровну</th><th class="num">Ожидалось</th></tr></thead><tbody><tr><td>Вручную, после поправки</td><td class="num">4 из 9</td><td class="num">3,0</td></tr>'+
+ data.stats.map((r,j)=>'<tr><td>'+['Автоматически','С поправкой на положение','Без спорных мест','Без двух спорных колец'][j]+'</td><td class="num">'+r.equal+' из '+r.comparable+'</td><td class="num">'+fmt(r.expected)+'</td></tr>').join('')+
+ '</tbody></table><p class="sm below">Убедительного преимущества нет. Даже полное совпадение двух звёзд само по себе не даёт перевода подписи.</p></div></div>'
+ function draw(){
+  resetImages()
+  $('#starName').textContent=key
+  $('.lead p').textContent=desc[key]
+  $('h1').textContent=key==='okeey ary'?'Две звезды с восемью концами':'Одинаковая подпись, разные звёзды'
+  $('#pairStars').innerHTML=groups[key].map(id=>{
+   const r=data.stars[id]
+   return '<figure><div class="rack"><span class="id">'+id+'</span><b>'+r.after+' лучей</b></div>'+
+    scan('stars',context?r.large:r.crop,context?[[r.box,'focus']]:[],id+' · '+key,context?[]:r.points,context?'context':'')+
+    '<figcaption>Счёт по снимку '+r.after+' · Программа '+r.auto+(r.hand!==r.after?' · Изначально '+r.hand:'')+'<br>'+r.note+'</figcaption></figure>'
+  }).join('')
+ }
+ select('starlabel',v=>{key=v;draw()})
+ select('starView',v=>{context=v==='context';draw()})
+ wireToggle()
+ draw()
+}
+function keyPage(){
+ const ids=['f84r.22','f84r.15','f84r.23','f81v.18']
+ const seq=data.lines[ids[0]]
+ const B=data.bounds
+ main.innerHTML=header('06 · Опыт с подстановкой','Как проверить красивую догадку','Предположим, что одна группа передаёт одну букву. Задайте чтение для f84r.22. Те же значения сразу появятся в трёх других строках.')+
+ '<div class="lab"><div class="panel"><label for="phrase" class="label">13 букв без учёта пробелов</label><input id="phrase" type="text" value="VENERIS STELLA" autocomplete="off" spellcheck="false" maxlength="64" aria-describedby="hint">'+
+ '<p class="sm" id="hint">Седьмая и восьмая должны совпадать. В обеих позициях стоит <code>qokeedy</code>.</p>'+
+ '<div class="segments below"><button id="venus">Veneris stella</button><button id="arbor">Arboris stella</button><button id="berlin">vnd lass sy stan</button></div><div id="validation" role="status" class="below"></div></div>'+
+ '<div><div class="note" id="corpusLookup" role="status"></div><h3 class="below">Откуда берётся свобода выбора</h3><p>В строке 13 позиций и 12 разных групп. Буква для <code>qokeedy</code> повторяется, все остальные буквы можно выбрать по отдельности. Разные группы могут передавать одну букву.</p>'+
+ '<p class="sm">В выборке исторических текстов при пяти разных буквах для <code>ol, shedy, qokedy, qokeedy, chedy</code> подходит '+fmt(B.boundaries)+' мест с границами слов и '+fmt(B.distinct_boundary_text)+' разных буквенных строк. При требовании таких границ и для f84r.15 решений не осталось.</p></div></div>'+
+ '<section class="panel below"><div class="tools"><h3>Результат подстановки</h3><label class="switch"><input id="tokens" type="checkbox" checked>Показать группы</label></div>'+
+ '<div id="translation"></div></section>'+
+ '<div class="sub story"><div><h2>Проверка продолжением</h2><p>В ZL при разделении запятой и в IT строка .22 заканчивается на <code>dar</code>, а .23 начинается с <code>dar</code>. При неизменном ключе следующая буква обязана повторить последнюю. Если склеить <code>otar,dar</code>, сама строка .22 становится короче.</p></div>'+
+ '<div class="note"><h3>Границы поиска</h3><p>Индекс SHA-256 содержит 8 984 места с целыми словами в прямом порядке в выборке латыни, Вульгаты, Данте, еврейской Библии и CoReMA. В латыни объединены j/i и v/u. Точки в строках обозначают неизвестные буквы.</p><p class="sm">Всё вычисляется на этом устройстве. Идентификатор источника и номер слова даны по подготовленной версии текста. Проверка .15 допускает начало и конец внутри слова в любом из этих источников.</p></div></div>'
+ let ticket=0
+ const host=$('#corpusLookup')
+ async function lookup(raw,id){
+  if(!globalThis.crypto?.subtle){
+   host.textContent='Для поиска по SHA-256 откройте файл локально в браузере с поддержкой Web Crypto.'
+   return
+  }
+  async function digest(text){
+   const bytes=new TextEncoder().encode(text)
+   const hash=await crypto.subtle.digest('SHA-256',bytes)
+   return Array.from(new Uint8Array(hash),v=>v.toString(16).padStart(2,'0')).join('')
+  }
+  const normal=raw.normalize('NFKD').replace(/\p{M}/gu,'').replace(/[ךםןףץ]/gu,c=>'כמנפצ'['ךםןףץ'.indexOf(c)])
+  const latin=normal.replace(/j/g,'i').replace(/v/g,'u')
+  const [a,b]=await Promise.all([digest(normal),digest(latin)])
+  if(id!==ticket||!host.isConnected)return
+  const lat=r=>r[0]==='Latin'||r[0]==='Vulgata'
+  const hit=[...(data.lookup[a]||[]).filter(r=>!lat(r)),...(data.lookup[b]||[]).filter(lat)]
+  hit.sort((x,y)=>y[4]-x[4]||y[3]-x[3])
+  host.dataset.count=String(hit.length)
+  host.innerHTML='<h3>Совпадений в выборке — '+fmt(hit.length)+'</h3>'
+  if(!hit.length){
+   host.innerHTML+='<p>В индексе нет такого отрывка длиной 13 букв с обеими границами слов. Подстановку всё равно можно проверить ниже.</p>'
+   return
+  }
+  function record(r){
+   const [cat,k,start,other,n,reason,slot,w,need,actual]=r
+   const known=new Set(seq)
+   let forced=0
+   for(const v of data.lines['f84r.23'].slice(0,n)){
+    if(known.has(v))forced++
+    known.add(v)
+   }
+   const stop=reason==='end'?'Дальше источник обрывается.':'На месте '+slot+' в f84r.23 группа <code>'+w+'</code> требует <b dir="auto">'+need+'</b>, в источнике <b dir="auto">'+actual+'</b>.'
+   return '<p><span class="id">'+cat+' · '+k+' · слово '+fmt(start)+'</span><br>'+stop+'</p>'+
+    (n?'<p class="sm">До расхождения в следующей строке проходит '+n+' поз. Из них задано повтором '+forced+', выбрано свободно '+(n-forced)+'.</p>':'')+
+    '<p class="sm">Совместимых мест для .15 при том же ключе по .22 — '+fmt(other)+'.</p>'
+  }
+  host.innerHTML+=record(hit[0])+(hit.length>1?'<details><summary>Остальные совпадения ('+(hit.length-1)+')</summary><ol>'+hit.slice(1).map(r=>'<li>'+record(r)+'</li>').join('')+'</ol></details>':'')
+ }
+ function display(){
+  const id=++ticket
+  host.textContent=''
+  delete host.dataset.count
+  const raw=$('#phrase').value.normalize('NFC').replace(/\s/g,'').toLowerCase()
+  const chars=Array.from(raw)
+  const f=$('#validation')
+  const good=/^\p{Letter}+$/u.test(raw)&&chars.length===13&&chars[6]===chars[7]
+  $('#phrase').setAttribute('aria-invalid',String(!good))
+  if(!good){
+   f.className='error below'
+   f.textContent=raw&&!/^\p{Letter}+$/u.test(raw)?'Уберите цифры, дефисы и другие небуквенные знаки.':chars.length!==13?'Сейчас букв '+chars.length+' из 13.':'На местах 7 и 8 стоят разные буквы. Такая подстановка невозможна.'
+   $('#translation').innerHTML='<p class="muted">Для продолжения введите 13 букв с одинаковой седьмой и восьмой.</p>'
+   return
+  }
+  lookup(raw,id).catch(()=>{if(id===ticket)host.textContent='Не удалось проверить SHA-256 в этом браузере.'})
+  const dict=new Map(seq.map((w,i)=>[w,chars[i]]))
+  const venus=raw==='venerisstella'||raw==='uenerisstella'
+  const tree=raw==='arborisstella'
+  const berlin=raw==='vndlasssystan'
+  const known=venus||tree||berlin
+  const p=Array.from(new Set(['ol','shedy','qokedy','qokeedy','chedy'].map(w=>dict.get(w))))
+  const text=venus?'В обоих местах у Плиния после «звезды Венеры» идёт другая буква. В одном месте это <b>e</b>, в другом <b>n</b>. Ключ требует <b>a</b>. <a href="https://la.wikisource.org/wiki/Naturalis_Historia/Liber_II" target="_blank" rel="noopener">Книга II, §§ 61 и 72</a>. В поиске латинские v и u сведены к u.':
+   tree?'Первая <b>a</b> следующей строки подходит. На месте 10 группа <code>shedy</code> требует <b>r</b>, а у Плиния стоит <b>s</b>. <a href="https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XVIII" target="_blank" rel="noopener">Книга XVIII, § 317</a>.':
+   berlin?'Самое длинное продолжение для ZL. При другом делении у Такахаси расхождение сдвигается на f84r.24, место 3. Из первых 28 букв только четыре проверяются повтором. <a href="https://gams.uni-graz.at/o%3Acorema.b4" target="_blank" rel="noopener">CoReMA, Universität Graz, B4, 99v</a>.':
+   'Для первой группы <code>dar</code> в следующей строке автоматически требуется <b>'+chars[12]+'</b>. Разных букв на пяти опорных группах — '+p.length+'.'
+  f.className='note below'+(known?' warning':'')
+  f.innerHTML='<h3>'+(known?'Продолжение не совпало':'Подстановка допустима')+'</h3><p>'+text+'</p>'
+  const show=$('#tokens').checked
+  $('#translation').innerHTML=ids.map((k,j)=>{
+    const rows=data.lines[k]
+    const symbols=rows.map(w=>dict.get(w)||'·')
+    const word=symbols.join('')
+    return '<div class="translation"><div class="rack"><b class="id">'+k+'</b><code class="mono">'+word+'</code></div>'+
+    (show?'<div class="keyline below">'+rows.map((w,i)=>'<div class="token '+(!dict.has(w)?'unknown':(j===0&&(i===6||i===7)||j===2&&(i===0||tree&&i===9||berlin&&i===12))?'highlight':'')+'">'+w+'<strong>'+symbols[i]+'</strong></div>').join('')+'</div>':'')+
+    (venus&&j===1?'<p class="sm below">В корпусе такую расстановку даёт только <code>iarisitaliae</code> внутри слов <i>peculiaris Italiae</i>. Начало обрезано. <a href="https://la.wikisource.org/wiki/Naturalis_Historia/Liber_XIV" target="_blank" rel="noopener">Плиний, XIV, § 8</a>.</p>':'')+
+    (venus&&j===3?'<p class="sm below">Для этого распределения фиксированных букв и повторов подходящего отрывка в проверенном корпусе нет.</p>':'')+'</div>'
+   }).join('')
+ }
+ $('#phrase').oninput=display
+ $('#tokens').onchange=display
+ $('#venus').onclick=()=>{$('#phrase').value='VENERIS STELLA';display()}
+ $('#berlin').onclick=()=>{$('#phrase').value='vnd lass sy stan';display()}
+ $('#arbor').onclick=()=>{$('#phrase').value='ARBORIS STELLA';display()}
+ display()
+}
+const pages={compare:comparison,joins:joinsPage,labels,q:qPage,stars:starsPage,key:keyPage}
+function navigate(){
+ const to=location.hash.slice(1)
+ const id=Object.hasOwn(pages,to)?to:'compare'
+ $$('nav a').forEach(a=>a.getAttribute('href')==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
+ resetImages()
+ main.classList.remove('nodraw')
+ pages[id]()
+ document.title=$('h1').textContent+' · Войнич'
+ window.scrollTo(0,0)
+}
+window.addEventListener('hashchange',navigate)
+navigate()
+</script>
+</body>
+</html>

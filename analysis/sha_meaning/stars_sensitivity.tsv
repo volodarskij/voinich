@@ -1,0 +1,9 @@
+rule	with_uncertain	include_okeey	pairs	comparable	same	expected	excess	sd	ge	n	tail
+corrected	False	0	21	9	4	3.002	0.998	1.1232	8982	49999	0.17966
+corrected	False	1	22	10	5	3.4464	1.5536	1.1928	4897	49999	0.09796
+corrected	True	0	21	16	6	5.9376	0.0624	1.9426	23222	49999	0.46446
+corrected	True	1	22	17	7	6.3683	0.6317	1.9973	17997	49999	0.35996
+omit_disputed	False	0	21	8	4	2.5575	1.4425	1.1187	5074	49999	0.1015
+omit_disputed	False	1	22	9	5	3.002	1.998	1.1888	2566	49999	0.05134
+omit_disputed	True	0	21	15	6	5.4931	0.5069	1.9383	18729	49999	0.3746
+omit_disputed	True	1	22	16	7	5.9239	1.0761	1.9944	14166	49999	0.28334

@@ -1,0 +1,31 @@
+Poisson-binomial and worst subset verified
+ZL join False one-glyph Counter({('F', 'p'): 2})
+  tokens with initial p/f Counter({'P': 205, 'F': 97, 'I': 27, 'L': 22})
+ZL join True one-glyph Counter()
+  tokens with initial p/f Counter({'P': 204, 'F': 84, 'I': 23, 'L': 22})
+IT join False one-glyph Counter()
+  tokens with initial p/f Counter({'P': 218, 'F': 106, 'I': 24, 'L': 20})
+lexical all N 205 pilot ordinary seen 128
+ matched N 205 target 0.624 matched body 0.790
+ secondary line-initial reservoir E= 83.20 pAll=6.23e-21 pHalf=0.0215 max=108/205
+lexical bench N 111 pilot ordinary seen 78
+ matched N 111 target 0.703 matched body 0.789
+ secondary line-initial reservoir E= 21.69 pAll=0.0364 pHalf=1 max=111/111
+lexical o N 71 pilot ordinary seen 40
+ matched N 71 target 0.563 matched body 0.741
+ secondary line-initial reservoir E= 35.03 pAll=5.25e-13 pHalf=0.0213 max=39/71
+lexical ol N 35 pilot ordinary seen 20
+ matched N 35 target 0.571 matched body 0.715
+ secondary line-initial reservoir E= 13.38 pAll=0.00155 pHalf=0.555 max=32/35
+Breakdown of all P targets by glyph
+p N 187 Y 22 ordinary E=107.68
+f N 18 Y 2 ordinary E=9.66
+k N 48 Y 3 ordinary E=23.73
+t N 96 Y 15 ordinary E=50.13
+f10r.1 pchocthy [('pchocthy', 0), ('chocthy', 5), ('kchocthy', 0), ('tchocthy', 0), ('hocthy', 0), ('octhy', 4)]
+f54v.1 pcheodar [('pcheodar', 0), ('cheodar', 0), ('kcheodar', 1), ('tcheodar', 1), ('heodar', 0), ('eodar', 0)]
+f31v.1 podair [('podair', 1), ('odair', 0), ('kodair', 0), ('todair', 0), ('dair', 22), ('air', 18)]
+f105v.5 pchedal [('pchedal', 0), ('chedal', 8), ('kchedal', 0), ('tchedal', 0), ('hedal', 0), ('edal', 0)]
+f58v.23 pchshy [('pchshy', 0), ('chshy', 0), ('kchshy', 0), ('tchshy', 0), ('hshy', 0), ('shy', 23)]
+f80v.38 polkedy [('polkedy', 0), ('olkedy', 12), ('kolkedy', 0), ('tolkedy', 0), ('lkedy', 4), ('kedy', 21)]
+f80v.7 polshol [('polshol', 0), ('olshol', 0), ('kolshol', 0), ('tolshol', 0), ('lshol', 0), ('shol', 59)]

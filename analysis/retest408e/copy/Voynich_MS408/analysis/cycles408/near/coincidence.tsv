@@ -1,0 +1,113 @@
+edition	min_length	i	j	double	edge	r_edge	c_ray	c_edge
+ZL	4	1	7	1	0	ar yk	chso	od
+ZL	4	3	3	0	1	oka	k o	okal
+ZL	4	4	6	1	0	kchy		
+ZL	4	5	6	1	0	kchy	ai in	k
+ZL	4	5	7	1	0	ykeod	a o	a k o
+ZL	4	6	5	1	0	a d y	oldy	ldy
+ZL	4	6	6	2	0	dche	pcho	ch
+ZL	4	6	7	1	0	a d e y	opch	d o y
+ZL	4	7	6	1	0	ykchy	da oe	d e
+ZL	4	8	6	1	0	kch	aiin	y
+ZL	4	8	12	1	1	a	aiin	aiin
+ZL	4	10	6	1	0	ykchy		
+ZL	4	11	6	1	0	ykch	ai in	y
+ZL	4	12	6	1	0	esykch		
+ZL	3	1	1	1	0	am	ody	d
+ZL	3	1	7	1	0	ar yk	chso	od
+ZL	3	1	9	1	0	am sa	ody	c h o s
+ZL	3	2	4	1	0	ech		
+ZL	3	2	6	1	0	esy		
+ZL	3	2	7	1	0	yke		
+ZL	3	2	11	1	0	cho		
+ZL	3	2	12	1	0	ols		
+ZL	3	3	2	0	1	ka	o	kal
+ZL	3	3	3	1	1	oka	k o	okal
+ZL	3	3	4	0	1	ar ka	a k o	kal
+ZL	3	3	10	1	0	ar	oka	a k o
+ZL	3	4	6	1	0	kchy		
+ZL	3	5	3	0	1	ok	k o	oka
+ZL	3	5	6	1	0	kchy	ai in	k
+ZL	3	5	7	1	0	ykeod	a o	a k o
+ZL	3	5	10	1	0	ch dy	oka	a k o
+ZL	3	6	2	1	0	a d	cho	d l
+ZL	3	6	3	1	0	a y	cho	l o y
+ZL	3	6	5	1	1	a d y	oldy	ldy
+ZL	3	6	6	2	0	dche	pcho	ch
+ZL	3	6	7	1	0	a d e y	opch	d o y
+ZL	3	6	11	0	1	ch	o y	cho
+ZL	3	7	5	1	0	k y	old	ld ol
+ZL	3	7	6	1	0	ykchy	da oe	d e
+ZL	3	8	4	1	0	chk dar	ai yt	a
+ZL	3	8	6	2	0	kch	aiin	y
+ZL	3	8	7	1	0	dar	a o y	a o y
+ZL	3	8	10	1	0	ar ch	aii iin	a o y
+ZL	3	8	11	1	0	dar	o t y	a o
+ZL	3	8	12	1	1	a	aiin	aiin
+ZL	3	9	2	1	0	kal		
+ZL	3	9	3	1	0	ary kal		
+ZL	3	9	4	1	0	kal		
+ZL	3	10	3	1	0	oka		
+ZL	3	10	6	1	0	ykchy		
+ZL	3	11	4	1	0	chk	ai	a
+ZL	3	11	6	1	0	ykch	ai in	y
+ZL	3	12	6	1	0	esykch		
+ZL	3	12	7	1	0	yke		
+ZL	3	12	9	1	0	hos		
+ZL	3	12	11	1	0	cho		
+IT	4	1	6	1	0	ykchy	ody	ch
+IT	4	1	7	1	0	ar yk	chso	od
+IT	4	2	8	1	0	echo		
+IT	4	3	3	0	1	oka	k o	okal
+IT	4	4	6	1	0	kchy		
+IT	4	5	6	1	0	kchy	ai ka	k
+IT	4	5	7	1	0	ykeod	a o	a k o
+IT	4	6	5	1	0	dy	oldy	ldy
+IT	4	6	6	1	0	dch	pcho	ch
+IT	4	6	7	1	0	d e y	opch	d o y
+IT	4	7	6	1	0	ykchy	da oe	d
+IT	4	8	12	1	1	a	aiin	aiin
+IT	4	10	6	1	0	ykchy		
+IT	4	11	6	1	0	ykch	ai	y
+IT	4	12	6	1	0	sykch		
+IT	3	1	1	1	0	am	ody	d
+IT	3	1	6	2	0	ykchy	ody	ch
+IT	3	1	7	1	0	ar yk	chso	od
+IT	3	1	9	1	0	am	ody	c h o s
+IT	3	2	4	1	0	ech		
+IT	3	2	7	1	0	yke		
+IT	3	2	8	1	0	echo		
+IT	3	2	11	1	0	cho		
+IT	3	2	12	1	0	ols		
+IT	3	3	2	0	1	ka	o	kal
+IT	3	3	3	1	1	oka	k o	okal
+IT	3	4	6	1	0	kchy		
+IT	3	5	3	0	1	ok	k o	oka
+IT	3	5	6	1	0	kchy	ai ka	k
+IT	3	5	7	1	0	ykeod	a o	a k o
+IT	3	6	2	1	0	d	cho	d l
+IT	3	6	3	1	0	y	cho	l o y
+IT	3	6	4	1	0	ch	cho	ch ol
+IT	3	6	5	1	1	dy	oldy	ldy
+IT	3	6	6	2	0	dch	pcho	ch
+IT	3	6	7	1	0	d e y	opch	d o y
+IT	3	6	8	1	1	ch	cho	cho
+IT	3	6	11	0	1	ch	ch	cho
+IT	3	7	4	1	0	ch	roe	ol
+IT	3	7	5	1	0	k y	old	ld ol
+IT	3	7	6	1	0	ykchy	da oe	d
+IT	3	8	4	1	0	chk	ai yt	a o
+IT	3	8	6	1	0	kch	ai	y
+IT	3	8	7	1	0	dar	a o y	a o y
+IT	3	8	11	1	0	dar	o t y	a o
+IT	3	8	12	1	1	a	aiin	aiin
+IT	3	9	2	1	0	kal		
+IT	3	9	3	1	0	ary kal		
+IT	3	10	3	1	0	oka		
+IT	3	10	6	1	0	ykchy		
+IT	3	11	4	1	0	chk	ai	a
+IT	3	11	6	1	0	ykch	ai	y
+IT	3	12	6	1	0	sykch		
+IT	3	12	8	1	0	cho		
+IT	3	12	9	1	0	hos		
+IT	3	12	11	1	0	cho		

@@ -1,0 +1,19 @@
+ed	kind	simultaneous	same_image	repeated	pairs
+agreed	shared	25	3	1	f70v2/f70v1 f70v2/f71v f70v2/f72r2 f70v2/f72v3 f70v2/f72v1 f70v2/f73r f70v2/f73v f70v1/f71v f70v1/f72r2 f70v1/f73r f71v/f72r1 f71v/f73r f72r1/f72r2 f72r1/f72v1 f72r2/f72r3 f72r2/f72v3 f72r2/f72v1 f72r2/f73r f72r2/f73v f72r3/f73v f72v3/f73r f72v3/f73v f72v2/f73r f72v2/f73v f73r/f73v
+agreed	rare	7	2	1	f70v2/f72r2 f70v2/f72v1 f71v/f72r1 f72r2/f72r3 f72r2/f73v f72r3/f73v f73r/f73v
+agreed	exclusive	4	1	0	f70v2/f72r2 f70v2/f72v1 f72r2/f72r3 f72r3/f73v
+ZL	shared	35	4	1	f70v2/f70v1 f70v2/f71r f70v2/f71v f70v2/f72r1 f70v2/f72r2 f70v2/f72r3 f70v2/f72v3 f70v2/f72v1 f70v2/f73r f70v2/f73v f70v1/f71v f70v1/f72r2 f70v1/f72v3 f70v1/f73r f71v/f72r1 f71v/f73r f72r1/f72r2 f72r1/f72v1 f72r1/f73r f72r2/f72r3 f72r2/f72v3 f72r2/f72v1 f72r2/f73r f72r2/f73v f72r3/f72v3 f72r3/f72v2 f72r3/f73v f72v3/f72v2 f72v3/f73r f72v3/f73v f72v2/f73r f72v2/f73v f72v1/f73r f72v1/f73v f73r/f73v
+ZL	rare	11	3	1	f70v2/f72r3 f70v2/f72v1 f70v1/f71v f71v/f72r1 f72r2/f72r3 f72r2/f72v3 f72r3/f72v3 f72r3/f72v2 f72r3/f73v f72v3/f72v2 f73r/f73v
+ZL	exclusive	5	0	0	f70v2/f72v1 f70v1/f71v f72r2/f72v3 f72r3/f72v2 f72r3/f73v
+IT	shared	43	7	2	f70v2/f70v1 f70v2/f71r f70v2/f71v f70v2/f72r2 f70v2/f72r3 f70v2/f72v3 f70v2/f72v2 f70v2/f72v1 f70v2/f73r f70v2/f73v f70v1/f71r f70v1/f71v f70v1/f72r1 f70v1/f72r2 f70v1/f72r3 f70v1/f72v3 f70v1/f73r f71r/f72r2 f71r/f73r f71v/f72r1 f71v/f72r2 f71v/f72r3 f71v/f73r f72r1/f72r2 f72r1/f72r3 f72r1/f72v1 f72r1/f73r f72r2/f72r3 f72r2/f72v3 f72r2/f72v1 f72r2/f73r f72r2/f73v f72r3/f72v3 f72r3/f72v2 f72r3/f72v1 f72r3/f73v f72v3/f72v2 f72v3/f73r f72v3/f73v f72v2/f73r f72v2/f73v f72v1/f73r f73r/f73v
+IT	rare	16	2	1	f70v2/f71v f70v2/f72r2 f70v2/f72r3 f70v2/f72v2 f70v2/f72v1 f70v1/f72r2 f71v/f72r1 f72r1/f72r3 f72r2/f73v f72r3/f72v3 f72r3/f72v2 f72r3/f72v1 f72r3/f73v f72v3/f73r f72v1/f73r f73r/f73v
+IT	exclusive	6	0	0	f70v2/f72r2 f70v2/f72v1 f70v1/f72r2 f72r3/f72v1 f72r3/f73v f72v3/f73r
+H	shared	43	7	2	f70v2/f70v1 f70v2/f71r f70v2/f71v f70v2/f72r2 f70v2/f72r3 f70v2/f72v3 f70v2/f72v2 f70v2/f72v1 f70v2/f73r f70v2/f73v f70v1/f71r f70v1/f71v f70v1/f72r1 f70v1/f72r2 f70v1/f72r3 f70v1/f72v3 f70v1/f73r f71r/f72r2 f71r/f73r f71v/f72r1 f71v/f72r2 f71v/f72r3 f71v/f73r f72r1/f72r2 f72r1/f72r3 f72r1/f72v1 f72r1/f73r f72r2/f72r3 f72r2/f72v3 f72r2/f72v1 f72r2/f73r f72r2/f73v f72r3/f72v3 f72r3/f72v2 f72r3/f72v1 f72r3/f73v f72v3/f72v2 f72v3/f73r f72v3/f73v f72v2/f73r f72v2/f73v f72v1/f73r f73r/f73v
+H	rare	16	2	1	f70v2/f71v f70v2/f72r2 f70v2/f72r3 f70v2/f72v2 f70v2/f72v1 f70v1/f72r2 f71v/f72r1 f72r1/f72r3 f72r2/f73v f72r3/f72v3 f72r3/f72v2 f72r3/f72v1 f72r3/f73v f72v3/f73r f72v1/f73r f73r/f73v
+H	exclusive	6	0	0	f70v2/f72r2 f70v2/f72v1 f70v1/f72r2 f72r3/f72v1 f72r3/f73v f72v3/f73r
+GC	shared	39	5	2	f70v2/f70v1 f70v2/f71r f70v2/f71v f70v2/f72r1 f70v2/f72r2 f70v2/f72r3 f70v2/f72v3 f70v2/f72v2 f70v2/f73r f70v2/f73v f70v1/f71r f70v1/f71v f70v1/f72r1 f70v1/f72r2 f70v1/f72r3 f70v1/f72v3 f70v1/f72v2 f70v1/f73r f71r/f72r2 f71r/f73r f71v/f72r1 f71v/f72r2 f71v/f72r3 f71v/f72v2 f71v/f73r f72r1/f72r2 f72r1/f72v2 f72r1/f73r f72r2/f72r3 f72r2/f72v3 f72r2/f73r f72r2/f73v f72r3/f72v3 f72r3/f72v2 f72v3/f72v1 f72v3/f73r f72v2/f73r f72v1/f73r f73r/f73v
+GC	rare	5	1	1	f70v1/f71v f71v/f72r1 f72r2/f73v f72r3/f72v3 f72v1/f73r
+GC	exclusive	1	0	0	f72v1/f73r
+RF	shared	35	6	2	f70v2/f70v1 f70v2/f71r f70v2/f71v f70v2/f72r2 f70v2/f72v3 f70v2/f72v1 f70v2/f73r f70v2/f73v f70v1/f71r f70v1/f71v f70v1/f72r2 f70v1/f72v3 f70v1/f73r f71r/f72r2 f71r/f73r f71v/f72r1 f71v/f72r2 f71v/f72r3 f71v/f73r f72r1/f72r2 f72r1/f72v1 f72r1/f73r f72r2/f72r3 f72r2/f72v3 f72r2/f72v1 f72r2/f73r f72r2/f73v f72r3/f72v2 f72v3/f72v2 f72v3/f73r f72v2/f73r f72v2/f73v f72v1/f73r f72v1/f73v f73r/f73v
+RF	rare	10	2	1	f70v2/f71r f70v2/f72v1 f70v1/f71v f70v1/f72r2 f71v/f72r1 f72r2/f72v3 f72r3/f72v2 f72v3/f72v2 f72v1/f73r f73r/f73v
+RF	exclusive	6	0	0	f70v2/f72v1 f70v1/f71v f70v1/f72r2 f72r2/f72v3 f72r3/f72v2 f72v1/f73r

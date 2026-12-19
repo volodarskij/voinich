@@ -1,0 +1,793 @@
+edition	series	merge	expected	a	b	left	right	distance	equal	similar	fragment	unique	common	exclusive
+ZL	red	0	1	1	2	ykshysaram	ykechoolseesydy	11	0	0.266667	2	0	yk	
+ZL	red	0	0	1	3	ykshysaram	?eyshsokar	7	0	0.3	2	0	ar sh ys	
+ZL	red	0	0	1	4	ykshysaram	shekchysykos	8	0	0.333333	3	0	hys	
+ZL	red	0	0	1	5	ykshysaram	ykeodyokchy	8	0	0.272727	2	0	hy yk	
+ZL	red	0	0	1	6	ykshysaram	dchetay	8	0	0.2	1	0	a h y	
+ZL	red	0	0	1	7	ykshysaram	ykchykcheyykchys	12	0	0.25	3	0	hys	
+ZL	red	0	0	1	8	ykshysaram	chkchdar	7	0	0.3	2	0	ar	
+ZL	red	0	0	1	9	ykshysaram	ykarykaly	6	0	0.4	2	0	ar yk	
+ZL	red	0	0	1	10	ykshysaram	lkshykchyokar	8	0	0.384615	4	1	kshy	kshy
+ZL	red	0	0	1	11	ykshysaram	chkychykchschy	11	0	0.214286	2	0	hy yk	
+ZL	red	0	0	1	12	ykshysaram	ykeesykchos	8	0	0.272727	2	0	yk	
+ZL	red	0	0	2	3	ykechoolseesydy	?eyshsokar	13	0	0.133333	1	0	e h k o s y	
+ZL	red	0	0	2	4	ykechoolseesydy	shekchysykos	12	0	0.2	2	0	ch sy yk	
+ZL	red	0	0	2	5	ykechoolseesydy	ykeodyokchy	10	0	0.333333	3	1	yke	dy
+ZL	red	0	0	2	6	ykechoolseesydy	dchetay	11	0	0.266667	2	0	ch	
+ZL	red	0	0	2	7	ykechoolseesydy	ykchykcheyykchys	11	0	0.3125	2	0	ch yk	
+ZL	red	0	0	2	8	ykechoolseesydy	chkchdar	13	0	0.133333	2	0	ch	
+ZL	red	0	0	2	9	ykechoolseesydy	ykarykaly	11	0	0.266667	2	0	yk	
+ZL	red	0	0	2	10	ykechoolseesydy	lkshykchyokar	13	0	0.133333	2	0	ch yk	
+ZL	red	0	0	2	11	ykechoolseesydy	chkychykchschy	11	0	0.266667	2	0	ch yk	
+ZL	red	0	0	2	12	ykechoolseesydy	ykeesykchos	11	0	0.266667	4	1	eesy	eesy
+ZL	red	0	0	3	4	?eyshsokar	shekchysykos	8	0	0.333333	2	0	sh ys	
+ZL	red	0	0	3	5	?eyshsokar	ykeodyokchy	9	0	0.181818	2	0	ok	
+ZL	red	0	0	3	6	?eyshsokar	dchetay	8	0	0.2	1	0	a e h y	
+ZL	red	0	0	3	7	?eyshsokar	ykchykcheyykchys	13	0	0.1875	2	1	ey ys	ey
+ZL	red	0	0	3	8	?eyshsokar	chkchdar	7	0	0.3	2	0	ar	
+ZL	red	0	0	3	9	?eyshsokar	ykarykaly	8	0	0.2	3	0	kar	
+ZL	red	0	0	3	10	?eyshsokar	lkshykchyokar	7	0	0.461538	4	1	okar	okar
+ZL	red	0	0	3	11	?eyshsokar	chkychykchschy	12	0	0.142857	2	1	hs	hs
+ZL	red	0	1	3	12	?eyshsokar	ykeesykchos	9	0	0.181818	1	0	e h k o s y	
+ZL	red	0	0	4	5	shekchysykos	ykeodyokchy	10	0	0.166667	4	0	kchy	
+ZL	red	0	0	4	6	shekchysykos	dchetay	10	0	0.166667	2	0	ch he	
+ZL	red	0	0	4	7	shekchysykos	ykchykcheyykchys	9	0	0.4375	5	1	kchys	kchys
+ZL	red	0	0	4	8	shekchysykos	chkchdar	8	0	0.333333	3	0	kch	
+ZL	red	0	0	4	9	shekchysykos	ykarykaly	10	0	0.166667	2	0	yk	
+ZL	red	0	0	4	10	shekchysykos	lkshykchyokar	7	0	0.461538	4	0	kchy	
+ZL	red	0	1	4	11	shekchysykos	chkychykchschy	10	0	0.285714	3	0	chy kch	
+ZL	red	0	0	4	12	shekchysykos	ykeesykchos	8	0	0.333333	3	1	kch syk	syk
+ZL	red	0	0	5	6	ykeodyokchy	dchetay	9	0	0.181818	2	0	ch	
+ZL	red	0	0	5	7	ykeodyokchy	ykchykcheyykchys	9	0	0.4375	4	0	kchy	
+ZL	red	0	0	5	8	ykeodyokchy	chkchdar	10	0	0.090909	3	0	kch	
+ZL	red	0	0	5	9	ykeodyokchy	ykarykaly	6	0	0.454545	2	0	yk	
+ZL	red	0	1	5	10	ykeodyokchy	lkshykchyokar	9	0	0.307692	4	1	kchy	yok
+ZL	red	0	0	5	11	ykeodyokchy	chkychykchschy	9	0	0.357143	3	0	chy kch	
+ZL	red	0	0	5	12	ykeodyokchy	ykeesykchos	5	0	0.545455	3	0	kch yke	
+ZL	red	0	0	6	7	dchetay	ykchykcheyykchys	12	0	0.25	3	1	che	che
+ZL	red	0	0	6	8	dchetay	chkchdar	6	0	0.25	2	0	ch	
+ZL	red	0	1	6	9	dchetay	ykarykaly	7	0	0.222222	1	0	a y	
+ZL	red	0	0	6	10	dchetay	lkshykchyokar	10	0	0.230769	2	0	ch	
+ZL	red	0	0	6	11	dchetay	chkychykchschy	11	0	0.214286	2	0	ch	
+ZL	red	0	0	6	12	dchetay	ykeesykchos	10	0	0.090909	2	0	ch	
+ZL	red	0	0	7	8	ykchykcheyykchys	chkchdar	11	0	0.3125	3	0	kch	
+ZL	red	0	0	7	9	ykchykcheyykchys	ykarykaly	11	0	0.3125	2	0	yk	
+ZL	red	0	0	7	10	ykchykcheyykchys	lkshykchyokar	8	0	0.5	5	1	hykch ykchy	ykchy
+ZL	red	0	0	7	11	ykchykcheyykchys	chkychykchschy	8	0	0.5	6	1	chykch	chykch
+ZL	red	0	0	7	12	ykchykcheyykchys	ykeesykchos	8	0	0.5	4	0	ykch	
+ZL	red	0	0	8	9	chkchdar	ykarykaly	8	0	0.111111	2	0	ar	
+ZL	red	0	0	8	10	chkchdar	lkshykchyokar	7	0	0.461538	3	0	kch	
+ZL	red	0	0	8	11	chkchdar	chkychykchschy	9	0	0.357143	3	1	chk kch	chk
+ZL	red	0	0	8	12	chkchdar	ykeesykchos	9	0	0.181818	3	0	kch	
+ZL	red	0	0	9	10	ykarykaly	lkshykchyokar	9	0	0.307692	3	0	kar	
+ZL	red	0	0	9	11	ykarykaly	chkychykchschy	10	0	0.285714	2	0	yk	
+ZL	red	0	0	9	12	ykarykaly	ykeesykchos	7	0	0.363636	2	0	yk	
+ZL	red	0	0	10	11	lkshykchyokar	chkychykchschy	9	0	0.357143	5	0	hykch	
+ZL	red	0	0	10	12	lkshykchyokar	ykeesykchos	8	0	0.384615	4	0	ykch	
+ZL	red	0	0	11	12	chkychykchschy	ykeesykchos	9	0	0.357143	4	0	ykch	
+ZL	red	1	1	1	2	ykSysaram	ykeCoolseesydy	11	0	0.214286	2	0	yk	
+ZL	red	1	0	1	3	ykSysaram	?eySsokar	7	0	0.222222	2	0	ar	
+ZL	red	1	0	1	4	ykSysaram	SekCysykos	7	0	0.3	2	0	yk ys	
+ZL	red	1	0	1	5	ykSysaram	ykeodyokCy	8	0	0.2	2	0	yk	
+ZL	red	1	0	1	6	ykSysaram	dCetay	8	0	0.111111	1	0	a y	
+ZL	red	1	0	1	7	ykSysaram	ykCykCeyykCys	10	0	0.230769	2	0	yk ys	
+ZL	red	1	0	1	8	ykSysaram	CkCdar	6	0	0.333333	2	0	ar	
+ZL	red	1	0	1	9	ykSysaram	ykarykaly	6	0	0.333333	2	0	ar yk	
+ZL	red	1	0	1	10	ykSysaram	lkSykCyokar	7	0	0.363636	3	1	kSy	kSy
+ZL	red	1	0	1	11	ykSysaram	CkyCykCsCy	8	0	0.2	2	0	yk	
+ZL	red	1	0	1	12	ykSysaram	ykeesykCos	7	0	0.3	2	0	yk	
+ZL	red	1	0	2	3	ykeCoolseesydy	?eySsokar	12	0	0.142857	1	0	e k o s y	
+ZL	red	1	0	2	4	ykeCoolseesydy	SekCysykos	12	0	0.142857	2	0	sy yk	
+ZL	red	1	0	2	5	ykeCoolseesydy	ykeodyokCy	9	0	0.357143	3	1	yke	dy
+ZL	red	1	0	2	6	ykeCoolseesydy	dCetay	11	0	0.214286	1	0	C d e y	
+ZL	red	1	0	2	7	ykeCoolseesydy	ykCykCeyykCys	10	0	0.285714	2	0	yk	
+ZL	red	1	0	2	8	ykeCoolseesydy	CkCdar	12	0	0.142857	1	0	C d k	
+ZL	red	1	0	2	9	ykeCoolseesydy	ykarykaly	11	0	0.214286	2	0	yk	
+ZL	red	1	0	2	10	ykeCoolseesydy	lkSykCyokar	13	0	0.071429	2	0	yk	
+ZL	red	1	0	2	11	ykeCoolseesydy	CkyCykCsCy	10	0	0.285714	2	0	yk	
+ZL	red	1	0	2	12	ykeCoolseesydy	ykeesykCos	10	0	0.285714	4	1	eesy	eesy
+ZL	red	1	0	3	4	?eySsokar	SekCysykos	7	0	0.3	1	0	S e k o s y	
+ZL	red	1	0	3	5	?eySsokar	ykeodyokCy	7	0	0.3	2	0	ok	
+ZL	red	1	0	3	6	?eySsokar	dCetay	8	0	0.111111	1	0	a e y	
+ZL	red	1	0	3	7	?eySsokar	ykCykCeyykCys	11	0	0.153846	2	1	ey	ey
+ZL	red	1	0	3	8	?eySsokar	CkCdar	7	0	0.222222	2	0	ar	
+ZL	red	1	0	3	9	?eySsokar	ykarykaly	8	0	0.111111	3	0	kar	
+ZL	red	1	0	3	10	?eySsokar	lkSykCyokar	6	0	0.454545	4	1	okar	okar
+ZL	red	1	0	3	11	?eySsokar	CkyCykCsCy	9	0	0.1	1	0	k s y	
+ZL	red	1	1	3	12	?eySsokar	ykeesykCos	8	0	0.2	1	0	e k o s y	
+ZL	red	1	0	4	5	SekCysykos	ykeodyokCy	8	0	0.2	3	0	kCy	
+ZL	red	1	0	4	6	SekCysykos	dCetay	9	0	0.1	1	0	C e y	
+ZL	red	1	0	4	7	SekCysykos	ykCykCeyykCys	8	0	0.384615	4	1	kCys	kCys
+ZL	red	1	0	4	8	SekCysykos	CkCdar	8	0	0.2	2	0	kC	
+ZL	red	1	0	4	9	SekCysykos	ykarykaly	8	0	0.2	2	0	yk	
+ZL	red	1	0	4	10	SekCysykos	lkSykCyokar	7	0	0.363636	3	0	kCy	
+ZL	red	1	1	4	11	SekCysykos	CkyCykCsCy	7	0	0.3	2	0	Cy kC yk	
+ZL	red	1	0	4	12	SekCysykos	ykeesykCos	5	0	0.5	3	1	syk	syk
+ZL	red	1	0	5	6	ykeodyokCy	dCetay	8	0	0.2	1	0	C d e y	
+ZL	red	1	0	5	7	ykeodyokCy	ykCykCeyykCys	7	0	0.461538	3	0	kCy	
+ZL	red	1	0	5	8	ykeodyokCy	CkCdar	8	0	0.2	2	0	kC	
+ZL	red	1	0	5	9	ykeodyokCy	ykarykaly	6	0	0.4	2	0	yk	
+ZL	red	1	1	5	10	ykeodyokCy	lkSykCyokar	7	0	0.363636	3	1	kCy yok	yok
+ZL	red	1	0	5	11	ykeodyokCy	CkyCykCsCy	7	0	0.3	2	0	Cy kC yk	
+ZL	red	1	0	5	12	ykeodyokCy	ykeesykCos	5	0	0.5	3	0	yke	
+ZL	red	1	0	6	7	dCetay	ykCykCeyykCys	10	0	0.230769	2	1	Ce	Ce
+ZL	red	1	0	6	8	dCetay	CkCdar	5	0	0.166667	1	0	C a d	
+ZL	red	1	1	6	9	dCetay	ykarykaly	7	0	0.222222	1	0	a y	
+ZL	red	1	0	6	10	dCetay	lkSykCyokar	9	0	0.181818	1	0	C a y	
+ZL	red	1	0	6	11	dCetay	CkyCykCsCy	8	0	0.2	1	0	C y	
+ZL	red	1	0	6	12	dCetay	ykeesykCos	8	0	0.2	1	0	C e y	
+ZL	red	1	0	7	8	ykCykCeyykCys	CkCdar	10	0	0.230769	2	0	kC	
+ZL	red	1	0	7	9	ykCykCeyykCys	ykarykaly	9	0	0.307692	2	0	yk	
+ZL	red	1	0	7	10	ykCykCeyykCys	lkSykCyokar	7	0	0.461538	4	1	ykCy	ykCy
+ZL	red	1	0	7	11	ykCykCeyykCys	CkyCykCsCy	7	0	0.461538	4	1	CykC	CykC
+ZL	red	1	0	7	12	ykCykCeyykCys	ykeesykCos	6	0	0.538462	3	0	ykC	
+ZL	red	1	0	8	9	CkCdar	ykarykaly	7	0	0.222222	2	0	ar	
+ZL	red	1	0	8	10	CkCdar	lkSykCyokar	7	0	0.363636	2	0	ar kC	
+ZL	red	1	0	8	11	CkCdar	CkyCykCsCy	7	0	0.3	2	1	Ck kC	Ck
+ZL	red	1	0	8	12	CkCdar	ykeesykCos	9	0	0.1	2	0	kC	
+ZL	red	1	0	9	10	ykarykaly	lkSykCyokar	8	0	0.272727	3	0	kar	
+ZL	red	1	0	9	11	ykarykaly	CkyCykCsCy	6	0	0.4	2	0	yk	
+ZL	red	1	0	9	12	ykarykaly	ykeesykCos	6	0	0.4	2	0	yk	
+ZL	red	1	0	10	11	lkSykCyokar	CkyCykCsCy	8	0	0.272727	3	0	ykC	
+ZL	red	1	0	10	12	lkSykCyokar	ykeesykCos	8	0	0.272727	3	0	ykC	
+ZL	red	1	0	11	12	CkyCykCsCy	ykeesykCos	7	0	0.3	3	0	ykC	
+ZL	face	0	1	1	2	qotoear	dchdar	5	0	0.285714	2	0	ar	
+ZL	face	0	0	1	3	qotoear	ysaldal	6	0	0.142857	1	0	a	
+ZL	face	0	0	1	4	qotoear	ytodal	4	0	0.428571	2	0	to	
+ZL	face	0	0	1	5	qotoear	toldaiin	7	0	0.125	2	0	to	
+ZL	face	0	0	1	6	qotoear	otardy	5	0	0.285714	2	0	ar ot	
+ZL	face	0	0	1	7	qotoear	chodalg	6	0	0.142857	1	0	a o	
+ZL	face	0	0	1	8	qotoear	ytchodly	7	0	0.125	1	0	o t	
+ZL	face	0	0	1	9	qotoear	octhys	6	0	0.142857	1	0	o t	
+ZL	face	0	0	1	10	qotoear	ytokar	3	0	0.571429	2	0	ar to	
+ZL	face	0	0	1	11	qotoear	otolor	3	0	0.571429	3	1	oto	oto
+ZL	face	0	0	1	12	qotoear	okodar	3	0	0.571429	2	0	ar	
+ZL	face	0	0	2	3	dchdar	ysaldal	5	0	0.285714	2	0	da	
+ZL	face	0	0	2	4	dchdar	ytodal	4	0	0.333333	2	0	da	
+ZL	face	0	0	2	5	dchdar	toldaiin	6	0	0.25	2	0	da	
+ZL	face	0	0	2	6	dchdar	otardy	6	0	0	2	0	ar	
+ZL	face	0	0	2	7	dchdar	chodalg	4	0	0.428571	2	0	ch da	
+ZL	face	0	0	2	8	dchdar	ytchodly	5	0	0.375	2	0	ch	
+ZL	face	0	0	2	9	dchdar	octhys	5	0	0.166667	1	0	c h	
+ZL	face	0	0	2	10	dchdar	ytokar	4	0	0.333333	2	0	ar	
+ZL	face	0	0	2	11	dchdar	otolor	5	0	0.166667	1	0	r	
+ZL	face	0	0	2	12	dchdar	okodar	3	0	0.5	3	1	dar	dar
+ZL	face	0	0	3	4	ysaldal	ytodal	3	0	0.571429	3	0	dal	
+ZL	face	0	0	3	5	ysaldal	toldaiin	6	0	0.25	3	1	lda	lda
+ZL	face	0	0	3	6	ysaldal	otardy	5	0	0.285714	1	0	a d y	
+ZL	face	0	0	3	7	ysaldal	chodalg	5	0	0.285714	3	0	dal	
+ZL	face	0	0	3	8	ysaldal	ytchodly	6	0	0.25	1	0	d l y	
+ZL	face	0	0	3	9	ysaldal	octhys	7	0	0	2	1	ys	ys
+ZL	face	0	0	3	10	ysaldal	ytokar	5	0	0.285714	1	0	a y	
+ZL	face	0	0	3	11	ysaldal	otolor	6	0	0.142857	1	0	l	
+ZL	face	0	1	3	12	ysaldal	okodar	5	0	0.285714	2	0	da	
+ZL	face	0	0	4	5	ytodal	toldaiin	5	0	0.375	2	0	da to	
+ZL	face	0	0	4	6	ytodal	otardy	5	0	0.166667	1	0	a d o t y	
+ZL	face	0	0	4	7	ytodal	chodalg	3	0	0.571429	4	1	odal	odal
+ZL	face	0	0	4	8	ytodal	ytchodly	4	0	0.5	2	0	od yt	
+ZL	face	0	0	4	9	ytodal	octhys	6	0	0	1	0	o t y	
+ZL	face	0	0	4	10	ytodal	ytokar	2	0	0.666667	3	1	yto	yto
+ZL	face	0	1	4	11	ytodal	otolor	4	0	0.333333	2	0	to	
+ZL	face	0	0	4	12	ytodal	okodar	3	0	0.5	3	0	oda	
+ZL	face	0	0	5	6	toldaiin	otardy	6	0	0.25	1	0	a d o t	
+ZL	face	0	0	5	7	toldaiin	chodalg	6	0	0.25	2	0	da	
+ZL	face	0	0	5	8	toldaiin	ytchodly	8	0	0	1	0	d l o t	
+ZL	face	0	0	5	9	toldaiin	octhys	7	0	0.125	1	0	o t	
+ZL	face	0	1	5	10	toldaiin	ytokar	6	0	0.25	2	0	to	
+ZL	face	0	0	5	11	toldaiin	otolor	6	0	0.25	3	1	tol	tol
+ZL	face	0	0	5	12	toldaiin	okodar	6	0	0.25	2	0	da	
+ZL	face	0	0	6	7	otardy	chodalg	6	0	0.142857	1	0	a d o	
+ZL	face	0	0	6	8	otardy	ytchodly	5	0	0.375	1	0	d o t y	
+ZL	face	0	1	6	9	otardy	octhys	5	0	0.166667	1	0	o t y	
+ZL	face	0	0	6	10	otardy	ytokar	5	0	0.166667	2	0	ar	
+ZL	face	0	0	6	11	otardy	otolor	4	0	0.333333	2	0	ot	
+ZL	face	0	0	6	12	otardy	okodar	5	0	0.166667	2	0	ar	
+ZL	face	0	0	7	8	chodalg	ytchodly	4	0	0.5	4	1	chod	chod
+ZL	face	0	0	7	9	chodalg	octhys	7	0	0	1	0	c h o	
+ZL	face	0	0	7	10	chodalg	ytokar	5	0	0.285714	1	0	a o	
+ZL	face	0	0	7	11	chodalg	otolor	6	0	0.142857	1	0	l o	
+ZL	face	0	0	7	12	chodalg	okodar	4	0	0.428571	3	0	oda	
+ZL	face	0	0	8	9	ytchodly	octhys	7	0	0.125	1	0	c h o t y	
+ZL	face	0	0	8	10	ytchodly	ytokar	5	0	0.375	2	0	yt	
+ZL	face	0	0	8	11	ytchodly	otolor	6	0	0.25	1	0	l o t	
+ZL	face	0	0	8	12	ytchodly	okodar	6	0	0.25	2	0	od	
+ZL	face	0	0	9	10	octhys	ytokar	6	0	0	1	0	o t y	
+ZL	face	0	0	9	11	octhys	otolor	5	0	0.166667	1	0	o t	
+ZL	face	0	0	9	12	octhys	okodar	5	0	0.166667	1	0	o	
+ZL	face	0	0	10	11	ytokar	otolor	3	0	0.5	2	0	to	
+ZL	face	0	0	10	12	ytokar	okodar	3	0	0.5	2	1	ar ok	ok
+ZL	face	0	0	11	12	otolor	okodar	3	0	0.5	1	0	o r	
+ZL	face	1	1	1	2	qotoear	dCdar	5	0	0.285714	2	0	ar	
+ZL	face	1	0	1	3	qotoear	ysaldal	6	0	0.142857	1	0	a	
+ZL	face	1	0	1	4	qotoear	ytodal	4	0	0.428571	2	0	to	
+ZL	face	1	0	1	5	qotoear	toldaiin	7	0	0.125	2	0	to	
+ZL	face	1	0	1	6	qotoear	otardy	5	0	0.285714	2	0	ar ot	
+ZL	face	1	0	1	7	qotoear	Codalg	6	0	0.142857	1	0	a o	
+ZL	face	1	0	1	8	qotoear	ytCodly	6	0	0.142857	1	0	o t	
+ZL	face	1	0	1	9	qotoear	oTys	6	0	0.142857	1	0	o	
+ZL	face	1	0	1	10	qotoear	ytokar	3	0	0.571429	2	0	ar to	
+ZL	face	1	0	1	11	qotoear	otolor	3	0	0.571429	3	1	oto	oto
+ZL	face	1	0	1	12	qotoear	okodar	3	0	0.571429	2	0	ar	
+ZL	face	1	0	2	3	dCdar	ysaldal	5	0	0.285714	2	0	da	
+ZL	face	1	0	2	4	dCdar	ytodal	4	0	0.333333	2	0	da	
+ZL	face	1	0	2	5	dCdar	toldaiin	6	0	0.25	2	0	da	
+ZL	face	1	0	2	6	dCdar	otardy	5	0	0.166667	2	0	ar	
+ZL	face	1	0	2	7	dCdar	Codalg	4	0	0.333333	2	0	da	
+ZL	face	1	0	2	8	dCdar	ytCodly	5	0	0.285714	1	0	C d	
+ZL	face	1	0	2	9	dCdar	oTys	5	0	0	0	0		
+ZL	face	1	0	2	10	dCdar	ytokar	4	0	0.333333	2	0	ar	
+ZL	face	1	0	2	11	dCdar	otolor	5	0	0.166667	1	0	r	
+ZL	face	1	0	2	12	dCdar	okodar	3	0	0.5	3	1	dar	dar
+ZL	face	1	0	3	4	ysaldal	ytodal	3	0	0.571429	3	0	dal	
+ZL	face	1	0	3	5	ysaldal	toldaiin	6	0	0.25	3	1	lda	lda
+ZL	face	1	0	3	6	ysaldal	otardy	5	0	0.285714	1	0	a d y	
+ZL	face	1	0	3	7	ysaldal	Codalg	5	0	0.285714	3	0	dal	
+ZL	face	1	0	3	8	ysaldal	ytCodly	5	0	0.285714	1	0	d l y	
+ZL	face	1	0	3	9	ysaldal	oTys	7	0	0	2	1	ys	ys
+ZL	face	1	0	3	10	ysaldal	ytokar	5	0	0.285714	1	0	a y	
+ZL	face	1	0	3	11	ysaldal	otolor	6	0	0.142857	1	0	l	
+ZL	face	1	1	3	12	ysaldal	okodar	5	0	0.285714	2	0	da	
+ZL	face	1	0	4	5	ytodal	toldaiin	5	0	0.375	2	0	da to	
+ZL	face	1	0	4	6	ytodal	otardy	5	0	0.166667	1	0	a d o t y	
+ZL	face	1	0	4	7	ytodal	Codalg	3	0	0.5	4	1	odal	odal
+ZL	face	1	0	4	8	ytodal	ytCodly	3	0	0.571429	2	0	od yt	
+ZL	face	1	0	4	9	ytodal	oTys	5	0	0.166667	1	0	o y	
+ZL	face	1	0	4	10	ytodal	ytokar	2	0	0.666667	3	1	yto	yto
+ZL	face	1	1	4	11	ytodal	otolor	4	0	0.333333	2	0	to	
+ZL	face	1	0	4	12	ytodal	okodar	3	0	0.5	3	0	oda	
+ZL	face	1	0	5	6	toldaiin	otardy	6	0	0.25	1	0	a d o t	
+ZL	face	1	0	5	7	toldaiin	Codalg	5	0	0.375	2	0	da	
+ZL	face	1	0	5	8	toldaiin	ytCodly	7	0	0.125	1	0	d l o t	
+ZL	face	1	0	5	9	toldaiin	oTys	7	0	0.125	1	0	o	
+ZL	face	1	1	5	10	toldaiin	ytokar	6	0	0.25	2	0	to	
+ZL	face	1	0	5	11	toldaiin	otolor	6	0	0.25	3	1	tol	tol
+ZL	face	1	0	5	12	toldaiin	okodar	6	0	0.25	2	0	da	
+ZL	face	1	0	6	7	otardy	Codalg	5	0	0.166667	1	0	a d o	
+ZL	face	1	0	6	8	otardy	ytCodly	4	0	0.428571	1	0	d o t y	
+ZL	face	1	1	6	9	otardy	oTys	5	0	0.166667	1	0	o y	
+ZL	face	1	0	6	10	otardy	ytokar	5	0	0.166667	2	0	ar	
+ZL	face	1	0	6	11	otardy	otolor	4	0	0.333333	2	0	ot	
+ZL	face	1	0	6	12	otardy	okodar	5	0	0.166667	2	0	ar	
+ZL	face	1	0	7	8	Codalg	ytCodly	4	0	0.428571	3	1	Cod	Cod
+ZL	face	1	0	7	9	Codalg	oTys	5	0	0.166667	1	0	o	
+ZL	face	1	0	7	10	Codalg	ytokar	5	0	0.166667	1	0	a o	
+ZL	face	1	0	7	11	Codalg	otolor	5	0	0.166667	1	0	l o	
+ZL	face	1	0	7	12	Codalg	okodar	4	0	0.333333	3	0	oda	
+ZL	face	1	0	8	9	ytCodly	oTys	6	0	0.142857	1	0	o y	
+ZL	face	1	0	8	10	ytCodly	ytokar	4	0	0.428571	2	0	yt	
+ZL	face	1	0	8	11	ytCodly	otolor	5	0	0.285714	1	0	l o t	
+ZL	face	1	0	8	12	ytCodly	okodar	5	0	0.285714	2	0	od	
+ZL	face	1	0	9	10	oTys	ytokar	5	0	0.166667	1	0	o y	
+ZL	face	1	0	9	11	oTys	otolor	5	0	0.166667	1	0	o	
+ZL	face	1	0	9	12	oTys	okodar	5	0	0.166667	1	0	o	
+ZL	face	1	0	10	11	ytokar	otolor	3	0	0.5	2	0	to	
+ZL	face	1	0	10	12	ytokar	okodar	3	0	0.5	2	1	ar ok	ok
+ZL	face	1	0	11	12	otolor	okodar	3	0	0.5	1	0	o r	
+ZL	line	0	1	1	2	dar	aldaiin	5	0	0.285714	2	0	da	
+ZL	line	0	0	1	3	dar	ydaiin	4	0	0.333333	2	0	da	
+ZL	line	0	0	1	4	dar	qkoy	4	0	0	0	0		
+ZL	line	0	0	1	5	dar	ydaiin	4	0	0.333333	2	0	da	
+ZL	line	0	0	1	6	dar	qofair	4	0	0.333333	1	0	a r	
+ZL	line	0	0	1	7	dar	ypair	3	0	0.4	1	0	a r	
+ZL	line	0	0	1	8	dar	ykoaiin	6	0	0.142857	1	0	a	
+ZL	line	0	0	1	9	dar	ydoly	4	0	0.2	1	0	d	
+ZL	line	0	0	1	10	dar	ytalchos	7	0	0.125	1	0	a	
+ZL	line	0	0	1	11	dar	oly	3	0	0	0	0		
+ZL	line	0	0	1	12	dar	okey	4	0	0	0	0		
+ZL	line	0	0	2	3	aldaiin	ydaiin	2	0	0.714286	5	0	daiin	
+ZL	line	0	0	2	4	aldaiin	qkoy	7	0	0	0	0		
+ZL	line	0	0	2	5	aldaiin	ydaiin	2	0	0.714286	5	0	daiin	
+ZL	line	0	0	2	6	aldaiin	qofair	5	0	0.285714	2	0	ai	
+ZL	line	0	0	2	7	aldaiin	ypair	5	0	0.285714	2	0	ai	
+ZL	line	0	0	2	8	aldaiin	ykoaiin	3	0	0.571429	4	0	aiin	
+ZL	line	0	0	2	9	aldaiin	ydoly	6	0	0.142857	1	0	d l	
+ZL	line	0	0	2	10	aldaiin	ytalchos	7	0	0.125	2	1	al	al
+ZL	line	0	0	2	11	aldaiin	oly	6	0	0.142857	1	0	l	
+ZL	line	0	0	2	12	aldaiin	okey	7	0	0	0	0		
+ZL	line	0	0	3	4	ydaiin	qkoy	6	0	0	1	0	y	
+ZL	line	0	0	3	5	ydaiin	ydaiin	0	1	1	6	1	ydaiin	ydaiin
+ZL	line	0	0	3	6	ydaiin	qofair	5	0	0.166667	2	0	ai	
+ZL	line	0	0	3	7	ydaiin	ypair	3	0	0.5	2	0	ai	
+ZL	line	0	0	3	8	ydaiin	ykoaiin	2	0	0.714286	4	0	aiin	
+ZL	line	0	0	3	9	ydaiin	ydoly	4	0	0.333333	2	0	yd	
+ZL	line	0	0	3	10	ydaiin	ytalchos	6	0	0.25	1	0	a y	
+ZL	line	0	0	3	11	ydaiin	oly	6	0	0	1	0	y	
+ZL	line	0	1	3	12	ydaiin	okey	6	0	0	1	0	y	
+ZL	line	0	0	4	5	qkoy	ydaiin	6	0	0	1	0	y	
+ZL	line	0	0	4	6	qkoy	qofair	5	0	0.166667	1	0	o q	
+ZL	line	0	0	4	7	qkoy	ypair	5	0	0	1	0	y	
+ZL	line	0	0	4	8	qkoy	ykoaiin	5	0	0.285714	2	1	ko	ko
+ZL	line	0	0	4	9	qkoy	ydoly	3	0	0.4	1	0	o y	
+ZL	line	0	0	4	10	qkoy	ytalchos	7	0	0.125	1	0	o y	
+ZL	line	0	1	4	11	qkoy	oly	3	0	0.25	1	0	o y	
+ZL	line	0	0	4	12	qkoy	okey	2	0	0.5	1	0	k o y	
+ZL	line	0	0	5	6	ydaiin	qofair	5	0	0.166667	2	0	ai	
+ZL	line	0	0	5	7	ydaiin	ypair	3	0	0.5	2	0	ai	
+ZL	line	0	0	5	8	ydaiin	ykoaiin	2	0	0.714286	4	0	aiin	
+ZL	line	0	0	5	9	ydaiin	ydoly	4	0	0.333333	2	0	yd	
+ZL	line	0	1	5	10	ydaiin	ytalchos	6	0	0.25	1	0	a y	
+ZL	line	0	0	5	11	ydaiin	oly	6	0	0	1	0	y	
+ZL	line	0	0	5	12	ydaiin	okey	6	0	0	1	0	y	
+ZL	line	0	0	6	7	qofair	ypair	3	0	0.5	3	1	air	air
+ZL	line	0	0	6	8	qofair	ykoaiin	5	0	0.285714	2	0	ai	
+ZL	line	0	1	6	9	qofair	ydoly	6	0	0	1	0	o	
+ZL	line	0	0	6	10	qofair	ytalchos	8	0	0	1	0	a o	
+ZL	line	0	0	6	11	qofair	oly	5	0	0.166667	1	0	o	
+ZL	line	0	0	6	12	qofair	okey	5	0	0.166667	1	0	o	
+ZL	line	0	0	7	8	ypair	ykoaiin	4	0	0.428571	2	0	ai	
+ZL	line	0	0	7	9	ypair	ydoly	4	0	0.2	1	0	y	
+ZL	line	0	0	7	10	ypair	ytalchos	6	0	0.25	1	0	a y	
+ZL	line	0	0	7	11	ypair	oly	5	0	0	1	0	y	
+ZL	line	0	0	7	12	ypair	okey	5	0	0	1	0	y	
+ZL	line	0	0	8	9	ykoaiin	ydoly	5	0	0.285714	1	0	o y	
+ZL	line	0	0	8	10	ykoaiin	ytalchos	7	0	0.125	1	0	a o y	
+ZL	line	0	0	8	11	ykoaiin	oly	6	0	0.142857	1	0	o y	
+ZL	line	0	0	8	12	ykoaiin	okey	6	0	0.142857	1	0	k o y	
+ZL	line	0	0	9	10	ydoly	ytalchos	6	0	0.25	1	0	l o y	
+ZL	line	0	0	9	11	ydoly	oly	2	0	0.6	3	1	oly	oly
+ZL	line	0	0	9	12	ydoly	okey	4	0	0.2	1	0	o y	
+ZL	line	0	0	10	11	ytalchos	oly	7	0	0.125	1	0	l o y	
+ZL	line	0	0	10	12	ytalchos	okey	8	0	0	1	0	o y	
+ZL	line	0	0	11	12	oly	okey	2	0	0.5	1	0	o y	
+ZL	line	1	1	1	2	dar	aldaiin	5	0	0.285714	2	0	da	
+ZL	line	1	0	1	3	dar	ydaiin	4	0	0.333333	2	0	da	
+ZL	line	1	0	1	4	dar	qkoy	4	0	0	0	0		
+ZL	line	1	0	1	5	dar	ydaiin	4	0	0.333333	2	0	da	
+ZL	line	1	0	1	6	dar	qofair	4	0	0.333333	1	0	a r	
+ZL	line	1	0	1	7	dar	ypair	3	0	0.4	1	0	a r	
+ZL	line	1	0	1	8	dar	ykoaiin	6	0	0.142857	1	0	a	
+ZL	line	1	0	1	9	dar	ydoly	4	0	0.2	1	0	d	
+ZL	line	1	0	1	10	dar	ytalCos	6	0	0.142857	1	0	a	
+ZL	line	1	0	1	11	dar	oly	3	0	0	0	0		
+ZL	line	1	0	1	12	dar	okey	4	0	0	0	0		
+ZL	line	1	0	2	3	aldaiin	ydaiin	2	0	0.714286	5	0	daiin	
+ZL	line	1	0	2	4	aldaiin	qkoy	7	0	0	0	0		
+ZL	line	1	0	2	5	aldaiin	ydaiin	2	0	0.714286	5	0	daiin	
+ZL	line	1	0	2	6	aldaiin	qofair	5	0	0.285714	2	0	ai	
+ZL	line	1	0	2	7	aldaiin	ypair	5	0	0.285714	2	0	ai	
+ZL	line	1	0	2	8	aldaiin	ykoaiin	3	0	0.571429	4	0	aiin	
+ZL	line	1	0	2	9	aldaiin	ydoly	6	0	0.142857	1	0	d l	
+ZL	line	1	0	2	10	aldaiin	ytalCos	7	0	0	2	1	al	al
+ZL	line	1	0	2	11	aldaiin	oly	6	0	0.142857	1	0	l	
+ZL	line	1	0	2	12	aldaiin	okey	7	0	0	0	0		
+ZL	line	1	0	3	4	ydaiin	qkoy	6	0	0	1	0	y	
+ZL	line	1	0	3	5	ydaiin	ydaiin	0	1	1	6	1	ydaiin	ydaiin
+ZL	line	1	0	3	6	ydaiin	qofair	5	0	0.166667	2	0	ai	
+ZL	line	1	0	3	7	ydaiin	ypair	3	0	0.5	2	0	ai	
+ZL	line	1	0	3	8	ydaiin	ykoaiin	2	0	0.714286	4	0	aiin	
+ZL	line	1	0	3	9	ydaiin	ydoly	4	0	0.333333	2	0	yd	
+ZL	line	1	0	3	10	ydaiin	ytalCos	5	0	0.285714	1	0	a y	
+ZL	line	1	0	3	11	ydaiin	oly	6	0	0	1	0	y	
+ZL	line	1	1	3	12	ydaiin	okey	6	0	0	1	0	y	
+ZL	line	1	0	4	5	qkoy	ydaiin	6	0	0	1	0	y	
+ZL	line	1	0	4	6	qkoy	qofair	5	0	0.166667	1	0	o q	
+ZL	line	1	0	4	7	qkoy	ypair	5	0	0	1	0	y	
+ZL	line	1	0	4	8	qkoy	ykoaiin	5	0	0.285714	2	1	ko	ko
+ZL	line	1	0	4	9	qkoy	ydoly	3	0	0.4	1	0	o y	
+ZL	line	1	0	4	10	qkoy	ytalCos	6	0	0.142857	1	0	o y	
+ZL	line	1	1	4	11	qkoy	oly	3	0	0.25	1	0	o y	
+ZL	line	1	0	4	12	qkoy	okey	2	0	0.5	1	0	k o y	
+ZL	line	1	0	5	6	ydaiin	qofair	5	0	0.166667	2	0	ai	
+ZL	line	1	0	5	7	ydaiin	ypair	3	0	0.5	2	0	ai	
+ZL	line	1	0	5	8	ydaiin	ykoaiin	2	0	0.714286	4	0	aiin	
+ZL	line	1	0	5	9	ydaiin	ydoly	4	0	0.333333	2	0	yd	
+ZL	line	1	1	5	10	ydaiin	ytalCos	5	0	0.285714	1	0	a y	
+ZL	line	1	0	5	11	ydaiin	oly	6	0	0	1	0	y	
+ZL	line	1	0	5	12	ydaiin	okey	6	0	0	1	0	y	
+ZL	line	1	0	6	7	qofair	ypair	3	0	0.5	3	1	air	air
+ZL	line	1	0	6	8	qofair	ykoaiin	5	0	0.285714	2	0	ai	
+ZL	line	1	1	6	9	qofair	ydoly	6	0	0	1	0	o	
+ZL	line	1	0	6	10	qofair	ytalCos	7	0	0	1	0	a o	
+ZL	line	1	0	6	11	qofair	oly	5	0	0.166667	1	0	o	
+ZL	line	1	0	6	12	qofair	okey	5	0	0.166667	1	0	o	
+ZL	line	1	0	7	8	ypair	ykoaiin	4	0	0.428571	2	0	ai	
+ZL	line	1	0	7	9	ypair	ydoly	4	0	0.2	1	0	y	
+ZL	line	1	0	7	10	ypair	ytalCos	5	0	0.285714	1	0	a y	
+ZL	line	1	0	7	11	ypair	oly	5	0	0	1	0	y	
+ZL	line	1	0	7	12	ypair	okey	5	0	0	1	0	y	
+ZL	line	1	0	8	9	ykoaiin	ydoly	5	0	0.285714	1	0	o y	
+ZL	line	1	0	8	10	ykoaiin	ytalCos	6	0	0.142857	1	0	a o y	
+ZL	line	1	0	8	11	ykoaiin	oly	6	0	0.142857	1	0	o y	
+ZL	line	1	0	8	12	ykoaiin	okey	6	0	0.142857	1	0	k o y	
+ZL	line	1	0	9	10	ydoly	ytalCos	5	0	0.285714	1	0	l o y	
+ZL	line	1	0	9	11	ydoly	oly	2	0	0.6	3	1	oly	oly
+ZL	line	1	0	9	12	ydoly	okey	4	0	0.2	1	0	o y	
+ZL	line	1	0	10	11	ytalCos	oly	6	0	0.142857	1	0	l o y	
+ZL	line	1	0	10	12	ytalCos	okey	7	0	0	1	0	o y	
+ZL	line	1	0	11	12	oly	okey	2	0	0.5	1	0	o y	
+IT	red	0	1	1	2	ykchyraram	ykechoolseesydy	11	0	0.266667	2	0	ch yk	
+IT	red	0	0	1	3	ykchyraram	soyshrokar	8	0	0.2	2	0	ar	
+IT	red	0	0	1	4	ykchyraram	shekchy?ykor	8	0	0.333333	4	0	kchy	
+IT	red	0	0	1	5	ykchyraram	ykeodyokchy	8	0	0.272727	4	0	kchy	
+IT	red	0	0	1	6	ykchyraram	dchetdy	8	0	0.2	2	0	ch	
+IT	red	0	0	1	7	ykchyraram	rfchykcheyykchys	11	0	0.3125	5	0	ykchy	
+IT	red	0	0	1	8	ykchyraram	chkchdar	6	0	0.4	3	0	kch	
+IT	red	0	0	1	9	ykchyraram	ykarykaly	6	0	0.4	2	0	ar yk	
+IT	red	0	0	1	10	ykchyraram	lkshykchyokar	8	0	0.384615	5	0	ykchy	
+IT	red	0	0	1	11	ykchyraram	chkychykchrchy	9	0	0.357143	4	0	ykch	
+IT	red	0	0	1	12	ykchyraram	ykchsykchos	6	0	0.454545	4	0	ykch	
+IT	red	0	0	2	3	ykechoolseesydy	soyshrokar	13	0	0.133333	1	0	h k o s y	
+IT	red	0	0	2	4	ykechoolseesydy	shekchy?ykor	13	0	0.133333	2	0	ch yk	
+IT	red	0	0	2	5	ykechoolseesydy	ykeodyokchy	10	0	0.333333	3	1	yke	yke
+IT	red	0	0	2	6	ykechoolseesydy	dchetdy	10	0	0.333333	2	0	ch dy	
+IT	red	0	0	2	7	ykechoolseesydy	rfchykcheyykchys	13	0	0.1875	2	0	ch yk	
+IT	red	0	0	2	8	ykechoolseesydy	chkchdar	13	0	0.133333	2	0	ch	
+IT	red	0	0	2	9	ykechoolseesydy	ykarykaly	11	0	0.266667	2	0	yk	
+IT	red	0	0	2	10	ykechoolseesydy	lkshykchyokar	13	0	0.133333	2	0	ch yk	
+IT	red	0	0	2	11	ykechoolseesydy	chkychykchrchy	12	0	0.2	2	0	ch yk	
+IT	red	0	0	2	12	ykechoolseesydy	ykchsykchos	10	0	0.333333	3	1	cho	cho
+IT	red	0	0	3	4	soyshrokar	shekchy?ykor	8	0	0.333333	2	0	sh	
+IT	red	0	0	3	5	soyshrokar	ykeodyokchy	9	0	0.181818	2	0	ok	
+IT	red	0	0	3	6	soyshrokar	dchetdy	9	0	0.1	1	0	h y	
+IT	red	0	0	3	7	soyshrokar	rfchykcheyykchys	13	0	0.1875	2	1	ys	ys
+IT	red	0	0	3	8	soyshrokar	chkchdar	7	0	0.3	2	0	ar	
+IT	red	0	0	3	9	soyshrokar	ykarykaly	7	0	0.3	3	0	kar	
+IT	red	0	0	3	10	soyshrokar	lkshykchyokar	6	0	0.538462	4	1	okar	okar
+IT	red	0	0	3	11	soyshrokar	chkychykchrchy	11	0	0.214286	2	1	hr	hr
+IT	red	0	1	3	12	soyshrokar	ykchsykchos	10	0	0.090909	1	0	h k o s y	
+IT	red	0	0	4	5	shekchy?ykor	ykeodyokchy	10	0	0.166667	4	0	kchy	
+IT	red	0	0	4	6	shekchy?ykor	dchetdy	10	0	0.166667	2	0	ch he	
+IT	red	0	0	4	7	shekchy?ykor	rfchykcheyykchys	10	0	0.375	4	0	kchy	
+IT	red	0	0	4	8	shekchy?ykor	chkchdar	7	0	0.416667	3	0	kch	
+IT	red	0	0	4	9	shekchy?ykor	ykarykaly	10	0	0.166667	2	0	yk	
+IT	red	0	0	4	10	shekchy?ykor	lkshykchyokar	6	0	0.538462	4	0	kchy	
+IT	red	0	1	4	11	shekchy?ykor	chkychykchrchy	10	0	0.285714	3	0	chy kch	
+IT	red	0	0	4	12	shekchy?ykor	ykchsykchos	8	0	0.333333	3	0	kch	
+IT	red	0	0	5	6	ykeodyokchy	dchetdy	9	0	0.181818	2	0	ch dy	
+IT	red	0	0	5	7	ykeodyokchy	rfchykcheyykchys	9	0	0.4375	4	0	kchy	
+IT	red	0	0	5	8	ykeodyokchy	chkchdar	10	0	0.090909	3	0	kch	
+IT	red	0	0	5	9	ykeodyokchy	ykarykaly	6	0	0.454545	2	0	yk	
+IT	red	0	1	5	10	ykeodyokchy	lkshykchyokar	9	0	0.307692	4	1	kchy	yok
+IT	red	0	0	5	11	ykeodyokchy	chkychykchrchy	9	0	0.357143	3	0	chy kch	
+IT	red	0	0	5	12	ykeodyokchy	ykchsykchos	6	0	0.454545	3	0	kch	
+IT	red	0	0	6	7	dchetdy	rfchykcheyykchys	12	0	0.25	3	1	che	che
+IT	red	0	0	6	8	dchetdy	chkchdar	6	0	0.25	2	0	ch	
+IT	red	0	1	6	9	dchetdy	ykarykaly	8	0	0.111111	1	0	y	
+IT	red	0	0	6	10	dchetdy	lkshykchyokar	11	0	0.153846	2	0	ch	
+IT	red	0	0	6	11	dchetdy	chkychykchrchy	11	0	0.214286	2	0	ch	
+IT	red	0	0	6	12	dchetdy	ykchsykchos	9	0	0.181818	2	0	ch	
+IT	red	0	0	7	8	rfchykcheyykchys	chkchdar	11	0	0.3125	3	0	kch	
+IT	red	0	0	7	9	rfchykcheyykchys	ykarykaly	11	0	0.3125	2	0	yk	
+IT	red	0	0	7	10	rfchykcheyykchys	lkshykchyokar	9	0	0.4375	5	0	hykch ykchy	
+IT	red	0	0	7	11	rfchykcheyykchys	chkychykchrchy	9	0	0.4375	6	1	chykch	chykch
+IT	red	0	0	7	12	rfchykcheyykchys	ykchsykchos	7	0	0.5625	4	0	ykch	
+IT	red	0	0	8	9	chkchdar	ykarykaly	8	0	0.111111	2	0	ar	
+IT	red	0	0	8	10	chkchdar	lkshykchyokar	7	0	0.461538	3	0	kch	
+IT	red	0	0	8	11	chkchdar	chkychykchrchy	8	0	0.428571	3	1	chk kch	chk
+IT	red	0	0	8	12	chkchdar	ykchsykchos	7	0	0.363636	3	0	kch	
+IT	red	0	0	9	10	ykarykaly	lkshykchyokar	9	0	0.307692	3	0	kar	
+IT	red	0	0	9	11	ykarykaly	chkychykchrchy	10	0	0.285714	2	0	yk	
+IT	red	0	0	9	12	ykarykaly	ykchsykchos	7	0	0.363636	2	0	yk	
+IT	red	0	0	10	11	lkshykchyokar	chkychykchrchy	9	0	0.357143	5	0	hykch	
+IT	red	0	0	10	12	lkshykchyokar	ykchsykchos	7	0	0.461538	4	0	ykch	
+IT	red	0	0	11	12	chkychykchrchy	ykchsykchos	8	0	0.428571	4	0	ykch	
+IT	red	1	1	1	2	ykCyraram	ykeCoolseesydy	11	0	0.214286	2	0	yk	
+IT	red	1	0	1	3	ykCyraram	soySrokar	7	0	0.222222	2	0	ar	
+IT	red	1	0	1	4	ykCyraram	SekCy?ykor	7	0	0.3	3	0	kCy	
+IT	red	1	0	1	5	ykCyraram	ykeodyokCy	8	0	0.2	3	0	kCy	
+IT	red	1	0	1	6	ykCyraram	dCetdy	8	0	0.111111	1	0	C y	
+IT	red	1	0	1	7	ykCyraram	rfCykCeyykCys	9	0	0.307692	4	0	ykCy	
+IT	red	1	0	1	8	ykCyraram	CkCdar	5	0	0.444444	2	0	ar kC	
+IT	red	1	0	1	9	ykCyraram	ykarykaly	6	0	0.333333	2	0	ar yk	
+IT	red	1	0	1	10	ykCyraram	lkSykCyokar	7	0	0.363636	4	0	ykCy	
+IT	red	1	0	1	11	ykCyraram	CkyCykCrCy	6	0	0.4	3	0	ykC	
+IT	red	1	0	1	12	ykCyraram	ykCsykCos	6	0	0.333333	3	0	ykC	
+IT	red	1	0	2	3	ykeCoolseesydy	soySrokar	13	0	0.071429	1	0	k o s y	
+IT	red	1	0	2	4	ykeCoolseesydy	SekCy?ykor	13	0	0.071429	2	0	yk	
+IT	red	1	0	2	5	ykeCoolseesydy	ykeodyokCy	9	0	0.357143	3	1	yke	yke
+IT	red	1	0	2	6	ykeCoolseesydy	dCetdy	10	0	0.285714	2	0	dy	
+IT	red	1	0	2	7	ykeCoolseesydy	rfCykCeyykCys	12	0	0.142857	2	0	yk	
+IT	red	1	0	2	8	ykeCoolseesydy	CkCdar	12	0	0.142857	1	0	C d k	
+IT	red	1	0	2	9	ykeCoolseesydy	ykarykaly	11	0	0.214286	2	0	yk	
+IT	red	1	0	2	10	ykeCoolseesydy	lkSykCyokar	13	0	0.071429	2	0	yk	
+IT	red	1	0	2	11	ykeCoolseesydy	CkyCykCrCy	11	0	0.214286	2	0	yk	
+IT	red	1	0	2	12	ykeCoolseesydy	ykCsykCos	10	0	0.285714	2	1	Co sy yk	Co
+IT	red	1	0	3	4	soySrokar	SekCy?ykor	8	0	0.2	1	0	S k o r y	
+IT	red	1	0	3	5	soySrokar	ykeodyokCy	8	0	0.2	2	0	ok	
+IT	red	1	0	3	6	soySrokar	dCetdy	9	0	0	1	0	y	
+IT	red	1	0	3	7	soySrokar	rfCykCeyykCys	11	0	0.153846	1	0	k r s y	
+IT	red	1	0	3	8	soySrokar	CkCdar	7	0	0.222222	2	0	ar	
+IT	red	1	0	3	9	soySrokar	ykarykaly	7	0	0.222222	3	0	kar	
+IT	red	1	0	3	10	soySrokar	lkSykCyokar	6	0	0.454545	4	1	okar	okar
+IT	red	1	0	3	11	soySrokar	CkyCykCrCy	8	0	0.2	1	0	k r y	
+IT	red	1	1	3	12	soySrokar	ykCsykCos	9	0	0	1	0	k o s y	
+IT	red	1	0	4	5	SekCy?ykor	ykeodyokCy	8	0	0.2	3	0	kCy	
+IT	red	1	0	4	6	SekCy?ykor	dCetdy	9	0	0.1	1	0	C e y	
+IT	red	1	0	4	7	SekCy?ykor	rfCykCeyykCys	9	0	0.307692	3	0	kCy	
+IT	red	1	0	4	8	SekCy?ykor	CkCdar	7	0	0.3	2	0	kC	
+IT	red	1	0	4	9	SekCy?ykor	ykarykaly	8	0	0.2	2	0	yk	
+IT	red	1	0	4	10	SekCy?ykor	lkSykCyokar	6	0	0.454545	3	0	kCy	
+IT	red	1	1	4	11	SekCy?ykor	CkyCykCrCy	7	0	0.3	2	0	Cy kC yk	
+IT	red	1	0	4	12	SekCy?ykor	ykCsykCos	6	0	0.4	2	0	kC yk	
+IT	red	1	0	5	6	ykeodyokCy	dCetdy	7	0	0.3	2	0	dy	
+IT	red	1	0	5	7	ykeodyokCy	rfCykCeyykCys	8	0	0.384615	3	0	kCy	
+IT	red	1	0	5	8	ykeodyokCy	CkCdar	8	0	0.2	2	0	kC	
+IT	red	1	0	5	9	ykeodyokCy	ykarykaly	6	0	0.4	2	0	yk	
+IT	red	1	1	5	10	ykeodyokCy	lkSykCyokar	7	0	0.363636	3	1	kCy yok	yok
+IT	red	1	0	5	11	ykeodyokCy	CkyCykCrCy	7	0	0.3	2	0	Cy kC yk	
+IT	red	1	0	5	12	ykeodyokCy	ykCsykCos	6	0	0.4	2	0	kC yk	
+IT	red	1	0	6	7	dCetdy	rfCykCeyykCys	10	0	0.230769	2	1	Ce	Ce
+IT	red	1	0	6	8	dCetdy	CkCdar	5	0	0.166667	1	0	C d	
+IT	red	1	1	6	9	dCetdy	ykarykaly	8	0	0.111111	1	0	y	
+IT	red	1	0	6	10	dCetdy	lkSykCyokar	10	0	0.090909	1	0	C y	
+IT	red	1	0	6	11	dCetdy	CkyCykCrCy	8	0	0.2	1	0	C y	
+IT	red	1	0	6	12	dCetdy	ykCsykCos	8	0	0.111111	1	0	C y	
+IT	red	1	0	7	8	rfCykCeyykCys	CkCdar	10	0	0.230769	2	0	kC	
+IT	red	1	0	7	9	rfCykCeyykCys	ykarykaly	9	0	0.307692	2	0	yk	
+IT	red	1	0	7	10	rfCykCeyykCys	lkSykCyokar	8	0	0.384615	4	0	ykCy	
+IT	red	1	0	7	11	rfCykCeyykCys	CkyCykCrCy	8	0	0.384615	4	1	CykC	CykC
+IT	red	1	0	7	12	rfCykCeyykCys	ykCsykCos	6	0	0.538462	3	0	ykC	
+IT	red	1	0	8	9	CkCdar	ykarykaly	7	0	0.222222	2	0	ar	
+IT	red	1	0	8	10	CkCdar	lkSykCyokar	7	0	0.363636	2	0	ar kC	
+IT	red	1	0	8	11	CkCdar	CkyCykCrCy	6	0	0.4	2	1	Ck kC	Ck
+IT	red	1	0	8	12	CkCdar	ykCsykCos	7	0	0.222222	2	0	kC	
+IT	red	1	0	9	10	ykarykaly	lkSykCyokar	8	0	0.272727	3	0	kar	
+IT	red	1	0	9	11	ykarykaly	CkyCykCrCy	6	0	0.4	2	0	yk	
+IT	red	1	0	9	12	ykarykaly	ykCsykCos	5	0	0.444444	2	0	yk	
+IT	red	1	0	10	11	lkSykCyokar	CkyCykCrCy	7	0	0.363636	3	0	ykC	
+IT	red	1	0	10	12	lkSykCyokar	ykCsykCos	7	0	0.363636	3	0	ykC	
+IT	red	1	0	11	12	CkyCykCrCy	ykCsykCos	6	0	0.4	3	0	ykC	
+IT	face	0	1	1	2	qotoear	dchodar	4	0	0.428571	2	0	ar	
+IT	face	0	0	1	3	qotoear	ysaldal	6	0	0.142857	1	0	a	
+IT	face	0	0	1	4	qotoear	ytodal	4	0	0.428571	2	0	to	
+IT	face	0	0	1	5	qotoear	toldaiin	7	0	0.125	2	0	to	
+IT	face	0	0	1	6	qotoear	otardy	5	0	0.285714	2	0	ar ot	
+IT	face	0	0	1	7	qotoear	chodalg	6	0	0.142857	1	0	a o	
+IT	face	0	0	1	8	qotoear	ytchodyy	7	0	0.125	1	0	o t	
+IT	face	0	0	1	9	qotoear	octhys	6	0	0.142857	1	0	o t	
+IT	face	0	0	1	10	qotoear	ytokar	3	0	0.571429	2	0	ar to	
+IT	face	0	0	1	11	qotoear	otolor	3	0	0.571429	3	1	oto	oto
+IT	face	0	0	1	12	qotoear	okadar	4	0	0.428571	2	0	ar	
+IT	face	0	0	2	3	dchodar	ysaldal	5	0	0.285714	2	0	da	
+IT	face	0	0	2	4	dchodar	ytodal	4	0	0.428571	3	0	oda	
+IT	face	0	0	2	5	dchodar	toldaiin	7	0	0.125	2	0	da	
+IT	face	0	0	2	6	dchodar	otardy	6	0	0.142857	2	0	ar	
+IT	face	0	0	2	7	dchodar	chodalg	3	0	0.571429	5	1	choda	choda
+IT	face	0	0	2	8	dchodar	ytchodyy	4	0	0.5	4	0	chod	
+IT	face	0	0	2	9	dchodar	octhys	6	0	0.142857	1	0	c h o	
+IT	face	0	0	2	10	dchodar	ytokar	4	0	0.428571	2	0	ar	
+IT	face	0	0	2	11	dchodar	otolor	5	0	0.285714	1	0	o r	
+IT	face	0	0	2	12	dchodar	okadar	4	0	0.428571	3	1	dar	dar
+IT	face	0	0	3	4	ysaldal	ytodal	3	0	0.571429	3	0	dal	
+IT	face	0	0	3	5	ysaldal	toldaiin	6	0	0.25	3	1	lda	lda
+IT	face	0	0	3	6	ysaldal	otardy	5	0	0.285714	1	0	a d y	
+IT	face	0	0	3	7	ysaldal	chodalg	5	0	0.285714	3	0	dal	
+IT	face	0	0	3	8	ysaldal	ytchodyy	6	0	0.25	1	0	d y	
+IT	face	0	0	3	9	ysaldal	octhys	7	0	0	2	1	ys	ys
+IT	face	0	0	3	10	ysaldal	ytokar	5	0	0.285714	1	0	a y	
+IT	face	0	0	3	11	ysaldal	otolor	6	0	0.142857	1	0	l	
+IT	face	0	1	3	12	ysaldal	okadar	4	0	0.428571	2	0	da	
+IT	face	0	0	4	5	ytodal	toldaiin	5	0	0.375	2	0	da to	
+IT	face	0	0	4	6	ytodal	otardy	5	0	0.166667	1	0	a d o t y	
+IT	face	0	0	4	7	ytodal	chodalg	3	0	0.571429	4	1	odal	odal
+IT	face	0	0	4	8	ytodal	ytchodyy	4	0	0.5	2	0	od yt	
+IT	face	0	0	4	9	ytodal	octhys	6	0	0	1	0	o t y	
+IT	face	0	0	4	10	ytodal	ytokar	2	0	0.666667	3	1	yto	yto
+IT	face	0	1	4	11	ytodal	otolor	4	0	0.333333	2	0	to	
+IT	face	0	0	4	12	ytodal	okadar	4	0	0.333333	2	0	da	
+IT	face	0	0	5	6	toldaiin	otardy	6	0	0.25	1	0	a d o t	
+IT	face	0	0	5	7	toldaiin	chodalg	6	0	0.25	2	0	da	
+IT	face	0	0	5	8	toldaiin	ytchodyy	8	0	0	1	0	d o t	
+IT	face	0	0	5	9	toldaiin	octhys	7	0	0.125	1	0	o t	
+IT	face	0	1	5	10	toldaiin	ytokar	6	0	0.25	2	0	to	
+IT	face	0	0	5	11	toldaiin	otolor	6	0	0.25	3	1	tol	tol
+IT	face	0	0	5	12	toldaiin	okadar	6	0	0.25	2	0	da	
+IT	face	0	0	6	7	otardy	chodalg	6	0	0.142857	1	0	a d o	
+IT	face	0	0	6	8	otardy	ytchodyy	5	0	0.375	2	1	dy	dy
+IT	face	0	1	6	9	otardy	octhys	5	0	0.166667	1	0	o t y	
+IT	face	0	0	6	10	otardy	ytokar	5	0	0.166667	2	0	ar	
+IT	face	0	0	6	11	otardy	otolor	4	0	0.333333	2	0	ot	
+IT	face	0	0	6	12	otardy	okadar	4	0	0.333333	2	0	ar	
+IT	face	0	0	7	8	chodalg	ytchodyy	5	0	0.375	4	0	chod	
+IT	face	0	0	7	9	chodalg	octhys	7	0	0	1	0	c h o	
+IT	face	0	0	7	10	chodalg	ytokar	5	0	0.285714	1	0	a o	
+IT	face	0	0	7	11	chodalg	otolor	6	0	0.142857	1	0	l o	
+IT	face	0	0	7	12	chodalg	okadar	5	0	0.285714	2	0	da	
+IT	face	0	0	8	9	ytchodyy	octhys	6	0	0.25	1	0	c h o t y	
+IT	face	0	0	8	10	ytchodyy	ytokar	5	0	0.375	2	0	yt	
+IT	face	0	0	8	11	ytchodyy	otolor	6	0	0.25	1	0	o t	
+IT	face	0	0	8	12	ytchodyy	okadar	7	0	0.125	1	0	d o	
+IT	face	0	0	9	10	octhys	ytokar	6	0	0	1	0	o t y	
+IT	face	0	0	9	11	octhys	otolor	5	0	0.166667	1	0	o t	
+IT	face	0	0	9	12	octhys	okadar	5	0	0.166667	1	0	o	
+IT	face	0	0	10	11	ytokar	otolor	3	0	0.5	2	0	to	
+IT	face	0	0	10	12	ytokar	okadar	4	0	0.333333	3	1	oka	oka
+IT	face	0	0	11	12	otolor	okadar	4	0	0.333333	1	0	o r	
+IT	face	1	1	1	2	qotoear	dCodar	4	0	0.428571	2	0	ar	
+IT	face	1	0	1	3	qotoear	ysaldal	6	0	0.142857	1	0	a	
+IT	face	1	0	1	4	qotoear	ytodal	4	0	0.428571	2	0	to	
+IT	face	1	0	1	5	qotoear	toldaiin	7	0	0.125	2	0	to	
+IT	face	1	0	1	6	qotoear	otardy	5	0	0.285714	2	0	ar ot	
+IT	face	1	0	1	7	qotoear	Codalg	6	0	0.142857	1	0	a o	
+IT	face	1	0	1	8	qotoear	ytCodyy	6	0	0.142857	1	0	o t	
+IT	face	1	0	1	9	qotoear	oTys	6	0	0.142857	1	0	o	
+IT	face	1	0	1	10	qotoear	ytokar	3	0	0.571429	2	0	ar to	
+IT	face	1	0	1	11	qotoear	otolor	3	0	0.571429	3	1	oto	oto
+IT	face	1	0	1	12	qotoear	okadar	4	0	0.428571	2	0	ar	
+IT	face	1	0	2	3	dCodar	ysaldal	5	0	0.285714	2	0	da	
+IT	face	1	0	2	4	dCodar	ytodal	3	0	0.5	3	0	oda	
+IT	face	1	0	2	5	dCodar	toldaiin	6	0	0.25	2	0	da	
+IT	face	1	0	2	6	dCodar	otardy	5	0	0.166667	2	0	ar	
+IT	face	1	0	2	7	dCodar	Codalg	3	0	0.5	4	1	Coda	Coda
+IT	face	1	0	2	8	dCodar	ytCodyy	4	0	0.428571	3	0	Cod	
+IT	face	1	0	2	9	dCodar	oTys	5	0	0.166667	1	0	o	
+IT	face	1	0	2	10	dCodar	ytokar	3	0	0.5	2	0	ar	
+IT	face	1	0	2	11	dCodar	otolor	4	0	0.333333	1	0	o r	
+IT	face	1	0	2	12	dCodar	okadar	3	0	0.5	3	1	dar	dar
+IT	face	1	0	3	4	ysaldal	ytodal	3	0	0.571429	3	0	dal	
+IT	face	1	0	3	5	ysaldal	toldaiin	6	0	0.25	3	1	lda	lda
+IT	face	1	0	3	6	ysaldal	otardy	5	0	0.285714	1	0	a d y	
+IT	face	1	0	3	7	ysaldal	Codalg	5	0	0.285714	3	0	dal	
+IT	face	1	0	3	8	ysaldal	ytCodyy	5	0	0.285714	1	0	d y	
+IT	face	1	0	3	9	ysaldal	oTys	7	0	0	2	1	ys	ys
+IT	face	1	0	3	10	ysaldal	ytokar	5	0	0.285714	1	0	a y	
+IT	face	1	0	3	11	ysaldal	otolor	6	0	0.142857	1	0	l	
+IT	face	1	1	3	12	ysaldal	okadar	4	0	0.428571	2	0	da	
+IT	face	1	0	4	5	ytodal	toldaiin	5	0	0.375	2	0	da to	
+IT	face	1	0	4	6	ytodal	otardy	5	0	0.166667	1	0	a d o t y	
+IT	face	1	0	4	7	ytodal	Codalg	3	0	0.5	4	1	odal	odal
+IT	face	1	0	4	8	ytodal	ytCodyy	3	0	0.571429	2	0	od yt	
+IT	face	1	0	4	9	ytodal	oTys	5	0	0.166667	1	0	o y	
+IT	face	1	0	4	10	ytodal	ytokar	2	0	0.666667	3	1	yto	yto
+IT	face	1	1	4	11	ytodal	otolor	4	0	0.333333	2	0	to	
+IT	face	1	0	4	12	ytodal	okadar	4	0	0.333333	2	0	da	
+IT	face	1	0	5	6	toldaiin	otardy	6	0	0.25	1	0	a d o t	
+IT	face	1	0	5	7	toldaiin	Codalg	5	0	0.375	2	0	da	
+IT	face	1	0	5	8	toldaiin	ytCodyy	7	0	0.125	1	0	d o t	
+IT	face	1	0	5	9	toldaiin	oTys	7	0	0.125	1	0	o	
+IT	face	1	1	5	10	toldaiin	ytokar	6	0	0.25	2	0	to	
+IT	face	1	0	5	11	toldaiin	otolor	6	0	0.25	3	1	tol	tol
+IT	face	1	0	5	12	toldaiin	okadar	6	0	0.25	2	0	da	
+IT	face	1	0	6	7	otardy	Codalg	5	0	0.166667	1	0	a d o	
+IT	face	1	0	6	8	otardy	ytCodyy	4	0	0.428571	2	1	dy	dy
+IT	face	1	1	6	9	otardy	oTys	5	0	0.166667	1	0	o y	
+IT	face	1	0	6	10	otardy	ytokar	5	0	0.166667	2	0	ar	
+IT	face	1	0	6	11	otardy	otolor	4	0	0.333333	2	0	ot	
+IT	face	1	0	6	12	otardy	okadar	4	0	0.333333	2	0	ar	
+IT	face	1	0	7	8	Codalg	ytCodyy	5	0	0.285714	3	0	Cod	
+IT	face	1	0	7	9	Codalg	oTys	5	0	0.166667	1	0	o	
+IT	face	1	0	7	10	Codalg	ytokar	5	0	0.166667	1	0	a o	
+IT	face	1	0	7	11	Codalg	otolor	5	0	0.166667	1	0	l o	
+IT	face	1	0	7	12	Codalg	okadar	5	0	0.166667	2	0	da	
+IT	face	1	0	8	9	ytCodyy	oTys	5	0	0.285714	1	0	o y	
+IT	face	1	0	8	10	ytCodyy	ytokar	4	0	0.428571	2	0	yt	
+IT	face	1	0	8	11	ytCodyy	otolor	5	0	0.285714	1	0	o t	
+IT	face	1	0	8	12	ytCodyy	okadar	6	0	0.142857	1	0	d o	
+IT	face	1	0	9	10	oTys	ytokar	5	0	0.166667	1	0	o y	
+IT	face	1	0	9	11	oTys	otolor	5	0	0.166667	1	0	o	
+IT	face	1	0	9	12	oTys	okadar	5	0	0.166667	1	0	o	
+IT	face	1	0	10	11	ytokar	otolor	3	0	0.5	2	0	to	
+IT	face	1	0	10	12	ytokar	okadar	4	0	0.333333	3	1	oka	oka
+IT	face	1	0	11	12	otolor	okadar	4	0	0.333333	1	0	o r	
+IT	line	0	1	1	2	dar	aldaiin	5	0	0.285714	2	0	da	
+IT	line	0	0	1	3	dar	ydaiin	4	0	0.333333	2	0	da	
+IT	line	0	0	1	4	dar	qkoy	4	0	0	0	0		
+IT	line	0	0	1	5	dar	ydaiin	4	0	0.333333	2	0	da	
+IT	line	0	0	1	6	dar	qofair	4	0	0.333333	1	0	a r	
+IT	line	0	0	1	7	dar	ypair	3	0	0.4	1	0	a r	
+IT	line	0	0	1	8	dar	ykoaiin	6	0	0.142857	1	0	a	
+IT	line	0	0	1	9	dar	ydoly	4	0	0.2	1	0	d	
+IT	line	0	0	1	10	dar	ytalchos	7	0	0.125	1	0	a	
+IT	line	0	0	1	11	dar	oly	3	0	0	0	0		
+IT	line	0	0	1	12	dar	okey	4	0	0	0	0		
+IT	line	0	0	2	3	aldaiin	ydaiin	2	0	0.714286	5	0	daiin	
+IT	line	0	0	2	4	aldaiin	qkoy	7	0	0	0	0		
+IT	line	0	0	2	5	aldaiin	ydaiin	2	0	0.714286	5	0	daiin	
+IT	line	0	0	2	6	aldaiin	qofair	5	0	0.285714	2	0	ai	
+IT	line	0	0	2	7	aldaiin	ypair	5	0	0.285714	2	0	ai	
+IT	line	0	0	2	8	aldaiin	ykoaiin	3	0	0.571429	4	0	aiin	
+IT	line	0	0	2	9	aldaiin	ydoly	6	0	0.142857	1	0	d l	
+IT	line	0	0	2	10	aldaiin	ytalchos	7	0	0.125	2	1	al	al
+IT	line	0	0	2	11	aldaiin	oly	6	0	0.142857	1	0	l	
+IT	line	0	0	2	12	aldaiin	okey	7	0	0	0	0		
+IT	line	0	0	3	4	ydaiin	qkoy	6	0	0	1	0	y	
+IT	line	0	0	3	5	ydaiin	ydaiin	0	1	1	6	1	ydaiin	ydaiin
+IT	line	0	0	3	6	ydaiin	qofair	5	0	0.166667	2	0	ai	
+IT	line	0	0	3	7	ydaiin	ypair	3	0	0.5	2	0	ai	
+IT	line	0	0	3	8	ydaiin	ykoaiin	2	0	0.714286	4	0	aiin	
+IT	line	0	0	3	9	ydaiin	ydoly	4	0	0.333333	2	0	yd	
+IT	line	0	0	3	10	ydaiin	ytalchos	6	0	0.25	1	0	a y	
+IT	line	0	0	3	11	ydaiin	oly	6	0	0	1	0	y	
+IT	line	0	1	3	12	ydaiin	okey	6	0	0	1	0	y	
+IT	line	0	0	4	5	qkoy	ydaiin	6	0	0	1	0	y	
+IT	line	0	0	4	6	qkoy	qofair	5	0	0.166667	1	0	o q	
+IT	line	0	0	4	7	qkoy	ypair	5	0	0	1	0	y	
+IT	line	0	0	4	8	qkoy	ykoaiin	5	0	0.285714	2	1	ko	ko
+IT	line	0	0	4	9	qkoy	ydoly	3	0	0.4	1	0	o y	
+IT	line	0	0	4	10	qkoy	ytalchos	7	0	0.125	1	0	o y	
+IT	line	0	1	4	11	qkoy	oly	3	0	0.25	1	0	o y	
+IT	line	0	0	4	12	qkoy	okey	2	0	0.5	1	0	k o y	
+IT	line	0	0	5	6	ydaiin	qofair	5	0	0.166667	2	0	ai	
+IT	line	0	0	5	7	ydaiin	ypair	3	0	0.5	2	0	ai	
+IT	line	0	0	5	8	ydaiin	ykoaiin	2	0	0.714286	4	0	aiin	
+IT	line	0	0	5	9	ydaiin	ydoly	4	0	0.333333	2	0	yd	
+IT	line	0	1	5	10	ydaiin	ytalchos	6	0	0.25	1	0	a y	
+IT	line	0	0	5	11	ydaiin	oly	6	0	0	1	0	y	
+IT	line	0	0	5	12	ydaiin	okey	6	0	0	1	0	y	
+IT	line	0	0	6	7	qofair	ypair	3	0	0.5	3	1	air	air
+IT	line	0	0	6	8	qofair	ykoaiin	5	0	0.285714	2	0	ai	
+IT	line	0	1	6	9	qofair	ydoly	6	0	0	1	0	o	
+IT	line	0	0	6	10	qofair	ytalchos	8	0	0	1	0	a o	
+IT	line	0	0	6	11	qofair	oly	5	0	0.166667	1	0	o	
+IT	line	0	0	6	12	qofair	okey	5	0	0.166667	1	0	o	
+IT	line	0	0	7	8	ypair	ykoaiin	4	0	0.428571	2	0	ai	
+IT	line	0	0	7	9	ypair	ydoly	4	0	0.2	1	0	y	
+IT	line	0	0	7	10	ypair	ytalchos	6	0	0.25	1	0	a y	
+IT	line	0	0	7	11	ypair	oly	5	0	0	1	0	y	
+IT	line	0	0	7	12	ypair	okey	5	0	0	1	0	y	
+IT	line	0	0	8	9	ykoaiin	ydoly	5	0	0.285714	1	0	o y	
+IT	line	0	0	8	10	ykoaiin	ytalchos	7	0	0.125	1	0	a o y	
+IT	line	0	0	8	11	ykoaiin	oly	6	0	0.142857	1	0	o y	
+IT	line	0	0	8	12	ykoaiin	okey	6	0	0.142857	1	0	k o y	
+IT	line	0	0	9	10	ydoly	ytalchos	6	0	0.25	1	0	l o y	
+IT	line	0	0	9	11	ydoly	oly	2	0	0.6	3	1	oly	oly
+IT	line	0	0	9	12	ydoly	okey	4	0	0.2	1	0	o y	
+IT	line	0	0	10	11	ytalchos	oly	7	0	0.125	1	0	l o y	
+IT	line	0	0	10	12	ytalchos	okey	8	0	0	1	0	o y	
+IT	line	0	0	11	12	oly	okey	2	0	0.5	1	0	o y	
+IT	line	1	1	1	2	dar	aldaiin	5	0	0.285714	2	0	da	
+IT	line	1	0	1	3	dar	ydaiin	4	0	0.333333	2	0	da	
+IT	line	1	0	1	4	dar	qkoy	4	0	0	0	0		
+IT	line	1	0	1	5	dar	ydaiin	4	0	0.333333	2	0	da	
+IT	line	1	0	1	6	dar	qofair	4	0	0.333333	1	0	a r	
+IT	line	1	0	1	7	dar	ypair	3	0	0.4	1	0	a r	
+IT	line	1	0	1	8	dar	ykoaiin	6	0	0.142857	1	0	a	
+IT	line	1	0	1	9	dar	ydoly	4	0	0.2	1	0	d	
+IT	line	1	0	1	10	dar	ytalCos	6	0	0.142857	1	0	a	
+IT	line	1	0	1	11	dar	oly	3	0	0	0	0		
+IT	line	1	0	1	12	dar	okey	4	0	0	0	0		
+IT	line	1	0	2	3	aldaiin	ydaiin	2	0	0.714286	5	0	daiin	
+IT	line	1	0	2	4	aldaiin	qkoy	7	0	0	0	0		
+IT	line	1	0	2	5	aldaiin	ydaiin	2	0	0.714286	5	0	daiin	
+IT	line	1	0	2	6	aldaiin	qofair	5	0	0.285714	2	0	ai	
+IT	line	1	0	2	7	aldaiin	ypair	5	0	0.285714	2	0	ai	
+IT	line	1	0	2	8	aldaiin	ykoaiin	3	0	0.571429	4	0	aiin	
+IT	line	1	0	2	9	aldaiin	ydoly	6	0	0.142857	1	0	d l	
+IT	line	1	0	2	10	aldaiin	ytalCos	7	0	0	2	1	al	al
+IT	line	1	0	2	11	aldaiin	oly	6	0	0.142857	1	0	l	
+IT	line	1	0	2	12	aldaiin	okey	7	0	0	0	0		
+IT	line	1	0	3	4	ydaiin	qkoy	6	0	0	1	0	y	
+IT	line	1	0	3	5	ydaiin	ydaiin	0	1	1	6	1	ydaiin	ydaiin
+IT	line	1	0	3	6	ydaiin	qofair	5	0	0.166667	2	0	ai	
+IT	line	1	0	3	7	ydaiin	ypair	3	0	0.5	2	0	ai	
+IT	line	1	0	3	8	ydaiin	ykoaiin	2	0	0.714286	4	0	aiin	
+IT	line	1	0	3	9	ydaiin	ydoly	4	0	0.333333	2	0	yd	
+IT	line	1	0	3	10	ydaiin	ytalCos	5	0	0.285714	1	0	a y	
+IT	line	1	0	3	11	ydaiin	oly	6	0	0	1	0	y	
+IT	line	1	1	3	12	ydaiin	okey	6	0	0	1	0	y	
+IT	line	1	0	4	5	qkoy	ydaiin	6	0	0	1	0	y	
+IT	line	1	0	4	6	qkoy	qofair	5	0	0.166667	1	0	o q	
+IT	line	1	0	4	7	qkoy	ypair	5	0	0	1	0	y	
+IT	line	1	0	4	8	qkoy	ykoaiin	5	0	0.285714	2	1	ko	ko
+IT	line	1	0	4	9	qkoy	ydoly	3	0	0.4	1	0	o y	
+IT	line	1	0	4	10	qkoy	ytalCos	6	0	0.142857	1	0	o y	
+IT	line	1	1	4	11	qkoy	oly	3	0	0.25	1	0	o y	
+IT	line	1	0	4	12	qkoy	okey	2	0	0.5	1	0	k o y	
+IT	line	1	0	5	6	ydaiin	qofair	5	0	0.166667	2	0	ai	
+IT	line	1	0	5	7	ydaiin	ypair	3	0	0.5	2	0	ai	
+IT	line	1	0	5	8	ydaiin	ykoaiin	2	0	0.714286	4	0	aiin	
+IT	line	1	0	5	9	ydaiin	ydoly	4	0	0.333333	2	0	yd	
+IT	line	1	1	5	10	ydaiin	ytalCos	5	0	0.285714	1	0	a y	
+IT	line	1	0	5	11	ydaiin	oly	6	0	0	1	0	y	
+IT	line	1	0	5	12	ydaiin	okey	6	0	0	1	0	y	
+IT	line	1	0	6	7	qofair	ypair	3	0	0.5	3	1	air	air
+IT	line	1	0	6	8	qofair	ykoaiin	5	0	0.285714	2	0	ai	
+IT	line	1	1	6	9	qofair	ydoly	6	0	0	1	0	o	
+IT	line	1	0	6	10	qofair	ytalCos	7	0	0	1	0	a o	
+IT	line	1	0	6	11	qofair	oly	5	0	0.166667	1	0	o	
+IT	line	1	0	6	12	qofair	okey	5	0	0.166667	1	0	o	
+IT	line	1	0	7	8	ypair	ykoaiin	4	0	0.428571	2	0	ai	
+IT	line	1	0	7	9	ypair	ydoly	4	0	0.2	1	0	y	
+IT	line	1	0	7	10	ypair	ytalCos	5	0	0.285714	1	0	a y	
+IT	line	1	0	7	11	ypair	oly	5	0	0	1	0	y	
+IT	line	1	0	7	12	ypair	okey	5	0	0	1	0	y	
+IT	line	1	0	8	9	ykoaiin	ydoly	5	0	0.285714	1	0	o y	
+IT	line	1	0	8	10	ykoaiin	ytalCos	6	0	0.142857	1	0	a o y	
+IT	line	1	0	8	11	ykoaiin	oly	6	0	0.142857	1	0	o y	
+IT	line	1	0	8	12	ykoaiin	okey	6	0	0.142857	1	0	k o y	
+IT	line	1	0	9	10	ydoly	ytalCos	5	0	0.285714	1	0	l o y	
+IT	line	1	0	9	11	ydoly	oly	2	0	0.6	3	1	oly	oly
+IT	line	1	0	9	12	ydoly	okey	4	0	0.2	1	0	o y	
+IT	line	1	0	10	11	ytalCos	oly	6	0	0.142857	1	0	l o y	
+IT	line	1	0	10	12	ytalCos	okey	7	0	0	1	0	o y	
+IT	line	1	0	11	12	oly	okey	2	0	0.5	1	0	o y	

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Семь подписей · Войнич, листы 67 и 68</title>
+<meta name="description" content="Двенадцать секторов, семь подписей. Проверьте астрономическую гипотезу по фото MS 408 и старопечатным книгам.">
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header>
+ <a href="#match" class="brand">
+ <svg viewBox="-35 -35 70 70" width="64" height="64" aria-hidden="true">
+ <g stroke="currentColor" fill="none"><circle r="33"/><circle r="30"/><circle r="27" stroke-width="4" stroke-dasharray="1 13.137"/><circle r="16"/></g>
+ <path d="M0-26 5-10 20-16 10-3 25 6 8 7 11 23 0 11 -11 23 -8 7 -25 6 -10-3 -20-16 -5-10Z" fill="currentColor"/><circle r="4" fill="#fffcf4"/>
+ </svg>
+ <span><span class="over">Бейнеке · MS 408 · f67–68</span><strong>Семь подписей</strong></span></a>
+ <div class="toplinks"><a href="analysis/cycles408/index.html#text/f67r2.22">Вся рукопись ↗</a><a href="#source">Источники</a></div>
+</header>
+<nav aria-label="Разделы"></nav>
+<main id="stage"><noscript>Для сравнения снимков нужен JavaScript. Можно открыть <a href="Войнич_чтение.pdf">разбор в PDF</a>.</noscript></main>
+<footer><span>Снимки рукописи · <a href="https://collections.library.yale.edu/catalog/2002046">Yale, Beinecke MS 408</a></span><span>Печатные книги · Bayerische Staatsbibliothek, München</span><a href="#source">Данные и авторство</a></footer>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body></html>

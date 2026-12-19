@@ -1,0 +1,197 @@
+edition	set	mode	direction	i	j	seed	name	target	cover	lcs4	length	similarity	exact_word	common
+ZL	edge	ordinal	1	1	1	0	dolchsody	damamm	0	0	1	0.111111	0	d
+ZL	edge	ordinal	1	3	3	1	okal	okal.ary	1	1	4	0.571429	1	okal
+ZL	edge	ordinal	1	5	5	0	okain.a?	okol.aldy	0	0	2	0.25	0	ok
+ZL	edge	ordinal	1	6	6	0	opcholdy	dchesykchy	0	0	2	0.2	0	ch
+ZL	edge	ordinal	1	7	7	0	ofar.oeoldan	ykeodar	0	0	2	0.363636	0	ar da eo
+ZL	edge	ordinal	1	8	8	0	ytoaiin	deeeoskol	0	0	1	0.111111	0	o
+ZL	edge	ordinal	1	11	11	0	yfain	ochodare	0	0	1	0.125	0	a
+ZL	edge	ordinal	-1	1	5	0	dolchsody	okol.aldy	0	0	2	0.333333	0	dy ol
+ZL	edge	ordinal	-1	3	3	1	okal	okal.ary	1	1	4	0.571429	1	okal
+ZL	edge	ordinal	-1	5	1	0	okain.a?	damamm	0	0	1	0.142857	0	a
+ZL	edge	ordinal	-1	6	12	0	opcholdy	ols,aiiny	0	0	2	0.25	0	ol
+ZL	edge	ordinal	-1	7	11	0	ofar.oeoldan	ochodare	0	0	2	0.272727	0	ar da
+ZL	edge	ordinal	-1	8	10	0	ytoaiin	kochardy	0	0	1	0.125	0	a o y
+ZL	edge	ordinal	-1	11	7	0	yfain	ykeodar	0	0	1	0.142857	0	a y
+ZL	edge	angle	1	1	1	0	dolchsody	damamm	0	0	1	0.111111	0	d
+ZL	edge	angle	1	3	3	1	okal	okal.ary	1	1	4	0.571429	1	okal
+ZL	edge	angle	1	5	6	0	okain.a?	dchesykchy	0	0	1	0	0	k
+ZL	edge	angle	1	6	6	0	opcholdy	dchesykchy	0	0	2	0.2	0	ch
+ZL	edge	angle	1	7	7	0	ofar.oeoldan	ykeodar	0	0	2	0.363636	0	ar da eo
+ZL	edge	angle	1	8	8	0	ytoaiin	deeeoskol	0	0	1	0.111111	0	o
+ZL	edge	angle	1	11	12	0	yfain	ols,aiiny	0	0	2	0.375	0	ai in
+ZL	edge	angle	-1	1	6	0	dolchsody	dchesykchy	0	0	2	0.3	0	ch
+ZL	edge	angle	-1	3	3	1	okal	okal.ary	1	1	4	0.571429	1	okal
+ZL	edge	angle	-1	5	1	0	okain.a?	damamm	0	0	1	0.142857	0	a
+ZL	edge	angle	-1	6	12	0	opcholdy	ols,aiiny	0	0	2	0.25	0	ol
+ZL	edge	angle	-1	7	11	0	ofar.oeoldan	ochodare	0	0	2	0.272727	0	ar da
+ZL	edge	angle	-1	8	10	0	ytoaiin	kochardy	0	0	1	0.125	0	a o y
+ZL	edge	angle	-1	11	7	0	yfain	ykeodar	0	0	1	0.142857	0	a y
+ZL	caption	ordinal	1	1	1	0	dolchsody	otaldy	0	0	2	0.333333	0	dy
+ZL	caption	ordinal	1	3	3	1	okal	seeaiir	0	0	1	0.142857	0	a
+ZL	caption	ordinal	1	5	5	0	okain.a?	sosaiir	0	0	2	0.285714	0	ai
+ZL	caption	ordinal	1	6	6	0	opcholdy	oteey.dar	0	0	1	0.125	0	d o y
+ZL	caption	ordinal	1	7	7	0	ofar.oeoldan	yto,daiir	0	0	2	0.090909	0	da
+ZL	caption	ordinal	1	8	8	0	ytoaiin	sheosam	0	0	1	0	0	a o
+ZL	caption	ordinal	1	11	11	0	yfain	okeey.sar	0	0	1	0.125	0	a y
+ZL	caption	ordinal	-1	1	5	0	dolchsody	sosaiir	0	0	2	0.111111	0	so
+ZL	caption	ordinal	-1	3	3	1	okal	seeaiir	0	0	1	0.142857	0	a
+ZL	caption	ordinal	-1	5	1	0	okain.a?	otaldy	0	0	1	0.285714	0	a o
+ZL	caption	ordinal	-1	6	12	0	opcholdy	dalary	0	0	1	0.125	0	d l y
+ZL	caption	ordinal	-1	7	11	0	ofar.oeoldan	okeey.sar	0	0	2	0.272727	0	ar
+ZL	caption	ordinal	-1	8	10	0	ytoaiin	okeol.sal	0	0	1	0.125	0	a o
+ZL	caption	ordinal	-1	11	7	0	yfain	yto,daiir	0	0	2	0.375	0	ai
+ZL	caption	angle	1	1	11	0	dolchsody	okeey.sar	0	0	1	0.111111	0	o s y
+ZL	caption	angle	1	3	1	1	okal	otaldy	0	0	2	0.5	0	al
+ZL	caption	angle	1	5	3	0	okain.a?	seeaiir	0	0	2	0.142857	0	ai
+ZL	caption	angle	1	6	4	0	opcholdy	ykees.ary	0	0	1	0.125	0	y
+ZL	caption	angle	1	7	5	0	ofar.oeoldan	sosaiir	0	0	1	0.090909	0	a o r
+ZL	caption	angle	1	8	6	0	ytoaiin	oteey.dar	0	0	1	0.125	0	a o t y
+ZL	caption	angle	1	11	9	0	yfain	ykeeody	0	0	1	0.142857	0	y
+ZL	caption	angle	-1	1	3	0	dolchsody	seeaiir	0	0	1	0	0	s
+ZL	caption	angle	-1	3	1	1	okal	otaldy	0	0	2	0.5	0	al
+ZL	caption	angle	-1	5	11	0	okain.a?	okeey.sar	0	0	2	0.375	0	ok
+ZL	caption	angle	-1	6	10	0	opcholdy	okeol.sal	0	0	2	0.25	0	ol
+ZL	caption	angle	-1	7	9	0	ofar.oeoldan	ykeeody	0	0	2	0.272727	0	eo
+ZL	caption	angle	-1	8	7	0	ytoaiin	yto,daiir	0	0	3	0.75	0	aii yto
+ZL	caption	angle	-1	11	5	0	yfain	sosaiir	0	0	2	0.285714	0	ai
+ZL	rays	angle	1	1	1	0	dolchsody	otorkeol.orsheey.dary	0	0	2	0.263158	0	ol
+ZL	rays	angle	1	3	4	1	okal	chockhey.chockhy	0	0	1	0.133333	0	k o
+ZL	rays	angle	1	5	7	0	okain.a?	pchodaiin.otch.oekeey.dy	0	0	2	0.190476	0	ai in
+ZL	rays	angle	1	6	8	0	opcholdy	dcheeos.qokeeeody.eeis.olcheeg	0	0	2	0.148148	0	ch dy ol
+ZL	rays	angle	1	7	9	0	ofar.oeoldan	ykeeo.cheo.daiin.ypcheg.oty	0	0	2	0.217391	0	da eo
+ZL	rays	angle	1	8	11	0	ytoaiin	ykeeey.qokeey.olokeey.s	0	0	1	0.1	0	o y
+ZL	rays	angle	1	11	15	0	yfain	okeeodaiin.saii.dairal	0	0	2	0.15	0	ai in
+ZL	rays	angle	-1	1	7	0	dolchsody	pchodaiin.otch.oekeey.dy	0	0	2	0.285714	0	ch dy od
+ZL	rays	angle	-1	3	4	1	okal	chockhey.chockhy	0	0	1	0.133333	0	k o
+ZL	rays	angle	-1	5	1	0	okain.a?	otorkeol.orsheey.dary	0	0	1	0.157895	0	a k o
+ZL	rays	angle	-1	6	17	0	opcholdy	olar.aroky	0	0	2	0.222222	0	ol
+ZL	rays	angle	-1	7	15	0	ofar.oeoldan	okeeodaiin.saii.dairal	0	0	2	0.2	0	da eo
+ZL	rays	angle	-1	8	13	0	ytoaiin	okar.shey.qokche?r.daiiin	0	0	3	0.272727	0	aii iin
+ZL	rays	angle	-1	11	9	0	yfain	ykeeo.cheo.daiin.ypcheg.oty	0	0	2	0.173913	0	ai in
+ZL	behind	ordinal	1	1	1	0	dolchsody	okechey.cheody.cheky	0	0	3	0.277778	0	ody
+ZL	behind	ordinal	1	3	3	1	okal	chockhey.chockhy	0	0	1	0.133333	0	k o
+ZL	behind	ordinal	1	5	5	0	okain.a?	keechey.chy.koldy	0	0	1	0	0	k o
+ZL	behind	ordinal	1	6	6	0	opcholdy	pchodaiin.otch.oekeey.dy	0	1	4	0.285714	0	pcho
+ZL	behind	ordinal	1	7	7	0	ofar.oeoldan	opcheey.chso.cheey.chedaly	0	0	2	0.217391	0	da
+ZL	behind	ordinal	1	8	8	0	ytoaiin	ykeeey.qokeey.olokeey.s	0	0	1	0.1	0	o y
+ZL	behind	ordinal	1	11	11	0	yfain	oeees.ote?y.o,keey	0	0	1	0.066667	0	y
+ZL	behind	ordinal	-1	1	5	0	dolchsody	keechey.chy.koldy	0	0	2	0.333333	0	ch dy ol
+ZL	behind	ordinal	-1	3	3	1	okal	chockhey.chockhy	0	0	1	0.133333	0	k o
+ZL	behind	ordinal	-1	5	1	0	okain.a?	okechey.cheody.cheky	0	0	2	0.111111	0	ok
+ZL	behind	ordinal	-1	6	12	0	opcholdy	okeeodaiin.saii.dairal	0	0	1	0.15	0	d l o
+ZL	behind	ordinal	-1	7	11	0	ofar.oeoldan	oeees.ote?y.o,keey	0	0	2	0.266667	0	oe
+ZL	behind	ordinal	-1	8	10	0	ytoaiin	okar.shey.qokche?r.daiiin	0	0	3	0.272727	0	aii iin
+ZL	behind	ordinal	-1	11	7	0	yfain	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a y
+ZL	behind	angle	1	1	1	0	dolchsody	okechey.cheody.cheky	0	0	3	0.277778	0	ody
+ZL	behind	angle	1	3	3	1	okal	chockhey.chockhy	0	0	1	0.133333	0	k o
+ZL	behind	angle	1	5	6	0	okain.a?	pchodaiin.otch.oekeey.dy	0	0	2	0.190476	0	ai in
+ZL	behind	angle	1	6	6	0	opcholdy	pchodaiin.otch.oekeey.dy	0	1	4	0.285714	0	pcho
+ZL	behind	angle	1	7	7	0	ofar.oeoldan	opcheey.chso.cheey.chedaly	0	0	2	0.217391	0	da
+ZL	behind	angle	1	8	8	0	ytoaiin	ykeeey.qokeey.olokeey.s	0	0	1	0.1	0	o y
+ZL	behind	angle	1	11	12	0	yfain	okeeodaiin.saii.dairal	0	0	2	0.15	0	ai in
+ZL	behind	angle	-1	1	6	0	dolchsody	pchodaiin.otch.oekeey.dy	0	0	2	0.285714	0	ch dy od
+ZL	behind	angle	-1	3	3	1	okal	chockhey.chockhy	0	0	1	0.133333	0	k o
+ZL	behind	angle	-1	5	1	0	okain.a?	okechey.cheody.cheky	0	0	2	0.111111	0	ok
+ZL	behind	angle	-1	6	12	0	opcholdy	okeeodaiin.saii.dairal	0	0	1	0.15	0	d l o
+ZL	behind	angle	-1	7	12	0	ofar.oeoldan	okeeodaiin.saii.dairal	0	0	2	0.2	0	da eo
+ZL	behind	angle	-1	8	10	0	ytoaiin	okar.shey.qokche?r.daiiin	0	0	3	0.272727	0	aii iin
+ZL	behind	angle	-1	11	7	0	yfain	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a y
+IT	edge	ordinal	1	1	1	0	dylchsody	damamm	0	0	1	0.111111	0	d
+IT	edge	ordinal	1	3	3	1	okal	okal.ary	1	1	4	0.571429	1	okal
+IT	edge	ordinal	1	5	5	0	okain.am	okolaldy	0	0	2	0.25	0	ok
+IT	edge	ordinal	1	6	6	0	opcholdy	dch?sykchy	0	0	2	0.2	0	ch
+IT	edge	ordinal	1	7	7	0	dfar.oeoldan	ykeodar	0	0	2	0.363636	0	ar da eo
+IT	edge	ordinal	1	8	8	0	ytoaiin	dechoekol	0	0	1	0.111111	0	o
+IT	edge	ordinal	1	11	11	0	yfain	ochodare	0	0	1	0.125	0	a
+IT	edge	ordinal	-1	1	5	0	dylchsody	okolaldy	0	0	2	0.222222	0	dy
+IT	edge	ordinal	-1	3	3	1	okal	okal.ary	1	1	4	0.571429	1	okal
+IT	edge	ordinal	-1	5	1	0	okain.am	damamm	0	0	2	0.285714	0	am
+IT	edge	ordinal	-1	6	12	0	opcholdy	ols.aiiny	0	0	2	0.25	0	ol
+IT	edge	ordinal	-1	7	11	0	dfar.oeoldan	ochodare	0	0	2	0.181818	0	ar da
+IT	edge	ordinal	-1	8	10	0	ytoaiin	kochardy	0	0	1	0.125	0	a o y
+IT	edge	ordinal	-1	11	7	0	yfain	ykeodar	0	0	1	0.142857	0	a y
+IT	edge	angle	1	1	1	0	dylchsody	damamm	0	0	1	0.111111	0	d
+IT	edge	angle	1	3	3	1	okal	okal.ary	1	1	4	0.571429	1	okal
+IT	edge	angle	1	5	6	0	okain.am	dch?sykchy	0	0	1	0	0	k
+IT	edge	angle	1	6	6	0	opcholdy	dch?sykchy	0	0	2	0.2	0	ch
+IT	edge	angle	1	7	7	0	dfar.oeoldan	ykeodar	0	0	2	0.363636	0	ar da eo
+IT	edge	angle	1	8	8	0	ytoaiin	dechoekol	0	0	1	0.111111	0	o
+IT	edge	angle	1	11	12	0	yfain	ols.aiiny	0	0	2	0.375	0	ai in
+IT	edge	angle	-1	1	6	0	dylchsody	dch?sykchy	0	0	2	0.3	0	ch
+IT	edge	angle	-1	3	3	1	okal	okal.ary	1	1	4	0.571429	1	okal
+IT	edge	angle	-1	5	1	0	okain.am	damamm	0	0	2	0.285714	0	am
+IT	edge	angle	-1	6	12	0	opcholdy	ols.aiiny	0	0	2	0.25	0	ol
+IT	edge	angle	-1	7	11	0	dfar.oeoldan	ochodare	0	0	2	0.181818	0	ar da
+IT	edge	angle	-1	8	10	0	ytoaiin	kochardy	0	0	1	0.125	0	a o y
+IT	edge	angle	-1	11	7	0	yfain	ykeodar	0	0	1	0.142857	0	a y
+IT	caption	ordinal	1	1	1	0	dylchsody	otaldy	0	0	2	0.222222	0	dy
+IT	caption	ordinal	1	3	3	1	okal	seeoar	0	0	1	0.166667	0	a o
+IT	caption	ordinal	1	5	5	0	okain.am	sosaiir	0	0	2	0.285714	0	ai
+IT	caption	ordinal	1	6	6	0	opcholdy	oteey.dar	0	0	1	0.125	0	d o y
+IT	caption	ordinal	1	7	7	0	dfar.oeoldan	yto.daiir	0	0	2	0.090909	0	da
+IT	caption	ordinal	1	8	8	0	ytoaiin	sheosam	0	0	1	0	0	a o
+IT	caption	ordinal	1	11	11	0	yfain	okeey.sar	0	0	1	0.125	0	a y
+IT	caption	ordinal	-1	1	5	0	dylchsody	sosaiir	0	0	2	0	0	so
+IT	caption	ordinal	-1	3	3	1	okal	seeoar	0	0	1	0.166667	0	a o
+IT	caption	ordinal	-1	5	1	0	okain.am	otaldy	0	0	1	0.285714	0	a o
+IT	caption	ordinal	-1	6	12	0	opcholdy	dalary	0	0	1	0.125	0	d l y
+IT	caption	ordinal	-1	7	11	0	dfar.oeoldan	okeey.sar	0	0	2	0.181818	0	ar
+IT	caption	ordinal	-1	8	10	0	ytoaiin	okeol.sal	0	0	1	0.125	0	a o
+IT	caption	ordinal	-1	11	7	0	yfain	yto.daiir	0	0	2	0.375	0	ai
+IT	caption	angle	1	1	11	0	dylchsody	okeey.sar	0	0	1	0.111111	0	o s y
+IT	caption	angle	1	3	1	1	okal	otaldy	0	0	2	0.5	0	al
+IT	caption	angle	1	5	3	0	okain.am	seeoar	0	0	1	0.142857	0	a o
+IT	caption	angle	1	6	4	0	opcholdy	ykas.asa	0	0	1	0	0	y
+IT	caption	angle	1	7	5	0	dfar.oeoldan	sosaiir	0	0	1	0.090909	0	a o r
+IT	caption	angle	1	8	6	0	ytoaiin	oteey.dar	0	0	1	0.125	0	a o t y
+IT	caption	angle	1	11	9	0	yfain	ykeeody	0	0	1	0.142857	0	y
+IT	caption	angle	-1	1	3	0	dylchsody	seeoar	0	0	1	0.111111	0	o s
+IT	caption	angle	-1	3	1	1	okal	otaldy	0	0	2	0.5	0	al
+IT	caption	angle	-1	5	11	0	okain.am	okeey.sar	0	0	2	0.375	0	ok
+IT	caption	angle	-1	6	10	0	opcholdy	okeol.sal	0	0	2	0.25	0	ol
+IT	caption	angle	-1	7	9	0	dfar.oeoldan	ykeeody	0	0	2	0.272727	0	eo
+IT	caption	angle	-1	8	7	0	ytoaiin	yto.daiir	0	0	3	0.75	0	aii yto
+IT	caption	angle	-1	11	5	0	yfain	sosaiir	0	0	2	0.285714	0	ai
+IT	rays	angle	1	1	1	0	dylchsody	otorkeol.or.cheey.dary	0	0	2	0.263158	0	ch
+IT	rays	angle	1	3	4	1	okal	chockhdy.cheockhy	0	0	1	0.125	0	k o
+IT	rays	angle	1	5	7	0	okain.am	pchodais.otch.oekaody	0	0	2	0.210526	0	ai ka
+IT	rays	angle	1	6	8	0	opcholdy	dcheeos.qokiiiody.eees.oloesdr	0	0	2	0.148148	0	ch dy ol
+IT	rays	angle	1	7	9	0	dfar.oeoldan	ykoo.cheo.daiin.ypcheg.oty	0	0	2	0.181818	0	da eo
+IT	rays	angle	1	8	11	0	ytoaiin	ykeeey.qokeey.chokeear	0	0	1	0.1	0	a o y
+IT	rays	angle	1	11	15	0	yfain	okeeodaiin.siiin.dairal	0	0	2	0.142857	0	ai in
+IT	rays	angle	-1	1	7	0	dylchsody	pchodais.otch.oekaody	0	0	3	0.315789	0	ody
+IT	rays	angle	-1	3	4	1	okal	chockhdy.cheockhy	0	0	1	0.125	0	k o
+IT	rays	angle	-1	5	1	0	okain.am	otorkeol.or.cheey.dary	0	0	1	0.157895	0	a k o
+IT	rays	angle	-1	6	17	0	opcholdy	olar.aroka	0	0	2	0.111111	0	ol
+IT	rays	angle	-1	7	15	0	dfar.oeoldan	okeeodaiin.siiin.dairal	0	0	2	0.142857	0	da eo
+IT	rays	angle	-1	8	13	0	ytoaiin	okor.shey.qokcheor.doiir	0	0	2	0.190476	0	ii
+IT	rays	angle	-1	11	9	0	yfain	ykoo.cheo.daiin.ypcheg.oty	0	0	2	0.181818	0	ai in
+IT	behind	ordinal	1	1	1	0	dylchsody	okechey.cheody.?eoky	0	0	3	0.277778	0	ody
+IT	behind	ordinal	1	3	3	1	okal	chockhdy.cheockhy	0	0	1	0.125	0	k o
+IT	behind	ordinal	1	5	5	0	okain.am	kchcsey.chy.koldy	0	0	1	0	0	k o
+IT	behind	ordinal	1	6	6	0	opcholdy	pchodais.otch.oekaody	0	1	4	0.315789	0	pcho
+IT	behind	ordinal	1	7	7	0	dfar.oeoldan	opcheey.chso.cheey.chedaly	0	0	2	0.173913	0	da
+IT	behind	ordinal	1	8	8	0	ytoaiin	ykeeey.qokeey.chokeear	0	0	1	0.1	0	a o y
+IT	behind	ordinal	1	11	11	0	yfain	oeees.otechy.okeey	0	0	1	0.0625	0	y
+IT	behind	ordinal	-1	1	5	0	dylchsody	kchcsey.chy.koldy	0	0	2	0.333333	0	ch dy
+IT	behind	ordinal	-1	3	3	1	okal	chockhdy.cheockhy	0	0	1	0.125	0	k o
+IT	behind	ordinal	-1	5	1	0	okain.am	okechey.cheody.?eoky	0	0	2	0.111111	0	ok
+IT	behind	ordinal	-1	6	12	0	opcholdy	okeeodaiin.siiin.dairal	0	0	1	0.142857	0	d l o
+IT	behind	ordinal	-1	7	11	0	dfar.oeoldan	oeees.otechy.okeey	0	0	2	0.1875	0	oe
+IT	behind	ordinal	-1	8	10	0	ytoaiin	okor.shey.qokcheor.doiir	0	0	2	0.190476	0	ii
+IT	behind	ordinal	-1	11	7	0	yfain	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a y
+IT	behind	angle	1	1	1	0	dylchsody	okechey.cheody.?eoky	0	0	3	0.277778	0	ody
+IT	behind	angle	1	3	3	1	okal	chockhdy.cheockhy	0	0	1	0.125	0	k o
+IT	behind	angle	1	5	6	0	okain.am	pchodais.otch.oekaody	0	0	2	0.210526	0	ai ka
+IT	behind	angle	1	6	6	0	opcholdy	pchodais.otch.oekaody	0	1	4	0.315789	0	pcho
+IT	behind	angle	1	7	7	0	dfar.oeoldan	opcheey.chso.cheey.chedaly	0	0	2	0.173913	0	da
+IT	behind	angle	1	8	8	0	ytoaiin	ykeeey.qokeey.chokeear	0	0	1	0.1	0	a o y
+IT	behind	angle	1	11	12	0	yfain	okeeodaiin.siiin.dairal	0	0	2	0.142857	0	ai in
+IT	behind	angle	-1	1	6	0	dylchsody	pchodais.otch.oekaody	0	0	3	0.315789	0	ody
+IT	behind	angle	-1	3	3	1	okal	chockhdy.cheockhy	0	0	1	0.125	0	k o
+IT	behind	angle	-1	5	1	0	okain.am	okechey.cheody.?eoky	0	0	2	0.111111	0	ok
+IT	behind	angle	-1	6	12	0	opcholdy	okeeodaiin.siiin.dairal	0	0	1	0.142857	0	d l o
+IT	behind	angle	-1	7	12	0	dfar.oeoldan	okeeodaiin.siiin.dairal	0	0	2	0.142857	0	da eo
+IT	behind	angle	-1	8	10	0	ytoaiin	okor.shey.qokcheor.doiir	0	0	2	0.190476	0	ii
+IT	behind	angle	-1	11	7	0	yfain	opcheey.chso.cheey.chedaly	0	0	1	0.086957	0	a y

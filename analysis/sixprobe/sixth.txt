@@ -1,0 +1,5 @@
+open56 eody 13 of 14 [('ch', 31), ('k', 3), ('lch', 1), ('lk', 4), ('lsh', 1), ('ok', 5), ('olch', 1), ('ot', 8), ('otch', 1), ('qockh', 0), ('qok', 4), ('qopch', 1), ('qot', 5), ('sh', 11)]
+Latin 120 choices incl A/B order. Max with eody (14, ('e', 'ea', 'n', 't'), 'uit', 17, 'a', ('contin', 'deb', 'doc', 'flor', 'hab', 'inpl', 'misc', 'noc', 'obtin', 'pat', 'plac', 'poll', 'prohib', 'retin', 'sol', 'ten', 'ual'), ('contin', 'deb', 'doc', 'flor', 'hab', 'inpl', 'misc', 'noc', 'obtin', 'pat', 'plac', 'poll', 'prohib', 'retin', 'sol', 'ten', 'ual'))
+Counts [(0, 17), (1, 22), (2, 24), (3, 22), (4, 13), (5, 3), (6, 2), (7, 1), (14, 16)]
+Distinct sixth best (7, ('e', 'ea', 'n', 't'), 'ere', 39, 'bu', ('deb', 'emin', 'flor', 'hab', 'inhaer', 'pat', 'ten'), ('adhaer', 'arc', 'aug', 'car', 'cau', 'contin', 'deb', 'doc', 'dol', 'emin', 'flor', 'fou', 'hab', 'haer', 'iac', 'impl', 'inhaer', 'inhib', 'inpl', 'iub', 'luc', 'man', 'misc', 'mou', 'nit', 'noc', 'pat', 'pend', 'plac', 'poll', 'prohib', 'reman', 'retin', 'rub', 'sustin', 'ten', 'tum', 'ual', 'uid'))
+Full transfers 16 observed best assignments [(('e', 'ea', 'n', 't'), 'a')]

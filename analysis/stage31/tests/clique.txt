@@ -1,0 +1,28 @@
+ZL comma joined True
+simple    nodes   35 any  6 max  3 /17   nodes    9 any  2 max  1 /5   25=oforam,50=olty,225=cthor
+back      nodes   32 any  4 max  1 /17   nodes    9 any  2 max  1 /5   40=ckhey
+glyph     nodes   36 any  6 max  2 /17   nodes   15 any  2 max  1 /5   133=otchol,40=cthodal
+two       nodes   38 any  6 max  3 /17   nodes   11 any  2 max  1 /5   25=oforam,50=olty,225=cthor
+many-out  nodes   56 any  8 max  3 /17   nodes   23 any  2 max  1 /5   25=oforam,50=olty,225=cthor
+many-in   nodes   79 any 13 max  3 /17   nodes   10 any  3 max  1 /5   25=opchey,95=opchey,113=qofair
+suffix    nodes  186 any  9 max  4 /17   nodes   82 any  3 max  2 /5   25=oforam,54=chody,133=okchy,40=qoty
+perm [(1, 184), (2, 1639), (3, 175), (4, 1)] p 0.0885
+IT comma joined True
+simple    nodes   38 any  6 max  3 /17   nodes   10 any  2 max  1 /5   25=oforam,50=olty,225=cthor
+back      nodes   33 any  4 max  1 /17   nodes   10 any  2 max  1 /5   40=ckhey
+glyph     nodes   37 any  6 max  2 /17   nodes   15 any  2 max  1 /5   133=otchol,40=cthodal
+two       nodes   42 any  6 max  3 /17   nodes   13 any  2 max  1 /5   25=oforam,50=olty,225=cthor
+many-out  nodes   64 any  8 max  4 /17   nodes   27 any  2 max  1 /5   25=chctey,28=chcthey,50=ckhy,54=chckhy
+many-in   nodes   83 any 12 max  4 /17   nodes   10 any  2 max  1 /5   50=ytor,80=qody,8=kain,40=cheos
+suffix    nodes  198 any 10 max  4 /17   nodes   88 any  3 max  2 /5   25=oforam,54=chody,133=okchy,40=qoty
+perm [(1, 71), (2, 1646), (3, 279), (4, 3)] p 0.1415
+ZL comma joined False
+simple    nodes   36 any  6 max  2 /17   nodes   10 any  2 max  1 /5   25=oforam,225=cthor
+back      nodes   33 any  4 max  1 /17   nodes   10 any  2 max  1 /5   40=ckhey
+glyph     nodes   36 any  7 max  2 /17   nodes   15 any  2 max  1 /5   133=otchol,40=cthodal
+two       nodes   40 any  6 max  3 /17   nodes   11 any  2 max  1 /5   25=oforam,50=olty,225=cthor
+many-out  nodes   61 any  8 max  3 /17   nodes   25 any  2 max  1 /5   28=chcthey,50=ckhy,54=chckhy
+many-in   nodes   78 any 12 max  3 /17   nodes   10 any  2 max  1 /5   25=opchey,95=opchey,113=qofair
+suffix    nodes  194 any  9 max  4 /17   nodes   87 any  3 max  2 /5   25=oforam,54=chody,133=okchy,40=qoty
+perm [(1, 159), (2, 1661), (3, 177), (4, 2)] p 0.9205
+20/20 forged random substitution full cover

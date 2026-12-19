@@ -1,0 +1,5 @@
+method	n	correct	hit1	hit2	balanced	permutations	ge	p_ge
+k+iin	15	15	10	5	1.000000	288	1	0.003472
+k	15	15	10	5	1.000000	288	1	0.003472
+iin	15	15	10	5	1.000000	288	1	0.003472
+window	15	12	7	5	0.850000	288	11	0.038194

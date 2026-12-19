@@ -1,0 +1,7 @@
+version	unit	rows	triangles	matches	tuples	max_constraints
+ZL	letter	2633	159	815	16389144	18
+ZL	word	2633	3244	360	62648	12
+IT	letter	3244	130	1092	7628972	17
+IT	word	3244	3733	754	51452	12
+ZL+	letter	2525	3	62	441443	14
+ZL+	word	2525	715	142	17315	10

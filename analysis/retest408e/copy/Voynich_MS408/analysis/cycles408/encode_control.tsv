@@ -1,0 +1,25 @@
+ed	units	direction	list	planted	found
+ZL	simple	forward	signs	a=s b=op c=ehs e=dgny g=t i=gn l=icn m=riae n=q o=ms p=aom r=hhkk s=p t=kp u=com	a=s b=op c=ehs e=dgny g=t i=gn l=qicn m=riae n=q o=ms p=aom r=hhkk s=p t=kp u=com
+ZL	simple	forward	months	a=h b=ta c=ofl d=rodo e=m g=dc i=kfk l=ipcn m=n n=yo o=lkq p=fkdd r=p s=cp t=aly u=qrpm	a=h b=ta c=ofl d=o e=m g=dc i=kfk l=ipcn m=n n=yo o=lkq p=fkdd r=p s=cp t=aly u=qrpm
+ZL	simple	forward	notes	a=r b=fy c=qyt d=shns e=d g=io i=yqq l=epyi m=h n=kp o=clp p=pfls r=n s=mr t=tll u=atef y=g	a=r b=fy c=qyt d=s e=d g=io i=yqq l=epyi m=qh n=kp o=clp p=pfls r=n s=mr t=tll u=atef y=g
+ZL	simple	back	signs	a=t b=ry c=kol e=iaia g=h i=ee l=ack m=shsi n=q o=cg p=ftn r=oyfe s=p t=gt u=lqs	a=t b=ry c=kol e=iaia g=h i=ee l=qack m=shsi n=q o=cg p=ftn r=oyfe s=p t=gt u=lqs
+ZL	simple	back	months	a=a b=ot c=qce d=ropo e=e g=lf i=pio l=tqyt m=s n=kq o=hrg p=gkrl r=f s=ca t=dhg u=neaa	a=a b=ot c=qce d=o e=e g=lf i=pio l=tqyt m=s n=kq o=hrg p=gkrl r=f s=ca t=dhg u=neaa
+ZL	simple	back	notes	a=q b=ol c=dae d=hdae e=l g=kn i=sri l=mlry m=r n=ad o=tsf p=pgli r=e s=ca t=yqr u=ghqq y=i	a=q b=ol c=dae d=e e=l g=kn i=sri l=mlry m=qr n=ad o=tsf p=pgli r=e s=ca t=yqr u=ghqq y=i
+ZL	joined	forward	signs	a=q b=nd c=tqr e=saqk g=i i=rg l=kqp m=mgyd n=g o=es p=ftk r=hsfe s=l t=dp u=aqm	a=q b=nd c=tqr e=saqk g=i i=rg l=qkqp m=mgyd n=g o=es p=ftk r=hsfe s=l t=dp u=aqm
+ZL	joined	forward	months	a=f b=ge c=pat d=clnc e=h g=yc i=dgt l=omha m=i n=lg o=qsi p=scsr r=t s=aq t=esi u=rref	a=f b=ge c=pat d=c e=h g=yc i=dgt l=omha m=i n=lg o=qsi p=scsr r=t s=aq t=esi u=rref
+ZL	joined	forward	notes	a=f b=rr c=ahe d=ygty e=k g=py i=sqi l=ikhc m=m n=lt o=ghy p=oecl r=e s=to t=nes u=hcia y=q	a=f b=rr c=ahe d=y e=k g=py i=sqi l=ikhc m=qm n=lt o=ghy p=oecl r=e s=to t=nes u=hcia y=q
+ZL	joined	back	signs	a=a b=dr c=mmc e=fspa g=q i=yh l=nrf m=gtnc n=k o=rl p=tee r=ieiy s=c t=hc u=eno	a=a b=dr c=mmc e=fspa g=q i=yh l=qnrf m=gtnc n=k o=rl p=tee r=ieiy s=c t=hc u=eno
+ZL	joined	back	months	a=n b=si c=phs d=hcli e=l g=te i=ekq l=gads m=r n=af o=fiq p=dict r=m s=id t=yro u=cyph	a=n b=si c=phs d=i e=l g=te i=ekq l=gads m=r n=af o=fiq p=dict r=m s=id t=yro u=cyph
+ZL	joined	back	notes	a=p b=kf c=yps d=adpd e=e g=ic i=qpy l=crsl m=f n=so o=laq p=htsr r=r s=ti t=ndi u=doyt y=g	a=p b=kf c=yps d=d e=e g=ic i=qpy l=crsl m=qf n=so o=laq p=htsr r=r s=ti t=ndi u=doyt y=g
+IT	simple	forward	signs	a=e b=hg c=mtl e=lmsg g=c i=tr l=kmi m=gaha n=a o=qg p=ric r=sqmn s=d t=ph u=ihk	a=e b=hg c=mtl e=lmsg g=c i=tr l=qkmi m=gaha n=a o=qg p=ric r=sqmn s=d t=ph u=ihk
+IT	simple	forward	months	a=o b=sh c=pco d=khkq e=l g=fa i=ddh l=meti m=y n=ia o=hmp p=cila r=a s=ra t=gmk u=nahk	a=o b=sh c=pco d=q e=l g=fa i=ddh l=meti m=y n=ia o=hmp p=cila r=a s=ra t=gmk u=nahk
+IT	simple	forward	notes	a=e b=ck c=sgq d=yrfq e=a g=ln i=psy l=kyno m=o n=ii o=hcq p=fyad r=d s=qe t=nsy u=meoy y=t	a=e b=ck c=sgq d=q e=a g=ln i=psy l=kyno m=qo n=ii o=hcq p=fyad r=d s=qe t=nsy u=meoy y=t
+IT	simple	back	signs	a=g b=mi c=ikc e=kiqn g=a i=ch l=pgg m=eear n=n o=hk p=leo r=rrch s=d t=se u=ofo	a=g b=mi c=ikc e=kiqn g=a i=ch l=qpgg m=eear n=n o=hk p=leo r=rrch s=d t=se u=ofo
+IT	simple	back	months	a=h b=yh c=aqk d=moam e=t g=rk i=ccr l=fagg m=e n=oy o=lpi p=kisd r=n s=sm t=geh u=dtma	a=h b=yh c=aqk d=m e=t g=rk i=ccr l=fagg m=e n=oy o=lpi p=kisd r=n s=sm t=geh u=dtma
+IT	simple	back	notes	a=e b=nn c=dhd d=stfn e=a g=oi i=rcp l=gnid m=p n=cc o=kso p=fgcr r=l s=hs t=man u=icof y=t	a=e b=nn c=dhd d=n e=a g=oi i=rcp l=gnid m=qp n=cc o=kso p=fgcr r=l s=hs t=man u=icof y=t
+IT	joined	forward	signs	a=f b=sd c=qqf e=yfqo g=k i=ra l=ldd m=gaqr n=c o=ep p=mil r=hnem s=t t=os u=pai	a=f b=sd c=qqf e=yfqo g=k i=ra l=qldd m=gaqr n=c o=ep p=mil r=hnem s=t t=os u=pai
+IT	joined	forward	months	a=e b=cg c=qkp d=alkf e=l g=hs i=ddy l=tely m=m n=ii o=scr p=yccg r=r s=oa t=nsf u=pyit	a=e b=cg c=qkp d=f e=l g=hs i=ddy l=tely m=m n=ii o=scr p=yccg r=r s=oa t=nsf u=pyit
+IT	joined	forward	notes	a=l b=ii c=rdm d=spef e=e g=qp i=khy l=fayn m=n n=cr o=thr p=mhoa r=p s=an t=gya u=oief y=d	a=l b=ii c=rdm d=f e=e g=qp i=khy l=fayn m=qn n=cr o=thr p=mhoa r=p s=an t=gya u=oief y=d
+IT	joined	back	signs	a=m b=la c=osg e=sqgm g=p i=ts l=aqk m=fiss n=e o=nt p=hhq r=yasm s=r t=gs u=qgo	a=m b=la c=osg e=sqgm g=p i=ts l=qaqk m=fiss n=e o=nt p=hhq r=yasm s=r t=gs u=qgo
+IT	joined	back	months	a=e b=ky c=nhf d=pfsp e=y g=go i=ipo l=tdoh m=q n=of o=rgo p=skir r=f s=ag t=lcy u=cknr	a=qe b=ky c=nhf d=p e=y g=go i=ipo l=tdoh m=q n=of o=rgo p=skir r=f s=ag t=lcy u=cknr
+IT	joined	back	notes	a=g b=rr c=osc d=tmgs e=n g=qf i=fol l=ypqo m=p n=ly o=ddm p=kecq r=m s=ep t=sqc u=cooh y=i	a=g b=rr c=osc d=s e=n g=qf i=fol l=ypqo m=qp n=ly o=ddm p=kecq r=m s=ep t=sqc u=cooh y=i

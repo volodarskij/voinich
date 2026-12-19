@@ -1,0 +1,133 @@
+observer	line	q	kind	glyph	star	first	other	left	right	x	y	diff	confident
+read	f101r.1	S	inside	ch		pcheol	chopcheey	V110	V077	19	28	-9	0
+read	f103r.1	T	inside	ch		pchedal	ytechypchy	V043	V021	29	22	7	1
+read	f103r.21	T	word	ch		pcheam	pchedy	V031	V121	120	30	90	1
+read	f103r.30	T	inside	ch		pcholkchdy	chpchy	V106	V096	69	31	38	1
+read	f103r.52	T	inside	ch		pchedal	chepchy	V080	V003	60	20	40	0
+read	f103v.30	T	inside	ch		pchear	opchedy	V120	V109	41	29	12	1
+read	f103v.30	T	word	ch		pchear	pchol	V120	V004	41	30	11	1
+read	f103v.5	T	inside	ch		pcheor	qopchdy	V049	V012	51	29	22	1
+read	f103v.9	T	word	ch		pchal	pchedy	V093	V046	112	25	87	1
+read	f104r.1	T	inside	ch		pchdar	qopchedy	V032	V010	19	20	-1	1
+read	f104r.39	T	inside	ch		pcholor	qopcheedy	V107	V122	24	29	-5	1
+read	f104v.1	T	inside	ch		pchdoiin	opcheedy	V014	V015	15	26	-11	1
+read	f104v.19	T	inside	ch		pcheor	chpcheor	V060	V081	32	16	16	1
+read	f104v.27	T	inside	ch		pchoror	chpchs	V115	V079	39	34	5	1
+read	f105r.24	T	word	ch		pcheor	pcheey	V024	V005	18	36	-18	0
+read	f105r.28	T	inside	ch		pchsed	opchey	V095	V086	24	23	1	1
+read	f105v.14	T	inside	ch		pchedaiin	olpchedy	V016	V064	28	39	-11	1
+read	f105v.18	T	inside	ch		pchor	qopchsd	V111	V045	25	37	-12	1
+read	f105v.5	T	inside	ch		pchedal	qopchdy	V058	V002	111	27	84	0
+read	f106r.13	T	word	ch	1	pcheol	pcheo	V030	V055	123	46	77	0
+read	f106r.4	T	inside	ch	1	pcheodair	qopchdy	V088	V097	106	20	86	1
+read	f106v.34	T	word	ch	1	pchodaiin	pcheody	V035	V124	125	22	103	1
+read	f10r.1	B	inside	ch		pchocthy	chopchal	V001	V018	138	29	109	1
+read	f10r.1	B	word	ch		pchocthy	pchodol	V001	V023	138	31	107	1
+read	f112r.27	T	inside	ch	1	pcholkeedy	opchedy	V089	V084	36	31	5	0
+read	f112v.7	T	inside	ch	0	pcheokeey	opchdar	V078	V027	50	29	21	1
+read	f113r.16	T	inside	ch	1	pcheoor	chepchar	V052	V061	45	30	15	1
+read	f113r.25	T	inside	ch	0	pchedair	qopchody	V013	V028	91	31	60	1
+read	f113r.42	T	word	ch	1	pcheodaiin	pchor	V057	V065	74	26	48	1
+read	f113r.8	T	inside	ch	1	pchosos	qopchy	V047	V102	71	29	42	1
+read	f114v.26	T	inside	ch	1	pcheodal	chopcheod	V040	V116	34	33	1	1
+read	f114v.26	T	word	ch	1	pcheodal	pchdal	V040	V017	34	21	13	1
+read	f114v.29	T	inside	ch	1	pchdair	qopchey	V044	V019	27	31	-4	1
+read	f115r.19	T	word	ch	0	pcheodain	pchody	V073	V099	18	22	-4	1
+read	f115v.13	T	inside	ch	0	pchdarody	lpchdy	V039	V087	83	45	38	1
+read	f115v.13	T	word	ch	0	pchdarody	pcheed	V039	V104	83	32	51	1
+read	f115v.18	T	inside	ch	1	pchodain	lpchdain	V063	V112	114	24	90	1
+read	f115v.24	T	inside	ch	1	pcheo	opchees	V117	V059	110	22	88	1
+read	f115v.24	T	word	ch	1	pcheo	pchdy	V117	V011	110	30	80	1
+read	f115v.31	T	inside	ch	1	pchdair	opchedy	V056	V101	138	19	119	1
+read	f16v.1	B	inside	ch		pchroiin	chpchol	V048	V006	16	27	-11	0
+read	f16v.1	B	word	ch		pchroiin	pchocty	V048	V070	16	35	-19	0
+read	f16v.7	B	inside	ch		pchocthy	chypchy	V108	V103	38	48	-10	1
+read	f17v.1	C	word	ch		pchodol	pchy	V042	V072	24	16	8	1
+read	f20r.5	C	inside	ch		pchocthy	opchey	V076	V113	55	21	34	1
+read	f21r.1	C	inside	ch		pchor	ypchey	V071	V053	138	26	112	1
+read	f22r.4	C	inside	ch		pchaiin	ypchol	V069	V094	24	26	-2	1
+read	f26r.7	D	inside	ch		pcho	ypchseds	V090	V054	33	38	-5	1
+read	f26v.1	D	inside	ch		pchedar	ypchedy	V041	V009	21	27	-6	1
+read	f26v.1	D	word	ch		pchedar	pcheety	V041	V105	21	24	-3	1
+read	f28r.1	D	inside	ch		pchodar	opchol	V051	V033	94	26	68	1
+read	f34v.6	E	inside	ch		pchedar	ypchdaiin	V100	V085	34	27	7	1
+read	f39r.6	E	inside	ch		pchdaiin	opchekaiin	V119	V074	31	18	13	1
+read	f3r.18	A	inside	ch		pcheoldom	qopchor	V075	V123	36	32	4	1
+read	f40r.1	E	inside	ch		pchey	opches	V022	V008	26	21	5	1
+read	f41r.1	F	inside	sh		pshey	opshes	V025	V037	33	22	11	0
+read	f41v.2	F	inside	ch		pcheody	ypchedy	V034	V029	27	21	6	1
+read	f46r.11	F	inside	ch		pchdair	qopchdy	V062	V036	20	26	-6	1
+read	f48v.1	F	inside	ch		pcheodchy	ypchedy	V020	V066	140	22	118	1
+read	f48v.7	F	inside	ch		pchedar	ypchedy	V114	V038	21	24	-3	1
+read	f4v.1	A	inside	ch		pchooiin	chopchy	V091	V118	61	21	40	0
+read	f85r1.26	N	inside	ch		pchdair	qopchedy	V083	V082	108	27	81	1
+read	f85r1.7	N	inside	ch		pchedy	ypchdy	V026	V092	97	23	74	1
+read	f86v3.18	N	inside	ch		pchedaiin	qopchol	V098	V068	35	27	8	1
+read	f96v.1	Q	inside	sh		psheessheeor	qoepsheody	V067	V125	20	30	-10	1
+read	f9v.5	B	inside	ch		pchor	ypcheey	V007	V050	46	10	36	1
+second	f101r.1	S	inside	ch		pcheol	chopcheey	V110	V077	20	29	-9	0
+second	f103r.1	T	inside	ch		pchedal	ytechypchy	V043	V021	29	21	8	1
+second	f103r.21	T	word	ch		pcheam	pchedy	V031	V121	121	31	90	1
+second	f103r.30	T	inside	ch		pcholkchdy	chpchy	V106	V096	68	33	35	1
+second	f103r.52	T	inside	ch		pchedal	chepchy	V080	V003	60	20	40	0
+second	f103v.30	T	inside	ch		pchear	opchedy	V120	V109	41	28	13	1
+second	f103v.30	T	word	ch		pchear	pchol	V120	V004	41	30	11	1
+second	f103v.5	T	inside	ch		pcheor	qopchdy	V049	V012	51	29	22	1
+second	f103v.9	T	word	ch		pchal	pchedy	V093	V046	112	25	87	1
+second	f104r.1	T	inside	ch		pchdar	qopchedy	V032	V010	18	20	-2	1
+second	f104r.39	T	inside	ch		pcholor	qopcheedy	V107	V122	23	29	-6	1
+second	f104v.1	T	inside	ch		pchdoiin	opcheedy	V014	V015	16	26	-10	1
+second	f104v.19	T	inside	ch		pcheor	chpcheor	V060	V081	31	16	15	1
+second	f104v.27	T	inside	ch		pchoror	chpchs	V115	V079	39	34	5	1
+second	f105r.24	T	word	ch		pcheor	pcheey	V024	V005	17	36	-19	0
+second	f105r.28	T	inside	ch		pchsed	opchey	V095	V086	24	25	-1	1
+second	f105v.14	T	inside	ch		pchedaiin	olpchedy	V016	V064	28	39	-11	1
+second	f105v.18	T	inside	ch		pchor	qopchsd	V111	V045	25	38	-13	1
+second	f105v.5	T	inside	ch		pchedal	qopchdy	V058	V002	110	27	83	0
+second	f106r.13	T	word	ch	1	pcheol	pcheo	V030	V055	122	45	77	0
+second	f106r.4	T	inside	ch	1	pcheodair	qopchdy	V088	V097	104	19	85	1
+second	f106v.34	T	word	ch	1	pchodaiin	pcheody	V035	V124	125	22	103	0
+second	f10r.1	B	inside	ch		pchocthy	chopchal	V001	V018	138	28	110	1
+second	f10r.1	B	word	ch		pchocthy	pchodol	V001	V023	138	31	107	1
+second	f112r.27	T	inside	ch	1	pcholkeedy	opchedy	V089	V084	36	31	5	0
+second	f112v.7	T	inside	ch	0	pcheokeey	opchdar	V078	V027	48	29	19	1
+second	f113r.16	T	inside	ch	1	pcheoor	chepchar	V052	V061	46	30	16	1
+second	f113r.25	T	inside	ch	0	pchedair	qopchody	V013	V028	90	29	61	0
+second	f113r.42	T	word	ch	1	pcheodaiin	pchor	V057	V065	74	27	47	1
+second	f113r.8	T	inside	ch	1	pchosos	qopchy	V047	V102	71	29	42	1
+second	f114v.26	T	inside	ch	1	pcheodal	chopcheod	V040	V116	33	33	0	1
+second	f114v.26	T	word	ch	1	pcheodal	pchdal	V040	V017	33	21	12	1
+second	f114v.29	T	inside	ch	1	pchdair	qopchey	V044	V019	27	30	-3	1
+second	f115r.19	T	word	ch	0	pcheodain	pchody	V073	V099	19	20	-1	1
+second	f115v.13	T	inside	ch	0	pchdarody	lpchdy	V039	V087	83	44	39	1
+second	f115v.13	T	word	ch	0	pchdarody	pcheed	V039	V104	83	32	51	0
+second	f115v.18	T	inside	ch	1	pchodain	lpchdain	V063	V112	114	23	91	1
+second	f115v.24	T	inside	ch	1	pcheo	opchees	V117	V059	110	23	87	1
+second	f115v.24	T	word	ch	1	pcheo	pchdy	V117	V011	110	30	80	1
+second	f115v.31	T	inside	ch	1	pchdair	opchedy	V056	V101	138	19	119	1
+second	f16v.1	B	inside	ch		pchroiin	chpchol	V048	V006	16	26	-10	0
+second	f16v.1	B	word	ch		pchroiin	pchocty	V048	V070	16	35	-19	0
+second	f16v.7	B	inside	ch		pchocthy	chypchy	V108	V103	37	48	-11	1
+second	f17v.1	C	word	ch		pchodol	pchy	V042	V072	23	15	8	0
+second	f20r.5	C	inside	ch		pchocthy	opchey	V076	V113	55	22	33	1
+second	f21r.1	C	inside	ch		pchor	ypchey	V071	V053	138	26	112	1
+second	f22r.4	C	inside	ch		pchaiin	ypchol	V069	V094	23	26	-3	1
+second	f26r.7	D	inside	ch		pcho	ypchseds	V090	V054	33	38	-5	1
+second	f26v.1	D	inside	ch		pchedar	ypchedy	V041	V009	22	28	-6	1
+second	f26v.1	D	word	ch		pchedar	pcheety	V041	V105	22	24	-2	1
+second	f28r.1	D	inside	ch		pchodar	opchol	V051	V033	95	26	69	1
+second	f34v.6	E	inside	ch		pchedar	ypchdaiin	V100	V085	32	27	5	1
+second	f39r.6	E	inside	ch		pchdaiin	opchekaiin	V119	V074	30	17	13	1
+second	f3r.18	A	inside	ch		pcheoldom	qopchor	V075	V123	37	31	6	1
+second	f40r.1	E	inside	ch		pchey	opches	V022	V008	24	21	3	1
+second	f41r.1	F	inside	sh		pshey	opshes	V025	V037	34	21	13	0
+second	f41v.2	F	inside	ch		pcheody	ypchedy	V034	V029	27	19	8	1
+second	f46r.11	F	inside	ch		pchdair	qopchdy	V062	V036	20	25	-5	1
+second	f48v.1	F	inside	ch		pcheodchy	ypchedy	V020	V066	139	21	118	1
+second	f48v.7	F	inside	ch		pchedar	ypchedy	V114	V038	21	23	-2	1
+second	f4v.1	A	inside	ch		pchooiin	chopchy	V091	V118	59	21	38	0
+second	f85r1.26	N	inside	ch		pchdair	qopchedy	V083	V082	107	27	80	1
+second	f85r1.7	N	inside	ch		pchedy	ypchdy	V026	V092	98	23	75	1
+second	f86v3.18	N	inside	ch		pchedaiin	qopchol	V098	V068	35	26	9	1
+second	f96v.1	Q	inside	sh		psheessheeor	qoepsheody	V067	V125	19	30	-11	1
+second	f9v.5	B	inside	ch		pchor	ypcheey	V007	V050	46	10	36	1

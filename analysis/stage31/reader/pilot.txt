@@ -1,0 +1,6 @@
+de True Counter({'bits': 155.69600000000003, 'exact': 20, 'read': 20, 'right_read': 19})
+de False Counter({'exact': 0, 'read': 0, 'right_read': 0, 'bits': -12.5056})
+la True Counter({'bits': 162.7244, 'exact': 24, 'read': 24, 'right_read': 24})
+la False Counter({'bits': 0.2895000000000001, 'exact': 0, 'read': 0, 'right_read': 0})
+en True Counter({'bits': 102.4806, 'exact': 7, 'read': 5, 'right_read': 5})
+en False Counter({'exact': 0, 'read': 0, 'right_read': 0, 'bits': 0.0})

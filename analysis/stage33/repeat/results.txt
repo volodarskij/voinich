@@ -1,0 +1,81 @@
+iv.py 4a80ccdf716516cd8b0fc718d3a560abd018b5b88b5765a48dfd9c3792e216f2
+ZL3b-n.txt bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+IT2a-n.txt 7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+
+ZL wide=False join=False, пар 25701, слов 33083
+aror.sheey  частоты 6/139  d=2  n=13  f4v.5=shor.sheey f8r.4=chor.sheey f15r.13=dor.sheey f21r.12=chor.sheey f30v.9=chor.sheey f33v.8=ar.sheey f58r.9=arary.sheey f84r.31=arar.shedy f85r1.14=daror.sheedy f89v1.6=dor.sheey f107r.19=rar.sheey f112v.3=ar.sheey f115r.20=alor.cheey
+oror.sheey  частоты 4/139  d=2  n=15  f4v.5=shor.sheey f8r.4=chor.sheey f15r.13=dor.sheey f21r.12=chor.sheey f30v.9=chor.sheey f58v.25=okeor.sheey f58v.28=okeor.sheey f76v.2=okor.shedy f83r.18=otor.shedy f86v5.8=opor.shey f89v1.6=dor.sheey f101r.3=otol.sheey f102r2.8=opor.shey f107r.19=rar.sheey f108v.24=odar.sheey
+otcheo.daiin  частоты 0/791  d=1  n=4  f5r.5=qotcheo.daiin f30v.4=otchey.daiin f30v.10=otcheor.daiin f105v.9=otchey.daiin
+otcheo.chty  частоты 0/12  d=2  n=1  f34r.11=otchedy.chty
+oteeeon.oiil  частоты 0/0  d=3  n=1  f105r.16=oteeeos.aiin
+oteeeol.aim  частоты 0/5  d=3  n=1  f105r.16=oteeeos.aiin
+otaiol.oim  частоты 0/0  d=3  n=1  f112r.2=otail.ol
+
+IT wide=False join=False, пар 28644, слов 33354
+aror.sheey  частоты 5/137  d=2  n=18  f4v.5=shor.sheey f8r.4=chor.sheey f15r.13=dor.sheey f21r.12=chor.sheey f30v.9=chor.sheey f33v.8=darar.sheey f58r.9=arary.sheey f76v.19=ar.sheey f78v.6=or.sheey f82r.25=lor.sheey f84r.14=or.sheey f84r.31=arar.shedy f85r1.14=daror.sheedy f89v1.6=dor.sheey f107r.19=rar.sheey f111v.49=lor.sheey f112v.3=ar.sheey f115r.20=alor.cheey
+oror.sheey  частоты 4/137  d=2  n=21  f4v.5=shor.sheey f8r.4=chor.sheey f15r.13=dor.sheey f21r.12=chor.sheey f30v.9=chor.sheey f58v.25=okeor.sheey f58v.28=okeor.sheey f65v.4=otor.shedy f76v.2=okor.shedy f78v.6=or.sheey f82r.25=lor.sheey f83r.18=otor.shedy f84r.14=or.sheey f86v5.8=opor.shey f89v2.19=otol.sheey f89v1.6=dor.sheey f101r.3=otol.sheey f102r2.8=opor.shey f107r.19=rar.sheey f108v.24=odar.sheey f111v.49=lor.sheey
+otcheo.daiin  частоты 0/809  d=1  n=4  f5r.5=qotcheo.daiin f30v.4=otchey.daiin f30v.10=otcheor.daiin f105v.9=otchey.daiin
+otcheo.chty  частоты 0/12  d=2  n=2  f34r.11=otchedy.chty f86v5.30=otches.chey
+oteeeon.oiil  частоты 0/0  d=3  n=1  f105r.16=oteeeos.aiin
+oteeeol.aim  частоты 0/6  d=3  n=3  f31v.10=oteol.ain f90v2.8=oteeol.dain f105r.16=oteeeos.aiin
+otaiol.oim  частоты 0/0  d=3  n=1  f112r.2=otail.ol
+
+ZL wide=True join=False, пар 29450, слов 34105
+aror.sheey  частоты 6/143  d=0  n=1  f104r.28=aror.sheey
+oror.sheey  частоты 5/143  d=1  n=1  f104r.28=aror.sheey
+otcheo.daiin  частоты 0/814  d=1  n=4  f5r.5=qotcheo.daiin f30v.4=otchey.daiin f30v.10=otcheor.daiin f105v.9=otchey.daiin
+  Другая граница — одно слово 1 обратный порядок —
+otcheo.chty  частоты 0/12  d=2  n=1  f34r.11=otchedy.chty
+oteeeon.oiil  частоты 0/0  d=3  n=1  f105r.16=oteeeos.aiin
+oteeeol.aim  частоты 0/5  d=3  n=1  f105r.16=oteeeos.aiin
+otaiol.oim  частоты 0/0  d=3  n=1  f112r.2=otail.ol
+
+ZL wide=True join=True, пар 27023, слов 31650
+aror.sheey  частоты 4/123  d=2  n=15  f4v.5=shor.sheey f8r.4=chor.sheey f15r.13=dor.sheey f21r.12=chor.sheey f30v.9=chor.sheey f33v.8=darar.sheey f58r.9=arary.sheey f76r.33=rol.sheey f84r.31=arar.shedy f85r1.14=daror.sheedy f86v3.11=aiir.sheey f89v1.6=dor.sheey f107r.19=rar.sheey f112v.3=ar.sheey f115r.20=alor.cheey
+  Другая граница — одно слово 1 обратный порядок —
+oror.sheey  частоты 5/123  d=2  n=18  f4v.5=shor.sheey f8r.4=chor.sheey f15r.13=dor.sheey f21r.12=chor.sheey f30v.9=chor.sheey f58v.22=okar.sheey f58v.25=okeor.sheey f58v.28=okeor.sheey f76r.33=rol.sheey f76v.2=okor.shedy f76v.19=oras.sheey f83r.18=otor.shedy f86v5.8=opor.shey f89v1.6=dor.sheey f101r.3=otol.sheey f102r2.8=opor.shey f107r.19=rar.sheey f108v.24=odar.sheey
+otcheo.daiin  частоты 0/761  d=1  n=4  f5r.5=qotcheo.daiin f30v.4=otchey.daiin f30v.10=otcheor.daiin f105v.9=otchey.daiin
+  Другая граница — одно слово 1 обратный порядок —
+otcheo.chty  частоты 0/11  d=2  n=1  f34r.11=otchedy.chty
+oteeeon.oiil  частоты 0/0  d=3  n=1  f105r.16=oteeeos.aiin
+oteeeol.aim  частоты 0/2  d=3  n=1  f105r.16=oteeeos.aiin
+otaiol.oim  частоты 0/0  d=3  n=1  f112r.2=otail.ol
+
+IT wide=True join=False, пар 30196, слов 34382
+aror.sheey  частоты 6/142  d=2  n=20  f4v.5=shor.sheey f8r.4=chor.sheey f15r.13=dor.sheey f21r.12=chor.sheey f30v.9=chor.sheey f33v.8=darar.sheey f58r.9=arary.sheey f76v.19=ar.sheey f78v.6=or.sheey f82r.25=lor.sheey f84r.14=or.sheey f84r.31=arar.shedy f85r1.14=daror.sheedy f86v3.11=aiir.sheey f86v3.13=or.sheey f89v1.6=dor.sheey f107r.19=rar.sheey f111v.49=lor.sheey f112v.3=ar.sheey f115r.20=alor.cheey
+  Другая граница — одно слово 1 обратный порядок —
+oror.sheey  частоты 4/142  d=2  n=23  f4v.5=shor.sheey f8r.4=chor.sheey f15r.13=dor.sheey f21r.12=chor.sheey f30v.9=chor.sheey f58v.22=okar.sheey f58v.25=okeor.sheey f58v.28=okeor.sheey f65v.4=otor.shedy f76v.2=okor.shedy f78v.6=or.sheey f82r.25=lor.sheey f83r.18=otor.shedy f84r.14=or.sheey f86v5.8=opor.shey f86v3.13=or.sheey f89v2.19=otol.sheey f89v1.6=dor.sheey f101r.3=otol.sheey f102r2.8=opor.shey f107r.19=rar.sheey f108v.24=odar.sheey f111v.49=lor.sheey
+otcheo.daiin  частоты 0/834  d=1  n=4  f5r.5=qotcheo.daiin f30v.4=otchey.daiin f30v.10=otcheor.daiin f105v.9=otchey.daiin
+  Другая граница — одно слово 1 обратный порядок —
+otcheo.chty  частоты 0/12  d=2  n=2  f34r.11=otchedy.chty f86v5.30=otches.chey
+oteeeon.oiil  частоты 0/0  d=3  n=1  f105r.16=oteeeos.aiin
+oteeeol.aim  частоты 0/6  d=3  n=3  f31v.10=oteol.ain f90v2.8=oteeol.dain f105r.16=oteeeos.aiin
+otaiol.oim  частоты 0/0  d=3  n=1  f112r.2=otail.ol
+
+IT wide=True join=True, пар 30196, слов 34382
+aror.sheey  частоты 6/142  d=2  n=20  f4v.5=shor.sheey f8r.4=chor.sheey f15r.13=dor.sheey f21r.12=chor.sheey f30v.9=chor.sheey f33v.8=darar.sheey f58r.9=arary.sheey f76v.19=ar.sheey f78v.6=or.sheey f82r.25=lor.sheey f84r.14=or.sheey f84r.31=arar.shedy f85r1.14=daror.sheedy f86v3.11=aiir.sheey f86v3.13=or.sheey f89v1.6=dor.sheey f107r.19=rar.sheey f111v.49=lor.sheey f112v.3=ar.sheey f115r.20=alor.cheey
+  Другая граница — одно слово 1 обратный порядок —
+oror.sheey  частоты 4/142  d=2  n=23  f4v.5=shor.sheey f8r.4=chor.sheey f15r.13=dor.sheey f21r.12=chor.sheey f30v.9=chor.sheey f58v.22=okar.sheey f58v.25=okeor.sheey f58v.28=okeor.sheey f65v.4=otor.shedy f76v.2=okor.shedy f78v.6=or.sheey f82r.25=lor.sheey f83r.18=otor.shedy f84r.14=or.sheey f86v5.8=opor.shey f86v3.13=or.sheey f89v2.19=otol.sheey f89v1.6=dor.sheey f101r.3=otol.sheey f102r2.8=opor.shey f107r.19=rar.sheey f108v.24=odar.sheey f111v.49=lor.sheey
+otcheo.daiin  частоты 0/834  d=1  n=4  f5r.5=qotcheo.daiin f30v.4=otchey.daiin f30v.10=otcheor.daiin f105v.9=otchey.daiin
+  Другая граница — одно слово 1 обратный порядок —
+otcheo.chty  частоты 0/12  d=2  n=2  f34r.11=otchedy.chty f86v5.30=otches.chey
+oteeeon.oiil  частоты 0/0  d=3  n=1  f105r.16=oteeeos.aiin
+oteeeol.aim  частоты 0/6  d=3  n=3  f31v.10=oteol.ain f90v2.8=oteeol.dain f105r.16=oteeeos.aiin
+otaiol.oim  частоты 0/0  d=3  n=1  f112r.2=otail.ol
+
+Контроль. N и число случаев с d ≤ 0, 1, 2 (доли). Для d=0 также число единственных совпадений.
+Реальные все 203 163 (0.803) 190 (0.936) 197 (0.970) уник. 123
+Реальные редкие 43 22 (0.512) 35 (0.814) 37 (0.860) уник. 22
+Та же строка все 203 156 (0.768) 176 (0.867) 178 (0.877) уник. 155
+Та же строка редкие 43 22 (0.512) 30 (0.698) 30 (0.698) уник. 22
+Чужая страница все 203 42 (0.207) 132 (0.650) 182 (0.897) уник. 26
+  На 7 попыток 1.45 4.55 6.28
+Чужая страница редкие 43 0 (0.000) 10 (0.233) 26 (0.605) уник. 0
+  На 7 попыток 0.0 1.63 4.23
+Из разных строк все 201 26 (0.129) 119 (0.592) 180 (0.896) уник. 14
+  На 7 попыток 0.91 4.14 6.27
+Из разных строк редкие 43 0 (0.000) 9 (0.209) 30 (0.698) уник. 0
+  На 7 попыток 0.0 1.47 4.88
+Живые примеры уникальных случайных совпадений (до 3)
+С исключением страницы [(18, 'f100r.23=soiin.chol', 'f103r.31=soiin.chol'), (18, 'f4r.1=doiin.chor', 'f35v.21=doiin.chor'), (18, 'f83r.22=chedain.chedy', 'f108r.9=chedain.chedy')]
+Из разных строк [(11, 'f102r1.14=qoteol.doly', 'f102r1.8=qoteol.doly'), (14, 'f25v.5=dshor.daiin', 'f37v.4=dshor.daiin'), (14, 'f37r.5=qotchor.daiin', 'f37v.7=qotchor.daiin')]

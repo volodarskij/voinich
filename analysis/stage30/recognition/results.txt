@@ -1,0 +1,17 @@
+Predictions {'f88r.6': ('otaly', 'f94r'), 'f89r2.2': ('doly', 'f44v'), 'f99v.6': ('otaly', 'f94r'), 'f99v.18': ('saiino', 'f40v'), 'f100v.10': ('okcheor', 'f93r'), 'f102v2.14': ('sarol', 'f39v'), 'f102v2.27': ('okeeoraiin', 'f48v')}
+otaly f88r.6 A03 f94r B09 6 6
+doly f89r2.2 A10 f44v B06 2 2
+otaly f99v.6 A09 f94r B09 7 7
+saiino f99v.18 A05 f40v B08 9 7
+okcheor f100v.10 A01 f93r B10 10 10
+sarol f102v2.14 A02 f39v B04 7 7
+okeeoraiin f102v2.27 A08 f48v B03 3 3
+control f89v2.6 A11 f48v B03 1 1
+control f102r2.21 A04 f18v B05 1 1
+control f102r2.22 A07 f23r B02 1 1
+control f102v1.17 A06 f19r B07 1 1
+rival f102v2.14 A02 f36r B01 1 1
+both judges top1 0 of 6
+control both top2 4 of 4
+avg control 1
+mean observed 6.083333333333333 null mean 5.347222222222222 as good 528 / 720 p exact 0.7333333333333333

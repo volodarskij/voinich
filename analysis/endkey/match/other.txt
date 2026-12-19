@@ -1,0 +1,11 @@
+independent source totals 14383 100576 bank 51269 369381
+external Latin tables 586 true templates 0 known suffix sets 500
+2 sum 30492.0 median 54.0 positive 586
+5 sum 196.0 median 0.0 positive 114
+6 sum 9.0 median 0.0 positive 7
+7 sum -421.235705 median -0.664057 positive 5
+8 sum -119.581562 median -0.193113 positive 98
+9 sum 2.0 median 0.0 positive 1
+10 sum -560.949389 median -0.866731 positive 2
+11 sum -1232.802655 median -2.254607 positive 9
+both gains positive, fitted 0 supplied 4

@@ -1,0 +1,20 @@
+ZL 3 283 61
+(-2, -1, 1, 2) pairs 1320 accuracy 0.5492 ties 0 p 0.0792
+fake pairs 1320 accuracy 1.0 ties 0 p 0.0002
+(-1, 1) pairs 1320 accuracy 0.5455 ties 0 p 0.0894
+(-2, 2) pairs 1320 accuracy 0.4689 ties 0 p 0.8292
+ZL 20 47 14
+(-2, -1, 1, 2) pairs 43 accuracy 0.6744 ties 0 p 0.0458
+fake pairs 43 accuracy 1.0 ties 0 p 0.0002
+(-1, 1) pairs 43 accuracy 0.5581 ties 0 p 0.3134
+(-2, 2) pairs 43 accuracy 0.5581 ties 0 p 0.3186
+IT 3 293 61
+(-2, -1, 1, 2) pairs 1455 accuracy 0.4873 ties 0 p 0.668
+fake pairs 1455 accuracy 1.0 ties 0 p 0.0002
+(-1, 1) pairs 1455 accuracy 0.501 ties 0 p 0.5104
+(-2, 2) pairs 1455 accuracy 0.521 ties 0 p 0.2648
+IT 20 49 12
+(-2, -1, 1, 2) pairs 46 accuracy 0.7174 ties 0 p 0.0134
+fake pairs 46 accuracy 1.0 ties 0 p 0.0002
+(-1, 1) pairs 46 accuracy 0.5435 ties 0 p 0.3664
+(-2, 2) pairs 46 accuracy 0.3696 ties 0 p 0.9352

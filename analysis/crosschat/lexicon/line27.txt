@@ -1,0 +1,8 @@
+ZL 607
+observed [('C', 'shor'), ('M', 'olkaiin')]
+1000 target 1 global 1282 of 1999
+10 target 15 global 1331 of 1999
+IT 628
+observed [('C', 'r'), ('M', 'olkaiin')]
+1000 target 2 global 1235 of 1999
+10 target 20 global 1266 of 1999

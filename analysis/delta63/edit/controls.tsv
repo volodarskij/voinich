@@ -1,0 +1,25 @@
+name	planted	pos	method	mirror	rule	dir	start	read	position	length	forecast	recovered	ok
+check00	west.isidore_XVII@6	19	0	0	E.f.lag1.oneNew	+	0	west.isidore_XVII@6	19	72	22	1	1
+check01	west.pliny_XX@0	2554	1	0	E.f.lag1.oneNew	+	0	west.pliny_XX@0	2554	72	23	1	1
+check02	west.macer-26@0	363	2	0	E.f.lag9.oneNew	+	0	west.macer-26@0	363	72	15	1	0
+check03	west.pliny_XVIII@5	15322	0	1	E.f.lag1.before	-	0	west.pliny_XVIII@5	15322	72	21	1	1
+check04	west.celsus_VI@37	52	1	1	E.f.lag1.oneOld	-	0	west.celsus_VI@37	52	72	21	1	1
+check05	heb.JER	37543	2	1	E.f.lag9.oneOld	-	0	heb.JER	37543	72	20	1	1
+check06	west.celsus_V@223	31	0	0	E.f.lag1.small	+	0	west.celsus_V@223	31	72	21	1	1
+check07	west.celsus_V@295	43	1	0	E.f.lag1.oneNew	+	0	west.celsus_V@295	43	72	23	1	1
+check08	west.isidore_XVII@60	302	2	0	E.f.lag9.oneNew	+	0	west.isidore_XVII@60	302	72	22	1	1
+check09	west.isidore_XVII@72	400	0	1	E.f.lag1.before	-	0	west.isidore_XVII@72	400	72	19	1	1
+check10	west.celsus_IV@41	3970	1	1	E.f.lag1.oneOld	-	0	west.celsus_IV@41	3970	72	23	1	1
+check11	west.isidore_XVI@0	2806	2	1	E.f.lag9.oneOld	-	0	west.isidore_XVI@0	2806	72	22	1	1
+check12		909	0	0								1	1
+check13		120	1	0								1	1
+check14		215	2	0								1	1
+check15		635	0	1								1	1
+check16		1745	1	1								1	1
+check17		237	2	1								1	1
+check18		1326	0	0								1	1
+check19		2779	1	0								1	1
+check20		44	2	0								1	1
+check21		1400	0	1								1	1
+check22		309	1	1								1	1
+check23		5028	2	1								1	1

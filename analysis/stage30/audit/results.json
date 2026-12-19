@@ -1,0 +1,926 @@
+{
+  "IT_split": {
+    "Lz_Ls_jaccard": 0.013550135501355014,
+    "Lz_Ls_shared": [
+      "chdy",
+      "daiin",
+      "o",
+      "odair",
+      "otol"
+    ],
+    "P_tokens": 34411,
+    "P_types": 7069,
+    "against_P": {
+      "Cc": {
+        "hits": 1468,
+        "n": 1974,
+        "shared_types": 543,
+        "types": 1008
+      },
+      "L0": {
+        "hits": 124,
+        "n": 194,
+        "shared_types": 65,
+        "types": 123
+      },
+      "L_all": {
+        "hits": 605,
+        "n": 1023,
+        "shared_types": 350,
+        "types": 748
+      },
+      "L_five": {
+        "hits": 557,
+        "n": 918,
+        "shared_types": 329,
+        "types": 671
+      },
+      "La": {
+        "hits": 3,
+        "n": 7,
+        "shared_types": 3,
+        "types": 7
+      },
+      "Lc": {
+        "hits": 7,
+        "n": 36,
+        "shared_types": 7,
+        "types": 36
+      },
+      "Lf": {
+        "hits": 118,
+        "n": 211,
+        "shared_types": 101,
+        "types": 193
+      },
+      "Ln": {
+        "hits": 53,
+        "n": 68,
+        "shared_types": 48,
+        "types": 63
+      },
+      "Lp": {
+        "hits": 3,
+        "n": 4,
+        "shared_types": 3,
+        "types": 4
+      },
+      "Ls": {
+        "hits": 43,
+        "n": 82,
+        "shared_types": 42,
+        "types": 81
+      },
+      "Lt": {
+        "hits": 34,
+        "n": 55,
+        "shared_types": 31,
+        "types": 52
+      },
+      "Lx": {
+        "hits": 1,
+        "n": 3,
+        "shared_types": 1,
+        "types": 3
+      },
+      "Lz": {
+        "hits": 219,
+        "n": 363,
+        "shared_types": 150,
+        "types": 293
+      },
+      "Ri": {
+        "hits": 114,
+        "n": 169,
+        "shared_types": 85,
+        "types": 140
+      },
+      "Ro": {
+        "hits": 123,
+        "n": 182,
+        "shared_types": 97,
+        "types": 156
+      }
+    },
+    "distinct": {
+      "controls": 109,
+      "difference_pp": -24.324324324324323,
+      "eligible": 169,
+      "exploratory_lower_tail": null,
+      "matched": 74,
+      "matched_pages": 12,
+      "observed": 45,
+      "observed_minus_control_by_leaf": {
+        "f100": -1.0,
+        "f101": -2.5,
+        "f102": -2.0,
+        "f88": -3.1666666666666665,
+        "f89": -5.0,
+        "f99": -4.333333333333333
+      },
+      "reference_types": 6708,
+      "standardized_control": 63.0
+    },
+    "edge": {
+      "controls": 19,
+      "difference_pp": -5.555555555555555,
+      "eligible": 171,
+      "exploratory_lower_tail": 0.36458333333333326,
+      "matched": 27,
+      "matched_pages": 11,
+      "observed": 20,
+      "observed_minus_control_by_leaf": {
+        "f100": 0.0,
+        "f101": -1.0,
+        "f102": 3.0,
+        "f88": 0.5,
+        "f89": -2.0,
+        "f99": -2.0
+      },
+      "reference_types": 6708,
+      "standardized_control": 21.5
+    },
+    "edge_length_only": {
+      "controls": 255,
+      "difference_pp": -21.65369851644361,
+      "eligible": 171,
+      "exploratory_lower_tail": 1.8541215231092e-05,
+      "matched": 153,
+      "matched_pages": 14,
+      "observed": 77,
+      "observed_minus_control_by_leaf": {
+        "f100": -5.761904761904762,
+        "f101": -5.583333333333334,
+        "f102": -0.44444444444444475,
+        "f88": -6.75,
+        "f89": -8.090476190476192,
+        "f99": -6.5
+      },
+      "reference_types": 6708,
+      "standardized_control": 110.13015873015873
+    },
+    "edge_same_labels_any": {
+      "controls": 60,
+      "difference_pp": -14.506172839506178,
+      "eligible": 27,
+      "exploratory_lower_tail": 0.08541666666666665,
+      "matched": 27,
+      "matched_pages": 11,
+      "observed": 20,
+      "observed_minus_control_by_leaf": {
+        "f100": 0.0,
+        "f101": -1.0,
+        "f102": 0.75,
+        "f88": 0.33333333333333337,
+        "f89": -2.0,
+        "f99": -2.0
+      },
+      "reference_types": 6708,
+      "standardized_control": 23.916666666666668
+    },
+    "length_only": {
+      "controls": 1334,
+      "difference_pp": -29.710615869514385,
+      "eligible": 171,
+      "exploratory_lower_tail": 4.683661619463399e-18,
+      "matched": 166,
+      "matched_pages": 15,
+      "observed": 77,
+      "observed_minus_control_by_leaf": {
+        "f100": -8.309735039940989,
+        "f101": -7.546177891446435,
+        "f102": -5.908873805932631,
+        "f88": -6.781112514416737,
+        "f89": -10.485706738870913,
+        "f99": -10.288016352786174
+      },
+      "reference_types": 6708,
+      "standardized_control": 126.31962234339387
+    },
+    "match": {
+      "controls": 138,
+      "difference_pp": -24.650793650793656,
+      "eligible": 171,
+      "exploratory_lower_tail": 4.419086005089143e-05,
+      "matched": 75,
+      "matched_pages": 12,
+      "observed": 46,
+      "observed_minus_control_by_leaf": {
+        "f100": -1.0,
+        "f101": -2.5,
+        "f102": -2.25,
+        "f88": -3.1666666666666665,
+        "f89": -5.0,
+        "f99": -4.571428571428571
+      },
+      "reference_types": 6708,
+      "standardized_control": 64.48809523809524
+    },
+    "n_loci": 5215
+  },
+  "ZL_join": {
+    "Lz_Ls_jaccard": 0.008595988538681949,
+    "Lz_Ls_shared": [
+      "o",
+      "oky",
+      "otcheody"
+    ],
+    "P_tokens": 32314,
+    "P_types": 7944,
+    "against_P": {
+      "Ca": {
+        "hits": 2,
+        "n": 3,
+        "shared_types": 2,
+        "types": 3
+      },
+      "Cc": {
+        "hits": 1481,
+        "n": 2118,
+        "shared_types": 567,
+        "types": 1157
+      },
+      "L0": {
+        "hits": 193,
+        "n": 333,
+        "shared_types": 122,
+        "types": 250
+      },
+      "L_all": {
+        "hits": 611,
+        "n": 1109,
+        "shared_types": 366,
+        "types": 836
+      },
+      "L_five": {
+        "hits": 567,
+        "n": 1002,
+        "shared_types": 347,
+        "types": 757
+      },
+      "La": {
+        "hits": 4,
+        "n": 8,
+        "shared_types": 4,
+        "types": 8
+      },
+      "Lc": {
+        "hits": 3,
+        "n": 36,
+        "shared_types": 3,
+        "types": 36
+      },
+      "Lf": {
+        "hits": 100,
+        "n": 198,
+        "shared_types": 89,
+        "types": 186
+      },
+      "Ln": {
+        "hits": 50,
+        "n": 63,
+        "shared_types": 47,
+        "types": 60
+      },
+      "Lp": {
+        "hits": 1,
+        "n": 4,
+        "shared_types": 1,
+        "types": 4
+      },
+      "Ls": {
+        "hits": 44,
+        "n": 80,
+        "shared_types": 44,
+        "types": 80
+      },
+      "Lt": {
+        "hits": 32,
+        "n": 52,
+        "shared_types": 30,
+        "types": 50
+      },
+      "Lx": {
+        "hits": 4,
+        "n": 7,
+        "shared_types": 4,
+        "types": 7
+      },
+      "Lz": {
+        "hits": 180,
+        "n": 328,
+        "shared_types": 130,
+        "types": 272
+      },
+      "Ri": {
+        "hits": 105,
+        "n": 154,
+        "shared_types": 87,
+        "types": 136
+      },
+      "Ro": {
+        "hits": 121,
+        "n": 174,
+        "shared_types": 100,
+        "types": 153
+      }
+    },
+    "match": {
+      "controls": 142,
+      "difference_pp": -15.347985347985354,
+      "eligible": 181,
+      "exploratory_lower_tail": 0.008034949218263598,
+      "matched": 78,
+      "matched_pages": 12,
+      "observed": 49,
+      "observed_minus_control_by_leaf": {
+        "f100": -1.0,
+        "f101": -0.8333333333333335,
+        "f102": -0.8999999999999999,
+        "f88": -3.5,
+        "f89": -2.1666666666666665,
+        "f99": -3.5714285714285716
+      },
+      "reference_types": 7524,
+      "standardized_control": 60.971428571428575
+    },
+    "n_loci": 5385
+  },
+  "ZL_split": {
+    "Lz_Ls_jaccard": 0.01977401129943503,
+    "Lz_Ls_shared": [
+      "daiin",
+      "dy",
+      "o",
+      "oky",
+      "otar",
+      "otcheody",
+      "y"
+    ],
+    "P_tokens": 34774,
+    "P_types": 6986,
+    "against_P": {
+      "Ca": {
+        "hits": 2,
+        "n": 3,
+        "shared_types": 2,
+        "types": 3
+      },
+      "Cc": {
+        "hits": 1792,
+        "n": 2332,
+        "shared_types": 595,
+        "types": 1095
+      },
+      "L0": {
+        "hits": 231,
+        "n": 350,
+        "shared_types": 140,
+        "types": 257
+      },
+      "L_all": {
+        "hits": 697,
+        "n": 1159,
+        "shared_types": 388,
+        "types": 833
+      },
+      "L_five": {
+        "hits": 645,
+        "n": 1045,
+        "shared_types": 368,
+        "types": 753
+      },
+      "La": {
+        "hits": 5,
+        "n": 9,
+        "shared_types": 5,
+        "types": 9
+      },
+      "Lc": {
+        "hits": 3,
+        "n": 36,
+        "shared_types": 3,
+        "types": 36
+      },
+      "Lf": {
+        "hits": 114,
+        "n": 205,
+        "shared_types": 102,
+        "types": 192
+      },
+      "Ln": {
+        "hits": 52,
+        "n": 64,
+        "shared_types": 48,
+        "types": 60
+      },
+      "Lp": {
+        "hits": 3,
+        "n": 5,
+        "shared_types": 3,
+        "types": 5
+      },
+      "Ls": {
+        "hits": 49,
+        "n": 84,
+        "shared_types": 48,
+        "types": 83
+      },
+      "Lt": {
+        "hits": 35,
+        "n": 55,
+        "shared_types": 33,
+        "types": 53
+      },
+      "Lx": {
+        "hits": 6,
+        "n": 9,
+        "shared_types": 6,
+        "types": 9
+      },
+      "Lz": {
+        "hits": 199,
+        "n": 342,
+        "shared_types": 141,
+        "types": 278
+      },
+      "Ri": {
+        "hits": 125,
+        "n": 168,
+        "shared_types": 101,
+        "types": 144
+      },
+      "Ro": {
+        "hits": 129,
+        "n": 180,
+        "shared_types": 102,
+        "types": 153
+      }
+    },
+    "distinct": {
+      "controls": 115,
+      "difference_pp": -16.924066924066928,
+      "eligible": 173,
+      "exploratory_lower_tail": null,
+      "matched": 74,
+      "matched_pages": 12,
+      "observed": 49,
+      "observed_minus_control_by_leaf": {
+        "f100": -1.0,
+        "f101": -1.0,
+        "f102": -1.5,
+        "f88": -3.5,
+        "f89": -2.1904761904761902,
+        "f99": -3.333333333333333
+      },
+      "reference_types": 6633,
+      "standardized_control": 61.523809523809526
+    },
+    "edge": {
+      "controls": 21,
+      "difference_pp": -7.6923076923076925,
+      "eligible": 175,
+      "exploratory_lower_tail": 0.5,
+      "matched": 26,
+      "matched_pages": 10,
+      "observed": 19,
+      "observed_minus_control_by_leaf": {
+        "f100": 0.0,
+        "f101": 0.0,
+        "f102": 0.0,
+        "f88": 0.0,
+        "f89": 0.0,
+        "f99": -2.0
+      },
+      "reference_types": 6633,
+      "standardized_control": 21.0
+    },
+    "edge_length_only": {
+      "controls": 250,
+      "difference_pp": -15.356888481888483,
+      "eligible": 175,
+      "exploratory_lower_tail": 0.0003474087533365468,
+      "matched": 156,
+      "matched_pages": 14,
+      "observed": 79,
+      "observed_minus_control_by_leaf": {
+        "f100": -3.3333333333333326,
+        "f101": -1.2999999999999998,
+        "f102": 1.4841269841269846,
+        "f88": -6.866666666666667,
+        "f89": -6.868253968253968,
+        "f99": -7.072619047619047
+      },
+      "reference_types": 6633,
+      "standardized_control": 102.95674603174604
+    },
+    "edge_same_labels_any": {
+      "controls": 60,
+      "difference_pp": -9.706959706959713,
+      "eligible": 26,
+      "exploratory_lower_tail": 0.23697916666666666,
+      "matched": 26,
+      "matched_pages": 10,
+      "observed": 19,
+      "observed_minus_control_by_leaf": {
+        "f100": 0.0,
+        "f101": 0.0,
+        "f102": 0.0,
+        "f88": 0.0,
+        "f89": -0.5238095238095237,
+        "f99": -2.0
+      },
+      "reference_types": 6633,
+      "standardized_control": 21.523809523809526
+    },
+    "length_only": {
+      "controls": 1337,
+      "difference_pp": -25.88193308254453,
+      "eligible": 175,
+      "exploratory_lower_tail": 1.2058101941169968e-14,
+      "matched": 170,
+      "matched_pages": 15,
+      "observed": 82,
+      "observed_minus_control_by_leaf": {
+        "f100": -6.854082321187584,
+        "f101": -5.1541774891774885,
+        "f102": -4.682792207792208,
+        "f88": -7.274810985797828,
+        "f89": -8.742890353743038,
+        "f99": -11.290532882627554
+      },
+      "reference_types": 6633,
+      "standardized_control": 125.9992862403257
+    },
+    "match": {
+      "controls": 140,
+      "difference_pp": -17.20634920634921,
+      "eligible": 175,
+      "exploratory_lower_tail": 0.0015710691388116805,
+      "matched": 75,
+      "matched_pages": 12,
+      "observed": 50,
+      "observed_minus_control_by_leaf": {
+        "f100": -1.0,
+        "f101": -1.0,
+        "f102": -1.5,
+        "f88": -3.5,
+        "f89": -2.1904761904761902,
+        "f99": -3.7142857142857144
+      },
+      "reference_types": 6633,
+      "standardized_control": 62.904761904761905
+    },
+    "n_loci": 5385
+  },
+  "ZL_strict": {
+    "Lz_Ls_jaccard": 0.00949367088607595,
+    "Lz_Ls_shared": [
+      "o",
+      "oky",
+      "otcheody"
+    ],
+    "P_tokens": 29401,
+    "P_types": 6154,
+    "against_P": {
+      "Ca": {
+        "hits": 2,
+        "n": 2,
+        "shared_types": 2,
+        "types": 2
+      },
+      "Cc": {
+        "hits": 1385,
+        "n": 1857,
+        "shared_types": 521,
+        "types": 952
+      },
+      "L0": {
+        "hits": 172,
+        "n": 288,
+        "shared_types": 105,
+        "types": 209
+      },
+      "L_all": {
+        "hits": 565,
+        "n": 992,
+        "shared_types": 336,
+        "types": 736
+      },
+      "L_five": {
+        "hits": 524,
+        "n": 898,
+        "shared_types": 320,
+        "types": 669
+      },
+      "La": {
+        "hits": 4,
+        "n": 6,
+        "shared_types": 4,
+        "types": 6
+      },
+      "Lc": {
+        "hits": 3,
+        "n": 35,
+        "shared_types": 3,
+        "types": 35
+      },
+      "Lf": {
+        "hits": 95,
+        "n": 180,
+        "shared_types": 85,
+        "types": 169
+      },
+      "Ln": {
+        "hits": 50,
+        "n": 60,
+        "shared_types": 47,
+        "types": 57
+      },
+      "Lp": {
+        "hits": 1,
+        "n": 2,
+        "shared_types": 1,
+        "types": 2
+      },
+      "Ls": {
+        "hits": 41,
+        "n": 75,
+        "shared_types": 41,
+        "types": 75
+      },
+      "Lt": {
+        "hits": 30,
+        "n": 46,
+        "shared_types": 28,
+        "types": 44
+      },
+      "Lx": {
+        "hits": 3,
+        "n": 5,
+        "shared_types": 3,
+        "types": 5
+      },
+      "Lz": {
+        "hits": 166,
+        "n": 295,
+        "shared_types": 121,
+        "types": 244
+      },
+      "Ri": {
+        "hits": 100,
+        "n": 137,
+        "shared_types": 83,
+        "types": 120
+      },
+      "Ro": {
+        "hits": 115,
+        "n": 162,
+        "shared_types": 96,
+        "types": 143
+      }
+    },
+    "match": {
+      "controls": 120,
+      "difference_pp": -16.773276474769016,
+      "eligible": 164,
+      "exploratory_lower_tail": 0.00646568701070165,
+      "matched": 67,
+      "matched_pages": 12,
+      "observed": 45,
+      "observed_minus_control_by_leaf": {
+        "f100": 0.0,
+        "f101": -1.0,
+        "f102": -2.0,
+        "f88": -3.5,
+        "f89": -1.0238095238095237,
+        "f99": -3.7142857142857144
+      },
+      "reference_types": 5861,
+      "standardized_control": 56.23809523809524
+    },
+    "n_loci": 5385
+  },
+  "legacy": {
+    "class_excess": {
+      "Cc": 0,
+      "L0": 1,
+      "La": 0,
+      "Lc": 0,
+      "Lf": 0,
+      "Ln": 4,
+      "Lp": 0,
+      "Ls": 0,
+      "Lt": 5,
+      "Lx": 0,
+      "Lz": 0,
+      "Ri": 0,
+      "Ro": 0
+    },
+    "classes": {
+      "C": 2003,
+      "L": 1010,
+      "P": 34102,
+      "R": 346
+    },
+    "contained_by_page_and_class": true,
+    "legacy_line_tokens_identical": true,
+    "old_labels": {
+      "Cc": {
+        "hits": 2003,
+        "n": 2003,
+        "shared_types": 965,
+        "types": 965
+      },
+      "L0": {
+        "hits": 201,
+        "n": 201,
+        "shared_types": 133,
+        "types": 133
+      },
+      "La": {
+        "hits": 9,
+        "n": 9,
+        "shared_types": 9,
+        "types": 9
+      },
+      "Lc": {
+        "hits": 36,
+        "n": 36,
+        "shared_types": 36,
+        "types": 36
+      },
+      "Lf": {
+        "hits": 202,
+        "n": 202,
+        "shared_types": 191,
+        "types": 191
+      },
+      "Ln": {
+        "hits": 60,
+        "n": 60,
+        "shared_types": 56,
+        "types": 56
+      },
+      "Lp": {
+        "hits": 5,
+        "n": 5,
+        "shared_types": 5,
+        "types": 5
+      },
+      "Ls": {
+        "hits": 84,
+        "n": 84,
+        "shared_types": 83,
+        "types": 83
+      },
+      "Lt": {
+        "hits": 50,
+        "n": 50,
+        "shared_types": 48,
+        "types": 48
+      },
+      "Lx": {
+        "hits": 9,
+        "n": 9,
+        "shared_types": 9,
+        "types": 9
+      },
+      "Lz": {
+        "hits": 344,
+        "n": 344,
+        "shared_types": 277,
+        "types": 277
+      },
+      "Ri": {
+        "hits": 170,
+        "n": 170,
+        "shared_types": 144,
+        "types": 144
+      },
+      "Ro": {
+        "hits": 176,
+        "n": 176,
+        "shared_types": 149,
+        "types": 149
+      }
+    },
+    "rows": 5225,
+    "same_words_P_only": {
+      "Lz_Ls_jaccard": 0.019830028328611898,
+      "Lz_Ls_shared": [
+        "daiin",
+        "dy",
+        "o",
+        "oky",
+        "otar",
+        "otcheody",
+        "y"
+      ],
+      "P_tokens": 34102,
+      "P_types": 7249,
+      "against_P": {
+        "Cc": {
+          "hits": 1532,
+          "n": 2003,
+          "shared_types": 530,
+          "types": 965
+        },
+        "L0": {
+          "hits": 145,
+          "n": 201,
+          "shared_types": 79,
+          "types": 133
+        },
+        "L_all": {
+          "hits": 605,
+          "n": 1000,
+          "shared_types": 348,
+          "types": 728
+        },
+        "L_five": {
+          "hits": 557,
+          "n": 891,
+          "shared_types": 330,
+          "types": 652
+        },
+        "La": {
+          "hits": 5,
+          "n": 9,
+          "shared_types": 5,
+          "types": 9
+        },
+        "Lc": {
+          "hits": 3,
+          "n": 36,
+          "shared_types": 3,
+          "types": 36
+        },
+        "Lf": {
+          "hits": 110,
+          "n": 202,
+          "shared_types": 100,
+          "types": 191
+        },
+        "Ln": {
+          "hits": 49,
+          "n": 60,
+          "shared_types": 45,
+          "types": 56
+        },
+        "Lp": {
+          "hits": 3,
+          "n": 5,
+          "shared_types": 3,
+          "types": 5
+        },
+        "Ls": {
+          "hits": 50,
+          "n": 84,
+          "shared_types": 49,
+          "types": 83
+        },
+        "Lt": {
+          "hits": 31,
+          "n": 50,
+          "shared_types": 29,
+          "types": 48
+        },
+        "Lx": {
+          "hits": 6,
+          "n": 9,
+          "shared_types": 6,
+          "types": 9
+        },
+        "Lz": {
+          "hits": 203,
+          "n": 344,
+          "shared_types": 142,
+          "types": 277
+        },
+        "Ri": {
+          "hits": 127,
+          "n": 170,
+          "shared_types": 101,
+          "types": 144
+        },
+        "Ro": {
+          "hits": 125,
+          "n": 176,
+          "shared_types": 98,
+          "types": 149
+        }
+      }
+    },
+    "tokens": 37461,
+    "types": 8142
+  },
+  "sha256": {
+    "IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "corpus.json": "0b02b14b045386d6c9892f69524780c6e6d19a535df95483e631afc3bd9e1fac",
+    "extract_labels.py": "edefe409fdbc2888dc8a22e24898de67a9a4f650f9b00b1035f867fb49ea4b30",
+    "labels.json": "a057051da2693992256c6cce2d396f370af430b744787814b472106017f32a76",
+    "labels_analysis.py": "7856db644055612f778b5f04addba61a34b969580fd1a91a2d0ec041a792c18f"
+  }
+}

@@ -1,0 +1,98 @@
+mode	normalized	width	form	line1	start1	text1	line2	start2	text2	different_positions	cost	one_internal	M1
+ZL+	e	3	qokedy qokedy dar	f31r.10	4	qokedy qokeedy dar	f79v.19	4	qokedy qokedy dar	2	1	1	0
+ZL+	e	3	okedy qokedy qokal	f66r.51	5	okedy qokeedy qokal	f83r.12	7	okedy qokedy qokal	2	1	1	0
+ZL+	e	3	qokedy qokedy qokedy	f75r.13	4	qokedy qokedy qokedy	f76r.52	2	qokedy qokeedy qokedy	2	1	1	1
+ZL+	e	3	qokedy qokedy qokedy	f75r.13	4	qokedy qokedy qokedy	f84r.15	4	qokedy qokeedy qokedy	2	1	1	1
+ZL+	e	3	qokedy qokedy qokedy	f75r.38	3	qokedy qokedy qokeedy	f84r.22	6	qokedy qokeedy qokeedy	2	1	1	1
+ZL+	e	3	qokedy qokedy qokedy	f75r.38	3	qokedy qokedy qokeedy	f108r.48	9	qokedy qokeedy qokeedy	2	1	1	1
+ZL+	e	3	qokedy qokedy qokedy	f76r.52	2	qokedy qokeedy qokedy	f79v.19	3	qokedy qokedy qokedy	2	1	1	0
+ZL+	e	3	qokedy qokedy qokedy	f79v.19	3	qokedy qokedy qokedy	f84r.15	4	qokedy qokeedy qokedy	2	1	1	1
+ZL+	e	3	qol shedy qol	f75r.18	3	qol shedy qol	f78v.17	1	qol sheedy qol	2	1	1	1
+ZL+	e	3	shedy qokedy qokedy	f77r.21	2	shedy qokeedy qokedy	f81v.18	6	shedy qokedy qokedy	2	1	1	0
+ZL+	e	3	shedy qokedy qokedy	f78v.7	4	shedy qokeedy qokedy	f81v.18	6	shedy qokedy qokedy	2	1	1	0
+ZL+	e	3	ol shedy qokey	f76r.56	2	ol shedy qokeey	f81r.12	3	ol sheedy qokeey	2	1	1	0
+ZL+	e	3	ol shedy qokey	f81r.12	3	ol sheedy qokeey	f84v.36	7	ol shedy qokeey	2	1	1	1
+ZL+	e	3	qokey qokedy otedy	f76v.11	5	qokeey qokedy oteedy	f108v.35	7	qokeey qokeedy oteedy	2	1	1	0
+ZL+	e	3	qokedy otedy shedy	f76v.11	6	qokedy oteedy shedy	f84v.12	2	qokedy otedy shedy	2	1	1	1
+ZL+	e	3	otedy shedy qokedy	f78v.7	3	otedy shedy qokeedy	f84v.10	2	otedy sheedy qokeedy	2	1	1	1
+ZL+	e	3	otedy shedy qokedy	f84r.37	3	otedy shedy qokeedy	f84v.10	2	otedy sheedy qokeedy	2	1	1	1
+ZL+	e	3	qokedy qokedy qokey	f77r.21	3	qokeedy qokedy qokeey	f77r.42	3	qokeedy qokeedy qokeey	2	1	1	0
+ZL+	e	3	saiin cheol qokedy	f77r.29	1	saiin cheeol qokeedy	f108v.52	1	saiin cheol qokeedy	2	1	1	0
+ZL+	e	3	qokain shedy qokaiin	f77r.35	4	qokain sheedy qokaiin	f82v.30	4	qokain shedy qokaiin	2	1	1	0
+ZL+	e	3	qokedy qokedy chedy	f84r.15	5	qokeedy qokedy chedy	f84r.22	7	qokeedy qokeedy chedy	2	1	1	1
+ZL+	e	3	qokedy qokedy chedy	f84r.15	5	qokeedy qokedy chedy	f108v.52	3	qokeedy qokeedy chedy	2	1	1	1
+ZL+	e	4	ol shedy qokedy qokedy	f75v.47	5	ol shedy qokedy qokeedy	f81v.18	5	ol shedy qokedy qokedy	4	1	0	1
+ZL+	e	4	ol shedy qokedy qokedy	f75v.47	5	ol shedy qokedy qokeedy	f84r.22	4	ol shedy qokedy qokeedy		0	0	1
+ZL+	e	4	ol shedy qokedy qokedy	f81v.18	5	ol shedy qokedy qokedy	f84r.22	4	ol shedy qokedy qokeedy	4	1	0	1
+ZL+	e	4	qokedy otedy shedy qokedy	f76v.11	6	qokedy oteedy shedy qokedy	f84v.12	2	qokedy otedy shedy qokedy	2	1	1	1
+ZL+	e	4	saiin cheol qokedy qokedy	f77r.29	1	saiin cheeol qokeedy qokeedy	f108v.52	1	saiin cheol qokeedy qokeedy	2	1	1	0
+ZL+	e	4	shedy qokedy qokedy qokedy	f84r.15	3	shedy qokedy qokeedy qokedy	f84r.22	5	shedy qokedy qokeedy qokeedy	4	1	0	1
+ZL+	e	4	qokedy qokedy qokedy chedy	f84r.15	4	qokedy qokeedy qokedy chedy	f84r.22	6	qokedy qokeedy qokeedy chedy	3	1	1	1
+ZL+	e	4	qokey chedy qokey qokey	f103r.53	5	qokeey chedy qokeey qokeey	f112v.16	5	qokey chedy qokeey qokeey	1	1	0	0
+ZL+	e	5	shedy qokedy qokedy qokedy chedy	f84r.15	3	shedy qokedy qokeedy qokedy chedy	f84r.22	5	shedy qokedy qokeedy qokeedy chedy	4	1	1	1
+ZL+	i	3	or ain okain	f39v.5	6	or aiin okaiin	f40v.15	3	or aiiin okaiin	2	1	1	0
+ZL+	i	3	r ain ol	f75r.5	4	r ain ol	f79r.15	7	r aiin ol	2	1	1	1
+ZL+	i	3	shey okain chedy	f75v.49	2	shey okain chedy	f116r.38	6	shey okaiin chedy	2	1	1	1
+ZL+	i	3	qokal dain dain	f75v.65	1	qokal dain dain	f84r.35	1	qokal daiin dain	2	1	1	1
+ZL+	i	3	chedy qokain chedy	f76v.32	4	chedy qokaiin chedy	f79v.6	4	chedy qokain chedy	2	1	1	0
+ZL+	i	3	chedy qokain shedy	f77r.16	3	chedy qokaiin shedy	f80r.29	3	chedy qokain shedy	2	1	1	0
+ZL+	i	3	chey qokain otain	f79r.18	4	chey qokain otain	f107r.14	7	chey qokaiin otain	2	1	1	0
+ZL+	i	3	shey qokain chedy	f80v.12	2	shey qokain chedy	f103r.19	4	shey qokaiin chedy	2	1	1	0
+ZL+	i	3	shey qokain chedy	f103r.19	4	shey qokaiin chedy	f111v.39	8	shey qokain chedy	2	1	1	0
+ZL+	i	3	ar ain ar	f86v3.4	6	ar aiin ar	f104r.20	9	ar ain ar	2	1	1	0
+ZL+	i	3	ar ain okeey	f108r.11	2	ar aiin okeey	f112v.3	5	ar aiiin okeey	2	1	1	0
+ZL+	i	4	ol shedy qokedy qokeedy	f75v.47	5	ol shedy qokedy qokeedy	f84r.22	4	ol shedy qokedy qokeedy		0	0	1
+ZL+	i	4	shedy qol shedy qokain	f78r.40	1	shedy qol shedy qokaiin	f80r.35	4	shedy qol shedy qokain	4	1	0	0
+ZL+	ei	3	qokedy qokedy dar	f31r.10	4	qokedy qokeedy dar	f79v.19	4	qokedy qokedy dar	2	1	1	0
+ZL+	ei	3	or ain okain	f39v.5	6	or aiin okaiin	f40v.15	3	or aiiin okaiin	2	1	1	0
+ZL+	ei	3	okedy qokedy qokal	f66r.51	5	okedy qokeedy qokal	f83r.12	7	okedy qokedy qokal	2	1	1	0
+ZL+	ei	3	r ain ol	f75r.5	4	r ain ol	f79r.15	7	r aiin ol	2	1	1	1
+ZL+	ei	3	qokedy qokedy qokedy	f75r.13	4	qokedy qokedy qokedy	f76r.52	2	qokedy qokeedy qokedy	2	1	1	1
+ZL+	ei	3	qokedy qokedy qokedy	f75r.13	4	qokedy qokedy qokedy	f84r.15	4	qokedy qokeedy qokedy	2	1	1	1
+ZL+	ei	3	qokedy qokedy qokedy	f75r.38	3	qokedy qokedy qokeedy	f84r.22	6	qokedy qokeedy qokeedy	2	1	1	1
+ZL+	ei	3	qokedy qokedy qokedy	f75r.38	3	qokedy qokedy qokeedy	f108r.48	9	qokedy qokeedy qokeedy	2	1	1	1
+ZL+	ei	3	qokedy qokedy qokedy	f76r.52	2	qokedy qokeedy qokedy	f79v.19	3	qokedy qokedy qokedy	2	1	1	0
+ZL+	ei	3	qokedy qokedy qokedy	f79v.19	3	qokedy qokedy qokedy	f84r.15	4	qokedy qokeedy qokedy	2	1	1	1
+ZL+	ei	3	qol shedy qol	f75r.18	3	qol shedy qol	f78v.17	1	qol sheedy qol	2	1	1	1
+ZL+	ei	3	shedy qokedy qokedy	f77r.21	2	shedy qokeedy qokedy	f81v.18	6	shedy qokedy qokedy	2	1	1	0
+ZL+	ei	3	shedy qokedy qokedy	f78v.7	4	shedy qokeedy qokedy	f81v.18	6	shedy qokedy qokedy	2	1	1	0
+ZL+	ei	3	shey okain chedy	f75v.49	2	shey okain chedy	f116r.38	6	shey okaiin chedy	2	1	1	1
+ZL+	ei	3	qokal dain dain	f75v.65	1	qokal dain dain	f84r.35	1	qokal daiin dain	2	1	1	1
+ZL+	ei	3	ol shedy qokey	f76r.56	2	ol shedy qokeey	f81r.12	3	ol sheedy qokeey	2	1	1	0
+ZL+	ei	3	ol shedy qokey	f81r.12	3	ol sheedy qokeey	f84v.36	7	ol shedy qokeey	2	1	1	1
+ZL+	ei	3	qokey qokedy otedy	f76v.11	5	qokeey qokedy oteedy	f108v.35	7	qokeey qokeedy oteedy	2	1	1	0
+ZL+	ei	3	qokedy otedy shedy	f76v.11	6	qokedy oteedy shedy	f84v.12	2	qokedy otedy shedy	2	1	1	1
+ZL+	ei	3	otedy shedy qokedy	f78v.7	3	otedy shedy qokeedy	f84v.10	2	otedy sheedy qokeedy	2	1	1	1
+ZL+	ei	3	otedy shedy qokedy	f84r.37	3	otedy shedy qokeedy	f84v.10	2	otedy sheedy qokeedy	2	1	1	1
+ZL+	ei	3	chedy qokain chedy	f76v.32	4	chedy qokaiin chedy	f79v.6	4	chedy qokain chedy	2	1	1	0
+ZL+	ei	3	chedy qokain shedy	f77r.16	3	chedy qokaiin shedy	f80r.29	3	chedy qokain shedy	2	1	1	0
+ZL+	ei	3	qokedy qokedy qokey	f77r.21	3	qokeedy qokedy qokeey	f77r.42	3	qokeedy qokeedy qokeey	2	1	1	0
+ZL+	ei	3	sain cheol qokedy	f77r.29	1	saiin cheeol qokeedy	f108v.52	1	saiin cheol qokeedy	2	1	1	0
+ZL+	ei	3	qokain shedy qokain	f77r.35	4	qokain sheedy qokaiin	f82v.30	4	qokain shedy qokaiin	2	1	1	0
+ZL+	ei	3	chey qokain otain	f79r.18	4	chey qokain otain	f107r.14	7	chey qokaiin otain	2	1	1	0
+ZL+	ei	3	shey qokain chedy	f80v.12	2	shey qokain chedy	f103r.19	4	shey qokaiin chedy	2	1	1	0
+ZL+	ei	3	shey qokain chedy	f103r.19	4	shey qokaiin chedy	f111v.39	8	shey qokain chedy	2	1	1	0
+ZL+	ei	3	qokedy qokedy chedy	f84r.15	5	qokeedy qokedy chedy	f84r.22	7	qokeedy qokeedy chedy	2	1	1	1
+ZL+	ei	3	qokedy qokedy chedy	f84r.15	5	qokeedy qokedy chedy	f108v.52	3	qokeedy qokeedy chedy	2	1	1	1
+ZL+	ei	3	ar ain ar	f86v3.4	6	ar aiin ar	f104r.20	9	ar ain ar	2	1	1	0
+ZL+	ei	3	ar ain okey	f108r.11	2	ar aiin okeey	f112v.3	5	ar aiiin okeey	2	1	1	0
+ZL+	ei	4	ol shedy qokedy qokedy	f75v.47	5	ol shedy qokedy qokeedy	f81v.18	5	ol shedy qokedy qokedy	4	1	0	1
+ZL+	ei	4	ol shedy qokedy qokedy	f75v.47	5	ol shedy qokedy qokeedy	f84r.22	4	ol shedy qokedy qokeedy		0	0	1
+ZL+	ei	4	ol shedy qokedy qokedy	f81v.18	5	ol shedy qokedy qokedy	f84r.22	4	ol shedy qokedy qokeedy	4	1	0	1
+ZL+	ei	4	qokedy otedy shedy qokedy	f76v.11	6	qokedy oteedy shedy qokedy	f84v.12	2	qokedy otedy shedy qokedy	2	1	1	1
+ZL+	ei	4	sain cheol qokedy qokedy	f77r.29	1	saiin cheeol qokeedy qokeedy	f108v.52	1	saiin cheol qokeedy qokeedy	2	1	1	0
+ZL+	ei	4	shedy qol shedy qokain	f78r.40	1	shedy qol shedy qokaiin	f80r.35	4	shedy qol shedy qokain	4	1	0	0
+ZL+	ei	4	shedy qokedy qokedy qokedy	f84r.15	3	shedy qokedy qokeedy qokedy	f84r.22	5	shedy qokedy qokeedy qokeedy	4	1	0	1
+ZL+	ei	4	qokedy qokedy qokedy chedy	f84r.15	4	qokedy qokeedy qokedy chedy	f84r.22	6	qokedy qokeedy qokeedy chedy	3	1	1	1
+ZL+	ei	4	qokey chedy qokey qokey	f103r.53	5	qokeey chedy qokeey qokeey	f112v.16	5	qokey chedy qokeey qokeey	1	1	0	0
+ZL+	ei	5	shedy qokedy qokedy qokedy chedy	f84r.15	3	shedy qokedy qokeedy qokedy chedy	f84r.22	5	shedy qokedy qokeedy qokeedy chedy	4	1	1	1
+ZL+	kt	3	shedy qokar shedy	f75r.32	7	shedy qotar shedy	f76r.29	3	shedy qokar shedy	2	1	1	1
+ZL+	kt	3	qokedy qokeedy qokedy	f76r.52	2	qokedy qokeedy qokedy	f79v.12	3	qokedy qoteedy qokedy	2	1	1	0
+ZL+	kt	3	qokedy qokeedy qokedy	f79v.12	3	qokedy qoteedy qokedy	f84r.15	4	qokedy qokeedy qokedy	2	1	1	1
+ZL+	kt	3	cheedy qokaiin qokeedy	f77r.43	2	cheedy qotaiin qoteedy	f104v.10	2	cheedy qokaiin qoteedy	2	1	1	0
+ZL+	kt	3	qokedy okal chedy	f77v.12	3	qokedy okal chedy	f107v.2	5	qokedy otal chedy	2	1	1	0
+ZL+	kt	3	daiin okaiin shedy	f77v.16	2	daiin okaiin shedy	f83v.5	6	daiin otaiin shedy	2	1	1	0
+ZL+	kt	3	qokeey okeedy shedy	f79v.38	2	qokeey okeedy shedy	f84v.5	1	qokeey oteedy shedy	2	1	1	1
+ZL+	kt	3	okaiin okaiin okar	f107r.34	7	okaiin otaiin otar	f113v.22	8	okaiin okaiin otar	2	1	1	0
+ZL+	kt	4	ol shedy qokedy qokeedy	f75v.47	5	ol shedy qokedy qokeedy	f84r.22	4	ol shedy qokedy qokeedy		0	0	1
+ZL+	kt	4	l s aiin okain	f81v.6	6	l s aiin okain	f104r.45	3	l s aiin otain	4	1	0	0

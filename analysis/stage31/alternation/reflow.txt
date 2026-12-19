@@ -1,0 +1,9 @@
+ZL join True cases 200 both flanks 144
+minus [('any', 163), ('different_hand', 4), ('left', 5), ('right', 7)]
+exact [('any', 159), ('different_hand', 9), ('left', 7), ('right', 7)]
+IT join True cases 208 both flanks 171
+minus [('any', 174), ('different_hand', 6), ('left', 11), ('right', 8)]
+exact [('any', 165), ('different_hand', 20), ('left', 19), ('right', 12)]
+ZL join False cases 200 both flanks 139
+minus [('any', 172), ('different_hand', 5), ('left', 7), ('right', 5)]
+exact [('any', 163), ('different_hand', 14), ('left', 12), ('right', 8)]

@@ -1,0 +1,5 @@
+edge	method	combinations	matches_min	matches_max	rho_min	rho_max
+prev	i	16	0	1	-0.0653	0.0731
+prev	i_end	16	1	3	-0.0713	0.073
+next	i	16	1	5	0.0484	0.1886
+next	i_end	16	1	3	0.0357	0.163

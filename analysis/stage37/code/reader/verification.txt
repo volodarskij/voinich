@@ -1,0 +1,7 @@
+Строк 1944 Книг 81
+Книги по (valid, meaning, long_signal) Counter({(1, 1, 1): 32, (0, 0, 0): 17, (1, 0, 0): 16, (1, 0, 1): 16})
+e83997d680eea773eac2065e15e529f62a0df590a04077d1d6b64a208d5c28ae text.tsv
+6ae9701c76d1311c856b15708f4b9a9702b5cb88c2dadf58b4126c5efe773545 reader.py
+ab253554f77cef7ead08cede6fa1ab0d602b4f3190a35fd47ef3494b4efd152f guesses.tsv
+72e5a8cf8a340f891a8e52423e7b3bc88c3ddc3c7d43ddfbaf645a5612b2cb9d diagnostics.tsv
+Все проверки пройдены

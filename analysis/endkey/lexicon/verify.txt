@@ -1,0 +1,9 @@
+data rows 816985 discarded 51445 [('#def#', 51445)] conflicting frequency comparisons 65
+forms 418178 freq>0 171994 med>0 129281 verbs 3348
+verified 0 1028160 {'types': [19, 1194], 'tokens': [19, 1194]}
+verified 313 1028160 {'types': [35, 2299], 'tokens': [34, 2305]}
+verified 2213 1028160 {'types': [39, 2730], 'tokens': [39, 2730]}
+verified 1164 1028160 {'types': [26, 1519], 'tokens': [26, 1519]}
+verified 1365 1028160 {'types': [21, 1709], 'tokens': [21, 1709]}
+verified 1710 1028160 {'types': [23, 1707], 'tokens': [23, 1707]}
+checked all 16 subsets including empty

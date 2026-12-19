@@ -1,0 +1,445 @@
+book	frag	group	pharma	row	q	herb	visual	method	n	score	raw	best	best_raw	locus	example
+ZL	11	main	f88r	3	O	f90r2	similar	rare	5	0.75	0.0178735	f89r2	0.0252528	qokor daiin f88r.8.w6 f88r.8.w7 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w14 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+ZL	11	main	f88r	3	O	f90r2	similar	word	5	0.75	0.0817707	f89r2	0.1346643	qokor daiin f88r.8.w6 f88r.8.w7 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w14 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+ZL	11	main	f88r	3	O	f90r2	similar	tri	5	0.0	0.6532141	f89r2	0.783381	qokor daiin f88r.8.w6 f88r.8.w7 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w14 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+ZL	11	main	f88r	3	O	f90r2	similar	direct	5	0.75	0.0119157	f89r2	0.021044	qokor daiin f88r.8.w6 f88r.8.w7 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w14 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+ZL	22	main	f88v	3	O	f94v	similar	rare	5	0.25	0.0014272	f89r2	0.0063792	qoky daiin f88v.23.w3 f88v.23.w5 f94v.11.w7 f94v.12.w1	daiin oky f89r2.8.w10 f89r2.8.w11 f94v.12.w1 f94v.11.w10
+ZL	22	main	f88v	3	O	f94v	similar	word	5	0.0	0.035828	f89v2	0.069812	qoky daiin f88v.23.w3 f88v.23.w5 f94v.11.w7 f94v.12.w1	dar okal f89v2.16.w9 f89v2.16.w10 f94v.1.w6 f94v.1.w5
+ZL	22	main	f88v	3	O	f94v	similar	tri	5	1.0	0.700902	f88v	0.700902	qoky daiin f88v.23.w3 f88v.23.w5 f94v.11.w7 f94v.12.w1	qoky daiin f88v.23.w3 f88v.23.w5 f94v.11.w7 f94v.12.w1
+ZL	22	main	f88v	3	O	f94v	similar	direct	5	0.75	0.0014272	f89v2	0.0027965	qoky daiin f88v.23.w3 f88v.23.w5 f94v.11.w7 f94v.12.w1	dar okal f89v2.16.w9 f89v2.16.w10 f94v.1.w6 f94v.1.w5
+ZL	25	main	f89r1	1	O	f57r	similar	rare	5	0.25	0.0035135	f89v2	0.0221008	dal chedy f89r1.7.w4 f89r1.7.w5 f57r.8.w7 f57r.8.w6	qokeeody shey f89v2.19.w2 f89v2.19.w4 f57r.3.w1 f57r.2.w12
+ZL	25	main	f89r1	1	O	f57r	similar	word	5	1.0	0.1314987	f89r1	0.1314987	dal chedy f89r1.7.w4 f89r1.7.w5 f57r.8.w7 f57r.8.w6	dal chedy f89r1.7.w4 f89r1.7.w5 f57r.8.w7 f57r.8.w6
+ZL	25	main	f89r1	1	O	f57r	similar	tri	5	0.75	0.716358	f88v	0.8264018	dal chedy f89r1.7.w4 f89r1.7.w5 f57r.8.w7 f57r.8.w6	cheody qokeody f88v.16.w7 f88v.16.w8 f57r.3.w6 f57r.3.w3
+ZL	25	main	f89r1	1	O	f57r	similar	direct	5	0.25	0.0028698	f88v	0.0078568	dal chedy f89r1.7.w4 f89r1.7.w5 f57r.8.w7 f57r.8.w6	cheody qokeody f88v.16.w7 f88v.16.w8 f57r.3.w6 f57r.3.w3
+ZL	28	main	f89r1	2	O	f30r	similar	rare	5	0.25	0.0039144	f89r2	0.0110245	daiin chodaiin f89r1.23.w5 f89r1.23.w6 f30r.12.w4 f30r.13.w1	chor cheky f89r2.13.w8 f89r2.13.w9 f30r.9.w6 f30r.9.w7
+ZL	28	main	f89r1	2	O	f30r	similar	word	5	0.25	0.0555486	f89r2	0.1249728	daiin chodaiin f89r1.23.w5 f89r1.23.w6 f30r.12.w4 f30r.13.w1	chor cheky f89r2.13.w8 f89r2.13.w9 f30r.9.w6 f30r.9.w7
+ZL	28	main	f89r1	2	O	f30r	similar	tri	5	0.0	0.7017123	f89r2	0.7803923	daiin chodaiin f89r1.23.w5 f89r1.23.w6 f30r.12.w4 f30r.13.w1	chor cheky f89r2.13.w8 f89r2.13.w9 f30r.9.w6 f30r.9.w7
+ZL	28	main	f89r1	2	O	f30r	similar	direct	5	0.25	0.0039144	f89r2	0.0110245	daiin chodaiin f89r1.23.w5 f89r1.23.w6 f30r.12.w4 f30r.13.w1	chor cheky f89r2.13.w8 f89r2.13.w9 f30r.9.w6 f30r.9.w7
+ZL	31	main	f89r1	3	O	f33r	similar	rare	5	0.5	0.004857	f89r2	0.0150304	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos aiin f89r2.7.w1 f89r2.7.w2 f33r.7.w2 f33r.7.w3
+ZL	31	main	f89r1	3	O	f33r	similar	word	5	0.25	0.0663813	f89v2	0.1193165	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos dar f89v2.18.w5 f89v2.18.w7 f33r.7.w2 f33r.7.w1
+ZL	31	main	f89r1	3	O	f33r	similar	tri	5	0.75	0.696247	f89v2	0.7491609	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos dar f89v2.18.w5 f89v2.18.w7 f33r.7.w2 f33r.7.w1
+ZL	31	main	f89r1	3	O	f33r	similar	direct	5	0.0	0.0003941	f89r2	0.0150304	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos aiin f89r2.7.w1 f89r2.7.w2 f33r.7.w2 f33r.7.w3
+ZL	35	main	f89r2	1	O	f35v	similar	rare	5	1.0	0.0179653	f89r2	0.0179653	keol daiin f89r2.23.w4 f89r2.23.w5 f35v.19.w3 f35v.19.w5	keol daiin f89r2.23.w4 f89r2.23.w5 f35v.19.w3 f35v.19.w5
+ZL	35	main	f89r2	1	O	f35v	similar	word	5	1.0	0.1262478	f89r2	0.1262478	keol daiin f89r2.23.w4 f89r2.23.w5 f35v.19.w3 f35v.19.w5	keol daiin f89r2.23.w4 f89r2.23.w5 f35v.19.w3 f35v.19.w5
+ZL	35	main	f89r2	1	O	f35v	similar	tri	5	0.5	0.6940246	f89v2	0.7550325	keol daiin f89r2.23.w4 f89r2.23.w5 f35v.19.w3 f35v.19.w5	shy daiin f89v2.20.w5 f89v2.20.w6 f35v.20.w2 f35v.19.w5
+ZL	35	main	f89r2	1	O	f35v	similar	direct	5	1.0	0.0179653	f89r2	0.0179653	keol daiin f89r2.23.w4 f89r2.23.w5 f35v.19.w3 f35v.19.w5	keol daiin f89r2.23.w4 f89r2.23.w5 f35v.19.w3 f35v.19.w5
+ZL	50	main	f89v2	1	O	f10v	similar	rare	5	0.5	0.0055826	f89r2	0.009972	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	cheky chol f89r2.13.w9 f89r2.13.w10 f10v.7.w5 f10v.7.w4
+ZL	50	main	f89v2	1	O	f10v	similar	word	5	0.5	0.1098473	f89r2	0.1768089	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	cheky chol f89r2.13.w9 f89r2.13.w10 f10v.7.w5 f10v.7.w4
+ZL	50	main	f89v2	1	O	f10v	similar	tri	5	1.0	0.7994511	f89v2	0.7994511	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9
+ZL	50	main	f89v2	1	O	f10v	similar	direct	5	0.75	0.0055826	f89r2	0.0061685	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	cheky chol f89r2.13.w9 f89r2.13.w10 f10v.7.w5 f10v.7.w4
+ZL	54	main	f89v2	1	O	f48v	strong	rare	5	1.0	0.0287115	f89v2	0.0287115	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3
+ZL	54	main	f89v2	1	O	f48v	strong	word	5	1.0	0.0849623	f89v2	0.0849623	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3
+ZL	54	main	f89v2	1	O	f48v	strong	tri	5	0.25	0.4881485	f88v	0.6159014	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3	aiin chody f88v.9.w5 f88v.9.w6 f48v.3.w10 f48v.3.w6
+ZL	54	main	f89v2	1	O	f48v	strong	direct	5	0.25	0.0	f89r1	0.0076979	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3	daly air f89r1.19.w9 f89r1.20.w4 f48v.3.w8 f48v.3.w12
+ZL	56	main	f89v2	2	O	f24r	similar	rare	5	0.75	0.0062694	f89r2	0.0106321	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	daiin qokeol f89r2.24.w9 f89r2.24.w10 f24r.8.w5 f24r.8.w6
+ZL	56	main	f89v2	2	O	f24r	similar	word	5	0.25	0.1200797	f88r	0.172929	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	oky otam f88r.8.w11 f88r.9.w4 f24r.17.w5 f24r.17.w2
+ZL	56	main	f89v2	2	O	f24r	similar	tri	5	0.75	0.7591046	f88r	0.7876092	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	oky otam f88r.8.w11 f88r.9.w4 f24r.17.w5 f24r.17.w2
+ZL	56	main	f89v2	2	O	f24r	similar	direct	5	0.75	0.0062694	f89r2	0.0106321	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	daiin qokeol f89r2.24.w9 f89r2.24.w10 f24r.8.w5 f24r.8.w6
+ZL	61	main	f89v2	3	O	f48r	strong	rare	5	0.5	0.0040833	f88r	0.0076611	otaiin dain f89v2.8.w10 f89v2.8.w12 f48r.4.w3 f48r.4.w2	aiin teol f88r.20.w9 f88r.21.w1 f48r.5.w9 f48r.5.w2
+ZL	61	main	f89v2	3	O	f48r	strong	word	5	0.25	0.036527	f88v	0.0823963	otaiin dain f89v2.8.w10 f89v2.8.w12 f48r.4.w3 f48r.4.w2	olaiin cheody f88v.19.w5 f88v.19.w6 f48r.1.w9 f48r.2.w3
+ZL	61	main	f89v2	3	O	f48r	strong	tri	5	0.25	0.6880276	f88v	0.7918701	otaiin dain f89v2.8.w10 f89v2.8.w12 f48r.4.w3 f48r.4.w2	olaiin cheody f88v.19.w5 f88v.19.w6 f48r.1.w9 f48r.2.w3
+ZL	61	main	f89v2	3	O	f48r	strong	direct	5	0.125	0.0	f88v	0.0074097	otaiin dain f89v2.8.w10 f89v2.8.w12 f48r.4.w3 f48r.4.w2	olaiin cheody f88v.19.w5 f88v.19.w6 f48r.1.w9 f48r.2.w3
+ZL	80	main	f99r	3	S	f51r	similar	rare	10	1.0	0.0102528	f99r	0.0102528	ckhol daiin f99r.18.w6 f99r.18.w7 f51r.13.w2 f51r.13.w6	ckhol daiin f99r.18.w6 f99r.18.w7 f51r.13.w2 f51r.13.w6
+ZL	80	main	f99r	3	S	f51r	similar	word	10	0.888889	0.1144963	f102v1	0.1208802	ckhol daiin f99r.18.w6 f99r.18.w7 f51r.13.w2 f51r.13.w6	daiin oaiin f102v1.13.w6 f102v1.13.w8 f51r.13.w6 f51r.13.w1
+ZL	80	main	f99r	3	S	f51r	similar	tri	10	0.666667	0.74584	f102v1	0.7925907	ckhol daiin f99r.18.w6 f99r.18.w7 f51r.13.w2 f51r.13.w6	daiin oaiin f102v1.13.w6 f102v1.13.w8 f51r.13.w6 f51r.13.w1
+ZL	80	main	f99r	3	S	f51r	similar	direct	10	1.0	0.0102528	f99r	0.0102528	ckhol daiin f99r.18.w6 f99r.18.w7 f51r.13.w2 f51r.13.w6	ckhol daiin f99r.18.w6 f99r.18.w7 f51r.13.w2 f51r.13.w6
+ZL	94	main	f99r	5	S	f96v	similar	rare	10	1.0	0.015783	f99r	0.015783	cheom daiin f99r.42.w10 f99r.43.w1 f96v.2.w8 f96v.3.w7	cheom daiin f99r.42.w10 f99r.43.w1 f96v.2.w8 f96v.3.w7
+ZL	94	main	f99r	5	S	f96v	similar	word	10	0.888889	0.0527169	f102v2	0.0586438	cheom daiin f99r.42.w10 f99r.43.w1 f96v.2.w8 f96v.3.w7	daiin sor f102v2.35.w10 f102v2.36.w4 f96v.3.w7 f96v.3.w3
+ZL	94	main	f99r	5	S	f96v	similar	tri	10	0.555556	0.6212222	f102v1	0.708387	cheom daiin f99r.42.w10 f99r.43.w1 f96v.2.w8 f96v.3.w7	     
+ZL	94	main	f99r	5	S	f96v	similar	direct	10	1.0	0.015783	f99r	0.015783	cheom daiin f99r.42.w10 f99r.43.w1 f96v.2.w8 f96v.3.w7	cheom daiin f99r.42.w10 f99r.43.w1 f96v.2.w8 f96v.3.w7
+ZL	95	main	f99v	1	S	f44r	similar	rare	10	0.333333	0.002356	f99r	0.0185328	dar shol f99v.39.w1 f99v.39.w2 f44r.6.w9 f44r.7.w3	chol ykol f99r.18.w2 f99r.18.w3 f44r.10.w7 f44r.10.w4
+ZL	95	main	f99v	1	S	f44r	similar	word	10	0.222222	0.0286525	f102v1	0.0656906	dar shol f99v.39.w1 f99v.39.w2 f44r.6.w9 f44r.7.w3	     
+ZL	95	main	f99v	1	S	f44r	similar	tri	10	0.0	0.496368	f100r	0.5934118	dar shol f99v.39.w1 f99v.39.w2 f44r.6.w9 f44r.7.w3	daiin qoteey f100r.13.w7 f100r.14.w3 f44r.5.w8 f44r.5.w3
+ZL	95	main	f99v	1	S	f44r	similar	direct	10	0.555556	0.002356	f102v2	0.0116517	dar shol f99v.39.w1 f99v.39.w2 f44r.6.w9 f44r.7.w3	chol qockhy f102v2.22.w7 f102v2.22.w9 f44r.10.w7 f44r.11.w2
+ZL	110	main	f99v	3	S	f34v	similar	rare	10	0.333333	0.0	f101v	0.0168774	     	daiin oldaiin f101v.23.w10 f101v.23.w15 f34v.10.w1 f34v.9.w11
+ZL	110	main	f99v	3	S	f34v	similar	word	10	0.333333	0.0439926	f102v2	0.0904562	     	okey chey f102v2.36.w7 f102v2.37.w3 f34v.7.w9 f34v.7.w3
+ZL	110	main	f99v	3	S	f34v	similar	tri	10	0.0	0.4998287	f101v	0.6375034	     	daiin oldaiin f101v.23.w10 f101v.23.w15 f34v.10.w1 f34v.9.w11
+ZL	110	main	f99v	3	S	f34v	similar	direct	10	0.444444	0.0	f101r	0.0027228	     	chear aiin f101r.1.w10 f101r.1.w12 f34v.10.w9 f34v.11.w4
+ZL	116	main	f100r	1	S	f96v	similar	rare	10	0.777778	0.0035034	f99r	0.015783	sheey cthey f100r.12.w8 f100r.13.w2 f96v.4.w2 f96v.5.w2	cheom daiin f99r.42.w10 f99r.43.w1 f96v.2.w8 f96v.3.w7
+ZL	116	main	f100r	1	S	f96v	similar	word	10	0.0	0.0129481	f102v2	0.0586438	sheey cthey f100r.12.w8 f100r.13.w2 f96v.4.w2 f96v.5.w2	daiin sor f102v2.35.w10 f102v2.36.w4 f96v.3.w7 f96v.3.w3
+ZL	116	main	f100r	1	S	f96v	similar	tri	10	0.222222	0.5824319	f102v1	0.708387	sheey cthey f100r.12.w8 f100r.13.w2 f96v.4.w2 f96v.5.w2	     
+ZL	116	main	f100r	1	S	f96v	similar	direct	10	0.888889	0.0035034	f99r	0.015783	sheey cthey f100r.12.w8 f100r.13.w2 f96v.4.w2 f96v.5.w2	cheom daiin f99r.42.w10 f99r.43.w1 f96v.2.w8 f96v.3.w7
+ZL	133	main	f100v	1	S	f13v	similar	rare	10	0.111111	0.0	f99r	0.0103847	     	ykol daiin f99r.18.w3 f99r.18.w7 f13v.8.w5 f13v.8.w2
+ZL	133	main	f100v	1	S	f13v	similar	word	10	0.111111	0.022211	f102v2	0.0635059	     	qoky daiin f102v2.35.w6 f102v2.35.w10 f13v.5.w1 f13v.5.w2
+ZL	133	main	f100v	1	S	f13v	similar	tri	10	0.111111	0.5082387	f101v	0.5665191	     	daiin chey f101v.25.w6 f101v.25.w8 f13v.5.w2 f13v.4.w4
+ZL	133	main	f100v	1	S	f13v	similar	direct	10	0.222222	0.0	f101r	0.0042817	     	qoky daiin f101r.8.w11 f101r.8.w12 f13v.5.w1 f13v.5.w2
+ZL	136	main	f100v	2	S	f90v2	similar	rare	10	0.888889	0.0218519	f101r	0.0236778	qokeol ykeeol f100v.15.w9 f100v.16.w1 f90v2.6.w5 f90v2.6.w8	shey qodar f101r.9.w15 f101r.9.w16 f90v2.6.w3 f90v2.5.w9
+ZL	136	main	f100v	2	S	f90v2	similar	word	10	0.888889	0.113463	f101r	0.1265406	qokeol ykeeol f100v.15.w9 f100v.16.w1 f90v2.6.w5 f90v2.6.w8	shey qodar f101r.9.w15 f101r.9.w16 f90v2.6.w3 f90v2.5.w9
+ZL	136	main	f100v	2	S	f90v2	similar	tri	10	0.111111	0.7028949	f102v1	0.8303475	qokeol ykeeol f100v.15.w9 f100v.16.w1 f90v2.6.w5 f90v2.6.w8	shey qokeey f102v1.20.w2 f102v1.20.w3 f90v2.6.w3 f90v2.6.w4
+ZL	136	main	f100v	2	S	f90v2	similar	direct	10	1.0	0.0218519	f100v	0.0218519	qokeol ykeeol f100v.15.w9 f100v.16.w1 f90v2.6.w5 f90v2.6.w8	qokeol ykeeol f100v.15.w9 f100v.16.w1 f90v2.6.w5 f90v2.6.w8
+ZL	150	main	f101r	2	S	f30v	similar	rare	10	0.0	0.0012144	f100v	0.0168774	chor daiin f101r.8.w3 f101r.8.w7 f30v.4.w3 f30v.4.w2	daiin chory f100v.22.w1 f100v.22.w3 f30v.2.w9 f30v.2.w5
+ZL	150	main	f101r	2	S	f30v	similar	word	10	1.0	0.0887387	f101r	0.0887387	chor daiin f101r.8.w3 f101r.8.w7 f30v.4.w3 f30v.4.w2	chor daiin f101r.8.w3 f101r.8.w7 f30v.4.w3 f30v.4.w2
+ZL	150	main	f101r	2	S	f30v	similar	tri	10	0.888889	0.7503248	f101v	0.7951097	chor daiin f101r.8.w3 f101r.8.w7 f30v.4.w3 f30v.4.w2	chor daiin f101v.25.w4 f101v.25.w6 f30v.4.w3 f30v.4.w2
+ZL	150	main	f101r	2	S	f30v	similar	direct	10	0.222222	0.0008674	f99v	0.0109094	chor daiin f101r.8.w3 f101r.8.w7 f30v.4.w3 f30v.4.w2	dain choty f99v.10.w10 f99v.11.w2 f30v.5.w1 f30v.5.w2
+ZL	150	main	f101r	2	S	f55v	similar	rare	10	0.444444	0.0010664	f102r1	0.0097044	aiin chey f101r.5.w19 f101r.5.w21 f55v.9.w7 f55v.9.w4	orain daiin f102r1.5.w5 f102r1.6.w1 f55v.11.w10 f55v.12.w1
+ZL	150	main	f101r	2	S	f55v	similar	word	10	1.0	0.1274132	f101r	0.1274132	aiin chey f101r.5.w19 f101r.5.w21 f55v.9.w7 f55v.9.w4	aiin chey f101r.5.w19 f101r.5.w21 f55v.9.w7 f55v.9.w4
+ZL	150	main	f101r	2	S	f55v	similar	tri	10	0.555556	0.5686094	f101v	0.673688	aiin chey f101r.5.w19 f101r.5.w21 f55v.9.w7 f55v.9.w4	     
+ZL	150	main	f101r	2	S	f55v	similar	direct	10	0.222222	0.0003225	f102r1	0.0097044	aiin chey f101r.5.w19 f101r.5.w21 f55v.9.w7 f55v.9.w4	orain daiin f102r1.5.w5 f102r1.6.w1 f55v.11.w10 f55v.12.w1
+ZL	155	main	f101r	3	S	f49r	similar	rare	10	0.777778	0.0127838	f102v2	0.0178571	sheor otol f101r.3.w17 f101r.3.w19 f49r.14.w4 f49r.14.w5	cheey qokeor f102v2.38.w2 f102v2.38.w4 f49r.7.w2 f49r.7.w1
+ZL	155	main	f101r	3	S	f49r	similar	word	10	1.0	0.150837	f101r	0.150837	sheor otol f101r.3.w17 f101r.3.w19 f49r.14.w4 f49r.14.w5	sheor otol f101r.3.w17 f101r.3.w19 f49r.14.w4 f49r.14.w5
+ZL	155	main	f101r	3	S	f49r	similar	tri	10	0.666667	0.7499726	f100r	0.804984	sheor otol f101r.3.w17 f101r.3.w19 f49r.14.w4 f49r.14.w5	cheol sheor f100r.24.w9 f100r.25.w1 f49r.18.w2 f49r.18.w1
+ZL	155	main	f101r	3	S	f49r	similar	direct	10	0.888889	0.0127838	f99r	0.0133929	sheor otol f101r.3.w17 f101r.3.w19 f49r.14.w4 f49r.14.w5	qokeor cheey f99r.18.w1 f99r.18.w4 f49r.7.w1 f49r.7.w2
+ZL	168	main	f101r	3	S	f4v	similar	rare	10	1.0	0.0173729	f101r	0.0173729	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2
+ZL	168	main	f101r	3	S	f4v	similar	word	10	1.0	0.1522549	f101r	0.1522549	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2
+ZL	168	main	f101r	3	S	f4v	similar	tri	10	0.666667	0.7352136	f101v	0.7727556	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	qodaiin daiin f101v.27.w17 f101v.27.w20 f4v.3.w6 f4v.3.w5
+ZL	168	main	f101r	3	S	f4v	similar	direct	10	0.888889	0.0092351	f102r2	0.0106349	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	sheo okeody f102r2.8.w7 f102r2.9.w3 f4v.10.w2 f4v.10.w3
+ZL	188	main	f101v	1	S	f37r	similar	rare	10	0.055556	0.0010783	f100v	0.0337547	daiin chey f101v.25.w6 f101v.25.w8 f37r.6.w6 f37r.7.w2	daiin chory f100v.22.w1 f100v.22.w3 f37r.1.w7 f37r.1.w6
+ZL	188	main	f101v	1	S	f37r	similar	word	10	0.777778	0.0658667	f101r	0.1087312	daiin chey f101v.25.w6 f101v.25.w8 f37r.6.w6 f37r.7.w2	kor daiin f101r.8.w6 f101r.8.w7 f37r.7.w3 f37r.7.w5
+ZL	188	main	f101v	1	S	f37r	similar	tri	10	1.0	0.6989939	f101v	0.6989939	daiin chey f101v.25.w6 f101v.25.w8 f37r.6.w6 f37r.7.w2	daiin chey f101v.25.w6 f101v.25.w8 f37r.6.w6 f37r.7.w2
+ZL	188	main	f101v	1	S	f37r	similar	direct	10	0.222222	0.0010783	f102v2	0.0207552	daiin chey f101v.25.w6 f101v.25.w8 f37r.6.w6 f37r.7.w2	chey kor f102v2.37.w3 f102v2.37.w4 f37r.7.w2 f37r.7.w3
+ZL	203	main	f102r1	3	S	f37v	strong	rare	10	0.277778	0.0034787	f101v	0.0676282	daiin dor f102r1.15.w3 f102r1.15.w7 f37v.8.w4 f37v.9.w1	chor choror f101v.19.w15 f101v.19.w17 f37v.12.w1 f37v.11.w2
+ZL	203	main	f102r1	3	S	f37v	strong	word	10	0.666667	0.0741683	f101r	0.1295266	daiin dor f102r1.15.w3 f102r1.15.w7 f37v.8.w4 f37v.9.w1	soiin daiin f101r.9.w17 f101r.9.w20 f37v.10.w1 f37v.9.w5
+ZL	203	main	f102r1	3	S	f37v	strong	tri	10	0.888889	0.6431137	f101v	0.6973047	daiin dor f102r1.15.w3 f102r1.15.w7 f37v.8.w4 f37v.9.w1	chor choror f101v.19.w15 f101v.19.w17 f37v.12.w1 f37v.11.w2
+ZL	203	main	f102r1	3	S	f37v	strong	direct	10	0.388889	0.0034787	f99r	0.0145386	daiin dor f102r1.15.w3 f102r1.15.w7 f37v.8.w4 f37v.9.w1	ykol daiin f99r.18.w3 f99r.18.w7 f37v.20.w3 f37v.20.w4
+ZL	204	main	f102r1	3	S	f1v	strong	rare	10	0.555556	0.0048783	f102r2	0.0156371	dol dal f102r1.10.w6 f102r1.10.w8 f1v.4.w1 f1v.3.w8	chol choky f102r2.5.w7 f102r2.5.w8 f1v.6.w2 f1v.6.w1
+ZL	204	main	f102r1	3	S	f1v	strong	word	10	0.0	0.0471498	f102r2	0.1368911	dol dal f102r1.10.w6 f102r1.10.w8 f1v.4.w1 f1v.3.w8	chol choky f102r2.5.w7 f102r2.5.w8 f1v.6.w2 f1v.6.w1
+ZL	204	main	f102r1	3	S	f1v	strong	tri	10	0.444444	0.642941	f100r	0.73885	dol dal f102r1.10.w6 f102r1.10.w8 f1v.4.w1 f1v.3.w8	daiin shor f100r.13.w7 f100r.14.w1 f1v.8.w10 f1v.9.w1
+ZL	204	main	f102r1	3	S	f1v	strong	direct	10	0.444444	0.0041371	f100v	0.0095481	dol dal f102r1.10.w6 f102r1.10.w8 f1v.4.w1 f1v.3.w8	okol chol f100v.17.w4 f100v.17.w5 f1v.9.w2 f1v.9.w3
+ZL	205	main	f102r2	1	S	f47v	strong	rare	10	0.333333	0.0060824	f102v1	0.0418774	ody chody f102r2.19.w10 f102r2.19.w12 f47v.5.w4 f47v.6.w1	pchodaiin daiin f102v1.12.w10 f102v1.13.w3 f47v.7.w1 f47v.8.w1
+ZL	205	main	f102r2	1	S	f47v	strong	word	10	0.111111	0.0418358	f101r	0.1087506	ody chody f102r2.19.w10 f102r2.19.w12 f47v.5.w4 f47v.6.w1	dor oteol f101r.5.w12 f101r.5.w17 f47v.3.w4 f47v.3.w3
+ZL	205	main	f102r2	1	S	f47v	strong	tri	10	0.222222	0.5523102	f100v	0.7227068	ody chody f102r2.19.w10 f102r2.19.w12 f47v.5.w4 f47v.6.w1	daiin cheky f100v.22.w1 f100v.22.w2 f47v.12.w8 f47v.12.w6
+ZL	205	main	f102r2	1	S	f47v	strong	direct	10	0.666667	0.0060824	f102v1	0.0418774	ody chody f102r2.19.w10 f102r2.19.w12 f47v.5.w4 f47v.6.w1	pchodaiin daiin f102v1.12.w10 f102v1.13.w3 f47v.7.w1 f47v.8.w1
+ZL	206	main	f102r2	1	S	f32v	strong	rare	10	0.444444	0.0017393	f99r	0.018544	daiin dor f102r2.6.w1 f102r2.6.w5 f32v.4.w10 f32v.4.w4	chr chor f99r.17.w2 f99r.17.w8 f32v.4.w2 f32v.4.w3
+ZL	206	main	f102r2	1	S	f32v	strong	word	10	0.555556	0.0976798	f101r	0.1692247	daiin dor f102r2.6.w1 f102r2.6.w5 f32v.4.w10 f32v.4.w4	daiin shy f101r.4.w10 f101r.4.w11 f32v.5.w2 f32v.5.w3
+ZL	206	main	f102r2	1	S	f32v	strong	tri	10	0.111111	0.4907301	f101v	0.6926507	daiin dor f102r2.6.w1 f102r2.6.w5 f32v.4.w10 f32v.4.w4	chor daiin f101v.25.w4 f101v.25.w6 f32v.10.w3 f32v.10.w5
+ZL	206	main	f102r2	1	S	f32v	strong	direct	10	0.444444	0.0015812	f99r	0.018544	daiin dor f102r2.6.w1 f102r2.6.w5 f32v.4.w10 f32v.4.w4	chr chor f99r.17.w2 f99r.17.w8 f32v.4.w2 f32v.4.w3
+ZL	209	main	f102r2	2	S	f53r	similar	rare	10	0.277778	0.0	f101r	0.02886	     	odor chees f101r.10.w5 f101r.10.w7 f53r.6.w4 f53r.6.w8
+ZL	209	main	f102r2	2	S	f53r	similar	word	10	0.777778	0.0423521	f101r	0.0532319	     	odor chees f101r.10.w5 f101r.10.w7 f53r.6.w4 f53r.6.w8
+ZL	209	main	f102r2	2	S	f53r	similar	tri	10	0.333333	0.5092865	f100r	0.6038081	     	     
+ZL	209	main	f102r2	2	S	f53r	similar	direct	10	0.388889	0.0	f101r	0.02886	     	odor chees f101r.10.w5 f101r.10.w7 f53r.6.w4 f53r.6.w8
+ZL	212	main	f102r2	3	S	f18v	strong	rare	10	1.0	0.0060085	f102r2	0.0060085	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5
+ZL	212	main	f102r2	3	S	f18v	strong	word	10	0.222222	0.0365033	f99v	0.0653161	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	qokol daiin f99v.37.w3 f99v.37.w5 f18v.7.w4 f18v.7.w5
+ZL	212	main	f102r2	3	S	f18v	strong	tri	10	0.666667	0.4461477	f102r1	0.4920957	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	qokol daiin f102r1.5.w9 f102r1.6.w1 f18v.7.w4 f18v.7.w5
+ZL	212	main	f102r2	3	S	f18v	strong	direct	10	1.0	0.0060085	f102r2	0.0060085	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5
+ZL	213	main	f102r2	3	S	f23r	strong	rare	10	0.444444	0.0030162	f101r	0.0184347	qokol okol f102r2.3.w4 f102r2.4.w4 f23r.9.w4 f23r.9.w1	daiin okchol f101r.9.w20 f101r.9.w23 f23r.2.w9 f23r.2.w11
+ZL	213	main	f102r2	3	S	f23r	strong	word	10	0.111111	0.0547528	f101r	0.1384328	qokol okol f102r2.3.w4 f102r2.4.w4 f23r.9.w4 f23r.9.w1	daiin okchol f101r.9.w20 f101r.9.w23 f23r.2.w9 f23r.2.w11
+ZL	213	main	f102r2	3	S	f23r	strong	tri	10	0.222222	0.5139089	f102r1	0.6830388	qokol okol f102r2.3.w4 f102r2.4.w4 f23r.9.w4 f23r.9.w1	dain daiin f102r1.5.w10 f102r1.6.w1 f23r.2.w6 f23r.2.w4
+ZL	213	main	f102r2	3	S	f23r	strong	direct	10	0.222222	0.0015021	f101r	0.0184347	qokol okol f102r2.3.w4 f102r2.4.w4 f23r.9.w4 f23r.9.w1	daiin okchol f101r.9.w20 f101r.9.w23 f23r.2.w9 f23r.2.w11
+ZL	225	main	f102v2	2	S	f36r	similar	rare	10	0.111111	0.0	f102v1	0.0071559	     	dair soiin f102v1.19.w2 f102v1.20.w1 f36r.1.w8 f36r.1.w4
+ZL	225	main	f102v2	2	S	f36r	similar	word	10	0.222222	0.0457628	f101r	0.080789	     	daiin dar f101r.9.w20 f101r.9.w22 f36r.5.w1 f36r.4.w9
+ZL	225	main	f102v2	2	S	f36r	similar	tri	10	0.0	0.3890274	f101v	0.6628603	     	     
+ZL	225	main	f102v2	2	S	f36r	similar	direct	10	0.111111	0.0	f100v	0.001341	     	dair chol f100v.15.w3 f100v.15.w7 f36r.1.w8 f36r.2.w7
+ZL	240	main	f102v1	2	S	f19r	strong	rare	10	0.0	0.001012	f101r	0.0094159	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	dor chol f101r.5.w12 f101r.5.w13 f19r.3.w5 f19r.3.w4
+ZL	240	main	f102v1	2	S	f19r	strong	word	10	0.333333	0.0498447	f101r	0.1200066	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	dor chol f101r.5.w12 f101r.5.w13 f19r.3.w5 f19r.3.w4
+ZL	240	main	f102v1	2	S	f19r	strong	tri	10	0.666667	0.5203087	f101v	0.6029858	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	chor daiin f101v.25.w4 f101v.25.w6 f19r.12.w2 f19r.12.w3
+ZL	240	main	f102v1	2	S	f19r	strong	direct	10	0.0	0.000759	f102r2	0.0047183	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	dor chckhy f102r2.6.w5 f102r2.6.w6 f19r.3.w5 f19r.4.w3
+ZL	8	extra	f88r	2	O	f15v	similar	rare	5	1.0	0.0178735	f88r	0.0178735	qokor daiin f88r.8.w6 f88r.8.w7 f15v.3.w3 f15v.3.w2	qokor daiin f88r.8.w6 f88r.8.w7 f15v.3.w3 f15v.3.w2
+ZL	8	extra	f88r	2	O	f15v	similar	word	5	0.5	0.1313209	f89v2	0.1492348	qokor daiin f88r.8.w6 f88r.8.w7 f15v.3.w3 f15v.3.w2	daiin okeor f89v2.19.w8 f89v2.19.w10 f15v.3.w2 f15v.3.w4
+ZL	8	extra	f88r	2	O	f15v	similar	tri	5	0.75	0.6641061	f89v2	0.6878621	qokor daiin f88r.8.w6 f88r.8.w7 f15v.3.w3 f15v.3.w2	daiin okeor f89v2.19.w8 f89v2.19.w10 f15v.3.w2 f15v.3.w4
+ZL	8	extra	f88r	2	O	f15v	similar	direct	5	0.5	0.0017	f89v2	0.0159411	qokor daiin f88r.8.w6 f88r.8.w7 f15v.3.w3 f15v.3.w2	daiin okeor f89v2.19.w8 f89v2.19.w10 f15v.3.w2 f15v.3.w4
+ZL	40	extra	f89r2	3	O	f87r	similar	rare	5	1.0	0.1127137	f89r2	0.1127137	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w9	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w9
+ZL	40	extra	f89r2	3	O	f87r	similar	word	5	1.0	0.1314353	f89r2	0.1314353	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w9	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w9
+ZL	40	extra	f89r2	3	O	f87r	similar	tri	5	0.25	0.7685673	f88v	0.8282672	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w9	chor oteody f88v.17.w3 f88v.17.w4 f87r.8.w3 f87r.9.w3
+ZL	40	extra	f89r2	3	O	f87r	similar	direct	5	0.5	0.0055298	f88r	0.0212438	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w9	dal chetchy f88r.29.w9 f88r.30.w6 f87r.11.w2 f87r.12.w2
+ZL	113	extra	f99v	3	S	f55r	similar	rare	10	0.888889	0.0086966	f101r	0.0260624	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	oiiin daiin f101r.2.w23 f101r.2.w25 f55r.12.w4 f55r.12.w5
+ZL	113	extra	f99v	3	S	f55r	similar	word	10	0.777778	0.0989208	f101r	0.146273	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	oiiin daiin f101r.2.w23 f101r.2.w25 f55r.12.w4 f55r.12.w5
+ZL	113	extra	f99v	3	S	f55r	similar	tri	10	0.666667	0.6094247	f101v	0.6808366	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	dar dain f101v.20.w26 f101v.21.w3 f55r.9.w3 f55r.9.w1
+ZL	113	extra	f99v	3	S	f55r	similar	direct	10	0.888889	0.0034787	f101r	0.0260624	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	oiiin daiin f101r.2.w23 f101r.2.w25 f55r.12.w4 f55r.12.w5
+ZL	217	extra	f102v2	1	S	f53r	similar	rare	10	0.777778	0.0031388	f101r	0.02886	dar chos f102v2.38.w1 f102v2.38.w6 f53r.8.w2 f53r.7.w6	odor chees f101r.10.w5 f101r.10.w7 f53r.6.w4 f53r.6.w8
+ZL	217	extra	f102v2	1	S	f53r	similar	word	10	0.888889	0.0515931	f101r	0.0532319	dar chos f102v2.38.w1 f102v2.38.w6 f53r.8.w2 f53r.7.w6	odor chees f101r.10.w5 f101r.10.w7 f53r.6.w4 f53r.6.w8
+ZL	217	extra	f102v2	1	S	f53r	similar	tri	10	0.0	0.4290071	f100r	0.6038081	dar chos f102v2.38.w1 f102v2.38.w6 f53r.8.w2 f53r.7.w6	     
+ZL	217	extra	f102v2	1	S	f53r	similar	direct	10	0.388889	0.0	f101r	0.02886	dar chos f102v2.38.w1 f102v2.38.w6 f53r.8.w2 f53r.7.w6	odor chees f101r.10.w5 f101r.10.w7 f53r.6.w4 f53r.6.w8
+ZL	110	extra	f99v	3	S	f90v1	similar	rare	10	1.0	0.0455695	f99v	0.0455695	daiin shokol f99v.37.w5 f99v.38.w6 f90v1.8.w1 f90v1.7.w4	daiin shokol f99v.37.w5 f99v.38.w6 f90v1.8.w1 f90v1.7.w4
+ZL	110	extra	f99v	3	S	f90v1	similar	word	10	0.666667	0.1102866	f101r	0.1519616	daiin shokol f99v.37.w5 f99v.38.w6 f90v1.8.w1 f90v1.7.w4	cthey keey f101r.2.w4 f101r.2.w8 f90v1.5.w4 f90v1.5.w2
+ZL	110	extra	f99v	3	S	f90v1	similar	tri	10	0.0	0.7088864	f101v	0.8871819	daiin shokol f99v.37.w5 f99v.38.w6 f90v1.8.w1 f90v1.7.w4	daiin qockhy f101v.23.w8 f101v.23.w9 f90v1.3.w1 f90v1.3.w4
+ZL	110	extra	f99v	3	S	f90v1	similar	direct	10	0.555556	0.0077126	f102r1	0.0145009	daiin shokol f99v.37.w5 f99v.38.w6 f90v1.8.w1 f90v1.7.w4	daiin ykeeol f102r1.6.w1 f102r1.6.w2 f90v1.3.w1 f90v1.2.w7
+ZL	94	extra	f99r	5	S	f17v	similar	rare	10	0.555556	0.0148955	f100r	0.1060606	chey ctheey f99r.42.w6 f99r.42.w8 f17v.22.w3 f17v.22.w6	choldaiin ycheol f100r.22.w2 f100r.22.w4 f17v.8.w5 f17v.9.w1
+ZL	94	extra	f99r	5	S	f17v	similar	word	10	0.555556	0.1530951	f101r	0.2623931	chey ctheey f99r.42.w6 f99r.42.w8 f17v.22.w3 f17v.22.w6	okeol okeeol f101r.5.w24 f101r.6.w1 f17v.14.w5 f17v.14.w3
+ZL	94	extra	f99r	5	S	f17v	similar	tri	10	0.555556	0.8128059	f101r	0.8810002	chey ctheey f99r.42.w6 f99r.42.w8 f17v.22.w3 f17v.22.w6	okeol okeeol f101r.5.w24 f101r.6.w1 f17v.14.w5 f17v.14.w3
+ZL	94	extra	f99r	5	S	f17v	similar	direct	10	0.555556	0.0148955	f100r	0.1060606	chey ctheey f99r.42.w6 f99r.42.w8 f17v.22.w3 f17v.22.w6	choldaiin ycheol f100r.22.w2 f100r.22.w4 f17v.8.w5 f17v.9.w1
+IT	11	main	f88r	3	O	f90r2	similar	rare	5	0.5	0.0149038	f89r2	0.0252472	qokor daiin f88r.8.w6 f88r.8.w7 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w15 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+IT	11	main	f88r	3	O	f90r2	similar	word	5	0.5	0.0908536	f89r2	0.1854076	qokor daiin f88r.8.w6 f88r.8.w7 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w15 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+IT	11	main	f88r	3	O	f90r2	similar	tri	5	0.0	0.695137	f89r2	0.8061892	qokor daiin f88r.8.w6 f88r.8.w7 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w15 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+IT	11	main	f88r	3	O	f90r2	similar	direct	5	0.75	0.0099358	f89r2	0.0210393	qokor daiin f88r.8.w6 f88r.8.w7 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w15 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+IT	22	main	f88v	3	O	f94v	similar	rare	5	0.25	0.001388	f89r2	0.0061126	qoky daiin f88v.23.w3 f88v.23.w5 f94v.11.w7 f94v.12.w1	daiin oky f89r2.8.w12 f89r2.8.w13 f94v.12.w1 f94v.11.w10
+IT	22	main	f88v	3	O	f94v	similar	word	5	0.5	0.0498519	f89r2	0.0866659	qoky daiin f88v.23.w3 f88v.23.w5 f94v.11.w7 f94v.12.w1	daiin oky f89r2.8.w12 f89r2.8.w13 f94v.12.w1 f94v.11.w10
+IT	22	main	f88v	3	O	f94v	similar	tri	5	1.0	0.690249	f88v	0.690249	qoky daiin f88v.23.w3 f88v.23.w5 f94v.11.w7 f94v.12.w1	qoky daiin f88v.23.w3 f88v.23.w5 f94v.11.w7 f94v.12.w1
+IT	22	main	f88v	3	O	f94v	similar	direct	5	0.75	0.001388	f89v2	0.0029285	qoky daiin f88v.23.w3 f88v.23.w5 f94v.11.w7 f94v.12.w1	dar okal f89v2.16.w8 f89v2.16.w9 f94v.1.w6 f94v.1.w5
+IT	25	main	f89r1	1	O	f57r	similar	rare	5	0.5	0.007711	f88v	0.0118674	air cheody f89r1.20.w4 f89r1.20.w5 f57r.2.w2 f57r.1.w9	cheody qokeody f88v.16.w7 f88v.16.w8 f57r.3.w6 f57r.3.w3
+IT	25	main	f89r1	1	O	f57r	similar	word	5	1.0	0.1396011	f89r1	0.1396011	air cheody f89r1.20.w4 f89r1.20.w5 f57r.2.w2 f57r.1.w9	air cheody f89r1.20.w4 f89r1.20.w5 f57r.2.w2 f57r.1.w9
+IT	25	main	f89r1	1	O	f57r	similar	tri	5	0.75	0.734051	f88v	0.8206758	air cheody f89r1.20.w4 f89r1.20.w5 f57r.2.w2 f57r.1.w9	cheody qokeody f88v.16.w7 f88v.16.w8 f57r.3.w6 f57r.3.w3
+IT	25	main	f89r1	1	O	f57r	similar	direct	5	0.25	0.0032008	f88v	0.0079116	air cheody f89r1.20.w4 f89r1.20.w5 f57r.2.w2 f57r.1.w9	cheody qokeody f88v.16.w7 f88v.16.w8 f57r.3.w6 f57r.3.w3
+IT	28	main	f89r1	2	O	f30r	similar	rare	5	0.25	0.004082	f89r2	0.0209877	daiin chodaiin f89r1.23.w5 f89r1.23.w6 f30r.12.w4 f30r.13.w1	saiin doiin f89r2.24.w13 f89r2.25.w1 f30r.3.w5 f30r.3.w4
+IT	28	main	f89r1	2	O	f30r	similar	word	5	0.25	0.0537457	f89r2	0.1071357	daiin chodaiin f89r1.23.w5 f89r1.23.w6 f30r.12.w4 f30r.13.w1	saiin doiin f89r2.24.w13 f89r2.25.w1 f30r.3.w5 f30r.3.w4
+IT	28	main	f89r1	2	O	f30r	similar	tri	5	0.25	0.7155551	f89r2	0.7721737	daiin chodaiin f89r1.23.w5 f89r1.23.w6 f30r.12.w4 f30r.13.w1	saiin doiin f89r2.24.w13 f89r2.25.w1 f30r.3.w5 f30r.3.w4
+IT	28	main	f89r1	2	O	f30r	similar	direct	5	0.25	0.004082	f89r2	0.0107787	daiin chodaiin f89r1.23.w5 f89r1.23.w6 f30r.12.w4 f30r.13.w1	saiin doiin f89r2.24.w13 f89r2.25.w1 f30r.3.w5 f30r.3.w4
+IT	31	main	f89r1	3	O	f33r	similar	rare	5	0.5	0.0049427	f89r2	0.016377	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos aiin f89r2.7.w1 f89r2.7.w2 f33r.7.w2 f33r.7.w3
+IT	31	main	f89r1	3	O	f33r	similar	word	5	0.25	0.055202	f89v2	0.1152126	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos dar f89v2.18.w5 f89v2.18.w7 f33r.7.w2 f33r.7.w1
+IT	31	main	f89r1	3	O	f33r	similar	tri	5	0.75	0.6980519	f89v2	0.7420395	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos dar f89v2.18.w5 f89v2.18.w7 f33r.7.w2 f33r.7.w1
+IT	31	main	f89r1	3	O	f33r	similar	direct	5	0.0	0.0003687	f89r2	0.016377	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos aiin f89r2.7.w1 f89r2.7.w2 f33r.7.w2 f33r.7.w3
+IT	35	main	f89r2	1	O	f35v	similar	rare	5	1.0	0.0131636	f89r2	0.0131636	daiin ykeol f89r2.23.w9 f89r2.23.w14 f35v.19.w4 f35v.19.w2	daiin ykeol f89r2.23.w9 f89r2.23.w14 f35v.19.w4 f35v.19.w2
+IT	35	main	f89r2	1	O	f35v	similar	word	5	1.0	0.1627609	f89r2	0.1627609	daiin ykeol f89r2.23.w9 f89r2.23.w14 f35v.19.w4 f35v.19.w2	daiin ykeol f89r2.23.w9 f89r2.23.w14 f35v.19.w4 f35v.19.w2
+IT	35	main	f89r2	1	O	f35v	similar	tri	5	0.5	0.7229517	f89v2	0.7604488	daiin ykeol f89r2.23.w9 f89r2.23.w14 f35v.19.w4 f35v.19.w2	okeey daiin f89v2.9.w2 f89v2.9.w4 f35v.16.w2 f35v.16.w3
+IT	35	main	f89r2	1	O	f35v	similar	direct	5	1.0	0.0092145	f89r2	0.0092145	daiin ykeol f89r2.23.w9 f89r2.23.w14 f35v.19.w4 f35v.19.w2	daiin ykeol f89r2.23.w9 f89r2.23.w14 f35v.19.w4 f35v.19.w2
+IT	50	main	f89v2	1	O	f10v	similar	rare	5	0.75	0.0052052	f89r1	0.008164	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	daiin chodaiin f89r1.23.w5 f89r1.23.w6 f10v.2.w9 f10v.2.w7
+IT	50	main	f89v2	1	O	f10v	similar	word	5	0.0	0.0744636	f89r2	0.1427953	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	cheky chol f89r2.13.w9 f89r2.13.w12 f10v.7.w4 f10v.7.w3
+IT	50	main	f89v2	1	O	f10v	similar	tri	5	1.0	0.7864272	f89v2	0.7864272	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9
+IT	50	main	f89v2	1	O	f10v	similar	direct	5	1.0	0.0052052	f89v2	0.0052052	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9
+IT	54	main	f89v2	1	O	f48v	strong	rare	5	0.0	0.0022953	f89r2	0.0161867	okar dain f89v2.8.w11 f89v2.8.w12 f48v.6.w3 f48v.5.w8	chey oldy f89r2.22.w10 f89r2.22.w11 f48v.8.w8 f48v.8.w6
+IT	54	main	f89v2	1	O	f48v	strong	word	5	0.75	0.0612664	f89r2	0.074801	okar dain f89v2.8.w11 f89v2.8.w12 f48v.6.w3 f48v.5.w8	chey oldy f89r2.22.w10 f89r2.22.w11 f48v.8.w8 f48v.8.w6
+IT	54	main	f89v2	1	O	f48v	strong	tri	5	0.25	0.4886911	f88v	0.6053105	okar dain f89v2.8.w11 f89v2.8.w12 f48v.6.w3 f48v.5.w8	aiin chody f88v.9.w4 f88v.9.w5 f48v.3.w10 f48v.3.w6
+IT	54	main	f89v2	1	O	f48v	strong	direct	5	0.25	0.0	f89r1	0.0074405	okar dain f89v2.8.w11 f89v2.8.w12 f48v.6.w3 f48v.5.w8	daly air f89r1.19.w10 f89r1.20.w4 f48v.3.w8 f48v.3.w12
+IT	56	main	f89v2	2	O	f24r	similar	rare	5	0.75	0.00626	f89r2	0.010422	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	daiin qokeol f89r2.24.w9 f89r2.24.w10 f24r.8.w5 f24r.8.w6
+IT	56	main	f89v2	2	O	f24r	similar	word	5	0.25	0.1177077	f89r2	0.1817322	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	daiin qokeol f89r2.24.w9 f89r2.24.w10 f24r.8.w5 f24r.8.w6
+IT	56	main	f89v2	2	O	f24r	similar	tri	5	0.75	0.7531902	f88r	0.7804313	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	cheol chol f88r.28.w2 f88r.28.w3 f24r.18.w2 f24r.18.w3
+IT	56	main	f89v2	2	O	f24r	similar	direct	5	0.75	0.00626	f89r2	0.010422	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	daiin qokeol f89r2.24.w9 f89r2.24.w10 f24r.8.w5 f24r.8.w6
+IT	61	main	f89v2	3	O	f48r	strong	rare	5	0.75	0.0040821	f89r2	0.0075579	otaiin dain f89v2.8.w10 f89v2.8.w12 f48r.4.w3 f48r.4.w2	qokeol okey f89r2.14.w9 f89r2.14.w10 f48r.7.w2 f48r.6.w9
+IT	61	main	f89v2	3	O	f48r	strong	word	5	0.0	0.0343766	f89r1	0.0651221	otaiin dain f89v2.8.w10 f89v2.8.w12 f48r.4.w3 f48r.4.w2	chol aiin f89r1.16.w9 f89r1.16.w11 f48r.5.w8 f48r.5.w10
+IT	61	main	f89v2	3	O	f48r	strong	tri	5	0.25	0.6949235	f88v	0.7850235	otaiin dain f89v2.8.w10 f89v2.8.w12 f48r.4.w3 f48r.4.w2	olaiin daiin f88v.19.w5 f88v.20.w2 f48r.1.w9 f48r.2.w1
+IT	61	main	f89v2	3	O	f48r	strong	direct	5	0.0	0.0	f88v	0.0030615	otaiin dain f89v2.8.w10 f89v2.8.w12 f48r.4.w3 f48r.4.w2	olaiin daiin f88v.19.w5 f88v.20.w2 f48r.1.w9 f48r.2.w1
+IT	80	main	f99r	3	S	f51r	similar	rare	10	0.777778	0.010771	f102v1	0.0151803	kol ckhol f99r.16.w9 f99r.16.w10 f51r.12.w3 f51r.13.w2	qockhey ckhey f102v1.23.w5 f102v1.24.w2 f51r.5.w4 f51r.5.w3
+IT	80	main	f99r	3	S	f51r	similar	word	10	1.0	0.1428196	f99r	0.1428196	kol ckhol f99r.16.w9 f99r.16.w10 f51r.12.w3 f51r.13.w2	kol ckhol f99r.16.w9 f99r.16.w10 f51r.12.w3 f51r.13.w2
+IT	80	main	f99r	3	S	f51r	similar	tri	10	0.666667	0.7122135	f102v1	0.8054732	kol ckhol f99r.16.w9 f99r.16.w10 f51r.12.w3 f51r.13.w2	qockhey ckhey f102v1.23.w5 f102v1.24.w2 f51r.5.w4 f51r.5.w3
+IT	80	main	f99r	3	S	f51r	similar	direct	10	0.888889	0.010771	f102r2	0.0139889	kol ckhol f99r.16.w9 f99r.16.w10 f51r.12.w3 f51r.13.w2	ckhey qokey f102r2.17.w4 f102r2.17.w5 f51r.8.w3 f51r.8.w5
+IT	94	main	f99r	5	S	f96v	similar	rare	10	0.777778	0.0122888	f102v2	0.0211397	ckhey chor f99r.41.w5 f99r.41.w7 f96v.10.w4 f96v.10.w3	aiin ctheor f102v2.33.w11 f102v2.34.w7 f96v.9.w4 f96v.10.w1
+IT	94	main	f99r	5	S	f96v	similar	word	10	0.555556	0.0664492	f102v2	0.0811007	ckhey chor f99r.41.w5 f99r.41.w7 f96v.10.w4 f96v.10.w3	aiin ctheor f102v2.33.w11 f102v2.34.w7 f96v.9.w4 f96v.10.w1
+IT	94	main	f99r	5	S	f96v	similar	tri	10	0.333333	0.6281637	f102v1	0.7527851	ckhey chor f99r.41.w5 f99r.41.w7 f96v.10.w4 f96v.10.w3	ckheol cheor f102v1.8.w4 f102v1.8.w7 f96v.8.w2 f96v.9.w3
+IT	94	main	f99r	5	S	f96v	similar	direct	10	0.666667	0.0038566	f102v2	0.0211397	ckhey chor f99r.41.w5 f99r.41.w7 f96v.10.w4 f96v.10.w3	aiin ctheor f102v2.33.w11 f102v2.34.w7 f96v.9.w4 f96v.10.w1
+IT	95	main	f99v	1	S	f44r	similar	rare	10	0.666667	0.007971	f99r	0.018522	otol daiin f99v.12.w4 f99v.12.w5 f44r.3.w4 f44r.3.w5	chol ykol f99r.18.w2 f99r.18.w3 f44r.10.w7 f44r.10.w4
+IT	95	main	f99v	1	S	f44r	similar	word	10	0.555556	0.0420689	f101r	0.0650059	otol daiin f99v.12.w4 f99v.12.w5 f44r.3.w4 f44r.3.w5	daiin shy f101r.4.w10 f101r.4.w11 f44r.5.w8 f44r.6.w3
+IT	95	main	f99v	1	S	f44r	similar	tri	10	0.0	0.5001587	f100r	0.6100643	otol daiin f99v.12.w4 f99v.12.w5 f44r.3.w4 f44r.3.w5	daiin qoteey f100r.13.w8 f100r.14.w3 f44r.5.w8 f44r.5.w3
+IT	95	main	f99v	1	S	f44r	similar	direct	10	0.888889	0.007971	f102v2	0.0110582	otol daiin f99v.12.w4 f99v.12.w5 f44r.3.w4 f44r.3.w5	chol qockhy f102v2.22.w6 f102v2.22.w8 f44r.10.w7 f44r.11.w2
+IT	110	main	f99v	3	S	f34v	similar	rare	10	0.333333	0.0	f102r2	0.0253064	     	aiin oldam f102r2.2.w6 f102r2.3.w6 f34v.2.w10 f34v.2.w11
+IT	110	main	f99v	3	S	f34v	similar	word	10	0.444444	0.0348733	f102v2	0.068347	     	chey okey f102v2.36.w5 f102v2.36.w6 f34v.7.w3 f34v.7.w9
+IT	110	main	f99v	3	S	f34v	similar	tri	10	0.0	0.4793717	f101v	0.6336533	     	daiin oldaiin f101v.23.w10 f101v.23.w16 f34v.10.w1 f34v.9.w11
+IT	110	main	f99v	3	S	f34v	similar	direct	10	0.388889	0.0	f102r2	0.0253064	     	aiin oldam f102r2.2.w6 f102r2.3.w6 f34v.2.w10 f34v.2.w11
+IT	116	main	f100r	1	S	f96v	similar	rare	10	0.333333	0.0031258	f102v2	0.0211397	sheey cthey f100r.12.w8 f100r.13.w2 f96v.4.w2 f96v.5.w2	aiin ctheor f102v2.33.w11 f102v2.34.w7 f96v.9.w4 f96v.10.w1
+IT	116	main	f100r	1	S	f96v	similar	word	10	0.0	0.0236568	f102v2	0.0811007	sheey cthey f100r.12.w8 f100r.13.w2 f96v.4.w2 f96v.5.w2	aiin ctheor f102v2.33.w11 f102v2.34.w7 f96v.9.w4 f96v.10.w1
+IT	116	main	f100r	1	S	f96v	similar	tri	10	0.444444	0.6308045	f102v1	0.7527851	sheey cthey f100r.12.w8 f100r.13.w2 f96v.4.w2 f96v.5.w2	ckheol cheor f102v1.8.w4 f102v1.8.w7 f96v.8.w2 f96v.9.w3
+IT	116	main	f100r	1	S	f96v	similar	direct	10	0.555556	0.0031258	f102v2	0.0211397	sheey cthey f100r.12.w8 f100r.13.w2 f96v.4.w2 f96v.5.w2	aiin ctheor f102v2.33.w11 f102v2.34.w7 f96v.9.w4 f96v.10.w1
+IT	133	main	f100v	1	S	f13v	similar	rare	10	0.166667	0.0	f99r	0.0164014	     	ols chey f99r.43.w11 f99r.44.w3 f13v.4.w1 f13v.4.w2
+IT	133	main	f100v	1	S	f13v	similar	word	10	0.0	0.0167736	f101r	0.0635851	     	oaiin daiin f101r.7.w2 f101r.7.w4 f13v.4.w4 f13v.5.w2
+IT	133	main	f100v	1	S	f13v	similar	tri	10	0.222222	0.5104707	f101v	0.5923339	     	oaiin daiin f101v.23.w1 f101v.23.w4 f13v.4.w4 f13v.5.w2
+IT	133	main	f100v	1	S	f13v	similar	direct	10	0.166667	0.0	f99r	0.0164014	     	ols chey f99r.43.w11 f99r.44.w3 f13v.4.w1 f13v.4.w2
+IT	136	main	f100v	2	S	f90v2	similar	rare	10	0.888889	0.0221034	f101r	0.0259294	qokeol ykeeol f100v.15.w9 f100v.16.w1 f90v2.6.w5 f90v2.6.w8	shey qodar f101r.9.w14 f101r.9.w15 f90v2.6.w3 f90v2.5.w9
+IT	136	main	f100v	2	S	f90v2	similar	word	10	0.555556	0.0924003	f102v2	0.1250916	qokeol ykeeol f100v.15.w9 f100v.16.w1 f90v2.6.w5 f90v2.6.w8	sal sheol f102v2.34.w9 f102v2.35.w2 f90v2.6.w1 f90v2.6.w2
+IT	136	main	f100v	2	S	f90v2	similar	tri	10	0.111111	0.6978369	f101r	0.8235919	qokeol ykeeol f100v.15.w9 f100v.16.w1 f90v2.6.w5 f90v2.6.w8	shey qodar f101r.9.w14 f101r.9.w15 f90v2.6.w3 f90v2.5.w9
+IT	136	main	f100v	2	S	f90v2	similar	direct	10	1.0	0.0221034	f100v	0.0221034	qokeol ykeeol f100v.15.w9 f100v.16.w1 f90v2.6.w5 f90v2.6.w8	qokeol ykeeol f100v.15.w9 f100v.16.w1 f90v2.6.w5 f90v2.6.w8
+IT	150	main	f101r	2	S	f30v	similar	rare	10	0.111111	0.0018296	f100v	0.0168727	cheol chor f101r.7.w19 f101r.8.w3 f30v.9.w4 f30v.9.w2	daiin chory f100v.22.w1 f100v.22.w3 f30v.2.w9 f30v.2.w5
+IT	150	main	f101r	2	S	f30v	similar	word	10	1.0	0.0966168	f101r	0.0966168	cheol chor f101r.7.w19 f101r.8.w3 f30v.9.w4 f30v.9.w2	cheol chor f101r.7.w19 f101r.8.w3 f30v.9.w4 f30v.9.w2
+IT	150	main	f101r	2	S	f30v	similar	tri	10	0.888889	0.7551067	f101v	0.7886851	cheol chor f101r.7.w19 f101r.8.w3 f30v.9.w4 f30v.9.w2	cheol sol f101v.26.w19 f101v.27.w1 f30v.9.w4 f30v.11.w1
+IT	150	main	f101r	2	S	f30v	similar	direct	10	0.333333	0.0008349	f99r	0.0092033	cheol chor f101r.7.w19 f101r.8.w3 f30v.9.w4 f30v.9.w2	chory daiin f99r.17.w10 f99r.18.w7 f30v.2.w5 f30v.2.w9
+IT	150	main	f101r	2	S	f55v	similar	rare	10	0.333333	0.001229	f100v	0.0090926	aiin daiin f101r.2.w21 f101r.2.w23 f55v.12.w7 f55v.12.w8	daiin cheky f100v.22.w1 f100v.22.w2 f55v.6.w5 f55v.6.w4
+IT	150	main	f101r	2	S	f55v	similar	word	10	1.0	0.1345335	f101r	0.1345335	aiin daiin f101r.2.w21 f101r.2.w23 f55v.12.w7 f55v.12.w8	aiin daiin f101r.2.w21 f101r.2.w23 f55v.12.w7 f55v.12.w8
+IT	150	main	f101r	2	S	f55v	similar	tri	10	0.666667	0.6070008	f101v	0.7024583	aiin daiin f101r.2.w21 f101r.2.w23 f55v.12.w7 f55v.12.w8	     
+IT	150	main	f101r	2	S	f55v	similar	direct	10	0.444444	0.001229	f99r	0.0079843	aiin daiin f101r.2.w21 f101r.2.w23 f55v.12.w7 f55v.12.w8	oldy aiin f99r.43.w5 f99r.43.w10 f55v.11.w4 f55v.11.w5
+IT	155	main	f101r	3	S	f49r	similar	rare	10	0.777778	0.0115686	f102v2	0.0179306	sheor otol f101r.3.w16 f101r.3.w18 f49r.14.w4 f49r.14.w5	cheey qokeor f102v2.38.w2 f102v2.38.w4 f49r.7.w2 f49r.7.w1
+IT	155	main	f101r	3	S	f49r	similar	word	10	1.0	0.1423786	f101r	0.1423786	sheor otol f101r.3.w16 f101r.3.w18 f49r.14.w4 f49r.14.w5	sheor otol f101r.3.w16 f101r.3.w18 f49r.14.w4 f49r.14.w5
+IT	155	main	f101r	3	S	f49r	similar	tri	10	0.666667	0.7343605	f100r	0.7934086	sheor otol f101r.3.w16 f101r.3.w18 f49r.14.w4 f49r.14.w5	cheol sheor f100r.24.w9 f100r.25.w1 f49r.18.w2 f49r.18.w1
+IT	155	main	f101r	3	S	f49r	similar	direct	10	0.777778	0.0115686	f102v2	0.016285	sheor otol f101r.3.w16 f101r.3.w18 f49r.14.w4 f49r.14.w5	cheey qokeor f102v2.38.w2 f102v2.38.w4 f49r.7.w2 f49r.7.w1
+IT	168	main	f101r	3	S	f4v	similar	rare	10	1.0	0.0125935	f101r	0.0125935	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2
+IT	168	main	f101r	3	S	f4v	similar	word	10	1.0	0.1397746	f101r	0.1397746	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2
+IT	168	main	f101r	3	S	f4v	similar	tri	10	0.666667	0.7327801	f101v	0.7545474	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	qodaiin daiin f101v.27.w17 f101v.27.w20 f4v.3.w6 f4v.3.w5
+IT	168	main	f101r	3	S	f4v	similar	direct	10	0.888889	0.0088154	f102r2	0.0103785	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	sheo okeody f102r2.8.w7 f102r2.9.w3 f4v.10.w2 f4v.10.w3
+IT	188	main	f101v	1	S	f37r	similar	rare	10	0.222222	0.0021031	f100v	0.0337454	chol dar f101v.23.w24 f101v.23.w26 f37r.4.w5 f37r.4.w4	daiin chory f100v.22.w1 f100v.22.w3 f37r.1.w7 f37r.1.w6
+IT	188	main	f101v	1	S	f37r	similar	word	10	0.777778	0.0841441	f101r	0.119642	chol dar f101v.23.w24 f101v.23.w26 f37r.4.w5 f37r.4.w4	kor daiin f101r.8.w6 f101r.8.w7 f37r.7.w3 f37r.7.w5
+IT	188	main	f101v	1	S	f37r	similar	tri	10	1.0	0.7123961	f101v	0.7123961	chol dar f101v.23.w24 f101v.23.w26 f37r.4.w5 f37r.4.w4	chol dar f101v.23.w24 f101v.23.w26 f37r.4.w5 f37r.4.w4
+IT	188	main	f101v	1	S	f37r	similar	direct	10	0.222222	0.0010854	f102v2	0.0207836	chol dar f101v.23.w24 f101v.23.w26 f37r.4.w5 f37r.4.w4	chey kor f102v2.37.w3 f102v2.37.w4 f37r.7.w2 f37r.7.w3
+IT	203	main	f102r1	3	S	f37v	strong	rare	10	0.222222	0.003118	f101v	0.0675883	dain daiin f102r1.5.w10 f102r1.6.w1 f37v.15.w4 f37v.15.w3	chor choror f101v.19.w13 f101v.19.w15 f37v.12.w1 f37v.11.w2
+IT	203	main	f102r1	3	S	f37v	strong	word	10	0.444444	0.0722482	f101v	0.1391887	dain daiin f102r1.5.w10 f102r1.6.w1 f37v.15.w4 f37v.15.w3	chor choror f101v.19.w13 f101v.19.w15 f37v.12.w1 f37v.11.w2
+IT	203	main	f102r1	3	S	f37v	strong	tri	10	0.888889	0.6519566	f101v	0.7155936	dain daiin f102r1.5.w10 f102r1.6.w1 f37v.15.w4 f37v.15.w3	chor choror f101v.19.w13 f101v.19.w15 f37v.12.w1 f37v.11.w2
+IT	203	main	f102r1	3	S	f37v	strong	direct	10	0.333333	0.0030641	f101v	0.0299145	dain daiin f102r1.5.w10 f102r1.6.w1 f37v.15.w4 f37v.15.w3	chor choror f101v.19.w13 f101v.19.w15 f37v.12.w1 f37v.11.w2
+IT	204	main	f102r1	3	S	f1v	strong	rare	10	0.333333	0.0039446	f99r	0.0167298	chol dol f102r1.10.w4 f102r1.10.w6 f1v.9.w3 f1v.9.w4	shol kol f99r.16.w8 f99r.16.w9 f1v.8.w2 f1v.8.w3
+IT	204	main	f102r1	3	S	f1v	strong	word	10	0.222222	0.0524756	f102r2	0.1257249	chol dol f102r1.10.w4 f102r1.10.w6 f1v.9.w3 f1v.9.w4	chol choky f102r2.5.w7 f102r2.5.w8 f1v.6.w2 f1v.6.w1
+IT	204	main	f102r1	3	S	f1v	strong	tri	10	0.555556	0.6520311	f100r	0.755769	chol dol f102r1.10.w4 f102r1.10.w6 f1v.9.w3 f1v.9.w4	daiin shor f100r.13.w8 f100r.14.w1 f1v.8.w11 f1v.9.w1
+IT	204	main	f102r1	3	S	f1v	strong	direct	10	0.333333	0.0039446	f99r	0.0167298	chol dol f102r1.10.w4 f102r1.10.w6 f1v.9.w3 f1v.9.w4	shol kol f99r.16.w8 f99r.16.w9 f1v.8.w2 f1v.8.w3
+IT	205	main	f102r2	1	S	f47v	strong	rare	10	0.555556	0.0061462	f101v	0.0116923	ody chody f102r2.19.w8 f102r2.19.w10 f47v.5.w4 f47v.6.w1	kol sheey f101v.26.w4 f101v.26.w6 f47v.4.w3 f47v.4.w2
+IT	205	main	f102r2	1	S	f47v	strong	word	10	0.111111	0.0468633	f101r	0.1246695	ody chody f102r2.19.w8 f102r2.19.w10 f47v.5.w4 f47v.6.w1	dor oteol f101r.5.w13 f101r.5.w18 f47v.3.w4 f47v.3.w3
+IT	205	main	f102r2	1	S	f47v	strong	tri	10	0.222222	0.5247953	f100v	0.7392823	ody chody f102r2.19.w8 f102r2.19.w10 f47v.5.w4 f47v.6.w1	daiin cheky f100v.22.w1 f100v.22.w2 f47v.12.w8 f47v.12.w6
+IT	205	main	f102r2	1	S	f47v	strong	direct	10	0.888889	0.0061462	f99r	0.0112563	ody chody f102r2.19.w8 f102r2.19.w10 f47v.5.w4 f47v.6.w1	daiin qotol f99r.31.w5 f99r.31.w6 f47v.3.w7 f47v.4.w1
+IT	206	main	f102r2	1	S	f32v	strong	rare	10	0.5	0.0017023	f101r	0.025618	daiin dor f102r2.4.w1 f102r2.4.w4 f32v.4.w10 f32v.4.w4	daiin odar f101r.9.w19 f101r.9.w20 f32v.2.w1 f32v.2.w2
+IT	206	main	f102r2	1	S	f32v	strong	word	10	0.333333	0.0658766	f101r	0.1591951	daiin dor f102r2.4.w1 f102r2.4.w4 f32v.4.w10 f32v.4.w4	daiin odar f101r.9.w19 f101r.9.w20 f32v.2.w1 f32v.2.w2
+IT	206	main	f102r2	1	S	f32v	strong	tri	10	0.111111	0.4730728	f101v	0.7063239	daiin dor f102r2.4.w1 f102r2.4.w4 f32v.4.w10 f32v.4.w4	chor daiin f101v.25.w4 f101v.25.w6 f32v.10.w3 f32v.10.w5
+IT	206	main	f102r2	1	S	f32v	strong	direct	10	0.5	0.0015321	f101r	0.025618	daiin dor f102r2.4.w1 f102r2.4.w4 f32v.4.w10 f32v.4.w4	daiin odar f101r.9.w19 f101r.9.w20 f32v.2.w1 f32v.2.w2
+IT	209	main	f102r2	2	S	f53r	similar	rare	10	0.388889	0.0	f99v	0.0028036	     	otol oty f99v.12.w4 f99v.12.w6 f53r.5.w2 f53r.5.w9
+IT	209	main	f102r2	2	S	f53r	similar	word	10	0.555556	0.0255403	f102v2	0.0285288	     	     
+IT	209	main	f102r2	2	S	f53r	similar	tri	10	0.444444	0.5237236	f100r	0.5993172	     	     
+IT	209	main	f102r2	2	S	f53r	similar	direct	10	0.444444	0.0	f99v	0.0028036	     	otol oty f99v.12.w4 f99v.12.w6 f53r.5.w2 f53r.5.w9
+IT	212	main	f102r2	3	S	f18v	strong	rare	10	1.0	0.0056686	f102r2	0.0056686	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5
+IT	212	main	f102r2	3	S	f18v	strong	word	10	0.111111	0.0286844	f101r	0.0663662	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	dor chy f101r.5.w13 f101r.5.w15 f18v.7.w2 f18v.6.w5
+IT	212	main	f102r2	3	S	f18v	strong	tri	10	0.444444	0.4293135	f102r1	0.4814025	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	qokol daiin f102r1.5.w9 f102r1.6.w1 f18v.7.w4 f18v.7.w5
+IT	212	main	f102r2	3	S	f18v	strong	direct	10	1.0	0.0056686	f102r2	0.0056686	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5
+IT	213	main	f102r2	3	S	f23r	strong	rare	10	0.444444	0.0025026	f101r	0.0368745	okol qokol f102r2.18.w1 f102r2.18.w8 f23r.9.w1 f23r.9.w4	dchey okol f101r.5.w10 f101r.5.w11 f23r.6.w7 f23r.6.w6
+IT	213	main	f102r2	3	S	f23r	strong	word	10	0.444444	0.0548594	f101r	0.115857	okol qokol f102r2.18.w1 f102r2.18.w8 f23r.9.w1 f23r.9.w4	dchey okol f101r.5.w10 f101r.5.w11 f23r.6.w7 f23r.6.w6
+IT	213	main	f102r2	3	S	f23r	strong	tri	10	0.111111	0.5068029	f101v	0.6778735	okol qokol f102r2.18.w1 f102r2.18.w8 f23r.9.w1 f23r.9.w4	daiin qok f101v.23.w4 f101v.23.w6 f23r.9.w11 f23r.10.w1
+IT	213	main	f102r2	3	S	f23r	strong	direct	10	0.444444	0.0025026	f101v	0.0280868	okol qokol f102r2.18.w1 f102r2.18.w8 f23r.9.w1 f23r.9.w4	daiin qok f101v.23.w4 f101v.23.w6 f23r.9.w11 f23r.10.w1
+IT	225	main	f102v2	2	S	f36r	similar	rare	10	0.055556	0.0	f102v1	0.00612	     	dair soiin f102v1.19.w2 f102v1.20.w1 f36r.1.w8 f36r.1.w4
+IT	225	main	f102v2	2	S	f36r	similar	word	10	0.0	0.0270103	f101r	0.0783312	     	chol chy f101r.5.w14 f101r.5.w15 f36r.5.w3 f36r.5.w8
+IT	225	main	f102v2	2	S	f36r	similar	tri	10	0.0	0.37822	f101v	0.6649678	     	chol dar f101v.23.w24 f101v.23.w26 f36r.5.w3 f36r.4.w9
+IT	225	main	f102v2	2	S	f36r	similar	direct	10	0.111111	0.0	f101r	0.001651	     	chol chy f101r.5.w14 f101r.5.w15 f36r.5.w3 f36r.5.w8
+IT	240	main	f102v1	2	S	f19r	strong	rare	10	0.222222	0.0009741	f101r	0.008372	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	dor chol f101r.5.w13 f101r.5.w14 f19r.3.w5 f19r.3.w4
+IT	240	main	f102v1	2	S	f19r	strong	word	10	0.0	0.0362691	f101r	0.1150721	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	dor chol f101r.5.w13 f101r.5.w14 f19r.3.w5 f19r.3.w4
+IT	240	main	f102v1	2	S	f19r	strong	tri	10	0.666667	0.5246519	f101v	0.6155456	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	chor daiin f101v.25.w4 f101v.25.w6 f19r.12.w2 f19r.12.w3
+IT	240	main	f102v1	2	S	f19r	strong	direct	10	0.222222	0.0007305	f102r2	0.0042875	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	dor chckhy f102r2.6.w5 f102r2.6.w6 f19r.3.w5 f19r.4.w3
+IT	8	extra	f88r	2	O	f15v	similar	rare	5	1.0	0.0149038	f88r	0.0149038	qokor daiin f88r.8.w6 f88r.8.w7 f15v.3.w3 f15v.3.w2	qokor daiin f88r.8.w6 f88r.8.w7 f15v.3.w3 f15v.3.w2
+IT	8	extra	f88r	2	O	f15v	similar	word	5	0.5	0.1159229	f89r2	0.1516692	qokor daiin f88r.8.w6 f88r.8.w7 f15v.3.w3 f15v.3.w2	daiin doiin f89r2.24.w9 f89r2.25.w1 f15v.3.w2 f15v.4.w1
+IT	8	extra	f88r	2	O	f15v	similar	tri	5	0.75	0.6357448	f89v2	0.6704398	qokor daiin f88r.8.w6 f88r.8.w7 f15v.3.w3 f15v.3.w2	qokor daiin f89v2.18.w1 f89v2.18.w4 f15v.3.w3 f15v.3.w2
+IT	8	extra	f88r	2	O	f15v	similar	direct	5	0.5	0.0019758	f89r2	0.0056792	qokor daiin f88r.8.w6 f88r.8.w7 f15v.3.w3 f15v.3.w2	daiin doiin f89r2.24.w9 f89r2.25.w1 f15v.3.w2 f15v.4.w1
+IT	40	extra	f89r2	3	O	f87r	similar	rare	5	1.0	0.0848694	f89r2	0.0848694	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8
+IT	40	extra	f89r2	3	O	f87r	similar	word	5	1.0	0.123796	f89r2	0.123796	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8
+IT	40	extra	f89r2	3	O	f87r	similar	tri	5	0.5	0.7660158	f88v	0.8209935	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8	chor oteody f88v.17.w3 f88v.17.w4 f87r.8.w4 f87r.9.w3
+IT	40	extra	f89r2	3	O	f87r	similar	direct	5	0.5	0.0052838	f88r	0.0212264	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8	dal chetchy f88r.29.w9 f88r.30.w6 f87r.11.w2 f87r.12.w2
+IT	113	extra	f99v	3	S	f55r	similar	rare	10	1.0	0.007971	f99v	0.007971	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3
+IT	113	extra	f99v	3	S	f55r	similar	word	10	0.777778	0.0962438	f101r	0.1396849	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	okal chol f101r.2.w5 f101r.2.w6 f55r.5.w4 f55r.5.w5
+IT	113	extra	f99v	3	S	f55r	similar	tri	10	0.555556	0.6001513	f101v	0.7141352	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	okeey dar f101v.23.w23 f101v.23.w26 f55r.10.w9 f55r.10.w10
+IT	113	extra	f99v	3	S	f55r	similar	direct	10	0.777778	0.0031884	f102r2	0.0060427	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	qokeeo cheky f102r2.17.w3 f102r2.17.w10 f55r.8.w8 f55r.9.w2
+IT	217	extra	f102v2	1	S	f53r	similar	rare	10	0.388889	0.0	f99v	0.0028036	     	otol oty f99v.12.w4 f99v.12.w6 f53r.5.w2 f53r.5.w9
+IT	217	extra	f102v2	1	S	f53r	similar	word	10	1.0	0.0285288	f102v2	0.0285288	     	     
+IT	217	extra	f102v2	1	S	f53r	similar	tri	10	0.0	0.4395465	f100r	0.5993172	     	     
+IT	217	extra	f102v2	1	S	f53r	similar	direct	10	0.444444	0.0	f99v	0.0028036	     	otol oty f99v.12.w4 f99v.12.w6 f53r.5.w2 f53r.5.w9
+IT	110	extra	f99v	3	S	f90v1	similar	rare	10	1.0	0.0334569	f99v	0.0334569	daiin shokol f99v.37.w5 f99v.38.w5 f90v1.8.w1 f90v1.7.w4	daiin shokol f99v.37.w5 f99v.38.w5 f90v1.8.w1 f90v1.7.w4
+IT	110	extra	f99v	3	S	f90v1	similar	word	10	1.0	0.14232	f99v	0.14232	daiin shokol f99v.37.w5 f99v.38.w5 f90v1.8.w1 f90v1.7.w4	daiin shokol f99v.37.w5 f99v.38.w5 f90v1.8.w1 f90v1.7.w4
+IT	110	extra	f99v	3	S	f90v1	similar	tri	10	0.0	0.6989869	f101v	0.8777181	daiin shokol f99v.37.w5 f99v.38.w5 f90v1.8.w1 f90v1.7.w4	sol chol f101v.27.w1 f101v.27.w2 f90v1.3.w9 f90v1.3.w5
+IT	110	extra	f99v	3	S	f90v1	similar	direct	10	1.0	0.0204902	f99v	0.0204902	daiin shokol f99v.37.w5 f99v.38.w5 f90v1.8.w1 f90v1.7.w4	daiin shokol f99v.37.w5 f99v.38.w5 f90v1.8.w1 f90v1.7.w4
+IT	94	extra	f99r	5	S	f17v	similar	rare	10	0.666667	0.0210393	f100r	0.0379236	keeor daiin f99r.49.w3 f99r.49.w5 f17v.22.w4 f17v.21.w7	chol ctheol f100r.25.w3 f100r.25.w5 f17v.11.w4 f17v.11.w3
+IT	94	extra	f99r	5	S	f17v	similar	word	10	0.666667	0.1691413	f101r	0.2348393	keeor daiin f99r.49.w3 f99r.49.w5 f17v.22.w4 f17v.21.w7	okeol okeeol f101r.5.w23 f101r.6.w1 f17v.14.w5 f17v.14.w3
+IT	94	extra	f99r	5	S	f17v	similar	tri	10	0.555556	0.8263539	f101r	0.8834456	keeor daiin f99r.49.w3 f99r.49.w5 f17v.22.w4 f17v.21.w7	okeol okeeol f101r.5.w23 f101r.6.w1 f17v.14.w5 f17v.14.w3
+IT	94	extra	f99r	5	S	f17v	similar	direct	10	0.666667	0.0172878	f99v	0.0236951	keeor daiin f99r.49.w3 f99r.49.w5 f17v.22.w4 f17v.21.w7	okeeol okeol f99v.22.w3 f99v.22.w5 f17v.14.w3 f17v.14.w5
+join	11	main	f88r	3	O	f90r2	similar	rare	5	0.75	0.0191951	f89r2	0.0224929	qokor daiin f88r.8.w4 f88r.8.w5 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w14 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+join	11	main	f88r	3	O	f90r2	similar	word	5	0.75	0.0714557	f89r2	0.1050882	qokor daiin f88r.8.w4 f88r.8.w5 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w14 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+join	11	main	f88r	3	O	f90r2	similar	tri	5	0.0	0.6573569	f89r2	0.7887772	qokor daiin f88r.8.w4 f88r.8.w5 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w14 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+join	11	main	f88r	3	O	f90r2	similar	direct	5	0.75	0.0127967	f89r2	0.018744	qokor daiin f88r.8.w4 f88r.8.w5 f90r2.6.w2 f90r2.6.w1	daiin okoiin f89r2.26.w14 f89r2.27.w3 f90r2.6.w4 f90r2.6.w3
+join	22	main	f88v	3	O	f94v	similar	rare	5	0.25	0.0018331	f89r2	0.0067742	qoky daiin f88v.23.w2 f88v.23.w4 f94v.11.w7 f94v.12.w1	daiin oky f89r2.8.w10 f89r2.8.w11 f94v.12.w1 f94v.11.w9
+join	22	main	f88v	3	O	f94v	similar	word	5	0.25	0.028372	f89r2	0.0514576	qoky daiin f88v.23.w2 f88v.23.w4 f94v.11.w7 f94v.12.w1	daiin oky f89r2.8.w10 f89r2.8.w11 f94v.12.w1 f94v.11.w9
+join	22	main	f88v	3	O	f94v	similar	tri	5	1.0	0.6940564	f88v	0.6940564	qoky daiin f88v.23.w2 f88v.23.w4 f94v.11.w7 f94v.12.w1	qoky daiin f88v.23.w2 f88v.23.w4 f94v.11.w7 f94v.12.w1
+join	22	main	f88v	3	O	f94v	similar	direct	5	0.75	0.0018331	f89v2	0.0032012	qoky daiin f88v.23.w2 f88v.23.w4 f94v.11.w7 f94v.12.w1	dar okal f89v2.16.w8 f89v2.16.w9 f94v.1.w6 f94v.1.w5
+join	25	main	f89r1	1	O	f57r	similar	rare	5	0.25	0.0042932	f89v2	0.0223214	dal chedy f89r1.7.w4 f89r1.7.w5 f57r.8.w7 f57r.8.w6	qokeeody shey f89v2.19.w2 f89v2.19.w4 f57r.3.w1 f57r.2.w10
+join	25	main	f89r1	1	O	f57r	similar	word	5	0.75	0.0984252	f88v	0.110742	dal chedy f89r1.7.w4 f89r1.7.w5 f57r.8.w7 f57r.8.w6	cheody qokeody f88v.16.w7 f88v.16.w8 f57r.3.w6 f57r.3.w3
+join	25	main	f89r1	1	O	f57r	similar	tri	5	0.75	0.7113092	f88v	0.8267281	dal chedy f89r1.7.w4 f89r1.7.w5 f57r.8.w7 f57r.8.w6	cheody qokeody f88v.16.w7 f88v.16.w8 f57r.3.w6 f57r.3.w3
+join	25	main	f89r1	1	O	f57r	similar	direct	5	0.5	0.0017173	f88v	0.0079693	dal chedy f89r1.7.w4 f89r1.7.w5 f57r.8.w7 f57r.8.w6	cheody qokeody f88v.16.w7 f88v.16.w8 f57r.3.w6 f57r.3.w3
+join	28	main	f89r1	2	O	f30r	similar	rare	5	0.25	0.0075758	f88r	0.0152972	chodaiin qokechy f89r1.7.w8 f89r1.8.w6 f30r.3.w1 f30r.4.w1	ckhey sor f88r.28.w5 f88r.28.w6 f30r.12.w2 f30r.11.w8
+join	28	main	f89r1	2	O	f30r	similar	word	5	0.25	0.0433746	f89v2	0.0980642	chodaiin qokechy f89r1.7.w8 f89r1.8.w6 f30r.3.w1 f30r.4.w1	cheor chey f89v2.9.w11 f89v2.9.w12 f30r.11.w2 f30r.11.w3
+join	28	main	f89r1	2	O	f30r	similar	tri	5	0.0	0.6977803	f89r2	0.7703279	chodaiin qokechy f89r1.7.w8 f89r1.8.w6 f30r.3.w1 f30r.4.w1	chor cheky f89r2.13.w8 f89r2.13.w9 f30r.9.w6 f30r.9.w7
+join	28	main	f89r1	2	O	f30r	similar	direct	5	0.5	0.0075758	f89r2	0.0118634	chodaiin qokechy f89r1.7.w8 f89r1.8.w6 f30r.3.w1 f30r.4.w1	chor cheky f89r2.13.w8 f89r2.13.w9 f30r.9.w6 f30r.9.w7
+join	31	main	f89r1	3	O	f33r	similar	rare	5	0.75	0.0058712	f89v2	0.0118114	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos dar f89v2.18.w5 f89v2.18.w7 f33r.7.w2 f33r.7.w1
+join	31	main	f89r1	3	O	f33r	similar	word	5	0.25	0.0459668	f89v2	0.1052924	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos dar f89v2.18.w5 f89v2.18.w7 f33r.7.w2 f33r.7.w1
+join	31	main	f89r1	3	O	f33r	similar	tri	5	0.75	0.6922903	f89v2	0.7531253	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos dar f89v2.18.w5 f89v2.18.w7 f33r.7.w2 f33r.7.w1
+join	31	main	f89r1	3	O	f33r	similar	direct	5	0.0	0.0005559	f89v2	0.0081508	taiin qokchy f89r1.21.w1 f89r1.21.w5 f33r.4.w1 f33r.3.w8	chos dar f89v2.18.w5 f89v2.18.w7 f33r.7.w2 f33r.7.w1
+join	35	main	f89r2	1	O	f35v	similar	rare	5	1.0	0.0077778	f89r2	0.0077778	ydaiin okeey f89r2.14.w4 f89r2.14.w11 f35v.16.w1 f35v.16.w2	ydaiin okeey f89r2.14.w4 f89r2.14.w11 f35v.16.w1 f35v.16.w2
+join	35	main	f89r2	1	O	f35v	similar	word	5	1.0	0.0931027	f89r2	0.0931027	ydaiin okeey f89r2.14.w4 f89r2.14.w11 f35v.16.w1 f35v.16.w2	ydaiin okeey f89r2.14.w4 f89r2.14.w11 f35v.16.w1 f35v.16.w2
+join	35	main	f89r2	1	O	f35v	similar	tri	5	0.5	0.6902494	f89v2	0.7476327	ydaiin okeey f89r2.14.w4 f89r2.14.w11 f35v.16.w1 f35v.16.w2	shy daiin f89v2.20.w5 f89v2.20.w6 f35v.20.w2 f35v.19.w4
+join	35	main	f89r2	1	O	f35v	similar	direct	5	1.0	0.0077778	f89r2	0.0077778	ydaiin okeey f89r2.14.w4 f89r2.14.w11 f35v.16.w1 f35v.16.w2	ydaiin okeey f89r2.14.w4 f89r2.14.w11 f35v.16.w1 f35v.16.w2
+join	50	main	f89v2	1	O	f10v	similar	rare	5	0.5	0.0058312	f89r1	0.0080268	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	daiin chodaiin f89r1.23.w5 f89r1.23.w6 f10v.2.w9 f10v.2.w7
+join	50	main	f89v2	1	O	f10v	similar	word	5	0.25	0.0660441	f89r2	0.1085998	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	sain daiin f89r2.8.w9 f89r2.8.w10 f10v.1.w8 f10v.2.w2
+join	50	main	f89v2	1	O	f10v	similar	tri	5	1.0	0.7817779	f89v2	0.7817779	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9
+join	50	main	f89v2	1	O	f10v	similar	direct	5	0.75	0.0058312	f89r2	0.0059155	cthy daiin f89v2.18.w3 f89v2.18.w4 f10v.2.w8 f10v.2.w9	sain daiin f89r2.8.w9 f89r2.8.w10 f10v.1.w8 f10v.2.w2
+join	54	main	f89v2	1	O	f48v	strong	rare	5	1.0	0.0288162	f89v2	0.0288162	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3
+join	54	main	f89v2	1	O	f48v	strong	word	5	1.0	0.0713358	f89v2	0.0713358	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3
+join	54	main	f89v2	1	O	f48v	strong	tri	5	0.25	0.4838883	f88v	0.6156871	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3	     
+join	54	main	f89v2	1	O	f48v	strong	direct	5	0.5	0.0	f88r	0.0	otees okar f89v2.8.w5 f89v2.8.w11 f48v.6.w6 f48v.6.w3	     
+join	56	main	f89v2	2	O	f24r	similar	rare	5	0.75	0.0067404	f89r1	0.0073614	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	dam dal f89r1.17.w9 f89r1.18.w2 f24r.16.w4 f24r.16.w5
+join	56	main	f89v2	2	O	f24r	similar	word	5	0.25	0.115284	f89r2	0.1529078	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	tol cheor f89r2.8.w1 f89r2.8.w8 f24r.12.w3 f24r.11.w4
+join	56	main	f89v2	2	O	f24r	similar	tri	5	0.75	0.7477591	f88r	0.7777024	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	oky otam f88r.8.w8 f88r.9.w4 f24r.17.w5 f24r.17.w2
+join	56	main	f89v2	2	O	f24r	similar	direct	5	0.75	0.0067404	f89r1	0.0073614	daiin odaiin f89v2.21.w6 f89v2.21.w7 f24r.8.w5 f24r.9.w1	dam dal f89r1.17.w9 f89r1.18.w2 f24r.16.w4 f24r.16.w5
+join	61	main	f89v2	3	O	f48r	strong	rare	5	0.0	0.0006877	f88r	0.0096648	daiin dal f89v2.9.w4 f89v2.9.w9 f48r.2.w1 f48r.1.w5	aiin teol f88r.20.w8 f88r.21.w1 f48r.5.w9 f48r.5.w2
+join	61	main	f89v2	3	O	f48r	strong	word	5	0.0	0.0263388	f88v	0.0695504	daiin dal f89v2.9.w4 f89v2.9.w9 f48r.2.w1 f48r.1.w5	olaiin cheody f88v.19.w4 f88v.19.w5 f48r.1.w9 f48r.2.w3
+join	61	main	f89v2	3	O	f48r	strong	tri	5	0.25	0.6894313	f88v	0.7867529	daiin dal f89v2.9.w4 f89v2.9.w9 f48r.2.w1 f48r.1.w5	olaiin cheody f88v.19.w4 f88v.19.w5 f48r.1.w9 f48r.2.w3
+join	61	main	f89v2	3	O	f48r	strong	direct	5	0.0	0.0	f88v	0.006922	daiin dal f89v2.9.w4 f89v2.9.w9 f48r.2.w1 f48r.1.w5	olaiin cheody f88v.19.w4 f88v.19.w5 f48r.1.w9 f48r.2.w3
+join	80	main	f99r	3	S	f51r	similar	rare	10	0.888889	0.008371	f101r	0.0085803	ckhey chody f99r.44.w5 f99r.44.w9 f51r.3.w2 f51r.2.w4	qokeol shey f101r.2.w14 f101r.2.w16 f51r.10.w4 f51r.10.w3
+join	80	main	f99r	3	S	f51r	similar	word	10	0.666667	0.0923245	f102v1	0.1115393	ckhey chody f99r.44.w5 f99r.44.w9 f51r.3.w2 f51r.2.w4	daiin cheody f102v1.11.w7 f102v1.11.w8 f51r.4.w1 f51r.4.w4
+join	80	main	f99r	3	S	f51r	similar	tri	10	0.666667	0.7349534	f102v1	0.7911965	ckhey chody f99r.44.w5 f99r.44.w9 f51r.3.w2 f51r.2.w4	daiin cheody f102v1.11.w7 f102v1.11.w8 f51r.4.w1 f51r.4.w4
+join	80	main	f99r	3	S	f51r	similar	direct	10	1.0	0.0069373	f99r	0.0069373	ckhey chody f99r.44.w5 f99r.44.w9 f51r.3.w2 f51r.2.w4	ckhey chody f99r.44.w5 f99r.44.w9 f51r.3.w2 f51r.2.w4
+join	94	main	f99r	5	S	f96v	similar	rare	10	0.333333	0.0013938	f102r2	0.0254329	daiin sheey f99r.43.w1 f99r.43.w6 f96v.3.w7 f96v.4.w2	sor yteor f102r2.4.w6 f102r2.5.w6 f96v.3.w3 f96v.2.w2
+join	94	main	f99r	5	S	f96v	similar	word	10	0.777778	0.0437211	f102v2	0.0490262	daiin sheey f99r.43.w1 f99r.43.w6 f96v.3.w7 f96v.4.w2	daiin sor f102v2.35.w9 f102v2.36.w4 f96v.3.w7 f96v.3.w3
+join	94	main	f99r	5	S	f96v	similar	tri	10	0.555556	0.6278107	f102v1	0.708452	daiin sheey f99r.43.w1 f99r.43.w6 f96v.3.w7 f96v.4.w2	     
+join	94	main	f99r	5	S	f96v	similar	direct	10	0.666667	0.0013938	f100r	0.0037678	daiin sheey f99r.43.w1 f99r.43.w6 f96v.3.w7 f96v.4.w2	sheey cthey f100r.12.w7 f100r.13.w2 f96v.4.w2 f96v.5.w2
+join	95	main	f99v	1	S	f44r	similar	rare	10	0.777778	0.0026085	f101r	0.0037167	dar shol f99v.39.w1 f99v.39.w2 f44r.6.w8 f44r.7.w3	daiin shy f101r.4.w10 f101r.4.w11 f44r.5.w8 f44r.6.w3
+join	95	main	f99v	1	S	f44r	similar	word	10	0.222222	0.0210964	f102v1	0.047418	dar shol f99v.39.w1 f99v.39.w2 f44r.6.w8 f44r.7.w3	     
+join	95	main	f99v	1	S	f44r	similar	tri	10	0.0	0.4868282	f100r	0.5809761	dar shol f99v.39.w1 f99v.39.w2 f44r.6.w8 f44r.7.w3	daiin qoteey f100r.13.w7 f100r.14.w3 f44r.5.w8 f44r.5.w3
+join	95	main	f99v	1	S	f44r	similar	direct	10	0.888889	0.0026085	f101r	0.0037167	dar shol f99v.39.w1 f99v.39.w2 f44r.6.w8 f44r.7.w3	daiin shy f101r.4.w10 f101r.4.w11 f44r.5.w8 f44r.6.w3
+join	110	main	f99v	3	S	f34v	similar	rare	10	0.388889	0.0	f101r	0.0180263	     	oldar daiin f101r.3.w22 f101r.4.w4 f34v.4.w6 f34v.4.w9
+join	110	main	f99v	3	S	f34v	similar	word	10	0.444444	0.0408699	f102v2	0.0836456	     	     
+join	110	main	f99v	3	S	f34v	similar	tri	10	0.111111	0.4992531	f101v	0.629323	     	daiin oldaiin f101v.23.w9 f101v.23.w14 f34v.10.w1 f34v.9.w10
+join	110	main	f99v	3	S	f34v	similar	direct	10	0.444444	0.0	f101r	0.0180263	     	oldar daiin f101r.3.w22 f101r.4.w4 f34v.4.w6 f34v.4.w9
+join	116	main	f100r	1	S	f96v	similar	rare	10	0.777778	0.0037678	f102r2	0.0254329	sheey cthey f100r.12.w7 f100r.13.w2 f96v.4.w2 f96v.5.w2	sor yteor f102r2.4.w6 f102r2.5.w6 f96v.3.w3 f96v.2.w2
+join	116	main	f100r	1	S	f96v	similar	word	10	0.0	0.0103362	f102v2	0.0490262	sheey cthey f100r.12.w7 f100r.13.w2 f96v.4.w2 f96v.5.w2	daiin sor f102v2.35.w9 f102v2.36.w4 f96v.3.w7 f96v.3.w3
+join	116	main	f100r	1	S	f96v	similar	tri	10	0.222222	0.5759543	f102v1	0.708452	sheey cthey f100r.12.w7 f100r.13.w2 f96v.4.w2 f96v.5.w2	     
+join	116	main	f100r	1	S	f96v	similar	direct	10	1.0	0.0037678	f100r	0.0037678	sheey cthey f100r.12.w7 f100r.13.w2 f96v.4.w2 f96v.5.w2	sheey cthey f100r.12.w7 f100r.13.w2 f96v.4.w2 f96v.5.w2
+join	133	main	f100v	1	S	f13v	similar	rare	10	0.166667	0.0	f99r	0.0165243	     	ols chey f99r.43.w11 f99r.44.w3 f13v.4.w1 f13v.4.w2
+join	133	main	f100v	1	S	f13v	similar	word	10	0.0	0.0094987	f100r	0.0480993	     	     
+join	133	main	f100v	1	S	f13v	similar	tri	10	0.222222	0.5129112	f101v	0.5598863	     	daiin chey f101v.25.w6 f101v.25.w8 f13v.5.w2 f13v.4.w2
+join	133	main	f100v	1	S	f13v	similar	direct	10	0.166667	0.0	f99r	0.0165243	     	ols chey f99r.43.w11 f99r.44.w3 f13v.4.w1 f13v.4.w2
+join	136	main	f100v	2	S	f90v2	similar	rare	10	0.777778	0.0092553	f101r	0.0261161	qokeol sal f100v.18.w10 f100v.18.w11 f90v2.6.w5 f90v2.6.w1	shey qodar f101r.9.w14 f101r.9.w15 f90v2.6.w3 f90v2.5.w8
+join	136	main	f100v	2	S	f90v2	similar	word	10	0.666667	0.0865683	f101r	0.1050926	qokeol sal f100v.18.w10 f100v.18.w11 f90v2.6.w5 f90v2.6.w1	shey qodar f101r.9.w14 f101r.9.w15 f90v2.6.w3 f90v2.5.w8
+join	136	main	f100v	2	S	f90v2	similar	tri	10	0.111111	0.6888733	f102v1	0.8240232	qokeol sal f100v.18.w10 f100v.18.w11 f90v2.6.w5 f90v2.6.w1	shey qokeey f102v1.20.w2 f102v1.20.w3 f90v2.6.w3 f90v2.6.w4
+join	136	main	f100v	2	S	f90v2	similar	direct	10	0.333333	0.0015278	f101r	0.0153439	qokeol sal f100v.18.w10 f100v.18.w11 f90v2.6.w5 f90v2.6.w1	shey qodar f101r.9.w14 f101r.9.w15 f90v2.6.w3 f90v2.5.w8
+join	150	main	f101r	2	S	f30v	similar	rare	10	0.111111	0.0011557	f99v	0.0364583	daiin sho f101r.9.w19 f101r.10.w4 f30v.10.w4 f30v.10.w1	cheoldy qokeeor f99v.33.w9 f99v.34.w7 f30v.5.w5 f30v.6.w1
+join	150	main	f101r	2	S	f30v	similar	word	10	0.888889	0.0706139	f99v	0.0723857	daiin sho f101r.9.w19 f101r.10.w4 f30v.10.w4 f30v.10.w1	cheoldy qokeeor f99v.33.w9 f99v.34.w7 f30v.5.w5 f30v.6.w1
+join	150	main	f101r	2	S	f30v	similar	tri	10	0.888889	0.7511182	f101v	0.7837839	daiin sho f101r.9.w19 f101r.10.w4 f30v.10.w4 f30v.10.w1	chor daiin f101v.25.w4 f101v.25.w6 f30v.4.w3 f30v.4.w2
+join	150	main	f101r	2	S	f30v	similar	direct	10	0.111111	0.0	f99v	0.0364583	daiin sho f101r.9.w19 f101r.10.w4 f30v.10.w4 f30v.10.w1	cheoldy qokeeor f99v.33.w9 f99v.34.w7 f30v.5.w5 f30v.6.w1
+join	150	main	f101r	2	S	f55v	similar	rare	10	1.0	0.0181954	f101r	0.0181954	ory daiin f101r.8.w17 f101r.8.w19 f55v.11.w8 f55v.12.w1	ory daiin f101r.8.w17 f101r.8.w19 f55v.11.w8 f55v.12.w1
+join	150	main	f101r	2	S	f55v	similar	word	10	0.888889	0.0785512	f101v	0.0952827	ory daiin f101r.8.w17 f101r.8.w19 f55v.11.w8 f55v.12.w1	     
+join	150	main	f101r	2	S	f55v	similar	tri	10	0.555556	0.5701826	f101v	0.6755781	ory daiin f101r.8.w17 f101r.8.w19 f55v.11.w8 f55v.12.w1	     
+join	150	main	f101r	2	S	f55v	similar	direct	10	1.0	0.0181954	f101r	0.0181954	ory daiin f101r.8.w17 f101r.8.w19 f55v.11.w8 f55v.12.w1	ory daiin f101r.8.w17 f101r.8.w19 f55v.11.w8 f55v.12.w1
+join	155	main	f101r	3	S	f49r	similar	rare	10	0.777778	0.0138772	f102v2	0.0208995	sheor otol f101r.3.w16 f101r.3.w18 f49r.14.w4 f49r.14.w5	cheey qokeor f102v2.38.w2 f102v2.38.w4 f49r.7.w2 f49r.7.w1
+join	155	main	f101r	3	S	f49r	similar	word	10	1.0	0.114105	f101r	0.114105	sheor otol f101r.3.w16 f101r.3.w18 f49r.14.w4 f49r.14.w5	sheor otol f101r.3.w16 f101r.3.w18 f49r.14.w4 f49r.14.w5
+join	155	main	f101r	3	S	f49r	similar	tri	10	0.666667	0.7354822	f100r	0.7901361	sheor otol f101r.3.w16 f101r.3.w18 f49r.14.w4 f49r.14.w5	cheol cho f100r.27.w2 f100r.27.w3 f49r.18.w2 f49r.18.w4
+join	155	main	f101r	3	S	f49r	similar	direct	10	0.888889	0.0138772	f99r	0.0156746	sheor otol f101r.3.w16 f101r.3.w18 f49r.14.w4 f49r.14.w5	qokeor cheey f99r.18.w1 f99r.18.w4 f49r.7.w1 f49r.7.w2
+join	168	main	f101r	3	S	f4v	similar	rare	10	1.0	0.017517	f101r	0.017517	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2
+join	168	main	f101r	3	S	f4v	similar	word	10	1.0	0.1164833	f101r	0.1164833	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2
+join	168	main	f101r	3	S	f4v	similar	tri	10	0.666667	0.7242151	f101v	0.7542952	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	qodaiin daiin f101v.27.w16 f101v.27.w19 f4v.3.w6 f4v.3.w5
+join	168	main	f101r	3	S	f4v	similar	direct	10	0.888889	0.0098116	f102r2	0.0133333	sho sheeor f101r.6.w4 f101r.6.w9 f4v.8.w4 f4v.7.w2	sheo okeody f102r2.8.w7 f102r2.9.w3 f4v.10.w2 f4v.10.w3
+join	188	main	f101v	1	S	f37r	similar	rare	10	0.055556	0.0012376	f102v2	0.0312103	daiin chey f101v.25.w6 f101v.25.w8 f37r.6.w6 f37r.7.w2	chey kor f102v2.37.w2 f102v2.37.w3 f37r.7.w2 f37r.7.w3
+join	188	main	f101v	1	S	f37r	similar	word	10	0.666667	0.057454	f101r	0.0800083	daiin chey f101v.25.w6 f101v.25.w8 f37r.6.w6 f37r.7.w2	daiin shy f101r.4.w10 f101r.4.w11 f37r.10.w6 f37r.10.w5
+join	188	main	f101v	1	S	f37r	similar	tri	10	1.0	0.6914663	f101v	0.6914663	daiin chey f101v.25.w6 f101v.25.w8 f37r.6.w6 f37r.7.w2	daiin chey f101v.25.w6 f101v.25.w8 f37r.6.w6 f37r.7.w2
+join	188	main	f101v	1	S	f37r	similar	direct	10	0.222222	0.0012376	f102v2	0.0312103	daiin chey f101v.25.w6 f101v.25.w8 f37r.6.w6 f37r.7.w2	chey kor f102v2.37.w2 f102v2.37.w3 f37r.7.w2 f37r.7.w3
+join	203	main	f102r1	3	S	f37v	strong	rare	10	0.388889	0.0039743	f101r	0.017005	daiin dor f102r1.15.w3 f102r1.15.w7 f37v.8.w4 f37v.9.w1	soiin daiin f101r.9.w16 f101r.9.w19 f37v.10.w1 f37v.9.w5
+join	203	main	f102r1	3	S	f37v	strong	word	10	0.666667	0.0660905	f101r	0.1026536	daiin dor f102r1.15.w3 f102r1.15.w7 f37v.8.w4 f37v.9.w1	soiin daiin f101r.9.w16 f101r.9.w19 f37v.10.w1 f37v.9.w5
+join	203	main	f102r1	3	S	f37v	strong	tri	10	0.888889	0.6481548	f101v	0.6953671	daiin dor f102r1.15.w3 f102r1.15.w7 f37v.8.w4 f37v.9.w1	soiin daiin f101v.27.w15 f101v.27.w19 f37v.10.w1 f37v.9.w5
+join	203	main	f102r1	3	S	f37v	strong	direct	10	0.388889	0.0039743	f101r	0.0108415	daiin dor f102r1.15.w3 f102r1.15.w7 f37v.8.w4 f37v.9.w1	soiin daiin f101r.9.w16 f101r.9.w19 f37v.10.w1 f37v.9.w5
+join	204	main	f102r1	3	S	f1v	strong	rare	10	0.555556	0.0060386	f99r	0.0172996	dol dal f102r1.10.w6 f102r1.10.w8 f1v.4.w1 f1v.3.w7	chol ykol f99r.18.w2 f99r.18.w3 f1v.8.w3 f1v.7.w9
+join	204	main	f102r1	3	S	f1v	strong	word	10	0.222222	0.049788	f102r2	0.0957799	dol dal f102r1.10.w6 f102r1.10.w8 f1v.4.w1 f1v.3.w7	chol choky f102r2.5.w7 f102r2.5.w8 f1v.6.w2 f1v.6.w1
+join	204	main	f102r1	3	S	f1v	strong	tri	10	0.555556	0.630984	f100r	0.7379985	dol dal f102r1.10.w6 f102r1.10.w8 f1v.4.w1 f1v.3.w7	daiin shor f100r.13.w7 f100r.14.w1 f1v.8.w9 f1v.9.w1
+join	204	main	f102r1	3	S	f1v	strong	direct	10	0.222222	0.0031475	f100v	0.0110162	dol dal f102r1.10.w6 f102r1.10.w8 f1v.4.w1 f1v.3.w7	okol chol f100v.17.w4 f100v.17.w5 f1v.9.w2 f1v.9.w3
+join	205	main	f102r2	1	S	f47v	strong	rare	10	0.666667	0.0075163	f102v1	0.0335589	ody chody f102r2.19.w8 f102r2.19.w10 f47v.5.w4 f47v.6.w1	pchodaiin daiin f102v1.12.w8 f102v1.13.w3 f47v.7.w1 f47v.8.w1
+join	205	main	f102r2	1	S	f47v	strong	word	10	0.111111	0.0446044	f101v	0.0959773	ody chody f102r2.19.w8 f102r2.19.w10 f47v.5.w4 f47v.6.w1	kol sheey f101v.26.w4 f101v.26.w6 f47v.4.w3 f47v.4.w2
+join	205	main	f102r2	1	S	f47v	strong	tri	10	0.222222	0.5503766	f100v	0.7309427	ody chody f102r2.19.w8 f102r2.19.w10 f47v.5.w4 f47v.6.w1	daiin cheky f100v.22.w1 f100v.22.w2 f47v.12.w7 f47v.12.w5
+join	205	main	f102r2	1	S	f47v	strong	direct	10	0.888889	0.0075163	f102v1	0.0335589	ody chody f102r2.19.w8 f102r2.19.w10 f47v.5.w4 f47v.6.w1	pchodaiin daiin f102v1.12.w8 f102v1.13.w3 f47v.7.w1 f47v.8.w1
+join	206	main	f102r2	1	S	f32v	strong	rare	10	0.111111	0.0015276	f100r	0.0266959	daiin chckhy f102r2.6.w1 f102r2.6.w6 f32v.3.w2 f32v.3.w3	chol cphol f100r.23.w2 f100r.23.w3 f32v.10.w4 f32v.10.w6
+join	206	main	f102r2	1	S	f32v	strong	word	10	0.0	0.0357763	f101v	0.1120154	daiin chckhy f102r2.6.w1 f102r2.6.w6 f32v.3.w2 f32v.3.w3	daiin chey f101v.25.w6 f101v.25.w8 f32v.2.w4 f32v.2.w5
+join	206	main	f102r2	1	S	f32v	strong	tri	10	0.222222	0.4740966	f101v	0.6755367	daiin chckhy f102r2.6.w1 f102r2.6.w6 f32v.3.w2 f32v.3.w3	daiin chey f101v.25.w6 f101v.25.w8 f32v.2.w4 f32v.2.w5
+join	206	main	f102r2	1	S	f32v	strong	direct	10	0.222222	0.0015276	f100r	0.0266959	daiin chckhy f102r2.6.w1 f102r2.6.w6 f32v.3.w2 f32v.3.w3	chol cphol f100r.23.w2 f100r.23.w3 f32v.10.w4 f32v.10.w6
+join	209	main	f102r2	2	S	f53r	similar	rare	10	0.333333	0.0	f101r	0.0293651	     	odor chees f101r.10.w5 f101r.10.w7 f53r.6.w4 f53r.6.w8
+join	209	main	f102r2	2	S	f53r	similar	word	10	1.0	0.0381946	f102r2	0.0381946	     	     
+join	209	main	f102r2	2	S	f53r	similar	tri	10	0.333333	0.4888532	f100r	0.5721892	     	     
+join	209	main	f102r2	2	S	f53r	similar	direct	10	0.388889	0.0	f101r	0.0293651	     	odor chees f101r.10.w5 f101r.10.w7 f53r.6.w4 f53r.6.w8
+join	212	main	f102r2	3	S	f18v	strong	rare	10	1.0	0.0064905	f102r2	0.0064905	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5
+join	212	main	f102r2	3	S	f18v	strong	word	10	0.222222	0.0351318	f101r	0.0515621	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	dar dor f101r.9.w5 f101r.9.w9 f18v.7.w7 f18v.7.w2
+join	212	main	f102r2	3	S	f18v	strong	tri	10	0.666667	0.4370311	f99v	0.4839483	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	qokol daiin f99v.37.w2 f99v.37.w4 f18v.7.w4 f18v.7.w5
+join	212	main	f102r2	3	S	f18v	strong	direct	10	1.0	0.0064905	f102r2	0.0064905	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5	qokol daiin f102r2.18.w8 f102r2.18.w9 f18v.7.w4 f18v.7.w5
+join	213	main	f102r2	3	S	f23r	strong	rare	10	0.055556	0.0	f101r	0.0230656	     	daiin okchol f101r.9.w19 f101r.9.w21 f23r.2.w8 f23r.2.w10
+join	213	main	f102r2	3	S	f23r	strong	word	10	0.111111	0.0419442	f101r	0.091313	     	daiin okchol f101r.9.w19 f101r.9.w21 f23r.2.w8 f23r.2.w10
+join	213	main	f102r2	3	S	f23r	strong	tri	10	0.222222	0.502	f102r1	0.670729	     	chol dol f102r1.10.w4 f102r1.10.w6 f23r.5.w6 f23r.5.w10
+join	213	main	f102r2	3	S	f23r	strong	direct	10	0.055556	0.0	f101r	0.0230656	     	daiin okchol f101r.9.w19 f101r.9.w21 f23r.2.w8 f23r.2.w10
+join	225	main	f102v2	2	S	f36r	similar	rare	10	0.111111	0.0	f99r	0.018722	     	okoldy qotol f99r.30.w4 f99r.31.w3 f36r.7.w3 f36r.7.w1
+join	225	main	f102v2	2	S	f36r	similar	word	10	0.222222	0.0256309	f101v	0.0769463	     	     
+join	225	main	f102v2	2	S	f36r	similar	tri	10	0.0	0.3788261	f101v	0.6501775	     	     
+join	225	main	f102v2	2	S	f36r	similar	direct	10	0.388889	0.0	f99v	0.0148292	     	dain okoldy f99v.10.w10 f99v.11.w5 f36r.6.w5 f36r.7.w3
+join	240	main	f102v1	2	S	f19r	strong	rare	10	0.111111	0.0010936	f101r	0.0108415	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	dor chol f101r.5.w11 f101r.5.w12 f19r.3.w5 f19r.3.w4
+join	240	main	f102v1	2	S	f19r	strong	word	10	0.222222	0.0389943	f101r	0.1037039	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	dor chol f101r.5.w11 f101r.5.w12 f19r.3.w5 f19r.3.w4
+join	240	main	f102v1	2	S	f19r	strong	tri	10	0.666667	0.5168641	f101v	0.6025583	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	chor daiin f101v.25.w4 f101v.25.w6 f19r.12.w2 f19r.12.w3
+join	240	main	f102v1	2	S	f19r	strong	direct	10	0.111111	0.0008202	f101r	0.0055594	daiin chor f102v1.13.w6 f102v1.14.w1 f19r.12.w3 f19r.12.w2	dor chol f101r.5.w11 f101r.5.w12 f19r.3.w5 f19r.3.w4
+join	8	extra	f88r	2	O	f15v	similar	rare	5	1.0	0.0191951	f88r	0.0191951	qokor daiin f88r.8.w4 f88r.8.w5 f15v.3.w3 f15v.3.w2	qokor daiin f88r.8.w4 f88r.8.w5 f15v.3.w3 f15v.3.w2
+join	8	extra	f88r	2	O	f15v	similar	word	5	0.5	0.1128102	f89v2	0.1207397	qokor daiin f88r.8.w4 f88r.8.w5 f15v.3.w3 f15v.3.w2	daiin okeor f89v2.19.w8 f89v2.19.w10 f15v.3.w2 f15v.3.w4
+join	8	extra	f88r	2	O	f15v	similar	tri	5	0.75	0.6476665	f89v2	0.6671571	qokor daiin f88r.8.w4 f88r.8.w5 f15v.3.w3 f15v.3.w2	daiin okeor f89v2.19.w8 f89v2.19.w10 f15v.3.w2 f15v.3.w4
+join	8	extra	f88r	2	O	f15v	similar	direct	5	0.75	0.0043153	f89v2	0.017005	qokor daiin f88r.8.w4 f88r.8.w5 f15v.3.w3 f15v.3.w2	daiin okeor f89v2.19.w8 f89v2.19.w10 f15v.3.w2 f15v.3.w4
+join	40	extra	f89r2	3	O	f87r	similar	rare	5	1.0	0.1128472	f89r2	0.1128472	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8
+join	40	extra	f89r2	3	O	f87r	similar	word	5	1.0	0.1144409	f89r2	0.1144409	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8
+join	40	extra	f89r2	3	O	f87r	similar	tri	5	0.25	0.7545264	f88v	0.8238366	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8	cho keeody f88v.8.w5 f88v.9.w2 f87r.7.w2 f87r.7.w3
+join	40	extra	f89r2	3	O	f87r	similar	direct	5	0.5	0.005938	f88v	0.0213415	tos chor f89r2.14.w1 f89r2.14.w3 f87r.6.w1 f87r.5.w8	cho keeody f88v.8.w5 f88v.9.w2 f87r.7.w2 f87r.7.w3
+join	113	extra	f99v	3	S	f55r	similar	rare	10	1.0	0.0092973	f99v	0.0092973	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3
+join	113	extra	f99v	3	S	f55r	similar	word	10	0.777778	0.0921789	f101r	0.1121271	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	chol sho f101r.10.w3 f101r.10.w4 f55r.5.w5 f55r.6.w2
+join	113	extra	f99v	3	S	f55r	similar	tri	10	0.666667	0.6134628	f101v	0.6811639	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	odaiin okeey f101v.22.w17 f101v.23.w4 f55r.10.w8 f55r.10.w9
+join	113	extra	f99v	3	S	f55r	similar	direct	10	1.0	0.0037189	f99v	0.0037189	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3	otol daiin f99v.12.w4 f99v.12.w5 f55r.13.w4 f55r.13.w3
+join	217	extra	f102v2	1	S	f53r	similar	rare	10	0.888889	0.0035434	f101r	0.0293651	dar chos f102v2.38.w1 f102v2.38.w6 f53r.8.w2 f53r.7.w6	odor chees f101r.10.w5 f101r.10.w7 f53r.6.w4 f53r.6.w8
+join	217	extra	f102v2	1	S	f53r	similar	word	10	0.333333	0.0194263	f102r2	0.0381946	dar chos f102v2.38.w1 f102v2.38.w6 f53r.8.w2 f53r.7.w6	     
+join	217	extra	f102v2	1	S	f53r	similar	tri	10	0.0	0.4047594	f100r	0.5721892	dar chos f102v2.38.w1 f102v2.38.w6 f53r.8.w2 f53r.7.w6	     
+join	217	extra	f102v2	1	S	f53r	similar	direct	10	0.388889	0.0	f101r	0.0293651	dar chos f102v2.38.w1 f102v2.38.w6 f53r.8.w2 f53r.7.w6	odor chees f101r.10.w5 f101r.10.w7 f53r.6.w4 f53r.6.w8
+join	110	extra	f99v	3	S	f90v1	similar	rare	10	1.0	0.0455776	f99v	0.0455776	daiin shokol f99v.37.w4 f99v.38.w6 f90v1.8.w1 f90v1.7.w4	daiin shokol f99v.37.w4 f99v.38.w6 f90v1.8.w1 f90v1.7.w4
+join	110	extra	f99v	3	S	f90v1	similar	word	10	0.555556	0.0752863	f101v	0.120227	daiin shokol f99v.37.w4 f99v.38.w6 f90v1.8.w1 f90v1.7.w4	daiin qockhy f101v.23.w7 f101v.23.w8 f90v1.3.w1 f90v1.3.w4
+join	110	extra	f99v	3	S	f90v1	similar	tri	10	0.0	0.6974699	f101v	0.8855675	daiin shokol f99v.37.w4 f99v.38.w6 f90v1.8.w1 f90v1.7.w4	daiin qockhy f101v.23.w7 f101v.23.w8 f90v1.3.w1 f90v1.3.w4
+join	110	extra	f99v	3	S	f90v1	similar	direct	10	0.0	0.0	f102r1	0.0150463	daiin shokol f99v.37.w4 f99v.38.w6 f90v1.8.w1 f90v1.7.w4	daiin ykeeol f102r1.6.w1 f102r1.6.w2 f90v1.3.w1 f90v1.2.w7
+join	94	extra	f99r	5	S	f17v	similar	rare	10	0.555556	0.016104	f100r	0.0380919	chey ctheey f99r.42.w6 f99r.42.w8 f17v.22.w3 f17v.22.w6	chol ctheol f100r.25.w3 f100r.25.w5 f17v.11.w4 f17v.11.w3
+join	94	extra	f99r	5	S	f17v	similar	word	10	0.333333	0.1361284	f101r	0.2335748	chey ctheey f99r.42.w6 f99r.42.w8 f17v.22.w3 f17v.22.w6	okeol okeeol f101r.5.w21 f101r.6.w1 f17v.14.w5 f17v.14.w3
+join	94	extra	f99r	5	S	f17v	similar	tri	10	0.555556	0.8029185	f101r	0.8809336	chey ctheey f99r.42.w6 f99r.42.w8 f17v.22.w3 f17v.22.w6	okeol okeeol f101r.5.w21 f101r.6.w1 f17v.14.w5 f17v.14.w3
+join	94	extra	f99r	5	S	f17v	similar	direct	10	0.666667	0.016104	f102v1	0.0276596	chey ctheey f99r.42.w6 f99r.42.w8 f17v.22.w3 f17v.22.w6	sheol okeeol f102v1.19.w4 f102v1.19.w5 f17v.13.w6 f17v.14.w3

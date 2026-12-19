@@ -1,0 +1,33 @@
+expansion	reverse	q	o	k	e	ee	d	y	matches16	qotedy	qoteeod	T8	T8_diff	example
+union	0	de	s	i	di	di	ti	s	14	2	4	1	0	i
+union	1	si	r	e	re	re	re	t	16	1	0	0	0	
+e	0	d	e	d	oc	oc	t	e	16	2	2	1	0	d
+e	0	de	s	i	di	di	ti	s	14	2	4	1	0	i
+e	0	pr	e	d	oc	oc	t	e	16	1	1	1	0	d
+e	0	pra	e	d	oc	oc	t	e	16	1	1	1	0	d
+e	1	e	a	d	nauqe	nauqe	d	a	14	1	0	0	0	
+e	1	e	a	t	auqe	auqe	d	a	13	3	0	0	0	
+e	1	m	a	d	nauqe	nauqe	d	a	14	1	0	0	0	
+e	1	m	a	t	auqe	auqe	d	a	13	5	0	0	0	
+e	1	mur	a	d	nauqe	nauqe	d	a	13	1	0	0	0	
+e	1	mur	a	t	auqe	auqe	d	a	13	3	0	0	0	
+e	1	s	a	d	nauqe	nauqe	d	a	13	1	0	0	0	
+e	1	s	a	t	auqe	auqe	d	a	13	5	0	0	0	
+e	1	si	r	e	re	re	re	t	16	1	0	0	0	
+e_ci	0	d	e	d	oc	oc	t	e	16	2	2	1	0	d
+e_ci	0	d	e	i	ci	ci	mu	s	15	20	0	0	0	
+e_ci	0	d	e	i	ci	ci	ti	s	15	16	0	0	0	
+e_ci	0	de	s	i	di	di	ti	s	14	2	4	1	0	i
+e_ci	0	pr	e	d	oc	oc	t	e	16	1	1	1	0	d
+e_ci	0	pra	e	d	oc	oc	t	e	16	1	1	1	0	d
+e_ci	0	r	e	i	ci	ci	mu	s	15	25	0	0	0	
+e_ci	0	r	e	i	ci	ci	ti	s	15	22	0	0	0	
+e_ci	1	e	a	d	nauqe	nauqe	d	a	14	1	0	0	0	
+e_ci	1	e	a	t	auqe	auqe	d	a	13	3	0	0	0	
+e_ci	1	m	a	d	nauqe	nauqe	d	a	14	1	0	0	0	
+e_ci	1	m	a	t	auqe	auqe	d	a	13	5	0	0	0	
+e_ci	1	mur	a	d	nauqe	nauqe	d	a	13	1	0	0	0	
+e_ci	1	mur	a	t	auqe	auqe	d	a	13	3	0	0	0	
+e_ci	1	s	a	d	nauqe	nauqe	d	a	13	1	0	0	0	
+e_ci	1	s	a	t	auqe	auqe	d	a	13	5	0	0	0	
+e_ci	1	si	r	e	re	re	re	t	16	1	0	0	0	

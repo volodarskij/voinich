@@ -1,0 +1,16 @@
+{'f88r.16': ('sorory', 'f13r'), 'f89v2.5': ('sheol', 'f87v'), 'f99r.2': ('okary', 'f55v'), 'f99r.11': ('okary', 'f55v'), 'f99v.7': ('olsy', 'f56r'), 'f99v.27': ('otal', 'f53v'), 'f99v.30': ('olky', 'f13v'), 'f100v.8': ('dchdy', 'f24v'), 'f102v2.3': ('oror', 'f36r')}
+f88r.16 sorory A03 f13r B05 6 7
+f89v2.5 sheol A01 f87v B09 7 7
+f99r.2 okary A08 f55v B04 9 9
+f99r.11 okary A04 f55v B04 3 2
+f99v.7 olsy A06 f56r B01 9 10
+f99v.27 otal A10 f53v B02 8 9
+f99v.30 olky A02 f13v B07 4 4
+f100v.8 dchdy A11 f24v B10 2 2
+f102v2.3 oror A05 f36r B06 8 8
+f102r2.21 control A09 f18v B03 1 1
+f102v1.17 control A07 f19r B08 1 1
+omit [] rank 6.40625 null 5.2265625 count 38347 of 40320 p 0.9510664682539682 both first 0
+omit ['sheol'] rank 6.321428571428571 null 5.525510204081632 count 4355 of 5040 p 0.8640873015873016 both first 0
+omit ['sorory'] rank 6.392857142857143 null 5.362244897959184 count 4706 of 5040 p 0.9337301587301587 both first 0
+omit ['sheol', 'sorory'] rank 6.291666666666667 null 5.958333333333333 count 471 of 720 p 0.6541666666666667 both first 0

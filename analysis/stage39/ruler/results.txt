@@ -1,0 +1,42 @@
+Long Counter({('U', 4): 15, ('D', 3): 15, ('U', 3): 6, ('D', 4): 6, ('D', 2): 3, ('U', 5): 1})
+Next Counter({'ticks': 10, 'wash': 10, 'pair': 9, 'empty': 5, 'wash?': 4, 'loops': 3, 'pair?': 3, 'empty?': 1, 'lost': 1})
+Digits [(1, 130.0, 7.5, 'U'), (5, 131.6, 7.0, 'U'), (7, 114.4, 4.5, 'U'), (9, 115.6, 6.0, 'U'), (12, 150.3, 5.0, 'U'), (15, 122.0, 8.0, 'D'), (19, 110.0, 7.0, 'D'), (21, 121.6, 4.0, 'D'), (23, 114.1, 7.5, 'D'), (34, 101.3, 5.0, 'D'), (39, 113.0, 7.0, 'U'), (42, 119.3, 4.0, 'U'), (44, 121.3, 7.0, 'U')]
+ids [1, 5, 9, 15, 19, 21, 23, 39, 44]
+paired 7 9
+threshold 0 3 9
+threshold 1 8 9
+rho 0.192 LOO [0.955, 0.889]
+train U rho 0.447 transfer [1.365, 1.175]
+train D rho 0.4 transfer [1.125, 0.525]
+ids [1, 5, 9, 15, 19, 21, 23, 34, 39, 44]
+paired 8 10
+threshold 0 3 10
+threshold 1 8 10
+rho 0.345 LOO [1.067, 1.067]
+train U rho 0.447 transfer [1.313, 1.32]
+train D rho 0.4 transfer [0.458, 0.72]
+ids [7, 12, 42]
+paired 2 3
+threshold 0 1 3
+threshold 1 2 3
+ids [1, 5, 7, 9, 12, 15, 19, 21, 23, 34, 39, 42, 44]
+paired 10 13
+threshold 0 4 13
+threshold 1 10 13
+rho 0.09 LOO [1.538, 1.365]
+train U rho 0.195 transfer [1.5, 1.5]
+train D rho 0.4 transfer [1.141, 1.125]
+bar count vs span
+half U unambiguous Counter({4: 11, 3: 2})
+half D unambiguous Counter({3: 12, 4: 5, 2: 1})
+2 3 126.89918030246572
+3 20 136.18845256585644
+4 21 157.03419013345513
+5 1 146.56139322129667
+boundaries [(6.051621061238525, 4), (39.78401822376416, 5), (67.42785764903087, 6), (90.33462558999987, 7), (129.14699838491657, 8), (157.30746840343585, 9), (187.40327529867105, 10), (219.05831812845003, 11), (248.99980494632337, 12), (271.7064773342564, 1), (301.07796570369266, 2), (336.5793238831759, 3)]
+incl uncertain? False before 30 hits distance/hemisphere/always3/always4/previous [24, 23, 14, 16, 23] median interval by class [127.89999999999999, 156.5]
+incl uncertain? False after 30 hits distance/hemisphere/always3/always4/previous [24, 23, 14, 16, 23] median interval by class [126.5, 158.60000000000002]
+incl uncertain? False both 30 hits distance/hemisphere/always3/always4/previous [24, 23, 14, 16, 23] median interval by class [127.25, 156.075]
+incl uncertain? True before 40 hits distance/hemisphere/always3/always4/previous [31, 29, 19, 21, 30] median interval by class [128.7, 155.6]
+incl uncertain? True after 40 hits distance/hemisphere/always3/always4/previous [30, 29, 19, 21, 30] median interval by class [127.1, 157.8]
+incl uncertain? True both 40 hits distance/hemisphere/always3/always4/previous [34, 29, 19, 21, 30] median interval by class [129.7, 155.75]

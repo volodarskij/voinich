@@ -1,0 +1,5 @@
+case	length	checks	rules	starts	unique6	exact	one_error	with_tail	passed	longest
+Z00000	54	10	2015	2528	9	8	171	179	92	10
+Z00001	55	11	2015	2464	9	0	8	8	8	6
+IT	58	14	2015	2272	1	0	8	8	8	6
+Z11111	59	15	2015	2208	8	0	8	8	8	14

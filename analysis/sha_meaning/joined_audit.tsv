@@ -1,0 +1,13 @@
+hebrew_clean	direction	mode	alignment_pairs	nearby	total_slots	continuous
+1	1	ZL	144	0	92	0
+1	1	IT	144	0	94	0
+1	1	ZL+	968	0	83	0
+1	-1	ZL	160	0	92	0
+1	-1	IT	160	0	94	0
+1	-1	ZL+	1492	2	83	0
+0	1	ZL	140	0	92	0
+0	1	IT	140	0	94	0
+0	1	ZL+	953	0	83	0
+0	-1	ZL	160	0	92	0
+0	-1	IT	160	0	94	0
+0	-1	ZL+	1482	2	83	0

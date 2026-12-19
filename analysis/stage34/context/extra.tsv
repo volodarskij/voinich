@@ -1,0 +1,13 @@
+version	para	exact	exact_sheey	contains_sheey	phrase	context
+ZL_split	f103v.37-38	False	False	False	False	olshey qokain ol ? qokeshe lsheok shdy qcphey chetydar oteey l chees ol chey chey chol keechy
+ZL_split	f104r.27-29	True	True	True	True	pchedar qokaiin qotaiin dl ral cheodl cphaiin daiin ar qekeeey qoparaiin olcheear chedar or aror sheey olkeechy or char cheeo l s or or aiin atam ysheodaiin shody yteedy cheedar or air cheoltar arodly
+ZL_split	f113r.42-44	False	False	False	False	pcheodaiin sholkeechy ar alkar otchedy cheol tcheor qokchedy pchor aral ykcheor sheeod lkar ar al s aiin cheeey ol chedy lchey lkar am chedam cheeky lkedy chedy lkaiin
+ZL_split	f114v.33-35	True	True	True	False	kaiin sheey oaiin sheol qoteey qokeeedy cheo ctheey qokeeo lkealy olkeechy ol oaiin aiin chocthey qotedal octhy sotey cheos air yshey kair yteeey qokaiin chckhy chodaiin olkaim
+ZL_join	f103v.37-38	False	False	False	False	olshey qokain ol ? qokeshe lsheok shdy qcphey chetydar oteey l chees ol chey chey cholkeechy
+ZL_join	f104r.27-29	True	False	True	True	pchedar qokaiin qotaiin dl ral cheodl cphaiin daiin ar qekeeey qoparaiin olcheear chedar or arorsheey olkeechy or char cheeol s or oraiin atam ysheodaiin shody yteedy cheedar orair cheoltar arodly
+ZL_join	f113r.42-44	False	False	False	False	pcheodaiin sholkeechy ar alkar otchedy cheol tcheor qokchedy pchor aral ykcheor sheeod lkar ar al s aiin cheeey ol chedy lchey lkaram chedam cheeky lkedy chedy lkaiin
+ZL_join	f114v.33-35	True	True	True	False	kaiin sheey oaiin sheol qoteey qokeeedy cheoctheey qokeeo lkealy olkeechy ol oaiin aiin chocthey qotedal octhy sotey cheos air yshey kair yteeey qokaiin chckhy chodaiin olkaim
+IT_split	f103v.37-38	False	False	False	False	ol shey qokain ol shey qokeshe lsheok shdy qcphhy chety dar oteey lchees ol chey chey chol keechy
+IT_split	f104r.27-29	True	False	True	True	pchedar qokaiin qotaiin dl ral cheodl cphaiin daiin ar qekeeey qoparaiin olcheear chedar or arorsheey olkeechy or char cheeol sor or aiin otam ysheo daiin shody yteedy cheedar or air cheoltar arodly
+IT_split	f113r.42-44	False	False	False	False	pcheodaiin sholkeechy or alkar otchedy cheol tcheor qokchedy pchor aral ykcheor cseeod lkar ar al s aiin cheeey ol chedy lchey lkar am chedam cheeky lkedy chedy lkaiin
+IT_split	f114v.33-35	True	True	True	False	kaiin sheey oaiin sheol qoteey qokeeedy cheoctheey qokeeo lkealy olkeechy ol oaiin aiin chocthey qotedal octhy sotey cheor air yshey kair yteeey qokaiin chckhy chodaiin olkaim
